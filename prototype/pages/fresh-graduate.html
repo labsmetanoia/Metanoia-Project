@@ -1938,6 +1938,23 @@
   box-shadow:0 10px 32px rgba(201,168,76,.26);transition:transform .22s cubic-bezier(.22,1,.36,1)}
 .pb-cta:hover{transform:translateY(-2px)}
 .pb-cta.wait{background:none;border:1px solid rgba(240,237,232,.28);color:rgba(240,237,232,.8);box-shadow:none}
+.pricing-band{max-width:1040px}
+.pb-body{max-width:64ch;color:rgba(240,237,232,.72);font-size:16px}
+.pb-steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 20px;padding:0;text-align:left;counter-reset:pb}
+.pb-steps li{position:relative;border:1px solid rgba(240,237,232,.13);border-radius:16px;padding:18px 18px 18px 64px;background:rgba(5,10,18,.62);backdrop-filter:blur(6px)}
+.pb-steps li::before{counter-increment:pb;content:counter(pb);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#10131B;background:linear-gradient(135deg,#F0D878,#C9A84C)}
+.pb-steps b{display:block;font-size:15.5px;color:#F0EDE8;margin-bottom:4px;letter-spacing:-.005em}
+.pb-steps span{display:block;font-size:13.5px;color:rgba(240,237,232,.66);line-height:1.5}
+.pb-alt{font-size:13.5px;color:rgba(240,237,232,.66);max-width:56ch}
+.pb-ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pb-cta.ghost{background:none;border:1px solid rgba(201,168,76,.45);color:#E8C96A;box-shadow:none}
+.pb-note{font-size:12.5px;color:rgba(240,237,232,.55);margin:16px 0 0}
+:root[data-theme="light"] .pb-steps li{background:rgba(255,255,255,.78);border-color:rgba(27,36,52,.14)}
+:root[data-theme="light"] .pb-steps b{color:#1B2434}
+:root[data-theme="light"] .pb-steps span,:root[data-theme="light"] .pb-alt,:root[data-theme="light"] .pb-body{color:rgba(27,36,52,.7)}
+:root[data-theme="light"] .pb-note{color:rgba(27,36,52,.6)}
+:root[data-theme="light"] .pb-cta.ghost{color:#8B6914;border-color:rgba(139,105,20,.5)}
+@media(max-width:820px){.pb-steps{grid-template-columns:1fr}.pb-ctas .pb-cta{width:100%;justify-content:center}}
 .pb-medal{width:186px;height:186px;flex:none;border-radius:50%;
   box-shadow:0 18px 60px rgba(0,0,0,.5),0 0 0 1px rgba(201,168,76,.22),0 0 70px rgba(201,168,76,.12)}
 .pricing-band::before{content:'';position:absolute;inset:0;z-index:0;
@@ -2210,7 +2227,7 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
       <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.4" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
     <a class="nav-signin" href="../login" data-en="Sign in" data-id="Masuk">Sign in</a>
-    <a class="nav-cta" href="../career-map-assessment" data-en="Free Career Map" data-id="Career Map Gratis">Free Career Map</a>
+    <a class="nav-cta" href="../career-map-assessment" data-en="Take the Career Map" data-id="Kerjakan Career Map">Take the Career Map</a>
   </div>
 </nav>
 
@@ -2277,15 +2294,15 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
         <a class="mg-head" href="../career-map-assessment">
           <span class="mg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h12l-2.5 4L17 12H5"/></svg></span>
           <span class="mg-hstack">
-            <span class="mg-kick" data-en="Free, today" data-id="Gratis, hari ini">Free, today</span>
+            <span class="mg-kick" data-en="Open to everyone" data-id="Terbuka untuk semua">Open to everyone</span>
             <span class="mg-ttl" data-en="Start here" data-id="Mulai di sini">Start here</span>
           </span>
         </a>
         <div class="mg-body"><div class="mg-bin">
           <ul class="mg-list nv-list">
-            <li><a href="fresh-graduate#gauntlet-journey"><span class="nv-sico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V7.5h16V20"/><path d="M4 12h16"/><path d="M8 7.5V5M16 7.5V5M12 7.5V5"/></svg></span><span class="nv-stack"><span class="nv-main" data-en="The Gauntlet" data-id="The Gauntlet">The Gauntlet</span><span class="nv-sub" data-en="Free · The 8 hiring gates, mapped" data-id="Gratis · Peta 8 gerbang rekrutmen">Free · The 8 hiring gates, mapped</span></span></a></li>
-            <li><a href="../career-map-assessment"><span class="nv-sico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2"/></svg></span><span class="nv-stack"><span class="nv-main" data-en="Free Career Map" data-id="Career Map Gratis">Free Career Map</span><span class="nv-sub" data-en="15 minutes · your readiness score" data-id="15 menit · skor kesiapanmu">15 minutes · your readiness score</span></span></a></li>
-            <li><a href="../pricing"><span class="nv-sico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.4L14 21l-2-1.4L10 21l-2-1.4L6 21Z"/><path d="M9.5 8.5h5M9.5 12.5h5"/></svg></span><span class="nv-stack"><span class="nv-main" data-en="Pricing" data-id="Harga">Pricing</span><span class="nv-sub" data-en="Basecamp free, always" data-id="Basecamp gratis, selamanya">Basecamp free, always</span></span></a></li>
+            <li><a href="fresh-graduate#gauntlet-journey"><span class="nv-sico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V7.5h16V20"/><path d="M4 12h16"/><path d="M8 7.5V5M16 7.5V5M12 7.5V5"/></svg></span><span class="nv-stack"><span class="nv-main" data-en="The Gauntlet" data-id="The Gauntlet">The Gauntlet</span><span class="nv-sub" data-en="The 8 hiring gates, mapped" data-id="Peta 8 gerbang rekrutmen">The 8 hiring gates, mapped</span></span></a></li>
+            <li><a href="../career-map-assessment"><span class="nv-sico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2"/></svg></span><span class="nv-stack"><span class="nv-main" data-en="Career Map assessment" data-id="Asesmen Career Map">Career Map assessment</span><span class="nv-sub" data-en="15 minutes · your readiness score" data-id="15 menit · skor kesiapanmu">15 minutes · your readiness score</span></span></a></li>
+            <li><a href="../pricing"><span class="nv-sico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.4L14 21l-2-1.4L10 21l-2-1.4L6 21Z"/><path d="M9.5 8.5h5M9.5 12.5h5"/></svg></span><span class="nv-stack"><span class="nv-main" data-en="Pricing" data-id="Harga">Pricing</span><span class="nv-sub" data-en="Membership passes and Basecamp" data-id="Paket keanggotaan dan Basecamp">Membership passes and Basecamp</span></span></a></li>
             <li><a href="../help"><span class="nv-sico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1.1.9-1.1 1.9"/><path d="M12 16.6h.01"/></svg></span><span class="nv-stack"><span class="nv-main" data-en="Help & FAQ" data-id="Bantuan & FAQ">Help & FAQ</span><span class="nv-sub" data-en="Answers, honestly given" data-id="Jawaban yang jujur">Answers, honestly given</span></span></a></li>
           </ul>
         </div></div>
@@ -2298,7 +2315,7 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
         <a href="about"><span class="mf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.8h.01"/></svg></span><span data-en="About Us" data-id="Tentang Kami">About Us</span></a>
         <a class="mf-signin" href="../login"><span class="mf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8.4" r="3.4"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/></svg></span><span data-en="Sign in" data-id="Masuk">Sign in</span></a>
       </div>
-      <a class="mf-cta" href="../career-map-assessment"><span data-en="Get your free Career Map" data-id="Dapatkan Career Map Gratis">Get your free Career Map</span><i>→</i></a>
+      <a class="mf-cta" href="../career-map-assessment"><span data-en="Take the Career Map assessment" data-id="Kerjakan asesmen Career Map">Take the Career Map assessment</span><i>→</i></a>
     </div>
   </div>
 </div>
@@ -2460,7 +2477,7 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
       </svg>
     </div>
 
-    <div class="ch-cta reveal"><a href="../career-map-assessment" data-en="Understand where you stand, free, 15 minutes →" data-id="Ketahui posisimu sekarang: gratis, 15 menit →">Understand where you stand, free, 15 minutes →</a></div>
+    <div class="ch-cta reveal"><a href="../career-map-assessment" data-en="Understand where you stand: the Career Map, 15 minutes →" data-id="Ketahui posisimu sekarang: Career Map, 15 menit →">Understand where you stand: the Career Map, 15 minutes →</a></div>
 
     <div class="journey-block reveal">
       <div class="journey-header">
@@ -2742,7 +2759,7 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
         <div><b data-en="Prepared, not more talented" data-id="Lebih siap, bukan lebih berbakat">Prepared, not more talented</b><p data-en="The candidates who consistently reach Gate 8 are not more talented. They are more prepared, across all eight dimensions." data-id="Kandidat yang selalu sampai ke Gerbang 8 tidak lebih berbakat. Mereka lebih siap, di kedelapan dimensinya.">The candidates who consistently reach Gate 8 are not more talented. They are more prepared, across all eight dimensions.</p></div>
       </div>
       <p class="gr-quote" data-en="Metanoia was built to turn preparation into a <em>competitive advantage</em>." data-id="Metanoia dibangun untuk mengubah persiapan menjadi <em>keunggulan bersaing</em>.">Metanoia was built to turn preparation into a <em>competitive advantage</em>.</p>
-      <div class="ch-cta gold"><a href="../career-map-assessment" data-en="See where you stand against the eight gates, free, 15 minutes →" data-id="Lihat posisimu di delapan gerbang ini, gratis, 15 menit →">See where you stand against the eight gates, free, 15 minutes →</a></div>
+      <div class="ch-cta gold"><a href="../career-map-assessment" data-en="See where you stand against the eight gates, 15 minutes →" data-id="Lihat posisimu di delapan gerbang ini, 15 menit →">See where you stand against the eight gates, 15 minutes →</a></div>
     </div>
   </div>
 </section>
@@ -2784,7 +2801,7 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
       <h3 data-en="Land your first offer at a company you chose, <em>not the first company that said yes.</em>" data-id="Raih tawaran pertamamu dari perusahaan yang kamu pilih, <em>bukan dari perusahaan pertama yang bilang ya.</em>">Land your first offer at a company you chose, <em>not the first company that said yes.</em></h3>
       <p data-en="Not by luck. Not by connections alone. By preparation that made you impossible to overlook." data-id="Bukan karena beruntung. Bukan semata karena koneksi. Tetapi karena persiapan yang membuatmu mustahil dilewatkan.">Not by luck. Not by connections alone. By preparation that made you impossible to overlook.</p>
     </div>
-    <div class="ch-cta reveal"><a href="../career-map-assessment" data-en="Start with the free Career Map →" data-id="Mulai dari Career Map gratis →">Start with the free Career Map →</a></div>
+    <div class="ch-cta reveal"><a href="../career-map-assessment" data-en="Start with the Career Map →" data-id="Mulai dari Career Map →">Start with the Career Map →</a></div>
   </div>
 </section>
 
@@ -2935,8 +2952,8 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
       <div class="how-step">
         <div class="hnum">1</div>
         <h3 data-en="Map your direction" data-id="Petakan arahmu">Map your direction</h3>
-        <p data-en="The free 15-minute Career Map defines your target role, industry, and realistic company tier." data-id="Career Map gratis 15 menit menentukan posisi incaran, industri, dan kelas perusahaan yang realistis untukmu.">The free 15-minute Career Map defines your target role, industry, and realistic company tier.</p>
-        <span class="hmeta" data-en="Free · 15 minutes" data-id="Gratis · 15 menit">Free · 15 minutes</span>
+        <p data-en="The 15-minute Career Map defines your target role, industry, and realistic company tier." data-id="Career Map 15 menit menentukan posisi incaran, industri, dan kelas perusahaan yang realistis untukmu.">The 15-minute Career Map defines your target role, industry, and realistic company tier.</p>
+        <span class="hmeta" data-en="Open to everyone · 15 minutes" data-id="Terbuka untuk semua · 15 menit">Open to everyone · 15 minutes</span>
       </div>
       <div class="how-step">
         <div class="hnum">2</div>
@@ -3008,9 +3025,9 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
           </div>
         </div>
       </div>
-      <p class="demo-cap" data-en="Illustrative preview of the Graduate dashboard. Your own data comes from your CV and your free Career Map." data-id="Pratinjau ilustrasi dasbor Lulusan. Datamu sendiri berasal dari CV dan Career Map gratismu.">Illustrative preview of the Graduate dashboard. Your own data comes from your CV and your free Career Map.</p>
+      <p class="demo-cap" data-en="Illustrative preview of the Graduate dashboard. Your own data comes from your CV and your Career Map." data-id="Pratinjau ilustrasi dasbor Lulusan. Datamu sendiri berasal dari CV dan Career Map-mu.">Illustrative preview of the Graduate dashboard. Your own data comes from your CV and your Career Map.</p>
     </div>
-    <div class="ch-cta reveal"><a href="../career-map-assessment" data-en="Start the loop: free Career Map →" data-id="Mulai putarannya: Career Map gratis →">Start the loop: free Career Map →</a></div>
+    <div class="ch-cta reveal"><a href="../career-map-assessment" data-en="Start the loop: the Career Map →" data-id="Mulai putarannya: Career Map →">Start the loop: the Career Map →</a></div>
   </div>
 </section>
 
@@ -3022,30 +3039,39 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
     <div class="cta-in reveal">
       <blockquote class="cta-quote"><span data-en="“Direction is the foundation. Preparation is the advantage. The offer is the proof.”" data-id="“Arah adalah fondasinya. Persiapan adalah keunggulannya. Tawaran adalah buktinya.”">“Direction is the foundation. Preparation is the advantage. The offer is the proof.”</span><cite>Metanoia Labs</cite></blockquote>
       <h2 class="cta-head" data-en="Your first offer is a system, not a lottery. <em>Build yours today.</em>" data-id="Tawaran pertamamu lahir dari sistem, bukan undian. <em>Bangun sistemmu hari ini.</em>">Your first offer is a system, not a lottery. <em>Build yours today.</em></h2>
-      <p class="cta-sub" data-en="Metanoia gives you the direction, documents, practice, and plan to enter the market as the candidate companies actually want to hire. Start with your free Career Map, it takes 15 minutes." data-id="Metanoia memberimu arah, dokumen, latihan, dan rencana untuk masuk pasar kerja sebagai kandidat yang memang dicari perusahaan. Mulai dari Career Map gratis, cukup 15 menit.">Metanoia gives you the direction, documents, practice, and plan to enter the market as the candidate companies actually want to hire. Start with your free Career Map, it takes 15 minutes.</p>
+      <p class="cta-sub" data-en="Metanoia gives you the direction, documents, practice, and plan to enter the market as the candidate companies actually want to hire. Start with your Career Map, it takes 15 minutes. A membership pass then opens the products." data-id="Metanoia memberimu arah, dokumen, latihan, dan rencana untuk masuk pasar kerja sebagai kandidat yang memang dicari perusahaan. Mulai dari Career Map, cukup 15 menit. Paket keanggotaan lalu membuka produknya.">Metanoia gives you the direction, documents, practice, and plan to enter the market as the candidate companies actually want to hire. Start with your Career Map, it takes 15 minutes. A membership pass then opens the products.</p>
       <div class="cta-actions">
-        <a href="../career-map-assessment" class="cta-primary" data-en="Take the Free Career Map →" data-id="Kerjakan Career Map Gratis →">Take the Free Career Map →</a>
-        <a href="../register" class="cta-ghost" data-en="Create Free Account" data-id="Buat Akun Gratis">Create Free Account</a>
+        <a href="../career-map-assessment" class="cta-primary" data-en="Take the Career Map →" data-id="Kerjakan Career Map →">Take the Career Map →</a>
+        <a href="../register" class="cta-ghost" data-en="Create your account" data-id="Buat akunmu">Create your account</a>
       </div>
-      <p class="cta-trust" data-en="Free diagnostic included · No credit card to start" data-id="Sudah termasuk diagnostik gratis · Tanpa kartu kredit untuk memulai">Free diagnostic included · No credit card to start</p>
+      <p class="cta-trust" data-en="Career Map assessment open to everyone · Products open with a membership pass" data-id="Asesmen Career Map terbuka untuk semua · Produk terbuka dengan paket keanggotaan">Career Map assessment open to everyone · Products open with a membership pass</p>
     </div>
   </div>
 
   <div class="section-inner">
     
     <section class="pricing-band" aria-labelledby="pb-title">
-      <span class="pb-chapter" data-en="Chapter · The cost of the climb" data-id="Bab · Biaya pendakian">Chapter · The cost of the climb</span>
-      <h2 id="pb-title" data-en="Everything above is <em>free</em> to start." data-id="Semua yang di atas bisa dimulai <em>gratis</em>.">Everything above is <em>free</em> to start.</h2>
-      <p class="pb-body" data-en="Your Career Map, your readiness score, and the full Gauntlet cost nothing and always will. The full edition opens the five pillars and The Compass." data-id="Career Map, skor kesiapan, dan panduan Gauntlet lengkap gratis, dan akan selalu gratis. Edisi lengkap membuka kelima pilar dan The Compass.">Your Career Map, your readiness score, and the full Gauntlet cost nothing and always will. The full edition opens the five pillars and The Compass.</p>
+      <span class="pb-chapter" data-en="Chapter · Membership" data-id="Bab · Keanggotaan">Chapter · Membership</span>
+      <h2 id="pb-title" data-en="One <em>membership</em> opens the whole climb." data-id="Satu <em>keanggotaan</em> membuka seluruh pendakian.">One <em>membership</em> opens the whole climb.</h2>
+      <p class="pb-body" data-en="Metanoia Labs products are for members. A membership pass, paid once by QRIS, opens all five products in the Fresh Graduate Edition. The Career Map assessment is open to everyone, so you can see where you stand before you join." data-id="Produk Metanoia Labs tersedia untuk anggota. Paket keanggotaan, dibayar sekali lewat QRIS, membuka kelima produk dalam Edisi Fresh Graduate. Asesmen Career Map terbuka untuk semua, jadi kamu bisa melihat posisimu sebelum bergabung.">Metanoia Labs products are for members. A membership pass, paid once by QRIS, opens all five products in the Fresh Graduate Edition. The Career Map assessment is open to everyone, so you can see where you stand before you join.</p>
+      <ol class="pb-steps" aria-label="How membership works">
+        <li><b data-en="Create your account" data-id="Buat akunmu">Create your account</b><span data-en="An e-mail address and a password. No payment detail is asked for." data-id="Alamat email dan kata sandi. Tidak ada data pembayaran yang diminta.">An e-mail address and a password. No payment detail is asked for.</span></li>
+        <li><b data-en="Choose a pass" data-id="Pilih paket">Choose a pass</b><span data-en="All five products, or one product, for 30, 90 or 365 days." data-id="Kelima produk, atau satu produk, untuk 30, 90, atau 365 hari.">All five products, or one product, for 30, 90 or 365 days.</span></li>
+        <li><b data-en="Pay by QRIS" data-id="Bayar dengan QRIS">Pay by QRIS</b><span data-en="From any bank or e-wallet app. Access opens within seconds, ends by itself and never renews." data-id="Dari aplikasi bank atau e-wallet mana pun. Akses terbuka dalam hitungan detik, berakhir sendiri, dan tidak pernah diperpanjang otomatis.">From any bank or e-wallet app. Access opens within seconds, ends by itself and never renews.</span></li>
+      </ol>
       <div class="pb-plan">
         <div>
           <div class="pb-plan-head">
             <span class="pb-plan-name" data-en="Fresh Graduate Edition" data-id="Edisi Fresh Graduate">Fresh Graduate Edition</span>
-            <span class="pb-chip gold"><i></i><span data-en="Early access" data-id="Akses awal">Early access</span></span>
+            <span class="pb-chip gold"><i></i><span data-en="Available now" data-id="Tersedia sekarang">Available now</span></span>
           </div>
           <div class="pb-price"><span class="pb-amount" data-en="Membership pass" data-id="Paket keanggotaan">Membership pass</span><span class="pb-period" data-en="/ 30, 90 or 365 days" data-id="/ 30, 90, atau 365 hari">/ 30, 90 or 365 days</span></div>
-          <p class="pb-alt" data-en="One pass opens all five products. Paid once by QRIS, with no automatic renewal. Members who joined during the beta keep free access until they are told otherwise by e-mail." data-id="Satu paket membuka kelima produk. Dibayar sekali lewat QRIS, tanpa perpanjangan otomatis. Anggota yang bergabung saat beta tetap mendapat akses gratis sampai ada pemberitahuan lewat email.">One pass opens all five products. Paid once by QRIS, with no automatic renewal. Members who joined during the beta keep free access until they are told otherwise by e-mail.</p>
-          <a class="pb-cta" href="../pricing"><span data-en="See what's included" data-id="Lihat apa saja isinya">See what's included</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+          <p class="pb-alt" data-en="One pass opens all five products: The Map, The Pack, The Rope, The Route and The Compass. Prices are on the pricing page." data-id="Satu paket membuka kelima produk: The Map, The Pack, The Rope, The Route, dan The Compass. Harga ada di halaman harga.">One pass opens all five products: The Map, The Pack, The Rope, The Route and The Compass. Prices are on the pricing page.</p>
+          <div class="pb-ctas">
+            <a class="pb-cta" id="pb-join" href="../pricing#bundles"><span data-en="Become a member" data-id="Jadi anggota">Become a member</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+            <a class="pb-cta ghost" href="../login"><span data-en="Already a member? Sign in" data-id="Sudah jadi anggota? Masuk">Already a member? Sign in</span></a>
+          </div>
+          <p class="pb-note" data-en="Joined during the beta? You are told by e-mail before your access changes." data-id="Bergabung saat beta? Kamu diberi tahu lewat email sebelum aksesmu berubah.">Joined during the beta? You are told by e-mail before your access changes.</p>
         </div>
         <img class="pb-medal" src="../assets/opt/asset-medallion.webp" alt="" loading="lazy" decoding="async">
       </div>
@@ -3061,7 +3087,7 @@ button.nav-ico{background:transparent;cursor:pointer;font:inherit;padding:0;-web
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false" aria-controls="faqa-2"><span data-en="What does the Fresh Graduate membership include, and how much does it cost?" data-id="Apa saja yang termasuk dalam keanggotaan Fresh Graduate, dan berapa biayanya?">What does the Fresh Graduate membership include, and how much does it cost?</span><svg class="faq-chevron" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
-          <div class="faq-a" id="faqa-2" data-en="An all-access pass gives you full access to all five pillars, The Map, The Pack, The Rope, The Route, and The Compass, plus the authenticated Career Portal with your personalised 90-day route. Basecamp (the Career Map, your readiness score, the Gauntlet guide, your route outline and the community) is free, always. Everything beyond that opens with a membership pass, paid once by QRIS with no automatic renewal. Members who joined during the beta keep free access until they are told otherwise by e-mail. Passes and prices are on the pricing page." data-id="Paket semua akses memberimu akses penuh ke kelima pilar, yaitu The Map, The Pack, The Rope, The Route, dan The Compass, ditambah Career Portal dengan rute 90 hari pribadimu setelah masuk akun. Basecamp (Career Map, skor kesiapan, panduan Gauntlet, kerangka rute, dan komunitas) gratis, selamanya. Selebihnya terbuka dengan paket keanggotaan, dibayar sekali lewat QRIS tanpa perpanjangan otomatis. Anggota yang bergabung saat beta tetap mendapat akses gratis sampai ada pemberitahuan lewat email. Paket dan harganya ada di halaman harga.">An all-access pass gives you full access to all five pillars, The Map, The Pack, The Rope, The Route, and The Compass, plus the authenticated Career Portal with your personalised 90-day route. Basecamp (the Career Map, your readiness score, the Gauntlet guide, your route outline and the community) is free, always. Everything beyond that opens with a membership pass, paid once by QRIS with no automatic renewal. Members who joined during the beta keep free access until they are told otherwise by e-mail. Passes and prices are on the pricing page.</div>
+          <div class="faq-a" id="faqa-2" data-en="An all-access pass gives you full access to all five pillars, The Map, The Pack, The Rope, The Route, and The Compass, plus the authenticated Career Portal with your personalised 90-day route. Basecamp (the Career Map, your readiness score, the Gauntlet guide, your route outline and the community) is open to everyone without a membership. Everything beyond that opens with a membership pass, paid once by QRIS with no automatic renewal. Members who joined during the beta are told by e-mail before their access changes. Passes and prices are on the pricing page." data-id="Paket semua akses memberimu akses penuh ke kelima pilar, yaitu The Map, The Pack, The Rope, The Route, dan The Compass, ditambah Career Portal dengan rute 90 hari pribadimu setelah masuk akun. Basecamp (Career Map, skor kesiapan, panduan Gauntlet, kerangka rute, dan komunitas) terbuka untuk semua tanpa keanggotaan. Selebihnya terbuka dengan paket keanggotaan, dibayar sekali lewat QRIS tanpa perpanjangan otomatis. Anggota yang bergabung saat beta diberi tahu lewat email sebelum aksesnya berubah. Paket dan harganya ada di halaman harga.">An all-access pass gives you full access to all five pillars, The Map, The Pack, The Rope, The Route, and The Compass, plus the authenticated Career Portal with your personalised 90-day route. Basecamp (the Career Map, your readiness score, the Gauntlet guide, your route outline and the community) is open to everyone without a membership. Everything beyond that opens with a membership pass, paid once by QRIS with no automatic renewal. Members who joined during the beta are told by e-mail before their access changes. Passes and prices are on the pricing page.</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false" aria-controls="faqa-3"><span data-en="I don’t have any internship experience. Can Metanoia still help me?" data-id="Saya sama sekali belum punya pengalaman magang. Apakah Metanoia tetap bisa membantu?">I don’t have any internship experience. Can Metanoia still help me?</span><svg class="faq-chevron" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
@@ -3198,7 +3224,7 @@ body.flow .site-footer{padding-bottom:calc(clamp(190px,23vw,320px) + 70px)}
       <div class="sf-col">
         <span class="sf-h" data-en="Resources" data-id="Sumber Daya">Resources</span>
         <a href="mind-palace">Mind Palace</a>
-        <a href="../career-map-assessment" data-en="Free Career Map" data-id="Career Map Gratis">Free Career Map</a>
+        <a href="../career-map-assessment" data-en="Career Map assessment" data-id="Asesmen Career Map">Career Map assessment</a>
         <a href="fresh-graduate#gauntlet-journey">The Gauntlet</a>
         <a href="../pricing" data-en="Pricing" data-id="Harga">Pricing</a>
         <a href="../help" data-en="Help & FAQ" data-id="Bantuan & FAQ">Help & FAQ</a>
@@ -4550,6 +4576,22 @@ const GAUNTLET_GATES = [
     });
     g.parentNode.insertBefore(tabs, g);
   });
+})();
+</script>
+<script id="pbLiveJs">
+/* The membership band: once passes are on sale (GET /api/billing/plans) it shows the all-access price and leads to them. */
+(function () {
+  var band = document.querySelector('.pricing-band'); if (!band || !window.fetch) return;
+  fetch('/api/billing/plans', { headers: { accept: 'application/json' } }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d || !d.open || !d.plans) return;
+    var p = null; d.plans.forEach(function (x) { if (x.product === 'all' && (!p || x.days < p.days)) p = x; }); if (!p) return;
+    var id = document.documentElement.lang === 'id', rp = 'Rp ' + String(p.amount).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    var set = function (sel, en, idn) { var el = band.querySelector(sel); if (!el) return; el.setAttribute('data-en', en); el.setAttribute('data-id', idn); el.innerHTML = id ? idn : en; };
+    set('.pb-amount', rp, rp);
+    set('.pb-period', '/ ' + (p.days === 365 ? '1 year' : p.days + ' days') + ', all five products', '/ ' + (p.days === 365 ? '1 tahun' : p.days + ' hari') + ', kelima produk');
+    set('.pb-alt', 'The Map, The Pack, The Rope, The Route and The Compass. Longer passes and single products are on the membership page.', 'The Map, The Pack, The Rope, The Route, dan The Compass. Paket yang lebih panjang dan produk satuan ada di halaman keanggotaan.');
+    var j = document.getElementById('pb-join'); if (j) j.setAttribute('href', '../purchases?product=all');
+  }).catch(function () {});
 })();
 </script>
 </body>
