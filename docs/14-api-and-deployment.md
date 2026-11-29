@@ -22,7 +22,7 @@ The static site (`prototype/`) now ships with a small server layer under `functi
 | `prototype/_routes.json` | only `/api/*` and the public profile pages `/p/*` invoke Functions; everything else is static |
 | `prototype/js/mt-api.js`, `mt-auth.js`, `mt-events.js`, `mt-progress.js` | browser side |
 | `prototype/mentors/apply.html` | mentor application form (public route `/mentors/apply`) |
-| `prototype/admin/index.html` | internal admin console (noindex, not in the sitemap). One section at a time, chosen from the side navigation or the address: `#leads`, `#members`, `#payments`, `#learning`, `#messages`, `#health`. Each panel still loads its data when it opens |
+| `prototype/admin/index.html` | internal admin console (noindex, not in the sitemap). One section at a time, chosen from the side navigation or the address: `#leads`, `#members`, `#payments`, `#learning`, `#messages`, `#health`. Each panel still loads its data when it opens. The figure tiles at the top of a section read `/api/admin/stats`, and, the first time a section needing them is shown, `/api/admin/batches`, `/api/admin/profiles` and `/api/admin/trends?days=30`; the funnel's activation trend reads `/api/admin/trends` for twice the chosen period. All of it is read-only. Pictures come from `prototype/assets/opt/` (already in the asset manifest) |
 
 ## 2. One-time setup (Cloudflare)
 

@@ -192,12 +192,112 @@
   }
   @media(max-width:600px){.top-r #who{display:none}}
   @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+  /* ── second pass: photography, serif titles, icon tiles, panel pictures ── */
+  @font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/playfair-display-600-normal-latin.woff2) format('woff2')}
+  @font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/playfair-display-700-normal-latin.woff2) format('woff2')}
+  @font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-500-normal-latin.woff2) format('woff2')}
+  :root{--serif:'Playfair Display',Georgia,'Times New Roman',serif;--side:248px}
+  body{font-size:14.5px}
+  .brand h1{font:600 19px/1 var(--serif);letter-spacing:0}
+  .brand h1 span{color:var(--text)}
+  .brand h1 i{font-family:var(--head)}
+  #refresh svg{vertical-align:-3px;margin-right:4px}
+  button.ghost{border-radius:10px}
+  /* side navigation with the mountain at its foot */
+  .side{padding:26px 14px 0;background:linear-gradient(180deg,rgba(8,14,26,.82),rgba(5,10,18,.55))}
+  .side-cap{padding:0 14px 14px}
+  .side-b{font:500 15.5px/1.2 var(--body);letter-spacing:0;padding:12px 14px;gap:14px;border-radius:11px;color:rgba(245,239,230,.82)}
+  .side-b svg{width:20px;height:20px}
+  .side-b[aria-current=page]{background:linear-gradient(135deg,rgba(201,168,76,.2),rgba(201,168,76,.05));border-color:var(--gold);color:#fff;box-shadow:0 0 0 1px rgba(201,168,76,.18),0 8px 24px rgba(201,168,76,.1)}
+  .side-b[aria-current=page] svg{color:var(--gold2);opacity:1}
+  .side::after{content:"";flex:1 0 220px;margin:24px -14px 0;background:url(/assets/opt/nav-mountain.webp) 38% 100%/420px auto no-repeat;opacity:.42;filter:saturate(.7);-webkit-mask-image:linear-gradient(180deg,transparent,#000 55%);mask-image:linear-gradient(180deg,transparent,#000 55%);pointer-events:none}
+  /* section heading over the summit photograph */
+  .views{position:relative;max-width:1320px;padding-top:34px}
+  .views::before{content:"";position:absolute;top:0;right:0;width:min(66%,900px);height:330px;z-index:0;pointer-events:none;background:url(/assets/opt/journey-start-1200.jpg) 70% 38%/cover no-repeat;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 46%),linear-gradient(180deg,#000 52%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 46%),linear-gradient(180deg,#000 52%,transparent);mask-composite:intersect;opacity:.9}
+  .view{position:relative;z-index:1}
+  .view-h{margin:0 0 26px;max-width:640px}
+  .crumb{margin:0 0 12px!important;font:700 11.5px/1 var(--head)!important;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)!important}
+  .crumb i{font-style:normal;opacity:.6;margin:0 8px}.crumb b{font-weight:700}
+  .view-h h2{font:700 clamp(32px,4.2vw,46px)/1.08 var(--serif);letter-spacing:-.005em;margin:0 0 14px;text-shadow:0 2px 24px rgba(5,10,18,.8)}
+  .view-h h2 em{font-style:normal;color:var(--gold);background:linear-gradient(120deg,var(--gold2),var(--gold) 55%,#B8913A);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .view-h p{font-size:15.5px;line-height:1.6;color:rgba(245,239,230,.86);text-shadow:0 1px 14px rgba(5,10,18,.9)}
+  /* figure tiles: icon, number, label */
+  .kpi-wrap{margin:0 0 28px}
+  .kpi-wrap .stats,#blHero .stats{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+  @media(min-width:1180px){.kpi-wrap .stats{grid-template-columns:repeat(4,1fr)}}
+  .stat.ic{display:flex;align-items:center;gap:20px;padding:20px 24px;border-radius:14px;border:1px solid rgba(201,168,76,.2);background:linear-gradient(160deg,rgba(14,22,34,.86),rgba(8,13,22,.82));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.28)}
+  .stat.ic>svg{flex:none;width:40px;height:40px;color:var(--gold);stroke-width:1.3}
+  .stat.ic b{font:500 27px/1.1 var(--body);letter-spacing:-.01em;margin:0 0 5px;color:#fff;white-space:nowrap}
+  .stat.ic span{font:400 14.5px/1.3 var(--body);letter-spacing:0;text-transform:none;color:rgba(245,239,230,.78)}
+  @media(min-width:1000px){#blHero .stats{grid-template-columns:repeat(3,1fr)}}
+  .stat.ic.long b{font-size:20px;letter-spacing:-.02em}.stat.ic>div{min-width:0}
+  .stat.ic.hot{border-color:var(--line2);background:linear-gradient(150deg,rgba(201,168,76,.2),rgba(14,22,34,.86) 62%)}
+  .stat.ic.hot b{color:var(--gold2)}
+  .kpi-wrap .stat.ic:first-child::after{display:none}
+  .kpi-wrap .stat.ic:first-child:not(.hot){border-color:rgba(201,168,76,.2);background:linear-gradient(160deg,rgba(14,22,34,.86),rgba(8,13,22,.82))}.kpi-wrap .stat.ic:first-child:not(.hot) b{color:#fff}
+  /* panels: a picture, an icon, a title and one line */
+  .access,.card{border-radius:16px;background:linear-gradient(160deg,rgba(13,21,33,.94),rgba(8,13,22,.92));border-color:rgba(201,168,76,.2);margin:0 0 20px;padding:0 26px}
+  .access{position:relative;overflow:hidden}
+  .access>summary{display:flex;align-items:center;flex-wrap:nowrap;gap:22px;min-height:100px;padding:0 44px 0 0}
+  .access>summary::after{right:6px;width:10px;height:10px;margin-top:-8px}
+  .access[open]>summary::after{margin-top:-2px}
+  .thumb{flex:none;align-self:stretch;width:250px;margin-left:-26px;position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 50%,transparent);mask-image:linear-gradient(90deg,#000 50%,transparent)}
+  .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85) brightness(.82)}
+  .p-ico{flex:none;display:inline-flex;color:var(--gold)}
+  .p-txt{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .access>summary .p-txt b{font:600 20px/1.2 var(--body);letter-spacing:-.005em;color:#fff}
+  .access>summary .p-txt .muted{font-size:14.5px;line-height:1.45;color:rgba(245,239,230,.74)}
+  .access[open]{border-color:var(--gold);box-shadow:0 0 0 1px rgba(201,168,76,.12),0 18px 50px rgba(0,0,0,.36);padding-bottom:26px}
+  .access[open]>summary{min-height:74px;margin-bottom:20px}
+  .access[open]>summary .thumb{display:none}
+  .access[open]>summary .p-txt{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:4px 16px}
+  .card-h b{font:600 20px/1.2 var(--body)}
+  /* funnel: the member journey as a shape, beside the activation trend */
+  .fn-ctl{position:absolute;right:66px;top:15px;margin:0;z-index:2}
+  .fn-ctl select{min-width:150px}
+  .fn{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:8px 44px;align-items:center;padding:4px 6px 10px}
+  .fn-shape{display:grid;gap:5px}
+  .fn-row{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:26px;align-items:center}
+  .fn-bar{height:42px;margin:0 auto;display:flex;align-items:center;justify-content:center;color:#fff;font:600 15.5px/1 var(--body);clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,22px 100%);text-shadow:0 1px 6px rgba(0,0,0,.5)}
+  .fn-0{width:100%;background:linear-gradient(180deg,#D9B85C,#9C7A2A)}.fn-1{width:84%;background:linear-gradient(180deg,#A8873A,#6E5620)}
+  .fn-2{width:68%;background:linear-gradient(180deg,#77602C,#4A3C1E)}.fn-3{width:52%;background:linear-gradient(180deg,#4E4226,#322B1C)}
+  .fn-n{font-size:15.5px;padding:10px 0;border-bottom:1px solid var(--hair);white-space:nowrap}.fn-row:last-child .fn-n{border-bottom:0}
+  .fn-n b{font-weight:600;font-variant-numeric:tabular-nums}
+  .fn-act{border-left:1px solid var(--hair);padding-left:40px;min-height:170px}
+  .fn-act-h{display:flex;align-items:center;gap:10px;font-size:15.5px;margin:0 0 10px}.fn-act-h svg{color:var(--gold);width:22px;height:22px}.fn-act-h b{font-weight:600}.fn-act-h .muted{font-size:13px}
+  .fn-act-b{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+  .fn-act-b svg{width:100%;height:auto;display:block}
+  .fn-delta{display:flex;flex-direction:column;gap:6px;width:176px}
+  .fn-delta b{font:600 34px/1 var(--serif);font-variant-numeric:lining-nums;color:var(--gold2)}.fn-delta b.down{color:var(--red)}
+  .fn-delta span{font-size:14.5px;color:rgba(245,239,230,.82)}.fn-delta span.muted{font-size:13px;color:var(--muted)}
+  details.fn-more{margin-top:16px}details.fn-more>summary{font-size:13.5px;color:var(--gold2)}details.fn-more table{margin-top:12px}
+  @media(max-width:1100px){.fn{grid-template-columns:1fr}.fn-act{border-left:0;border-top:1px solid var(--hair);padding:20px 0 0}}
+  @media(max-width:900px){
+    .side{padding:10px 12px}.side::after{display:none}
+    .side-b{font-size:14px;padding:9px 13px}
+    .views{padding-top:22px}
+    .views::before{width:100%;height:250px;opacity:.5;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent);mask-image:linear-gradient(180deg,#000 30%,transparent)}
+    .view-h h2{font-size:31px}
+    .kpi-wrap .stats,#blHero .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .stat.ic{gap:12px;padding:14px}.stat.ic>svg{width:28px;height:28px}.stat.ic b{font-size:21px}.stat.ic span{font-size:12.5px}
+    .stat.ic.long b{font-size:15.5px;letter-spacing:-.02em}.stat.ic.long{gap:9px;padding:14px 10px}.stat.ic.long>svg{width:24px;height:24px}
+    .access,.card{padding:0 16px;margin-bottom:14px}
+    .access>summary{gap:14px;min-height:84px;padding-right:30px}
+    .thumb{width:84px;margin-left:-16px}
+    .p-ico svg{width:24px;height:24px}
+    .access>summary .p-txt b{font-size:17px}.access>summary .p-txt .muted{font-size:13px}
+    .fn-ctl{position:static;margin:0 0 16px}
+    .fn-row{grid-template-columns:minmax(0,1fr) 104px;gap:12px}.fn-bar{font-size:13.5px;height:38px}.fn-n{font-size:14px}
+    .fn-act-b{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
 <header class="top">
   <a class="brand" href="/" aria-label="Metanoia Labs home"><svg width="24" height="24" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18.2" stroke="currentColor" stroke-width="1.6" opacity=".8"/><path d="M9 26.5 L15.5 13 L20 20 L24.5 11 L31 26.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="11" r="1.9" fill="currentColor"/></svg><h1><span>Metanoia Labs</span> <i>Admin</i></h1></a>
-  <div class="top-r"><span class="muted" id="who"></span> <button class="ghost" id="refresh" hidden>Refresh</button> <button class="ghost" id="signout" hidden>Forget token</button></div>
+  <div class="top-r"><span class="muted" id="who"></span> <button class="ghost" id="refresh" hidden><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 8.5A8 8 0 0 0 5 9.5M4.5 15.5A8 8 0 0 0 19 14.5"/><path d="M19.5 4v4.5H15M4.5 20v-4.5H9"/></svg> Refresh</button> <button class="ghost" id="signout" hidden>Forget token</button></div>
 </header>
 <main>
   <section class="gate" id="gate" hidden>
@@ -213,7 +313,7 @@
     <nav class="side" id="side" aria-label="Sections">
       <span class="side-cap">Console</span>
       <button type="button" class="side-b" data-nav="leads" aria-current="page"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Leads</span></button>
-      <button type="button" class="side-b" data-nav="members"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M16 5.2a3 3 0 0 1 0 5.6M17.5 14.6c1.700.6 2.700 2 3 4.400"/></svg><span>Members and access</span></button>
+      <button type="button" class="side-b" data-nav="members"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M16 5.2a3 3 0 0 1 0 5.6M17.5 14.6c1.700.6 2.700 2 3 4.400"/></svg><span>Members &amp; access</span></button>
       <button type="button" class="side-b" data-nav="payments"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3 10h18M7 15h4"/></svg><span>Payments</span></button>
       <button type="button" class="side-b" data-nav="learning"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5 12 3l8 3.5-8 3.5-8-3.5Z"/><path d="M7.5 9.5V14c1.2 1.300 2.700 2 4.5 2s3.300-.7 4.5-2V9.5"/><path d="M20 6.5V12"/></svg><span>Learning</span></button>
       <button type="button" class="side-b" data-nav="messages"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v10H9l-5 4V6Z"/></svg><span>Messages</span></button>
@@ -221,12 +321,12 @@
     </nav>
     <div class="views">
       <section class="view" data-view="leads">
-        <div class="view-h"><h2>Leads</h2><p>Review, follow up and close the people and organisations who wrote in.</p></div>
-      <div class="kpi-wrap"><span class="eyebrow">At a glance</span>
+        <div class="view-h"><p class="crumb">Console <i>/</i> <b>Leads</b></p><h2>Leads &amp; <em>Pipeline</em></h2><p>Review, follow up and close the people and organisations who wrote in.</p></div>
+      <div class="kpi-wrap">
     <div class="stats" id="stats"></div>
       </div>
     <details class="access" id="pipeline">
-      <summary><b>Sales pipeline</b> <span class="muted" id="plSummary">follow-ups, stages and value, add a lead, reply templates</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/nav-climbers.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4M6 5h11l-2 3.5 2 3.5H6"/></svg></span><span class="p-txt"><b>Sales pipeline</b> <span class="muted" id="plSummary">follow-ups, stages and value, add a lead, reply templates</span></span></summary>
       <div id="plStages" style="margin-top:10px"></div>
       <p style="margin:14px 0 6px"><b>Add a lead</b> <span class="muted" style="font-size:13px">an organisation or a mentor you approached yourself</span></p>
       <div class="bar">
@@ -268,14 +368,15 @@
       </div>
       </section>
       <section class="view" data-view="members" hidden>
-        <div class="view-h"><h2>Members and access</h2><p>Who has joined, what each account opens, sponsor codes and public profiles.</p></div>
+        <div class="view-h"><p class="crumb">Console <i>/</i> <b>Members &amp; access</b></p><h2>Members &amp; <em>Access</em></h2><p>Who has joined, what each account opens, sponsor codes and public profiles.</p></div>
+      <div class="kpi-wrap"><div class="stats" id="kpi-members"></div></div>
     <details class="access" id="funnel">
-      <summary><b>Funnel</b> <span class="muted small" id="fnSummary"></span></summary>
-      <div class="bar" style="margin-top:10px"><select id="fnDays"><option value="7">last 7 days</option><option value="30" selected>last 30 days</option><option value="90">last 90 days</option><option value="365">last year</option></select><button class="ghost" id="fnLoad">Refresh</button></div>
+      <summary><span class="thumb"><img src="/assets/opt/hero-800.jpg" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M9 20V4M14 20v-7M19 20V8M3 20h18"/></svg></span><span class="p-txt"><b>Funnel</b> <span class="muted small" id="fnSummary"></span></span></summary>
+      <div class="bar fn-ctl"><select id="fnDays" aria-label="Period"><option value="7">last 7 days</option><option value="30" selected>last 30 days</option><option value="90">last 90 days</option><option value="365">last year</option></select><button class="ghost" id="fnLoad">Refresh</button></div>
       <div id="fnRows"></div>
     </details>
     <details class="access" id="access">
-      <summary><b>Access</b> <span class="muted small" id="acSummary"></span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/nav-compass.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14.8c1.7.6 2.7 2 3 4.2"/></svg></span><span class="p-txt"><b>Access</b> <span class="muted small" id="acSummary"></span></span></summary>
       <div class="bar" style="margin-top:10px">
         <input type="search" id="acUser" placeholder="Member e-mail or id">
         <button class="ghost" id="acFind">Find</button>
@@ -293,7 +394,7 @@
       </div>
     </details>
     <details class="access" id="batches">
-      <summary><b>Access codes</b> <span class="muted" id="bcSummary">sponsored cohorts: one code, a number of seats</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/system-the-pack.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V7a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2a2.5 2.5 0 0 0 0 5v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a2.5 2.5 0 0 0 0-5Z"/><path d="M9.5 10h5M9.5 14h3"/></svg></span><span class="p-txt"><b>Access codes</b> <span class="muted" id="bcSummary">sponsored cohorts: one code, a number of seats</span></span></summary>
       <p class="muted" style="font-size:12px;margin:10px 0 8px">Create a batch for a campus or an employer and send them the link. Each member who uses it gets access until the end date. Billing happens outside the platform. The cohort report holds counts and averages only, and is withheld until the minimum number of members has joined.</p>
       <div class="bar">
         <input type="text" id="bcLabel" placeholder="Cohort label, e.g. Universitas X · Management 2027" style="min-width:280px">
@@ -310,15 +411,15 @@
       <pre id="bcReport" style="white-space:pre-wrap;font-size:13px;margin:8px 0 0"></pre>
     </details>
     <details class="access" id="profiles">
-      <summary><b>Public profiles</b> <span class="muted" id="pfSummary">members' shareable readiness pages</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/alumni-800.jpg" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.4 3.9 5.4 3.9 9s-1.3 6.6-3.9 9c-2.6-2.4-3.9-5.4-3.9-9S9.4 5.4 12 3Z"/></svg></span><span class="p-txt"><b>Public profiles</b> <span class="muted" id="pfSummary">members' shareable readiness pages</span></span></summary>
       <p class="muted" style="font-size:12px;margin:10px 0 8px">A member switches their page on and chooses what it shows. Everything on it is read from the account. Take a page down only for an abusive display name or a request from the member; the member is told in Settings.</p>
       <div id="pfRows"></div> <span class="muted" id="pfMsg"></span>
     </details>
       </section>
       <section class="view" data-view="payments" hidden>
-        <div class="view-h"><h2>Payments</h2><p>Passes, prices, the checkout, orders and the start of paid access.</p></div>
+        <div class="view-h"><p class="crumb">Console <i>/</i> <b>Payments</b></p><h2>Payments &amp; <em>Passes</em></h2><p>Passes, prices, the checkout, orders and the start of paid access.</p></div>
     <details class="access" id="billing">
-      <summary><b>Paid membership</b> <span class="muted" id="blSummary">payments, prices and the launch</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/nav-mountain.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3 10h18M7 15h4"/></svg></span><span class="p-txt"><b>Paid membership</b> <span class="muted" id="blSummary">payments, prices and the launch</span></span></summary>
       <p class="lead">Members buy a pass (everything, or one product) for 30, 90 or 365 days and pay through Midtrans by QRIS. A confirmed payment opens the pass by itself. A pass ends by itself and never charges again. Admin accounts never need one.</p>
       <div id="blHero"></div>
       <div class="sub">
@@ -355,9 +456,10 @@
     </details>
       </section>
       <section class="view" data-view="learning" hidden>
-        <div class="view-h"><h2>Learning</h2><p>How the lessons are used, the AI coach and the reminders.</p></div>
+        <div class="view-h"><p class="crumb">Console <i>/</i> <b>Learning</b></p><h2>Learning &amp; <em>Coach</em></h2><p>How the lessons are used, the AI coach and the reminders.</p></div>
+      <div class="kpi-wrap"><div class="stats" id="kpi-learning"></div></div>
     <details class="access" id="content">
-      <summary><b>Lessons</b> <span class="muted" id="ctSummary">which lessons members finish, and where they stop</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/system-the-map.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5h9a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3V4.5Z"/><path d="M17 8h2v12h-2M9 9h5M9 12.5h4"/></svg></span><span class="p-txt"><b>Lessons</b> <span class="muted" id="ctSummary">which lessons members finish, and where they stop</span></span></summary>
       <p class="muted" style="font-size:12px;margin:10px 0 8px">Members who completed a lesson are counted from saved progress, so every member is included from their first lesson. Opens and quiz answers come from the lesson player and start on the day this panel shipped. Counts only; no member is named.</p>
       <div class="bar">
         <select id="ctProduct"><option value="the-map">The Map</option><option value="the-pack">The Pack</option><option value="the-rope">The Rope</option><option value="the-route">The Route</option></select>
@@ -371,7 +473,7 @@
       <div id="ctHard"></div>
     </details>
     <details class="access" id="coach">
-      <summary><b>AI coach</b> <span class="muted" id="coSummary">trial it, then open it to members</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/system-the-rope.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 13.8 9l5.7 1.8-5.7 1.8L12 18.2l-1.8-5.6L4.5 10.8 10.2 9 12 3.5Z"/><path d="M18.5 16.5v4M16.5 18.5h4"/></svg></span><span class="p-txt"><b>AI coach</b> <span class="muted" id="coSummary">trial it, then open it to members</span></span></summary>
       <p class="muted" style="font-size:13px;margin:10px 0 6px" id="coState"></p>
       <div class="bar"><button class="ghost" id="coToggle" disabled>…</button> <span class="muted" id="coMsg"></span></div>
       <div id="coUsage" style="margin:8px 0 14px"></div>
@@ -388,7 +490,7 @@
       <pre id="coOut" style="white-space:pre-wrap;font-size:13px;margin:8px 0 0"></pre>
     </details>
     <details class="access" id="reminders">
-      <summary><b>Reminders</b> <span class="muted" id="rmSummary">calendar feeds and notifications, no e-mail</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/journey-bg-863.jpg" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.5V11a6 6 0 1 1 12 0v5.5l1.5 2h-15l1.5-2Z"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></svg></span><span class="p-txt"><b>Reminders</b> <span class="muted" id="rmSummary">calendar feeds and notifications, no e-mail</span></span></summary>
       <p class="muted" style="font-size:12px;margin:10px 0 8px">Members can download their Compass dates as a calendar file, switch on a private calendar address, and get one notification on the mornings something is due. The calendar parts need nothing from you. Notifications need a pair of push keys, set once.</p>
       <div class="stats" id="rmStats"></div>
       <div class="bar"><button class="ghost" id="rmRun">Send today's reminders now</button> <span class="muted" id="rmMsg"></span></div>
@@ -405,9 +507,10 @@
     </details>
       </section>
       <section class="view" data-view="messages" hidden>
-        <div class="view-h"><h2>Messages</h2><p>The notice bar, letters, the weekly summary and what members wrote back.</p></div>
+        <div class="view-h"><p class="crumb">Console <i>/</i> <b>Messages</b></p><h2>Messages &amp; <em>Feedback</em></h2><p>The notice bar, letters, the weekly summary and what members wrote back.</p></div>
+      <div class="kpi-wrap"><div class="stats" id="kpi-messages"></div></div>
     <details class="access" id="notice">
-      <summary><b>Notice bar</b> <span class="muted" id="ntSummary">one short line on every public page</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/hero-800.jpg" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4a1 1 0 0 0 1 1h2l8 4V5L7 9H5a1 1 0 0 0-1 1Z"/><path d="M18 9.5a3.5 3.5 0 0 1 0 5M8 15l1 4.5"/></svg></span><span class="p-txt"><b>Notice bar</b> <span class="muted" id="ntSummary">one short line on every public page</span></span></summary>
       <p class="muted" style="font-size:12px;margin:10px 0 8px">Shown at the bottom of the public pages and the portal until its last day (Jakarta time). Visitors can close it; new wording shows again. No e-mail is sent. Changes reach visitors within about ten minutes.</p>
       <input type="text" id="ntEn" maxlength="220" placeholder="English text, e.g. The beta ends on 22 November. Your access continues." style="width:100%;margin:0 0 6px">
       <input type="text" id="ntId" maxlength="220" placeholder="Teks Bahasa Indonesia" style="width:100%;margin:0 0 6px">
@@ -423,7 +526,7 @@
       </div>
     </details>
     <details class="access" id="letters">
-      <summary><b>Letters</b> <span class="muted" id="ltSummary">write to members and subscribers</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/rope-team-800.jpg" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7.5 8 6 8-6"/></svg></span><span class="p-txt"><b>Letters</b> <span class="muted" id="ltSummary">write to members and subscribers</span></span></summary>
       <p class="muted" style="font-size:12px;margin:10px 0 8px" id="ltInfo">A letter goes to members who opted in to updates and to confirmed newsletter subscribers, one message per address, each with a one-click unsubscribe link. Plain text; a blank line starts a new paragraph; full https:// links become clickable.</p>
       <input type="hidden" id="ltId">
       <div class="bar">
@@ -442,12 +545,12 @@
       <div id="ltRows" style="margin-top:8px"></div>
     </details>
     <details class="access" id="digest">
-      <summary><b>Weekly summary</b> <span class="muted">what the Monday e-mail to the owner says</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/system-the-route.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg></span><span class="p-txt"><b>Weekly summary</b> <span class="muted">what the Monday e-mail to the owner says</span></span></summary>
       <div class="bar" style="margin-top:10px"><button class="ghost" id="dgSend">Send it to the owner address now</button> <span class="muted" id="dgMsg"></span></div>
       <pre id="dgText" style="white-space:pre-wrap;font-size:13px;margin:10px 0 0"></pre>
     </details>
     <details class="access" id="feedback">
-      <summary><b>Feedback</b> <span class="muted" id="fbSummary">what members and visitors sent from the Feedback button</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/alumni-800.jpg" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v10H9l-5 4V6Z"/></svg></span><span class="p-txt"><b>Feedback</b> <span class="muted" id="fbSummary">what members and visitors sent from the Feedback button</span></span></summary>
       <div class="bar" style="margin-top:10px">
         <select id="fbStatus"><option value="">All statuses</option><option>new</option><option>reviewing</option><option>planned</option><option>done</option><option>declined</option></select>
         <select id="fbKind"><option value="">All kinds</option><option value="bug">Something is broken</option><option value="idea">Idea</option><option value="content">Content</option><option value="praise">Praise</option><option value="other">Other</option></select>
@@ -459,19 +562,20 @@
     </details>
       </section>
       <section class="view" data-view="health" hidden>
-        <div class="view-h"><h2>Site health</h2><p>Activity per day, script errors and the record of every admin action.</p></div>
+        <div class="view-h"><p class="crumb">Console <i>/</i> <b>Site health</b></p><h2>Site <em>Health</em></h2><p>Activity per day, script errors and the record of every admin action.</p></div>
+      <div class="kpi-wrap"><div class="stats" id="kpi-health"></div></div>
     <details class="access" id="trends">
-      <summary><b>Trends</b> <span class="muted">one bar per day</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/nav-mountain.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12 2.5-6h5"/></svg></span><span class="p-txt"><b>Trends</b> <span class="muted">one bar per day</span></span></summary>
       <div class="bar" style="margin-top:10px"><select id="trDays"><option value="14">Last 14 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option></select> <span class="muted" id="trNote"></span></div>
       <div id="trCharts" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:10px"></div>
     </details>
     <details class="access" id="errors">
-      <summary><b>Script errors</b> <span class="muted" id="erSummary">reported by visitors' browsers</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/journey-start-800.jpg" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="8" height="11" rx="4"/><path d="M9.5 5.5 11 8M14.5 5.5 13 8M4 13h4M16 13h4M5 19l3-2M19 19l-3-2M5 8l3 2M19 8l-3 2"/></svg></span><span class="p-txt"><b>Script errors</b> <span class="muted" id="erSummary">reported by visitors' browsers</span></span></summary>
       <div class="bar" style="margin-top:10px"><select id="erDays"><option value="1">Last 24 hours</option><option value="7" selected>Last 7 days</option><option value="30">Last 30 days</option></select> <span class="muted" id="erCount"></span></div>
       <div id="erRows"></div>
     </details>
     <details class="access" id="audit">
-      <summary><b>Audit trail</b> <span class="muted">who granted, revoked, changed or exported what</span></summary>
+      <summary><span class="thumb"><img src="/assets/opt/system-the-pack.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 19 6v5.5c0 4.2-2.8 7.4-7 9-4.2-1.6-7-4.8-7-9V6l7-2.5Z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg></span><span class="p-txt"><b>Audit trail</b> <span class="muted">who granted, revoked, changed or exported what</span></span></summary>
       <div id="auRows" style="margin-top:10px"></div>
     </details>
       </section>
@@ -666,12 +770,17 @@
       if (!r.ok) { $('fnRows').innerHTML = '<div class="err">' + esc((r.data && r.data.error) || ('HTTP ' + r.status)) + '</div>'; return; }
       var d = r.data, prev = null, t = d.totals || {};
       $('fnSummary').textContent = (t.users || 0) + ' members · ' + (t.verified || 0) + ' verified · ' + (t.founding || 0) + ' founding · ' + (t.results || 0) + ' results all time' + (t.pending_deletion ? ' · ' + t.pending_deletion + ' deletion pending' : '');
-      $('fnRows').innerHTML = '<table><thead><tr><th>Step</th><th>Count</th><th>Of previous</th></tr></thead><tbody>' + (d.steps || []).map(function (s) {
+      var fby = {}, fprev = null; (d.steps || []).forEach(function (x) { fby[x.key] = x.n; });
+      var shape = [['visitors', 'Visitors'], ['accounts', 'Signed up'], ['verified', 'Verified'], ['active', 'Active']].map(function (k, i) {
+        var n = fby[k[0]], pc = i && fprev > 0 && n != null ? ' <span class="muted">(' + Math.round(100 * n / fprev) + '%)</span>' : ''; if (n != null) fprev = n;
+        return '<div class="fn-row"><div class="fn-bar fn-' + i + '"><span>' + k[1] + '</span></div><div class="fn-n"><b>' + (n == null ? 'n/a' : num(n)) + '</b>' + pc + '</div></div>'; }).join('');
+      $('fnRows').innerHTML = '<div class="fn"><div class="fn-shape">' + shape + '</div><div class="fn-act" id="fnAct"></div></div><details class="fn-more"><summary>Every step in the period</summary><table><thead><tr><th>Step</th><th>Count</th><th>Of previous</th></tr></thead><tbody>' + (d.steps || []).map(function (s) {
         var pct = (prev && s.n != null && prev > 0) ? Math.round(100 * s.n / prev) + '%' : '';
         var row = '<tr><td>' + esc(s.label) + '</td><td><b>' + (s.n == null ? 'n/a' : s.n) + '</b></td><td class="small">' + pct + '</td></tr>';
         if (s.n != null) prev = s.n;
         return row;
-      }).join('') + '</tbody></table><div class="small muted" style="margin-top:6px">Visitors and starts count pseudonymous subjects (events); the rest count rows created in the window. Completed and e-mailed differ because e-mail is optional.</div>';
+      }).join('') + '</tbody></table><div class="small muted" style="margin-top:6px">Visitors and starts count pseudonymous subjects (events); the rest count rows created in the window. Completed and e-mailed differ because e-mail is optional.</div></details>';
+      loadActivation(d.days || parseInt($('fnDays').value, 10) || 30);
     });
   }
   $('fnLoad').addEventListener('click', loadFunnel);
@@ -1003,13 +1112,13 @@
   function blRender(d) {
     blData = d; var s = d.settings, t = d.totals, r = d.ready, n = d.notice || {};
     var tick = function (ok, yes, no) { return '<div class="ck ' + (ok ? 'yes' : 'no') + '"><i aria-hidden="true"></i><span>' + (ok ? yes : no) + '</span></div>'; };
-    var tile = function (v, l) { return '<div class="stat"><b>' + v + '</b><span>' + l + '</span></div>'; };
+    var tile = function (v, l, i) { return '<div class="stat ic' + (String(v).length > 9 ? ' long' : '') + '">' + IC[i] + '<div><b>' + v + '</b><span>' + l + '</span></div></div>'; };
     var on = d.mode === 'entitlements', dated = !on && !!s.launch_at;
     $('blHero').innerHTML = '<div class="state ' + (on ? 'on' : dated ? 'dated' : 'open') + '"><span class="pill">' + (on ? 'Paid access is on' : dated ? 'Paid access is scheduled' : 'Beta access') + '</span><p>' +
       (on ? 'A product opens only with a pass, a sponsor code or a grant.' + (d.grace_ends_at ? ' Members who joined before the start keep everything until ' + esc(fmt(d.grace_ends_at)) + '.' : '')
           : dated ? 'The membership lock switches on ' + esc(fmt(s.launch_at)) + '. Until then every member has everything.'
           : 'Every member can open every product. Set the start of paid access below to switch the membership lock on.') + '</p></div>' +
-      '<div class="stats">' + tile(t.paid_orders, 'Paid, last ' + t.days + ' days') + tile(blRp(t.revenue), 'Revenue, last ' + t.days + ' days') + tile(t.paying_members, 'Members with a paid pass') + tile(t.pending, 'Waiting for payment') + tile(t.paid_orders_all, 'Paid orders, all time') + tile(blRp(t.revenue_all), 'Revenue, all time') + '</div>';
+      '<div class="stats">' + tile(t.paid_orders, 'Paid, last ' + t.days + ' days', 'ticket') + tile(blRp(t.revenue), 'Revenue, last ' + t.days + ' days', 'card') + tile(t.paying_members, 'Members with a paid pass', 'people') + tile(t.pending, 'Waiting for payment', 'bell') + tile(t.paid_orders_all, 'Paid orders, all time', 'layers') + tile(blRp(t.revenue_all), 'Revenue, all time', 'chart') + '</div>';
     $('blSummary').textContent = (d.mode === 'entitlements' ? 'paid access is ON' : s.launch_at ? 'paid access starts ' + fmt(s.launch_at) : 'beta access') + ' · ' + t.paid_orders + ' paid in ' + t.days + ' days · ' + blRp(t.revenue);
     $('blReady').innerHTML =
       tick(r.provider, 'Midtrans server key is set', 'Midtrans server key is not set: add the secret MIDTRANS_SERVER_KEY to the Pages project') +
@@ -1162,6 +1271,56 @@
     }).catch(function (e) { $('appErr').textContent = 'Export failed: ' + e.message; });
   });
 
+  /* ── figures at the top of each section. Leads, members, grants, assessments, feedback and mail come from /stats (already
+     loaded). Sponsor codes and public profiles are counted from their lists, and the 30-day figures from /trends, the first
+     time a section that shows them is opened. Nothing here changes data. ── */
+  var IC = {"people": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.2\"/><path d=\"M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6\"/><path d=\"M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14.8c1.7.6 2.7 2 3 4.2\"/></svg>", "layers": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m12 3 9 4.5-9 4.5-9-4.5 9-4.5Z\"/><path d=\"m3 12 9 4.5 9-4.5\"/><path d=\"m3 16.5 9 4.5 9-4.5\"/></svg>", "ticket": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9V7a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2a2.5 2.5 0 0 0 0 5v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a2.5 2.5 0 0 0 0-5Z\"/><path d=\"M9.5 10h5M9.5 14h3\"/></svg>", "globe": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c2.6 2.4 3.9 5.4 3.9 9s-1.3 6.6-3.9 9c-2.6-2.4-3.9-5.4-3.9-9S9.4 5.4 12 3Z\"/></svg>", "chart": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20V10M9 20V4M14 20v-7M19 20V8M3 20h18\"/></svg>", "card": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5.5\" width=\"18\" height=\"13\" rx=\"2.2\"/><path d=\"M3 10h18M7 15h4\"/></svg>", "book": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4.5h9a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3V4.5Z\"/><path d=\"M17 8h2v12h-2M9 9h5M9 12.5h4\"/></svg>", "bell": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 16.5V11a6 6 0 1 1 12 0v5.5l1.5 2h-15l1.5-2Z\"/><path d=\"M10 20.5a2.2 2.2 0 0 0 4 0\"/></svg>", "megaphone": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10v4a1 1 0 0 0 1 1h2l8 4V5L7 9H5a1 1 0 0 0-1 1Z\"/><path d=\"M18 9.5a3.5 3.5 0 0 1 0 5M8 15l1 4.5\"/></svg>", "mail": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5.5\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"m4 7.5 8 6 8-6\"/></svg>", "calendar": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"5.5\" width=\"16\" height=\"14.5\" rx=\"2\"/><path d=\"M4 10h16M8.5 3.5v4M15.5 3.5v4\"/></svg>", "chat": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6h16v10H9l-5 4V6Z\"/></svg>", "pulse": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12h4l2.5-6 4 12 2.5-6h5\"/></svg>", "bug": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8\" y=\"8\" width=\"8\" height=\"11\" rx=\"4\"/><path d=\"M9.5 5.5 11 8M14.5 5.5 13 8M4 13h4M16 13h4M5 19l3-2M19 19l-3-2M5 8l3 2M19 8l-3 2\"/></svg>", "shield": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3.5 19 6v5.5c0 4.2-2.8 7.4-7 9-4.2-1.6-7-4.8-7-9V6l7-2.5Z\"/><path d=\"m9 12 2.2 2.2L15.2 10\"/></svg>", "flag": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 21V4M6 5h11l-2 3.5 2 3.5H6\"/></svg>", "trend": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 17 9 11l4 4 8-8\"/><path d=\"M15 7h6v6\"/></svg>"};
+  var kp = { stats: null, by: {}, unreviewed: 0, codes: null, profiles: null, trends: null, asked: {} };
+  var num = function (n) { return n == null ? '…' : Number(n).toLocaleString('en-US'); };
+  function tile(icon, value, label, hot) { return '<div class="stat ic' + (hot ? ' hot' : '') + (String(value).length > 9 ? ' long' : '') + '">' + IC[icon] + '<div><b>' + value + '</b><span>' + label + '</span></div></div>'; }
+  function kpis() {
+    var d = kp.stats; if (!d) return;
+    var by = kp.by, t = kp.trends && kp.trends.totals, put = function (id, html) { if ($(id)) $(id).innerHTML = html; };
+    var sent = function (rows) { return (rows || []).reduce(function (a, x) { return a + (x.status === 'sent' ? x.n : 0); }, 0); };
+    put('stats', tile('flag', num(kp.unreviewed), 'Unreviewed leads', true) + (d.pipeline ? tile('bell', num(d.pipeline.overdue + d.pipeline.due_today), 'Follow-ups due') + tile('chart', num(d.pipeline.open), 'Open in the pipeline') + tile('card', rp(d.pipeline.open_value_idr), 'Open value') : '') +
+      tile('globe', num(by.enterprise || 0), 'Enterprise') + tile('people', num(by.mentor || 0), 'Mentor') + tile('mail', num(by.newsletter || 0), 'Newsletter') + tile('book', num((by.results || 0) + (by.waitlist || 0)), 'Results and waitlist'));
+    put('kpi-members', tile('people', num(d.users), 'Total members') + tile('layers', num(d.access && d.access.active_grants), 'Active grants') + tile('ticket', num(kp.codes), 'Sponsor codes') + tile('globe', num(kp.profiles), 'Public profiles'));
+    put('kpi-learning', tile('flag', num(d.assessments), 'Career Map assessments') + tile('pulse', num(t && t.active), 'Active member-days, 30 days') + tile('book', num(t && t.assessments), 'Career Maps, 30 days') + tile('shield', num(t && t.certificates), 'Certificates, 30 days'));
+    put('kpi-messages', tile('chat', num(d.feedback_new), 'New feedback', !!d.feedback_new) + tile('megaphone', num(t && t.feedback), 'Feedback, 30 days') + tile('mail', num(sent(d.mail && d.mail.today)), 'E-mails sent today') + tile('calendar', num(sent(d.mail && d.mail.month)), 'E-mails sent this month'));
+    put('kpi-health', tile('people', num(t && t.accounts), 'New accounts, 30 days') + tile('globe', num(t && t.visitors), 'Visitor-days, 30 days') + tile('flag', num(t && t.leads), 'Leads, 30 days') + tile('bug', num(t && t.errors), 'Script errors, 30 days'));
+  }
+  document.addEventListener('mt-admin-view', function (e) {
+    var v = e.detail;
+    if (v === 'members' && !kp.asked.m) { kp.asked.m = 1;
+      api('GET', '/batches').then(function (r) { if (r.ok) { kp.codes = (r.data.batches || []).filter(function (b) { return !b.revoked; }).length; kpis(); } });
+      api('GET', '/profiles').then(function (r) { if (r.ok) { kp.profiles = (r.data.profiles || []).filter(function (p) { return p.enabled && !p.hidden; }).length; kpis(); } }); }
+    if ((v === 'learning' || v === 'messages' || v === 'health') && !kp.asked.t) { kp.asked.t = 1;
+      api('GET', '/trends?days=30').then(function (r) { if (r.ok) { kp.trends = r.data; kpis(); } }); }
+  });
+  /* the trend beside the funnel: members active in a product per day, against the period before it */
+  var fnSeq = 0;
+  function fnLine(vals) {
+    var W = 420, H = 150, n = vals.length, max = Math.max.apply(null, vals.concat([1])), id = 'fnG' + (++fnSeq);
+    var pts = vals.map(function (v, i) { return [n > 1 ? i * (W - 12) / (n - 1) + 6 : W / 2, H - 14 - v / max * (H - 34)]; });
+    var d = pts.map(function (p, i) { return (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' '), last = pts[pts.length - 1] || [W / 2, H - 14];
+    return '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Members active in a product, per day"><defs><linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A84C" stop-opacity=".42"/><stop offset="1" stop-color="#C9A84C" stop-opacity="0"/></linearGradient></defs>' +
+      [0.25, 0.5, 0.75].map(function (f) { return '<line x1="6" x2="' + (W - 6) + '" y1="' + (H - 14 - f * (H - 34)).toFixed(1) + '" y2="' + (H - 14 - f * (H - 34)).toFixed(1) + '" stroke="rgba(255,255,255,.05)"/>'; }).join('') +
+      (pts.length ? '<path d="' + d + ' L' + last[0].toFixed(1) + ' ' + (H - 14) + ' L' + pts[0][0].toFixed(1) + ' ' + (H - 14) + ' Z" fill="url(#' + id + ')"/><path d="' + d + '" fill="none" stroke="#E2C366" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>' +
+        '<circle cx="' + last[0].toFixed(1) + '" cy="' + last[1].toFixed(1) + '" r="5" fill="#fff" stroke="#0B1220" stroke-width="2"/>' : '') +
+      '<line x1="6" x2="' + (W - 6) + '" y1="' + (H - 14) + '" y2="' + (H - 14) + '" stroke="rgba(201,168,76,.35)"/></svg>';
+  }
+  function loadActivation(days) {
+    var span = Math.max(7, Math.min(180, days * 2));
+    api('GET', '/trends?days=' + span).then(function (r) {
+      var box = $('fnAct'); if (!box) return;
+      if (!r.ok) { box.innerHTML = ''; return; }
+      var all = (r.data.series && r.data.series.active) || [], cur = all.slice(-Math.min(days, all.length)), prev = all.length >= days * 2 ? all.slice(0, all.length - cur.length) : [];
+      var sum = function (a) { return a.reduce(function (x, y) { return x + y; }, 0); }, a = sum(cur), b = sum(prev), delta = prev.length && b > 0 ? Math.round((a - b) / b * 100) : null;
+      box.innerHTML = '<div class="fn-act-h">' + IC.trend + '<b>Member activation</b><span class="muted">members active in a product, per day</span></div><div class="fn-act-b">' + fnLine(cur) + '<div class="fn-delta">' +
+        (delta == null ? '<b>' + num(a) + '</b><span>member-days active in the last ' + cur.length + ' days</span>' + (prev.length ? '<span class="muted">nothing in the period before to compare with</span>' : '')
+          : '<b' + (delta < 0 ? ' class="down"' : '') + '>' + (delta > 0 ? '+' : '') + delta + '%</b><span>vs. previous ' + cur.length + ' days</span><span class="muted">' + num(a) + ' member-days active, ' + num(b) + ' before</span>') + '</div></div>';
+    });
+  }
   function load() {
     var qs = [];
     if ($('kind').value) qs.push('kind=' + encodeURIComponent($('kind').value));
@@ -1182,8 +1341,7 @@
       if (typeof d.feedback_new === 'number') $('fbSummary').textContent = d.feedback_new ? d.feedback_new + ' new' : 'nothing new';
       if (d.pipeline && !$('pipeline').open) $('plSummary').textContent = d.pipeline.overdue + ' overdue · ' + d.pipeline.due_today + ' due today · ' + d.pipeline.open + ' open, ' + rp(d.pipeline.open_value_idr);
       if (d.access) $('acSummary').textContent = 'mode ' + d.access.mode + (d.access.beta_ends_at ? ' · beta ends ' + d.access.beta_ends_at : '') + ' · ' + d.access.founding_members + ' founding · ' + d.access.active_grants + ' active grants' + (d.access.pending_deletions ? ' · ' + d.access.pending_deletions + ' deletion pending' : '');
-      $('stats').innerHTML = [['Unreviewed', newCount], ['Mentor', by.mentor || 0], ['Enterprise', by.enterprise || 0], ['Newsletter', by.newsletter || 0], ['Waitlist', by.waitlist || 0], ['Results', by.results || 0], ['Accounts', d.users || 0], ['Assessments', d.assessments || 0], ['New feedback', d.feedback_new || 0]].concat(d.pipeline ? [['Follow-ups due', d.pipeline.overdue + d.pipeline.due_today]] : [])
-        .map(function (p) { return '<div class="stat"><b>' + p[1] + '</b><span>' + p[0] + '</span></div>'; }).join('');
+      kp.stats = d; kp.by = by; kp.unreviewed = newCount; kpis();
     });
   }
   function opened(r) {
@@ -1245,6 +1403,7 @@
     if (!app || app.hidden) return;
     var v = document.querySelector('.view:not([hidden])'); if (!v) return;
     var name = v.getAttribute('data-view'); if (seen[name]) return; seen[name] = 1;
+    try { document.dispatchEvent(new CustomEvent('mt-admin-view', { detail: name })); } catch (e) {}
     if (v.querySelector('.card')) return;
     var first = v.querySelector('details.access'); if (first && !first.open) first.open = true;
   }
