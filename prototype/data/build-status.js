@@ -11,11 +11,11 @@
  * only the fallback for a static host without the build output. The renderer
  * also flags the board when the stamp is older than 45 days.
  *
- * Beta: every edition and pillar is Rp 0 until 2026-11-22 (wrangler.toml
- * BETA_ENDS_AT). Memberships after that date wait for an explicit decision.
+ * The beta ended on 2026-11-22 (wrangler.toml BETA_ENDS_AT). Membership passes follow; until they
+ * are on sale, members keep free access (docs/14 "Paid membership").
  */
 window.MT_BUILD_STATUS = {
-  updated: '2026-11-08',
+  updated: '2026-11-29',
   betaEndsAt: '2026-11-22',
   live: [
     { en: 'Career Map assessment with readiness score, report by e-mail', id: 'Asesmen Career Map dengan skor kesiapan, laporan lewat e-mail' },
@@ -35,6 +35,6 @@ window.MT_BUILD_STATUS = {
     { en: 'Early & Mature Professional editions', id: 'Edisi Profesional Muda & Berpengalaman' },
     { en: 'Mentor matching (concierge first, software later)', id: 'Pencocokan mentor (manual dahulu, perangkat lunak kemudian)' },
     { en: 'Enterprise reporting (aggregate, anonymised)', id: 'Pelaporan Enterprise (agregat, dianonimkan)' },
-    { en: 'Memberships after the beta ends on 22 November 2026', id: 'Keanggotaan setelah beta berakhir 22 November 2026' }
+    { en: 'Membership passes, paid once by QRIS', id: 'Paket keanggotaan, dibayar sekali lewat QRIS' }
   ]
 };

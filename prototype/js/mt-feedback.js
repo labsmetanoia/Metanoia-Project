@@ -85,7 +85,7 @@
     veil.innerHTML =
       '<div class="mtfb" role="dialog" aria-modal="true" aria-labelledby="mtfbTitle">' +
         '<div class="mtfb-head"><div><h2 id="mtfbTitle" ' + bi('Tell us what you think', 'Sampaikan pendapatmu') + '>' + esc(T('Tell us what you think', 'Sampaikan pendapatmu')) + '</h2>' +
-        '<p ' + bi('Metanoia Labs is in beta. What you tell us here goes straight to the team.', 'Metanoia Labs masih dalam masa beta. Masukanmu di sini langsung sampai ke tim.') + '>' + esc(T('Metanoia Labs is in beta. What you tell us here goes straight to the team.', 'Metanoia Labs masih dalam masa beta. Masukanmu di sini langsung sampai ke tim.')) + '</p></div>' +
+        '<p ' + bi('What you tell us here goes straight to the team.', 'Masukanmu di sini langsung sampai ke tim.') + '>' + esc(T('What you tell us here goes straight to the team.', 'Masukanmu di sini langsung sampai ke tim.')) + '</p></div>' +
         '<button type="button" class="mtfb-x" data-close aria-label="Close">×</button></div>' +
         '<form novalidate>' +
           '<fieldset><legend ' + bi('What is this about?', 'Ini tentang apa?') + '>' + esc(T('What is this about?', 'Ini tentang apa?')) + '</legend><div class="mtfb-kinds">' + kinds + '</div></fieldset>' +
