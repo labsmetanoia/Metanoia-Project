@@ -363,6 +363,141 @@ h1,h2,h3{font-weight:inherit;margin:0}
   .tb-crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
   .lang-toggle{flex:none}
 }
+
+/* ── second pass: photography, serif titles, picture cards ── */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/playfair-display-700-normal-latin.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/playfair-display-600-normal-latin.woff2) format('woff2')}
+:root{--serif:'Playfair Display',Georgia,'Times New Roman',serif;--ui:'Inter','Inter Fallback',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+body{font-family:var(--ui)}
+button,.btn{font-family:var(--ui)}
+.tb-name{font:600 1.125rem/1 var(--serif);letter-spacing:0;color:#fff}
+.tb-crumb{font-size:.9375rem}.tb-crumb .cur{font-weight:600}
+.tb-right{display:flex;align-items:center;gap:var(--space-4)}
+.tb-acct{width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--gold);color:var(--gold);transition:background var(--t-micro)}
+.tb-acct:hover{background:var(--gold-glow)} .tb-acct:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.shell{position:relative;overflow:hidden}
+.shell::before{content:"";position:absolute;top:56px;right:0;width:min(70%,1040px);height:340px;z-index:0;pointer-events:none;background:url(/assets/opt/journey-start-1200.jpg) 70% 40%/cover no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 48%),linear-gradient(180deg,#000 50%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 48%),linear-gradient(180deg,#000 50%,transparent);mask-composite:intersect}
+.content{position:relative;z-index:1;max-width:1320px;padding-top:var(--space-8)}
+.eyebrow{font-size:.8125rem;letter-spacing:.2em}
+.page-head{margin-bottom:var(--space-6)}
+.page-title{font:700 clamp(2.25rem,5vw,3.25rem)/1.05 var(--serif);letter-spacing:-.005em;margin:var(--space-2) 0 var(--space-3);text-shadow:0 2px 24px rgba(5,10,18,.8)}
+.page-sub{font-size:1.0625rem;color:rgba(255,255,255,.86);text-shadow:0 1px 14px rgba(5,10,18,.9)}
+.panel{background:linear-gradient(160deg,rgba(13,21,33,.92),rgba(8,13,22,.9));border-color:rgba(201,168,76,.22);border-radius:18px}
+.panel h2{font:700 1.75rem/1.15 var(--serif);letter-spacing:0;margin-bottom:var(--space-2)}
+.panel .ph-sub{font-size:.9375rem;color:rgba(255,255,255,.82);margin-bottom:var(--space-5)}
+/* your access: the state on the left, the five products as picture cards on the right */
+.panel.access{display:grid;grid-template-columns:minmax(280px,400px) minmax(0,1fr);gap:var(--space-8);align-items:center;padding:var(--space-8) var(--space-8);border-color:var(--gold);box-shadow:0 0 0 1px rgba(201,168,76,.14),0 0 40px rgba(201,168,76,.1),0 24px 60px rgba(0,0,0,.4)}
+.panel.access::before{display:none}
+.panel.access{overflow:visible}
+.panel.access .plan-badge{position:absolute;top:-1px;right:28px;transform:translateY(-50%);background:#0A121E;z-index:2}
+.plan-badge{padding:7px 16px;font-size:.8125rem;border-radius:999px}
+.plan-badge.free,.plan-badge.expired{border-color:rgba(255,255,255,.5);color:#fff;background:#0A121E}
+.plan-badge.active{background:#08160F}
+.plan-name{font:700 clamp(1.875rem,3.4vw,2.375rem)/1.1 var(--serif);color:var(--gold);background:linear-gradient(120deg,var(--gold-bright),var(--gold) 60%,#B8913A);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-top:var(--space-3)}
+.plan-meta{font-size:1rem;line-height:1.55;color:rgba(255,255,255,.88);margin-top:var(--space-4)}
+.plan-cta{margin-top:var(--space-6)}
+.plan-cta .btn{padding:12px var(--space-5)}
+.acc-list{grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--space-4);margin-top:0}
+.acc-row{position:relative;display:block;padding:0 0 var(--space-4);border:1px solid rgba(255,255,255,.1);border-radius:14px;background:linear-gradient(180deg,rgba(18,27,41,.6),rgba(10,16,26,.95));overflow:hidden;color:var(--text);min-height:150px;transition:border-color var(--t-micro),transform var(--t-micro)}
+a.acc-row:hover{border-color:var(--gold-border-hover);transform:translateY(-2px)} a.acc-row:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.acc-row .a-img{display:block;height:74px;position:relative;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent);mask-image:linear-gradient(180deg,#000 45%,transparent)}
+.acc-row .a-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.acc-row.off .a-img img{filter:saturate(.75) brightness(.8)}
+.acc-row .a-ico{display:block;color:var(--gold);margin:-6px var(--space-4) 6px;position:relative}
+.acc-row .a-name{display:block;font-size:1rem;font-weight:600;margin:0 var(--space-3) 0 var(--space-4);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acc-row .a-name::before{display:none}
+.acc-row.off .a-name{color:#fff}
+.acc-row .when{display:block;font-size:.8125rem;color:rgba(255,255,255,.7);margin:3px var(--space-4) 0;padding-right:30px}
+.acc-row.on .when{color:var(--ok)}
+.acc-row .a-go{position:absolute;right:12px;bottom:14px;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center}
+/* choose and pay: two cards side by side */
+.buy-row{display:grid;grid-template-columns:minmax(0,1fr) 444px;gap:var(--space-6);align-items:start;margin-top:var(--space-6)}
+.buy-row.solo{grid-template-columns:1fr}
+.buy-row > .panel{margin-top:0}
+.buy-row + .panel{margin-top:var(--space-6)}
+.buy{display:block}
+.steps{gap:var(--space-8);margin-bottom:var(--space-6)}
+.steps li{border-radius:12px;padding:10px var(--space-4);gap:var(--space-4);border-color:rgba(255,255,255,.1)}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:calc(var(--space-8) / -2 - 4px);top:50%;width:8px;height:8px;margin-top:-5px;border-right:1.5px solid rgba(255,255,255,.6);border-bottom:1.5px solid rgba(255,255,255,.6);transform:rotate(-45deg)}
+.steps li i{width:38px;height:38px;font-size:1.0625rem;font-weight:600;border:none;background:rgba(255,255,255,.14);color:#fff}
+.steps li b{font-size:.9375rem;font-weight:600}.steps li span span{font-size:.75rem;color:rgba(255,255,255,.72)}
+.steps li.now{border-color:var(--gold);background:linear-gradient(135deg,rgba(201,168,76,.16),rgba(201,168,76,.04))}
+.steps li.now i{background:linear-gradient(135deg,var(--gold-bright),var(--gold));color:var(--bg-base)}
+.buy-h{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;margin-bottom:var(--space-4)}
+.buy-h.one{grid-template-columns:1fr;margin-bottom:var(--space-3)}
+.lbl{font-size:.8125rem;letter-spacing:.18em;color:rgba(255,255,255,.86)}
+.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:var(--space-4);border:none;padding:0;background:none;border-radius:0}
+.seg button{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:10px var(--space-4);min-height:42px;font-size:.9375rem;font-weight:600;color:#fff}
+.seg button:hover{border-color:var(--gold-border-hover)}
+.seg button[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,.18)}
+.seg button small{font-size:.8125rem;font-weight:500}
+.pass{border-radius:12px;border-color:rgba(255,255,255,.12);padding:var(--space-3) var(--space-5);min-height:60px;position:relative;overflow:hidden}
+.pass .radio{width:24px;height:24px;border-color:rgba(255,255,255,.5)}
+.pass.pick .radio::after{width:12px;height:12px}
+.pass .p-name{font-size:1.0625rem;font-weight:600}
+.pass .p-what{font-size:.8125rem;color:rgba(255,255,255,.8)}
+.pass .p-amt{font-size:1.0625rem;font-weight:700}
+.pass .p-per{font-size:.8125rem;color:rgba(255,255,255,.8)}
+.pass.best{border-color:var(--gold);padding-top:var(--space-4);padding-bottom:var(--space-4)}
+.pass.best::before{content:"";position:absolute;inset:0 0 0 38%;background:url(/assets/opt/nav-mountain.webp) 60% 62%/cover no-repeat;opacity:.3;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 40%,#000 70%,transparent);pointer-events:none}
+.pass.best > *{position:relative}
+.pass.best .p-amt{font:700 1.375rem/1.2 var(--ui);color:var(--gold)}
+.pass.best:not(.pick){border-color:var(--gold-border-hover)}
+.pass .p-tag{background:linear-gradient(135deg,var(--gold-bright),var(--gold));padding:3px 10px}
+.or{font-size:.8125rem}
+.pay-how{margin-top:var(--space-5);grid-template-columns:repeat(2,minmax(0,1fr))}
+/* your order */
+.order-card{position:sticky;top:76px;overflow:hidden;padding:var(--space-8)}
+.order-card .summary{position:static;border:0;background:none;padding:0;border-radius:0}
+.order-card[hidden]{display:none}
+.order-card::before{content:"";position:absolute;right:-30px;top:0;width:300px;height:120px;background:url(/assets/opt/nav-mountain.webp) 50% 30%/cover no-repeat;opacity:.75;-webkit-mask-image:linear-gradient(90deg,transparent,#000 50%),linear-gradient(180deg,#000 40%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 50%),linear-gradient(180deg,#000 40%,transparent);mask-composite:intersect;pointer-events:none}
+.order-card > *{position:relative}
+.order-card .eyebrow{color:var(--gold-bright)}
+.order-card .s-name{font:700 1.875rem/1.15 var(--serif);margin:var(--space-3) 0 var(--space-5)}
+.order-card .lines > div{align-items:center;padding:11px 0;border-top:1px solid rgba(255,255,255,.1)}
+.order-card .lines dt{display:flex;align-items:center;gap:var(--space-4);font-size:1.0625rem;color:rgba(255,255,255,.82)}
+.order-card .lines dt svg{color:var(--gold);flex:none}
+.order-card .lines dd{font-size:.9375rem;font-weight:600}
+.s-total{padding:var(--space-6) 0;border-top-color:rgba(255,255,255,.3);align-items:center}
+.s-total span{font-size:.9375rem;letter-spacing:.2em;color:#fff}
+.s-total b{font:700 2.125rem/1 var(--serif);font-variant-numeric:lining-nums tabular-nums;color:var(--gold)}
+.order-card .btn{width:100%;min-height:56px;font-size:1.0625rem;border-radius:10px;white-space:normal;text-align:center;box-shadow:0 10px 30px rgba(201,168,76,.22)}
+.order-card .s-safe{font-size:.875rem;color:rgba(255,255,255,.7);gap:var(--space-4);margin-top:var(--space-5)}
+.order-card .s-safe svg{width:24px;height:24px;margin-top:0}
+.btn{border-radius:10px;font-weight:600}
+.btn svg{flex:none}
+.order .o-title{font:700 1.625rem/1.2 var(--serif)}
+@media (max-width:1180px){
+  .buy-row{grid-template-columns:minmax(0,1fr) 360px}
+  .panel.access{grid-template-columns:1fr;gap:var(--space-6)}
+  .acc-row .a-name{white-space:normal;padding-right:28px}
+  .steps{gap:var(--space-5)} .steps li:not(:last-child)::after{right:calc(var(--space-5) / -2 - 4px)}
+}
+@media (max-width:980px){
+  .buy-row{grid-template-columns:1fr}
+  .order-card{position:relative;top:0}
+  .steps li span span{display:none}
+}
+@media (max-width:768px){
+  .shell::before{width:100%;height:260px;opacity:.55;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent);mask-image:linear-gradient(180deg,#000 30%,transparent)}
+  .tb-right{gap:var(--space-2)} .tb-acct{width:32px;height:32px}
+  .panel.access{padding:var(--space-6) var(--space-5)}
+  .panel.access .plan-badge{right:18px}
+  .acc-list{display:flex;overflow-x:auto;gap:var(--space-3);margin:0 calc(var(--space-5) * -1);padding:2px var(--space-5) 6px;scroll-snap-type:x proximity;scrollbar-width:none}
+  .acc-list::-webkit-scrollbar{display:none}
+  .acc-row{flex:0 0 142px;scroll-snap-align:start;padding:0 0 var(--space-3)}
+  .steps{gap:var(--space-2)} .steps li:not(:last-child)::after{display:none}
+  .steps li i{width:32px;height:32px;font-size:.9375rem}
+  .buy-h{grid-template-columns:1fr;gap:var(--space-2)}
+  .pay-how{grid-template-columns:1fr}
+  .seg{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-2);width:100%}
+  .seg button{padding:8px 4px;font-size:.875rem}
+  .order-card{padding:var(--space-6) var(--space-5)}
+  .s-total b{font-size:1.875rem}
+  .plan-cta .btn{flex:1 1 auto}
+}
+@media(max-width:640px){.tb-name{display:none}}
 </style>
 
 <style id="langFlagCss">
@@ -377,14 +512,16 @@ h1,h2,h3{font-weight:inherit;margin:0}
   <div class="tb-left">
     <a href="/" class="tb-wordmark" aria-label="Metanoia Labs home">
       <svg width="22" height="22" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18.2" stroke="currentColor" stroke-width="1.6" opacity=".8"/><path d="M9 26.5 L15.5 13 L20 20 L24.5 11 L31 26.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="11" r="1.9" fill="currentColor"/></svg>
-      <span>Metanoia Labs</span></a>
+      <span class="tb-name">Metanoia Labs</span></a>
     <div class="tb-sep"></div>
     <nav class="tb-crumb" aria-label="Breadcrumb"><a href="portal" data-en="Portal" data-id="Portal">Portal</a> › <span class="cur" data-en="Membership" data-id="Keanggotaan">Membership</span></nav>
   </div>
-  <div class="lang-toggle" role="group" aria-label="Language">
+  <div class="tb-right"><div class="lang-toggle" role="group" aria-label="Language">
     <button class="lang-btn active" id="lang-en" onclick="setLanguage('en')"><svg class="flg" viewBox="0 0 20 20" aria-hidden="true"><defs><clipPath id="fgE"><circle cx="10" cy="10" r="9.4"/></clipPath></defs><g clip-path="url(#fgE)"><rect width="20" height="20" fill="#1E3A6E"/><path d="M0 0 20 20M20 0 0 20" stroke="#F5F2EA" stroke-width="3.6"/><path d="M10 -1v22M-1 10h22" stroke="#F5F2EA" stroke-width="5.4"/><path d="M10 -1v22M-1 10h22" stroke="#B4453C" stroke-width="2.6"/></g><circle cx="10" cy="10" r="9.4" fill="none" stroke="rgba(240,237,232,.35)" stroke-width="1"/></svg>EN</button>
     <button class="lang-btn" id="lang-id" onclick="setLanguage('id')"><svg class="flg" viewBox="0 0 20 20" aria-hidden="true"><defs><clipPath id="fgI"><circle cx="10" cy="10" r="9.4"/></clipPath></defs><g clip-path="url(#fgI)"><rect width="20" height="10" fill="#C8433C"/><rect y="10" width="20" height="10" fill="#F5F2EA"/></g><circle cx="10" cy="10" r="9.4" fill="none" stroke="rgba(240,237,232,.35)" stroke-width="1"/></svg>ID</button>
   </div>
+  <a class="tb-acct" href="settings" aria-label="Account settings" data-en-label="Account settings" data-id-label="Pengaturan akun"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="9" r="3.6"/><path d="M5 19.5c1.2-3.3 3.7-5 7-5s5.8 1.7 7 5"/></svg></a>
+</div>
 </header>
 
 <div class="shell"><main class="content" role="main">
@@ -397,23 +534,24 @@ h1,h2,h3{font-weight:inherit;margin:0}
   <div id="order-banner" aria-live="polite"></div>
 
   <section class="panel access" aria-label="Your access">
-    <div class="plan-row">
-      <div>
-        <span class="eyebrow" data-en="Your access" data-id="Aksesmu">Your access</span>
-        <div class="plan-name" id="plan-name">–</div>
-        <div class="plan-meta" id="plan-meta">–</div>
-      </div>
-      <span class="plan-badge free" id="plan-badge">–</span>
+    <span class="plan-badge free" id="plan-badge">–</span>
+    <div class="acc-l">
+      <span class="eyebrow" data-en="Your access" data-id="Aksesmu">Your access</span>
+      <div class="plan-name" id="plan-name">–</div>
+      <div class="plan-meta" id="plan-meta">–</div>
+      <div class="plan-cta" id="plan-cta"></div>
     </div>
     <div class="acc-list" id="acc-list"></div>
-    <div class="plan-cta" id="plan-cta"></div>
   </section>
 
+  <div class="buy-row" id="buy-row">
   <section class="panel" aria-label="Passes" id="passes">
     <h2 data-en="Choose a pass" data-id="Pilih paket">Choose a pass</h2>
     <p class="ph-sub" data-en="A pass opens for the days you choose and then ends. It never renews or charges by itself." data-id="Paket terbuka selama jumlah hari yang kamu pilih, lalu berakhir. Tidak pernah diperpanjang atau ditagih otomatis.">A pass opens for the days you choose and then ends. It never renews or charges by itself.</p>
     <div id="pass-body"></div>
   </section>
+  <aside class="panel order-card" id="order-card" aria-label="Your order" hidden></aside>
+  </div>
 
   <section class="panel" aria-label="Payments">
     <h2 data-en="Your payments" data-id="Pembayaranmu">Your payments</h2>
@@ -453,7 +591,22 @@ const WHAT = {
   'the-route': ['Your path to the role: lessons, plans and applications.', 'Jalurmu menuju peran: pelajaran, rencana, dan lamaran.'],
   'the-compass': ['Your tracker: applications, goals, habits and reminders.', 'Pelacakmu: lamaran, target, kebiasaan, dan pengingat.']
 };
+const ART = { 'the-map': 'system-the-map.webp', 'the-pack': 'system-the-pack.webp', 'the-rope': 'system-the-rope.webp', 'the-route': 'system-the-route.webp', 'the-compass': 'nav-compass.webp' };
+const svg = (d, w) => '<svg width="' + (w || 24) + '" height="' + (w || 24) + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
+const PICON = {
+  'the-map': svg('<path d="M12 21s6-5.4 6-10.5a6 6 0 1 0-12 0C6 15.600 12 21 12 21Z"/><circle cx="12" cy="10.500" r="2.200"/>'.replace(/00/g, ''), 28),
+  'the-pack': svg('<path d="m12 3 9 4.500-9 4.500-9-4.500 9-4.500Z"/><path d="m3 12 9 4.500 9-4.500"/><path d="m3 16.500 9 4.500 9-4.500"/>'.replace(/00/g, ''), 28),
+  'the-rope': svg('<path d="M9.500 14.500 14.500 9.500"/><path d="M11 6.500l1.800-1.800a4 4 0 0 1 5.700 5.700L16.700 12.200"/><path d="M13 17.500l-1.800 1.800a4 4 0 0 1-5.700-5.700L7.300 11.800"/>'.replace(/00/g, ''), 28),
+  'the-route': svg('<circle cx="6" cy="18.500" r="2.200"/><circle cx="18" cy="5.500" r="2.200"/><path d="M8 18.500h6.500a3.500 3.500 0 0 0 0-7h-5a3.500 3.500 0 0 1 0-7H16"/>'.replace(/00/g, ''), 28),
+  'the-compass': svg('<circle cx="12" cy="12" r="9"/><path d="m15.500 8.500-2 5-5 2 2-5 5-2Z"/>'.replace(/00/g, ''), 28)
+};
 const ICON = {
+  cal: svg('<rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3.500v4M15.500 3.500v4"/>'.replace(/00/g, '')),
+  layers: svg('<path d="m12 3 9 4.500-9 4.500-9-4.500 9-4.500Z"/><path d="m3 12 9 4.500 9-4.500"/><path d="m3 16.500 9 4.500 9-4.500"/>'.replace(/00/g, '')),
+  renew: svg('<path d="M19.500 8.500A8 8 0 0 0 5 9.500M4.500 15.500A8 8 0 0 0 19 14.500"/><path d="M19.500 4v4.500H15M4.500 20v-4.500H9"/>'.replace(/00/g, '')),
+  qr: svg('<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2.500v2.500H14zM18 14h2M14 18.500v1.500h2M18.500 17v3"/>'.replace(/00/g, '')),
+  pass: svg('<path d="M4 9V7a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2a2.500 2.500 0 0 0 0 5v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a2.500 2.500 0 0 0 0-5Z"/><path d="M9.500 10h5M9.500 14h3"/>'.replace(/00/g, ''), 20),
+  go: svg('<path d="M6 12h12M13 7l5 5-5 5"/>', 14),
   ok: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   wait: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9" /></svg>',
   bad: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
@@ -468,6 +621,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&a
 const rp = n => 'Rp ' + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 const loc = () => (lang === 'id' ? 'id-ID' : 'en-GB');
 const day = iso => { try { return new Date(iso).toLocaleDateString(loc(), { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return String(iso).slice(0, 10); } };
+const dayShort = iso => { try { return new Date(iso).toLocaleDateString(loc(), { day: 'numeric', month: 'short', year: 'numeric' }); } catch (e) { return String(iso).slice(0, 10); } };
 const dayTime = iso => { try { return new Date(iso).toLocaleString(loc(), { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); } catch (e) { return String(iso).slice(0, 16); } };
 const nm = k => (NAMES[k] || NAMES.all)[lang === 'id' ? 1 : 0];
 const len = d => (d === 365 ? L('1 year', '1 tahun') : L(d + ' days', d + ' hari'));
@@ -484,7 +638,7 @@ window.setLanguage = function (l) {
   $('lang-id').classList.toggle('active', l === 'id');
   document.querySelectorAll('[data-en]').forEach(el => { el.innerHTML = l === 'id' ? (el.dataset.id || el.dataset.en) : el.dataset.en; });
   document.documentElement.lang = l;
-  render();
+  labels(); render();
 };
 function toast(msg) {
   const t = document.createElement('div');
@@ -506,6 +660,10 @@ function steps(at, fail) {
 }
 
 /* ── what the account opens ── */
+function card(p, when, cls, href, get) {
+  const inner = '<span class="a-img"><img src="/assets/opt/' + ART[p] + '" alt="" loading="lazy" decoding="async"></span><span class="a-ico">' + PICON[p] + '</span><span class="a-name">' + esc(nm(p)) + '</span><span class="when">' + esc(when) + '</span>' + (href ? '<span class="a-go' + (get ? ' a-get' : '') + '" aria-hidden="true">' + ICON.go + '</span>' : '');
+  return href ? '<a class="acc-row ' + cls + '" href="' + href + '"' + (get ? ' data-get="' + p + '"' : '') + '>' + inner + '</a>' : '<div class="acc-row ' + cls + '">' + inner + '</div>';
+}
 function renderAccess() {
   const name = $('plan-name'), meta = $('plan-meta'), badge = $('plan-badge'), list = $('acc-list'), cta = $('plan-cta');
   const a = state.access;
@@ -515,6 +673,7 @@ function renderAccess() {
     meta.textContent = L('Sign in to see your access and to buy a pass.', 'Masuk untuk melihat aksesmu dan membeli paket.');
     badge.className = 'plan-badge free'; badge.textContent = L('Guest', 'Tamu');
     cta.innerHTML = '<a class="btn btn-primary" href="login?redirect=' + encodeURIComponent('/purchases' + location.search) + '">' + L('Sign in →', 'Masuk →') + '</a>';
+    list.innerHTML = PRODUCTS.map(p => card(p, L('See the product', 'Lihat produknya'), 'off', 'products/' + p + '/', false)).join('');
     return;
   }
   if (!a) { name.textContent = '…'; meta.textContent = ''; badge.textContent = ''; return; }
@@ -548,25 +707,26 @@ function renderAccess() {
       badge.className = 'plan-badge free'; badge.textContent = L('Free', 'Gratis');
     }
   }
-  /* one tile per product: open (and until when), or not open with the way to open it */
+  /* one picture card per product: open (and until when) leads to the product, not open leads to its pass */
   list.innerHTML = PRODUCTS.map(p => {
     const x = paid || a.staff ? a.products && a.products[p] : {};
-    const when = !x ? L('Not open', 'Belum terbuka') : !x.ends_at ? L('Open', 'Terbuka') : L('Open until ' + day(x.ends_at), 'Terbuka sampai ' + day(x.ends_at));
-    return '<div class="acc-row' + (x ? '' : ' off') + '"><span class="a-name">' + esc(nm(p)) + '</span><span class="when' + (x ? '' : ' off') + '">' + esc(when) + '</span>' +
-      (!x && onSale ? '<a class="a-get" href="#passes" data-get="' + p + '">' + L('Get a pass →', 'Ambil paket →') + '</a>' : '') + '</div>';
+    const when = !x ? L('Not open', 'Belum terbuka') : !x.ends_at ? L('Open', 'Terbuka') : L('Open until ' + dayShort(x.ends_at), 'Terbuka sampai ' + dayShort(x.ends_at));
+    return card(p, when, x ? 'on' : 'off', x ? 'products/' + p + '/' : onSale ? '#passes' : null, !x && onSale);
   }).join('');
-  cta.innerHTML = (none && onSale ? '<a class="btn btn-primary" href="#passes">' + L('Choose a pass', 'Pilih paket') + '</a>' : '') +
+  cta.innerHTML = (none && onSale ? '<a class="btn btn-primary" href="#passes">' + ICON.pass + L('Choose a pass', 'Pilih paket') + '</a>' : '') +
     '<a class="btn btn-secondary" href="portal">' + L('Go to the portal →', 'Ke portal →') + '</a>';
 }
 $('acc-list').addEventListener('click', e => {
   const g = e.target.closest && e.target.closest('[data-get]'); if (!g) return;
   state.pick = g.dataset.get; renderPasses();
 });
+/* the account button's label follows the language */
+function labels() { document.querySelectorAll('[data-en-label]').forEach(el => el.setAttribute('aria-label', lang === 'id' ? el.dataset.idLabel : el.dataset.enLabel)); }
 
 /* ── the passes: pick one, see the total, pay ── */
 function renderPasses() {
-  const box = $('pass-body'), bar = $('paybar'), pl = state.plans;
-  bar.innerHTML = ''; bar.classList.remove('show');
+  const box = $('pass-body'), bar = $('paybar'), side = $('order-card'), pl = state.plans;
+  bar.innerHTML = ''; bar.classList.remove('show'); side.hidden = true; side.innerHTML = ''; $('buy-row').classList.add('solo');
   if (!pl) { box.innerHTML = ''; return; }
   if (!pl.open || !pl.plans.length) {
     box.innerHTML = '<div class="info">' + ICON.info + '<span>' + (pl.mode === 'entitlements'
@@ -595,23 +755,24 @@ function renderPasses() {
   };
   const payLabel = state.busy ? L('Opening the payment page…', 'Membuka halaman pembayaran…') : state.signedOut ? L('Sign in to pay', 'Masuk untuk membayar') : L('Pay ' + rp(sel.amount) + ' with QRIS', 'Bayar ' + rp(sel.amount) + ' dengan QRIS');
   const singlesShown = PRODUCTS.some(k => of(k));
+  side.hidden = false; $('buy-row').classList.remove('solo');
   box.innerHTML = (state.order ? '' : steps(1)) +
     '<div class="buy"><div>' +
       '<div class="buy-h"><span class="lbl" id="len-lbl">' + L('How long', 'Berapa lama') + '</span><div class="seg" role="group" aria-labelledby="len-lbl">' + periods.map(d => { const s = saving(state.pick, d);
         return '<button type="button" data-period="' + d + '" aria-pressed="' + (d === state.period) + '">' + len(d) + (s > 0 ? '<small>' + L('save ' + s + '%', 'hemat ' + s + '%') + '</small>' : '') + '</button>'; }).join('') + '</div></div>' +
-      '<div class="buy-h" style="margin-bottom:var(--space-3)"><span class="lbl" id="pass-lbl">' + L('Which pass', 'Paket yang mana') + '</span></div>' +
+      '<div class="buy-h one"><span class="lbl" id="pass-lbl">' + L('Which pass', 'Paket yang mana') + '</span></div>' +
       '<div class="pass-list" role="group" aria-labelledby="pass-lbl">' + card('all', true) + (of('all') && singlesShown ? '<div class="or lbl">' + L('or one product', 'atau satu produk') + '</div>' : '') + PRODUCTS.map(k => card(k, false)).join('') + '</div>' +
-    '</div>' +
-    '<aside class="summary" aria-label="' + L('Your order', 'Pesananmu') + '"><span class="eyebrow">' + L('Your order', 'Pesananmu') + '</span>' +
-      '<div class="s-name">' + esc(nm(state.pick)) + '</div>' +
-      '<dl class="lines"><div><dt>' + L('Length', 'Lama') + '</dt><dd>' + len(sel.days) + '</dd></div>' +
-        '<div><dt>' + L('Opens', 'Membuka') + '</dt><dd>' + (state.pick === 'all' ? L('All five products', 'Kelima produk') : esc(nm(state.pick))) + '</dd></div>' +
-        '<div><dt>' + L('Renewal', 'Perpanjangan') + '</dt><dd>' + L('None. It ends by itself', 'Tidak ada. Berakhir sendiri') + '</dd></div></dl>' +
-      '<div class="s-total"><span>' + L('Total', 'Total') + '</span><b>' + rp(sel.amount) + '</b></div>' +
-      '<button class="btn btn-primary" data-buy="' + sel.id + '"' + (state.busy ? ' disabled' : '') + '>' + payLabel + '</button>' +
-      '<p class="s-safe">' + ICON.lock + '<span>' + L('You pay on the secure Midtrans page. We never see your card or wallet.', 'Kamu membayar di halaman aman Midtrans. Kami tidak pernah melihat kartu atau dompetmu.') + '</span></p></aside></div>' +
+    '</div></div>' +
     '<ul class="pay-how"><li>' + L('QRIS from any bank or e-wallet app', 'QRIS dari aplikasi bank atau e-wallet mana pun') + '</li><li>' + L('GoPay and bank transfer where offered', 'GoPay dan transfer bank jika tersedia') + '</li><li>' +
       L('Your pass opens by itself once the payment arrives', 'Paketmu terbuka otomatis saat pembayaran masuk') + '</li><li>' + L('Renewing early adds the new days after the old ones', 'Memperpanjang lebih awal menambahkan hari baru setelah yang lama') + '</li></ul>';
+  side.innerHTML = '<div class="summary"><span class="eyebrow">' + L('Your order', 'Pesananmu') + '</span>' +
+      '<div class="s-name">' + esc(nm(state.pick)) + '</div>' +
+      '<dl class="lines"><div><dt>' + ICON.cal + L('Length', 'Lama') + '</dt><dd>' + len(sel.days) + '</dd></div>' +
+        '<div><dt>' + ICON.layers + L('Opens', 'Membuka') + '</dt><dd>' + (state.pick === 'all' ? L('All five products', 'Kelima produk') : esc(nm(state.pick))) + '</dd></div>' +
+        '<div><dt>' + ICON.renew + L('Renewal', 'Perpanjangan') + '</dt><dd>' + L('None. It ends by itself.', 'Tidak ada. Berakhir sendiri.') + '</dd></div></dl>' +
+      '<div class="s-total"><span>' + L('Total', 'Total') + '</span><b>' + rp(sel.amount) + '</b></div>' +
+      '<button class="btn btn-primary" data-buy="' + sel.id + '"' + (state.busy ? ' disabled' : '') + '>' + (state.busy || state.signedOut ? '' : ICON.qr) + payLabel + '</button>' +
+      '<p class="s-safe">' + ICON.lock + '<span>' + L('You pay on the secure Midtrans page. We never see your card or wallet.', 'Kamu membayar di halaman aman Midtrans. Kami tidak pernah melihat kartu atau dompetmu.') + '</span></p></div>';
   /* on a phone the total and the pay button stay in reach while the passes are on screen */
   bar.innerHTML = '<div class="pb-what"><span>' + esc(nm(state.pick)) + ' · ' + len(sel.days) + '</span><b>' + rp(sel.amount) + '</b></div>' +
     '<button class="btn btn-primary" data-buy="' + sel.id + '"' + (state.busy ? ' disabled' : '') + '>' + (state.busy ? '…' : state.signedOut ? L('Sign in to pay', 'Masuk untuk membayar') : L('Pay with QRIS', 'Bayar dengan QRIS')) + '</button>';
@@ -635,6 +796,7 @@ function onPassClick(e) {
   const again = $('pass-body').querySelector(key); if (again) again.focus({ preventScroll: true });
 }
 $('pass-body').addEventListener('click', onPassClick);
+$('order-card').addEventListener('click', onPassClick);
 $('paybar').addEventListener('click', onPassClick);
 
 function buy(planId) {
