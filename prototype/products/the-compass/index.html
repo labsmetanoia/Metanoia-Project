@@ -1593,9 +1593,9 @@ a.nv-rec-i:hover b{color:var(--gold)}
 <div class="upgrade-veil" id="upgradeVeil" role="dialog" aria-modal="true" aria-labelledby="upgradeTitle">
   <div class="upgrade-card">
     <span class="gold-pill">05 · The Compass</span>
-    <h2 id="upgradeTitle" data-commercial="gate-title" data-product="The Compass" data-en="The Compass is part of every edition membership" data-id="The Compass termasuk dalam setiap keanggotaan edisi">The Compass is part of every edition membership</h2>
-    <p data-en="The live career dashboard: a stage-aware application tracker, five readiness dimensions, achievement badges, and a recommendation engine that tells you the single best move to make today, one membership unlocks every Metanoia product." data-id="Dasbor karier yang hidup: pelacak lamaran yang paham setiap tahap, lima dimensi kesiapan, lencana pencapaian, dan mesin rekomendasi yang memberi tahu satu langkah terbaik untuk kamu lakukan hari ini; satu keanggotaan membuka semua produk Metanoia.">The live career dashboard: a stage-aware application tracker, five readiness dimensions, achievement badges, and a recommendation engine that tells you the single best move to make today, one membership unlocks every Metanoia product.</p>
-    <a class="btn-gold" href="../../register?plan=premium" data-commercial="gate-cta" data-edition="fresh-graduate" data-en="Included in the Fresh Graduate membership; free during beta. See pricing →" data-id="Termasuk dalam keanggotaan Fresh Graduate; gratis selama beta. Lihat harga →">Included in the Fresh Graduate membership; free during beta. See pricing →</a>
+    <h2 id="upgradeTitle" data-commercial="gate-title" data-product="The Compass" data-en="The Compass opens with a membership pass" data-id="The Compass terbuka dengan paket keanggotaan">The Compass opens with a membership pass</h2>
+    <p data-en="The live career dashboard: a stage-aware application tracker, five readiness dimensions, achievement badges, and a recommendation engine that tells you the single best move to make today. Your data is saved; a pass opens the dashboard." data-id="Dasbor karier yang hidup: pelacak lamaran yang paham setiap tahap, lima dimensi kesiapan, lencana pencapaian, dan mesin rekomendasi yang memberi tahu satu langkah terbaik untuk kamu lakukan hari ini. Datamu tersimpan; paket membuka dasbornya.">The live career dashboard: a stage-aware application tracker, five readiness dimensions, achievement badges, and a recommendation engine that tells you the single best move to make today. Your data is saved; a pass opens the dashboard.</p>
+    <a class="btn-gold" href="../../purchases?product=the-compass" data-commercial="gate-cta" data-edition="fresh-graduate" data-en="See the passes →" data-id="Lihat paket →">See the passes →</a>
   </div>
 </div>
 
@@ -1624,22 +1624,7 @@ try {
   isAuthenticated = sessionStorage.getItem('metanoia_auth') === 'true' || !!localStorage.getItem('metanoia_session');
   isPremium = isAuthenticated && canUse();
 } catch (e) {}
-function showUpgradePrompt() {
-  var v = document.getElementById('upgradeVeil');
-  /* once paid access has started (js/mt-auth.js mirrors the mode), the prompt says so and leads to the passes */
-  try {
-    var a = JSON.parse(sessionStorage.getItem('metanoia_access') || 'null');
-    if (a && a.mode === 'entitlements') {
-      var id = localStorage.getItem('mtLang') === 'id', h = v.querySelector('h2'), p = v.querySelector('p'), c = v.querySelector('a.btn-gold'), n = h.getAttribute('data-product') || '';
-      var put = function (el, en, idn) { el.removeAttribute('data-commercial'); el.setAttribute('data-en', en); el.setAttribute('data-id', idn); el.textContent = id ? idn : en; };
-      put(h, n + ' needs a membership pass', n + ' memerlukan paket keanggotaan');
-      put(p, 'Your progress is saved. A pass for ' + n + ', or one pass for every product, opens the lessons again. The first lesson stays free.', 'Progresmu tersimpan. Paket untuk ' + n + ', atau satu paket untuk semua produk, membuka pelajarannya lagi. Pelajaran pertama tetap gratis.');
-      put(c, 'See the passes and pay with QRIS →', 'Lihat paket dan bayar dengan QRIS →');
-      c.setAttribute('href', '../../purchases?product=' + PRODUCT_SLUG);
-    }
-  } catch (e) {}
-  v.classList.add('show');
-}
+function showUpgradePrompt() { document.getElementById('upgradeVeil').classList.add('show'); }
 /* members only: demo mode unlocks the lesson order for a signed-in reviewer, it never bypasses sign-in */
 if (!isAuthenticated) {
     /* returning members sign in; login carries the redirect through to register for new visitors */

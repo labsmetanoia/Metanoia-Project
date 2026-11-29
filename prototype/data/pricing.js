@@ -1,7 +1,6 @@
-// ⚠️  PRICE POINTS ARE PROVISIONAL — FOUNDER MUST CONFIRM BEFORE PUBLICATION.
-//     Structure is the deliverable; the numbers are a business decision.
-//     Anchors: Indonesian bootcamps run Rp 5–30M. Metanoia must sit far below,
-//     and visibly above free, to signal seriousness without excluding the segment.
+// NOT USED BY THE SITE. An early draft of prices per audience, kept for reference only.
+//     What members pay is set by the owner in the admin page (Paid membership) and read from
+//     /api/billing/plans: one all-access pass and one pass per product, for 30, 90 or 365 days.
 
 export const FREE_TIER = {
   id: 'basecamp',
@@ -78,18 +77,12 @@ export const COMMITMENTS = {
              id: 'Batalkan kapan saja, satu klik, dari Pengaturan.' }
 };
 
-/**
- * BETA PRICING — while Metanoia is in beta, every displayed price is
- * IDR 0 / USD 0. Flip `active` to false at commercial launch and the
- * pricing page falls back to the PLANS / PRODUCTS amounts above.
- * The pricing page reads this file's mirror config (window.MT_PRICING)
- * embedded in pricing.html — keep the two in sync when editing.
- */
+/** The beta ended on 22 November 2026. Kept for reference; the pricing page no longer reads this. */
 export const BETA_PRICING = {
   active: true,
-  label:    { en: 'Beta introductory price', id: 'Harga perkenalan beta' },
-  note:     { en: 'Free during beta. Standard pricing applies at commercial launch; beta members are told before anything changes.',
-              id: 'Gratis selama beta. Harga standar berlaku saat rilis komersial; anggota beta diberi tahu sebelum ada perubahan.' }
+  label:    { en: 'Until paid membership starts', id: 'Sampai keanggotaan berbayar dimulai' },
+  note:     { en: 'The beta has ended. Until paid membership starts, members keep free access and are told by e-mail before that changes.',
+              id: 'Masa beta sudah berakhir. Sampai keanggotaan berbayar dimulai, anggota tetap mendapat akses gratis dan diberi tahu lewat email sebelum hal itu berubah.' }
 };
 
 /** Individual products — purchasable one by one, not only as bundles. */

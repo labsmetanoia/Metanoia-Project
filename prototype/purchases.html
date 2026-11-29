@@ -392,10 +392,10 @@ function renderAccess() {
     meta.textContent = L('Every product is open to this account. No payment is needed.', 'Semua produk terbuka untuk akun ini. Tidak perlu pembayaran.');
     badge.className = 'plan-badge active'; badge.textContent = L('Full access', 'Akses penuh');
   } else if (!paid) {
-    name.textContent = L('Beta access', 'Akses beta');
+    name.textContent = L('Open access', 'Akses terbuka');
     meta.textContent = a.launch_at
       ? L('Every product is open. Paid membership starts on ' + day(a.launch_at) + '.', 'Semua produk terbuka. Keanggotaan berbayar mulai ' + day(a.launch_at) + '.')
-      : L('Every product is open while Metanoia Labs is in beta.', 'Semua produk terbuka selama Metanoia Labs dalam masa beta.');
+      : L('Every product is open to members until paid membership starts.', 'Semua produk terbuka untuk anggota sampai keanggotaan berbayar dimulai.');
     badge.className = 'plan-badge active'; badge.textContent = L('Open', 'Terbuka');
   } else {
     const open = PRODUCTS.filter(p => a.products && a.products[p]);
@@ -430,7 +430,7 @@ function renderPasses() {
   if (!pl.open || !pl.plans.length) {
     box.innerHTML = '<p class="note" style="margin-top:0">' + (pl.mode === 'entitlements'
       ? L('Passes cannot be bought at the moment. Please write to hello@metanoialabs.net.', 'Paket belum bisa dibeli saat ini. Silakan tulis ke hello@metanoialabs.net.')
-      : L('Passes are not on sale yet. While Metanoia Labs is in beta, every product is open to members without charge.', 'Paket belum dijual. Selama Metanoia Labs dalam masa beta, semua produk terbuka untuk anggota tanpa biaya.')) + '</p>';
+      : L('Passes are not on sale yet. Until paid membership starts, every product is open to members without charge.', 'Paket belum dijual. Sampai keanggotaan berbayar dimulai, semua produk terbuka untuk anggota tanpa biaya.')) + '</p>';
     return;
   }
   const periods = Array.from(new Set(pl.plans.map(p => p.days))).sort((x, y) => x - y);

@@ -2043,9 +2043,9 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
 <div class="upgrade-veil" id="upgradeVeil" role="dialog" aria-modal="true" aria-labelledby="upgradeTitle">
   <div class="upgrade-card">
     <span class="gold-pill">04 · The Route</span>
-    <h2 id="upgradeTitle" data-commercial="gate-title" data-product="The Route" data-en="The Route is part of every edition membership" data-id="The Route termasuk dalam setiap keanggotaan edisi">The Route is part of every edition membership</h2>
-    <p data-en="Nine career acceleration modules, each with a case assignment and an assessment, plus the Route Planner and Fieldwork instruments; free while Metanoia is in beta." data-id="Sembilan modul akselerasi karier, masing-masing dengan tugas kasus dan asesmen, plus instrumen Route Planner dan Kerja Lapangan; gratis selama Metanoia masih dalam masa beta.">Nine career acceleration modules, each with a case assignment and an assessment, plus the Route Planner and Fieldwork instruments; free while Metanoia is in beta.</p>
-    <a class="btn-gold" href="../../register?plan=premium" data-commercial="gate-cta" data-edition="fresh-graduate" data-en="Included in the Fresh Graduate membership; free during beta. See pricing →" data-id="Termasuk dalam keanggotaan Fresh Graduate; gratis selama beta. Lihat harga →">Included in the Fresh Graduate membership; free during beta. See pricing →</a>
+    <h2 id="upgradeTitle" data-commercial="gate-title" data-product="The Route" data-en="The Route opens with a membership pass" data-id="The Route terbuka dengan paket keanggotaan">The Route opens with a membership pass</h2>
+    <p data-en="Nine career acceleration modules, each with a case assignment and an assessment, plus the Route Planner and Fieldwork instruments. Your progress is saved; a pass opens the lessons, and the first lesson stays free." data-id="Sembilan modul akselerasi karier, masing-masing dengan tugas kasus dan asesmen, plus instrumen Route Planner dan Kerja Lapangan. Progresmu tersimpan; paket membuka pelajarannya, dan pelajaran pertama tetap gratis.">Nine career acceleration modules, each with a case assignment and an assessment, plus the Route Planner and Fieldwork instruments. Your progress is saved; a pass opens the lessons, and the first lesson stays free.</p>
+    <a class="btn-gold" href="../../purchases?product=the-route" data-commercial="gate-cta" data-edition="fresh-graduate" data-en="See the passes →" data-id="Lihat paket →">See the passes →</a>
   </div>
 </div>
 
@@ -2070,22 +2070,7 @@ try {
   isAuthenticated = sessionStorage.getItem('metanoia_auth') === 'true' || !!localStorage.getItem('metanoia_session');
   isPremium = isAuthenticated && canUse();
 } catch (e) {}
-function showUpgradePrompt() {
-  var v = document.getElementById('upgradeVeil');
-  /* once paid access has started (js/mt-auth.js mirrors the mode), the prompt says so and leads to the passes */
-  try {
-    var a = JSON.parse(sessionStorage.getItem('metanoia_access') || 'null');
-    if (a && a.mode === 'entitlements') {
-      var id = localStorage.getItem('mtLang') === 'id', h = v.querySelector('h2'), p = v.querySelector('p'), c = v.querySelector('a.btn-gold'), n = h.getAttribute('data-product') || '';
-      var put = function (el, en, idn) { el.removeAttribute('data-commercial'); el.setAttribute('data-en', en); el.setAttribute('data-id', idn); el.textContent = id ? idn : en; };
-      put(h, n + ' needs a membership pass', n + ' memerlukan paket keanggotaan');
-      put(p, 'Your progress is saved. A pass for ' + n + ', or one pass for every product, opens the lessons again. The first lesson stays free.', 'Progresmu tersimpan. Paket untuk ' + n + ', atau satu paket untuk semua produk, membuka pelajarannya lagi. Pelajaran pertama tetap gratis.');
-      put(c, 'See the passes and pay with QRIS →', 'Lihat paket dan bayar dengan QRIS →');
-      c.setAttribute('href', '../../purchases?product=' + PRODUCT_SLUG);
-    }
-  } catch (e) {}
-  v.classList.add('show');
-}
+function showUpgradePrompt() { document.getElementById('upgradeVeil').classList.add('show'); }
 /* members only: demo mode unlocks the lesson order for a signed-in reviewer, it never bypasses sign-in */
 if (!isAuthenticated && /[?&]sample=1(&|$)/.test(location.search)) {
     /* a guest may read the sample lesson; js/lms-player.js opens the first lesson only and js/lms-extras.js explains the rest */

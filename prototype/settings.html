@@ -466,21 +466,21 @@ render('profile');
     var id = isID();
     var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     var NAMES = { 'the-map': 'The Map', 'the-pack': 'The Pack', 'the-rope': 'The Rope', 'the-route': 'The Route', 'the-compass': 'The Compass' };
-    var PLAN = { free: ['Basecamp (free)', 'Basecamp (gratis)'], beta: ['Beta access', 'Akses beta'], founding: ['Founding member', 'Anggota pendiri'], member: ['Member', 'Anggota'], enterprise: ['Enterprise', 'Enterprise'], admin: ['Admin account', 'Akun admin'] };
+    var PLAN = { free: ['Basecamp (free)', 'Basecamp (gratis)'], beta: ['Open access', 'Akses terbuka'], founding: ['Founding member', 'Anggota pendiri'], member: ['Member', 'Anggota'], enterprise: ['Enterprise', 'Enterprise'], admin: ['Admin account', 'Akun admin'] };
     var fmt = function (iso) { try { return new Date(iso).toLocaleDateString(id ? 'id-ID' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return iso; } };
     var title = (PLAN[acc.plan] || PLAN.free)[id ? 1 : 0] + (acc.founding && acc.plan !== 'founding' ? ' · ' + (id ? 'Anggota pendiri' : 'Founding member') : '');
     var lines = [];
     var open = Object.keys(acc.products || {});
     if (acc.mode === 'beta' && acc.all) {
       lines.push(acc.beta_ends_at
-        ? (id ? 'Semua produk terbuka selama beta, sampai ' + fmt(acc.beta_ends_at) + '. Tidak ada yang berubah pada tanggal itu dengan sendirinya; kamu akan diberi tahu sebelum ada perubahan.' : 'Every product is open during the beta, until ' + fmt(acc.beta_ends_at) + '. Nothing changes on that date by itself; you will be told before anything does.')
-        : (id ? 'Semua produk terbuka selama beta.' : 'Every product is open during the beta.'));
+        ? (id ? 'Beta berakhir pada ' + fmt(acc.beta_ends_at) + '. Semua produk tetap terbuka untuk anggota sampai keanggotaan berbayar dimulai; kamu akan diberi tahu lewat email sebelum hal itu berubah.' : 'The beta ended on ' + fmt(acc.beta_ends_at) + '. Every product stays open to members until paid membership starts; you will be told by e-mail before that changes.')
+        : (id ? 'Semua produk terbuka untuk anggota sampai keanggotaan berbayar dimulai.' : 'Every product is open to members until paid membership starts.'));
     } else if (open.length) {
       lines.push((id ? 'Terbuka untukmu: ' : 'Open to you: ') + open.map(function (k) { var p = acc.products[k]; return NAMES[k] + (p.ends_at ? ' (' + (id ? 'sampai ' : 'until ') + fmt(p.ends_at) + ')' : ''); }).join(', ') + '.');
     } else {
       lines.push(id ? 'Basecamp: Career Map, The Gauntlet, The Range, dan Mind Palace. Produk lengkap terbuka dengan keanggotaan.' : 'Basecamp: the Career Map, The Gauntlet, The Range and the Mind Palace. The full products open with a membership.');
     }
-    if (acc.founding) lines.push(id ? 'Akunmu dibuat sebelum beta berakhir: kamu tercatat sebagai anggota pendiri.' : 'Your account was created before the beta ends: you are on the founding-member list.');
+    if (acc.founding) lines.push(id ? 'Akunmu dibuat saat masa beta: kamu tercatat sebagai anggota pendiri.' : 'Your account was created during the beta: you are on the founding-member list.');
     box.innerHTML = '<label class="f-label">' + (id ? 'Paket saat ini' : 'Current plan') + '</label><div style="font-size:var(--text-lg);font-weight:700;color:var(--gold)">' + esc(title) + '</div>' +
       lines.map(function (l) { return '<p class="note" style="margin-top:.5rem">' + esc(l) + '</p>'; }).join('');
   }

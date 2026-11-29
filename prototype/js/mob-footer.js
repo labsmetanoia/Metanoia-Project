@@ -173,7 +173,7 @@
         A('legal/privacy.html', 'Privacy Notice', 'Kebijakan Privasi') +
         A('legal/data-dignity.html', 'Data Dignity', 'Martabat Data') +
       '</div>' +
-      '<div class="mf-c">© 2026 Metanoia Labs · <span data-en="In beta" data-id="Versi beta">' + T('In beta', 'Versi beta') + '</span></div>';
+      '<div class="mf-c">© 2026 Metanoia Labs</div>';
     el.innerHTML = html;
 
     el.addEventListener('click', function (e) {
