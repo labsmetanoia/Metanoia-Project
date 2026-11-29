@@ -81,6 +81,10 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
     r = await anon('POST', '/api/billing/notify/midtrans', { order_id: o1, status_code: '200', gross_amount: '99000.00', transaction_status: 'settlement', signature_key: 'a'.repeat(128) });
     ok(r.status === 403, 'a notification with a wrong signature is refused', r.status);
     r = await anon('POST', '/api/billing/notify/midtrans', { hello: 1 }); ok(r.status === 400, 'a body that is not a notification is refused', r.status);
+    /* the dashboard's test button: an order that is not ours is acknowledged and nothing is done, whatever its signature */
+    r = await anon('POST', '/api/billing/notify/midtrans', { order_id: 'payment_notif_test_' + stamp, status_code: '200', gross_amount: '105000.00', transaction_status: 'settlement', signature_key: 'b'.repeat(128) });
+    ok(r.status === 200 && r.j.ignored === true && r.j.verified === false, "a test notification for an order that is not ours is acknowledged", r.j);
+    r = await admin('GET', '/api/admin/billing'); ok(r.j.last_notification && r.j.last_notification.http === 200 && /not one of our orders/.test(r.j.last_notification.outcome) && r.j.last_notification.order === 'payment_notif_test_' + stamp, 'the owner sees what became of the last notification', r.j.last_notification);
     r = await A('GET', '/api/billing/orders/' + o1); ok(r.j.order.status === 'pending', 'the forged notification changed nothing', r.j.order);
     /* since 28 October 2026 Midtrans signs with the Signature Secret Key: a signature made with the server key is not enough */
     r = await anon('POST', '/api/billing/fake/pay', { order_id: o1, status: 'pending', sign_with_server_key: true });

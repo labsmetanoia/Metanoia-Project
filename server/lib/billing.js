@@ -271,26 +271,41 @@ export async function syncOrder(env, order, { site } = {}) {
   return { ...(await applyStatus(env, order, st, { site })), asked: true };
 }
 
+/* what became of the last notification, for the owner (one row in site_settings; no secret and no payment detail in it) */
+const LAST_KEY = 'billing_last_notification';
+async function noteNotification(env, outcome, http, n) {
+  try {
+    const v = { at: nowIso(), outcome, http, order: n && typeof n.order_id === 'string' ? n.order_id.slice(0, 60) : null, status: n && typeof n.transaction_status === 'string' ? n.transaction_status.slice(0, 30) : null,
+      fields: n && typeof n === 'object' ? Object.keys(n).slice(0, 30) : null };
+    await env.DB.prepare('INSERT INTO site_settings (key, value, updated_at, updated_by) VALUES (?, ?, ?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at, updated_by = excluded.updated_by')
+      .bind(LAST_KEY, JSON.stringify(v), v.at, 'midtrans').run();
+  } catch (e) { /* before migration 0009 */ }
+}
+export async function lastNotification(env) {
+  try { const r = await env.DB.prepare('SELECT value FROM site_settings WHERE key = ?').bind(LAST_KEY).first(); return r ? JSON.parse(r.value) : null; } catch (e) { return null; }
+}
+
 /* POST /api/billing/notify/midtrans. Returns { status, body } for the route to send. */
 export async function handleNotification(env, n, { site } = {}) {
   const pv = provider(env);
-  if (!pv) return { status: 503, body: { ok: false, error: 'payments are not configured' } };
-  if (!n || typeof n.order_id !== 'string' || typeof n.signature_key !== 'string' || n.status_code == null || n.gross_amount == null) return { status: 400, body: { ok: false, error: 'not a notification' } };
+  const done = async (outcome, status, body) => { await noteNotification(env, outcome, status, n); return { status, body }; };
+  if (!pv) return done('refused: the Midtrans keys are not set on the site, or the site was not redeployed after they were added', 503, { ok: false, error: 'payments are not configured' });
+  if (!n || typeof n.order_id !== 'string' || typeof n.signature_key !== 'string' || n.status_code == null || n.gross_amount == null) return done('refused: not a payment notification (a field is missing)', 400, { ok: false, error: 'not a notification' });
   const want = await signatureFor(pv, n.order_id, n.status_code, n.gross_amount), te = new TextEncoder();
-  if (!timingSafeEqual(te.encode(want), te.encode(n.signature_key.toLowerCase()))) {
-    /* refused. When the order is ours, the refusal is kept, so the owner can see that the signature key is missing or wrong */
-    const known = await getOrder(env, n.order_id).catch(() => null);
-    if (known) await logEvent(env, known.id, pv, 'notification', 'bad signature', false, { transaction_status: n.transaction_status, signature_key_set: pv.sigSet });
-    return { status: 403, body: { ok: false, error: 'signature' } };
+  const signed = timingSafeEqual(te.encode(want), te.encode(n.signature_key.toLowerCase()));
+  const order = await getOrder(env, n.order_id).catch(() => null);
+  /* not one of our orders (the dashboard's test button, or a stray call): acknowledged, nothing done, whatever its signature */
+  if (!order) return done(signed ? 'received and verified; not one of our orders (a test), so nothing was done' : 'received; its signature did not match the Signature Secret Key and it is not one of our orders, so nothing was done', 200, { ok: true, ignored: true, verified: signed });
+  if (!signed) {
+    /* one of our orders with a signature that does not match: refused, and kept so the owner can see that the signature key is missing or wrong */
+    await logEvent(env, order.id, pv, 'notification', 'bad signature', false, { transaction_status: n.transaction_status, signature_key_set: pv.sigSet });
+    return done('refused: the signature did not match the Signature Secret Key', 403, { ok: false, error: 'signature' });
   }
-  const order = await getOrder(env, n.order_id);
-  /* a signed notification for an order that is not ours (the dashboard's test button): acknowledged, nothing done */
-  if (!order) return { status: 200, body: { ok: true, ignored: true } };
   await logEvent(env, order.id, pv, 'notification', n.transaction_status, true, { status_code: n.status_code, transaction_status: n.transaction_status, gross_amount: n.gross_amount, payment_type: n.payment_type, transaction_id: n.transaction_id, fraud_status: n.fraud_status });
   /* the provider's own answer decides; the signed notification is the fallback when no answer could be had */
   const asked = await syncOrder(env, order, { site });
   const r = asked.asked ? asked : await applyStatus(env, order, n, { site });
-  return { status: 200, body: { ok: true, order: r.order.id, status: r.order.status } };
+  return done('verified; the order is now ' + r.order.status, 200, { ok: true, order: r.order.id, status: r.order.status });
 }
 
 /* the owner settles an order by hand (a transfer that arrived outside the provider); audited by the caller */
@@ -417,6 +432,7 @@ export async function billingReport(env, { days = 30 } = {}) {
     settings: s,
     provider: pv ? { name: pv.name, environment: pv.fake ? 'test double' : pv.production ? 'production' : 'sandbox', environment_from: pv.envFrom } : null,
     trouble: { refused_notifications_7d: refused.n || 0, status_denied_7d: denied.n || 0 },
+    last_notification: await lastNotification(env),
     mode: launched ? 'entitlements' : 'beta', forced_by_variable: env.ACCESS_MODE === 'entitlements',
     grace_ends_at: s.launch_at ? new Date(Date.parse(s.launch_at) + s.grace_days * 86400000).toISOString() : null,
     notify_url: (env.SITE_URL || '') + '/api/billing/notify/midtrans',

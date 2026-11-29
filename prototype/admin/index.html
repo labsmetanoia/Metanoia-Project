@@ -830,6 +830,7 @@
       tick(r.mail, 'E-mail is configured (receipts, notices, reminders)', 'E-mail is not configured: no receipts or notices will be sent') +
       tick(r.launch_set, 'Start of paid access: ' + esc(fmt(s.launch_at)) + (d.grace_ends_at ? ' · existing members free until ' + esc(fmt(d.grace_ends_at)) : ''), 'No start date: every member still has beta access') +
       '<div class="muted" style="margin-top:6px">Address to give Midtrans (Settings → Payment → Notification URL): <code>' + esc(d.notify_url) + '</code></div>' +
+      '<div class="muted">Last notification from Midtrans: ' + (d.last_notification ? esc(fmt(d.last_notification.at)) + ' · ' + esc(d.last_notification.outcome) + (d.last_notification.order ? ' · <code>' + esc(d.last_notification.order) + '</code>' : '') + ' · answered HTTP ' + esc(d.last_notification.http) : 'none has reached the site yet') + '</div>' +
       '<div class="muted">Members: ' + n.members + ' · the notice goes to ' + n.per_day + ' a day, so reaching everyone takes about ' + n.days_needed + ' day' + (n.days_needed === 1 ? '' : 's') + (n.unsent != null ? ' · ' + n.unsent + ' still to be told' : '') + '</div>' +
       '<div class="muted">All time: ' + t.paid_orders_all + ' paid orders · ' + blRp(t.revenue_all) + ' · ' + t.paying_members + ' members with a paid pass now · ' + t.pending + ' waiting for payment</div>' +
       (d.forced_by_variable ? '<div class="err">ACCESS_MODE in wrangler.toml is "entitlements": paid access is on whatever date is set here.</div>' : '');
