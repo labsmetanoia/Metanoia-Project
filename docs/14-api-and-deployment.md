@@ -182,7 +182,7 @@ The beta ended on 22 November 2026. This is how the site moves to paid access, a
 - **Mail** (`runBilling`, in the 00:30 UTC Worker run, at most `BILLING_MAIL_CAP` a day): a receipt on payment; seven days and one day before a paid pass ends; once a launch date is set, one notice to every member, and a reminder three days before their free days end. These are service messages about the member's own account, so they do not depend on the marketing opt-in. With 30 a day, telling 300 members takes ten days: set the date with that in mind, and use the notice bar as well.
 - **Data**: `orders` and `payment_events` (migration 0015). Orders are in the account export. When an account is deleted, its paid orders stay for the books with the member removed; unpaid ones are deleted.
 - **Admin API**: `GET/POST /api/admin/billing`, `GET /api/admin/billing/orders[.csv]`, `POST /api/admin/billing/orders/:id/sync`, `POST /api/admin/billing/orders/:id/mark-paid`, `POST /api/admin/billing/run`.
-- **Tests**: `scripts/qa/billing.js` (75 checks). `BILLING_MOCK=1` answers the Midtrans calls from `server/lib/billing-fake.js`, so checkout, signature, status check and grant run in CI without a merchant account. The real provider is exercised only with real keys: first in the Midtrans sandbox, then with one small live payment.
+- **Tests**: `scripts/qa/billing.js` (77 checks). `BILLING_MOCK=1` answers the Midtrans calls from `server/lib/billing-fake.js`, so checkout, signature, status check and grant run in CI without a merchant account. The real provider is exercised only with real keys: first in the Midtrans sandbox, then with one small live payment.
 
 Going live, in order:
 
