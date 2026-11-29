@@ -53,7 +53,9 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
     r = await anon('GET', '/api/billing/plans'); ok(r.status === 200 && r.j.open === false && r.j.plans.length === 0 && r.j.mode === 'beta', 'no prices are shown while the checkout is closed', r.j);
     r = await admin('POST', '/api/admin/billing', { plans: [{ id: 'all-30', amount: 12.5 }] }); ok(r.status === 400 && r.j.field === 'plans', 'a price must be whole rupiah', r.j);
     r = await admin('POST', '/api/admin/billing', { plans: [{ id: 'nope-30', amount: 50000 }] }); ok(r.status === 400, 'an unknown pass is refused', r.j);
-    r = await admin('POST', '/api/admin/billing', { launch_at: new Date(Date.now() + 86400000).toISOString() }); ok(r.status === 400 && r.j.field === 'launch_at', 'a launch date needs an open checkout', r.j);
+    r = await admin('POST', '/api/admin/billing', { launch_at: new Date(Date.now() + 86400000).toISOString() }); ok(r.status === 200 && r.j.mode === 'beta' && r.j.ready.launch_set, 'a start date can be set before passes are on sale', r.j && r.j.mode);
+    r = await admin('POST', '/api/admin/billing', { launch_at: 'tomorrow-ish' }); ok(r.status === 400 && r.j.field === 'launch_at', 'a start date must be a date', r.j);
+    await admin('POST', '/api/admin/billing', { launch_at: null });
 
     const A = client(), Bm = client(), pw = 'correct horse battery';
     const mail = n => `bill-${n}+${stamp}@example.test`;
@@ -127,6 +129,8 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
 
     /* ── the launch: lessons need a pass, admins and the grace excepted ── */
     r = await anon('GET', LESSON('the-pack')); ok(r.status === 200, 'in beta mode a lesson is open as before', r.status);
+    r = await anon('GET', '/data/assess/the-pack.js'); ok(r.status === 200 && /"mcq"/.test(r.text), 'and so is a quiz bank', r.text.length);
+    r = await Bm('GET', '/products/the-route/'); ok(r.status === 200, 'and a product page', r.status);
     r = await admin('POST', '/api/admin/billing', { launch_at: new Date(Date.now() - 5).toISOString(), grace_days: 14 });   /* a moment ago: A and B already existed, C will not */
     ok(r.status === 200 && r.j.mode === 'entitlements' && r.j.grace_ends_at, 'the owner sets the launch and paid access starts', r.j && r.j.mode);
     r = await anon('GET', '/api/health'); ok(r.j.access_mode === 'entitlements', 'health reports the new mode', r.j.access_mode);
@@ -148,6 +152,15 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
     r = await C('GET', LESSON('the-map')); ok(r.status === 200, 'its lessons open', r.status);
     r = await C('GET', LESSON('the-pack')); ok(r.status === 402, 'another product stays closed', r.status);
     r = await C('GET', '/api/coach'); ok(r.status === 200 && r.j.available === false, 'the coach needs a pass that covers The Rope', r.j);
+    /* the pages and the quiz banks follow the same rule, on the server */
+    r = await C('GET', '/products/the-pack/'); ok(r.status === 302 && r.headers.get('location') === '/purchases?product=the-pack', 'a member without a pass is sent from a product page to the passes', [r.status, r.headers.get('location')]);
+    r = await C('GET', '/products/the-compass/'); ok(r.status === 302 && r.headers.get('location') === '/purchases?product=the-compass', 'The Compass too', [r.status, r.headers.get('location')]);
+    r = await C('GET', '/products/the-map/'); ok(r.status === 200 && /no-cache/.test(r.headers.get('cache-control') || ''), 'the product the pass covers is served', [r.status, r.headers.get('cache-control')]);
+    r = await A('GET', '/products/the-compass/'); ok(r.status === 200, 'an all-access pass opens every page', r.status);
+    r = await anon('GET', '/products/the-pack/'); ok(r.status === 200, 'a guest still gets the page (it asks them to sign in, or shows the sample lesson)', r.status);
+    r = await C('GET', '/data/assess/the-pack.js'); ok(r.status === 200 && !/"mcq"/.test(r.text) && r.text.length < 300, 'a quiz bank without a pass comes back empty', r.text.slice(0, 80));
+    r = await anon('GET', '/data/assess/the-pack.js'); ok(r.status === 200 && !/"mcq"/.test(r.text), 'for a guest as well', r.text.slice(0, 60));
+    r = await C('GET', '/data/assess/the-map.js'); ok(r.status === 200 && /"mcq"/.test(r.text), 'and whole with one', r.text.length);
     if (process.env.D1_SQLITE) {
       const raw = crypto.randomBytes(32).toString('base64url'), hash = crypto.createHash('sha256').update(raw).digest('hex');
       sql('INSERT INTO tokens (token_hash, kind, user_id, email, created_at, expires_at) VALUES (?, ?, NULL, ?, ?, ?)', [hash, 'magic', ADMIN_EMAIL, new Date().toISOString(), new Date(Date.now() + 600000).toISOString()]);
@@ -156,12 +169,18 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
       ok(r.status === 200 && r.j.user.role === 'admin' && r.j.access.staff && r.j.access.all && r.j.access.plan === 'admin' && r.j.access.products['the-rope'].source === 'role', 'an admin has every product without a pass', r.j && r.j.access);
       sql("UPDATE users SET created_at = ? WHERE email = ?", [new Date().toISOString(), ADMIN_EMAIL]);   /* not even the grace: the role alone */
       r = await Ad('GET', LESSON('the-pack')); ok(r.status === 200, 'and reads any lesson', r.status);
+      r = await Ad('GET', '/products/the-route/'); ok(r.status === 200, 'opens any page', r.status);
+      r = await Ad('GET', '/data/assess/the-rope.js'); ok(/"mcq"/.test(r.text), 'and any quiz bank', r.text.length);
     }
     /* the grace ends */
     r = await admin('POST', '/api/admin/billing', { grace_days: 0 });
     r = await Bm('GET', '/api/auth/me'); ok(!r.j.access.all && r.j.access.products['the-map'] && !r.j.access.products['the-route'] && r.j.access.grace_ends_at === null, 'after the grace only the paid product stays open', r.j.access.products);
     r = await Bm('GET', LESSON('the-route')); ok(r.status === 402, 'and the other lessons close', r.status);
-    r = await admin('POST', '/api/admin/billing', { open: false }); ok(r.status === 400, 'the checkout cannot close while a launch date stands', r.j);
+    r = await Bm('GET', '/products/the-route/'); ok(r.status === 302, 'and the pages', r.status);
+    /* the owner may close the checkout while paid access is on: nothing can be bought until it opens again */
+    r = await admin('POST', '/api/admin/billing', { open: false }); ok(r.status === 200 && r.j.mode === 'entitlements' && !r.j.ready.checkout_open, 'the checkout can close while paid access is on', r.j && r.j.ready);
+    r = await Bm('POST', '/api/billing/checkout', { plan: 'the-route-30' }); ok(r.status === 409, 'and then a pass cannot be bought', r.status);
+    r = await admin('POST', '/api/admin/billing', { open: true }); ok(r.status === 200 && r.j.ready.checkout_open, 'until it opens again', r.j && r.j.ready);
 
     /* ── a refund, and an order settled by hand ── */
     r = await anon('POST', '/api/billing/fake/pay', { order_id: oc, status: 'refund' }); r = await anon('POST', '/api/billing/notify/midtrans', r.j.notification);

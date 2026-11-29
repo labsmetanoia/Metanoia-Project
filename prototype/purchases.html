@@ -429,7 +429,7 @@ function renderPasses() {
   if (!pl) { box.innerHTML = ''; return; }
   if (!pl.open || !pl.plans.length) {
     box.innerHTML = '<p class="note" style="margin-top:0">' + (pl.mode === 'entitlements'
-      ? L('Passes cannot be bought at the moment. Please write to hello@metanoialabs.net.', 'Paket belum bisa dibeli saat ini. Silakan tulis ke hello@metanoialabs.net.')
+      ? L('Passes go on sale here shortly. If you need access before then, write to hello@metanoialabs.net.', 'Paket akan segera dijual di sini. Jika kamu perlu akses sebelum itu, tulis ke hello@metanoialabs.net.')
       : L('Passes are not on sale yet. Until paid membership starts, every product is open to members without charge.', 'Paket belum dijual. Sampai keanggotaan berbayar dimulai, semua produk terbuka untuk anggota tanpa biaya.')) + '</p>';
     return;
   }

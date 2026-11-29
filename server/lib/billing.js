@@ -103,8 +103,7 @@ export async function saveBilling(env, patch, by) {
       if ('active' in p) { if (typeof p.active !== 'boolean') return { ok: false, error: 'active must be true or false', field: 'plans' }; t.active = p.active; }
     }
   }
-  /* a launch with nothing to buy would lock members out with no way back in */
-  if (next.launch_at && !next.open) return { ok: false, error: 'open the checkout before setting a launch date', field: 'launch_at' };
+  /* paid access may start while the checkout is closed (members then cannot buy until it opens): the admin page says so before it is set */
   if (next.launch_at && !provider(env)) return { ok: false, error: 'the payment provider is not configured, so a launch date cannot be set', field: 'launch_at' };
   if (next.open && !provider(env)) return { ok: false, error: 'the payment provider is not configured, so the checkout cannot open', field: 'open' };
   if (next.open && !next.plans.some(p => p.active)) return { ok: false, error: 'at least one pass must be on sale', field: 'plans' };
