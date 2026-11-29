@@ -82,6 +82,10 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
     ok(r.status === 403, 'a notification with a wrong signature is refused', r.status);
     r = await anon('POST', '/api/billing/notify/midtrans', { hello: 1 }); ok(r.status === 400, 'a body that is not a notification is refused', r.status);
     r = await A('GET', '/api/billing/orders/' + o1); ok(r.j.order.status === 'pending', 'the forged notification changed nothing', r.j.order);
+    /* since 28 October 2026 Midtrans signs with the Signature Secret Key: a signature made with the server key is not enough */
+    r = await anon('POST', '/api/billing/fake/pay', { order_id: o1, status: 'pending', sign_with_server_key: true });
+    r = await anon('POST', '/api/billing/notify/midtrans', r.j.notification); ok(r.status === 403, 'a notification signed with the server key instead of the signature key is refused', r.status);
+    r = await admin('GET', '/api/admin/billing'); ok(r.j.ready.signature_key === true && r.j.ready.env_known === true && r.j.trouble.refused_notifications_7d >= 2, 'the owner sees the keys in place and the refused notifications', [r.j.ready, r.j.trouble]);
     /* underpaid: the provider reports a smaller amount than the order */
     r = await anon('POST', '/api/billing/fake/pay', { order_id: o1, amount: 1000 }); const under = r.j.notification;
     r = await anon('POST', '/api/billing/notify/midtrans', under);
@@ -106,6 +110,12 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
     r = await admin('GET', '/api/admin/entitlements?user=' + encodeURIComponent(mail('a')));
     const ends = r.j.entitlements.filter(e => e.plan === 'member').map(e => days(e.ends_at)).sort((x, y) => x - y);
     ok(ends.length === 2 && Math.abs(ends[1] - 60) < 0.01, 'a renewal starts where the first pass ends', ends);
+    /* a key that may not read statuses (no Core API: Read): the signed notification itself settles the order */
+    r = await A('POST', '/api/billing/checkout', { plan: 'the-map-30' }); const of = r.j.order.id;
+    r = await anon('POST', '/api/billing/fake/pay', { order_id: of, forbid_status: true }); const nf = r.j.notification;
+    r = await A('GET', '/api/billing/orders/' + of); ok(r.j.order.status === 'pending', 'when the status cannot be read the order waits', r.j.order);
+    r = await anon('POST', '/api/billing/notify/midtrans', nf); ok(r.status === 200 && r.j.status === 'paid', 'and the signed notification settles it', r.j);
+    r = await admin('GET', '/api/admin/billing'); ok(r.j.trouble.status_denied_7d >= 1, 'the owner is told that status requests were refused', r.j.trouble);
     /* without a notification: the return page asks the provider */
     r = await Bm('POST', '/api/billing/checkout', { plan: 'the-map-30' }); const ob = r.j.order.id; ok(r.j.order.amount === 39000, 'a pass for one product', r.j.order);
     await anon('POST', '/api/billing/fake/pay', { order_id: ob });

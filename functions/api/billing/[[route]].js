@@ -8,7 +8,7 @@
  *   POST /api/billing/notify/midtrans    → the provider's signed notification; no session, the signature is the key
  *
  * Only with BILLING_MOCK=1 (local runs and the end-to-end workflow):
- *   POST /api/billing/fake/pay { order_id, status?, amount? }  → records what the stand-in provider will answer
+ *   POST /api/billing/fake/pay { order_id, status?, amount?, forbid_status?, sign_with_server_key? }  → records what the stand-in provider will answer
  *        and returns the signed notification a real provider would send, for the test to deliver.
  */
 import { json, fail, readJson, sameOrigin, rateLimit, clientIp } from '../../../server/lib/http.js';
@@ -54,10 +54,10 @@ export async function onRequestPost({ request, env, params }) {
     const b = (await readJson(request)) || {}, o = await getOrder(env, b.order_id), pv = provider(env);
     if (!o || !pv) return fail(404, 'no such order');
     const status = typeof b.status === 'string' ? b.status : 'settlement', amount = (Number.isInteger(b.amount) ? b.amount : o.amount) + '.00';
-    await fakeSetStatus(env, o.id, status, amount);
+    await fakeSetStatus(env, o.id, status, amount, b.forbid_status === true);
     const code = status === 'pending' ? '201' : '200';
     return json({ ok: true, notification: { order_id: o.id, status_code: code, gross_amount: amount, transaction_status: status, fraud_status: 'accept', payment_type: 'qris',
-      transaction_id: 'fake-tx-' + o.id.slice(-8), signature_key: await signatureFor(pv, o.id, code, amount) } });
+      transaction_id: 'fake-tx-' + o.id.slice(-8), signature_key: await signatureFor(pv, o.id, code, amount, b.sign_with_server_key === true ? pv.key : pv.sig) } });
   }
 
   if (route !== 'checkout') return fail(404, 'unknown route');

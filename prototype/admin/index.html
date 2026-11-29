@@ -820,8 +820,12 @@
     var tick = function (ok, yes, no) { return '<div>' + (ok ? '✅ ' + yes : '⬜ ' + no) + '</div>'; };
     $('blSummary').textContent = (d.mode === 'entitlements' ? 'paid access is ON' : s.launch_at ? 'paid access starts ' + fmt(s.launch_at) : 'beta access') + ' · ' + t.paid_orders + ' paid in ' + t.days + ' days · ' + blRp(t.revenue);
     $('blReady').innerHTML =
-      tick(r.provider, 'Midtrans key is set (' + esc(d.provider ? d.provider.environment : '') + ')', 'Midtrans key is not set: add the secret MIDTRANS_SERVER_KEY to the Pages project') +
-      (r.provider ? tick(r.live_keys, 'The key is a production key: real money', 'The key is a sandbox or test key: no real money moves yet') : '') +
+      tick(r.provider, 'Midtrans server key is set', 'Midtrans server key is not set: add the secret MIDTRANS_SERVER_KEY to the Pages project') +
+      (r.provider ? tick(r.signature_key, 'Signature Secret Key is set (payment notifications can be verified)', 'Signature Secret Key is not set: add the secret MIDTRANS_SIGNATURE_KEY (Midtrans → Settings → Access Keys). Without it a payment is only confirmed when the member returns to the site') : '') +
+      (r.provider ? tick(r.env_known, 'Environment: ' + esc(d.provider.environment) + (d.provider.environment_from === 'setting' ? ' (from MIDTRANS_ENV)' : ' (read from the key)'), 'The key does not say which environment it belongs to, so it is treated as sandbox: add the secret MIDTRANS_ENV with the value sandbox or production') : '') +
+      (r.provider ? tick(r.live_keys, 'Production: real money', 'Sandbox or test: no real money moves yet') : '') +
+      (d.trouble && d.trouble.refused_notifications_7d ? '<div class="err">' + d.trouble.refused_notifications_7d + ' payment notification(s) in the last 7 days failed the signature check. The secret MIDTRANS_SIGNATURE_KEY is missing, wrong, or from the other environment.</div>' : '') +
+      (d.trouble && d.trouble.status_denied_7d ? '<div class="err">Midtrans refused ' + d.trouble.status_denied_7d + ' status request(s) in the last 7 days. The server key is wrong, from the other environment, or lacks the permission Core API: Read.</div>' : '') +
       tick(r.checkout_open, 'Checkout is open', 'Checkout is closed: members cannot buy yet') +
       tick(r.mail, 'E-mail is configured (receipts, notices, reminders)', 'E-mail is not configured: no receipts or notices will be sent') +
       tick(r.launch_set, 'Start of paid access: ' + esc(fmt(s.launch_at)) + (d.grace_ends_at ? ' · existing members free until ' + esc(fmt(d.grace_ends_at)) : ''), 'No start date: every member still has beta access') +
