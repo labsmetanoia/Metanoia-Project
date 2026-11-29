@@ -13,7 +13,8 @@
  *  every 6 h  account purge (server/lib/account.js): deletion requests confirmed at least two hours
  *             earlier are carried out, one final e-mail each; also run before the other two jobs
  *
- *  00:30 UTC  one batch of a queued letter (server/lib/letters.js), then lifecycle mail (server/lib/lifecycle.js)
+ *  00:30 UTC  one batch of a queued letter (server/lib/letters.js), billing mail (server/lib/billing.js: the paid-access
+ *        notice, renewal reminders, stale orders), then lifecycle mail (server/lib/lifecycle.js)
  *        Career Map follow-up on the weakest dimension two to five days after the
  *        result, and the weekly summary for members who opted in. Capped below the
  *        Resend free tier so transactional mail is never starved; every message
@@ -28,6 +29,7 @@ import { purgeDeletions } from '../../server/lib/account.js';
 import { sendOwnerDigest } from '../../server/lib/digest.js';
 import { runLetters } from '../../server/lib/letters.js';
 import { runReminders } from '../../server/lib/reminders.js';
+import { runBilling } from '../../server/lib/billing.js';
 
 const K = 20;
 const RETENTION_DAYS = 13 * 31;
@@ -126,6 +128,9 @@ export default {
           const lt = await runLetters(env, { site: env.SITE_URL }).catch(e => ({ error: String(e && e.message || e).slice(0, 200) }));
           if (!lt.idle) console.log('letters', JSON.stringify(lt));
         }
+        /* paid membership: the launch notice and renewal reminders, before the optional mail so they are never crowded out */
+        const bl = await runBilling(env, { site: env.SITE_URL }).catch(e => ({ error: String(e && e.message || e).slice(0, 200) }));
+        if (bl.error || bl.expired || bl.notice || bl.grace || bl.ending) console.log('billing', JSON.stringify(bl));
         const r = await lifecycle(env, false);
         console.log('lifecycle', JSON.stringify(r));
         /* Monday 00:30 UTC (07:30 WIB): the owner's weekly summary, once per ISO week (server/lib/digest.js) */
@@ -147,6 +152,7 @@ export default {
        ?job=reminders[&dry=1]                          the daily push reminder for a slice of devices (server/lib/reminders.js)
        ?job=letters[&dry=1]                            today's batch of the queued letter (server/lib/letters.js)
        ?job=purge[&dry=1]                              account deletions due now
+       ?job=billing[&dry=1]                            paid membership: stale orders, notices, renewal reminders
        ?job=digest[&force=1]                           the owner's weekly summary (server/lib/digest.js) */
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -165,6 +171,11 @@ export default {
     if (url.searchParams.get('job') === 'reminders') {
       const r = await runReminders(env, { dryRun: url.searchParams.get('dry') === '1' });
       return new Response(JSON.stringify({ ok: true, job: 'reminders', ...r }), { headers });
+    }
+    if (url.searchParams.get('job') === 'billing') {
+      /* paid membership: stale orders, the launch notice, renewal reminders (server/lib/billing.js) */
+      const r = await runBilling(env, { site: env.SITE_URL, dryRun: url.searchParams.get('dry') === '1' });
+      return new Response(JSON.stringify({ ok: true, job: 'billing', ...r }), { headers });
     }
     if (url.searchParams.get('job') === 'letters') {
       const dry = url.searchParams.get('dry') === '1';

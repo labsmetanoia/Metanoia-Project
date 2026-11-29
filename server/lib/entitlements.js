@@ -6,7 +6,15 @@
  *                                 beta promise and stays in force past BETA_ENDS_AT until the
  *                                 variable is flipped, so nothing changes on that date by itself.
  *   ACCESS_MODE = "entitlements"  a product opens only with an active row for it (or for "all"):
- *                                 admin grants, enterprise seats, later paid passes.
+ *                                 admin grants, enterprise seats, sponsor codes, paid passes.
+ *
+ * Paid membership (server/lib/billing.js) can also start without a deploy: the owner sets a launch
+ * moment in the admin page (site_settings 'billing'), and from that moment the mode is "entitlements"
+ * whatever the variable says. Two rules sit on top of the rows:
+ *
+ *   admins   an account with the admin role may use every product, always, without a row.
+ *   grace    an account that existed before the launch keeps every product for `grace_days` after it,
+ *            so nobody is locked out on the day paid access starts.
  *
  * Rows are written in both modes (the free tier at registration, every grant), so flipping the
  * mode later changes nothing retroactively. `GET /api/auth/me` returns the resolved access and
@@ -16,9 +24,28 @@ import { newId, nowIso } from './http.js';
 
 export const PRODUCTS = ['the-map', 'the-pack', 'the-rope', 'the-route', 'the-compass'];
 export const PLANS = ['free', 'beta', 'founding', 'member', 'enterprise'];
-const RANK = { free: 0, beta: 1, founding: 2, member: 3, enterprise: 4 };
+const RANK = { free: 0, beta: 1, founding: 2, member: 3, enterprise: 4, admin: 5 };
 
-export function accessMode(env) { return env && env.ACCESS_MODE === 'entitlements' ? 'entitlements' : 'beta'; }
+/* `launch` is { launch_at, grace_days } from readLaunch(), or null when paid access has no date */
+export function accessMode(env, launch = null, now = Date.now()) {
+  if (env && env.ACCESS_MODE === 'entitlements') return 'entitlements';
+  return launch && launch.launch_at && now >= Date.parse(launch.launch_at) ? 'entitlements' : 'beta';
+}
+export async function readLaunch(env) {
+  try {
+    const r = await env.DB.prepare("SELECT value FROM site_settings WHERE key = 'billing'").first();
+    const v = r ? JSON.parse(r.value) : null;
+    if (!v) return null;
+    return { launch_at: typeof v.launch_at === 'string' && !Number.isNaN(Date.parse(v.launch_at)) ? new Date(v.launch_at).toISOString() : null,
+      grace_days: Number.isInteger(v.grace_days) ? Math.max(0, Math.min(90, v.grace_days)) : 14 };
+  } catch (e) { return null; }   /* before migration 0009 */
+}
+/* when this account's grace ends: only for accounts that existed before the launch */
+export function graceEnd(user, launch) {
+  if (!launch || !launch.launch_at || !launch.grace_days || !user || !user.created_at) return null;
+  if (Date.parse(user.created_at) >= Date.parse(launch.launch_at)) return null;
+  return new Date(Date.parse(launch.launch_at) + launch.grace_days * 86400000).toISOString();
+}
 export function betaEndsAt(env) { const d = (env && env.BETA_ENDS_AT) || ''; return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : null; }
 export function betaActive(env, now = Date.now()) { const d = betaEndsAt(env); return !!d && now < Date.parse(d + 'T23:59:59Z'); }
 
@@ -29,9 +56,10 @@ export async function listEntitlements(env, userId, { includeRevoked = false } =
   return r.results || [];
 }
 
-/* pure: rows + mode → { mode, beta_ends_at, beta_active, founding, plan, all, products: { slug: { plan, ends_at, source } }, grants } */
-export function resolveAccess(env, user, rows, now = Date.now()) {
-  const mode = accessMode(env), beta = betaEndsAt(env), active = betaActive(env, now);
+/* pure: rows + mode → { mode, beta_ends_at, beta_active, founding, plan, all, products: { slug: { plan, ends_at, source } }, grants,
+   staff, launch_at, grace_ends_at } */
+export function resolveAccess(env, user, rows, now = Date.now(), launch = null) {
+  const mode = accessMode(env, launch, now), beta = betaEndsAt(env), active = betaActive(env, now);
   const products = {}, grants = [];
   let plan = 'free';
   for (const r of rows || []) {
@@ -52,14 +80,26 @@ export function resolveAccess(env, user, rows, now = Date.now()) {
     for (const p of PRODUCTS) if (!products[p]) products[p] = { plan: 'beta', ends_at: active ? beta + 'T23:59:59Z' : null, source: 'beta' };
     if (RANK.beta > RANK[plan]) plan = 'beta';
   }
-  return { mode, beta_ends_at: beta, beta_active: active, founding: !!(user && user.founding), plan, all: PRODUCTS.every(p => products[p]), products, grants };
+  /* the grace after launch: products without a row stay open until it ends */
+  const grace = mode === 'entitlements' ? graceEnd(user, launch) : null;
+  const inGrace = !!grace && now < Date.parse(grace);
+  if (inGrace) {
+    for (const p of PRODUCTS) if (!products[p]) products[p] = { plan: 'beta', ends_at: grace, source: 'transition' };
+    if (RANK.beta > RANK[plan]) plan = 'beta';
+  }
+  /* admins: every product, no end, no row */
+  const staff = !!(user && user.role === 'admin');
+  if (staff) { for (const p of PRODUCTS) products[p] = { plan: 'admin', ends_at: null, source: 'role' }; plan = 'admin'; }
+  return { mode, beta_ends_at: beta, beta_active: active, founding: !!(user && user.founding), plan, all: PRODUCTS.every(p => products[p]), products, grants,
+    staff, launch_at: (launch && launch.launch_at) || null, grace_ends_at: inGrace ? grace : null };
 }
 
 export async function accessFor(env, user) {
   let rows = [];
   try { rows = await listEntitlements(env, user.id); } catch (e) { /* before migration 0005 */ }
-  return resolveAccess(env, user, rows);
+  return resolveAccess(env, user, rows, Date.now(), await readLaunch(env));
 }
+export const canUse = (access, product) => !!(access && access.products && access.products[product]);
 
 const validDate = s => typeof s === 'string' && !Number.isNaN(Date.parse(s));
 

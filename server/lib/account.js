@@ -28,6 +28,7 @@ export async function exportAccount(env, user) {
   out.entitlements = await q('SELECT product, plan, source, starts_at, ends_at, status, note, created_at FROM entitlements WHERE user_id = ? ORDER BY created_at', [user.id], r => ({ ...r }));
   out.sessions = await q('SELECT created_at, expires_at, user_agent FROM sessions WHERE user_id = ? ORDER BY created_at', [user.id], r => ({ created_at: r.created_at, expires_at: r.expires_at, user_agent: r.user_agent || null }));
   out.certificates = await q('SELECT id, product, name, lessons, issued_at, revoked_at FROM certificates WHERE user_id = ?', [user.id], r => ({ ...r }));
+  out.orders = await q('SELECT id, plan_id, product, days, amount, currency, status, method, created_at, paid_at FROM orders WHERE user_id = ? ORDER BY created_at', [user.id], r => ({ ...r }));
   out.access_codes = await q('SELECT b.label, b.sponsor, b.product, x.redeemed_at FROM access_redemptions x JOIN access_batches b ON b.id = x.batch_id WHERE x.user_id = ?', [user.id], r => ({ ...r }));
   /* reminders: which devices have them on (the address of the push service only, not the keys) and whether a calendar feed is on */
   out.reminder_devices = await q('SELECT endpoint, locale, created_at FROM push_subscriptions WHERE user_id = ?', [user.id], r => ({ push_service: (() => { try { return new URL(r.endpoint).hostname; } catch (e) { return ''; } })(), locale: r.locale, created_at: r.created_at }));
@@ -77,6 +78,9 @@ export async function purgeDeletions(env, { now = new Date(), dryRun = false } =
       /* on its own, so a database that has not run migration 0008 yet still purges the account */
       await env.DB.prepare('DELETE FROM certificates WHERE user_id = ?').bind(u.id).run().catch(() => {});
       await env.DB.prepare('DELETE FROM access_redemptions WHERE user_id = ?').bind(u.id).run().catch(() => {});
+      /* orders stay for the books, without the person: amounts and dates only (migration 0015) */
+      await env.DB.prepare("UPDATE orders SET user_id = NULL, pay_url = NULL WHERE user_id = ?").bind(u.id).run().catch(() => {});
+      await env.DB.prepare("DELETE FROM orders WHERE user_id IS NULL AND status != 'paid' AND status != 'refunded'").run().catch(() => {});
       await env.DB.prepare('DELETE FROM letter_sends WHERE rcpt = ?').bind('u:' + u.id).run().catch(() => {});
       await env.DB.prepare('DELETE FROM push_subscriptions WHERE user_id = ?').bind(u.id).run().catch(() => {});
       await env.DB.prepare('DELETE FROM calendar_feeds WHERE user_id = ?').bind(u.id).run().catch(() => {});

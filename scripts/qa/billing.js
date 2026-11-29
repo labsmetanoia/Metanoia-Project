@@ -1,0 +1,182 @@
+/* End-to-end checks of paid membership (server/lib/billing.js) against a server that runs the Functions
+   with a D1 database and BILLING_MOCK=1 plus a MIDTRANS_SERVER_KEY in .dev.vars, so the Midtrans calls are
+   answered by server/lib/billing-fake.js. Run after `node scripts/qa/api.js`, or alone:
+
+     python3 scripts/qa/reset-limits.py && D1_SQLITE=<local .sqlite> node scripts/qa/billing.js
+
+   Covers: prices and the checkout switch, an order and its payment page, the signed notification (wrong
+   signature, wrong amount, replay), the pass a payment opens and a renewal stacking after it, the launch of
+   paid access with the grace for existing members, admins, the lesson lock, a pass for one product, a
+   refund, an order settled by hand, and the daily mail run. It restores the settings it found. */
+const B = process.env.BASE || 'http://localhost:8788';
+const ADMIN_TOKEN = process.env.ADMIN_TOKEN || 'local-admin-token';
+const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'admin@example.test';
+const stamp = Date.now().toString(36);
+const crypto = require('crypto'), { execFileSync } = require('child_process');
+const sql = (q, args = []) => execFileSync('python3', ['-c', 'import sqlite3,sys,json\nc=sqlite3.connect(sys.argv[1],timeout=10)\nc.execute(sys.argv[2],json.loads(sys.argv[3]))\nc.commit()', process.env.D1_SQLITE, q, JSON.stringify(args)]);
+const sqlGet = (q, args = []) => String(execFileSync('python3', ['-c', 'import sqlite3,sys,json\nc=sqlite3.connect(sys.argv[1],timeout=10)\nr=c.execute(sys.argv[2],json.loads(sys.argv[3])).fetchone()\nprint("" if r is None else r[0])', process.env.D1_SQLITE, q, JSON.stringify(args)])).trim();
+let pass = 0, failN = 0;
+const ok = (cond, label, detail) => { if (cond) { pass++; } else { failN++; console.log('FAIL', label, detail === undefined ? '' : JSON.stringify(detail).slice(0, 400)); } };
+
+function client() {
+  let jar = '';
+  return async function call(method, path, body, headers = {}) {
+    const h = { ...headers }; if (jar) h.cookie = jar;
+    if (body !== undefined) h['content-type'] = 'application/json';
+    if (method !== 'GET' && !('origin' in h)) h.origin = B;
+    if (h.origin === null) delete h.origin;
+    const r = await fetch(B + path, { method, headers: h, body: body === undefined ? undefined : JSON.stringify(body), redirect: 'manual' });
+    const sc = r.headers.getSetCookie ? r.headers.getSetCookie() : [];
+    for (const c of sc) { const m = /^mt_session=([^;]*)/.exec(c); if (m) jar = m[1] ? 'mt_session=' + m[1] : ''; }
+    const text = await r.text(); let j = null; try { j = JSON.parse(text); } catch (e) {}
+    return { status: r.status, j, text, headers: r.headers };
+  };
+}
+const admin = (method, path, body) => client()(method, path, body, { authorization: 'Bearer ' + ADMIN_TOKEN });
+const days = iso => (Date.parse(iso) - Date.now()) / 86400000;
+const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
+
+(async () => {
+  const anon = client();
+  let r = await admin('GET', '/api/admin/billing');
+  ok(r.status === 200 && r.j.settings && r.j.settings.plans.length === 18, 'the owner sees settings with eighteen passes', r.j && r.j.settings && r.j.settings.plans.length);
+  if (!(r.j && r.j.provider)) { console.log('no payment provider on this server (set BILLING_MOCK=1 and MIDTRANS_SERVER_KEY in .dev.vars); billing checks skipped'); process.exit(0); }
+  ok(r.j.provider.environment === 'test double', 'the stand-in provider is in use', r.j.provider);
+  const before = { open: r.j.settings.open, launch_at: r.j.settings.launch_at, grace_days: r.j.settings.grace_days, plans: r.j.settings.plans.map(p => ({ id: p.id, amount: p.amount, active: p.active })) };
+  const restore = () => admin('POST', '/api/admin/billing', { launch_at: null }).then(() => admin('POST', '/api/admin/billing', before.launch_at ? before : { ...before, launch_at: null }));
+  try {
+    await admin('POST', '/api/admin/billing', { launch_at: null });
+    await admin('POST', '/api/admin/billing', { open: false, grace_days: 14, plans: [{ id: 'all-30', amount: 99000, active: true }, { id: 'the-map-30', amount: 39000, active: true }] });
+
+    /* ── the guard, prices, the switch ── */
+    r = await anon('GET', '/api/admin/billing'); ok(r.status === 401, 'settings need an admin', r.status);
+    r = await anon('GET', '/api/billing/plans'); ok(r.status === 200 && r.j.open === false && r.j.plans.length === 0 && r.j.mode === 'beta', 'no prices are shown while the checkout is closed', r.j);
+    r = await admin('POST', '/api/admin/billing', { plans: [{ id: 'all-30', amount: 12.5 }] }); ok(r.status === 400 && r.j.field === 'plans', 'a price must be whole rupiah', r.j);
+    r = await admin('POST', '/api/admin/billing', { plans: [{ id: 'nope-30', amount: 50000 }] }); ok(r.status === 400, 'an unknown pass is refused', r.j);
+    r = await admin('POST', '/api/admin/billing', { launch_at: new Date(Date.now() + 86400000).toISOString() }); ok(r.status === 400 && r.j.field === 'launch_at', 'a launch date needs an open checkout', r.j);
+
+    const A = client(), Bm = client(), pw = 'correct horse battery';
+    const mail = n => `bill-${n}+${stamp}@example.test`;
+    r = await A('POST', '/api/auth/register', { name: 'Bill A', email: mail('a'), password: pw, terms: true, locale: 'id' }); ok(r.status === 201, 'member A registers', r.j);
+    r = await Bm('POST', '/api/auth/register', { name: 'Bill B', email: mail('b'), password: pw, terms: true }); ok(r.status === 201, 'member B registers', r.j);
+    r = await anon('POST', '/api/billing/checkout', { plan: 'all-30' }); ok(r.status === 401, 'checkout needs a session', r.status);
+    r = await A('POST', '/api/billing/checkout', { plan: 'all-30' }); ok(r.status === 409, 'checkout is refused while it is closed', r.j);
+    r = await admin('POST', '/api/admin/billing', { open: true, plans: [{ id: 'the-compass-365', active: false }] });
+    ok(r.status === 200 && r.j.settings.open === true && r.j.ready.checkout_open, 'the owner opens the checkout', r.j && r.j.ready);
+    r = await anon('GET', '/api/billing/plans');
+    ok(r.j.open === true && r.j.plans.length === 17 && r.j.plans.find(p => p.id === 'all-30').amount === 99000 && !r.j.plans.find(p => p.id === 'the-compass-365'), 'prices are public once it is open, without the pass taken off sale', r.j && r.j.plans.length);
+
+    /* ── an order and its payment page ── */
+    r = await A('POST', '/api/billing/checkout', { plan: 'all-30' }, { origin: 'https://evil.example' }); ok(r.status === 403, 'cross-origin checkout is refused', r.status);
+    r = await A('POST', '/api/billing/checkout', { plan: 'the-compass-365' }); ok(r.status === 400 && r.j.field === 'plan', 'a pass off sale cannot be bought', r.j);
+    r = await A('POST', '/api/billing/checkout', { plan: 'all-30' });
+    ok(r.status === 201 && r.j.order.status === 'pending' && r.j.order.amount === 99000 && /order=mtn-/.test(r.j.pay_url || ''), 'checkout creates an order with a payment page', r.j);
+    const o1 = r.j.order.id;
+    r = await A('POST', '/api/billing/checkout', { plan: 'all-30' }); ok(r.status === 200 && r.j.order.id === o1, 'a second press returns the same order', r.j && r.j.order);
+    r = await Bm('GET', '/api/billing/orders/' + o1); ok(r.status === 404, "another member cannot read the order", r.status);
+    r = await A('GET', '/api/billing/orders/' + o1); ok(r.status === 200 && r.j.order.status === 'pending', 'the order waits for payment', r.j);
+    r = await A('GET', '/api/auth/me'); ok(r.j.access.mode === 'beta' && !r.j.access.grants.some(g => g.plan === 'member'), 'no pass before payment', r.j.access.grants);
+
+    /* ── the notification: signature, amount, replay ── */
+    r = await anon('POST', '/api/billing/notify/midtrans', { order_id: o1, status_code: '200', gross_amount: '99000.00', transaction_status: 'settlement', signature_key: 'a'.repeat(128) });
+    ok(r.status === 403, 'a notification with a wrong signature is refused', r.status);
+    r = await anon('POST', '/api/billing/notify/midtrans', { hello: 1 }); ok(r.status === 400, 'a body that is not a notification is refused', r.status);
+    r = await A('GET', '/api/billing/orders/' + o1); ok(r.j.order.status === 'pending', 'the forged notification changed nothing', r.j.order);
+    /* underpaid: the provider reports a smaller amount than the order */
+    r = await anon('POST', '/api/billing/fake/pay', { order_id: o1, amount: 1000 }); const under = r.j.notification;
+    r = await anon('POST', '/api/billing/notify/midtrans', under);
+    ok(r.status === 200 && r.j.status === 'failed', 'a payment of the wrong amount opens nothing', r.j);
+    r = await A('GET', '/api/auth/me'); ok(!r.j.access.grants.some(g => g.plan === 'member'), 'still no pass', r.j.access.grants);
+    /* a proper payment */
+    r = await A('POST', '/api/billing/checkout', { plan: 'all-30' }); const o2 = r.j.order.id; ok(r.status === 201 && o2 !== o1, 'a fresh order after the failed one', r.j);
+    r = await anon('POST', '/api/billing/fake/pay', { order_id: o2, status: 'pending' }); r = await anon('POST', '/api/billing/notify/midtrans', r.j.notification);
+    ok(r.status === 200 && r.j.status === 'pending', 'a "waiting" notification leaves the order waiting', r.j);
+    r = await anon('POST', '/api/billing/fake/pay', { order_id: o2 }); const paidNote = r.j.notification;
+    r = await anon('POST', '/api/billing/notify/midtrans', paidNote); ok(r.status === 200 && r.j.status === 'paid', 'the signed notification settles the order', r.j);
+    r = await A('GET', '/api/auth/me');
+    const g1 = r.j.access.grants.filter(g => g.plan === 'member');
+    ok(g1.length === 1 && g1[0].product === 'all' && g1[0].source === 'order:' + o2 && Math.abs(days(g1[0].ends_at) - 30) < 0.01, 'the payment opened one 30-day pass for everything', g1);
+    r = await anon('POST', '/api/billing/notify/midtrans', paidNote); ok(r.status === 200, 'a repeated notification is acknowledged', r.j);
+    r = await A('GET', '/api/auth/me'); ok(r.j.access.grants.filter(g => g.plan === 'member').length === 1, 'and does not open a second pass', r.j.access.grants.length);
+    r = await A('GET', '/api/billing/orders'); ok(r.j.orders.find(o => o.id === o2).status === 'paid' && r.j.orders.find(o => o.id === o2).method === 'qris' && r.j.orders.find(o => o.id === o2).pay_url === null, 'the order list shows it paid by QRIS', r.j.orders);
+    r = await A('GET', '/api/account/export'); ok(r.j.orders && r.j.orders.some(o => o.id === o2 && o.amount === 99000), 'orders are in the account export', r.j.orders);
+    /* renewing early: the new days follow the old ones */
+    r = await A('POST', '/api/billing/checkout', { plan: 'all-30' }); const o3 = r.j.order.id;
+    r = await anon('POST', '/api/billing/fake/pay', { order_id: o3 }); await anon('POST', '/api/billing/notify/midtrans', r.j.notification);
+    r = await admin('GET', '/api/admin/entitlements?user=' + encodeURIComponent(mail('a')));
+    const ends = r.j.entitlements.filter(e => e.plan === 'member').map(e => days(e.ends_at)).sort((x, y) => x - y);
+    ok(ends.length === 2 && Math.abs(ends[1] - 60) < 0.01, 'a renewal starts where the first pass ends', ends);
+    /* without a notification: the return page asks the provider */
+    r = await Bm('POST', '/api/billing/checkout', { plan: 'the-map-30' }); const ob = r.j.order.id; ok(r.j.order.amount === 39000, 'a pass for one product', r.j.order);
+    await anon('POST', '/api/billing/fake/pay', { order_id: ob });
+    r = await Bm('GET', '/api/billing/orders/' + ob); ok(r.j.order.status === 'paid' && r.j.access && r.j.access.products['the-map'], 'reading the order settles it when the notification never came', r.j.order);
+
+    /* ── the launch: lessons need a pass, admins and the grace excepted ── */
+    r = await anon('GET', LESSON('the-pack')); ok(r.status === 200, 'in beta mode a lesson is open as before', r.status);
+    r = await admin('POST', '/api/admin/billing', { launch_at: new Date(Date.now() - 5).toISOString(), grace_days: 14 });   /* a moment ago: A and B already existed, C will not */
+    ok(r.status === 200 && r.j.mode === 'entitlements' && r.j.grace_ends_at, 'the owner sets the launch and paid access starts', r.j && r.j.mode);
+    r = await anon('GET', '/api/health'); ok(r.j.access_mode === 'entitlements', 'health reports the new mode', r.j.access_mode);
+    const C = client();
+    r = await C('POST', '/api/auth/register', { name: 'Bill C', email: mail('c'), password: pw, terms: true });
+    ok(r.status === 201 && Object.keys(r.j.access.products).length === 0 && r.j.access.mode === 'entitlements', 'an account made after the launch starts with no product', r.j.access);
+    r = await Bm('GET', '/api/auth/me');
+    ok(r.j.access.all && r.j.access.products['the-pack'].source === 'transition' && r.j.access.products['the-map'].plan === 'member' && Math.abs(days(r.j.access.grace_ends_at) - 14) < 0.01, 'an account from before the launch keeps everything for 14 days', r.j.access);
+    r = await anon('GET', LESSON('the-pack')); ok(r.status === 401, 'a guest cannot read a lesson', r.status);
+    r = await anon('GET', '/data/lms/the-pack/lessons/1.1.json'); ok(r.status === 200, 'the sample lesson stays open', r.status);
+    r = await anon('GET', '/data/lms/the-pack/index.js'); ok(r.status === 200, 'the outline stays open', r.status);
+    r = await anon('GET', '/data/lms/the-pack.js'); ok(r.status === 401, 'the whole-product file is locked too', r.status);
+    r = await C('GET', LESSON('the-pack')); ok(r.status === 402, 'a member without a pass cannot read a lesson', r.status);
+    r = await A('GET', LESSON('the-pack')); ok(r.status === 200 && /no-store/.test(r.headers.get('cache-control') || ''), 'a member with a pass reads it, uncached', [r.status, r.headers.get('cache-control')]);
+    r = await Bm('GET', LESSON('the-route')); ok(r.status === 200, 'a member in the grace reads it', r.status);
+    r = await C('POST', '/api/billing/checkout', { plan: 'the-map-30' }); const oc = r.j.order.id;
+    r = await anon('POST', '/api/billing/fake/pay', { order_id: oc }); await anon('POST', '/api/billing/notify/midtrans', r.j.notification);
+    r = await C('GET', '/api/auth/me'); ok(r.j.access.products['the-map'] && !r.j.access.products['the-pack'] && !r.j.access.all, 'a pass for The Map opens The Map only', r.j.access.products);
+    r = await C('GET', LESSON('the-map')); ok(r.status === 200, 'its lessons open', r.status);
+    r = await C('GET', LESSON('the-pack')); ok(r.status === 402, 'another product stays closed', r.status);
+    r = await C('GET', '/api/coach'); ok(r.status === 200 && r.j.available === false, 'the coach needs a pass that covers The Rope', r.j);
+    if (process.env.D1_SQLITE) {
+      const raw = crypto.randomBytes(32).toString('base64url'), hash = crypto.createHash('sha256').update(raw).digest('hex');
+      sql('INSERT INTO tokens (token_hash, kind, user_id, email, created_at, expires_at) VALUES (?, ?, NULL, ?, ?, ?)', [hash, 'magic', ADMIN_EMAIL, new Date().toISOString(), new Date(Date.now() + 600000).toISOString()]);
+      const Ad = client();
+      r = await Ad('POST', '/api/auth/magic/consume', { token: raw });
+      ok(r.status === 200 && r.j.user.role === 'admin' && r.j.access.staff && r.j.access.all && r.j.access.plan === 'admin' && r.j.access.products['the-rope'].source === 'role', 'an admin has every product without a pass', r.j && r.j.access);
+      sql("UPDATE users SET created_at = ? WHERE email = ?", [new Date().toISOString(), ADMIN_EMAIL]);   /* not even the grace: the role alone */
+      r = await Ad('GET', LESSON('the-pack')); ok(r.status === 200, 'and reads any lesson', r.status);
+    }
+    /* the grace ends */
+    r = await admin('POST', '/api/admin/billing', { grace_days: 0 });
+    r = await Bm('GET', '/api/auth/me'); ok(!r.j.access.all && r.j.access.products['the-map'] && !r.j.access.products['the-route'] && r.j.access.grace_ends_at === null, 'after the grace only the paid product stays open', r.j.access.products);
+    r = await Bm('GET', LESSON('the-route')); ok(r.status === 402, 'and the other lessons close', r.status);
+    r = await admin('POST', '/api/admin/billing', { open: false }); ok(r.status === 400, 'the checkout cannot close while a launch date stands', r.j);
+
+    /* ── a refund, and an order settled by hand ── */
+    r = await anon('POST', '/api/billing/fake/pay', { order_id: oc, status: 'refund' }); r = await anon('POST', '/api/billing/notify/midtrans', r.j.notification);
+    ok(r.status === 200 && r.j.status === 'refunded', 'a refund notification marks the order refunded', r.j);
+    r = await C('GET', LESSON('the-map')); ok(r.status === 402, 'and withdraws the pass it bought', r.status);
+    r = await C('POST', '/api/billing/checkout', { plan: 'all-90' }); const om = r.j.order.id;
+    r = await anon('POST', `/api/admin/billing/orders/${om}/mark-paid`, { note: 'x' }); ok(r.status === 401, 'settling by hand needs an admin', r.status);
+    r = await admin('POST', `/api/admin/billing/orders/${om}/mark-paid`, { note: 'transfer seen in the bank statement' }); ok(r.status === 200 && r.j.order.status === 'paid' && r.j.changed, 'the owner settles an order by hand', r.j);
+    r = await C('GET', LESSON('the-pack')); ok(r.status === 200, 'which opens the lessons', r.status);
+    r = await admin('GET', '/api/admin/billing/orders?q=' + encodeURIComponent(mail('c')));
+    ok(r.status === 200 && r.j.orders.length === 2 && r.j.orders.some(o => o.status === 'refunded') && r.j.orders.some(o => o.status === 'paid' && o.method === 'manual'), 'the owner sees both orders of that member', r.j.orders);
+    r = await admin('GET', '/api/admin/billing/orders.csv'); ok(r.status === 200 && /^id,email,/.test(r.text) && r.text.includes(om), 'orders export as CSV', r.text.slice(0, 80));
+    r = await admin('GET', '/api/admin/billing'); ok(r.j.totals.paid_orders >= 4 && r.j.totals.revenue >= 99000 * 2 + 39000 + 249000 && r.j.totals.paying_members >= 2, 'totals count the paid orders', r.j.totals);
+    r = await admin('GET', '/api/admin/audit?limit=20'); ok(r.j.audit && r.j.audit.some(a => a.action === 'orders.mark-paid') && r.j.audit.some(a => a.action === 'billing.settings'), 'both are in the audit trail', r.j.audit && r.j.audit.map(a => a.action).slice(0, 6));
+
+    /* ── the daily run ── */
+    r = await admin('POST', '/api/admin/billing', { grace_days: 14 });
+    r = await admin('POST', '/api/admin/billing/run', { dry: true });
+    ok(r.status === 200 && r.j.dry && r.j.notice >= 1, 'a dry run counts the members who would get the notice', r.j);
+    if (process.env.D1_SQLITE) {
+      sql("UPDATE entitlements SET ends_at = ? WHERE source = ?", [new Date(Date.now() + 5 * 86400000).toISOString(), 'order:' + om]);
+      r = await admin('POST', '/api/admin/billing/run', { dry: true }); ok(r.j.ending >= 1, 'and a pass that ends within a week', r.j);
+      sql("UPDATE orders SET expires_at = ?, status = 'pending' WHERE id = ?", [new Date(Date.now() - 2 * 86400000).toISOString(), o1]);
+      r = await admin('POST', '/api/admin/billing/run', { dry: true }); ok(r.j.expired >= 1, 'and an order left unpaid', r.j);
+    }
+  } finally {
+    const rr = await restore();
+    ok(rr.status === 200 && rr.j.mode === (before.launch_at && Date.parse(before.launch_at) <= Date.now() ? 'entitlements' : 'beta'), 'settings restored', rr.j && rr.j.mode);
+  }
+  console.log(`billing checks: ${pass} passed, ${failN} failed`);
+  process.exit(failN ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });

@@ -2515,7 +2515,22 @@ try {
   isAuthenticated = sessionStorage.getItem('metanoia_auth') === 'true' || !!localStorage.getItem('metanoia_session');
   isPremium = isAuthenticated && canUse();
 } catch (e) {}
-function showUpgradePrompt() { document.getElementById('upgradeVeil').classList.add('show'); }
+function showUpgradePrompt() {
+  var v = document.getElementById('upgradeVeil');
+  /* once paid access has started (js/mt-auth.js mirrors the mode), the prompt says so and leads to the passes */
+  try {
+    var a = JSON.parse(sessionStorage.getItem('metanoia_access') || 'null');
+    if (a && a.mode === 'entitlements') {
+      var id = localStorage.getItem('mtLang') === 'id', h = v.querySelector('h2'), p = v.querySelector('p'), c = v.querySelector('a.btn-gold'), n = h.getAttribute('data-product') || '';
+      var put = function (el, en, idn) { el.removeAttribute('data-commercial'); el.setAttribute('data-en', en); el.setAttribute('data-id', idn); el.textContent = id ? idn : en; };
+      put(h, n + ' needs a membership pass', n + ' memerlukan paket keanggotaan');
+      put(p, 'Your progress is saved. A pass for ' + n + ', or one pass for every product, opens the lessons again. The first lesson stays free.', 'Progresmu tersimpan. Paket untuk ' + n + ', atau satu paket untuk semua produk, membuka pelajarannya lagi. Pelajaran pertama tetap gratis.');
+      put(c, 'See the passes and pay with QRIS →', 'Lihat paket dan bayar dengan QRIS →');
+      c.setAttribute('href', '../../purchases?product=' + PRODUCT_SLUG);
+    }
+  } catch (e) {}
+  v.classList.add('show');
+}
 /* members only: demo mode unlocks the lesson order for a signed-in reviewer, it never bypasses sign-in */
 if (!isAuthenticated && /[?&]sample=1(&|$)/.test(location.search)) {
     /* a guest may read the sample lesson; js/lms-player.js opens the first lesson only and js/lms-extras.js explains the rest */
@@ -2523,11 +2538,11 @@ if (!isAuthenticated && /[?&]sample=1(&|$)/.test(location.search)) {
 } else if (!isAuthenticated) {
     /* returning members sign in; login carries the redirect through to register for new visitors */
     window.location.replace('../../login?redirect=' + encodeURIComponent('/products/the-pack/'));
-} else if (!isPremium && !isDemoMode) {
+} else if (!isPremium) {   /* demo mode never opens a product the account may not use */
   showUpgradePrompt();
 }
 /* the fresh answer from the server can differ from the cached flag (a grant expired, or was just made) */
-window.addEventListener('mt:access', function () { if (isAuthenticated && !isDemoMode && !canUse()) showUpgradePrompt(); });
+window.addEventListener('mt:access', function () { if (isAuthenticated && !canUse()) showUpgradePrompt(); });
 try {
   const sess = JSON.parse(localStorage.getItem('metanoia_session') || 'null');
   if (sess && sess.name) document.getElementById('avatar').textContent = sess.name.slice(0, 1).toUpperCase();

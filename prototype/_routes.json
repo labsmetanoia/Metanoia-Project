@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "description": "Cloudflare Pages: /api/* and the public profile pages /p/* invoke Functions; every other path is served as a static file. Ignored by GitHub Pages.",
+  "description": "Cloudflare Pages: /api/*, the public profile pages /p/* and the lesson files /data/lms/* invoke Functions (the last so that paid lessons are served only to members with a pass); every other path is served as a static file. Ignored by GitHub Pages.",
   "include": [
     "/api/*",
-    "/p/*"
+    "/p/*",
+    "/data/lms/*"
   ],
   "exclude": []
 }
