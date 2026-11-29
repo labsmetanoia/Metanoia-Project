@@ -1307,6 +1307,51 @@ document.querySelectorAll('.faq-item').forEach(function (item) {
   if (st === 'id') sweep('id');
 })();
 </script>
+<script id="livePassesJs">
+/* Paid membership (docs/14): when the checkout is open, the passes on sale are shown under the banner, from
+   GET /api/billing/plans. Once paid access has started, the beta wording on the price cards gives way to them. */
+(function () {
+  var banner = document.querySelector('.beta-banner');
+  if (!banner || !window.fetch) return;
+  fetch('/api/billing/plans', { headers: { accept: 'application/json' } }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d || !d.open || !d.plans || !d.plans.length) return;
+    var id = document.documentElement.lang === 'id';
+    var rp = function (n) { return 'Rp ' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
+    var NAME = { all: ['All access (every product)', 'Semua akses (semua produk)'], 'the-map': ['The Map', 'The Map'], 'the-pack': ['The Pack', 'The Pack'], 'the-rope': ['The Rope', 'The Rope'], 'the-route': ['The Route', 'The Route'], 'the-compass': ['The Compass', 'The Compass'] };
+    var per = [30, 90, 365], of = function (k, x) { for (var i = 0; i < d.plans.length; i++) if (d.plans[i].product === k && d.plans[i].days === x) return d.plans[i]; return null; };
+    var t = function (el, en, idn) { el.setAttribute('data-en', en); el.setAttribute('data-id', idn); el.innerHTML = id ? idn : en; return el; };
+    var mk = function (tag, css) { var e = document.createElement(tag); if (css) e.style.cssText = css; return e; };
+    var box = mk('div', 'max-width:760px;margin:22px auto 0;text-align:left;border:1px solid var(--gold-border,rgba(201,168,76,.3));border-radius:14px;padding:20px 22px;overflow-x:auto');
+    box.id = 'livePasses';
+    box.appendChild(t(mk('b', 'display:block;font-size:16px;margin-bottom:4px'), 'Membership passes', 'Paket keanggotaan'));
+    box.appendChild(t(mk('p', 'font-size:13.5px;color:var(--muted);margin:0 0 12px'), 'A pass opens for the days you choose, then ends. It never renews or charges by itself. Pay by QRIS from any bank or e-wallet app.', 'Paket terbuka selama jumlah hari yang kamu pilih, lalu berakhir. Tidak pernah diperpanjang atau ditagih otomatis. Bayar dengan QRIS dari aplikasi bank atau e-wallet mana pun.'));
+    var tb = mk('table', 'width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums'), h = '<tr><th style="text-align:left;padding:6px 8px"></th>';
+    per.forEach(function (x) { h += '<th style="text-align:right;padding:6px 8px" data-en="' + (x === 365 ? '1 year' : x + ' days') + '" data-id="' + (x === 365 ? '1 tahun' : x + ' hari') + '">' + (x === 365 ? (id ? '1 tahun' : '1 year') : x + (id ? ' hari' : ' days')) + '</th>'; });
+    h += '</tr>';
+    Object.keys(NAME).forEach(function (k) {
+      if (!per.some(function (x) { return of(k, x); })) return;
+      h += '<tr style="border-top:1px solid rgba(128,128,128,.25)"><td style="padding:8px;font-weight:' + (k === 'all' ? 800 : 600) + '" data-en="' + NAME[k][0] + '" data-id="' + NAME[k][1] + '">' + NAME[k][id ? 1 : 0] + '</td>';
+      per.forEach(function (x) { var p = of(k, x); h += '<td style="text-align:right;padding:8px">' + (p ? rp(p.amount) : '–') + '</td>'; });
+      h += '</tr>';
+    });
+    tb.innerHTML = h; box.appendChild(tb);
+    var a = t(mk('a', 'display:inline-block;margin-top:14px;font-weight:700;color:var(--gold-text,#C9A84C)'), 'Choose a pass →', 'Pilih paket →'); a.href = 'purchases'; box.appendChild(a);
+    banner.parentNode.insertBefore(box, banner.nextSibling);
+    if (d.mode !== 'entitlements') return;
+    /* paid access has started: the banner and the price cards stop speaking of the beta */
+    var bb = banner.querySelector('b'), bp = banner.querySelector('p');
+    if (bb) t(bb, 'The beta has ended. Products now open with a membership pass.', 'Masa beta sudah berakhir. Produk kini terbuka dengan paket keanggotaan.');
+    if (bp) t(bp, 'The Career Map assessment and the first lesson of every product stay free. Members who joined during the beta were told by e-mail and keep a period of free access.', 'Asesmen Career Map dan pelajaran pertama setiap produk tetap gratis. Anggota yang bergabung saat beta sudah diberi tahu lewat email dan mendapat masa akses gratis.');
+    var one = function (k) { var p = of(k, 30) || of(k, 90) || of(k, 365); return p ? String(p.amount).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : null; };
+    document.querySelectorAll('[data-price]').forEach(function (el) {
+      var key = el.getAttribute('data-price'), m = /^product\.([a-z]+)\.idr$/.exec(key), v = m ? one('the-' + m[1]) : /^bundle\..*\.idr$/.test(key) ? one('all') : null;
+      if (v) el.textContent = v;
+    });
+    document.querySelectorAll('.chip--beta, .p-usd, .pr-usd, .p-was').forEach(function (el) { el.style.display = 'none'; });
+    document.querySelectorAll('a.p-cta.buy').forEach(function (el) { t(el, 'Choose a pass →', 'Pilih paket →'); el.setAttribute('href', 'purchases'); });
+  }).catch(function () {});
+})();
+</script>
 <script id="navChromeJs">
 (function(){
   var nav = document.getElementById('topNav');

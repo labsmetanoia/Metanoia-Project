@@ -33,7 +33,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#050A12">
-<title>My Purchases · Metanoia Labs</title>
+<title>Membership · Metanoia Labs</title>
 <link rel="canonical" href="https://metanoialabs.net/purchases">
 <script src="/js/mt-errors.js" defer></script><script src="/js/mt-notice.js" defer></script><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/roboto-condensed-100-900-normal-latin.woff2" as="font" type="font/woff2" crossorigin><style id="fontsCss">
@@ -215,6 +215,37 @@ h1,h2,h3{font-weight:inherit;margin:0}
 .toast{padding:var(--space-4) var(--space-5);background:rgba(10,20,36,0.97);border:1px solid var(--gold-border);
   border-radius:var(--radius-lg);box-shadow:0 8px 24px rgba(0,0,0,0.60),var(--glow-gold-sm);min-width:240px;pointer-events:all;
   font-size:var(--text-sm);color:var(--text-sub);animation:toastIn 300ms ease}
+/* membership: what is open, the passes, the payment in progress */
+.acc-list{display:grid;gap:var(--space-2);margin-top:var(--space-4)}
+.acc-row{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);padding:var(--space-3) 0;border-bottom:1px solid rgba(255,255,255,0.06);font-size:var(--text-base)}
+.acc-row:last-child{border-bottom:none}
+.acc-row .when{font-size:var(--text-sm);color:var(--text-muted);text-align:right}
+.acc-row .when.off{color:var(--text-faint)}
+.banner{display:flex;gap:var(--space-4);align-items:flex-start;padding:var(--space-4) var(--space-5);border-radius:var(--radius-lg);border:1px solid var(--gold-border-hover);background:var(--gold-glow);margin-bottom:var(--space-6);font-size:var(--text-base);color:var(--text-sub);line-height:1.55}
+.banner b{display:block;color:var(--gold-bright);margin-bottom:2px;font-size:var(--text-md)}
+.banner.ok{border-color:rgba(22,163,74,0.45);background:rgba(22,163,74,0.10)} .banner.ok b{color:#4ADE80}
+.banner.bad{border-color:rgba(248,113,113,0.40);background:rgba(248,113,113,0.08)} .banner.bad b{color:#FCA5A5}
+.banner .btn{margin-top:var(--space-3)}
+.seg{display:inline-flex;border:1px solid var(--gold-border);border-radius:var(--radius-full);overflow:hidden;background:rgba(255,255,255,0.04);margin-bottom:var(--space-5)}
+.seg button{border:none;background:transparent;color:var(--text-muted);font-size:var(--text-sm);font-weight:600;padding:9px var(--space-4);min-height:40px;transition:all var(--t-micro)}
+.seg button[aria-pressed="true"]{background:var(--gold);color:var(--bg-base)}
+.seg button:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.pass-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:var(--space-4)}
+.pass{display:flex;flex-direction:column;gap:var(--space-2);padding:var(--space-5);border:1px solid var(--gold-border);border-radius:var(--radius-lg);background:rgba(255,255,255,0.02)}
+.pass.best{border-color:var(--gold);background:var(--gold-glow);grid-column:1/-1}
+.pass.pick{box-shadow:var(--focus-ring)}
+.pass .p-tag{font-size:var(--text-xs);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--gold)}
+.pass .p-name{font-size:var(--text-lg);font-weight:700}
+.pass .p-what{font-size:var(--text-sm);color:var(--text-muted);line-height:1.5;flex:1}
+.pass .p-amt{font-size:var(--text-xl);font-weight:800;font-variant-numeric:tabular-nums;margin-top:var(--space-2)}
+.pass .p-per{font-size:var(--text-sm);color:var(--text-muted)}
+.pass .btn{margin-top:var(--space-3);width:100%}
+.btn[disabled]{opacity:.55;cursor:default;transform:none}
+.st{display:inline-flex;padding:2px var(--space-3);border-radius:var(--radius-full);font-size:var(--text-xs);font-weight:700;letter-spacing:0.04em;text-transform:uppercase;border:1px solid rgba(255,255,255,0.12);color:var(--text-faint)}
+.st.paid{border-color:rgba(22,163,74,0.35);background:rgba(22,163,74,0.12);color:#4ADE80}
+.st.pending{border-color:var(--gold-border-hover);color:var(--gold)}
+.pay-how{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5);margin-top:var(--space-5);font-size:var(--text-sm);color:var(--text-muted)}
+.pay-how span::before{content:"✓ ";color:var(--gold)}
 @keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 @keyframes toastIn{from{opacity:0;transform:translateX(100%)}to{opacity:1;transform:translateX(0)}}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:0.01ms !important;transition-duration:0.01ms !important}}
@@ -250,7 +281,7 @@ h1,h2,h3{font-weight:inherit;margin:0}
       <svg width="22" height="22" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18.2" stroke="currentColor" stroke-width="1.6" opacity=".8"/><path d="M9 26.5 L15.5 13 L20 20 L24.5 11 L31 26.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="11" r="1.9" fill="currentColor"/></svg>
       <span>Metanoia Labs</span></a>
     <div class="tb-sep"></div>
-    <nav class="tb-crumb" aria-label="Breadcrumb"><a href="portal" data-en="Portal" data-id="Portal">Portal</a> › <span class="cur" data-en="My Purchases" data-id="Pembelian Saya">My Purchases</span></nav>
+    <nav class="tb-crumb" aria-label="Breadcrumb"><a href="portal" data-en="Portal" data-id="Portal">Portal</a> › <span class="cur" data-en="Membership" data-id="Keanggotaan">Membership</span></nav>
   </div>
   <div class="lang-toggle" role="group" aria-label="Language">
     <button class="lang-btn active" id="lang-en" onclick="setLanguage('en')"><svg class="flg" viewBox="0 0 20 20" aria-hidden="true"><defs><clipPath id="fgE"><circle cx="10" cy="10" r="9.4"/></clipPath></defs><g clip-path="url(#fgE)"><rect width="20" height="20" fill="#1E3A6E"/><path d="M0 0 20 20M20 0 0 20" stroke="#F5F2EA" stroke-width="3.6"/><path d="M10 -1v22M-1 10h22" stroke="#F5F2EA" stroke-width="5.4"/><path d="M10 -1v22M-1 10h22" stroke="#B4453C" stroke-width="2.6"/></g><circle cx="10" cy="10" r="9.4" fill="none" stroke="rgba(240,237,232,.35)" stroke-width="1"/></svg>EN</button>
@@ -259,12 +290,14 @@ h1,h2,h3{font-weight:inherit;margin:0}
 </header>
 
 <div class="shell"><main class="content" role="main">
-  <h1 class="page-title" data-en="My Purchases" data-id="Pembelian Saya">My Purchases</h1>
-  <p class="page-sub" data-en="Your plan, your purchase history, and your receipts, all in one place." data-id="Paketmu, riwayat pembelianmu, dan kuitansimu, semua di satu tempat.">Your plan, your purchase history, and your receipts, all in one place.</p>
+  <h1 class="page-title" data-en="Membership" data-id="Keanggotaan">Membership</h1>
+  <p class="page-sub" data-en="What your account opens, the passes you can buy, and your payments." data-id="Apa yang dibuka akunmu, paket yang bisa kamu beli, dan pembayaranmu.">What your account opens, the passes you can buy, and your payments.</p>
 
-  <section class="panel" aria-label="Current plan">
-    <h2 data-en="Current Plan" data-id="Paket Saat Ini">Current Plan</h2>
-    <p class="ph-sub" data-en="What your account unlocks today." data-id="Apa yang dibuka akunmu hari ini.">What your account unlocks today.</p>
+  <div id="order-banner" aria-live="polite"></div>
+
+  <section class="panel" aria-label="Your access">
+    <h2 data-en="Your access" data-id="Aksesmu">Your access</h2>
+    <p class="ph-sub" data-en="What your account opens today." data-id="Apa yang dibuka akunmu hari ini.">What your account opens today.</p>
     <div class="plan-row">
       <div>
         <div class="plan-name" id="plan-name">–</div>
@@ -272,134 +305,222 @@ h1,h2,h3{font-weight:inherit;margin:0}
       </div>
       <span class="plan-badge free" id="plan-badge">–</span>
     </div>
+    <div class="acc-list" id="acc-list"></div>
     <div id="plan-cta" style="margin-top:1.25rem"></div>
   </section>
 
-  <section class="panel" aria-label="Purchase history">
-    <h2 data-en="Purchase History" data-id="Riwayat Pembelian">Purchase History</h2>
-    <p class="ph-sub" data-en="Every transaction on your account." data-id="Setiap transaksi di akunmu.">Every transaction on your account.</p>
+  <section class="panel" aria-label="Passes" id="passes">
+    <h2 data-en="Choose a pass" data-id="Pilih paket">Choose a pass</h2>
+    <p class="ph-sub" data-en="A pass opens for the days you choose and then ends. It never renews or charges by itself." data-id="Paket terbuka selama jumlah hari yang kamu pilih, lalu berakhir. Tidak pernah diperpanjang atau ditagih otomatis.">A pass opens for the days you choose and then ends. It never renews or charges by itself.</p>
+    <div id="pass-body"></div>
+  </section>
+
+  <section class="panel" aria-label="Payments">
+    <h2 data-en="Your payments" data-id="Pembayaranmu">Your payments</h2>
+    <p class="ph-sub" data-en="Every order on your account. A receipt goes to your e-mail when a payment arrives." data-id="Setiap pesanan di akunmu. Kuitansi dikirim ke emailmu saat pembayaran diterima.">Every order on your account. A receipt goes to your e-mail when a payment arrives.</p>
     <div id="purchase-list"></div>
-    <p class="note" data-en="Need an invoice or have a billing question? Email hello@metanoialabs.net and we'll sort it out." data-id="Butuh faktur atau punya pertanyaan tagihan? Email hello@metanoialabs.net dan kami akan membantu.">Need an invoice or have a billing question? Email hello@metanoialabs.net and we'll sort it out.</p>
+    <p class="note" data-en="A question about a payment, or a refund? Write to hello@metanoialabs.net with the order number and we will sort it out. Have a code from a campus or an employer? Enter it in <a href='settings#subscription' style='color:var(--gold)'>Settings</a>." data-id="Ada pertanyaan soal pembayaran, atau pengembalian dana? Tulis ke hello@metanoialabs.net dengan nomor pesanan dan kami bantu. Punya kode dari kampus atau perusahaan? Masukkan di <a href='settings#subscription' style='color:var(--gold)'>Pengaturan</a>.">A question about a payment, or a refund? Write to hello@metanoialabs.net with the order number and we will sort it out. Have a code from a campus or an employer? Enter it in <a href='settings#subscription' style='color:var(--gold)'>Settings</a>.</p>
   </section>
 </main></div>
 
 <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
+<script src="js/mt-api.js"></script>
+<script src="js/mt-auth.js"></script>
 <script>
 (() => {
 'use strict';
+/* Membership: what the account opens (GET /api/auth/me), the passes on sale (GET /api/billing/plans), the
+   payment page (POST /api/billing/checkout sends the member to Midtrans) and the orders (GET /api/billing/orders).
+   Coming back from the payment page with ?order=<id>, the page asks until the order is settled. */
 const params = new URLSearchParams(window.location.search);
-const isDemo = params.get('demo') === 'true';
-
+const A = window.MT_API, AUTH = window.MT_AUTH;
+const PRODUCTS = ['the-map', 'the-pack', 'the-rope', 'the-route', 'the-compass'];
+const NAMES = { all: ['All access', 'Semua akses'], 'the-map': ['The Map', 'The Map'], 'the-pack': ['The Pack', 'The Pack'], 'the-rope': ['The Rope', 'The Rope'], 'the-route': ['The Route', 'The Route'], 'the-compass': ['The Compass', 'The Compass'] };
+const WHAT = {
+  all: ['Every product: The Map, The Pack, The Rope, The Route and The Compass.', 'Semua produk: The Map, The Pack, The Rope, The Route, dan The Compass.'],
+  'the-map': ['Self-management: lessons, module assessments and the Personal Audit.', 'Manajemen diri: pelajaran, asesmen modul, dan Audit Pribadi.'],
+  'the-pack': ['Working with others: lessons, assessments and practice.', 'Bekerja dengan orang lain: pelajaran, asesmen, dan latihan.'],
+  'the-rope': ['Interview readiness: lessons, practice answers and the coach.', 'Kesiapan wawancara: pelajaran, latihan jawaban, dan coach.'],
+  'the-route': ['Your path to the role: lessons, plans and applications.', 'Jalurmu menuju peran: pelajaran, rencana, dan lamaran.'],
+  'the-compass': ['Your tracker: applications, goals, habits and reminders.', 'Pelacakmu: lamaran, target, kebiasaan, dan pengingat.']
+};
 let lang = 'en';
 try { const l = localStorage.getItem('mtLang') || sessionStorage.getItem('metanoia_lang'); if (l === 'id' || l === 'en') lang = l; } catch (e) {}
 const L = (en, id) => (lang === 'id' ? id : en);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const rp = n => 'Rp ' + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const day = iso => { try { return new Date(iso).toLocaleDateString(lang === 'id' ? 'id-ID' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return String(iso).slice(0, 10); } };
+const nm = k => (NAMES[k] || NAMES.all)[lang === 'id' ? 1 : 0];
+const $ = id => document.getElementById(id);
+
+const state = { user: null, access: null, plans: null, orders: [], period: 30, order: null, busy: null, signedOut: false, pick: PRODUCTS.indexOf(params.get('product')) >= 0 || params.get('product') === 'all' ? params.get('product') : null };
 
 window.setLanguage = function (l) {
   if (l !== 'en' && l !== 'id') return;
   lang = l;
   try { localStorage.setItem('mtLang', l); sessionStorage.setItem('metanoia_lang', l); } catch (e) {}
-  document.getElementById('lang-en').classList.toggle('active', l === 'en');
-  document.getElementById('lang-id').classList.toggle('active', l === 'id');
-  document.querySelectorAll('[data-en]').forEach(el => {
-    el.innerHTML = l === 'id' ? (el.dataset.id || el.dataset.en) : el.dataset.en;
-  });
+  $('lang-en').classList.toggle('active', l === 'en');
+  $('lang-id').classList.toggle('active', l === 'id');
+  document.querySelectorAll('[data-en]').forEach(el => { el.innerHTML = l === 'id' ? (el.dataset.id || el.dataset.en) : el.dataset.en; });
   document.documentElement.lang = l;
   render();
 };
-
 function toast(msg) {
   const t = document.createElement('div');
   t.className = 'toast'; t.textContent = msg;
-  document.getElementById('toast-container').appendChild(t);
-  setTimeout(() => t.remove(), 3000);
+  $('toast-container').appendChild(t);
+  setTimeout(() => t.remove(), 4000);
 }
 
-function getTier() {
-  if (isDemo) return 'compass';
-  try { return sessionStorage.getItem('metanoia_compass_tier') || 'free'; } catch (e) { return 'free'; }
-}
-
-/* Purchase records — real accounts read from storage; demo shows a sample history. */
-function getPurchases() {
-  if (isDemo) {
-    return [
-      { id: 'compass-sub', name: 'The Compass: Annual', date: '2026-07-15', price: '$99',
-        icon: 'compass' },
-      { id: 'assessment', name: 'Career Map Assessment', date: '2026-07-02', price: '$0', icon: 'map' }
-    ];
-  }
-  try {
-    const stored = JSON.parse(localStorage.getItem('metanoia_purchases') || '[]');
-    if (Array.isArray(stored) && stored.length) return stored;
-  } catch (e) {}
-  /* Derive a minimal record from tier so an active subscriber always sees their plan. */
-  if (getTier() === 'compass') {
-    return [{ id: 'compass-sub', name: 'The Compass: Annual', date: '', price: '', icon: 'compass' }];
-  }
-  return [];
-}
-
-const ICONS = {
-  compass: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>',
-  map: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>',
-  bag: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>'
-};
-
-function render() {
-  const tier = getTier();
-  const planName = document.getElementById('plan-name');
-  const planMeta = document.getElementById('plan-meta');
-  const planBadge = document.getElementById('plan-badge');
-  const planCta = document.getElementById('plan-cta');
-
-  if (tier === 'compass') {
-    planName.textContent = 'The Compass';
-    planMeta.textContent = L('Full navigation system: unlimited routes, waypoints, and briefings.', 'Sistem navigasi penuh: rute, waypoint, dan briefing tanpa batas.');
-    planBadge.className = 'plan-badge active';
-    planBadge.textContent = L('Active', 'Aktif');
-    planCta.innerHTML = '<a href="/products/the-compass/" class="btn btn-secondary">' + L('Open The Compass →', 'Buka The Compass →') + '</a>';
-  } else if (tier === 'expired') {
-    planName.textContent = L('Compass (expired)', 'Compass (berakhir)');
-    planMeta.textContent = L('Your subscription has lapsed. Your data is safe and waiting.', 'Langgananmu telah berakhir. Datamu aman dan menunggu.');
-    planBadge.className = 'plan-badge expired';
-    planBadge.textContent = L('Expired', 'Berakhir');
-    planCta.innerHTML = '<a href="register?plan=premium" class="btn btn-primary">' + L('Reactivate Compass →', 'Aktifkan Ulang Compass →') + '</a>';
-  } else {
-    planName.textContent = L('Basecamp (free)', 'Basecamp (gratis)');
-    planMeta.textContent = L('Course access with limited Compass features.', 'Akses kursus dengan fitur Compass terbatas.');
-    planBadge.className = 'plan-badge free';
-    planBadge.textContent = L('Free', 'Gratis');
-    planCta.innerHTML = '<a href="register?plan=premium" class="btn btn-primary">' + L('Activate The Compass →', 'Aktifkan The Compass →') + '</a>';
-  }
-
-  const list = document.getElementById('purchase-list');
-  const purchases = getPurchases();
-  if (!purchases.length) {
-    list.innerHTML = '<div class="empty">' +
-      '<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>' +
-      '<div class="empty-title">' + L('No purchases yet', 'Belum ada pembelian') + '</div>' +
-      '<div class="empty-sub">' + L('When you activate The Compass or purchase a course, your receipts will appear here.', 'Saat kamu mengaktifkan The Compass atau membeli kursus, kuitansimu akan muncul di sini.') + '</div>' +
-      '<a href="portal" class="btn btn-secondary">' + L('Explore products', 'Jelajahi produk') + '</a></div>';
+/* ── what the account opens ── */
+function renderAccess() {
+  const name = $('plan-name'), meta = $('plan-meta'), badge = $('plan-badge'), list = $('acc-list'), cta = $('plan-cta');
+  const a = state.access;
+  list.innerHTML = ''; cta.innerHTML = '';
+  if (state.signedOut) {
+    name.textContent = L('Not signed in', 'Belum masuk');
+    meta.textContent = L('Sign in to see your access and to buy a pass.', 'Masuk untuk melihat aksesmu dan membeli paket.');
+    badge.className = 'plan-badge free'; badge.textContent = L('Guest', 'Tamu');
+    cta.innerHTML = '<a class="btn btn-primary" href="login?redirect=' + encodeURIComponent('/purchases' + location.search) + '">' + L('Sign in →', 'Masuk →') + '</a>';
     return;
   }
-  list.innerHTML = purchases.map(p =>
-    '<div class="purchase-item">' +
-      '<div class="purchase-icon">' + (ICONS[p.icon] || ICONS.bag) + '</div>' +
-      '<div class="purchase-body">' +
-        '<div class="purchase-name">' + p.name + '</div>' +
-        '<div class="purchase-meta">' + (p.date || L('Active subscription', 'Langganan aktif')) + '</div>' +
-      '</div>' +
-      '<div class="purchase-right">' +
-        (p.price ? '<span class="purchase-price">' + p.price + '</span>' : '') +
-        '<button class="receipt-btn" data-receipt="' + p.id + '">' + L('Receipt', 'Kuitansi') + '</button>' +
-      '</div>' +
-    '</div>').join('');
-  list.querySelectorAll('[data-receipt]').forEach(b =>
-    b.addEventListener('click', () => toast(L('Receipt sent to your email.', 'Kuitansi dikirim ke emailmu.'))));
+  if (!a) { name.textContent = '…'; meta.textContent = ''; badge.textContent = ''; return; }
+  const paid = a.mode === 'entitlements';
+  if (a.staff) {
+    name.textContent = L('Admin account', 'Akun admin');
+    meta.textContent = L('Every product is open to this account. No payment is needed.', 'Semua produk terbuka untuk akun ini. Tidak perlu pembayaran.');
+    badge.className = 'plan-badge active'; badge.textContent = L('Full access', 'Akses penuh');
+  } else if (!paid) {
+    name.textContent = L('Beta access', 'Akses beta');
+    meta.textContent = a.launch_at
+      ? L('Every product is open. Paid membership starts on ' + day(a.launch_at) + '.', 'Semua produk terbuka. Keanggotaan berbayar mulai ' + day(a.launch_at) + '.')
+      : L('Every product is open while Metanoia Labs is in beta.', 'Semua produk terbuka selama Metanoia Labs dalam masa beta.');
+    badge.className = 'plan-badge active'; badge.textContent = L('Open', 'Terbuka');
+  } else {
+    const open = PRODUCTS.filter(p => a.products && a.products[p]);
+    if (a.grace_ends_at && open.some(p => a.products[p].source === 'transition')) {
+      name.textContent = L('Free access from the beta', 'Akses gratis dari masa beta');
+      meta.textContent = L('Because you joined during the beta, everything stays open until ' + day(a.grace_ends_at) + '. After that day a product opens with a pass.', 'Karena kamu bergabung saat beta, semuanya tetap terbuka sampai ' + day(a.grace_ends_at) + '. Setelah hari itu, produk terbuka dengan paket.');
+      badge.className = 'plan-badge active'; badge.textContent = L('Until ' + day(a.grace_ends_at), 'Sampai ' + day(a.grace_ends_at));
+    } else if (open.length) {
+      name.textContent = open.length === PRODUCTS.length ? L('All access', 'Semua akses') : open.map(nm).join(' · ');
+      meta.textContent = L('Your pass is active. Your progress stays saved if it ends.', 'Paketmu aktif. Progresmu tetap tersimpan jika berakhir.');
+      badge.className = 'plan-badge active'; badge.textContent = L('Active', 'Aktif');
+    } else {
+      name.textContent = L('No pass yet', 'Belum ada paket');
+      meta.textContent = L('The Career Map assessment and the first lesson of each product are free. A pass opens the rest. Your progress is saved.', 'Asesmen Career Map dan pelajaran pertama tiap produk gratis. Paket membuka sisanya. Progresmu tersimpan.');
+      badge.className = 'plan-badge free'; badge.textContent = L('Free', 'Gratis');
+    }
+  }
+  if (paid || a.staff) {
+    list.innerHTML = PRODUCTS.map(p => {
+      const x = a.products && a.products[p];
+      const when = !x ? L('Not open', 'Belum terbuka') : !x.ends_at ? L('Open', 'Terbuka') : L('Open until ' + day(x.ends_at), 'Terbuka sampai ' + day(x.ends_at));
+      return '<div class="acc-row"><span>' + esc(nm(p)) + '</span><span class="when' + (x ? '' : ' off') + '">' + esc(when) + '</span></div>';
+    }).join('');
+  }
+  cta.innerHTML = '<a class="btn btn-secondary" href="portal">' + L('Go to the portal →', 'Ke portal →') + '</a>';
 }
 
+/* ── the passes ── */
+function renderPasses() {
+  const box = $('pass-body'), pl = state.plans;
+  if (!pl) { box.innerHTML = ''; return; }
+  if (!pl.open || !pl.plans.length) {
+    box.innerHTML = '<p class="note" style="margin-top:0">' + (pl.mode === 'entitlements'
+      ? L('Passes cannot be bought at the moment. Please write to hello@metanoialabs.net.', 'Paket belum bisa dibeli saat ini. Silakan tulis ke hello@metanoialabs.net.')
+      : L('Passes are not on sale yet. While Metanoia Labs is in beta, every product is open to members without charge.', 'Paket belum dijual. Selama Metanoia Labs dalam masa beta, semua produk terbuka untuk anggota tanpa biaya.')) + '</p>';
+    return;
+  }
+  const periods = Array.from(new Set(pl.plans.map(p => p.days))).sort((x, y) => x - y);
+  if (periods.indexOf(state.period) < 0) state.period = periods[0];
+  const label = d => (d === 365 ? L('1 year', '1 tahun') : L(d + ' days', d + ' hari'));
+  const of = k => pl.plans.find(p => p.product === k && p.days === state.period);
+  const card = (k, best) => {
+    const p = of(k); if (!p) return '';
+    const base = pl.plans.find(x => x.product === k && x.days === periods[0]);
+    const save = base && p.days > base.days ? Math.round((1 - (p.amount / p.days) / (base.amount / base.days)) * 100) : 0;
+    return '<div class="pass' + (best ? ' best' : '') + (state.pick === k ? ' pick' : '') + '" data-pass="' + k + '">' +
+      (best ? '<span class="p-tag">' + L('Best value', 'Paling hemat') + '</span>' : '') +
+      '<span class="p-name">' + esc(nm(k)) + '</span>' +
+      '<span class="p-what">' + esc(WHAT[k][lang === 'id' ? 1 : 0]) + '</span>' +
+      '<span class="p-amt">' + rp(p.amount) + '</span>' +
+      '<span class="p-per">' + L('for ' + label(p.days), 'untuk ' + label(p.days)) + (save > 0 ? ' · ' + L('save ' + save + '%', 'hemat ' + save + '%') : '') + '</span>' +
+      '<button class="btn ' + (best ? 'btn-primary' : 'btn-secondary') + '" data-buy="' + p.id + '"' + (state.busy ? ' disabled' : '') + '>' +
+        (state.busy === p.id ? L('Opening the payment page…', 'Membuka halaman pembayaran…') : L('Pay with QRIS', 'Bayar dengan QRIS')) + '</button></div>';
+  };
+  box.innerHTML =
+    '<div class="seg" role="group" aria-label="' + L('Length of the pass', 'Lama paket') + '">' + periods.map(d => '<button type="button" data-period="' + d + '" aria-pressed="' + (d === state.period) + '">' + label(d) + '</button>').join('') + '</div>' +
+    '<div class="pass-grid">' + card('all', true) + PRODUCTS.map(k => card(k, false)).join('') + '</div>' +
+    '<div class="pay-how"><span>' + L('QRIS from any bank or e-wallet app', 'QRIS dari aplikasi bank atau e-wallet mana pun') + '</span><span>' + L('GoPay and bank transfer where offered', 'GoPay dan transfer bank jika tersedia') + '</span><span>' +
+      L('Paid through Midtrans; we never see your card or wallet', 'Dibayar lewat Midtrans; kami tidak pernah melihat kartu atau dompetmu') + '</span><span>' + L('Renewing early adds the new days after the old ones', 'Memperpanjang lebih awal menambahkan hari baru setelah yang lama') + '</span></div>';
+  box.querySelectorAll('[data-period]').forEach(b => b.addEventListener('click', () => { state.period = parseInt(b.dataset.period, 10); renderPasses(); }));
+  box.querySelectorAll('[data-buy]').forEach(b => b.addEventListener('click', () => buy(b.dataset.buy)));
+}
+
+function buy(planId) {
+  if (state.busy) return;
+  if (state.signedOut) { location.href = 'login?redirect=' + encodeURIComponent('/purchases?product=' + planId.replace(/-\d+$/, '')); return; }
+  state.busy = planId; renderPasses();
+  A.post('/billing/checkout', { plan: planId }).then(r => {
+    if (r.ok && r.data && r.data.pay_url) { location.href = r.data.pay_url; return; }
+    state.busy = null; renderPasses();
+    toast(r.status === 401 ? L('Please sign in again.', 'Silakan masuk lagi.') : r.status === 429 ? L('Too many attempts. Try again in an hour.', 'Terlalu banyak percobaan. Coba lagi satu jam lagi.')
+      : L('The payment page could not be opened. Nothing was charged. Please try again.', 'Halaman pembayaran tidak bisa dibuka. Tidak ada yang ditagih. Silakan coba lagi.'));
+  });
+}
+
+/* ── the orders ── */
+const ST = { pending: ['Waiting for payment', 'Menunggu pembayaran'], paid: ['Paid', 'Lunas'], expired: ['Expired', 'Kedaluwarsa'], failed: ['Not completed', 'Tidak selesai'], refunded: ['Refunded', 'Dikembalikan'] };
+function renderOrders() {
+  const list = $('purchase-list');
+  if (!state.orders.length) {
+    list.innerHTML = '<div class="empty">' +
+      '<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>' +
+      '<div class="empty-title">' + L('No payments yet', 'Belum ada pembayaran') + '</div>' +
+      '<div class="empty-sub">' + L('When you buy a pass, the order and its status appear here.', 'Saat kamu membeli paket, pesanan dan statusnya muncul di sini.') + '</div></div>';
+    return;
+  }
+  list.innerHTML = state.orders.map(o =>
+    '<div class="purchase-item"><div class="purchase-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>' +
+    '<div class="purchase-body"><div class="purchase-name">' + esc(nm(o.product)) + ' · ' + (o.days === 365 ? L('1 year', '1 tahun') : L(o.days + ' days', o.days + ' hari')) + '</div>' +
+    '<div class="purchase-meta">' + esc(day(o.paid_at || o.created_at)) + ' · ' + esc(o.id) + '</div></div>' +
+    '<div class="purchase-right"><span class="purchase-price">' + rp(o.amount) + '</span><span class="st ' + esc(o.status) + '">' + esc((ST[o.status] || [o.status, o.status])[lang === 'id' ? 1 : 0]) + '</span>' +
+    (o.pay_url ? '<a class="receipt-btn" href="' + esc(o.pay_url) + '">' + L('Continue payment', 'Lanjutkan pembayaran') + '</a>' : '') + '</div></div>').join('');
+}
+
+/* ── back from the payment page ── */
+function renderOrder() {
+  const box = $('order-banner'), o = state.order;
+  if (!o) { box.innerHTML = ''; return; }
+  const what = esc(nm(o.product)) + ' · ' + (o.days === 365 ? L('1 year', '1 tahun') : L(o.days + ' days', o.days + ' hari'));
+  if (o.status === 'paid') box.innerHTML = '<div class="banner ok"><div><b>' + L('Payment received. Thank you.', 'Pembayaran diterima. Terima kasih.') + '</b>' + L('Your pass for ' + what + ' is active. A receipt is on its way to your e-mail.', 'Paketmu untuk ' + what + ' sudah aktif. Kuitansi sedang dikirim ke emailmu.') + '<br><a class="btn btn-primary" href="portal">' + L('Start learning →', 'Mulai belajar →') + '</a></div></div>';
+  else if (o.status === 'pending') box.innerHTML = '<div class="banner"><div><b>' + L('Waiting for your payment', 'Menunggu pembayaranmu') + '</b>' + L('We are checking with the payment provider. This page updates by itself once the payment for ' + what + ' arrives.', 'Kami sedang memeriksa ke penyedia pembayaran. Halaman ini diperbarui otomatis saat pembayaran untuk ' + what + ' masuk.') + (o.pay_url ? '<br><a class="btn btn-secondary" href="' + esc(o.pay_url) + '">' + L('Back to the payment page', 'Kembali ke halaman pembayaran') + '</a>' : '') + '</div></div>';
+  else box.innerHTML = '<div class="banner bad"><div><b>' + (o.status === 'refunded' ? L('This payment was refunded', 'Pembayaran ini dikembalikan') : o.status === 'expired' ? L('The payment window closed', 'Waktu pembayaran habis') : L('The payment was not completed', 'Pembayaran tidak selesai')) + '</b>' + L('Nothing was charged for this order. You can choose a pass again below.', 'Tidak ada yang ditagih untuk pesanan ini. Kamu bisa memilih paket lagi di bawah.') + '</div></div>';
+}
+function watchOrder(id, tries) {
+  A.get('/billing/orders/' + encodeURIComponent(id)).then(r => {
+    if (!r.ok || !r.data || !r.data.order) return;
+    const was = state.order && state.order.status;
+    state.order = r.data.order; renderOrder();
+    if (state.order.status === 'paid' && was !== 'paid') { AUTH.refresh().then(() => { state.access = AUTH.access; renderAccess(); }); loadOrders(); }
+    if (state.order.status === 'pending' && tries < 60) setTimeout(() => watchOrder(id, tries + 1), tries < 20 ? 3000 : 8000);
+  });
+}
+function loadOrders() { return A.get('/billing/orders').then(r => { state.orders = r.ok && r.data && r.data.orders ? r.data.orders : []; renderOrders(); }); }
+
+function render() { renderAccess(); renderPasses(); renderOrders(); renderOrder(); }
+
 setLanguage(lang);
+A.get('/billing/plans').then(r => { state.plans = r.ok && r.data ? r.data : { open: false, plans: [] }; renderPasses(); if (state.pick) { const el = document.querySelector('[data-pass="' + state.pick + '"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' }); } });
+AUTH.ready.then(u => {
+  state.user = u; state.signedOut = !u; state.access = AUTH.access; renderAccess();
+  if (!u) { renderOrders(); return; }
+  loadOrders();
+  const id = params.get('order');
+  if (id && /^[a-z0-9-]{8,80}$/i.test(id)) watchOrder(id, 0);
+});
 })();
 </script>
 <script src="js/mob-footer.js" defer></script>

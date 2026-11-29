@@ -183,6 +183,32 @@
       <div class="bar" style="margin-top:10px"><select id="erDays"><option value="1">Last 24 hours</option><option value="7" selected>Last 7 days</option><option value="30">Last 30 days</option></select> <span class="muted" id="erCount"></span></div>
       <div id="erRows"></div>
     </details>
+    <details class="access" id="billing">
+      <summary><b>Paid membership</b> <span class="muted" id="blSummary">payments, prices and the launch</span></summary>
+      <p class="muted" style="font-size:12px;margin:10px 0 8px">Members buy a pass (everything, or one product) for 30, 90 or 365 days and pay through Midtrans by QRIS. A confirmed payment opens the pass by itself. A pass ends by itself and never charges again. Admin accounts never need one.</p>
+      <div id="blReady" style="font-size:13px;margin:0 0 12px"></div>
+      <p style="font-size:13px;font-weight:700;margin:14px 0 6px">Prices, in whole rupiah</p>
+      <div id="blPlans"></div>
+      <div class="bar" style="margin-top:10px">
+        <label style="font-size:13px"><input type="checkbox" id="blOpen"> Checkout open (members can buy)</label>
+        <button id="blSave">Save prices and checkout</button> <span class="muted" id="blMsg"></span>
+      </div>
+      <p style="font-size:13px;font-weight:700;margin:14px 0 6px">Start of paid access</p>
+      <p class="muted" style="font-size:12px;margin:0 0 8px">From this moment a product opens only with a pass, a sponsor code or a grant. Members whose account already exists then keep everything for the free days below. Once a date is set, each member gets one e-mail about it (a few a day) and a reminder three days before their free days end. Put the same message in the notice bar. Clearing the date returns the site to beta access.</p>
+      <div class="bar">
+        <label class="muted" style="font-size:12px">Paid access starts <input type="datetime-local" id="blLaunch"></label>
+        <label class="muted" style="font-size:12px">Free days for existing members <input type="number" id="blGrace" min="0" max="90" style="width:70px"></label>
+        <button id="blSetLaunch">Set the start</button> <button class="ghost" id="blClearLaunch">Clear the date</button> <button class="ghost" id="blDry">What would be mailed today?</button>
+      </div>
+      <p class="muted" id="blLaunchMsg" style="font-size:12px;margin:0 0 8px"></p>
+      <p style="font-size:13px;font-weight:700;margin:14px 0 6px">Orders</p>
+      <div class="bar">
+        <select id="blStatus"><option value="">Every status</option><option>paid</option><option>pending</option><option>expired</option><option>failed</option><option>refunded</option></select>
+        <input type="text" id="blQ" placeholder="E-mail or order number" style="min-width:220px">
+        <button class="ghost" id="blFind">Show</button> <button class="ghost" id="blCsv">Download CSV</button>
+      </div>
+      <div id="blOrders"></div>
+    </details>
     <details class="access" id="notice">
       <summary><b>Notice bar</b> <span class="muted" id="ntSummary">one short line on every public page</span></summary>
       <p class="muted" style="font-size:12px;margin:10px 0 8px">Shown at the bottom of the public pages and the portal until its last day (Jakarta time). Visitors can close it; new wording shows again. No e-mail is sent. Changes reach visitors within about ten minutes.</p>
@@ -784,6 +810,73 @@
     api('POST', '/digest', {}).then(function (r) { $('dgMsg').textContent = r.ok ? 'sent' : 'not sent: ' + ((r.data && r.data.error) || ('HTTP ' + r.status)); });
   });
   $('digest').addEventListener('toggle', function () { if ($('digest').open) loadDigest(); });
+
+  /* ── paid membership (functions/api/admin/billing) ── */
+  var blData = null;
+  var blRp = function (n) { return 'Rp ' + String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
+  var blLocal = function (iso) { if (!iso) return ''; var d = new Date(iso); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16); };
+  function blRender(d) {
+    blData = d; var s = d.settings, t = d.totals, r = d.ready, n = d.notice || {};
+    var tick = function (ok, yes, no) { return '<div>' + (ok ? '✅ ' + yes : '⬜ ' + no) + '</div>'; };
+    $('blSummary').textContent = (d.mode === 'entitlements' ? 'paid access is ON' : s.launch_at ? 'paid access starts ' + fmt(s.launch_at) : 'beta access') + ' · ' + t.paid_orders + ' paid in ' + t.days + ' days · ' + blRp(t.revenue);
+    $('blReady').innerHTML =
+      tick(r.provider, 'Midtrans key is set (' + esc(d.provider ? d.provider.environment : '') + ')', 'Midtrans key is not set: add the secret MIDTRANS_SERVER_KEY to the Pages project') +
+      (r.provider ? tick(r.live_keys, 'The key is a production key: real money', 'The key is a sandbox or test key: no real money moves yet') : '') +
+      tick(r.checkout_open, 'Checkout is open', 'Checkout is closed: members cannot buy yet') +
+      tick(r.mail, 'E-mail is configured (receipts, notices, reminders)', 'E-mail is not configured: no receipts or notices will be sent') +
+      tick(r.launch_set, 'Start of paid access: ' + esc(fmt(s.launch_at)) + (d.grace_ends_at ? ' · existing members free until ' + esc(fmt(d.grace_ends_at)) : ''), 'No start date: every member still has beta access') +
+      '<div class="muted" style="margin-top:6px">Address to give Midtrans (Settings → Payment → Notification URL): <code>' + esc(d.notify_url) + '</code></div>' +
+      '<div class="muted">Members: ' + n.members + ' · the notice goes to ' + n.per_day + ' a day, so reaching everyone takes about ' + n.days_needed + ' day' + (n.days_needed === 1 ? '' : 's') + (n.unsent != null ? ' · ' + n.unsent + ' still to be told' : '') + '</div>' +
+      '<div class="muted">All time: ' + t.paid_orders_all + ' paid orders · ' + blRp(t.revenue_all) + ' · ' + t.paying_members + ' members with a paid pass now · ' + t.pending + ' waiting for payment</div>' +
+      (d.forced_by_variable ? '<div class="err">ACCESS_MODE in wrangler.toml is "entitlements": paid access is on whatever date is set here.</div>' : '');
+    var scopes = ['all', 'the-map', 'the-pack', 'the-rope', 'the-route', 'the-compass'], per = [30, 90, 365];
+    $('blPlans').innerHTML = '<table><thead><tr><th>Pass</th>' + per.map(function (x) { return '<th>' + x + ' days</th>'; }).join('') + '</tr></thead><tbody>' + scopes.map(function (k) {
+      return '<tr><td><b>' + (k === 'all' ? 'All access' : esc(k)) + '</b></td>' + per.map(function (x) { var p = s.plans.filter(function (q) { return q.id === k + '-' + x; })[0] || {};
+        return '<td><input type="number" min="1000" step="1000" style="width:110px" data-plan="' + k + '-' + x + '" value="' + (p.amount || '') + '"> <label class="muted" style="font-size:11px"><input type="checkbox" data-on="' + k + '-' + x + '"' + (p.active ? ' checked' : '') + '> on sale</label></td>'; }).join('') + '</tr>';
+    }).join('') + '</tbody></table>';
+    $('blOpen').checked = !!s.open; $('blLaunch').value = blLocal(s.launch_at); $('blGrace').value = s.grace_days;
+  }
+  function blLoad() { api('GET', '/billing').then(function (r) { if (!r.ok) { $('blReady').innerHTML = '<p class="err">' + esc((r.data && r.data.error) || ('HTTP ' + r.status)) + '</p>'; return; } blRender(r.data); blOrders(); }); }
+  function blPost(body, msg) { return api('POST', '/billing', body).then(function (r) { $(msg).textContent = r.ok ? 'saved' : ((r.data && r.data.error) || ('HTTP ' + r.status)); if (r.ok) blRender(r.data); return r; }); }
+  $('blSave').addEventListener('click', function () {
+    var plans = [].map.call(document.querySelectorAll('#blPlans [data-plan]'), function (i) { return { id: i.dataset.plan, amount: parseInt(i.value, 10), active: document.querySelector('#blPlans [data-on="' + i.dataset.plan + '"]').checked }; });
+    blPost({ open: $('blOpen').checked, plans: plans }, 'blMsg');
+  });
+  $('blSetLaunch').addEventListener('click', function () {
+    var v = $('blLaunch').value; if (!v) { $('blLaunchMsg').textContent = 'choose a date and time first'; return; }
+    var at = new Date(v), g = parseInt($('blGrace').value, 10);
+    if (!confirm('Paid access will start on ' + at.toLocaleString() + '.\n\nFrom then a product opens only with a pass. Members who already have an account keep everything for ' + g + ' more days. Admin accounts are not affected.\n\nSet this start?')) return;
+    blPost({ launch_at: at.toISOString(), grace_days: g }, 'blLaunchMsg');
+  });
+  $('blClearLaunch').addEventListener('click', function () { if (confirm('Clear the start date? The site returns to beta access for every member.')) blPost({ launch_at: null }, 'blLaunchMsg'); });
+  $('blDry').addEventListener('click', function () {
+    api('POST', '/billing/run', { dry: true }).then(function (r) { $('blLaunchMsg').textContent = r.ok ? 'Today: ' + r.data.notice + ' notices, ' + r.data.grace + ' free-days reminders, ' + r.data.ending + ' renewal reminders (at most ' + r.data.cap + ' messages a day); ' + r.data.expired + ' unpaid orders would be closed.' : ((r.data && r.data.error) || ('HTTP ' + r.status)); });
+  });
+  function blOrders() {
+    api('GET', '/billing/orders?limit=100&status=' + encodeURIComponent($('blStatus').value) + '&q=' + encodeURIComponent($('blQ').value.trim())).then(function (r) {
+      if (!r.ok) { $('blOrders').innerHTML = '<p class="err">' + esc((r.data && r.data.error) || ('HTTP ' + r.status)) + '</p>'; return; }
+      var o = r.data.orders || [];
+      $('blOrders').innerHTML = o.length ? '<table><thead><tr><th>Order</th><th>Member</th><th>Pass</th><th>Amount</th><th>Status</th><th></th></tr></thead><tbody>' + o.map(function (x) {
+        var btn = x.status === 'paid' || x.status === 'refunded' ? '' : '<button class="ghost" data-bl-sync="' + esc(x.id) + '">Ask Midtrans</button> <button class="ghost" data-bl-paid="' + esc(x.id) + '">Mark paid</button>';
+        return '<tr><td><code>' + esc(x.id) + '</code><br><span class="muted">' + esc(fmt(x.paid_at || x.created_at)) + '</span></td><td>' + esc(x.email || '(account deleted)') + '</td><td>' + esc(x.plan_id) + '</td><td>' + blRp(x.amount) + '</td>' +
+          '<td>' + esc(x.status) + (x.method ? '<br><span class="muted">' + esc(x.method) + '</span>' : '') + (x.note ? '<br><span class="muted">' + esc(x.note) + '</span>' : '') + '</td><td>' + btn + '</td></tr>';
+      }).join('') + '</tbody></table><p class="muted" style="font-size:12px">A refund is made in the Midtrans dashboard; the pass it bought is withdrawn here by itself when Midtrans reports it.</p>' : '<p class="muted" style="font-size:13px">No orders.</p>';
+    });
+  }
+  $('blFind').addEventListener('click', blOrders);
+  $('blOrders').addEventListener('click', function (e) {
+    var t = e.target, id = t.dataset && (t.dataset.blSync || t.dataset.blPaid); if (!id) return;
+    if (t.dataset.blPaid) { var note = prompt('Mark this order as paid by hand? Use it only for money you have seen arrive another way.\n\nNote for the record (for example the bank reference):'); if (note === null) return;
+      api('POST', '/billing/orders/' + id + '/mark-paid', { note: note }).then(function () { blLoad(); }); }
+    else api('POST', '/billing/orders/' + id + '/sync', {}).then(function () { blLoad(); });
+  });
+  $('blCsv').addEventListener('click', function () {
+    var init = { headers: {}, credentials: 'same-origin' }; if (token) init.headers.authorization = 'Bearer ' + token;
+    fetch('/api/admin/billing/orders.csv', init).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.blob(); }).then(function (blob) {
+      var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'metanoia-orders.csv'; document.body.appendChild(a); a.click(); a.remove();
+    }).catch(function (e) { $('blMsg').textContent = String(e.message || e); });
+  });
+  $('billing').addEventListener('toggle', function () { if ($('billing').open) blLoad(); });
 
   /* ── notice bar ── */
   function loadNotice() {

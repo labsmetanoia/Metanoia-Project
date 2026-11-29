@@ -67,7 +67,7 @@ import { runReminders, perRun } from '../../../server/lib/reminders.js';
 import { LEAD_KINDS as KINDS, LEAD_STATUSES as STATUSES, CLOSED_STATUSES, jakartaDay, leadRow as row, cleanLeadPatch, createManualLead, pipelineSummary, readTemplates, saveTemplates, resetTemplates, convertMentor } from '../../../server/lib/leads.js';
 import { SLUG as PROFILE_SLUG, listProfiles, hideProfile } from '../../../server/lib/profile.js';
 import { coachConfigured, coachMode, setCoachMode, validate as coachValidate, review as coachReview, report as coachReport } from '../../../server/lib/coach.js';
-import { PRODUCTS, PLANS, accessMode, betaEndsAt, listEntitlements, resolveAccess, grantEntitlement, revokeEntitlement, grantFounding } from '../../../server/lib/entitlements.js';
+import { PRODUCTS, PLANS, accessMode, readLaunch, betaEndsAt, listEntitlements, resolveAccess, grantEntitlement, revokeEntitlement, grantFounding } from '../../../server/lib/entitlements.js';
 
 const FB_STATUSES = ['new', 'reviewing', 'planned', 'done', 'declined'];
 const FB_KINDS = ['bug', 'idea', 'content', 'praise', 'other'];
@@ -160,7 +160,8 @@ export async function onRequestGet({ request, env, params }) {
       const mm = await env.DB.prepare('SELECT class, status, COUNT(*) AS n FROM mail_log WHERE day >= ? GROUP BY class, status').bind(month + '-01').all();
       mail = { today: mt.results || [], month: mm.results || [] };
     } catch (e) { /* before migration 0004 */ }
-    let access = { mode: accessMode(env), beta_ends_at: betaEndsAt(env), founding_members: 0, active_grants: 0 };
+    const launch = await readLaunch(env);
+    let access = { mode: accessMode(env, launch), launch_at: (launch && launch.launch_at) || null, beta_ends_at: betaEndsAt(env), founding_members: 0, active_grants: 0 };
     try {
       const f = await env.DB.prepare('SELECT COUNT(*) AS n FROM users WHERE founding = 1').first();
       const a = await env.DB.prepare("SELECT COUNT(*) AS n FROM entitlements WHERE status = 'active' AND plan != 'free' AND (ends_at IS NULL OR ends_at > ?)").bind(nowIso()).first();
@@ -215,7 +216,7 @@ export async function onRequestGet({ request, env, params }) {
     const u = await findUser(env, url.searchParams.get('user') || '');
     if (!u) return fail(404, 'no such member');
     const rows = await listEntitlements(env, u.id, { includeRevoked: true });
-    return json({ ok: true, user: userRow(u), entitlements: rows.map(entRow), access: resolveAccess(env, u, rows) });
+    return json({ ok: true, user: userRow(u), entitlements: rows.map(entRow), access: resolveAccess(env, u, rows, Date.now(), await readLaunch(env)) });
   }
 
   if (route === 'feedback') {
@@ -516,7 +517,7 @@ export async function onRequestPost({ request, env, params }) {
   const e = await grantEntitlement(env, { userId: u.id, product, plan, endsAt, source: 'admin:' + grantedBy, note: clip(body.note || '', 500) || null, grantedBy });
   await audit(env, g.actor, 'entitlement.grant', u.email, { product, plan, ends_at: endsAt, id: e.id });
   const rows = await listEntitlements(env, u.id, { includeRevoked: true });
-  return json({ ok: true, entitlement: entRow(e), access: resolveAccess(env, u, rows) }, 201);
+  return json({ ok: true, entitlement: entRow(e), access: resolveAccess(env, u, rows, Date.now(), await readLaunch(env)) }, 201);
 }
 
 export async function onRequestDelete({ request, env, params }) {

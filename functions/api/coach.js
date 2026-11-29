@@ -13,12 +13,15 @@
 import { json, fail, readJson, sameOrigin, rateLimit } from '../../server/lib/http.js';
 import { getUser } from '../../server/lib/auth.js';
 import { coachConfigured, coachMode, usage, perMember, validate, review } from '../../server/lib/coach.js';
+import { accessFor } from '../../server/lib/entitlements.js';
 
 async function gate(request, env) {
   const user = await getUser(request, env);
   if (!user) return { user: null, open: false };
   const mode = coachConfigured(env) ? await coachMode(env) : 'off';
-  return { user, mode, open: coachConfigured(env) && (mode === 'on' || user.role === 'admin') };
+  /* the coach is part of The Rope: once paid access has started it needs a pass that covers it (admins always have one) */
+  const covered = !!(await accessFor(env, user)).products['the-rope'];
+  return { user, mode, open: coachConfigured(env) && covered && (mode === 'on' || user.role === 'admin') };
 }
 
 export async function onRequestGet({ request, env }) {

@@ -131,7 +131,7 @@ One-time setup: migration `0004_lifecycle_mail.sql` is applied by the D1 workflo
 
 `entitlements` (migration 0005) holds one row per grant: product (`all` or a slug), plan (`free`, `beta`, `founding`, `member`, `enterprise`), source, start, optional end, status. `GET /api/auth/me` (and the register, login and magic-link responses) return the resolved access `{ mode, plan, all, products: { slug: { plan, ends_at, source } }, beta_ends_at, founding }` next to the user; `js/mt-auth.js` mirrors it to `sessionStorage.metanoia_access` and the five product gates read it per product, re-checking when the fresh answer arrives (`mt:access` event). The free tier is written at registration for every sign-up path.
 
-`ACCESS_MODE` in `wrangler.toml` is the switch: `beta` (today) opens every product to every signed-in member regardless of rows, and stays in force past `BETA_ENDS_AT` until it is flipped, so nothing changes on that date by itself; `entitlements` opens a product only with an active row. Rows are written in both modes, so the flip changes nothing retroactively. Settings › Subscription shows the resolved plan and the founding badge (accounts created before the beta end, `users.founding`).
+`ACCESS_MODE` in `wrangler.toml` is the switch: `beta` (today) opens every product to every signed-in member regardless of rows, and stays in force past `BETA_ENDS_AT` until it is flipped, so nothing changes on that date by itself; `entitlements` opens a product only with an active row. Since 2026-11-29 the usual switch is the start date in the admin page (see "Paid membership" below), which turns the same mode on without a deploy; the variable stays on `beta`. Rows are written in both modes, so the flip changes nothing retroactively. Settings › Subscription shows the resolved plan and the founding badge (accounts created before the beta end, `users.founding`).
 
 Admin (`/admin/`, Access panel, or the API): `GET /api/admin/users?founding=1` is the founding list (the panel exports it as CSV); `GET /api/admin/entitlements?user=<e-mail or id>` shows a member's grants and resolved access; `POST /api/admin/entitlements { user, product, plan, ends_at?, note? }` grants; `POST /api/admin/entitlements/founding { product?, plan?, ends_at?, note? }` gives every founding member one grant they do not yet hold; `DELETE /api/admin/entitlements/:id` revokes. Stats report the mode, the founding count and the active grants.
 
@@ -168,6 +168,32 @@ Admin (`/admin/`, Access panel, or the API): `GET /api/admin/users?founding=1` i
 - **Privacy**: the member's text goes to the model for that one request and is not stored by us. Only counts and token figures are logged. The last feedback per question is kept in the browser (`mt_rope_coach`, synced with progress). The privacy notice has a row for it.
 - **Admin API**: `GET /api/admin/coach`, `POST /api/admin/coach/trial`, `POST /api/admin/coach/mode` (audited).
 - **Tests**: `COACH_MOCK=1` in `.dev.vars` replaces the model with a fixed reply, so limits, parsing and the interface run in CI without a Cloudflare account. The real model is exercised only in production, from the admin trial.
+
+### Paid membership (2026-11-29)
+
+The beta ended on 22 November 2026. This is how the site moves to paid access, and how it runs afterwards.
+
+- **What a member buys**: a pass for everything, or for one product, for 30, 90 or 365 days. Eighteen passes in all. QRIS cannot charge a member again by itself, so a pass is prepaid and ends; buying again before it ends adds the new days after the old ones. Nothing renews and nothing is charged automatically.
+- **Provider**: Midtrans, Snap payment page. The member picks a pass on `/purchases`, the site creates an order (`POST /api/billing/checkout`) and sends them to Midtrans, where they pay by QRIS (or GoPay or bank transfer, whatever the Midtrans account has switched on; `MIDTRANS_PAYMENTS` narrows it). No card or wallet detail touches this site.
+- **Confirmation**: Midtrans calls `POST /api/billing/notify/midtrans`. The call is accepted only when its signature matches (SHA-512 of order id, status code, amount and the server key). The site then asks Midtrans itself for the order's status and acts on that answer. The amount must equal the order's. A paid order writes one `entitlements` row (plan `member`, source `order:<id>`), once, however often the notification repeats. When the member returns to `/purchases?order=<id>` the page asks too, so a lost notification does not leave a paid order waiting. A refund made in the Midtrans dashboard withdraws the pass when Midtrans reports it.
+- **Access rules** (`server/lib/entitlements.js`): from the launch moment a product opens only with an active row (a pass, a sponsor code, an admin grant). Two rules sit on top. An account with the admin role may use everything, always, with no row and no payment. An account that existed before the launch keeps everything for the free days set at launch (14 by default).
+- **The lock**: `functions/data/lms/[[path]].js` serves a lesson's text (`/data/lms/<product>/lessons/<n>.json`, and the whole-product file) only to a member whose access covers that product, or to an admin. The first lesson of each product stays open as the sample. In beta mode it passes everything through. The AI coach needs access to The Rope. Not behind the lock: films and slide images (served from the media host by address), the quiz files, and The Compass, whose gate is in the page only. A lesson a member opened while entitled can stay in that browser's cache.
+- **Settings**: one row in `site_settings` (key `billing`): `open` (checkout on sale), `launch_at`, `grace_days`, `plans` (price and on-sale flag per pass). The owner edits them in the admin page under **Paid membership**; every change is audited. The checkout cannot open, and a launch date cannot be set, without a Midtrans key; a launch date cannot be set with the checkout closed.
+- **Mail** (`runBilling`, in the 00:30 UTC Worker run, at most `BILLING_MAIL_CAP` a day): a receipt on payment; seven days and one day before a paid pass ends; once a launch date is set, one notice to every member, and a reminder three days before their free days end. These are service messages about the member's own account, so they do not depend on the marketing opt-in. With 30 a day, telling 300 members takes ten days: set the date with that in mind, and use the notice bar as well.
+- **Data**: `orders` and `payment_events` (migration 0015). Orders are in the account export. When an account is deleted, its paid orders stay for the books with the member removed; unpaid ones are deleted.
+- **Admin API**: `GET/POST /api/admin/billing`, `GET /api/admin/billing/orders[.csv]`, `POST /api/admin/billing/orders/:id/sync`, `POST /api/admin/billing/orders/:id/mark-paid`, `POST /api/admin/billing/run`.
+- **Tests**: `scripts/qa/billing.js` (70 checks). `BILLING_MOCK=1` answers the Midtrans calls from `server/lib/billing-fake.js`, so checkout, signature, status check and grant run in CI without a merchant account. The real provider is exercised only with real keys: first in the Midtrans sandbox, then with one small live payment.
+
+Going live, in order:
+
+1. Open a Midtrans account (an individual can register with a KTP for QRIS, GoPay and bank transfer). Finish its identity check.
+2. In the Midtrans dashboard set the Payment Notification URL to `https://metanoialabs.net/api/billing/notify/midtrans`, and switch on QRIS.
+3. Add the sandbox server key as the Pages secret `MIDTRANS_SERVER_KEY`. Open the checkout in the admin page, buy a pass with the Midtrans sandbox simulator, and see it open. Close the checkout again.
+4. Replace the secret with the production server key. Check the prices. Open the checkout. Buy the cheapest pass with real money, see it open, refund it in the Midtrans dashboard and see it close.
+5. Set the start of paid access a few weeks ahead, long enough for the notice to reach every member. Put the same message in the notice bar.
+6. On the day nothing needs doing: the mode changes by itself, existing members keep their free days, admins are unaffected.
+
+Undoing it: clear the start date in the admin page and the site is back in beta access. Passes already bought stay valid.
 
 ### Access codes for sponsors and campuses (docs/21 N-02, 2026-11-16)
 
