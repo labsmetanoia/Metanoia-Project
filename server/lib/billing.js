@@ -8,17 +8,26 @@
  *   checkout   the site creates an order and a Midtrans Snap payment page for it and sends the member
  *              there. No card or wallet detail ever touches this site.
  *   settlement Midtrans calls POST /api/billing/notify/midtrans. The call is accepted only when its
- *              signature matches (SHA-512 of order id, status code, amount and the server key), and
- *              the site then asks Midtrans itself for the order's status before it believes it. A paid
+ *              signature matches (SHA-512 of order id, status code, amount and the Signature Secret
+ *              Key), and the site then asks Midtrans itself for the order's status and acts on that
+ *              answer; when Midtrans cannot be asked, the signed notification itself decides. A paid
  *              order writes one row to `entitlements` (source order:<id>), once, however many times
  *              the notification arrives. A refund withdraws that row.
  *   launch     server/lib/entitlements.js: from `launch_at` every product needs a pass, except for
  *              admins, and accounts that existed before it keep `grace_days` of access.
  *
  * Settings are one row in site_settings (key 'billing'): { open, launch_at, grace_days, plans }.
- * Secrets: MIDTRANS_SERVER_KEY (a Pages secret; a key that starts with "SB-" is the sandbox).
- * Optional vars: MIDTRANS_ENV ("production" | "sandbox", overrides the key's prefix) and
- * MIDTRANS_PAYMENTS (comma-separated Snap method names to offer; empty = whatever the Midtrans
+ * Secrets (Pages, and never in the repository):
+ *   MIDTRANS_SERVER_KEY     calls the API. Needs Snap Checkout: Write (create the payment page) and
+ *                           Core API: Read (read an order's status); nothing else.
+ *   MIDTRANS_SIGNATURE_KEY  the account's Signature Secret Key (Settings → Access Keys). Since
+ *                           28 October 2026 Midtrans signs notifications with it, not with a server
+ *                           key. Without it the server key is tried, which only matches on accounts
+ *                           that never generated a key after that date.
+ *   MIDTRANS_ENV            "sandbox" or "production". Says which Midtrans the keys belong to; when
+ *                           absent it is read from the server key's prefix ("SB-" sandbox,
+ *                           "Mid-server-" production), and an unrecognised key is treated as sandbox.
+ * Optional var: MIDTRANS_PAYMENTS (comma-separated Snap method names to offer; empty = whatever the Midtrans
  * account has switched on). BILLING_MOCK=1 (local runs and the end-to-end workflow only) answers the
  * Midtrans calls from server/lib/billing-fake.js, so the whole path runs without a merchant account.
  */
@@ -109,8 +118,12 @@ export async function saveBilling(env, patch, by) {
 export function provider(env) {
   const key = (env && env.MIDTRANS_SERVER_KEY) || '';
   if (!key) return null;
-  const production = env.MIDTRANS_ENV ? env.MIDTRANS_ENV === 'production' : !/^SB-/i.test(key);
+  const said = String(env.MIDTRANS_ENV || '').trim().toLowerCase();
+  const byPrefix = /^SB-/i.test(key) ? false : /^Mid-server-/i.test(key) ? true : null;
+  const production = said === 'production' ? true : said === 'sandbox' ? false : byPrefix === true;
   return { name: 'midtrans', key, production, fake: env.BILLING_MOCK === '1',
+    sig: env.MIDTRANS_SIGNATURE_KEY || key, sigSet: !!env.MIDTRANS_SIGNATURE_KEY,
+    envFrom: said === 'production' || said === 'sandbox' ? 'setting' : byPrefix === null ? 'guess' : 'prefix',
     snap: production ? 'https://app.midtrans.com' : 'https://app.sandbox.midtrans.com',
     api: production ? 'https://api.midtrans.com' : 'https://api.sandbox.midtrans.com' };
 }
@@ -126,7 +139,7 @@ async function sha512Hex(text) {
   const d = await crypto.subtle.digest('SHA-512', new TextEncoder().encode(text));
   return Array.from(new Uint8Array(d)).map(b => b.toString(16).padStart(2, '0')).join('');
 }
-export const signatureFor = (pv, orderId, statusCode, grossAmount) => sha512Hex(String(orderId) + String(statusCode) + String(grossAmount) + pv.key);
+export const signatureFor = (pv, orderId, statusCode, grossAmount, key = pv.sig) => sha512Hex(String(orderId) + String(statusCode) + String(grossAmount) + key);
 
 /* Midtrans transaction status → ours. A card "capture" counts only when the fraud check accepted it. */
 export function mapStatus(st) {
@@ -248,7 +261,12 @@ export async function syncOrder(env, order, { site } = {}) {
   let r;
   try { r = await midtrans(env, pv, pv.api, '/v2/' + encodeURIComponent(order.id) + '/status'); } catch (e) { return { order, changed: false, asked: false }; }
   const st = r.json;
-  if (!st || !st.transaction_status || String(st.order_id || order.id) !== order.id) return { order, changed: false, asked: true };   /* 404: the member has not chosen a method yet */
+  /* no status to act on: 404 (the member has not chosen a method yet), or the key may not read statuses (401, 403).
+     `asked` is true only when Midtrans gave a status, so the caller knows whether it has an answer. */
+  if (!st || !st.transaction_status || String(st.order_id || order.id) !== order.id) {
+    if (r.status === 401 || r.status === 403) await logEvent(env, order.id, pv, 'status', 'http ' + r.status, false, { status_message: st && st.status_message });
+    return { order, changed: false, asked: false, http: r.status };
+  }
   await logEvent(env, order.id, pv, 'status', st.transaction_status, true, { status_code: st.status_code, transaction_status: st.transaction_status, gross_amount: st.gross_amount, payment_type: st.payment_type, transaction_id: st.transaction_id, fraud_status: st.fraud_status });
   return { ...(await applyStatus(env, order, st, { site })), asked: true };
 }
@@ -259,12 +277,17 @@ export async function handleNotification(env, n, { site } = {}) {
   if (!pv) return { status: 503, body: { ok: false, error: 'payments are not configured' } };
   if (!n || typeof n.order_id !== 'string' || typeof n.signature_key !== 'string' || n.status_code == null || n.gross_amount == null) return { status: 400, body: { ok: false, error: 'not a notification' } };
   const want = await signatureFor(pv, n.order_id, n.status_code, n.gross_amount), te = new TextEncoder();
-  if (!timingSafeEqual(te.encode(want), te.encode(n.signature_key.toLowerCase()))) return { status: 403, body: { ok: false, error: 'signature' } };
+  if (!timingSafeEqual(te.encode(want), te.encode(n.signature_key.toLowerCase()))) {
+    /* refused. When the order is ours, the refusal is kept, so the owner can see that the signature key is missing or wrong */
+    const known = await getOrder(env, n.order_id).catch(() => null);
+    if (known) await logEvent(env, known.id, pv, 'notification', 'bad signature', false, { transaction_status: n.transaction_status, signature_key_set: pv.sigSet });
+    return { status: 403, body: { ok: false, error: 'signature' } };
+  }
   const order = await getOrder(env, n.order_id);
   /* a signed notification for an order that is not ours (the dashboard's test button): acknowledged, nothing done */
   if (!order) return { status: 200, body: { ok: true, ignored: true } };
   await logEvent(env, order.id, pv, 'notification', n.transaction_status, true, { status_code: n.status_code, transaction_status: n.transaction_status, gross_amount: n.gross_amount, payment_type: n.payment_type, transaction_id: n.transaction_id, fraud_status: n.fraud_status });
-  /* the provider's own answer decides; the signed notification is the fallback when it cannot be reached */
+  /* the provider's own answer decides; the signed notification is the fallback when no answer could be had */
   const asked = await syncOrder(env, order, { site });
   const r = asked.asked ? asked : await applyStatus(env, order, n, { site });
   return { status: 200, body: { ok: true, order: r.order.id, status: r.order.status } };
@@ -387,16 +410,19 @@ export async function billingReport(env, { days = 30 } = {}) {
   const unsent = s.launch_at ? await q("SELECT COUNT(*) AS n FROM users u WHERE u.created_at < ? AND u.role != 'admin' AND u.deletion_requested_at IS NULL AND NOT EXISTS (SELECT 1 FROM mail_log m WHERE m.kind = 'paid-notice' AND m.ref = u.id AND m.status = 'sent')", [s.launch_at]) : {};
   const membersAll = await q("SELECT COUNT(*) AS n FROM users WHERE role != 'admin' AND deletion_requested_at IS NULL");
   const mailCap = Math.max(1, Math.min(90, parseInt(env.BILLING_MAIL_CAP || '', 10) || 30));
+  const refused = await q("SELECT COUNT(*) AS n FROM payment_events WHERE kind = 'notification' AND status = 'bad signature' AND created_at >= ?", [new Date(Date.now() - 7 * 86400000).toISOString()]);
+  const denied = await q("SELECT COUNT(*) AS n FROM payment_events WHERE kind = 'status' AND status LIKE 'http 4%' AND created_at >= ?", [new Date(Date.now() - 7 * 86400000).toISOString()]);
   const launched = accessMode(env, s, Date.now()) === 'entitlements';
   return {
     settings: s,
-    provider: pv ? { name: pv.name, environment: pv.fake ? 'test double' : pv.production ? 'production' : 'sandbox' } : null,
+    provider: pv ? { name: pv.name, environment: pv.fake ? 'test double' : pv.production ? 'production' : 'sandbox', environment_from: pv.envFrom } : null,
+    trouble: { refused_notifications_7d: refused.n || 0, status_denied_7d: denied.n || 0 },
     mode: launched ? 'entitlements' : 'beta', forced_by_variable: env.ACCESS_MODE === 'entitlements',
     grace_ends_at: s.launch_at ? new Date(Date.parse(s.launch_at) + s.grace_days * 86400000).toISOString() : null,
     notify_url: (env.SITE_URL || '') + '/api/billing/notify/midtrans',
     totals: { days, paid_orders: paid.n || 0, revenue: paid.total || 0, paid_orders_all: all.n || 0, revenue_all: all.total || 0, pending: pending.n || 0, paying_members: members.n || 0 },
     notice: { members: membersAll.n || 0, unsent: s.launch_at ? unsent.n || 0 : null, per_day: mailCap, days_needed: Math.ceil((membersAll.n || 0) / mailCap) },
-    ready: { provider: !!pv, live_keys: !!pv && pv.production && !pv.fake, checkout_open: s.open, mail: !!env.RESEND_API_KEY, launch_set: !!s.launch_at }
+    ready: { provider: !!pv, signature_key: !!pv && pv.sigSet, env_known: !!pv && pv.envFrom !== 'guess', live_keys: !!pv && pv.production && !pv.fake, checkout_open: s.open, mail: !!env.RESEND_API_KEY, launch_set: !!s.launch_at }
   };
 }
 

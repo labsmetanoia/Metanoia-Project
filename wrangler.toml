@@ -42,8 +42,10 @@ ACCESS_MODE = "beta"             # "beta": every signed-in member may use every 
                                  # started from the admin page (Paid membership → Start of paid access), which needs no deploy,
                                  # gives existing members their free days and can be undone. Setting "entitlements" here forces
                                  # paid access on at once, with no date and so no free days.
-# Paid membership (server/lib/billing.js; docs/14 "Paid membership"). The Midtrans server key is a Pages secret:
-#   npx wrangler pages secret put MIDTRANS_SERVER_KEY     (a key that starts with "SB-" is the sandbox: no real money)
+# Paid membership (server/lib/billing.js; docs/14 "Paid membership"). Three Pages secrets, set in the dashboard or with
+#   npx wrangler pages secret put MIDTRANS_SERVER_KEY      a server key with Snap Checkout: Write and Core API: Read
+#   npx wrangler pages secret put MIDTRANS_SIGNATURE_KEY   the account's Signature Secret Key; notifications are verified with it
+#   npx wrangler pages secret put MIDTRANS_ENV             "sandbox" (no real money) or "production"; the three must belong together
 # Notification URL to enter in the Midtrans dashboard: https://metanoialabs.net/api/billing/notify/midtrans
 MIDTRANS_PAYMENTS = ""           # Snap method names to offer, comma-separated (e.g. "other_qris,gopay"); empty = every method
                                  # switched on in the Midtrans account
