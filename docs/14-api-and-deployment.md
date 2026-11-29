@@ -22,7 +22,7 @@ The static site (`prototype/`) now ships with a small server layer under `functi
 | `prototype/_routes.json` | only `/api/*` and the public profile pages `/p/*` invoke Functions; everything else is static |
 | `prototype/js/mt-api.js`, `mt-auth.js`, `mt-events.js`, `mt-progress.js` | browser side |
 | `prototype/mentors/apply.html` | mentor application form (public route `/mentors/apply`) |
-| `prototype/admin/index.html` | internal review page (noindex, not in the sitemap) |
+| `prototype/admin/index.html` | internal admin console (noindex, not in the sitemap). One section at a time, chosen from the side navigation or the address: `#leads`, `#members`, `#payments`, `#learning`, `#messages`, `#health`. Each panel still loads its data when it opens |
 
 ## 2. One-time setup (Cloudflare)
 
