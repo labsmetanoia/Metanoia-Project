@@ -135,12 +135,12 @@
   --gold:#C9A84C; --gold-bright:#F0D878; --gold-deep:#8B6914;
   --gold-border:rgba(180,140,60,0.16); --gold-border-hover:rgba(201,168,76,0.38); --gold-glow:rgba(201,168,76,0.12);
   --glass-bg:rgba(8,14,26,0.70); --glass-blur:blur(20px);
-  --text:#FFFFFF; --text-sub:rgba(255,255,255,0.82); --text-muted:rgba(255,255,255,0.55); --text-faint:rgba(255,255,255,.50);
-  --green:#16A34A;
+  --text:#FFFFFF; --text-sub:rgba(255,255,255,0.82); --text-muted:rgba(255,255,255,0.62); --text-faint:rgba(255,255,255,.50);
+  --green:#16A34A; --ok:#4ADE80; --bad:#FCA5A5; --hair:rgba(255,255,255,0.07);
   --font-sans:'Roboto Condensed','Roboto Condensed Fallback','Inter','Inter Fallback',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --text-xs:0.6875rem; --text-sm:0.75rem; --text-base:0.875rem; --text-md:1rem; --text-lg:1.125rem; --text-xl:1.25rem; --text-2xl:1.5rem;
+  --text-xs:0.6875rem; --text-sm:0.8125rem; --text-base:0.9375rem; --text-md:1rem; --text-lg:1.125rem; --text-xl:1.375rem; --text-2xl:1.75rem;
   --space-1:0.25rem; --space-2:0.5rem; --space-3:0.75rem; --space-4:1rem; --space-5:1.25rem; --space-6:1.5rem; --space-8:2rem; --space-10:2.5rem; --space-16:4rem;
-  --radius-md:8px; --radius-lg:12px; --radius-xl:16px; --radius-full:9999px;
+  --radius-md:10px; --radius-lg:14px; --radius-xl:18px; --radius-full:9999px;
   --glow-gold-sm:0 0 12px rgba(201,168,76,0.15);
   --focus-ring:0 0 0 2px var(--bg-base),0 0 0 4px var(--gold);
   --t-micro:150ms ease; --t-feature:400ms ease;
@@ -150,7 +150,7 @@
 html{font-size:16px}
 body{font-family:var(--font-sans);font-size:var(--text-base);color:var(--text);line-height:1.5;min-height:100vh;
   -webkit-font-smoothing:antialiased;
-  background:radial-gradient(ellipse 80% 40% at 50% -5%, rgba(201,168,76,0.06) 0%, transparent 60%),var(--bg-base)}
+  background:radial-gradient(ellipse 80% 40% at 50% -5%, rgba(201,168,76,0.08) 0%, transparent 60%),var(--bg-base)}
 a{text-decoration:none} button{font-family:var(--font-sans);cursor:pointer} svg{display:inline-block;vertical-align:middle}
 h1,h2,h3{font-weight:inherit;margin:0}
 .topbar{position:fixed;top:0;left:0;right:0;height:56px;z-index:100;display:flex;align-items:center;justify-content:space-between;
@@ -165,98 +165,196 @@ h1,h2,h3{font-weight:inherit;margin:0}
 .lang-btn{padding:4px 10px;font-size:var(--text-xs);font-weight:600;letter-spacing:0.04em;border:none;background:transparent;color:var(--text-muted);transition:all var(--t-micro)}
 .lang-btn.active{background:var(--gold);color:var(--bg-base)}
 .shell{padding-top:56px;min-height:100vh}
-.content{max-width:880px;margin:0 auto;padding:var(--space-8) var(--space-6) var(--space-16)}
-.page-title{font-size:var(--text-2xl);font-weight:700;letter-spacing:-0.03em;margin-bottom:var(--space-2)}
-.page-sub{font-size:var(--text-base);color:var(--text-muted);margin-bottom:var(--space-8)}
-.panel{background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);
+.content{max-width:1040px;margin:0 auto;padding:var(--space-10) var(--space-6) var(--space-16)}
+.eyebrow{display:block;font-size:var(--text-xs);font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold)}
+.page-head{margin-bottom:var(--space-8)}
+.page-title{font-size:clamp(1.75rem,4vw,2.375rem);font-weight:700;letter-spacing:-0.02em;line-height:1.1;margin:var(--space-2) 0}
+.page-sub{font-size:var(--text-md);color:var(--text-muted);max-width:60ch}
+.panel{position:relative;background:linear-gradient(160deg,rgba(16,28,46,0.82),rgba(8,14,26,0.78));backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);
   border:1px solid var(--gold-border);border-radius:var(--radius-xl);padding:var(--space-8);animation:fadeIn var(--t-feature) ease both}
 .panel + .panel{margin-top:var(--space-6)}
-.panel h2{font-size:var(--text-lg);font-weight:600;margin-bottom:var(--space-1)}
-.panel .ph-sub{font-size:var(--text-sm);color:var(--text-muted);margin-bottom:var(--space-6)}
-/* Plan summary */
-.plan-row{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap}
-.plan-name{font-size:var(--text-xl);font-weight:700;color:var(--gold);letter-spacing:-0.015em}
-.plan-meta{font-size:var(--text-sm);color:var(--text-muted);margin-top:var(--space-1)}
-.plan-badge{display:inline-flex;align-items:center;gap:var(--space-2);padding:3px var(--space-3);border-radius:var(--radius-full);
-  font-size:var(--text-xs);font-weight:700;letter-spacing:0.04em;text-transform:uppercase}
-.plan-badge.active{background:rgba(22,163,74,0.12);border:1px solid rgba(22,163,74,0.35);color:#4ADE80}
-.plan-badge.free{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.10);color:var(--text-faint)}
-.plan-badge.expired{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.10);color:var(--text-faint)}
-/* Purchase list */
-.purchase-item{display:flex;align-items:center;gap:var(--space-4);padding:var(--space-4) 0;border-bottom:1px solid rgba(255,255,255,0.06)}
-.purchase-item:last-child{border-bottom:none;padding-bottom:0}
-.purchase-item:first-of-type{padding-top:0}
-.purchase-icon{width:40px;height:40px;flex-shrink:0;border-radius:var(--radius-md);background:var(--gold-glow);
-  border:1px solid var(--gold-border);color:var(--gold);display:flex;align-items:center;justify-content:center}
-.purchase-body{flex:1;min-width:0}
-.purchase-name{font-size:var(--text-base);font-weight:600;color:var(--text)}
-.purchase-meta{font-size:var(--text-sm);color:var(--text-muted);margin-top:2px}
-.purchase-right{display:flex;align-items:center;gap:var(--space-4);flex-shrink:0}
-.purchase-price{font-size:var(--text-base);font-weight:600;color:var(--text-sub);font-variant-numeric:tabular-nums}
-.receipt-btn{background:transparent;border:1px solid var(--gold-border);border-radius:var(--radius-md);color:var(--text-muted);
-  font-size:var(--text-sm);font-weight:600;padding:6px var(--space-3);transition:all var(--t-micro)}
-.receipt-btn:hover{border-color:var(--gold-border-hover);color:var(--gold)}
-.receipt-btn:focus-visible{outline:none;box-shadow:var(--focus-ring)}
-/* Empty state */
-.empty{display:flex;flex-direction:column;align-items:center;text-align:center;padding:var(--space-8) var(--space-4)}
-.empty svg{color:var(--text-faint);margin-bottom:var(--space-4)}
-.empty-title{font-size:var(--text-md);font-weight:600;color:var(--text-sub);margin-bottom:var(--space-2)}
-.empty-sub{font-size:var(--text-sm);color:var(--text-muted);max-width:400px;margin-bottom:var(--space-6);line-height:1.625}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);font-weight:600;font-size:var(--text-base);
-  line-height:1;border-radius:var(--radius-md);border:1px solid transparent;padding:10px var(--space-6);text-decoration:none;
+#order-banner:not(:empty){margin-bottom:var(--space-6)}
+.panel h2{font-size:var(--text-xl);font-weight:700;letter-spacing:-0.01em;margin-bottom:var(--space-1)}
+.panel .ph-sub{font-size:var(--text-base);color:var(--text-muted);margin-bottom:var(--space-6);max-width:68ch}
+/* your access */
+.panel.access{border-color:var(--gold-border-hover);overflow:hidden}
+.panel.access::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.plan-row{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap}
+.plan-name{font-size:var(--text-2xl);font-weight:700;color:var(--gold-bright);letter-spacing:-0.015em;line-height:1.15;margin-top:var(--space-2)}
+.plan-meta{font-size:var(--text-base);color:var(--text-sub);margin-top:var(--space-2);max-width:62ch}
+.plan-badge{display:inline-flex;align-items:center;gap:var(--space-2);padding:6px var(--space-3);border-radius:var(--radius-full);
+  font-size:var(--text-xs);font-weight:700;letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap}
+.plan-badge:empty{display:none}
+.plan-badge.active{background:rgba(22,163,74,0.12);border:1px solid rgba(22,163,74,0.4);color:var(--ok)}
+.plan-badge.active::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.plan-badge.free,.plan-badge.expired{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.14);color:var(--text-muted)}
+.acc-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:var(--space-3);margin-top:var(--space-6)}
+.acc-list:empty{display:none}
+.acc-row{display:flex;flex-direction:column;gap:2px;padding:var(--space-3) var(--space-4);border:1px solid var(--hair);border-radius:var(--radius-md);background:rgba(255,255,255,0.025);font-size:var(--text-base);min-width:0}
+.acc-row .a-name{display:flex;align-items:center;gap:var(--space-2);font-weight:700}
+.acc-row .a-name::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(74,222,128,0.14)}
+.acc-row.off .a-name{color:var(--text-sub)} .acc-row.off .a-name::before{background:transparent;border:1.5px solid var(--text-faint);box-shadow:none}
+.acc-row .when{font-size:var(--text-sm);color:var(--text-muted)}
+.acc-row .a-get{font-size:var(--text-sm);font-weight:700;color:var(--gold);margin-top:2px;align-self:flex-start;padding:4px 0;min-height:28px}
+.acc-row .a-get:hover{color:var(--gold-bright)}
+.plan-cta{display:flex;flex-wrap:wrap;gap:var(--space-3);margin-top:var(--space-6)} .plan-cta:empty{display:none}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);font-weight:700;font-size:var(--text-base);letter-spacing:0.01em;
+  line-height:1.2;border-radius:var(--radius-md);border:1px solid transparent;padding:12px var(--space-6);min-height:44px;text-decoration:none;
   white-space:nowrap;transition:all var(--t-micro);outline:none}
 .btn:focus-visible{box-shadow:var(--focus-ring)}
-.btn-primary{background:linear-gradient(135deg,var(--gold) 0%,var(--gold-deep) 100%);color:var(--bg-base)}
-.btn-primary:hover{background:linear-gradient(135deg,var(--gold-bright) 0%,var(--gold) 100%);box-shadow:var(--glow-gold-sm);transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(135deg,var(--gold-bright) 0%,var(--gold) 45%,var(--gold-deep) 100%);color:var(--bg-base)}
+.btn-primary:hover{filter:brightness(1.08);box-shadow:0 8px 22px rgba(201,168,76,0.28);transform:translateY(-1px)}
 .btn-secondary{background:transparent;color:var(--gold);border-color:var(--gold-border-hover)}
 .btn-secondary:hover{background:var(--gold-glow);border-color:var(--gold)}
-.note{font-size:var(--text-sm);color:var(--text-faint);margin-top:var(--space-4);line-height:1.625}
+.btn[disabled]{opacity:.55;cursor:default;transform:none;filter:none;box-shadow:none}
+.note{font-size:var(--text-sm);color:var(--text-muted);line-height:1.625}
+.info{display:flex;gap:var(--space-3);align-items:flex-start;padding:var(--space-4) var(--space-5);border:1px dashed var(--gold-border-hover);border-radius:var(--radius-lg);color:var(--text-sub);font-size:var(--text-base);line-height:1.55}
+.info svg{flex:none;color:var(--gold);margin-top:2px}
+/* the three steps */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-3);margin-bottom:var(--space-6);counter-reset:s}
+.steps li{position:relative;display:flex;gap:var(--space-3);align-items:center;padding:var(--space-3) var(--space-4);border:1px solid var(--hair);border-radius:var(--radius-lg);background:rgba(255,255,255,0.02);min-width:0}
+.steps li i{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700;font-size:var(--text-sm);border:1.5px solid rgba(255,255,255,0.22);color:var(--text-muted)}
+.steps li b{display:block;font-size:var(--text-base);font-weight:700;line-height:1.25}
+.steps li span span{display:block;font-size:var(--text-sm);color:var(--text-muted);line-height:1.35}
+.steps li.now{border-color:var(--gold-border-hover);background:var(--gold-glow)}
+.steps li.now i{border-color:var(--gold);background:var(--gold);color:var(--bg-base)}
+.steps li.done i{border-color:rgba(74,222,128,0.6);background:rgba(22,163,74,0.16);color:var(--ok)}
+.steps li.fail i{border-color:rgba(248,113,113,0.6);background:rgba(248,113,113,0.12);color:var(--bad)}
+/* choosing and paying */
+.buy{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:var(--space-6);align-items:start}
+.buy-h{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);flex-wrap:wrap;margin-bottom:var(--space-4)}
+.lbl{font-size:var(--text-xs);font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-muted)}
+.seg{display:inline-flex;border:1px solid var(--gold-border-hover);border-radius:var(--radius-full);padding:3px;background:rgba(255,255,255,0.04)}
+.seg button{border:none;background:transparent;color:var(--text-sub);font-size:var(--text-sm);font-weight:700;padding:8px var(--space-4);min-height:40px;border-radius:var(--radius-full);transition:all var(--t-micro);white-space:nowrap}
+.seg button small{font-size:var(--text-xs);font-weight:700;color:var(--ok);margin-left:6px}
+.seg button[aria-pressed="true"]{background:linear-gradient(135deg,var(--gold-bright),var(--gold));color:var(--bg-base)}
+.seg button[aria-pressed="true"] small{color:#14532D}
+.seg button:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.pass-list{display:grid;gap:var(--space-3)}
+.or{display:flex;align-items:center;gap:var(--space-3);margin:var(--space-2) 0 0}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--hair)}
+.pass{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--space-4);align-items:center;width:100%;text-align:left;color:var(--text);padding:var(--space-4) var(--space-5);min-height:72px;
+  border:1px solid var(--gold-border);border-radius:var(--radius-lg);background:rgba(255,255,255,0.02);transition:border-color var(--t-micro),background var(--t-micro),transform var(--t-micro)}
+.pass:hover{border-color:var(--gold-border-hover);background:rgba(255,255,255,0.04)}
+.pass:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.pass .radio{width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.35);display:flex;align-items:center;justify-content:center}
+.pass.pick{border-color:var(--gold);background:linear-gradient(135deg,rgba(201,168,76,0.16),rgba(201,168,76,0.04))}
+.pass.pick .radio{border-color:var(--gold)} .pass.pick .radio::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--gold-bright)}
+.pass.best{padding-top:var(--space-5);padding-bottom:var(--space-5)}
+.pass .p-main{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pass .p-tag{align-self:flex-start;font-size:var(--text-xs);font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--bg-base);background:var(--gold);border-radius:var(--radius-full);padding:2px 9px;margin-bottom:4px}
+.pass .p-name{font-size:var(--text-lg);font-weight:700;line-height:1.2}
+.pass .p-what{font-size:var(--text-sm);color:var(--text-muted);line-height:1.45}
+.pass .p-price{display:flex;flex-direction:column;align-items:flex-end;text-align:right;white-space:nowrap}
+.pass .p-amt{font-size:var(--text-lg);font-weight:800;font-variant-numeric:tabular-nums}
+.pass.best .p-amt{font-size:var(--text-xl);color:var(--gold-bright)}
+.pass .p-per{font-size:var(--text-sm);color:var(--text-muted)}
+.pass .p-per em{font-style:normal;color:var(--ok);font-weight:700}
+.pass .p-was{font-size:var(--text-sm);color:var(--text-faint);text-decoration:line-through;font-variant-numeric:tabular-nums}
+.summary{position:sticky;top:76px;padding:var(--space-6);border:1px solid var(--gold-border-hover);border-radius:var(--radius-lg);background:linear-gradient(170deg,rgba(201,168,76,0.12),rgba(10,20,32,0.6) 55%)}
+.summary .s-name{font-size:var(--text-xl);font-weight:700;margin:var(--space-2) 0 var(--space-4);line-height:1.2}
+.lines{display:grid;gap:0;font-size:var(--text-base)}
+.lines > div{display:flex;justify-content:space-between;gap:var(--space-4);padding:9px 0;border-top:1px solid var(--hair)}
+.lines dt{color:var(--text-muted);flex:none} .lines dd{text-align:right;min-width:0;overflow-wrap:anywhere}
+.s-total{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);padding:var(--space-4) 0;border-top:1px solid var(--gold-border-hover);margin-top:2px}
+.s-total span{font-size:var(--text-xs);font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-muted)}
+.s-total b{font-size:1.875rem;font-weight:800;font-variant-numeric:tabular-nums;color:var(--gold-bright);line-height:1}
+.summary .btn{width:100%;white-space:normal;text-align:center}
+.s-safe{display:flex;gap:var(--space-2);align-items:flex-start;font-size:var(--text-sm);color:var(--text-muted);margin-top:var(--space-4);line-height:1.5}
+.s-safe svg{flex:none;color:var(--gold);margin-top:2px}
+.pay-how{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:var(--space-2) var(--space-5);margin-top:var(--space-6);padding-top:var(--space-5);border-top:1px solid var(--hair);font-size:var(--text-sm);color:var(--text-muted)}
+.pay-how li{display:flex;gap:var(--space-2);align-items:flex-start;line-height:1.5}
+.pay-how li::before{content:"";flex:none;width:5px;height:9px;margin:3px 4px 0 3px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg)}
+.paybar{display:none}
+/* the order being paid */
+.order{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--space-5);padding:var(--space-8);border-radius:var(--radius-xl);border:1px solid var(--gold-border-hover);
+  background:linear-gradient(160deg,rgba(201,168,76,0.12),rgba(8,14,26,0.8) 60%);animation:fadeIn var(--t-feature) ease both}
+.order.ok{border-color:rgba(22,163,74,0.5);background:linear-gradient(160deg,rgba(22,163,74,0.14),rgba(8,14,26,0.8) 60%)}
+.order.bad{border-color:rgba(248,113,113,0.4);background:linear-gradient(160deg,rgba(248,113,113,0.10),rgba(8,14,26,0.8) 60%)}
+.o-icon{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--gold);color:var(--gold-bright);background:var(--gold-glow)}
+.order.ok .o-icon{border-color:rgba(74,222,128,0.7);color:var(--ok);background:rgba(22,163,74,0.14)}
+.order.bad .o-icon{border-color:rgba(248,113,113,0.6);color:var(--bad);background:rgba(248,113,113,0.1)}
+.order.wait .o-icon svg{animation:spin 1.6s linear infinite}
+.order .o-title{display:block;font-size:var(--text-xl);font-weight:700;line-height:1.2;margin:var(--space-1) 0 var(--space-2)}
+.order.ok .eyebrow{color:var(--ok)} .order.bad .eyebrow{color:var(--bad)}
+.order p{color:var(--text-sub);max-width:66ch;line-height:1.55}
+.order .steps{margin:var(--space-5) 0 0}
+.order .lines{margin-top:var(--space-5);grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:0 var(--space-8)}
+.order .lines dd{font-weight:600}
+.order .lines code{font:inherit;font-size:var(--text-sm);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:400}
+.how{margin:var(--space-5) 0 0;padding-left:1.25rem;color:var(--text-sub);display:grid;gap:4px;line-height:1.5}
+.how li::marker{color:var(--gold);font-weight:700}
+.o-actions{display:flex;flex-wrap:wrap;gap:var(--space-3);margin-top:var(--space-5)}
+/* payments */
+.orders{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--hair);border-radius:var(--radius-lg);overflow:hidden;font-size:var(--text-base)}
+.orders th{font-size:var(--text-xs);font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted);text-align:left;padding:11px var(--space-4);background:rgba(255,255,255,0.03);border-bottom:1px solid var(--hair);white-space:nowrap}
+.orders td{padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--hair);vertical-align:middle}
+.orders tr:last-child td{border-bottom:none}
+.orders .purchase-name{font-weight:700}
+.orders .purchase-meta{font-size:var(--text-sm);color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.orders .purchase-price{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.orders .t-date{color:var(--text-sub);white-space:nowrap}
+.orders .t-act{text-align:right}
+.receipt-btn{display:inline-flex;align-items:center;min-height:36px;background:transparent;border:1px solid var(--gold-border-hover);border-radius:var(--radius-md);color:var(--gold);
+  font-size:var(--text-sm);font-weight:700;padding:6px var(--space-3);transition:all var(--t-micro);white-space:nowrap}
+.receipt-btn:hover{border-color:var(--gold);background:var(--gold-glow)}
+.receipt-btn:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.st{display:inline-flex;align-items:center;gap:6px;padding:4px var(--space-3);border-radius:var(--radius-full);font-size:var(--text-xs);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;border:1px solid rgba(255,255,255,0.16);color:var(--text-muted);white-space:nowrap}
+.st::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.st.paid{border-color:rgba(22,163,74,0.4);background:rgba(22,163,74,0.12);color:var(--ok)}
+.st.pending{border-color:var(--gold-border-hover);background:var(--gold-glow);color:var(--gold-bright)}
+.st.failed,.st.expired{border-color:rgba(248,113,113,0.35);color:var(--bad)}
+.empty{display:flex;flex-direction:column;align-items:center;text-align:center;padding:var(--space-8) var(--space-4);border:1px dashed var(--hair);border-radius:var(--radius-lg)}
+.empty svg{color:var(--text-faint);margin-bottom:var(--space-4)}
+.empty-title{font-size:var(--text-md);font-weight:700;color:var(--text-sub);margin-bottom:var(--space-1)}
+.empty-sub{font-size:var(--text-sm);color:var(--text-muted);max-width:400px;line-height:1.625}
+.help{margin-top:var(--space-6);padding:var(--space-5) var(--space-6);border:1px solid var(--hair);border-radius:var(--radius-lg);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-4) var(--space-8)}
+.help b{display:block;font-size:var(--text-base);margin-bottom:2px} .help p{font-size:var(--text-sm);color:var(--text-muted);line-height:1.6} .help a{color:var(--gold);font-weight:600}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .toast-container{position:fixed;bottom:var(--space-6);right:var(--space-6);z-index:300;display:flex;flex-direction:column;gap:var(--space-3);pointer-events:none}
 .toast{padding:var(--space-4) var(--space-5);background:rgba(10,20,36,0.97);border:1px solid var(--gold-border);
   border-radius:var(--radius-lg);box-shadow:0 8px 24px rgba(0,0,0,0.60),var(--glow-gold-sm);min-width:240px;pointer-events:all;
   font-size:var(--text-sm);color:var(--text-sub);animation:toastIn 300ms ease}
-/* membership: what is open, the passes, the payment in progress */
-.acc-list{display:grid;gap:var(--space-2);margin-top:var(--space-4)}
-.acc-row{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);padding:var(--space-3) 0;border-bottom:1px solid rgba(255,255,255,0.06);font-size:var(--text-base)}
-.acc-row:last-child{border-bottom:none}
-.acc-row .when{font-size:var(--text-sm);color:var(--text-muted);text-align:right}
-.acc-row .when.off{color:var(--text-faint)}
-.banner{display:flex;gap:var(--space-4);align-items:flex-start;padding:var(--space-4) var(--space-5);border-radius:var(--radius-lg);border:1px solid var(--gold-border-hover);background:var(--gold-glow);margin-bottom:var(--space-6);font-size:var(--text-base);color:var(--text-sub);line-height:1.55}
-.banner b{display:block;color:var(--gold-bright);margin-bottom:2px;font-size:var(--text-md)}
-.banner.ok{border-color:rgba(22,163,74,0.45);background:rgba(22,163,74,0.10)} .banner.ok b{color:#4ADE80}
-.banner.bad{border-color:rgba(248,113,113,0.40);background:rgba(248,113,113,0.08)} .banner.bad b{color:#FCA5A5}
-.banner .btn{margin-top:var(--space-3)}
-.seg{display:inline-flex;border:1px solid var(--gold-border);border-radius:var(--radius-full);overflow:hidden;background:rgba(255,255,255,0.04);margin-bottom:var(--space-5)}
-.seg button{border:none;background:transparent;color:var(--text-muted);font-size:var(--text-sm);font-weight:600;padding:9px var(--space-4);min-height:40px;transition:all var(--t-micro)}
-.seg button[aria-pressed="true"]{background:var(--gold);color:var(--bg-base)}
-.seg button:focus-visible{outline:none;box-shadow:var(--focus-ring)}
-.pass-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:var(--space-4)}
-.pass{display:flex;flex-direction:column;gap:var(--space-2);padding:var(--space-5);border:1px solid var(--gold-border);border-radius:var(--radius-lg);background:rgba(255,255,255,0.02)}
-.pass.best{border-color:var(--gold);background:var(--gold-glow);grid-column:1/-1}
-.pass.pick{box-shadow:var(--focus-ring)}
-.pass .p-tag{font-size:var(--text-xs);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--gold)}
-.pass .p-name{font-size:var(--text-lg);font-weight:700}
-.pass .p-what{font-size:var(--text-sm);color:var(--text-muted);line-height:1.5;flex:1}
-.pass .p-amt{font-size:var(--text-xl);font-weight:800;font-variant-numeric:tabular-nums;margin-top:var(--space-2)}
-.pass .p-per{font-size:var(--text-sm);color:var(--text-muted)}
-.pass .btn{margin-top:var(--space-3);width:100%}
-.btn[disabled]{opacity:.55;cursor:default;transform:none}
-.st{display:inline-flex;padding:2px var(--space-3);border-radius:var(--radius-full);font-size:var(--text-xs);font-weight:700;letter-spacing:0.04em;text-transform:uppercase;border:1px solid rgba(255,255,255,0.12);color:var(--text-faint)}
-.st.paid{border-color:rgba(22,163,74,0.35);background:rgba(22,163,74,0.12);color:#4ADE80}
-.st.pending{border-color:var(--gold-border-hover);color:var(--gold)}
-.pay-how{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5);margin-top:var(--space-5);font-size:var(--text-sm);color:var(--text-muted)}
-.pay-how span::before{content:"✓ ";color:var(--gold)}
 @keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 @keyframes toastIn{from{opacity:0;transform:translateX(100%)}to{opacity:1;transform:translateX(0)}}
-@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:0.01ms !important;transition-duration:0.01ms !important}}
-@media (prefers-contrast: more){:root{--gold-border:rgba(201,168,76,0.45);--gold-border-hover:rgba(201,168,76,0.85);--text-muted:rgba(255,255,255,0.75);--text-faint:rgba(255,255,255,0.50)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important}}
+@media (prefers-contrast: more){:root{--gold-border:rgba(201,168,76,0.45);--gold-border-hover:rgba(201,168,76,0.85);--text-muted:rgba(255,255,255,0.78);--text-faint:rgba(255,255,255,0.6);--hair:rgba(255,255,255,0.2)}}
+@media (max-width:900px){
+  .buy{grid-template-columns:1fr}
+  .summary{position:static}
+  .paybar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding:10px var(--space-4) calc(10px + env(safe-area-inset-bottom));
+    background:rgba(8,14,26,0.97);border-top:1px solid var(--gold-border-hover);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transform:translateY(110%);transition:transform 200ms ease;visibility:hidden}
+  .paybar.show{transform:none;visibility:visible}
+  .paybar .pb-what{min-width:0;display:flex;flex-direction:column;line-height:1.25}
+  .paybar .pb-what span{font-size:var(--text-sm);color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .paybar .pb-what b{font-size:var(--text-lg);font-weight:800;font-variant-numeric:tabular-nums;color:var(--gold-bright)}
+  .paybar .btn{flex:none;padding:12px var(--space-5)}
+}
 @media (max-width:768px){
   .content{padding:var(--space-6) var(--space-4) var(--space-10)}
-  .panel{padding:var(--space-5)}
-  .purchase-item{flex-wrap:wrap}
-  .purchase-right{width:100%;justify-content:space-between;padding-left:calc(40px + var(--space-4))}
+  .panel,.order{padding:var(--space-5)}
+  .steps{gap:var(--space-2)}
+  .steps li{flex-direction:column;align-items:center;text-align:center;gap:6px;padding:var(--space-3) 6px}
+  .steps li b{font-size:var(--text-sm)} .steps li span span{display:none}
+  .acc-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2)}
+  .acc-row{padding:var(--space-3)}
+  .order{grid-template-columns:1fr}
+  .o-icon{width:44px;height:44px}
+  .pass{grid-template-columns:auto minmax(0,1fr);gap:var(--space-3);padding:var(--space-4)}
+  .pass .p-price{grid-column:2;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:var(--space-2);flex-wrap:wrap;text-align:left;white-space:normal}
+  .buy-h{align-items:flex-start;flex-direction:column}
+  .seg{width:100%} .seg button{flex:1;padding:8px 6px}
+  .seg button small{display:block;margin:0}
+  .orders,.orders tbody,.orders tr,.orders td{display:block} .orders thead{display:none}
+  .orders tr{padding:var(--space-4);border-bottom:1px solid var(--hair);display:grid;grid-template-columns:1fr auto;gap:4px var(--space-3);align-items:center}
+  .orders tr:last-child{border-bottom:none}
+  .orders td{padding:0;border:none}
+  .orders .t-pass{grid-column:1/-1} .orders .t-date{grid-column:1} .orders .t-amt{grid-column:2;text-align:right}
+  .orders .t-st{grid-column:1} .orders .t-act{grid-column:2;text-align:right} .orders .t-act:empty{display:none}
+  .btn{white-space:normal;text-align:center}
 }
-
 /* mobile topbar: keep the language toggle on-screen, ellipsize the crumb */
 @media(max-width:640px){
   .topbar{padding:0 12px;gap:8px}
@@ -290,23 +388,25 @@ h1,h2,h3{font-weight:inherit;margin:0}
 </header>
 
 <div class="shell"><main class="content" role="main">
-  <h1 class="page-title" data-en="Membership" data-id="Keanggotaan">Membership</h1>
-  <p class="page-sub" data-en="What your account opens, the passes you can buy, and your payments." data-id="Apa yang dibuka akunmu, paket yang bisa kamu beli, dan pembayaranmu.">What your account opens, the passes you can buy, and your payments.</p>
+  <header class="page-head">
+    <span class="eyebrow" data-en="Your account" data-id="Akunmu">Your account</span>
+    <h1 class="page-title" data-en="Membership" data-id="Keanggotaan">Membership</h1>
+    <p class="page-sub" data-en="What your account opens, the passes you can buy, and your payments." data-id="Apa yang dibuka akunmu, paket yang bisa kamu beli, dan pembayaranmu.">What your account opens, the passes you can buy, and your payments.</p>
+  </header>
 
   <div id="order-banner" aria-live="polite"></div>
 
-  <section class="panel" aria-label="Your access">
-    <h2 data-en="Your access" data-id="Aksesmu">Your access</h2>
-    <p class="ph-sub" data-en="What your account opens today." data-id="Apa yang dibuka akunmu hari ini.">What your account opens today.</p>
+  <section class="panel access" aria-label="Your access">
     <div class="plan-row">
       <div>
+        <span class="eyebrow" data-en="Your access" data-id="Aksesmu">Your access</span>
         <div class="plan-name" id="plan-name">–</div>
         <div class="plan-meta" id="plan-meta">–</div>
       </div>
       <span class="plan-badge free" id="plan-badge">–</span>
     </div>
     <div class="acc-list" id="acc-list"></div>
-    <div id="plan-cta" style="margin-top:1.25rem"></div>
+    <div class="plan-cta" id="plan-cta"></div>
   </section>
 
   <section class="panel" aria-label="Passes" id="passes">
@@ -319,10 +419,17 @@ h1,h2,h3{font-weight:inherit;margin:0}
     <h2 data-en="Your payments" data-id="Pembayaranmu">Your payments</h2>
     <p class="ph-sub" data-en="Every order on your account. A receipt goes to your e-mail when a payment arrives." data-id="Setiap pesanan di akunmu. Kuitansi dikirim ke emailmu saat pembayaran diterima.">Every order on your account. A receipt goes to your e-mail when a payment arrives.</p>
     <div id="purchase-list"></div>
-    <p class="note" data-en="A question about a payment, or a refund? Write to hello@metanoialabs.net with the order number and we will sort it out. Have a code from a campus or an employer? Enter it in <a href='settings#subscription' style='color:var(--gold)'>Settings</a>." data-id="Ada pertanyaan soal pembayaran, atau pengembalian dana? Tulis ke hello@metanoialabs.net dengan nomor pesanan dan kami bantu. Punya kode dari kampus atau perusahaan? Masukkan di <a href='settings#subscription' style='color:var(--gold)'>Pengaturan</a>.">A question about a payment, or a refund? Write to hello@metanoialabs.net with the order number and we will sort it out. Have a code from a campus or an employer? Enter it in <a href='settings#subscription' style='color:var(--gold)'>Settings</a>.</p>
   </section>
+
+  <aside class="help" aria-label="Help">
+    <div><b data-en="A question about a payment, or a refund?" data-id="Ada pertanyaan soal pembayaran, atau pengembalian dana?">A question about a payment, or a refund?</b>
+      <p data-en="Write to <a href='mailto:hello@metanoialabs.net'>hello@metanoialabs.net</a> with the order number and we will sort it out." data-id="Tulis ke <a href='mailto:hello@metanoialabs.net'>hello@metanoialabs.net</a> dengan nomor pesanan dan kami bantu.">Write to <a href='mailto:hello@metanoialabs.net'>hello@metanoialabs.net</a> with the order number and we will sort it out.</p></div>
+    <div><b data-en="Have a code from a campus or an employer?" data-id="Punya kode dari kampus atau perusahaan?">Have a code from a campus or an employer?</b>
+      <p data-en="Enter it in <a href='settings#subscription'>Settings</a>. It opens your access without a payment." data-id="Masukkan di <a href='settings#subscription'>Pengaturan</a>. Kode itu membuka aksesmu tanpa pembayaran.">Enter it in <a href='settings#subscription'>Settings</a>. It opens your access without a payment.</p></div>
+  </aside>
 </main></div>
 
+<div class="paybar" id="paybar"></div>
 <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
 <script src="js/mt-api.js"></script>
@@ -332,7 +439,8 @@ h1,h2,h3{font-weight:inherit;margin:0}
 'use strict';
 /* Membership: what the account opens (GET /api/auth/me), the passes on sale (GET /api/billing/plans), the
    payment page (POST /api/billing/checkout sends the member to Midtrans) and the orders (GET /api/billing/orders).
-   Coming back from the payment page with ?order=<id>, the page asks until the order is settled. */
+   Coming back from the payment page with ?order=<id>, the page asks until the order is settled.
+   The journey is three steps: choose a pass, pay with QRIS on the Midtrans page, access opens by itself. */
 const params = new URLSearchParams(window.location.search);
 const A = window.MT_API, AUTH = window.MT_AUTH;
 const PRODUCTS = ['the-map', 'the-pack', 'the-rope', 'the-route', 'the-compass'];
@@ -345,16 +453,28 @@ const WHAT = {
   'the-route': ['Your path to the role: lessons, plans and applications.', 'Jalurmu menuju peran: pelajaran, rencana, dan lamaran.'],
   'the-compass': ['Your tracker: applications, goals, habits and reminders.', 'Pelacakmu: lamaran, target, kebiasaan, dan pengingat.']
 };
+const ICON = {
+  ok: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  wait: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9" /></svg>',
+  bad: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  info: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.4"/></svg>',
+  lock: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+  tick: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
+};
 let lang = 'en';
 try { const l = localStorage.getItem('mtLang') || sessionStorage.getItem('metanoia_lang'); if (l === 'id' || l === 'en') lang = l; } catch (e) {}
 const L = (en, id) => (lang === 'id' ? id : en);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const rp = n => 'Rp ' + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
-const day = iso => { try { return new Date(iso).toLocaleDateString(lang === 'id' ? 'id-ID' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return String(iso).slice(0, 10); } };
+const loc = () => (lang === 'id' ? 'id-ID' : 'en-GB');
+const day = iso => { try { return new Date(iso).toLocaleDateString(loc(), { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return String(iso).slice(0, 10); } };
+const dayTime = iso => { try { return new Date(iso).toLocaleString(loc(), { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); } catch (e) { return String(iso).slice(0, 16); } };
 const nm = k => (NAMES[k] || NAMES.all)[lang === 'id' ? 1 : 0];
+const len = d => (d === 365 ? L('1 year', '1 tahun') : L(d + ' days', d + ' hari'));
 const $ = id => document.getElementById(id);
 
-const state = { user: null, access: null, plans: null, orders: [], period: 30, order: null, busy: null, signedOut: false, pick: PRODUCTS.indexOf(params.get('product')) >= 0 || params.get('product') === 'all' ? params.get('product') : null };
+const asked = PRODUCTS.indexOf(params.get('product')) >= 0 || params.get('product') === 'all' ? params.get('product') : null;
+const state = { user: null, access: null, plans: null, orders: [], period: 30, order: null, busy: null, signedOut: false, pick: asked };
 
 window.setLanguage = function (l) {
   if (l !== 'en' && l !== 'id') return;
@@ -372,6 +492,18 @@ function toast(msg) {
   $('toast-container').appendChild(t);
   setTimeout(() => t.remove(), 4000);
 }
+/* the three steps of the journey; at = the step being done now (4 = all done), fail marks that step as stopped */
+function steps(at, fail) {
+  const S = [
+    [L('Choose a pass', 'Pilih paket'), L('Everything, or one product', 'Semua produk, atau satu produk')],
+    [L('Pay with QRIS', 'Bayar dengan QRIS'), L('On the secure Midtrans page', 'Di halaman aman Midtrans')],
+    [L('Access opens', 'Akses terbuka'), L('By itself, within seconds', 'Otomatis, dalam hitungan detik')]
+  ];
+  return '<ol class="steps" aria-label="' + L('How it works', 'Cara kerjanya') + '">' + S.map((s, i) => {
+    const n = i + 1, c = n < at ? 'done' : n === at ? (fail ? 'fail' : 'now') : '';
+    return '<li' + (c ? ' class="' + c + '"' : '') + (n === at ? ' aria-current="step"' : '') + '><i aria-hidden="true">' + (c === 'done' ? ICON.tick : n) + '</i><span><b>' + s[0] + '</b><span>' + s[1] + '</span></span></li>';
+  }).join('') + '</ol>';
+}
 
 /* ── what the account opens ── */
 function renderAccess() {
@@ -387,6 +519,8 @@ function renderAccess() {
   }
   if (!a) { name.textContent = '…'; meta.textContent = ''; badge.textContent = ''; return; }
   const paid = a.mode === 'entitlements';
+  const onSale = !!(state.plans && state.plans.open && state.plans.plans.length);
+  let none = false;
   if (a.staff) {
     name.textContent = L('Admin account', 'Akun admin');
     meta.textContent = L('Every product is open to this account. No payment is needed.', 'Semua produk terbuka untuk akun ini. Tidak perlu pembayaran.');
@@ -408,56 +542,100 @@ function renderAccess() {
       meta.textContent = L('Your pass is active. Your progress stays saved if it ends.', 'Paketmu aktif. Progresmu tetap tersimpan jika berakhir.');
       badge.className = 'plan-badge active'; badge.textContent = L('Active', 'Aktif');
     } else {
+      none = true;
       name.textContent = L('No pass yet', 'Belum ada paket');
       meta.textContent = L('The Career Map assessment and the first lesson of each product are free. A pass opens the rest. Your progress is saved.', 'Asesmen Career Map dan pelajaran pertama tiap produk gratis. Paket membuka sisanya. Progresmu tersimpan.');
       badge.className = 'plan-badge free'; badge.textContent = L('Free', 'Gratis');
     }
   }
-  if (paid || a.staff) {
-    list.innerHTML = PRODUCTS.map(p => {
-      const x = a.products && a.products[p];
-      const when = !x ? L('Not open', 'Belum terbuka') : !x.ends_at ? L('Open', 'Terbuka') : L('Open until ' + day(x.ends_at), 'Terbuka sampai ' + day(x.ends_at));
-      return '<div class="acc-row"><span>' + esc(nm(p)) + '</span><span class="when' + (x ? '' : ' off') + '">' + esc(when) + '</span></div>';
-    }).join('');
-  }
-  cta.innerHTML = '<a class="btn btn-secondary" href="portal">' + L('Go to the portal →', 'Ke portal →') + '</a>';
+  /* one tile per product: open (and until when), or not open with the way to open it */
+  list.innerHTML = PRODUCTS.map(p => {
+    const x = paid || a.staff ? a.products && a.products[p] : {};
+    const when = !x ? L('Not open', 'Belum terbuka') : !x.ends_at ? L('Open', 'Terbuka') : L('Open until ' + day(x.ends_at), 'Terbuka sampai ' + day(x.ends_at));
+    return '<div class="acc-row' + (x ? '' : ' off') + '"><span class="a-name">' + esc(nm(p)) + '</span><span class="when' + (x ? '' : ' off') + '">' + esc(when) + '</span>' +
+      (!x && onSale ? '<a class="a-get" href="#passes" data-get="' + p + '">' + L('Get a pass →', 'Ambil paket →') + '</a>' : '') + '</div>';
+  }).join('');
+  cta.innerHTML = (none && onSale ? '<a class="btn btn-primary" href="#passes">' + L('Choose a pass', 'Pilih paket') + '</a>' : '') +
+    '<a class="btn btn-secondary" href="portal">' + L('Go to the portal →', 'Ke portal →') + '</a>';
 }
+$('acc-list').addEventListener('click', e => {
+  const g = e.target.closest && e.target.closest('[data-get]'); if (!g) return;
+  state.pick = g.dataset.get; renderPasses();
+});
 
-/* ── the passes ── */
+/* ── the passes: pick one, see the total, pay ── */
 function renderPasses() {
-  const box = $('pass-body'), pl = state.plans;
+  const box = $('pass-body'), bar = $('paybar'), pl = state.plans;
+  bar.innerHTML = ''; bar.classList.remove('show');
   if (!pl) { box.innerHTML = ''; return; }
   if (!pl.open || !pl.plans.length) {
-    box.innerHTML = '<p class="note" style="margin-top:0">' + (pl.mode === 'entitlements'
+    box.innerHTML = '<div class="info">' + ICON.info + '<span>' + (pl.mode === 'entitlements'
       ? L('Passes go on sale here shortly. If you need access before then, write to hello@metanoialabs.net.', 'Paket akan segera dijual di sini. Jika kamu perlu akses sebelum itu, tulis ke hello@metanoialabs.net.')
-      : L('Passes are not on sale yet. Until paid membership starts, every product is open to members without charge.', 'Paket belum dijual. Sampai keanggotaan berbayar dimulai, semua produk terbuka untuk anggota tanpa biaya.')) + '</p>';
+      : L('Passes are not on sale yet. Until paid membership starts, every product is open to members without charge.', 'Paket belum dijual. Sampai keanggotaan berbayar dimulai, semua produk terbuka untuk anggota tanpa biaya.')) + '</span></div>';
     return;
   }
   const periods = Array.from(new Set(pl.plans.map(p => p.days))).sort((x, y) => x - y);
   if (periods.indexOf(state.period) < 0) state.period = periods[0];
-  const label = d => (d === 365 ? L('1 year', '1 tahun') : L(d + ' days', d + ' hari'));
-  const of = k => pl.plans.find(p => p.product === k && p.days === state.period);
+  const of = (k, d) => pl.plans.find(p => p.product === k && p.days === (d || state.period));
+  const shown = ['all'].concat(PRODUCTS).filter(k => of(k));
+  if (shown.indexOf(state.pick) < 0) state.pick = shown[0];
+  const sel = of(state.pick);
+  const saving = (k, d) => { const p = of(k, d), base = of(k, periods[0]); return p && base && p.days > base.days ? Math.round((1 - (p.amount / p.days) / (base.amount / base.days)) * 100) : 0; };
   const card = (k, best) => {
     const p = of(k); if (!p) return '';
-    const base = pl.plans.find(x => x.product === k && x.days === periods[0]);
-    const save = base && p.days > base.days ? Math.round((1 - (p.amount / p.days) / (base.amount / base.days)) * 100) : 0;
-    return '<div class="pass' + (best ? ' best' : '') + (state.pick === k ? ' pick' : '') + '" data-pass="' + k + '">' +
-      (best ? '<span class="p-tag">' + L('Best value', 'Paling hemat') + '</span>' : '') +
-      '<span class="p-name">' + esc(nm(k)) + '</span>' +
-      '<span class="p-what">' + esc(WHAT[k][lang === 'id' ? 1 : 0]) + '</span>' +
-      '<span class="p-amt">' + rp(p.amount) + '</span>' +
-      '<span class="p-per">' + L('for ' + label(p.days), 'untuk ' + label(p.days)) + (save > 0 ? ' · ' + L('save ' + save + '%', 'hemat ' + save + '%') : '') + '</span>' +
-      '<button class="btn ' + (best ? 'btn-primary' : 'btn-secondary') + '" data-buy="' + p.id + '"' + (state.busy ? ' disabled' : '') + '>' +
-        (state.busy === p.id ? L('Opening the payment page…', 'Membuka halaman pembayaran…') : L('Pay with QRIS', 'Bayar dengan QRIS')) + '</button></div>';
+    const save = saving(k, p.days), on = state.pick === k;
+    const singles = best ? PRODUCTS.map(x => of(x)) : [], apart = singles.length && singles.every(Boolean) ? singles.reduce((s, x) => s + x.amount, 0) : 0;
+    return '<button type="button" class="pass' + (best ? ' best' : '') + (on ? ' pick' : '') + '" data-pass="' + k + '" aria-pressed="' + on + '">' +
+      '<span class="radio" aria-hidden="true"></span>' +
+      '<span class="p-main">' + (best ? '<span class="p-tag">' + L('Best value', 'Paling hemat') + '</span>' : '') +
+        '<span class="p-name">' + esc(nm(k)) + '</span><span class="p-what">' + esc(WHAT[k][lang === 'id' ? 1 : 0]) + '</span></span>' +
+      '<span class="p-price">' + (apart > p.amount ? '<span class="p-was" aria-label="' + L('Bought one by one: ', 'Jika dibeli satu per satu: ') + rp(apart) + '">' + rp(apart) + '</span>' : '') +
+        '<span class="p-amt">' + rp(p.amount) + '</span>' +
+        '<span class="p-per">' + L('for ' + len(p.days), 'untuk ' + len(p.days)) + (save > 0 ? ' · <em>' + L('save ' + save + '%', 'hemat ' + save + '%') + '</em>' : '') + '</span></span></button>';
   };
-  box.innerHTML =
-    '<div class="seg" role="group" aria-label="' + L('Length of the pass', 'Lama paket') + '">' + periods.map(d => '<button type="button" data-period="' + d + '" aria-pressed="' + (d === state.period) + '">' + label(d) + '</button>').join('') + '</div>' +
-    '<div class="pass-grid">' + card('all', true) + PRODUCTS.map(k => card(k, false)).join('') + '</div>' +
-    '<div class="pay-how"><span>' + L('QRIS from any bank or e-wallet app', 'QRIS dari aplikasi bank atau e-wallet mana pun') + '</span><span>' + L('GoPay and bank transfer where offered', 'GoPay dan transfer bank jika tersedia') + '</span><span>' +
-      L('Paid through Midtrans; we never see your card or wallet', 'Dibayar lewat Midtrans; kami tidak pernah melihat kartu atau dompetmu') + '</span><span>' + L('Renewing early adds the new days after the old ones', 'Memperpanjang lebih awal menambahkan hari baru setelah yang lama') + '</span></div>';
-  box.querySelectorAll('[data-period]').forEach(b => b.addEventListener('click', () => { state.period = parseInt(b.dataset.period, 10); renderPasses(); }));
-  box.querySelectorAll('[data-buy]').forEach(b => b.addEventListener('click', () => buy(b.dataset.buy)));
+  const payLabel = state.busy ? L('Opening the payment page…', 'Membuka halaman pembayaran…') : state.signedOut ? L('Sign in to pay', 'Masuk untuk membayar') : L('Pay ' + rp(sel.amount) + ' with QRIS', 'Bayar ' + rp(sel.amount) + ' dengan QRIS');
+  const singlesShown = PRODUCTS.some(k => of(k));
+  box.innerHTML = (state.order ? '' : steps(1)) +
+    '<div class="buy"><div>' +
+      '<div class="buy-h"><span class="lbl" id="len-lbl">' + L('How long', 'Berapa lama') + '</span><div class="seg" role="group" aria-labelledby="len-lbl">' + periods.map(d => { const s = saving(state.pick, d);
+        return '<button type="button" data-period="' + d + '" aria-pressed="' + (d === state.period) + '">' + len(d) + (s > 0 ? '<small>' + L('save ' + s + '%', 'hemat ' + s + '%') + '</small>' : '') + '</button>'; }).join('') + '</div></div>' +
+      '<div class="buy-h" style="margin-bottom:var(--space-3)"><span class="lbl" id="pass-lbl">' + L('Which pass', 'Paket yang mana') + '</span></div>' +
+      '<div class="pass-list" role="group" aria-labelledby="pass-lbl">' + card('all', true) + (of('all') && singlesShown ? '<div class="or lbl">' + L('or one product', 'atau satu produk') + '</div>' : '') + PRODUCTS.map(k => card(k, false)).join('') + '</div>' +
+    '</div>' +
+    '<aside class="summary" aria-label="' + L('Your order', 'Pesananmu') + '"><span class="eyebrow">' + L('Your order', 'Pesananmu') + '</span>' +
+      '<div class="s-name">' + esc(nm(state.pick)) + '</div>' +
+      '<dl class="lines"><div><dt>' + L('Length', 'Lama') + '</dt><dd>' + len(sel.days) + '</dd></div>' +
+        '<div><dt>' + L('Opens', 'Membuka') + '</dt><dd>' + (state.pick === 'all' ? L('All five products', 'Kelima produk') : esc(nm(state.pick))) + '</dd></div>' +
+        '<div><dt>' + L('Renewal', 'Perpanjangan') + '</dt><dd>' + L('None. It ends by itself', 'Tidak ada. Berakhir sendiri') + '</dd></div></dl>' +
+      '<div class="s-total"><span>' + L('Total', 'Total') + '</span><b>' + rp(sel.amount) + '</b></div>' +
+      '<button class="btn btn-primary" data-buy="' + sel.id + '"' + (state.busy ? ' disabled' : '') + '>' + payLabel + '</button>' +
+      '<p class="s-safe">' + ICON.lock + '<span>' + L('You pay on the secure Midtrans page. We never see your card or wallet.', 'Kamu membayar di halaman aman Midtrans. Kami tidak pernah melihat kartu atau dompetmu.') + '</span></p></aside></div>' +
+    '<ul class="pay-how"><li>' + L('QRIS from any bank or e-wallet app', 'QRIS dari aplikasi bank atau e-wallet mana pun') + '</li><li>' + L('GoPay and bank transfer where offered', 'GoPay dan transfer bank jika tersedia') + '</li><li>' +
+      L('Your pass opens by itself once the payment arrives', 'Paketmu terbuka otomatis saat pembayaran masuk') + '</li><li>' + L('Renewing early adds the new days after the old ones', 'Memperpanjang lebih awal menambahkan hari baru setelah yang lama') + '</li></ul>';
+  /* on a phone the total and the pay button stay in reach while the passes are on screen */
+  bar.innerHTML = '<div class="pb-what"><span>' + esc(nm(state.pick)) + ' · ' + len(sel.days) + '</span><b>' + rp(sel.amount) + '</b></div>' +
+    '<button class="btn btn-primary" data-buy="' + sel.id + '"' + (state.busy ? ' disabled' : '') + '>' + (state.busy ? '…' : state.signedOut ? L('Sign in to pay', 'Masuk untuk membayar') : L('Pay with QRIS', 'Bayar dengan QRIS')) + '</button>';
+  watchBar();
 }
+let barIo = null;
+function watchBar() {
+  const bar = $('paybar'), panel = $('passes'), btn = document.querySelector('.summary [data-buy]');
+  if (barIo) { barIo.disconnect(); barIo = null; }
+  if (!('IntersectionObserver' in window) || !btn) return;
+  const seen = { panel: false, btn: true };
+  barIo = new IntersectionObserver(es => { es.forEach(e => { if (e.target === panel) seen.panel = e.isIntersecting; else seen.btn = e.isIntersecting; }); bar.classList.toggle('show', seen.panel && !seen.btn); });
+  barIo.observe(panel); barIo.observe(btn);
+}
+function onPassClick(e) {
+  const t = e.target.closest && e.target.closest('[data-period],[data-pass],[data-buy]'); if (!t) return;
+  if (t.dataset.buy) { buy(t.dataset.buy); return; }
+  const key = t.dataset.period ? '[data-period="' + t.dataset.period + '"]' : '[data-pass="' + t.dataset.pass + '"]';
+  if (t.dataset.period) state.period = parseInt(t.dataset.period, 10); else state.pick = t.dataset.pass;
+  renderPasses();
+  const again = $('pass-body').querySelector(key); if (again) again.focus({ preventScroll: true });
+}
+$('pass-body').addEventListener('click', onPassClick);
+$('paybar').addEventListener('click', onPassClick);
 
 function buy(planId) {
   if (state.busy) return;
@@ -473,6 +651,7 @@ function buy(planId) {
 
 /* ── the orders ── */
 const ST = { pending: ['Waiting for payment', 'Menunggu pembayaran'], paid: ['Paid', 'Lunas'], expired: ['Expired', 'Kedaluwarsa'], failed: ['Not completed', 'Tidak selesai'], refunded: ['Refunded', 'Dikembalikan'] };
+const stName = s => (ST[s] || [s, s])[lang === 'id' ? 1 : 0];
 function renderOrders() {
   const list = $('purchase-list');
   if (!state.orders.length) {
@@ -482,29 +661,58 @@ function renderOrders() {
       '<div class="empty-sub">' + L('When you buy a pass, the order and its status appear here.', 'Saat kamu membeli paket, pesanan dan statusnya muncul di sini.') + '</div></div>';
     return;
   }
-  list.innerHTML = state.orders.map(o =>
-    '<div class="purchase-item"><div class="purchase-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>' +
-    '<div class="purchase-body"><div class="purchase-name">' + esc(nm(o.product)) + ' · ' + (o.days === 365 ? L('1 year', '1 tahun') : L(o.days + ' days', o.days + ' hari')) + '</div>' +
-    '<div class="purchase-meta">' + esc(day(o.paid_at || o.created_at)) + ' · ' + esc(o.id) + '</div></div>' +
-    '<div class="purchase-right"><span class="purchase-price">' + rp(o.amount) + '</span><span class="st ' + esc(o.status) + '">' + esc((ST[o.status] || [o.status, o.status])[lang === 'id' ? 1 : 0]) + '</span>' +
-    (o.pay_url ? '<a class="receipt-btn" href="' + esc(o.pay_url) + '">' + L('Continue payment', 'Lanjutkan pembayaran') + '</a>' : '') + '</div></div>').join('');
+  list.innerHTML = '<table class="orders"><thead><tr><th>' + L('Pass and order number', 'Paket dan nomor pesanan') + '</th><th>' + L('Date', 'Tanggal') + '</th><th>' + L('Amount', 'Jumlah') + '</th><th>' + L('Status', 'Status') + '</th><th><span class="sr">' + L('Action', 'Tindakan') + '</span></th></tr></thead><tbody>' +
+    state.orders.map(o =>
+    '<tr class="purchase-item"><td class="t-pass"><div class="purchase-name">' + esc(nm(o.product)) + ' · ' + len(o.days) + '</div><div class="purchase-meta">' + esc(o.id) + '</div></td>' +
+    '<td class="t-date">' + esc(day(o.paid_at || o.created_at)) + '</td><td class="t-amt purchase-price">' + rp(o.amount) + '</td>' +
+    '<td class="t-st"><span class="st ' + esc(o.status) + '">' + esc(stName(o.status)) + '</span></td>' +
+    '<td class="t-act">' + (o.pay_url ? '<a class="receipt-btn" href="' + esc(o.pay_url) + '">' + L('Continue payment', 'Lanjutkan pembayaran') + '</a>' : '') + '</td></tr>').join('') + '</tbody></table>';
 }
 
-/* ── back from the payment page ── */
+/* ── back from the payment page: where the order stands ── */
+function openUntil(o) {
+  const a = state.access; if (!a || !a.products) return null;
+  let end = null;
+  (o.product === 'all' ? PRODUCTS : [o.product]).forEach(p => { const x = a.products[p]; if (x && x.ends_at && x.source === 'order:' + o.id) end = x.ends_at; });
+  return end;
+}
 function renderOrder() {
   const box = $('order-banner'), o = state.order;
   if (!o) { box.innerHTML = ''; return; }
-  const what = esc(nm(o.product)) + ' · ' + (o.days === 365 ? L('1 year', '1 tahun') : L(o.days + ' days', o.days + ' hari'));
-  if (o.status === 'paid') box.innerHTML = '<div class="banner ok"><div><b>' + L('Payment received. Thank you.', 'Pembayaran diterima. Terima kasih.') + '</b>' + L('Your pass for ' + what + ' is active. A receipt is on its way to your e-mail.', 'Paketmu untuk ' + what + ' sudah aktif. Kuitansi sedang dikirim ke emailmu.') + '<br><a class="btn btn-primary" href="portal">' + L('Start learning →', 'Mulai belajar →') + '</a></div></div>';
-  else if (o.status === 'pending') box.innerHTML = '<div class="banner"><div><b>' + L('Waiting for your payment', 'Menunggu pembayaranmu') + '</b>' + L('We are checking with the payment provider. This page updates by itself once the payment for ' + what + ' arrives.', 'Kami sedang memeriksa ke penyedia pembayaran. Halaman ini diperbarui otomatis saat pembayaran untuk ' + what + ' masuk.') + (o.pay_url ? '<br><a class="btn btn-secondary" href="' + esc(o.pay_url) + '">' + L('Back to the payment page', 'Kembali ke halaman pembayaran') + '</a>' : '') + '</div></div>';
-  else box.innerHTML = '<div class="banner bad"><div><b>' + (o.status === 'refunded' ? L('This payment was refunded', 'Pembayaran ini dikembalikan') : o.status === 'expired' ? L('The payment window closed', 'Waktu pembayaran habis') : L('The payment was not completed', 'Pembayaran tidak selesai')) + '</b>' + L('Nothing was charged for this order. You can choose a pass again below.', 'Tidak ada yang ditagih untuk pesanan ini. Kamu bisa memilih paket lagi di bawah.') + '</div></div>';
+  const what = esc(nm(o.product)) + ' · ' + len(o.days);
+  const line = (k, v) => '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>';
+  const facts = extra => '<dl class="lines">' + line(L('Order number', 'Nomor pesanan'), '<code>' + esc(o.id) + '</code>') + line(L('Pass', 'Paket'), what) + line(L('Amount', 'Jumlah'), rp(o.amount)) + (extra || '') + '</dl>';
+  const shell = (cls, icon, eyebrow, title, text, body) => '<section class="order banner ' + cls + '" aria-label="' + L('Your payment', 'Pembayaranmu') + '"><div class="o-icon">' + icon + '</div><div>' +
+    '<span class="eyebrow">' + eyebrow + '</span><b class="o-title">' + title + '</b><p>' + text + '</p>' + body + '</div></section>';
+  if (o.status === 'paid') {
+    const end = openUntil(o);
+    box.innerHTML = shell('ok', ICON.ok, L('Payment complete', 'Pembayaran selesai'), L('Payment received. Thank you.', 'Pembayaran diterima. Terima kasih.'),
+      L('Your pass for ' + what + ' is active. A receipt is on its way to your e-mail.', 'Paketmu untuk ' + what + ' sudah aktif. Kuitansi sedang dikirim ke emailmu.'),
+      steps(4) + facts((o.paid_at ? line(L('Paid on', 'Dibayar pada'), esc(day(o.paid_at))) : '') + (end ? line(L('Open until', 'Terbuka sampai'), esc(day(end))) : '')) +
+      '<div class="o-actions"><a class="btn btn-primary" href="portal">' + L('Start learning →', 'Mulai belajar →') + '</a></div>');
+  } else if (o.status === 'pending') {
+    box.innerHTML = shell('wait', ICON.wait, L('Payment in progress', 'Pembayaran sedang berjalan'), L('Waiting for your payment', 'Menunggu pembayaranmu'),
+      L('We are checking with the payment provider. This page updates by itself once the payment for ' + what + ' arrives.', 'Kami sedang memeriksa ke penyedia pembayaran. Halaman ini diperbarui otomatis saat pembayaran untuk ' + what + ' masuk.'),
+      steps(2) + '<ol class="how"><li>' + L('Open the payment page.', 'Buka halaman pembayaran.') + '</li><li>' + L('Scan the QR code with your bank or e-wallet app and confirm the amount.', 'Pindai kode QR dengan aplikasi bank atau e-wallet, lalu konfirmasi jumlahnya.') + '</li><li>' +
+        L('Come back to this tab. Your pass opens here, usually within seconds.', 'Kembali ke tab ini. Paketmu terbuka di sini, biasanya dalam hitungan detik.') + '</li></ol>' +
+      facts(o.pay_url && o.expires_at ? line(L('Pay before', 'Bayar sebelum'), esc(dayTime(o.expires_at))) : '') +
+      (o.pay_url ? '<div class="o-actions"><a class="btn btn-primary" href="' + esc(o.pay_url) + '">' + L('Back to the payment page', 'Kembali ke halaman pembayaran') + '</a></div>' : ''));
+  } else {
+    const refunded = o.status === 'refunded';
+    box.innerHTML = shell('bad', ICON.bad, refunded ? L('Payment refunded', 'Pembayaran dikembalikan') : L('Payment not completed', 'Pembayaran tidak selesai'),
+      refunded ? L('This payment was refunded', 'Pembayaran ini dikembalikan') : o.status === 'expired' ? L('The payment window closed', 'Waktu pembayaran habis') : L('The payment was not completed', 'Pembayaran tidak selesai'),
+      refunded ? L('The amount went back through the payment provider and the pass it bought has ended. You can choose a pass again below.', 'Jumlahnya dikembalikan lewat penyedia pembayaran dan paket yang dibeli sudah berakhir. Kamu bisa memilih paket lagi di bawah.')
+        : L('Nothing was charged for this order. You can choose a pass again below.', 'Tidak ada yang ditagih untuk pesanan ini. Kamu bisa memilih paket lagi di bawah.'),
+      (refunded ? '' : steps(2, true)) + facts(line(L('Status', 'Status'), esc(stName(o.status)))) +
+      '<div class="o-actions"><a class="btn btn-secondary" href="#passes">' + L('Choose a pass again', 'Pilih paket lagi') + '</a></div>');
+  }
 }
 function watchOrder(id, tries) {
   A.get('/billing/orders/' + encodeURIComponent(id)).then(r => {
     if (!r.ok || !r.data || !r.data.order) return;
-    const was = state.order && state.order.status;
-    state.order = r.data.order; renderOrder();
-    if (state.order.status === 'paid' && was !== 'paid') { AUTH.refresh().then(() => { state.access = AUTH.access; renderAccess(); }); loadOrders(); }
+    const was = state.order && state.order.status, first = !state.order;
+    state.order = r.data.order; renderOrder(); if (first) renderPasses();
+    if (state.order.status === 'paid' && was !== 'paid') { AUTH.refresh().then(() => { state.access = AUTH.access; renderAccess(); renderOrder(); }); loadOrders(); }
     if (state.order.status === 'pending' && tries < 60) setTimeout(() => watchOrder(id, tries + 1), tries < 20 ? 3000 : 8000);
   });
 }
@@ -513,9 +721,9 @@ function loadOrders() { return A.get('/billing/orders').then(r => { state.orders
 function render() { renderAccess(); renderPasses(); renderOrders(); renderOrder(); }
 
 setLanguage(lang);
-A.get('/billing/plans').then(r => { state.plans = r.ok && r.data ? r.data : { open: false, plans: [] }; renderPasses(); if (state.pick) { const el = document.querySelector('[data-pass="' + state.pick + '"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' }); } });
+A.get('/billing/plans').then(r => { state.plans = r.ok && r.data ? r.data : { open: false, plans: [] }; renderPasses(); renderAccess(); if (asked) { const el = document.querySelector('[data-pass="' + asked + '"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' }); } });
 AUTH.ready.then(u => {
-  state.user = u; state.signedOut = !u; state.access = AUTH.access; renderAccess();
+  state.user = u; state.signedOut = !u; state.access = AUTH.access; renderAccess(); renderPasses();
   if (!u) { renderOrders(); return; }
   loadOrders();
   const id = params.get('order');

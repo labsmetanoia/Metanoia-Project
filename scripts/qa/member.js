@@ -12,6 +12,12 @@ const email = `journey+${stamp}@example.test`, pw = 'a long test password';
 let pass = 0, failN = 0; const errors = [];
 const check = (c, label, detail) => { if (c) { pass++; console.log('PASS', label); } else { failN++; console.log('FAIL', label, detail === undefined ? '' : JSON.stringify(detail).slice(0, 400)); } };
 const shot = async (p, n) => { if (SHOTS) await p.screenshot({ path: `${SHOTS}/${n}.png` }).catch(() => {}); };
+/* The admin console shows one section at a time: reach a panel by its section's side button, then open the panel. */
+const openPanel = async (pg, id) => {
+  const v = await pg.evaluate(i => document.getElementById(i).closest('.view').getAttribute('data-view'), id);
+  await pg.click('.side-b[data-nav="' + v + '"]');
+  if (!(await pg.evaluate(i => document.getElementById(i).open, id))) await pg.click('#' + id + ' > summary');
+};
 
 (async () => {
   const br = await chromium.launch({ executablePath: process.env.CHROME || (fs.existsSync('/opt/pw-browsers/chromium') ? '/opt/pw-browsers/chromium' : undefined) });
@@ -176,19 +182,23 @@ const shot = async (p, n) => { if (SHOTS) await p.screenshot({ path: `${SHOTS}/$
     await ad.addInitScript(t => { try { sessionStorage.setItem('mt-admin-token', t); } catch (e) {} }, process.env.ADMIN_TOKEN || 'local-admin-token');
     await ad.goto(B + '/admin/', { waitUntil: 'load' }); await ad.waitForTimeout(1800);
     check(await ad.isVisible('#app'), 'the admin page opens with the token');
-    await ad.click('#feedback summary'); await ad.waitForTimeout(1200);
+    check(await ad.isVisible('#leadsCard') && !(await ad.isVisible('#billing')), 'the console opens on the leads section, other sections hidden');
+    await ad.click('.side-b[data-nav="payments"]'); await ad.waitForSelector('#blPlans input', { timeout: 8000 }).catch(() => {});
+    check(!(await ad.isVisible('#leadsCard')) && await ad.isVisible('#blPlans input') && await ad.evaluate(() => location.hash === '#payments' && document.querySelector('.side-b[aria-current=page]').getAttribute('data-nav') === 'payments'), 'the side navigation switches to payments and loads its panel');
+    await openPanel(ad, 'feedback'); await ad.waitForTimeout(1200);
     a = await ad.evaluate(s2 => ({ rows: document.querySelectorAll('#fbRows tbody tr').length, guest: document.getElementById('fbRows').innerText.includes('fb+' + s2 + '@example.test'), member: document.getElementById('fbRows').innerText.includes('journey+' + s2 + '@example.test') }), stamp);
     check(a.rows >= 2 && a.guest && a.member, 'the feedback inbox lists the guest and the member message with their senders', a);
     await ad.selectOption('#fbRows select.fbst', 'reviewing'); await ad.waitForTimeout(800);
-    await ad.click('#audit summary'); await ad.waitForTimeout(1200);
+    await openPanel(ad, 'audit'); await ad.waitForTimeout(1200);
     a = await ad.evaluate(() => document.getElementById('auRows').innerText);
     check(/feedback\.update/.test(a), 'the triage shows up in the audit trail', a.slice(0, 160));
     await shot(ad, '11-admin');
+    await ad.click('.side-b[data-nav="leads"]');
     const dlc = await Promise.all([ad.waitForEvent('download', { timeout: 8000 }).catch(() => null), ad.click('#leadsCsv')]);
     check(!!dlc[0], 'the lead list downloads as CSV');
 
     /* lead pipeline (docs/21 N-11): a lead typed in by the team, a reply template filled from it, a logged contact */
-    await ad.click('#pipeline > summary'); await ad.waitForTimeout(1000);
+    await openPanel(ad, 'pipeline'); await ad.waitForTimeout(1000);
     a = await ad.evaluate(() => ({ stages: document.querySelectorAll('#plStages tbody tr').length, tpl: document.getElementById('tplState').textContent }));
     check(a.stages === 6 && /5 built in/.test(a.tpl), 'the pipeline panel shows six stages and the built-in templates', a);
     await ad.fill('#nlCompany', 'Universitas Uji ' + stamp); await ad.fill('#nlName', 'Budi Santoso'); await ad.fill('#nlValue', '12.500.000'); await ad.fill('#nlOwner', 'Tim QA');
@@ -228,10 +238,10 @@ const shot = async (p, n) => { if (SHOTS) await p.screenshot({ path: `${SHOTS}/$
     const ad2 = await ctx3.newPage();
     await ad2.addInitScript(t => { try { sessionStorage.setItem('mt-admin-token', t); } catch (e) {} }, process.env.ADMIN_TOKEN || 'local-admin-token');
     await ad2.goto(B + '/admin/', { waitUntil: 'load' }); await ad2.waitForTimeout(1500);
-    await ad2.click('#errors summary'); await ad2.waitForTimeout(1200);
+    await openPanel(ad2, 'errors'); await ad2.waitForTimeout(1200);
     a = await ad2.evaluate(() => document.getElementById('erRows').innerText);
     check(a.includes('journey boom ' + stamp) && a.includes('/help'), 'the admin page lists the error with its page', a.slice(0, 200));
-    await ad2.click('#digest summary'); await ad2.waitForTimeout(1500);
+    await openPanel(ad2, 'digest'); await ad2.waitForTimeout(1500);
     a = await ad2.evaluate(() => document.getElementById('dgText').textContent);
     check(/PEOPLE/.test(a) && /FEEDBACK/.test(a) && /RELIABILITY/.test(a), 'the admin page previews the weekly summary', a.slice(0, 120));
     await shot(ad2, '13-admin-errors-digest');
@@ -313,7 +323,7 @@ const shot = async (p, n) => { if (SHOTS) await p.screenshot({ path: `${SHOTS}/$
     const ad3 = await ctx3.newPage(); watch(ad3, 'admin-trends');
     await ad3.addInitScript(t => { try { sessionStorage.setItem('mt-admin-token', t); } catch (e) {} }, process.env.ADMIN_TOKEN || 'local-admin-token');
     await ad3.goto(B + '/admin/', { waitUntil: 'load' }); await ad3.waitForTimeout(1500);
-    await ad3.click('#trends summary'); await ad3.waitForTimeout(1500);
+    await openPanel(ad3, 'trends'); await ad3.waitForTimeout(1500);
     a = await ad3.evaluate(() => ({ charts: document.querySelectorAll('#trCharts svg').length, bars: document.querySelectorAll('#trCharts svg rect').length, text: document.getElementById('trCharts').innerText.slice(0, 80) }));
     check(a.charts === 8 && a.bars >= 8 * 30, 'the admin page draws the eight trend charts', a);
     await shot(ad3, '19-admin-trends');
@@ -362,7 +372,7 @@ const shot = async (p, n) => { if (SHOTS) await p.screenshot({ path: `${SHOTS}/$
     const ad4 = await ctx3.newPage(); watch(ad4, 'admin-coach');
     await ad4.addInitScript(t => { try { sessionStorage.setItem('mt-admin-token', t); } catch (e) {} }, process.env.ADMIN_TOKEN || 'local-admin-token');
     await ad4.goto(B + '/admin/', { waitUntil: 'load' }); await ad4.waitForTimeout(1500);
-    await ad4.click('#coach summary'); await ad4.waitForTimeout(1200);
+    await openPanel(ad4, 'coach'); await ad4.waitForTimeout(1200);
     await ad4.selectOption('#coLang', 'id'); await ad4.click('#coSample'); await ad4.click('#coRun'); await ad4.waitForTimeout(2000);
     a = await ad4.evaluate(() => ({ state: document.getElementById('coState').textContent, out: document.getElementById('coOut').textContent, toggle: document.getElementById('coToggle').textContent, rows: document.querySelectorAll('#coUsage tbody tr').length }));
     check(/Neurons/.test(a.state) && /WHAT TO CHANGE/.test(a.out) && /Open the coach/.test(a.toggle) && a.rows >= 1, 'the admin page shows the budget, runs a trial and offers the switch', a);
@@ -402,7 +412,7 @@ const shot = async (p, n) => { if (SHOTS) await p.screenshot({ path: `${SHOTS}/$
     const ad5 = await ctx3.newPage(); watch(ad5, 'admin-batches');
     await ad5.addInitScript(t => { try { sessionStorage.setItem('mt-admin-token', t); } catch (e) {} }, process.env.ADMIN_TOKEN || 'local-admin-token');
     await ad5.goto(B + '/admin/', { waitUntil: 'load' }); await ad5.waitForTimeout(1500);
-    await ad5.click('#batches summary'); await ad5.waitForTimeout(1200);
+    await openPanel(ad5, 'batches'); await ad5.waitForTimeout(1200);
     a = await ad5.evaluate(l => { const tr = [...document.querySelectorAll('#bcRows tbody tr')].find(x => x.textContent.includes(l)); if (!tr) return null; tr.querySelector('[data-report]').click(); return { text: tr.textContent.replace(/\s+/g, ' ') }; }, 'Journey Campus ' + stamp);
     await ad5.waitForTimeout(1200);
     const repText = await ad5.textContent('#bcReport');
