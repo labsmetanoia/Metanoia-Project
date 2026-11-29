@@ -27,12 +27,12 @@ window.MT_BUILD_STATUS = {
     { en: 'The Range: real companies, each on its own page', id: 'The Range: perusahaan nyata, masing-masing di halamannya sendiri' },
     { en: 'Mind Palace: articles, playbooks and signals', id: 'Mind Palace: artikel, playbook, dan sinyal' },
     { en: 'The Compass tracker (beta)', id: 'Pelacak The Compass (beta)' },
-    { en: 'Accounts: open registration with e-mail and password', id: 'Akun: pendaftaran terbuka dengan e-mail dan kata sandi' }
+    { en: 'Accounts: open registration with e-mail and password', id: 'Akun: pendaftaran terbuka dengan e-mail dan kata sandi' },
+    { en: 'Four editions: Student, Fresh Graduate, Early Professional and Mature Professional', id: 'Empat edisi: Mahasiswa, Fresh Graduate, Profesional Muda, dan Profesional Berpengalaman' }
   ],
   coming: [
     { en: 'Sign in with Google and LinkedIn, and by e-mail link', id: 'Masuk dengan Google dan LinkedIn, dan lewat tautan e-mail' },
     { en: 'Progress saved to your account across devices', id: 'Progres tersimpan di akunmu lintas perangkat' },
-    { en: 'Early & Mature Professional editions', id: 'Edisi Profesional Muda & Berpengalaman' },
     { en: 'Mentor matching (concierge first, software later)', id: 'Pencocokan mentor (manual dahulu, perangkat lunak kemudian)' },
     { en: 'Enterprise reporting (aggregate, anonymised)', id: 'Pelaporan Enterprise (agregat, dianonimkan)' },
     { en: 'Membership passes, paid once by QRIS', id: 'Paket keanggotaan, dibayar sekali lewat QRIS' }

@@ -11,9 +11,10 @@
  * Audiences: student · fresh-graduate · early-professional · mature-professional
  * (the same keys the commercial model uses for editions). Copy is bilingual.
  *
- * Honesty rule: the Student & Fresh Graduate edition is the one open today;
- * the Early and Mature Professional editions are in development. The layer
- * says so on those pathways instead of implying a separate product exists.
+ * Honesty rule: all four editions are open (the Early and Mature Professional
+ * editions opened on 2026-11-29). They share one body of lessons, so the layer
+ * says "same modules, lessons and tools for every stage" instead of implying a
+ * separate product exists. An edition marked open: false would say so too.
  */
 (function () {
   'use strict';
@@ -21,8 +22,8 @@
   var AUD = {
     'student':             { en: 'Student',             id: 'Mahasiswa',                  plural: { en: 'students', id: 'mahasiswa' }, open: true },
     'fresh-graduate':      { en: 'Fresh Graduate',      id: 'Fresh Graduate',             plural: { en: 'fresh graduates', id: 'fresh graduate' }, open: true },
-    'early-professional':  { en: 'Early Professional',  id: 'Profesional Muda',           plural: { en: 'early professionals', id: 'profesional muda' }, open: false },
-    'mature-professional': { en: 'Mature Professional', id: 'Profesional Berpengalaman',  plural: { en: 'mature professionals', id: 'profesional berpengalaman' }, open: false }
+    'early-professional':  { en: 'Early Professional',  id: 'Profesional Muda',           plural: { en: 'early professionals', id: 'profesional muda' }, open: true },
+    'mature-professional': { en: 'Mature Professional', id: 'Profesional Berpengalaman',  plural: { en: 'mature professionals', id: 'profesional berpengalaman' }, open: true }
   };
 
   function T(en, id) { return { en: en, id: id }; }

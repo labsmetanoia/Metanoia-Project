@@ -111,6 +111,12 @@ const head = (u) => new Promise(r => { http.get(B + u, res => { r(res.statusCode
     a = await p.evaluate(() => { const f = document.querySelector('form.sf-form'); return { has: !!f, on: f ? (f.getAttribute('onsubmit') || '') : '', wired: f ? !!f.__mtWired : false }; });
     if (hasApi) check(a.has && a.wired, 'newsletter form is wired to the API on a host that has it');
     else check(a.has && /mailto:/.test(a.on) && !a.wired, 'newsletter form keeps its mailto fallback on a host without the API');
+    /* all four editions are open: each card carries a pass button, none a waitlist, and choosing one remembers the stage */
+    a = await p.evaluate(() => { const c = [...document.querySelectorAll('#bundles .plan')]; return { n: c.length, auds: c.map(x => x.getAttribute('data-aud')).join(','), buy: c.filter(x => x.querySelector('a.p-cta.buy')).length, wait: document.querySelectorAll('#bundles .p-cta.wait').length, text: /waitlist|in development/i.test(document.getElementById('bundles').textContent) }; });
+    check(a.n === 4 && a.buy === 4 && a.wait === 0 && !a.text && a.auds === 'student,fresh-graduate,early-professional,mature-professional', 'pricing offers all four editions with a pass button and no waitlist', a);
+    await p.evaluate(() => { const l = document.querySelector('#bundles .plan[data-aud="mature-professional"] a.p-cta'); l.addEventListener('click', e => e.preventDefault()); l.click(); });
+    check(await p.evaluate(() => localStorage.getItem('mt-audience')) === 'mature-professional', 'choosing an edition remembers the stage for the product pages');
+    await p.evaluate(() => localStorage.removeItem('mt-audience'));
     /* ── help FAQ, Mind Palace, Range directory ── */
     await p.goto(B + '/help', { waitUntil: 'load' }); await p.waitForTimeout(500);
     a = await p.evaluate(() => { const q = document.querySelector('.faq-q'); q.click(); return q.parentElement.classList.contains('open'); });
