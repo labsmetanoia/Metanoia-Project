@@ -181,7 +181,6 @@
     var top = d.bars[0];
     var breadth = d.bars.slice().sort(function (x, y) { return y.industries - x.industries; })[0];
     var trainee = d.bars.filter(function (b) { return b.fn === 'trainee'; })[0];
-    var whence = '<div class="whence">' + t('Metanoia opportunity database', 'Basis data peluang Metanoia') + '</div>';
     function nm(b) { return T(FN_NAMES[b.fn] || { en: b.fn, id: b.fn }); }
     var ICONS = {
       building: '<rect x="4" y="3.5" width="10" height="17" rx="1"/><path d="M14 9h6v11.5"/><path d="M7 7.5h1M10.5 7.5h1M7 11h1M10.5 11h1M7 14.5h1M10.5 14.5h1M3 20.5h18"/>',
@@ -189,15 +188,34 @@
       globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.3 3.9 5.1 3.9 8.5s-1.3 6.2-3.9 8.5c-2.6-2.3-3.9-5.1-3.9-8.5S9.4 5.8 12 3.5Z"/>',
       cap: '<path d="m3 9 9-4 9 4-9 4-9-4Z"/><path d="M7 11.2v3.6c0 1.6 10 1.6 10 0v-3.6"/><path d="M21 9v5"/>'
     };
-    function tile(icon, big, desc) {
-      return '<div class="sig"><div class="sg-row"><span class="sg-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + ICONS[icon] + '</svg></span><b>' + big + '</b></div>' +
-        '<span>' + desc + '</span>' + whence + '</div>';
+    /* small charts: each restates its tile's own figure, nothing more (they are hidden from screen readers) */
+    var G = 'var(--gold)', M = 'color-mix(in srgb,var(--gold) 26%,transparent)';
+    function share(part, whole) {          /* two-part bar: the gold part is `part` of `whole` */
+      var w = 150, p = whole ? Math.max(3, Math.round(w * part / whole)) : 0;
+      return '<svg class="sg-chart" viewBox="0 0 150 34" aria-hidden="true"><rect x="0" y="14" width="150" height="10" rx="5" fill="' + M + '"/><rect x="0" y="14" width="' + p + '" height="10" rx="5" fill="' + G + '"/></svg>';
     }
+    function bars(vals, hot) {             /* one bar per function, the tile's own function in gold */
+      var max = Math.max.apply(null, vals.concat([1])), bw = 150 / vals.length;
+      return '<svg class="sg-chart" viewBox="0 0 150 34" aria-hidden="true">' + vals.map(function (v, i) {
+        var h = Math.max(3, Math.round(v / max * 32));
+        return '<rect x="' + (i * bw + 2).toFixed(1) + '" y="' + (34 - h) + '" width="' + (bw - 4).toFixed(1) + '" height="' + h + '" rx="2" fill="' + (i === hot ? G : M) + '"/>';
+      }).join('') + '</svg>';
+    }
+    function gauge(part, whole) {          /* half ring filled to part of whole */
+      var r = 28, len = Math.PI * r, on = whole ? len * part / whole : 0;
+      return '<svg class="sg-chart" viewBox="0 0 150 34" aria-hidden="true"><path d="M47 34 A28 28 0 0 1 103 34" fill="none" stroke="' + M + '" stroke-width="7" stroke-linecap="round"/>' +
+        '<path d="M47 34 A28 28 0 0 1 103 34" fill="none" stroke="' + G + '" stroke-width="7" stroke-linecap="round" stroke-dasharray="' + on.toFixed(1) + ' ' + (len + 10).toFixed(1) + '"/></svg>';
+    }
+    function tile(icon, big, desc, chart) {
+      return '<div class="sig"><div class="sg-row"><span class="sg-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + ICONS[icon] + '</svg></span><b>' + big + '</b></div>' +
+        '<span class="sg-desc">' + desc + '</span>' + chart + '</div>';
+    }
+    var shown = d.bars.slice(0, 8).reverse(), hotTop = shown.indexOf(top);
     return '<div class="signals">' +
-      tile('building', d.total, t('companies mapped.' + d.idn + ' Indonesian, ' + d.intl + ' international', 'perusahaan terpetakan.' + d.idn + ' Indonesia, ' + d.intl + ' internasional')) +
-      tile('door', top.companies, t('companies open a ' + nm(top) + ' door: the widest entry function we track', 'perusahaan membuka pintu ' + nm(top) + 'fungsi masuk terluas yang kami petakan')) +
-      tile('globe', breadth.industries + '/' + d.industries, t('industries where ' + nm(breadth) + ' roles appear: breadth is pivot insurance', 'industri tempat peran ' + nm(breadth) + ' muncul: keluasan adalah asuransi pivot')) +
-      tile('cap', (trainee ? trainee.companies : 0), t('companies run a structured trainee track', 'perusahaan menjalankan jalur trainee terstruktur')) +
+      tile('building', d.total, t('companies mapped<br>' + d.idn + ' Indonesian, ' + d.intl + ' international', 'perusahaan terpetakan<br>' + d.idn + ' Indonesia, ' + d.intl + ' internasional'), share(d.idn, d.total)) +
+      tile('door', top.companies, t('companies open a ' + nm(top) + ' door: the widest entry function we track', 'perusahaan membuka pintu ' + nm(top) + ': fungsi masuk terluas yang kami petakan'), bars(shown.map(function (x) { return x.companies; }), hotTop)) +
+      tile('globe', breadth.industries + '/' + d.industries, t('industries where ' + nm(breadth) + ' roles appear: breadth is pivot insurance', 'industri tempat peran ' + nm(breadth) + ' muncul: keluasan adalah asuransi pivot'), gauge(breadth.industries, d.industries)) +
+      tile('cap', (trainee ? trainee.companies : 0), t('companies run a structured trainee track', 'perusahaan menjalankan jalur trainee terstruktur'), share(trainee ? trainee.companies : 0, d.total)) +
       '</div>';
   }
   /* Lead feature helpers: gold-italic phrase + the "inside this playbook" plan card. */
@@ -390,14 +408,15 @@
       '</svg>';
 
     document.getElementById('v-home').innerHTML =
+      topicTabs +
       '<header class="mp-hero">' +
-      '<div class="mp-hero-bg"><img src="../assets/bg/journey-start.jpg" alt="" decoding="async"></div>' +
-      '<div class="mp-hero-veil"></div>' + trail +
+      '<div class="mp-hero-bg"><img src="../assets/opt/journey-start-1200.jpg" alt="" decoding="async" fetchpriority="high"></div>' +
+      '<div class="mp-hero-veil"></div>' +
       '<div class="wrap mp-hero-in">' +
       '<div class="mast-kicker">Mind Palace</div>' +
-      '<h1 class="mast-title">' + t('Your guide to the <em>professional world.</em>', 'Pemandumu di <em>dunia profesional.</em>') + '</h1>' +
-      '<p class="mast-sub">' + t('Insights, opportunities and practical knowledge to help you navigate your career, from your first opportunity to your next move.',
-        'Wawasan, peluang, dan pengetahuan praktis untuk membantumu menavigasi karier, dari kesempatan pertama sampai langkah berikutnya.') + '</p>' +
+      '<h1 class="mast-title">' + t('Explore ideas, signals, and frameworks for <em>a more intentional career.</em>', 'Jelajahi gagasan, sinyal, dan kerangka untuk <em>karier yang lebih terarah.</em>') + '</h1>' +
+      '<p class="mast-sub">' + t('A curated knowledge space to help you understand the landscape, build the right capabilities, and make better career decisions.',
+        'Ruang pengetahuan terkurasi untuk membantumu memahami lanskap, membangun kemampuan yang tepat, dan mengambil keputusan karier yang lebih baik.') + '</p>' +
       '<button class="hsearch" id="heroSearch"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7.5"/><path d="m16.8 16.8 4 4"/></svg>' +
       t('What are you trying to figure out?', 'Apa yang sedang ingin kamu pahami?') + '<kbd>/</kbd>' +
       '<span class="hs-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></button>' +
@@ -415,7 +434,41 @@
       }).join('') + '</div></div>' +
       '</div></header>' +
 
-      '<section class="hero-rail wrap" id="heroRail"><div class="hr-track">' + railDoors.map(function (d) {
+      '<div class="wrap mp-top">' +
+      /* 3 — the professional signals */
+      '<section class="sec reveal" id="signals"><div class="sigwrap">' +
+      '<div class="sw-head"><span class="sec-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span>' +
+      '<h2>' + t('The professional signals', 'Sinyal profesional') + '</h2>' +
+      '<a class="more" href="../products/the-map/#/explore">' + t('See full database →', 'Lihat basis data lengkap →') + '</a></div>' +
+      signalsHTML() +
+      '<div class="sw-foot"><span>' + t('Every figure is computed at page load from Metanoia’s own database; a curated map, not a market census.',
+        'Setiap angka dihitung saat halaman dimuat dari basis data Metanoia sendiri; peta kurasi, bukan sensus pasar.') + '</span>' +
+      '<button class="card-a" data-read="what-675-companies-tell-us">' + t('What 768 companies tell us →', 'Yang diceritakan 768 perusahaan →') + '</button></div>' +
+      '</div></section>' +
+
+      /* 4 — explore by what you need */
+      '<section class="sec reveal" id="needs"><div class="sec-h"><h2>' + t('Explore by what you need', 'Jelajahi sesuai kebutuhanmu') + '</h2><div class="rule"></div>' +
+      '<div class="car-nav"><button type="button" id="needPrev" aria-label="' + t('Previous', 'Sebelumnya') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 6-6 6 6 6"/></svg></button>' +
+      '<button type="button" id="needNext" aria-label="' + t('Next', 'Berikutnya') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 6 6 6-6 6"/></svg></button></div></div>' +
+      '<div class="needs" id="needTrack">' + MP.NEEDS.map(function (n, i) {
+        var cnt = A.filter(function (a) { return n.topics.indexOf(a.topic) !== -1; }).length;
+        var NDI = {
+          understand: '<circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5Z"/>',
+          hired: '<rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5"/><path d="M3.5 12.5h17"/>',
+          better: '<path d="M3.5 17.5 9 12l3.5 3.5L20.5 7"/><path d="M15 7h5.5v5.5"/>',
+          market: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.3 3.9 5.1 3.9 8.5s-1.3 6.2-3.9 8.5c-2.6-2.3-3.9-5.1-3.9-8.5S9.4 5.8 12 3.5Z"/>',
+          solve: '<path d="M12 3.5v4M12 7.5H6.5v4M12 7.5h5.5v4"/><rect x="3.5" y="11.5" width="6" height="4" rx="1"/><rect x="14.5" y="11.5" width="6" height="4" rx="1"/><path d="M6.5 15.5v3M17.5 15.5v3M4.5 20.5h4M15.5 20.5h4"/>'
+        };
+        return '<button class="needcard reveal" style="transition-delay:' + (i * 70) + 'ms" data-need="' + n.id + '">' +
+          (n.img ? '<div class="card-img"><span class="nd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + (NDI[n.id] || NDI.understand) + '</svg></span>' +
+            '<img src="' + n.img + '" alt="" loading="lazy" decoding="async"></div>' : '') +
+          '<div class="nc-in"><h3>' + esc(T(n.q)) + '</h3>' +
+          '<p>' + esc(T(n.sub)) + '</p><span class="cnt">' + cnt + ' ' + t('pieces', 'artikel') + ' <i aria-hidden="true">→</i></span></div></button>';
+      }).join('') + '</div></section>' +
+
+      '</div>' +
+
+      '<section class="hero-rail wrap" id="heroRail"><div class="sec-h"><h2>' + t('Browse by topic', 'Jelajahi per topik') + '</h2><div class="rule"></div></div><div class="hr-track">' + railDoors.map(function (d) {
         var tp = topicOf[d.id];
         return '<a class="hrcard" href="#/topic/' + d.id + '">' +
           '<div class="hr-img"><img src="' + d.img + '" alt="" loading="lazy" decoding="async"></div>' +
@@ -438,7 +491,6 @@
           '<span><b>' + v[1] + '</b><span>' + v[2] + '</span></span></div>';
       }).join('') + '</div></section>' +
 
-      topicTabs +
       '<div class="wrap">' +
 
       /* 2 — what's worth knowing now */
@@ -467,35 +519,6 @@
           '<span style="color:' + tp.accent + '">' + esc(T(tp.name)) + '</span> <span class="fmt">· ' + esc(T(MP.FORMATS[a.format])) + '</span></span></div>' +
           '<div class="t2-body"><h3>' + esc(T(a.title)) + '</h3>' +
           '<p class="dek">' + esc(T(a.dek)) + '</p>' + meta(a) + '</div></div>', 'reveal', i);
-      }).join('') + '</div></section>' +
-
-      /* 3 — the professional signals */
-      '<section class="sec reveal" id="signals"><div class="sigwrap">' +
-      '<div class="sw-head"><span class="sec-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span>' +
-      '<h2>' + t('The professional signals', 'Sinyal profesional') + '</h2>' +
-      '<a class="more" href="../products/the-map/#/explore">' + t('See full database →', 'Lihat basis data lengkap →') + '</a></div>' +
-      signalsHTML() +
-      '<div class="sw-foot"><span>' + t('Every figure is computed at page load from Metanoia’s own database; a curated map, not a market census.',
-        'Setiap angka dihitung saat halaman dimuat dari basis data Metanoia sendiri; peta kurasi, bukan sensus pasar.') + '</span>' +
-      '<button class="card-a" data-read="what-675-companies-tell-us">' + t('What 768 companies tell us →', 'Yang diceritakan 768 perusahaan →') + '</button></div>' +
-      '</div></section>' +
-
-      /* 4 — explore by what you need */
-      '<section class="sec reveal">' + secH(t('Explore by what you need', 'Jelajahi sesuai kebutuhanmu')) +
-      '<div class="needs">' + MP.NEEDS.map(function (n, i) {
-        var cnt = A.filter(function (a) { return n.topics.indexOf(a.topic) !== -1; }).length;
-        var NDI = {
-          understand: '<circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5Z"/>',
-          hired: '<rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5"/><path d="M3.5 12.5h17"/>',
-          better: '<path d="M3.5 17.5 9 12l3.5 3.5L20.5 7"/><path d="M15 7h5.5v5.5"/>',
-          market: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.3 3.9 5.1 3.9 8.5s-1.3 6.2-3.9 8.5c-2.6-2.3-3.9-5.1-3.9-8.5S9.4 5.8 12 3.5Z"/>',
-          solve: '<path d="M12 3.5v4M12 7.5H6.5v4M12 7.5h5.5v4"/><rect x="3.5" y="11.5" width="6" height="4" rx="1"/><rect x="14.5" y="11.5" width="6" height="4" rx="1"/><path d="M6.5 15.5v3M17.5 15.5v3M4.5 20.5h4M15.5 20.5h4"/>'
-        };
-        return '<button class="needcard reveal" style="transition-delay:' + (i * 70) + 'ms" data-need="' + n.id + '">' +
-          (n.img ? '<div class="card-img"><span class="nd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + (NDI[n.id] || NDI.understand) + '</svg></span>' +
-            '<img src="' + n.img + '" alt="" loading="lazy" decoding="async"></div>' : '') +
-          '<div class="nc-in"><h3>' + esc(T(n.q)) + '</h3>' +
-          '<p>' + esc(T(n.sub)) + '</p><span class="cnt">' + cnt + ' ' + t('pieces →', 'artikel →') + '</span></div></button>';
       }).join('') + '</div></section>' +
 
       /* 4b — reading paths: curated sequences through the library */
@@ -638,6 +661,15 @@
     });
     var hs = home.querySelector('#heroSearch');
     if (hs) hs.addEventListener('click', openSearch);
+    /* needs carousel: the arrows move one card; each greys out at its end, and both go when every card fits */
+    var nt = home.querySelector('#needTrack'), np = home.querySelector('#needPrev'), nn = home.querySelector('#needNext');
+    if (nt && np && nn) {
+      var step = function () { var c = nt.querySelector('.needcard'); return c ? c.getBoundingClientRect().width + 18 : 280; };
+      var sync = function () { var max = nt.scrollWidth - nt.clientWidth; np.disabled = nt.scrollLeft <= 2; nn.disabled = nt.scrollLeft >= max - 2; np.parentNode.hidden = max <= 2; };
+      np.addEventListener('click', function () { nt.scrollBy({ left: -step(), behavior: 'smooth' }); });
+      nn.addEventListener('click', function () { nt.scrollBy({ left: step(), behavior: 'smooth' }); });
+      nt.addEventListener('scroll', sync, { passive: true }); window.addEventListener('resize', sync); sync();
+    }
     home.querySelectorAll('[data-exq]').forEach(function (b) {
       b.addEventListener('click', function () {
         openSearch(); sInput.value = b.dataset.exq; runSearch(b.dataset.exq);

@@ -103,6 +103,8 @@ Pricing says "Join the waitlist · In development". The product pages (`products
 
 **Update, 2026-11-29 (owner's decision): the Early and Mature Professional editions are open.** Pricing gives all four editions a price slot and a pass button, the two audience pages point to the pass instead of a waitlist, and `data/audience-copy.js` marks all four `open: true`. The honesty rule stays: the four editions share one body of modules, lessons and tools, and every place that names an edition says so (the pricing note under the cards, the line under each pillar on the audience pages, the briefing on the pillar pages). What differs per edition is each pillar's introduction and how The Compass is framed.
 
+**Update, 2026-11-29 (owner's decision): the audience pages lead with membership, not with "free".** The four audience pages no longer use the word; their closing band is now "One membership opens the whole climb", with the three steps (create an account, choose a pass, pay by QRIS) and the all-access price once passes are on sale. The Career Map assessment still costs nothing and needs no account; the pages describe it as open to everyone rather than as the headline offer, so nothing on them says a payment is needed where it is not. The shared menu follows the same wording on every page. Pricing keeps its Basecamp card, which is where the tier without payment is set out.
+
 ### 3.2 The Route — ✔ confirmed mismatch, Option B chosen
 
 `pricing.html` and the homepage mobile string `prep.g4p@m` sell "Scholarships & What's Next: scholarship shortlisting, essay lab, application timeline". The product (`products/the-route`) is career architecture, workplace performance, finance and the second move. Nothing in the content registry covers scholarships.
