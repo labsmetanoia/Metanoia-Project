@@ -695,6 +695,89 @@ body{transition:background-color .5s ease,color .5s ease}
 :root[data-theme="light"] footer{border-top-color:rgba(27,36,52,.14)}
 :root[data-theme="light"] .chip--gold{background:rgba(139,105,20,.1)}
 </style>
+<style id="pricingPremiumCss">
+/* premium pass: wider measure, serif display, the summit photograph behind Basecamp, picture cards for the editions */
+.wrap{max-width:1280px}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.4rem,5vw,3.9rem);letter-spacing:-.005em;line-height:1.08}
+h1 em{font-style:italic;font-weight:600;color:var(--gold-text)}
+.lede{font-size:clamp(16.5px,1.25vw,18.5px);max-width:60ch;line-height:1.65}
+.kicker{font-size:12.5px}
+.beta-banner{max-width:760px;padding:20px 24px}.beta-banner b{font-size:15.5px}.beta-banner p{font-size:14.5px}
+.commit-row span{font-size:14px}
+section{padding:54px 0 8px}
+.sec-head{gap:14px 20px;margin-bottom:12px;align-items:center}
+h2.sec{font-family:var(--serif);font-weight:700;font-size:clamp(1.9rem,3.4vw,2.9rem);letter-spacing:-.005em;line-height:1.12}
+h2.sec em{font-style:italic;font-weight:600;color:var(--gold-text)}
+.sec-sub{font-size:16.5px;max-width:70ch;margin-bottom:30px;line-height:1.6}
+/* Basecamp */
+section.free{position:relative;padding-top:26px;overflow-x:clip}
+section.free .wrap{position:relative}
+.free-art{position:absolute;right:0;top:-70px;bottom:-60px;width:60%;z-index:0;pointer-events:none;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 42%,#000 82%,transparent),linear-gradient(180deg,transparent,#000 22%,#000 70%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent,#000 42%,#000 82%,transparent),linear-gradient(180deg,transparent,#000 22%,#000 70%,transparent);mask-composite:intersect}
+.free-art img{width:100%;height:100%;object-fit:cover;object-position:72% 40%;display:block}
+.free-card{z-index:1;max-width:940px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;align-items:center;padding:38px 0;border-radius:22px;
+  border:1px solid rgba(201,168,76,.5);background:linear-gradient(150deg,rgba(13,21,33,.9),rgba(7,12,21,.88));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  box-shadow:0 0 0 1px rgba(201,168,76,.1),0 0 44px rgba(201,168,76,.1),0 26px 70px rgba(0,0,0,.45)}
+.free-card::before{display:none}
+.free-card .fc-left{padding:0 44px}
+.free-card h2{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,3.2vw,2.75rem);line-height:1.1;margin-top:16px}
+.free-card .fc-tag{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(1.15rem,1.7vw,1.45rem);color:var(--gold-text);margin-top:6px}
+.free-card .fc-desc{color:var(--muted);font-size:16px;line-height:1.55;margin-top:12px;max-width:38ch}
+.free-card .fc-cta{margin-top:22px;padding:14px 38px;font-size:16px;font-weight:700;border:0;color:#10131B;background:linear-gradient(135deg,#F0D878,#C9A84C 55%,#A8842C);box-shadow:0 10px 30px rgba(201,168,76,.28)}
+.free-card ul{gap:18px;padding:6px 44px;border-left:1px solid rgba(240,237,232,.14)}
+.free-card li{align-items:center;gap:18px;font-size:16.5px;color:var(--text)}
+.free-card li svg{color:var(--gold-text);margin-top:0;width:28px;height:28px}
+/* the four editions */
+.grid4{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;padding-top:26px}
+.plan{align-items:flex-start;text-align:left;padding:150px 26px 28px;border-radius:20px;border-color:rgba(240,237,232,.14);
+  background:linear-gradient(180deg,rgba(13,21,33,.7),rgba(8,13,22,.92))}
+.plan .p-img{position:absolute;left:0;right:0;top:0;height:178px;border-radius:19px 19px 0 0;overflow:hidden;z-index:0;
+  -webkit-mask-image:linear-gradient(180deg,#000 46%,transparent);mask-image:linear-gradient(180deg,#000 46%,transparent)}
+.plan .p-img img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9;transition:transform .9s cubic-bezier(.22,.8,.3,1)}
+.plan:hover .p-img img{transform:scale(1.05)}
+.plan>*:not(.p-img):not(.reco-tag){position:relative;z-index:1}
+.plan .p-medal{position:absolute!important;left:26px;top:30px;width:60px;height:60px;margin:0;border:1.5px solid var(--gold);background:rgba(6,11,20,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--gold-bright)}
+.p-aud{font-size:12.5px;letter-spacing:.24em}
+.plan h3{font-family:var(--serif);font-weight:700;font-size:clamp(1.25rem,1.42vw,1.4rem);line-height:1.2;margin:10px 0 10px;letter-spacing:0;min-height:2.4em}
+.p-desc{font-size:15px;line-height:1.55;color:var(--muted);margin-bottom:18px;min-height:4.65em}
+.plan .chip{font-size:12px;padding:6px 14px;border-radius:999px;letter-spacing:.1em}
+.p-price{margin:18px 0 0;font-size:2.15rem;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.p-price .cur{font-size:1rem;vertical-align:baseline;color:var(--text);align-self:flex-start;margin-top:4px}
+.p-price small{font-size:1rem!important;font-weight:500!important;opacity:.85!important;margin-left:6px!important}
+.p-usd{font-size:13px}.p-was{font-size:13px;margin-top:6px}
+.p-list{list-style:none;display:grid;gap:9px;width:100%;margin:20px 0 22px;padding-top:20px;border-top:1px solid rgba(240,237,232,.14)}
+.p-list li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.45;color:var(--text)}
+.p-list svg{flex:none;margin-top:3px;color:var(--gold-text)}
+.p-cta{margin-top:auto;padding:15px 22px;font-size:16px}
+.p-cta.buy{background:linear-gradient(135deg,#F0D878,#C9A84C 55%,#A8842C)}
+.plan.reco{border-color:var(--gold);box-shadow:0 0 0 1px rgba(201,168,76,.3),0 0 38px rgba(201,168,76,.22),0 22px 60px rgba(0,0,0,.4)}
+.reco-tag{z-index:3;top:-14px;font-size:12px;padding:7px 18px}
+.ed-note{margin:22px 0 0;font-size:14.5px;color:var(--muted);max-width:86ch;line-height:1.6}
+.prod h3{font-size:clamp(20px,1.7vw,24px)}
+.prod .pr-ed,.prod li{font-size:13.5px}
+:root[data-theme="light"] .free-card{background:linear-gradient(150deg,rgba(255,255,255,.94),rgba(255,255,255,.88));border-color:rgba(139,105,20,.45);box-shadow:0 22px 60px rgba(27,36,52,.14)}
+:root[data-theme="light"] .free-card ul{border-left-color:rgba(27,36,52,.14)}
+:root[data-theme="light"] .free-art{opacity:.55}
+:root[data-theme="light"] .plan{background:linear-gradient(180deg,rgba(255,255,255,.72),rgba(255,255,255,.95));border-color:rgba(27,36,52,.14)}
+:root[data-theme="light"] .plan .p-medal{background:rgba(255,255,255,.8);color:var(--gold-text)}
+:root[data-theme="light"] .p-list{border-top-color:rgba(27,36,52,.12)}
+:root[data-theme="light"] .plan.reco{box-shadow:0 0 0 1px rgba(139,105,20,.3),0 22px 60px rgba(27,36,52,.16)}
+@media(max-width:1180px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.p-desc,.plan h3{min-height:0}}
+@media(max-width:980px){
+  .free-art{right:0;width:100%;top:-40px;bottom:auto;height:320px;opacity:.5;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent);mask-image:linear-gradient(180deg,#000 30%,transparent)}
+  .free-card{grid-template-columns:1fr;gap:26px;padding:30px 0;max-width:none}
+  .free-card .fc-left,.free-card ul{padding:0 26px}
+  .free-card ul{border-left:0;border-top:1px solid rgba(240,237,232,.14);padding-top:26px}
+}
+@media(max-width:640px){
+  section{padding-top:40px}
+  .grid4{grid-template-columns:1fr;gap:26px}
+  .plan{padding:136px 22px 24px}.plan .p-img{height:160px}.plan .p-medal{left:22px;top:26px;width:54px;height:54px}
+  .free-card li{font-size:15.5px;gap:14px}.free-card .fc-cta{width:100%;justify-content:center}
+  .sec-sub{font-size:15.5px}
+}
+</style>
 <link rel="stylesheet" href="css/site-ui.css">
 </head>
 <body>
@@ -862,19 +945,21 @@ body{transition:background-color .5s ease,color .5s ease}
 </header>
 
 <section class="free"><div class="wrap">
+  <div class="free-art" aria-hidden="true"><img src="assets/opt/journey-start-1200.jpg" srcset="assets/opt/journey-start-800.jpg 800w, assets/opt/journey-start-1200.jpg 1200w" sizes="(max-width:980px) 100vw, 60vw" width="1200" height="848" alt="" loading="lazy" decoding="async"></div>
   <div class="free-card rv">
     <div class="fc-left">
       <span class="chip chip--success"><i></i><span data-en="Free · Available now" data-id="Gratis · Tersedia sekarang">Free · Available now</span></span>
       <h2>Basecamp</h2>
       <p class="fc-tag" data-en="Free, always. Not a trial." data-id="Gratis, selamanya. Bukan uji coba.">Free, always. Not a trial.</p>
+      <p class="fc-desc" data-en="Explore the platform, measure your readiness and plan your next steps before you pay for anything." data-id="Jelajahi platform, ukur kesiapanmu, dan rencanakan langkah berikutnya sebelum membayar apa pun.">Explore the platform, measure your readiness and plan your next steps before you pay for anything.</p>
       <a class="fc-cta" href="career-map-assessment" data-en="Start free →" data-id="Mulai gratis →">Start free →</a>
     </div>
     <ul>
-      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="Career Map assessment: the full version" data-id="Asesmen Career Map: versi lengkap">Career Map assessment: the full version</span></li>
-      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="Your readiness score across 5 dimensions" data-id="Skor kesiapanmu di 5 dimensi">Your readiness score across 5 dimensions</span></li>
-      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="The Gauntlet: the full 8-gate hiring guide" data-id="The Gauntlet: panduan 8 gerbang rekrutmen lengkap">The Gauntlet: the full 8-gate hiring guide</span></li>
-      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="Your 90-day route outline" data-id="Kerangka rute 90 harimu">Your 90-day route outline</span></li>
-      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="Community access" data-id="Akses komunitas">Community access</span></li>
+      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6.5v13L9 17l6 2.5 5.5-2.5v-13L15 6.5 9 4Z"/><path d="M9 4v13M15 6.5v13"/></svg><span data-en="Career Map assessment: the full version" data-id="Asesmen Career Map: versi lengkap">Career Map assessment: the full version</span></li>
+      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V9M15 20v-9M20 20V5"/></svg><span data-en="Your readiness score across 5 dimensions" data-id="Skor kesiapanmu di 5 dimensi">Your readiness score across 5 dimensions</span></li>
+      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5 9-4.5Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg><span data-en="The Gauntlet: the full 8-gate hiring guide" data-id="The Gauntlet: panduan 8 gerbang rekrutmen lengkap">The Gauntlet: the full 8-gate hiring guide</span></li>
+      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg><span data-en="Your 90-day route outline" data-id="Kerangka rute 90 harimu">Your 90-day route outline</span></li>
+      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14.8c1.7.6 2.7 2 3 4.2"/></svg><span data-en="Community access" data-id="Akses komunitas">Community access</span></li>
     </ul>
   </div>
 </div></section>
@@ -882,66 +967,84 @@ body{transition:background-color .5s ease,color .5s ease}
 <!-- ═══ A · BUNDLES ═══ -->
 <section id="bundles"><div class="wrap">
   <div class="sec-head rv">
-    <h2 class="sec" data-en="One pass, four editions" data-id="Satu paket, empat edisi">One pass, four editions</h2>
+    <h2 class="sec" data-en="One pass, <em>four editions</em>" data-id="Satu paket, <em>empat edisi</em>">One pass, <em>four editions</em></h2>
     <span class="chip chip--beta" data-en="Rp 0 until paid membership starts" data-id="Rp 0 sampai keanggotaan berbayar dimulai">Rp 0 until paid membership starts</span>
   </div>
   <p class="sec-sub rv" data-en="One all-access pass opens all five products, in the edition that matches your stage. The Compass is included."
      data-id="Satu paket semua akses membuka kelima produk, dalam edisi yang sesuai tahapmu. The Compass sudah termasuk.">One all-access pass opens all five products, in the edition that matches your stage. The Compass is included.</p>
 
   <div class="grid4">
-    <div class="plan rv">
+    <div class="plan rv" data-aud="student">
+      <span class="p-img" aria-hidden="true"><img src="assets/opt/hero-800.jpg" width="800" height="450" alt="" loading="lazy" decoding="async"></span>
       <span class="p-medal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 4.5 21 9l-9 4.5L3 9z"/><path d="M6.5 11v4.4c0 1.2 2.5 2.6 5.5 2.6s5.5-1.4 5.5-2.6V11"/><path d="M21 9v4.5"/></svg></span>
       <span class="p-aud" data-en="Student" data-id="Mahasiswa">Student</span>
       <h3 data-en="Student Edition" data-id="Edisi Mahasiswa">Student Edition</h3>
-      <p class="p-elig" data-en="Requires active student verification" data-id="Perlu verifikasi status mahasiswa">Requires active student verification</p>
-      <span class="chip chip--gold"><i></i><span data-en="Early access" data-id="Akses awal">Early access</span></span>
+      <p class="p-desc" data-en="Choose a direction early and learn how hiring works before your final year." data-id="Pilih arah lebih awal dan pahami cara kerja rekrutmen sebelum tahun terakhirmu.">Choose a direction early and learn how hiring works before your final year.</p>
+      <span class="chip chip--gold"><i></i><span data-en="Available now" data-id="Tersedia sekarang">Available now</span></span>
       <div class="p-price"><span class="cur">Rp</span> <span data-price="bundle.student.idr">0</span></div>
       <p class="p-usd">USD <span data-price="bundle.student.usd">0</span> · <span data-en="until paid membership starts" data-id="sampai keanggotaan berbayar dimulai">until paid membership starts</span></p>
       <p class="p-was" data-en="Pass prices appear here when passes go on sale" data-id="Harga paket tampil di sini saat paket mulai dijual">Pass prices appear here when passes go on sale</p>
-      <p class="p-note" data-en="All five pillars, Student edition · The Compass on a 4-year timeline" data-id="Lima pilar, edisi Mahasiswa · The Compass dengan linimasa 4 tahun">All five pillars, Student edition · The Compass on a 4-year timeline</p>
+      <ul class="p-list">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="All five products" data-id="Kelima produk">All five products</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="The Compass on a 4-year timeline" data-id="The Compass dengan linimasa 4 tahun">The Compass on a 4-year timeline</span></li>
+      </ul>
       <a class="p-cta buy" href="register" data-en="Create a free account →" data-id="Buat akun gratis →">Create a free account →</a>
     </div>
 
-    <div class="plan reco rv">
+    <div class="plan reco rv" data-aud="fresh-graduate">
       <span class="reco-tag" data-en="Most acute need" data-id="Kebutuhan paling mendesak">Most acute need</span>
+      <span class="p-img" aria-hidden="true"><img src="assets/opt/journey-start-800.jpg" width="800" height="450" alt="" loading="lazy" decoding="async"></span>
       <span class="p-medal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.2" r="3.4"/><path d="M5.5 20c.7-3.6 3.2-5.6 6.5-5.6s5.8 2 6.5 5.6"/></svg></span>
-      <span class="p-aud">Fresh Graduate</span>
+      <span class="p-aud" data-en="Fresh Graduate" data-id="Fresh Graduate">Fresh Graduate</span>
       <h3 data-en="Fresh Graduate Edition" data-id="Edisi Fresh Graduate">Fresh Graduate Edition</h3>
-      <p class="p-elig"></p>
-      <span class="chip chip--gold"><i></i><span data-en="Early access" data-id="Akses awal">Early access</span></span>
+      <p class="p-desc" data-en="Turn your degree into a first offer: a precise target, strong applications and interview practice." data-id="Ubah gelarmu menjadi tawaran pertama: target yang presisi, lamaran yang kuat, dan latihan wawancara.">Turn your degree into a first offer: a precise target, strong applications and interview practice.</p>
+      <span class="chip chip--gold"><i></i><span data-en="Available now" data-id="Tersedia sekarang">Available now</span></span>
       <div class="p-price"><span class="cur">Rp</span> <span data-price="bundle.fresh-graduate.idr">0</span></div>
       <p class="p-usd">USD <span data-price="bundle.fresh-graduate.usd">0</span> · <span data-en="until paid membership starts" data-id="sampai keanggotaan berbayar dimulai">until paid membership starts</span></p>
       <p class="p-was" data-en="Pass prices appear here when passes go on sale" data-id="Harga paket tampil di sini saat paket mulai dijual">Pass prices appear here when passes go on sale</p>
-      <p class="p-note" data-en="All five pillars, Fresh Graduate edition · The Compass as a 90-day sprint" data-id="Lima pilar, edisi Fresh Graduate · The Compass sebagai sprint 90 hari">All five pillars, Fresh Graduate edition · The Compass as a 90-day sprint</p>
+      <ul class="p-list">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="All five products" data-id="Kelima produk">All five products</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="The Compass as a 90-day sprint" data-id="The Compass sebagai sprint 90 hari">The Compass as a 90-day sprint</span></li>
+      </ul>
       <a class="p-cta buy" href="register" data-en="Create a free account →" data-id="Buat akun gratis →">Create a free account →</a>
     </div>
 
-    <div class="plan rv">
+    <div class="plan rv" data-aud="early-professional">
+      <span class="p-img" aria-hidden="true"><img src="assets/opt/rope-team-800.jpg" width="800" height="450" alt="" loading="lazy" decoding="async"></span>
       <span class="p-medal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7.5" width="16" height="12" rx="2.5"/><path d="M9 7.5V6a2.4 2.4 0 0 1 2.4-2.4h1.2A2.4 2.4 0 0 1 15 6v1.5M4 12.5h16"/></svg></span>
       <span class="p-aud" data-en="Early Professional" data-id="Profesional Muda">Early Professional</span>
       <h3 data-en="Early Professional Edition" data-id="Edisi Profesional Muda">Early Professional Edition</h3>
-      <p class="p-elig"></p>
-      <span class="chip chip--neutral"><i></i><span data-en="Join the waitlist" data-id="Gabung daftar tunggu">Join the waitlist</span></span>
-      <div class="p-price" aria-hidden="true">–</div>
-      <p class="p-usd"><span data-en="Price set when this edition opens" data-id="Harga ditetapkan saat edisi ini dibuka">Price set when this edition opens</span></p>
-      <p class="p-was" data-en="In development: waitlist members are invited first" data-id="Sedang dikembangkan: anggota daftar tunggu diundang lebih dulu">In development: waitlist members are invited first</p>
-      <p class="p-note" data-en="The edition exists in design; the product is in development." data-id="Edisi ini sudah dirancang; produknya sedang dikembangkan.">The edition exists in design; the product is in development.</p>
-      <a class="p-cta wait" href="register" data-en="Join the waitlist →" data-id="Gabung daftar tunggu →">Join the waitlist →</a>
+      <p class="p-desc" data-en="Audit where you stand, close the gap to your next role, and decide to stay or move on evidence." data-id="Audit posisimu, tutup celah menuju peran berikutnya, dan putuskan bertahan atau pindah berdasarkan bukti.">Audit where you stand, close the gap to your next role, and decide to stay or move on evidence.</p>
+      <span class="chip chip--gold"><i></i><span data-en="Available now" data-id="Tersedia sekarang">Available now</span></span>
+      <div class="p-price"><span class="cur">Rp</span> <span data-price="bundle.early-professional.idr">0</span></div>
+      <p class="p-usd">USD <span data-price="bundle.early-professional.usd">0</span> · <span data-en="until paid membership starts" data-id="sampai keanggotaan berbayar dimulai">until paid membership starts</span></p>
+      <p class="p-was" data-en="Pass prices appear here when passes go on sale" data-id="Harga paket tampil di sini saat paket mulai dijual">Pass prices appear here when passes go on sale</p>
+      <ul class="p-list">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="All five products" data-id="Kelima produk">All five products</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="The Compass with a 90-day action plan" data-id="The Compass dengan rencana aksi 90 hari">The Compass with a 90-day action plan</span></li>
+      </ul>
+      <a class="p-cta buy" href="register" data-en="Create a free account →" data-id="Buat akun gratis →">Create a free account →</a>
     </div>
 
-    <div class="plan rv">
+    <div class="plan rv" data-aud="mature-professional">
+      <span class="p-img" aria-hidden="true"><img src="assets/opt/alumni-800.jpg" width="800" height="450" alt="" loading="lazy" decoding="async"></span>
       <span class="p-medal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c2.8 1.6 4.5 4.6 4.5 8.1 0 2.2-.7 4.3-1.9 6l-2.6 3-2.6-3a10.4 10.4 0 0 1-1.9-6c0-3.5 1.7-6.5 4.5-8.1Z"/><circle cx="12" cy="10.5" r="1.9"/></svg></span>
       <span class="p-aud" data-en="Mature Professional" data-id="Profesional Berpengalaman">Mature Professional</span>
       <h3 data-en="Mature Professional Edition" data-id="Edisi Profesional Berpengalaman">Mature Professional Edition</h3>
-      <p class="p-elig"></p>
-      <span class="chip chip--neutral"><i></i><span data-en="Join the waitlist" data-id="Gabung daftar tunggu">Join the waitlist</span></span>
-      <div class="p-price" aria-hidden="true">–</div>
-      <p class="p-usd"><span data-en="Price set when this edition opens" data-id="Harga ditetapkan saat edisi ini dibuka">Price set when this edition opens</span></p>
-      <p class="p-was" data-en="In development: waitlist members are invited first" data-id="Sedang dikembangkan: anggota daftar tunggu diundang lebih dulu">In development: waitlist members are invited first</p>
-      <p class="p-note" data-en="The edition exists in design; the product is in development." data-id="Edisi ini sudah dirancang; produknya sedang dikembangkan.">The edition exists in design; the product is in development.</p>
-      <a class="p-cta wait" href="register" data-en="Join the waitlist →" data-id="Gabung daftar tunggu →">Join the waitlist →</a>
+      <p class="p-desc" data-en="Measure your leadership against the next level and plan your second chapter." data-id="Ukur kepemimpinanmu terhadap level berikutnya dan rencanakan babak keduamu.">Measure your leadership against the next level and plan your second chapter.</p>
+      <span class="chip chip--gold"><i></i><span data-en="Available now" data-id="Tersedia sekarang">Available now</span></span>
+      <div class="p-price"><span class="cur">Rp</span> <span data-price="bundle.mature-professional.idr">0</span></div>
+      <p class="p-usd">USD <span data-price="bundle.mature-professional.usd">0</span> · <span data-en="until paid membership starts" data-id="sampai keanggotaan berbayar dimulai">until paid membership starts</span></p>
+      <p class="p-was" data-en="Pass prices appear here when passes go on sale" data-id="Harga paket tampil di sini saat paket mulai dijual">Pass prices appear here when passes go on sale</p>
+      <ul class="p-list">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="All five products" data-id="Kelima produk">All five products</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="The Compass over a five-year horizon" data-id="The Compass dalam horizon lima tahun">The Compass over a five-year horizon</span></li>
+      </ul>
+      <a class="p-cta buy" href="register" data-en="Create a free account →" data-id="Buat akun gratis →">Create a free account →</a>
     </div>
   </div>
+  <p class="ed-note rv" data-en="The four editions share the same modules, lessons and tools. What changes is how each product introduces itself for your stage, and how The Compass is set up. One pass opens all of it."
+     data-id="Keempat edisi memakai modul, pelajaran, dan alat yang sama. Yang berbeda adalah cara tiap produk memperkenalkan diri untuk tahapmu, dan pengaturan The Compass. Satu paket membuka semuanya.">The four editions share the same modules, lessons and tools. What changes is how each product introduces itself for your stage, and how The Compass is set up. One pass opens all of it.</p>
 </div></section>
 
 <!-- ═══ B · INDIVIDUAL PRODUCTS ═══ -->
@@ -1066,6 +1169,11 @@ body{transition:background-color .5s ease,color .5s ease}
     <button class="faq-q" aria-expanded="false"><span data-en="Bundles or individual pillars, which should I pick?" data-id="Paket atau pilar satuan; mana yang sebaiknya saya pilih?">Bundles or individual pillars, which should I pick?</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 5 5 5-5"/></svg></button>
     <div class="faq-a"><p data-en="Take your free Career Map first; it shows which pillar is weakest. If one gate is clearly your bottleneck (say, interviews), start with that pillar alone. If you're building from the ground up, the all-access pass is the coherent path: the pillars are designed to reinforce each other, and The Compass tracks all five."
        data-id="Ambil Career Map gratismu dulu; ia menunjukkan pilar mana yang paling lemah. Jika satu gerbang jelas menjadi hambatanmu (misalnya wawancara), mulai dari pilar itu saja. Jika kamu membangun dari nol, paket semua akses adalah jalur yang utuh: pilar-pilar dirancang saling menguatkan, dan The Compass melacak kelimanya.">Take your free Career Map first. It shows which pillar is weakest. If one gate is clearly your bottleneck (say, interviews), start with that pillar alone. If you're building from the ground up, the all-access pass is the coherent path: the pillars are designed to reinforce each other, and The Compass tracks all five.</p></div>
+  </div>
+  <div class="faq-item rv">
+    <button class="faq-q" aria-expanded="false"><span data-en="What is the difference between the four editions?" data-id="Apa bedanya keempat edisi?">What is the difference between the four editions?</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 5 5 5-5"/></svg></button>
+    <div class="faq-a"><p data-en="The pass, the price and the content are the same. All four editions open the same five products with the same modules, lessons and tools. What changes is how each product introduces itself for your stage (student, fresh graduate, early professional or mature professional) and how The Compass is framed. You can switch the edition you read at any time on a product page."
+       data-id="Paket, harga, dan isinya sama. Keempat edisi membuka lima produk yang sama dengan modul, pelajaran, dan alat yang sama. Yang berbeda adalah cara tiap produk memperkenalkan diri untuk tahapmu (mahasiswa, fresh graduate, profesional muda, atau profesional berpengalaman) dan cara The Compass dibingkai. Kamu bisa mengganti edisi yang kamu baca kapan saja di halaman produk.">The pass, the price and the content are the same. All four editions open the same five products with the same modules, lessons and tools. What changes is how each product introduces itself for your stage (student, fresh graduate, early professional or mature professional) and how The Compass is framed. You can switch the edition you read at any time on a product page.</p></div>
   </div>
   <div class="faq-item rv">
     <button class="faq-q" aria-expanded="false"><span data-en="Why should I use this when ChatGPT is free too?" data-id="Mengapa memakai ini padahal ChatGPT juga gratis?">Why should I use this when ChatGPT is free too?</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 5 5 5-5"/></svg></button>
@@ -1282,6 +1390,15 @@ document.querySelectorAll('.faq-item').forEach(function (item) {
   if (st === 'id') sweep('id');
 })();
 </script>
+<script id="editionJs">
+/* Choosing an edition remembers the stage (the key the audience layer and registration read), so the products then
+   introduce themselves for that stage. The pass itself is the same for every edition. */
+(function () {
+  document.querySelectorAll('.plan[data-aud] a.p-cta').forEach(function (a) {
+    a.addEventListener('click', function () { try { localStorage.setItem('mt-audience', a.closest('.plan').getAttribute('data-aud')); } catch (e) {} });
+  });
+})();
+</script>
 <script id="livePassesJs">
 /* Paid membership (docs/14): when the checkout is open, the passes on sale are shown under the banner, from
    GET /api/billing/plans. Once paid access has started, the beta wording on the price cards gives way to them. */
@@ -1317,13 +1434,13 @@ document.querySelectorAll('.faq-item').forEach(function (item) {
     document.querySelectorAll('[data-price]').forEach(function (el) {
       var key = el.getAttribute('data-price'), m = /^product\.([a-z]+)\.idr$/.exec(key), v = m ? one('the-' + m[1]) : /^bundle\..*\.idr$/.test(key) ? one('all') : null;
       var card = el.closest ? el.closest('.plan') : null;
-      if (!v || (card && !card.querySelector('a.p-cta.buy'))) return;   /* an edition still in development has no price */
+      if (!v || (card && !card.querySelector('a.p-cta.buy'))) return;   /* a card without a pass button has no price */
       el.textContent = v[0];
       var tail = document.createElement('small'); tail.style.cssText = 'font-size:.4em;font-weight:600;opacity:.7;margin-left:6px';
       t(tail, '/ ' + (v[1] === 365 ? '1 year' : v[1] + ' days'), '/ ' + (v[1] === 365 ? '1 tahun' : v[1] + ' hari')); el.parentNode.appendChild(tail);
     });
     document.querySelectorAll('.chip--beta, .p-usd, .pr-usd, .p-was').forEach(function (el) { var c = el.closest ? el.closest('.plan') : null; if (!c || c.querySelector('a.p-cta.buy')) el.style.display = 'none'; });
-    document.querySelectorAll('a.p-cta.buy').forEach(function (el) { t(el, 'Choose a pass →', 'Pilih paket →'); el.setAttribute('href', 'purchases'); });
+    document.querySelectorAll('a.p-cta.buy').forEach(function (el) { t(el, 'Choose a pass →', 'Pilih paket →'); el.setAttribute('href', 'purchases?product=all'); });
     var bb = banner.querySelector('b'), bp = banner.querySelector('p');
     var day = function (iso, l) { try { return new Date(iso).toLocaleDateString(l === 'id' ? 'id-ID' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return String(iso).slice(0, 10); } };
     if (d.mode === 'entitlements') {

@@ -101,6 +101,8 @@ Pricing says "Join the waitlist · In development". The product pages (`products
 
 **Decision taken (PR B): label clearly rather than claim tailoring.** The EP/MP audience pages state which pillars are open today and that the curriculum shown is the Student & Fresh Graduate edition; the edition-specific content is listed in `data/build-status.js` under *coming*. ★ The tailored EP/MP curricula (career architecture, lateral moves, leadership before title, salary negotiation at mid-career) are an authoring programme of roughly 4 modules × 2 editions × 4 pillars; sequenced in §7 Phase 2. ⛔ Business decision: whether EP/MP editions are a paid tier at launch or a waitlist-only beta.
 
+**Update, 2026-11-29 (owner's decision): the Early and Mature Professional editions are open.** Pricing gives all four editions a price slot and a pass button, the two audience pages point to the pass instead of a waitlist, and `data/audience-copy.js` marks all four `open: true`. The honesty rule stays: the four editions share one body of modules, lessons and tools, and every place that names an edition says so (the pricing note under the cards, the line under each pillar on the audience pages, the briefing on the pillar pages). What differs per edition is each pillar's introduction and how The Compass is framed.
+
 ### 3.2 The Route — ✔ confirmed mismatch, Option B chosen
 
 `pricing.html` and the homepage mobile string `prep.g4p@m` sell "Scholarships & What's Next: scholarship shortlisting, essay lab, application timeline". The product (`products/the-route`) is career architecture, workplace performance, finance and the second move. Nothing in the content registry covers scholarships.

@@ -14,11 +14,11 @@ export const STATES = {
   ENTERPRISE:   { id: 'enterprise',   label: { en: 'Enterprise only',      id: 'Khusus perusahaan' },          tone: 'neutral', purchasable: false, accessible: false }
 };
 
-/** Current state per pillar per audience — honest as of 2026-08. */
+/** Current state per pillar per audience. All four editions are open since 2026-11-29. */
 export const PILLAR_STATES = {
-  map:     { student: 'EARLY_ACCESS', 'fresh-graduate': 'EARLY_ACCESS', 'early-professional': 'WAITLIST', 'mature-professional': 'WAITLIST' },
-  pack:    { student: 'EARLY_ACCESS', 'fresh-graduate': 'EARLY_ACCESS', 'early-professional': 'WAITLIST', 'mature-professional': 'WAITLIST' },
-  rope:    { student: 'EARLY_ACCESS', 'fresh-graduate': 'EARLY_ACCESS', 'early-professional': 'WAITLIST', 'mature-professional': 'WAITLIST' },
-  route:   { student: 'EARLY_ACCESS', 'fresh-graduate': 'EARLY_ACCESS', 'early-professional': 'WAITLIST', 'mature-professional': 'WAITLIST' },
-  compass: { student: 'BETA',         'fresh-graduate': 'BETA',         'early-professional': 'WAITLIST', 'mature-professional': 'WAITLIST' }
+  map:     { student: 'EARLY_ACCESS', 'fresh-graduate': 'EARLY_ACCESS', 'early-professional': 'EARLY_ACCESS', 'mature-professional': 'EARLY_ACCESS' },
+  pack:    { student: 'EARLY_ACCESS', 'fresh-graduate': 'EARLY_ACCESS', 'early-professional': 'EARLY_ACCESS', 'mature-professional': 'EARLY_ACCESS' },
+  rope:    { student: 'EARLY_ACCESS', 'fresh-graduate': 'EARLY_ACCESS', 'early-professional': 'EARLY_ACCESS', 'mature-professional': 'EARLY_ACCESS' },
+  route:   { student: 'EARLY_ACCESS', 'fresh-graduate': 'EARLY_ACCESS', 'early-professional': 'EARLY_ACCESS', 'mature-professional': 'EARLY_ACCESS' },
+  compass: { student: 'BETA',         'fresh-graduate': 'BETA',         'early-professional': 'BETA', 'mature-professional': 'BETA' }
 };
