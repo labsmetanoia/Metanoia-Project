@@ -33,8 +33,11 @@
     'mt_route_',              /* The Route: field work, plan */
     'mt_rope_', 'mt-rope-',   /* The Rope: simulations, configuration, guide */
     'compass_',               /* The Compass */
-    'metanoia_onboarded', 'mt-audience', 'metanoia_consent', 'tl_migrated_gym'
+    'tl_',                    /* The Pack · Test Lab: attempts, mock reports, error log, plan, weakness map, Kraepelin, mirror, sets */
+    'metanoia_onboarded', 'mt-audience', 'metanoia_consent'
   ];
+  /* the Test Lab keeps its last 60 sets and 20 mock reports whole, so those two keys get a wider allowance than the rest */
+  var WIDE = { tl_attempts: 1, tl_mocks: 1 }, WIDE_CAP = 240 * 1024;
   var META = 'mt-progress-meta', LAST = 'mt-progress-last', RELOADED = 'mt-progress-reloaded';
   var KEY_CAP = 64 * 1024, TOTAL_CAP = 700 * 1024, DEBOUNCE_MS = 4000, PULL_EVERY_MS = 60000, RELOAD_WINDOW_MS = 6000;
   var M = null, applying = false, timer = null, lastHash = '', lastPull = 0, state = { sync: 0, push: 0, skipped: [], error: '', pending: false };
@@ -84,7 +87,7 @@
         if (!k || !tracked(k)) continue;
         var v = localStorage.getItem(k);
         if (v === null) continue;
-        if (v.length > KEY_CAP) { skipped.push(k); continue; }
+        if (v.length > (WIDE[k] ? WIDE_CAP : KEY_CAP)) { skipped.push(k); continue; }
         keys[k] = v; sizes[k] = v.length;
         var h = hashOf(v), e = m[k];
         if (!e || e.d || (e.h !== h && e.v !== v)) { m[k] = { h: h, t: now }; changed = true; }

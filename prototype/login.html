@@ -211,6 +211,12 @@
   .btn-primary-auth:hover{filter:brightness(1.06);transform:translateY(-2px);box-shadow:0 8px 28px rgba(201,168,76,.38)}
 
   .form-err{font-size:12px;color:#F87171;margin:2px 0 10px;min-height:0}
+  .dest{border:1px solid rgba(201,168,76,.42);border-radius:14px;padding:16px 18px;margin:0 0 22px;background:linear-gradient(150deg,rgba(201,168,76,.12),rgba(8,14,26,.4))}
+  .dest[hidden]{display:none}
+  .dest-k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .dest-n{display:block;font-size:19px;font-weight:800;margin:4px 0 4px;color:var(--text)}
+  .dest-d{font-size:13.5px;line-height:1.55;color:var(--text-muted);margin:0 0 10px}
+  .dest-l{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;margin:0}
   .bottom-cta{text-align:center;font-size:12.5px;color:var(--text-muted);margin-top:22px}
   .reset-note{font-size:12.5px;color:var(--teal);background:rgba(13,115,119,.10);border:1px solid rgba(13,115,119,.28);
     border-radius:10px;padding:12px 14px;margin-bottom:14px;line-height:1.5;display:none}
@@ -323,6 +329,13 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
 
       <!-- SIGN IN VIEW -->
       <div id="signinView">
+        <aside class="dest" id="destCard" hidden aria-label="Where you were heading">
+          <span class="dest-k" data-en="You were heading to" data-id="Kamu sedang menuju">You were heading to</span>
+          <b class="dest-n" id="destName"></b>
+          <p class="dest-d" id="destDesc"></p>
+          <p class="dest-l"><a class="gold-link" id="destSample" href="products/the-map/?sample=1" data-en="Read the first lesson without signing in →" data-id="Baca pelajaran pertama tanpa masuk →">Read the first lesson without signing in →</a>
+            <a class="gold-link" href="pricing#bundles" data-en="See membership passes →" data-id="Lihat paket keanggotaan →">See membership passes →</a></p>
+        </aside>
         <h2 class="auth-h1" data-en="Welcome back, climber." data-id="Selamat datang kembali, pendaki.">Welcome back, climber.</h2>
         <p class="auth-desc" data-en="Pick up where you left off." data-id="Lanjutkan dari tempat terakhirmu.">Pick up where you left off.</p>
 
@@ -376,8 +389,8 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
           <div class="form-err" id="formErr"></div>
           <button class="btn-primary-auth" type="submit" data-en="Continue the Ascent →" data-id="Lanjutkan Pendakian →">Continue the Ascent →</button>
         </form>
-        <p class="bottom-cta"><span data-en="No account?" data-id="Belum punya akun?">No account?</span> <a class="gold-link" href="register" data-en="Create one free →" data-id="Buat gratis →">Create one free →</a></p>
-        <p class="bottom-cta" id="sampleCta" hidden style="margin-top:10px"><span data-en="Not sure yet?" data-id="Masih ragu?">Not sure yet?</span> <a class="gold-link" href="pricing" data-en="Read a sample lesson first →" data-id="Baca dulu pelajaran contohnya →">Read a sample lesson first →</a></p>
+        <p class="bottom-cta"><span data-en="No account?" data-id="Belum punya akun?">No account?</span> <a class="gold-link" href="register" data-en="Create an account →" data-id="Buat akun →">Create an account →</a></p>
+        <p class="bottom-cta" id="sampleCta" style="margin-top:10px"><span data-en="Not sure yet?" data-id="Masih ragu?">Not sure yet?</span> <a class="gold-link" href="products/the-map/?sample=1" data-en="Read a sample lesson first →" data-id="Baca dulu pelajaran contohnya →">Read a sample lesson first →</a></p>
       </div>
 
       <!-- FORGOT PASSWORD VIEW -->
@@ -494,9 +507,22 @@ const redirectTo = (() => {
   const r = Q.get('next') || Q.get('redirect') || '';
   return (r && !r.includes(':') && !r.startsWith('//') && !r.includes('..')) ? r : '';
 })();
-/* a visitor sent here from a lesson product may read its sample lesson before deciding (js/lms-extras.js) */
-(() => { const m = /^\/products\/(the-map|the-pack|the-rope|the-route)\//.exec(redirectTo), box = document.getElementById('sampleCta');
-  if (m && box) { box.querySelector('a').href = '/products/' + m[1] + '/?sample=1'; box.hidden = false; } })();
+/* A visitor sent here from a product sees what that product is before being asked to sign in, and may read its first
+   lesson straight away (js/lms-extras.js opens it on ?sample=1). The Compass is a tool, so it has no sample lesson. */
+(() => { const m = /^\/products\/(the-map|the-pack|the-rope|the-route|the-compass)\//.exec(redirectTo); if (!m) return;
+  const P = {
+    'the-map': ['The Map', 'Career direction: 36 lessons across 8 modules, with assignments and the Personal Audit.', 'Arah karier: 36 pelajaran dalam 8 modul, dengan tugas dan Audit Pribadi.'],
+    'the-pack': ['The Pack', 'Applications: 9 modules on CVs, profiles and screening, plus the Test Lab for psychometric practice.', 'Lamaran: 9 modul tentang CV, profil, dan seleksi, ditambah Test Lab untuk latihan psikotes.'],
+    'the-rope': ['The Rope', 'Interviews: the interview curriculum, practice answers and simulations.', 'Wawancara: kurikulum wawancara, latihan jawaban, dan simulasi.'],
+    'the-route': ['The Route', 'What comes next: the early-career curriculum, your plan and field work.', 'Langkah berikutnya: kurikulum awal karier, rencanamu, dan tugas lapangan.'],
+    'the-compass': ['The Compass', 'Navigation: one tracker for applications, goals, habits and reminders.', 'Navigasi: satu pelacak untuk lamaran, target, kebiasaan, dan pengingat.']
+  }[m[1]];
+  const card = document.getElementById('destCard'), d = document.getElementById('destDesc'), sm = document.getElementById('destSample'), cta = document.getElementById('sampleCta');
+  if (!card || !P) return;
+  document.getElementById('destName').textContent = P[0];
+  d.setAttribute('data-en', P[1]); d.setAttribute('data-id', P[2]); d.textContent = document.documentElement.lang === 'id' ? P[2] : P[1];
+  if (m[1] === 'the-compass') sm.hidden = true; else { const to = '/products/' + m[1] + '/?sample=1'; sm.setAttribute('href', to); if (cta) cta.querySelector('a').setAttribute('href', to); }
+  card.hidden = false; })();
 
 // carry the redirect through to registration for first-time visitors
 if(redirectTo){

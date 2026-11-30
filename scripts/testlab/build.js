@@ -121,6 +121,10 @@ const slim = items.map((it) => { const o = Object.assign({}, it); delete o.label
 const bundle = { version: config.version, config, index, items: slim, mirror: akhlak.MIRROR, built: new Date().toISOString().slice(0, 10) };
 const js = '/* THE PACK · TEST LAB BANK (built by scripts/testlab/build.js; do not edit)\n   ' + items.length + ' Metanoia practice items. Every item carries the practice label; TKP and AKHLAK\n   rankings are Metanoia reasoning keys. Config values carry their source and verified date. */\nwindow.MT_TESTLAB = ' + JSON.stringify(bundle) + ';\n';
 fs.writeFileSync(path.join(ROOT, 'prototype', 'data', 'pack', 'testlab.js'), js);
+/* The sample bank: what a visitor without access to The Pack receives in place of the bundle once paid access has
+   started (functions/data/pack/[[path]].js). Same shape, the first SAMPLE_PER items of every sub-type, and a `sample`
+   note with the size of the full bank, so the page works and can say what a pass opens. */
+fs.writeFileSync(path.join(ROOT, 'prototype', 'data', 'pack', 'testlab-sample.js'), require('./sample').build(bundle));
 
 const summary = {};
 items.forEach((it) => { summary[it.bank + '/' + it.family] = (summary[it.bank + '/' + it.family] || 0) + 1; });

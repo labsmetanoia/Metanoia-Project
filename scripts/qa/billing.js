@@ -130,6 +130,7 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
     /* ── the launch: lessons need a pass, admins and the grace excepted ── */
     r = await anon('GET', LESSON('the-pack')); ok(r.status === 200, 'in beta mode a lesson is open as before', r.status);
     r = await anon('GET', '/data/assess/the-pack.js'); ok(r.status === 200 && /"mcq"/.test(r.text), 'and so is a quiz bank', r.text.length);
+    r = await anon('GET', '/data/pack/testlab.js'); const fullBank = r.text.length; ok(r.status === 200 && fullBank > 600000 && !/"sample":/.test(r.text.slice(-400)), 'and the Test Lab bank', fullBank);
     r = await Bm('GET', '/products/the-route/'); ok(r.status === 200, 'and a product page', r.status);
     r = await admin('POST', '/api/admin/billing', { launch_at: new Date(Date.now() - 5).toISOString(), grace_days: 14 });   /* a moment ago: A and B already existed, C will not */
     ok(r.status === 200 && r.j.mode === 'entitlements' && r.j.grace_ends_at, 'the owner sets the launch and paid access starts', r.j && r.j.mode);
@@ -161,6 +162,13 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
     r = await C('GET', '/data/assess/the-pack.js'); ok(r.status === 200 && !/"mcq"/.test(r.text) && r.text.length < 300, 'a quiz bank without a pass comes back empty', r.text.slice(0, 80));
     r = await anon('GET', '/data/assess/the-pack.js'); ok(r.status === 200 && !/"mcq"/.test(r.text), 'for a guest as well', r.text.slice(0, 60));
     r = await C('GET', '/data/assess/the-map.js'); ok(r.status === 200 && /"mcq"/.test(r.text), 'and whole with one', r.text.length);
+    /* the Test Lab bank: a sample without access to The Pack, the bank with it, and never a stored copy */
+    r = await anon('GET', '/data/pack/testlab.js'); ok(r.status === 200 && r.headers.get('x-mt-bank') === 'sample' && r.text.length < fullBank / 4 && /"sample":\{"items":\d+,"of":\d+/.test(r.text) && /no-store/.test(r.headers.get('cache-control') || ''), 'a guest gets the Test Lab sample, not the bank', [r.headers.get('x-mt-bank'), r.text.length]);
+    r = await C('GET', '/data/pack/testlab.js'); ok(r.headers.get('x-mt-bank') === 'sample' && r.text.length < fullBank / 4, 'so does a member whose pass is for another product', r.text.length);
+    r = await A('GET', '/data/pack/testlab.js'); ok(r.status === 200 && r.headers.get('x-mt-bank') === 'full' && r.text.length === fullBank && /no-store/.test(r.headers.get('cache-control') || ''), 'an all-access pass gets the whole bank, marked not to be stored', [r.headers.get('x-mt-bank'), r.text.length]);
+    r = await anon('GET', '/data/pack/testlab/tpa/verbal/sinonim.json'); ok(r.status === 401, 'the bank is not readable file by file either', r.status);
+    r = await C('GET', '/data/pack/testlab/skd/tkp/tik.json'); ok(r.status === 402, 'nor with a pass for another product', r.status);
+    r = await A('GET', '/data/pack/testlab/tpa/verbal/sinonim.json'); ok(r.status === 200 && /"stem"/.test(r.text), 'and opens with access to The Pack', r.status);
     if (process.env.D1_SQLITE) {
       const raw = crypto.randomBytes(32).toString('base64url'), hash = crypto.createHash('sha256').update(raw).digest('hex');
       sql('INSERT INTO tokens (token_hash, kind, user_id, email, created_at, expires_at) VALUES (?, ?, NULL, ?, ?, ?)', [hash, 'magic', ADMIN_EMAIL, new Date().toISOString(), new Date(Date.now() + 600000).toISOString()]);

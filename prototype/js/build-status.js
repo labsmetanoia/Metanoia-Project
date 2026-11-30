@@ -28,8 +28,16 @@
   /* the build stamps data/build-status.json on every deploy; a stamp older than 45 days means the list itself needs a look */
   var STALE_DAYS = 45;
   function stale() { var t = Date.parse(D.updated); return !isNaN(t) && (Date.now() - t) > STALE_DAYS * 86400000; }
+  /* Rows that follow the deployment (D.follows): `state` holds what the site said about itself; a row is live only
+     when its flag is true. Nothing is known before the answers arrive, so every such row starts as in development. */
+  var state = {};
+  function lists() {
+    var live = D.live.slice(), coming = [];
+    (D.follows || []).forEach(function (it) { (state[it.when] === true ? live : coming).push(it); });
+    return { live: live, coming: coming.concat(D.coming) };
+  }
   function head() {
-    var n = D.live.length, m = D.coming.length;
+    var L0 = lists(), n = L0.live.length, m = L0.coming.length;
     var upd = stale()
       ? bi('Updated ' + D.updated + ' · more than ' + STALE_DAYS + ' days ago, being reviewed', 'Diperbarui ' + D.updated + ' · lebih dari ' + STALE_DAYS + ' hari lalu, sedang ditinjau')
       : bi('Updated ' + D.updated, 'Diperbarui ' + D.updated);
@@ -58,8 +66,8 @@
     var hosts = document.querySelectorAll('[data-build-status]');
     if (!hosts.length) return;
     var html = '<div class="built-board">' + head() + '<div class="built-grid">' +
-      col('live', 'chip--success', ['Live today', 'Tersedia hari ini'], D.live, TICK) +
-      col('coming', 'chip--neutral', ['In development', 'Sedang dikembangkan'], D.coming, CLOCK) +
+      col('live', 'chip--success', ['Live today', 'Tersedia hari ini'], lists().live, TICK) +
+      col('coming', 'chip--neutral', ['In development', 'Sedang dikembangkan'], lists().coming, CLOCK) +
       '</div>' + foot() + '</div>';
     for (var i = 0; i < hosts.length; i++) {
       var h = hosts[i];
@@ -78,6 +86,17 @@
       if (j && /^\d{4}-\d{2}-\d{2}$/.test(j.updated || '') && j.updated !== D.updated) { D.updated = j.updated; render(); }
     }).catch(function () {});
   }
+  /* ask the site what is switched on, then draw the board again with each row where it belongs */
+  function live() {
+    if (!window.fetch || !(D.follows || []).length) return;
+    var get = function (u) { return fetch(u, { headers: { accept: 'application/json' }, cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
+    Promise.all([get('/api/health'), get('/api/billing/plans')]).then(function (a) {
+      var h = a[0], p = a[1]; if (!h && !p) return;
+      if (h) { state.accounts = h.accounts === true; state.magic = h.magic === true; state.google = !!(h.oauth && h.oauth.google); state.linkedin = !!(h.oauth && h.oauth.linkedin); }
+      if (p) state.passes = p.open === true && (p.plans || []).length > 0;
+      render();
+    });
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render); else render();
-  stamped();
+  stamped(); live();
 })();
