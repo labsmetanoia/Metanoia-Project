@@ -2522,7 +2522,9 @@ if (!isAuthenticated && /[?&]sample=1(&|$)/.test(location.search)) {
     window.MT_SAMPLE = true;
 } else if (!isAuthenticated) {
     /* returning members sign in; login carries the redirect through to register for new visitors */
-    window.location.replace('../../login?redirect=' + encodeURIComponent('/products/the-pack/'));
+    /* a Test Lab link (the exam e-mails) keeps its destination through sign-in */
+    const lab = params.get('tool') === 'testlab' ? '?tool=testlab&mode=' + encodeURIComponent((params.get('mode') || 'home').replace(/[^a-z0-9:_-]/gi, '')) : '';
+    window.location.replace('../../login?redirect=' + encodeURIComponent('/products/the-pack/' + lab));
 } else if (!isPremium) {   /* demo mode never opens a product the account may not use */
   showUpgradePrompt();
 }
@@ -2541,7 +2543,8 @@ function activateTab(tabId) {
   if (!VALID.includes(tabId)) tabId = 'home';
   navItems.forEach(item => item.classList.toggle('active', item.dataset.tab === tabId));
   tabs.forEach(tab => { tab.hidden = tab.id !== 'tab-' + tabId; });
-  if (history.replaceState) history.replaceState(null, '', '#' + tabId);
+  /* the query stays: ?tool=testlab&mode=… (the links in the exam e-mails) is read by js/pack-testlab.js after this runs */
+  if (history.replaceState) history.replaceState(null, '', location.search + '#' + tabId);
   try { sessionStorage.setItem('maverick_active_tab', tabId); } catch (e) {}
   window.scrollTo({top: 0});
 }

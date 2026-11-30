@@ -507,7 +507,7 @@
     </details>
       </section>
       <section class="view" data-view="messages" hidden>
-        <div class="view-h"><p class="crumb">Console <i>/</i> <b>Messages</b></p><h2>Messages &amp; <em>Feedback</em></h2><p>The notice bar, letters, the weekly summary and what members wrote back.</p></div>
+        <div class="view-h"><p class="crumb">Console <i>/</i> <b>Messages</b></p><h2>Messages &amp; <em>Feedback</em></h2><p>The notice bar, letters, the automatic member e-mails, the weekly summary and what members wrote back.</p></div>
       <div class="kpi-wrap"><div class="stats" id="kpi-messages"></div></div>
     <details class="access" id="notice">
       <summary><span class="thumb"><img src="/assets/opt/hero-800.jpg" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4a1 1 0 0 0 1 1h2l8 4V5L7 9H5a1 1 0 0 0-1 1Z"/><path d="M18 9.5a3.5 3.5 0 0 1 0 5M8 15l1 4.5"/></svg></span><span class="p-txt"><b>Notice bar</b> <span class="muted" id="ntSummary">one short line on every public page</span></span></summary>
@@ -543,6 +543,18 @@
         <span class="muted" id="ltMsg"></span>
       </div>
       <div id="ltRows" style="margin-top:8px"></div>
+    </details>
+    <details class="access" id="lifecycle">
+      <summary><span class="thumb"><img src="/assets/opt/04-basecamp-540.jpg" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 13l9-5.5"/><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M16 3.5v3M8 3.5v3"/></svg></span><span class="p-txt"><b>Member e-mails</b> <span class="muted" id="lcSummary">welcome, first week, exam countdown, follow-ups, weekly</span></span></summary>
+      <p class="muted" style="font-size:12px;margin:10px 0 8px">Sent automatically every morning at 07:30 WIB, in one batch, within the daily cap shared with letters. Each message goes once. The welcome goes to every member whose address is confirmed; the first-week note and the weekly summary only to members who opted in; the exam countdown only to members who set an exam date in the Test Lab and asked for it.</p>
+      <div class="stats" id="lcStats"></div>
+      <div class="bar" style="margin-top:10px">
+        <select id="lcLocale" aria-label="Language of the preview"><option value="en">Preview in English</option><option value="id">Pratinjau Bahasa Indonesia</option></select>
+        <button class="ghost" id="lcDry">Count what would go now</button>
+        <button id="lcRun">Send this morning's batch now</button>
+        <span class="muted" id="lcMsg"></span>
+      </div>
+      <div id="lcRows" style="margin-top:8px"></div>
     </details>
     <details class="access" id="digest">
       <summary><span class="thumb"><img src="/assets/opt/system-the-route.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg></span><span class="p-txt"><b>Weekly summary</b> <span class="muted">what the Monday e-mail to the owner says</span></span></summary>
@@ -1090,6 +1102,42 @@
   }
   $('erDays').addEventListener('change', loadErrors);
   $('errors').addEventListener('toggle', function () { if ($('errors').open) loadErrors(); });
+
+  /* ── automatic member e-mails (server/lib/lifecycle.js): counts, previews, run now ── */
+  var LC_NAMES = { welcome: 'Welcome', day7: 'First week', exam: 'Exam countdown', weakest: 'Career Map follow-up', weekly: 'Weekly summary' };
+  function loadLifecycle() {
+    api('GET', '/lifecycle?locale=' + $('lcLocale').value).then(function (r) {
+      if (!r.ok) { $('lcMsg').textContent = (r.data && r.data.error) || ('HTTP ' + r.status); return; }
+      var d = r.data, c = d.counts || {}, stat = function (v, label) { return '<div class="stat"><b>' + esc(v) + '</b><span>' + esc(label) + '</span></div>'; };
+      var total = Object.keys(c).reduce(function (n, k) { return n + c[k]; }, 0);
+      $('lcSummary').textContent = (d.mail ? '' : 'mail is not configured on this host · ') + total + ' sent in the last 30 days';
+      $('lcStats').innerHTML = ['welcome', 'day7', 'exam', 'weakest', 'weekly'].map(function (k) { return stat(c[k] || 0, LC_NAMES[k] + ' · 30 days'); }).join('') +
+        (d.budget ? stat(d.budget.left + ' / ' + d.caps.day, 'left today') : '');
+      var p = d.preview || {}, one = function (title, when, m, open) {
+        return '<details class="lc-msg"' + (open ? ' open' : '') + ' style="margin:8px 0;border:1px solid var(--line, rgba(201,168,76,.25));border-radius:10px;padding:8px 12px"><summary style="cursor:pointer"><b>' + esc(title) + '</b> <span class="muted" style="font-size:12px">' + esc(when) + '</span></summary>' +
+          '<p style="margin:8px 0 4px;font-size:13px"><span class="muted">Subject</span> ' + esc(m.subject) + '</p><pre style="white-space:pre-wrap;font-size:13px;margin:0">' + esc(m.text) + '</pre></details>';
+      };
+      var html = '';
+      if (p.welcome) html += one('Welcome', p.welcome.when, p.welcome, true);
+      if (p.day7) html += one('First week', p.day7.when, p.day7);
+      (p.exam || []).forEach(function (m) { html += one('Exam countdown', m.when, m); });
+      $('lcRows').innerHTML = html;
+      $('lcRun').disabled = !d.mail;
+    });
+  }
+  function runLifecycle(dry) {
+    $('lcMsg').textContent = dry ? 'counting…' : 'sending…';
+    api('POST', '/lifecycle/run', { dry: dry }).then(function (r) {
+      var u = (r.data && r.data.run) || {};
+      var parts = ['welcome', 'day7', 'exam', 'weakest', 'weekly'].map(function (k) { return (u[k] || 0) + ' ' + LC_NAMES[k].toLowerCase(); }).join(' · ');
+      $('lcMsg').textContent = !r.ok ? ((r.data && r.data.error) || ('HTTP ' + r.status)) : u.error ? 'not sent: ' + u.error : (dry ? 'would send: ' : 'sent: ') + parts;
+      if (!dry) loadLifecycle();
+    });
+  }
+  $('lcDry').addEventListener('click', function () { runLifecycle(true); });
+  $('lcRun').addEventListener('click', function () { if (window.confirm('Send this morning\'s member e-mails now? Each goes only once, so the 07:30 run will skip them.')) runLifecycle(false); });
+  $('lcLocale').addEventListener('change', loadLifecycle);
+  $('lifecycle').addEventListener('toggle', function () { if ($('lifecycle').open) loadLifecycle(); });
 
   /* ── the owner's weekly summary: preview and send now ── */
   function loadDigest() {

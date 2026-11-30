@@ -53,11 +53,11 @@ async function logMail(env, { cls, kind, ref, to, sent, reason }) {
 }
 
 /**
- * Many messages in one provider call (Resend batch API, up to 100 messages per call). Letters use it, so a
- * day's batch costs one outbound request whatever its size, which keeps the Worker inside the free plan's
- * limit on outbound requests. The provider accepts or rejects the call as a whole; the caller decides what
- * to do with a rejection. Only accepted messages are written to mail_log.
- *   messages: [{ to, subject, text, html, headers }]
+ * Many messages in one provider call (Resend batch API, up to 100 messages per call). Letters and the daily
+ * lifecycle run use it, so a day's mail costs one outbound request whatever its size, which keeps the Worker
+ * inside the free plan's limit on outbound requests. The provider accepts or rejects the call as a whole; the
+ * caller decides what to do with a rejection. Only accepted messages are written to mail_log.
+ *   messages: [{ to, subject, text, html, headers, kind?, ref? }]   (kind and ref default to the call's)
  * Without a mail key nothing is sent. MAIL_MOCK=1 (local runs and the end-to-end workflow only) records the
  * messages as sent so the batch logic can be tested without a provider.
  */
@@ -95,7 +95,7 @@ export async function sendMailBatch(env, messages, { cls = 'lifecycle', kind = '
       for (const m of messages) {
         const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(String(m.to).trim().toLowerCase()));
         const toHash = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
-        rows.push(stmt.bind(crypto.randomUUID().replace(/-/g, ''), cls, kind, ref, toHash, now.slice(0, 10), 'sent', null, now));
+        rows.push(stmt.bind(crypto.randomUUID().replace(/-/g, ''), cls, m.kind || kind, m.ref === undefined ? ref : m.ref, toHash, now.slice(0, 10), 'sent', null, now));
       }
       await env.DB.batch(rows);
     } catch (e) { console.error('mail_log', String(e && e.message || e).slice(0, 200)); }
@@ -104,6 +104,40 @@ export async function sendMailBatch(env, messages, { cls = 'lifecycle', kind = '
 }
 
 const escapeHtml = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+const MONTHS = { en: ['January','February','March','April','May','June','July','August','September','October','November','December'], id: ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'] };
+/* 'YYYY-MM-DD' → '14 December 2026' / '14 Desember 2026' (a calendar day, so no time zone is involved) */
+export const longDay = (iso, locale) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || '')); if (!m) return String(iso || ''); return `${Number(m[3])} ${MONTHS[locale === 'id' ? 'id' : 'en'][Number(m[2]) - 1]} ${m[1]}`; };
+
+/* what the account can open, in one sentence: { kind: 'beta' | 'all' | 'grace' | 'sample', until, pricingUrl } */
+const ACCESS = {
+  en: a => a.kind === 'beta' ? 'During the beta, every product is open to your account.'
+    : a.kind === 'all' ? 'Every product is open to your account.'
+    : a.kind === 'grace' ? `Every product is open to your account until ${a.until}. After that the first lesson of each stays open, and a membership opens the rest.`
+    : `The first lesson of every product is open to your account, and a membership opens all five:\n${a.pricingUrl}`,
+  id: a => a.kind === 'beta' ? 'Selama masa beta, semua produk terbuka untuk akunmu.'
+    : a.kind === 'all' ? 'Semua produk terbuka untuk akunmu.'
+    : a.kind === 'grace' ? `Semua produk terbuka untuk akunmu sampai ${a.until}. Setelah itu pelajaran pertama setiap produk tetap terbuka, dan keanggotaan membuka sisanya.`
+    : `Pelajaran pertama setiap produk terbuka untuk akunmu, dan keanggotaan membuka kelima produk:\n${a.pricingUrl}`
+};
+
+/* the countdown's advice for each step (days before the exam) */
+const EXAM_STEPS = {
+  en: {
+    30: 'A month is enough time to move a score. This week, take one diagnostic to see where you stand, then put three short sessions a week in your plan, weakest section first. Short and regular beats long and rare.',
+    14: 'Two weeks out. Open your weakness map and spend most of this week on the two weakest sub-types: untimed first, then timed. End the week with one full mock under exam timing.',
+    7: 'One week out. Take a full mock under real timing this week, then go through every wrong answer in your error log. From here on, practise the format rather than learning new material.',
+    3: 'Three days out. Keep sessions short: one timed set of 15 to 20 items a day keeps you sharp without tiring you. Settle the practical side now: the venue or the online setup, your ID and documents, and when you need to be there.',
+    1: 'No new material today: a short warm-up at most, then rest. Sleep does more for tomorrow than one more set. On the day, read the instructions slowly, and when an item stalls, move on and come back to it if time allows.'
+  },
+  id: {
+    30: 'Sebulan cukup untuk menaikkan skor. Minggu ini, kerjakan satu diagnostik untuk melihat posisimu, lalu masukkan tiga sesi singkat per minggu ke rencanamu, mulai dari bagian terlemah. Singkat dan rutin mengalahkan panjang dan jarang.',
+    14: 'Dua minggu lagi. Buka peta kelemahanmu dan habiskan sebagian besar minggu ini pada dua subtipe terlemah: tanpa batas waktu dulu, lalu dengan waktu. Tutup minggu ini dengan satu simulasi penuh dengan waktu ujian.',
+    7: 'Seminggu lagi. Kerjakan satu simulasi penuh dengan waktu sungguhan minggu ini, lalu telusuri setiap jawaban salah di log kesalahanmu. Mulai sekarang, latih formatnya, bukan mempelajari materi baru.',
+    3: 'Tiga hari lagi. Buat sesi tetap singkat: satu set berwaktu berisi 15 sampai 20 soal sehari menjaga ketajaman tanpa melelahkan. Bereskan sisi praktisnya sekarang: lokasi atau perangkat untuk tes daring, KTP dan dokumen, serta jam kamu harus tiba.',
+    1: 'Tidak ada materi baru hari ini: paling banyak pemanasan singkat, lalu istirahat. Tidur lebih berguna untuk besok daripada satu set lagi. Saat ujian, baca petunjuk dengan tenang, dan jika satu soal macet, lanjutkan dulu lalu kembali bila waktu masih ada.'
+  }
+};
 
 const T = {
   en: {
@@ -130,6 +164,19 @@ const T = {
     deleteScheduled: (name, hours, cancelUrl) => `Hi${name ? ' ' + name : ''},\n\nYour deletion request is confirmed. Every device has been signed out, and the account, its progress, results and sessions will be removed within ${hours} hours. You will receive one last message when that has happened.\n\nChanged your mind? Cancel here before then and everything stays as it was:\n${cancelUrl}\n\nMetanoia Labs`,
     deletedSubject: 'Your Metanoia Labs account has been deleted',
     deleted: (name) => `Hi${name ? ' ' + name : ''},\n\nYour Metanoia Labs account and the data held with it have been deleted: profile, progress, results, applications, sessions and the record of the e-mail we sent you. Usage statistics that were never linked to a name remain, and cannot be traced back to you.\n\nThank you for climbing with us. The free Career Map stays open to everyone at https://metanoialabs.net/career-map-assessment should you ever want to return.\n\nMetanoia Labs`,
+    welcomeSubject: 'Welcome to Metanoia Labs',
+    welcome: (name, access, assessmentUrl, portalUrl, labUrl, settingsUrl) => `Hi${name ? ' ' + name : ''},\n\nYour account is ready. Three things are worth doing in your first week:\n\n1. Take the Career Map (15 minutes). It scores you on the five gates of the hiring process and shows which one to work on first:\n${assessmentUrl}\n\n2. Open your first lesson:\n${portalUrl}\n${ACCESS.en(access)}\n\n3. Preparing for a test? Put the exam date in the Test Lab and tick "E-mail me a countdown". You will get a short note 30, 14, 7, 3 and 1 day before, each with the work that fits that moment:\n${labUrl}\n\nYour progress is saved to your account, so you can move between your laptop and your phone and carry on where you stopped.\n\nYour settings, including which e-mails you receive, are here:\n${settingsUrl}\n\nMetanoia Labs`,
+    day7Subject: 'Your first week on the mountain',
+    day7: (name, products, focus, access, examSet, portalUrl, assessmentUrl, labUrl, unsubscribe) => {
+      const touched = products.length ? `It is a week since you joined Metanoia Labs. So far you have worked in ${products.join(', ')}. Pick up where you left off:\n${portalUrl}` : `It is a week since you joined Metanoia Labs, and you have not opened a lesson yet. The first one is a good place to start:\n${portalUrl}`;
+      const next = focus
+        ? `Your Career Map points at ${focus.name} (${focus.score}/15) as the gate to work on first. The product built for it is ${focus.product}:\n${focus.url}`
+        : `The Career Map tells you which gate of the hiring process to work on first, in 15 minutes:\n${assessmentUrl}`;
+      const exam = examSet ? '' : `\n\nGot a test date coming? Set it in the Test Lab and we will send a short countdown before it:\n${labUrl}`;
+      return `Hi${name ? ' ' + name : ''},\n\n${touched}\n\n${next}\n\n${ACCESS.en(access)}${exam}\n\nFrom next week this note comes once a week, with what moved. You receive it because you opted in at registration. Stop it with one click (sign-in links and results you ask for still arrive):\n${unsubscribe}\n\nMetanoia Labs`;
+    },
+    examSubject: (exam, days) => days <= 1 ? `Tomorrow: your ${exam}` : `${days} days to your ${exam}`,
+    exam: (name, exam, date, days, step, labUrl, official, stop) => `Hi${name ? ' ' + name : ''},\n\n${days <= 1 ? `Your ${exam} is tomorrow, ${date}.` : `Your ${exam} is on ${date}: ${days} days from today.`}\n\n${EXAM_STEPS.en[step]}\n\nOpen the Test Lab:\n${labUrl}${official ? '\n\nFormats, time limits and passing grades can change between rounds. Check the official announcement for yours.' : ''}\n\nYou asked for this countdown in the Test Lab. Stop it with one click:\n${stop}\n\nMetanoia Labs`,
     weakestSubject: (dim) => `One gate to work on first: ${dim}`,
     weakest: (name, dim, score, product, productUrl, resultUrl, total, band, unsubscribe) => `Hi${name ? ' ' + name : ''},\n\nA few days ago your Career Map came back at ${total}/100, ${band}. The dimension that scored lowest was ${dim}, at ${score}/15.\n\nThat is the gate to work on first, because the hiring process is sequential: a weak ${dim} is not compensated by a strong score elsewhere. The product built for it is ${product}:\n${productUrl}\n\nYour full report, with the 90-day route, is still open at:\n${resultUrl}\n\nYou asked for e-mail about your result when you took the assessment. Stop these follow-ups with one click:\n${unsubscribe}\n\nMetanoia Labs`,
     weeklySubject: 'Your week on the mountain',
@@ -167,6 +214,19 @@ const T = {
     deleteScheduled: (name, hours, cancelUrl) => `Halo${name ? ' ' + name : ''},\n\nPermintaan penghapusanmu sudah dikonfirmasi. Semua perangkat telah dikeluarkan, dan akun ini beserta progres, hasil, dan sesinya akan dihapus dalam ${hours} jam. Kamu akan menerima satu pesan terakhir saat itu selesai.\n\nBerubah pikiran? Batalkan di sini sebelum itu dan semuanya tetap seperti semula:\n${cancelUrl}\n\nMetanoia Labs`,
     deletedSubject: 'Akun Metanoia Labs-mu telah dihapus',
     deleted: (name) => `Halo${name ? ' ' + name : ''},\n\nAkun Metanoia Labs-mu dan data yang tersimpan bersamanya telah dihapus: profil, progres, hasil, lamaran, sesi, dan catatan e-mail yang kami kirimkan kepadamu. Statistik penggunaan yang tidak pernah terhubung ke nama tetap ada, dan tidak bisa dilacak kembali kepadamu.\n\nTerima kasih telah mendaki bersama kami. Career Map gratis tetap terbuka untuk semua orang di https://metanoialabs.net/career-map-assessment jika suatu saat kamu ingin kembali.\n\nMetanoia Labs`,
+    welcomeSubject: 'Selamat datang di Metanoia Labs',
+    welcome: (name, access, assessmentUrl, portalUrl, labUrl, settingsUrl) => `Halo${name ? ' ' + name : ''},\n\nAkunmu sudah siap. Tiga hal yang layak dikerjakan di minggu pertamamu:\n\n1. Kerjakan Career Map (15 menit). Asesmen ini menilai lima gerbang proses rekrutmen dan menunjukkan gerbang mana yang perlu digarap lebih dulu:\n${assessmentUrl}\n\n2. Buka pelajaran pertamamu:\n${portalUrl}\n${ACCESS.id(access)}\n\n3. Sedang bersiap untuk tes? Masukkan tanggal ujianmu di Test Lab dan centang "Kirimi saya hitung mundur lewat e-mail". Kamu akan menerima catatan singkat 30, 14, 7, 3, dan 1 hari sebelumnya, masing-masing dengan latihan yang pas untuk saat itu:\n${labUrl}\n\nProgresmu tersimpan di akunmu, jadi kamu bisa berpindah antara laptop dan ponsel dan melanjutkan dari tempat kamu berhenti.\n\nPengaturanmu, termasuk e-mail apa saja yang kamu terima, ada di sini:\n${settingsUrl}\n\nMetanoia Labs`,
+    day7Subject: 'Minggu pertamamu di gunung',
+    day7: (name, products, focus, access, examSet, portalUrl, assessmentUrl, labUrl, unsubscribe) => {
+      const touched = products.length ? `Sudah seminggu sejak kamu bergabung dengan Metanoia Labs. Sejauh ini kamu bekerja di ${products.join(', ')}. Lanjutkan dari tempat kamu berhenti:\n${portalUrl}` : `Sudah seminggu sejak kamu bergabung dengan Metanoia Labs, dan kamu belum membuka satu pelajaran pun. Pelajaran pertama adalah tempat yang baik untuk mulai:\n${portalUrl}`;
+      const next = focus
+        ? `Career Map-mu menunjuk ${focus.name} (${focus.score}/15) sebagai gerbang yang perlu digarap lebih dulu. Produk yang dibangun untuk itu adalah ${focus.product}:\n${focus.url}`
+        : `Career Map menunjukkan gerbang proses rekrutmen mana yang perlu digarap lebih dulu, dalam 15 menit:\n${assessmentUrl}`;
+      const exam = examSet ? '' : `\n\nAda tanggal tes yang mendekat? Masukkan di Test Lab dan kami akan mengirim hitung mundur singkat sebelumnya:\n${labUrl}`;
+      return `Halo${name ? ' ' + name : ''},\n\n${touched}\n\n${next}\n\n${ACCESS.id(access)}${exam}\n\nMulai minggu depan catatan ini datang seminggu sekali, berisi apa yang bergerak. Kamu menerimanya karena memilihnya saat mendaftar. Hentikan dengan satu klik (tautan masuk dan hasil yang kamu minta tetap dikirim):\n${unsubscribe}\n\nMetanoia Labs`;
+    },
+    examSubject: (exam, days) => days <= 1 ? `Besok: ${exam}-mu` : `${days} hari lagi menuju ${exam}-mu`,
+    exam: (name, exam, date, days, step, labUrl, official, stop) => `Halo${name ? ' ' + name : ''},\n\n${days <= 1 ? `${exam[0].toUpperCase() + exam.slice(1)}-mu besok, ${date}.` : `${exam[0].toUpperCase() + exam.slice(1)}-mu pada ${date}: ${days} hari dari hari ini.`}\n\n${EXAM_STEPS.id[step]}\n\nBuka Test Lab:\n${labUrl}${official ? '\n\nFormat, batas waktu, dan nilai ambang bisa berubah antarperiode. Periksa pengumuman resmi untuk periodemu.' : ''}\n\nKamu meminta hitung mundur ini di Test Lab. Hentikan dengan satu klik:\n${stop}\n\nMetanoia Labs`,
     weakestSubject: (dim) => `Satu gerbang untuk digarap lebih dulu: ${dim}`,
     weakest: (name, dim, score, product, productUrl, resultUrl, total, band, unsubscribe) => `Halo${name ? ' ' + name : ''},\n\nBeberapa hari lalu Career Map-mu menunjukkan ${total}/100, ${band}. Dimensi dengan skor terendah adalah ${dim}, yaitu ${score}/15.\n\nItulah gerbang yang perlu digarap lebih dulu, karena proses rekrutmen berjalan berurutan: ${dim} yang lemah tidak tertutup oleh skor tinggi di bagian lain. Produk yang dibangun untuk itu adalah ${product}:\n${productUrl}\n\nLaporan lengkapmu, dengan rute 90 hari, masih bisa dibuka di:\n${resultUrl}\n\nKamu meminta e-mail tentang hasilmu saat mengerjakan asesmen. Hentikan tindak lanjut ini dengan satu klik:\n${unsubscribe}\n\nMetanoia Labs`,
     weeklySubject: 'Minggumu di gunung',
@@ -198,12 +258,17 @@ export const mailDeleteConfirm = (env, { to, name, url, locale, ref }) => sendMa
 export const mailDeleteScheduled = (env, { to, name, hours, cancelUrl, locale, ref }) => sendMail(env, { to, kind: 'delete-scheduled', ref, subject: t(locale).deleteScheduledSubject, text: t(locale).deleteScheduled(name, hours, cancelUrl) });
 export const mailDeleted = (env, { to, name, locale, ref }) => sendMail(env, { to, kind: 'deleted', ref, subject: t(locale).deletedSubject, text: t(locale).deleted(name) });
 
-/* lifecycle class: capped by the Worker, one-click unsubscribe in the body and the headers (RFC 2369 / 8058) */
-const unsubHeaders = url => ({ 'List-Unsubscribe': `<${url}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' });
-export const mailWeakest = (env, { to, name, dim, score, product, productUrl, resultUrl, total, band, unsubscribe, locale, ref }) =>
-  sendMail(env, { to, cls: 'lifecycle', kind: 'weakest', ref, headers: unsubHeaders(unsubscribe), subject: t(locale).weakestSubject(dim), text: t(locale).weakest(name, dim, score, product, productUrl, resultUrl, total, band, unsubscribe) });
-export const mailWeekly = (env, { to, name, products, lastAt, focus, portalUrl, assessmentUrl, unsubscribe, locale, ref }) =>
-  sendMail(env, { to, cls: 'lifecycle', kind: 'weekly', ref, headers: unsubHeaders(unsubscribe), subject: t(locale).weeklySubject, text: t(locale).weekly(name, products || [], lastAt, focus, portalUrl, assessmentUrl, unsubscribe) });
+/* lifecycle class: built here, sent by server/lib/lifecycle.js in one batch a day, capped below the free tier.
+   Opt-in messages carry a one-click unsubscribe in the body and the headers (RFC 2369 / 8058). */
+export const unsubHeaders = url => ({ 'List-Unsubscribe': `<${url}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' });
+export const weakestText = (locale, o) => ({ subject: t(locale).weakestSubject(o.dim), text: t(locale).weakest(o.name, o.dim, o.score, o.product, o.productUrl, o.resultUrl, o.total, o.band, o.unsubscribe) });
+export const weeklyText = (locale, o) => ({ subject: t(locale).weeklySubject, text: t(locale).weekly(o.name, o.products || [], o.lastAt, o.focus, o.portalUrl, o.assessmentUrl, o.unsubscribe) });
+/* onboarding: the welcome once the address is confirmed (an account message: no opt-in needed, so no unsubscribe header),
+   the first-week note for members who opted in (it takes the place of their first weekly summary), and the exam countdown
+   the member asked for in the Test Lab, with its own one-click stop */
+export const welcomeText = (locale, o) => ({ subject: t(locale).welcomeSubject, text: t(locale).welcome(o.name, o.access, o.assessmentUrl, o.portalUrl, o.labUrl, o.settingsUrl) });
+export const day7Text = (locale, o) => ({ subject: t(locale).day7Subject, text: t(locale).day7(o.name, o.products || [], o.focus, o.access, !!o.examSet, o.portalUrl, o.assessmentUrl, o.labUrl, o.unsubscribe) });
+export const examText = (locale, o) => ({ subject: t(locale).examSubject(o.exam, o.days), text: t(locale).exam(o.name, o.exam, o.date, o.days, o.step, o.labUrl, !!o.official, o.stop) });
 
 /* internal notification to the team on every new lead */
 export function mailLeadNotify(env, lead) {

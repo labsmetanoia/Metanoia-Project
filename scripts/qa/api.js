@@ -774,6 +774,78 @@ function client() {
     ok(['lead.create', 'lead.convert', 'lead_templates.save', 'lead_templates.reset'].every(a => acts2.includes(a)), 'pipeline writes are in the audit trail', acts2.slice(0, 20));
   }
 
+  /* ── automatic member e-mails: welcome, exam countdown, first week, the weekly hand-over, the exam stop link ── */
+  if (process.env.D1_SQLITE) {
+    const now = Date.now(), ago = d => new Date(now - d * 86400000).toISOString(), nowIso = new Date(now).toISOString();
+    const jkt = n => new Date(now + 7 * 3600000 + n * 86400000).toISOString().slice(0, 10);   /* a Jakarta calendar day, n days from today */
+    /* earlier members and results are parked: each rule counts as already sent for them, on a day outside today's budget */
+    for (const k of ['welcome', 'day7', 'weekly']) sql("INSERT INTO mail_log (id, class, kind, ref, to_hash, day, status, created_at) SELECT lower(hex(randomblob(16))), 'lifecycle', ?, id, 'qa', '2026-01-01', 'sent', ? FROM users", [k, nowIso]);
+    sql("INSERT INTO mail_log (id, class, kind, ref, to_hash, day, status, created_at) SELECT lower(hex(randomblob(16))), 'lifecycle', 'weakest', id, 'qa', '2026-01-01', 'sent', ? FROM leads WHERE kind = 'results'", [nowIso]);
+    sql("UPDATE progress SET data_json = '{}' WHERE instr(data_json, 'tl_plan') > 0");
+    const mk = (tag, { days, verified = true, marketing = 0, locale = 'en' }) => {
+      const id = 'lc' + tag + stamp;
+      sql("INSERT INTO users (id, email, name, pw_hash, role, locale, email_verified_at, consent_json, marketing_opt_in, created_at, updated_at) VALUES (?, ?, ?, 'x', 'member', ?, ?, '{}', ?, ?, ?)",
+        [id, `lc-${tag}+${stamp}@example.test`, 'QA ' + tag, locale, verified ? ago(days) : null, marketing, ago(days), ago(days)]);
+      return id;
+    };
+    const plan = (id, exam) => sql("INSERT OR REPLACE INTO progress (user_id, ns, data_json, version, updated_at) VALUES (?, 'browser', ?, ?, ?)",
+      [id, JSON.stringify({ keys: { tl_plan: JSON.stringify({ sessions: [], exam }) }, times: { tl_plan: now } }), now, nowIso]);
+    const uW = mk('w', { days: 1, locale: 'id' }), uU = mk('u', { days: 1, verified: false }), uD = mk('d', { days: 8, marketing: 1 }), uK = mk('k', { days: 30, marketing: 1 });
+    const uE = mk('e', { days: 20 }), uE2 = mk('f', { days: 20 }), examDay = jkt(14);
+    plan(uE, { kind: 'bumn', date: examDay, mail: true, set_at: nowIso });
+    plan(uE2, { kind: 'skd', date: jkt(10), mail: false, set_at: nowIso });
+    const sentOf = (kind, ref) => Number(sqlGet("SELECT COUNT(*) FROM mail_log WHERE kind = ? AND ref = ? AND status = 'sent'", [kind, ref]));
+
+    r = await anon('GET', '/api/admin/lifecycle');
+    ok(r.status === 401, 'without the admin role the member e-mails panel is closed', r.status);
+    r = await anon('GET', '/api/admin/lifecycle?locale=id', undefined, A);
+    ok(r.status === 200 && r.j.preview.welcome.subject === 'Selamat datang di Metanoia Labs' && r.j.preview.exam.length === 5 && /Test Lab/.test(r.j.preview.day7.text) && r.j.caps.day === 60,
+      'the admin sees every automatic e-mail with sample values, in Indonesian on request', r.j && r.j.preview && Object.keys(r.j.preview));
+    r = await anon('GET', '/api/admin/lifecycle', undefined, A);
+    ok(/E-mail me a countdown/.test(r.j.preview.welcome.text) && /tool=testlab&mode=plan/.test(r.j.preview.exam[0].text) && /Tomorrow/.test(r.j.preview.exam[4].subject), 'the English preview links the Test Lab plan and names the day before', r.j.preview.exam[4]);
+    r = await anon('POST', '/api/admin/lifecycle/run', { dry: true }, A);
+    const d = (r.j && r.j.run) || {};
+    ok(r.status === 200 && d.welcome === 1 && d.exam === 1 && d.day7 === 1 && d.weekly === 1 && d.weakest === 0, 'a dry run counts one welcome, one countdown, one first-week note and one weekly summary', d);
+    ok(sentOf('welcome', uW) === 0, 'a dry run sends nothing', sentOf('welcome', uW));
+    r = await anon('POST', '/api/admin/lifecycle/run', {}, A);
+    const s1 = (r.j && r.j.run) || {};
+    ok(r.status === 200 && s1.mock === true && s1.welcome === 1 && s1.exam === 1 && s1.day7 === 1 && s1.weekly === 1, 'the morning run sends them in one batch', s1);
+    ok(sentOf('welcome', uW) === 1 && sentOf('welcome', uU) === 0 && sentOf('welcome', uD) === 0, 'the welcome reaches the confirmed new member only, not an unconfirmed address or an older account', [sentOf('welcome', uW), sentOf('welcome', uU), sentOf('welcome', uD)]);
+    ok(sentOf('day7', uD) === 1 && sentOf('weekly', uD) === 0 && sentOf('weekly', uK) === 1, 'the first-week note takes the place of the first weekly summary', [sentOf('day7', uD), sentOf('weekly', uD), sentOf('weekly', uK)]);
+    ok(sentOf('exam', `${uE}:${examDay}:14`) === 1 && Number(sqlGet("SELECT COUNT(*) FROM mail_log WHERE kind = 'exam' AND ref LIKE ?", [uE2 + ':%'])) === 0, 'the countdown goes to the member who asked for it, at the 14-day step', sentOf('exam', `${uE}:${examDay}:14`));
+    r = await anon('POST', '/api/admin/lifecycle/run', {}, A);
+    const s2 = (r.j && r.j.run) || {};
+    ok(r.status === 200 && !s2.welcome && !s2.exam && !s2.day7 && !s2.weekly, 'a second run the same day sends nothing again', s2);
+    r = await anon('GET', '/api/admin/audit?limit=20', undefined, A);
+    ok(r.j.audit.some(x => x.action === 'lifecycle.run'), 'running the member e-mails is in the audit trail', r.j.audit.map(x => x.action).slice(0, 8));
+
+    /* the stop link in the countdown, and the restart when the member saves the exam again */
+    const secret = (require('fs').readFileSync('.dev.vars', 'utf8').match(/^SESSION_SECRET=(.+)$/m) || [])[1] || '';
+    const esig = crypto.createHmac('sha256', secret).update('unsub:exam:' + uE).digest('hex').slice(0, 32);
+    r = await anon('GET', `/api/mail/unsubscribe?k=exam&id=${uE}&sig=${'0'.repeat(32)}`);
+    ok(r.status === 404, 'a forged countdown stop link does nothing', r.status);
+    r = await anon('GET', `/api/mail/unsubscribe?k=exam&id=${uE}&sig=${esig}`);
+    ok(r.status === 200 && /Countdown stopped/.test(r.text) && sqlGet('SELECT COUNT(*) FROM users WHERE id = ? AND exam_mail_off_at IS NOT NULL AND unsubscribed_at IS NULL', [uE]) === '1',
+      'one click stops the countdown and nothing else', r.status);
+    plan(uE, { kind: 'bumn', date: jkt(7), mail: true, set_at: ago(1) });
+    r = await anon('POST', '/api/admin/lifecycle/run', {}, A);
+    ok(r.status === 200 && r.j.run.exam === 0 && r.j.run.skipped.stopped >= 1, 'a stopped countdown stays stopped', r.j.run);
+    plan(uE, { kind: 'bumn', date: jkt(7), mail: true, set_at: new Date().toISOString() });
+    r = await anon('POST', '/api/admin/lifecycle/run', {}, A);
+    ok(r.status === 200 && r.j.run.exam === 1 && sentOf('exam', `${uE}:${jkt(7)}:7`) === 1, 'saving the exam again in the Test Lab restarts it', r.j.run);
+
+    /* spacing: no two countdown mails on consecutive mornings, except the day-before note */
+    const soon = new Date(now - 3600000).toISOString();
+    plan(uE2, { kind: 'skd', date: jkt(13), mail: true, set_at: nowIso });
+    sql("INSERT INTO mail_log (id, class, kind, ref, to_hash, day, status, created_at) VALUES (lower(hex(randomblob(16))), 'lifecycle', 'exam', ?, 'qa', '2026-01-01', 'sent', ?)", [`${uE2}:${jkt(13)}:30`, soon]);
+    r = await anon('POST', '/api/admin/lifecycle/run', {}, A);
+    ok(r.status === 200 && r.j.run.exam === 0, 'the 14-day note waits when the previous one left an hour ago', r.j.run);
+    plan(uE2, { kind: 'skd', date: jkt(1), mail: true, set_at: nowIso });
+    sql("INSERT INTO mail_log (id, class, kind, ref, to_hash, day, status, created_at) VALUES (lower(hex(randomblob(16))), 'lifecycle', 'exam', ?, 'qa', '2026-01-01', 'sent', ?)", [`${uE2}:${jkt(1)}:3`, soon]);
+    r = await anon('POST', '/api/admin/lifecycle/run', {}, A);
+    ok(r.status === 200 && r.j.run.exam === 1 && sentOf('exam', `${uE2}:${jkt(1)}:1`) === 1, 'the day-before note always goes', r.j.run);
+  }
+
   /* ── deletion ── */
   r = await m2('POST', '/api/account/delete', { password: 'wrong' });
   ok(r.status === 401, 'deletion needs the password', r.status);
