@@ -74,6 +74,11 @@
   function stats() { var at = C.load('attempts', []); return { questions: C.ITEMS.length, sets: 12, attempts: at.length }; }
 
   /* ─── home ─── */
+  function examSide() {
+    var ex = (C.load('plan', { sessions: [] }) || {}).exam, n = ex ? daysTo(ex.date) : null;
+    if (n == null || n < 0) return [{ icon: 'calendar', title: { en: 'Your exam date', id: 'Tanggal ujianmu' }, text: T('Set it in the Plan tracker for a countdown by e-mail.', 'Tetapkan di Pelacak rencana untuk hitung mundur lewat e-mail.') }];
+    return [{ icon: 'calendar', title: { en: 'Your exam', id: 'Ujianmu' }, text: examLine(ex) }];
+  }
   function paintHome() {
     var map = C.weakness(), rec = C.nextSet();
     var hero = SH.hero({
@@ -81,7 +86,7 @@
       title: { en: ['Diagnose, drill,', 'then simulate'], id: ['Diagnosis, latih,', 'lalu simulasi'] },
       sub: { en: 'Original practice items for TPA, BUMN and SKD CPNS, with structured feedback, an error log, a weakness map and a recommendation that shows its reason.', id: 'Soal latihan asli untuk TPA, BUMN, dan SKD CPNS, dengan umpan balik terstruktur, catatan kesalahan, peta kelemahan, dan rekomendasi yang menampilkan alasannya.' },
       chip: LABEL, chipIcon: 'shieldTick',
-      side: [{ icon: 'compass', title: { en: 'Next, with its reason', id: 'Berikutnya, dengan alasannya' }, text: rec.reason }],
+      side: [{ icon: 'compass', title: { en: 'Next, with its reason', id: 'Berikutnya, dengan alasannya' }, text: rec.reason }].concat(examSide()),
       tagline: [{ en: 'Practice sharpens', id: 'Latihan mengasah' }, { en: 'potential.', id: 'potensi.' }]
     });
     var main = el('div', 'ts-main');
@@ -139,7 +144,7 @@
       });
       rc.appendChild(rows); main.appendChild(rc);
     }
-    main.appendChild(SH.note(esc(T('Everything is stored only in this browser. Items are in Bahasa Indonesia or English as the real tests are; explanations in Bahasa Indonesia.', 'Semua tersimpan hanya di peramban ini. Soal dalam Bahasa Indonesia atau Inggris sebagaimana tes sungguhan; pembahasan dalam Bahasa Indonesia.')), 'lock'));
+    main.appendChild(SH.note(esc(T('Signed in, your Test Lab history and plan are saved to your account and follow you to other devices; as a guest they stay in this browser. Items are in Bahasa Indonesia or English as the real tests are; explanations in Bahasa Indonesia.', 'Saat masuk, riwayat dan rencana Test Lab-mu tersimpan di akunmu dan ikut ke perangkat lain; sebagai tamu, semuanya tetap di peramban ini. Soal dalam Bahasa Indonesia atau Inggris sebagaimana tes sungguhan; pembahasan dalam Bahasa Indonesia.')), 'lock'));
     host.appendChild(SH.stage(hero, main));
   }
   function presetLabel(p) {
@@ -512,10 +517,51 @@
     host.appendChild(SH.stage(null, main));
   }
 
+  /* ─── the exam date and its e-mail countdown (server/lib/lifecycle.js reads tl_plan.exam once it has synced) ─── */
+  var EXAMS = [['skd', { en: 'CPNS SKD', id: 'SKD CPNS' }], ['bumn', { en: 'BUMN joint recruitment', id: 'Rekrutmen Bersama BUMN' }], ['psikotes', { en: 'Company psychotest / TPA', id: 'Psikotes perusahaan / TPA' }], ['english', { en: 'English test', id: 'Tes bahasa Inggris' }], ['other', { en: 'Another test', id: 'Tes lain' }]];
+  function examName(k) { for (var i = 0; i < EXAMS.length; i++) if (EXAMS[i][0] === k) return B(EXAMS[i][1]); return B(EXAMS[4][1]); }
+  function localDay(d) { d = d || new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function daysTo(date) { return date ? Math.round((Date.parse(date + 'T00:00:00Z') - Date.parse(localDay() + 'T00:00:00Z')) / 86400000) : null; }
+  function examLine(ex) {
+    var n = daysTo(ex.date), name = examName(ex.kind);
+    if (n == null) return '';
+    if (n < 0) return T(name + ' was on ' + ex.date + '. Set the next one when you know it.', name + ' sudah lewat (' + ex.date + '). Tetapkan yang berikutnya saat kamu tahu tanggalnya.');
+    if (n === 0) return T(name + ' is today. Good luck.', name + ' hari ini. Semoga lancar.');
+    if (n === 1) return T(name + ' is tomorrow.', name + ' besok.');
+    return T(name + ' in ' + n + ' days', n + ' hari lagi menuju ' + name);
+  }
+  function examCard(plan) {
+    var ex = plan.exam || null, signed = !!(window.MT_AUTH && window.MT_AUTH.user);
+    var c = SH.card({ kick: { en: 'Your exam', id: 'Ujianmu' }, title: ex && ex.date ? { en: examLine(ex), id: examLine(ex) } : { en: 'Set the date you are preparing for', id: 'Tetapkan tanggal yang sedang kamu persiapkan' } });
+    c.id = 'tlExam';
+    var kIn = SH.input('select', { id: 'tlExK', options: EXAMS, value: ex ? ex.kind : 'skd' });
+    var dIn = SH.input('date', { id: 'tlExD', value: ex ? ex.date : '' }); dIn.min = localDay();
+    var two = el('div', 'ts-three'); two.appendChild(SH.field({ label: { en: 'Exam', id: 'Ujian' }, input: kIn })); two.appendChild(SH.field({ label: { en: 'Date', id: 'Tanggal' }, input: dIn })); c.appendChild(two);
+    var box = document.createElement('input'); box.type = 'checkbox'; box.id = 'tlExM'; box.checked = signed && (ex ? !!ex.mail : true); box.disabled = !signed;
+    var lab = el('label'); lab.setAttribute('for', 'tlExM'); lab.style.cssText = 'display:flex;gap:10px;align-items:center;margin:14px 0 6px;font-size:14px;cursor:' + (signed ? 'pointer' : 'default') + (signed ? '' : ';opacity:.6');
+    box.style.cssText = 'width:18px;height:18px;accent-color:var(--gold,#C9A84C);flex:none';
+    lab.appendChild(box); lab.appendChild(el('span', null, esc(T('E-mail me a countdown', 'Kirimi saya hitung mundur lewat e-mail'))));
+    c.appendChild(lab);
+    var acts = el('div'); acts.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px';
+    acts.appendChild(SH.btn(ex ? { en: 'Save changes', id: 'Simpan perubahan' } : { en: 'Save the date', id: 'Simpan tanggal' }, { icon: 'check', sm: true, onClick: function () {
+      if (!dIn.value) { dIn.focus(); return; }
+      plan.exam = { kind: kIn.value, date: dIn.value, mail: signed && box.checked, set_at: new Date().toISOString() };
+      C.save('plan', plan); paint();
+    } }));
+    if (ex) acts.appendChild(SH.btn({ en: 'Remove', id: 'Hapus' }, { ghost: true, sm: true, onClick: function () { delete plan.exam; C.save('plan', plan); paint(); } }));
+    if (ex && ex.mail && signed && daysTo(ex.date) > 0) acts.appendChild(SH.pill(T('Countdown e-mails on', 'Hitung mundur e-mail aktif'), 'ok'));
+    c.appendChild(acts);
+    c.appendChild(SH.note(esc(signed
+      ? T('Short e-mails 30, 14, 7, 3 and 1 day before, each with the work that fits that moment, at 07:30 WIB. Every one has a one-click stop, and unticking the box here stops them too.', 'E-mail singkat 30, 14, 7, 3, dan 1 hari sebelumnya, masing-masing dengan latihan yang pas untuk saat itu, pukul 07.30 WIB. Setiap e-mail punya tombol berhenti sekali klik, dan menghapus centang di sini juga menghentikannya.')
+      : T('Sign in to get the countdown by e-mail. The date itself is kept in this browser.', 'Masuk untuk menerima hitung mundur lewat e-mail. Tanggalnya sendiri disimpan di peramban ini.')), 'calendar'));
+    return c;
+  }
+
   /* ─── plan tracker ─── */
   function paintPlan() {
     var main = el('div', 'ts-main'); main.style.cssText = 'max-width:980px;margin:0 auto;width:100%';
     var plan = C.load('plan', { sessions: [] });
+    main.appendChild(examCard(plan));
     var c = SH.card({ kick: { en: 'Plan tracker', id: 'Pelacak rencana' }, title: { en: 'Sessions, presets, adherence', id: 'Sesi, preset, kepatuhan' } });
     var dIn = SH.input('date', { id: 'tlPd' }), lIn = SH.input('text', { placeholder: { en: 'e.g. Week 1 · syllogism untimed', id: 'mis. Minggu 1 · silogisme tanpa batas waktu' } });
     var pIn = SH.input('select', { options: [['', { en: '(no preset)', id: '(tanpa preset)' }], ['diagnostic:mixed40', 'Diagnostic'], ['drill:numerik', 'Drill · numerik'], ['drill:verbal', 'Drill · verbal'], ['drill:penalaran', 'Drill · penalaran'], ['drill:figural', 'Drill · figural'], ['drill:twk', 'Drill · TWK'], ['drill:tkp', 'Drill · TKP'], ['drill:akhlak', 'Drill · AKHLAK'], ['focus', 'Focus loop'], ['timed:numerik', 'Timed · numerik'], ['timed:figural', 'Timed · figural'], ['timed:tkd40', 'TKD-40'], ['timed:english20', 'English 20'], ['section:twk', 'Section · TWK'], ['section:tiu', 'Section · TIU'], ['section:tkp', 'Section · TKP'], ['mock:tpa60', 'TPA-60'], ['mock:bumn-t1', 'BUMN-T1'], ['cat:skd110', 'SKD-110'], ['kraepelin', 'Kraepelin'], ['mirror', 'Mirror']] });
@@ -592,7 +638,7 @@
   document.addEventListener('mt:launch-tool', function (e) {
     if (e.detail && e.detail.tool === 'testlab') { var p = document.querySelector('.lmsp.open .lmsp-back'); if (p) p.click(); launch(e.detail.mode || 'home'); }
   });
-  (function () { try { var q = new URLSearchParams(location.search); if (q.get('tool') === 'testlab') { var go2 = function () { setTimeout(function () { launch(q.get('mode') || 'home'); }, 80); }; if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go2); else go2(); } } catch (e) {} })();
+  (function () { try { var q = new URLSearchParams(location.search); if (q.get('tool') === 'testlab') { var mode0 = q.get('mode') || 'home', go2 = function () { setTimeout(function () { launch(mode0); }, 80); try { q.delete('tool'); q.delete('mode'); history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash); } catch (e) {} }; if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go2); else go2(); } } catch (e) {} })();
 
   window.MT_TESTLAB_UI = { view: view, busy: busy, preset: preset, launch: launch, stats: stats, syncPromo: syncPromo, onOpen: function () { if (state.pending) { var m = state.pending; state.pending = null; preset(m); } else if (!run) go('home'); }, onClose: function () { if (run) { stopTimer(); run = null; } if (K && K.timer) { clearInterval(K.timer); K = null; } state.screen = 'home'; } };
 })();

@@ -46,6 +46,8 @@
  *   POST  /api/admin/reminders/run                     today's reminders for a slice of devices now
  *   GET   /api/admin/notice                            the site-wide notice as stored, and whether it is showing now
  *   POST  /api/admin/notice { on, en, id, href?, link_en?, link_id?, until? }   sets it; `until` is the last day (Jakarta time)
+ *   GET   /api/admin/lifecycle[?locale=id]             automatic member e-mails: 30-day counts, today's budget, each message with sample values
+ *   POST  /api/admin/lifecycle/run { dry? }            this morning's welcome, exam countdown, follow-up, first-week and weekly mail now
  *   GET   /api/admin/letters                           letters with progress, who would receive one today, today's mail budget
  *   POST  /api/admin/letters { subject_en, subject_id, body_en, body_id, audience?, show_in_portal? }   a new draft
  *   PATCH /api/admin/letters/:id { … }                 edits a draft
@@ -64,6 +66,7 @@ import { cleanNotice, readNotice, saveNotice, noticeLive, createLetter, updateLe
 import { CONTENT_PRODUCTS, loadManifest, contentReport, contentCsvRows } from '../../../server/lib/content.js';
 import { pushConfigured } from '../../../server/lib/push.js';
 import { runReminders, perRun } from '../../../server/lib/reminders.js';
+import { runLifecycle, lifecyclePreview, lifecycleBudget, LIFECYCLE_DAILY_CAP, LIFECYCLE_MONTHLY_CAP } from '../../../server/lib/lifecycle.js';
 import { LEAD_KINDS as KINDS, LEAD_STATUSES as STATUSES, CLOSED_STATUSES, jakartaDay, leadRow as row, cleanLeadPatch, createManualLead, pipelineSummary, readTemplates, saveTemplates, resetTemplates, convertMentor } from '../../../server/lib/leads.js';
 import { SLUG as PROFILE_SLUG, listProfiles, hideProfile } from '../../../server/lib/profile.js';
 import { coachConfigured, coachMode, setCoachMode, validate as coachValidate, review as coachReview, report as coachReport } from '../../../server/lib/coach.js';
@@ -288,6 +291,18 @@ export async function onRequestGet({ request, env, params }) {
     const n = await readNotice(env);
     return json({ ok: true, notice: n, live: noticeLive(n) });
   }
+  if (route === 'lifecycle') {
+    /* the automatic member e-mails: what went out in the last 30 days, today's budget, and each message with sample values */
+    const site = (env.SITE_URL || url.origin).replace(/\/$/, '');
+    let counts = {}, budget = null;
+    try {
+      const rs = await env.DB.prepare("SELECT kind, COUNT(*) AS n FROM mail_log WHERE class = 'lifecycle' AND status = 'sent' AND kind IN ('welcome', 'exam', 'weakest', 'day7', 'weekly') AND created_at > datetime('now', '-30 days') GROUP BY kind").all();
+      for (const r of rs.results || []) counts[r.kind] = r.n;
+      budget = await lifecycleBudget(env);
+    } catch (e) { /* before migration 0004 */ }
+    const locale = url.searchParams.get('locale') === 'id' ? 'id' : 'en';
+    return json({ ok: true, mail: !!env.RESEND_API_KEY, counts, budget, caps: { day: LIFECYCLE_DAILY_CAP, month: LIFECYCLE_MONTHLY_CAP }, preview: lifecyclePreview(site, locale) });
+  }
   if (route === 'letters') {
     try {
       return json({ ok: true, letters: await listLetters(env), audience: await audienceCounts(env), budget: await letterBudget(env), mail: !!env.RESEND_API_KEY, test_to: env.LEADS_NOTIFY_TO ? true : false });
@@ -426,6 +441,15 @@ export async function onRequestPost({ request, env, params }) {
     if (st.error) return fail(st.status || 400, st.error, { field: st.field });
     await audit(env, g.actor, tb.reset === true ? 'lead_templates.reset' : 'lead_templates.save', null, { templates: st.templates.length });
     return json({ ok: true, templates: st.templates, custom: st.custom });
+  }
+  if (parts[0] === 'lifecycle' && parts[1] === 'run' && parts.length === 2) {
+    /* this morning's automatic e-mails now instead of at the Worker's 00:30 UTC run; the same caps and send-once rules hold.
+       { dry: true } counts what would go without sending. */
+    const body = (await readJson(request)) || {};
+    const site = (env.SITE_URL || new URL(request.url).origin).replace(/\/$/, '');
+    const rr = await runLifecycle(env, { site, dryRun: body.dry === true }).catch(e => ({ error: String(e && e.message || e).slice(0, 160) }));
+    await audit(env, g.actor, 'lifecycle.run', null, { dry: body.dry === true, welcome: rr.welcome || 0, exam: rr.exam || 0, weakest: rr.weakest || 0, day7: rr.day7 || 0, weekly: rr.weekly || 0, error: rr.error || null });
+    return json({ ok: true, run: rr });
   }
   if (parts[0] === 'reminders' && parts[1] === 'run' && parts.length === 2) {
     /* a slice of today's reminders now, instead of at the Worker's next run */

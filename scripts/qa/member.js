@@ -88,6 +88,25 @@ const openPanel = async (pg, id) => {
   const nsNames = srv.j && srv.j.namespaces ? Object.keys(srv.j.namespaces) : [];
   check(srv.status === 200 && nsNames.length >= 1, 'progress is stored on the server', { st1, nsNames });
 
+  /* ── the exam date in the Test Lab: saved with the countdown ticked, and synced to the account for the morning e-mails ── */
+  {
+    const before = errors.length;
+    await p.goto(B + '/products/the-pack/?tool=testlab&mode=plan', { waitUntil: 'load' });
+    await p.waitForSelector('#tlExam', { timeout: 10000 }).catch(() => {});
+    const exDay = await p.evaluate(() => { const d = new Date(Date.now() + 20 * 86400000); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); });
+    const pre = await p.evaluate(() => ({ box: !!document.getElementById('tlExM') && document.getElementById('tlExM').checked && !document.getElementById('tlExM').disabled }));
+    await p.selectOption('#tlExK', 'bumn').catch(() => {}); await p.fill('#tlExD', exDay).catch(() => {});
+    await p.click('#tlExam .ts-btn').catch(() => {}); await p.waitForTimeout(600);
+    const ex = await p.evaluate(() => { let v = null; try { v = JSON.parse(localStorage.getItem('tl_plan') || 'null'); } catch (e) {} return { exam: v && v.exam, title: (document.querySelector('#tlExam h3') || {}).textContent || '', over: document.documentElement.scrollWidth > window.innerWidth + 1 }; });
+    check(pre.box && ex.exam && ex.exam.kind === 'bumn' && ex.exam.date === exDay && ex.exam.mail === true && /20 days/.test(ex.title) && !ex.over && errors.length === before,
+      'a member sets the exam date in the Test Lab with the e-mail countdown ticked', { pre, ex, errs: errors.slice(before) });
+    await shot(p, '04b-testlab-exam');
+    await p.evaluate(async () => { if (window.MT_PROGRESS && MT_PROGRESS.flush) await MT_PROGRESS.flush(); });
+    await p.waitForTimeout(5500);
+    const syncd = await p.evaluate(async () => { const r = await fetch('/api/progress', { credentials: 'same-origin' }); return JSON.stringify(await r.json().catch(() => null)); });
+    check(/tl_plan/.test(syncd) && /\\"exam\\"|"exam"/.test(syncd) && syncd.indexOf('bumn') > 0, 'the exam date reaches the account, where the morning run reads it', syncd.slice(0, 160));
+  }
+
   /* ── a second device signs in with the password and receives the progress ── */
   const ctx2 = await br.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
   const q = await ctx2.newPage(); watch(q, 'phone');
@@ -189,6 +208,11 @@ const openPanel = async (pg, id) => {
     a = await ad.evaluate(s2 => ({ rows: document.querySelectorAll('#fbRows tbody tr').length, guest: document.getElementById('fbRows').innerText.includes('fb+' + s2 + '@example.test'), member: document.getElementById('fbRows').innerText.includes('journey+' + s2 + '@example.test') }), stamp);
     check(a.rows >= 2 && a.guest && a.member, 'the feedback inbox lists the guest and the member message with their senders', a);
     await ad.selectOption('#fbRows select.fbst', 'reviewing'); await ad.waitForTimeout(800);
+    await openPanel(ad, 'lifecycle'); await ad.waitForSelector('#lcRows details', { timeout: 8000 }).catch(() => {});
+    a = await ad.evaluate(() => ({ rows: document.querySelectorAll('#lcRows details').length, text: document.getElementById('lcRows').innerText, stats: document.querySelectorAll('#lcStats .stat').length }));
+    check(a.rows === 7 && /Welcome to Metanoia Labs/.test(a.text) && a.stats >= 5, 'the admin reads every automatic member e-mail on the Messages page', { rows: a.rows, stats: a.stats });
+    await ad.click('#lcDry'); await ad.waitForFunction(() => /would send/.test(document.getElementById('lcMsg').textContent), null, { timeout: 8000 }).catch(() => {});
+    check(/would send: \d+ welcome/.test(await ad.textContent('#lcMsg')), 'a dry run from the admin page counts without sending', await ad.textContent('#lcMsg'));
     await openPanel(ad, 'audit'); await ad.waitForTimeout(1200);
     a = await ad.evaluate(() => document.getElementById('auRows').innerText);
     check(/feedback\.update/.test(a), 'the triage shows up in the audit trail', a.slice(0, 160));

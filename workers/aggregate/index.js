@@ -14,9 +14,11 @@
  *             earlier are carried out, one final e-mail each; also run before the other two jobs
  *
  *  00:30 UTC  one batch of a queued letter (server/lib/letters.js), billing mail (server/lib/billing.js: the paid-access
- *        notice, renewal reminders, stale orders), then lifecycle mail (server/lib/lifecycle.js)
- *        Career Map follow-up on the weakest dimension two to five days after the
- *        result, and the weekly summary for members who opted in. Capped below the
+ *        notice, renewal reminders, stale orders), then lifecycle mail (server/lib/lifecycle.js):
+ *        the welcome for new confirmed members, the exam countdown members asked for in the
+ *        Test Lab, the Career Map follow-up on the weakest dimension two to five days after the
+ *        result, the first-week note and the weekly summary for members who opted in, in one
+ *        batch call. Capped below the
  *        Resend free tier so transactional mail is never starved; every message
  *        carries a one-click unsubscribe. Needs RESEND_API_KEY and SESSION_SECRET
  *        (the same values as the Pages project) as Worker secrets.
