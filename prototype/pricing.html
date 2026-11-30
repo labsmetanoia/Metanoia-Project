@@ -988,7 +988,7 @@ section.free .wrap{position:relative}
         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="All five products" data-id="Kelima produk">All five products</span></li>
         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="The Compass on a 4-year timeline" data-id="The Compass dengan linimasa 4 tahun">The Compass on a 4-year timeline</span></li>
       </ul>
-      <a class="p-cta buy" href="register" data-en="Create a free account →" data-id="Buat akun gratis →">Create a free account →</a>
+      <a class="p-cta buy" href="register" data-en="Create your account →" data-id="Buat akunmu →">Create your account →</a>
     </div>
 
     <div class="plan reco rv" data-aud="fresh-graduate">
@@ -1006,7 +1006,7 @@ section.free .wrap{position:relative}
         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="All five products" data-id="Kelima produk">All five products</span></li>
         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="The Compass as a 90-day sprint" data-id="The Compass sebagai sprint 90 hari">The Compass as a 90-day sprint</span></li>
       </ul>
-      <a class="p-cta buy" href="register" data-en="Create a free account →" data-id="Buat akun gratis →">Create a free account →</a>
+      <a class="p-cta buy" href="register" data-en="Create your account →" data-id="Buat akunmu →">Create your account →</a>
     </div>
 
     <div class="plan rv" data-aud="early-professional">
@@ -1023,7 +1023,7 @@ section.free .wrap{position:relative}
         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="All five products" data-id="Kelima produk">All five products</span></li>
         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="The Compass with a 90-day action plan" data-id="The Compass dengan rencana aksi 90 hari">The Compass with a 90-day action plan</span></li>
       </ul>
-      <a class="p-cta buy" href="register" data-en="Create a free account →" data-id="Buat akun gratis →">Create a free account →</a>
+      <a class="p-cta buy" href="register" data-en="Create your account →" data-id="Buat akunmu →">Create your account →</a>
     </div>
 
     <div class="plan rv" data-aud="mature-professional">
@@ -1040,7 +1040,7 @@ section.free .wrap{position:relative}
         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="All five products" data-id="Kelima produk">All five products</span></li>
         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg><span data-en="The Compass over a five-year horizon" data-id="The Compass dalam horizon lima tahun">The Compass over a five-year horizon</span></li>
       </ul>
-      <a class="p-cta buy" href="register" data-en="Create a free account →" data-id="Buat akun gratis →">Create a free account →</a>
+      <a class="p-cta buy" href="register" data-en="Create your account →" data-id="Buat akunmu →">Create your account →</a>
     </div>
   </div>
   <p class="ed-note rv" data-en="The four editions share the same modules, lessons and tools. What changes is how each product introduces itself for your stage, and how The Compass is set up. One pass opens all of it."
@@ -1406,13 +1406,35 @@ document.querySelectorAll('.faq-item').forEach(function (item) {
   var banner = document.querySelector('.beta-banner');
   if (!banner || !window.fetch) return;
   fetch('/api/billing/plans', { headers: { accept: 'application/json' } }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-    if (!d || !d.open || !d.plans || !d.plans.length) return;
+    if (!d) return;
+    d.plans = d.plans || [];
     var id = document.documentElement.lang === 'id';
     var rp = function (n) { return 'Rp ' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
     var NAME = { all: ['All access (every product)', 'Semua akses (semua produk)'], 'the-map': ['The Map', 'The Map'], 'the-pack': ['The Pack', 'The Pack'], 'the-rope': ['The Rope', 'The Rope'], 'the-route': ['The Route', 'The Route'], 'the-compass': ['The Compass', 'The Compass'] };
     var per = [30, 90, 365], of = function (k, x) { for (var i = 0; i < d.plans.length; i++) if (d.plans[i].product === k && d.plans[i].days === x) return d.plans[i]; return null; };
     var t = function (el, en, idn) { el.setAttribute('data-en', en); el.setAttribute('data-id', idn); el.innerHTML = id ? idn : en; return el; };
     var mk = function (tag, css) { var e = document.createElement(tag); if (css) e.style.cssText = css; return e; };
+    var started = d.mode === 'entitlements', onSale = !!(d.open && d.plans.length);
+    /* Paid access has started: the question about the beta now has a different answer, whether or not passes are on sale yet. */
+    if (started) {
+      var q = document.querySelector('.faq-q span[data-en^="The beta has ended"]'), qa = q && q.closest('.faq-item') && q.closest('.faq-item').querySelector('.faq-a p');
+      if (q && qa) {
+        t(q, 'The beta has ended. What changed?', 'Masa beta sudah berakhir. Apa yang berubah?');
+        t(qa, 'The five products now open with a membership pass, paid once by QRIS for 30, 90 or 365 days and never renewed by itself. Basecamp (the Career Map, your score, the Gauntlet) and the first lesson of every product stay open without one. Members who joined during the beta were told by e-mail and keep a period of access after the change.',
+          'Kelima produk kini terbuka dengan paket keanggotaan, dibayar sekali lewat QRIS untuk 30, 90, atau 365 hari dan tidak pernah diperpanjang otomatis. Basecamp (Career Map, skormu, Gauntlet) dan pelajaran pertama setiap produk tetap terbuka tanpa paket. Anggota yang bergabung saat beta sudah diberi tahu lewat email dan mendapat masa akses setelah perubahan ini.');
+      }
+    }
+    /* Started, but passes are not on sale yet: say so, and take the "Rp 0 until paid membership starts" wording away. */
+    if (!onSale) {
+      if (started) {
+        var cb = banner.querySelector('b'), cp = banner.querySelector('p');
+        if (cb) t(cb, 'The beta has ended. Products now open with a membership pass.', 'Masa beta sudah berakhir. Produk kini terbuka dengan paket keanggotaan.');
+        if (cp) t(cp, 'Passes go on sale on this page shortly. The Career Map assessment and the first lesson of every product stay open, and members who joined during the beta keep a period of access. If you need a pass before then, write to hello@metanoialabs.net.',
+          'Paket akan segera dijual di halaman ini. Asesmen Career Map dan pelajaran pertama setiap produk tetap terbuka, dan anggota yang bergabung saat beta mendapat masa akses. Jika kamu perlu paket sebelum itu, tulis ke hello@metanoialabs.net.');
+        document.querySelectorAll('.chip--beta, .p-price, .p-usd, .pr-price, .pr-usd').forEach(function (el) { el.style.display = 'none'; });
+      }
+      return;
+    }
     var box = mk('div', 'max-width:760px;margin:22px auto 0;text-align:left;border:1px solid var(--gold-border,rgba(201,168,76,.3));border-radius:14px;padding:20px 22px;overflow-x:auto');
     box.id = 'livePasses';
     box.appendChild(t(mk('b', 'display:block;font-size:16px;margin-bottom:4px'), 'Membership passes', 'Paket keanggotaan'));

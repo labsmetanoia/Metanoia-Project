@@ -36,17 +36,17 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
 </script>
 
 <title>Metanoia: The Ascent</title>
-<meta name="description" content="Metanoia Labs is the career operating system for job seekers and professionals: The Map, The Pack, The Rope, The Route and The Compass. Free to start.">
+<meta name="description" content="Career preparation for students, graduates and professionals in Indonesia. Five products, one system: The Map, The Pack, The Rope, The Route, The Compass.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="canonical" href="https://metanoialabs.net/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Metanoia: The Ascent">
-<meta property="og:description" content="Metanoia Labs is the career operating system for job seekers and professionals: The Map, The Pack, The Rope, The Route and The Compass. Free to start.">
+<meta property="og:description" content="Career preparation for students, graduates and professionals in Indonesia. Five products, one system: The Map, The Pack, The Rope, The Route, The Compass.">
 <meta property="og:image" content="https://metanoialabs.net/assets/bg/hero.jpg">
 <meta property="og:site_name" content="Metanoia Labs">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Metanoia: The Ascent">
-<meta name="twitter:description" content="Metanoia Labs is the career operating system for job seekers and professionals: The Map, The Pack, The Rope, The Route and The Compass. Free to start.">
+<meta name="twitter:description" content="Career preparation for students, graduates and professionals in Indonesia. Five products, one system: The Map, The Pack, The Rope, The Route, The Compass.">
 <meta name="twitter:image" content="https://metanoialabs.net/assets/bg/hero.jpg">
 <link rel="alternate" hreflang="en" href="https://metanoialabs.net/">
 <link rel="alternate" hreflang="id" href="https://metanoialabs.net/">
@@ -374,6 +374,9 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
   .cta.soft{background:transparent;color:var(--accent-text);box-shadow:none;
       border:1px solid color-mix(in srgb,var(--accent-text) 45%,transparent)}
   .cta.soft:hover{background:color-mix(in srgb,var(--accent-text) 10%,transparent)}
+  .cta-pair{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}
+  #call .cta.soft{color:#fff;border-color:rgba(255,255,255,.5);background:rgba(8,13,22,.35);backdrop-filter:blur(4px)}
+  #call .cta.soft:hover{border-color:var(--accent-text);color:var(--accent-text)}
 
   /* ── Hero panes: The Call (left) ⇄ Discover (right), one horizontal hero ── */
   .hpanes{position:absolute;inset:0;z-index:2;pointer-events:none}
@@ -2019,10 +2022,10 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
           <span data-i18n="hero.l2">never meant to be</span><br>
           <span data-i18n="hero.l3">navigated <em>alone.</em></span>
         </h1>
-        <p class="sub fx d2" data-i18n="hero.sub">You were never given the map, the gear, or the rope team. Metanoia is all three, the career operating system for everyone the system forgot.</p>
-        <div class="fx d3"><button class="cta" data-goto="1"><span data-i18n="hero.cta">Begin the Climb</span>
+        <p class="sub fx d2" data-i18n="hero.sub">Career preparation for students, graduates and professionals in Indonesia: direction, applications, interviews and your next move, in one system.</p>
+        <div class="fx d3 cta-pair"><button class="cta" data-goto="1"><span data-i18n="hero.cta">Begin the Climb</span>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button></div>
+        </button><a class="cta soft" href="career-map-assessment" data-i18n="hero.cta2">Take the Career Map · 15 minutes</a></div>
       </div>
       </div>
       <div class="hpane dsc-pane" data-pane="1" aria-hidden="true">
@@ -2452,8 +2455,8 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'hint':'Scroll to move through the expedition',
       'hero.whisper':'Somewhere beyond the fog, there is a version of you that made it.',
       'hero.l1':'Your future was','hero.l2':'never meant to be','hero.l3':'navigated <em>alone.</em>',
-      'hero.sub':"You were never given the map, the gear, or the rope team. Metanoia is all three, the career operating system for everyone the system forgot.",
-      'hero.cta':'Begin the Climb',
+      'hero.sub':"Career preparation for students, graduates and professionals in Indonesia: direction, applications, interviews and your next move, in one system.",
+      'hero.cta':'Begin the Climb','hero.cta2':'Take the Career Map · 15 minutes',
       'nav.cta':'Take the Career Map','nav.cta2':'Get your free Career Map →',
       'climb.cta':'Find your starting point, free, 15 minutes',
       'prep.ch':'Chapter I · First light','prep.eye':'Preparation',
@@ -2560,7 +2563,7 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'mpt.n3':'I want to become better','mpt.n3d':'Skills, communication, habits and AI at work.',
       'mpt.n4':'I want to understand the market','mpt.n4d':'Industries, companies and the labour market, read honestly.',
       'page.back':'← Back to Basecamp',
-      'hero.sub@m':'The map, the gear, the rope team, everything the privileged inherit, now yours.',
+      'hero.sub@m':'Career preparation for students, graduates and professionals in Indonesia, in one system.',
       'prep.lede@m':'Your pack, filled: a diagnostic that finds your true start, and a personalized route to your target role.',
       'prep.g1p@m':'Know yourself first: insight turned into direction.',
       'prep.g2p@m':'CV, ATS, psychometrics, mock interviews.',
@@ -2586,8 +2589,8 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'hint':"Gulir untuk mengikuti ekspedisinya",
       'hero.whisper':"Di balik kabut itu, ada dirimu yang sudah sampai di puncak.",
       'hero.l1':"Masa depanmu",'hero.l2':"tak semestinya",'hero.l3':"ditempuh <em>sendiri.</em>",
-      'hero.sub':"Kamu tidak pernah dibekali peta, perlengkapan, atau teman mendaki. Metanoia menghadirkan ketiganya: pendamping karier bagi siapa pun yang selama ini luput dari perhatian sistem.",
-      'hero.cta':'Mulai Pendakian',
+      'hero.sub':"Persiapan karier untuk mahasiswa, lulusan baru, dan profesional di Indonesia: arah, lamaran, wawancara, dan langkah berikutnya, dalam satu sistem.",
+      'hero.cta':'Mulai Pendakian','hero.cta2':'Kerjakan Career Map · 15 menit',
       'nav.cta':'Kerjakan Career Map','nav.cta2':"Kerjakan Career Map Gratis →",
       'climb.cta':'Temukan titik awalmu: gratis, 15 menit',
       'prep.ch':"Bab I · Fajar pertama",'prep.eye':'Persiapan',
@@ -2694,7 +2697,7 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'mpt.n3':"Aku ingin jadi lebih baik",'mpt.n3d':"Keterampilan, komunikasi, kebiasaan, dan AI di dunia kerja.",
       'mpt.n4':"Aku ingin memahami pasar kerja",'mpt.n4d':"Industri, perusahaan, dan pasar kerja, dibahas apa adanya.",
       'page.back':'← Kembali ke Basecamp',
-      'hero.sub@m':"Peta, perlengkapan, dan teman mendaki: semua yang biasanya hanya diwarisi segelintir orang, kini milikmu.",
+      'hero.sub@m':"Persiapan karier untuk mahasiswa, lulusan baru, dan profesional di Indonesia, dalam satu sistem.",
       'prep.lede@m':"Ranselmu terisi: asesmen yang menunjukkan titik awalmu yang sebenarnya, lalu rute khusus menuju posisi incaranmu.",
       'prep.g1p@m':"Kenali dirimu dulu: pemahaman diri yang diubah menjadi arah.",
       'prep.g2p@m':"CV, ATS, psikotes, simulasi wawancara.",

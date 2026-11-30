@@ -1,11 +1,13 @@
 {
   "version": 1,
-  "description": "Cloudflare Pages: /api/*, the public profile pages /p/*, the lesson and quiz files (/data/lms/*, /data/assess/*) and the five product pages invoke Functions, the last three so that paid content is served only to members with a pass; every other path is served as a static file. Ignored by GitHub Pages.",
+  "description": "Cloudflare Pages: /api/*, the public profile pages /p/*, the lesson, quiz and Test Lab files (/data/lms/*, /data/assess/*, /data/pack/testlab.js) and the five product pages invoke Functions, the last three so that paid content is served only to members with a pass; every other path is served as a static file. Ignored by GitHub Pages.",
   "include": [
     "/api/*",
     "/p/*",
     "/data/lms/*",
     "/data/assess/*",
+    "/data/pack/testlab.js",
+    "/data/pack/testlab/*",
     "/products/the-map",
     "/products/the-map/",
     "/products/the-pack",

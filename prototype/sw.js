@@ -7,9 +7,10 @@
        served from the cache first and fetched once;
      • every other script, style or JSON file is network-first, with the cached copy only as the
        offline fallback, so a new deploy is never masked by yesterday's copy;
+     • a response marked no-store (lessons and question banks served to a member) is never cached;
      • films are left to the browser.
    Bump VERSION to drop every cached file on the next visit. */
-const VERSION = 'mt-sw-v1';
+const VERSION = 'mt-sw-v2';
 const STATIC = /\.(?:woff2|woff|webp|avif|jpg|jpeg|png|svg|gif|ico|css|js|json|vtt)$/i;
 
 self.addEventListener('install', () => { self.skipWaiting(); });
@@ -40,7 +41,10 @@ async function handle(req, immutable) {
   }
   try {
     const res = await fetch(req);
-    if (res.ok && res.type === 'basic') cache.put(req, res.clone()).catch(() => {});
+    /* a file the server marked no-store (member lessons, question banks) is never kept: after sign-out
+       on a shared device there is no copy here to fall back to */
+    if (res.ok && res.type === 'basic' && !/no-store/i.test(res.headers.get('cache-control') || '')) cache.put(req, res.clone()).catch(() => {});
+    else if (res.ok) cache.delete(req).catch(() => {});
     return res;
   } catch (e) {
     const hit = await cache.match(req);
