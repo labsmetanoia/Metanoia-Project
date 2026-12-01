@@ -4,16 +4,16 @@
  "seed": 113,
  "title": {
   "en": "*Before you speak*: the three elements of presentation style",
-  "id": "*Sebelum kamu bicara*: tiga unsur gaya presentasi"
+  "id": "*Sebelum kamu berbicara*: tiga unsur gaya presentasi"
  },
  "places": {
   "start": {
    "en": "Eyes on the floor",
-   "id": "Mata ke lantai"
+   "id": "Mata menatap lantai"
   },
   "goal": {
    "en": "The room",
-   "id": "Ruangan"
+   "id": "Pendengarmu"
   },
   "sea": {
    "en": "Three breaths",
@@ -29,7 +29,7 @@
    "kind": "title",
    "vtt": {
     "en": "Before you speak: the three elements of presentation style.",
-    "id": "Sebelum kamu bicara: tiga unsur gaya presentasi."
+    "id": "Sebelum kamu berbicara: tiga unsur gaya presentasi."
    }
   },
   {
@@ -41,7 +41,7 @@
    },
    "note": {
     "en": "eyes down. restless hands.",
-    "id": "mata menunduk. tangan gelisah."
+    "id": "mata menunduk. tangan tidak bisa diam."
    },
    "card": {
     "en": "Tika walks in looking *at the floor*.",
@@ -49,14 +49,14 @@
    },
    "vtt": {
     "en": "Tika knows her material. But she walks in looking at the floor, and her hands will not stay still.",
-    "id": "Tika menguasai materinya. Tapi ia masuk sambil menatap lantai, dan tangannya tidak mau diam."
+    "id": "Tika menguasai materinya. Tetapi ia masuk ruangan sambil menatap lantai, dan tangannya tidak bisa diam."
    }
   },
   {
    "kind": "stamp",
    "label": {
     "en": "The body speaks first",
-    "id": "Tubuh bicara lebih dulu"
+    "id": "Tubuhmu berbicara lebih dulu"
    },
    "sub": {
     "en": "before your words",
@@ -65,20 +65,20 @@
    "notes": [
     {
      "en": "if the two disagree,",
-     "id": "kalau keduanya berbeda,"
+     "id": "kalau keduanya bertentangan,"
     },
     {
      "en": "the body wins.",
-     "id": "tubuh yang menang."
+     "id": "bahasa tubuh yang menang."
     }
    ],
    "card": {
     "en": "The audience *reads you* before it hears you.",
-    "id": "Audiens *membacamu* sebelum mendengarmu."
+    "id": "Pendengar *membacamu* sebelum mendengarmu."
    },
    "vtt": {
     "en": "The audience reads your body before it hears your words. If the two disagree, the body wins.",
-    "id": "Audiens membaca tubuhmu sebelum mendengar kata-katamu. Kalau keduanya berbeda, tubuh yang menang."
+    "id": "Pendengar membaca bahasa tubuhmu sebelum mendengar kata-katamu. Kalau keduanya bertentangan, bahasa tubuh yang menang."
    }
   },
   {
@@ -87,7 +87,7 @@
     {
      "t": {
       "en": "Physical presence · what they see",
-      "id": "Kehadiran fisik · yang mereka lihat"
+      "id": "Pembawaan fisik · yang mereka lihat"
      }
     },
     {
@@ -99,7 +99,7 @@
     {
      "t": {
       "en": "Emotional connection · what they feel",
-      "id": "Kedekatan emosi · yang mereka rasakan"
+      "id": "Hubungan emosional · yang mereka rasakan"
      }
     }
    ],
@@ -109,7 +109,7 @@
    },
    "vtt": {
     "en": "Presentation style has three elements. Physical presence: what they see. Vocal emphasis: what they hear under the words. And emotional connection: what they feel when you read the room and respond.",
-    "id": "Gaya presentasi punya tiga unsur. Kehadiran fisik: yang mereka lihat. Penekanan suara: yang mereka dengar di balik kata-kata. Dan kedekatan emosi: yang mereka rasakan saat kamu membaca suasana dan menanggapinya."
+    "id": "Gaya presentasi punya tiga unsur. Pembawaan fisik: yang mereka lihat. Penekanan suara: yang mereka dengar di balik kata-katamu. Hubungan emosional: yang mereka rasakan ketika kamu membaca suasana dan menanggapinya."
    }
   },
   {
@@ -117,15 +117,15 @@
    "items": [
     {
      "en": "Feet flat",
-     "id": "Kaki rata"
+     "id": "Kaki menapak"
     },
     {
      "en": "Three slow breaths",
-     "id": "Tiga napas pelan"
+     "id": "Tiga tarikan napas pelan"
     },
     {
      "en": "A home for her hands",
-     "id": "Tempat untuk tangan"
+     "id": "Posisi untuk tangan"
     }
    ],
    "note": {
@@ -134,11 +134,11 @@
    },
    "card": {
     "en": "Presence is *prepared*, not performed.",
-    "id": "Kehadiran itu *disiapkan*, bukan diperankan."
+    "id": "Pembawaan itu *disiapkan*, bukan dibuat-buat."
    },
    "vtt": {
     "en": "Presence is prepared, not performed. Before she walks in next time, Tika does three things. Feet flat on the floor. Three slow breaths, longer out than in. And a home for her hands.",
-    "id": "Kehadiran itu disiapkan, bukan diperankan. Sebelum masuk lain kali, Tika melakukan tiga hal. Telapak kaki rata di lantai. Tiga napas pelan, embusan lebih panjang. Dan tempat untuk tangannya."
+    "id": "Pembawaan yang meyakinkan itu disiapkan, bukan dibuat-buat. Lain kali, sebelum masuk ruangan, Tika melakukan tiga hal. Kedua telapak kaki menapak lantai. Tiga tarikan napas pelan, dengan embusan lebih panjang. Lalu menentukan posisi untuk tangannya."
    }
   },
   {
@@ -147,35 +147,35 @@
     {
      "t": {
       "en": "One to one · stillness, eye contact",
-      "id": "Empat mata · tenang, kontak mata"
+      "id": "Empat mata · tenang, tatap matanya"
      }
     },
     {
      "t": {
       "en": "Small meeting · sit forward, mark the answer",
-      "id": "Rapat kecil · condong ke depan, tandai jawabannya"
+      "id": "Rapat kecil · condong ke depan, tandai jawabanmu"
      }
     },
     {
      "t": {
       "en": "Large room · wider gestures, real pauses",
-      "id": "Ruang besar · gerak lebih lebar, jeda sungguhan"
+      "id": "Ruangan besar · gerak lebih lebar, jeda yang terasa"
      }
     },
     {
      "t": {
       "en": "Video call · look at the lens, add energy",
-      "id": "Panggilan video · tatap lensa, tambah energi"
+      "id": "Rapat daring · tatap lensa, tambah energi"
      }
     }
    ],
    "card": {
     "en": "Match the style *to the room*.",
-    "id": "Sesuaikan gayanya *dengan ruangannya*."
+    "id": "Sesuaikan gayamu *dengan situasinya*."
    },
    "vtt": {
     "en": "The same elements change with the room. One to one: stillness, eye contact, a slower pace. A small meeting: sit forward. A large room: wider gestures and real pauses. A video call: look at the lens and add energy.",
-    "id": "Unsur yang sama berubah mengikuti ruangannya. Empat mata: tenang, kontak mata, tempo lebih pelan. Rapat kecil: condong ke depan. Ruang besar: gerak lebih lebar dan jeda sungguhan. Panggilan video: tatap lensa dan tambah energi."
+    "id": "Unsur yang sama disesuaikan dengan situasinya. Empat mata: tenang, tatap matanya, perlambat tempo. Rapat kecil: duduk condong ke depan. Ruangan besar: gerak tangan lebih lebar dan jeda yang terasa. Rapat daring: tatap lensa kamera dan tambah energi."
    }
   },
   {
@@ -187,15 +187,15 @@
    },
    "note": {
     "en": "same material. her body agrees now.",
-    "id": "materi yang sama. kini tubuhnya sejalan."
+    "id": "materinya sama. kini tubuhnya selaras."
    },
    "card": {
     "en": "This time her body says *what her words say*.",
-    "id": "Kali ini tubuhnya mengatakan *hal yang sama dengan kata-katanya*."
+    "id": "Kali ini tubuhnya *selaras dengan kata-katanya*."
    },
    "vtt": {
     "en": "The next presentation has the same material. This time her body says what her words say.",
-    "id": "Presentasi berikutnya memakai materi yang sama. Kali ini tubuhnya mengatakan hal yang sama dengan kata-katanya."
+    "id": "Presentasi berikutnya memakai materi yang sama. Kali ini bahasa tubuhnya selaras dengan kata-katanya."
    }
   },
   {
@@ -207,7 +207,7 @@
     },
     "sub": {
      "en": "presence, voice, connection",
-     "id": "kehadiran, suara, kedekatan"
+     "id": "pembawaan, suara, hubungan"
     }
    },
    "b": {
@@ -226,26 +226,26 @@
    },
    "vtt": {
     "en": "She did not copy anyone. She adjusted the elements, not her personality.",
-    "id": "Ia tidak meniru siapa pun. Ia menyesuaikan unsur-unsurnya, bukan kepribadiannya."
+    "id": "Ia tidak meniru siapa pun. Yang ia sesuaikan adalah unsur-unsurnya, bukan kepribadiannya."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "Presence is prepared, not",
-    "id": "Kehadiran itu disiapkan, bukan"
+    "id": "Pembawaan itu disiapkan, bukan"
    },
    "tiles": {
     "en": "PERFORMED.",
-    "id": "DIPERANKAN."
+    "id": "DIBUAT-BUAT."
    },
    "note": {
     "en": "the body speaks first.",
-    "id": "tubuh bicara lebih dulu."
+    "id": "tubuhmu berbicara lebih dulu."
    },
    "vtt": {
     "en": "The body speaks first. Presence is prepared, not performed.",
-    "id": "Tubuh bicara lebih dulu. Kehadiran itu disiapkan, bukan diperankan."
+    "id": "Tubuhmu berbicara lebih dulu. Pembawaan yang meyakinkan itu disiapkan, bukan dibuat-buat."
    }
   },
   {
@@ -260,7 +260,7 @@
    },
    "vtt": {
     "en": "Now it is your turn. Before your next meeting: feet, three breaths, a home for your hands.",
-    "id": "Sekarang giliranmu. Sebelum rapatmu berikutnya: kaki, tiga napas, tempat untuk tanganmu."
+    "id": "Sekarang giliranmu. Sebelum rapatmu berikutnya: kaki menapak, tiga tarikan napas, dan posisi untuk tanganmu."
    }
   }
  ],

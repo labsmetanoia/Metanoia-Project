@@ -4,12 +4,12 @@
  "seed": 109,
  "title": {
   "en": "*Three hard messages*: a cold email, an interruption, a disagreement",
-  "id": "*Tiga pesan yang sulit*: email perkenalan, interupsi, ketidaksetujuan"
+  "id": "*Tiga pesan yang sulit*: email perkenalan, dipotong, berbeda pendapat"
  },
  "places": {
   "start": {
    "en": "Messages people avoid",
-   "id": "Pesan yang dihindari orang"
+   "id": "Pesan yang sering dihindari"
   },
   "goal": {
    "en": "Messages that land",
@@ -17,7 +17,7 @@
   },
   "sea": {
    "en": "Start from them",
-   "id": "Mulai dari mereka"
+   "id": "Mulai dari lawan bicara"
   },
   "dot": {
    "en": "Draft one",
@@ -29,7 +29,7 @@
    "kind": "title",
    "vtt": {
     "en": "Three hard messages: a cold email, an interruption, a disagreement.",
-    "id": "Tiga pesan yang sulit: email perkenalan, interupsi, ketidaksetujuan."
+    "id": "Tiga pesan yang sulit: email perkenalan, dipotong saat berbicara, dan berbeda pendapat."
    }
   },
   {
@@ -41,7 +41,7 @@
    },
    "note": {
     "en": "to an alumna he has never met.",
-    "id": "untuk alumni yang belum pernah ia temui."
+    "id": "kepada alumni yang belum pernah ia temui."
    },
    "card": {
     "en": "Three messages most people *avoid*.",
@@ -49,7 +49,7 @@
    },
    "vtt": {
     "en": "First, the cold email. Bagas writes to an alumna he has never met.",
-    "id": "Pertama, email perkenalan. Bagas menulis kepada alumni yang belum pernah ia temui."
+    "id": "Pertama, email perkenalan. Bagas menulis kepada seorang alumni yang belum pernah ia temui."
    }
   },
   {
@@ -65,11 +65,11 @@
    "new": [
     {
      "en": "I read your talk on route planning.",
-     "id": "saya membaca paparan Ibu soal rute."
+     "id": "saya membaca paparan Ibu tentang perencanaan rute."
     },
     {
      "en": "two questions, fifteen minutes?",
-     "id": "dua pertanyaan, lima belas menit?"
+     "id": "boleh bertanya dua hal, lima belas menit?"
     }
    ],
    "card": {
@@ -78,7 +78,7 @@
    },
    "vtt": {
     "en": "His first draft talks about himself, and asks for sometime. The second draft shows his homework in line one. The first line has one job: to earn the second line.",
-    "id": "Draf pertamanya bercerita tentang dirinya dan meminta waktu kapan-kapan. Draf kedua menunjukkan riset kecilnya di baris pertama. Baris pertama punya satu tugas: membuat baris kedua dibaca."
+    "id": "Draf pertamanya bercerita tentang dirinya sendiri dan meminta waktu “kapan-kapan”. Draf kedua langsung menunjukkan, di baris pertama, bahwa ia sudah mempelajari karya si alumni. Baris pertama punya satu tugas: membuat baris kedua dibaca."
    }
   },
   {
@@ -116,7 +116,7 @@
    },
    "vtt": {
     "en": "And the ask is small, specific and time-boxed.",
-    "id": "Dan permintaannya kecil, spesifik, dan berbatas waktu."
+    "id": "Permintaannya pun kecil, spesifik, dan berbatas waktu."
    }
   },
   {
@@ -124,7 +124,7 @@
    "icon": "chat",
    "label": {
     "en": "2 · The interruption",
-    "id": "2 · Interupsi"
+    "id": "2 · Dipotong"
    },
    "note": {
     "en": "“wait, what is the bottom line?”",
@@ -136,14 +136,14 @@
    },
    "vtt": {
     "en": "Second, the interruption. Bagas is thirty seconds into his update when his lead cuts in: wait, what is the bottom line?",
-    "id": "Kedua, interupsi. Bagas baru tiga puluh detik menyampaikan kabar ketika atasannya memotong: sebentar, intinya apa?"
+    "id": "Kedua, dipotong saat berbicara. Bagas baru tiga puluh detik menyampaikan laporan ketika atasannya memotong: sebentar, intinya apa?"
    }
   },
   {
    "kind": "stamp",
    "label": {
     "en": "Navigation",
-    "id": "Navigasi"
+    "id": "Petunjuk arah"
    },
    "sub": {
     "en": "not attack",
@@ -161,40 +161,40 @@
    ],
    "card": {
     "en": "It is a request for *a different altitude*.",
-    "id": "Itu permintaan untuk *ketinggian yang berbeda*."
+    "id": "Itu permintaan untuk *pindah ketinggian*."
    },
    "vtt": {
     "en": "It is not an attack. It is a request for a different altitude. He answers in one sentence, then asks: shall I go into the detail?",
-    "id": "Itu bukan serangan. Itu permintaan untuk ketinggian yang berbeda. Ia menjawab dalam satu kalimat, lalu bertanya: perlu saya jelaskan rinciannya?"
+    "id": "Itu bukan serangan, melainkan permintaan untuk pindah ketinggian. Bagas menjawab dalam satu kalimat, lalu bertanya: perlu saya jelaskan rinciannya?"
    }
   },
   {
    "kind": "strike",
    "label": {
     "en": "3 · Disagreeing upward",
-    "id": "3 · Tidak setuju dengan atasan"
+    "id": "3 · Berbeda pendapat dengan atasan"
    },
    "old": {
     "en": "that plan is wrong.",
-    "id": "rencana itu keliru."
+    "id": "rencana itu salah."
    },
    "new": [
     {
      "en": "here is the data. one option is ___.",
-     "id": "ini datanya. satu pilihan adalah ___."
+     "id": "ini datanya. salah satu pilihannya ___."
     },
     {
      "en": "what am I missing?",
-     "id": "apa yang saya lewatkan?"
+     "id": "adakah yang saya lewatkan?"
     }
    ],
    "card": {
     "en": "Said aloud, the first version *defends his ego*.",
-    "id": "Kalau diucapkan, versi pertama *membela egonya*."
+    "id": "Kalau diucapkan, kalimat pertama *membela egonya*."
    },
    "vtt": {
     "en": "Third, disagreeing upward. His lead wants to spend the whole budget on one channel. Bagas thinks: that plan is wrong. Said aloud, that sentence defends his ego, not the decision.",
-    "id": "Ketiga, tidak setuju dengan atasan. Atasannya ingin menghabiskan seluruh anggaran di satu kanal. Bagas berpikir: rencana itu keliru. Kalau diucapkan, kalimat itu membela egonya, bukan keputusannya."
+    "id": "Ketiga, berbeda pendapat dengan atasan. Atasannya ingin menghabiskan seluruh anggaran untuk satu kanal. Dalam hati Bagas berkata: rencana itu salah. Kalau diucapkan, kalimat itu membela egonya, bukan keputusannya."
    }
   },
   {
@@ -210,7 +210,7 @@
     },
     {
      "en": "A real question",
-     "id": "Pertanyaan sungguhan"
+     "id": "Pertanyaan yang tulus"
     }
    ],
    "note": {
@@ -219,11 +219,11 @@
    },
    "card": {
     "en": "A disagreement *lands* with three things.",
-    "id": "Ketidaksetujuan *sampai* dengan tiga hal."
+    "id": "Perbedaan pendapat *diterima* kalau memuat tiga hal."
    },
    "vtt": {
     "en": "So he shares the data, names an option, and asks a real question: what am I missing?",
-    "id": "Maka ia membagikan datanya, menyebut satu pilihan, dan mengajukan pertanyaan sungguhan: apa yang saya lewatkan?"
+    "id": "Maka ia menyampaikan datanya, menawarkan satu pilihan, dan mengajukan pertanyaan yang tulus: adakah yang saya lewatkan?"
    }
   },
   {
@@ -242,7 +242,7 @@
    "b": {
     "label": {
      "en": "From them",
-     "id": "Dari mereka"
+     "id": "Dari lawan bicara"
     },
     "sub": {
      "en": "what they need to decide",
@@ -255,14 +255,14 @@
    },
    "vtt": {
     "en": "Put the three side by side. Each one starts from the other person, not from you.",
-    "id": "Jajarkan ketiganya. Masing-masing dimulai dari lawan bicaramu, bukan dari dirimu."
+    "id": "Jajarkan ketiganya. Semuanya berangkat dari lawan bicara, bukan dari dirimu."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "Every hard message starts from",
-    "id": "Setiap pesan sulit dimulai dari"
+    "id": "Setiap pesan yang sulit berangkat dari"
    },
    "tiles": {
     "en": "THEM.",
@@ -274,14 +274,14 @@
    },
    "vtt": {
     "en": "The first line must earn the second. Disagree to protect the decision, not your ego.",
-    "id": "Baris pertama harus membuat baris kedua dibaca. Berbeda pendapatlah demi keputusannya, bukan demi egomu."
+    "id": "Baris pertama harus membuat baris kedua dibaca. Saat berbeda pendapat, lindungi keputusannya, bukan egomu."
    }
   },
   {
    "kind": "turn",
    "text": {
     "en": "Your turn: draft *your own version* of each message.",
-    "id": "Giliranmu: tulis *versimu sendiri* untuk tiap pesan."
+    "id": "Giliranmu: tulis *versimu sendiri* untuk setiap pesan."
    },
    "stamp": {
     "en": "Before you open the debriefs",
@@ -289,7 +289,7 @@
    },
    "vtt": {
     "en": "Now it is your turn. Draft your own version of each message before you open the debriefs below.",
-    "id": "Sekarang giliranmu. Tulis versimu sendiri untuk tiap pesan sebelum membuka pembahasan di bawah."
+    "id": "Sekarang giliranmu. Tulis versimu sendiri untuk setiap pesan sebelum membuka pembahasan di bawah."
    }
   }
  ],

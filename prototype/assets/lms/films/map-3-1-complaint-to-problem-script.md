@@ -21,13 +21,13 @@ Film `map-3-1-complaint-to-problem` · The Map 3.1 · collage style, with music 
 ## Bahasa Indonesia (72 s)
 
 - `00:00` Dari keluhan ke masalah: metode empat langkah.
-- `00:03` Minggu kesembilan. Kirana mengelola tutor sebaya di fakultasnya, dan ruangannya nyaris kosong. Timnya berkata: sudah tidak ada yang datang.
-- `00:09` Itu keluhan. Belum menjadi masalah yang bisa ia kerjakan.
-- `00:15` Memecahkan masalah adalah lingkaran empat langkah yang dijalani berurutan. Pahami masalahnya. Cari akar penyebabnya. Susun rencana. Jalankan, lalu sesuaikan.
-- `00:24` Kebanyakan orang melompati satu langkah, dan selalu langkah yang sama. Ada yang berhenti di keluhan. Ada yang menilai semua rencana tanpa pernah membuat satu pun. Ada yang punya ide seharian tanpa tanggal. Dan ada yang langsung bertindak tanpa diagnosis.
-- `00:33` Maka Kirana mulai dari langkah satu dan mempersempit keluhannya. Siapa yang berhenti datang? Sejak kapan? Di tahap mana mereka hilang?
-- `00:42` Daftar hadir menjawab: mahasiswa baru, setelah UTS, yang mendaftar lalu tidak datang. Tanpa celah dan tanpa tumpang-tindih: setiap mahasiswa ada di tepat satu cabang.
-- `00:48` Lalu ia menuliskan masalahnya sebagai kesenjangan. Keadaan kini: sembilan mahasiswa baru per minggu. Keadaan yang dituju: tiga puluh di akhir semester.
-- `00:54` Dan hambatannya: sejak UTS, sesi bentrok dengan jadwal lab yang baru. Sekarang ini masalah yang bisa dikerjakan.
-- `01:00` Keluhan menjadi masalah ketika punya angka dan hambatan. Perhatikan langkah mana yang kamu lompati.
-- `01:07` Sekarang giliranmu. Ambil satu keluhan yang kamu ucapkan minggu ini dan tulis sebagai kesenjangan: kini, tujuan, hambatan.
+- `00:03` Minggu kesembilan. Kirana mengelola program tutor sebaya di fakultasnya, dan ruangannya nyaris kosong. Kata timnya: sudah tidak ada yang datang.
+- `00:09` Itu baru keluhan, belum menjadi masalah yang bisa ia kerjakan.
+- `00:16` Memecahkan masalah adalah siklus empat langkah yang dijalani berurutan. Pahami masalahnya. Cari akar masalahnya. Susun rencana. Jalankan, lalu sesuaikan.
+- `00:24` Kebanyakan orang melewatkan satu langkah, dan selalu langkah yang sama. Ada yang berhenti di keluhan. Ada yang mengkritik semua rencana tanpa pernah membuat rencana sendiri. Ada yang banjir ide, tetapi tanpa tanggal. Ada pula yang langsung bertindak tanpa diagnosis.
+- `00:34` Maka Kirana mulai dari langkah pertama: mempersempit keluhan itu. Siapa yang berhenti datang? Sejak kapan? Di tahap mana mereka berhenti?
+- `00:42` Daftar hadir memberi jawabannya: mahasiswa tahun pertama, sejak selesai UTS, yang mendaftar tetapi tidak hadir. Tanpa celah dan tanpa tumpang tindih: setiap mahasiswa berada di tepat satu cabang.
+- `00:48` Lalu ia menuliskan masalahnya sebagai kesenjangan. Kondisi sekarang: sembilan mahasiswa tahun pertama per minggu. Kondisi yang diinginkan: tiga puluh pada akhir semester.
+- `00:54` Lalu hambatannya: sejak UTS, sesi tutor bentrok dengan jadwal praktikum yang baru. Sekarang keluhan itu sudah menjadi masalah yang bisa dikerjakan.
+- `01:00` Keluhan baru menjadi masalah kalau sudah punya angka dan hambatan. Kenali langkah mana yang sering kamu lewatkan.
+- `01:07` Sekarang giliranmu. Ambil satu keluhan yang kamu ucapkan minggu ini, lalu tulis sebagai kesenjangan: kondisi sekarang, kondisi yang diinginkan, dan hambatannya.

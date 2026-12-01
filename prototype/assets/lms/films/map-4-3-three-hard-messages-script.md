@@ -4,7 +4,7 @@ Film `map-4-3-three-hard-messages` · The Map 4.3 · collage style, with music a
 
 **Source note.** Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.
 
-## English (75 s)
+## English (74 s)
 
 - `00:00` Three hard messages: a cold email, an interruption, a disagreement.
 - `00:03` First, the cold email. Bagas writes to an alumna he has never met.
@@ -20,14 +20,14 @@ Film `map-4-3-three-hard-messages` · The Map 4.3 · collage style, with music a
 
 ## Bahasa Indonesia (74 s)
 
-- `00:00` Tiga pesan yang sulit: email perkenalan, interupsi, ketidaksetujuan.
-- `00:03` Pertama, email perkenalan. Bagas menulis kepada alumni yang belum pernah ia temui.
-- `00:09` Draf pertamanya bercerita tentang dirinya dan meminta waktu kapan-kapan. Draf kedua menunjukkan riset kecilnya di baris pertama. Baris pertama punya satu tugas: membuat baris kedua dibaca.
-- `00:18` Dan permintaannya kecil, spesifik, dan berbatas waktu.
-- `00:26` Kedua, interupsi. Bagas baru tiga puluh detik menyampaikan kabar ketika atasannya memotong: sebentar, intinya apa?
-- `00:32` Itu bukan serangan. Itu permintaan untuk ketinggian yang berbeda. Ia menjawab dalam satu kalimat, lalu bertanya: perlu saya jelaskan rinciannya?
-- `00:38` Ketiga, tidak setuju dengan atasan. Atasannya ingin menghabiskan seluruh anggaran di satu kanal. Bagas berpikir: rencana itu keliru. Kalau diucapkan, kalimat itu membela egonya, bukan keputusannya.
-- `00:47` Maka ia membagikan datanya, menyebut satu pilihan, dan mengajukan pertanyaan sungguhan: apa yang saya lewatkan?
-- `00:55` Jajarkan ketiganya. Masing-masing dimulai dari lawan bicaramu, bukan dari dirimu.
-- `01:02` Baris pertama harus membuat baris kedua dibaca. Berbeda pendapatlah demi keputusannya, bukan demi egomu.
-- `01:09` Sekarang giliranmu. Tulis versimu sendiri untuk tiap pesan sebelum membuka pembahasan di bawah.
+- `00:00` Tiga pesan yang sulit: email perkenalan, dipotong saat berbicara, dan berbeda pendapat.
+- `00:03` Pertama, email perkenalan. Bagas menulis kepada seorang alumni yang belum pernah ia temui.
+- `00:09` Draf pertamanya bercerita tentang dirinya sendiri dan meminta waktu “kapan-kapan”. Draf kedua langsung menunjukkan, di baris pertama, bahwa ia sudah mempelajari karya si alumni. Baris pertama punya satu tugas: membuat baris kedua dibaca.
+- `00:18` Permintaannya pun kecil, spesifik, dan berbatas waktu.
+- `00:26` Kedua, dipotong saat berbicara. Bagas baru tiga puluh detik menyampaikan laporan ketika atasannya memotong: sebentar, intinya apa?
+- `00:32` Itu bukan serangan, melainkan permintaan untuk pindah ketinggian. Bagas menjawab dalam satu kalimat, lalu bertanya: perlu saya jelaskan rinciannya?
+- `00:38` Ketiga, berbeda pendapat dengan atasan. Atasannya ingin menghabiskan seluruh anggaran untuk satu kanal. Dalam hati Bagas berkata: rencana itu salah. Kalau diucapkan, kalimat itu membela egonya, bukan keputusannya.
+- `00:47` Maka ia menyampaikan datanya, menawarkan satu pilihan, dan mengajukan pertanyaan yang tulus: adakah yang saya lewatkan?
+- `00:55` Jajarkan ketiganya. Semuanya berangkat dari lawan bicara, bukan dari dirimu.
+- `01:02` Baris pertama harus membuat baris kedua dibaca. Saat berbeda pendapat, lindungi keputusannya, bukan egomu.
+- `01:09` Sekarang giliranmu. Tulis versimu sendiri untuk setiap pesan sebelum membuka pembahasan di bawah.

@@ -4,12 +4,12 @@
  "seed": 67,
  "title": {
   "en": "*Design first*: a career by design, not by first offer",
-  "id": "*Rancang dulu*: karier karena rancangan, bukan tawaran pertama"
+  "id": "*Rancang dulu*: karier hasil rancangan, bukan hasil tawaran pertama"
  },
  "places": {
   "start": {
    "en": "Whatever comes first",
-   "id": "Apa pun yang datang duluan"
+   "id": "Apa pun yang datang lebih dulu"
   },
   "goal": {
    "en": "A direction you chose",
@@ -29,7 +29,7 @@
    "kind": "title",
    "vtt": {
     "en": "Design first: a career by design, not by first offer.",
-    "id": "Rancang dulu: karier karena rancangan, bukan tawaran pertama."
+    "id": "Rancang dulu: karier hasil rancangan, bukan hasil tawaran pertama."
    }
   },
   {
@@ -42,31 +42,31 @@
    "tiles": "1",
    "note": {
     "en": "his first.",
-    "id": "yang pertama."
+    "id": "yang pertama baginya."
    },
    "card": {
     "en": "Friday. Yoga is about to accept, *because it came first*.",
-    "id": "Jumat. Yoga hampir menerima, *karena itu yang datang duluan*."
+    "id": "Jumat. Yoga hampir menerimanya, *karena itu yang datang lebih dulu*."
    },
    "vtt": {
     "en": "Friday. Yoga opens his inbox and finds a job offer. His first. He is about to accept. Not because it fits, but because it came first.",
-    "id": "Jumat. Yoga membuka kotak masuknya dan menemukan tawaran kerja. Yang pertama. Ia hampir menerimanya. Bukan karena cocok, tapi karena itu yang datang duluan."
+    "id": "Jumat. Yoga membuka email dan menemukan tawaran kerja pertamanya. Ia hampir langsung menerima. Bukan karena cocok, melainkan karena tawaran itulah yang datang lebih dulu."
    }
   },
   {
    "kind": "stamp",
    "label": {
     "en": "Whose script?",
-    "id": "Naskah siapa?"
+    "id": "Skenario siapa?"
    },
    "sub": {
     "en": "one question stops him",
-    "id": "satu pertanyaan menghentikannya"
+    "id": "satu pertanyaan membuatnya berhenti"
    },
    "notes": [
     {
      "en": "“whose script is this line from?”",
-     "id": "“kalimat ini dari naskah siapa?”"
+     "id": "“ini skenario siapa?”"
     }
    ],
    "card": {
@@ -75,7 +75,7 @@
    },
    "vtt": {
     "en": "One question stops him. Whose script is this line from?",
-    "id": "Satu pertanyaan menghentikannya. Kalimat ini dari naskah siapa?"
+    "id": "Satu pertanyaan membuatnya berhenti sejenak. Keputusan ini sebenarnya mengikuti skenario siapa?"
    }
   },
   {
@@ -84,33 +84,33 @@
     {
      "t": {
       "en": "Inheritance · what the family respects",
-      "id": "Warisan · yang dihormati keluarga"
+      "id": "Warisan · yang dibanggakan keluarga"
      }
     },
     {
      "t": {
       "en": "The feed · whatever is trending",
-      "id": "Linimasa · apa pun yang sedang tren"
+      "id": "Media sosial · apa pun yang sedang ramai"
      }
     },
     {
      "t": {
       "en": "First offer · whoever says yes first",
-      "id": "Tawaran pertama · siapa pun yang bilang ya"
+      "id": "Tawaran pertama · siapa pun yang lebih dulu berkata ya"
      }
     }
    ],
    "note": {
     "en": "not malicious. just unauthored.",
-    "id": "tidak jahat. hanya tanpa pengarang."
+    "id": "tidak berniat buruk. hanya bukan tulisanmu."
    },
    "card": {
     "en": "Three scripts run a career *by default*.",
-    "id": "Tiga naskah menjalankan karier *secara otomatis*."
+    "id": "Tanpa rancangan, karier dijalankan *tiga skenario*."
    },
    "vtt": {
     "en": "Without a design, three scripts compete to run a career. The inheritance script: what the family respects. The feed script: whatever is trending. And the first-offer script: whoever says yes first.",
-    "id": "Tanpa rancangan, tiga naskah berebut menjalankan karier. Naskah warisan: yang dihormati keluarga. Naskah linimasa: apa pun yang sedang tren. Dan naskah tawaran pertama: siapa pun yang lebih dulu bilang ya."
+    "id": "Tanpa rancangan, ada tiga skenario yang berebut mengatur karier. Skenario warisan: apa yang dibanggakan keluarga. Skenario media sosial: apa pun yang sedang ramai. Dan skenario tawaran pertama: siapa pun yang lebih dulu berkata ya."
    }
   },
   {
@@ -130,16 +130,16 @@
     },
     {
      "en": "understand their own numbers.",
-     "id": "memahami angka mereka sendiri."
+     "id": "memahami angka usahanya sendiri."
     }
    ],
    "card": {
     "en": "A title is not a direction. Name *a contribution*.",
-    "id": "Jabatan bukan arah. Sebutkan *kontribusi*."
+    "id": "Jabatan bukan arah. Sebutkan *kontribusimu*."
    },
    "vtt": {
     "en": "So he designs first. His first mission sentence names a title. A title is not a direction. The rewrite names a contribution: I help small businesses understand their own numbers.",
-    "id": "Maka ia merancang dulu. Kalimat misi pertamanya menyebut jabatan. Jabatan bukan arah. Versi barunya menyebut kontribusi: aku membantu usaha kecil memahami angka mereka sendiri."
+    "id": "Maka ia merancang dulu. Kalimat misi pertamanya menyebut jabatan, padahal jabatan bukan arah. Versi barunya menyebut kontribusi: aku membantu usaha kecil memahami angka usahanya sendiri."
    }
   },
   {
@@ -156,24 +156,24 @@
     },
     {
      "en": "A level",
-     "id": "Tingkat"
+     "id": "Level"
     },
     {
      "en": "Evidence others can see",
-     "id": "Bukti yang terlihat orang"
+     "id": "Bukti yang bisa dilihat orang"
     },
     {
      "en": "A line you refuse to cross",
-     "id": "Batas yang tak kamu langgar"
+     "id": "Batasan"
     }
    ],
    "card": {
     "en": "A compass needs a *first landmark*.",
-    "id": "Kompas butuh *penanda pertama*."
+    "id": "Kompas perlu *patokan pertama*."
    },
    "vtt": {
     "en": "A mission is a compass. It needs a first landmark: one outcome, three years out, with four parts. A domain, a level, evidence someone else can see, and a line you refuse to cross.",
-    "id": "Misi adalah kompas. Ia butuh penanda pertama: satu hasil, tiga tahun ke depan, dengan empat bagian. Bidang, tingkat, bukti yang bisa dilihat orang lain, dan batas yang tidak mau kamu langgar."
+    "id": "Misi ibarat kompas, dan kompas perlu patokan pertama: satu target untuk tiga tahun ke depan, dengan empat unsur. Bidang, level, bukti yang bisa dilihat orang lain, dan batasan yang tidak mau kamu langgar."
    }
   },
   {
@@ -182,7 +182,7 @@
     {
      "t": {
       "en": "“Will I work with small clients?”",
-      "id": "“Apakah saya menangani klien kecil?”"
+      "id": "“Apakah saya akan menangani klien kecil?”"
      },
      "ok": true
     },
@@ -196,7 +196,7 @@
    ],
    "note": {
     "en": "monday. two questions back.",
-    "id": "senin. dua pertanyaan balik."
+    "id": "senin. ia membalas dengan dua pertanyaan."
    },
    "card": {
     "en": "He answers the offer with *questions*.",
@@ -204,7 +204,7 @@
    },
    "vtt": {
     "en": "On Monday he answers the offer with two questions. Will I work with small clients? Who will I learn from?",
-    "id": "Hari Senin ia menjawab tawaran itu dengan dua pertanyaan. Apakah saya menangani klien kecil? Saya akan belajar dari siapa?"
+    "id": "Hari Senin, ia membalas tawaran itu dengan dua pertanyaan. Apakah saya akan menangani klien kecil? Saya akan belajar dari siapa?"
    }
   },
   {
@@ -216,7 +216,7 @@
     },
     "sub": {
      "en": "whoever says yes",
-     "id": "siapa pun yang bilang ya"
+     "id": "siapa pun yang berkata ya"
     }
    },
    "b": {
@@ -226,23 +226,23 @@
     },
     "sub": {
      "en": "the yes is yours",
-     "id": "ya itu milikmu"
+     "id": "“ya” itu keputusanmu"
     }
    },
    "card": {
     "en": "He may still say yes. But now the yes is *his*.",
-    "id": "Ia mungkin tetap bilang ya. Tapi sekarang ya itu *miliknya*."
+    "id": "Mungkin ia tetap menerima. Tapi kini “ya” itu *keputusannya sendiri*."
    },
    "vtt": {
     "en": "He may still say yes. But now the yes is his: direction by design, not by first offer.",
-    "id": "Ia mungkin tetap bilang ya. Tapi sekarang ya itu miliknya: arah karena rancangan, bukan karena tawaran pertama."
+    "id": "Mungkin ia tetap menerima. Tetapi sekarang “ya” itu keputusannya sendiri: arah yang ditentukan rancangan, bukan tawaran pertama."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "A mission names contribution, not",
-    "id": "Misi menyebut kontribusi, bukan"
+    "id": "Misi menyebutkan kontribusi, bukan"
    },
    "tiles": {
     "en": "TITLES.",
@@ -250,26 +250,26 @@
    },
    "note": {
     "en": "a 3-year outcome makes it plannable.",
-    "id": "hasil 3 tahun membuatnya bisa direncanakan."
+    "id": "target 3 tahun membuatnya bisa direncanakan."
    },
    "vtt": {
     "en": "A mission names contribution, not titles. A three-year outcome makes it plannable.",
-    "id": "Misi menyebut kontribusi, bukan jabatan. Hasil tiga tahun membuatnya bisa direncanakan."
+    "id": "Misi menyebutkan kontribusi, bukan jabatan. Target tiga tahun membuatnya bisa direncanakan."
    }
   },
   {
    "kind": "turn",
    "text": {
     "en": "Your turn: for *one big choice* you face, ask:",
-    "id": "Giliranmu: untuk *satu pilihan besar* yang kamu hadapi, tanyakan:"
+    "id": "Giliranmu: untuk *satu keputusan besar* yang sedang kamu hadapi, tanyakan:"
    },
    "stamp": {
     "en": "Whose script is this?",
-    "id": "Ini naskah siapa?"
+    "id": "Ini skenario siapa?"
    },
    "vtt": {
     "en": "Now it is your turn. For one big choice you face, ask: whose script is this line from?",
-    "id": "Sekarang giliranmu. Untuk satu pilihan besar yang kamu hadapi, tanyakan: kalimat ini dari naskah siapa?"
+    "id": "Sekarang giliranmu. Untuk satu keputusan besar yang sedang kamu hadapi, tanyakan: ini skenario siapa?"
    }
   }
  ],

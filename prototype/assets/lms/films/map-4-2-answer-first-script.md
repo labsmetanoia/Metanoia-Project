@@ -4,7 +4,7 @@ Film `map-4-2-answer-first` · The Map 4.2 · collage style, with music and soun
 
 **Source note.** Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.
 
-## English (71 s)
+## English (70 s)
 
 - `00:00` Answer first: designing a message from the reader backwards.
 - `00:03` Nisa has a week of analysis on late deliveries.
@@ -18,16 +18,16 @@ Film `map-4-2-answer-first` · The Map 4.2 · collage style, with music and soun
 - `00:58` Design from the reader's decision backwards. Answer, reasons, evidence. In that order.
 - `01:06` Now it is your turn. Rewrite your next update so that line one is the answer.
 
-## Bahasa Indonesia (70 s)
+## Bahasa Indonesia (71 s)
 
-- `00:00` Jawaban dulu: merancang pesan mundur dari pembacanya.
-- `00:03` Nisa punya analisis seminggu tentang pengiriman yang terlambat.
-- `00:09` Dan manajer dengan sembilan puluh detik di sela dua rapat. Maka ia tidak mulai dari analisisnya. Ia merancang pesannya mundur, dari pembacanya.
-- `00:16` Ini untuk siapa? Manajer dengan sembilan puluh detik. Apa yang harus ia putuskan? Ganti kurir atau tidak. Apa yang sudah ia tahu? Bahwa pengiriman terlambat. Maka Nisa melewatinya.
-- `00:24` Struktur profesional membalik esai sekolah. Baris pertama adalah jawabannya: ganti kurir untuk rute Jawa Timur. Di bawahnya, alasan-alasannya. Dan di bawah tiap alasan, buktinya.
-- `00:32` Jawaban dulu adalah sopan santun sekaligus saringan. Pembaca yang sibuk bisa berhenti setelah baris pertama.
-- `00:38` Komunikator yang terampil terbang di tiga ketinggian, dan memberi tahu saat berpindah. Di atas: satu kalimat. Lebih rendah: strukturnya. Di darat: angka-angkanya.
-- `00:46` Manajernya memotong: rute yang mana persisnya? Itu bukan serangan. Itu permintaan untuk turun lebih rendah, maka Nisa turun ke darat.
-- `00:52` Lalu ia menutupnya dengan pemeriksaan mutu termurah yang ada: apakah itu menjawab?
-- `00:58` Rancang mundur dari keputusan pembacanya. Jawaban, alasan, bukti. Sesuai urutan itu.
-- `01:05` Sekarang giliranmu. Tulis ulang kabarmu berikutnya supaya baris pertamanya adalah jawabannya.
+- `00:00` Jawaban di depan: merancang pesan mulai dari pembacanya.
+- `00:03` Nisa sudah seminggu menganalisis keterlambatan pengiriman.
+- `00:09` Atasannya hanya punya sembilan puluh detik di sela dua rapat. Karena itu Nisa tidak memulai dari analisisnya. Ia merancang pesannya dari belakang: mulai dari pembacanya.
+- `00:16` Ini untuk siapa? Atasan yang hanya punya sembilan puluh detik. Apa yang harus ia putuskan? Ganti kurir atau tidak. Apa yang sudah ia ketahui? Bahwa pengiriman sering terlambat. Jadi bagian itu tidak perlu Nisa ulang.
+- `00:24` Struktur tulisan di dunia kerja adalah kebalikan dari karangan di sekolah. Baris pertama memuat jawabannya: ganti kurir untuk rute Jawa Timur. Di bawahnya ada alasan-alasannya, dan di bawah setiap alasan ada buktinya.
+- `00:33` Menaruh jawaban di depan berarti menghargai waktu pembaca. Pembaca yang sibuk bisa berhenti setelah baris pertama dan tetap mendapat intinya.
+- `00:38` Komunikator yang terampil berpindah di antara tiga tingkat ketinggian, dan memberi tahu setiap kali berpindah. Paling atas: satu kalimat. Di tengah: strukturnya. Paling bawah: angka-angkanya.
+- `00:47` Atasannya memotong: persisnya rute yang mana? Itu bukan serangan. Itu permintaan untuk lebih rinci, maka Nisa turun ke angka-angkanya.
+- `00:52` Lalu ia menutup dengan pengecekan mutu termurah yang ada: apakah itu sudah menjawab pertanyaan Ibu?
+- `00:58` Rancang pesan dari belakang: mulai dari keputusan pembacanya. Jawaban, alasan, bukti. Dalam urutan itu.
+- `01:06` Sekarang giliranmu. Tulis ulang laporanmu berikutnya supaya baris pertamanya adalah jawabannya.

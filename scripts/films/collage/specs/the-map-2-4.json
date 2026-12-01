@@ -4,7 +4,7 @@
  "seed": 79,
  "title": {
   "en": "*Important, not urgent*: defending the work that builds a career",
-  "id": "*Penting, tidak mendesak*: melindungi pekerjaan yang membangun karier"
+  "id": "*Penting, tidak mendesak*: menjaga pekerjaan yang membangun karier"
  },
  "places": {
   "start": {
@@ -13,7 +13,7 @@
   },
   "goal": {
    "en": "A defended block",
-   "id": "Blok yang terjaga"
+   "id": "Waktu yang terjaga"
   },
   "sea": {
    "en": "Pings",
@@ -29,7 +29,7 @@
    "kind": "title",
    "vtt": {
     "en": "Important, not urgent: defending the work that builds a career.",
-    "id": "Penting, tidak mendesak: melindungi pekerjaan yang membangun karier."
+    "id": "Penting, tidak mendesak: menjaga pekerjaan yang membangun karier."
    }
   },
   {
@@ -37,7 +37,7 @@
    "icon": "phone",
    "label": {
     "en": "Every ping answered",
-    "id": "Semua notifikasi dibalas"
+    "id": "Semua pesan dibalas"
    },
    "note": {
     "en": "every meeting joined.",
@@ -49,7 +49,7 @@
    },
    "vtt": {
     "en": "Friday, six in the evening. Rani has been busy all week. She answered every ping and joined every meeting.",
-    "id": "Jumat, pukul enam sore. Rani sibuk sepanjang minggu. Ia membalas semua notifikasi dan menghadiri semua rapat."
+    "id": "Jumat, pukul enam sore. Rani sibuk sepanjang minggu. Semua pesan ia balas, semua rapat ia hadiri."
    }
   },
   {
@@ -61,15 +61,15 @@
    },
    "note": {
     "en": "important work never taps your shoulder.",
-    "id": "pekerjaan penting tak pernah menepuk bahumu."
+    "id": "pekerjaan penting tidak pernah menagih."
    },
    "card": {
     "en": "And nothing that matters *has moved*.",
-    "id": "Dan tak satu pun hal penting *bergerak*."
+    "id": "Tetapi tidak satu pun hal penting *bergerak maju*."
    },
    "vtt": {
     "en": "And nothing that matters has moved. Her certification practice got zero hours. Urgency is a sensation, not a measure of value.",
-    "id": "Dan tak satu pun hal penting bergerak. Latihan sertifikasinya mendapat nol jam. Mendesak adalah sensasi, bukan ukuran nilai."
+    "id": "Tetapi tidak satu pun hal penting bergerak maju. Latihan untuk sertifikasinya nol jam. Rasa mendesak hanyalah perasaan, bukan ukuran nilai."
    }
   },
   {
@@ -78,7 +78,7 @@
     {
      "t": {
       "en": "1 · Urgent and important · real deadlines",
-      "id": "1 · Mendesak dan penting · tenggat nyata"
+      "id": "1 · Mendesak dan penting · tenggat sungguhan"
      },
      "hi": false
     },
@@ -92,7 +92,7 @@
     {
      "t": {
       "en": "3 · Urgent, not important · most pings",
-      "id": "3 · Mendesak, tidak penting · kebanyakan notifikasi"
+      "id": "3 · Mendesak, tidak penting · sebagian besar notifikasi"
      },
      "hi": false
     },
@@ -106,11 +106,11 @@
    ],
    "card": {
     "en": "Sort any week into *four boxes*.",
-    "id": "Pilah minggu apa pun ke *empat kotak*."
+    "id": "Pilah minggumu ke dalam *empat kotak*."
    },
    "vtt": {
     "en": "Sort any week into four boxes. Urgent and important: real deadlines. Important, not urgent: practice, planning, people, health. Careers are built here. Urgent, not important: most pings. And neither.",
-    "id": "Pilah minggu apa pun ke empat kotak. Mendesak dan penting: tenggat nyata. Penting, tidak mendesak: latihan, perencanaan, orang-orang, kesehatan. Karier dibangun di sini. Mendesak, tidak penting: kebanyakan notifikasi. Dan yang bukan keduanya."
+    "id": "Pilah minggumu ke dalam empat kotak. Mendesak dan penting: tenggat sungguhan. Penting, tidak mendesak: latihan, perencanaan, hubungan baik, kesehatan. Di sinilah karier dibangun. Mendesak, tidak penting: sebagian besar notifikasi. Terakhir, yang bukan keduanya."
    }
   },
   {
@@ -123,7 +123,7 @@
     },
     "sub": {
      "en": "dresses up as box one",
-     "id": "menyamar jadi kotak satu"
+     "id": "menyamar sebagai kotak satu"
     }
    },
    "b": {
@@ -133,7 +133,7 @@
     },
     "sub": {
      "en": "loses its hours",
-     "id": "kehilangan jamnya"
+     "id": "kehilangan waktunya"
     }
    },
    "card": {
@@ -142,7 +142,7 @@
    },
    "vtt": {
     "en": "The trap: box three dresses up as box one, and eats the hours box two needed.",
-    "id": "Jebakannya: kotak tiga menyamar jadi kotak satu, lalu memakan jam yang dibutuhkan kotak dua."
+    "id": "Jebakannya: kotak tiga menyamar sebagai kotak satu, lalu menghabiskan waktu yang seharusnya untuk kotak dua."
    }
   },
   {
@@ -150,15 +150,15 @@
    "items": [
     {
      "en": "Review where you are going",
-     "id": "Tinjau arahmu"
+     "id": "Ingat kembali tujuanmu"
     },
     {
      "en": "Block 2–3 important things first",
-     "id": "Kunci 2–3 hal penting dulu"
+     "id": "Jadwalkan 2–3 hal penting lebih dulu"
     },
     {
      "en": "Preview known deadlines",
-     "id": "Lihat tenggat yang sudah pasti"
+     "id": "Lihat tenggat yang akan datang"
     }
    ],
    "note": {
@@ -167,22 +167,22 @@
    },
    "card": {
     "en": "The defence: a *weekly preview*.",
-    "id": "Pertahanannya: *tinjauan mingguan*."
+    "id": "Penangkalnya: *tinjauan mingguan*."
    },
    "vtt": {
     "en": "The defence is a weekly preview. Twenty minutes, three moves. Review where you are going. Put two or three important blocks in the calendar first. Then preview the known deadlines.",
-    "id": "Pertahanannya adalah tinjauan mingguan. Dua puluh menit, tiga langkah. Tinjau arahmu. Masukkan dua atau tiga blok penting ke kalender lebih dulu. Lalu lihat tenggat yang sudah pasti."
+    "id": "Penangkalnya adalah tinjauan mingguan. Dua puluh menit, tiga langkah. Ingat kembali tujuanmu. Masukkan dua atau tiga hal penting ke kalender lebih dulu. Lalu lihat tenggat yang akan datang."
    }
   },
   {
    "kind": "strike",
    "label": {
     "en": "The graceful no",
-    "id": "“Tidak” yang santun"
+    "id": "Menolak dengan santun"
    },
    "old": {
     "en": "maybe, let me see…",
-    "id": "mungkin, nanti kulihat ya…"
+    "id": "mungkin, nanti kulihat dulu ya…"
    },
    "new": [
     {
@@ -196,11 +196,11 @@
    ],
    "card": {
     "en": "A calendar block needs a *rehearsed no*.",
-    "id": "Blok di kalender butuh “tidak” yang *sudah dilatih*."
+    "id": "Jadwal di kalender perlu “tidak” yang *sudah dilatih*."
    },
    "vtt": {
     "en": "A calendar block needs one more defence: a rehearsed no, not a fake maybe. A graceful no has three parts: thanks, the reason you are protecting, and an alternative.",
-    "id": "Blok di kalender butuh satu pertahanan lagi: “tidak” yang sudah dilatih, bukan “mungkin” palsu. “Tidak” yang santun punya tiga bagian: terima kasih, alasan yang kamu jaga, dan alternatif."
+    "id": "Jadwal di kalender perlu satu pelindung lagi: “tidak” yang sudah dilatih, bukan “mungkin” yang tidak sungguh-sungguh. Menolak dengan santun punya tiga bagian: ucapan terima kasih, alasan yang sedang kamu jaga, dan tawaran alternatif."
    }
   },
   {
@@ -212,7 +212,7 @@
    },
    "note": {
     "en": "the pings still arrive. the block holds.",
-    "id": "notifikasi tetap datang. bloknya bertahan."
+    "id": "notifikasi tetap datang. jadwalnya terjaga."
    },
    "card": {
     "en": "The next week:",
@@ -220,7 +220,7 @@
    },
    "vtt": {
     "en": "The next Thursday, seven in the evening. The pings still arrive. The block holds.",
-    "id": "Kamis berikutnya, pukul tujuh malam. Notifikasi tetap datang. Bloknya bertahan."
+    "id": "Kamis berikutnya, pukul tujuh malam. Notifikasi tetap berdatangan. Jadwal latihannya tetap terjaga."
    }
   },
   {
@@ -235,18 +235,18 @@
    },
    "note": {
     "en": "price it before you give it.",
-    "id": "hitung harganya sebelum memberi."
+    "id": "hitung harganya sebelum mengiyakan."
    },
    "vtt": {
     "en": "Every yes is an unpriced no to something else. Price it before you give it.",
-    "id": "Setiap “ya” adalah “tidak” untuk hal lain yang belum dihitung harganya. Hitung dulu sebelum memberi."
+    "id": "Setiap “ya” berarti “tidak” untuk hal lain yang belum kamu perhitungkan. Hitung dulu harganya sebelum mengiyakan."
    }
   },
   {
    "kind": "turn",
    "text": {
     "en": "Your turn: book *twenty minutes* this weekend.",
-    "id": "Giliranmu: jadwalkan *dua puluh menit* akhir pekan ini."
+    "id": "Giliranmu: sisihkan *dua puluh menit* akhir pekan ini."
    },
    "stamp": {
     "en": "Your first weekly preview",
@@ -254,7 +254,7 @@
    },
    "vtt": {
     "en": "Now it is your turn. Book twenty minutes this weekend for your first weekly preview.",
-    "id": "Sekarang giliranmu. Jadwalkan dua puluh menit akhir pekan ini untuk tinjauan mingguan pertamamu."
+    "id": "Sekarang giliranmu. Sisihkan dua puluh menit akhir pekan ini untuk tinjauan mingguan pertamamu."
    }
   }
  ],

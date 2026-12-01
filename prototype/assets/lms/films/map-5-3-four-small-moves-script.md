@@ -4,7 +4,7 @@ Film `map-5-3-four-small-moves` · The Map 5.3 · collage style, with music and 
 
 **Source note.** Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.
 
-## English (79 s)
+## English (78 s)
 
 - `00:00` Four small moves: how a strong relationship is built.
 - `00:03` Salma is three months into her first job. At the next desk, Yudha puts down the phone and sighs.
@@ -21,13 +21,13 @@ Film `map-5-3-four-small-moves` · The Map 5.3 · collage style, with music and 
 ## Bahasa Indonesia (78 s)
 
 - `00:00` Empat langkah kecil: cara relasi yang kuat dibangun.
-- `00:03` Salma baru tiga bulan di pekerjaan pertamanya. Di meja sebelah, Yudha menaruh telepon dan menghela napas.
-- `00:09` Helaan napas seperti itu adalah permintaan kecil untuk diperhatikan. Psikolog John Gottman menyebutnya ajakan untuk terhubung.
-- `00:15` Ia bisa menghadapnya, melewatkannya, atau menepisnya. Kepercayaan dibangun di detik-detik ini, berkali-kali sehari.
-- `00:23` Ia menghadapnya. Satu percakapan, empat langkah: perhatian, keterbukaan, empati, dan welas asih.
-- `00:32` Ponsel ditelungkupkan, dan ia membiarkannya selesai. Lalu sesuatu yang jujur tentang dirinya: aku juga membeku di telepon pertamaku. Sebelum memberi saran, apa yang ia dengar: sepertinya itu lebih berat dari yang Mas kira. Dan ia menutup dengan tindakan: mau latihan untuk telepon berikutnya jam empat?
-- `00:41` Semua orang setuju dengan empat kata itu. Sedikit yang melatihnya di minggu biasa. Maka pilih satu orang dan satu langkah.
-- `00:48` Tim belajar paling cepat ketika orang berani bersuara dan mengakui kesalahan. Dari kursi junior, itu dimulai dengan bertanya, mengakui kesalahan lebih awal, dan berterima kasih kepada orang yang mengoreksimu.
-- `00:56` Hari Selasa atasannya menambah tugas kedua di minggu yang sudah penuh. “Iya” yang tak bisa ia tepati lebih merusak hubungan daripada batasan yang jujur. Maka ia menyampaikan batasan dalam tiga bagian: komitmen, batas, dan pilihan.
-- `01:06` Kepercayaan dibangun dalam hitungan detik, satu orang setiap kali. Batasan yang disampaikan lebih awal dan dengan baik melindungi relasi.
-- `01:13` Sekarang giliranmu. Sebut satu orang, lalu pilih satu dari empat langkah itu untuk dilatih bersamanya minggu ini.
+- `00:03` Salma baru tiga bulan bekerja di pekerjaan pertamanya. Di meja sebelah, Yudha menutup telepon lalu menghela napas.
+- `00:09` Helaan napas seperti itu adalah permintaan kecil untuk diperhatikan. Psikolog John Gottman menyebutnya “bid for connection”: ajakan untuk terhubung.
+- `00:15` Salma bisa menanggapi, tidak menyadarinya, atau menepisnya. Kepercayaan dibangun pada detik-detik seperti ini, berkali-kali dalam sehari.
+- `00:23` Ia memilih menanggapi. Satu percakapan, empat langkah: perhatian, keterbukaan, empati, dan kepedulian.
+- `00:32` Ponsel ditelungkupkan, dan ia membiarkan Yudha selesai bercerita. Lalu ia terbuka tentang dirinya: aku juga sempat blank di telepon pertamaku. Sebelum memberi saran, ia menyebutkan apa yang ia tangkap: kayaknya itu lebih berat dari yang Mas bayangkan. Lalu ia menutup dengan tindakan: mau kita latihan dulu jam empat untuk telepon berikutnya?
+- `00:41` Semua orang setuju dengan keempat kata itu. Tetapi sedikit yang mempraktikkannya sehari-hari. Karena itu, pilih satu orang dan satu langkah.
+- `00:48` Tim paling cepat belajar kalau anggotanya berani bersuara dan mengakui kesalahan. Dari posisi junior, caranya: bertanya, mengakui kesalahan sejak awal, dan berterima kasih kepada orang yang mengoreksimu.
+- `00:56` Hari Selasa, atasannya menambah satu tugas lagi di minggu yang sudah penuh. “Iya” yang tidak bisa ditepati lebih merusak relasi daripada batasan yang jujur. Maka Salma menyampaikan batasannya dalam tiga bagian: komitmen, batasan, dan pilihan.
+- `01:06` Kepercayaan dibangun dalam hitungan detik, dengan satu orang setiap kali. Batasan yang disampaikan sejak awal dengan cara yang baik justru menjaga relasi.
+- `01:13` Sekarang giliranmu. Sebut satu orang, lalu pilih satu dari empat langkah tadi untuk kamu praktikkan dengannya minggu ini.

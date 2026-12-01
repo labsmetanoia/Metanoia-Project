@@ -4,7 +4,7 @@ Film `map-3-2-diagnose-first` · The Map 3.2 · collage style, with music and so
 
 **Source note.** Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.
 
-## English (75 s)
+## English (74 s)
 
 - `00:00` Diagnose first: root causes and action plans.
 - `00:03` Arga sells iced coffee from a cart near campus. Sales are down, and he already has a cure: a discount.
@@ -21,13 +21,13 @@ Film `map-3-2-diagnose-first` · The Map 3.2 · collage style, with music and so
 ## Bahasa Indonesia (74 s)
 
 - `00:00` Diagnosis dulu: akar masalah dan rencana tindakan.
-- `00:03` Arga berjualan es kopi dengan gerobak di dekat kampus. Penjualan turun, dan ia sudah punya obatnya: diskon.
-- `00:09` Temannya mengajukan satu pertanyaan lebih dulu. Apa diagnosisnya? Obat untuk penyebab yang salah bukanlah obat.
-- `00:15` Ia mulai dari perasaan: orang merasa kopiku kemahalan. Perasaan tidak bisa diuji. Maka ia menulis hipotesis yang memuat angka.
-- `00:24` Sebelum mengubah apa pun, ia menghitung selama seminggu. Seribu dua ratus orang lewat di depan gerobak. Hanya tiga ratus yang melihatnya. Seratus delapan puluh membeli, dan seratus dua puluh di antaranya kembali.
-- `00:33` Dugaannya keliru. Dua dari tiga pembeli kembali.
-- `00:39` Bocornya lebih awal: kebanyakan orang tak pernah melihat gerobaknya.
-- `00:45` Sekarang ia mendaftar ide, lalu memilahnya menurut dampak dan kemudahan. Papan tinggi dan kanopi lebih terang: dampak besar, mudah. Dahulukan. Pindah ke gerbang utama lebih membantu, tapi sulit.
-- `00:53` Lalu setiap tindakan diberi pemilik dan tanggal. Papan, paling lambat Sabtu. Kanopi, paling lambat Senin. Dan dua minggu lagi ia menghitung ulang. Rencana tanpa pemilik dan tanggal hanyalah angan.
-- `01:02` Gejala, diagnosis, resep. Sesuai urutan itu. Tulis dugaanmu dengan angka, supaya data bisa mematahkannya.
-- `01:09` Sekarang giliranmu. Pilih satu masalah yang hendak kamu perbaiki. Tulis hipotesismu dengan angka sebelum bertindak.
+- `00:03` Arga berjualan es kopi dengan gerobak di dekat kampus. Penjualannya turun, dan ia sudah menyiapkan obatnya: diskon.
+- `00:09` Sebelum itu, temannya bertanya: diagnosisnya apa? Obat untuk penyebab yang salah tetap bukan obat.
+- `00:15` Arga berangkat dari perasaan: kayaknya orang menganggap kopiku kemahalan. Perasaan tidak bisa diuji. Maka ia menulis hipotesis yang memuat angka.
+- `00:24` Sebelum mengubah apa pun, ia menghitung selama seminggu. Seribu dua ratus orang lewat di depan gerobaknya. Hanya tiga ratus yang melihatnya. Seratus delapan puluh membeli, dan seratus dua puluh di antaranya datang lagi.
+- `00:33` Dugaannya keliru. Dua dari tiga pembeli ternyata datang lagi.
+- `00:39` Masalahnya ada di awal: kebanyakan orang tidak pernah melihat gerobaknya.
+- `00:45` Sekarang ia mengumpulkan ide, lalu memilahnya menurut dampak dan kemudahan. Papan nama yang tinggi dan kanopi yang lebih cerah: dampaknya besar dan mudah dikerjakan, jadi didahulukan. Pindah ke gerbang utama dampaknya lebih besar, tetapi sulit.
+- `00:54` Lalu setiap tindakan diberi penanggung jawab dan tanggal. Papan nama, paling lambat Sabtu. Kanopi, paling lambat Senin. Dua minggu lagi, ia menghitung ulang. Rencana tanpa penanggung jawab dan tanggal hanyalah angan-angan.
+- `01:02` Gejala, diagnosis, resep. Harus sesuai urutan itu. Tulis dugaanmu lengkap dengan angka, supaya bisa dibantah oleh data.
+- `01:09` Sekarang giliranmu. Pilih satu masalah yang ingin segera kamu perbaiki. Sebelum bertindak, tulis dulu hipotesismu lengkap dengan angka.

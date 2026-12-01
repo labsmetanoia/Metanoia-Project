@@ -4,7 +4,7 @@
  "seed": 103,
  "title": {
   "en": "*The point first*: five ways a message fails",
-  "id": "*Intinya dulu*: lima cara sebuah pesan gagal"
+  "id": "*Intinya dulu*: lima penyebab pesan gagal sampai"
  },
  "places": {
   "start": {
@@ -29,7 +29,7 @@
    "kind": "title",
    "vtt": {
     "en": "The point first: five ways a message fails.",
-    "id": "Intinya dulu: lima cara sebuah pesan gagal."
+    "id": "Intinya dulu: lima penyebab pesan gagal sampai."
    }
   },
   {
@@ -37,20 +37,20 @@
    "icon": "envelope",
    "label": {
     "en": "An update to his manager",
-    "id": "Kabar untuk manajernya"
+    "id": "Laporan untuk atasannya"
    },
    "tiles": "300",
    "note": {
     "en": "words. in the order things happened.",
-    "id": "kata. urut sesuai kejadian."
+    "id": "kata. disusun menurut urutan kejadian."
    },
    "card": {
     "en": "Fajar sends a *careful* update.",
-    "id": "Fajar mengirim kabar yang *teliti*."
+    "id": "Fajar mengirim laporan yang *teliti*."
    },
    "vtt": {
     "en": "Fajar sends his manager a careful update: three hundred words, in the order things happened.",
-    "id": "Fajar mengirim kabar yang teliti kepada manajernya: tiga ratus kata, urut sesuai kejadian."
+    "id": "Fajar mengirim laporan yang teliti kepada atasannya: tiga ratus kata, disusun menurut urutan kejadian."
    }
   },
   {
@@ -58,19 +58,19 @@
    "icon": "chat",
    "label": {
     "en": "Her reply",
-    "id": "Balasannya"
+    "id": "Balasan atasannya"
    },
    "note": {
     "en": "“so, are we on track?”",
-    "id": "“jadi, kita sesuai jadwal?”"
+    "id": "“jadi, kita sesuai jadwal atau tidak?”"
    },
    "card": {
     "en": "She reads *two lines*.",
-    "id": "Ia membaca *dua baris*."
+    "id": "Atasannya hanya membaca *dua baris*."
    },
    "vtt": {
     "en": "She reads two lines and replies: so, are we on track?",
-    "id": "Ia membaca dua baris lalu membalas: jadi, kita sesuai jadwal?"
+    "id": "Atasannya hanya membaca dua baris, lalu membalas: jadi, kita sesuai jadwal atau tidak?"
    }
   },
   {
@@ -99,7 +99,7 @@
    },
    "vtt": {
     "en": "What she understood is what he communicated.",
-    "id": "Yang ia pahami, itulah yang Fajar sampaikan."
+    "id": "Yang dipahami atasannya, itulah yang Fajar sampaikan."
    }
   },
   {
@@ -108,53 +108,53 @@
     {
      "t": {
       "en": "Burying the lead · the point arrives last",
-      "id": "Mengubur inti · intinya datang terakhir"
+      "id": "Inti terkubur · intinya baru muncul di akhir"
      },
      "ok": false
     },
     {
      "t": {
       "en": "Curse of knowledge · you skip their steps",
-      "id": "Kutukan pengetahuan · langkah mereka terlewat"
+      "id": "Kutukan orang paham · ada langkah yang kamu lompati"
      },
      "ok": false
     },
     {
      "t": {
       "en": "Wrong altitude · detail, or too little",
-      "id": "Salah ketinggian · terlalu rinci, atau kurang"
+      "id": "Rincian keliru · terlalu rinci, atau terlalu umum"
      },
      "ok": false
     },
     {
      "t": {
       "en": "Monologue · never checking what landed",
-      "id": "Monolog · tak pernah mengecek yang sampai"
+      "id": "Monolog · tidak pernah mengecek yang ditangkap"
      },
      "ok": false
     },
     {
      "t": {
       "en": "Stakes freeze · never rehearsed",
-      "id": "Kaku saat genting · tak pernah dilatih"
+      "id": "Kaku di momen penting · belum pernah dilatih"
      },
      "ok": false
     }
    ],
    "card": {
     "en": "A message can fail in *five ways*.",
-    "id": "Sebuah pesan bisa gagal dengan *lima cara*."
+    "id": "Pesan bisa gagal sampai karena *lima hal*."
    },
    "vtt": {
     "en": "A message can fail in five ways. Burying the lead. The curse of knowledge. Wrong altitude. Monologue. And stakes freeze: fluent with friends, rigid when it matters.",
-    "id": "Sebuah pesan bisa gagal dengan lima cara. Mengubur inti. Kutukan pengetahuan. Salah ketinggian. Monolog. Dan kaku saat genting: lancar dengan teman, kaku ketika penting."
+    "id": "Pesan bisa gagal sampai karena lima hal. Intinya terkubur. Kutukan orang yang sudah paham. Tingkat rincian yang keliru. Monolog. Dan kaku di momen penting: lancar di depan teman, kaku saat benar-benar dibutuhkan."
    }
   },
   {
    "kind": "strike",
    "label": {
     "en": "The same update, point first",
-    "id": "Kabar yang sama, intinya dulu"
+    "id": "Laporan yang sama, intinya di depan"
    },
    "old": {
     "en": "first we did this, then this, then…",
@@ -163,24 +163,24 @@
    "new": [
     {
      "en": "we are two days behind.",
-     "id": "kami tertinggal dua hari."
+     "id": "kami terlambat dua hari."
     },
     {
      "en": "reason: the supplier slipped.",
-     "id": "sebabnya: pemasok terlambat."
+     "id": "penyebabnya: pemasok terlambat."
     },
     {
      "en": "I need: overtime, yes or no?",
-     "id": "saya butuh: lembur, ya atau tidak?"
+     "id": "saya perlu keputusan: lembur, ya atau tidak?"
     }
    ],
    "card": {
     "en": "People want the point first, the *journey second*.",
-    "id": "Orang ingin intinya dulu, *perjalanannya kemudian*."
+    "id": "Orang ingin intinya dulu, *baru jalan ceritanya*."
    },
    "vtt": {
     "en": "At work, people want the point first and the journey second. So he rewrites it. The point, the reason, and the decision he needs from her.",
-    "id": "Di tempat kerja, orang ingin intinya dulu dan perjalanannya kemudian. Maka ia menulis ulang. Intinya, sebabnya, dan keputusan yang ia butuhkan."
+    "id": "Di dunia kerja, orang ingin intinya dulu, baru jalan ceritanya. Maka Fajar menulis ulang laporannya: intinya, penyebabnya, dan keputusan yang ia perlukan dari atasannya."
    }
   },
   {
@@ -188,7 +188,7 @@
    "items": [
     {
      "en": "Point in the first sentence?",
-     "id": "Inti di kalimat pertama?"
+     "id": "Intinya ada di kalimat pertama?"
     },
     {
      "en": "Could an outsider follow it?",
@@ -196,12 +196,12 @@
     },
     {
      "en": "Did I check what landed?",
-     "id": "Sudah kucek yang sampai?"
+     "id": "Sudah kucek apa yang ditangkap?"
     }
    ],
    "note": {
     "en": "audit one message you sent.",
-    "id": "periksa satu pesan yang kamu kirim."
+    "id": "periksa satu pesan yang pernah kamu kirim."
    },
    "card": {
     "en": "Three questions for *any* message.",
@@ -209,26 +209,26 @@
    },
    "vtt": {
     "en": "You can audit any message with three questions. Does the first sentence carry the point? Could a smart outsider follow it without your context? And did you ask anything that checked what they understood?",
-    "id": "Kamu bisa memeriksa pesan apa pun dengan tiga pertanyaan. Apakah kalimat pertama memuat intinya? Bisakah orang luar yang cerdas mengikutinya tanpa konteksmu? Dan apakah kamu bertanya untuk mengecek apa yang mereka pahami?"
+    "id": "Kamu bisa memeriksa pesan apa pun dengan tiga pertanyaan. Apakah intinya sudah ada di kalimat pertama? Bisakah orang luar yang cerdas mengikutinya tanpa tahu konteksmu? Apakah kamu bertanya untuk memastikan apa yang mereka tangkap?"
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "What they understood is what you",
-    "id": "Yang mereka pahami adalah yang kamu"
+    "id": "Yang mereka pahami, itulah yang kamu"
    },
    "tiles": {
     "en": "SAID.",
-    "id": "KATAKAN."
+    "id": "SAMPAIKAN."
    },
    "note": {
     "en": "point first. journey second.",
-    "id": "intinya dulu. perjalanannya kemudian."
+    "id": "intinya dulu. baru jalan ceritanya."
    },
    "vtt": {
     "en": "What they understood is what you communicated. Put the point first, the journey second.",
-    "id": "Yang mereka pahami adalah yang kamu sampaikan. Taruh intinya dulu, perjalanannya kemudian."
+    "id": "Yang mereka pahami, itulah yang kamu sampaikan. Taruh intinya di depan, baru jalan ceritanya."
    }
   },
   {
@@ -239,11 +239,11 @@
    },
    "stamp": {
     "en": "Score it against the five",
-    "id": "Nilai dengan lima cara tadi"
+    "id": "Nilai dengan lima hal tadi"
    },
    "vtt": {
     "en": "Now it is your turn. Take the last important message you sent and score it against the five challenges.",
-    "id": "Sekarang giliranmu. Ambil pesan penting terakhir yang kamu kirim dan nilai dengan lima tantangan tadi."
+    "id": "Sekarang giliranmu. Ambil pesan penting terakhir yang kamu kirim, lalu nilai dengan lima tantangan tadi."
    }
   }
  ],

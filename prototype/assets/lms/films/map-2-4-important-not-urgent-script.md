@@ -19,13 +19,13 @@ Film `map-2-4-important-not-urgent` · The Map 2.4 · collage style, with music 
 
 ## Bahasa Indonesia (65 s)
 
-- `00:00` Penting, tidak mendesak: melindungi pekerjaan yang membangun karier.
-- `00:03` Jumat, pukul enam sore. Rani sibuk sepanjang minggu. Ia membalas semua notifikasi dan menghadiri semua rapat.
-- `00:09` Dan tak satu pun hal penting bergerak. Latihan sertifikasinya mendapat nol jam. Mendesak adalah sensasi, bukan ukuran nilai.
-- `00:15` Pilah minggu apa pun ke empat kotak. Mendesak dan penting: tenggat nyata. Penting, tidak mendesak: latihan, perencanaan, orang-orang, kesehatan. Karier dibangun di sini. Mendesak, tidak penting: kebanyakan notifikasi. Dan yang bukan keduanya.
-- `00:24` Jebakannya: kotak tiga menyamar jadi kotak satu, lalu memakan jam yang dibutuhkan kotak dua.
-- `00:30` Pertahanannya adalah tinjauan mingguan. Dua puluh menit, tiga langkah. Tinjau arahmu. Masukkan dua atau tiga blok penting ke kalender lebih dulu. Lalu lihat tenggat yang sudah pasti.
-- `00:38` Blok di kalender butuh satu pertahanan lagi: “tidak” yang sudah dilatih, bukan “mungkin” palsu. “Tidak” yang santun punya tiga bagian: terima kasih, alasan yang kamu jaga, dan alternatif.
-- `00:47` Kamis berikutnya, pukul tujuh malam. Notifikasi tetap datang. Bloknya bertahan.
-- `00:52` Setiap “ya” adalah “tidak” untuk hal lain yang belum dihitung harganya. Hitung dulu sebelum memberi.
-- `01:00` Sekarang giliranmu. Jadwalkan dua puluh menit akhir pekan ini untuk tinjauan mingguan pertamamu.
+- `00:00` Penting, tidak mendesak: menjaga pekerjaan yang membangun karier.
+- `00:03` Jumat, pukul enam sore. Rani sibuk sepanjang minggu. Semua pesan ia balas, semua rapat ia hadiri.
+- `00:09` Tetapi tidak satu pun hal penting bergerak maju. Latihan untuk sertifikasinya nol jam. Rasa mendesak hanyalah perasaan, bukan ukuran nilai.
+- `00:15` Pilah minggumu ke dalam empat kotak. Mendesak dan penting: tenggat sungguhan. Penting, tidak mendesak: latihan, perencanaan, hubungan baik, kesehatan. Di sinilah karier dibangun. Mendesak, tidak penting: sebagian besar notifikasi. Terakhir, yang bukan keduanya.
+- `00:24` Jebakannya: kotak tiga menyamar sebagai kotak satu, lalu menghabiskan waktu yang seharusnya untuk kotak dua.
+- `00:30` Penangkalnya adalah tinjauan mingguan. Dua puluh menit, tiga langkah. Ingat kembali tujuanmu. Masukkan dua atau tiga hal penting ke kalender lebih dulu. Lalu lihat tenggat yang akan datang.
+- `00:38` Jadwal di kalender perlu satu pelindung lagi: “tidak” yang sudah dilatih, bukan “mungkin” yang tidak sungguh-sungguh. Menolak dengan santun punya tiga bagian: ucapan terima kasih, alasan yang sedang kamu jaga, dan tawaran alternatif.
+- `00:47` Kamis berikutnya, pukul tujuh malam. Notifikasi tetap berdatangan. Jadwal latihannya tetap terjaga.
+- `00:52` Setiap “ya” berarti “tidak” untuk hal lain yang belum kamu perhitungkan. Hitung dulu harganya sebelum mengiyakan.
+- `01:00` Sekarang giliranmu. Sisihkan dua puluh menit akhir pekan ini untuk tinjauan mingguan pertamamu.

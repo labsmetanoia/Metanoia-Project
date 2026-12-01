@@ -15,7 +15,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "Two muscles, the two ways to get it wrong, and the recovery loop. Plus questions on the original version's slides and films.",
-     "id": "Dua otot, dua cara keliru, dan putaran pemulihan. Ditambah soal tentang slide dan film versi awal."
+     "id": "Dua kemampuan, dua cara keliru, dan siklus pemulihan. Ditambah soal tentang slide dan film versi awal."
     }
    },
    {
@@ -26,7 +26,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "An intention with a number and a date, a time budget you can defend, the Sunday signal, and learning intention versus performance goal. Plus questions on the original version's slides and films.",
-     "id": "Niat yang punya angka dan tanggal, jatah waktu yang bisa dijaga, tanda hari Minggu, serta niat belajar lawan target kinerja. Ditambah soal tentang slide dan film versi awal."
+     "id": "Niat yang punya angka dan tanggal, jatah waktu yang bisa dijaga, cek hari Minggu, serta niat belajar dan target kinerja. Ditambah soal tentang slide dan film versi awal."
     }
    },
    {
@@ -37,7 +37,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "Ability as a variable, rewriting a verdict, concern versus control, honest self-assessment. Plus questions on the original version's slides and films.",
-     "id": "Kemampuan sebagai variabel, menulis ulang vonis, kekhawatiran lawan kendali, dan penilaian diri yang jujur. Ditambah soal tentang slide dan film versi awal."
+     "id": "Kemampuan yang bisa berubah, menulis ulang vonis, kekhawatiran dan kendali, dan penilaian diri yang jujur. Ditambah soal tentang slide dan film versi awal."
     }
    }
   ],
@@ -47,7 +47,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "1.1",
     "q": {
      "en": "In this module, adaptability and resilience are described as two different muscles. Which pairing is correct?",
-     "id": "Di modul ini, adaptabilitas dan ketangguhan digambarkan sebagai dua otot yang berbeda. Pasangan mana yang tepat?"
+     "id": "Di modul ini, adaptabilitas dan ketangguhan dibahas sebagai dua kemampuan yang berbeda. Pasangan mana yang tepat?"
     },
     "opts": [
      {
@@ -78,12 +78,12 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "1.1",
     "q": {
      "en": "A graduate fails a numerical screening test, writes “I'm bad at tests” in her journal, and books nothing further. Which step of the recovery loop has she skipped first?",
-     "id": "Seorang lulusan gagal di tes numerik, menulis “aku memang payah soal tes” di jurnalnya, lalu tidak menjadwalkan apa-apa lagi. Langkah putaran pemulihan mana yang pertama kali ia lewatkan?"
+     "id": "Seorang lulusan gagal di tes numerik, menulis “aku memang payah soal tes” di jurnalnya, lalu tidak menjadwalkan apa-apa lagi. Langkah siklus pemulihan mana yang pertama kali ia lewatkan?"
     },
     "opts": [
      {
       "en": "Normalise: she should have compared herself with successful peers",
-      "id": "Normalkan: ia seharusnya membandingkan dirinya dengan teman-teman yang berhasil"
+      "id": "Bandingkan: ia seharusnya membandingkan dirinya dengan teman-teman yang berhasil"
      },
      {
       "en": "Name it precisely: “failed numerical at 62%” can be worked with; “bad at tests” cannot",
@@ -101,7 +101,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "The loop runs Name → Normalise → Extract → Next step, in order. Naming with numbers turns an emotional event into an operational one; normalising uses base rates (most applicants fail most stages), extracting picks one small adjustment, and the next step is booked within 48 hours.",
-     "id": "Putarannya berjalan berurutan: Namai → Normalkan → Petik → Langkah berikutnya. Menamai dengan angka mengubah peristiwa yang emosional menjadi urusan yang bisa dikerjakan. Menormalkan memakai angka dasar (sebagian besar pelamar gugur di sebagian besar tahap), memetik berarti memilih satu penyesuaian kecil, dan langkah berikutnya dijadwalkan dalam 48 jam."
+     "id": "Siklusnya berjalan berurutan: Namai → Bandingkan → Petik pelajaran → Langkah berikutnya. Menamai dengan angka mengubah peristiwa yang emosional menjadi tugas yang bisa dikerjakan. Membandingkan memakai angka rata-rata (sebagian besar pelamar gugur di sebagian besar tahap), memetik pelajaran berarti memilih satu penyesuaian kecil, dan langkah berikutnya dijadwalkan dalam 48 jam."
     }
    },
    {
@@ -287,7 +287,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "The rewrite is not positive thinking; it is accurate thinking. “Untrained” is a different state from “unable”, and the rewritten sentence contains a to-do item instead of a verdict.",
-     "id": "Tulisan ulang ini bukan berpikir positif, melainkan berpikir akurat. “Belum terlatih” adalah keadaan yang berbeda dari “tidak mampu”, dan kalimat yang ditulis ulang berisi daftar kerja, bukan vonis."
+     "id": "Tulisan ulang ini bukan berpikir positif, melainkan berpikir akurat. “Belum terlatih” adalah keadaan yang berbeda dari “tidak mampu”, dan kalimat yang ditulis ulang berisi tugas yang bisa dikerjakan, bukan vonis."
     }
    },
    {
@@ -295,7 +295,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "1.3",
     "q": {
      "en": "A friend spends every evening reading about how brutal this year's job market is and says he feels “informed but stuck”. What does the concern-versus-influence rule diagnose?",
-     "id": "Seorang teman menghabiskan setiap malam membaca betapa kejamnya pasar kerja tahun ini, lalu bilang ia merasa “serba tahu, tapi jalan di tempat”. Apa diagnosis aturan kekhawatiran lawan kendali?"
+     "id": "Seorang teman menghabiskan setiap malam membaca betapa kejamnya pasar kerja tahun ini, lalu bilang ia merasa “serba tahu, tapi jalan di tempat”. Apa diagnosis aturan kekhawatiran dan kendali?"
     },
     "opts": [
      {
@@ -326,7 +326,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "1.3",
     "q": {
      "en": "In the Personal Audit you must rate your communication skill. Which statement shows the honest-assessment setting the lesson asks for?",
-     "id": "Di Audit Pribadi, kamu harus menilai keterampilan komunikasimu. Pernyataan mana yang menunjukkan setelan penilaian jujur yang diminta pelajaran itu?"
+     "id": "Di Audit Pribadi, kamu harus menilai keterampilan komunikasimu. Pernyataan mana yang menunjukkan penilaian yang jujur yang diminta pelajaran itu?"
     },
     "opts": [
      {
@@ -349,7 +349,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 2,
     "expl": {
      "en": "The honest setting anchors every rating to evidence a stranger could check. Self-flagellation (rating low to feel humble) and self-marketing (rating high to feel ready) both corrupt the plan that follows; evidence tells you exactly what to build next.",
-     "id": "Setelan jujur menambatkan setiap nilai pada bukti yang bisa dicek orang asing. Menghukum diri (memberi nilai rendah supaya terasa rendah hati) dan menjual diri (memberi nilai tinggi supaya terasa siap) sama-sama merusak rencana yang lahir sesudahnya. Bukti memberitahumu persis apa yang perlu dibangun berikutnya."
+     "id": "Penilaian yang jujur mendasarkan setiap nilai pada bukti yang bisa dicek orang asing. Menghukum diri (memberi nilai rendah supaya terasa rendah hati) dan menjual diri (memberi nilai tinggi supaya terasa siap) sama-sama merusak rencana yang lahir sesudahnya. Bukti memberitahumu persis apa yang perlu dibangun berikutnya."
     }
    },
    {
@@ -476,7 +476,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "APR is Awareness–Pause–Reframe. The reframe is not positive thinking; it is accurate thinking: “untrained” is a different state from “unable”, and the rewritten sentence contains a to-do item instead of a verdict.",
-     "id": "APR adalah Awareness–Pause–Reframe. Membingkai ulang bukan berpikir positif, melainkan berpikir akurat: “belum terlatih” adalah keadaan yang berbeda dari “tidak mampu”, dan kalimat yang ditulis ulang berisi daftar kerja, bukan vonis."
+     "id": "APR adalah Awareness–Pause–Reframe. Membingkai ulang bukan berpikir positif, melainkan berpikir akurat: “belum terlatih” adalah keadaan yang berbeda dari “tidak mampu”, dan kalimat yang ditulis ulang berisi tugas yang bisa dikerjakan, bukan vonis."
     },
     "set": "original"
    }
@@ -484,12 +484,12 @@ window.MT_ASSESS['the-map'] = {
   "reflect": {
    "prompt": {
     "en": "Write your Module 1 audit entry in three short parts. (1) Recovery loop: take one real setback from the last year and run Name → Normalise → Extract → Next step on it, with a number in the naming and a date on the next step. (2) Learning intention: one sentence for The Map with a number, a date, a weekly time budget and the Sunday signal you will check. (3) Mindset: one limiting sentence you caught yourself saying recently, rewritten with a method in it.",
-    "id": "Tulis entri audit Modul 1 dalam tiga bagian singkat. (1) Putaran pemulihan: ambil satu kemunduran nyata dari setahun terakhir dan jalankan Namai → Normalkan → Petik → Langkah berikutnya, dengan angka saat menamai dan tanggal untuk langkah berikutnya. (2) Niat belajar: satu kalimat untuk The Map yang memuat angka, tanggal, jatah waktu mingguan, dan tanda kemajuan yang akan kamu cek setiap Minggu. (3) Pola pikir: satu kalimat membatasi yang belakangan kamu pergoki keluar dari mulutmu, lalu tulis ulang dengan menyisipkan sebuah cara."
+    "id": "Tulis entri audit Modul 1 dalam tiga bagian singkat. (1) Siklus pemulihan: ambil satu kegagalan nyata dari setahun terakhir dan jalankan Namai → Bandingkan → Petik pelajaran → Langkah berikutnya, dengan angka saat menamai dan tanggal untuk langkah berikutnya. (2) Niat belajar: satu kalimat untuk The Map yang memuat angka, tanggal, jatah waktu mingguan, dan tanda kemajuan yang akan kamu cek setiap Minggu. (3) Pola pikir: satu kalimat membatasi yang belakangan kamu pergoki keluar dari mulutmu, lalu tulis ulang dengan menyisipkan sebuah cara."
    },
    "guide": [
     {
      "en": "Name the setback with a number, not an adjective.",
-     "id": "Namai kemundurannya dengan angka, bukan kata sifat."
+     "id": "Namai kegagalannya dengan angka, bukan kata sifat."
     },
     {
      "en": "The next step gets a date within 48 hours of writing this.",
@@ -525,11 +525,11 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "2.2",
     "h": {
      "en": "Ownership: Acting Inside Your Control",
-     "id": "Rasa Memiliki: Bertindak di Dalam Kendalimu"
+     "id": "Tanggung Jawab Penuh: Bertindak di Dalam Kendalimu"
     },
     "sub": {
      "en": "The stimulus–response gap, ownership language, initiative inside the control zone, and cue, routine, reward. Plus questions on the original version's slides and films.",
-     "id": "Celah stimulus–respons, bahasa rasa memiliki, inisiatif di dalam zona kendali, serta pemicu, rutinitas, imbalan. Ditambah soal tentang slide dan film versi awal."
+     "id": "Jeda antara kejadian dan respons, bahasa orang yang bertanggung jawab, inisiatif di dalam zona kendali, serta pemicu, rutinitas, imbalan. Ditambah soal tentang slide dan film versi awal."
     }
    },
    {
@@ -540,14 +540,14 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "The design stage, a mission sentence, and a 3-year outcome you can reverse-plan from. Plus questions on the original version's slides and films.",
-     "id": "Tahap rancangan, kalimat misi, dan hasil 3 tahun yang bisa direncanakan mundur. Ditambah soal tentang slide dan film versi awal."
+     "id": "Tahap rancangan, kalimat misi, dan target 3 tahun yang bisa direncanakan dari belakang. Ditambah soal tentang slide dan film versi awal."
     }
    },
    {
     "lesson": "2.4",
     "h": {
      "en": "Defending the Important Against the Urgent",
-     "id": "Melindungi yang Penting dari yang Mendesak"
+     "id": "Mendahulukan yang Penting daripada yang Mendesak"
     },
     "sub": {
      "en": "The urgent × important matrix, the weekly preview, and the graceful no. Plus questions on the original version's slides and films.",
@@ -646,7 +646,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "A principle is a cause-and-effect law that works whether you believe in it or not. The first and the last options are paradigms, the lenses through which you read those laws, and getting up at five is a practice.",
-     "id": "Prinsip adalah hukum sebab-akibat yang tetap bekerja, entah kamu memercayainya atau tidak. Pilihan pertama dan terakhir adalah paradigma, yaitu lensa yang kamu pakai untuk membaca hukum-hukum itu, sedangkan bangun pukul lima adalah praktik."
+     "id": "Prinsip adalah hukum sebab-akibat yang tetap bekerja, entah kamu memercayainya atau tidak. Pilihan pertama dan terakhir adalah paradigma, yaitu kacamata yang kamu pakai untuk membaca hukum-hukum itu, sedangkan bangun pukul lima adalah praktik."
     }
    },
    {
@@ -654,12 +654,12 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "2.1",
     "q": {
      "en": "The maturity sequence in Exhibit 1 runs Directed → Self-directed → Trusted with others. Why does the lesson insist the middle stage cannot be skipped?",
-     "id": "Urutan kematangan di Gambar 1 berjalan Diarahkan → Mengarahkan diri → Dipercaya bersama orang lain. Kenapa pelajaran ini menegaskan bahwa tahap tengahnya tidak bisa dilompati?"
+     "id": "Urutan kematangan di Gambar 1 berjalan Diarahkan → Mandiri → Dipercaya dalam tim. Kenapa pelajaran ini menegaskan bahwa tahap tengahnya tidak bisa dilompati?"
     },
     "opts": [
      {
       "en": "Because employers only hire people who work alone",
-      "id": "Karena pemberi kerja hanya merekrut orang yang bekerja sendirian"
+      "id": "Karena perusahaan hanya merekrut orang yang bekerja sendirian"
      },
      {
       "en": "Because a team of people who cannot manage themselves is not a team but a queue of emergencies",
@@ -671,13 +671,13 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Because self-direction is only needed by freelancers",
-      "id": "Karena kemampuan mengarahkan diri hanya dibutuhkan pekerja lepas"
+      "id": "Karena kemandirian hanya dibutuhkan pekerja lepas"
      }
     ],
     "correct": 1,
     "expl": {
      "en": "Lessons 2.2 to 2.4 build the self-directed layer (your response, your direction, your priorities). Interview questions about ownership, planning and prioritisation are all probes of that layer, and being trusted with others only becomes real once it is in place.",
-     "id": "Pelajaran 2.2 sampai 2.4 membangun lapisan mengarahkan diri (responsmu, arahmu, prioritasmu). Pertanyaan wawancara tentang rasa memiliki, perencanaan, dan penentuan prioritas semuanya menguji lapisan itu, dan tahap dipercaya bersama orang lain baru menjadi nyata setelah lapisan ini terpasang."
+     "id": "Pelajaran 2.2 sampai 2.4 membangun lapisan mandiri (responsmu, arahmu, prioritasmu). Pertanyaan wawancara tentang tanggung jawab, perencanaan, dan penentuan prioritas semuanya menguji lapisan itu, dan tahap dipercaya dalam tim baru menjadi nyata setelah lapisan ini terpasang."
     }
    },
    {
@@ -685,16 +685,16 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "2.2",
     "q": {
      "en": "Between stimulus and response there is a gap. Why does the lesson have you train on small stimuli, such as a sarcastic comment or a slow reply?",
-     "id": "Di antara stimulus dan respons ada sebuah celah. Kenapa pelajaran ini memintamu berlatih pada stimulus kecil, seperti komentar sinis atau balasan yang lama datang?"
+     "id": "Di antara kejadian dan respons ada sebuah jeda. Kenapa pelajaran ini memintamu berlatih pada kejadian kecil, seperti komentar sinis atau balasan yang lama datang?"
     },
     "opts": [
      {
       "en": "Because daily practice on small things is what holds when a big stimulus, such as a rejection, arrives",
-      "id": "Karena latihan harian pada hal kecil itulah yang menahanmu saat stimulus besar, seperti penolakan, datang"
+      "id": "Karena latihan harian pada hal kecil itulah yang menahanmu saat kejadian besar, seperti penolakan, datang"
      },
      {
       "en": "Because small stimuli are the only ones you can ever choose your response to",
-      "id": "Karena hanya pada stimulus kecil kamu bisa memilih respons"
+      "id": "Karena hanya pada kejadian kecil kamu bisa memilih respons"
      },
      {
       "en": "Because big events should be handled by someone more senior",
@@ -702,13 +702,13 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Because small stimuli do not matter, so mistakes there are free",
-      "id": "Karena stimulus kecil tidak penting, jadi salah di sana tidak ada ruginya"
+      "id": "Karena kejadian kecil tidak penting, jadi salah di sana tidak ada ruginya"
      }
     ],
     "correct": 0,
     "expl": {
      "en": "Proactivity is the practice of noticing the gap and choosing inside it. The gap is easiest to see under small stimuli, so that is where you train it, long before the big ones arrive.",
-     "id": "Proaktivitas adalah kebiasaan menyadari celah itu dan memilih di dalamnya. Celah ini paling mudah terlihat pada stimulus kecil, jadi di sanalah kamu melatihnya, jauh sebelum stimulus besar datang."
+     "id": "Proaktivitas adalah kebiasaan menyadari jeda itu dan memilih di dalamnya. Jeda ini paling mudah terlihat pada kejadian kecil, jadi di sanalah kamu melatihnya, jauh sebelum kejadian besar datang."
     }
    },
    {
@@ -739,7 +739,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Ownership language takes authorship back without self-blame: it names the choice you have been making and the move inside your influence. “They made me” and “it's just how I am” are reactive tells; “I've been accepting” and “I will” are ownership tells.",
-     "id": "Bahasa rasa memiliki merebut kembali kendali cerita tanpa menyalahkan diri. Bahasa ini menyebut pilihan yang selama ini kamu ambil dan langkah yang ada di dalam pengaruhmu. “Mereka yang membuatku begini” dan “aku memang begini” adalah tanda reaktif. “Selama ini aku menerima” dan “aku akan” adalah tanda rasa memiliki."
+     "id": "Bahasa orang yang bertanggung jawab merebut kembali kendali cerita tanpa menyalahkan diri. Bahasa ini menyebut pilihan yang selama ini kamu ambil dan langkah yang ada di dalam pengaruhmu. “Mereka yang membuatku begini” dan “aku memang begini” adalah tanda reaktif. “Selama ini aku menerima” dan “aku akan” adalah tanda orang yang bertanggung jawab."
     }
    },
    {
@@ -832,7 +832,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "A building exists on paper before it exists in concrete. Careers that skip the design stage still get designed: by the inheritance script, the feed script, or whoever offers first.",
-     "id": "Sebuah gedung sudah ada di atas kertas sebelum berdiri dalam beton. Karier yang melewatkan tahap rancangan tetap akan dirancang: oleh naskah warisan, naskah linimasa, atau siapa pun yang lebih dulu memberi tawaran."
+     "id": "Sebuah gedung sudah ada di atas kertas sebelum berdiri dalam beton. Karier yang melewatkan tahap rancangan tetap akan dirancang: oleh skenario warisan, skenario media sosial, atau siapa pun yang lebih dulu memberi tawaran."
     }
    },
    {
@@ -840,7 +840,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "2.3",
     "q": {
      "en": "Which 3-year outcome is specific enough to reverse-plan from, using the four properties in Exhibit 1?",
-     "id": "Hasil 3 tahun mana yang cukup spesifik untuk direncanakan mundur, dengan memakai empat unsur di Gambar 1?"
+     "id": "Target 3 tahun mana yang cukup spesifik untuk direncanakan dari belakang, dengan memakai empat unsur di Gambar 1?"
     },
     "opts": [
      {
@@ -863,7 +863,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "A reverse-plannable outcome has a domain, a level, an evidence artefact and a protected constraint. From it you can derive 18 months, 6 months and this semester; from “be successful” nothing can be derived.",
-     "id": "Hasil yang bisa direncanakan mundur punya ranah, level, artefak bukti, dan batas yang dijaga. Dari hasil seperti itu, kamu bisa menurunkan rencana 18 bulan, 6 bulan, dan semester ini. Dari “sukses”, tidak ada yang bisa diturunkan."
+     "id": "Hasil yang bisa direncanakan dari belakang punya ranah, level, artefak bukti, dan batas yang dijaga. Dari hasil seperti itu, kamu bisa menurunkan rencana 18 bulan, 6 bulan, dan semester ini. Dari “sukses”, tidak ada yang bisa diturunkan."
     }
    },
    {
@@ -894,7 +894,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "The design stage answers three questions: what problems you want to be trusted with, who colleagues describe when you are not in the room, and what your work makes possible for others. A mission is a compass; the 3-year outcome is its first landmark.",
-     "id": "Tahap rancangan menjawab tiga pertanyaan: masalah apa yang ingin dipercayakan orang kepadamu, orang seperti apa yang digambarkan rekan kerjamu saat kamu tidak ada di ruangan, dan apa yang menjadi mungkin bagi orang lain berkat pekerjaanmu. Misi adalah kompas, dan hasil 3 tahun adalah penanda pertamanya."
+     "id": "Tahap rancangan menjawab tiga pertanyaan: masalah apa yang ingin dipercayakan orang kepadamu, orang seperti apa yang digambarkan rekan kerjamu saat kamu tidak ada di ruangan, dan apa yang menjadi mungkin bagi orang lain berkat pekerjaanmu. Misi adalah kompas, dan target 3 tahun adalah patokan pertamanya."
     }
    },
    {
@@ -902,30 +902,30 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "2.3",
     "q": {
      "en": "A final-year student is about to accept the first internship that said yes, in an industry she has never considered, because “an offer is an offer”. Which default script is running?",
-     "id": "Seorang mahasiswi tingkat akhir hampir menerima tawaran magang pertama yang bilang ya, di industri yang belum pernah ia pertimbangkan, karena “tawaran ya tawaran”. Naskah bawaan mana yang sedang berjalan?"
+     "id": "Seorang mahasiswi tingkat akhir hampir menerima tawaran magang pertama yang bilang ya, di industri yang belum pernah ia pertimbangkan, karena “tawaran ya tawaran”. Skenario bawaan mana yang sedang berjalan?"
     },
     "opts": [
      {
       "en": "The inheritance script: she is following her family's expectations",
-      "id": "Naskah warisan: ia mengikuti harapan keluarganya"
+      "id": "Skenario warisan: ia mengikuti harapan keluarganya"
      },
      {
       "en": "The first-offer script: an accident is about to define the decade, and the test is whether the line traces back to her own mission",
-      "id": "Naskah tawaran pertama: sebuah kebetulan hampir menentukan sepuluh tahun hidupnya, dan ujiannya adalah apakah kalimat itu bisa ditelusuri sampai ke misinya sendiri"
+      "id": "Skenario tawaran pertama: sebuah kebetulan hampir menentukan sepuluh tahun hidupnya, dan ujiannya adalah apakah kalimat itu bisa ditelusuri sampai ke misinya sendiri"
      },
      {
       "en": "The feed script: she is chasing a trending role",
-      "id": "Naskah linimasa: ia mengejar peran yang sedang tren"
+      "id": "Skenario media sosial: ia mengejar peran yang sedang tren"
      },
      {
       "en": "No script: accepting quickly is always the effective move",
-      "id": "Tidak ada naskah: menerima dengan cepat selalu langkah yang efektif"
+      "id": "Tidak ada skenario: menerima dengan cepat selalu langkah yang efektif"
      }
     ],
     "correct": 1,
     "expl": {
      "en": "None of the three scripts is malicious; they are just unauthored. Before a big choice, ask whose script this line is from. If you cannot trace it to your own mission and 3-year outcome, it deserves a rewrite before you act on it.",
-     "id": "Tidak ada yang jahat dari ketiga naskah itu; hanya saja bukan kamu pengarangnya. Sebelum mengambil pilihan besar, tanyakan dialog ini berasal dari naskah siapa. Kalau tidak bisa kamu telusuri sampai ke misi dan hasil 3 tahunmu sendiri, tulis ulang dulu sebelum kamu jalankan."
+     "id": "Tidak ada yang jahat dari ketiga skenario itu; hanya saja bukan kamu pengarangnya. Sebelum mengambil pilihan besar, tanyakan dialog ini berasal dari skenario siapa. Kalau tidak bisa kamu telusuri sampai ke misi dan target 3 tahunmu sendiri, tulis ulang dulu sebelum kamu jalankan."
     }
    },
    {
@@ -942,7 +942,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Quadrant II, important but not urgent (practice, planning, people, health): it never taps you on the shoulder, so nothing defends it except a calendar block",
-      "id": "Kuadran II, penting tetapi tidak mendesak (latihan, perencanaan, orang-orang, kesehatan): kuadran ini tidak pernah menepuk pundakmu, jadi tidak ada yang melindunginya selain blok di kalender"
+      "id": "Kuadran II, penting tetapi tidak mendesak (latihan, perencanaan, orang-orang, kesehatan): kuadran ini tidak pernah menagih perhatianmu, jadi tidak ada yang menjaganya selain blok di kalender"
      },
      {
       "en": "Quadrant III: interruptions, because responding fast builds reputation",
@@ -973,7 +973,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Review your mission and 3-year outcome → block two or three important-not-urgent sessions first → preview the known urgent items",
-      "id": "Tinjau misi dan hasil 3 tahunmu → blok dua atau tiga sesi penting-tapi-tidak-mendesak lebih dulu → pratinjau hal-hal mendesak yang sudah kamu ketahui"
+      "id": "Tinjau misi dan target 3 tahunmu → blok dua atau tiga sesi penting-tapi-tidak-mendesak lebih dulu → pratinjau hal-hal mendesak yang sudah kamu ketahui"
      },
      {
       "en": "Clear your inbox → answer every request → plan whatever time is left",
@@ -1018,7 +1018,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Ask of each request what happens if it waits 24 hours. The slides survive the question; the report does not. Protecting important work does not mean ignoring a real deadline. It means the block is moved, not lost.",
-     "id": "Untuk setiap permintaan, tanyakan apa yang terjadi kalau ia menunggu 24 jam. Slide itu baik-baik saja; laporannya tidak. Melindungi pekerjaan penting bukan berarti mengabaikan tenggat sungguhan. Artinya bloknya dipindahkan, bukan dihilangkan."
+     "id": "Untuk setiap permintaan, tanyakan apa yang terjadi kalau ia menunggu 24 jam. Slide itu baik-baik saja; laporannya tidak. Mendahulukan pekerjaan penting bukan berarti mengabaikan tenggat sungguhan. Artinya bloknya dipindahkan, bukan dihilangkan."
     }
    },
    {
@@ -1089,7 +1089,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "2.2",
     "q": {
      "en": "Original version · Between stimulus and response there is a gap. According to the Pause and Respond slides, what makes it possible to choose inside that gap?",
-     "id": "Versi awal · Di antara stimulus dan respons ada sebuah celah. Menurut slide Jeda, lalu Merespons, apa yang memungkinkan kita memilih di dalam celah itu?"
+     "id": "Versi awal · Di antara kejadian dan respons ada sebuah jeda. Menurut slide Jeda, lalu Merespons, apa yang memungkinkan kita memilih di dalam jeda itu?"
     },
     "opts": [
      {
@@ -1102,7 +1102,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Enough seniority to ignore the stimulus",
-      "id": "Senioritas yang cukup untuk mengabaikan stimulusnya"
+      "id": "Senioritas yang cukup untuk mengabaikan kejadiannya"
      },
      {
       "en": "Luck: some people are born proactive",
@@ -1112,7 +1112,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 0,
     "expl": {
      "en": "Proactivity is the practice of noticing the gap and choosing inside it. The lesson trains it on small stimuli (a sarcastic comment, a delayed reply, a boring task), so it holds when the big ones arrive.",
-     "id": "Proaktivitas adalah kebiasaan menyadari celah itu dan memilih di dalamnya. Pelajaran ini melatihnya pada stimulus kecil (komentar sinis, balasan yang lama datang, tugas yang membosankan), supaya tetap kokoh saat stimulus besar datang."
+     "id": "Proaktivitas adalah kebiasaan menyadari jeda itu dan memilih di dalamnya. Pelajaran ini melatihnya pada kejadian kecil (komentar sinis, balasan yang lama datang, tugas yang membosankan), supaya tetap kokoh saat kejadian besar datang."
     },
     "set": "original"
    },
@@ -1176,7 +1176,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Staying true means protecting what matters most even when unexpected demands arise. The slide's course of action: communicate proactively with the colleague, and handle the client issue thoughtfully without disregarding the Big Rock.",
-     "id": "Tetap setia berarti melindungi hal yang paling penting, bahkan saat tuntutan mendadak muncul. Langkah yang disarankan slide itu: sampaikan dengan proaktif kepada rekanmu, dan tangani masalah klien dengan cermat tanpa mengabaikan Batu Besarmu."
+     "id": "Tetap setia berarti mendahulukan hal yang paling penting, bahkan saat tuntutan mendadak muncul. Langkah yang disarankan slide itu: sampaikan dengan proaktif kepada rekanmu, dan tangani masalah klien dengan cermat tanpa mengabaikan Batu Besarmu."
     },
     "set": "original"
    }
@@ -1184,7 +1184,7 @@ window.MT_ASSESS['the-map'] = {
   "reflect": {
    "prompt": {
     "en": "Two prompts are available. Choose one and answer it in the box below.\n\nCurrent version · Write your Module 2 design page in four parts. (1) One paradigm you hold about work that produces your least effective recurring behaviour, and what the long-run data says about it. (2) Three reactive sentences from your own vocabulary, each translated into ownership language. (3) Your mission sentence (contribution, not titles) and your 3-year outcome with its four properties (domain, level, evidence artefact, protected constraint), then one target for this semester derived from it. (4) The two or three important-not-urgent blocks you will put in next week's calendar before anything else, and the graceful no you will use to protect one of them.\n\nOriginal version · Write your Module 2 design page in four parts. (1) One paradigm you hold about work that produces your least effective recurring behaviour, and what the long-run data says about it. (2) Three reactive sentences from your own vocabulary, each translated into ownership language. (3) Your mission sentence (contribution, not titles) and your 3-year outcome with its four properties (domain, level, evidence artefact, protected constraint), then one target for this semester derived from it. (4) The two or three Big Rocks you will put in next week's calendar before anything else, and the graceful no you will use to protect one of them.",
-    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis halaman rancangan Modul 2 dalam empat bagian. (1) Satu paradigma tentang kerja yang kamu pegang dan menghasilkan perilaku berulangmu yang paling tidak efektif, serta apa kata data jangka panjang tentangnya. (2) Tiga kalimat reaktif dari kosakatamu sendiri, masing-masing diterjemahkan ke bahasa rasa memiliki. (3) Kalimat misimu (kontribusi, bukan jabatan) dan hasil 3 tahunmu beserta empat unsurnya (ranah, level, artefak bukti, batas yang dijaga), lalu satu sasaran untuk semester ini yang diturunkan dari situ. (4) Dua atau tiga blok penting-tapi-tidak-mendesak yang akan kamu masukkan ke kalender minggu depan sebelum hal lain, dan cara menolak dengan santun yang akan kamu pakai untuk melindungi salah satunya.\n\nVersi awal · Tulis halaman rancangan Modul 2 dalam empat bagian. (1) Satu paradigma tentang kerja yang kamu pegang dan menghasilkan perilaku berulangmu yang paling tidak efektif, serta apa kata data jangka panjang tentangnya. (2) Tiga kalimat reaktif dari kosakatamu sendiri, masing-masing diterjemahkan ke bahasa rasa memiliki. (3) Kalimat misimu (kontribusi, bukan jabatan) dan hasil 3 tahunmu beserta empat unsurnya (ranah, level, artefak bukti, batas yang dijaga), lalu satu sasaran untuk semester ini yang diturunkan dari situ. (4) Dua atau tiga Batu Besar yang akan kamu masukkan ke kalender minggu depan sebelum hal lain, dan cara menolak dengan santun yang akan kamu pakai untuk melindungi salah satunya."
+    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis halaman rancangan Modul 2 dalam empat bagian. (1) Satu paradigma tentang kerja yang kamu pegang dan menghasilkan perilaku berulangmu yang paling tidak efektif, serta apa kata data jangka panjang tentangnya. (2) Tiga kalimat reaktif dari kosakatamu sendiri, masing-masing diterjemahkan ke bahasa orang yang bertanggung jawab. (3) Kalimat misimu (kontribusi, bukan jabatan) dan target 3 tahunmu beserta empat unsurnya (ranah, level, artefak bukti, batas yang dijaga), lalu satu sasaran untuk semester ini yang diturunkan dari situ. (4) Dua atau tiga blok penting-tapi-tidak-mendesak yang akan kamu masukkan ke kalender minggu depan sebelum hal lain, dan cara menolak dengan santun yang akan kamu pakai untuk menjaga salah satunya.\n\nVersi awal · Tulis halaman rancangan Modul 2 dalam empat bagian. (1) Satu paradigma tentang kerja yang kamu pegang dan menghasilkan perilaku berulangmu yang paling tidak efektif, serta apa kata data jangka panjang tentangnya. (2) Tiga kalimat reaktif dari kosakatamu sendiri, masing-masing diterjemahkan ke bahasa orang yang bertanggung jawab. (3) Kalimat misimu (kontribusi, bukan jabatan) dan target 3 tahunmu beserta empat unsurnya (ranah, level, artefak bukti, batas yang dijaga), lalu satu sasaran untuk semester ini yang diturunkan dari situ. (4) Dua atau tiga Batu Besar yang akan kamu masukkan ke kalender minggu depan sebelum hal lain, dan cara menolak dengan santun yang akan kamu pakai untuk menjaga salah satunya."
    },
    "guide": [
     {
@@ -1193,11 +1193,11 @@ window.MT_ASSESS['the-map'] = {
     },
     {
      "en": "Ownership language names a choice and a move, never self-blame.",
-     "id": "Bahasa rasa memiliki menyebut pilihan dan langkah, tidak pernah menyalahkan diri."
+     "id": "Bahasa orang yang bertanggung jawab menyebut pilihan dan langkah, tidak pernah menyalahkan diri."
     },
     {
      "en": "The 3-year outcome must carry all four properties or it cannot be reverse-planned.",
-     "id": "Hasil 3 tahunnya harus memuat keempat unsur, kalau tidak, hasil itu tidak bisa direncanakan mundur."
+     "id": "Target 3 tahunnya harus memuat keempat unsur, kalau tidak, hasil itu tidak bisa direncanakan dari belakang."
     },
     {
      "en": "The blocks go in the calendar with a day and a time.",
@@ -1222,7 +1222,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "The four-step loop and the four ways to get stuck; from complaint to problem; logic trees with no gaps and no overlaps; the gap statement and a sharp problem question. Plus questions on the original version's slides and films.",
-     "id": "Putaran empat langkah dan empat cara menjadi buntu; dari keluhan ke masalah; pohon logika tanpa celah dan tanpa tumpang tindih; pernyataan kesenjangan dan pertanyaan masalah yang tajam. Ditambah soal tentang slide dan film versi awal."
+     "id": "Siklus empat langkah dan empat cara menjadi buntu; dari keluhan ke masalah; pohon logika tanpa celah dan tanpa tumpang tindih; rumusan kesenjangan dan pertanyaan masalah yang tajam. Ditambah soal tentang slide dan film versi awal."
     }
    },
    {
@@ -1233,7 +1233,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "A hypothesis with a number; the analysis plan; reading a funnel; 5 Whys; impact × ease; owners and dates. Plus questions on the original version's slides and films.",
-     "id": "Hipotesis dengan angka; rencana analisis; membaca corong; 5 Whys; dampak × kemudahan; penanggung jawab dan tanggal. Ditambah soal tentang slide dan film versi awal."
+     "id": "Hipotesis dengan angka; rencana analisis; membaca funnel; 5 Whys; dampak × kemudahan; penanggung jawab dan tanggal. Ditambah soal tentang slide dan film versi awal."
     }
    },
    {
@@ -1244,14 +1244,14 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "A solid goal and the gap; the pyramid of reasons; criteria with weights; challenging your own conclusion. Plus questions on the original version's slides and films.",
-     "id": "Tujuan yang kokoh dan kesenjangannya; piramida alasan; kriteria dengan bobot; menantang kesimpulanmu sendiri. Ditambah soal tentang slide dan film versi awal."
+     "id": "Tujuan yang jelas dan kesenjangannya; piramida alasan; kriteria dengan bobot; menantang kesimpulanmu sendiri. Ditambah soal tentang slide dan film versi awal."
     }
    },
    {
     "lesson": "3.4",
     "h": {
      "en": "Case Assignment: Problem Solving Analysis Case",
-     "id": "Tugas Kasus: Kasus Analisis Pemecahan Masalah"
+     "id": "Tugas Kasus: Analisis Pemecahan Masalah"
     },
     "sub": {
      "en": "The Sagara case: a SMART problem question, an issue tree with no gaps and no overlaps, and two sub-issues prioritised by impact and feasibility. Plus questions on the original version's slides and films.",
@@ -1288,7 +1288,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Problem solving is a loop walked in order. Each step produces what the next one needs: a defined problem, a cause, a plan, and then results that tell you what to adjust.",
-     "id": "Memecahkan masalah adalah putaran yang dijalani berurutan. Setiap langkah menghasilkan apa yang dibutuhkan langkah berikutnya: masalah yang terumuskan, penyebab, rencana, lalu hasil yang memberi tahu apa yang perlu disesuaikan."
+     "id": "Memecahkan masalah adalah siklus yang dijalani berurutan. Setiap langkah menghasilkan apa yang dibutuhkan langkah berikutnya: masalah yang terumuskan, penyebab, rencana, lalu hasil yang memberi tahu apa yang perlu disesuaikan."
     }
    },
    {
@@ -1327,7 +1327,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "3.1",
     "q": {
      "en": "Which of these is a complete gap statement?",
-     "id": "Mana yang merupakan pernyataan kesenjangan yang lengkap?"
+     "id": "Mana yang merupakan rumusan kesenjangan yang lengkap?"
     },
     "opts": [
      {
@@ -1350,7 +1350,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 0,
     "expl": {
      "en": "A gap statement has three parts: the current state, the desired state and the obstacle. The second option is a complaint, the third is a solution, and the fourth is only a target.",
-     "id": "Pernyataan kesenjangan punya tiga bagian: kondisi sekarang, kondisi yang diinginkan, dan hambatan. Pilihan kedua adalah keluhan, pilihan ketiga adalah solusi, dan pilihan keempat hanya target."
+     "id": "Rumusan kesenjangan punya tiga bagian: kondisi sekarang, kondisi yang diinginkan, dan hambatan. Pilihan kedua adalah keluhan, pilihan ketiga adalah solusi, dan pilihan keempat hanya target."
     }
    },
    {
@@ -1412,7 +1412,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 2,
     "expl": {
      "en": "More effort in the same direction is the mark of acting at once. Understanding the situation, finding the root cause and planning are all skipped; the loop closes on the outcome, not on effort.",
-     "id": "Usaha lebih keras ke arah yang sama adalah ciri langsung bertindak. Memahami situasi, mencari akar masalah, dan menyusun rencana dilompati semuanya; putarannya ditutup oleh hasil, bukan oleh usaha."
+     "id": "Usaha lebih keras ke arah yang sama adalah ciri langsung bertindak. Memahami situasi, mencari akar masalah, dan menyusun rencana dilompati semuanya; siklusnya ditutup oleh hasil, bukan oleh usaha."
     }
    },
    {
@@ -1451,7 +1451,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "3.2",
     "q": {
      "en": "Which of these is a hypothesis that data can kill?",
-     "id": "Mana yang merupakan hipotesis yang bisa dipatahkan oleh data?"
+     "id": "Mana yang merupakan hipotesis yang bisa dibantah oleh data?"
     },
     "opts": [
      {
@@ -1474,7 +1474,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 3,
     "expl": {
      "en": "A hypothesis is a guess written down with a number, so that a count can prove it wrong. A feeling cannot be tested. Being wrong early is the win: it redirects the plan before anything is spent.",
-     "id": "Hipotesis adalah tebakan yang ditulis dengan angka, sehingga sebuah hitungan bisa membuktikannya keliru. Perasaan tidak bisa diuji. Keliru sejak awal justru kemenangan: rencananya berbelok sebelum ada yang dikeluarkan."
+     "id": "Hipotesis adalah dugaan yang ditulis dengan angka, sehingga sebuah hitungan bisa membuktikannya keliru. Perasaan tidak bisa diuji. Keliru sejak awal justru kemenangan: rencananya berbelok sebelum ada yang dikeluarkan."
     }
    },
    {
@@ -1482,12 +1482,12 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "3.2",
     "q": {
      "en": "A student newsletter counts its readers for one month: 2,000 students receive it → 600 open it → 480 click through to an article → 400 read to the end. Where is the bottleneck?",
-     "id": "Sebuah buletin mahasiswa menghitung pembacanya selama sebulan: 2.000 mahasiswa menerimanya → 600 membukanya → 480 mengeklik sebuah artikel → 400 membaca sampai habis. Di mana sumbatannya?"
+     "id": "Sebuah buletin mahasiswa menghitung pembacanya selama sebulan: 2.000 mahasiswa menerimanya → 600 membukanya → 480 mengeklik sebuah artikel → 400 membaca sampai habis. Di mana titik macetnya?"
     },
     "opts": [
      {
       "en": "Opening: 70% of those who receive it never open it",
-      "id": "Membuka: 70% penerimanya tak pernah membukanya"
+      "id": "Membuka: 70% penerimanya tidak pernah membukanya"
      },
      {
       "en": "Clicking: 120 of those who open it do not click",
@@ -1499,13 +1499,13 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "There is no bottleneck; it just needs more time",
-      "id": "Tidak ada sumbatan; hanya butuh waktu"
+      "id": "Tidak ada titik macet; hanya butuh waktu"
      }
     ],
     "correct": 0,
     "expl": {
      "en": "Read the funnel for the largest proportional drop: 2,000 → 600 is a 70% loss, while the next two stages lose 20% and about 17%. So the conversations go to students who never open it, and a fix for the articles would be wasted. Numbers tell you where; conversations tell you why.",
-     "id": "Baca corongnya untuk mencari penurunan terbesar secara proporsi: 2.000 → 600 berarti kehilangan 70%, sedangkan dua tahap berikutnya hanya kehilangan 20% dan sekitar 17%. Maka percakapan diarahkan ke mahasiswa yang tak pernah membukanya, dan perbaikan untuk artikelnya akan sia-sia. Angka memberi tahu di mana; percakapan memberi tahu kenapa."
+     "id": "Baca funnel-nya untuk mencari penurunan terbesar secara proporsi: 2.000 → 600 berarti kehilangan 70%, sedangkan dua tahap berikutnya hanya kehilangan 20% dan sekitar 17%. Maka percakapan diarahkan ke mahasiswa yang tidak pernah membukanya, dan perbaikan untuk artikelnya akan sia-sia. Angka memberi tahu di mana; percakapan memberi tahu kenapa."
     }
    },
    {
@@ -1580,7 +1580,7 @@ window.MT_ASSESS['the-map'] = {
     "opts": [
      {
       "en": "He would collect only data that agrees with his guess. Write the analysis plan first and count every stage, including people who never bought",
-      "id": "Ia hanya akan mengumpulkan data yang sejalan dengan dugaannya. Tulis dulu rencana analisisnya dan hitung setiap tahap, termasuk orang yang tak pernah membeli"
+      "id": "Ia hanya akan mengumpulkan data yang sejalan dengan dugaannya. Tulis dulu rencana analisisnya dan hitung setiap tahap, termasuk orang yang tidak pernah membeli"
      },
      {
       "en": "The interviews would take too long. He should lower the price straight away",
@@ -1598,7 +1598,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 0,
     "expl": {
      "en": "Looking only for evidence that agrees with you is confirmation bias. An analysis plan written before any data is collected names the analysis that could contradict the hypothesis. In the film, one week of counting showed the leak was earlier: most people never noticed the cart.",
-     "id": "Mencari hanya bukti yang sejalan dengan dugaanmu adalah bias konfirmasi. Rencana analisis yang ditulis sebelum data dikumpulkan menyebutkan analisis yang bisa membantah hipotesisnya. Di film, seminggu menghitung menunjukkan bocornya lebih awal: kebanyakan orang tak pernah melihat gerobaknya."
+     "id": "Mencari hanya bukti yang sejalan dengan dugaanmu adalah bias konfirmasi. Rencana analisis yang ditulis sebelum data dikumpulkan menyebutkan analisis yang bisa membantah hipotesisnya. Di film, seminggu menghitung menunjukkan bocornya lebih awal: kebanyakan orang tidak pernah melihat gerobaknya."
     }
    },
    {
@@ -1606,7 +1606,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "3.3",
     "q": {
      "en": "What are the three parts of a solid goal?",
-     "id": "Apa tiga bagian dari tujuan yang kokoh?"
+     "id": "Apa tiga bagian dari tujuan yang jelas?"
     },
     "opts": [
      {
@@ -1629,7 +1629,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 2,
     "expl": {
      "en": "What you want, the date, and the conditions you will not break. The conditions matter as much as the number: they let you cut options later without agonising.",
-     "id": "Apa yang kamu inginkan, tanggalnya, dan syarat yang tak akan kamu langgar. Syaratnya sama penting dengan angkanya: syarat itulah yang kelak membuatmu bisa memangkas pilihan tanpa bimbang."
+     "id": "Apa yang kamu inginkan, tanggalnya, dan syarat yang tidak akan kamu langgar. Syaratnya sama penting dengan angkanya: syarat itulah yang kelak membuatmu bisa memangkas pilihan tanpa bimbang."
     }
    },
    {
@@ -1660,7 +1660,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Do-nothing forecast: Rp 1,200,000 + 5 × Rp 300,000 = Rp 2,700,000. Gap: Rp 4,500,000 − Rp 2,700,000 = Rp 1,800,000. The number sets the size of the change needed, and tells you whether one lever is enough or three are required.",
-     "id": "Perkiraan jika tak berbuat apa-apa: Rp 1.200.000 + 5 × Rp 300.000 = Rp 2.700.000. Kesenjangan: Rp 4.500.000 − Rp 2.700.000 = Rp 1.800.000. Angka itu menetapkan besarnya perubahan yang dibutuhkan, dan memberi tahu cukup satu tuas atau perlu tiga."
+     "id": "Perkiraan jika tidak berbuat apa-apa: Rp 1.200.000 + 5 × Rp 300.000 = Rp 2.700.000. Kesenjangan: Rp 4.500.000 − Rp 2.700.000 = Rp 1.800.000. Angka itu menetapkan besarnya perubahan yang dibutuhkan, dan memberi tahu cukup satu tuas atau perlu tiga."
     }
    },
    {
@@ -1704,11 +1704,11 @@ window.MT_ASSESS['the-map'] = {
     "opts": [
      {
       "en": "Choose whichever option has the longer list of pros",
-      "id": "Memilih opsi yang daftar untungnya paling panjang"
+      "id": "Memilih pilihan yang daftar untungnya paling panjang"
      },
      {
       "en": "List the criteria that come from the goal, weight them, and score each option against them with evidence",
-      "id": "Mendaftar kriteria yang datang dari tujuan, memberinya bobot, lalu menilai setiap opsi terhadap kriteria itu dengan bukti"
+      "id": "Mendaftar kriteria yang datang dari tujuan, memberinya bobot, lalu menilai setiap pilihan terhadap kriteria itu dengan bukti"
      },
      {
       "en": "Ask friends to vote",
@@ -1716,7 +1716,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Take the cheaper option, since cost is the only thing she can measure",
-      "id": "Mengambil opsi yang lebih murah, karena hanya biaya yang bisa ia ukur"
+      "id": "Mengambil pilihan yang lebih murah, karena hanya biaya yang bisa ia ukur"
      }
     ],
     "correct": 1,
@@ -1753,7 +1753,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 0,
     "expl": {
      "en": "Before you commit, challenge your own conclusion: ask people who have done it, test the assumption that would change the answer if it were false, and look for the option nobody listed. One conversation often gives a fact that a week of worrying never does.",
-     "id": "Sebelum berkomitmen, tantang kesimpulanmu sendiri: tanya orang yang sudah menjalaninya, uji asumsi yang akan mengubah jawabannya jika ternyata keliru, dan cari opsi yang tak ada di daftar. Satu percakapan sering memberi fakta yang tak didapat dari seminggu mencemaskan."
+     "id": "Sebelum memutuskan, tantang kesimpulanmu sendiri: tanya orang yang sudah menjalaninya, uji asumsi yang akan mengubah jawabannya jika ternyata keliru, dan cari pilihan yang tidak ada di daftar. Satu percakapan sering memberi fakta yang tidak didapat dari seminggu mencemaskan."
     }
    },
    {
@@ -1792,7 +1792,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "3.4",
     "q": {
      "en": "Sagara's data: the landfill share rose from 70% to 82% while recycling and composting fell from 18% to 10%; the market composting units run at half capacity because waste arrives mixed; a new landfill needs seven years. Which sub-issue is strongest on both impact and feasibility?",
-     "id": "Data Sagara: pangsa TPA naik dari 70% menjadi 82%, sedangkan daur ulang dan pengomposan turun dari 18% menjadi 10%; unit kompos pasar hanya terpakai setengah kapasitas karena sampahnya datang tercampur; TPA baru butuh tujuh tahun. Sub-isu mana yang paling kuat dari sisi dampak dan kelayakan?"
+     "id": "Data Sagara: porsi TPA naik dari 70% menjadi 82%, sedangkan daur ulang dan pengomposan turun dari 18% menjadi 10%; unit kompos pasar hanya terpakai setengah kapasitas karena sampahnya datang tercampur; TPA baru butuh tujuh tahun. Sub-isu mana yang paling kuat dari sisi dampak dan kelayakan?"
     },
     "opts": [
      {
@@ -1846,7 +1846,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 0,
     "expl": {
      "en": "Definition (step 1), structuring (steps 2–4), analysing (step 5), synthesising and recommending (steps 6–7). Starting with a hypothesis does not mean you already know the answer. It gives you a better question and a clearer direction, and the loop is iterative: a hypothesis the data kills sends you back to structure.",
-     "id": "Mendefinisikan (langkah 1), menyusun struktur (langkah 2–4), menganalisis (langkah 5), menyintesis dan merekomendasikan (langkah 6–7). Memulai dengan hipotesis tidak berarti kamu sudah tahu jawabannya. Hipotesis memberimu pertanyaan yang lebih baik dan arah yang lebih jelas, dan putarannya berulang: hipotesis yang dipatahkan data akan membawamu kembali ke tahap menyusun struktur."
+     "id": "Mendefinisikan (langkah 1), menyusun struktur (langkah 2–4), menganalisis (langkah 5), menyintesis dan merekomendasikan (langkah 6–7). Memulai dengan hipotesis tidak berarti kamu sudah tahu jawabannya. Hipotesis memberimu pertanyaan yang lebih baik dan arah yang lebih jelas, dan siklusnya berulang: hipotesis yang dipatahkan data akan membawamu kembali ke tahap menyusun struktur."
     },
     "set": "original"
    },
@@ -1974,7 +1974,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 2,
     "expl": {
      "en": "More effort in the same direction is the Go-Getter’s signature. Steps 1 to 3 (understand the situation, find the root cause, plan) are skipped entirely; the loop closes on the outcome, not on effort.",
-     "id": "Usaha lebih keras ke arah yang sama adalah ciri khas Si Tancap Gas. Langkah 1 sampai 3 (pahami situasinya, temukan akar masalahnya, susun rencana) dilewati sama sekali; putaran ini ditutup oleh hasil, bukan oleh usaha."
+     "id": "Usaha lebih keras ke arah yang sama adalah ciri khas Si Tancap Gas. Langkah 1 sampai 3 (pahami situasinya, temukan akar masalahnya, susun rencana) dilewati sama sekali; siklus ini ditutup oleh hasil, bukan oleh usaha."
     },
     "set": "original"
    },
@@ -2079,7 +2079,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "3.2",
     "q": {
      "en": "Original version · A yes/no tree for a campus band shows 500 students → 150 aware → 15 have attended → 12 keep coming. Where is the bottleneck?",
-     "id": "Versi awal · Pohon ya/tidak untuk sebuah band kampus menunjukkan 500 mahasiswa → 150 tahu → 15 pernah datang → 12 terus datang. Di mana titik sumbatnya?"
+     "id": "Versi awal · Pohon ya/tidak untuk sebuah band kampus menunjukkan 500 mahasiswa → 150 tahu → 15 pernah datang → 12 terus datang. Di mana titik macetnya?"
     },
     "opts": [
      {
@@ -2096,13 +2096,13 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "There is no bottleneck; the band just needs more time",
-      "id": "Tidak ada titik sumbat; band ini hanya butuh waktu lebih lama"
+      "id": "Tidak ada titik macet; band ini hanya butuh waktu lebih lama"
      }
     ],
     "correct": 2,
     "expl": {
      "en": "Read the funnel for the largest proportional drop: 150 → 15 is a 90% loss, while 15 → 12 is only 20%. Interviews therefore go to non-attendees, and a retention fix would be wasted. Numbers tell you where; conversations tell you why.",
-     "id": "Baca corongnya untuk mencari penurunan proporsional terbesar: 150 → 15 berarti kehilangan 90%, sedangkan 15 → 12 hanya 20%. Karena itu wawancara diarahkan ke mereka yang belum pernah datang, dan perbaikan retensi akan sia-sia. Angka memberi tahu di mana; percakapan memberi tahu kenapa."
+     "id": "Baca funnel-nya untuk mencari penurunan proporsional terbesar: 150 → 15 berarti kehilangan 90%, sedangkan 15 → 12 hanya 20%. Karena itu wawancara diarahkan ke mereka yang belum pernah datang, dan perbaikan retensi akan sia-sia. Angka memberi tahu di mana; percakapan memberi tahu kenapa."
     },
     "set": "original"
    },
@@ -2166,7 +2166,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "20% of the analyses give 80% of the insight; the 200-business valuation was solved by focusing on 30. The matrix places each issue by impact against feasibility; be comfortable with an answer that is 80% of the way there, and be precise in proportion to the time you have.",
-     "id": "20% analisis memberi 80% insight; penilaian 200 bisnis terpecahkan dengan berfokus pada 30 di antaranya. Matriks ini menempatkan setiap isu berdasarkan dampak lawan kelayakan. Terimalah jawaban yang sudah 80% sampai, dan buat ketelitianmu sebanding dengan waktu yang kamu punya."
+     "id": "20% analisis memberi 80% insight; penilaian 200 bisnis terpecahkan dengan berfokus pada 30 di antaranya. Matriks ini menempatkan setiap isu berdasarkan dampak-kelayakan. Terimalah jawaban yang sudah 80% sampai, dan buat ketelitianmu sebanding dengan waktu yang kamu punya."
     },
     "set": "original"
    },
@@ -2334,7 +2334,7 @@ window.MT_ASSESS['the-map'] = {
   "reflect": {
    "prompt": {
     "en": "Two prompts are available. Choose one and answer it in the box below.\n\nCurrent version · Write your Module 3 problem-solving brief on one real challenge you face now (academic, personal or professional), in four parts. (1) Define: the problem as a gap (current state, desired state, obstacle), and as one sharp question with a number and a date. (2) Structure: a two-level logic tree with no gaps and no overlaps, and the branch you believe is the bottleneck. (3) Diagnose and plan: your hypothesis with a number in it, the one analysis that would settle it and the result that would prove you wrong; then two actions sorted by impact and ease, each with an owner and a date. (4) Check: one assumption you will test, and one person who has done this before whom you will ask before you commit. If the challenge is a goal rather than something broken, write the goal with what, by when and conditions, and add the gap arithmetic from 3.3.\n\nOriginal version · Write your Module 3 problem-solving brief on one real challenge you face now (academic, personal or professional), in four parts. (1) Define: a SMART problem question, plus the Problem Statement Worksheet in five lines (context, stakeholders, constraints, scope, criteria for success). (2) Structure and prioritise: a two-level issue tree with no overlaps and no gaps, and the two sub-issues you would analyse first, with their impact and feasibility. (3) Plan: one work-plan row for each of the two (hypothesis, analysis, source of insight, end product, timing, owner) and the result that would kill the hypothesis. (4) Recommend and check: the synthesis (“so what”) you expect to write, the recommendation stated as actionable and appropriate (owner, buy-in, timeline), and one debiasing check (a pre-mortem or a challenger session) you will run before committing. If the challenge is a goal rather than something broken, add the gap arithmetic from 3.3.",
-    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis ringkasan pemecahan masalah Modul 3 untuk satu tantangan nyata yang sedang kamu hadapi (akademik, pribadi, atau profesional) dalam empat bagian. (1) Rumuskan: masalahnya sebagai kesenjangan (kondisi sekarang, kondisi yang diinginkan, hambatan), dan sebagai satu pertanyaan tajam yang punya angka dan tanggal. (2) Susun: pohon logika dua tingkat tanpa celah dan tanpa tumpang tindih, serta cabang yang kamu yakini sebagai sumbatannya. (3) Diagnosis dan rencana: hipotesismu dengan angka di dalamnya, satu analisis yang bisa memastikannya dan hasil yang akan membuktikan kamu keliru; lalu dua tindakan yang dipilah menurut dampak dan kemudahan, masing-masing dengan penanggung jawab dan tanggal. (4) Cek: satu asumsi yang akan kamu uji, dan satu orang yang sudah pernah menjalaninya yang akan kamu tanyai sebelum berkomitmen. Jika tantangannya berupa tujuan, bukan sesuatu yang rusak, tulis tujuannya dengan apa, kapan, dan syarat, lalu tambahkan hitungan kesenjangan dari 3.3.\n\nVersi awal · Tulis ringkasan pemecahan masalah Modul 3 tentang satu tantangan nyata yang sedang kamu hadapi (akademik, pribadi, atau profesional) dalam empat bagian. (1) Definisikan: pertanyaan masalah yang SMART, ditambah Lembar Kerja Pernyataan Masalah dalam lima baris (konteks, pemangku kepentingan, batasan, cakupan, kriteria keberhasilan). (2) Susun struktur dan prioritaskan: pohon isu dua tingkat tanpa tumpang tindih dan tanpa celah, serta dua sub-isu yang akan kamu analisis lebih dulu, lengkap dengan dampak dan kelayakannya. (3) Rencanakan: satu baris rencana kerja untuk masing-masing dari keduanya (hipotesis, analisis, sumber insight, hasil akhir, waktu, penanggung jawab) dan hasil yang akan mematahkan hipotesisnya. (4) Rekomendasikan dan periksa: sintesis (\"lalu kenapa\") yang kamu perkirakan akan kamu tulis, rekomendasi yang dirumuskan agar bisa dijalankan dan sesuai (penanggung jawab, dukungan, jadwal), dan satu pengecekan untuk mengurangi bias (pre-mortem atau sesi penantang) yang akan kamu jalankan sebelum memutuskan. Kalau tantangannya berupa tujuan dan bukan sesuatu yang rusak, tambahkan hitungan kesenjangan dari 3.3."
+    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis ringkasan pemecahan masalah Modul 3 untuk satu tantangan nyata yang sedang kamu hadapi (akademik, pribadi, atau profesional) dalam empat bagian. (1) Rumuskan: masalahnya sebagai kesenjangan (kondisi sekarang, kondisi yang diinginkan, hambatan), dan sebagai satu pertanyaan tajam yang punya angka dan tanggal. (2) Susun: pohon logika dua tingkat tanpa celah dan tanpa tumpang tindih, serta cabang yang kamu yakini sebagai titik macetnya. (3) Diagnosis dan rencana: hipotesismu dengan angka di dalamnya, satu analisis yang bisa memastikannya dan hasil yang akan membuktikan kamu keliru; lalu dua tindakan yang dipilah menurut dampak dan kemudahan, masing-masing dengan penanggung jawab dan tanggal. (4) Cek: satu asumsi yang akan kamu uji, dan satu orang yang sudah pernah menjalaninya yang akan kamu tanyai sebelum berkomitmen. Jika tantangannya berupa tujuan, bukan sesuatu yang rusak, tulis tujuannya dengan apa, kapan, dan syarat, lalu tambahkan hitungan kesenjangan dari 3.3.\n\nVersi awal · Tulis ringkasan pemecahan masalah Modul 3 tentang satu tantangan nyata yang sedang kamu hadapi (akademik, pribadi, atau profesional) dalam empat bagian. (1) Definisikan: pertanyaan masalah yang SMART, ditambah Lembar Kerja Pernyataan Masalah dalam lima baris (konteks, pemangku kepentingan, batasan, cakupan, kriteria keberhasilan). (2) Susun struktur dan prioritaskan: pohon isu dua tingkat tanpa tumpang tindih dan tanpa celah, serta dua sub-isu yang akan kamu analisis lebih dulu, lengkap dengan dampak dan kelayakannya. (3) Rencanakan: satu baris rencana kerja untuk masing-masing dari keduanya (hipotesis, analisis, sumber insight, hasil akhir, waktu, penanggung jawab) dan hasil yang akan membantah hipotesisnya. (4) Rekomendasikan dan periksa: sintesis (\"lalu kenapa\") yang kamu perkirakan akan kamu tulis, rekomendasi yang dirumuskan agar bisa dijalankan dan sesuai (penanggung jawab, dukungan, jadwal), dan satu pengecekan untuk mengurangi bias (pre-mortem atau sesi penantang) yang akan kamu jalankan sebelum memutuskan. Kalau tantangannya berupa tujuan dan bukan sesuatu yang rusak, tambahkan hitungan kesenjangan dari 3.3."
    },
    "guide": [
     {
@@ -2384,18 +2384,18 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "The audience owns the meaning; the five challenges and the curse of knowledge; checking what landed. Plus questions on the original version's slides and films.",
-     "id": "Makna ada di tangan audiens; lima tantangan dan kutukan pengetahuan; mengecek apa yang sampai. Ditambah soal tentang slide dan film versi awal."
+     "id": "Makna ada di tangan audiens; lima tantangan dan kutukan orang yang sudah paham; mengecek apa yang sampai. Ditambah soal tentang slide dan film versi awal."
     }
    },
    {
     "lesson": "4.2",
     "h": {
      "en": "Core Communication Theory",
-     "id": "Teori Inti Komunikasi"
+     "id": "Teori Dasar Komunikasi"
     },
     "sub": {
      "en": "Audience-first design; answer first; information versus insight; altitude control and the loop. Plus questions on the original version's slides and films.",
-     "id": "Merancang dari sisi audiens; jawaban dulu; informasi lawan wawasan; kendali ketinggian dan putaran pengecekan. Ditambah soal tentang slide dan film versi awal."
+     "id": "Merancang dari sisi audiens; jawaban di depan; informasi atau insight; kendali ketinggian dan pengecekan. Ditambah soal tentang slide dan film versi awal."
     }
    },
    {
@@ -2417,7 +2417,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "Three elements of style (presence, vocal emphasis, emotional connection); grounding; matching the room, including a video call. Plus questions on the original version's slides and films.",
-     "id": "Tiga unsur gaya (kehadiran, penekanan suara, ikatan emosional); memantapkan diri; menyesuaikan dengan ruangan, termasuk panggilan video. Ditambah soal tentang slide dan film versi awal."
+     "id": "Tiga unsur gaya (pembawaan, penekanan suara, hubungan emosional); memantapkan diri; menyesuaikan dengan ruangan, termasuk rapat daring. Ditambah soal tentang slide dan film versi awal."
     }
    }
   ],
@@ -2463,7 +2463,7 @@ window.MT_ASSESS['the-map'] = {
     "opts": [
      {
       "en": "The curse of knowledge: she skips steps she no longer notices. Start from what the friend knows and add one step at a time",
-      "id": "Kutukan pengetahuan: ia melompati langkah yang tak lagi ia sadari. Mulai dari yang diketahui temannya, lalu tambah satu langkah setiap kali"
+      "id": "Kutukan orang yang sudah paham: ia melompati langkah yang tidak lagi ia sadari. Mulai dari yang diketahui temannya, lalu tambah satu langkah setiap kali"
      },
      {
       "en": "The friend is not the right listener. She should explain it to a classmate",
@@ -2481,7 +2481,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 0,
     "expl": {
      "en": "The curse of knowledge grows as you improve: the more you know, the more compressed your own picture becomes, and the more steps you skip. The cure is not dumbing down. It is rebuilding the staircase: what did I know right before I understood this, and before that?",
-     "id": "Kutukan pengetahuan justru membesar saat kamu makin mahir: makin banyak yang kamu tahu, makin padat gambaran di kepalamu, dan makin banyak langkah yang kamu lompati. Obatnya bukan menyederhanakan berlebihan, melainkan membangun kembali tangganya: apa yang kuketahui tepat sebelum aku paham, dan sebelum itu?"
+     "id": "Kutukan orang yang sudah paham justru membesar saat kamu makin mahir: makin banyak yang kamu tahu, makin padat gambaran di kepalamu, dan makin banyak langkah yang kamu lompati. Obatnya bukan menyederhanakan berlebihan, melainkan membangun kembali tangganya: apa yang kuketahui tepat sebelum aku paham, dan sebelum itu?"
     }
    },
    {
@@ -2582,7 +2582,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "4.2",
     "q": {
      "en": "Yusuf must tell his manager that the launch should move by one week. Which opening follows the answer-first structure?",
-     "id": "Yusuf harus memberi tahu manajernya bahwa peluncuran sebaiknya diundur satu minggu. Pembuka mana yang mengikuti struktur jawaban dulu?"
+     "id": "Yusuf harus memberi tahu manajernya bahwa peluncuran sebaiknya diundur satu minggu. Pembuka mana yang mengikuti struktur jawaban di depan?"
     },
     "opts": [
      {
@@ -2613,7 +2613,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "4.2",
     "q": {
      "en": "Which sentence is an insight rather than information?",
-     "id": "Kalimat mana yang merupakan wawasan, bukan sekadar informasi?"
+     "id": "Kalimat mana yang merupakan insight, bukan sekadar informasi?"
     },
     "opts": [
      {
@@ -2636,7 +2636,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 3,
     "expl": {
      "en": "Information says what happened. An insight says what it means for the decision. Ask “so what?” of every number until the answer changes what the reader does.",
-     "id": "Informasi menyebut apa yang terjadi. Wawasan menyebut apa artinya bagi keputusan. Tanyakan “lalu kenapa?” pada setiap angka sampai jawabannya mengubah apa yang dilakukan pembaca."
+     "id": "Informasi menyebut apa yang terjadi. Insight menyebut apa artinya bagi keputusan. Tanyakan “lalu kenapa?” pada setiap angka sampai jawabannya mengubah apa yang dilakukan pembaca."
     }
    },
    {
@@ -2698,7 +2698,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 2,
     "expl": {
      "en": "A stranger owes you nothing, so make yes the easiest answer. Vague asks create work for the receiver. The first line has one job, which is to earn the second line.",
-     "id": "Orang yang tak mengenalmu tidak berutang apa pun, maka buatlah “ya” menjadi jawaban termudah. Permintaan yang samar membebani penerimanya. Baris pertama punya satu tugas, yaitu membuat baris kedua dibaca."
+     "id": "Orang yang tidak mengenalmu tidak berutang apa pun, maka buatlah “ya” menjadi jawaban termudah. Permintaan yang samar membebani penerimanya. Baris pertama punya satu tugas, yaitu membuat baris kedua dibaca."
     }
    },
    {
@@ -2791,7 +2791,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 3,
     "expl": {
      "en": "Reasons persuade when each one is distinct and nothing important is missing. Test each reason: if you can remove it and lose nothing, it was a repeat.",
-     "id": "Alasan meyakinkan saat masing-masing berbeda dan tak ada hal penting yang tertinggal. Uji setiap alasan: kalau bisa dihapus tanpa kehilangan apa pun, berarti itu pengulangan."
+     "id": "Alasan meyakinkan saat masing-masing berbeda dan tidak ada hal penting yang tertinggal. Uji setiap alasan: kalau bisa dihapus tanpa kehilangan apa pun, berarti itu pengulangan."
     }
    },
    {
@@ -2853,7 +2853,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "The room believed his body, not his sentence. Presence is prepared, not performed: feet on the floor, breath, a home for the hands, faces to return to, and vocal emphasis to separate the answer from the reasons. Same plan, opposite result.",
-     "id": "Ruangan memercayai tubuhnya, bukan kalimatnya. Kehadiran itu disiapkan, bukan diperankan: kaki menapak di lantai, napas, tempat untuk tangan, wajah-wajah sebagai tempat tatapan kembali, dan penekanan suara untuk memisahkan jawaban dari alasannya. Rencana yang sama, hasil yang berlawanan."
+     "id": "Ruangan memercayai tubuhnya, bukan kalimatnya. Pembawaan itu disiapkan, bukan diperankan: kaki menapak di lantai, napas, tempat untuk tangan, wajah-wajah sebagai tempat tatapan kembali, dan penekanan suara untuk memisahkan jawaban dari alasannya. Rencana yang sama, hasil yang berlawanan."
     }
    },
    {
@@ -2874,7 +2874,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Physical presence, vocal emphasis and emotional connection",
-      "id": "Kehadiran fisik, penekanan suara, dan ikatan emosional"
+      "id": "Pembawaan fisik, penekanan suara, dan hubungan emosional"
      },
      {
       "en": "Volume, vocabulary and clothing",
@@ -2915,7 +2915,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 0,
     "expl": {
      "en": "The fidget itself is not the cost. The split attention is. That is why presence is prepared before you walk in: feet, breath, a calming thought, a home for the hands, faces to return to.",
-     "id": "Yang merugikan bukan gerak gelisahnya, melainkan perhatian yang terbelah. Karena itu kehadiran disiapkan sebelum kamu masuk: kaki, napas, satu pikiran yang menenangkan, tempat istirahat untuk tangan, wajah-wajah untuk kembali ditatap."
+     "id": "Yang merugikan bukan gerak gelisahnya, melainkan perhatian yang terbelah. Karena itu pembawaan disiapkan sebelum kamu masuk: kaki, napas, satu pikiran yang menenangkan, tempat istirahat untuk tangan, wajah-wajah untuk kembali ditatap."
     }
    },
    {
@@ -2923,7 +2923,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "4.4",
     "q": {
      "en": "You are about to give the key message of a proposal on a video call. Which adjustments does the lesson recommend?",
-     "id": "Kamu akan menyampaikan pesan kunci sebuah usulan lewat panggilan video. Penyesuaian mana yang disarankan pelajaran ini?"
+     "id": "Kamu akan menyampaikan pesan kunci sebuah usulan lewat rapat daring. Penyesuaian mana yang disarankan pelajaran ini?"
     },
     "opts": [
      {
@@ -2946,7 +2946,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 3,
     "expl": {
      "en": "The camera flattens presence. So you set the room first, then add energy and vocal variation, give the lens your eyes at the moment that matters, and break the black box with a question.",
-     "id": "Kamera membuat kehadiran tampak datar. Maka kamu menyiapkan ruangannya dulu, lalu menambah energi dan variasi suara, menatap lensa di saat yang penting, dan memecah layar yang sunyi dengan sebuah pertanyaan."
+     "id": "Kamera membuat pembawaan tampak datar. Maka kamu menyiapkan ruangannya dulu, lalu menambah energi dan variasi suara, menatap lensa di saat yang penting, dan memecah layar yang sunyi dengan sebuah pertanyaan."
     }
    },
    {
@@ -2977,7 +2977,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Adjust the elements, not your personality. In a large room everything gets bigger and slower, and connection comes from a story rather than a chart. None of that requires becoming someone else.",
-     "id": "Sesuaikan unsurnya, bukan kepribadianmu. Di ruangan besar semuanya menjadi lebih besar dan lebih pelan, dan ikatan dibangun lewat cerita, bukan grafik. Tak satu pun dari itu menuntutmu menjadi orang lain."
+     "id": "Sesuaikan unsurnya, bukan kepribadianmu. Di ruangan besar semuanya menjadi lebih besar dan lebih pelan, dan ikatan dibangun lewat cerita, bukan grafik. Tidak satu pun dari itu menuntutmu menjadi orang lain."
     }
    },
    {
@@ -3222,7 +3222,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "A customer journey map revealing new and unexpected pain points to address",
-      "id": "Peta perjalanan pelanggan yang mengungkap titik masalah baru dan tak terduga yang perlu ditangani"
+      "id": "Peta perjalanan pelanggan yang mengungkap titik masalah baru dan tidak terduga yang perlu ditangani"
      },
      {
       "en": "The workplan and its current status",
@@ -3401,7 +3401,7 @@ window.MT_ASSESS['the-map'] = {
     "lesson": "4.4",
     "q": {
      "en": "Original version · You are about to deliver the key message of a proposal on a video call. Which set of adjustments does the module recommend?",
-     "id": "Versi awal · Kamu akan menyampaikan pesan kunci sebuah proposal lewat panggilan video. Penyesuaian mana yang disarankan modul ini?"
+     "id": "Versi awal · Kamu akan menyampaikan pesan kunci sebuah proposal lewat rapat daring. Penyesuaian mana yang disarankan modul ini?"
     },
     "opts": [
      {
@@ -3496,7 +3496,7 @@ window.MT_ASSESS['the-map'] = {
   "reflect": {
    "prompt": {
     "en": "Two prompts are available. Choose one and answer it in the box below.\n\nCurrent version · Write a communication plan for one real interaction you will have in the next two weeks (a meeting you lead, a presentation, or a difficult conversation), in four parts. (1) The reader: who it is for, what they must decide or do, and what they already know. (2) The message: your answer in one sentence, then two or three reasons that do not overlap, each with its evidence. (3) The hard moment: the interruption or disagreement you expect, and the one-sentence reply you will give. (4) Delivery: the setting (one-to-one, small meeting, large room or video call), your two-minute grounding routine, and the two adjustments to your presence and voice you will make for that room.\n\nOriginal version · Write a communication plan for one real interaction you will have in the next two weeks (a meeting you lead, a presentation, or a difficult conversation), in four parts. (1) Empathy: answer the four key questions for the other person or the room: how they feel and what is on their mind; what they care about and already know; what is at stake for them; and what that makes possible. (2) Purpose: one sentence in three parts (what is realistically achievable, your goal, their goal). (3) Insight: your governing thought, two or three key lines that are each a synthesis (a “so what”, not a summary), and the storyline in five lines (introduction, key question, recommendation, supporting arguments, conclusion). (4) Conversation and delivery: an open–narrow–close plan with minutes per phase, the setting (one-to-one, small meeting, large room or video call) and the two adjustments to your presence and voice you will make for it, including the word that will carry your key message.",
-    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis rencana komunikasi untuk satu interaksi nyata yang akan kamu jalani dalam dua minggu ke depan (rapat yang kamu pimpin, presentasi, atau percakapan yang sulit) dalam empat bagian. (1) Pembaca: untuk siapa, apa yang harus mereka putuskan atau lakukan, dan apa yang sudah mereka tahu. (2) Pesan: jawabanmu dalam satu kalimat, lalu dua atau tiga alasan yang tidak tumpang tindih, masing-masing dengan buktinya. (3) Momen sulit: interupsi atau ketidaksetujuan yang kamu perkirakan, dan jawaban satu kalimat yang akan kamu berikan. (4) Penyampaian: situasinya (empat mata, rapat kecil, ruangan besar, atau panggilan video), rutinitas dua menit untuk memantapkan diri, dan dua penyesuaian kehadiran serta suaramu untuk ruangan itu.\n\nVersi awal · Tulis rencana komunikasi untuk satu interaksi nyata yang akan kamu jalani dalam dua minggu ke depan (rapat yang kamu pimpin, presentasi, atau percakapan yang sulit) dalam empat bagian. (1) Empathy: jawab empat pertanyaan kunci tentang orang lain atau ruangannya: bagaimana perasaan mereka dan apa yang sedang mereka pikirkan; apa yang mereka pedulikan dan sudah mereka ketahui; apa yang dipertaruhkan bagi mereka; dan apa yang dimungkinkan oleh semua itu. (2) Purpose: satu kalimat dalam tiga bagian (apa yang realistis bisa dicapai, tujuanmu, tujuan mereka). (3) Insight: gagasan utamamu, dua atau tiga garis kunci yang masing-masing berupa sintesis (\"lalu kenapa\", bukan ringkasan), dan alur cerita dalam lima baris (pembuka, pertanyaan kunci, rekomendasi, argumen pendukung, penutup). (4) Conversation dan penyampaian: rencana open–narrow–close dengan jumlah menit per fase, situasinya (empat mata, rapat kecil, ruangan besar, atau panggilan video), dan dua penyesuaian kehadiran dan suaramu untuk situasi itu, termasuk kata yang akan membawa pesan kuncimu."
+    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis rencana komunikasi untuk satu interaksi nyata yang akan kamu jalani dalam dua minggu ke depan (rapat yang kamu pimpin, presentasi, atau percakapan yang sulit) dalam empat bagian. (1) Pembaca: untuk siapa, apa yang harus mereka putuskan atau lakukan, dan apa yang sudah mereka tahu. (2) Pesan: jawabanmu dalam satu kalimat, lalu dua atau tiga alasan yang tidak tumpang tindih, masing-masing dengan buktinya. (3) Momen sulit: interupsi atau ketidaksetujuan yang kamu perkirakan, dan jawaban satu kalimat yang akan kamu berikan. (4) Penyampaian: situasinya (empat mata, rapat kecil, ruangan besar, atau rapat daring), rutinitas dua menit untuk memantapkan diri, dan dua penyesuaian pembawaan serta suaramu untuk ruangan itu.\n\nVersi awal · Tulis rencana komunikasi untuk satu interaksi nyata yang akan kamu jalani dalam dua minggu ke depan (rapat yang kamu pimpin, presentasi, atau percakapan yang sulit) dalam empat bagian. (1) Empathy: jawab empat pertanyaan kunci tentang orang lain atau ruangannya: bagaimana perasaan mereka dan apa yang sedang mereka pikirkan; apa yang mereka pedulikan dan sudah mereka ketahui; apa yang dipertaruhkan bagi mereka; dan apa yang dimungkinkan oleh semua itu. (2) Purpose: satu kalimat dalam tiga bagian (apa yang realistis bisa dicapai, tujuanmu, tujuan mereka). (3) Insight: gagasan utamamu, dua atau tiga garis kunci yang masing-masing berupa sintesis (\"lalu kenapa\", bukan ringkasan), dan alur cerita dalam lima baris (pembuka, pertanyaan kunci, rekomendasi, argumen pendukung, penutup). (4) Conversation dan penyampaian: rencana open–narrow–close dengan jumlah menit per fase, situasinya (empat mata, rapat kecil, ruangan besar, atau rapat daring), dan dua penyesuaian pembawaan dan suaramu untuk situasi itu, termasuk kata yang akan membawa pesan kuncimu."
    },
    "guide": [
     {
@@ -3546,7 +3546,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "Energy systems, the minimum viable protocol, overload signals, the stretch-and-recover cycle, movement and heat",
-     "id": "Lingkaran energi, protokol minimum, tanda-tanda kelebihan beban, siklus regang-pulih, gerak tubuh dan panas"
+     "id": "Lingkaran energi, protokol minimum, tanda-tanda kelebihan beban, siklus dorong-pulih, gerak tubuh dan panas"
     }
    },
    {
@@ -3579,7 +3579,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "Restating, conversation types, the Disagreement Ladder, false consensus",
-     "id": "Mengulang dengan kata-kata sendiri, jenis-jenis percakapan, Tangga Ketidaksetujuan, kesepakatan palsu"
+     "id": "Mengulang dengan kata-kata sendiri, jenis-jenis percakapan, Tangga Berbeda Pendapat, kesepakatan palsu"
     }
    },
    {
@@ -3590,7 +3590,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "Fundamentals first, the learning loop, reactions to change, imposed change",
-     "id": "Dasar-dasar lebih dulu, lingkaran belajar, reaksi terhadap perubahan, perubahan yang dipaksakan"
+     "id": "Ilmu dasar lebih dulu, siklus belajar, reaksi terhadap perubahan, perubahan yang dipaksakan"
     }
    },
    {
@@ -3601,7 +3601,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "Tasks not titles, the uneven edge, three gates, CEK-5, responsible use",
-     "id": "Tugas, bukan jabatan; batas yang tidak rata; tiga gerbang; CEK-5; penggunaan yang bertanggung jawab"
+     "id": "Tugas, bukan jabatan; batas yang tidak rata; tiga pintu; CEK-5; penggunaan yang bertanggung jawab"
     }
    },
    {
@@ -3641,7 +3641,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Your worst week: a floor that flexes down but never to zero",
-      "id": "Minggu terburukmu: batas bawah yang boleh turun, tetapi tidak pernah sampai nol"
+      "id": "Minggu terburukmu: batas minimum yang boleh turun, tetapi tidak pernah sampai nol"
      },
      {
       "en": "Elite athlete routines, scaled down",
@@ -3692,7 +3692,7 @@ window.MT_ASSESS['the-map'] = {
     "type": "know",
     "q": {
      "en": "Fundamentals-first learning means spending most learning time on:",
-     "id": "Belajar dengan prinsip dasar-dasar lebih dulu berarti menghabiskan sebagian besar waktu belajar untuk:"
+     "id": "Belajar dengan prinsip ilmu dasar lebih dulu berarti menghabiskan sebagian besar waktu belajar untuk:"
     },
     "opts": [
      {
@@ -3715,7 +3715,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Tools expire; fundamentals compound. When the next wave arrives you relearn syntax, not substance.",
-     "id": "Alat bisa kedaluwarsa, sedangkan dasar-dasar terus bertumbuh. Saat gelombang berikutnya datang, yang perlu kamu pelajari ulang hanya sintaksnya, bukan substansinya."
+     "id": "Alat bisa kedaluwarsa, sedangkan ilmu dasar terus bertumbuh. Saat gelombang berikutnya datang, yang perlu kamu pelajari ulang hanya sintaksnya, bukan substansinya."
     }
    },
    {
@@ -3752,7 +3752,7 @@ window.MT_ASSESS['the-map'] = {
     "type": "know",
     "q": {
      "en": "The stretch-and-recover cycle means:",
-     "id": "Siklus regang-pulih berarti:"
+     "id": "Siklus dorong-pulih berarti:"
     },
     "opts": [
      {
@@ -3985,7 +3985,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Reframe mistakes: modelling admission makes it safer for everyone.",
-     "id": "Maknai ulang kesalahan: memberi contoh dengan mengaku salah membuat suasana lebih aman bagi semua orang."
+     "id": "Ubah cara pandang terhadap kesalahan: memberi contoh dengan mengaku salah membuat suasana lebih aman bagi semua orang."
     }
    },
    {
@@ -4165,7 +4165,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 2,
     "expl": {
      "en": "Models can invent references; you are the human in the loop.",
-     "id": "Model AI bisa mengarang referensi; kamulah manusia di dalam lingkaran kerjanya."
+     "id": "Model AI bisa mengarang referensi; kamulah manusia yang tetap memegang kendalinya."
     }
    },
    {
@@ -4195,7 +4195,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Gate 2: safe to share? Inputs may be stored, and deleting a name does not anonymise a document.",
-     "id": "Gerbang 2: aman dibagikan? Masukan bisa tersimpan, dan menghapus nama tidak membuat sebuah dokumen jadi anonim."
+     "id": "Pintu 2: aman dibagikan? Masukan bisa tersimpan, dan menghapus nama tidak membuat sebuah dokumen jadi anonim."
     }
    },
    {
@@ -4211,7 +4211,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Inside each station as a helper, under your gates and with verification",
-      "id": "Di dalam setiap pos sebagai pembantu, di bawah gerbang-gerbangmu dan dengan verifikasi"
+      "id": "Di dalam setiap pos sebagai pembantu, di bawah ketiga pintumu dan dengan verifikasi"
      },
      {
       "en": "Nowhere; avoid it",
@@ -4232,16 +4232,16 @@ window.MT_ASSESS['the-map'] = {
   "reflect": {
    "prompt": {
     "en": "Two prompts are available. Choose one and answer it in the box below.\n\nCurrent version · Write your Module 5 reflection in three parts. (1) Which energy system in your ring is weakest right now, and what is your floor commitment for it? (2) Name one relationship you will invest in this month and which of the four elements you will practise. (3) Which task in your target role is most exposed to AI, and what is your skill bet in response? Keep each part concrete: a number, a name, a date.\n\nOriginal version · Write your Module 5 reflection in three parts. (1) Which energy system in your ring is weakest right now, and what is your floor commitment for it? (2) Name one relationship you will invest in this month and the AVEC element you will practise. (3) Which task in your target role is most exposed to AI, and what is your skill bet in response? Keep each part concrete: a number, a name, a date.",
-    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis refleksi Modul 5 dalam tiga bagian. (1) Sistem energi mana di lingkaranmu yang paling lemah saat ini, dan apa komitmen batas bawahmu untuknya? (2) Sebutkan satu relasi yang akan kamu rawat bulan ini dan unsur mana dari keempatnya yang akan kamu latih. (3) Tugas mana dalam peran incaranmu yang paling terpapar AI, dan keterampilan apa yang kamu pertaruhkan sebagai jawabannya? Buat setiap bagian konkret: satu angka, satu nama, satu tanggal.\n\nVersi awal · Tulis refleksi Modul 5 dalam tiga bagian. (1) Sistem energi mana di lingkaranmu yang paling lemah saat ini, dan apa komitmen batas bawahmu untuknya? (2) Sebutkan satu relasi yang akan kamu rawat bulan ini dan unsur AVEC yang akan kamu latih. (3) Tugas mana dalam peran incaranmu yang paling terpapar AI, dan keterampilan apa yang kamu pertaruhkan sebagai jawabannya? Buat setiap bagian konkret: satu angka, satu nama, satu tanggal."
+    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis refleksi Modul 5 dalam tiga bagian. (1) Sistem energi mana di lingkaranmu yang paling lemah saat ini, dan apa komitmen batas minimummu untuknya? (2) Sebutkan satu relasi yang akan kamu rawat bulan ini dan unsur mana dari keempatnya yang akan kamu latih. (3) Tugas mana dalam peran incaranmu yang paling terpapar AI, dan keterampilan apa yang kamu pertaruhkan sebagai jawabannya? Buat setiap bagian konkret: satu angka, satu nama, satu tanggal.\n\nVersi awal · Tulis refleksi Modul 5 dalam tiga bagian. (1) Sistem energi mana di lingkaranmu yang paling lemah saat ini, dan apa komitmen batas minimummu untuknya? (2) Sebutkan satu relasi yang akan kamu rawat bulan ini dan unsur AVEC yang akan kamu latih. (3) Tugas mana dalam peran incaranmu yang paling terpapar AI, dan keterampilan apa yang kamu pertaruhkan sebagai jawabannya? Buat setiap bagian konkret: satu angka, satu nama, satu tanggal."
    },
    "guide": [
     {
      "en": "Part 1 should name the system (sleep, movement, fuel, recovery) and a floor you would keep in your worst week.",
-     "id": "Bagian 1 sebaiknya menyebut sistemnya (tidur, gerak, asupan, pemulihan) dan batas bawah yang tetap kamu jaga di minggu terburukmu."
+     "id": "Bagian 1 sebaiknya menyebut sistemnya (tidur, gerak, asupan, pemulihan) dan batas minimum yang tetap kamu jaga di minggu terburukmu."
     },
     {
      "en": "Part 2 should name a real person and one of attention, vulnerability, empathy or compassion.",
-     "id": "Bagian 2 sebaiknya menyebut orang yang nyata dan salah satu dari perhatian, keterbukaan, empati, atau welas asih."
+     "id": "Bagian 2 sebaiknya menyebut orang yang nyata dan salah satu dari perhatian, keterbukaan, empati, atau kepedulian."
     },
     {
      "en": "Part 3 should name a task, its category (human-led, AI-assisted, AI can do) and a skill you will build in 90 days.",

@@ -20,14 +20,14 @@ Film `map-2-1-your-lens` · The Map 2.1 · collage style, with music and sound e
 
 ## Bahasa Indonesia (73 s)
 
-- `00:00` Cara pandangmu: kenapa kebiasaan tiruan cepat layu.
-- `00:03` Pukul dua pagi. Bima sedang menyelesaikan laporan yang tenggatnya pukul sembilan. Lagi.
-- `00:09` Ia sudah mencoba berbagai cara: buku agenda, aplikasi, alarm lebih pagi. Masing-masing bertahan sekitar seminggu.
-- `00:17` Cara-cara itu gagal karena semuanya praktik. Bayangkan tiga lapisan: praktik adalah yang kamu lakukan, paradigma adalah cara pandangmu terhadap pekerjaan, dan prinsip tetap benar entah kamu percaya atau tidak.
-- `00:26` Maka ia memeriksa cara pandangnya. Apa yang harus kupercaya supaya begadang terasa masuk akal? Aku baru bisa kerja kalau kepepet.
-- `00:31` Lalu ia menguji keyakinan itu dengan bukti. Dua karya terbaiknya tahun ini sama-sama dimulai lebih awal.
-- `00:38` Cara pandang baru: mulai yang kujadwalkan mengalahkan tenggat yang kutakuti. Praktiknya menyusul dengan sendirinya.
-- `00:46` Pertumbuhan di tempat kerja punya urutan. Kamu mulai dengan diarahkan. Lalu mengarahkan diri: kamu memegang tanggapanmu, arahmu, dan jadwalmu. Baru setelah itu kamu dipercaya memimpin orang lain.
-- `00:55` Tiga minggu kemudian. Senin sore, laporan baru jatuh tempo Kamis, dan sudah setengah jadi. Ia tidak menemukan aplikasi yang lebih bagus. Ia mengubah cara pandangnya.
-- `01:01` Praktik yang ditiru tanpa cara pandangnya layu dalam hitungan minggu. Cara pandang yang berubah mengubah banyak praktik sekaligus.
-- `01:08` Sekarang giliranmu. Ambil kebiasaanmu yang paling tidak efektif dan tanyakan: apa yang harus kupercaya supaya ini masuk akal?
+- `00:00` Kacamatamu: kenapa kebiasaan hasil meniru cepat pudar.
+- `00:03` Pukul dua pagi. Bima masih mengebut laporan yang harus dikumpulkan pukul sembilan. Lagi-lagi begini.
+- `00:09` Ia sudah mencoba berbagai cara: buku agenda, aplikasi, alarm yang lebih pagi. Masing-masing cuma bertahan sekitar seminggu.
+- `00:17` Semua cara itu gagal karena hanya menyentuh praktik. Bayangkan tiga lapisan: praktik adalah apa yang kamu kerjakan, paradigma adalah kacamata yang kamu pakai untuk memandang pekerjaan, dan prinsip tetap berlaku entah kamu percaya atau tidak.
+- `00:26` Maka ia memeriksa kacamatanya. Apa yang kupercayai sampai begadang terasa masuk akal? Jawabannya: aku baru bisa kerja kalau kepepet.
+- `00:31` Lalu ia menguji keyakinan itu dengan bukti. Dua karya terbaiknya tahun ini justru sama-sama dicicil dari awal.
+- `00:38` Kacamata baru: mulai yang kujadwalkan lebih baik daripada tenggat yang kutakuti. Praktiknya ikut berubah dengan sendirinya.
+- `00:46` Berkembang di tempat kerja ada urutannya. Awalnya kamu diarahkan. Lalu kamu mandiri: respons, arah, dan jadwalmu ada di tanganmu sendiri. Baru setelah itu kamu dipercaya bekerja dengan dan memimpin orang lain.
+- `00:55` Tiga minggu kemudian. Senin sore, laporannya baru harus dikumpulkan Kamis, tetapi sudah setengah jadi. Bima tidak menemukan aplikasi yang lebih bagus. Ia mengganti kacamatanya.
+- `01:01` Praktik yang ditiru tanpa kacamatanya akan pudar dalam hitungan minggu. Kacamata yang berubah mengubah banyak praktik sekaligus.
+- `01:08` Sekarang giliranmu. Pilih kebiasaanmu yang paling tidak efektif, lalu tanyakan: apa yang kupercayai sampai kebiasaan ini terasa masuk akal?

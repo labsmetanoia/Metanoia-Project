@@ -37,11 +37,11 @@
    "icon": "note",
    "label": {
     "en": "On his wall",
-    "id": "Di dindingnya"
+    "id": "Di dinding kamarnya"
    },
    "note": {
     "en": "“get better at data analysis.”",
-    "id": "“jadi lebih jago analisis data.”"
+    "id": "“lebih jago analisis data.”"
    },
    "card": {
     "en": "Every January, Dimas writes *the same line*.",
@@ -49,7 +49,7 @@
    },
    "vtt": {
     "en": "Every January, Dimas writes the same line and sticks it on his wall: this year, I will get better at data analysis.",
-    "id": "Setiap Januari, Dimas menulis kalimat yang sama dan menempelkannya di dinding: tahun ini, aku akan lebih jago analisis data."
+    "id": "Setiap Januari, Dimas menulis kalimat yang sama dan menempelkannya di dinding kamar: tahun ini aku harus lebih jago analisis data."
    }
   },
   {
@@ -62,15 +62,15 @@
    "tiles": "0",
    "note": {
     "en": "nothing else has changed.",
-    "id": "tak ada lagi yang berubah."
+    "id": "selain itu, tidak ada yang berubah."
    },
    "card": {
     "en": "By March, the note is *still there*.",
-    "id": "Sampai Maret, catatan itu *masih di sana*."
+    "id": "Sampai Maret, catatan itu *masih menempel*."
    },
    "vtt": {
     "en": "By March, the note is still there. Nothing else has changed.",
-    "id": "Sampai Maret, catatan itu masih di sana. Tak ada lagi yang berubah."
+    "id": "Sampai Maret, catatan itu masih menempel. Selain itu, tidak ada yang berubah."
    }
   },
   {
@@ -90,16 +90,16 @@
     },
     {
      "en": "it gives him nothing to check.",
-     "id": "tak ada yang bisa ia periksa."
+     "id": "tidak ada yang bisa ia periksa."
     }
    ],
    "card": {
     "en": "The problem is not his effort. It is *the sentence*.",
-    "id": "Masalahnya bukan usahanya. Masalahnya *kalimat itu*."
+    "id": "Masalahnya bukan pada usahanya, melainkan pada *kalimatnya*."
    },
    "vtt": {
     "en": "The problem is not his effort. It is the sentence. “Better” is an adjective. It gives him nothing to check.",
-    "id": "Masalahnya bukan usahanya. Masalahnya kalimat itu. “Lebih jago” adalah kata sifat. Tak ada yang bisa ia periksa."
+    "id": "Masalahnya bukan pada usahanya, melainkan pada kalimatnya. “Lebih jago” adalah kata sifat. Tidak ada yang bisa ia periksa dari kalimat itu."
    }
   },
   {
@@ -119,16 +119,16 @@
     },
     {
      "en": "shown to a mentor.",
-     "id": "ditunjukkan ke mentor."
+     "id": "dan ditunjukkan ke mentor."
     }
    ],
    "card": {
     "en": "A result he can *count*. And a *date*.",
-    "id": "Hasil yang bisa ia *hitung*. Dan sebuah *tanggal*."
+    "id": "Hasil yang bisa *dihitung*. Lengkap dengan *tanggal*."
    },
    "vtt": {
     "en": "So he crosses it out. The new sentence has a result he can count, and a date: by 30 June, three finished projects, shown to a mentor.",
-    "id": "Maka ia mencoretnya. Kalimat barunya punya hasil yang bisa dihitung, dan tanggal: paling lambat 30 Juni, tiga proyek selesai, ditunjukkan ke seorang mentor."
+    "id": "Maka ia mencoret kalimat itu. Kalimat barunya memuat hasil yang bisa dihitung dan sebuah tanggal: paling lambat 30 Juni, tiga proyek selesai dan ditunjukkan ke seorang mentor."
    }
   },
   {
@@ -140,15 +140,15 @@
    },
    "note": {
     "en": "it survives nine days.",
-    "id": "bertahan sembilan hari."
+    "id": "hanya bertahan sembilan hari."
    },
    "card": {
     "en": "Next, time. His first plan:",
-    "id": "Berikutnya, waktu. Rencana pertamanya:"
+    "id": "Berikutnya, soal waktu. Rencana pertamanya:"
    },
    "vtt": {
     "en": "Next, time. His first plan is two hours every day. It survives nine days.",
-    "id": "Berikutnya, waktu. Rencana pertamanya dua jam setiap hari. Bertahan sembilan hari."
+    "id": "Berikutnya, soal waktu. Rencana pertamanya: dua jam setiap hari. Rencana itu hanya bertahan sembilan hari."
    }
   },
   {
@@ -156,11 +156,11 @@
    "tiles": "3×40",
    "unit": {
     "en": "Minutes a week · plan B",
-    "id": "Menit seminggu · rencana B"
+    "id": "Menit per minggu · rencana B"
    },
    "note": {
     "en": "booked like classes he cannot skip.",
-    "id": "dijadwalkan seperti kelas yang tak bisa ia lewatkan."
+    "id": "dijadwalkan seperti kuliah yang tidak boleh ia lewatkan."
    },
    "card": {
     "en": "His second plan is *smaller*.",
@@ -168,7 +168,7 @@
    },
    "vtt": {
     "en": "His second plan is smaller: three sessions of forty minutes, booked in his calendar like classes he cannot skip.",
-    "id": "Rencana keduanya lebih kecil: tiga sesi empat puluh menit, dijadwalkan di kalender seperti kelas yang tak bisa ia lewatkan."
+    "id": "Rencana keduanya lebih kecil: tiga sesi, masing-masing empat puluh menit, tercatat di kalender seperti kuliah yang tidak boleh ia lewatkan."
    }
   },
   {
@@ -179,11 +179,11 @@
    ],
    "card": {
     "en": "A modest plan you *keep* beats an ambitious one you imagine.",
-    "id": "Rencana sederhana yang kamu *jalani* mengalahkan rencana ambisius yang hanya kamu bayangkan."
+    "id": "Rencana sederhana yang benar-benar kamu *jalani* lebih berguna daripada rencana ambisius yang hanya ada di kepala."
    },
    "vtt": {
     "en": "A modest plan you keep beats an ambitious one you imagine.",
-    "id": "Rencana sederhana yang kamu jalani mengalahkan rencana ambisius yang hanya kamu bayangkan."
+    "id": "Rencana sederhana yang benar-benar kamu jalani lebih berguna daripada rencana ambisius yang hanya ada di kepala."
    }
   },
   {
@@ -196,15 +196,15 @@
    "tiles": "3/3",
    "note": {
     "en": "one number: sessions kept.",
-    "id": "satu angka: sesi yang terlaksana."
+    "id": "satu angka: jumlah sesi yang terlaksana."
    },
    "card": {
     "en": "Last, *a signal*. Every Sunday:",
-    "id": "Terakhir, *satu sinyal*. Setiap Minggu:"
+    "id": "Terakhir, *satu angka untuk dicek*. Setiap Minggu:"
    },
    "vtt": {
     "en": "Last, a signal. Every Sunday evening, Dimas checks one number: sessions kept this week.",
-    "id": "Terakhir, satu sinyal. Setiap Minggu malam, Dimas mengecek satu angka: sesi yang terlaksana minggu ini."
+    "id": "Terakhir, satu angka untuk dicek. Setiap Minggu malam, Dimas melihat berapa sesi yang terlaksana minggu itu."
    }
   },
   {
@@ -220,14 +220,14 @@
     {
      "t": {
       "en": "1 of 3 → make the plan smaller",
-      "id": "1 dari 3 → kecilkan rencananya"
+      "id": "1 dari 3 → perkecil rencananya"
      },
      "ok": true
     },
     {
      "t": {
       "en": "1 of 3 → make the guilt bigger",
-      "id": "1 dari 3 → besarkan rasa bersalahnya"
+      "id": "1 dari 3 → perbesar rasa bersalahnya"
      },
      "ok": false
     }
@@ -238,7 +238,7 @@
    },
    "vtt": {
     "en": "Three of three, carry on. One of three, make the plan smaller, not the guilt bigger.",
-    "id": "Tiga dari tiga, lanjutkan. Satu dari tiga, kecilkan rencananya, bukan besarkan rasa bersalahnya."
+    "id": "Tiga dari tiga: lanjutkan. Satu dari tiga: perkecil rencananya, jangan perbesar rasa bersalahnya."
    }
   },
   {
@@ -259,39 +259,39 @@
     },
     {
      "en": "A weekly time budget",
-     "id": "Jatah waktu mingguan"
+     "id": "Jatah waktu per minggu"
     },
     {
      "en": "A Sunday signal",
-     "id": "Sinyal hari Minggu"
+     "id": "Cek hari Minggu"
     }
    ],
    "card": {
     "en": "A working intention has *four parts*.",
-    "id": "Niat yang bekerja punya *empat bagian*."
+    "id": "Niat yang efektif punya *empat bagian*."
    },
    "vtt": {
     "en": "Put together, a working intention has four parts: a result you can count, a date, a weekly time budget you can defend, and one signal you check every Sunday.",
-    "id": "Kalau digabung, niat yang bekerja punya empat bagian: hasil yang bisa dihitung, tanggal, jatah waktu mingguan yang bisa kamu jaga, dan satu sinyal yang kamu cek setiap Minggu."
+    "id": "Kalau digabung, niat yang efektif punya empat bagian: hasil yang bisa dihitung, tanggal, jatah waktu per minggu yang sanggup kamu jaga, dan satu angka yang kamu cek setiap hari Minggu."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "Intentions with a number and a date get",
-    "id": "Niat yang punya angka dan tanggal akan"
+    "id": "Niat yang punya angka dan tanggal biasanya"
    },
    "tiles": {
     "en": "DONE.",
-    "id": "JADI."
+    "id": "TUNTAS."
    },
    "note": {
     "en": "adjectives get abandoned.",
-    "id": "kata sifat ditinggalkan."
+    "id": "yang hanya berisi kata sifat terbengkalai."
    },
    "vtt": {
     "en": "Intentions with a number and a date get finished. Intentions with adjectives get abandoned.",
-    "id": "Niat yang punya angka dan tanggal akan selesai. Niat yang berisi kata sifat akan ditinggalkan."
+    "id": "Niat yang punya angka dan tanggal biasanya tuntas. Niat yang hanya berisi kata sifat biasanya terbengkalai."
    }
   },
   {
@@ -302,11 +302,11 @@
    },
    "stamp": {
     "en": "Result · date · budget · signal",
-    "id": "Hasil · tanggal · jatah · sinyal"
+    "id": "Hasil · tanggal · jatah waktu · cek Minggu"
    },
    "vtt": {
     "en": "Now it is your turn. Write your one sentence for The Map: a result, a date, a weekly budget and a Sunday signal.",
-    "id": "Sekarang giliranmu. Tulis satu kalimatmu untuk The Map: hasil, tanggal, jatah mingguan, dan sinyal hari Minggu."
+    "id": "Sekarang giliranmu. Tulis satu kalimat niatmu untuk The Map: hasil, tanggal, jatah waktu per minggu, dan cek hari Minggu."
    }
   }
  ],
