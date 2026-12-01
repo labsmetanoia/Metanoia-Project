@@ -33500,7 +33500,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "A new AI tool sweeps your target industry. What does the fundamentals-first stance prescribe?",
-        "id": "Sebuah alat AI baru melanda industri yang kamu incar. Apa yang dianjurkan sikap mendahulukan ilmu dasar?"
+        "id": "Sebuah aplikasi AI baru ramai dipakai di industri yang kamu incar. Apa yang dianjurkan sikap mendahulukan ilmu dasar?"
        },
        "options": [
         {
@@ -33509,23 +33509,23 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Learn it through a small real project while identifying which underlying skill it amplifies or replaces",
-         "id": "Pelajari lewat satu proyek kecil yang nyata sambil mengenali keterampilan dasar mana yang diperkuat atau digantikannya"
+         "id": "Pelajari lewat satu proyek kecil yang nyata, sambil mengenali ilmu dasar mana yang diperkuat atau digantikannya"
         },
         {
          "en": "Drop current studies and retrain around the tool full-time",
-         "id": "Tinggalkan kuliahmu sekarang dan belajar ulang sepenuhnya di seputar alat itu"
+         "id": "Tinggalkan kuliahmu sekarang dan belajar ulang semuanya di seputar aplikasi itu"
         }
        ],
        "correct": 1,
        "why": {
         "en": "The loop metabolises new tools through projects; the fundamentals lens tells you how much of your stack it actually changes, usually less than the headlines claim.",
-        "id": "Siklus belajar mencerna alat baru lewat proyek; kacamata ilmu dasar memberi tahu seberapa banyak bagian dari kemampuanmu yang benar-benar diubahnya, biasanya lebih sedikit dari klaim berita utama."
+        "id": "Dengan siklus belajar, kamu mempelajari alat baru lewat proyek; dengan kacamata ilmu dasar, kamu tahu seberapa banyak kemampuanmu yang benar-benar terpengaruh, biasanya lebih sedikit daripada kesan di berita."
        }
       },
       {
        "q": {
         "en": "Which reaction to AI is “the test”, the stance this lesson aims for?",
-        "id": "Reaksi terhadap AI mana yang merupakan “uji coba”, sikap yang dituju pelajaran ini?"
+        "id": "Reaksi terhadap AI mana yang termasuk “uji coba”, sikap yang dituju pelajaran ini?"
        },
        "options": [
         {
@@ -33538,7 +33538,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“Some tasks in my target role are exposed; I'll test where AI helps, strengthen what it can't do, and get good at checking it”",
-         "id": "\"Sebagian tugas di peran yang kuincar terpapar AI; aku akan menguji di mana AI membantu, memperkuat apa yang tidak bisa dilakukannya, dan menjadi mahir memeriksa hasilnya\""
+         "id": "\"Sebagian tugas di peran yang kuincar terpengaruh AI; aku akan menguji di mana AI membantu, memperkuat hal yang tidak bisa dilakukannya, dan menjadi mahir memeriksa hasilnya\""
         },
         {
          "en": "“There's nothing I can do”",
@@ -33554,7 +33554,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Your team will adopt a new workflow. A senior says, “The last system failed too.” Best first response?",
-        "id": "Timmu akan memakai alur kerja baru. Seorang senior berkata, \"Sistem yang dulu juga gagal.\" Tanggapan pertama terbaik?"
+        "id": "Timmu akan memakai alur kerja baru. Seorang senior berkata, \"Sistem yang dulu juga gagal.\" Apa tanggapan pertama yang terbaik?"
        },
        "options": [
         {
@@ -33577,7 +33577,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Ask before you argue. Questions surface real concerns and context.",
-        "id": "Bertanya dulu sebelum berdebat. Pertanyaan memunculkan kekhawatiran dan konteks yang sebenarnya."
+        "id": "Bertanya dulu sebelum berdebat. Pertanyaan mengungkap kekhawatiran dan konteks yang sebenarnya."
        }
       },
       {
@@ -33606,7 +33606,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "The four moves start by separating the event from the story about it. Waiting for “back to normal” is the shrug in another form.",
-        "id": "Empat langkah itu dimulai dengan memisahkan peristiwa dari cerita tentangnya. Menunggu semuanya “kembali normal” adalah angkat bahu dalam bentuk lain."
+        "id": "Empat langkah itu dimulai dengan memisahkan kejadiannya dari cerita tentang kejadian itu. Menunggu semuanya “kembali normal” adalah sikap angkat bahu dalam bentuk lain."
        }
       },
       {
@@ -33625,7 +33625,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“Some tasks in my target role are exposed; I'll test where AI helps, strengthen what it can't do, and get good at checking it”",
-         "id": "\"Sebagian tugas di peran yang kuincar terpapar AI; aku akan menguji di mana AI membantu, memperkuat apa yang tidak bisa dilakukannya, dan menjadi mahir memeriksa hasilnya\""
+         "id": "\"Sebagian tugas di peran yang kuincar terpengaruh AI; aku akan menguji di mana AI membantu, memperkuat hal yang tidak bisa dilakukannya, dan menjadi mahir memeriksa hasilnya\""
         },
         {
          "en": "“There's nothing I can do”",
@@ -33641,7 +33641,7 @@ window.MT_LMS['the-map'] = {
      ],
      "outcomeDetail": {
       "en": "By the end you can name the durable fundamentals beneath your field's tools, run a weekly learning loop, read your own reaction to change honestly, cope with a change you didn't choose, and contribute usefully to an organisation's change from a junior position.",
-      "id": "Di akhir pelajaran ini, kamu bisa menyebutkan ilmu dasar yang awet di balik alat-alat di bidangmu, menjalankan siklus belajar mingguan, membaca reaksimu sendiri terhadap perubahan dengan jujur, menghadapi perubahan yang tidak kamu pilih, dan berkontribusi dengan berguna dalam perubahan organisasi dari posisi junior."
+      "id": "Di akhir pelajaran ini, kamu bisa menyebutkan ilmu dasar yang awet di balik alat-alat di bidangmu, menjalankan siklus belajar mingguan, membaca reaksimu sendiri terhadap perubahan dengan jujur, menghadapi perubahan yang tidak kamu pilih, dan memberi kontribusi yang berguna dalam perubahan organisasi dari posisi junior."
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.6, where we look at the change that's moving fastest (AI), task by task:",
@@ -33674,11 +33674,11 @@ window.MT_LMS['the-map'] = {
           "id": "fundamentals",
           "label": {
            "en": "Three tools I use → the fundamental beneath each (mark the one under 30% of my learning time)",
-           "id": "Tiga alat yang kupakai → dasar di balik masing-masing (tandai yang mendapat kurang dari 30% waktu belajarku)"
+           "id": "Tiga alat yang kupakai → ilmu dasar di balik masing-masing (tandai yang mendapat kurang dari 30% waktu belajarku)"
           },
           "hint": {
            "en": "e.g. Power BI → statistics and clear charts (*) · Excel → data cleaning logic · Canva → audience and structure",
-           "id": "mis. Power BI → statistika dan grafik yang jelas (*) · Excel → logika membersihkan data · Canva → audiens dan struktur"
+           "id": "mis. Power BI → statistika dan grafik yang jelas (*) · Excel → logika merapikan data · Canva → audiens dan struktur"
           },
           "rows": 3
          },
@@ -33686,7 +33686,7 @@ window.MT_LMS['the-map'] = {
           "id": "loop",
           "label": {
            "en": "My learning loop: one source · one project · log location · defended hour · 30-min future scan slot",
-           "id": "Siklus belajarku: satu sumber · satu proyek · tempat catatan · satu jam yang dilindungi · slot pemindaian masa depan 30 menit"
+           "id": "Siklus belajarku: satu sumber · satu proyek · tempat catatan · satu jam yang kujaga · jadwal pemindaian masa depan 30 menit"
           },
           "hint": {
            "en": "e.g. one newsletter · dashboard for HIMA finances · Notes app · Sat 09:00 · Sun 20:00",
@@ -33698,7 +33698,7 @@ window.MT_LMS['the-map'] = {
           "id": "log1",
           "label": {
            "en": "This week's first log entry: learned · built · result",
-           "id": "Catatan pertama minggu ini: yang kupelajari · yang kubangun · hasilnya"
+           "id": "Catatan pertama minggu ini: yang kupelajari · yang kubuat · hasilnya"
           },
           "hint": {
            "en": "",
@@ -33710,7 +33710,7 @@ window.MT_LMS['the-map'] = {
           "id": "bets",
           "label": {
            "en": "My three 90-day skill bets (one fundamental, one AI-assisted workflow, one public artefact), each with a metric",
-           "id": "Tiga taruhan keterampilanku untuk 90 hari (satu dasar, satu alur kerja berbantuan AI, satu karya publik), masing-masing dengan ukurannya"
+           "id": "Tiga taruhan keterampilanku untuk 90 hari (satu ilmu dasar, satu alur kerja berbantuan AI, satu karya publik), masing-masing dengan ukurannya"
           },
           "hint": {
            "en": "",
@@ -33722,11 +33722,11 @@ window.MT_LMS['the-map'] = {
           "id": "change",
           "label": {
            "en": "One real change I face: facts | interpretations · the story I was telling myself · “from ___ to ___” · one action within my control",
-           "id": "Satu perubahan nyata yang kuhadapi: fakta | tafsiran · cerita yang selama ini kuceritakan · “dari ___ ke ___” · satu tindakan dalam kendaliku"
+           "id": "Satu perubahan nyata yang kuhadapi: fakta | tafsiran · cerita yang selama ini kukatakan kepada diriku · “dari ___ ke ___” · satu tindakan dalam kendaliku"
           },
           "hint": {
            "en": "e.g. new AI tool from March | “they're replacing us” · the alarm · from waiting to testing · test it on last month's report",
-           "id": "mis. alat AI baru mulai Maret | “kita akan digantikan” · alarm · dari menunggu ke menguji · uji pada laporan bulan lalu"
+           "id": "mis. aplikasi AI baru mulai Maret | “kita akan digantikan” · alarm · dari menunggu ke menguji · uji pada laporan bulan lalu"
           },
           "rows": 4
          }
@@ -33752,7 +33752,7 @@ window.MT_LMS['the-map'] = {
         },
         "desc": {
          "en": "Rate each 1–5. Two statements per anchor; not a validated test.",
-         "id": "Beri nilai 1–5. Dua pernyataan per jangkar; bukan tes yang tervalidasi."
+         "id": "Beri nilai 1–5. Dua pernyataan per jangkar; bukan tes yang sudah divalidasi."
         },
         "body": [
          {
@@ -33761,11 +33761,11 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Fundamentals: most of my learning time goes to things that will still matter in five years",
-          "id": "Ilmu dasar: sebagian besar waktu belajarku tercurah pada hal yang masih penting lima tahun lagi"
+          "id": "Ilmu dasar: sebagian besar waktu belajarku kupakai untuk hal yang masih penting lima tahun lagi"
          },
          {
           "en": "Learning loop: I have one learning hour a week that survives a busy week",
-          "id": "Siklus belajar: aku punya satu jam belajar seminggu yang tetap bertahan di minggu sibuk"
+          "id": "Siklus belajar: aku punya satu jam belajar seminggu yang tetap berjalan di minggu sibuk"
          },
          {
           "en": "Learning loop: I keep a log of what I learn and build",
@@ -33773,7 +33773,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Public evidence: a stranger in my field could see proof of my main skill in five minutes",
-          "id": "Bukti publik: orang asing di bidangku bisa melihat bukti keterampilan utamaku dalam lima menit"
+          "id": "Bukti publik: orang yang tidak mengenalku di bidangku bisa melihat bukti keterampilan utamaku dalam lima menit"
          },
          {
           "en": "Public evidence: I finished one visible piece of work in the last three months",
@@ -33789,7 +33789,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Add each pair. The lowest pair is where this month's learning hour goes.",
-          "id": "Jumlahkan tiap pasangan. Pasangan terendah adalah tempat jam belajarmu bulan ini."
+          "id": "Jumlahkan setiap pasangan. Pasangan terendah menunjukkan ke mana jam belajarmu bulan ini sebaiknya diarahkan."
          }
         ]
        },
@@ -33882,7 +33882,7 @@ window.MT_LMS['the-map'] = {
        },
        "q": {
         "en": "PT Nusantara Logistik announces that from next month, weekly reports will be drafted with an AI-assisted tool. In the trainees' group, people are anxious. What does Raka post?",
-        "id": "PT Nusantara Logistik mengumumkan bahwa mulai bulan depan, laporan mingguan akan didraf dengan alat berbantuan AI. Di grup para trainee, semua orang cemas. Apa yang diunggah Raka?"
+        "id": "PT Nusantara Logistik mengumumkan bahwa mulai bulan depan, draf laporan mingguan akan dibuat dengan aplikasi berbantuan AI. Di grup para trainee, semua orang cemas. Apa yang ditulis Raka?"
        },
        "weak": {
         "en": "“Wah, berarti kita trainee nggak dibutuhin lagi dong 😅 siap-siap cari kerja baru guys.”",
@@ -33894,7 +33894,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "The strong post separates fact from interpretation, turns anxiety into questions, uses the proper channel (a 1:1 with the supervisor), and moves toward the task-level analysis that 5.6 teaches. The weak post spreads an interpretation as fact. It's an understandable reaction, but it raises everyone's stress and helps no one.",
-        "id": "Unggahan yang kuat memisahkan fakta dari tafsiran, mengubah kecemasan menjadi pertanyaan, memakai jalur yang tepat (obrolan empat mata dengan atasan), dan bergerak ke arah analisis per tugas yang diajarkan di 5.6. Unggahan yang lemah menyebarkan tafsiran sebagai fakta. Reaksi itu bisa dimengerti, tetapi menaikkan stres semua orang dan tidak membantu siapa pun."
+        "id": "Pesan yang kuat memisahkan fakta dari tafsiran, mengubah kecemasan menjadi pertanyaan, memakai jalur yang tepat (obrolan empat mata dengan atasan), dan mengarah ke analisis per tugas yang diajarkan di Pelajaran 5.6. Pesan yang lemah menyebarkan tafsiran sebagai fakta. Reaksi itu bisa dimengerti, tetapi menambah stres semua orang dan tidak membantu siapa pun."
        }
       }
      ],
@@ -33908,15 +33908,15 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "The email lands on a Tuesday. By lunch, three versions of the story are circulating: the tool will replace the trainees, it's just a pilot, and it will double everyone's workload.",
-        "id": "Emailnya masuk hari Selasa. Menjelang makan siang, sudah beredar tiga versi cerita: alat itu akan menggantikan para trainee, itu hanya uji coba, dan beban kerja semua orang akan berlipat dua."
+        "id": "Emailnya masuk hari Selasa. Menjelang makan siang, sudah beredar tiga versi cerita: aplikasi itu akan menggantikan para trainee, itu hanya uji coba, dan beban kerja semua orang akan berlipat dua."
        },
        {
         "en": "Raka notices his own reflex. He has already half-drafted an anxious message to his mother. He uses the pause cue on his lock screen, writes facts and interpretations in two columns, and answers the four honest questions for himself. Two answers surprise him: he would lose more by avoiding the tool than by learning it, and he has more influence than he thought, because nobody on the team has tried it yet.",
-        "id": "Raka menyadari refleksnya sendiri. Ia sudah setengah menulis pesan cemas untuk ibunya. Ia memakai pengingat jeda di layar kuncinya, menulis fakta dan tafsiran dalam dua kolom, dan menjawab empat pertanyaan jujur itu untuk dirinya sendiri. Dua jawaban mengejutkannya: ia akan kehilangan lebih banyak kalau menghindari alat itu daripada kalau mempelajarinya, dan pengaruhnya lebih besar dari yang ia kira, karena belum ada seorang pun di tim yang mencobanya."
+        "id": "Raka menyadari refleksnya sendiri. Ia sudah setengah jalan menulis pesan cemas untuk ibunya. Ia memakai pengingat jeda di layar kuncinya, menulis fakta dan tafsiran dalam dua kolom, dan menjawab empat pertanyaan jujur itu untuk dirinya sendiri. Dua jawabannya mengejutkan: ia akan lebih rugi kalau menghindari aplikasi itu daripada kalau mempelajarinya, dan pengaruhnya lebih besar daripada yang ia kira, karena belum ada seorang pun di tim yang mencobanya."
        },
        {
         "en": "He volunteers to test the tool on last month's reports, using the verification checklist from Lesson 5.6, and to share what he finds. Three weeks later Bu Wulan asks him to show the team. He has moved from the first seat to the third.",
-        "id": "Ia menawarkan diri untuk menguji alat itu pada laporan bulan lalu, memakai daftar periksa verifikasi dari Pelajaran 5.6, dan membagikan temuannya. Tiga minggu kemudian Bu Wulan memintanya menunjukkannya kepada tim. Ia sudah pindah dari kursi pertama ke kursi ketiga."
+        "id": "Ia menawarkan diri untuk menguji aplikasi itu pada laporan bulan lalu, memakai daftar periksa verifikasi dari Pelajaran 5.6, dan membagikan temuannya. Tiga minggu kemudian Bu Wulan memintanya memperagakannya kepada tim. Ia sudah pindah dari kursi pertama ke kursi ketiga."
        }
       ]
      },
@@ -33929,16 +33929,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A new tool does not make a person unnecessary overnight. What it changes is which parts of a job are still worth giving to a person. So the useful question is not “will my job exist?” but <b>“which problem do I solve, and for whom, that still needs solving?”</b> Three checks keep the answer honest. <b>Who uses it?</b> Name the person who receives your work. <b>What do they do with it?</b> A report nobody acts on is not value yet. <b>What would they miss?</b> If your part disappeared tomorrow, what would become slower, riskier or worse? Write the answer as one <b>value sentence</b>: “I turn ___ into ___ so that ___ can ___.”",
-        "id": "Alat baru tidak membuat seseorang tidak dibutuhkan dalam semalam. Yang berubah adalah bagian mana dari sebuah pekerjaan yang masih layak diserahkan kepada manusia. Jadi pertanyaan yang berguna bukan “apakah pekerjaanku masih ada?”, melainkan <b>“masalah apa yang kuselesaikan, untuk siapa, yang masih perlu diselesaikan?”</b> Tiga pemeriksaan menjaga jawabanmu tetap jujur. <b>Siapa yang memakainya?</b> Sebut orang yang menerima hasil kerjamu. <b>Dipakai untuk apa?</b> Laporan yang tidak ditindaklanjuti siapa pun belum menjadi nilai. <b>Apa yang akan hilang?</b> Kalau bagianmu lenyap besok, apa yang jadi lebih lambat, lebih berisiko, atau lebih buruk? Tulis jawabannya sebagai satu <b>kalimat nilai</b>: “Saya mengubah ___ menjadi ___ supaya ___ bisa ___.”"
+        "id": "Alat baru tidak membuat seseorang langsung tidak dibutuhkan dalam semalam. Yang berubah adalah bagian mana dari sebuah pekerjaan yang masih perlu dikerjakan manusia. Jadi pertanyaan yang berguna bukan “apakah pekerjaanku masih ada?”, melainkan <b>“masalah apa yang kuselesaikan, untuk siapa, yang masih perlu diselesaikan?”</b> Tiga pertanyaan menjaga jawabanmu tetap jujur. <b>Siapa yang memakainya?</b> Sebutkan orang yang menerima hasil kerjamu. <b>Dipakai untuk apa?</b> Laporan yang tidak ditindaklanjuti siapa pun belum bernilai. <b>Apa yang akan hilang?</b> Kalau bagianmu hilang besok, apa yang menjadi lebih lambat, lebih berisiko, atau lebih buruk? Tulis jawabannya dalam satu <b>kalimat nilai</b>: “Saya mengubah ___ menjadi ___ supaya ___ bisa ___.”"
        },
        "bullets": [
         {
          "en": "<b>Why it matters for fresh graduates.</b> The four anchors on the system map (fundamentals, learning loop, public evidence, sensing network) are how you back the value sentence with evidence rather than adjectives. A recruiter's “why should we hire you?” (The Rope, Module 4) is asking for exactly this sentence.",
-         "id": "<b>Kenapa ini penting bagi lulusan baru.</b> Empat jangkar di peta sistem (ilmu dasar, siklus belajar, bukti publik, jaringan pemantau) adalah caramu menopang kalimat nilai itu dengan bukti, bukan dengan kata sifat. Pertanyaan perekrut “kenapa kami harus menerimamu?” (The Rope, Modul 4) sebenarnya meminta kalimat ini."
+         "id": "<b>Kenapa ini penting bagi lulusan baru.</b> Empat jangkar di peta sistem (ilmu dasar, siklus belajar, bukti publik, jaringan pemantau) adalah caramu mendukung kalimat nilai itu dengan bukti, bukan dengan kata sifat. Pertanyaan perekrut “kenapa kami harus menerimamu?” (The Rope, Modul 4) sebenarnya meminta kalimat ini."
         },
         {
          "en": "<b>Common mistake.</b> Answering with tools (“I know Canva, ChatGPT and Excel”). Tools are the how. The value sentence is the what for: “I turn messy operations data into a weekly dashboard managers actually use.”",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menjawab dengan nama alat (“Saya bisa Canva, ChatGPT, dan Excel”). Alat hanyalah caranya. Kalimat nilai menjawab untuk apa: “Saya mengubah data operasional yang berantakan menjadi dasbor mingguan yang benar-benar dipakai para manajer.”"
+         "id": "<b>Kesalahan yang sering terjadi.</b> Menjawab dengan nama aplikasi (“Saya bisa Canva, ChatGPT, dan Excel”). Aplikasi hanyalah caranya. Kalimat nilai menjawab untuk apa: “Saya mengubah data operasional yang berantakan menjadi dasbor mingguan yang benar-benar dipakai para manajer.”"
         }
        ]
       },
@@ -33950,7 +33950,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The <i>Fundamentals first</i> hotspot asks: which part of what I'm learning survives the tool's replacement? This table is a starting point for each field. Edit your own version in the plan section below.",
-        "id": "Jangkar <i>Ilmu dasar dulu</i> bertanya: bagian mana dari yang sedang kupelajari yang tetap bertahan ketika alatnya diganti? Tabel ini titik awal untuk setiap bidang. Sunting versimu sendiri di bagian rencana di bawah."
+        "id": "Jangkar <i>Ilmu dasar dulu</i> bertanya: bagian mana dari yang sedang kupelajari yang tetap berguna ketika alatnya diganti? Tabel ini titik awal untuk setiap bidang. Sunting versimu sendiri di bagian rencana di bawah."
        },
        "table": {
         "cols": [
@@ -33993,7 +33993,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Customer insight, positioning, persuasion ethics, measuring what worked",
-           "id": "Wawasan pelanggan, positioning, etika persuasi, mengukur apa yang berhasil"
+           "id": "Pemahaman tentang pelanggan, positioning, etika persuasi, mengukur apa yang berhasil"
           }
          ],
          [
@@ -34007,7 +34007,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Statistics, data cleaning logic, causal thinking, clear charts",
-           "id": "Statistika, logika membersihkan data, berpikir sebab-akibat, grafik yang jelas"
+           "id": "Statistika, logika merapikan data, berpikir sebab-akibat, grafik yang jelas"
           }
          ],
          [
@@ -34035,7 +34035,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Flow, bottlenecks, inventory logic, root-cause analysis (Module 3)",
-           "id": "Aliran kerja, titik sumbat, logika persediaan, analisis akar masalah (Modul 3)"
+           "id": "Alur kerja, titik macet, logika persediaan, analisis akar masalah (Modul 3)"
           }
          ],
          [
@@ -34049,7 +34049,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Fair selection, motivation, employment-law basics, difficult conversations (5.3–5.4)",
-           "id": "Seleksi yang adil, motivasi, dasar-dasar hukum ketenagakerjaan, percakapan sulit (5.3–5.4)"
+           "id": "Seleksi yang adil, motivasi, dasar-dasar hukum ketenagakerjaan, percakapan sulit (Pelajaran 5.3–5.4)"
           }
          ],
          [
@@ -34063,7 +34063,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Legal reasoning, reading statutes, drafting precision, ethics",
-           "id": "Penalaran hukum, membaca peraturan, ketepatan menyusun naskah, etika"
+           "id": "Penalaran hukum, membaca peraturan, ketelitian menyusun dokumen, etika"
           }
          ],
          [
@@ -34090,7 +34090,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>How to use it.</b> Spend most of your learning time on the right-hand column (the hotspot says about 70%). Learn tools <i>through</i> projects (the learning loop). When a new tool arrives, ask which fundamental it amplifies.",
-         "id": "<b>Cara memakainya.</b> Habiskan sebagian besar waktu belajarmu di kolom kanan (menurut jangkar tadi, sekitar 70%). Pelajari alat <i>lewat</i> proyek (siklus belajar). Ketika alat baru datang, tanyakan dasar mana yang diperkuatnya."
+         "id": "<b>Cara memakainya.</b> Habiskan sebagian besar waktu belajarmu di kolom kanan (menurut jangkar tadi, sekitar 70%). Pelajari alat <i>lewat</i> proyek (siklus belajar). Ketika alat baru datang, tanyakan ilmu dasar mana yang diperkuatnya."
         }
        ]
       },
@@ -34102,18 +34102,18 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The hotspot defines the loop: one source, one project, one log, one defended hour a week. Three refinements make it last. <b>Expect weeks, not days, for a habit.</b> The popular “21 days” figure is a myth. In a UCL study, new daily habits took a median of about two months to become automatic, with wide variation. Plan in 90-day sprints. <b>Look ahead on purpose.</b> Nobody finds spare time to think about where their field is going; the time has to be booked. Put a 30-minute weekly future scan in your calendar: two credible sources (one Indonesian, one global), one trend, one task in your field that is changing, one opportunity. <b>Make the log your evidence bank.</b> Each weekly entry (“learned X, built Y, result Z”) becomes raw material for your CV (The Pack), interview stories (The Rope) and the public-evidence hotspot.",
-        "id": "Jangkar tadi mendefinisikan siklusnya: satu sumber, satu proyek, satu catatan, satu jam seminggu yang dilindungi. Tiga penyempurnaan membuatnya bertahan. <b>Bersiaplah butuh berminggu-minggu, bukan berhari-hari, untuk sebuah kebiasaan.</b> Angka populer \"21 hari\" adalah mitos. Dalam sebuah penelitian dari UCL, kebiasaan harian yang baru butuh waktu median sekitar dua bulan sampai menjadi otomatis, dengan variasi yang lebar. Rencanakan dalam sprint 90 hari. <b>Lihat ke depan dengan sengaja.</b> Tidak ada orang yang kebetulan punya waktu luang untuk memikirkan arah bidangnya; waktunya harus dijadwalkan. Masukkan pemindaian masa depan mingguan selama 30 menit ke kalendermu: dua sumber yang kredibel (satu dari Indonesia, satu dari luar negeri), satu tren, satu tugas di bidangmu yang sedang berubah, satu peluang. <b>Jadikan catatanmu bank bukti.</b> Setiap catatan mingguan (\"belajar X, membangun Y, hasilnya Z\") menjadi bahan mentah untuk CV-mu (The Pack), cerita wawancara (The Rope), dan jangkar bukti publik."
+        "id": "Jangkar tadi mendefinisikan siklusnya: satu sumber, satu proyek, satu catatan, satu jam seminggu yang kamu jaga. Ada tiga hal yang membuatnya bertahan. <b>Kebiasaan butuh berminggu-minggu, bukan berhari-hari.</b> Angka populer \"21 hari\" adalah mitos. Dalam sebuah penelitian di UCL, kebiasaan harian yang baru butuh waktu sekitar dua bulan (nilai tengah) sampai menjadi otomatis, dengan rentang yang lebar. Rencanakan dalam sprint 90 hari. <b>Sengaja luangkan waktu untuk melihat ke depan.</b> Tidak ada orang yang kebetulan punya waktu luang untuk memikirkan arah bidangnya; waktunya harus dijadwalkan. Masukkan pemindaian masa depan mingguan selama 30 menit ke kalendermu: dua sumber yang tepercaya (satu dari Indonesia, satu dari luar negeri), satu tren, satu tugas di bidangmu yang sedang berubah, satu peluang. <b>Jadikan catatanmu kumpulan bukti.</b> Setiap catatan mingguan (\"belajar X, membuat Y, hasilnya Z\") menjadi bahan untuk CV-mu (The Pack), cerita wawancaramu (The Rope), dan jangkar bukti publik."
        },
        "bullets": [
         {
          "en": "<b>The 90-day relevance sprint.</b> Pick three skill bets: one fundamental, one AI-assisted workflow (5.6), one artefact for public evidence. Give each a metric and a visible output. Review at day 45 and show the result at day 90.",
-         "id": "<b>Sprint relevansi 90 hari.</b> Pilih tiga taruhan keterampilan: satu dasar, satu alur kerja berbantuan AI (5.6), satu karya untuk bukti publik. Beri masing-masing ukuran dan hasil yang terlihat. Tinjau di hari ke-45 dan tunjukkan hasilnya di hari ke-90."
+         "id": "<b>Sprint relevansi 90 hari.</b> Pilih tiga taruhan keterampilan: satu ilmu dasar, satu alur kerja berbantuan AI (Pelajaran 5.6), dan satu karya untuk bukti publik. Tentukan ukuran dan hasil yang terlihat untuk masing-masing. Tinjau di hari ke-45, dan tunjukkan hasilnya di hari ke-90."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the habit-formation study is Lally and colleagues (2010), which reported a median of 66 days, with a range of 18 to 254.</i>",
-         "id": "<i>Catatan bukti: penelitian pembentukan kebiasaan ini dilakukan oleh Lally dan rekan-rekan (2010), yang melaporkan median 66 hari, dengan rentang 18 sampai 254 hari.</i>"
+         "id": "<i>Catatan bukti: penelitian pembentukan kebiasaan ini dilakukan oleh Lally dan rekan-rekan (2010), yang melaporkan nilai tengah 66 hari, dengan rentang 18 sampai 254 hari.</i>"
         }
        ]
       },
@@ -34121,26 +34121,26 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "How people react to change, starting with you",
-        "id": "Bagaimana orang bereaksi terhadap perubahan, dimulai dari dirimu"
+        "id": "Cara orang bereaksi terhadap perubahan, dimulai dari dirimu"
        },
        "body": {
         "en": "<b>Four honest questions.</b> When your campus changes its curriculum, your internship introduces a new AI tool, or your team is reorganised, the first feeling is usually a vague unease. Four questions turn it into something you can work with: (1) <b>What exactly is changing, and what stays the same?</b> (2) <b>What could I lose, and what could I gain?</b> (3) <b>Which part of this can I influence?</b> (4) <b>What is the smallest test I can run this month?</b> Write the answers down. Unease on paper is usually smaller than unease in your head, and always more specific.",
-        "id": "<b>Empat pertanyaan jujur.</b> Ketika kampusmu mengganti kurikulum, tempat magangmu memperkenalkan alat AI baru, atau timmu dirombak, yang pertama muncul biasanya rasa tidak enak yang samar. Empat pertanyaan mengubahnya menjadi sesuatu yang bisa dikerjakan: (1) <b>Apa persisnya yang berubah, dan apa yang tetap?</b> (2) <b>Apa yang bisa hilang dariku, dan apa yang bisa kudapat?</b> (3) <b>Bagian mana yang bisa kupengaruhi?</b> (4) <b>Uji coba terkecil apa yang bisa kulakukan bulan ini?</b> Tuliskan jawabannya. Rasa tidak enak yang sudah ditulis biasanya lebih kecil daripada yang masih di kepala, dan selalu lebih spesifik."
+        "id": "<b>Empat pertanyaan jujur.</b> Ketika kampusmu mengganti kurikulum, tempat magangmu mulai memakai aplikasi AI baru, atau timmu dirombak, yang pertama muncul biasanya rasa tidak nyaman yang samar. Empat pertanyaan mengubahnya menjadi sesuatu yang bisa dikerjakan: (1) <b>Apa persisnya yang berubah, dan apa yang tetap?</b> (2) <b>Apa yang mungkin hilang dariku, dan apa yang mungkin kudapat?</b> (3) <b>Bagian mana yang bisa kupengaruhi?</b> (4) <b>Percobaan terkecil apa yang bisa kulakukan bulan ini?</b> Tuliskan jawabannya. Rasa tidak nyaman yang sudah ditulis biasanya terasa lebih kecil daripada yang masih di kepala, dan pasti lebih spesifik."
        },
        "bullets": [
         {
          "en": "<b>Four stories people tell themselves.</b> <b>The alarm:</b> “AI will take every job; there is nothing I can do.” <b>The shrug:</b> “It's hype; it won't touch my field.” <b>The free ride:</b> “AI will do everything, so I don't need to learn.” <b>The test (the one to aim for):</b> “Some of my tasks will change. I'll find out which, and get good at what remains.” The first three are comfortable because they ask nothing of you. Only the fourth produces evidence.",
-         "id": "<b>Empat cerita yang biasa kita ceritakan kepada diri sendiri.</b> <b>Alarm:</b> “AI akan mengambil semua pekerjaan; aku tidak bisa berbuat apa-apa.” <b>Angkat bahu:</b> “Itu cuma heboh sesaat; bidangku tidak akan tersentuh.” <b>Menumpang gratis:</b> “AI akan mengerjakan semuanya, jadi aku tidak perlu belajar.” <b>Uji coba (yang dituju):</b> “Sebagian tugasku akan berubah. Aku akan cari tahu yang mana, lalu memperkuat yang tersisa.” Tiga yang pertama terasa nyaman karena tidak menuntut apa pun darimu. Hanya yang keempat yang menghasilkan bukti."
+         "id": "<b>Empat cerita yang biasa kita katakan kepada diri sendiri.</b> <b>Alarm:</b> “AI akan mengambil semua pekerjaan; aku tidak bisa berbuat apa-apa.” <b>Angkat bahu:</b> “Itu cuma tren sesaat; bidangku tidak akan terpengaruh.” <b>Menumpang gratis:</b> “AI akan mengerjakan semuanya, jadi aku tidak perlu belajar.” <b>Uji coba (inilah yang dituju):</b> “Sebagian tugasku akan berubah. Aku akan cari tahu yang mana, lalu memperkuat sisanya.” Tiga yang pertama terasa nyaman karena tidak menuntut apa pun darimu. Hanya yang keempat yang menghasilkan bukti."
         },
         {
          "en": "<b>A readiness check built on the four anchors.</b> The resource kit has eight statements, two for each anchor on the system map. Rate each from 1 to 5 and add each pair. The pair with the lowest total is where this month's learning hour goes. It is a reflection aid, not a validated test.",
-         "id": "<b>Cek kesiapan yang dibangun dari empat jangkar.</b> Kit sumber daya berisi delapan pernyataan, dua untuk setiap jangkar di peta sistem. Beri nilai 1 sampai 5 untuk masing-masing, lalu jumlahkan tiap pasangan. Pasangan dengan jumlah terendah adalah tempat jam belajarmu bulan ini. Ini alat bantu refleksi, bukan tes yang tervalidasi."
+         "id": "<b>Cek kesiapan berdasarkan empat jangkar.</b> Perlengkapan berisi delapan pernyataan, dua untuk setiap jangkar di peta sistem. Beri nilai 1 sampai 5 untuk masing-masing, lalu jumlahkan setiap pasangan. Pasangan dengan jumlah terendah menunjukkan ke mana jam belajarmu bulan ini sebaiknya diarahkan. Ini alat bantu refleksi, bukan tes yang sudah divalidasi."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the widely repeated claim that “70% of change efforts fail” has no solid empirical basis and is not taught here.</i>",
-         "id": "<i>Catatan bukti: klaim yang sering diulang bahwa “70% upaya perubahan gagal” tidak punya dasar empiris yang kuat dan tidak diajarkan di sini.</i>"
+         "id": "<i>Catatan bukti: klaim yang sering diulang bahwa “70% upaya perubahan gagal” tidak punya dasar penelitian yang kuat dan tidak diajarkan di sini.</i>"
         }
        ]
       },
@@ -34152,16 +34152,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Some changes arrive without asking you: a restructuring, a new manager, a cancelled programme, a hiring freeze, an AI tool that changes half your tasks. Four moves, in order. (1) <b>Pause.</b> The first reaction is fast, and usually wrong about the size of the threat. Put a cue where you will see it; a lock-screen phrase works: “Jeda. Pikir. Pilih.” (2) <b>Sort.</b> Two columns. “The team will use the new tool from March” is a fact. “They're replacing us” is an interpretation. (3) <b>Count what has not changed.</b> Your fundamentals, your relationships and your track record are usually all still there. (4) <b>Choose one action inside your control this week,</b> however small: one question for your supervisor, one test of the tool on old work. Then look after the stress itself with the tools from 5.2, because a change you did not choose keeps pressing for weeks, not days.",
-        "id": "Ada perubahan yang datang tanpa meminta izinmu: restrukturisasi, atasan baru, program yang dibatalkan, pembekuan rekrutmen, alat AI yang mengubah separuh tugasmu. Empat langkah, berurutan. (1) <b>Jeda.</b> Reaksi pertama itu cepat, dan biasanya keliru menakar besarnya ancaman. Pasang pengingat di tempat yang pasti terlihat; kalimat di layar kunci cukup: “Jeda. Pikir. Pilih.” (2) <b>Pilah.</b> Dua kolom. “Tim akan memakai alat baru mulai Maret” adalah fakta. “Kita akan digantikan” adalah tafsiran. (3) <b>Hitung yang tidak berubah.</b> Ilmu dasarmu, relasimu, dan rekam jejakmu biasanya masih utuh. (4) <b>Pilih satu tindakan dalam kendalimu minggu ini,</b> sekecil apa pun: satu pertanyaan untuk atasanmu, satu uji coba alat itu pada pekerjaan lama. Setelah itu urus stresnya sendiri dengan alat dari 5.2, karena perubahan yang tidak kamu pilih terus menekan selama berminggu-minggu, bukan berhari-hari."
+        "id": "Ada perubahan yang datang tanpa meminta izinmu: restrukturisasi, atasan baru, program yang dibatalkan, rekrutmen yang ditahan, aplikasi AI yang mengubah separuh tugasmu. Ada empat langkah, berurutan. (1) <b>Jeda.</b> Reaksi pertama itu cepat, dan biasanya salah menakar besarnya ancaman. Pasang pengingat di tempat yang pasti terlihat; kalimat di layar kunci sudah cukup: “Jeda. Pikir. Pilih.” (2) <b>Pilah.</b> Buat dua kolom. “Tim akan memakai aplikasi baru mulai Maret” adalah fakta. “Kita akan digantikan” adalah tafsiran. (3) <b>Hitung yang tidak berubah.</b> Ilmu dasarmu, relasimu, dan rekam jejakmu biasanya masih utuh. (4) <b>Pilih satu tindakan yang ada dalam kendalimu minggu ini,</b> sekecil apa pun: satu pertanyaan untuk atasanmu, satu percobaan memakai aplikasi itu pada pekerjaan lama. Setelah itu, tangani stresnya secara terpisah dengan cara dari Pelajaran 5.2, karena perubahan yang tidak kamu pilih menekan selama berminggu-minggu, bukan berhari-hari."
        },
        "bullets": [
         {
          "en": "<b>Supporting a decision you disagreed with: the three-tier rule.</b> You disagree → voice it through the proper channel (5.4's senior script), then support the decision. It seems unethical → escalate (supervisor's supervisor, compliance, HR). It's clearly illegal or harmful (for example, being asked to collect personal data without consent) → refuse, and seek advice.",
-         "id": "<b>Mendukung keputusan yang tidak kamu setujui: aturan tiga tingkat.</b> Kamu tidak setuju → sampaikan lewat jalur yang semestinya (naskah untuk senior di 5.4), lalu dukung keputusannya. Keputusannya tampak tidak etis → laporkan ke atas (atasan dari atasanmu, bagian kepatuhan, HR). Keputusannya jelas melanggar hukum atau membahayakan (misalnya diminta mengumpulkan data pribadi tanpa persetujuan) → tolak, dan cari nasihat."
+         "id": "<b>Mendukung keputusan yang tidak kamu setujui: aturan tiga tingkat.</b> Kamu tidak setuju → sampaikan lewat jalur yang semestinya (lima langkah untuk senior di Pelajaran 5.4), lalu dukung keputusannya. Keputusannya tampak tidak etis → laporkan ke tingkat yang lebih tinggi (atasan dari atasanmu, bagian kepatuhan, HR). Keputusannya jelas melanggar hukum atau membahayakan (misalnya diminta mengumpulkan data pribadi tanpa persetujuan) → tolak, dan cari nasihat."
         },
         {
          "en": "<b>Indonesian note.</b> For layoffs (PHK) or contract changes, formal rights exist under Indonesian labour law. Check official sources (Kemnaker) or legal aid rather than social-media advice. This lesson does not give legal advice.",
-         "id": "<b>Catatan untuk Indonesia.</b> Untuk PHK atau perubahan kontrak, ada hak-hak formal yang diatur hukum ketenagakerjaan Indonesia. Cek sumber resmi (Kemnaker) atau bantuan hukum, bukan saran dari media sosial. Pelajaran ini tidak memberikan nasihat hukum."
+         "id": "<b>Catatan untuk Indonesia.</b> Untuk PHK atau perubahan kontrak, ada hak-hak formal yang diatur hukum ketenagakerjaan Indonesia. Cek sumber resmi (Kemnaker) atau lembaga bantuan hukum, bukan saran dari media sosial. Pelajaran ini tidak memberikan nasihat hukum."
         }
        ]
       },
@@ -34173,12 +34173,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Ask before you argue.</b> A change lands better with people who had a say in it than with people who were only told. When a senior says “the last system failed too”, ask: “Waktu itu kendalanya di mana, Mbak?” Questions bring real concerns to the surface. Repeating the benefits louder rarely does. <b>Three seats in a change.</b> In any change you sit in one of three seats: <i>told</i> (you hear about it), <i>asked</i> (your view is wanted), or <i>trusted with a piece</i> (you run part of it). Interns usually start in the first seat. You move up by bringing small, well-checked improvements, for example a 20-minute time saving you've tested on your own work, with the verification steps from 5.6.",
-        "id": "<b>Bertanya dulu sebelum berdebat.</b> Perubahan lebih mudah diterima oleh orang yang ikut bersuara daripada oleh orang yang hanya diberi tahu. Ketika seorang senior berkata “sistem yang dulu juga gagal”, bertanyalah: “Waktu itu kendalanya di mana, Mbak?” Pertanyaan memunculkan kekhawatiran yang sebenarnya. Mengulang manfaatnya dengan suara lebih keras jarang berhasil. <b>Tiga kursi dalam sebuah perubahan.</b> Dalam perubahan apa pun kamu duduk di salah satu dari tiga kursi: <i>diberi tahu</i> (kamu mendengar kabarnya), <i>ditanya</i> (pendapatmu diminta), atau <i>dipercaya memegang satu bagian</i> (kamu menjalankan sebagian). Anak magang biasanya mulai dari kursi pertama. Kamu naik kursi dengan membawa perbaikan kecil yang sudah diperiksa baik-baik, misalnya penghematan waktu 20 menit yang sudah kamu uji pada pekerjaanmu sendiri, dengan langkah verifikasi dari 5.6."
+        "id": "<b>Bertanya dulu sebelum berdebat.</b> Perubahan lebih mudah diterima oleh orang yang ikut bersuara daripada oleh orang yang hanya diberi tahu. Ketika seorang senior berkata “sistem yang dulu juga gagal”, bertanyalah: “Waktu itu kendalanya di mana, Mbak?” Pertanyaan mengungkap kekhawatiran yang sebenarnya. Mengulang manfaatnya dengan suara lebih keras jarang berhasil. <b>Tiga kursi dalam sebuah perubahan.</b> Dalam perubahan apa pun, kamu duduk di salah satu dari tiga kursi: <i>diberi tahu</i> (kamu mendengar kabarnya), <i>ditanya</i> (pendapatmu diminta), atau <i>dipercaya memegang satu bagian</i> (kamu menjalankan sebagian). Anak magang biasanya mulai dari kursi pertama. Kamu pindah ke kursi berikutnya dengan membawa perbaikan kecil yang sudah kamu periksa dengan teliti, misalnya penghematan waktu 20 menit yang sudah kamu uji pada pekerjaanmu sendiri, dengan langkah verifikasi dari Pelajaran 5.6."
        },
        "bullets": [
         {
          "en": "<b>Why juniors matter in tech change.</b> Graduates often know new tools better than their teams do, because technology moves faster than organisations. That is a chance to add value, if you offer it with humility, within policy, and through your supervisor rather than around them.",
-         "id": "<b>Kenapa junior penting dalam perubahan teknologi.</b> Lulusan baru sering lebih menguasai alat baru daripada timnya, karena teknologi bergerak lebih cepat daripada organisasi. Itu kesempatan untuk menambah nilai, asalkan kamu menawarkannya dengan rendah hati, sesuai kebijakan, dan lewat atasanmu, bukan melangkahinya."
+         "id": "<b>Kenapa junior penting dalam perubahan teknologi.</b> Lulusan baru sering lebih menguasai aplikasi baru daripada timnya, karena teknologi bergerak lebih cepat daripada organisasi. Itu kesempatan untuk memberi nilai tambah, asalkan kamu menawarkannya dengan rendah hati, sesuai kebijakan, dan melalui atasanmu, bukan melangkahinya."
         }
        ]
       },
@@ -34216,13 +34216,13 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>The 90-day relevance sprint.</b> Pick three skill bets: one fundamental, one AI-assisted workflow (5.6), one artefact for public evidence. Give each a metric and a visible output. Review at day 45 and show the result at day 90.",
-         "id": "<b>Sprint relevansi 90 hari.</b> Pilih tiga taruhan keterampilan: satu dasar, satu alur kerja berbantuan AI (5.6), satu karya untuk bukti publik. Beri masing-masing ukuran dan hasil yang terlihat. Tinjau di hari ke-45 dan tunjukkan hasilnya di hari ke-90."
+         "id": "<b>Sprint relevansi 90 hari.</b> Pilih tiga taruhan keterampilan: satu ilmu dasar, satu alur kerja berbantuan AI (Pelajaran 5.6), dan satu karya untuk bukti publik. Tentukan ukuran dan hasil yang terlihat untuk masing-masing. Tinjau di hari ke-45, dan tunjukkan hasilnya di hari ke-90."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the habit-formation study is Lally and colleagues (2010), which reported a median of 66 days, with a range of 18 to 254.</i>",
-         "id": "<i>Catatan bukti: penelitian pembentukan kebiasaan ini dilakukan oleh Lally dan rekan-rekan (2010), yang melaporkan median 66 hari, dengan rentang 18 sampai 254 hari.</i>"
+         "id": "<i>Catatan bukti: penelitian pembentukan kebiasaan ini dilakukan oleh Lally dan rekan-rekan (2010), yang melaporkan nilai tengah 66 hari, dengan rentang 18 sampai 254 hari.</i>"
         }
        ]
       },
@@ -34234,7 +34234,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Seven questions everyone asks about a change.</b> When your campus changes its curriculum, your internship introduces a new AI tool, or your team is reorganised, people ask, consciously or not: (1) How does it affect me? (2) Does it move us toward something I want? (3) Is the cost of changing lower than the cost of staying the same? (4) What do I know about it, and do I trust the messenger? (5) How much influence do I have? (6) Has it produced real results? (7) Does it add to or drain my ability to cope? Answering them honestly for yourself turns vague anxiety into specific questions you can act on.",
-        "id": "<b>Tujuh pertanyaan yang diajukan semua orang tentang sebuah perubahan.</b> Ketika kampusmu mengganti kurikulum, tempat magangmu memperkenalkan alat AI baru, atau timmu direorganisasi, orang bertanya, sadar atau tidak: (1) Bagaimana perubahan ini memengaruhiku? (2) Apakah perubahan ini membawa kita ke arah yang kuinginkan? (3) Apakah biaya untuk berubah lebih rendah daripada biaya untuk tetap sama? (4) Apa yang kuketahui tentangnya, dan apakah aku percaya pada pembawa pesannya? (5) Seberapa besar pengaruhku? (6) Apakah perubahan ini sudah menghasilkan sesuatu yang nyata? (7) Apakah perubahan ini menambah atau menguras kemampuanku untuk bertahan? Menjawabnya dengan jujur untuk dirimu sendiri mengubah kecemasan yang samar menjadi pertanyaan-pertanyaan spesifik yang bisa kamu tindak lanjuti."
+        "id": "<b>Tujuh pertanyaan yang diajukan semua orang tentang sebuah perubahan.</b> Ketika kampusmu mengganti kurikulum, tempat magangmu memperkenalkan aplikasi AI baru, atau timmu direorganisasi, orang bertanya, sadar atau tidak: (1) Bagaimana perubahan ini memengaruhiku? (2) Apakah perubahan ini membawa kita ke arah yang kuinginkan? (3) Apakah biaya untuk berubah lebih rendah daripada biaya untuk tetap sama? (4) Apa yang kuketahui tentangnya, dan apakah aku percaya pada pembawa pesannya? (5) Seberapa besar pengaruhku? (6) Apakah perubahan ini sudah menghasilkan sesuatu yang nyata? (7) Apakah perubahan ini menambah atau menguras kemampuanku untuk bertahan? Menjawabnya dengan jujur untuk dirimu sendiri mengubah kecemasan yang samar menjadi pertanyaan-pertanyaan spesifik yang bisa kamu tindak lanjuti."
        },
        "bullets": [
         {
@@ -34261,16 +34261,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Some changes arrive without asking you: a restructuring, a new manager, a cancelled programme, a hiring freeze, an AI tool that changes half your tasks. Pennington's steps, adapted: (1) <b>Slow down.</b> Don't react on reflex. Pennington calls reflexive reaction “spineating” and suggests a physical cue to pause. Make yours a lock-screen phrase: “Jeda. Pikir. Pilih.” (2) <b>Separate fact from interpretation.</b> “The team will use the new tool from March” is a fact. “They're replacing us” is an interpretation. (3) <b>Take stock.</b> What has changed, and what hasn't? Your fundamentals, your relationships and your track record usually haven't. (4) <b>Explore one different future.</b> What could go well? (5) <b>Take one small step this week.</b> (6) <b>Celebrate the step.</b> Then complete the stress cycle (5.2), because imposed change is a chronic stressor.",
-        "id": "Sebagian perubahan datang tanpa bertanya kepadamu: restrukturisasi, atasan baru, program yang dibatalkan, penahanan rekrutmen, alat AI yang mengubah separuh tugasmu. Langkah-langkah Pennington, disesuaikan: (1) <b>Pelankan dirimu.</b> Jangan bereaksi secara refleks. Pennington menyebut reaksi refleks itu \"spineating\" dan menyarankan satu isyarat fisik untuk berhenti sejenak. Jadikan milikmu sebuah frasa di layar kunci: \"Jeda. Pikir. Pilih.\" (2) <b>Pisahkan fakta dari tafsiran.</b> \"Tim akan memakai alat baru mulai Maret\" adalah fakta. \"Kita bakal digantikan\" adalah tafsiran. (3) <b>Periksa keadaannya.</b> Apa yang berubah, dan apa yang tidak? Ilmu dasarmu, relasimu, dan rekam jejakmu biasanya tidak berubah. (4) <b>Jelajahi satu masa depan yang berbeda.</b> Apa yang bisa berjalan baik? (5) <b>Ambil satu langkah kecil minggu ini.</b> (6) <b>Rayakan langkah itu.</b> Lalu tuntaskan siklus stresnya (5.2), karena perubahan yang dipaksakan adalah pemicu stres yang menahun."
+        "id": "Sebagian perubahan datang tanpa bertanya kepadamu: restrukturisasi, atasan baru, program yang dibatalkan, penahanan rekrutmen, aplikasi AI yang mengubah separuh tugasmu. Langkah-langkah Pennington, disesuaikan: (1) <b>Pelankan dirimu.</b> Jangan bereaksi secara refleks. Pennington menyebut reaksi refleks itu \"spineating\" dan menyarankan satu isyarat fisik untuk berhenti sejenak. Jadikan milikmu sebuah frasa di layar kunci: \"Jeda. Pikir. Pilih.\" (2) <b>Pisahkan fakta dari tafsiran.</b> \"Tim akan memakai alat baru mulai Maret\" adalah fakta. \"Kita bakal digantikan\" adalah tafsiran. (3) <b>Periksa keadaannya.</b> Apa yang berubah, dan apa yang tidak? Ilmu dasarmu, relasimu, dan rekam jejakmu biasanya tidak berubah. (4) <b>Jelajahi satu masa depan yang berbeda.</b> Apa yang bisa berjalan baik? (5) <b>Ambil satu langkah kecil minggu ini.</b> (6) <b>Rayakan langkah itu.</b> Lalu tuntaskan siklus stresnya (5.2), karena perubahan yang dipaksakan adalah pemicu stres yang menahun."
        },
        "bullets": [
         {
          "en": "<b>Supporting a decision you disagreed with: the three-tier rule.</b> You disagree → voice it through the proper channel (5.4's senior script), then support the decision. It seems unethical → escalate (supervisor's supervisor, compliance, HR). It's clearly illegal or harmful (for example, being asked to collect personal data without consent) → refuse, and seek advice.",
-         "id": "<b>Mendukung keputusan yang tidak kamu setujui: aturan tiga tingkat.</b> Kamu tidak setuju → sampaikan lewat jalur yang semestinya (naskah untuk senior di 5.4), lalu dukung keputusannya. Keputusannya tampak tidak etis → laporkan ke atas (atasan dari atasanmu, bagian kepatuhan, HR). Keputusannya jelas melanggar hukum atau membahayakan (misalnya diminta mengumpulkan data pribadi tanpa persetujuan) → tolak, dan cari nasihat."
+         "id": "<b>Mendukung keputusan yang tidak kamu setujui: aturan tiga tingkat.</b> Kamu tidak setuju → sampaikan lewat jalur yang semestinya (lima langkah untuk senior di Pelajaran 5.4), lalu dukung keputusannya. Keputusannya tampak tidak etis → laporkan ke tingkat yang lebih tinggi (atasan dari atasanmu, bagian kepatuhan, HR). Keputusannya jelas melanggar hukum atau membahayakan (misalnya diminta mengumpulkan data pribadi tanpa persetujuan) → tolak, dan cari nasihat."
         },
         {
          "en": "<b>Indonesian note.</b> For layoffs (PHK) or contract changes, formal rights exist under Indonesian labour law. Check official sources (Kemnaker) or legal aid rather than social-media advice. This lesson does not give legal advice.",
-         "id": "<b>Catatan untuk Indonesia.</b> Untuk PHK atau perubahan kontrak, ada hak-hak formal yang diatur hukum ketenagakerjaan Indonesia. Cek sumber resmi (Kemnaker) atau bantuan hukum, bukan saran dari media sosial. Pelajaran ini tidak memberikan nasihat hukum."
+         "id": "<b>Catatan untuk Indonesia.</b> Untuk PHK atau perubahan kontrak, ada hak-hak formal yang diatur hukum ketenagakerjaan Indonesia. Cek sumber resmi (Kemnaker) atau lembaga bantuan hukum, bukan saran dari media sosial. Pelajaran ini tidak memberikan nasihat hukum."
         }
        ]
       },
@@ -34287,7 +34287,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Why juniors matter in tech change.</b> Graduates often know new tools better than their teams do, because technology moves faster than organisations. That is a chance to add value, if you offer it with humility, within policy, and through your supervisor rather than around them.",
-         "id": "<b>Kenapa junior penting dalam perubahan teknologi.</b> Lulusan baru sering lebih menguasai alat baru daripada timnya, karena teknologi bergerak lebih cepat daripada organisasi. Itu kesempatan untuk menambah nilai, asalkan kamu menawarkannya dengan rendah hati, sesuai kebijakan, dan lewat atasanmu, bukan melangkahinya."
+         "id": "<b>Kenapa junior penting dalam perubahan teknologi.</b> Lulusan baru sering lebih menguasai aplikasi baru daripada timnya, karena teknologi bergerak lebih cepat daripada organisasi. Itu kesempatan untuk memberi nilai tambah, asalkan kamu menawarkannya dengan rendah hati, sesuai kebijakan, dan melalui atasanmu, bukan melangkahinya."
         }
        ]
       },
@@ -34308,7 +34308,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Planner text.</b> (1) One real change I face: facts | interpretations · my reaction type · “from ___ to ___” · one action within my control (2) e.g. new AI tool from March | “they're replacing us” · realistic pessimist · from waiting to testing · test it on last month's report",
-         "id": "<b>Teks alat bantu.</b> (1) Satu perubahan nyata yang kuhadapi: fakta | tafsiran · jenis reaksiku · \"dari ___ menjadi ___\" · satu tindakan dalam kendaliku (2) mis. alat AI baru mulai Maret | \"kita bakal digantikan\" · pesimis yang realistis · dari menunggu menjadi menguji · uji pada laporan bulan lalu"
+         "id": "<b>Teks alat bantu.</b> (1) Satu perubahan nyata yang kuhadapi: fakta | tafsiran · jenis reaksiku · \"dari ___ menjadi ___\" · satu tindakan dalam kendaliku (2) mis. aplikasi AI baru mulai Maret | \"kita bakal digantikan\" · pesimis yang realistis · dari menunggu menjadi menguji · uji pada laporan bulan lalu"
         },
         {
          "en": "<b>Resource kit.</b> (1) Dodo or coyote? (reflection aid) (2) Rate yourself 1–5 on each; not a validated test. (3) I notice changes in my field before they affect me (4) I try new tools on real work within a month of hearing about them (5) I ask people outside my circle what they're seeing (6) I can name what I'd do if my current plan failed (7) I separate facts from interpretations before reacting (8) I keep a log of what I learn and build (9) I collaborate with people whose skills differ from mine (10) I spend time each week thinking ahead (11) I see problems in a change and still look for a way through (12) I take one small step rather than waiting for certainty (13) Mostly 4–5: coyote habits. Mostly 1–2: dodo risk. Pick one statement to move by one point this month. (14) Seven questions about a change (15) Answer honestly, for yourself. (16) How does it affect me? (17) Does it move us toward something I want? (18) Is the cost of changing lower than the cost of staying the same? (19) What do I know about it, and do I trust the messenger? (20) How much influence do I have? (21) Has it produced real results? (22) Does it add to or drain my ability to cope? (23) Sources behind the new sections. (24) Pennington, Make Change Work: the seven questions, four reactions, imposed change (25) Bridges, Managing Transitions (summary) (26) Lally et al. (2010) on habit formation",
@@ -34325,11 +34325,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "In the plan section below, start from your field's row in the table and edit it: list three tools you use and the fundamental beneath each. Mark which fundamental gets less than 30% of your learning time.",
-        "id": "Di bagian rencana di bawah, mulai dari baris bidangmu di tabel lalu sunting: tulis tiga alat yang kamu pakai dan dasar di balik masing-masing. Tandai dasar mana yang mendapat kurang dari 30% waktu belajarmu."
+        "id": "Di bagian rencana di bawah, mulai dari baris bidangmu di tabel lalu sunting: tulis tiga alat yang kamu pakai dan ilmu dasar di balik masing-masing. Tandai ilmu dasar mana yang mendapat kurang dari 30% waktu belajarmu."
        },
        "debrief": {
         "en": "Most students spend their energy on the perishable column because it feels productive and has certificates. Move one hour a week to the fundamental you marked.",
-        "id": "Sebagian besar mahasiswa menghabiskan energinya di kolom yang cepat usang karena terasa produktif dan ada sertifikatnya. Pindahkan satu jam seminggu ke dasar yang kamu tandai."
+        "id": "Sebagian besar mahasiswa menghabiskan tenaganya di kolom yang cepat usang, karena terasa produktif dan ada sertifikatnya. Pindahkan satu jam seminggu ke ilmu dasar yang kamu tandai."
        }
       },
       {
@@ -34343,7 +34343,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "The log is the part people drop first and regret most. Keep entries to three lines: learned, built, result.",
-        "id": "Catatan adalah bagian yang paling dulu ditinggalkan orang dan paling disesali kemudian. Buat setiap catatan cukup tiga baris: yang dipelajari, yang dibangun, hasilnya."
+        "id": "Catatan adalah bagian yang paling dulu ditinggalkan orang dan paling disesali kemudian. Buat setiap catatan cukup tiga baris: yang dipelajari, yang dibuat, hasilnya."
        }
       },
       {
@@ -34353,11 +34353,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Take the readiness check in the resource kit and answer the four honest questions for one real change you face (new curriculum, an AI tool at your internship, a move). Decide which of the four stories you have been telling yourself. Write one “from ___ to ___” sentence and one action within your control.",
-        "id": "Kerjakan cek kesiapan di kit sumber daya dan jawab empat pertanyaan jujur untuk satu perubahan nyata yang sedang kamu hadapi (kurikulum baru, alat AI di tempat magang, pindah kota). Tentukan mana dari empat cerita itu yang selama ini kamu ceritakan kepada dirimu sendiri. Tulis satu kalimat “dari ___ ke ___” dan satu tindakan dalam kendalimu."
+        "id": "Kerjakan cek kesiapan di perlengkapan dan jawab empat pertanyaan jujur untuk satu perubahan nyata yang sedang kamu hadapi (kurikulum baru, aplikasi AI di tempat magang, pindah kota). Tentukan mana dari empat cerita itu yang selama ini kamu katakan kepada dirimu sendiri. Tulis satu kalimat “dari ___ ke ___” dan satu tindakan dalam kendalimu."
        },
        "debrief": {
         "en": "If you caught yourself in the alarm, the shrug or the free ride, look for one sentence you can back with evidence. Lesson 5.6's task map will give you that evidence.",
-        "id": "Kalau kamu mendapati dirimu di cerita alarm, angkat bahu, atau menumpang gratis, cari satu kalimat yang bisa kamu dukung dengan bukti. Peta tugas di Pelajaran 5.6 akan memberimu bukti itu."
+        "id": "Kalau ternyata kamu ada di cerita alarm, angkat bahu, atau menumpang gratis, cari satu kalimat yang bisa kamu dukung dengan bukti. Peta tugas di Pelajaran 5.6 akan memberimu bukti itu."
        }
       },
       {
@@ -34367,7 +34367,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Take the Dodo/Coyote self-rating in the resource kit and answer the seven questions for one real change you face (new curriculum, an AI tool at your internship, a move). Place yourself among the four reactions. Write one “from ___ to ___” sentence and one action within your control.",
-        "id": "Isi penilaian diri Dodo/Koyote di perlengkapan dan jawab tujuh pertanyaan untuk satu perubahan nyata yang kamu hadapi (kurikulum baru, alat AI di tempat magangmu, pindah tempat). Tempatkan dirimu di antara empat reaksi. Tulis satu kalimat \"dari ___ menjadi ___\" dan satu tindakan dalam kendalimu."
+        "id": "Isi penilaian diri Dodo/Koyote di perlengkapan dan jawab tujuh pertanyaan untuk satu perubahan nyata yang kamu hadapi (kurikulum baru, aplikasi AI di tempat magangmu, pindah tempat). Tempatkan dirimu di antara empat reaksi. Tulis satu kalimat \"dari ___ menjadi ___\" dan satu tindakan dalam kendalimu."
        },
        "debrief": {
         "en": "If you placed yourself as an unrealistic pessimist or optimist, look for one sentence you can back with evidence. Lesson 5.6's task map will give you that evidence.",
@@ -34398,7 +34398,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Weekly loop plus a project; ask which fundamental the tool amplifies.",
-         "id": "Siklus mingguan ditambah satu proyek; tanyakan dasar mana yang diperkuat alat itu."
+         "id": "Siklus mingguan ditambah satu proyek; tanyakan ilmu dasar mana yang diperkuat alat itu."
         }
        },
        {
@@ -34418,7 +34418,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Ask first: what went wrong last time, and what are they worried about now?",
-         "id": "Bertanya dulu: apa yang salah waktu itu, dan apa yang mereka khawatirkan sekarang?"
+         "id": "Bertanya dulu: apa yang gagal waktu itu, dan apa yang mereka khawatirkan sekarang?"
         }
        },
        {
@@ -34441,7 +34441,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "One line that says what you turn into what, and for whom.",
-        "id": "Satu kalimat yang menyebut apa yang kamu ubah menjadi apa, dan untuk siapa."
+        "id": "Satu kalimat yang menyebutkan apa yang kamu ubah menjadi apa, dan untuk siapa."
        }
       },
       {
@@ -34471,7 +34471,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A deliberate stop between an announcement and your reaction to it.",
-        "id": "Berhenti dengan sengaja di antara sebuah pengumuman dan reaksimu terhadapnya."
+        "id": "Sengaja berhenti sejenak di antara sebuah pengumuman dan reaksimu terhadapnya."
        }
       },
       {
@@ -34481,7 +34481,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Told, asked, trusted with a piece: where you sit in a change.",
-        "id": "Diberi tahu, ditanya, dipercaya memegang satu bagian: di mana kamu duduk dalam sebuah perubahan."
+        "id": "Diberi tahu, ditanya, dipercaya memegang satu bagian: tiga posisimu dalam sebuah perubahan."
        }
       },
       {
@@ -34491,7 +34491,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The value you add compared with what you cost, as seen by the people you serve.",
-        "id": "Nilai yang kamu tambahkan dibandingkan biayamu, menurut orang-orang yang kamu layani."
+        "id": "Nilai yang kamu berikan dibandingkan dengan biayamu, menurut orang-orang yang kamu layani."
        }
       },
       {
@@ -34531,7 +34531,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Awareness → input → participation → collaboration → empowerment in a change.",
-        "id": "Sadar → memberi masukan → berpartisipasi → berkolaborasi → berdaya dalam sebuah perubahan."
+        "id": "Tahu → memberi masukan → ikut serta → bekerja sama → diberi wewenang dalam sebuah perubahan."
        }
       }
      ],
@@ -35215,7 +35215,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "Artificial intelligence (AI) refers to machines that have been programmed to imitate human intelligence. Examples include speech recognition, image analysis, and predictive analytics that help solve complex problems such as customer retention. AI in everyday life and business. AI is already part of our daily lives, from virtual assistants like Siri to personalized recommendations on streaming platforms. Organizations across industries use AI to make better decisions, improve efficiency, and create more personalized experiences for their customers. Generative AI. Generative AI tools (AI systems capable of creating new and diverse content such as text, images, videos, music, code, and even 3D models) have rapidly advanced and become widely accessible. These tools not only generate creative works but also assist with workflow management, complex problem-solving, personalized learning, and interactive experiences. Lesson 5.6 goes deeper into working with AI. Real-world example. How do retailers manage same day delivery using artificial intelligence? Retailers use AI to predict demand, optimize inventory, and plan delivery routes in real time. By analyzing customer data, traffic conditions, and store inventory, AI helps ensure products can be delivered faster and more efficiently. Real-world example. How does generative AI help office workers structure documents in a clear and concise way? Generative AI can analyze existing data and generate well-structured document drafts, summaries, and key insights. It helps office workers save time, improve clarity, and communicate their ideas more effectively. Examples of generative AI capabilities: text (write, summarize, and brainstorm ideas), image (create visuals from a simple description), video (generate videos from text or images), code (generate and explain code), 3D models (create 3D models from text or images).",
-          "id": "Kecerdasan buatan (AI) adalah mesin yang diprogram untuk meniru kecerdasan manusia. Contohnya pengenalan suara, analisis gambar, dan analitik prediktif yang membantu memecahkan masalah rumit seperti mempertahankan pelanggan. AI dalam kehidupan sehari-hari dan bisnis. AI sudah menjadi bagian dari kehidupan sehari-hari kita, dari asisten virtual seperti Siri sampai rekomendasi yang dipersonalisasi di platform streaming. Organisasi di berbagai industri memakai AI untuk mengambil keputusan yang lebih baik, meningkatkan efisiensi, dan menciptakan pengalaman yang lebih personal bagi pelanggannya. AI generatif. Alat-alat AI generatif (sistem AI yang mampu menciptakan konten baru dan beragam seperti teks, gambar, video, musik, kode, bahkan model 3D) berkembang pesat dan makin mudah diakses. Alat-alat ini tidak hanya menghasilkan karya kreatif, tetapi juga membantu mengelola alur kerja, memecahkan masalah yang rumit, belajar secara personal, dan menciptakan pengalaman interaktif. Pelajaran 5.6 membahas lebih dalam cara bekerja dengan AI. Contoh nyata. Bagaimana peritel mengelola pengiriman di hari yang sama dengan kecerdasan buatan? Peritel memakai AI untuk memprediksi permintaan, mengoptimalkan stok, dan merencanakan rute pengiriman secara langsung. Dengan menganalisis data pelanggan, kondisi lalu lintas, dan stok toko, AI membantu memastikan produk bisa dikirim lebih cepat dan efisien. Contoh nyata. Bagaimana AI generatif membantu pekerja kantoran menyusun dokumen yang jelas dan ringkas? AI generatif bisa menganalisis data yang ada dan menghasilkan draf dokumen, ringkasan, serta wawasan kunci yang tersusun rapi. Ini membantu pekerja kantoran menghemat waktu, memperjelas tulisan, dan menyampaikan ide dengan lebih efektif. Contoh kemampuan AI generatif: teks (menulis, meringkas, dan mencari ide), gambar (membuat visual dari deskripsi sederhana), video (menghasilkan video dari teks atau gambar), kode (menghasilkan dan menjelaskan kode), model 3D (membuat model 3D dari teks atau gambar)."
+          "id": "Kecerdasan buatan (AI) adalah mesin yang diprogram untuk meniru kecerdasan manusia. Contohnya pengenalan suara, analisis gambar, dan analitik prediktif yang membantu memecahkan masalah rumit seperti mempertahankan pelanggan. AI dalam kehidupan sehari-hari dan bisnis. AI sudah menjadi bagian dari kehidupan sehari-hari kita, dari asisten virtual seperti Siri sampai rekomendasi yang dipersonalisasi di platform streaming. Organisasi di berbagai industri memakai AI untuk mengambil keputusan yang lebih baik, meningkatkan efisiensi, dan menciptakan pengalaman yang lebih personal bagi pelanggannya. AI generatif. Alat-aplikasi AI generatif (sistem AI yang mampu menciptakan konten baru dan beragam seperti teks, gambar, video, musik, kode, bahkan model 3D) berkembang pesat dan makin mudah diakses. Alat-alat ini tidak hanya menghasilkan karya kreatif, tetapi juga membantu mengelola alur kerja, memecahkan masalah yang rumit, belajar secara personal, dan menciptakan pengalaman interaktif. Pelajaran 5.6 membahas lebih dalam cara bekerja dengan AI. Contoh nyata. Bagaimana peritel mengelola pengiriman di hari yang sama dengan kecerdasan buatan? Peritel memakai AI untuk memprediksi permintaan, mengoptimalkan stok, dan merencanakan rute pengiriman secara langsung. Dengan menganalisis data pelanggan, kondisi lalu lintas, dan stok toko, AI membantu memastikan produk bisa dikirim lebih cepat dan efisien. Contoh nyata. Bagaimana AI generatif membantu pekerja kantoran menyusun dokumen yang jelas dan ringkas? AI generatif bisa menganalisis data yang ada dan menghasilkan draf dokumen, ringkasan, serta wawasan kunci yang tersusun rapi. Ini membantu pekerja kantoran menghemat waktu, memperjelas tulisan, dan menyampaikan ide dengan lebih efektif. Contoh kemampuan AI generatif: teks (menulis, meringkas, dan mencari ide), gambar (membuat visual dari deskripsi sederhana), video (menghasilkan video dari teks atau gambar), kode (menghasilkan dan menjelaskan kode), model 3D (membuat model 3D dari teks atau gambar)."
          },
          "caption": {
           "en": "Editorial note: the examples on this slide describe AI as of the source course's date; capabilities change every few months. Lesson 5.6 teaches how to test current tools yourself.",
@@ -35357,7 +35357,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "The film closed on a question: when unexpected change reaches your world, how will you answer the call to act, and what choices will you make? Three closing slides below turn that question on you (one app, device or service that changed your life, and what the source course means by digital), and then the knowledge check asks the same thing in one concrete case: a new AI tool sweeping your industry. Answer it as the person the film describes.",
-          "id": "Film ini ditutup dengan sebuah pertanyaan: ketika perubahan tidak terduga sampai ke duniamu, bagaimana kamu akan menjawab panggilan untuk bertindak, dan pilihan apa yang akan kamu buat? Tiga slide penutup di bawah mengarahkan pertanyaan itu kepadamu (satu aplikasi, perangkat, atau layanan yang mengubah hidupmu, dan apa yang dimaksud kursus sumber dengan digital), lalu cek pemahaman menanyakan hal yang sama dalam satu kasus konkret: alat AI baru yang melanda industrimu. Jawablah sebagai orang yang digambarkan film ini."
+          "id": "Film ini ditutup dengan sebuah pertanyaan: ketika perubahan tidak terduga sampai ke duniamu, bagaimana kamu akan menjawab panggilan untuk bertindak, dan pilihan apa yang akan kamu buat? Tiga slide penutup di bawah mengarahkan pertanyaan itu kepadamu (satu aplikasi, perangkat, atau layanan yang mengubah hidupmu, dan apa yang dimaksud kursus sumber dengan digital), lalu cek pemahaman menanyakan hal yang sama dalam satu kasus konkret: aplikasi AI baru yang melanda industrimu. Jawablah sebagai orang yang digambarkan film ini."
          }
         ]
        }
@@ -35400,7 +35400,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Nine closing slides below show that use in practice (Victor and his streaming service, cloud, AI, connected devices, design thinking and Agile) and complete the digital toolkit, and a last film plays out the Agile slide. Then the knowledge check gives you one concrete case (a new AI tool sweeping your industry) and asks what the fundamentals-first stance prescribes. Answer it the way the film's creative people would.",
-          "id": "Sembilan slide penutup di bawah menunjukkan cara memakainya dalam praktik (Victor dan layanan streaming-nya, cloud, AI, perangkat terhubung, design thinking, dan Agile) dan melengkapi perangkat digitalnya, lalu satu film terakhir memperagakan slide Agile. Setelah itu cek pemahaman memberimu satu kasus konkret (alat AI baru yang melanda industrimu) dan menanyakan apa yang dianjurkan sikap mendahulukan ilmu dasar. Jawablah seperti orang-orang kreatif dalam film itu akan menjawab."
+          "id": "Sembilan slide penutup di bawah menunjukkan cara memakainya dalam praktik (Victor dan layanan streaming-nya, cloud, AI, perangkat terhubung, design thinking, dan Agile) dan melengkapi perangkat digitalnya, lalu satu film terakhir memperagakan slide Agile. Setelah itu cek pemahaman memberimu satu kasus konkret (aplikasi AI baru yang melanda industrimu) dan menanyakan apa yang dianjurkan sikap mendahulukan ilmu dasar. Jawablah seperti orang-orang kreatif dalam film itu akan menjawab."
          }
         ]
        }
@@ -35443,7 +35443,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "The knowledge check below asks what the fundamentals-first stance prescribes when a new AI tool sweeps your industry. The Agile team already answered it: build one real thing with it, show it to someone, adjust.",
-          "id": "Cek pemahaman di bawah menanyakan apa yang dianjurkan sikap mendahulukan ilmu dasar ketika alat AI baru melanda industrimu. Tim Agile sudah menjawabnya: bangun satu hal nyata dengan alat itu, tunjukkan kepada seseorang, lalu sesuaikan."
+          "id": "Cek pemahaman di bawah menanyakan apa yang dianjurkan sikap mendahulukan ilmu dasar ketika aplikasi AI baru melanda industrimu. Tim Agile sudah menjawabnya: bangun satu hal nyata dengan alat itu, tunjukkan kepada seseorang, lalu sesuaikan."
          }
         ]
        }
@@ -35485,7 +35485,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Test an AI tool on real tasks from your field and verify any output that matters with the CEK-5 checklist.",
-       "id": "Menguji alat AI pada tugas nyata di bidangmu dan memverifikasi hasil apa pun yang penting dengan daftar periksa CEK-5."
+       "id": "Menguji aplikasi AI pada tugas nyata di bidangmu dan memverifikasi hasil apa pun yang penting dengan daftar periksa CEK-5."
       },
       {
        "en": "Apply personal rules for academic integrity, workplace confidentiality, personal-data privacy and disclosure.",
@@ -35497,16 +35497,16 @@ window.MT_LMS['the-map'] = {
        "icon": "book",
        "h": {
         "en": "What AI actually is: five ideas everyone should be able to explain",
-        "id": "Apa sebenarnya AI itu: lima gagasan yang seharusnya bisa dijelaskan semua orang"
+        "id": "Apa sebenarnya AI itu: lima gagasan yang sebaiknya bisa dijelaskan semua orang"
        },
        "body": {
         "en": "(1) <b>AI is a broad field; machine learning is one part of it.</b> AI is the wider effort to build systems that do things we would call intelligent if a person did them. Machine learning (systems that improve from data) is one subfield. (2) <b>Large language models predict the next piece of text.</b> They are trained on huge amounts of writing to predict what comes next, then tuned with human feedback to be more helpful. A useful image: a very well-read autocomplete. (3) <b>That's why they “hallucinate”.</b> They produce plausible text and don't check it against reality unless connected to sources, and even then they can err. Invented citations are the classic failure. (4) <b>Bias comes in through data, raters and builders.</b> Training data is mostly English and US-centric, so stereotypes and Western assumptions can appear. Output in Bahasa Indonesia or about Indonesian law may be weaker or wrongly “Westernised”. (5) <b>What you type may be stored.</b> Depending on the tool and settings, inputs may be kept or used to improve systems. Removing a name doesn't make data anonymous: date of birth, gender and area can be enough to identify a person.",
-        "id": "(1) <b>AI adalah bidang yang luas; machine learning adalah salah satu bagiannya.</b> AI adalah upaya yang lebih luas untuk membangun sistem yang melakukan hal-hal yang akan kita sebut cerdas kalau dilakukan manusia. Machine learning (sistem yang makin baik dari data) adalah salah satu subbidangnya. (2) <b>Model bahasa besar menebak potongan teks berikutnya.</b> Model ini dilatih dengan tulisan dalam jumlah sangat besar untuk menebak apa yang muncul berikutnya, lalu disetel dengan masukan manusia agar lebih membantu. Gambaran yang berguna: fitur pelengkap kata otomatis yang sangat banyak membaca. (3) <b>Karena itulah model ini bisa \"berhalusinasi\".</b> Model ini menghasilkan teks yang masuk akal dan tidak mencocokkannya dengan kenyataan kecuali terhubung ke sumber, dan bahkan saat itu pun masih bisa keliru. Rujukan karangan adalah kegagalan klasiknya. (4) <b>Bias masuk lewat data, penilai, dan pembuatnya.</b> Data latihnya sebagian besar berbahasa Inggris dan berpusat pada Amerika Serikat, sehingga stereotip dan asumsi Barat bisa muncul. Hasil dalam Bahasa Indonesia atau tentang hukum Indonesia bisa lebih lemah atau keliru dibuat \"kebarat-baratan\". (5) <b>Apa yang kamu ketik mungkin disimpan.</b> Tergantung alat dan pengaturannya, masukanmu bisa disimpan atau dipakai untuk memperbaiki sistem. Menghapus nama tidak membuat data menjadi anonim: tanggal lahir, jenis kelamin, dan daerah bisa cukup untuk mengenali seseorang."
+        "id": "(1) <b>AI adalah bidang yang luas; machine learning adalah salah satu bagiannya.</b> AI adalah upaya membuat sistem yang mampu melakukan hal-hal yang kita anggap cerdas kalau dilakukan manusia. Machine learning (sistem yang makin baik karena belajar dari data) adalah salah satu cabangnya. (2) <b>Model bahasa besar menebak teks berikutnya.</b> Model ini dilatih dengan tulisan dalam jumlah sangat besar untuk menebak apa yang muncul berikutnya, lalu disempurnakan dengan masukan manusia supaya lebih membantu. Bayangkan fitur prediksi kata di ponsel, tetapi yang sudah membaca sangat banyak tulisan. (3) <b>Karena itulah model ini bisa \"berhalusinasi\".</b> Model ini menghasilkan teks yang terdengar masuk akal, dan tidak mencocokkannya dengan kenyataan kecuali terhubung ke sumber; itu pun masih bisa keliru. Contoh klasiknya: rujukan yang dikarang. (4) <b>Bias masuk lewat data, penilai, dan pembuatnya.</b> Data latihnya sebagian besar berbahasa Inggris dan berpusat pada Amerika Serikat, sehingga stereotip dan asumsi Barat bisa muncul. Hasil dalam Bahasa Indonesia atau tentang hukum Indonesia bisa lebih lemah, atau keliru karena memakai sudut pandang Barat. (5) <b>Yang kamu ketik mungkin disimpan.</b> Bergantung pada aplikasi dan pengaturannya, masukanmu bisa disimpan atau dipakai untuk memperbaiki sistem. Menghapus nama tidak membuat data menjadi anonim: tanggal lahir, jenis kelamin, dan daerah bisa cukup untuk mengenali seseorang."
        },
        "after": [
         {
          "en": "<b>Practice.</b> Explain one of these ideas to a parent or grandparent in three minutes using an everyday comparison (phone autocomplete; a chatty friend who never says “saya tidak tahu”). If they can repeat it back, you understand it.",
-         "id": "<b>Latihan.</b> Jelaskan salah satu gagasan ini kepada orang tua atau kakek-nenekmu dalam tiga menit dengan perbandingan sehari-hari (fitur tebak kata di ponsel; teman yang suka mengobrol tapi tidak pernah bilang \"saya tidak tahu\"). Kalau mereka bisa mengulanginya, berarti kamu sudah paham."
+         "id": "<b>Latihan.</b> Jelaskan salah satu gagasan ini kepada orang tua atau kakek-nenekmu dalam tiga menit dengan perumpamaan sehari-hari (fitur prediksi kata di ponsel; teman yang pandai bicara tetapi tidak pernah bilang \"saya tidak tahu\"). Kalau mereka bisa mengulanginya, berarti kamu sudah paham."
         }
        ]
       },
@@ -35518,7 +35518,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Automation mostly removes or reshapes <b>tasks</b> within jobs, and only occasionally whole jobs. One widely cited estimate from before generative AI put about 5% of occupations as fully automatable, while about 60% had roughly a third of their tasks automatable. A later study of 1,016 US occupations found only 36 with no overlap with AI capabilities. Overlap is not replacement. <b>Three task categories:</b> <b>Human-led</b>: AI is unhelpful, or you choose to keep it human: values, care, key judgements, relationships, anything you must be able to defend personally. <b>AI-assisted</b>: AI helps and you check carefully; the task is inside its strengths, but the stakes or your context mean judgement is needed. <b>AI can do, with light checking</b>: tedious, low-stakes and easy to verify, like formatting a table or tidying references you then confirm.",
-        "id": "Otomatisasi sebagian besar menghapus atau membentuk ulang <b>tugas</b> di dalam pekerjaan, dan hanya sesekali seluruh pekerjaan. Satu perkiraan yang banyak dikutip dari masa sebelum AI generatif menyebut sekitar 5% jenis pekerjaan bisa diotomatisasi sepenuhnya, sementara sekitar 60% punya kira-kira sepertiga tugas yang bisa diotomatisasi. Penelitian yang lebih baru atas 1.016 jenis pekerjaan di Amerika Serikat menemukan hanya 36 yang sama sekali tidak bersinggungan dengan kemampuan AI. Bersinggungan tidak sama dengan digantikan. <b>Tiga kategori tugas:</b> <b>Dipimpin manusia</b>: AI tidak membantu, atau kamu memilih untuk tetap mengerjakannya sendiri: nilai, kepedulian, penilaian kunci, relasi, apa pun yang harus bisa kamu pertanggungjawabkan secara pribadi. <b>Dibantu AI</b>: AI membantu dan kamu mengecek dengan teliti; tugasnya ada dalam kekuatan AI, tetapi taruhannya atau konteksmu menuntut penilaian. <b>Bisa dikerjakan AI, dengan pengecekan ringan</b>: membosankan, taruhannya kecil, dan mudah diverifikasi, misalnya merapikan tabel atau merapikan daftar referensi yang kemudian kamu pastikan sendiri."
+        "id": "Otomatisasi umumnya menghapus atau mengubah <b>tugas</b> di dalam pekerjaan, dan jarang menghapus seluruh pekerjaan. Satu perkiraan yang banyak dikutip dari masa sebelum AI generatif menyebut sekitar 5% jenis pekerjaan bisa diotomatisasi sepenuhnya, sementara sekitar 60% punya kira-kira sepertiga tugas yang bisa diotomatisasi. Penelitian yang lebih baru atas 1.016 jenis pekerjaan di Amerika Serikat menemukan hanya 36 yang sama sekali tidak tersentuh kemampuan AI. Tersentuh tidak sama dengan digantikan. <b>Tiga kategori tugas:</b> <b>Dipimpin manusia</b>: AI tidak membantu, atau kamu memilih tetap mengerjakannya sendiri: nilai, kepedulian, keputusan penting, relasi, apa pun yang harus bisa kamu pertanggungjawabkan secara pribadi. <b>Dibantu AI</b>: AI membantu dan kamu memeriksa dengan teliti; AI menguasai tugasnya, tetapi risikonya atau konteksmu menuntut pertimbanganmu. <b>Bisa dikerjakan AI, dengan pengecekan ringan</b>: membosankan, risikonya kecil, dan mudah diverifikasi, misalnya merapikan tabel atau daftar referensi yang kemudian kamu periksa sendiri."
        },
        "bullets": [
         {
@@ -35527,13 +35527,13 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>What it means for entry-level roles.</b> Many entry tasks (drafting, summarising, formatting, first-pass analysis) sit where AI is strong. Employers may expect juniors to use AI and check it. One real risk is that this removes the practice tasks through which beginners become experts. Treat this as a risk to prepare for, not a measured local trend. The answer is to use AI to work faster and keep deliberately building the expertise that lets you check it.",
-         "id": "<b>Artinya bagi posisi pemula.</b> Banyak tugas pemula (membuat draf, meringkas, merapikan format, analisis tahap awal) berada di wilayah tempat AI kuat. Perusahaan mungkin berharap junior memakai AI dan mengecek hasilnya. Risiko nyatanya: hal ini bisa menghilangkan tugas-tugas latihan yang selama ini menjadi jalan pemula menjadi ahli. Anggap ini risiko yang perlu diantisipasi, bukan tren lokal yang sudah terukur. Jawabannya: pakai AI untuk bekerja lebih cepat, dan tetap sengaja membangun keahlian yang membuatmu mampu mengecek hasilnya."
+         "id": "<b>Artinya bagi posisi pemula.</b> Banyak tugas pemula (membuat draf, meringkas, merapikan format, analisis tahap awal) termasuk tugas yang dikuasai AI. Perusahaan mungkin berharap junior memakai AI dan memeriksa hasilnya. Risikonya nyata: tugas-tugas latihan yang selama ini menjadi jalan pemula untuk menjadi ahli bisa hilang. Anggap ini risiko yang perlu diantisipasi, bukan tren di Indonesia yang sudah terukur. Jawabannya: pakai AI untuk bekerja lebih cepat, dan tetap sengaja membangun keahlian yang membuatmu mampu memeriksa hasilnya."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the task-share figures are dated estimates; the concept (tasks, not jobs) is well supported.</i>",
-         "id": "<i>Catatan bukti: angka porsi tugas itu adalah perkiraan yang sudah lama; konsepnya (tugas, bukan pekerjaan) didukung dengan baik.</i>"
+         "id": "<i>Catatan bukti: angka porsi tugas itu perkiraan lama; konsepnya (tugas, bukan pekerjaan) didukung bukti yang kuat.</i>"
         }
        ]
       },
@@ -35612,7 +35612,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Tedious, low-stakes, easy to verify",
-           "id": "Membosankan, taruhannya kecil, mudah diverifikasi"
+           "id": "Membosankan, risikonya kecil, mudah diverifikasi"
           },
           "items": [
            {
@@ -35640,7 +35640,7 @@ window.MT_LMS['the-map'] = {
         },
         "longdesc": {
          "en": "A three-column map for sorting the tasks of a job by how AI affects them. Human-led tasks stay with people by necessity or by choice. AI-assisted tasks benefit from AI but need careful human checking, especially when the stakes are high. A third column holds tedious, low-stakes, easily verified tasks AI can largely do. Beneath all three sits a system layer of regulation, trust, liability and language requirements that slows full automation.",
-         "id": "Peta tiga kolom untuk memilah tugas-tugas sebuah pekerjaan berdasarkan pengaruh AI terhadapnya. Tugas yang dipimpin manusia tetap di tangan orang, karena harus atau karena dipilih. Tugas yang dibantu AI mendapat manfaat dari AI tetapi butuh pengecekan manusia yang teliti, terutama saat taruhannya tinggi. Kolom ketiga berisi tugas-tugas yang membosankan, taruhannya kecil, dan mudah diverifikasi, yang sebagian besar bisa dikerjakan AI. Di bawah ketiganya ada lapisan sistem berupa regulasi, kepercayaan, tanggung jawab hukum, dan kebutuhan bahasa yang memperlambat otomatisasi penuh."
+         "id": "Peta tiga kolom untuk memilah tugas-tugas sebuah pekerjaan berdasarkan pengaruh AI terhadapnya. Tugas yang dipimpin manusia tetap di tangan orang, karena harus atau karena dipilih. Tugas yang dibantu AI mendapat manfaat dari AI tetapi butuh pengecekan manusia yang teliti, terutama saat risikonya tinggi. Kolom ketiga berisi tugas-tugas yang membosankan, risikonya kecil, dan mudah diverifikasi, yang sebagian besar bisa dikerjakan AI. Di bawah ketiganya ada lapisan sistem berupa regulasi, kepercayaan, tanggung jawab hukum, dan kebutuhan bahasa yang memperlambat otomatisasi penuh."
         }
        }
       },
@@ -35652,16 +35652,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "AI's abilities do not rise evenly. Two tasks that look equally hard to you can sit on opposite sides of what it does well, and that edge moves as models improve. In a field experiment with several hundred consultants at a global consulting firm, those using AI finished realistic tasks faster and produced higher-rated work on tasks inside the edge. On one task designed to fall outside it, consultants using AI got the answer right noticeably less often than those working alone. A related study found that recruiters given a very good AI made worse judgements, because they stopped paying attention.",
-        "id": "Kemampuan AI tidak naik secara merata. Dua tugas yang bagimu tampak sama sulitnya bisa berada di sisi yang berlawanan dari apa yang dikuasainya, dan batas itu bergeser seiring model membaik. Dalam sebuah eksperimen lapangan dengan beberapa ratus konsultan di sebuah firma konsultan global, mereka yang memakai AI menyelesaikan tugas realistis lebih cepat dan menghasilkan pekerjaan yang dinilai lebih tinggi untuk tugas di dalam batas itu. Pada satu tugas yang sengaja dirancang berada di luarnya, konsultan yang memakai AI jauh lebih jarang menjawab benar dibanding yang bekerja sendiri. Penelitian lain yang berkaitan menemukan bahwa perekrut yang diberi AI yang sangat bagus justru menilai lebih buruk, karena mereka berhenti memperhatikan."
+        "id": "Kemampuan AI tidak merata. Dua tugas yang bagimu tampak sama sulitnya bisa berada di dalam dan di luar batas kemampuannya, dan batas itu bergeser seiring model membaik. Dalam sebuah eksperimen lapangan dengan beberapa ratus konsultan di sebuah firma konsultan global, mereka yang memakai AI menyelesaikan tugas realistis lebih cepat dan menghasilkan pekerjaan yang dinilai lebih baik untuk tugas di dalam batas itu. Pada satu tugas yang sengaja dirancang berada di luar batas, konsultan yang memakai AI jauh lebih jarang menjawab benar dibandingkan yang bekerja sendiri. Penelitian lain yang berkaitan menemukan bahwa perekrut yang diberi AI yang sangat bagus justru menilai lebih buruk, karena mereka berhenti memperhatikan."
        },
        "bullets": [
         {
          "en": "<b>What to do with it.</b> Map your own edge. Take 8–10 real tasks from your field, run each through an AI tool twice, and score accuracy, usefulness and fit for your context (1–5). Mark each task Inside (4–5), Edge (3) or Outside (1–2). Re-test every three months. <b>Only test tasks you can judge yourself.</b> If you can't tell whether the output is right, you can't map it.",
-         "id": "<b>Apa yang perlu dilakukan.</b> Petakan batasmu sendiri. Ambil 8–10 tugas nyata dari bidangmu, jalankan masing-masing dua kali lewat alat AI, lalu beri nilai akurasi, kegunaan, dan kesesuaian dengan konteksmu (1–5). Tandai setiap tugas sebagai Di dalam (4–5), Di tepi (3), atau Di luar (1–2). Uji ulang setiap tiga bulan. <b>Uji hanya tugas yang bisa kamu nilai sendiri.</b> Kalau kamu tidak bisa memastikan apakah hasilnya benar, kamu tidak bisa memetakannya."
+         "id": "<b>Apa yang perlu dilakukan.</b> Petakan batasmu sendiri. Ambil 8–10 tugas nyata dari bidangmu, kerjakan masing-masing dua kali dengan aplikasi AI, lalu beri nilai 1–5 untuk akurasi, kegunaan, dan kesesuaian dengan konteksmu. Tandai setiap tugas sebagai Di dalam (4–5), Di tepi (3), atau Di luar (1–2). Uji ulang setiap tiga bulan. <b>Uji hanya tugas yang bisa kamu nilai sendiri.</b> Kalau kamu tidak bisa memastikan apakah hasilnya benar, kamu tidak bisa memetakannya."
         },
         {
          "en": "<b>AI raises your floor; expertise raises your ceiling.</b> Several studies found weaker performers gained most from AI. That's good news, but only if you keep building the expertise that lets you notice when it's wrong.",
-         "id": "<b>AI menaikkan kemampuan minimalmu; keahlian menaikkan kemampuan maksimalmu.</b> Beberapa penelitian menemukan bahwa orang dengan kinerja lebih lemah mendapat manfaat paling besar dari AI. Itu kabar baik, tetapi hanya kalau kamu terus membangun keahlian yang membuatmu bisa menyadari ketika AI salah."
+         "id": "<b>AI menaikkan kemampuan minimalmu; keahlian menaikkan kemampuan maksimalmu.</b> Beberapa penelitian menemukan bahwa orang yang kinerjanya lebih lemah mendapat manfaat paling besar dari AI. Itu kabar baik, tetapi hanya kalau kamu terus membangun keahlian yang membuatmu sadar ketika AI salah."
         }
        ],
        "after": [
@@ -35679,12 +35679,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Before any AI use, three gates. <b>Gate 1 · Allowed?</b> Does your course syllabus (RPS), faculty, university or employer permit AI for this task? If unclear, ask in writing (template in the kit). <b>Gate 2 · Safe to share?</b> Does the input contain personal data, client data, unreleased figures, source code or anything confidential? If yes, stop. Use only an approved tool and account, and only with permission. <b>Gate 3 · Can I check it?</b> If you can't verify the output, don't use it for anything that matters. Past the gates, three habits. <b>Brief it properly:</b> say what you need, who it is for and what form the answer should take; a vague request gets a vague answer. <b>You sign it:</b> the tool does not know what is true, so every line that leaves your desk is yours to defend. <b>Re-test on a schedule:</b> these tools change every few months, so what failed last term may work now, and the reverse.",
-        "id": "Sebelum memakai AI untuk apa pun, ada tiga pintu. <b>Pintu 1 · Diizinkan?</b> Apakah RPS mata kuliahmu, fakultas, universitas, atau tempat kerjamu mengizinkan AI untuk tugas ini? Kalau tidak jelas, tanyakan secara tertulis (templatnya ada di kit). <b>Pintu 2 · Aman dibagikan?</b> Apakah masukannya memuat data pribadi, data klien, angka yang belum dirilis, kode sumber, atau apa pun yang rahasia? Kalau ya, berhenti. Pakai hanya alat dan akun yang disetujui, dan hanya dengan izin. <b>Pintu 3 · Bisakah aku mengeceknya?</b> Kalau kamu tidak bisa memverifikasi hasilnya, jangan pakai untuk hal yang penting. Setelah melewati pintu, ada tiga kebiasaan. <b>Beri arahan yang layak:</b> sebutkan apa yang kamu butuhkan, untuk siapa, dan dalam bentuk apa jawabannya; permintaan yang kabur menghasilkan jawaban yang kabur. <b>Kamu yang menandatangani:</b> alat itu tidak tahu mana yang benar, jadi setiap baris yang keluar dari mejamu adalah tanggung jawabmu. <b>Uji ulang secara berkala:</b> alat-alat ini berubah setiap beberapa bulan, jadi yang gagal semester lalu mungkin kini berhasil, begitu pula sebaliknya."
+        "id": "Sebelum memakai AI untuk apa pun, ada tiga pintu. <b>Pintu 1 · Diizinkan?</b> Apakah RPS mata kuliahmu, fakultas, universitas, atau tempat kerjamu mengizinkan AI untuk tugas ini? Kalau tidak jelas, tanyakan secara tertulis (templatnya ada di perlengkapan). <b>Pintu 2 · Aman dibagikan?</b> Apakah masukannya memuat data pribadi, data klien, angka yang belum dirilis, kode sumber, atau apa pun yang rahasia? Kalau ya, berhenti. Pakai hanya aplikasi dan akun yang disetujui, dan hanya dengan izin. <b>Pintu 3 · Bisakah aku mengeceknya?</b> Kalau kamu tidak bisa memverifikasi hasilnya, jangan pakai untuk hal yang penting. Setelah melewati ketiga pintu, ada tiga kebiasaan. <b>Beri arahan yang jelas:</b> sebutkan apa yang kamu butuhkan, untuk siapa, dan dalam bentuk apa jawabannya; permintaan yang kabur menghasilkan jawaban yang kabur. <b>Kamu yang bertanggung jawab:</b> AI tidak tahu mana yang benar, jadi setiap kalimat yang kamu kirim adalah tanggung jawabmu. <b>Uji ulang secara berkala:</b> aplikasi-aplikasi ini berubah setiap beberapa bulan, jadi yang gagal semester lalu mungkin kini berhasil, begitu pula sebaliknya."
        },
        "after": [
         {
          "en": "<b>A persona is a technique, not a belief.</b> Giving AI a persona (“act as a strict HR manager at a multinational”) improves output, but the system is not a person. Don't trust it like a friend, don't confide sensitive information, and don't take its explanation of its own reasoning as a true account.",
-         "id": "<b>Persona adalah teknik, bukan keyakinan.</b> Memberi AI sebuah persona (\"berperanlah sebagai manajer HR yang tegas di sebuah perusahaan multinasional\") memperbaiki hasilnya, tetapi sistem itu bukan manusia. Jangan memercayainya seperti teman, jangan menceritakan informasi sensitif kepadanya, dan jangan menganggap penjelasannya tentang cara berpikirnya sendiri sebagai penjelasan yang benar."
+         "id": "<b>Persona adalah teknik, bukan keyakinan.</b> Memberi AI sebuah persona (\"berperanlah sebagai manajer HR yang tegas di sebuah perusahaan multinasional\") memperbaiki hasilnya, tetapi sistem itu bukan manusia. Jangan memercayainya seperti teman, jangan menceritakan informasi sensitif kepadanya, dan jangan menganggap penjelasannya tentang cara ia berpikir sebagai penjelasan yang benar."
         }
        ]
       },
@@ -35696,16 +35696,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Two ways to share the work.</b> <b>Hand-off:</b> a clear division. You keep the parts AI does badly or that you must own (designing the analysis, judging); AI gets the parts it does well (formatting, first drafts of routine text). <b>Back-and-forth:</b> the work passes to and fro. AI suggests ten openings, you choose and rewrite, AI critiques as a tough examiner, you revise. Start with hand-offs on tasks you dislike but can easily check, then experiment.",
-        "id": "<b>Dua cara berbagi pekerjaan.</b> <b>Serah-terima:</b> pembagian yang jelas. Kamu memegang bagian yang dikerjakan AI dengan buruk atau yang harus kamu miliki sendiri (merancang analisis, menilai); AI mendapat bagian yang dikuasainya (merapikan format, draf pertama teks rutin). <b>Bolak-balik:</b> pekerjaannya berpindah tangan berulang kali. AI mengusulkan sepuluh kalimat pembuka, kamu memilih dan menulis ulang, AI mengkritik seperti penguji yang galak, kamu merevisi. Mulailah dengan serah-terima pada tugas yang tidak kamu sukai tetapi mudah kamu cek, lalu bereksperimen."
+        "id": "<b>Dua cara berbagi pekerjaan.</b> <b>Serah-terima:</b> pembagian yang jelas. Kamu memegang bagian yang tidak dikuasai AI atau yang harus kamu kerjakan sendiri (merancang analisis, menilai); AI mendapat bagian yang dikuasainya (merapikan format, draf pertama untuk teks rutin). <b>Bolak-balik:</b> pekerjaannya berpindah tangan berulang kali. AI mengusulkan sepuluh kalimat pembuka, kamu memilih dan menulis ulang, AI mengkritik seperti penguji yang galak, kamu merevisi. Mulailah dengan serah-terima pada tugas yang tidak kamu sukai tetapi mudah kamu cek, lalu coba cara lain."
        },
        "bullets": [
         {
          "en": "<b>Think first, then prompt.</b> Before asking AI, spend 10 minutes writing your own outline, answer or hypothesis. Then compare: what did you miss, and what did AI miss or get wrong? This protects your thinking from anchoring on the first AI draft and keeps the productive struggle that builds skill (5.1).",
-         "id": "<b>Berpikir dulu, baru menulis prompt.</b> Sebelum bertanya pada AI, luangkan 10 menit untuk menulis kerangka, jawaban, atau hipotesismu sendiri. Lalu bandingkan: apa yang kamu lewatkan, dan apa yang dilewatkan atau disalahkan AI? Cara ini melindungi pikiranmu agar tidak terpaku pada draf AI yang pertama, dan menjaga pergulatan produktif yang membangun keterampilan (5.1)."
+         "id": "<b>Berpikir dulu, baru menulis prompt.</b> Sebelum bertanya kepada AI, luangkan 10 menit untuk menulis kerangka, jawaban, atau hipotesismu sendiri. Lalu bandingkan: apa yang kamu lewatkan, dan apa yang dilewatkan atau keliru dalam jawaban AI? Cara ini mencegahmu terpaku pada draf pertama AI, dan mempertahankan usaha berpikir yang membangun keterampilan (Pelajaran 5.1)."
         },
         {
          "en": "<b>Use AI as a tutor and coach, not a ghostwriter.</b> Ask it to quiz you, explain a concept three ways, or critique your draft. Your final-year thesis findings, analysis and citations must be yours and verified.",
-         "id": "<b>Pakai AI sebagai tutor dan pelatih, bukan penulis bayangan.</b> Minta AI mengujimu, menjelaskan sebuah konsep dengan tiga cara, atau mengkritik drafmu. Temuan, analisis, dan sitasi skripsimu harus milikmu dan sudah diverifikasi."
+         "id": "<b>Pakai AI sebagai tutor dan pelatih, bukan penulis bayangan.</b> Minta AI mengujimu, menjelaskan sebuah konsep dengan tiga cara, atau mengkritik drafmu. Temuan, analisis, dan sitasi skripsimu harus hasil kerjamu sendiri dan sudah diverifikasi."
         }
        ]
       },
@@ -35717,7 +35717,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Run this before submitting, sending or deciding with any AI output.",
-        "id": "Jalankan ini sebelum mengumpulkan, mengirim, atau memutuskan dengan hasil AI apa pun."
+        "id": "Jalankan lima langkah ini sebelum mengumpulkan, mengirim, atau mengambil keputusan berdasarkan hasil AI apa pun."
        },
        "table": {
         "cols": [
@@ -35787,7 +35787,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Common mistakes.</b> Asking the AI “are you sure?” and accepting its self-check (it may justify a wrong answer); checking only the obvious claims (small errors are the dangerous ones); “verifying” with another AI only.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Bertanya pada AI \"kamu yakin?\" lalu menerima pengecekannya sendiri (AI bisa membenarkan jawaban yang salah); hanya mengecek klaim yang jelas-jelas penting (kesalahan kecil justru yang berbahaya); \"memverifikasi\" hanya dengan AI lain."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Bertanya kepada AI \"kamu yakin?\" lalu menerima begitu saja jawabannya (AI bisa membenarkan jawaban yang salah); hanya mengecek klaim yang jelas-jelas penting (kesalahan kecil justru yang berbahaya); \"memverifikasi\" hanya dengan AI lain."
         }
        ]
       },
@@ -35799,32 +35799,32 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Academic integrity (final-year thesis, assignments).</b> Your institution's and lecturer's rules decide what's allowed. Before using AI on graded work, check the syllabus (RPS), the faculty's final-year thesis guidelines and the university's integrity rules. If unclear, ask politely in writing: “Mohon izin bertanya, Bapak/Ibu: untuk tugas ini, apakah diperbolehkan menggunakan AI untuk [brainstorming/merapikan bahasa/meringkas literatur], dan bagaimana cara mencantumkannya?” <b>Keep process evidence.</b> Keep your version history, notes and drafts. AI detectors are unreliable and have been reported to wrongly flag non-native English writers more often. Your drafting history is your best evidence of authorship. Never use “humaniser” tools to disguise AI text.",
-        "id": "<b>Integritas akademik (skripsi, tugas).</b> Aturan kampus dan dosenmu yang menentukan apa yang boleh. Sebelum memakai AI untuk tugas yang dinilai, cek RPS, pedoman skripsi fakultas, dan aturan integritas kampus. Kalau belum jelas, tanyakan dengan sopan secara tertulis: \"Mohon izin bertanya, Bapak/Ibu: untuk tugas ini, apakah diperbolehkan menggunakan AI untuk [brainstorming/merapikan bahasa/meringkas literatur], dan bagaimana cara mencantumkannya?\" <b>Simpan bukti proses.</b> Simpan riwayat versi, catatan, dan drafmu. Detektor AI tidak bisa diandalkan dan dilaporkan lebih sering salah menandai tulisan penutur bahasa Inggris non-asli. Riwayat penulisanmu adalah bukti terbaik bahwa tulisan itu karyamu. Jangan pernah memakai alat \"humaniser\" untuk menyamarkan teks AI."
+        "id": "<b>Integritas akademik (skripsi, tugas).</b> Aturan kampus dan dosenmu yang menentukan apa yang boleh. Sebelum memakai AI untuk tugas yang dinilai, cek RPS, pedoman skripsi fakultas, dan aturan integritas kampus. Kalau belum jelas, tanyakan dengan sopan secara tertulis: \"Mohon izin bertanya, Bapak/Ibu: untuk tugas ini, apakah diperbolehkan menggunakan AI untuk [brainstorming/merapikan bahasa/meringkas literatur], dan bagaimana cara mencantumkannya?\" <b>Simpan bukti proses.</b> Simpan riwayat versi, catatan, dan drafmu. Detektor AI tidak bisa diandalkan, dan dilaporkan lebih sering salah menandai tulisan orang yang bukan penutur asli bahasa Inggris. Riwayat penulisanmu adalah bukti terbaik bahwa tulisan itu karyamu. Jangan pernah memakai aplikasi \"humaniser\" untuk menyamarkan teks AI."
        },
        "bullets": [
         {
          "en": "<b>Confidentiality at work and internships.</b> Follow the employer's AI policy, and ask if there is none. Never paste client data, unreleased financials, source code, HR files or personal data into a consumer AI tool without approval. Use the company-approved tool and account. Hidden AI use that breaks policy is a trust and job risk for a junior employee.",
-         "id": "<b>Kerahasiaan di tempat kerja dan magang.</b> Ikuti kebijakan AI perusahaan, dan tanyakan kalau belum ada. Jangan pernah menempelkan data klien, laporan keuangan yang belum dirilis, kode sumber, berkas HR, atau data pribadi ke alat AI konsumen tanpa persetujuan. Pakai alat dan akun yang disetujui perusahaan. Pemakaian AI secara diam-diam yang melanggar kebijakan adalah risiko kepercayaan dan risiko pekerjaan bagi karyawan junior."
+         "id": "<b>Kerahasiaan di tempat kerja dan magang.</b> Ikuti kebijakan AI perusahaan, dan tanyakan kalau belum ada. Jangan pernah menempelkan data klien, laporan keuangan yang belum dirilis, kode sumber, berkas HR, atau data pribadi ke aplikasi AI umum tanpa persetujuan. Pakai aplikasi dan akun yang disetujui perusahaan. Memakai AI secara diam-diam dengan melanggar kebijakan membahayakan kepercayaan orang kepadamu dan pekerjaanmu sebagai karyawan junior."
         },
         {
          "en": "<b>Personal data.</b> Indonesia's Personal Data Protection Law (UU No. 27/2022, UU PDP) sets rules for processing personal data. Practical rule: don't upload other people's personal data (classmates' CVs, survey respondents, customer records) to AI tools without a lawful basis and consent. This lesson gives questions to ask your supervisor, not legal advice.",
-         "id": "<b>Data pribadi.</b> Undang-Undang Pelindungan Data Pribadi Indonesia (UU No. 27/2022, UU PDP) mengatur pemrosesan data pribadi. Aturan praktisnya: jangan mengunggah data pribadi orang lain (CV teman kuliah, data responden survei, catatan pelanggan) ke alat AI tanpa dasar hukum yang sah dan persetujuan. Pelajaran ini memberimu pertanyaan untuk ditanyakan kepada atasanmu, bukan nasihat hukum."
+         "id": "<b>Data pribadi.</b> Undang-Undang Pelindungan Data Pribadi Indonesia (UU No. 27/2022, UU PDP) mengatur pemrosesan data pribadi. Aturan praktisnya: jangan mengunggah data pribadi orang lain (CV teman kuliah, data responden survei, catatan pelanggan) ke aplikasi AI tanpa dasar hukum yang sah dan persetujuan. Pelajaran ini memberimu pertanyaan untuk ditanyakan kepada atasanmu, bukan nasihat hukum."
         },
         {
          "en": "<b>Disclosure.</b> Disclose AI use as your lecturer or employer requires. A simple standard line: “AI tool used for [purpose]; all content verified and revised by me.” An AI-polished CV is fine. Invented experience is not (The Pack).",
-         "id": "<b>Keterbukaan.</b> Ungkapkan pemakaian AI sesuai ketentuan dosen atau tempat kerjamu. Satu kalimat standar yang sederhana: \"Alat AI dipakai untuk [tujuan]; seluruh isi sudah saya verifikasi dan revisi.\" CV yang dipoles dengan AI tidak masalah. Pengalaman yang dikarang tidak boleh (The Pack)."
+         "id": "<b>Keterbukaan.</b> Ungkapkan pemakaian AI sesuai ketentuan dosen atau tempat kerjamu. Satu kalimat standar yang sederhana: \"Aplikasi AI dipakai untuk [tujuan]; seluruh isi sudah saya verifikasi dan revisi.\" CV yang dipoles dengan AI tidak masalah. Pengalaman yang dikarang tidak boleh (The Pack)."
         },
         {
          "en": "<b>Bias.</b> When AI informs decisions about people (screening, grading, recommendations), run a <b>swap test</b>: give it two identical profiles that differ only in name, gender, home region or campus, and compare the results. “Fairness through unawareness” fails, because models infer hidden attributes from correlated ones.",
-         "id": "<b>Bias.</b> Ketika AI menjadi dasar keputusan tentang orang (penyaringan, penilaian, rekomendasi), jalankan <b>uji tukar</b>: berikan dua profil identik yang hanya berbeda nama, jenis kelamin, daerah asal, atau kampus, lalu bandingkan hasilnya. \"Adil karena tidak tahu\" tidak berhasil, karena model bisa menyimpulkan atribut tersembunyi dari atribut lain yang berkaitan."
+         "id": "<b>Bias.</b> Ketika AI menjadi dasar keputusan tentang orang (penyaringan, penilaian, rekomendasi), jalankan <b>uji tukar</b>: berikan dua profil identik yang hanya berbeda nama, jenis kelamin, daerah asal, atau kampus, lalu bandingkan hasilnya. \"Adil karena tidak tahu\" tidak berhasil, karena model bisa menebak atribut yang disembunyikan dari atribut lain yang berkaitan."
         },
         {
          "en": "<b>Scams and deepfakes.</b> Voice cloning and realistic fake images make impersonation cheap. Verify any urgent request for money or data through a second channel, and agree a family code word. Be wary of “job offers” that ask for fees or ID documents over chat.",
-         "id": "<b>Penipuan dan deepfake.</b> Kloning suara dan gambar palsu yang realistis membuat peniruan identitas jadi murah. Verifikasi setiap permintaan mendesak soal uang atau data lewat saluran kedua, dan sepakati kata sandi keluarga. Waspadai \"tawaran kerja\" yang meminta biaya atau dokumen identitas lewat chat."
+         "id": "<b>Penipuan dan deepfake.</b> Kloning suara dan gambar palsu yang realistis membuat penyamaran identitas menjadi murah. Verifikasi setiap permintaan mendesak soal uang atau data lewat saluran kedua, dan sepakati kata sandi keluarga. Waspadai \"tawaran kerja\" yang meminta biaya atau dokumen identitas lewat chat."
         },
         {
          "en": "<b>The three-tier rule (from 5.5) applied to AI.</b> If you're asked to use AI in a way you think is unwise, voice it. If it's unethical, escalate. If it's illegal or clearly harmful (for example, scraping personal data without consent), refuse.",
-         "id": "<b>Aturan tiga tingkat (dari 5.5) untuk AI.</b> Kalau kamu diminta memakai AI dengan cara yang menurutmu tidak bijak, sampaikan. Kalau tidak etis, laporkan ke atas. Kalau melanggar hukum atau jelas membahayakan (misalnya mengambil data pribadi tanpa persetujuan), tolak."
+         "id": "<b>Aturan tiga tingkat (dari Pelajaran 5.5) untuk AI.</b> Kalau kamu diminta memakai AI dengan cara yang menurutmu tidak bijak, sampaikan. Kalau tidak etis, laporkan ke tingkat yang lebih tinggi. Kalau melanggar hukum atau jelas membahayakan (misalnya mengambil data pribadi tanpa persetujuan), tolak."
         }
        ]
       },
@@ -35836,7 +35836,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Prompting tricks date quickly. What lasts is clear thinking about the task. A good request names seven things: <b>goal</b>; <b>role</b> for the AI; <b>context</b> (who, where, why); <b>audience</b>; <b>constraints</b> (length, tone, register); <b>output format</b>; <b>examples or steps</b> (for instance, “list your assumptions first”).",
-        "id": "Trik menulis prompt cepat usang. Yang bertahan adalah berpikir jernih tentang tugasnya. Permintaan yang baik menyebut tujuh hal: <b>tujuan</b>; <b>peran</b> untuk AI; <b>konteks</b> (siapa, di mana, kenapa); <b>audiens</b>; <b>batasan</b> (panjang, nada, ragam bahasa); <b>format hasil</b>; <b>contoh atau langkah-langkah</b> (misalnya, \"sebutkan asumsimu dulu\")."
+        "id": "Trik menulis prompt cepat usang. Yang bertahan adalah kemampuan berpikir jernih tentang tugasnya. Permintaan yang baik memuat tujuh hal: <b>tujuan</b>; <b>peran</b> untuk AI; <b>konteks</b> (siapa, di mana, kenapa); <b>audiens</b>; <b>batasan</b> (panjang, nada, ragam bahasa); <b>format hasil</b>; <b>contoh atau langkah-langkah</b> (misalnya, \"sebutkan asumsimu dulu\")."
        },
        "bullets": [
         {
@@ -35845,7 +35845,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Low-data habit.</b> Draft your prompt offline in your notes app and send one good prompt instead of ten lazy ones. Use campus Wi-Fi for heavy tasks. No exercise in this lesson requires a paid tool.",
-         "id": "<b>Kebiasaan hemat kuota.</b> Susun prompt-mu secara offline di aplikasi catatan, lalu kirim satu prompt yang bagus alih-alih sepuluh prompt asal-asalan. Pakai Wi-Fi kampus untuk tugas yang berat. Tidak ada latihan di pelajaran ini yang membutuhkan alat berbayar."
+         "id": "<b>Kebiasaan hemat kuota.</b> Susun prompt-mu secara offline di aplikasi catatan, lalu kirim satu prompt yang bagus, bukan sepuluh prompt asal-asalan. Pakai Wi-Fi kampus untuk tugas yang berat. Tidak ada latihan di pelajaran ini yang membutuhkan aplikasi berbayar."
         }
        ]
       },
@@ -35862,7 +35862,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Practice.</b> Explain one of these ideas to a parent or grandparent in three minutes using an everyday comparison (phone autocomplete; a chatty friend who never says “saya tidak tahu”). If they can repeat it back, you understand it.",
-         "id": "<b>Latihan.</b> Jelaskan salah satu gagasan ini kepada orang tua atau kakek-nenekmu dalam tiga menit dengan perbandingan sehari-hari (fitur tebak kata di ponsel; teman yang suka mengobrol tapi tidak pernah bilang \"saya tidak tahu\"). Kalau mereka bisa mengulanginya, berarti kamu sudah paham."
+         "id": "<b>Latihan.</b> Jelaskan salah satu gagasan ini kepada orang tua atau kakek-nenekmu dalam tiga menit dengan perumpamaan sehari-hari (fitur prediksi kata di ponsel; teman yang pandai bicara tetapi tidak pernah bilang \"saya tidak tahu\"). Kalau mereka bisa mengulanginya, berarti kamu sudah paham."
         }
        ]
       },
@@ -35874,7 +35874,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Automation mostly removes or reshapes <b>tasks</b> within jobs, and only occasionally whole jobs. The textbook reports a pre-generative-AI estimate that about 5% of occupations were fully automatable, while about 60% had roughly a third of their tasks automatable. Mollick reports research finding that only 36 of 1,016 US occupations had no overlap with AI capabilities. Overlap is not replacement. <b>Three task categories:</b> <b>Human-led (“just me”)</b>: AI is unhelpful, or you choose to keep it human: values, care, key judgements, relationships, anything you must be able to defend personally. <b>AI-assisted</b>: AI helps and you check carefully; the task is inside its strengths, but the stakes or your context mean judgement is needed. <b>AI can do, with light checking</b>: tedious, low-stakes and easy to verify, like formatting a table or tidying references you then confirm.",
-        "id": "Otomatisasi sebagian besar menghapus atau membentuk ulang <b>tugas</b> di dalam pekerjaan, dan hanya sesekali seluruh pekerjaan. Buku teksnya melaporkan perkiraan dari masa sebelum AI generatif bahwa sekitar 5% jenis pekerjaan bisa diotomatisasi sepenuhnya, sementara sekitar 60% punya kira-kira sepertiga tugas yang bisa diotomatisasi. Mollick melaporkan penelitian yang menemukan bahwa hanya 36 dari 1.016 jenis pekerjaan di Amerika Serikat yang sama sekali tidak bersinggungan dengan kemampuan AI. Bersinggungan tidak sama dengan digantikan. <b>Tiga kategori tugas:</b> <b>Dipimpin manusia (\"hanya aku\")</b>: AI tidak membantu, atau kamu memilih untuk tetap mengerjakannya sendiri: nilai, kepedulian, penilaian kunci, relasi, apa pun yang harus bisa kamu pertanggungjawabkan secara pribadi. <b>Dibantu AI</b>: AI membantu dan kamu mengecek dengan teliti; tugasnya ada dalam kekuatan AI, tetapi taruhannya atau konteksmu menuntut penilaian. <b>Bisa dikerjakan AI, dengan pengecekan ringan</b>: membosankan, taruhannya kecil, dan mudah diverifikasi, misalnya merapikan tabel atau merapikan daftar referensi yang kemudian kamu pastikan sendiri."
+        "id": "Otomatisasi sebagian besar menghapus atau membentuk ulang <b>tugas</b> di dalam pekerjaan, dan hanya sesekali seluruh pekerjaan. Buku teksnya melaporkan perkiraan dari masa sebelum AI generatif bahwa sekitar 5% jenis pekerjaan bisa diotomatisasi sepenuhnya, sementara sekitar 60% punya kira-kira sepertiga tugas yang bisa diotomatisasi. Mollick melaporkan penelitian yang menemukan bahwa hanya 36 dari 1.016 jenis pekerjaan di Amerika Serikat yang sama sekali tidak bersinggungan dengan kemampuan AI. Bersinggungan tidak sama dengan digantikan. <b>Tiga kategori tugas:</b> <b>Dipimpin manusia (\"hanya aku\")</b>: AI tidak membantu, atau kamu memilih untuk tetap mengerjakannya sendiri: nilai, kepedulian, penilaian kunci, relasi, apa pun yang harus bisa kamu pertanggungjawabkan secara pribadi. <b>Dibantu AI</b>: AI membantu dan kamu mengecek dengan teliti; tugasnya ada dalam kekuatan AI, tetapi risikonya atau konteksmu menuntut penilaian. <b>Bisa dikerjakan AI, dengan pengecekan ringan</b>: membosankan, risikonya kecil, dan mudah diverifikasi, misalnya merapikan tabel atau merapikan daftar referensi yang kemudian kamu pastikan sendiri."
        },
        "bullets": [
         {
@@ -35889,7 +35889,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<i>Evidence note: the task-share figures are dated estimates; the concept (tasks, not jobs) is well supported.</i>",
-         "id": "<i>Catatan bukti: angka porsi tugas itu adalah perkiraan yang sudah lama; konsepnya (tugas, bukan pekerjaan) didukung dengan baik.</i>"
+         "id": "<i>Catatan bukti: angka porsi tugas itu perkiraan lama; konsepnya (tugas, bukan pekerjaan) didukung bukti yang kuat.</i>"
         }
        ]
       },
@@ -35968,7 +35968,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Tedious, low-stakes, easy to verify",
-           "id": "Membosankan, taruhannya kecil, mudah diverifikasi"
+           "id": "Membosankan, risikonya kecil, mudah diverifikasi"
           },
           "items": [
            {
@@ -35996,7 +35996,7 @@ window.MT_LMS['the-map'] = {
         },
         "longdesc": {
          "en": "A three-column map for sorting the tasks of a job by how AI affects them. Human-led tasks stay with people by necessity or by choice. AI-assisted tasks benefit from AI but need careful human checking, especially when the stakes are high. A third column holds tedious, low-stakes, easily verified tasks AI can largely do. Beneath all three sits a system layer of regulation, trust, liability and language requirements that slows full automation.",
-         "id": "Peta tiga kolom untuk memilah tugas-tugas sebuah pekerjaan berdasarkan pengaruh AI terhadapnya. Tugas yang dipimpin manusia tetap di tangan orang, karena harus atau karena dipilih. Tugas yang dibantu AI mendapat manfaat dari AI tetapi butuh pengecekan manusia yang teliti, terutama saat taruhannya tinggi. Kolom ketiga berisi tugas-tugas yang membosankan, taruhannya kecil, dan mudah diverifikasi, yang sebagian besar bisa dikerjakan AI. Di bawah ketiganya ada lapisan sistem berupa regulasi, kepercayaan, tanggung jawab hukum, dan kebutuhan bahasa yang memperlambat otomatisasi penuh."
+         "id": "Peta tiga kolom untuk memilah tugas-tugas sebuah pekerjaan berdasarkan pengaruh AI terhadapnya. Tugas yang dipimpin manusia tetap di tangan orang, karena harus atau karena dipilih. Tugas yang dibantu AI mendapat manfaat dari AI tetapi butuh pengecekan manusia yang teliti, terutama saat risikonya tinggi. Kolom ketiga berisi tugas-tugas yang membosankan, risikonya kecil, dan mudah diverifikasi, yang sebagian besar bisa dikerjakan AI. Di bawah ketiganya ada lapisan sistem berupa regulasi, kepercayaan, tanggung jawab hukum, dan kebutuhan bahasa yang memperlambat otomatisasi penuh."
         }
        }
       },
@@ -36013,11 +36013,11 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>What to do with it.</b> Map your own frontier. Take 8–10 real tasks from your field, run each through an AI tool twice, and score accuracy, usefulness and fit for your context (1–5). Mark each task Inside (4–5), Edge (3) or Outside (1–2). Re-test every three months. <b>Only test tasks you can judge yourself.</b> If you can't tell whether the output is right, you can't map it.",
-         "id": "<b>Apa yang perlu dilakukan.</b> Petakan batasmu sendiri. Ambil 8–10 tugas nyata dari bidangmu, jalankan masing-masing dua kali lewat alat AI, lalu beri nilai akurasi, kegunaan, dan kesesuaian dengan konteksmu (1–5). Tandai setiap tugas sebagai Di dalam (4–5), Di tepi (3), atau Di luar (1–2). Uji ulang setiap tiga bulan. <b>Uji hanya tugas yang bisa kamu nilai sendiri.</b> Kalau kamu tidak bisa memastikan apakah hasilnya benar, kamu tidak bisa memetakannya."
+         "id": "<b>Apa yang perlu dilakukan.</b> Petakan batasmu sendiri. Ambil 8–10 tugas nyata dari bidangmu, jalankan masing-masing dua kali lewat aplikasi AI, lalu beri nilai akurasi, kegunaan, dan kesesuaian dengan konteksmu (1–5). Tandai setiap tugas sebagai Di dalam (4–5), Di tepi (3), atau Di luar (1–2). Uji ulang setiap tiga bulan. <b>Uji hanya tugas yang bisa kamu nilai sendiri.</b> Kalau kamu tidak bisa memastikan apakah hasilnya benar, kamu tidak bisa memetakannya."
         },
         {
          "en": "<b>AI raises your floor; expertise raises your ceiling.</b> Several studies found weaker performers gained most from AI. That's good news, but only if you keep building the expertise that lets you notice when it's wrong.",
-         "id": "<b>AI menaikkan kemampuan minimalmu; keahlian menaikkan kemampuan maksimalmu.</b> Beberapa penelitian menemukan bahwa orang dengan kinerja lebih lemah mendapat manfaat paling besar dari AI. Itu kabar baik, tetapi hanya kalau kamu terus membangun keahlian yang membuatmu bisa menyadari ketika AI salah."
+         "id": "<b>AI menaikkan kemampuan minimalmu; keahlian menaikkan kemampuan maksimalmu.</b> Beberapa penelitian menemukan bahwa orang yang kinerjanya lebih lemah mendapat manfaat paling besar dari AI. Itu kabar baik, tetapi hanya kalau kamu terus membangun keahlian yang membuatmu sadar ketika AI salah."
         }
        ],
        "after": [
@@ -36057,11 +36057,11 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Think first, then prompt.</b> Before asking AI, spend 10 minutes writing your own outline, answer or hypothesis. Then compare: what did you miss, and what did AI miss or get wrong? This protects your thinking from anchoring on the first AI draft and keeps the productive struggle that builds skill (5.1).",
-         "id": "<b>Berpikir dulu, baru menulis prompt.</b> Sebelum bertanya pada AI, luangkan 10 menit untuk menulis kerangka, jawaban, atau hipotesismu sendiri. Lalu bandingkan: apa yang kamu lewatkan, dan apa yang dilewatkan atau disalahkan AI? Cara ini melindungi pikiranmu agar tidak terpaku pada draf AI yang pertama, dan menjaga pergulatan produktif yang membangun keterampilan (5.1)."
+         "id": "<b>Berpikir dulu, baru menulis prompt.</b> Sebelum bertanya kepada AI, luangkan 10 menit untuk menulis kerangka, jawaban, atau hipotesismu sendiri. Lalu bandingkan: apa yang kamu lewatkan, dan apa yang dilewatkan atau keliru dalam jawaban AI? Cara ini mencegahmu terpaku pada draf pertama AI, dan mempertahankan usaha berpikir yang membangun keterampilan (Pelajaran 5.1)."
         },
         {
          "en": "<b>Use AI as a tutor and coach, not a ghostwriter.</b> Ask it to quiz you, explain a concept three ways, or critique your draft. Your final-year thesis findings, analysis and citations must be yours and verified.",
-         "id": "<b>Pakai AI sebagai tutor dan pelatih, bukan penulis bayangan.</b> Minta AI mengujimu, menjelaskan sebuah konsep dengan tiga cara, atau mengkritik drafmu. Temuan, analisis, dan sitasi skripsimu harus milikmu dan sudah diverifikasi."
+         "id": "<b>Pakai AI sebagai tutor dan pelatih, bukan penulis bayangan.</b> Minta AI mengujimu, menjelaskan sebuah konsep dengan tiga cara, atau mengkritik drafmu. Temuan, analisis, dan sitasi skripsimu harus hasil kerjamu sendiri dan sudah diverifikasi."
         }
        ]
       },
@@ -36082,7 +36082,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Low-data habit.</b> Draft your prompt offline in your notes app and send one good prompt instead of ten lazy ones. Use campus Wi-Fi for heavy tasks. No exercise in this lesson requires a paid tool.",
-         "id": "<b>Kebiasaan hemat kuota.</b> Susun prompt-mu secara offline di aplikasi catatan, lalu kirim satu prompt yang bagus alih-alih sepuluh prompt asal-asalan. Pakai Wi-Fi kampus untuk tugas yang berat. Tidak ada latihan di pelajaran ini yang membutuhkan alat berbayar."
+         "id": "<b>Kebiasaan hemat kuota.</b> Susun prompt-mu secara offline di aplikasi catatan, lalu kirim satu prompt yang bagus, bukan sepuluh prompt asal-asalan. Pakai Wi-Fi kampus untuk tugas yang berat. Tidak ada latihan di pelajaran ini yang membutuhkan aplikasi berbayar."
         }
        ]
       },
@@ -36124,7 +36124,7 @@ window.MT_LMS['the-map'] = {
        },
        "strong": {
         "en": "He checks the gates. Allowed? He asks Bu Wulan which AI tool is approved for client data; it's the company's licensed workspace tool. Safe to share? He removes personal columns anyway and works from aggregated delivery figures. Can I check it? Yes, against the spreadsheet. He writes his own three key findings first, then asks the tool for a first draft in formal Indonesian. He runs CEK-5: one percentage is wrong and one sentence assumes a holiday that isn't Indonesian. He fixes both, notes “draft assisted by [approved tool], figures verified” in the file, and logs the use.",
-        "id": "Ia mengecek ketiga pintu. Diizinkan? Ia bertanya kepada Bu Wulan alat AI mana yang disetujui untuk data klien; jawabannya alat di workspace berlisensi milik perusahaan. Aman dibagikan? Ia tetap menghapus kolom-kolom data pribadi dan bekerja dari angka pengiriman yang sudah diagregasi. Bisa kucek? Ya, dengan spreadsheet-nya. Ia menulis tiga temuan utamanya sendiri lebih dulu, lalu meminta alat itu membuat draf pertama dalam bahasa Indonesia formal. Ia menjalankan CEK-5: satu persentase salah dan satu kalimat mengasumsikan hari libur yang bukan hari libur Indonesia. Ia memperbaiki keduanya, menulis \"draf dibantu [alat yang disetujui], angka sudah diverifikasi\" di berkasnya, dan mencatat pemakaiannya."
+        "id": "Ia mengecek ketiga pintu. Diizinkan? Ia bertanya kepada Bu Wulan aplikasi AI mana yang disetujui untuk data klien; jawabannya alat di workspace berlisensi milik perusahaan. Aman dibagikan? Ia tetap menghapus kolom-kolom data pribadi dan bekerja dari angka pengiriman yang sudah diagregasi. Bisa kucek? Ya, dengan spreadsheet-nya. Ia menulis tiga temuan utamanya sendiri lebih dulu, lalu meminta alat itu membuat draf pertama dalam bahasa Indonesia formal. Ia menjalankan CEK-5: satu persentase salah dan satu kalimat mengasumsikan hari libur yang bukan hari libur Indonesia. Ia memperbaiki keduanya, menulis \"draf dibantu [alat yang disetujui], angka sudah diverifikasi\" di berkasnya, dan mencatat pemakaiannya."
        },
        "why": {
         "en": "The strong version passes all three gates, protects personal data (UU PDP), thinks first, verifies, and discloses. The weak version breaks confidentiality, skips verification, and makes Raka accountable for errors he never checked.",
@@ -36142,7 +36142,7 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "Raka's friend Dina is finishing her final-year thesis literature review at 01:00. She asks an AI tool for “five recent local studies on bus ridership”, and gets five neatly formatted citations. She almost pastes them in.",
-        "id": "Dina, teman Raka, sedang menyelesaikan tinjauan pustaka skripsinya jam 01:00. Ia meminta alat AI memberinya \"lima penelitian lokal terbaru tentang jumlah penumpang bus\", dan mendapat lima sitasi yang formatnya rapi. Ia hampir saja menempelkannya."
+        "id": "Dina, teman Raka, sedang menyelesaikan tinjauan pustaka skripsinya jam 01:00. Ia meminta aplikasi AI memberinya \"lima penelitian lokal terbaru tentang jumlah penumpang bus\", dan mendapat lima sitasi yang formatnya rapi. Ia hampir saja menempelkannya."
        },
        {
         "en": "Raka, fresh from this lesson, sends her the CEK-5 card. She checks each reference in Google Scholar and the Garuda portal. Two don't exist. One exists but says the opposite of the AI's summary. Two are real and relevant.",
@@ -36176,7 +36176,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Choose five of your mapped tasks that you can judge yourself. Run each through an AI tool twice, score each output 1–5, and mark Inside, Edge or Outside. Note two surprises.",
-        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Jalankan masing-masing dua kali lewat alat AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkan."
+        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Jalankan masing-masing dua kali lewat aplikasi AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkan."
        },
        "debrief": {
         "en": "Surprises are the point. Most people find AI better than expected at one thing and worse at something that looked easier. Set a reminder to re-test in three months.",
@@ -36190,7 +36190,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Ask an AI tool for a 200-word summary of a topic in your major, with five references. Check every reference and number. Colour-code them: verified, wrong, or can't verify.",
-        "id": "Minta alat AI membuat ringkasan 200 kata tentang satu topik di jurusanmu, lengkap dengan lima referensi. Cek setiap referensi dan angkanya. Beri kode warna: terverifikasi, salah, atau tidak bisa diverifikasi."
+        "id": "Minta aplikasi AI membuat ringkasan 200 kata tentang satu topik di jurusanmu, lengkap dengan lima referensi. Cek setiap referensi dan angkanya. Beri kode warna: terverifikasi, salah, atau tidak bisa diverifikasi."
        },
        "debrief": {
         "en": "If you found zero errors, check again more carefully, or try a more specific local topic. Errors cluster in references, numbers and local details. That's where your checking should concentrate.",
@@ -36218,7 +36218,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Choose five of your mapped tasks that you can judge yourself. Run each through an AI tool twice, score each output 1–5, and mark Inside, Edge or Outside. Note two surprises.",
-        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Jalankan masing-masing dua kali lewat alat AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkan."
+        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Jalankan masing-masing dua kali lewat aplikasi AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkan."
        },
        "debrief": {
         "en": "Surprises are the point. Most people find AI better than expected at one thing and worse at something that looked easier. Set a reminder to re-test in three months.",
@@ -36370,7 +36370,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Dina asks an AI tool for five journal articles supporting her hypothesis and gets five well-formatted citations. What should she do first?",
-        "id": "Dina meminta alat AI memberinya lima artikel jurnal yang mendukung hipotesisnya dan mendapat lima sitasi yang formatnya rapi. Apa yang sebaiknya ia lakukan lebih dulu?"
+        "id": "Dina meminta aplikasi AI memberinya lima artikel jurnal yang mendukung hipotesisnya dan mendapat lima sitasi yang formatnya rapi. Apa yang sebaiknya ia lakukan lebih dulu?"
        },
        "options": [
         {
@@ -36509,13 +36509,13 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "It is tedious, low-stakes and easy to verify. Personal and value-laden decisions stay human by choice.",
-        "id": "Tugas itu membosankan, taruhannya kecil, dan mudah diverifikasi. Keputusan yang bersifat pribadi dan sarat nilai tetap di tangan manusia karena dipilih."
+        "id": "Tugas itu membosankan, risikonya kecil, dan mudah diverifikasi. Keputusan yang bersifat pribadi dan sarat nilai tetap di tangan manusia karena dipilih."
        }
       },
       {
        "q": {
         "en": "An AI screening tool rates candidates from certain regions lower, although region isn't an input. Most likely explanation?",
-        "id": "Sebuah alat AI penyaring kandidat memberi nilai lebih rendah kepada kandidat dari daerah tertentu, padahal daerah tidak dimasukkan sebagai data. Penjelasan yang paling mungkin?"
+        "id": "Sebuah aplikasi AI penyaring kandidat memberi nilai lebih rendah kepada kandidat dari daerah tertentu, padahal daerah tidak dimasukkan sebagai data. Penjelasan yang paling mungkin?"
        },
        "options": [
         {
@@ -36701,7 +36701,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Disclosure line: “AI tool used for [purpose]; all content verified and revised by me.”",
-          "id": "Kalimat keterbukaan: \"Alat AI dipakai untuk [tujuan]; seluruh isi sudah saya verifikasi dan revisi.\""
+          "id": "Kalimat keterbukaan: \"Aplikasi AI dipakai untuk [tujuan]; seluruh isi sudah saya verifikasi dan revisi.\""
          }
         ]
        },
@@ -40666,7 +40666,7 @@ window.MT_LMS['the-map'] = {
      },
      "overview": {
       "en": "You'll advise Raka, a data and operations trainee in his first 100 days, then turn the same analysis on yourself. Everything you learned in Module 5 meets one realistic situation: a falling battery, a clash with a senior, a supervisor you've never really talked to, and an AI tool with no written policy yet. Your answers stay on this device. The model notes open after you submit.",
-      "id": "Kamu akan memberi saran kepada Raka, seorang trainee data dan operasional di 100 hari pertamanya, lalu mengarahkan analisis yang sama kepada dirimu sendiri. Semua yang kamu pelajari di Modul 5 bertemu dalam satu situasi yang realistis: baterai yang terus turun, bentrok dengan senior, atasan yang belum pernah benar-benar ia ajak bicara, dan alat AI yang belum punya kebijakan tertulis. Jawabanmu tersimpan di perangkat ini. Catatan contoh jawaban terbuka setelah kamu mengirimkan jawabanmu."
+      "id": "Kamu akan memberi saran kepada Raka, seorang trainee data dan operasional di 100 hari pertamanya, lalu mengarahkan analisis yang sama kepada dirimu sendiri. Semua yang kamu pelajari di Modul 5 bertemu dalam satu situasi yang realistis: baterai yang terus turun, bentrok dengan senior, atasan yang belum pernah benar-benar ia ajak bicara, dan aplikasi AI yang belum punya kebijakan tertulis. Jawabanmu tersimpan di perangkat ini. Catatan contoh jawaban terbuka setelah kamu mengirimkan jawabanmu."
      },
      "objectives": [
       {
@@ -40786,7 +40786,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "<b>How to use the AI tool</b> without risking anything",
-          "id": "<b>Bagaimana memakai alat AI itu</b> tanpa mempertaruhkan apa pun"
+          "id": "<b>Bagaimana memakai aplikasi AI itu</b> tanpa mempertaruhkan apa pun"
          }
         ],
         "closing": [
@@ -42337,7 +42337,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. new AI tool from March | “they're replacing us” · the alarm · from waiting to testing · test it on last month's report",
-           "id": "mis. alat AI baru mulai Maret | “kita akan digantikan” · alarm · dari menunggu ke menguji · uji pada laporan bulan lalu"
+           "id": "mis. aplikasi AI baru mulai Maret | “kita akan digantikan” · alarm · dari menunggu ke menguji · uji pada laporan bulan lalu"
           },
           "rows": 4
          }
