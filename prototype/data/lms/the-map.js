@@ -15985,34 +15985,34 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Most communication failures are not speaking failures; they are design failures that happened before anyone opened their mouth. This lesson names the five challenges that sink early-career communication and gives you a diagnostic to spot yours.",
-      "id": "Kebanyakan kegagalan komunikasi bukan kegagalan saat bicara, melainkan kegagalan rancangan yang sudah terjadi sebelum ada yang membuka mulut. Pelajaran ini menyebut lima tantangan yang paling sering menjatuhkan komunikasi di awal karier, dan memberimu alat diagnosis untuk menemukan tantanganmu sendiri."
+      "id": "Sebagian besar kegagalan komunikasi bukan terjadi saat berbicara, melainkan saat merancang pesan, sebelum ada yang membuka mulut. Pelajaran ini membahas lima tantangan yang paling sering menggagalkan komunikasi di awal karier, dan memberimu cara untuk menemukan tantanganmu sendiri."
      },
      "objectives": [
       {
        "en": "Identify the five recurring communication challenges and which ones you exhibit.",
-       "id": "Mengenali lima tantangan komunikasi yang terus berulang, dan mana yang ada pada dirimu."
+       "id": "Mengenali lima tantangan komunikasi yang paling sering muncul, dan mana yang ada pada dirimu."
       },
       {
        "en": "Explain the curse of knowledge and why expertise makes explanation harder.",
-       "id": "Menjelaskan kutukan pengetahuan dan kenapa keahlian justru membuat menjelaskan jadi lebih sulit."
+       "id": "Menjelaskan kutukan orang yang sudah paham, dan kenapa makin ahli seseorang, makin sulit ia menjelaskan."
       },
       {
        "en": "Audit one recent message of yours against the five challenges.",
-       "id": "Mengaudit satu pesan yang baru kamu kirim dengan lima tantangan itu."
+       "id": "Memeriksa satu pesan yang baru kamu kirim dengan lima tantangan itu."
       }
      ],
      "takeaways": [
       {
        "en": "The audience owns the meaning: what they understood is what you communicated, regardless of intent.",
-       "id": "Audienslah pemilik maknanya: apa yang mereka pahami itulah yang kamu sampaikan, apa pun niatmu."
+       "id": "Makna ditentukan oleh penerima: yang mereka pahami, itulah yang kamu sampaikan, apa pun maksudmu."
       },
       {
        "en": "Burying the lead is the most common early-career failure; professionals want the point first, the journey second.",
-       "id": "Mengubur inti pesan adalah kegagalan paling umum di awal karier. Para profesional ingin intinya dulu, perjalanannya belakangan."
+       "id": "Inti pesan yang terkubur adalah kegagalan paling umum di awal karier. Di dunia kerja, orang ingin intinya dulu, baru jalan ceritanya."
       },
       {
        "en": "Nervousness is not a personality flaw; it is unrehearsed material meeting a high-stakes audience.",
-       "id": "Gugup bukan cacat kepribadian. Gugup adalah materi yang belum dilatih bertemu audiens yang taruhannya tinggi."
+       "id": "Gugup bukan kelemahan kepribadian. Gugup muncul ketika materi yang belum dilatih bertemu pendengar yang penting."
       }
      ],
      "sections": [
@@ -16024,7 +16024,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>1 · Burying the lead:</b> narrating chronology (“first I collected data, then I cleaned it…”) instead of leading with the conclusion. <b>2 · The curse of knowledge:</b> once you know something, you cannot remember not knowing it, so you skip the steps your audience needed. <b>3 · Wrong altitude:</b> giving detail when the listener needed the summary, or summary when they needed detail. <b>4 · Monologue habit:</b> treating communication as transmission instead of checking what actually landed. <b>5 · Stakes freeze:</b> fluent among friends, rigid in interviews and presentations, because the material was never rehearsed under mild pressure.",
-        "id": "<b>1 · Mengubur inti pesan:</b> bercerita menurut urutan waktu (“pertama aku mengumpulkan data, lalu membersihkannya…”) alih-alih membuka dengan kesimpulannya. <b>2 · Kutukan pengetahuan:</b> begitu kamu tahu sesuatu, kamu tidak bisa lagi mengingat rasanya belum tahu, jadi kamu melompati langkah-langkah yang dibutuhkan audiensmu. <b>3 · Ketinggian yang salah:</b> memberi detail saat pendengarnya butuh ringkasan, atau ringkasan saat mereka butuh detail. <b>4 · Kebiasaan bermonolog:</b> menganggap komunikasi sebagai mengirim pesan, alih-alih mengecek apa yang benar-benar sampai. <b>5 · Beku saat taruhannya tinggi:</b> lancar di depan teman, kaku saat wawancara dan presentasi, karena materinya tidak pernah dilatih di bawah tekanan ringan."
+        "id": "<b>1 · Inti pesan terkubur:</b> bercerita menurut urutan kejadian (“pertama aku mengumpulkan data, lalu merapikannya…”), bukan membuka dengan kesimpulannya. <b>2 · Kutukan orang yang sudah paham:</b> begitu memahami sesuatu, kamu lupa rasanya belum paham, sehingga kamu melompati langkah-langkah yang dibutuhkan audiensmu. <b>3 · Tingkat rincian yang keliru:</b> memberi detail saat pendengarnya butuh ringkasan, atau memberi ringkasan saat mereka butuh detail. <b>4 · Kebiasaan bermonolog:</b> menganggap komunikasi selesai begitu pesan dikirim, tanpa mengecek apa yang benar-benar ditangkap. <b>5 · Kaku di momen penting:</b> lancar di depan teman, tetapi kaku saat wawancara dan presentasi, karena materinya belum pernah dilatih di bawah sedikit tekanan."
        }
       },
       {
@@ -16035,18 +16035,18 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The curse of knowledge deserves special attention because it worsens as you improve. The more you know about your thesis, your code or your analysis, the more compressed your internal representation becomes, and the more steps you skip when explaining. This is why brilliant students often give incomprehensible presentations: they are reading from an internal map the audience has never seen. The antidote is not dumbing down; it is deliberately rebuilding the staircase: what did I know right before I understood this? And before that? Explain up the staircase, not from the summit.",
-        "id": "Kutukan pengetahuan layak mendapat perhatian khusus karena makin parah seiring kamu makin mahir. Makin banyak yang kamu ketahui tentang skripsimu, kodemu, atau analisismu, makin padat gambaran di kepalamu, dan makin banyak langkah yang kamu lompati saat menjelaskan. Itulah kenapa mahasiswa yang cemerlang sering memberi presentasi yang sulit dipahami: mereka membaca dari peta di kepala yang belum pernah dilihat audiensnya. Penangkalnya bukan menyederhanakan secara berlebihan, melainkan sengaja membangun ulang anak tangganya. Apa yang kuketahui tepat sebelum aku memahami ini? Dan sebelum itu? Jelaskan sambil menaiki anak tangga, bukan dari puncaknya."
+        "id": "Kutukan orang yang sudah paham perlu dibahas khusus, karena makin mahir kamu, makin parah akibatnya. Makin banyak yang kamu ketahui tentang skripsimu, kodemu, atau analisismu, makin padat gambaran di kepalamu, dan makin banyak langkah yang kamu lompati saat menjelaskan. Itu sebabnya mahasiswa yang cemerlang sering memberi presentasi yang sulit dipahami: mereka membaca peta di kepala mereka, padahal audiensnya belum pernah melihat peta itu. Solusinya bukan menyederhanakan secara berlebihan, melainkan dengan sengaja mengembalikan anak tangga yang sudah tidak kamu sadari. Apa yang kuketahui persis sebelum aku memahami hal ini? Lalu sebelum itu? Jelaskan sambil menaiki anak tangganya, bukan dari puncak."
        }
       },
       {
        "icon": "target",
        "h": {
         "en": "Self-diagnosis",
-        "id": "Mendiagnosis diri sendiri"
+        "id": "Memeriksa diri sendiri"
        },
        "body": {
         "en": "Take the last important message you sent (an email to a lecturer, a project update, an application answer). Score it: did the first sentence carry the point? Could a smart outsider follow it without your context? Was the length matched to what the reader needed to decide? Did you ask anything that verified understanding? Most people fail two of the five consistently, the same two, across years. Identifying your pair is the highest-leverage twenty minutes in this module, and it feeds directly into your Personal Audit's communication rating.",
-        "id": "Ambil pesan penting terakhir yang kamu kirim (email ke dosen, kabar perkembangan proyek, jawaban di formulir lamaran). Beri nilai: apakah kalimat pertamanya membawa intinya? Bisakah orang luar yang cerdas mengikutinya tanpa konteks yang kamu punya? Apakah panjangnya sesuai dengan yang dibutuhkan pembaca untuk memutuskan? Apakah kamu menanyakan sesuatu untuk memastikan pesannya dipahami? Kebanyakan orang gagal di dua dari lima tantangan itu secara konsisten, dua yang sama, selama bertahun-tahun. Mengenali pasanganmu adalah dua puluh menit dengan daya ungkit paling besar di modul ini, dan hasilnya langsung masuk ke nilai komunikasi di Audit Pribadimu."
+        "id": "Ambil pesan penting terakhir yang kamu kirim (email ke dosen, laporan perkembangan proyek, jawaban di formulir lamaran), lalu nilai. Apakah intinya sudah ada di kalimat pertama? Bisakah orang luar yang cerdas mengikutinya tanpa tahu konteksmu? Apakah panjangnya sesuai dengan keputusan yang harus diambil pembaca? Apakah kamu bertanya untuk memastikan pesannya dipahami? Kebanyakan orang terus-menerus gagal di dua dari lima tantangan itu, dua yang sama, selama bertahun-tahun. Menemukan dua kelemahanmu adalah dua puluh menit paling berguna di modul ini, dan hasilnya langsung kamu pakai untuk nilai komunikasi di Audit Pribadimu."
        }
       },
       {
@@ -16062,7 +16062,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Module title and overview.</b> By the end of this module you can prepare an important conversation with EPIC (Empathy, Purpose, Insight, Conversation), structure the message answer first as a pyramid, and deliver it with presence, voice and connection that suit the room.",
-         "id": "<b>Judul dan gambaran umum modul.</b> Di akhir modul ini, kamu bisa menyiapkan percakapan penting dengan EPIC (Empathy, Purpose, Insight, Conversation), menyusun pesanmu dengan jawaban di depan seperti piramida, lalu menyampaikannya dengan kehadiran, suara, dan ikatan yang sesuai dengan ruangannya."
+         "id": "<b>Judul dan gambaran umum modul.</b> Di akhir modul ini, kamu bisa menyiapkan percakapan penting dengan EPIC (Empathy, Purpose, Insight, Conversation), menyusun pesanmu dengan jawaban di depan seperti piramida, lalu menyampaikannya dengan pembawaan, suara, dan hubungan emosional yang sesuai dengan suasana ruangannya."
         }
        ]
       }
@@ -16072,16 +16072,16 @@ window.MT_LMS['the-map'] = {
       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
       "title": {
        "en": "In focus: the update that hid its own news",
-       "id": "Sorotan: kabar perkembangan yang menyembunyikan beritanya sendiri"
+       "id": "Sorotan: laporan perkembangan yang mengubur beritanya sendiri"
       },
       "body": [
        {
         "en": "Sari, an intern, emails her manager: four paragraphs on data collection, cleaning choices, a library version issue, and, in the final sentence, the finding that a key customer segment churned at twice the assumed rate. Her manager, skimming between meetings, archives it after paragraph one. The insight resurfaces three weeks later in someone else's deck.",
-        "id": "Sari, seorang anak magang, mengirim email kepada atasannya: empat paragraf tentang pengumpulan data, pilihan cara membersihkan data, masalah versi library, dan, di kalimat terakhir, temuan bahwa satu segmen pelanggan penting berhenti berlangganan dua kali lebih cepat daripada asumsinya. Atasannya, yang membaca sekilas di sela-sela rapat, mengarsipkan email itu setelah paragraf pertama. Temuan itu baru muncul lagi tiga minggu kemudian di slide milik orang lain."
+        "id": "Sari, seorang anak magang, mengirim email kepada atasannya: empat paragraf tentang pengumpulan data, cara ia merapikan data, masalah versi library, dan baru di kalimat terakhir, temuan bahwa satu segmen pelanggan penting berhenti berlangganan dua kali lebih cepat daripada asumsi mereka. Atasannya, yang membaca sekilas di sela-sela rapat, mengarsipkan email itu setelah paragraf pertama. Temuan itu baru muncul lagi tiga minggu kemudian, di slide milik orang lain."
        },
        {
         "en": "Nothing in Sari's work was wrong. The failure was architectural: the news was buried under the journey. One rewrite fixes it: “Finding: segment B churns at 2× our assumption; recommend we re-forecast. Method and caveats below.” Same content, opposite career outcome.",
-        "id": "Tidak ada yang salah dengan pekerjaan Sari. Kegagalannya ada di susunannya: beritanya terkubur di bawah perjalanannya. Satu tulisan ulang memperbaikinya: “Temuan: segmen B berhenti berlangganan 2× lebih cepat dari asumsi kita; saya sarankan kita menghitung ulang proyeksinya. Metode dan catatannya di bawah.” Isinya sama, hasil kariernya bertolak belakang."
+        "id": "Tidak ada yang salah dengan pekerjaan Sari. Yang gagal adalah susunannya: beritanya terkubur di bawah cerita prosesnya. Cukup ditulis ulang sekali: “Temuan: segmen B berhenti berlangganan 2× lebih cepat daripada asumsi kita; saya sarankan kita menghitung ulang proyeksinya. Metode dan catatannya ada di bawah.” Isinya sama, tetapi dampaknya bagi karier Sari bertolak belakang."
        }
       ]
      },
@@ -16089,32 +16089,32 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Your presentation to lecturers was fluent, but the Q&A revealed nobody understood your method. Which challenge is the prime suspect?",
-        "id": "Presentasimu di depan dosen lancar, tetapi sesi tanya jawab menunjukkan bahwa tidak ada yang memahami metodemu. Tantangan mana yang paling patut dicurigai?"
+        "id": "Presentasimu di depan dosen berjalan lancar, tetapi dari sesi tanya jawab terlihat bahwa tidak ada yang memahami metodemu. Tantangan mana yang paling mungkin menjadi penyebabnya?"
        },
        "options": [
         {
          "en": "Stakes freeze: nervousness ruined the delivery",
-         "id": "Beku saat taruhannya tinggi: rasa gugup merusak cara membawakannya"
+         "id": "Kaku di momen penting: rasa gugup merusak cara membawakannya"
         },
         {
          "en": "The curse of knowledge: steps obvious to you were never rebuilt for the audience",
-         "id": "Kutukan pengetahuan: langkah-langkah yang jelas bagimu tidak pernah dibangun ulang untuk audiensnya"
+         "id": "Kutukan orang yang sudah paham: langkah-langkah yang jelas bagimu tidak pernah dijelaskan kembali untuk audiens"
         },
         {
          "en": "Burying the lead: the conclusion came too late",
-         "id": "Mengubur inti pesan: kesimpulannya datang terlambat"
+         "id": "Inti pesan terkubur: kesimpulannya muncul terlambat"
         }
        ],
        "correct": 1,
        "why": {
         "en": "Fluent delivery with failed comprehension is the curse-of-knowledge signature: the staircase existed in your head and never on the slides.",
-        "id": "Penyampaian yang lancar tetapi gagal dipahami adalah ciri khas kutukan pengetahuan: anak tangganya ada di kepalamu, tetapi tidak pernah ada di slide."
+        "id": "Penyampaian yang lancar tetapi tidak dipahami adalah ciri khas kutukan orang yang sudah paham: anak tangganya ada di kepalamu, tetapi tidak pernah ada di slide."
        }
       }
      ],
      "quote": {
       "en": "What they understood is what you communicated, regardless of what you meant.",
-      "id": "Apa yang mereka pahami itulah yang kamu sampaikan, apa pun yang kamu maksudkan."
+      "id": "Yang mereka pahami, itulah yang kamu sampaikan, apa pun maksudmu."
      },
      "videos": [
       {
@@ -17304,12 +17304,12 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Four instruments cover most professional communication: audience-first design, the pyramid (answer first), altitude control, and the feedback loop that verifies landing. Learn them once; reuse them in every email, update, presentation and interview answer for the rest of your career.",
-      "id": "Ada empat alat yang mencakup sebagian besar komunikasi profesional: merancang pesan dari sisi audiens, piramida (jawaban di depan), kendali ketinggian, dan lingkaran masukan yang memastikan pesanmu benar-benar sampai. Pelajari sekali, lalu pakai terus di setiap email, laporan perkembangan, presentasi, dan jawaban wawancara sepanjang kariermu."
+      "id": "Empat alat ini mencakup sebagian besar komunikasi di dunia kerja: merancang pesan dari sisi pembaca, piramida (jawaban di depan), tiga tingkat ketinggian, dan pengecekan yang memastikan pesanmu benar-benar sampai. Cukup pelajari sekali, lalu pakai terus di setiap email, laporan perkembangan, presentasi, dan jawaban wawancara sepanjang kariermu."
      },
      "objectives": [
       {
        "en": "Design a message from the audience's decision backwards.",
-       "id": "Merancang pesan mundur dari keputusan yang harus diambil audiens."
+       "id": "Merancang pesan dari belakang, mulai dari keputusan yang harus diambil pembaca."
       },
       {
        "en": "Structure any update as answer → reasons → evidence (the pyramid).",
@@ -17317,7 +17317,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Move deliberately between summary altitude and detail altitude on request.",
-       "id": "Berpindah dengan sengaja antara ketinggian ringkasan dan ketinggian detail sesuai permintaan."
+       "id": "Berpindah dengan sengaja antara tingkat ringkasan dan tingkat detail, sesuai yang diminta."
       }
      ],
      "takeaways": [
@@ -17327,11 +17327,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Answer first is a courtesy and a filter: busy readers get the point in line one, interested readers keep reading.",
-       "id": "Jawaban di depan adalah bentuk sopan santun sekaligus penyaring. Pembaca yang sibuk langsung dapat intinya di baris pertama, pembaca yang tertarik bisa terus membaca."
+       "id": "Jawaban di depan adalah bentuk sopan santun sekaligus penyaring. Pembaca yang sibuk langsung mendapat intinya di baris pertama, dan pembaca yang tertarik bisa terus membaca."
       },
       {
        "en": "“Did that answer it?” is the cheapest quality check in professional life; use it after every substantial answer.",
-       "id": "\"Sudah menjawab pertanyaannya?\" adalah cek mutu paling murah dalam dunia kerja. Pakai setiap kali kamu selesai memberi jawaban yang panjang."
+       "id": "\"Apakah itu sudah menjawab?\" adalah pengecekan mutu termurah di dunia kerja. Pakai setiap kali kamu selesai memberi jawaban yang panjang."
       }
      ],
      "sections": [
@@ -17339,11 +17339,11 @@ window.MT_LMS['the-map'] = {
        "icon": "target",
        "h": {
         "en": "Audience-first design",
-        "id": "Merancang dari sisi audiens"
+        "id": "Merancang dari sisi pembaca"
        },
        "body": {
         "en": "Every message exists to move a specific reader from state A to state B, usually toward a decision. So design backwards: <b>Who reads this?</b> (a manager with 90 seconds, not a peer with an afternoon). <b>What must they decide or do?</b> (approve, re-forecast, unblock). <b>What do they already know?</b> (skip it) <b>What do they need from me to act?</b> (only that). A message designed this way is usually far shorter than the chronological draft and lands far more often. The discipline: write the reader's decision at the top of your draft before typing a word of content.",
-        "id": "Setiap pesan ada untuk menggerakkan seorang pembaca dari keadaan A ke keadaan B, biasanya menuju sebuah keputusan. Jadi rancanglah dari belakang. <b>Siapa yang membaca?</b> (atasan yang hanya punya 90 detik, bukan rekan yang punya waktu seharian). <b>Apa yang harus mereka putuskan atau lakukan?</b> (menyetujui, menghitung ulang proyeksi, membuka hambatan). <b>Apa yang sudah mereka ketahui?</b> (lewati saja). <b>Apa yang mereka butuhkan darimu untuk bertindak?</b> (hanya itu). Pesan yang dirancang dengan cara ini biasanya jauh lebih pendek daripada draf yang ditulis urut waktu, dan jauh lebih sering sampai. Disiplinnya sederhana: tulis keputusan pembaca di bagian paling atas draf sebelum kamu mengetik satu kata pun isinya."
+        "id": "Setiap pesan ditulis untuk membawa seorang pembaca dari keadaan A ke keadaan B, biasanya menuju sebuah keputusan. Jadi rancanglah dari belakang. <b>Siapa pembacanya?</b> (atasan yang hanya punya 90 detik, bukan teman yang punya waktu seharian). <b>Apa yang harus mereka putuskan atau lakukan?</b> (menyetujui, menghitung ulang proyeksi, mengatasi hambatan). <b>Apa yang sudah mereka ketahui?</b> (tidak perlu diulang). <b>Apa yang mereka butuhkan darimu untuk bertindak?</b> (tulis itu saja). Pesan yang dirancang dengan cara ini biasanya jauh lebih pendek daripada draf yang ditulis menurut urutan kejadian, dan jauh lebih sering sampai. Aturannya sederhana: tulis keputusan yang harus diambil pembaca di bagian paling atas draf, sebelum kamu mengetik satu kata pun isinya."
        }
       },
       {
@@ -17354,18 +17354,18 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Professional structure inverts the school essay. Line one: the answer or recommendation. Lines two to four: the two or three reasons that support it. Below that: the evidence for each reason, for readers who want it. “Recommend we delay launch one week (answer). Payment testing found two critical bugs (reason 1); the fix needs four days plus regression (reason 2). Details: …” The pyramid respects hierarchy of attention: everyone reads line one, some read the reasons, few read the evidence, and all three audiences are served correctly by the same document.",
-        "id": "Struktur profesional membalik cara menulis esai di sekolah. Baris pertama: jawaban atau rekomendasi. Baris kedua sampai keempat: dua atau tiga alasan yang mendukungnya. Di bawahnya: bukti untuk setiap alasan, bagi pembaca yang ingin tahu. \"Saya sarankan peluncuran ditunda satu minggu (jawaban). Uji pembayaran menemukan dua bug kritis (alasan 1); perbaikannya butuh empat hari ditambah uji regresi (alasan 2). Rinciannya: …\" Piramida menghormati urutan perhatian orang. Semua orang membaca baris pertama, sebagian membaca alasannya, sedikit yang membaca buktinya, dan ketiga kelompok itu terlayani dengan tepat oleh dokumen yang sama."
+        "id": "Struktur tulisan di dunia kerja adalah kebalikan dari karangan di sekolah. Baris pertama: jawaban atau rekomendasi. Baris kedua sampai keempat: dua atau tiga alasan yang menopangnya. Di bawahnya: bukti untuk setiap alasan, bagi pembaca yang ingin tahu lebih jauh. \"Saya sarankan peluncuran ditunda satu minggu (jawaban). Uji pembayaran menemukan dua bug kritis (alasan 1); perbaikannya butuh empat hari ditambah uji regresi (alasan 2). Rinciannya: …\" Piramida mengikuti cara orang membaca. Semua orang membaca baris pertama, sebagian membaca alasannya, dan hanya sedikit yang membaca buktinya. Satu dokumen yang sama bisa melayani ketiganya."
        }
       },
       {
        "icon": "eye",
        "h": {
         "en": "Altitude control and the loop",
-        "id": "Kendali ketinggian dan lingkaran masukan"
+        "id": "Tiga tingkat ketinggian dan memastikan pesanmu sampai"
        },
        "body": {
         "en": "Skilled communicators fly at three altitudes and announce their moves: <b>30,000 ft</b>: one sentence, the executive summary; <b>3,000 ft</b>: the structure, main parts and how they connect; <b>ground</b>: specific numbers, quotes, code. Signal transitions: “Zooming out…”, “To get concrete…”. Listen for altitude requests: “what's the bottom line?” means climb, and “walk me through that number” means descend. Then close the loop: after any substantial explanation, check landing with “Does that cover what you needed?” or, when teaching, “Can you play it back so I know I explained it well?” The loop turns monologue into communication.",
-        "id": "Komunikator yang terampil terbang di tiga ketinggian dan mengumumkan setiap perpindahannya. <b>30.000 kaki</b>: satu kalimat, ringkasan eksekutif. <b>3.000 kaki</b>: strukturnya, bagian-bagian utama dan cara semuanya terhubung. <b>Darat</b>: angka, kutipan, kode yang spesifik. Beri tanda saat berpindah: \"Kalau kita lihat dari jauh…\", \"Supaya lebih konkret…\". Dengarkan permintaan soal ketinggian: \"intinya apa?\" berarti naik, dan \"jelaskan angka itu pelan-pelan\" berarti turun. Lalu tutup lingkarannya. Setelah penjelasan yang panjang, pastikan pesanmu sampai dengan bertanya \"Apakah itu sudah menjawab yang kamu butuhkan?\" atau, saat mengajar, \"Bisa kamu ulangi dengan kata-katamu sendiri, supaya aku tahu penjelasanku sudah jelas?\" Lingkaran inilah yang mengubah monolog menjadi komunikasi."
+        "id": "Komunikator yang terampil berpindah di antara tiga tingkat ketinggian dan memberi tahu setiap kali berpindah. <b>30.000 kaki</b>: satu kalimat, intinya. <b>3.000 kaki</b>: strukturnya, yaitu bagian-bagian utama dan hubungan di antaranya. <b>Permukaan</b>: angka yang spesifik, kutipan, kode. Beri tahu saat kamu berpindah: \"Kalau dilihat secara garis besar…\", \"Supaya lebih konkret…\". Perhatikan juga permintaan lawan bicaramu: \"intinya apa?\" berarti kamu perlu naik, dan \"coba jelaskan angka itu\" berarti kamu perlu turun. Terakhir, pastikan pesanmu sampai. Setelah penjelasan yang panjang, tanyakan \"Apakah itu sudah menjawab yang kamu butuhkan?\" atau, saat mengajari orang, \"Boleh diulangi dengan kata-katamu sendiri? Supaya aku tahu penjelasanku sudah jelas.\" Pengecekan inilah yang mengubah monolog menjadi komunikasi."
        }
       }
      ],
@@ -17373,11 +17373,11 @@ window.MT_LMS['the-map'] = {
       "type": "ladder",
       "exhibit": {
        "en": "Exhibit 1: Three altitudes: announce every climb and descent.",
-       "id": "Gambar 1: Tiga ketinggian. Umumkan setiap kali kamu naik dan turun."
+       "id": "Gambar 1: Tiga tingkat ketinggian. Beri tahu setiap kali kamu naik atau turun."
       },
       "title": {
        "en": "Altitude control",
-       "id": "Kendali ketinggian"
+       "id": "Tiga tingkat ketinggian"
       },
       "items": [
        {
@@ -17387,7 +17387,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "One sentence a CEO could act on",
-         "id": "Satu kalimat yang bisa langsung ditindaklanjuti seorang CEO"
+         "id": "Satu kalimat yang bisa langsung ditindaklanjuti oleh seorang CEO"
         }
        },
        {
@@ -17397,30 +17397,30 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Main parts and how they connect",
-         "id": "Bagian-bagian utama dan cara semuanya terhubung"
+         "id": "Bagian-bagian utama dan hubungan di antaranya"
         }
        },
        {
         "h": {
          "en": "Ground: the evidence",
-         "id": "Darat: buktinya"
+         "id": "Permukaan: buktinya"
         },
         "sub": {
          "en": "Numbers, quotes, artefacts on request",
-         "id": "Angka, kutipan, dan dokumen bila diminta"
+         "id": "Angka, kutipan, dan dokumen kalau diminta"
         }
        }
       ],
       "longdesc": {
        "en": "A three-level ladder: the top level is the one-sentence point; the middle level is the structure of main parts; the bottom level is ground evidence, numbers, quotes and artefacts. Skilled communicators move between levels deliberately and announce each transition.",
-       "id": "Tangga tiga tingkat. Tingkat paling atas adalah inti dalam satu kalimat, tingkat tengah adalah struktur bagian-bagian utama, dan tingkat paling bawah adalah bukti di darat: angka, kutipan, dan dokumen. Komunikator yang terampil berpindah antartingkat dengan sengaja dan mengumumkan setiap perpindahannya."
+       "id": "Tangga tiga tingkat. Tingkat paling atas adalah inti dalam satu kalimat, tingkat tengah adalah struktur bagian-bagian utama, dan tingkat paling bawah adalah bukti di permukaan: angka, kutipan, dan dokumen. Komunikator yang terampil berpindah antartingkat dengan sengaja dan memberi tahu setiap kali berpindah."
       }
      },
      "compare": [
       {
        "tag": {
         "en": "Project update: chronology vs pyramid",
-        "id": "Laporan proyek: urut waktu vs piramida"
+        "id": "Laporan proyek: urutan kejadian vs piramida"
        },
        "q": {
         "en": "Weekly update to a busy manager",
@@ -17436,7 +17436,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "The strong version leads with the status the manager needs (on track), elevates the one thing they might act on (risk + mitigation), and pushes chronology into the basement where it belongs.",
-        "id": "Versi yang kuat dibuka dengan status yang dibutuhkan atasan (sesuai jadwal), menonjolkan satu hal yang mungkin perlu mereka tindak lanjuti (risiko dan mitigasinya), dan menaruh urutan kejadian di bagian bawah, tempat yang memang semestinya."
+        "id": "Versi yang kuat dibuka dengan status yang dibutuhkan atasan (sesuai jadwal), menonjolkan satu hal yang mungkin perlu mereka tindak lanjuti (risiko dan cara mengatasinya), dan menaruh urutan kejadiannya di bagian bawah, tempat yang semestinya."
        }
       }
      ],
@@ -17448,7 +17448,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Structuring communication answer-first: conclusion at the top, grouped reasons beneath, evidence at the base.",
-        "id": "Menyusun komunikasi dengan jawaban di depan: kesimpulan di puncak, alasan yang dikelompokkan di bawahnya, dan bukti di dasarnya."
+        "id": "Cara menyusun pesan dengan jawaban di depan: kesimpulan di puncak, alasan-alasan yang dikelompokkan di bawahnya, dan bukti di dasarnya."
        }
       }
      ],
@@ -17465,7 +17465,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Climb to 30,000 ft: give the one-sentence conclusion, then offer to descend wherever they want detail",
-         "id": "Naik ke 30.000 kaki: sampaikan kesimpulan dalam satu kalimat, lalu tawarkan untuk turun ke bagian mana pun yang ingin mereka dalami"
+         "id": "Naik ke 30.000 kaki: sampaikan kesimpulannya dalam satu kalimat, lalu tawarkan untuk turun ke bagian mana pun yang ingin mereka dalami"
         },
         {
          "en": "Apologise and restart the presentation more slowly",
@@ -17475,7 +17475,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "An altitude request must be honoured immediately; the audience owns the altitude. Answer first, then let their questions choose the descent.",
-        "id": "Permintaan soal ketinggian harus langsung dipenuhi, karena audienslah yang menentukan ketinggiannya. Jawab dulu, lalu biarkan pertanyaan mereka yang menentukan ke mana kamu turun."
+        "id": "Permintaan untuk naik atau turun harus langsung dipenuhi, karena audienslah yang menentukan tingkat ketinggiannya. Jawab dulu, lalu biarkan pertanyaan mereka menentukan ke mana kamu turun."
        }
       }
      ],
@@ -17493,11 +17493,11 @@ window.MT_LMS['the-map'] = {
       {
        "label": {
         "en": "An altitude shift, announced out loud",
-        "id": "Perpindahan ketinggian yang diumumkan dengan suara"
+        "id": "Perpindahan tingkat ketinggian yang diucapkan dengan jelas"
        },
        "text": {
         "en": "Zooming out: the point is that region C grows while the others shrink. To get concrete: C grew twenty five percent last quarter on our highest margin.",
-        "id": "Kalau kita lihat dari jauh, intinya begini: wilayah C tumbuh, sementara wilayah lain menyusut. Supaya lebih konkret: C tumbuh dua puluh lima persen kuartal lalu, dan itu di margin tertinggi kita."
+        "id": "Kalau dilihat secara garis besar, intinya begini: wilayah C tumbuh, sementara wilayah lain menyusut. Supaya lebih konkret: C tumbuh dua puluh lima persen kuartal lalu, dan itu wilayah dengan margin tertinggi kita."
        }
       }
      ],
@@ -18378,7 +18378,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Three applied drills: a cold email that gets answered, a meeting update under interruption, and disagreeing with someone senior, each with a worked model answer built on the instruments from 4.2.",
-      "id": "Tiga latihan terapan: email perkenalan yang dibalas, laporan di rapat saat kamu dipotong, dan menyampaikan ketidaksetujuan kepada orang yang lebih senior. Setiap latihan punya contoh jawaban lengkap yang dibangun dari alat-alat di 4.2."
+      "id": "Tiga latihan terapan: email perkenalan yang dibalas, laporan di rapat ketika kamu dipotong, dan berbeda pendapat dengan orang yang lebih senior. Setiap latihan dilengkapi contoh jawaban lengkap yang disusun dengan alat-alat dari Pelajaran 4.2."
      },
      "objectives": [
       {
@@ -18387,25 +18387,25 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Deliver a pyramid update and survive an altitude interruption.",
-       "id": "Menyampaikan laporan berpola piramida dan tetap tenang saat dipotong dengan permintaan ketinggian."
+       "id": "Menyampaikan laporan dengan struktur piramida dan tetap tenang saat dipotong dengan permintaan untuk pindah ketinggian."
       },
       {
        "en": "Disagree upward using data, options and a question, without the word “wrong”.",
-       "id": "Menyampaikan ketidaksetujuan kepada atasan dengan data, pilihan, dan pertanyaan, tanpa kata \"salah\"."
+       "id": "Berbeda pendapat dengan atasan dengan membawa data, pilihan, dan pertanyaan, tanpa kata \"salah\"."
       }
      ],
      "takeaways": [
       {
        "en": "Cold messages are answered when the ask is small, specific and time-boxed, and the sender did visible homework.",
-       "id": "Pesan kepada orang yang belum kamu kenal akan dibalas kalau permintaannya kecil, spesifik, dan ada batas waktunya, dan pengirimnya jelas sudah mengerjakan pekerjaan rumahnya."
+       "id": "Pesan kepada orang yang belum kamu kenal akan dibalas kalau permintaannya kecil, spesifik, dan berbatas waktu, dan terlihat jelas bahwa pengirimnya sudah mencari tahu lebih dulu."
       },
       {
        "en": "Interruptions are altitude requests in disguise; treat them as navigation, not attack.",
-       "id": "Interupsi sebenarnya adalah permintaan ketinggian yang menyamar. Anggap itu petunjuk arah, bukan serangan."
+       "id": "Dipotong bukan berarti diserang; itu permintaan untuk pindah ketinggian. Anggap sebagai petunjuk arah."
       },
       {
        "en": "Disagreement lands when it protects the decision, not your ego; share the data, name an option, ask a real question.",
-       "id": "Ketidaksetujuan akan diterima kalau tujuannya melindungi keputusan, bukan egomu. Bagikan datanya, tawarkan satu pilihan, dan ajukan pertanyaan yang sungguh-sungguh."
+       "id": "Perbedaan pendapat akan diterima kalau tujuannya melindungi keputusan, bukan egomu. Sampaikan datanya, tawarkan satu pilihan, dan ajukan pertanyaan yang memang ingin kamu ketahui jawabannya."
       }
      ],
      "sections": [
@@ -18413,11 +18413,11 @@ window.MT_LMS['the-map'] = {
        "icon": "book",
        "h": {
         "en": "How to run the drills",
-        "id": "Cara menjalankan latihan"
+        "id": "Cara mengerjakan latihan"
        },
        "body": {
         "en": "Draft your own version before opening each debrief, on paper or in your notes app, two to five minutes each. The comparison against the model is where the skill transfers: look for the structural difference, not the wording difference. Then re-draft yours once. One redraft after comparison is worth five fresh attempts.",
-        "id": "Tulis versimu sendiri sebelum membuka setiap pembahasan, di kertas atau di aplikasi catatan, dua sampai lima menit untuk masing-masing. Keterampilanmu justru terbentuk saat membandingkan versimu dengan contoh: cari perbedaan strukturnya, bukan perbedaan kata-katanya. Lalu tulis ulang versimu satu kali. Satu kali menulis ulang setelah membandingkan lebih berharga daripada lima kali mencoba dari nol."
+        "id": "Tulis versimu sendiri sebelum membuka setiap pembahasan, di kertas atau di aplikasi catatan, dua sampai lima menit untuk setiap latihan. Keterampilanmu terbentuk justru saat kamu membandingkan versimu dengan contohnya: cari perbedaan strukturnya, bukan pilihan katanya. Lalu tulis ulang versimu satu kali. Satu kali menulis ulang setelah membandingkan lebih bernilai daripada lima kali mencoba dari nol."
        }
       }
      ],
@@ -18429,11 +18429,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Write a cold email to an alumna who works in the industry you explored in The Range, asking for career insight. Draft it, then reveal the model.",
-        "id": "Tulis email perkenalan kepada seorang alumna yang bekerja di industri yang kamu jelajahi di The Range, untuk meminta wawasan soal karier. Tulis drafnya, lalu buka contohnya."
+        "id": "Tulis email perkenalan kepada seorang alumni yang bekerja di industri yang kamu jelajahi di The Range, untuk bertanya tentang kariernya. Tulis drafmu, lalu buka contohnya."
        },
        "debrief": {
         "en": "Model: subject “Question about your path into risk analytics, [University] student”. Body: one line of specific homework (“your talk on model validation at [event] reframed how I think about the field”), one line of context (final-year student choosing between X and Y), one small time-boxed ask (“would you have 15 minutes in the next two weeks for two specific questions?”), and a graceful out (“if this month is busy, no reply needed. Thank you either way”). What makes it work: the homework proves this is not a mass-send; the ask is answerable from a phone in ten seconds; the out removes social pressure (which, paradoxically, raises reply rates).",
-        "id": "Contoh: subjek \"Pertanyaan tentang perjalanan karier di analitik risiko, mahasiswa [Universitas]\". Isinya: satu kalimat yang menunjukkan kamu sudah mengerjakan pekerjaan rumah (\"presentasi tentang validasi model di [acara] mengubah cara saya memandang bidang ini\"), satu kalimat konteks (mahasiswa tingkat akhir yang sedang memilih antara X dan Y), satu permintaan kecil dengan batas waktu (\"apakah ada waktu 15 menit dalam dua minggu ke depan untuk dua pertanyaan spesifik?\"), dan jalan keluar yang sopan (\"kalau bulan ini sedang sibuk, tidak perlu membalas. Terima kasih banyak\"). Kenapa ini berhasil: pekerjaan rumah itu membuktikan bahwa email ini bukan kiriman massal; permintaannya bisa dijawab dari ponsel dalam sepuluh detik; jalan keluarnya menghilangkan tekanan sosial (yang justru membuat peluang dibalas lebih besar)."
+        "id": "Contoh: subjek \"Pertanyaan tentang perjalanan karier di analitik risiko, mahasiswa [Universitas]\". Isinya: satu kalimat yang menunjukkan bahwa kamu sudah mencari tahu lebih dulu (\"paparan Kakak tentang validasi model di [acara] mengubah cara saya memandang bidang ini\"), satu kalimat konteks (mahasiswa tingkat akhir yang sedang memilih antara X dan Y), satu permintaan kecil yang berbatas waktu (\"apakah Kakak punya waktu 15 menit dalam dua minggu ke depan untuk dua pertanyaan spesifik?\"), dan jalan keluar yang sopan (\"kalau bulan ini sedang sibuk, tidak perlu dibalas. Terima kasih banyak\"). Kenapa email ini berhasil: kalimat pertamanya membuktikan bahwa ini bukan email massal; permintaannya bisa dijawab dari ponsel dalam sepuluh detik; dan jalan keluarnya menghilangkan rasa tidak enak (yang justru memperbesar peluang dibalas)."
        }
       },
       {
@@ -18443,25 +18443,25 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "You are two minutes into a five-minute project update when a senior manager cuts in: “Sorry; are we shipping Friday or not?” Script your next 20 seconds, then reveal.",
-        "id": "Kamu baru dua menit menyampaikan laporan proyek yang lima menit ketika seorang pimpinan senior memotong: \"Maaf, jadi kita rilis Jumat atau tidak?\" Susun 20 detik berikutnya, lalu buka contohnya."
+        "id": "Kamu baru dua menit menyampaikan laporan proyek yang direncanakan lima menit, ketika seorang pimpinan senior memotong: \"Maaf, jadi kita rilis Jumat atau tidak?\" Susun 20 detik berikutnya, lalu buka contohnya."
        },
        "debrief": {
         "en": "Model: “Yes: Friday holds, with one condition. The payment fix passed testing yesterday; if tomorrow's regression run is clean, we ship. If it fails, we ship Tuesday. I'll confirm by 3 pm tomorrow either way.” Then stop talking. Structure: direct answer (yes), the one condition that could change it, the date they'll know, silence. The failure mode being trained away: defending your prepared sequence (“I'm getting to that”). The interruption told you what the room actually needs, and the room outranks the script.",
-        "id": "Contoh: \"Ya, Jumat tetap, dengan satu syarat. Perbaikan pembayaran lolos uji kemarin. Kalau uji regresi besok bersih, kita rilis. Kalau gagal, kita rilis Selasa. Apa pun hasilnya, saya kabari paling lambat besok jam 3 sore.\" Lalu berhenti bicara. Strukturnya: jawaban langsung (ya), satu syarat yang bisa mengubahnya, kapan mereka akan tahu, lalu diam. Kebiasaan buruk yang sedang dilatih untuk hilang adalah mempertahankan urutan yang sudah kamu siapkan (\"sebentar, nanti sampai ke situ\"). Interupsi itu memberi tahu apa yang sebenarnya dibutuhkan ruangan, dan ruangan lebih penting daripada naskahmu."
+        "id": "Contoh: \"Ya, tetap Jumat, dengan satu syarat. Perbaikan pembayaran lolos uji kemarin. Kalau uji regresi besok bersih, kita rilis. Kalau gagal, kita rilis Selasa. Apa pun hasilnya, saya kabari paling lambat besok jam 3 sore.\" Lalu berhenti berbicara. Strukturnya: jawaban langsung (ya), satu syarat yang bisa mengubahnya, kapan mereka akan tahu, lalu diam. Kebiasaan buruk yang ingin dihilangkan lewat latihan ini adalah mempertahankan urutan yang sudah kamu siapkan (\"sebentar, nanti saya sampai ke situ\"). Saat kamu dipotong, kamu diberi tahu apa yang sebenarnya dibutuhkan forum, dan kebutuhan forum lebih penting daripada naskahmu."
        }
       },
       {
        "h": {
         "en": "Drill 3: Disagreeing upward",
-        "id": "Latihan 3: Tidak setuju dengan atasan"
+        "id": "Latihan 3: Berbeda pendapat dengan atasan"
        },
        "body": {
         "en": "Your team lead proposes promoting the product on platform X because “everyone is there”. Your data says your audience is on platform Y. Script the disagreement, then reveal.",
-        "id": "Ketua timmu mengusulkan promosi produk di platform X karena \"semua orang ada di sana\". Datamu menunjukkan audiensmu ada di platform Y. Susun cara menyampaikan ketidaksetujuanmu, lalu buka contohnya."
+        "id": "Ketua timmu mengusulkan promosi produk di platform X karena \"semua orang ada di sana\". Datamu menunjukkan bahwa audiens kalian ada di platform Y. Susun cara menyampaikan pendapatmu, lalu buka contohnya."
        },
        "debrief": {
         "en": "Model: “Can I add one data point before we lock it? Our last three campaigns: platform Y drove 70% of signups from 30% of spend; X was the reverse. One option: run this campaign 80/20 toward Y and keep X as the test cell. What am I missing about X? Is there a strategic reason beyond reach?” Anatomy: permission to contribute, the data without the word “wrong”, a concrete option that keeps their goal alive, and a genuine question that leaves room for information you lack. The senior person can now change course without losing face, which is the only kind of upward disagreement that gets adopted.",
-        "id": "Contoh: \"Boleh saya tambahkan satu data sebelum kita putuskan? Dari tiga kampanye terakhir, platform Y menghasilkan 70% pendaftaran dari 30% anggaran; X kebalikannya. Satu pilihan: jalankan kampanye ini 80/20 ke arah Y dan pakai X sebagai uji coba. Apa yang mungkin saya lewatkan soal X? Apakah ada alasan strategis selain jangkauan?\" Anatominya: meminta izin untuk menyumbang pendapat, data tanpa kata \"salah\", pilihan konkret yang tetap menjaga tujuan mereka, dan pertanyaan tulus yang memberi ruang untuk informasi yang tidak kamu punya. Kini orang senior itu bisa mengubah arah tanpa kehilangan muka, dan hanya ketidaksetujuan seperti inilah yang biasanya diterima."
+        "id": "Contoh: \"Boleh saya tambahkan satu data sebelum kita putuskan? Dari tiga kampanye terakhir, platform Y menghasilkan 70% pendaftaran dengan 30% anggaran; X kebalikannya. Satu pilihan: kita jalankan kampanye ini dengan pembagian 80/20 untuk Y, dan X menjadi uji coba. Adakah yang saya lewatkan soal X? Apakah ada alasan strategis selain jangkauan?\" Susunannya: meminta izin untuk menyampaikan pendapat, data tanpa kata \"salah\", pilihan konkret yang tetap menjaga tujuan atasanmu, dan pertanyaan tulus yang memberi ruang bagi informasi yang tidak kamu punya. Dengan begitu, atasanmu bisa mengubah arah tanpa kehilangan muka, dan biasanya hanya perbedaan pendapat seperti inilah yang diterima."
        }
       }
      ],
@@ -18474,27 +18474,27 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Vague asks create work for the receiver. Two specific questions and a 15-minute cap make yes easy.",
-         "id": "Permintaan yang samar membebani penerimanya. Dua pertanyaan spesifik dan batas 15 menit membuat orang mudah berkata ya."
+         "id": "Permintaan yang samar membebani penerimanya. Dua pertanyaan spesifik dan batas 15 menit membuat orang mudah menjawab ya."
         }
        },
        {
         "h": {
          "en": "Treating interruptions as disrespect",
-         "id": "Menganggap interupsi sebagai tidak sopan"
+         "id": "Menganggap orang yang memotong tidak sopan"
         },
         "fix": {
          "en": "Senior interruptions are usually time management, not judgment. Answer the asked question at the asked altitude, then offer to continue.",
-         "id": "Interupsi dari orang senior biasanya soal mengatur waktu, bukan menilai dirimu. Jawab pertanyaan yang diajukan di ketinggian yang diminta, lalu tawarkan untuk melanjutkan."
+         "id": "Orang senior yang memotong biasanya sedang mengatur waktunya, bukan menilai dirimu. Jawab pertanyaannya di ketinggian yang diminta, lalu tawarkan untuk melanjutkan."
         }
        },
        {
         "h": {
          "en": "Winning the argument, losing the decision",
-         "id": "Menang debat, kalah keputusan"
+         "id": "Menang debat, tetapi keputusannya tetap keliru"
         },
         "fix": {
          "en": "If the goal is the right decision, package your case so the other person can adopt it as theirs.",
-         "id": "Kalau tujuannya keputusan yang tepat, kemas argumenmu supaya orang lain bisa mengadopsinya sebagai ide mereka sendiri."
+         "id": "Kalau tujuannya keputusan yang tepat, sampaikan argumenmu sedemikian rupa supaya orang lain bisa menerimanya sebagai ide mereka sendiri."
         }
        }
       ]
@@ -18503,7 +18503,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "What single element most raises a cold email's reply rate, according to this lesson?",
-        "id": "Menurut pelajaran ini, satu unsur apa yang paling meningkatkan peluang email perkenalan dibalas?"
+        "id": "Menurut pelajaran ini, hal apa yang paling memperbesar peluang email perkenalan dibalas?"
        },
        "options": [
         {
@@ -18512,17 +18512,17 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "A small, specific, time-boxed ask backed by visible homework",
-         "id": "Permintaan kecil, spesifik, dan berbatas waktu, didukung bukti bahwa kamu sudah mengerjakan pekerjaan rumah"
+         "id": "Permintaan yang kecil, spesifik, dan berbatas waktu, disertai bukti bahwa kamu sudah mencari tahu lebih dulu"
         },
         {
          "en": "Mentioning that you will follow up weekly until they respond",
-         "id": "Menyebutkan bahwa kamu akan menindaklanjuti setiap minggu sampai mereka membalas"
+         "id": "Menyebutkan bahwa kamu akan menghubungi lagi setiap minggu sampai mereka membalas"
         }
        ],
        "correct": 1,
        "why": {
         "en": "Reply cost drives reply rate: a specific 15-minute ask with proof of genuine interest is cheap to grant and hard to resent.",
-        "id": "Semakin murah sebuah email untuk dibalas, semakin besar peluang dibalas. Permintaan 15 menit yang spesifik, disertai bukti minat yang tulus, mudah dikabulkan dan sulit membuat orang kesal."
+        "id": "Makin mudah sebuah email dibalas, makin besar peluangnya dibalas. Permintaan 15 menit yang spesifik, disertai bukti bahwa kamu sungguh berminat, mudah dikabulkan dan tidak membuat orang kesal."
        }
       }
      ],
@@ -19699,38 +19699,38 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "quote": {
       "en": "We all have our own way of being present. Find out what your natural style is, and be confident within it.",
-      "id": "Setiap orang punya caranya sendiri untuk hadir. Kenali gaya alamimu, lalu percaya dirilah di dalamnya."
+      "id": "Setiap orang punya gayanya sendiri saat tampil. Temukan gaya alamimu, lalu tampil percaya diri dengan gaya itu."
      },
      "overview": {
       "en": "4.1 named the challenges, 4.2 gave you the instruments, 4.3 drilled the structure and the storyline. This lesson is about the moment all of that meets an audience: delivery. Three elements of presentation style (physical presence, vocal emphasis and emotional connection) decide whether a well-built message lands or quietly leaks credibility. You will learn what each element is, how to prepare your presence before you speak, and how to adjust the three to the room you are actually in.",
-      "id": "4.1 mengenalkan tantangannya, 4.2 memberimu alat-alatnya, 4.3 melatih struktur dan alur ceritanya. Pelajaran ini tentang saat semua itu bertemu audiens: penyampaian. Tiga unsur gaya presentasi (kehadiran fisik, penekanan suara, dan ikatan emosional) menentukan apakah pesan yang sudah tersusun rapi benar-benar sampai, atau diam-diam menggerus kredibilitasmu. Kamu akan belajar apa itu setiap unsur, cara menyiapkan kehadiranmu sebelum bicara, dan cara menyesuaikan ketiganya dengan ruangan tempat kamu benar-benar berada."
+      "id": "Pelajaran 4.1 mengenalkan tantangannya, 4.2 memberimu alat-alatnya, dan 4.3 melatih struktur dan alurnya. Pelajaran ini membahas saat semua itu bertemu pendengarnya: cara menyampaikan. Tiga unsur gaya presentasi (pembawaan fisik, penekanan suara, dan hubungan emosional) menentukan apakah pesan yang sudah tersusun baik benar-benar sampai, atau justru diam-diam mengurangi kepercayaan orang kepadamu. Kamu akan mempelajari setiap unsurnya, cara menyiapkan pembawaanmu sebelum berbicara, dan cara menyesuaikan ketiganya dengan forum yang kamu hadapi."
      },
      "objectives": [
       {
        "en": "Name the three elements of presentation style and describe what each one signals to an audience.",
-       "id": "Menyebutkan tiga unsur gaya presentasi dan menjelaskan sinyal yang dikirim setiap unsur kepada audiens."
+       "id": "Menyebutkan tiga unsur gaya presentasi dan menjelaskan kesan yang ditangkap audiens dari setiap unsur."
       },
       {
        "en": "Ground your physical presence before a meeting or presentation so it supports your message instead of distracting from it.",
-       "id": "Menenangkan dan memantapkan kehadiran fisikmu sebelum rapat atau presentasi, supaya tubuhmu mendukung pesanmu, bukan mengalihkan perhatian darinya."
+       "id": "Menenangkan diri dan menyiapkan pembawaan fisikmu sebelum rapat atau presentasi, supaya tubuhmu mendukung pesanmu, bukan mengalihkan perhatian darinya."
       },
       {
        "en": "Adjust posture, gesture, pace and tone to the setting (one-to-one, a small meeting, a large room or a video call) without imitating someone else’s style.",
-       "id": "Menyesuaikan postur, gerak tangan, tempo, dan nada dengan situasinya (empat mata, rapat kecil, ruangan besar, atau panggilan video) tanpa meniru gaya orang lain."
+       "id": "Menyesuaikan postur, gerak tangan, tempo, dan nada dengan situasinya (empat mata, rapat kecil, ruangan besar, atau rapat daring) tanpa meniru gaya orang lain."
       }
      ],
      "takeaways": [
       {
        "en": "The audience reads your body before it hears your words. If stance, expression and gesture contradict the message, the body wins.",
-       "id": "Audiens membaca tubuhmu sebelum mendengar kata-katamu. Kalau sikap berdiri, ekspresi, dan gerak tanganmu bertentangan dengan pesannya, tubuhlah yang menang."
+       "id": "Pendengar membaca bahasa tubuhmu sebelum mendengar kata-katamu. Kalau cara berdiri, ekspresi, dan gerak tanganmu bertentangan dengan pesanmu, bahasa tubuh yang menang."
       },
       {
        "en": "Presence is prepared, not performed: feet on the floor, a few deep breaths, a calming thought, all done before you walk in, so no part of you is monitoring your hands while you speak.",
-       "id": "Kehadiran itu disiapkan, bukan diperankan: kaki menapak di lantai, beberapa tarikan napas dalam, satu pikiran yang menenangkan, semuanya dilakukan sebelum kamu masuk, sehingga tidak ada bagian dirimu yang sibuk mengawasi tanganmu sendiri saat bicara."
+       "id": "Pembawaan yang meyakinkan itu disiapkan, bukan dibuat-buat: kaki menapak di lantai, beberapa tarikan napas dalam, satu pikiran yang menenangkan. Semuanya dilakukan sebelum kamu masuk, supaya saat berbicara tidak ada bagian pikiranmu yang sibuk mengawasi tanganmu sendiri."
       },
       {
        "en": "Vocal emphasis and emotional connection are adjustments, not personalities: change pitch, pace and volume for the occasion, read the room and respond to it, all inside your own natural style.",
-       "id": "Penekanan suara dan ikatan emosional adalah penyesuaian, bukan kepribadian. Ubah tinggi nada, tempo, dan volume sesuai kesempatannya, baca suasana ruangan dan tanggapi, semuanya tetap di dalam gaya alamimu."
+       "id": "Penekanan suara dan hubungan emosional bisa disesuaikan; keduanya bukan soal kepribadian. Ubah tinggi rendah nada, tempo, dan volume sesuai situasinya, baca suasana dan tanggapi, semuanya tetap dengan gaya alamimu."
       }
      ],
      "sections": [
@@ -19738,11 +19738,11 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "The three elements, up close",
-        "id": "Tiga unsur dari dekat"
+        "id": "Tiga unsur, satu per satu"
        },
        "body": {
         "en": "<b>Physical presence</b> is what the audience sees: posture, eye contact, stillness where it counts, gestures that belong to the sentence, movement that looks decided. It signals confidence, ease and credibility before a word is understood. <b>Vocal emphasis</b> is what they hear beneath the words: pitch, pace and volume adjusted to the occasion, an active voice (“we will ship on Friday”, not “it is hoped that shipping might occur”), and the absence of monotone. <b>Emotional connection</b> is what they feel: you read the mood of the room, adjust your tone to it, hold eye contact, and make the message relevant to the people in front of you rather than to the slide behind you. The three are not equal weights on every occasion. A one-line answer in a stand-up needs little gesture and a lot of vocal clarity; a change story to two hundred people needs all three, but a weakness in any one of them is where an audience’s attention leaks out.",
-        "id": "<b>Kehadiran fisik</b> adalah apa yang dilihat audiens: postur, kontak mata, diam di saat yang tepat, gerak tangan yang menyatu dengan kalimatnya, dan gerak tubuh yang terlihat mantap. Kehadiran fisik memancarkan rasa percaya diri, ketenangan, dan kredibilitas bahkan sebelum satu kata pun dipahami. <b>Penekanan suara</b> adalah apa yang mereka dengar di balik kata-kata: tinggi nada, tempo, dan volume yang disesuaikan dengan kesempatannya, kalimat aktif (\"kita rilis hari Jumat\", bukan \"diharapkan perilisan dapat dilakukan\"), dan tidak ada nada datar. <b>Ikatan emosional</b> adalah apa yang mereka rasakan: kamu membaca suasana ruangan, menyesuaikan nadamu dengannya, menjaga kontak mata, dan membuat pesannya relevan bagi orang-orang di depanmu, bukan bagi slide di belakangmu. Bobot ketiganya tidak selalu sama di setiap kesempatan. Jawaban satu kalimat di rapat harian berdiri hampir tidak butuh gerak tangan, tetapi butuh suara yang sangat jelas. Cerita perubahan di depan dua ratus orang butuh ketiganya, dan kelemahan di salah satunya akan menjadi celah tempat perhatian audiens bocor keluar."
+        "id": "<b>Pembawaan fisik</b> adalah yang dilihat audiens: postur, kontak mata, diam pada saat yang tepat, gerak tangan yang selaras dengan kalimat, dan gerak tubuh yang terlihat mantap. Pembawaan fisik menunjukkan rasa percaya diri, ketenangan, dan kredibilitas, bahkan sebelum satu kata pun dipahami. <b>Penekanan suara</b> adalah yang mereka dengar di balik kata-kata: tinggi rendah nada, tempo, dan volume yang disesuaikan dengan situasinya, kalimat aktif (\"kita rilis hari Jumat\", bukan \"diharapkan perilisan dapat dilakukan\"), dan nada yang tidak datar. <b>Hubungan emosional</b> adalah yang mereka rasakan: kamu membaca suasana, menyesuaikan nadamu, menjaga kontak mata, dan membuat pesanmu relevan bagi orang-orang di depanmu, bukan bagi slide di belakangmu. Bobot ketiganya tidak selalu sama. Jawaban satu kalimat di rapat harian hampir tidak butuh gerak tangan, tetapi butuh suara yang sangat jelas. Cerita tentang perubahan di depan dua ratus orang butuh ketiganya, dan begitu salah satunya lemah, di situlah perhatian pendengar hilang."
        }
       },
       {
@@ -19753,29 +19753,29 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Presence is prepared, not performed. The reason fidgeting is so damaging is not the fidget itself but the split attention it costs you: part of your mind is watching your hands, and that part is not available for the audience. So do the work before you walk in, the way an athlete warms up before the field. <b>Feet.</b> Both flat on the floor, weight even, sitting or standing. <b>Breath.</b> Three or four slow breaths, longer out than in. <b>Centre.</b> One calming thought or image you have chosen in advance. <b>Hands.</b> Decide where they rest when they are not gesturing (on the table, at your sides, holding a pen) so they have a home to return to. <b>Eyes.</b> Pick two or three people in different parts of the room to return to. Two minutes of this in the corridor is worth more than twenty minutes of rehearsing your slides, because it removes the monitor from inside your head and gives your whole attention to the room.",
-        "id": "Kehadiran itu disiapkan, bukan diperankan. Gerakan gelisah sangat merugikan bukan karena gerakannya, tetapi karena perhatianmu jadi terbelah: sebagian pikiranmu sibuk mengawasi tanganmu, dan bagian itu tidak lagi tersedia untuk audiens. Jadi lakukan persiapannya sebelum kamu masuk, seperti atlet yang melakukan pemanasan sebelum turun ke lapangan. <b>Kaki.</b> Keduanya menapak rata di lantai, berat badan seimbang, sambil duduk atau berdiri. <b>Napas.</b> Tiga atau empat tarikan napas pelan, embusannya lebih panjang daripada tarikannya. <b>Pusat perhatian.</b> Satu pikiran atau gambaran menenangkan yang sudah kamu pilih sebelumnya. <b>Tangan.</b> Tentukan di mana tanganmu beristirahat saat tidak sedang bergerak (di meja, di sisi tubuh, memegang pena) supaya tanganmu punya tempat untuk kembali. <b>Mata.</b> Pilih dua atau tiga orang di bagian ruangan yang berbeda sebagai tempat tatapanmu kembali. Dua menit melakukan ini di lorong lebih berharga daripada dua puluh menit menghafal slide, karena cara ini menyingkirkan \"pengawas\" di dalam kepalamu dan memberikan seluruh perhatianmu kepada ruangan."
+        "id": "Pembawaan yang meyakinkan itu disiapkan, bukan dibuat-buat. Gelisah merugikan bukan karena gerakannya, melainkan karena perhatianmu terbagi: sebagian pikiranmu sibuk mengawasi tangan, sehingga tidak bisa memperhatikan pendengar. Jadi lakukan persiapannya sebelum kamu masuk, seperti atlet yang melakukan pemanasan sebelum turun ke lapangan. <b>Kaki.</b> Kedua telapak menapak rata di lantai, berat badan seimbang, baik saat duduk maupun berdiri. <b>Napas.</b> Tiga atau empat tarikan napas pelan, embuskan lebih panjang daripada tarikannya. <b>Fokus.</b> Satu pikiran atau gambaran yang menenangkan, yang sudah kamu pilih sebelumnya. <b>Tangan.</b> Tentukan di mana tanganmu akan diam saat tidak sedang bergerak (di meja, di samping tubuh, atau memegang pena), supaya tanganmu punya tempat untuk kembali. <b>Mata.</b> Pilih dua atau tiga orang di bagian ruangan yang berbeda untuk kamu tatap bergantian. Dua menit seperti ini di lorong lebih berharga daripada dua puluh menit menghafal slide, karena cara ini menghilangkan \"pengawas\" di dalam kepalamu, sehingga seluruh perhatianmu tertuju kepada pendengar."
        }
       },
       {
        "icon": "users",
        "h": {
         "en": "Match the style to the room",
-        "id": "Sesuaikan gaya dengan ruangannya"
+        "id": "Sesuaikan gaya dengan situasinya"
        },
        "body": {
         "en": "The same three elements scale with the setting. <b>One-to-one:</b> presence is mostly stillness and eye contact; volume drops, pace slows, and connection comes from listening visibly. <b>Small meeting:</b> sit forward, keep gestures inside the width of your shoulders, use vocal emphasis to mark the answer from the reasons (the pyramid from 4.2, spoken). <b>Large room:</b> everything gets bigger and slower (wider gestures, longer pauses, more volume, eye contact that sweeps to the back rows), and the emotional connection is built with a story or an image rather than a chart. <b>Video call:</b> the camera flattens presence, so set the room first (light, background, framing), then dial energy and vocal variation up a notch, look at the lens when the point matters, and break the black box with a question in the chat. In every setting one rule holds: adjust the elements, not your personality. Find your natural style and be confident within it.",
-        "id": "Ketiga unsur yang sama berubah skalanya sesuai situasi. <b>Empat mata:</b> kehadiran sebagian besar berupa ketenangan dan kontak mata; volume turun, tempo melambat, dan ikatan lahir dari mendengarkan secara aktif dan terlihat. <b>Rapat kecil:</b> duduk sedikit condong ke depan, jaga gerak tangan tetap di dalam lebar bahu, dan pakai penekanan suara untuk memisahkan jawaban dari alasannya (piramida dari 4.2, dalam bentuk lisan). <b>Ruangan besar:</b> semuanya jadi lebih besar dan lebih lambat (gerak tangan lebih lebar, jeda lebih panjang, volume lebih keras, kontak mata yang menyapu sampai barisan belakang), dan ikatan emosional dibangun lewat cerita atau gambar, bukan grafik. <b>Panggilan video:</b> kamera meratakan kehadiranmu, jadi siapkan ruangannya dulu (cahaya, latar, bingkai), lalu naikkan energi dan variasi suaramu satu tingkat, tatap lensa saat poinnya penting, dan pecahkan \"kotak hitam\" itu dengan pertanyaan di kolom chat. Di setiap situasi, satu aturan tetap berlaku: sesuaikan unsurnya, bukan kepribadianmu. Temukan gaya alamimu dan percaya dirilah di dalamnya."
+        "id": "Tiga unsur yang sama disesuaikan dengan besar kecilnya forum. <b>Empat mata:</b> pembawaanmu terutama berupa ketenangan dan kontak mata; volume lebih kecil, tempo lebih lambat, dan hubungan terbangun karena kamu terlihat benar-benar menyimak. <b>Rapat kecil:</b> duduk sedikit condong ke depan, jaga gerak tangan tidak lebih lebar dari bahu, dan pakai penekanan suara untuk memisahkan jawaban dari alasannya (piramida dari Pelajaran 4.2, dalam bentuk lisan). <b>Ruangan besar:</b> semuanya menjadi lebih besar dan lebih lambat (gerak tangan lebih lebar, jeda lebih panjang, volume lebih keras, kontak mata yang menjangkau sampai barisan belakang), dan hubungan emosional dibangun lewat cerita atau gambar, bukan grafik. <b>Rapat daring:</b> kamera membuat pembawaanmu terlihat datar, jadi siapkan dulu tempatnya (cahaya, latar, posisi kamera), lalu naikkan energi dan variasi suaramu satu tingkat, tatap lensa saat menyampaikan poin penting, dan ajak peserta yang kameranya mati lewat pertanyaan di kolom chat. Di setiap situasi, satu aturan tetap berlaku: yang disesuaikan adalah unsurnya, bukan kepribadianmu. Temukan gaya alamimu, lalu tampil percaya diri dengan gaya itu."
        }
       },
       {
        "icon": "users",
        "h": {
         "en": "Original version · Match the style to the room",
-        "id": "Versi awal · Sesuaikan gaya dengan ruangannya"
+        "id": "Versi awal · Sesuaikan gaya dengan situasinya"
        },
        "body": {
         "en": "The same three elements scale with the setting. <b>One-to-one:</b> presence is mostly stillness and eye contact; volume drops, pace slows, and connection comes from listening visibly. <b>Small meeting:</b> sit forward, keep gestures inside the width of your shoulders, use vocal emphasis to mark the answer from the reasons (the pyramid from 4.2, spoken). <b>Large room:</b> everything gets bigger and slower (wider gestures, longer pauses, more volume, eye contact that sweeps to the back rows), and the emotional connection is built with a story or an image rather than a chart. <b>Video call:</b> the camera flattens presence, so, as David told Aaliyah in 4.3, set the room first (light, background, framing), then dial energy and vocal variation up a notch, look at the lens when the point matters, and break the black box with a question in the chat. In every setting the rule from the film holds: adjust the elements, not your personality. Find your natural style and be confident within it.",
-        "id": "Ketiga unsur yang sama berubah skalanya sesuai situasi. <b>Empat mata:</b> kehadiran sebagian besar berupa ketenangan dan kontak mata; volume turun, tempo melambat, dan ikatan lahir dari mendengarkan secara aktif dan terlihat. <b>Rapat kecil:</b> duduk sedikit condong ke depan, jaga gerak tangan tetap di dalam lebar bahu, dan pakai penekanan suara untuk memisahkan jawaban dari alasannya (piramida dari 4.2, dalam bentuk lisan). <b>Ruangan besar:</b> semuanya jadi lebih besar dan lebih lambat (gerak tangan lebih lebar, jeda lebih panjang, volume lebih keras, kontak mata yang menyapu sampai barisan belakang), dan ikatan emosional dibangun lewat cerita atau gambar, bukan grafik. <b>Panggilan video:</b> kamera meratakan kehadiranmu, jadi, seperti saran David kepada Aaliyah di 4.3, siapkan ruangannya dulu (cahaya, latar, bingkai), lalu naikkan energi dan variasi suaramu satu tingkat, tatap lensa saat poinnya penting, dan pecahkan \"kotak hitam\" itu dengan pertanyaan di kolom chat. Di setiap situasi, aturan dari film tadi tetap berlaku: sesuaikan unsurnya, bukan kepribadianmu. Temukan gaya alamimu dan percaya dirilah di dalamnya."
+        "id": "Tiga unsur yang sama disesuaikan dengan besar kecilnya forum. <b>Empat mata:</b> pembawaanmu terutama berupa ketenangan dan kontak mata; volume lebih kecil, tempo lebih lambat, dan hubungan terbangun karena kamu terlihat benar-benar menyimak. <b>Rapat kecil:</b> duduk sedikit condong ke depan, jaga gerak tangan tidak lebih lebar dari bahu, dan pakai penekanan suara untuk memisahkan jawaban dari alasannya (piramida dari Pelajaran 4.2, dalam bentuk lisan). <b>Ruangan besar:</b> semuanya menjadi lebih besar dan lebih lambat (gerak tangan lebih lebar, jeda lebih panjang, volume lebih keras, kontak mata yang menjangkau sampai barisan belakang), dan hubungan emosional dibangun lewat cerita atau gambar, bukan grafik. <b>Rapat daring:</b> kamera membuat pembawaanmu terlihat datar, jadi, seperti saran David kepada Aaliyah di Pelajaran 4.3, siapkan dulu tempatnya (cahaya, latar, posisi kamera), lalu naikkan energi dan variasi suaramu satu tingkat, tatap lensa saat menyampaikan poin penting, dan ajak peserta yang kameranya mati lewat pertanyaan di kolom chat. Di setiap situasi, aturan dari film tadi tetap berlaku: yang disesuaikan adalah unsurnya, bukan kepribadianmu. Temukan gaya alamimu, lalu tampil percaya diri dengan gaya itu."
        }
       }
      ],
@@ -19789,11 +19789,11 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "Rafi, a first-year analyst, is asked to present the team’s new onboarding plan to twelve colleagues. The plan is good and the deck is tight: pyramid on slide one, three reasons, evidence in the appendix. He opens with “I’m really excited about this plan,” eyes on his laptop, one hand turning a pen, voice at the same flat pitch for four minutes. Questions afterwards are polite and few. A week later a manager reruns the same plan in eight minutes and the room commits to it.",
-        "id": "Rafi, analis tahun pertama, diminta mempresentasikan rencana orientasi karyawan baru milik timnya kepada dua belas rekan kerja. Rencananya bagus dan slidenya rapi: piramida di slide pertama, tiga alasan, bukti di lampiran. Ia membuka dengan \"Aku sangat bersemangat dengan rencana ini,\" matanya terpaku pada laptop, satu tangannya memutar-mutar pena, dan suaranya datar di nada yang sama selama empat menit. Pertanyaan sesudahnya sopan dan sedikit. Seminggu kemudian, atasannya menyampaikan ulang rencana yang sama dalam delapan menit, dan ruangan langsung berkomitmen menjalankannya."
+        "id": "Rafi, analis tahun pertama, diminta mempresentasikan rencana orientasi karyawan baru dari timnya kepada dua belas rekan kerja. Rencananya bagus dan slidenya rapi: piramida di slide pertama, tiga alasan, bukti di lampiran. Ia membuka dengan \"Saya sangat bersemangat dengan rencana ini,\" tetapi matanya terpaku pada laptop, satu tangannya memutar-mutar pena, dan suaranya datar di nada yang sama selama empat menit. Pertanyaan sesudahnya sopan dan hanya sedikit. Seminggu kemudian, atasannya menyampaikan ulang rencana yang sama dalam delapan menit, dan seisi ruangan langsung sepakat menjalankannya."
        },
        {
         "en": "Nothing in the content changed. What changed was that the room believed the second speaker was excited. Rafi’s body said the opposite of his first sentence, so the audience trusted the body. The fix is not charisma: two minutes of grounding in the corridor, the pen left on the table, eyes on three people instead of the screen, and a pause plus a change of pitch when he reaches the answer. Same plan, opposite result.",
-        "id": "Tidak ada yang berubah dari isinya. Yang berubah adalah ruangan percaya bahwa pembicara kedua memang bersemangat. Tubuh Rafi mengatakan kebalikan dari kalimat pertamanya, jadi audiens memercayai tubuhnya. Jalan keluarnya bukan karisma: dua menit menenangkan diri di lorong, pena ditinggal di meja, tatapan ke tiga orang alih-alih ke layar, serta jeda dan perubahan nada saat ia sampai di jawabannya. Rencana yang sama, hasil yang berlawanan."
+        "id": "Isinya tidak berubah sama sekali. Yang berubah: orang-orang di ruangan percaya bahwa pembicara kedua memang bersemangat. Bahasa tubuh Rafi mengatakan kebalikan dari kalimat pertamanya, jadi audiens memercayai bahasa tubuhnya. Solusinya bukan karisma: dua menit menenangkan diri di lorong, pena ditinggal di meja, menatap tiga orang, bukan layar, serta jeda dan perubahan nada saat ia sampai di jawabannya. Rencananya sama, hasilnya berlawanan."
        }
       ]
      },
@@ -19817,7 +19817,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "Same pyramid, same words almost. The strong version uses vocal emphasis to separate the answer from the risk, a pause to let the answer land, and eye contact to make the room the audience instead of the notes.",
-        "id": "Piramidanya sama, kata-katanya pun hampir sama. Versi yang kuat memakai penekanan suara untuk memisahkan jawaban dari risikonya, jeda agar jawabannya sempat meresap, dan kontak mata agar ruanganlah yang menjadi audiens, bukan catatannya."
+        "id": "Piramidanya sama, kata-katanya pun hampir sama. Versi yang kuat memakai penekanan suara untuk memisahkan jawaban dari risikonya, jeda supaya jawabannya sempat dicerna, dan kontak mata supaya ia berbicara kepada orang-orang di ruangan, bukan kepada catatannya."
        }
       }
      ],
@@ -19825,11 +19825,11 @@ window.MT_LMS['the-map'] = {
       {
        "term": {
         "en": "physical presence",
-        "id": "kehadiran fisik"
+        "id": "pembawaan fisik"
        },
        "def": {
         "en": "The combination of stance, expression, gesture and movement that signals to an audience whether a speaker is confident, relaxed and credible.",
-        "id": "Perpaduan sikap berdiri, ekspresi, gerak tangan, dan gerak tubuh yang memberi sinyal kepada audiens apakah seorang pembicara percaya diri, santai, dan bisa dipercaya."
+        "id": "Perpaduan cara berdiri, ekspresi, gerak tangan, dan gerak tubuh yang menunjukkan kepada audiens apakah seorang pembicara percaya diri, tenang, dan bisa dipercaya."
        }
       },
       {
@@ -19839,17 +19839,17 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Adjusting pitch, pace and volume to the occasion, in an active voice and without monotone, so the important words sound important.",
-        "id": "Menyesuaikan tinggi nada, tempo, dan volume dengan kesempatannya, dengan kalimat aktif dan tanpa nada datar, supaya kata-kata yang penting terdengar penting."
+        "id": "Menyesuaikan tinggi rendah nada, tempo, dan volume dengan situasinya, memakai kalimat aktif dan nada yang tidak datar, supaya kata-kata yang penting terdengar penting."
        }
       },
       {
        "term": {
         "en": "grounding",
-        "id": "memantapkan diri"
+        "id": "menenangkan diri"
        },
        "def": {
         "en": "A short physical preparation before speaking (feet on the floor, slow breaths, a calming focus) that removes fidgeting and frees attention for the audience.",
-        "id": "Persiapan fisik singkat sebelum bicara (kaki menapak di lantai, napas pelan, satu fokus yang menenangkan) yang menghilangkan gerakan gelisah dan membebaskan perhatianmu untuk audiens."
+        "id": "Persiapan fisik singkat sebelum berbicara (kaki menapak di lantai, napas pelan, satu fokus yang menenangkan) yang menghilangkan gerakan gelisah, sehingga seluruh perhatianmu bisa tertuju kepada audiens."
        }
       }
      ],
@@ -19862,11 +19862,11 @@ window.MT_LMS['the-map'] = {
        "options": [
         {
          "en": "Plan to keep your hands in your pockets and speak quickly so it is over sooner",
-         "id": "Berencana memasukkan tangan ke saku dan bicara cepat supaya cepat selesai"
+         "id": "Memasukkan tangan ke saku dan berbicara cepat supaya cepat selesai"
         },
         {
          "en": "Ground yourself now: feet flat on the floor, three slow breaths, decide where your hands rest, pick three faces to return to",
-         "id": "Mantapkan dirimu sekarang: kaki menapak rata di lantai, tiga tarikan napas pelan, tentukan di mana tanganmu beristirahat, pilih tiga wajah sebagai tempat tatapanmu kembali"
+         "id": "Tenangkan dirimu sekarang: kaki menapak rata di lantai, tiga tarikan napas pelan, tentukan di mana tanganmu akan diam, pilih tiga wajah untuk kamu tatap bergantian"
         },
         {
          "en": "Re-read your slides one more time so the content is perfect",
@@ -19876,7 +19876,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Fidgeting costs attention, not just image. Grounding in advance removes the monitor from inside your head; hiding hands or speeding up adds signals the audience will read as nerves, and the content was never the problem.",
-        "id": "Gerakan gelisah menguras perhatian, bukan hanya citra. Memantapkan diri lebih awal menyingkirkan \"pengawas\" di dalam kepalamu. Menyembunyikan tangan atau bicara lebih cepat justru menambah sinyal yang akan dibaca audiens sebagai gugup, dan masalahnya memang tidak pernah ada di isi."
+        "id": "Gelisah menguras perhatian, bukan hanya merusak kesan. Dengan menenangkan diri lebih awal, \"pengawas\" di dalam kepalamu hilang. Menyembunyikan tangan atau berbicara lebih cepat justru menambah tanda yang akan dibaca audiens sebagai gugup, dan sejak awal masalahnya memang bukan di isi."
        }
       }
      ],
