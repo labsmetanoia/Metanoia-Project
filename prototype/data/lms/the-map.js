@@ -21017,24 +21017,24 @@ window.MT_LMS['the-map'] = {
      },
      "overview": {
       "en": "Energy, not time, is the base resource of a career, and it is produced by four unglamorous systems: sleep, movement, fuel and recovery. This lesson treats health as performance infrastructure and gives you a minimum viable protocol that survives student budgets and first-job schedules.",
-      "id": "Sumber daya paling dasar dalam karier adalah energi, bukan waktu, dan energi dihasilkan oleh empat sistem yang tidak glamor: tidur, gerak, asupan, dan pemulihan. Pelajaran ini memperlakukan kesehatan sebagai infrastruktur kinerja dan memberimu protokol minimum yang tetap bisa dijalankan dengan anggaran mahasiswa dan jadwal kerja pertama."
+      "id": "Modal paling dasar dalam karier adalah energi, bukan waktu. Energi berasal dari empat sistem yang jarang dianggap penting: tidur, gerak, asupan, dan pemulihan. Pelajaran ini menempatkan kesehatan sebagai dasar kinerja, dan memberimu protokol minimum yang tetap bisa dijalankan dengan uang saku mahasiswa dan jadwal kerja pertama."
      },
      "objectives": [
       {
        "en": "Explain how sleep debt degrades exactly the skills interviews and jobs test.",
-       "id": "Menjelaskan bagaimana utang tidur merusak tepat keterampilan yang diuji dalam wawancara dan pekerjaan."
+       "id": "Menjelaskan bagaimana kurang tidur merusak justru keterampilan yang diuji dalam wawancara dan pekerjaan."
       },
       {
        "en": "Assemble a minimum viable health protocol you can keep during exam and probation weeks.",
-       "id": "Menyusun protokol kesehatan minimum yang bisa kamu jaga di minggu ujian dan masa percobaan kerja."
+       "id": "Menyusun protokol kesehatan minimum yang tetap bisa kamu jalankan di minggu ujian dan masa percobaan kerja."
       },
       {
        "en": "Recognise early overload signals and apply the two-step response.",
-       "id": "Mengenali tanda awal kelebihan beban dan menerapkan respons dua langkah."
+       "id": "Mengenali tanda-tanda awal kelebihan beban dan menanggapinya dengan dua langkah."
       },
       {
        "en": "Use the stretch-and-recover cycle and the effort dial to plan a demanding week so that it builds capacity instead of draining it.",
-       "id": "Memakai siklus dorong-pulih dan penentu rasa berat untuk merencanakan minggu yang berat agar justru membangun kapasitas, bukan mengurasnya."
+       "id": "Memakai siklus dorong-pulih dan penentu rasa berat untuk merencanakan minggu yang berat, supaya minggu itu menambah kapasitasmu, bukan mengurasnya."
       },
       {
        "en": "Original version · Use the Growth Equation and the effort dial to plan a demanding week so that it builds capacity instead of draining it.",
@@ -21044,23 +21044,23 @@ window.MT_LMS['the-map'] = {
      "takeaways": [
       {
        "en": "A tired brain fails at attention, working memory, mood control and honesty with itself: the interview stack.",
-       "id": "Otak yang lelah gagal dalam perhatian, daya ingat jangka pendek, pengendalian suasana hati, dan kejujuran pada diri sendiri: tepat semua yang diuji dalam wawancara."
+       "id": "Otak yang lelah kehilangan konsentrasi, daya ingat jangka pendek, pengendalian suasana hati, dan kejujuran kepada diri sendiri: justru semua yang diuji dalam wawancara."
       },
       {
        "en": "Minimum viable beats optimal abandoned: a floor you never break outperforms a ceiling you never reach.",
-       "id": "Minimum yang dijalankan mengalahkan ideal yang ditinggalkan: batas minimum yang tidak pernah kamu langgar lebih berhasil daripada target tinggi yang tidak pernah kamu capai."
+       "id": "Batas minimum yang selalu kamu penuhi lebih berguna daripada target tinggi yang tidak pernah tercapai."
       },
       {
        "en": "Asking for help early is an operational skill, not a character verdict.",
-       "id": "Meminta bantuan lebih awal adalah keterampilan operasional, bukan penilaian atas karaktermu."
+       "id": "Meminta bantuan lebih awal adalah keterampilan kerja, bukan tanda kelemahan."
       },
       {
        "en": "Capacity grows in the rest after effort, not in the effort alone. Plan recovery as deliberately as work.",
-       "id": "Kapasitas tumbuh saat beristirahat setelah berusaha, bukan dari usahanya saja. Rencanakan pemulihan sesengaja kamu merencanakan pekerjaan."
+       "id": "Kapasitas bertambah saat beristirahat setelah berusaha, bukan dari usahanya saja. Rencanakan pemulihan sama seriusnya dengan merencanakan pekerjaan."
       },
       {
        "en": "On days that feel harder than they should, check your levers (sleep, heat, food, mental load) before you blame your character.",
-       "id": "Di hari yang terasa lebih berat dari semestinya, periksa dulu faktor-faktornya (tidur, panas, makanan, beban pikiran) sebelum menyalahkan karaktermu."
+       "id": "Saat sebuah hari terasa lebih berat dari biasanya, periksa dulu empat faktor ini (tidur, panas, makanan, beban pikiran) sebelum menyalahkan dirimu."
       }
      ],
      "sections": [
@@ -21068,11 +21068,11 @@ window.MT_LMS['the-map'] = {
        "icon": "gear",
        "h": {
         "en": "The energy production line",
-        "id": "Jalur produksi energi"
+        "id": "Dari mana energi berasal"
        },
        "body": {
         "en": "<b>Sleep</b> consolidates what you studied and restores the prefrontal control you interview with; chronic short sleep produces measurable deficits comparable to alcohol impairment. <b>Movement</b>, thirty minutes of anything brisk, most days, is one of the most reliable mood and focus interventions in the literature. <b>Fuel</b>: regular meals with protein, and caffeine early in the day, never in the hours before sleep. <b>Recovery</b>: genuine off-switches (people, nature, play) rather than scroll-rest that leaves you tired and unrested. None of this is athletic; it is the boring machinery that decides whether your trained skills actually show up on the day.",
-        "id": "<b>Tidur</b> memantapkan apa yang sudah kamu pelajari dan memulihkan kendali diri yang kamu pakai saat wawancara; kurang tidur yang terus-menerus menimbulkan penurunan kemampuan yang terukur dan sebanding dengan pengaruh alkohol. <b>Gerak</b>, tiga puluh menit aktivitas apa saja yang cukup cepat hampir setiap hari, adalah salah satu cara paling andal untuk memperbaiki suasana hati dan fokus menurut berbagai penelitian. <b>Asupan</b>: makan teratur dengan protein, dan kafein di awal hari, jangan pernah di jam-jam menjelang tidur. <b>Pemulihan</b>: cara rehat yang benar-benar memutus kesibukan (orang, alam, bermain), bukan \"istirahat\" sambil menggulir layar yang justru membuatmu tetap lelah. Semua ini bukan urusan atlet; inilah mesin membosankan yang menentukan apakah keterampilan yang sudah kamu latih benar-benar muncul di hari H."
+        "id": "<b>Tidur</b> menguatkan ingatan tentang apa yang sudah kamu pelajari dan memulihkan kendali diri yang kamu butuhkan saat wawancara. Kurang tidur yang terus-menerus menurunkan kemampuan secara terukur, setara dengan pengaruh alkohol. <b>Gerak</b>: menurut banyak penelitian, tiga puluh menit aktivitas apa saja yang cukup cepat, hampir setiap hari, adalah salah satu cara paling ampuh untuk memperbaiki suasana hati dan fokus. <b>Asupan</b>: makan teratur dengan protein, dan minum kopi hanya di awal hari, jangan menjelang tidur. <b>Pemulihan</b>: istirahat yang benar-benar melepaskanmu dari kesibukan (bertemu orang, ke alam, bermain), bukan \"istirahat\" sambil menggulir layar yang justru membuatmu tetap lelah. Semua ini bukan hanya urusan atlet. Empat hal sederhana inilah yang menentukan apakah keterampilan yang sudah kamu latih benar-benar muncul di hari H."
        },
        "img": "../../assets/bg/stage-activation.jpg",
        "imgPos": "center 55%"
@@ -21085,29 +21085,29 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Design for your worst week, not your best: a sleep window you defend (say 23:30–06:30, protected by a phone-out-of-reach rule), movement snacks (two 15-minute brisk walks beat one imaginary gym session), one real meal with protein daily as non-negotiable, and one weekly recovery block with a human being. Write yours as four lines in the Personal Audit. The rule during crunch weeks: the protocol shrinks but never to zero: six hours instead of seven, one walk instead of two. Zero is the only failure.",
-        "id": "Rancang untuk minggu terburukmu, bukan minggu terbaikmu: jam tidur yang kamu lindungi (misalnya 23:30–06:30, dijaga dengan aturan ponsel di luar jangkauan), \"camilan gerak\" (dua kali jalan cepat 15 menit lebih baik daripada satu sesi gym yang hanya ada di angan-angan), satu kali makan yang layak dengan protein setiap hari tanpa tawar-menawar, dan satu blok pemulihan mingguan bersama orang lain. Tulis versimu dalam empat baris di Audit Pribadi. Aturannya di minggu-minggu genting: protokolnya mengecil, tetapi tidak pernah sampai nol: enam jam alih-alih tujuh, satu kali jalan kaki alih-alih dua. Nol adalah satu-satunya kegagalan."
+        "id": "Rancang untuk minggu terburukmu, bukan minggu terbaikmu: jam tidur yang kamu jaga (misalnya 23:30–06:30, dengan ponsel diletakkan di luar jangkauan), gerak singkat (dua kali jalan cepat 15 menit lebih baik daripada satu sesi gym yang hanya ada di angan-angan), satu kali makan lengkap dengan protein setiap hari tanpa tawar-menawar, dan satu waktu pemulihan setiap minggu bersama orang lain. Tulis versimu dalam empat baris di Audit Pribadi. Aturan untuk minggu yang padat: protokolnya boleh diperkecil, tetapi jangan pernah sampai nol. Tidur enam jam, bukan tujuh; jalan kaki satu kali, bukan dua. Satu-satunya kegagalan adalah nol."
        }
       },
       {
        "icon": "eye",
        "h": {
         "en": "Overload signals and the two-step response",
-        "id": "Tanda kelebihan beban dan respons dua langkah"
+        "id": "Tanda kelebihan beban dan dua langkah untuk menanggapinya"
        },
        "body": {
         "en": "Watch for the early trio: sleep that stops refreshing, irritability at small things, and withdrawal from people you normally enjoy. These arrive weeks before real trouble. The two-step response: <b>subtract first</b>: drop one commitment for two weeks and defend the sleep window before adding any fix; <b>then talk</b>: to a friend, mentor or counsellor. If low mood, loss of interest or hopelessness persists most days for two weeks or more, involving a professional is the competent move, exactly as it would be for a broken bone. Universities and many employers provide confidential counselling; using it early is how strong performers stay strong.",
-        "id": "Waspadai tiga tanda awal: tidur yang tidak lagi menyegarkan, mudah tersinggung oleh hal-hal kecil, dan menarik diri dari orang-orang yang biasanya kamu sukai. Tanda-tanda ini muncul berminggu-minggu sebelum masalah yang sebenarnya. Respons dua langkahnya: <b>kurangi dulu</b>: lepaskan satu komitmen selama dua minggu dan lindungi jam tidurmu sebelum menambah solusi apa pun; <b>lalu bicara</b>: dengan teman, mentor, atau konselor. Kalau suasana hati yang buruk, hilangnya minat, atau rasa putus asa bertahan hampir setiap hari selama dua minggu atau lebih, melibatkan tenaga profesional adalah langkah yang tepat, sama seperti saat tulangmu patah. Kampus dan banyak perusahaan menyediakan layanan konseling yang terjaga kerahasiaannya; memakainya lebih awal adalah cara orang-orang berkinerja tinggi tetap kuat."
+        "id": "Waspadai tiga tanda awal: tidur yang tidak lagi menyegarkan, mudah kesal karena hal kecil, dan menarik diri dari orang-orang yang biasanya kamu sukai. Tanda-tanda ini muncul berminggu-minggu sebelum masalahnya menjadi serius. Tanggapi dengan dua langkah. <b>Kurangi dulu</b>: lepaskan satu komitmen selama dua minggu dan jaga jam tidurmu, sebelum menambah solusi apa pun. <b>Lalu bicarakan</b>: dengan teman, mentor, atau konselor. Kalau suasana hati yang murung, hilangnya minat, atau rasa putus asa bertahan hampir setiap hari selama dua minggu atau lebih, menemui tenaga profesional adalah langkah yang tepat, sama seperti ketika tulangmu patah. Kampus dan banyak perusahaan menyediakan layanan konseling yang kerahasiaannya terjaga. Orang-orang yang kinerjanya tinggi tetap kuat justru karena memakainya lebih awal."
        }
       },
       {
        "icon": "chart",
        "h": {
         "en": "How capacity grows: stretch, recover, adapt",
-        "id": "Bagaimana kapasitas tumbuh: dorong, pulihkan, meningkat"
+        "id": "Cara kapasitas bertambah: dorong, pulihkan, meningkat"
        },
        "body": {
         "en": "Any capacity you want to grow, whether physical fitness, focus, writing skill or emotional steadiness, grows through the same two-step cycle: a demand that stretches it a little, then enough recovery for it to adapt. This course calls it the <b>stretch-and-recover cycle</b>. Exercise science has described the biology for decades: a controllable, predictable dose of stress followed by recovery triggers repair that leaves the system stronger, while stress with no end, no control and no support corrodes it instead. It explains a pattern many students live through: the semester spent in a grey zone of medium effort and medium tiredness where nothing really improves, because there is too little real stretch and too little real recovery. It also explains why performance falls when pressure never lets up: stress without recovery tips you over the top.",
-        "id": "Kapasitas apa pun yang ingin kamu tumbuhkan, entah kebugaran fisik, fokus, kemampuan menulis, atau ketenangan emosi, tumbuh lewat siklus dua langkah yang sama: tuntutan yang sedikit melampaui kemampuannya, lalu pemulihan yang cukup agar ia bisa beradaptasi. Kursus ini menyebutnya <b>siklus dorong-pulih</b>. Ilmu olahraga sudah puluhan tahun menjelaskan biologinya: dosis stres yang terkendali dan bisa diperkirakan, diikuti pemulihan, memicu perbaikan yang membuat sistemnya lebih kuat, sedangkan stres yang tidak berujung, tidak terkendali, dan tanpa dukungan justru menggerogotinya. Ini menjelaskan pola yang dialami banyak mahasiswa: satu semester dihabiskan di zona abu-abu, dengan usaha setengah-setengah dan rasa lelah setengah-setengah, tanpa ada yang benar-benar membaik, karena dorongan yang sungguhan terlalu sedikit dan pemulihan yang sungguhan juga terlalu sedikit. Ini juga menjelaskan kenapa kinerja menurun ketika tekanan tidak pernah reda: stres tanpa pemulihan membuatmu terlempar melewati puncaknya."
+        "id": "Kapasitas apa pun yang ingin kamu tambah, entah kebugaran fisik, fokus, kemampuan menulis, atau ketenangan emosi, bertambah lewat siklus dua langkah yang sama: tuntutan yang sedikit melampaui kemampuanmu, lalu pemulihan yang cukup supaya tubuh dan pikiranmu sempat menyesuaikan diri. Kursus ini menyebutnya <b>siklus dorong-pulih</b>. Ilmu olahraga sudah puluhan tahun menjelaskan cara kerjanya: tekanan dalam takaran yang terkendali dan bisa diperkirakan, kalau diikuti pemulihan, membuat tubuh menjadi lebih kuat. Sebaliknya, tekanan yang tidak ada habisnya, tidak terkendali, dan tanpa dukungan justru melemahkannya. Ini menjelaskan pola yang dialami banyak mahasiswa: satu semester dijalani dengan usaha setengah-setengah dan lelah setengah-setengah, tanpa ada yang benar-benar membaik, karena dorongan yang sungguh-sungguh terlalu sedikit dan pemulihan yang sungguh-sungguh juga terlalu sedikit. Ini juga menjelaskan kenapa kinerja menurun kalau tekanan tidak pernah reda: tanpa pemulihan, tekanan tidak lagi menguatkan, melainkan menguras."
        },
        "bullets": [
         {
@@ -21877,7 +21877,7 @@ window.MT_LMS['the-map'] = {
      ],
      "quote": {
       "en": "Energy, not time, is the base resource of a career.",
-      "id": "Sumber daya paling dasar dalam karier adalah energi, bukan waktu."
+      "id": "Modal paling dasar dalam karier adalah energi, bukan waktu."
      },
      "outcomeDetail": {
       "en": "By the end you can take a dated reading of your own energy, explain how capacity grows (stress plus rest), find your sleep need, use movement to think better, plan a demanding week with the effort dial, and save a Minimum Viable Protocol with a floor and a target version.",
@@ -21885,7 +21885,7 @@ window.MT_LMS['the-map'] = {
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.2, where the energy you protect here meets real pressure:",
-      "id": "Tiga hal untuk dibawa ke 5.2, tempat energi yang kamu lindungi di sini bertemu tekanan yang sungguhan:"
+      "id": "Tiga hal untuk dibawa ke Pelajaran 5.2, saat energi yang kamu jaga di sini diuji oleh tekanan yang sebenarnya:"
      },
      "tool": {
       "id": "plan",
@@ -23372,11 +23372,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Name three personal values and turn one into a committed action you will do even on a low-energy day.",
-       "id": "Menyebutkan tiga nilai pribadi dan mengubah salah satunya menjadi tindakan berkomitmen yang tetap kamu jalankan meski di hari yang lesu."
+       "id": "Menyebutkan tiga nilai pribadi dan mengubah salah satunya menjadi tindakan nyata yang tetap kamu jalankan meski di hari yang lesu."
       },
       {
        "en": "Use the ten-second reset (Spot, Exhale, Return) and one defusion technique to regain focus during a high-pressure moment.",
-       "id": "Memakai reset sepuluh detik (Sadari, Hembuskan, Kembali) dan satu teknik defusi untuk kembali fokus di saat-saat penuh tekanan."
+       "id": "Memakai reset sepuluh detik (Sadari, Embuskan, Kembali) dan satu teknik defusi untuk kembali fokus di saat penuh tekanan."
       },
       {
        "en": "Original version · Distinguish a stressor from stress, and complete a stress cycle with a method that suits your time and setting.",
@@ -23802,7 +23802,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Under pressure your attention is in one of four places. <b>On the task:</b> the question in front of you and your plan for it. This is where you want to be. <b>On the noise:</b> the phone, the room, the examiner's frown. <b>On the score:</b> judging how it is going (“that answer was bad”) or what it will cost (“if I fail, my GPA…”). <b>Elsewhere:</b> life outside this moment. This is your <b>attention map</b>. The <b>ten-second reset</b> brings you back to the task in three moves: <b>Spot</b> (where am I on the map?), <b>Exhale</b> (one slow breath out, feet flat on the floor), <b>Return</b> (back to the task, for example by restating the question in your own words).",
-        "id": "Di bawah tekanan, perhatianmu ada di salah satu dari empat tempat. <b>Pada tugas:</b> pertanyaan di depanmu dan rencanamu untuk menjawabnya. Di sinilah kamu ingin berada. <b>Pada gangguan:</b> ponsel, ruangan, kerutan dahi penguji. <b>Pada skor:</b> menilai bagaimana jalannya (“jawaban tadi jelek”) atau apa akibatnya (“kalau gagal, IPK-ku…”). <b>Di tempat lain:</b> hidup di luar momen ini. Inilah <b>peta perhatianmu</b>. <b>Reset sepuluh detik</b> membawamu kembali ke tugas dalam tiga gerakan: <b>Sadari</b> (aku sedang di mana di peta?), <b>Hembuskan</b> (satu embusan napas pelan, telapak kaki rata di lantai), <b>Kembali</b> (balik ke tugas, misalnya dengan mengulang pertanyaannya dengan kata-katamu sendiri)."
+        "id": "Di bawah tekanan, perhatianmu ada di salah satu dari empat tempat. <b>Pada tugas:</b> pertanyaan di depanmu dan rencanamu untuk menjawabnya. Di sinilah kamu ingin berada. <b>Pada gangguan:</b> ponsel, ruangan, kerutan dahi penguji. <b>Pada skor:</b> menilai bagaimana jalannya (“jawaban tadi jelek”) atau apa akibatnya (“kalau gagal, IPK-ku…”). <b>Di tempat lain:</b> hidup di luar momen ini. Inilah <b>peta perhatianmu</b>. <b>Reset sepuluh detik</b> membawamu kembali ke tugas dalam tiga gerakan: <b>Sadari</b> (aku sedang di mana di peta?), <b>Embuskan</b> (satu embusan napas pelan, telapak kaki rata di lantai), <b>Kembali</b> (balik ke tugas, misalnya dengan mengulang pertanyaannya dengan kata-katamu sendiri)."
        },
        "bullets": [
         {
@@ -24558,7 +24558,7 @@ window.MT_LMS['the-map'] = {
        },
        {
         "en": "He has rehearsed the ten-second reset three times with Dimas playing a hostile examiner. <i>Spot:</i> on the score, counting what a bad answer will cost. <i>Exhale:</i> one slow breath out, feet flat. <i>Return:</i> “Izin saya ulangi pertanyaannya, Bu: why weekends were excluded…” Restating the question buys him four seconds and puts him back on the task. His answer isn't perfect, but it is honest and structured: data availability, and a limitation he names himself.",
-        "id": "Ia sudah tiga kali melatih reset sepuluh detik dengan Dimas yang berperan sebagai penguji galak. <i>Sadari:</i> di skor, sedang menghitung akibat jawaban yang jelek. <i>Hembuskan:</i> satu embusan napas pelan, telapak kaki rata. <i>Kembali:</i> “Izin saya ulangi pertanyaannya, Bu: mengapa akhir pekan tidak disertakan…” Mengulang pertanyaan memberinya empat detik dan mengembalikannya ke tugas. Jawabannya tidak sempurna, tetapi jujur dan terstruktur: ketersediaan data, dan satu keterbatasan yang ia sebut sendiri."
+        "id": "Ia sudah tiga kali melatih reset sepuluh detik dengan Dimas yang berperan sebagai penguji galak. <i>Sadari:</i> di skor, sedang menghitung akibat jawaban yang jelek. <i>Embuskan:</i> satu embusan napas pelan, telapak kaki rata. <i>Kembali:</i> “Izin saya ulangi pertanyaannya, Bu: mengapa akhir pekan tidak disertakan…” Mengulang pertanyaan memberinya empat detik dan mengembalikannya ke tugas. Jawabannya tidak sempurna, tetapi jujur dan terstruktur: ketersediaan data, dan satu keterbatasan yang ia sebut sendiri."
        },
        {
         "en": "That evening he does the thing he would have skipped a month ago. He goes to futsal, then writes one line for Thursday: “Email the recruiter and ask for feedback.”",
@@ -24788,7 +24788,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Spot, Exhale, Return: three moves that bring attention back to the task.",
-        "id": "Sadari, Hembuskan, Kembali: tiga gerakan yang membawa perhatian kembali ke tugas."
+        "id": "Sadari, Embuskan, Kembali: tiga gerakan yang membawa perhatian kembali ke tugas."
        }
       },
       {
@@ -25142,7 +25142,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Exhale: one slow breath out, feet flat on the floor",
-          "id": "Hembuskan: satu embusan napas pelan, telapak kaki rata di lantai"
+          "id": "Embuskan: satu embusan napas pelan, telapak kaki rata di lantai"
          },
          {
           "en": "Return: “Izin saya ulangi pertanyaannya…” then answer the restated question",
@@ -25241,7 +25241,7 @@ window.MT_LMS['the-map'] = {
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.3, where the pressure involves other people:",
-      "id": "Tiga hal untuk dibawa ke 5.3, tempat tekanannya melibatkan orang lain:"
+      "id": "Tiga hal untuk dibawa ke Pelajaran 5.3, saat tekanannya melibatkan orang lain:"
      },
      "takeaways": [
       {
@@ -25250,7 +25250,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Choose your tool by control: plan what you can, reframe what you can't, and move the finish line closer when progress is slow.",
-       "id": "Pilih alatmu berdasarkan kendali: rencanakan yang bisa, ubah cara pandangmu terhadap yang tidak bisa, dan dekatkan garis finis ketika kemajuannya lambat."
+       "id": "Pilih caramu berdasarkan kendali: buat rencana untuk yang bisa kamu kendalikan, ubah cara pandangmu terhadap yang tidak bisa, dan dekatkan garis finis ketika kemajuannya lambat."
       },
       {
        "en": "You don't need to feel confident to act. Name the thought, come back to the task, and take the next step toward what matters.",
@@ -27179,7 +27179,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Audit your own relationships against the four elements and commit to one concrete practice with one specific person.",
-       "id": "Mengaudit relasimu sendiri dengan keempat unsur itu dan berkomitmen pada satu praktik konkret dengan satu orang tertentu."
+       "id": "Memeriksa relasimu sendiri dengan keempat unsur itu, lalu berkomitmen pada satu praktik konkret dengan satu orang tertentu."
       },
       {
        "en": "Build psychological safety from a junior position with small acts, and set one boundary in a way that protects the relationship and the work.",
@@ -27205,11 +27205,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Attention is the entry point: the other three are impossible with a phone in your hand and a reply forming in your head.",
-       "id": "Perhatian adalah pintu masuknya: tiga unsur lainnya mustahil dijalankan sambil memegang ponsel dan menyusun balasan di kepala."
+       "id": "Perhatian adalah pintu masuknya: tiga unsur lainnya mustahil dijalankan kalau kamu sambil memegang ponsel dan menyusun balasan di kepala."
       },
       {
        "en": "Strong relationships are built one specific person at a time, not through a general resolution to “be better with people”.",
-       "id": "Relasi yang kuat dibangun satu orang demi satu orang, bukan lewat tekad umum untuk \"lebih baik dalam bergaul\"."
+       "id": "Relasi yang kuat dibangun dengan satu orang setiap kali, bukan lewat tekad umum untuk \"lebih pandai bergaul\"."
       },
       {
        "en": "You don't need a title to build psychological safety. Small, consistent behaviours from juniors count.",
@@ -28375,7 +28375,7 @@ window.MT_LMS['the-map'] = {
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.4, where you'll learn to listen and disagree inside these relationships:",
-      "id": "Tiga hal untuk dibawa ke 5.4, tempat kamu akan belajar mendengarkan dan berbeda pendapat di dalam relasi-relasi ini:"
+      "id": "Tiga hal untuk dibawa ke Pelajaran 5.4, saat kamu belajar mendengarkan dan berbeda pendapat dalam relasi-relasi ini:"
      },
      "tool": {
       "id": "plan",
