@@ -24,18 +24,18 @@ Film `map-1-1-two-muscles` · The Map 1.1 · collage style, with music and sound
 
 ## Bahasa Indonesia (97 s)
 
-- `00:00` Dua otot: adaptabilitas dan ketangguhan.
-- `00:03` Selasa, 07.40. Laras membuka kotak masuknya. Penolakan nomor sembilan.
-- `00:09` Pukul sembilan, alat pelaporan yang ia pelajari sebulan sudah tidak dipakai. Tim pindah ke alat baru.
-- `00:18` Dua kejutan buruk dalam satu pagi. Tapi keduanya bukan masalah yang sama.
-- `00:24` Alat baru menuntutnya mengubah cara: adaptabilitas. Penolakan menguras tenaganya; memulihkannya adalah ketangguhan. Keduanya bisa dilatih.
-- `00:31` Untuk penolakan itu, Laras menjalankan lingkaran pemulihan. Empat langkah, lima belas menit.
-- `00:40` Namai, dengan tepat. Bukan “aku memang payah”, melainkan “aku gagal di tes numerik tahap dua.”
-- `00:49` Wajarkan. Kebanyakan pelamar ditolak di sebagian besar lamarannya. Ini medannya, bukan vonis atas dirinya.
-- `00:54` Ambil satu hal yang ia kendalikan. Ia kehabisan waktu di sepuluh soal terakhir.
-- `01:00` Pilih langkah berikutnya, lalu masukkan ke kalender. Dua puluh menit latihan dengan timer, besok pukul delapan.
-- `01:06` Rabu, pukul delapan. Satu timer, sepuluh soal. Ia masih salah dua. Tapi kali ini ia selesai.
-- `01:13` Untuk alat baru, jawabannya berbeda. Ia mengubah caranya: lima belas menit bersama rekan setim, lalu membangun ulang satu laporan kecil sendirian.
-- `01:19` Jumat. Laras mempresentasikan laporan pertamanya di alat baru. Tak ada lagi yang menyebutnya alat baru.
-- `01:25` Kemunduran yang kamu olah menjadi data. Kemunduran yang kamu hindari menjadi takut.
-- `01:32` Sekarang giliranmu. Pilih satu kemunduran dari sebulan terakhir, lalu jalankan lingkarannya.
+- `00:00` Dua kemampuan: adaptabilitas dan ketangguhan.
+- `00:03` Selasa, 07.40. Laras membuka email. Penolakan yang kesembilan.
+- `00:09` Pukul sembilan, aplikasi pelaporan yang sudah sebulan ia pelajari tidak dipakai lagi. Timnya pindah ke aplikasi baru.
+- `00:18` Dua kabar buruk dalam satu pagi. Tetapi keduanya bukan masalah yang sama.
+- `00:24` Aplikasi baru menuntut Laras mengubah cara kerjanya: itulah adaptabilitas. Penolakan menguras energinya, dan untuk memulihkannya ia butuh ketangguhan. Keduanya bisa dilatih.
+- `00:31` Untuk penolakan itu, Laras menjalankan siklus pemulihan. Empat langkah, lima belas menit.
+- `00:40` Namai dengan tepat. Bukan “aku memang payah”, melainkan “aku gagal di tes numerik tahap dua”.
+- `00:49` Bandingkan dengan yang umum terjadi. Kebanyakan pelamar lebih sering ditolak daripada diterima. Memang begini medannya; ini bukan vonis atas diri Laras.
+- `00:54` Petik satu hal yang bisa ia kendalikan. Ternyata ia kehabisan waktu di sepuluh soal terakhir.
+- `01:00` Pilih langkah berikutnya, lalu catat di kalender. Dua puluh menit latihan soal pakai timer, besok pukul delapan.
+- `01:06` Rabu, pukul delapan. Satu timer, sepuluh soal. Ia masih salah dua, tetapi kali ini semua soal selesai dikerjakan.
+- `01:13` Untuk aplikasi baru, jawabannya berbeda. Laras mengubah cara belajarnya: lima belas menit bertanya kepada rekan setim, lalu membuat ulang satu laporan kecil sendirian.
+- `01:19` Jumat. Laras mempresentasikan laporan pertamanya yang dibuat dengan aplikasi baru. Tidak ada lagi yang menyebutnya aplikasi baru.
+- `01:25` Kegagalan yang kamu olah menjadi data. Kegagalan yang kamu hindari menjadi rasa takut.
+- `01:32` Sekarang giliranmu. Pilih satu kegagalan dari sebulan terakhir, lalu jalankan siklusnya.

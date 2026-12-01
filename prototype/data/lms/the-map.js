@@ -56,21 +56,21 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "videosIntro": {
       "en": "One short film follows these slides: a Tuesday when two things go wrong for Laras, and what she does about each. Watch for the difference between changing her method and recovering her energy; then read on to make the method your own.",
-      "id": "Satu film singkat menyusul slide ini: suatu Selasa ketika dua hal berjalan buruk bagi Laras, dan apa yang ia lakukan terhadap masing-masing. Perhatikan beda antara mengubah cara dan memulihkan energi, lalu lanjutkan membaca untuk menjadikan caranya milikmu."
+      "id": "Setelah slide, ada satu film singkat tentang Laras: suatu Selasa ketika ia mendapat dua kabar buruk, dan cara ia menghadapi masing-masing. Perhatikan bedanya mengubah cara dengan memulihkan energi, lalu lanjutkan membaca supaya kamu bisa memakai caranya sendiri."
      },
      "videosOutro": {
       "title": {
        "en": "After the film",
-       "id": "Setelah film"
+       "id": "Setelah menonton"
       },
       "body": [
        {
         "en": "Laras met two different problems and answered each with a different skill: a new method for the new tool, and a recovery loop for the rejection.",
-        "id": "Laras menghadapi dua masalah yang berbeda dan menjawabnya dengan dua keterampilan yang berbeda: cara baru untuk aplikasi baru, dan putaran pemulihan untuk penolakan."
+        "id": "Laras menghadapi dua masalah yang berbeda dan menjawabnya dengan dua kemampuan yang berbeda: cara belajar baru untuk aplikasi baru, dan siklus pemulihan untuk penolakan."
        },
        {
         "en": "As you read on, keep one setback of your own in mind. You will run the same loop on it before this lesson ends.",
-        "id": "Sambil melanjutkan membaca, ingat satu kemunduranmu sendiri. Kamu akan menjalankan putaran yang sama sebelum pelajaran ini selesai."
+        "id": "Sambil melanjutkan membaca, ingat satu kegagalanmu sendiri. Sebelum pelajaran ini selesai, kamu akan menjalankan siklus yang sama untuk kegagalan itu."
        }
       ]
      },
@@ -90,7 +90,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "Two muscles: adaptability and resilience",
-        "id": "Dua otot: adaptabilitas dan ketangguhan"
+        "id": "Dua kemampuan: adaptabilitas dan ketangguhan"
        }
       }
      ],
@@ -994,21 +994,21 @@ window.MT_LMS['the-map'] = {
      ],
      "videosIntro": {
       "en": "One short film follows these slides: Dimas, a line he writes every January, and what changes when the sentence gets a result, a date, a time budget and a Sunday signal. Watch it, then test yourself in the knowledge check below.",
-      "id": "Satu film singkat menyusul slide ini: Dimas, kalimat yang ia tulis setiap Januari, dan apa yang berubah ketika kalimat itu diberi hasil, tanggal, jatah waktu, dan tanda yang dicek tiap Minggu. Tonton, lalu uji dirimu di cek pemahaman di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Dimas: kalimat yang ia tulis setiap Januari, dan apa yang berubah ketika kalimat itu diberi hasil, tanggal, jatah waktu, dan cek hari Minggu. Tonton filmnya, lalu uji pemahamanmu di bawah."
      },
      "videosOutro": {
       "title": {
        "en": "After the film",
-       "id": "Setelah film"
+       "id": "Setelah menonton"
       },
       "body": [
        {
         "en": "A working intention has four parts: a result you can count, a date, a weekly time budget you can defend, and one signal you check every Sunday.",
-        "id": "Niat yang bekerja punya empat bagian: hasil yang bisa dihitung, tanggal, jatah waktu mingguan yang bisa kamu jaga, dan satu tanda yang kamu cek setiap Minggu."
+        "id": "Niat yang efektif punya empat bagian: hasil yang bisa dihitung, tanggal, jatah waktu per minggu yang sanggup kamu jaga, dan satu angka yang kamu cek setiap hari Minggu."
        },
        {
         "en": "Before you move on, write your own sentence for The Map. You will reuse it in every Metanoia product.",
-        "id": "Sebelum lanjut, tulis kalimatmu sendiri untuk The Map. Kamu akan memakainya lagi di setiap produk Metanoia."
+        "id": "Sebelum lanjut, tulis kalimat niatmu sendiri untuk The Map. Kalimat itu akan kamu pakai lagi di setiap produk Metanoia."
        }
       ]
      },
@@ -1795,7 +1795,7 @@ window.MT_LMS['the-map'] = {
      ],
      "videosIntro": {
       "en": "One short film follows these slides: Nadia, a presentation that goes badly, and the two beliefs that decide what she does next. Watch it, then practise on your own self-talk in the reading below.",
-      "id": "Satu film singkat menyusul slide ini: Nadia, presentasi yang berantakan, dan dua keyakinan yang menentukan langkahnya setelah itu. Tonton, lalu berlatihlah dengan omongan batinmu sendiri di bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Nadia: presentasi yang berantakan, dan dua keyakinan yang menentukan langkahnya setelah itu. Tonton filmnya, lalu berlatihlah dengan caramu berbicara kepada diri sendiri lewat bacaan di bawah."
      },
      "videos": [
       {
@@ -2872,7 +2872,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "Your lens: why copied habits fade",
-        "id": "Cara pandangmu: kenapa kebiasaan tiruan cepat layu"
+        "id": "Kacamatamu: kenapa kebiasaan hasil meniru cepat pudar"
        }
       }
      ],
@@ -2882,7 +2882,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Bima, a report finished at two in the morning, and the layer under his habits that no planner could reach. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Bima, laporan yang rampung pukul dua dini hari, dan lapisan di bawah kebiasaannya yang tak terjangkau agenda mana pun. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Bima: laporan yang baru selesai pukul dua pagi, dan lapisan di balik kebiasaannya yang tidak tersentuh oleh buku agenda mana pun. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "readFirst": {
       "kicker": {
@@ -3704,7 +3704,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "The gap: acting inside your control",
-        "id": "Celah itu: bertindak di dalam kendalimu"
+        "id": "Jeda: bertindak di dalam kendalimu"
        }
       }
      ],
@@ -3714,7 +3714,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Sinta, a message at ten at night, and the two seconds in which she chooses her reply. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Sinta, sebuah pesan pukul sepuluh malam, dan dua detik ketika ia memilih balasannya. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Sinta: sebuah pesan pukul sepuluh malam, dan dua detik ketika ia memilih balasannya. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "sections": [
       {
@@ -6255,7 +6255,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "Design first: a career by design, not by first offer",
-        "id": "Rancang dulu: karier karena rancangan, bukan tawaran pertama"
+        "id": "Rancang dulu: karier hasil rancangan, bukan hasil tawaran pertama"
        }
       }
      ],
@@ -6265,7 +6265,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Yoga, a first job offer, and the question that stops him from saying yes too soon. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Yoga, tawaran kerja pertamanya, dan pertanyaan yang menahannya agar tidak terlalu cepat mengiyakan. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Yoga: tawaran kerja pertamanya, dan satu pertanyaan yang mencegahnya terburu-buru menerima. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "readFirst": {
       "kicker": {
@@ -7284,7 +7284,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "Important, not urgent: defending the work that builds a career",
-        "id": "Penting, tidak mendesak: melindungi pekerjaan yang membangun karier"
+        "id": "Penting, tidak mendesak: menjaga pekerjaan yang membangun karier"
        }
       }
      ],
@@ -7294,7 +7294,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Rani, a week of answered pings, and the twenty minutes that give her Thursday evenings back. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Rani, seminggu penuh notifikasi yang dibalas, dan dua puluh menit yang mengembalikan Kamis malamnya. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Rani: seminggu penuh membalas pesan, dan dua puluh menit yang mengembalikan Kamis malamnya. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "readFirst": {
       "kicker": {
@@ -8189,7 +8189,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Kirana, a tutoring room that has emptied, and how a complaint becomes a problem she can work on. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Kirana, ruang tutor yang makin sepi, dan bagaimana sebuah keluhan berubah menjadi masalah yang bisa ia kerjakan. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Kirana: ruang tutor yang makin sepi, dan cara sebuah keluhan berubah menjadi masalah yang bisa ia kerjakan. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "diagram": {
       "type": "flow",
@@ -10448,7 +10448,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Arga, a coffee cart with falling sales, and the week of counting that proved his first guess wrong. Watch it, then continue with the reading and the drills.",
-      "id": "Satu film singkat menyusul slide ini: Arga, gerobak kopi yang penjualannya turun, dan seminggu menghitung yang membuktikan tebakan pertamanya keliru. Tonton, lalu lanjutkan ke bacaan dan latihannya."
+      "id": "Setelah slide, ada satu film singkat tentang Arga: gerobak kopi yang penjualannya turun, dan seminggu menghitung yang membuktikan dugaan pertamanya keliru. Tonton filmnya, lalu lanjutkan ke bacaan dan latihannya."
      },
      "readFirst": {
       "kicker": {
@@ -12051,7 +12051,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Dewi, a scholarship deadline, and a wish that becomes a goal with a gap she can calculate. Watch it, then continue with the reading and the cases.",
-      "id": "Satu film singkat menyusul slide ini: Dewi, tenggat beasiswa, dan sebuah keinginan yang berubah menjadi tujuan dengan kesenjangan yang bisa ia hitung. Tonton, lalu lanjutkan ke bacaan dan kasusnya."
+      "id": "Setelah slide, ada satu film singkat tentang Dewi: tenggat pendaftaran beasiswa, dan sebuah keinginan yang berubah menjadi tujuan dengan kesenjangan yang bisa ia hitung. Tonton filmnya, lalu lanjutkan ke bacaan dan kasus-kasusnya."
      },
      "readFirst": {
       "kicker": {
@@ -16132,7 +16132,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "The point first: five ways a message fails",
-        "id": "Intinya dulu: lima cara sebuah pesan gagal"
+        "id": "Intinya dulu: lima penyebab pesan gagal sampai"
        }
       }
      ],
@@ -16142,7 +16142,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Fajar, a careful update nobody finished reading, and the five ways a message fails. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Fajar, laporan rapi yang tak selesai dibaca, dan lima cara sebuah pesan gagal. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Fajar: laporan teliti yang tidak selesai dibaca, dan lima penyebab sebuah pesan gagal sampai. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "readFirst": {
       "kicker": {
@@ -17517,7 +17517,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "Answer first: designing a message from the reader backwards",
-        "id": "Jawaban dulu: merancang pesan mundur dari pembacanya"
+        "id": "Jawaban di depan: merancang pesan mulai dari pembacanya"
        }
       }
      ],
@@ -17527,7 +17527,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Nisa, a manager with ninety seconds, and a message built from the reader backwards. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Nisa, manajer yang hanya punya sembilan puluh detik, dan pesan yang dirancang mundur dari pembacanya. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Nisa: atasan yang hanya punya sembilan puluh detik, dan pesan yang dirancang mulai dari pembacanya. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "readFirst": {
       "kicker": {
@@ -18542,7 +18542,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "Three hard messages: a cold email, an interruption, a disagreement",
-        "id": "Tiga pesan yang sulit: email perkenalan, interupsi, ketidaksetujuan"
+        "id": "Tiga pesan yang sulit: email perkenalan, dipotong, berbeda pendapat"
        }
       }
      ],
@@ -18552,7 +18552,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Bagas and three messages that are hard to get right. Watch it, then try the three drills.",
-      "id": "Satu film singkat menyusul slide ini: Bagas dan tiga pesan yang sulit disampaikan dengan tepat. Tonton, lalu coba tiga latihannya."
+      "id": "Setelah slide, ada satu film singkat tentang Bagas dan tiga pesan yang sulit disampaikan dengan tepat. Tonton filmnya, lalu coba ketiga latihannya."
      },
      "readFirst": {
       "kicker": {
@@ -19896,7 +19896,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "Before you speak: the three elements of presentation style",
-        "id": "Sebelum kamu bicara: tiga unsur gaya presentasi"
+        "id": "Sebelum kamu berbicara: tiga unsur gaya presentasi"
        }
       }
      ],
@@ -19906,7 +19906,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Tika, a first presentation that her body gave away, and what she does before the next one. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Tika, presentasi pertama yang dibocorkan oleh tubuhnya, dan apa yang ia lakukan sebelum presentasi berikutnya. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Tika: presentasi pertama yang dirusak oleh bahasa tubuhnya sendiri, dan apa yang ia lakukan sebelum presentasi berikutnya. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "readFirst": {
       "kicker": {
@@ -21003,7 +21003,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "Energy first: sleep, a minimum protocol and how capacity grows",
-        "id": "Energi dulu: tidur, protokol minimum, dan cara kapasitas tumbuh"
+        "id": "Energi lebih dulu: tidur, batas minimum, dan cara kapasitas bertambah"
        }
       }
      ],
@@ -21013,7 +21013,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Galih, a week of five-hour nights before an interview, and the four lines that get him through it. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Galih, seminggu tidur lima jam menjelang wawancara, dan empat baris yang membantunya melewatinya. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Galih: seminggu tidur lima jam menjelang wawancara, dan empat baris yang membantunya melewati minggu itu. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "overview": {
       "en": "Energy, not time, is the base resource of a career, and it is produced by four unglamorous systems: sleep, movement, fuel and recovery. This lesson treats health as performance infrastructure and gives you a minimum viable protocol that survives student budgets and first-job schedules.",
@@ -28658,7 +28658,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Salma, a sigh at the next desk, and the four moves that turn a small moment into trust. Watch it, then continue with the reading.",
-      "id": "Satu film singkat menyusul slide ini: Salma, helaan napas di meja sebelah, dan empat langkah yang mengubah momen kecil menjadi kepercayaan. Tonton, lalu lanjutkan ke bacaan di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Salma: helaan napas di meja sebelah, dan empat langkah yang mengubah momen kecil menjadi kepercayaan. Tonton filmnya, lalu lanjutkan ke bacaan di bawah."
      },
      "readFirst": {
       "kicker": {
@@ -34551,7 +34551,7 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "What lasts: fundamentals, a learning loop and change you did not choose",
-        "id": "Yang bertahan: dasar-dasar, lingkaran belajar, dan perubahan yang tidak kamu pilih"
+        "id": "Yang tetap bertahan: ilmu dasar, siklus belajar, dan perubahan yang bukan pilihanmu"
        }
       }
      ],
@@ -34561,7 +34561,7 @@ window.MT_LMS['the-map'] = {
      },
      "videosIntro": {
       "en": "One short film follows these slides: Vina, a tool she spent a year mastering, and the Monday she hears it will be replaced. Watch it, then explore the four anchors on the map below.",
-      "id": "Satu film singkat menyusul slide ini: Vina, alat yang ia kuasai selama setahun, dan hari Senin ketika ia mendengar alat itu akan diganti. Tonton, lalu jelajahi empat jangkar di peta di bawah."
+      "id": "Setelah slide, ada satu film singkat tentang Vina: aplikasi yang ia kuasai selama setahun, dan hari Senin ketika ia mendengar aplikasi itu akan diganti. Tonton filmnya, lalu jelajahi empat pegangan pada peta di bawah."
      },
      "readFirst": {
       "kicker": {

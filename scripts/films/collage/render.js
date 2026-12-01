@@ -31,6 +31,8 @@ const num = String(spec.lesson || '1.1').split('.').map(Number), KEY = ((num[0] 
   await browser.close();
   const title = l => String((spec.title && (spec.title[l] || spec.title.en)) || spec.id).replace(/\*/g, '');
   let md = `# ${title('en')}\n\nFilm \`${spec.id}\` · The Map ${spec.lesson || ''} · collage style, with music and sound effects\n\n**Source note.** ${spec.sources || ''}\n`;
-  for (const lang of LANGS) md += `\n## ${lang === 'id' ? 'Bahasa Indonesia' : 'English'} (${Math.round(scripts[lang].seconds)} s)\n\n` + scripts[lang].cues.map(c => `- \`${stamp(c.start).slice(3, 8)}\` ${c.text}`).join('\n') + '\n';
+  /* a language that was not rendered this time keeps its part of the script: its cues are read back from the .vtt already on disk */
+  const fromVtt = lang => { try { const cues = fs.readFileSync(path.join(OUT, `${spec.id}-${lang}.vtt`), 'utf8').split(/\n\n+/).map(b => /(\d\d):(\d\d):(\d\d)\.(\d+) --> (\d\d):(\d\d):(\d\d)\.(\d+)\n([\s\S]+)/.exec(b)).filter(Boolean).map(m => ({ start: +m[1] * 3600 + +m[2] * 60 + +m[3] + +m[4] / 1000, end: +m[5] * 3600 + +m[6] * 60 + +m[7] + +m[8] / 1000, text: m[9].trim() })); return cues.length ? { cues, seconds: cues[cues.length - 1].end } : null; } catch (e) { return null; } };
+  for (const lang of ['en', 'id']) { const sc = scripts[lang] || fromVtt(lang); if (!sc) continue; md += `\n## ${lang === 'id' ? 'Bahasa Indonesia' : 'English'} (${Math.round(sc.seconds)} s)\n\n` + sc.cues.map(c => `- \`${stamp(c.start).slice(3, 8)}\` ${c.text}`).join('\n') + '\n'; }
   fs.writeFileSync(path.join(OUT, `${spec.id}-script.md`), md);
 })().catch(e => { console.error(e); process.exit(1); });
