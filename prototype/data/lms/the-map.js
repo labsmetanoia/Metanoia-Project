@@ -86,7 +86,7 @@ window.MT_LMS['the-map'] = {
        },
        "dur": {
         "en": "1:38",
-        "id": "1:37"
+        "id": "1:38"
        },
        "title": {
         "en": "Two muscles: adaptability and resilience",
@@ -1809,7 +1809,7 @@ window.MT_LMS['the-map'] = {
        },
        "dur": {
         "en": "1:26",
-        "id": "1:25"
+        "id": "1:26"
        },
        "title": {
         "en": "Not a verdict: the two beliefs under every skill",
@@ -16128,7 +16128,7 @@ window.MT_LMS['the-map'] = {
        },
        "dur": {
         "en": "1:01",
-        "id": "1:01"
+        "id": "1:02"
        },
        "title": {
         "en": "The point first: five ways a message fails",
@@ -17513,7 +17513,7 @@ window.MT_LMS['the-map'] = {
        },
        "dur": {
         "en": "1:11",
-        "id": "1:10"
+        "id": "1:11"
        },
        "title": {
         "en": "Answer first: designing a message from the reader backwards",
@@ -28644,7 +28644,7 @@ window.MT_LMS['the-map'] = {
        },
        "dur": {
         "en": "1:19",
-        "id": "1:18"
+        "id": "1:19"
        },
        "title": {
         "en": "Four small moves: how a strong relationship is built",
