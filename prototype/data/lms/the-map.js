@@ -21112,21 +21112,21 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Stretch, then recover, at three scales.</b> Daily: a hard focus block, then a real break. Weekly: hard days and easy days, not seven grey ones. Semester: an intense UAS fortnight, then a genuinely lighter week.",
-         "id": "<b>Dorong, lalu pulihkan, di tiga skala.</b> Harian: satu blok fokus yang berat, lalu rehat yang sungguhan. Mingguan: ada hari berat dan hari ringan, bukan tujuh hari yang serba abu-abu. Semester: dua minggu UAS yang intens, lalu satu minggu yang benar-benar lebih ringan."
+         "id": "<b>Dorong, lalu pulihkan, dalam tiga rentang waktu.</b> Harian: satu blok fokus yang berat, lalu istirahat sungguhan. Mingguan: ada hari berat dan hari ringan, bukan tujuh hari yang semuanya setengah-setengah. Semester: dua minggu UAS yang intens, lalu satu minggu yang benar-benar lebih ringan."
         },
         {
          "en": "<b>One notch harder.</b> Growth happens when a task is about one notch harder than your current skill: a little out of control, not panicked. Bored and fully in control? Raise the challenge. Too anxious to think? Lower it. Rate challenge and skill from 1 to 10 and aim for challenge ≈ skill + 1.",
-         "id": "<b>Satu tingkat lebih sulit.</b> Pertumbuhan terjadi ketika sebuah tugas kira-kira satu tingkat lebih sulit dari kemampuanmu saat ini: sedikit di luar kendali, tetapi tidak panik. Bosan dan sepenuhnya terkendali? Naikkan tantangannya. Terlalu cemas untuk berpikir? Turunkan. Beri nilai tantangan dan kemampuan dari 1 sampai 10, lalu arahkan agar tantangan ≈ kemampuan + 1."
+         "id": "<b>Satu tingkat lebih sulit.</b> Kemampuan bertambah ketika tugasnya kira-kira satu tingkat lebih sulit dari kemampuanmu sekarang: agak kewalahan, tetapi tidak panik. Bosan karena terlalu mudah? Naikkan tantangannya. Terlalu cemas sampai tidak bisa berpikir? Turunkan. Beri nilai 1 sampai 10 untuk tantangan dan kemampuanmu, lalu atur supaya tantangan ≈ kemampuan + 1."
         },
         {
          "en": "<b>Struggle before you ask.</b> Learning sticks better when you wrestle with a problem before getting help. Give yourself a timed struggle, say 20 minutes, then ask your senior, lecturer or AI tool a <i>specific</i> question.",
-         "id": "<b>Bergulat dulu sebelum bertanya.</b> Pelajaran lebih melekat kalau kamu bergulat dengan sebuah soal sebelum mendapat bantuan. Beri dirimu waktu bergulat yang dibatasi, misalnya 20 menit, lalu ajukan pertanyaan yang <i>spesifik</i> kepada seniormu, dosenmu, atau alat AI."
+         "id": "<b>Berusaha sendiri dulu sebelum bertanya.</b> Pelajaran lebih melekat kalau kamu berusaha memecahkan sebuah soal sebelum mendapat bantuan. Beri dirimu batas waktu, misalnya 20 menit, lalu ajukan pertanyaan yang <i>spesifik</i> kepada senior, dosen, atau aplikasi AI."
         }
        ],
        "after": [
         {
          "en": "<b>When to apply it.</b> When you plan any week with a big demand (UAS, sidang, probation, a product launch), and whenever you notice the grey-zone feeling.",
-         "id": "<b>Kapan menerapkannya.</b> Saat kamu merencanakan minggu apa pun dengan tuntutan besar (UAS, sidang, masa percobaan, peluncuran produk), dan setiap kali kamu merasakan perasaan zona abu-abu itu."
+         "id": "<b>Kapan dipakai.</b> Saat merencanakan minggu apa pun yang tuntutannya besar (UAS, sidang, masa percobaan, peluncuran produk), dan setiap kali kamu merasa semuanya berjalan serba setengah-setengah."
         },
         {
          "en": "<b>Common mistake.</b> Treating rest as a reward you earn only after everything is finished. In the stretch-and-recover cycle, rest is half of the training.",
@@ -21134,7 +21134,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<i>Evidence note: the stress–recovery–adaptation cycle is well established in exercise science. Its extension to cognitive and emotional skills is a reasonable analogy with good partial support.</i>",
-         "id": "<i>Catatan bukti: siklus stres, pemulihan, dan adaptasi sudah mapan dalam ilmu olahraga. Perluasannya ke keterampilan kognitif dan emosional adalah analogi yang masuk akal dengan dukungan sebagian yang cukup baik.</i>"
+         "id": "<i>Catatan bukti: siklus tekanan, pemulihan, dan adaptasi sudah mapan dalam ilmu olahraga. Penerapannya pada keterampilan berpikir dan emosi adalah analogi yang masuk akal, dan sebagian sudah didukung penelitian.</i>"
         }
        ]
       },
@@ -21177,7 +21177,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Capacity grows",
-           "id": "Kapasitas bertumbuh"
+           "id": "Kapasitas bertambah"
           }
          },
          {
@@ -21193,11 +21193,11 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "Skipping recovery turns the cycle into the downward slope of the stress curve; skipping the stretch leaves you in a grey zone with no growth.",
-         "id": "Melewatkan pemulihan mengubah siklus ini menjadi lereng turun pada kurva stres; melewatkan dorongan membuatmu tertahan di zona abu-abu tanpa pertumbuhan."
+         "id": "Tanpa pemulihan, siklus ini berubah menjadi kelelahan yang makin dalam; tanpa dorongan, kamu tertahan di kondisi serba setengah-setengah dan tidak berkembang."
         },
         "longdesc": {
          "en": "A four-step cycle. A demand one notch above your level is followed by deliberate recovery, during which capacity adapts. The next demand is set slightly higher. Skipping recovery turns the cycle into the downward slope of the stress curve; skipping the stretch leaves you in a grey zone with no growth.",
-         "id": "Siklus empat langkah. Tuntutan satu tingkat di atas kemampuanmu diikuti pemulihan yang disengaja, dan selama itu kapasitas beradaptasi. Tuntutan berikutnya dinaikkan sedikit. Melewatkan pemulihan mengubah siklus ini menjadi lereng turun pada kurva stres; melewatkan dorongan membuatmu tertahan di zona abu-abu tanpa pertumbuhan."
+         "id": "Siklus empat langkah. Tuntutan satu tingkat di atas kemampuanmu diikuti pemulihan yang disengaja, dan selama pemulihan itulah kapasitasmu bertambah. Tuntutan berikutnya dinaikkan sedikit. Tanpa pemulihan, siklus ini berubah menjadi kelelahan yang makin dalam; tanpa dorongan, kamu tertahan di kondisi serba setengah-setengah dan tidak berkembang."
         }
        }
       },
@@ -21205,32 +21205,32 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "Sleep: find your number, then defend the window",
-        "id": "Tidur: temukan angkamu, lalu lindungi jamnya"
+        "id": "Tidur: temukan kebutuhanmu, lalu jaga jamnya"
        },
        "body": {
         "en": "The earlier section said sleep consolidates learning and restores self-control, and that chronic short sleep produces deficits comparable to alcohol impairment. This section turns that into practice. Most adults need <b>7–9 hours</b>, and young adults usually sit toward the upper end. To find your own number: during a semester break, not during term, go to bed when sleepy and wake without an alarm for 10–14 nights, then average the <i>second</i> week. The gap between that number and your term-time average is your weekly <b>sleep debt</b>.",
-        "id": "Bagian sebelumnya menyebut bahwa tidur memantapkan hasil belajar dan memulihkan kendali diri, dan bahwa kurang tidur yang terus-menerus menimbulkan penurunan kemampuan yang sebanding dengan pengaruh alkohol. Bagian ini mengubahnya menjadi praktik. Sebagian besar orang dewasa butuh <b>7–9 jam</b>, dan dewasa muda biasanya ada di ujung atas rentang itu. Untuk menemukan angkamu sendiri: saat libur semester, bukan saat kuliah berjalan, tidurlah ketika mengantuk dan bangun tanpa alarm selama 10–14 malam, lalu hitung rata-rata minggu <i>kedua</i>. Selisih antara angka itu dan rata-rata tidurmu selama semester adalah <b>utang tidur</b> mingguanmu."
+        "id": "Bagian sebelumnya menyebut bahwa tidur menguatkan ingatan atas apa yang kamu pelajari dan memulihkan kendali diri, dan bahwa kurang tidur yang terus-menerus menurunkan kemampuan setara dengan pengaruh alkohol. Bagian ini mengubahnya menjadi praktik. Sebagian besar orang dewasa butuh tidur <b>7–9 jam</b>, dan dewasa muda biasanya butuh mendekati 9 jam. Cara menemukan kebutuhanmu sendiri: saat libur semester, bukan saat kuliah berjalan, tidurlah ketika mengantuk dan bangun tanpa alarm selama 10–14 malam, lalu hitung rata-rata pada minggu <i>kedua</i>. Selisih antara angka itu dan rata-rata tidurmu selama semester adalah <b>utang tidur</b> mingguanmu."
        },
        "bullets": [
         {
          "en": "<b>Caffeine cut-off:</b> none in the 5–6 hours before your planned sleep. Morning coffee is fine.",
-         "id": "<b>Batas kafein:</b> tidak ada kafein dalam 5–6 jam sebelum jam tidur yang kamu rencanakan. Kopi pagi tidak masalah."
+         "id": "<b>Batas kafein:</b> jangan minum kafein dalam 5–6 jam sebelum jam tidur yang kamu rencanakan. Kopi di pagi hari tidak masalah."
         },
         {
          "en": "<b>Phone out of reach,</b> plus a physical alarm clock if your phone is your alarm.",
-         "id": "<b>Ponsel di luar jangkauan,</b> ditambah jam weker kalau selama ini ponselmu yang jadi alarm."
+         "id": "<b>Ponsel di luar jangkauan.</b> Pakai jam weker kalau selama ini ponselmu yang menjadi alarm."
         },
         {
          "en": "<b>Light:</b> daylight in the morning; dim screens in the last hour.",
-         "id": "<b>Cahaya:</b> cahaya matahari di pagi hari; redupkan layar di satu jam terakhir sebelum tidur."
+         "id": "<b>Cahaya:</b> kena sinar matahari di pagi hari; redupkan layar pada satu jam terakhir sebelum tidur."
         },
         {
          "en": "<b>Naps:</b> 10–30 minutes restore alertness. Long naps late in the afternoon steal from the night.",
-         "id": "<b>Tidur siang:</b> 10–30 menit memulihkan kewaspadaan. Tidur siang yang panjang di sore hari mencuri jatah tidur malam."
+         "id": "<b>Tidur siang:</b> 10–30 menit sudah cukup untuk memulihkan kewaspadaan. Tidur siang yang panjang di sore hari mengurangi kantuk di malam hari."
         },
         {
          "en": "<b>Exam truth:</b> an all-nighter before UAS trades the consolidation of everything you studied for a few hours of shallow review. Sustained high stress hormones make it harder to store new material and to recall what you know.",
-         "id": "<b>Kenyataan soal ujian:</b> begadang semalaman sebelum UAS menukar pemantapan semua yang sudah kamu pelajari dengan beberapa jam mengulang materi secara dangkal. Hormon stres yang terus tinggi membuat materi baru lebih sulit disimpan dan yang sudah kamu tahu lebih sulit diingat."
+         "id": "<b>Soal begadang sebelum ujian:</b> begadang semalaman sebelum UAS berarti mengorbankan penguatan ingatan atas semua yang sudah kamu pelajari, demi beberapa jam mengulang materi secara dangkal. Hormon stres yang terus tinggi membuat materi baru lebih sulit disimpan dan materi lama lebih sulit diingat."
         }
        ],
        "table": {
@@ -21253,7 +21253,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "A core sleep block plus one 20-minute nap; demanding thinking in your clearest window; no long late-afternoon naps.",
-           "id": "Satu blok tidur inti ditambah satu kali tidur singkat 20 menit; kerjakan tugas yang butuh pikiran berat di jam paling jernihmu; hindari tidur panjang di sore hari."
+           "id": "Satu waktu tidur utama ditambah satu kali tidur singkat 20 menit; kerjakan tugas yang butuh banyak berpikir pada jam ketika pikiranmu paling jernih; hindari tidur panjang di sore hari."
           }
          ],
          [
@@ -21263,7 +21263,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Keep an anchor of at least 4 hours of sleep at the same time on work and off days; a 20-minute nap before the shift; never ride a motorbike drowsy.",
-           "id": "Pertahankan jangkar tidur setidaknya 4 jam di jam yang sama pada hari kerja maupun hari libur; tidur singkat 20 menit sebelum sif; jangan pernah mengendarai motor saat mengantuk."
+           "id": "Pertahankan tidur inti minimal 4 jam pada jam yang sama, baik di hari kerja maupun hari libur; tidur singkat 20 menit sebelum sif; jangan pernah mengendarai motor saat mengantuk."
           }
          ],
          [
@@ -21273,7 +21273,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Earplugs and an eye mask are the cheapest performance tools you will ever buy.",
-           "id": "Penyumbat telinga dan penutup mata adalah alat peningkat kinerja termurah yang akan pernah kamu beli."
+           "id": "Penyumbat telinga dan penutup mata adalah alat penunjang kinerja termurah yang bisa kamu beli."
           }
          ]
         ],
@@ -21285,11 +21285,11 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>When to get help.</b> Persistent insomnia, loud snoring with daytime sleepiness, or sleeping more than 9 hours and still waking unrefreshed are worth a doctor's visit.",
-         "id": "<b>Kapan perlu bantuan.</b> Sulit tidur yang terus-menerus, mendengkur keras disertai kantuk di siang hari, atau tidur lebih dari 9 jam tetapi tetap bangun tidak segar, layak diperiksakan ke dokter."
+         "id": "<b>Kapan perlu bantuan.</b> Sulit tidur yang terus-menerus, mendengkur keras disertai kantuk di siang hari, atau tidur lebih dari 9 jam tetapi tetap bangun tidak segar: semua itu perlu diperiksakan ke dokter."
         },
         {
          "en": "<b>Common mistake.</b> Testing your sleep need during term time, when alarms and deadlines decide your nights for you.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menguji kebutuhan tidur saat semester berjalan, ketika alarm dan tenggat yang menentukan malam-malammu."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Mengukur kebutuhan tidur saat kuliah sedang berjalan, ketika alarm dan tenggat yang menentukan jam tidurmu."
         }
        ]
       },
@@ -21301,35 +21301,35 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The energy ring says to move about 30 brisk minutes most days. Movement is also a <b>thinking tool</b>: a short bout of moderate movement improves mood, alertness and attention for a window afterwards, which is why some schools schedule physical activity before their hardest classes. The single-bout effect is small to moderate; the effect of regular exercise on mood is robust. Living in a hot, humid city changes how you should do it, so the heat rules below are part of the method, not an afterthought.",
-        "id": "Lingkaran energi menyarankan gerak cepat sekitar 30 menit hampir setiap hari. Gerak juga merupakan <b>alat berpikir</b>: satu sesi gerak sedang yang singkat memperbaiki suasana hati, kewaspadaan, dan perhatian untuk beberapa waktu sesudahnya. Karena itulah ada sekolah yang menjadwalkan aktivitas fisik sebelum pelajaran tersulitnya. Efek dari satu sesi itu kecil sampai sedang; efek olahraga rutin terhadap suasana hati jauh lebih kuat. Tinggal di kota yang panas dan lembap mengubah cara kamu sebaiknya bergerak, jadi aturan cuaca panas di bawah ini bagian dari metodenya, bukan tambahan belakangan."
+        "id": "Lingkaran energi menyarankan bergerak cukup cepat sekitar 30 menit hampir setiap hari. Bergerak juga <b>alat bantu berpikir</b>: satu sesi singkat dengan intensitas sedang memperbaiki suasana hati, kewaspadaan, dan konsentrasi selama beberapa waktu sesudahnya. Itu sebabnya ada sekolah yang menjadwalkan aktivitas fisik sebelum pelajaran tersulit. Efek satu sesi itu kecil sampai sedang; efek olahraga rutin terhadap suasana hati jauh lebih kuat. Di kota yang panas dan lembap, cara bergerak perlu disesuaikan, jadi aturan cuaca panas di bawah ini adalah bagian dari caranya, bukan tambahan."
        },
        "bullets": [
         {
          "en": "<b>Move-then-learn.</b> Do 10–20 minutes of brisk walking, stairs or skipping rope, then start your hardest task within the next hour. Don't try to memorise during hard effort; the benefit comes afterwards.",
-         "id": "<b>Bergerak dulu, lalu belajar.</b> Jalan cepat, naik turun tangga, atau lompat tali selama 10–20 menit, lalu mulai tugas tersulitmu dalam satu jam berikutnya. Jangan mencoba menghafal saat sedang bergerak berat; manfaatnya datang sesudahnya."
+         "id": "<b>Bergerak dulu, baru belajar.</b> Jalan cepat, naik turun tangga, atau lompat tali selama 10–20 menit, lalu mulai tugas tersulitmu dalam satu jam berikutnya. Jangan mencoba menghafal sambil bergerak berat; manfaatnya baru terasa sesudahnya."
         },
         {
          "en": "<b>Judge intensity by feel: the talk test.</b> Easy: you could sing. Moderate: you can talk in sentences but not sing. Vigorous: only a few words at a time. More reliable for you than the “220 minus age” formula.",
-         "id": "<b>Nilai intensitas dari rasanya: uji bicara.</b> Ringan: kamu masih bisa bernyanyi. Sedang: kamu bisa bicara dalam kalimat, tetapi tidak bisa bernyanyi. Berat: hanya bisa mengucapkan beberapa kata sekaligus. Cara ini lebih andal untukmu daripada rumus \"220 dikurangi usia\"."
+         "id": "<b>Ukur intensitas dengan uji bicara.</b> Ringan: kamu masih bisa bernyanyi. Sedang: kamu bisa berbicara dalam kalimat utuh, tetapi tidak bisa bernyanyi. Berat: kamu hanya bisa mengucapkan beberapa kata. Cara ini lebih bisa diandalkan daripada rumus \"220 dikurangi usia\"."
         },
         {
          "en": "<b>The weekly target (WHO, 2020):</b> 150–300 minutes of moderate activity, or 75–150 of vigorous, plus two days of muscle strengthening. The minimum viable protocol is the floor; this is the target.",
-         "id": "<b>Target mingguan (WHO, 2020):</b> 150–300 menit aktivitas sedang, atau 75–150 menit aktivitas berat, ditambah dua hari latihan penguatan otot. Protokol minimum adalah batas minimumnya; inilah targetnya."
+         "id": "<b>Target mingguan (WHO, 2020):</b> 150–300 menit aktivitas sedang, atau 75–150 menit aktivitas berat, ditambah dua hari latihan penguatan otot. Protokol minimum adalah batas minimumnya; yang ini targetnya."
         },
         {
          "en": "<b>Start easier than you can.</b> About half of new exercisers drop out within six months, often because they started at an intensity that felt bad. Missing a day is fine. Don't miss two in a row.",
-         "id": "<b>Mulai lebih ringan dari kemampuanmu.</b> Sekitar separuh orang yang baru mulai berolahraga berhenti dalam enam bulan, sering kali karena mereka mulai dengan intensitas yang terasa tidak enak. Melewatkan satu hari tidak apa-apa. Jangan melewatkan dua hari berturut-turut."
+         "id": "<b>Mulai lebih ringan dari kemampuanmu.</b> Sekitar separuh orang yang baru mulai berolahraga berhenti dalam enam bulan, sering kali karena memulai dengan intensitas yang terasa menyiksa. Bolong satu hari tidak apa-apa. Jangan bolong dua hari berturut-turut."
         },
         {
          "en": "<b>Move with people.</b> A futsal group, a UKM, badminton with kos mates. Social exercise is easier to stick to, and it charges the social battery at the same time.",
-         "id": "<b>Bergerak bersama orang lain.</b> Kelompok futsal, UKM, atau main badminton dengan teman satu kos. Olahraga bersama lebih mudah dijalani terus, dan sekaligus mengisi baterai sosialmu."
+         "id": "<b>Bergerak bersama orang lain.</b> Tim futsal, UKM, atau main bulu tangkis dengan teman satu kos. Olahraga bersama lebih mudah dijalani terus, dan sekaligus mengisi baterai sosialmu."
         }
        ],
        "table": {
         "cols": [
          {
           "en": "Heat-smart rule",
-          "id": "Aturan cerdas cuaca panas"
+          "id": "Aturan berolahraga di cuaca panas"
          },
          {
           "en": "Why",
@@ -21341,27 +21341,27 @@ window.MT_LMS['the-map'] = {
          [
           {
            "en": "Train early (before 07:00), late (after 17:00) or indoors",
-           "id": "Berlatih pagi (sebelum 07:00), sore (setelah 17:00), atau di dalam ruangan"
+           "id": "Berolahraga pagi (sebelum 07:00), sore (setelah 17:00), atau di dalam ruangan"
           },
           {
            "en": "Midday heat and humidity raise strain faster than it feels.",
-           "id": "Panas dan kelembapan siang hari menaikkan beban tubuh lebih cepat daripada yang terasa."
+           "id": "Panas dan kelembapan di siang hari membebani tubuh lebih cepat daripada yang terasa."
           }
          ],
          [
           {
            "en": "Give yourself about two weeks of gradual sessions to acclimatise",
-           "id": "Beri dirimu sekitar dua minggu sesi bertahap untuk menyesuaikan diri"
+           "id": "Beri tubuhmu sekitar dua minggu latihan bertahap untuk menyesuaikan diri"
           },
           {
            "en": "Living in a hot city is not the same as training in it.",
-           "id": "Tinggal di kota yang panas tidak sama dengan berlatih di dalamnya."
+           "id": "Tinggal di kota yang panas tidak sama dengan berolahraga di kota itu."
           }
          ],
          [
           {
            "en": "Arrive hydrated, carry water, drink to thirst, add salty food after heavy sweating",
-           "id": "Datang dalam keadaan cukup minum, bawa air, minum saat haus, tambah makanan asin setelah berkeringat banyak"
+           "id": "Pastikan sudah cukup minum sebelum mulai, bawa air, minum saat haus, dan makan makanan asin setelah banyak berkeringat"
           },
           {
            "en": "Don't force large volumes of water: overdrinking is also dangerous.",
@@ -21375,7 +21375,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Cool down and seek help. These are warning signs, not effort.",
-           "id": "Dinginkan tubuh dan cari bantuan. Ini tanda bahaya, bukan tanda sedang berusaha keras."
+           "id": "Dinginkan tubuh dan cari bantuan. Ini tanda bahaya, bukan tanda bahwa kamu sedang berusaha keras."
           }
          ],
          [
@@ -21385,19 +21385,19 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Illness and stimulants weaken the body's protective brakes.",
-           "id": "Penyakit dan stimulan melemahkan rem pelindung tubuh."
+           "id": "Penyakit dan obat stimulan melemahkan mekanisme pelindung tubuh."
           }
          ]
         ],
         "caption": {
          "en": "Heat-smart rules for the tropics.",
-         "id": "Aturan cerdas cuaca panas untuk daerah tropis."
+         "id": "Aturan berolahraga di cuaca panas untuk daerah tropis."
         }
        },
        "after": [
         {
          "en": "<b>Common mistake.</b> Treating movement as a luxury that competes with study time. Twenty minutes before the hardest topic usually buys back more than twenty minutes of focus.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menganggap gerak badan sebagai kemewahan yang bersaing dengan waktu belajar. Dua puluh menit sebelum topik tersulit biasanya mengembalikan lebih dari dua puluh menit fokus."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Menganggap olahraga sebagai kemewahan yang mengambil waktu belajar. Dua puluh menit bergerak sebelum topik tersulit biasanya menghasilkan lebih dari dua puluh menit fokus."
         }
        ]
       },
@@ -21405,34 +21405,34 @@ window.MT_LMS['the-map'] = {
        "icon": "gear",
        "h": {
         "en": "The effort dial: why some days feel harder, and how to pace a long push",
-        "id": "Penentu rasa berat: kenapa beberapa hari terasa lebih berat, dan cara mengatur tempo saat berjuang lama"
+        "id": "Penentu rasa berat: kenapa ada hari yang terasa lebih berat, dan cara mengatur tenaga untuk perjuangan panjang"
        },
        "body": {
         "en": "Research on endurance increasingly suggests that what limits us in everyday efforts is less often an empty tank than <b>how hard the effort feels</b>, weighed against <b>how much it matters to us</b>. When perceived effort climbs above what we are willing to tolerate, we slow down or stop. The brain behaves more like a <b>dimmer</b> than an off switch: it turns effort down early and protectively. Some limits are real, though: illness, heat and stimulants weaken the brakes. Writing a final-year thesis, working through probation or a long shift is an endurance event, and two things follow. Hard days have causes you can check: poor sleep, heat, an empty stomach, a long day of mental work and suppressing emotions all turn the dial up, while fitness, sleep, food, a coffee, company, purpose and good self-talk turn it down. And mental fatigue makes physical work feel harder: if your evening futsal feels heavy after sidang preparation, plan it lighter. You have not lost fitness.",
-        "id": "Penelitian tentang daya tahan makin menunjukkan bahwa yang membatasi kita dalam usaha sehari-hari lebih jarang berupa tangki yang kosong, dan lebih sering berupa <b>seberapa berat usaha itu terasa</b>, ditimbang dengan <b>seberapa penting usaha itu bagi kita</b>. Ketika usaha yang dirasakan naik melampaui batas yang mau kita tanggung, kita melambat atau berhenti. Otak bekerja lebih mirip <b>peredup lampu</b> daripada sakelar mati: ia menurunkan usaha lebih awal untuk melindungi kita. Namun sebagian batas memang nyata: penyakit, panas, dan stimulan melemahkan remnya. Menulis skripsi, menjalani masa percobaan kerja, atau sif yang panjang adalah ajang daya tahan, dan ada dua konsekuensinya. Pertama, hari yang berat punya penyebab yang bisa kamu periksa: tidur yang buruk, panas, perut kosong, seharian kerja pikiran, dan memendam emosi semuanya menambah rasa berat itu, sedangkan kebugaran, tidur, makanan, secangkir kopi, teman, tujuan, dan cara bicara yang baik pada diri sendiri memutarnya ke bawah. Kedua, kelelahan mental membuat kerja fisik terasa lebih berat: kalau futsal malammu terasa berat setelah menyiapkan sidang, rencanakan sesi yang lebih ringan. Kebugaranmu tidak hilang."
+        "id": "Penelitian tentang daya tahan makin menunjukkan bahwa dalam kegiatan sehari-hari, kita jarang berhenti karena tenaga benar-benar habis. Kita lebih sering berhenti karena <b>usaha itu terasa terlalu berat</b>, dibandingkan dengan <b>seberapa penting usaha itu bagi kita</b>. Begitu rasa berat itu melampaui batas yang mau kita tanggung, kita melambat atau berhenti. Cara kerja otak lebih mirip <b>peredup lampu</b> daripada sakelar: otak mengurangi tenaga lebih awal untuk melindungi kita. Namun sebagian batas memang nyata: penyakit, panas, dan obat stimulan melemahkan mekanisme pelindung itu. Menulis skripsi, menjalani masa percobaan kerja, atau sif yang panjang adalah ujian daya tahan, dan ada dua hal yang perlu kamu ingat. Pertama, hari yang berat punya penyebab yang bisa diperiksa: kurang tidur, panas, perut kosong, seharian berpikir keras, dan memendam emosi semuanya menambah rasa berat itu, sedangkan kebugaran, tidur, makanan, secangkir kopi, teman, tujuan, dan cara berbicara yang baik kepada diri sendiri menguranginya. Kedua, lelah pikiran membuat kegiatan fisik terasa lebih berat: kalau futsal malam terasa berat setelah seharian menyiapkan sidang, rencanakan sesi yang lebih ringan. Kebugaranmu tidak hilang."
        },
        "bullets": [
         {
          "en": "<b>Morning dial check (60 seconds):</b> rate sleep, food, heat and yesterday's mental load. If two or more are poor, plan shorter focus blocks and easy movement today.",
-         "id": "<b>Cek rasa berat di pagi hari (60 detik):</b> beri nilai pada tidur, makanan, panas, dan beban pikiran kemarin. Kalau dua atau lebih buruk, rencanakan blok fokus yang lebih pendek dan gerak ringan hari ini."
+         "id": "<b>Cek rasa berat di pagi hari (60 detik):</b> beri nilai untuk tidur, makanan, panas, dan beban pikiranmu kemarin. Kalau dua atau lebih nilainya buruk, rencanakan blok fokus yang lebih pendek dan gerak ringan untuk hari ini."
         },
         {
          "en": "<b>Effort template for long tasks.</b> Before a long push, write how hard each stage should feel. For a final-year thesis chapter: start 4/10, middle 7/10, final stretch 8/10. When the middle feels like a 7, you are on plan, not failing.",
-         "id": "<b>Templat usaha untuk tugas panjang.</b> Sebelum berjuang lama, tulis seberapa berat setiap tahap seharusnya terasa. Untuk satu bab skripsi: awal 4/10, tengah 7/10, tahap akhir 8/10. Ketika bagian tengah terasa seperti 7, kamu sesuai rencana, bukan sedang gagal."
+         "id": "<b>Templat usaha untuk tugas panjang.</b> Sebelum memulai tugas yang panjang, tulis seberapa berat setiap tahap seharusnya terasa. Untuk satu bab skripsi: awal 4/10, tengah 7/10, akhir 8/10. Jadi, kalau bagian tengah terasa seperti 7, kamu sedang sesuai rencana, bukan sedang gagal."
         },
         {
          "en": "<b>Staged self-talk.</b> Prepare two short phrases per stage, in the language that feels natural, and rehearse them for two weeks. Start: “Santai, ritme dulu.” Middle: “Satu paragraf lagi.” End: “Ini untuk keluarga.” Notice the feeling first, then choose the phrase. Self-talk is not a way to bury emotions.",
-         "id": "<b>Kata-kata penyemangat bertahap.</b> Siapkan dua frasa pendek untuk setiap tahap, dalam bahasa yang terasa paling alami bagimu, lalu latih selama dua minggu. Awal: \"Santai, ritme dulu.\" Tengah: \"Satu paragraf lagi.\" Akhir: \"Ini untuk keluarga.\" Sadari perasaannya dulu, baru pilih frasanya. Bicara pada diri sendiri bukan cara untuk mengubur emosi."
+         "id": "<b>Kalimat penyemangat untuk setiap tahap.</b> Siapkan dua kalimat pendek untuk setiap tahap, dalam bahasa yang paling alami bagimu, lalu latih selama dua minggu. Awal: \"Santai, cari ritme dulu.\" Tengah: \"Satu paragraf lagi.\" Akhir: \"Ini untuk keluarga.\" Sadari dulu perasaanmu, baru pilih kalimatnya. Berbicara kepada diri sendiri bukan cara untuk memendam emosi."
         },
         {
          "en": "<b>Turn-back rules.</b> Before any push, write the signals that make you stop: “dizziness, chest pain, confusion, or no sleep two nights running.” Effort is a general “this is hard” feeling. Warning pain is sharp, local, worsening, or changes how you move. Never take painkillers to train or work through pain.",
-         "id": "<b>Aturan putar balik.</b> Sebelum berjuang keras, tulis tanda-tanda yang membuatmu berhenti: \"pusing, nyeri dada, bingung, atau tidak tidur dua malam berturut-turut.\" Usaha adalah perasaan umum \"ini berat\". Nyeri tanda bahaya terasa tajam, di satu titik, makin parah, atau mengubah caramu bergerak. Jangan pernah minum obat pereda nyeri supaya bisa terus berlatih atau bekerja sambil menahan sakit."
+         "id": "<b>Aturan putar balik.</b> Sebelum berjuang keras, tulis tanda-tanda yang mengharuskanmu berhenti: \"pusing, nyeri dada, bingung, atau tidak tidur dua malam berturut-turut.\" Rasa berat adalah perasaan umum bahwa \"ini berat\". Nyeri yang menjadi tanda bahaya terasa tajam, terpusat di satu titik, makin parah, atau mengubah caramu bergerak. Jangan pernah minum obat pereda nyeri supaya bisa terus berlatih atau bekerja sambil menahan sakit."
         }
        ],
        "after": [
         {
          "en": "<b>Common mistake.</b> Reading the dimmer idea as “limits are all in your head, so push through”. The honest version is that early fatigue often leaves some reserve, <i>and</i> that reserve is not something to spend when you are ill, overheated or sleep-deprived. Purpose raises your willingness to tolerate effort; it does not suspend biology.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Mengartikan gagasan peredup sebagai \"semua batas itu cuma ada di kepala, jadi paksakan saja\". Versi yang jujur: kelelahan di awal sering masih menyisakan cadangan, <i>dan</i> cadangan itu bukan untuk dihabiskan saat kamu sakit, kepanasan, atau kurang tidur. Tujuan meningkatkan kesediaanmu menanggung usaha; tujuan tidak membatalkan hukum biologi."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Mengartikan gagasan peredup lampu sebagai \"semua batas itu cuma ada di kepala, jadi paksakan saja\". Yang benar: saat mulai lelah, kamu sering masih punya cadangan tenaga, <i>tetapi</i> cadangan itu bukan untuk dihabiskan saat kamu sakit, kepanasan, atau kurang tidur. Tujuan yang kuat membuatmu lebih sanggup menanggung rasa berat, tetapi tidak membatalkan hukum biologi."
         }
        ]
       },
@@ -21445,17 +21445,17 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Module 5 teaches skills for energy, stress and relationships. It is not therapy and it does not diagnose. If low mood, loss of interest or hopelessness has lasted most days for two weeks or more, or if you ever think about harming yourself, please talk to a professional or to someone you trust now. Using support early is how strong performers stay strong.",
-          "id": "Modul 5 mengajarkan keterampilan untuk energi, stres, dan relasi. Modul ini bukan terapi dan tidak mendiagnosis. Kalau suasana hati yang buruk, hilangnya minat, atau rasa putus asa sudah berlangsung hampir setiap hari selama dua minggu atau lebih, atau kalau kamu pernah berpikir untuk menyakiti diri sendiri, bicaralah dengan tenaga profesional atau orang yang kamu percaya sekarang juga. Mencari dukungan lebih awal adalah cara orang-orang berkinerja tinggi tetap kuat."
+          "id": "Modul 5 mengajarkan keterampilan untuk mengelola energi, stres, dan relasi. Modul ini bukan terapi dan tidak memberi diagnosis. Kalau suasana hati yang murung, hilangnya minat, atau rasa putus asa sudah berlangsung hampir setiap hari selama dua minggu atau lebih, atau kalau kamu pernah berpikir untuk menyakiti diri sendiri, bicaralah sekarang juga dengan tenaga profesional atau orang yang kamu percaya. Orang-orang yang kinerjanya tinggi tetap kuat justru karena mencari dukungan lebih awal."
          }
         ],
         "routes": [
          {
           "en": "Your campus counselling service (most universities run one; ask the faculty office).",
-          "id": "Layanan konseling di kampusmu (sebagian besar universitas punya; tanyakan ke kantor fakultas)."
+          "id": "Layanan konseling di kampusmu (sebagian besar universitas memilikinya; tanyakan ke kantor fakultas)."
          },
          {
           "en": "A Puskesmas, a licensed psychologist or a psychiatrist. Faith practice and professional help work well together.",
-          "id": "Puskesmas, psikolog berizin, atau psikiater. Praktik keagamaan dan bantuan profesional bisa berjalan beriringan dengan baik."
+          "id": "Puskesmas, psikolog berizin, atau psikiater. Ibadah dan bantuan profesional bisa berjalan beriringan."
          },
          {
           "en": "If you are in immediate danger, contact emergency services. Metanoia Labs will add a verified list of national mental-health lines here, with a last-checked date.",
@@ -21464,7 +21464,7 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "Bersyukur dan berjuang berjalan bersama: gratitude never replaces naming a problem.",
-         "id": "Bersyukur dan berjuang berjalan bersama: rasa syukur tidak pernah menggantikan keberanian menyebut masalah."
+         "id": "Bersyukur dan berjuang bisa berjalan bersama: rasa syukur tidak menggantikan keberanian untuk mengakui masalah."
         }
        }
       },
@@ -21481,7 +21481,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Stretch, then recover, at three scales.</b> Daily: a hard focus block, then a real break. Weekly: hard days and easy days, not seven grey ones. Semester: an intense UAS fortnight, then a genuinely lighter week.",
-         "id": "<b>Dorong, lalu pulihkan, di tiga skala.</b> Harian: satu blok fokus yang berat, lalu rehat yang sungguhan. Mingguan: ada hari berat dan hari ringan, bukan tujuh hari yang serba abu-abu. Semester: dua minggu UAS yang intens, lalu satu minggu yang benar-benar lebih ringan."
+         "id": "<b>Dorong, lalu pulihkan, dalam tiga rentang waktu.</b> Harian: satu blok fokus yang berat, lalu istirahat sungguhan. Mingguan: ada hari berat dan hari ringan, bukan tujuh hari yang semuanya setengah-setengah. Semester: dua minggu UAS yang intens, lalu satu minggu yang benar-benar lebih ringan."
         },
         {
          "en": "<b>The just-manageable stretch.</b> Growth happens when a task is about one notch harder than your current skill: a little out of control, not panicked. Bored and fully in control? Raise the challenge. Too anxious to think? Lower it. Rate challenge and skill from 1 to 10 and aim for challenge ≈ skill + 1.",
@@ -21489,13 +21489,13 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Struggle before you ask.</b> Learning sticks better when you wrestle with a problem before getting help. Give yourself a timed struggle, say 20 minutes, then ask your senior, lecturer or AI tool a <i>specific</i> question.",
-         "id": "<b>Bergulat dulu sebelum bertanya.</b> Pelajaran lebih melekat kalau kamu bergulat dengan sebuah soal sebelum mendapat bantuan. Beri dirimu waktu bergulat yang dibatasi, misalnya 20 menit, lalu ajukan pertanyaan yang <i>spesifik</i> kepada seniormu, dosenmu, atau alat AI."
+         "id": "<b>Berusaha sendiri dulu sebelum bertanya.</b> Pelajaran lebih melekat kalau kamu berusaha memecahkan sebuah soal sebelum mendapat bantuan. Beri dirimu batas waktu, misalnya 20 menit, lalu ajukan pertanyaan yang <i>spesifik</i> kepada senior, dosen, atau aplikasi AI."
         }
        ],
        "after": [
         {
          "en": "<b>When to apply it.</b> When you plan any week with a big demand (UAS, sidang, probation, a product launch), and whenever you notice the grey-zone feeling.",
-         "id": "<b>Kapan menerapkannya.</b> Saat kamu merencanakan minggu apa pun dengan tuntutan besar (UAS, sidang, masa percobaan, peluncuran produk), dan setiap kali kamu merasakan perasaan zona abu-abu itu."
+         "id": "<b>Kapan dipakai.</b> Saat merencanakan minggu apa pun yang tuntutannya besar (UAS, sidang, masa percobaan, peluncuran produk), dan setiap kali kamu merasa semuanya berjalan serba setengah-setengah."
         },
         {
          "en": "<b>Common mistake.</b> Treating rest as a reward you earn only after everything is finished. In the Growth Equation, rest is half of the training.",
@@ -21503,7 +21503,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<i>Evidence note: the stress–recovery–adaptation cycle is well established in exercise science. Its extension to cognitive and emotional skills is a reasonable analogy with good partial support.</i>",
-         "id": "<i>Catatan bukti: siklus stres, pemulihan, dan adaptasi sudah mapan dalam ilmu olahraga. Perluasannya ke keterampilan kognitif dan emosional adalah analogi yang masuk akal dengan dukungan sebagian yang cukup baik.</i>"
+         "id": "<i>Catatan bukti: siklus tekanan, pemulihan, dan adaptasi sudah mapan dalam ilmu olahraga. Penerapannya pada keterampilan berpikir dan emosi adalah analogi yang masuk akal, dan sebagian sudah didukung penelitian.</i>"
         }
        ]
       },
@@ -21546,7 +21546,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Capacity grows",
-           "id": "Kapasitas bertumbuh"
+           "id": "Kapasitas bertambah"
           }
          },
          {
@@ -21562,7 +21562,7 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "Skipping recovery turns the cycle into the downward slope of the stress curve; skipping the stretch leaves you in a grey zone with no growth.",
-         "id": "Melewatkan pemulihan mengubah siklus ini menjadi lereng turun pada kurva stres; melewatkan dorongan membuatmu tertahan di zona abu-abu tanpa pertumbuhan."
+         "id": "Tanpa pemulihan, siklus ini berubah menjadi kelelahan yang makin dalam; tanpa dorongan, kamu tertahan di kondisi serba setengah-setengah dan tidak berkembang."
         },
         "longdesc": {
          "en": "A four-step cycle. A just-manageable demand is followed by deliberate recovery, during which capacity adapts. The next demand is set slightly higher. Skipping recovery turns the cycle into the downward slope of the stress curve; skipping the stretch leaves you in a grey zone with no growth.",
@@ -21583,30 +21583,30 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Move-then-learn.</b> Do 10–20 minutes of brisk walking, stairs or skipping rope, then start your hardest task within the next hour. Don't try to memorise during hard effort; the benefit comes afterwards.",
-         "id": "<b>Bergerak dulu, lalu belajar.</b> Jalan cepat, naik turun tangga, atau lompat tali selama 10–20 menit, lalu mulai tugas tersulitmu dalam satu jam berikutnya. Jangan mencoba menghafal saat sedang bergerak berat; manfaatnya datang sesudahnya."
+         "id": "<b>Bergerak dulu, baru belajar.</b> Jalan cepat, naik turun tangga, atau lompat tali selama 10–20 menit, lalu mulai tugas tersulitmu dalam satu jam berikutnya. Jangan mencoba menghafal sambil bergerak berat; manfaatnya baru terasa sesudahnya."
         },
         {
          "en": "<b>Judge intensity by feel: the talk test.</b> Easy: you could sing. Moderate: you can talk in sentences but not sing. Vigorous: only a few words at a time. More reliable for you than the “220 minus age” formula.",
-         "id": "<b>Nilai intensitas dari rasanya: uji bicara.</b> Ringan: kamu masih bisa bernyanyi. Sedang: kamu bisa bicara dalam kalimat, tetapi tidak bisa bernyanyi. Berat: hanya bisa mengucapkan beberapa kata sekaligus. Cara ini lebih andal untukmu daripada rumus \"220 dikurangi usia\"."
+         "id": "<b>Ukur intensitas dengan uji bicara.</b> Ringan: kamu masih bisa bernyanyi. Sedang: kamu bisa berbicara dalam kalimat utuh, tetapi tidak bisa bernyanyi. Berat: kamu hanya bisa mengucapkan beberapa kata. Cara ini lebih bisa diandalkan daripada rumus \"220 dikurangi usia\"."
         },
         {
          "en": "<b>The weekly target (WHO, 2020):</b> 150–300 minutes of moderate activity, or 75–150 of vigorous, plus two days of muscle strengthening. The minimum viable protocol is the floor; this is the target.",
-         "id": "<b>Target mingguan (WHO, 2020):</b> 150–300 menit aktivitas sedang, atau 75–150 menit aktivitas berat, ditambah dua hari latihan penguatan otot. Protokol minimum adalah batas minimumnya; inilah targetnya."
+         "id": "<b>Target mingguan (WHO, 2020):</b> 150–300 menit aktivitas sedang, atau 75–150 menit aktivitas berat, ditambah dua hari latihan penguatan otot. Protokol minimum adalah batas minimumnya; yang ini targetnya."
         },
         {
          "en": "<b>Start easier than you can.</b> About half of new exercisers drop out within six months, often because they started at an intensity that felt bad. Missing a day is fine. Don't miss two in a row.",
-         "id": "<b>Mulai lebih ringan dari kemampuanmu.</b> Sekitar separuh orang yang baru mulai berolahraga berhenti dalam enam bulan, sering kali karena mereka mulai dengan intensitas yang terasa tidak enak. Melewatkan satu hari tidak apa-apa. Jangan melewatkan dua hari berturut-turut."
+         "id": "<b>Mulai lebih ringan dari kemampuanmu.</b> Sekitar separuh orang yang baru mulai berolahraga berhenti dalam enam bulan, sering kali karena memulai dengan intensitas yang terasa menyiksa. Bolong satu hari tidak apa-apa. Jangan bolong dua hari berturut-turut."
         },
         {
          "en": "<b>Move with people.</b> A futsal group, a UKM, badminton with kos mates. Social exercise is easier to stick to, and it charges the social battery at the same time.",
-         "id": "<b>Bergerak bersama orang lain.</b> Kelompok futsal, UKM, atau main badminton dengan teman satu kos. Olahraga bersama lebih mudah dijalani terus, dan sekaligus mengisi baterai sosialmu."
+         "id": "<b>Bergerak bersama orang lain.</b> Tim futsal, UKM, atau main bulu tangkis dengan teman satu kos. Olahraga bersama lebih mudah dijalani terus, dan sekaligus mengisi baterai sosialmu."
         }
        ],
        "table": {
         "cols": [
          {
           "en": "Heat-smart rule",
-          "id": "Aturan cerdas cuaca panas"
+          "id": "Aturan berolahraga di cuaca panas"
          },
          {
           "en": "Why",
@@ -21618,27 +21618,27 @@ window.MT_LMS['the-map'] = {
          [
           {
            "en": "Train early (before 07:00), late (after 17:00) or indoors",
-           "id": "Berlatih pagi (sebelum 07:00), sore (setelah 17:00), atau di dalam ruangan"
+           "id": "Berolahraga pagi (sebelum 07:00), sore (setelah 17:00), atau di dalam ruangan"
           },
           {
            "en": "Midday heat and humidity raise strain faster than it feels.",
-           "id": "Panas dan kelembapan siang hari menaikkan beban tubuh lebih cepat daripada yang terasa."
+           "id": "Panas dan kelembapan di siang hari membebani tubuh lebih cepat daripada yang terasa."
           }
          ],
          [
           {
            "en": "Give yourself about two weeks of gradual sessions to acclimatise",
-           "id": "Beri dirimu sekitar dua minggu sesi bertahap untuk menyesuaikan diri"
+           "id": "Beri tubuhmu sekitar dua minggu latihan bertahap untuk menyesuaikan diri"
           },
           {
            "en": "Living in a hot city is not the same as training in it.",
-           "id": "Tinggal di kota yang panas tidak sama dengan berlatih di dalamnya."
+           "id": "Tinggal di kota yang panas tidak sama dengan berolahraga di kota itu."
           }
          ],
          [
           {
            "en": "Arrive hydrated, carry water, drink to thirst, add salty food after heavy sweating",
-           "id": "Datang dalam keadaan cukup minum, bawa air, minum saat haus, tambah makanan asin setelah berkeringat banyak"
+           "id": "Pastikan sudah cukup minum sebelum mulai, bawa air, minum saat haus, dan makan makanan asin setelah banyak berkeringat"
           },
           {
            "en": "Don't force large volumes of water: overdrinking is also dangerous.",
@@ -21652,7 +21652,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Cool down and seek help. These are warning signs, not effort.",
-           "id": "Dinginkan tubuh dan cari bantuan. Ini tanda bahaya, bukan tanda sedang berusaha keras."
+           "id": "Dinginkan tubuh dan cari bantuan. Ini tanda bahaya, bukan tanda bahwa kamu sedang berusaha keras."
           }
          ],
          [
@@ -21662,7 +21662,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Illness and stimulants weaken the body's protective brakes.",
-           "id": "Penyakit dan stimulan melemahkan rem pelindung tubuh."
+           "id": "Penyakit dan obat stimulan melemahkan mekanisme pelindung tubuh."
           }
          ]
         ],
@@ -21674,7 +21674,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Common mistake.</b> Treating movement as a luxury that competes with study time. Twenty minutes before the hardest topic usually buys back more than twenty minutes of focus.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menganggap gerak badan sebagai kemewahan yang bersaing dengan waktu belajar. Dua puluh menit sebelum topik tersulit biasanya mengembalikan lebih dari dua puluh menit fokus."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Menganggap olahraga sebagai kemewahan yang mengambil waktu belajar. Dua puluh menit bergerak sebelum topik tersulit biasanya menghasilkan lebih dari dua puluh menit fokus."
         }
        ]
       },
@@ -21708,7 +21708,7 @@ window.MT_LMS['the-map'] = {
       "type": "ring",
       "exhibit": {
        "en": "Exhibit 1: Four systems, one output, usable energy.",
-       "id": "Gambar 1: Empat sistem, satu hasil: energi yang bisa dipakai."
+       "id": "Gambar 1: Empat sistem, satu hasil: energi yang siap dipakai."
       },
       "title": {
        "en": "The energy ring",
@@ -21722,7 +21722,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "A defended window, most nights",
-         "id": "Jam tidur yang dilindungi, hampir setiap malam"
+         "id": "Jam tidur yang dijaga, hampir setiap malam"
         }
        },
        {
@@ -21732,7 +21732,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "30 brisk minutes, most days",
-         "id": "30 menit gerak cepat, hampir setiap hari"
+         "id": "30 menit bergerak cukup cepat, hampir setiap hari"
         }
        },
        {
@@ -21752,45 +21752,45 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Real off-switches: people, nature, play",
-         "id": "Rehat yang sungguhan: orang, alam, bermain"
+         "id": "Istirahat sungguhan: bertemu orang, ke alam, bermain"
         }
        }
       ],
       "longdesc": {
        "en": "A ring of four mutually reinforcing systems (sleep, movement, fuel, recovery) whose combined output is usable energy. Weakening any one degrades the others; the minimum viable protocol sets a floor for each.",
-       "id": "Lingkaran berisi empat sistem yang saling menguatkan (tidur, gerak, asupan, pemulihan) yang hasil gabungannya adalah energi yang bisa dipakai. Melemahnya satu sistem menurunkan yang lain; protokol minimum menetapkan batas minimum untuk masing-masing."
+       "id": "Lingkaran berisi empat sistem yang saling menguatkan: tidur, gerak, asupan, dan pemulihan. Gabungan keempatnya menghasilkan energi yang siap dipakai. Kalau satu sistem melemah, yang lain ikut turun; protokol minimum menetapkan batas minimum untuk masing-masing."
       }
      },
      "checks": [
       {
        "q": {
         "en": "Exam week collides with two interviews. Under this lesson, what happens to your health protocol?",
-        "id": "Minggu ujian bertabrakan dengan dua wawancara. Menurut pelajaran ini, apa yang terjadi pada protokol kesehatanmu?"
+        "id": "Minggu ujianmu bertabrakan dengan dua wawancara. Menurut pelajaran ini, apa yang harus kamu lakukan dengan protokol kesehatanmu?"
        },
        "options": [
         {
          "en": "Pause it: extraordinary weeks justify all-nighters, recover after",
-         "id": "Hentikan dulu: minggu yang luar biasa membenarkan begadang, pulihkan nanti"
+         "id": "Hentikan dulu: minggu yang luar biasa padat membenarkan begadang, pemulihannya nanti saja"
         },
         {
          "en": "Shrink it to its floor (shorter sleep window, one walk) but never to zero",
-         "id": "Kecilkan sampai batas minimumnya (jam tidur lebih pendek, satu kali jalan kaki), tetapi jangan pernah sampai nol"
+         "id": "Perkecil sampai batas minimumnya (tidur lebih pendek, jalan kaki satu kali), tetapi jangan pernah sampai nol"
         },
         {
          "en": "Double it: health matters most under pressure",
-         "id": "Gandakan: kesehatan paling penting saat tertekan"
+         "id": "Lipat gandakan: kesehatan paling penting saat sedang tertekan"
         }
        ],
        "correct": 1,
        "why": {
         "en": "The protocol is designed for worst weeks: it flexes down to a defended floor, because the interviews themselves run on the energy it produces.",
-        "id": "Protokol ini dirancang untuk minggu terburuk: ia bisa mengecil sampai batas minimum yang dilindungi, karena wawancaranya sendiri berjalan dengan energi yang dihasilkan protokol itu."
+        "id": "Protokol ini dirancang untuk minggu terburuk: boleh diperkecil sampai batas minimum yang tetap kamu jaga, karena wawancaramu sendiri bergantung pada energi yang dihasilkan protokol itu."
        }
       },
       {
        "q": {
         "en": "Dina has a statistics exam tomorrow and two hours of good focus left. She also wants to exercise. What fits this lesson best?",
-        "id": "Dina ujian statistik besok dan masih punya dua jam fokus yang baik. Ia juga ingin berolahraga. Mana yang paling sesuai dengan pelajaran ini?"
+        "id": "Dina ujian statistik besok dan masih punya dua jam dengan fokus yang baik. Ia juga ingin berolahraga. Mana yang paling sesuai dengan pelajaran ini?"
        },
        "options": [
         {
@@ -21803,7 +21803,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Skip movement; it wastes study time",
-         "id": "Lewati olahraga; itu membuang waktu belajar"
+         "id": "Tidak usah berolahraga; itu membuang waktu belajar"
         },
         {
          "en": "A 90-minute high-intensity session to reset",
@@ -21813,13 +21813,13 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Complex learning suffers during hard effort; the benefit comes in the window after moderate movement.",
-        "id": "Belajar materi yang rumit terganggu saat bergerak berat; manfaatnya datang sesudah gerak yang sedang."
+        "id": "Mempelajari materi yang rumit sambil bergerak berat tidak efektif; manfaatnya baru terasa setelah bergerak dengan intensitas sedang."
        }
       },
       {
        "q": {
         "en": "Raka's evening futsal feels unusually heavy after a full day of thesis revisions, although he slept well. The best interpretation is:",
-        "id": "Futsal malam Raka terasa luar biasa berat setelah seharian merevisi skripsi, padahal tidurnya cukup. Tafsiran terbaiknya adalah:"
+        "id": "Futsal malam Raka terasa luar biasa berat setelah seharian merevisi skripsi, padahal tidurnya cukup. Penjelasan terbaiknya adalah:"
        },
        "options": [
         {
@@ -21828,7 +21828,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Mental fatigue has turned up his perceived effort; plan the session lighter and don't read it as decline",
-         "id": "Kelelahan mental menaikkan usaha yang ia rasakan; rencanakan sesi yang lebih ringan dan jangan menganggapnya sebagai kemunduran"
+         "id": "Lelah pikiran menambah rasa beratnya; rencanakan sesi yang lebih ringan dan jangan menganggapnya sebagai kemunduran"
         },
         {
          "en": "He should take a painkiller before games",
@@ -21836,24 +21836,24 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "He is unmotivated and should quit futsal",
-         "id": "Ia tidak termotivasi dan sebaiknya berhenti futsal"
+         "id": "Ia tidak punya motivasi dan sebaiknya berhenti futsal"
         }
        ],
        "correct": 1,
        "why": {
         "en": "Perceived effort rises after demanding mental work; the right lever is the plan, not the verdict.",
-        "id": "Usaha yang dirasakan naik setelah kerja pikiran yang berat; cara yang tepat adalah rencananya, bukan vonisnya."
+        "id": "Rasa berat bertambah setelah seharian berpikir keras; yang perlu diubah adalah rencananya, bukan penilaian atas dirinya."
        }
       },
       {
        "q": {
         "en": "It is 1 p.m. in Surabaya, very hot and humid. Sari recovered from a fever yesterday and wants to “push through” a run with self-talk. Best advice?",
-        "id": "Pukul 13.00 di Surabaya, sangat panas dan lembap. Sari baru sembuh dari demam kemarin dan ingin \"memaksakan diri\" lari sambil menyemangati diri sendiri. Saran terbaiknya?"
+        "id": "Pukul 13.00 di Surabaya, cuaca sangat panas dan lembap. Sari baru sembuh dari demam kemarin dan ingin \"memaksakan diri\" lari sambil menyemangati diri sendiri. Apa saran terbaiknya?"
        },
        "options": [
         {
          "en": "Self-talk will raise her heat tolerance safely",
-         "id": "Kata-kata penyemangat akan menaikkan daya tahannya terhadap panas dengan aman"
+         "id": "Kalimat penyemangat akan menaikkan daya tahannya terhadap panas dengan aman"
         },
         {
          "en": "Drink as much water as possible and go",
@@ -21861,7 +21861,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Postpone. Illness plus heat raises heatstroke risk. Run easy, early, once she's well",
-         "id": "Tunda dulu. Sakit ditambah panas menaikkan risiko sengatan panas. Lari santai, di pagi hari, setelah ia benar-benar sehat"
+         "id": "Tunda dulu. Baru sembuh ditambah cuaca panas menaikkan risiko sengatan panas. Lari santai saja di pagi hari, setelah ia benar-benar sehat"
         },
         {
          "en": "Run in extra layers to sweat more",
@@ -21871,7 +21871,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Illness and heat weaken the body's protective brakes; self-talk must never override heat warning signs.",
-        "id": "Penyakit dan panas melemahkan rem pelindung tubuh; kata-kata penyemangat tidak boleh mengalahkan tanda bahaya akibat panas."
+        "id": "Penyakit dan panas melemahkan mekanisme pelindung tubuh; kalimat penyemangat tidak boleh mengalahkan tanda bahaya akibat panas."
        }
       }
      ],
@@ -21881,7 +21881,7 @@ window.MT_LMS['the-map'] = {
      },
      "outcomeDetail": {
       "en": "By the end you can take a dated reading of your own energy, explain how capacity grows (stress plus rest), find your sleep need, use movement to think better, plan a demanding week with the effort dial, and save a Minimum Viable Protocol with a floor and a target version.",
-      "id": "Di akhir pelajaran ini, kamu bisa mencatat kondisi energimu sendiri lengkap dengan tanggalnya, menjelaskan bagaimana kapasitas tumbuh (stres ditambah istirahat), menemukan kebutuhan tidurmu, memakai gerak badan agar berpikir lebih baik, merencanakan minggu yang berat dengan penentu rasa berat, dan menyimpan Protokol Minimum dalam versi batas minimum dan versi target."
+      "id": "Di akhir pelajaran ini, kamu bisa mencatat kondisi energimu lengkap dengan tanggalnya, menjelaskan cara kapasitas bertambah (tekanan ditambah istirahat), menemukan kebutuhan tidurmu, memakai gerak badan untuk berpikir lebih baik, merencanakan minggu yang berat dengan penentu rasa berat, dan menyimpan Protokol Minimum dalam versi batas minimum dan versi target."
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.2, where the energy you protect here meets real pressure:",
@@ -21896,14 +21896,14 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "The first two sections of your Sustainable Performance Plan: a dated energy baseline and your Minimum Viable Protocol in floor and target versions. Written here, kept on this device, and reviewed weekly.",
-       "id": "Dua bagian pertama Rencana Kinerja Berkelanjutanmu: catatan dasar energi lengkap dengan tanggal, dan Protokol Minimum dalam versi batas minimum dan versi target. Ditulis di sini, disimpan di perangkat ini, dan ditinjau setiap minggu."
+       "id": "Dua bagian pertama Rencana Kinerja Berkelanjutanmu: catatan awal kondisi energimu lengkap dengan tanggal, dan Protokol Minimum dalam versi batas minimum dan versi target. Kamu menulisnya di sini, tersimpan di perangkat ini, dan kamu tinjau setiap minggu."
       },
       "sections": [
        {
         "id": "energy",
         "title": {
          "en": "1 · Energy baseline",
-         "id": "1 · Catatan dasar energi"
+         "id": "1 · Catatan awal kondisi energi"
         },
         "lead": {
          "en": "Take the reading today; take it again in seven days.",
@@ -21926,7 +21926,7 @@ window.MT_LMS['the-map'] = {
           "id": "battery",
           "label": {
            "en": "Energy score (statements rated 4–5 count as true, out of 9)",
-           "id": "Skor energi (pernyataan bernilai 4–5 dihitung benar, dari 9)"
+           "id": "Skor energi (jumlah pernyataan yang kamu beri nilai 4–5, dari 9)"
           },
           "hint": {
            "en": "e.g. 5/9 · running low",
@@ -21950,11 +21950,11 @@ window.MT_LMS['the-map'] = {
           "id": "signals",
           "label": {
            "en": "Overload signals present right now",
-           "id": "Tanda kelebihan beban yang ada saat ini"
+           "id": "Tanda kelebihan beban yang kamu alami saat ini"
           },
           "hint": {
            "en": "unrefreshing sleep · irritability · withdrawing from people you like · repetitive loops · body symptoms",
-           "id": "tidur tidak menyegarkan · mudah tersinggung · menarik diri dari orang yang kamu sukai · pikiran berputar-putar · keluhan fisik"
+           "id": "tidur tidak menyegarkan · mudah kesal · menarik diri dari orang yang kamu sukai · pikiran berputar-putar · keluhan fisik"
           },
           "rows": 2
          }
@@ -21979,7 +21979,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. sleep 23:30–06:00 · one 15-min walk · one real lunch · 10 min outside",
-           "id": "mis. tidur 23:30–06:00 · satu kali jalan kaki 15 menit · satu kali makan siang yang layak · 10 menit di luar ruangan"
+           "id": "mis. tidur 23:30–06:00 · jalan kaki 15 menit satu kali · makan siang lengkap satu kali · 10 menit di luar ruangan"
           },
           "rows": 3
          },
@@ -21999,11 +21999,11 @@ window.MT_LMS['the-map'] = {
           "id": "template",
           "label": {
            "en": "Effort template for my next long task (start / middle / end, self-talk, turn-back rules)",
-           "id": "Templat usaha untuk tugas panjangku berikutnya (awal / tengah / akhir, kata-kata penyemangat, aturan putar balik)"
+           "id": "Templat usaha untuk tugas panjangku berikutnya (awal / tengah / akhir, kalimat penyemangat, aturan putar balik)"
           },
           "hint": {
            "en": "e.g. 4/10 → 7/10 → 8/10 · “Santai, ritme dulu” · stop at dizziness or two nights without sleep",
-           "id": "mis. 4/10 → 7/10 → 8/10 · \"Santai, ritme dulu\" · berhenti kalau pusing atau dua malam tidak tidur"
+           "id": "mis. 4/10 → 7/10 → 8/10 · \"Santai, cari ritme dulu\" · berhenti kalau pusing atau dua malam tidak tidur"
           },
           "rows": 3
          }
@@ -22025,7 +22025,7 @@ window.MT_LMS['the-map'] = {
         "kind": "checklist",
         "title": {
          "en": "Defend the sleep window",
-         "id": "Lindungi jam tidurmu"
+         "id": "Jaga jam tidurmu"
         },
         "desc": {
          "en": "Five habits, one week.",
@@ -22034,7 +22034,7 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "No caffeine in the 5–6 hours before planned sleep",
-          "id": "Tanpa kafein dalam 5–6 jam sebelum jam tidur yang direncanakan"
+          "id": "Tidak minum kafein dalam 5–6 jam sebelum jam tidur yang direncanakan"
          },
          {
           "en": "Phone charging out of reach; a physical alarm clock",
@@ -22042,7 +22042,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Daylight in the morning; dim screens in the last hour",
-          "id": "Cahaya matahari di pagi hari; layar diredupkan di satu jam terakhir"
+          "id": "Kena sinar matahari di pagi hari; layar diredupkan pada satu jam terakhir"
          },
          {
           "en": "Naps of 10–30 minutes only, never late afternoon",
@@ -22058,7 +22058,7 @@ window.MT_LMS['the-map'] = {
         "kind": "guide",
         "title": {
          "en": "Heat-smart card",
-         "id": "Kartu cerdas cuaca panas"
+         "id": "Kartu olahraga di cuaca panas"
         },
         "desc": {
          "en": "Keep it on your phone.",
@@ -22067,15 +22067,15 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Train before 07:00, after 17:00, or indoors",
-          "id": "Berlatih sebelum 07:00, setelah 17:00, atau di dalam ruangan"
+          "id": "Berolahraga sebelum 07:00, setelah 17:00, atau di dalam ruangan"
          },
          {
           "en": "Two weeks of gradual sessions to acclimatise",
-          "id": "Dua minggu sesi bertahap untuk menyesuaikan diri"
+          "id": "Dua minggu latihan bertahap untuk menyesuaikan diri"
          },
          {
           "en": "Arrive hydrated; drink to thirst; salty food after heavy sweating; never force water",
-          "id": "Datang dalam keadaan cukup minum; minum saat haus; makanan asin setelah berkeringat banyak; jangan memaksakan minum"
+          "id": "Cukup minum sebelum mulai; minum saat haus; makanan asin setelah banyak berkeringat; jangan memaksakan minum"
          },
          {
           "en": "STOP at dizziness, confusion, nausea, severe headache, cramps, or when sweating stops",
@@ -22095,24 +22095,24 @@ window.MT_LMS['the-map'] = {
         },
         "desc": {
          "en": "If you want to go further.",
-         "id": "Kalau kamu ingin mendalami."
+         "id": "Kalau kamu ingin mendalaminya."
         },
         "body": [
          {
           "en": "WHO guidelines on physical activity and sedentary behaviour (2020): the 150–300 minute target",
-          "id": "Pedoman WHO tentang aktivitas fisik dan perilaku menetap (2020): target 150–300 menit"
+          "id": "Pedoman WHO tentang aktivitas fisik dan perilaku kurang gerak (2020): target 150–300 menit"
          },
          {
           "en": "Stulberg & Magness, Peak Performance: stress, rest and sleep",
-          "id": "Stulberg & Magness, Peak Performance: stres, istirahat, dan tidur"
+          "id": "Stulberg & Magness, Peak Performance: tekanan, istirahat, dan tidur"
          },
          {
           "en": "Hutchinson, Endure: perceived effort and heat",
-          "id": "Hutchinson, Endure: usaha yang dirasakan dan panas"
+          "id": "Hutchinson, Endure: rasa berat dan panas"
          },
          {
           "en": "Ratey, Spark: movement and learning, starting and sticking with exercise",
-          "id": "Ratey, Spark: gerak dan belajar, memulai dan bertahan berolahraga"
+          "id": "Ratey, Spark: gerak dan belajar, cara memulai dan terus berolahraga"
          }
         ]
        }
@@ -22130,15 +22130,15 @@ window.MT_LMS['the-map'] = {
        },
        "weak": {
         "en": "“I'll cut sleep to five hours, skip tutoring prep, study until 2 a.m. every night and catch up on rest after Friday. Coffee will carry me.”",
-        "id": "\"Aku akan memangkas tidur jadi lima jam, tidak menyiapkan bahan les, belajar sampai jam 2 pagi setiap malam, dan membayar utang istirahat setelah Jumat. Kopi yang akan menolongku.\""
+        "id": "\"Aku akan tidur lima jam saja, tidak menyiapkan bahan les, belajar sampai jam 2 pagi setiap malam, dan baru istirahat setelah Jumat. Kopi yang akan menolongku.\""
        },
        "strong": {
         "en": "“Protocol at its floor: sleep 23:30–06:00, no caffeine after 15:00. Each day starts with a 15-minute walk, then the hardest subject first. Two 50-minute focus blocks before lunch with the phone in my bag. Tutoring stays, but I'll reuse last term's worksheets. Bab 4 gets one 45-minute block on Tuesday and Thursday, and I'll message Pak Arif on Wednesday with progress. Saturday afternoon is off: futsal and makan bareng.”",
-        "id": "\"Protokol di batas minimumnya: tidur 23:30–06:00, tanpa kafein setelah 15:00. Setiap hari dimulai dengan jalan kaki 15 menit, lalu mata kuliah tersulit lebih dulu. Dua blok fokus 50 menit sebelum makan siang dengan ponsel di dalam tas. Les tetap jalan, tapi aku pakai lagi lembar kerja semester lalu. Bab 4 dapat satu blok 45 menit hari Selasa dan Kamis, dan aku akan mengabari Pak Arif soal perkembangannya hari Rabu. Sabtu sore libur: futsal dan makan bareng.\""
+        "id": "\"Protokol di batas minimumnya: tidur 23:30–06:00, tanpa kafein setelah 15:00. Setiap hari kumulai dengan jalan kaki 15 menit, lalu mata kuliah tersulit lebih dulu. Dua blok fokus 50 menit sebelum makan siang, dengan ponsel di dalam tas. Les tetap jalan, tapi aku pakai lagi lembar kerja semester lalu. Bab 4 kukerjakan dalam satu blok 45 menit hari Selasa dan Kamis, dan aku akan mengabari Pak Arif soal perkembangannya hari Rabu. Sabtu sore libur: futsal dan makan bareng.\""
        },
        "why": {
         "en": "The strong plan shrinks the protocol to a floor but keeps it above zero, puts movement before demanding study, protects consolidation sleep, sizes the challenges, and puts recovery in after the peak. The weak plan borrows energy from the days the exams need it most.",
-        "id": "Rencana yang kuat mengecilkan protokol sampai batas minimum tetapi tetap di atas nol, menaruh gerak badan sebelum belajar yang berat, melindungi tidur yang memantapkan hasil belajar, mengukur besar tantangannya, dan menaruh pemulihan setelah puncaknya. Rencana yang lemah meminjam energi dari hari-hari ketika ujian paling membutuhkannya."
+        "id": "Rencana yang kuat memperkecil protokol sampai batas minimum tetapi tidak sampai nol, menaruh gerak badan sebelum belajar yang berat, menjaga tidur yang menguatkan ingatan, memperhitungkan besarnya tantangan, dan menaruh pemulihan setelah puncaknya. Rencana yang lemah menghabiskan energi justru di hari-hari ketika ujian paling membutuhkannya."
        }
       }
      ],
@@ -22147,7 +22147,7 @@ window.MT_LMS['the-map'] = {
       "placement": "after-sections",
       "title": {
        "en": "In focus: Raka's 3/9",
-       "id": "Sorotan: Raka di angka 3/9"
+       "id": "Sorotan: Raka di skor 3/9"
       },
       "body": [
        {
@@ -22156,11 +22156,11 @@ window.MT_LMS['the-map'] = {
        },
        {
         "en": "He does what the two-step response says. <i>Subtract first:</i> he moves one tutoring session to the following week and defends 23:30–06:00 for four nights. <i>Then talk:</i> he tells his kos mate Dimas how the week is going, and they walk to the warung together each evening.",
-        "id": "Ia menjalankan respons dua langkah. <i>Kurangi dulu:</i> ia memindahkan satu sesi les ke minggu berikutnya dan melindungi jam tidur 23:30–06:00 selama empat malam. <i>Lalu bicara:</i> ia bercerita kepada Dimas, teman satu kosnya, tentang minggu yang sedang ia jalani, dan setiap malam mereka berjalan kaki bersama ke warung."
+        "id": "Ia menjalankan dua langkah itu. <i>Kurangi dulu:</i> ia memindahkan satu sesi les ke minggu berikutnya dan menjaga jam tidur 23:30–06:00 selama empat malam. <i>Lalu bicarakan:</i> ia bercerita kepada Dimas, teman satu kosnya, tentang minggu yang sedang ia jalani, dan setiap malam mereka berjalan kaki bersama ke warung."
        },
        {
         "en": "On Saturday his score is <b>6/9</b>. He also notices something the lesson predicted: his Bab 4 writing on Friday went faster after the evening walk than after the coffee.",
-        "id": "Hari Sabtu skornya naik menjadi <b>6/9</b>. Ia juga memperhatikan sesuatu yang sudah diperkirakan pelajaran ini: menulis Bab 4 hari Jumat terasa lebih lancar setelah jalan kaki sore daripada setelah minum kopi."
+        "id": "Hari Sabtu skornya naik menjadi <b>6/9</b>. Ia juga menyadari sesuatu yang sudah dibahas di pelajaran ini: menulis Bab 4 hari Jumat terasa lebih lancar setelah jalan kaki sore daripada setelah minum kopi."
        }
       ]
      },
@@ -22172,11 +22172,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "In the Energy Planner below, take the nine-statement energy check from the slides above (count a statement as true if you rated it 4 or 5), rate each energy-ring system 1–5, and tick any overload signals present. Decide what your lowest-rated system is before you reveal.",
-        "id": "Di Perencana Energi di bawah, isi cek energi sembilan pernyataan dari slide di atas (hitung sebuah pernyataan benar kalau kamu memberinya nilai 4 atau 5), beri nilai 1–5 untuk setiap sistem dalam lingkaran energi, lalu centang tanda kelebihan beban yang sedang ada. Tentukan sistem mana yang nilainya paling rendah sebelum membuka pembahasan."
+        "id": "Di Perencana Energi di bawah, isi cek energi berisi sembilan pernyataan dari slide di atas (hitung sebuah pernyataan kalau kamu memberinya nilai 4 atau 5), beri nilai 1–5 untuk setiap sistem dalam lingkaran energi, lalu centang tanda kelebihan beban yang sedang kamu alami. Tentukan sistem mana yang nilainya paling rendah sebelum membuka pembahasan."
        },
        "debrief": {
         "en": "Your lowest-rated system is usually where the next 10% of energy is hiding. A single reading is a snapshot. The trend over four weekly readings is what tells you something, so take it again in seven days and compare.",
-        "id": "Sistem dengan nilai terendah biasanya menjadi tempat 10% energi berikutnya bersembunyi. Satu kali pencatatan hanyalah potret sesaat. Pola dari empat kali pencatatan mingguan itulah yang memberi tahu sesuatu, jadi catat lagi tujuh hari kemudian dan bandingkan."
+        "id": "Sistem dengan nilai terendah biasanya menjadi sumber tambahan energi yang paling mudah kamu dapat. Satu kali pencatatan hanyalah potret sesaat. Polanya baru terlihat dari empat kali pencatatan mingguan, jadi catat lagi tujuh hari kemudian dan bandingkan."
        }
       },
       {
@@ -22190,21 +22190,21 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "If your floor is something you would actually skip in a hard week, it isn't a floor. Make it smaller until you'd keep it on your worst day. The target can be ambitious; the floor must be unbreakable.",
-        "id": "Kalau batas minimummu masih sesuatu yang akan kamu lewatkan di minggu yang berat, itu bukan batas minimum. Perkecil sampai kamu yakin tetap menjalankannya di hari terburukmu. Targetnya boleh ambisius; batas minimumnya harus tidak bisa dilanggar."
+        "id": "Kalau batas minimummu masih mungkin kamu lewatkan di minggu yang berat, itu belum batas minimum. Perkecil sampai kamu yakin tetap menjalankannya di hari terburukmu. Targetnya boleh ambisius; batas minimumnya tidak boleh dilanggar."
        }
       },
       {
        "h": {
         "en": "Drill 3: Run the move-then-learn experiment (over six study sessions)",
-        "id": "Latihan 3: Jalankan eksperimen bergerak dulu, lalu belajar (selama enam sesi belajar)"
+        "id": "Latihan 3: Coba bergerak dulu, baru belajar (selama enam sesi belajar)"
        },
        "body": {
         "en": "On three sessions, take 15 minutes of brisk movement before the hardest topic. On three, start without it. End each with the same 10-question self-quiz and note minutes-to-focus.",
-        "id": "Di tiga sesi, bergeraklah cepat selama 15 menit sebelum topik tersulit. Di tiga sesi lainnya, langsung mulai tanpa bergerak. Tutup setiap sesi dengan kuis mandiri 10 soal yang sama dan catat berapa menit sampai kamu fokus."
+        "id": "Di tiga sesi, bergeraklah cukup cepat selama 15 menit sebelum mengerjakan topik tersulit. Di tiga sesi lainnya, langsung mulai tanpa bergerak. Tutup setiap sesi dengan kuis mandiri 10 soal yang sama, dan catat berapa menit yang kamu butuhkan sampai bisa fokus."
        },
        "debrief": {
         "en": "One person's six sessions aren't proof of anything general, but they are good evidence about you. Most learners find minutes-to-focus drops even when quiz scores barely move. Keep whichever version works for you.",
-        "id": "Enam sesi dari satu orang tidak membuktikan apa pun secara umum, tetapi itu bukti yang bagus tentang dirimu. Sebagian besar pelajar mendapati waktu untuk mulai fokus berkurang meski skor kuisnya hampir tidak berubah. Pertahankan versi mana pun yang paling cocok untukmu."
+        "id": "Enam sesi dari satu orang tidak membuktikan apa pun secara umum, tetapi cukup sebagai bukti tentang dirimu sendiri. Kebanyakan pelajar mendapati bahwa mereka lebih cepat fokus, walaupun skor kuisnya hampir tidak berubah. Pertahankan cara yang paling cocok untukmu."
        }
       },
       {
@@ -22214,11 +22214,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "For your next long task, write the expected effort at the start, middle and end, two self-talk phrases per stage, and two turn-back rules.",
-        "id": "Untuk tugas panjangmu berikutnya, tulis seberapa berat usaha yang kamu perkirakan di awal, tengah, dan akhir, dua frasa penyemangat untuk setiap tahap, dan dua aturan putar balik."
+        "id": "Untuk tugas panjangmu berikutnya, tulis perkiraan rasa beratnya di awal, tengah, dan akhir, dua kalimat penyemangat untuk setiap tahap, dan dua aturan putar balik."
        },
        "debrief": {
         "en": "When the middle feels hard, check it against the template before you decide anything. Most people quit in the middle because they hadn't expected the middle.",
-        "id": "Ketika bagian tengah terasa berat, cocokkan dulu dengan templatnya sebelum memutuskan apa pun. Kebanyakan orang menyerah di tengah karena mereka tidak mengira bagian tengah akan seberat itu."
+        "id": "Ketika bagian tengah terasa berat, cocokkan dulu dengan templatmu sebelum memutuskan apa pun. Kebanyakan orang menyerah di tengah karena tidak menyangka bagian tengah akan seberat itu."
        }
       },
       {
@@ -22232,7 +22232,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Your lowest-rated system is usually where the next 10% of energy is hiding. A single reading is a snapshot. The trend over four weekly readings is what tells you something, so take it again in seven days and compare.",
-        "id": "Sistem dengan nilai terendah biasanya menjadi tempat 10% energi berikutnya bersembunyi. Satu kali pencatatan hanyalah potret sesaat. Pola dari empat kali pencatatan mingguan itulah yang memberi tahu sesuatu, jadi catat lagi tujuh hari kemudian dan bandingkan."
+        "id": "Sistem dengan nilai terendah biasanya menjadi sumber tambahan energi yang paling mudah kamu dapat. Satu kali pencatatan hanyalah potret sesaat. Polanya baru terlihat dari empat kali pencatatan mingguan, jadi catat lagi tujuh hari kemudian dan bandingkan."
        }
       }
      ],
@@ -22241,21 +22241,21 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Saving recovery for “after everything is done”",
-         "id": "Menyimpan pemulihan untuk \"setelah semuanya selesai\""
+         "id": "Menunda pemulihan sampai \"semuanya selesai\""
         },
         "fix": {
          "en": "Put recovery in after each peak: daily, weekly, after exams. It is half the training.",
-         "id": "Taruh pemulihan setelah setiap puncak: harian, mingguan, setelah ujian. Pemulihan adalah separuh dari latihannya."
+         "id": "Jadwalkan pemulihan setelah setiap puncak: harian, mingguan, setelah ujian. Pemulihan adalah separuh dari latihannya."
         }
        },
        {
         "h": {
          "en": "Reading a hard day as a character flaw",
-         "id": "Menganggap hari yang berat sebagai cacat karakter"
+         "id": "Menganggap hari yang berat sebagai kelemahan diri"
         },
         "fix": {
          "en": "Check the dial (sleep, heat, food, mental load) first, then adjust the plan rather than the verdict.",
-         "id": "Periksa dulu penyebabnya (tidur, panas, makanan, beban pikiran), lalu sesuaikan rencananya, bukan vonisnya."
+         "id": "Periksa dulu penyebabnya (tidur, panas, makanan, beban pikiran), lalu ubah rencananya, bukan penilaian atas dirimu."
         }
        },
        {
@@ -22265,7 +22265,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Start easier than you can; use the talk test; don't miss two days in a row.",
-         "id": "Mulai lebih ringan dari kemampuanmu; pakai uji bicara; jangan melewatkan dua hari berturut-turut."
+         "id": "Mulai lebih ringan dari kemampuanmu; pakai uji bicara; jangan bolong dua hari berturut-turut."
         }
        },
        {
@@ -22275,7 +22275,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Drink to thirst, arrive hydrated, train in the cool hours, and stop at the warning signs.",
-         "id": "Minum saat haus, datang dalam keadaan cukup minum, berlatih di jam-jam yang sejuk, dan berhenti saat muncul tanda bahaya."
+         "id": "Minum saat haus, pastikan cukup minum sebelum mulai, berolahraga pada jam yang sejuk, dan berhenti saat muncul tanda bahaya."
         }
        }
       ]
@@ -22288,7 +22288,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Capacity grows when a demand one notch above your level is followed by enough recovery to adapt.",
-        "id": "Kapasitas tumbuh ketika tuntutan satu tingkat di atas kemampuanmu diikuti pemulihan yang cukup untuk beradaptasi."
+        "id": "Kapasitas bertambah ketika tuntutan satu tingkat di atas kemampuanmu diikuti pemulihan yang cukup."
        }
       },
       {
@@ -22298,7 +22298,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The gap between your natural sleep need and the sleep you actually get, accumulated across a week.",
-        "id": "Selisih antara kebutuhan tidur alamimu dan tidur yang benar-benar kamu dapat, yang menumpuk sepanjang minggu."
+        "id": "Selisih antara kebutuhan tidurmu dan tidur yang benar-benar kamu dapat, yang menumpuk sepanjang minggu."
        }
       },
       {
@@ -22308,17 +22308,17 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A free way to judge exercise intensity: you can sing (easy), talk (moderate) or say only a few words (vigorous).",
-        "id": "Cara gratis untuk menilai intensitas olahraga: kamu masih bisa bernyanyi (ringan), bicara (sedang), atau hanya bisa mengucapkan beberapa kata (berat)."
+        "id": "Cara gratis untuk mengukur intensitas olahraga: kamu masih bisa bernyanyi (ringan), berbicara (sedang), atau hanya bisa mengucapkan beberapa kata (berat)."
        }
       },
       {
        "term": {
         "en": "perceived effort",
-        "id": "usaha yang dirasakan"
+        "id": "rasa berat"
        },
        "def": {
         "en": "How hard a task feels, which, together with motivation, decides how long you keep going.",
-        "id": "Seberapa berat sebuah tugas terasa, yang bersama motivasi menentukan berapa lama kamu terus bertahan."
+        "id": "Seberapa berat sebuah tugas terasa. Bersama motivasi, rasa berat menentukan berapa lama kamu sanggup bertahan."
        }
       },
       {
@@ -22328,7 +22328,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Your written expectation of how hard each stage of a long task will feel, used to pace it.",
-        "id": "Perkiraan tertulismu tentang seberapa berat setiap tahap tugas panjang akan terasa, yang dipakai untuk mengatur temponya."
+        "id": "Perkiraan tertulis tentang seberapa berat setiap tahap sebuah tugas panjang akan terasa, yang kamu pakai untuk mengatur tenaga."
        }
       },
       {
@@ -22338,7 +22338,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Stress + rest = growth: capacity grows when a just-manageable demand is followed by enough recovery to adapt.",
-        "id": "Stres + istirahat = pertumbuhan: kapasitas tumbuh ketika tuntutan yang masih tertangani diikuti pemulihan yang cukup untuk beradaptasi."
+        "id": "Tekanan + istirahat = pertumbuhan: kapasitas bertambah ketika tuntutan yang masih sanggup kamu tangani diikuti pemulihan yang cukup."
        }
       }
      ],
@@ -23355,7 +23355,7 @@ window.MT_LMS['the-map'] = {
      },
      "outcomeDetail": {
       "en": "By the end you can separate a stressor from the stress it causes, do a cool-down in 2, 10 or 30 minutes, plan what you control and reframe what you cannot, name three values and act on one on a low-energy day, regain focus with the ten-second reset and defusion, and recognise when to involve someone else.",
-      "id": "Di akhir pelajaran kamu bisa memisahkan pemicu stres dari stres yang ditimbulkannya, melakukan pendinginan dalam 2, 10, atau 30 menit, merencanakan yang bisa kamu kendalikan dan meubah cara pandangmu terhadap yang tidak, menyebutkan tiga nilai dan bertindak sesuai salah satunya di hari yang lesu, kembali fokus dengan reset sepuluh detik dan defusi, serta mengenali kapan perlu melibatkan orang lain."
+      "id": "Di akhir pelajaran kamu bisa memisahkan pemicu stres dari stres yang ditimbulkannya, melakukan pendinginan dalam 2, 10, atau 30 menit, merencanakan yang bisa kamu kendalikan dan mengubah cara pandangmu terhadap yang tidak, menyebutkan tiga nilai dan bertindak sesuai salah satunya di hari yang lesu, kembali fokus dengan reset sepuluh detik dan defusi, serta mengenali kapan perlu melibatkan orang lain."
      },
      "overview": {
       "en": "Lesson 5.1 gave you the energy systems. This lesson is about what happens when pressure hits them: a sidang, a rejection email, a supervisor's sharp comment, three deadlines in one week. You'll learn why finishing the task doesn't switch off the stress, how to cool your body down, how to pick the right response for problems you can and can't control, and how to keep acting on what matters to you even when you don't feel confident. These are trainable skills. Elite performers practise them, and so can you. <b>Original version.</b> Lesson 5.1 gave you the energy systems. This lesson is about what happens when pressure hits them: a sidang, a rejection email, a supervisor's sharp comment, three deadlines in one week. You'll learn why finishing the task doesn't switch off the stress, how to let your body finish, how to pick the right response for problems you can and can't control, and how to keep acting on what matters to you even when you don't feel confident. These are trainable skills. Elite performers practise them, and so can you.",
@@ -23401,11 +23401,11 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>What it looks like.</b> You finish UAS week and expect relief. Instead you get sick on the first day of the holiday, can't sleep, or feel flat for days. That isn't weakness. It is an alarm nobody switched off.",
-         "id": "<b>Seperti apa wujudnya.</b> Kamu menyelesaikan minggu UAS dan berharap lega. Yang terjadi malah jatuh sakit di hari pertama libur, susah tidur, atau merasa hampa berhari-hari. Itu bukan kelemahan. Itu alarm yang belum dimatikan siapa pun."
+         "id": "<b>Seperti apa contohnya.</b> Kamu melewati minggu UAS dan berharap merasa lega. Yang terjadi malah jatuh sakit di hari pertama libur, susah tidur, atau merasa hampa berhari-hari. Itu bukan kelemahan. Itu alarm yang belum dimatikan."
         },
         {
          "en": "<b>When to apply it.</b> After any stressful event, whether or not the problem is solved.",
-         "id": "<b>Kapan menerapkannya.</b> Setelah setiap peristiwa yang menegangkan, entah masalahnya sudah selesai atau belum."
+         "id": "<b>Kapan dipakai.</b> Setelah setiap peristiwa yang menegangkan, entah masalahnya sudah selesai atau belum."
         },
         {
          "en": "<b>Common mistake.</b> Thinking “it's done now, I should feel fine” and blaming yourself when you don't.",
@@ -23415,7 +23415,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<i>Evidence note: the difference between a stressor and the stress response is standard stress physiology. “Switching the alarm off” is a picture, not a measured endpoint. Read it as “help your body come down”.</i>",
-         "id": "<i>Catatan bukti: perbedaan antara pemicu stres dan respons stres adalah fisiologi stres yang baku. “Mematikan alarm” adalah gambaran, bukan titik akhir yang terukur. Bacalah sebagai “bantu tubuhmu turun kembali”.</i>"
+         "id": "<i>Catatan bukti: perbedaan antara pemicu stres dan respons stres sudah baku dalam ilmu fisiologi. “Mematikan alarm” hanyalah perumpamaan, bukan titik akhir yang bisa diukur. Artinya: “bantu tubuhmu kembali tenang”.</i>"
         }
        ]
       },
@@ -23432,15 +23432,15 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Other things that help some people.</b> A good cry somewhere safe, music, drawing, cooking, time with a pet. For many Indonesian learners, prayer, dzikir and worship are how the body settles. Put on your menu what is yours; nobody here prescribes it.",
-         "id": "<b>Hal lain yang menolong sebagian orang.</b> Menangis sepuasnya di tempat yang aman, musik, menggambar, memasak, bermain dengan hewan peliharaan. Bagi banyak pembelajar Indonesia, doa, dzikir, dan ibadah adalah cara tubuh menjadi tenang. Masukkan ke menumu apa yang memang milikmu; tidak ada yang mewajibkannya di sini."
+         "id": "<b>Hal lain yang menolong sebagian orang.</b> Menangis sepuasnya di tempat yang aman, mendengarkan musik, menggambar, memasak, bermain dengan hewan peliharaan. Bagi banyak pembelajar di Indonesia, doa, zikir, dan ibadah juga menenangkan tubuh. Masukkan ke daftarmu apa yang memang cocok untukmu; tidak ada yang wajib di sini."
         },
         {
          "en": "<b>How to practise.</b> Build a personal menu with one option per size and use one every day, not only at weekends. Rate stress 0–10 before and after. A drop of two points or more means it works for you. If an option does nothing after three tries, pick another. People differ.",
-         "id": "<b>Cara berlatih.</b> Susun menu pribadi dengan satu pilihan per ukuran dan pakai satu setiap hari, bukan hanya di akhir pekan. Beri nilai stres 0–10 sebelum dan sesudahnya. Turun dua poin atau lebih berarti cara itu cocok untukmu. Kalau sebuah pilihan tidak berpengaruh setelah tiga kali dicoba, ganti dengan yang lain. Tiap orang berbeda."
+         "id": "<b>Cara berlatih.</b> Susun daftar pribadimu dengan satu pilihan untuk setiap durasi, dan pakai satu setiap hari, bukan hanya di akhir pekan. Beri nilai stresmu 0–10 sebelum dan sesudahnya. Kalau turun dua poin atau lebih, cara itu cocok untukmu. Kalau sebuah pilihan tidak berpengaruh setelah tiga kali dicoba, ganti dengan yang lain. Setiap orang berbeda."
         },
         {
          "en": "<b>How this connects to 5.1.</b> Scrolling, snacking and binge-watching numb the feeling without ending it. A cool-down goes <i>through</i> the stress rather than around it. The test is simple: if an evening of scrolling leaves you no lighter, it was not a cool-down.",
-         "id": "<b>Kaitannya dengan 5.1.</b> Menggulir layar, ngemil, dan maraton tontonan membius perasaannya tanpa mengakhirinya. Pendinginan berjalan <i>melewati</i> stres, bukan memutarinya. Ujinya sederhana: kalau semalaman menggulir layar tidak membuatmu lebih ringan, itu bukan pendinginan."
+         "id": "<b>Kaitannya dengan Pelajaran 5.1.</b> Menggulir layar, ngemil, dan menonton maraton hanya meredam perasaannya, tidak menuntaskannya. Pendinginan <i>menuntaskan</i> stres, bukan menghindarinya. Cara mengujinya sederhana: kalau semalaman menggulir layar tidak membuatmu merasa lebih ringan, itu bukan pendinginan."
         }
        ],
        "table": {
@@ -23527,7 +23527,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Common mistakes.</b> Waiting for the weekend; choosing an option you hate; expecting one walk to clear a month of backlog. A month of leftovers takes weeks of daily cool-downs.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menunggu akhir pekan; memilih cara yang kamu benci; berharap sekali jalan kaki menghapus tumpukan sebulan. Sisa sebulan butuh pendinginan harian selama berminggu-minggu."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Menunggu akhir pekan; memilih cara yang tidak kamu sukai; berharap satu kali jalan kaki bisa menghapus stres yang menumpuk sebulan. Tumpukan sebulan butuh pendinginan harian selama berminggu-minggu."
         }
        ]
       },
@@ -23544,21 +23544,21 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Frustration is a gauge.</b> Part of your mind keeps comparing the effort you put in with the progress you see. When effort keeps running ahead of progress you feel frustrated; if the gap stays open long enough, frustration turns into “why bother”. Read it as a number on the gauge, not a verdict on your worth.",
-         "id": "<b>Frustrasi adalah alat ukur.</b> Sebagian pikiranmu terus membandingkan usaha yang kamu keluarkan dengan kemajuan yang kamu lihat. Ketika usaha terus melampaui kemajuan, kamu merasa frustrasi; kalau jaraknya dibiarkan terbuka cukup lama, frustrasi berubah menjadi “buat apa lagi”. Bacalah itu sebagai angka di alat ukur, bukan vonis atas nilai dirimu."
+         "id": "<b>Frustrasi adalah alat ukur.</b> Sebagian pikiranmu terus membandingkan usaha yang kamu keluarkan dengan kemajuan yang terlihat. Kalau usaha terus lebih besar daripada kemajuan, kamu merasa frustrasi; kalau keadaan itu berlangsung cukup lama, frustrasi berubah menjadi “buat apa lagi”. Anggap itu sebagai angka pada alat ukur, bukan penilaian atas harga dirimu."
         },
         {
          "en": "<b>Move the finish line closer.</b> When progress is real but slower than you expected, change what counts as done this week. Pick a finish line that is near, concrete and yours to reach. “Finish my final-year thesis” becomes “Send Pak Arif five cleaned references and a one-paragraph progress note by Thursday.”",
-         "id": "<b>Dekatkan garis finisnya.</b> Ketika kemajuanmu nyata tetapi lebih lambat dari perkiraan, ubah apa yang dihitung selesai minggu ini. Pilih garis finis yang dekat, konkret, dan bisa kamu capai sendiri. “Menyelesaikan skripsi” menjadi “Mengirim lima referensi yang sudah rapi dan catatan kemajuan satu paragraf ke Pak Arif paling lambat Kamis.”"
+         "id": "<b>Dekatkan garis finisnya.</b> Ketika kemajuanmu nyata tetapi lebih lambat dari perkiraan, ubah ukuran “selesai” untuk minggu ini. Pilih garis finis yang dekat, konkret, dan bisa kamu capai sendiri. “Menyelesaikan skripsi” menjadi “Mengirim lima referensi yang sudah rapi dan catatan kemajuan satu paragraf ke Pak Arif paling lambat Kamis.”"
         },
         {
          "en": "<b>Stay or go.</b> For a role that takes more than it gives (an organisation, a side job, a toxic internship), decide on paper. Write what staying gives you and costs you, now and a year from now; do the same for leaving; then add two rows: values and safety net (savings, next option, family obligations). Never decide while you are still shaking. Cool down first and sleep on it.",
-         "id": "<b>Bertahan atau pergi.</b> Untuk peran yang mengambil lebih banyak daripada yang diberikannya (organisasi, kerja sampingan, magang yang toksik), putuskan di atas kertas. Tulis apa yang kamu dapat dan apa yang kamu bayar kalau bertahan, sekarang dan setahun lagi; lakukan hal yang sama untuk pergi; lalu tambahkan dua baris: nilai dan jaring pengaman (tabungan, pilihan berikutnya, kewajiban keluarga). Jangan pernah memutuskan selagi masih gemetar. Lakukan pendinginan dulu, lalu tidur."
+         "id": "<b>Bertahan atau pergi.</b> Untuk peran yang lebih banyak mengambil daripada memberi (organisasi, kerja sampingan, magang yang tidak sehat), putuskan di atas kertas. Tulis apa yang kamu dapat dan apa yang kamu korbankan kalau bertahan, sekarang dan setahun lagi; lakukan hal yang sama untuk pilihan pergi; lalu tambahkan dua baris: nilai dan jaring pengaman (tabungan, pilihan berikutnya, kewajiban kepada keluarga). Jangan pernah memutuskan saat emosimu masih tinggi. Lakukan pendinginan dulu, lalu tidur."
         }
        ],
        "after": [
         {
          "en": "<b>Example.</b> A wave of rejections during a hiring freeze. The market is outside your control, so reframe it: “This is hard, and it is teaching me to tailor applications properly.” Your CV, portfolio and network are inside it, so plan for them. Do a cool-down tonight either way.",
-         "id": "<b>Contoh.</b> Rentetan penolakan di tengah pembekuan rekrutmen. Pasar kerja di luar kendalimu, jadi ubah cara pandangmu: “Ini berat, dan ini mengajariku menyesuaikan lamaran dengan sungguh-sungguh.” CV, portofolio, dan jaringanmu ada di dalam kendalimu, jadi rencanakan. Apa pun pilihanmu, lakukan pendinginan malam ini."
+         "id": "<b>Contoh.</b> Penolakan beruntun ketika banyak perusahaan menahan rekrutmen. Pasar kerja ada di luar kendalimu, jadi ubah cara pandangmu: “Ini berat, dan ini mengajariku menyesuaikan lamaran dengan sungguh-sungguh.” CV, portofolio, dan jaringanmu ada di dalam kendalimu, jadi buat rencana. Apa pun pilihanmu, lakukan pendinginan malam ini."
         }
        ]
       },
@@ -23584,7 +23584,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "One-line practice",
-          "id": "Latihan satu baris"
+          "id": "Latihan satu kalimat"
          }
         ],
         "rows": [
@@ -23623,11 +23623,11 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Ask what the feeling is protecting, and what your usual reaction gets you short-term and costs you long-term",
-           "id": "Tanyakan apa yang sedang dilindungi perasaan itu, dan apa yang kamu dapat dari reaksi biasamu dalam jangka pendek serta apa kerugiannya dalam jangka panjang"
+           "id": "Tanyakan apa yang sedang dilindungi perasaan itu, apa yang kamu dapat dari reaksimu yang biasa dalam jangka pendek, dan apa kerugiannya dalam jangka panjang"
           },
           {
            "en": "“It's protecting my wish to do well. My usual reaction is avoiding Bu Wulan.”",
-           "id": "\"Rasa ini melindungi keinginanku untuk tampil baik. Reaksiku biasanya menghindari Bu Wulan.\""
+           "id": "\"Rasa ini melindungi keinginanku untuk terlihat baik. Biasanya aku bereaksi dengan menghindari Bu Wulan.\""
           }
          ],
          [
@@ -23647,15 +23647,15 @@ window.MT_LMS['the-map'] = {
          [
           {
            "en": "5 · Choose toward",
-           "id": "5 · Pilih ke arah nilai"
+           "id": "5 · Pilih sesuai nilaimu"
           },
           {
            "en": "Address it or let it go, but either way take the next action that moves you toward a value",
-           "id": "Tanggapi atau lepaskan, tetapi apa pun pilihannya, ambil tindakan berikutnya yang membawamu ke arah sebuah nilai"
+           "id": "Tangani atau lepaskan; apa pun pilihanmu, ambil tindakan berikutnya yang sesuai dengan salah satu nilaimu"
           },
           {
            "en": "“Ask one clarifying question, because I value learning.”",
-           "id": "\"Ajukan satu pertanyaan klarifikasi, karena aku menghargai belajar.\""
+           "id": "\"Ajukan satu pertanyaan untuk memperjelas, karena bagiku belajar itu penting.\""
           }
          ],
          [
@@ -23665,18 +23665,18 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Come back to people and recovery",
-           "id": "Kembali ke orang-orang dan ke pemulihan"
+           "id": "Kembali kepada orang-orang terdekat, lalu beristirahat"
           },
           {
            "en": "Message one person in your inner circle",
-           "id": "Kirim pesan ke satu orang di lingkar dekatmu"
+           "id": "Kirim pesan ke satu orang di lingkaran terdekatmu"
           }
          ]
         ],
         "rowHead": true,
         "caption": {
          "en": "Steps 1–3 work on the feeling; step 4 on the body; steps 5 and 6 on what you do next.",
-         "id": "Langkah 1–3 mengolah rasanya; langkah 4 tubuhnya; langkah 5 dan 6 apa yang kamu lakukan berikutnya."
+         "id": "Langkah 1–3 mengolah perasaannya; langkah 4 menenangkan tubuh; langkah 5 dan 6 menentukan apa yang kamu lakukan berikutnya."
         }
        },
        "after": [
@@ -23695,7 +23695,7 @@ window.MT_LMS['the-map'] = {
         },
         "title": {
          "en": "The six-step flexibility sequence",
-         "id": "Rangkaian kelenturan enam langkah"
+         "id": "Enam langkah kelenturan emosi"
         },
         "items": [
          {
@@ -23705,7 +23705,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Name it, locate it, rate it",
-           "id": "Sebutkan, temukan letaknya, beri nilai"
+           "id": "Sebutkan, cari letaknya, beri nilai"
           }
          },
          {
@@ -23741,11 +23741,11 @@ window.MT_LMS['the-map'] = {
          {
           "h": {
            "en": "Choose toward",
-           "id": "Pilih ke arah nilai"
+           "id": "Pilih sesuai nilaimu"
           },
           "sub": {
            "en": "Next action toward a value",
-           "id": "Tindakan berikutnya ke arah sebuah nilai"
+           "id": "Tindakan berikutnya yang sesuai dengan nilaimu"
           }
          },
          {
@@ -23755,17 +23755,17 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "People, then recovery",
-           "id": "Orang-orang dulu, lalu pemulihan"
+           "id": "Orang-orang terdekat dulu, lalu pemulihan"
           }
          }
         ],
         "note": {
          "en": "Steps 1–3 work on the feeling; step 4 on the body; steps 5 and 6 on what you do next.",
-         "id": "Langkah 1–3 mengolah rasanya; langkah 4 tubuhnya; langkah 5 dan 6 apa yang kamu lakukan berikutnya."
+         "id": "Langkah 1–3 mengolah perasaannya; langkah 4 menenangkan tubuh; langkah 5 dan 6 menentukan apa yang kamu lakukan berikutnya."
         },
         "longdesc": {
          "en": "A six-step sequence. The first three steps (notice, make room, get curious) work on the feeling itself. Step four, cool down, settles the body before any big decision. Step five, choose toward, takes the next action toward a named value, whether you address the feeling or let it go. Step six returns you to people and rest.",
-         "id": "Rangkaian enam langkah. Tiga langkah pertama (sadari, beri ruang, cari tahu) menggarap perasaannya sendiri. Langkah keempat, pendinginan, menenangkan tubuh sebelum keputusan besar apa pun. Langkah kelima, pilih arah, mengambil tindakan berikutnya menuju sebuah nilai yang kamu sebut, entah kamu menangani perasaan itu atau melepaskannya. Langkah keenam mengembalikanmu kepada orang-orang dan istirahat."
+         "id": "Rangkaian enam langkah. Tiga langkah pertama (sadari, beri ruang, cari tahu) mengolah perasaannya. Langkah keempat, pendinginan, menenangkan tubuh sebelum kamu mengambil keputusan besar apa pun. Langkah kelima, pilih sesuai nilaimu: ambil tindakan berikutnya yang sesuai dengan nilai yang kamu sebutkan, entah kamu menangani perasaan itu atau melepaskannya. Langkah keenam membawamu kembali kepada orang-orang terdekat dan istirahat."
         }
        }
       },
@@ -23773,24 +23773,24 @@ window.MT_LMS['the-map'] = {
        "icon": "compass",
        "h": {
         "en": "Values and committed action: what to choose toward",
-        "id": "Nilai dan tindakan berkomitmen: ke mana kamu memilih melangkah"
+        "id": "Nilai dan tindakan berkomitmen: ke arah mana kamu memilih melangkah"
        },
        "body": {
         "en": "A goal is a destination you can reach: “get into a management trainee programme”, “GPA 3.5”. A value is a <b>direction</b> you keep travelling: “being a reliable teammate”, “learning bravely”, “caring for my family”. You never finish a value, but you can take a step toward it at any moment. Mental strength is not the absence of doubt. It is doing what you planned, for the reason you chose, <i>while</i> the doubt is still talking. You do not need to feel confident to act. Prepare as if confidence matters; act as if it does not have to be there.",
-        "id": "Tujuan adalah tempat yang bisa kamu capai: “lolos program management trainee”, “IPK 3,5”. Nilai adalah <b>arah</b> yang terus kamu tempuh: “menjadi rekan tim yang bisa diandalkan”, “belajar dengan berani”, “merawat keluargaku”. Sebuah nilai tidak pernah selesai, tetapi kamu bisa melangkah ke arahnya kapan saja. Kekuatan mental bukan berarti tidak ada keraguan. Kekuatan mental adalah mengerjakan yang sudah kamu rencanakan, karena alasan yang kamu pilih, <i>sementara</i> keraguan itu masih berbicara. Kamu tidak perlu merasa percaya diri untuk bertindak. Bersiaplah seolah rasa percaya diri itu penting; bertindaklah seolah ia tidak harus hadir."
+        "id": "Tujuan adalah tempat yang bisa kamu capai: “lolos program management trainee”, “IPK 3,5”. Nilai adalah <b>arah</b> yang terus kamu tempuh: “menjadi rekan tim yang bisa diandalkan”, “belajar dengan berani”, “merawat keluargaku”. Sebuah nilai tidak pernah selesai, tetapi kamu bisa melangkah ke arahnya kapan saja. Kekuatan mental bukan berarti tidak pernah ragu. Kekuatan mental berarti tetap mengerjakan yang sudah kamu rencanakan, dengan alasan yang kamu pilih sendiri, <i>walaupun</i> keraguan itu masih terdengar. Kamu tidak perlu merasa percaya diri dulu untuk bertindak. Bersiaplah sebaik mungkin supaya lebih percaya diri, tetapi bertindaklah meskipun rasa percaya diri itu belum datang."
        },
        "bullets": [
         {
          "en": "<b>Commitment is behaviour; motivation is a feeling.</b> Motivation comes and goes; commitment is the step you take toward a value anyway. On a low-energy day, shrink the task, not the effort: do your minimum committed action with everything you have today, then stop without guilt. Rest is itself a committed action toward health.",
-         "id": "<b>Komitmen adalah perilaku; motivasi adalah perasaan.</b> Motivasi datang dan pergi; komitmen adalah langkah menuju sebuah nilai yang tetap kamu ambil. Di hari yang lesu, kecilkan tugasnya, bukan kesungguhannya: kerjakan tindakan berkomitmen minimummu dengan seluruh tenaga yang kamu punya hari ini, lalu berhenti tanpa rasa bersalah. Istirahat sendiri adalah tindakan berkomitmen demi kesehatan."
+         "id": "<b>Komitmen adalah perilaku; motivasi adalah perasaan.</b> Motivasi datang dan pergi; komitmen adalah langkah yang tetap kamu ambil ke arah nilaimu. Di hari yang lesu, perkecil tugasnya, bukan kesungguhannya: kerjakan tindakan berkomitmen minimummu dengan seluruh tenaga yang kamu punya hari itu, lalu berhenti tanpa rasa bersalah. Beristirahat juga tindakan berkomitmen, demi kesehatan."
         },
         {
          "en": "<b>Three visitors, and what to do with each.</b> When you commit to something, expect three visitors. A thought that says you can't: let it talk while you start (defusion, below). A wish to wait until it feels easier: start uncomfortable; the feeling follows the action more often than it leads it. A plan that was too big: cut it in half and keep the reason.",
-         "id": "<b>Tiga tamu, dan cara menghadapinya.</b> Ketika kamu berkomitmen pada sesuatu, bersiaplah kedatangan tiga tamu. Pikiran yang berkata kamu tidak bisa: biarkan ia bicara sementara kamu mulai (defusi, di bawah). Keinginan menunggu sampai terasa lebih mudah: mulailah dalam keadaan tidak nyaman; perasaan lebih sering mengikuti tindakan daripada mendahuluinya. Rencana yang terlalu besar: potong separuhnya dan pertahankan alasannya."
+         "id": "<b>Tiga tamu, dan cara menghadapinya.</b> Begitu kamu berkomitmen pada sesuatu, bersiaplah kedatangan tiga tamu. Pikiran yang berkata kamu tidak bisa: biarkan ia berbicara sementara kamu mulai bekerja (lihat defusi di bawah). Keinginan untuk menunggu sampai terasa lebih mudah: mulailah walaupun tidak nyaman; perasaan lebih sering mengikuti tindakan daripada mendahuluinya. Rencana yang terlalu besar: potong separuhnya, tetapi pertahankan alasannya."
         },
         {
          "en": "<b>Both/and values.</b> Much writing about values assumes they are purely personal. In many Asian settings people hold duties to parents, teachers and community alongside personal wishes, and both are real values. This fits Indonesia well. <i>Berbakti</i>, <i>menjaga nama keluarga</i> and <i>bermanfaat bagi orang lain</i> are values too. When your parents want PNS or a state-owned enterprise and you want a startup, look for a both/and action rather than a forced choice: apply to three of each, and share a monthly progress update with Ibu. The test of a freely chosen value is whether you hold it with “want to”, not only a fear-based “have to”.",
-         "id": "<b>Nilai “dua-duanya”.</b> Banyak tulisan tentang nilai mengandaikan bahwa nilai itu murni urusan pribadi. Di banyak masyarakat Asia, orang memegang kewajiban kepada orang tua, guru, dan komunitas berdampingan dengan keinginan pribadi, dan keduanya sama-sama nilai yang nyata. Ini cocok dengan Indonesia. <i>Berbakti</i>, <i>menjaga nama keluarga</i>, dan <i>bermanfaat bagi orang lain</i> juga nilai. Ketika orang tuamu menginginkan PNS atau BUMN dan kamu menginginkan startup, carilah tindakan “dua-duanya”, bukan pilihan yang dipaksakan: lamar tiga di masing-masing, dan kabari Ibu perkembangannya setiap bulan. Uji sebuah nilai yang dipilih dengan bebas adalah apakah kamu memegangnya dengan “aku mau”, bukan hanya “aku harus” yang lahir dari rasa takut."
+         "id": "<b>Nilai “dua-duanya”.</b> Banyak tulisan tentang nilai menganggap nilai sebagai urusan pribadi semata. Di banyak masyarakat Asia, orang memegang kewajiban kepada orang tua, guru, dan komunitas berdampingan dengan keinginan pribadi, dan keduanya sama-sama nilai yang nyata. Begitu juga di Indonesia. <i>Berbakti</i>, <i>menjaga nama keluarga</i>, dan <i>bermanfaat bagi orang lain</i> juga nilai. Kalau orang tuamu ingin kamu menjadi PNS atau bekerja di BUMN sedangkan kamu ingin bekerja di startup, carilah tindakan “dua-duanya”, bukan pilihan yang dipaksakan: lamar tiga lowongan di masing-masing jalur, dan kabari Ibu perkembangannya setiap bulan. Tanda bahwa sebuah nilai benar-benar kamu pilih sendiri: kamu memegangnya karena “aku mau”, bukan hanya karena “aku harus” yang lahir dari rasa takut."
         }
        ]
       },
@@ -23802,26 +23802,26 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Under pressure your attention is in one of four places. <b>On the task:</b> the question in front of you and your plan for it. This is where you want to be. <b>On the noise:</b> the phone, the room, the examiner's frown. <b>On the score:</b> judging how it is going (“that answer was bad”) or what it will cost (“if I fail, my GPA…”). <b>Elsewhere:</b> life outside this moment. This is your <b>attention map</b>. The <b>ten-second reset</b> brings you back to the task in three moves: <b>Spot</b> (where am I on the map?), <b>Exhale</b> (one slow breath out, feet flat on the floor), <b>Return</b> (back to the task, for example by restating the question in your own words).",
-        "id": "Di bawah tekanan, perhatianmu ada di salah satu dari empat tempat. <b>Pada tugas:</b> pertanyaan di depanmu dan rencanamu untuk menjawabnya. Di sinilah kamu ingin berada. <b>Pada gangguan:</b> ponsel, ruangan, kerutan dahi penguji. <b>Pada skor:</b> menilai bagaimana jalannya (“jawaban tadi jelek”) atau apa akibatnya (“kalau gagal, IPK-ku…”). <b>Di tempat lain:</b> hidup di luar momen ini. Inilah <b>peta perhatianmu</b>. <b>Reset sepuluh detik</b> membawamu kembali ke tugas dalam tiga gerakan: <b>Sadari</b> (aku sedang di mana di peta?), <b>Embuskan</b> (satu embusan napas pelan, telapak kaki rata di lantai), <b>Kembali</b> (balik ke tugas, misalnya dengan mengulang pertanyaannya dengan kata-katamu sendiri)."
+        "id": "Di bawah tekanan, perhatianmu berada di salah satu dari empat tempat. <b>Pada tugas:</b> pertanyaan di depanmu dan rencanamu untuk menjawabnya. Di sinilah seharusnya perhatianmu berada. <b>Pada gangguan:</b> ponsel, suasana ruangan, kerutan di dahi penguji. <b>Pada skor:</b> menilai jalannya ujian (“jawaban tadi jelek”) atau memikirkan akibatnya (“kalau gagal, IPK-ku…”). <b>Di tempat lain:</b> memikirkan hal di luar momen ini. Inilah <b>peta perhatianmu</b>. <b>Reset sepuluh detik</b> membawamu kembali ke tugas dalam tiga langkah: <b>Sadari</b> (perhatianku sedang di mana?), <b>Embuskan</b> (satu embusan napas pelan, kedua telapak kaki menapak lantai), <b>Kembali</b> (kembali ke tugas, misalnya dengan mengulang pertanyaannya dengan kata-katamu sendiri)."
        },
        "bullets": [
         {
          "en": "<b>Defusion: thoughts are events, not instructions.</b> Trying to suppress a thought makes it return more often. Defusion changes your relationship to the thought instead of arguing with it. Prefix it: “I'm having the thought that I'll blank out.” Name the story: “Ah, the ‘not good enough’ channel again.” Say it slowly, or in a silly voice, until it is just sound. Thank your mind (“thanks, mind, for trying to protect me”), then take the next task action.",
-         "id": "<b>Defusi: pikiran adalah peristiwa, bukan perintah.</b> Berusaha menekan sebuah pikiran justru membuatnya lebih sering kembali. Defusi mengubah hubunganmu dengan pikiran itu alih-alih berdebat dengannya. Beri awalan: \"Aku sedang punya pikiran bahwa aku akan blank.\" Beri nama ceritanya: \"Ah, saluran 'aku tidak cukup baik' lagi.\" Ucapkan pelan-pelan, atau dengan suara konyol, sampai pikiran itu hanya jadi bunyi. Berterima kasihlah pada pikiranmu (\"makasih, pikiran, sudah mencoba melindungiku\"), lalu kerjakan langkah berikutnya dari tugasmu."
+         "id": "<b>Defusi: pikiran adalah peristiwa, bukan perintah.</b> Makin kamu berusaha menekan sebuah pikiran, makin sering pikiran itu kembali. Dengan defusi, kamu tidak berdebat dengan pikiran itu, melainkan mengubah caramu menyikapinya. Tambahkan awalan: \"Aku sedang berpikir bahwa aku akan blank.\" Beri nama ceritanya: \"Ah, cerita 'aku tidak cukup baik' lagi.\" Ucapkan pelan-pelan, atau dengan suara lucu, sampai pikiran itu tinggal bunyi. Berterima kasihlah kepada pikiranmu (\"makasih, sudah mencoba melindungiku\"), lalu kerjakan langkah berikutnya dari tugasmu."
         },
         {
          "en": "<b>When to use which.</b> Use positive reappraisal when a new meaning feels genuinely true and you have time to reflect. Use defusion when a thought is sticky, pressure is acute, or you notice you're arguing with your own mind. Before sidang, defusion usually works better than trying to convince yourself.",
-         "id": "<b>Kapan memakai yang mana.</b> Pakai cara pandang baru yang positif ketika makna baru itu terasa sungguh benar dan kamu punya waktu untuk merenung. Pakai defusi ketika sebuah pikiran terus melekat, tekanannya sedang tinggi, atau kamu sadar sedang berdebat dengan pikiranmu sendiri. Sebelum sidang, defusi biasanya lebih berhasil daripada mencoba meyakinkan diri sendiri."
+         "id": "<b>Kapan memakai yang mana.</b> Pakai cara pandang baru yang positif ketika makna baru itu terasa benar-benar masuk akal dan kamu punya waktu untuk merenung. Pakai defusi ketika sebuah pikiran terus menempel, tekanannya sedang tinggi, atau kamu sadar sedang berdebat dengan pikiranmu sendiri. Sebelum sidang, defusi biasanya lebih berhasil daripada mencoba meyakinkan diri sendiri."
         },
         {
          "en": "<b>Practise little and often.</b> Start with five minutes of breath-anchored attention a day. In studies with soldiers and students, building toward about 12 minutes a day protected attention under demanding conditions. Self-guided practice in this module is always 10 minutes or less, optional, eyes-open allowed, with an exit. Mindfulness can stir up difficult feelings; if it does, stop and talk to someone.",
-         "id": "<b>Berlatih sedikit tapi sering.</b> Mulailah dengan lima menit melatih perhatian yang berpijak pada napas setiap hari. Dalam penelitian dengan tentara dan mahasiswa, latihan yang ditingkatkan sampai sekitar 12 menit sehari melindungi perhatian dalam kondisi yang berat. Latihan mandiri di modul ini selalu 10 menit atau kurang, boleh dilewati, boleh dengan mata terbuka, dan selalu ada jalan keluar. Mindfulness bisa memunculkan perasaan yang sulit; kalau itu terjadi, berhentilah dan bicaralah dengan seseorang."
+         "id": "<b>Berlatih sedikit tapi sering.</b> Mulailah dengan lima menit sehari melatih perhatian dengan berfokus pada napas. Dalam penelitian terhadap tentara dan mahasiswa, latihan yang ditingkatkan sampai sekitar 12 menit sehari menjaga konsentrasi dalam kondisi yang berat. Latihan mandiri di modul ini selalu 10 menit atau kurang, boleh dilewati, boleh dilakukan dengan mata terbuka, dan boleh dihentikan kapan saja. Mindfulness bisa memunculkan perasaan yang sulit; kalau itu terjadi, berhentilah dan bicaralah dengan seseorang."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the attention map is a teaching device, not a tested instrument. The rebound effect of suppressing thoughts is well supported. The attention-training findings are promising but limited.</i>",
-         "id": "<i>Catatan bukti: peta perhatian adalah alat bantu mengajar, bukan instrumen yang sudah diuji. Efek berbalik dari menekan pikiran didukung bukti yang kuat. Temuan tentang latihan perhatian menjanjikan tetapi masih terbatas.</i>"
+         "id": "<i>Catatan bukti: peta perhatian adalah alat bantu belajar, bukan instrumen yang sudah teruji. Bahwa menekan pikiran justru membuatnya makin sering muncul sudah didukung bukti yang kuat. Temuan tentang latihan perhatian menjanjikan, tetapi masih terbatas.</i>"
         }
        ]
       },
@@ -23829,32 +23829,32 @@ window.MT_LMS['the-map'] = {
        "icon": "users",
        "h": {
         "en": "Rest, connection, the inner critic, and knowing when to get help",
-        "id": "Istirahat, keterhubungan, kritikus dalam diri, dan tahu kapan perlu bantuan"
+        "id": "Istirahat, orang-orang terdekat, kritikus dalam diri, dan kapan perlu bantuan"
        },
        "body": {
         "en": "Rest has types: sleep (non-negotiable), mind-wandering time, and active rest (switching gears, for example from analysis to cooking). Guilt about resting is a slow leak that lowers the value of the rest you do take. Nobody can give you an exact number of hours for rest; the strong evidence is for sleep itself, so protect that first.",
-        "id": "Istirahat ada jenisnya: tidur (tidak bisa ditawar), waktu membiarkan pikiran mengembara, dan istirahat aktif (ganti gigi, misalnya dari analisis ke memasak). Rasa bersalah karena beristirahat adalah kebocoran pelan yang menurunkan nilai istirahat yang kamu ambil. Tidak ada yang bisa memberimu angka pasti berapa jam harus beristirahat; bukti yang kuat ada pada tidur itu sendiri, jadi lindungi itu lebih dulu."
+        "id": "Istirahat ada beberapa jenis: tidur (tidak bisa ditawar), waktu untuk membiarkan pikiran mengembara, dan istirahat aktif (berganti kegiatan, misalnya dari menganalisis ke memasak). Rasa bersalah saat beristirahat pelan-pelan mengurangi manfaat istirahat itu. Tidak ada angka pasti berapa jam kamu harus beristirahat; bukti yang paling kuat ada pada tidur, jadi jaga tidurmu lebih dulu."
        },
        "bullets": [
         {
          "en": "<b>Some feelings are a call for company.</b> Feeling “not enough”, sadness, anger and feeling brushed aside are often signals to reach out rather than push harder alone. Name your <b>inner circle</b>: the 3–5 people who return your trust and try to understand your situation. Text one of them when those feelings show up.",
-         "id": "<b>Sebagian perasaan adalah panggilan untuk ditemani.</b> Merasa “tidak cukup”, sedih, marah, dan merasa diabaikan sering kali merupakan sinyal untuk menghubungi seseorang, bukan untuk memaksa diri lebih keras sendirian. Sebut <b>lingkar dekatmu</b>: 3–5 orang yang membalas kepercayaanmu dan berusaha memahami keadaanmu. Kirimi salah satu dari mereka pesan ketika perasaan itu muncul."
+         "id": "<b>Sebagian perasaan adalah tanda bahwa kamu butuh ditemani.</b> Merasa “tidak cukup baik”, sedih, marah, dan merasa diabaikan sering kali merupakan tanda untuk menghubungi seseorang, bukan untuk berusaha lebih keras sendirian. Tentukan <b>lingkaran terdekatmu</b>: 3–5 orang yang bisa kamu percaya dan yang berusaha memahami keadaanmu. Kirim pesan kepada salah satu dari mereka ketika perasaan itu muncul."
         },
         {
          "en": "<b>Befriend the inner critic.</b> Give the critical voice a name and a face (“Satpam Gengsi” or “Bu Perfek”). Ask what it is afraid of, thank it for trying to protect you, and answer it in the voice of a kind friend. Self-compassion has three parts: kindness to yourself, common humanity (“many fresh graduates go through this”), and noticing without exaggerating. It supports courage, not softness. If being kind to yourself feels threatening at first, start by being kind to someone else.",
-         "id": "<b>Berteman dengan kritikus dalam dirimu.</b> Beri suara kritis itu nama dan wajah (\"Satpam Gengsi\" atau \"Bu Perfek\"). Tanyakan apa yang ia takutkan, berterima kasihlah karena ia berusaha melindungimu, lalu jawab ia dengan suara seorang sahabat yang baik hati. Berbelas kasih pada diri sendiri punya tiga bagian: bersikap baik pada diri sendiri, kesadaran bahwa semua manusia mengalaminya (\"banyak lulusan baru juga mengalami ini\"), dan menyadari tanpa membesar-besarkan. Berbelas kasih pada diri sendiri mendukung keberanian, bukan kelembekan. Kalau bersikap baik pada diri sendiri awalnya terasa mengancam, mulailah dengan bersikap baik pada orang lain."
+         "id": "<b>Berteman dengan kritikus dalam dirimu.</b> Beri suara kritis itu nama dan wajah (\"Satpam Gengsi\" atau \"Bu Perfek\"). Tanyakan apa yang ia takutkan, berterima kasihlah karena ia berusaha melindungimu, lalu jawablah dengan suara seorang sahabat yang baik hati. Berbelas kasih pada diri sendiri punya tiga bagian: bersikap baik pada diri sendiri, menyadari bahwa semua orang mengalaminya (\"banyak lulusan baru juga mengalami ini\"), dan menyadari perasaanmu tanpa membesar-besarkannya. Berbelas kasih pada diri sendiri membuatmu lebih berani, bukan lebih lembek. Kalau bersikap baik pada diri sendiri awalnya terasa sulit, mulailah dengan bersikap baik pada orang lain."
         },
         {
          "en": "<b>Make gratitude specific.</b> Name the person and what they did (“Mbak Ratna stayed late to check my slides”), or trace how something good came about. Gratitude never replaces naming a problem. <i>Bersyukur dan berjuang berjalan bersama.</i>",
-         "id": "<b>Buat rasa syukurmu spesifik.</b> Sebut orangnya dan apa yang ia lakukan (“Mbak Ratna pulang lebih larut untuk memeriksa slide-ku”), atau telusuri bagaimana sesuatu yang baik bisa terjadi. Rasa syukur tidak pernah menggantikan keberanian menyebut sebuah masalah. <i>Bersyukur dan berjuang berjalan bersama.</i>"
+         "id": "<b>Buat rasa syukurmu spesifik.</b> Sebut orangnya dan apa yang ia lakukan (“Mbak Ratna pulang lebih larut untuk memeriksa slide-ku”), atau telusuri bagaimana sebuah hal baik bisa terjadi. Rasa syukur tidak menggantikan keberanian untuk mengakui masalah. <i>Bersyukur dan berjuang bisa berjalan bersama.</i>"
         },
         {
          "en": "<b>Four “body first” signals</b>, adding to 5.1's three overload signals: going round in circles (checking, picking, replaying the same scene); blowing up over small things; hiding from life (the whole weekend in bed); the body complaining (falling ill again and again, aches). When you see them, stop problem-solving and do a cool-down first.",
-         "id": "<b>Empat sinyal “tubuh dulu”</b>, melengkapi tiga tanda kelebihan beban di 5.1: berputar-putar di tempat (mengecek, mengorek, memutar ulang adegan yang sama); meledak karena hal kecil; bersembunyi dari hidup (seharian di kasur sepanjang akhir pekan); tubuh yang mengeluh (sakit berulang, pegal-pegal). Ketika melihatnya, hentikan dulu pemecahan masalah dan lakukan pendinginan."
+         "id": "<b>Empat sinyal “tubuh dulu”</b>, melengkapi tiga tanda kelebihan beban di Pelajaran 5.1: pikiran berputar-putar di tempat (terus mengecek, mengungkit, mengulang kejadian yang sama); meledak karena hal kecil; menghindar dari kehidupan (seharian di kasur sepanjang akhir pekan); tubuh yang mengeluh (sering sakit, pegal-pegal). Kalau melihat sinyal-sinyal ini, berhenti dulu memecahkan masalah dan lakukan pendinginan."
         },
         {
          "en": "<b>When to involve a professional</b> (reinforcing 5.1's two-week rule): low mood or loss of interest most days for two weeks or more; sleep trouble for 2–3 weeks; using alcohol or other substances to cope; panic that stops daily life; any thoughts of self-harm. Campus counselling, a Puskesmas, a licensed psychologist or psychiatrist. Faith practice and professional help work well together.",
-         "id": "<b>Kapan perlu melibatkan tenaga profesional</b> (memperkuat aturan dua minggu di 5.1): suasana hati yang buruk atau hilangnya minat hampir setiap hari selama dua minggu atau lebih; masalah tidur selama 2–3 minggu; memakai alkohol atau zat lain untuk bertahan; serangan panik yang mengganggu kehidupan sehari-hari; pikiran apa pun untuk menyakiti diri sendiri. Layanan konseling kampus, Puskesmas, psikolog berizin, atau psikiater. Praktik keagamaan dan bantuan profesional bisa berjalan beriringan dengan baik."
+         "id": "<b>Kapan perlu menemui tenaga profesional</b> (menegaskan aturan dua minggu di Pelajaran 5.1): suasana hati yang murung atau hilangnya minat hampir setiap hari selama dua minggu atau lebih; gangguan tidur selama 2–3 minggu; memakai alkohol atau zat lain supaya bisa bertahan; serangan panik yang mengganggu kehidupan sehari-hari; pikiran apa pun untuk menyakiti diri sendiri. Pilihannya: layanan konseling kampus, Puskesmas, psikolog berizin, atau psikiater. Ibadah dan bantuan profesional bisa berjalan beriringan."
         }
        ]
       },
@@ -23867,17 +23867,17 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Module 5 teaches skills for energy, stress and relationships. It is not therapy and it does not diagnose. If low mood, loss of interest or hopelessness has lasted most days for two weeks or more, or if you ever think about harming yourself, please talk to a professional or to someone you trust now. Using support early is how strong performers stay strong.",
-          "id": "Modul 5 mengajarkan keterampilan untuk energi, stres, dan relasi. Modul ini bukan terapi dan tidak mendiagnosis. Kalau suasana hati yang buruk, hilangnya minat, atau rasa putus asa sudah berlangsung hampir setiap hari selama dua minggu atau lebih, atau kalau kamu pernah berpikir untuk menyakiti diri sendiri, bicaralah dengan tenaga profesional atau orang yang kamu percaya sekarang juga. Mencari dukungan lebih awal adalah cara orang-orang berkinerja tinggi tetap kuat."
+          "id": "Modul 5 mengajarkan keterampilan untuk mengelola energi, stres, dan relasi. Modul ini bukan terapi dan tidak memberi diagnosis. Kalau suasana hati yang murung, hilangnya minat, atau rasa putus asa sudah berlangsung hampir setiap hari selama dua minggu atau lebih, atau kalau kamu pernah berpikir untuk menyakiti diri sendiri, bicaralah sekarang juga dengan tenaga profesional atau orang yang kamu percaya. Orang-orang yang kinerjanya tinggi tetap kuat justru karena mencari dukungan lebih awal."
          }
         ],
         "routes": [
          {
           "en": "Your campus counselling service (most universities run one; ask the faculty office).",
-          "id": "Layanan konseling di kampusmu (sebagian besar universitas punya; tanyakan ke kantor fakultas)."
+          "id": "Layanan konseling di kampusmu (sebagian besar universitas memilikinya; tanyakan ke kantor fakultas)."
          },
          {
           "en": "A Puskesmas, a licensed psychologist or a psychiatrist. Faith practice and professional help work well together.",
-          "id": "Puskesmas, psikolog berizin, atau psikiater. Praktik keagamaan dan bantuan profesional bisa berjalan beriringan dengan baik."
+          "id": "Puskesmas, psikolog berizin, atau psikiater. Ibadah dan bantuan profesional bisa berjalan beriringan."
          },
          {
           "en": "If you are in immediate danger, contact emergency services. Metanoia Labs will add a verified list of national mental-health lines here, with a last-checked date.",
@@ -23886,7 +23886,7 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "Bersyukur dan berjuang berjalan bersama: gratitude never replaces naming a problem.",
-         "id": "Bersyukur dan berjuang berjalan bersama: rasa syukur tidak pernah menggantikan keberanian menyebut masalah."
+         "id": "Bersyukur dan berjuang bisa berjalan bersama: rasa syukur tidak menggantikan keberanian untuk mengakui masalah."
         }
        }
       },
@@ -23907,7 +23907,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When to apply it.</b> After any stressful event, whether or not the problem is solved.",
-         "id": "<b>Kapan menerapkannya.</b> Setelah setiap peristiwa yang menegangkan, entah masalahnya sudah selesai atau belum."
+         "id": "<b>Kapan dipakai.</b> Setelah setiap peristiwa yang menegangkan, entah masalahnya sudah selesai atau belum."
         },
         {
          "en": "<b>Common mistake.</b> Thinking “it's done now, I should feel fine” and blaming yourself when you don't.",
@@ -24190,7 +24190,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "One-line practice",
-          "id": "Latihan satu baris"
+          "id": "Latihan satu kalimat"
          }
         ],
         "rows": [
@@ -24229,11 +24229,11 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Ask what the feeling is protecting, and what your usual reaction gets you short-term and costs you long-term",
-           "id": "Tanyakan apa yang sedang dilindungi perasaan itu, dan apa yang kamu dapat dari reaksi biasamu dalam jangka pendek serta apa kerugiannya dalam jangka panjang"
+           "id": "Tanyakan apa yang sedang dilindungi perasaan itu, apa yang kamu dapat dari reaksimu yang biasa dalam jangka pendek, dan apa kerugiannya dalam jangka panjang"
           },
           {
            "en": "“It's protecting my wish to do well. My usual reaction is avoiding Bu Wulan.”",
-           "id": "\"Rasa ini melindungi keinginanku untuk tampil baik. Reaksiku biasanya menghindari Bu Wulan.\""
+           "id": "\"Rasa ini melindungi keinginanku untuk terlihat baik. Biasanya aku bereaksi dengan menghindari Bu Wulan.\""
           }
          ],
          [
@@ -24253,15 +24253,15 @@ window.MT_LMS['the-map'] = {
          [
           {
            "en": "5 · Choose toward",
-           "id": "5 · Pilih ke arah nilai"
+           "id": "5 · Pilih sesuai nilaimu"
           },
           {
            "en": "Address it or let it go, but either way take the next action that moves you toward a value",
-           "id": "Tanggapi atau lepaskan, tetapi apa pun pilihannya, ambil tindakan berikutnya yang membawamu ke arah sebuah nilai"
+           "id": "Tangani atau lepaskan; apa pun pilihanmu, ambil tindakan berikutnya yang sesuai dengan salah satu nilaimu"
           },
           {
            "en": "“Ask one clarifying question, because I value learning.”",
-           "id": "\"Ajukan satu pertanyaan klarifikasi, karena aku menghargai belajar.\""
+           "id": "\"Ajukan satu pertanyaan untuk memperjelas, karena bagiku belajar itu penting.\""
           }
          ],
          [
@@ -24271,7 +24271,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Come back to people and recovery",
-           "id": "Kembali ke orang-orang dan ke pemulihan"
+           "id": "Kembali kepada orang-orang terdekat, lalu beristirahat"
           },
           {
            "en": "Message one person in your “bubble”",
@@ -24311,7 +24311,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Name it, locate it, rate it",
-           "id": "Sebutkan, temukan letaknya, beri nilai"
+           "id": "Sebutkan, cari letaknya, beri nilai"
           }
          },
          {
@@ -24347,11 +24347,11 @@ window.MT_LMS['the-map'] = {
          {
           "h": {
            "en": "Choose toward",
-           "id": "Pilih ke arah nilai"
+           "id": "Pilih sesuai nilaimu"
           },
           "sub": {
            "en": "Next action toward a value",
-           "id": "Tindakan berikutnya ke arah sebuah nilai"
+           "id": "Tindakan berikutnya yang sesuai dengan nilaimu"
           }
          },
          {
@@ -24361,7 +24361,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "People, then recovery",
-           "id": "Orang-orang dulu, lalu pemulihan"
+           "id": "Orang-orang terdekat dulu, lalu pemulihan"
           }
          }
         ],
@@ -24413,15 +24413,15 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Defusion: thoughts are events, not instructions.</b> Trying to suppress a thought makes it return more often. Defusion changes your relationship to the thought instead of arguing with it. Prefix it: “I'm having the thought that I'll blank out.” Name the story: “Ah, the ‘not good enough’ channel again.” Say it slowly, or in a silly voice, until it is just sound. Thank your mind (“thanks, mind, for trying to protect me”), then take the next task action.",
-         "id": "<b>Defusi: pikiran adalah peristiwa, bukan perintah.</b> Berusaha menekan sebuah pikiran justru membuatnya lebih sering kembali. Defusi mengubah hubunganmu dengan pikiran itu alih-alih berdebat dengannya. Beri awalan: \"Aku sedang punya pikiran bahwa aku akan blank.\" Beri nama ceritanya: \"Ah, saluran 'aku tidak cukup baik' lagi.\" Ucapkan pelan-pelan, atau dengan suara konyol, sampai pikiran itu hanya jadi bunyi. Berterima kasihlah pada pikiranmu (\"makasih, pikiran, sudah mencoba melindungiku\"), lalu kerjakan langkah berikutnya dari tugasmu."
+         "id": "<b>Defusi: pikiran adalah peristiwa, bukan perintah.</b> Makin kamu berusaha menekan sebuah pikiran, makin sering pikiran itu kembali. Dengan defusi, kamu tidak berdebat dengan pikiran itu, melainkan mengubah caramu menyikapinya. Tambahkan awalan: \"Aku sedang berpikir bahwa aku akan blank.\" Beri nama ceritanya: \"Ah, cerita 'aku tidak cukup baik' lagi.\" Ucapkan pelan-pelan, atau dengan suara lucu, sampai pikiran itu tinggal bunyi. Berterima kasihlah kepada pikiranmu (\"makasih, sudah mencoba melindungiku\"), lalu kerjakan langkah berikutnya dari tugasmu."
         },
         {
          "en": "<b>When to use which.</b> Use positive reappraisal when a new meaning feels genuinely true and you have time to reflect. Use defusion when a thought is sticky, pressure is acute, or you notice you're arguing with your own mind. Before sidang, defusion usually works better than trying to convince yourself.",
-         "id": "<b>Kapan memakai yang mana.</b> Pakai cara pandang baru yang positif ketika makna baru itu terasa sungguh benar dan kamu punya waktu untuk merenung. Pakai defusi ketika sebuah pikiran terus melekat, tekanannya sedang tinggi, atau kamu sadar sedang berdebat dengan pikiranmu sendiri. Sebelum sidang, defusi biasanya lebih berhasil daripada mencoba meyakinkan diri sendiri."
+         "id": "<b>Kapan memakai yang mana.</b> Pakai cara pandang baru yang positif ketika makna baru itu terasa benar-benar masuk akal dan kamu punya waktu untuk merenung. Pakai defusi ketika sebuah pikiran terus menempel, tekanannya sedang tinggi, atau kamu sadar sedang berdebat dengan pikiranmu sendiri. Sebelum sidang, defusi biasanya lebih berhasil daripada mencoba meyakinkan diri sendiri."
         },
         {
          "en": "<b>Practise little and often.</b> Start with five minutes of breath-anchored attention a day. In studies with soldiers and students, building toward about 12 minutes a day protected attention under demanding conditions. Self-guided practice in this module is always 10 minutes or less, optional, eyes-open allowed, with an exit. Mindfulness can stir up difficult feelings; if it does, stop and talk to someone.",
-         "id": "<b>Berlatih sedikit tapi sering.</b> Mulailah dengan lima menit melatih perhatian yang berpijak pada napas setiap hari. Dalam penelitian dengan tentara dan mahasiswa, latihan yang ditingkatkan sampai sekitar 12 menit sehari melindungi perhatian dalam kondisi yang berat. Latihan mandiri di modul ini selalu 10 menit atau kurang, boleh dilewati, boleh dengan mata terbuka, dan selalu ada jalan keluar. Mindfulness bisa memunculkan perasaan yang sulit; kalau itu terjadi, berhentilah dan bicaralah dengan seseorang."
+         "id": "<b>Berlatih sedikit tapi sering.</b> Mulailah dengan lima menit sehari melatih perhatian dengan berfokus pada napas. Dalam penelitian terhadap tentara dan mahasiswa, latihan yang ditingkatkan sampai sekitar 12 menit sehari menjaga konsentrasi dalam kondisi yang berat. Latihan mandiri di modul ini selalu 10 menit atau kurang, boleh dilewati, boleh dilakukan dengan mata terbuka, dan boleh dihentikan kapan saja. Mindfulness bisa memunculkan perasaan yang sulit; kalau itu terjadi, berhentilah dan bicaralah dengan seseorang."
         }
        ],
        "after": [
@@ -24448,7 +24448,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Befriend the inner critic.</b> Give the critical voice a name and a face (“Satpam Gengsi” or “Bu Perfek”). Ask what it is afraid of, thank it for trying to protect you, and answer it in the voice of a kind friend. Self-compassion has three parts: kindness to yourself, common humanity (“many fresh graduates go through this”), and noticing without exaggerating. It supports courage, not softness. If being kind to yourself feels threatening at first, start by being kind to someone else.",
-         "id": "<b>Berteman dengan kritikus dalam dirimu.</b> Beri suara kritis itu nama dan wajah (\"Satpam Gengsi\" atau \"Bu Perfek\"). Tanyakan apa yang ia takutkan, berterima kasihlah karena ia berusaha melindungimu, lalu jawab ia dengan suara seorang sahabat yang baik hati. Berbelas kasih pada diri sendiri punya tiga bagian: bersikap baik pada diri sendiri, kesadaran bahwa semua manusia mengalaminya (\"banyak lulusan baru juga mengalami ini\"), dan menyadari tanpa membesar-besarkan. Berbelas kasih pada diri sendiri mendukung keberanian, bukan kelembekan. Kalau bersikap baik pada diri sendiri awalnya terasa mengancam, mulailah dengan bersikap baik pada orang lain."
+         "id": "<b>Berteman dengan kritikus dalam dirimu.</b> Beri suara kritis itu nama dan wajah (\"Satpam Gengsi\" atau \"Bu Perfek\"). Tanyakan apa yang ia takutkan, berterima kasihlah karena ia berusaha melindungimu, lalu jawablah dengan suara seorang sahabat yang baik hati. Berbelas kasih pada diri sendiri punya tiga bagian: bersikap baik pada diri sendiri, menyadari bahwa semua orang mengalaminya (\"banyak lulusan baru juga mengalami ini\"), dan menyadari perasaanmu tanpa membesar-besarkannya. Berbelas kasih pada diri sendiri membuatmu lebih berani, bukan lebih lembek. Kalau bersikap baik pada diri sendiri awalnya terasa sulit, mulailah dengan bersikap baik pada orang lain."
         },
         {
          "en": "<b>Gratitude done right.</b> Write to a <i>who</i> (someone who helped you grow), or note <i>how</i> something good came about. Gratitude never replaces naming a problem. <i>Bersyukur dan berjuang berjalan bersama.</i>",
@@ -24460,7 +24460,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When to involve a professional</b> (reinforcing 5.1's two-week rule): low mood or loss of interest most days for two weeks or more; sleep trouble for 2–3 weeks; using alcohol or other substances to cope; panic that stops daily life; any thoughts of self-harm. Campus counselling, a Puskesmas, a licensed psychologist or psychiatrist. Faith practice and professional help work well together.",
-         "id": "<b>Kapan perlu melibatkan tenaga profesional</b> (memperkuat aturan dua minggu di 5.1): suasana hati yang buruk atau hilangnya minat hampir setiap hari selama dua minggu atau lebih; masalah tidur selama 2–3 minggu; memakai alkohol atau zat lain untuk bertahan; serangan panik yang mengganggu kehidupan sehari-hari; pikiran apa pun untuk menyakiti diri sendiri. Layanan konseling kampus, Puskesmas, psikolog berizin, atau psikiater. Praktik keagamaan dan bantuan profesional bisa berjalan beriringan dengan baik."
+         "id": "<b>Kapan perlu menemui tenaga profesional</b> (menegaskan aturan dua minggu di Pelajaran 5.1): suasana hati yang murung atau hilangnya minat hampir setiap hari selama dua minggu atau lebih; gangguan tidur selama 2–3 minggu; memakai alkohol atau zat lain supaya bisa bertahan; serangan panik yang mengganggu kehidupan sehari-hari; pikiran apa pun untuk menyakiti diri sendiri. Pilihannya: layanan konseling kampus, Puskesmas, psikolog berizin, atau psikiater. Ibadah dan bantuan profesional bisa berjalan beriringan."
         }
        ]
       },
@@ -24514,11 +24514,11 @@ window.MT_LMS['the-map'] = {
        },
        "strong": {
         "en": "He names it (“disappointed and anxious, 8/10”) and lets the feeling be there. He walks for 15 minutes and calls Dimas about anything but the email. Back home: “The programme decision is outside my control; tomorrow's sidang is in it.” He writes one line for later (“Thursday: ask the recruiter for feedback”), does a final 20-minute slide check, writes his reset cue on a sticky note, and is in bed by 23:00.",
-        "id": "Ia menamainya (“kecewa dan cemas, 8/10”) dan membiarkan perasaan itu ada. Ia berjalan kaki 15 menit dan menelepon Dimas tentang apa saja selain email itu. Sesampainya di rumah: “Keputusan program itu di luar kendaliku; sidang besok ada di dalam kendaliku.” Ia menulis satu baris untuk nanti (“Kamis: minta masukan dari perekrut”), memeriksa slide terakhir kali selama 20 menit, menulis isyarat reset-nya di kertas tempel, dan sudah di kasur pukul 23.00."
+        "id": "Ia menyebutkan perasaannya (“kecewa dan cemas, 8/10”) dan membiarkan perasaan itu ada. Ia berjalan kaki 15 menit dan menelepon Dimas untuk mengobrol tentang apa saja selain email itu. Sesampainya di kos: “Keputusan program itu di luar kendaliku; sidang besok ada di dalam kendaliku.” Ia menulis satu catatan untuk nanti (“Kamis: minta masukan dari perekrut”), memeriksa slide untuk terakhir kali selama 20 menit, menulis isyarat reset-nya di kertas tempel, dan sudah di kasur pukul 23.00."
        },
        "why": {
         "en": "In the strong version Raka separates stressor from stress, cools down before deciding anything, matches each problem to the right tool, parks the uncontrollable one with a date, and protects the sleep tomorrow depends on. The weak version loops, avoids and borrows from the sleep tomorrow needs.",
-        "id": "Di versi yang kuat, Raka memisahkan pemicu stres dari stresnya, melakukan pendinginan sebelum memutuskan apa pun, mencocokkan tiap masalah dengan alat yang tepat, memarkir yang tidak terkendali lengkap dengan tanggalnya, dan melindungi tidur yang menentukan hari esok. Versi yang lemah berputar-putar, menghindar, dan meminjam dari tidur yang dibutuhkan esok."
+        "id": "Di versi yang kuat, Raka memisahkan pemicu stres dari stresnya, melakukan pendinginan sebelum memutuskan apa pun, memilih cara yang tepat untuk setiap masalah, menunda masalah yang di luar kendalinya ke tanggal yang jelas, dan menjaga tidur yang menentukan hari esok. Di versi yang lemah, ia berputar-putar, menghindar, dan mengorbankan tidur yang ia butuhkan untuk besok."
        }
       },
       {
@@ -24554,15 +24554,15 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "At 09:12, the second examiner asks Raka a question he hadn't prepared: why he excluded weekend ridership. His chest tightens; the thought “I'm going to blank out” arrives at full volume.",
-        "id": "Pukul 09:12, penguji kedua mengajukan pertanyaan yang tidak ia siapkan: kenapa data penumpang akhir pekan tidak dimasukkan. Dadanya sesak; pikiran \"aku bakal blank\" muncul dengan suara paling keras."
+        "id": "Pukul 09:12, penguji kedua mengajukan pertanyaan yang tidak ia siapkan: kenapa data penumpang akhir pekan tidak dimasukkan. Dadanya sesak; pikiran \"aku bakal blank\" muncul paling keras."
        },
        {
         "en": "He has rehearsed the ten-second reset three times with Dimas playing a hostile examiner. <i>Spot:</i> on the score, counting what a bad answer will cost. <i>Exhale:</i> one slow breath out, feet flat. <i>Return:</i> “Izin saya ulangi pertanyaannya, Bu: why weekends were excluded…” Restating the question buys him four seconds and puts him back on the task. His answer isn't perfect, but it is honest and structured: data availability, and a limitation he names himself.",
-        "id": "Ia sudah tiga kali melatih reset sepuluh detik dengan Dimas yang berperan sebagai penguji galak. <i>Sadari:</i> di skor, sedang menghitung akibat jawaban yang jelek. <i>Embuskan:</i> satu embusan napas pelan, telapak kaki rata. <i>Kembali:</i> “Izin saya ulangi pertanyaannya, Bu: mengapa akhir pekan tidak disertakan…” Mengulang pertanyaan memberinya empat detik dan mengembalikannya ke tugas. Jawabannya tidak sempurna, tetapi jujur dan terstruktur: ketersediaan data, dan satu keterbatasan yang ia sebut sendiri."
+        "id": "Ia sudah tiga kali melatih reset sepuluh detik dengan Dimas yang berperan sebagai penguji galak. <i>Sadari:</i> perhatiannya ada pada skor, sedang membayangkan akibat jawaban yang jelek. <i>Embuskan:</i> satu embusan napas pelan, kedua telapak kaki menapak lantai. <i>Kembali:</i> “Izin saya ulangi pertanyaannya, Bu: mengapa akhir pekan tidak disertakan…” Mengulang pertanyaan memberinya waktu empat detik dan membawanya kembali ke tugas. Jawabannya tidak sempurna, tetapi jujur dan runtut: ketersediaan data, dan satu keterbatasan yang ia sebutkan sendiri."
        },
        {
         "en": "That evening he does the thing he would have skipped a month ago. He goes to futsal, then writes one line for Thursday: “Email the recruiter and ask for feedback.”",
-        "id": "Malamnya ia melakukan hal yang sebulan lalu pasti ia lewatkan. Ia berangkat futsal, lalu menulis satu baris untuk hari Kamis: \"Kirim email ke perekrut dan minta masukan.\""
+        "id": "Malamnya ia melakukan hal yang sebulan lalu pasti ia lewatkan. Ia berangkat futsal, lalu menulis satu catatan untuk hari Kamis: \"Kirim email ke perekrut dan minta masukan.\""
        }
       ]
      },
@@ -24570,15 +24570,15 @@ window.MT_LMS['the-map'] = {
       {
        "h": {
         "en": "Drill 1: Build your cool-down menu (10 min)",
-        "id": "Latihan 1: Susun menu pendinginanmu (10 menit)"
+        "id": "Latihan 1: Susun daftar pendinginanmu (10 menit)"
        },
        "body": {
         "en": "In the plan section below, choose one option per size (2, 10 and 30 minutes) from at least two routes, noting your setting and constraints (kos, office, Ramadan, injury). Use one today and rate stress 0–10 before and after.",
-        "id": "Di bagian rencana di bawah, pilih satu pilihan per ukuran (2, 10, dan 30 menit) dari setidaknya dua cara, sambil mencatat situasi dan batasanmu (kos, kantor, Ramadan, cedera). Pakai satu hari ini dan beri nilai stres 0–10 sebelum dan sesudahnya."
+        "id": "Di bagian rencana di bawah, pilih satu untuk setiap durasi (2, 10, dan 30 menit) dari setidaknya dua cara, dan catat situasi serta keterbatasanmu (kos, kantor, Ramadan, cedera). Pakai satu hari ini, dan beri nilai stresmu 0–10 sebelum dan sesudahnya."
        },
        "debrief": {
         "en": "If your drop was under 2 points, it's not failure. It's data. Try a different route tomorrow. People who cool down daily for two weeks usually report sleeping better before they notice feeling calmer.",
-        "id": "Kalau turunnya kurang dari 2 poin, itu bukan kegagalan. Itu data. Coba jalur lain besok. Orang yang melakukan pendinginan setiap hari selama dua minggu biasanya melaporkan tidur lebih nyenyak sebelum merasa lebih tenang."
+        "id": "Kalau turunnya kurang dari 2 poin, itu bukan kegagalan, melainkan data. Coba cara lain besok. Orang yang melakukan pendinginan setiap hari selama dua minggu biasanya lebih dulu merasakan tidur yang lebih nyenyak, baru kemudian merasa lebih tenang."
        }
       },
       {
@@ -24592,7 +24592,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Most people find they've been problem-solving the uncontrollable ones (other people's decisions, the job market) and avoiding the controllable ones. Swap your energy.",
-        "id": "Kebanyakan orang mendapati bahwa selama ini mereka sibuk memecahkan masalah yang tidak bisa dikendalikan (keputusan orang lain, pasar kerja) dan menghindari yang bisa dikendalikan. Tukar arah energimu."
+        "id": "Kebanyakan orang mendapati bahwa selama ini mereka sibuk memikirkan masalah yang tidak bisa dikendalikan (keputusan orang lain, pasar kerja) dan menghindari masalah yang bisa dikendalikan. Balik arah tenagamu."
        }
       },
       {
@@ -24602,11 +24602,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Pick five values from the list in the resource kit and mark each individual or relational. Rate how well your actions matched each of four life areas this week (1–7): Study/Work · Learning · Recovery · Relationships & Faith. For the lowest area, write a minimum committed action you'll do even on a low day.",
-        "id": "Pilih lima nilai dari daftar di perlengkapan, lalu tandai masing-masing sebagai pribadi atau relasional. Beri nilai seberapa sesuai tindakanmu minggu ini di empat bidang hidup (1–7): Kuliah/Kerja · Belajar · Pemulihan · Relasi & Iman. Untuk bidang dengan nilai terendah, tulis tindakan berkomitmen minimum yang tetap akan kamu jalankan meski di hari yang lesu."
+        "id": "Pilih lima nilai dari daftar di perlengkapan, lalu tandai masing-masing sebagai nilai pribadi atau nilai dalam hubungan dengan orang lain. Beri nilai 1–7 untuk seberapa sesuai tindakanmu minggu ini dengan nilaimu di empat bidang hidup: Kuliah/Kerja · Belajar · Pemulihan · Relasi & Iman. Untuk bidang dengan nilai terendah, tulis tindakan berkomitmen minimum yang tetap akan kamu jalankan meski di hari yang lesu."
        },
        "debrief": {
         "en": "If one of your “values” is a destination (a job title, a grade), ask what it's for. “Get a state-owned enterprise job” often turns out to be “security for my family”, which you can act on in many ways.",
-        "id": "Kalau salah satu \"nilaimu\" ternyata sebuah tempat tujuan (jabatan, nilai ujian), tanyakan untuk apa. \"Kerja di BUMN\" sering kali ternyata berarti \"rasa aman untuk keluargaku\", dan itu bisa kamu wujudkan dengan banyak cara."
+        "id": "Kalau salah satu \"nilaimu\" ternyata sebuah tujuan (jabatan, nilai ujian), tanyakan untuk apa. \"Kerja di BUMN\" sering kali ternyata berarti \"rasa aman untuk keluargaku\", dan itu bisa kamu wujudkan dengan banyak cara."
        }
       },
       {
@@ -24616,11 +24616,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Ask a friend to play a tough examiner or interviewer. Each time you notice your attention leave the task, name the place silently (noise, score, elsewhere), exhale, and restate the question before answering. Count successful returns.",
-        "id": "Minta seorang teman berperan sebagai penguji atau pewawancara yang galak. Setiap kali kamu sadar perhatianmu meninggalkan tugas, sebut tempatnya dalam hati (gangguan, skor, tempat lain), embuskan napas, dan ulangi pertanyaannya sebelum menjawab. Hitung berapa kali kamu berhasil kembali."
+        "id": "Minta seorang teman berperan sebagai penguji atau pewawancara yang galak. Setiap kali kamu sadar perhatianmu lepas dari tugas, sebutkan tempatnya dalam hati (gangguan, skor, tempat lain), embuskan napas, dan ulangi pertanyaannya sebelum menjawab. Hitung berapa kali kamu berhasil kembali."
        },
        "debrief": {
         "en": "Attention isn't about never drifting. It's about how fast you come back. Three rehearsals usually halve the time it takes.",
-        "id": "Perhatian bukan soal tidak pernah melayang. Perhatian adalah soal seberapa cepat kamu kembali. Tiga kali latihan biasanya memangkas waktunya sampai separuh."
+        "id": "Fokus bukan berarti pikiran tidak pernah melantur. Yang penting adalah seberapa cepat kamu kembali. Tiga kali latihan biasanya memangkas waktunya sampai separuh."
        }
       },
       {
@@ -24648,7 +24648,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Attention isn't about never drifting. It's about how fast you come back. Three rehearsals usually halve the time it takes.",
-        "id": "Perhatian bukan soal tidak pernah melayang. Perhatian adalah soal seberapa cepat kamu kembali. Tiga kali latihan biasanya memangkas waktunya sampai separuh."
+        "id": "Fokus bukan berarti pikiran tidak pernah melantur. Yang penting adalah seberapa cepat kamu kembali. Tiga kali latihan biasanya memangkas waktunya sampai separuh."
        }
       }
      ],
@@ -24661,7 +24661,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Expecting relief because the task is done",
-         "id": "Berharap lega karena tugasnya sudah selesai"
+         "id": "Berharap langsung lega karena tugasnya sudah selesai"
         },
         "fix": {
          "en": "The task is done; the alarm may not be. Schedule a cool-down anyway.",
@@ -24675,7 +24675,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Reappraisal starts with “this is hard because…”. Skip that step and it becomes suppression.",
-         "id": "Cara pandang baru dimulai dengan \"ini berat karena…\". Lewati langkah itu, dan yang terjadi adalah menekan perasaan."
+         "id": "Cara pandang baru dimulai dengan \"ini berat karena…\". Kalau langkah itu dilewati, kamu hanya menekan perasaanmu."
         }
        },
        {
@@ -24685,27 +24685,27 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Ask “what is this for?” until you reach a direction you can act on today.",
-         "id": "Terus tanyakan \"ini untuk apa?\" sampai kamu menemukan arah yang bisa kamu jalankan hari ini."
+         "id": "Terus tanyakan \"ini untuk apa?\" sampai kamu menemukan arah yang bisa mulai kamu jalani hari ini."
         }
        },
        {
         "h": {
          "en": "Using “acceptance” to tolerate mistreatment",
-         "id": "Memakai \"menerima\" untuk menoleransi perlakuan buruk"
+         "id": "Memakai \"menerima\" sebagai alasan untuk membiarkan perlakuan buruk"
         },
         "fix": {
          "en": "Acceptance is for inner experience. Mistreatment is a problem to document and escalate.",
-         "id": "Menerima berlaku untuk pengalaman batin. Perlakuan buruk adalah masalah yang harus didokumentasikan dan dilaporkan ke atas."
+         "id": "Menerima berlaku untuk pengalaman batin. Perlakuan buruk adalah masalah yang harus dicatat dan dilaporkan."
         }
        },
        {
         "h": {
          "en": "Long, silent meditations alone when you're very distressed",
-         "id": "Meditasi panjang dalam diam seorang diri saat kamu sangat tertekan"
+         "id": "Bermeditasi lama sendirian dalam diam saat kamu sedang sangat tertekan"
         },
         "fix": {
          "en": "Keep practice short and eyes-open, and talk to someone if it stirs strong feelings.",
-         "id": "Buat latihannya singkat dengan mata terbuka, dan bicaralah dengan seseorang kalau latihan itu memunculkan perasaan yang kuat."
+         "id": "Buat latihannya singkat dan dengan mata terbuka, dan bicaralah dengan seseorang kalau latihan itu memunculkan perasaan yang kuat."
         }
        },
        {
@@ -24728,7 +24728,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The trigger, and the body's response to it.",
-        "id": "Pemicunya, dan respons tubuh terhadapnya."
+        "id": "Hal yang memicunya, dan reaksi tubuh terhadapnya."
        }
       },
       {
@@ -24738,7 +24738,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Something deliberate (moving, slow breathing, time with someone) that tells the body the pressure is over.",
-        "id": "Sesuatu yang sengaja kamu lakukan (bergerak, napas pelan, bersama seseorang) untuk memberi tahu tubuh bahwa tekanannya sudah lewat."
+        "id": "Sesuatu yang sengaja kamu lakukan (bergerak, bernapas pelan, bersama seseorang) supaya tubuhmu tahu bahwa tekanannya sudah lewat."
        }
       },
       {
@@ -24748,7 +24748,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Acknowledging a difficulty, then finding why it is worth it or what it builds.",
-        "id": "Mengakui sebuah kesulitan, lalu menemukan kenapa kesulitan itu sepadan atau apa yang dibangunnya."
+        "id": "Mengakui sebuah kesulitan, lalu menemukan apa gunanya atau kemampuan apa yang terbentuk darinya."
        }
       },
       {
@@ -24788,7 +24788,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Spot, Exhale, Return: three moves that bring attention back to the task.",
-        "id": "Sadari, Embuskan, Kembali: tiga gerakan yang membawa perhatian kembali ke tugas."
+        "id": "Sadari, Embuskan, Kembali: tiga langkah yang membawa perhatianmu kembali ke tugas."
        }
       },
       {
@@ -24798,7 +24798,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Doing something body-based (movement, breathing, connection…) that signals the threat has passed.",
-        "id": "Melakukan sesuatu yang melibatkan tubuh (gerak, napas, keterhubungan…) yang memberi sinyal bahwa ancamannya sudah lewat."
+        "id": "Melakukan sesuatu yang melibatkan tubuh (bergerak, bernapas, bersama orang lain…) supaya tubuh tahu bahwa ancamannya sudah lewat."
        }
       },
       {
@@ -24825,7 +24825,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "The stressor is gone but the body's alarm is still on; a cool-down such as a walk or slow-exhale breathing helps",
-         "id": "Pemicu stresnya sudah hilang tetapi alarm tubuhnya masih menyala; pendinginan seperti jalan kaki atau napas dengan embusan pelan akan membantu"
+         "id": "Pemicu stresnya sudah hilang, tetapi alarm tubuhnya masih menyala; pendinginan seperti jalan kaki atau bernapas dengan embusan pelan akan membantu"
         },
         {
          "en": "She should start the next task to use the energy",
@@ -24839,7 +24839,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Dealing with the stressor is not dealing with the stress. The last option is a diagnosis; this course never makes one.",
-        "id": "Menangani pemicu stres tidak sama dengan menangani stresnya. Pilihan terakhir adalah diagnosis; kursus ini tidak pernah membuat diagnosis."
+        "id": "Mengatasi pemicu stres tidak sama dengan mengatasi stresnya. Pilihan terakhir adalah diagnosis; kursus ini tidak pernah memberi diagnosis."
        }
       },
       {
@@ -24850,11 +24850,11 @@ window.MT_LMS['the-map'] = {
        "options": [
         {
          "en": "Problem-solve everything, including the freeze",
-         "id": "Pecahkan semua masalahnya, termasuk soal penahanan rekrutmen itu"
+         "id": "Selesaikan semua masalahnya, termasuk soal perusahaan yang menahan rekrutmen"
         },
         {
          "en": "Reframe the uncontrollable part (the market), plan for the controllable part (CV, network), and do a cool-down",
-         "id": "Ubah cara pandangmu terhadap bagian yang tidak bisa dikendalikan (pasar kerja), rencanakan bagian yang bisa (CV, jaringan), dan lakukan pendinginan"
+         "id": "Ubah cara pandangmu terhadap bagian yang tidak bisa dikendalikan (pasar kerja), buat rencana untuk bagian yang bisa (CV, jaringan), dan lakukan pendinginan"
         },
         {
          "en": "Suppress the disappointment to stay professional",
@@ -24868,7 +24868,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Match the tool to what you control; suppression leaves the alarm on.",
-        "id": "Cocokkan alatnya dengan apa yang kamu kendalikan; menekan perasaan membuat alarmnya tetap menyala."
+        "id": "Sesuaikan caranya dengan apa yang bisa kamu kendalikan; menekan perasaan membuat alarmnya tetap menyala."
        }
       },
       {
@@ -24897,7 +24897,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Values are ongoing qualities of action that you never complete.",
-        "id": "Nilai adalah kualitas tindakan yang terus berlangsung dan tidak pernah selesai."
+        "id": "Nilai adalah cara bertindak yang terus kamu jalani dan tidak pernah selesai."
        }
       },
       {
@@ -24912,7 +24912,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“I'm having the thought that I'll blank out.” Then she reads her first slide title.",
-         "id": "\"Aku sedang punya pikiran bahwa aku akan blank.\" Lalu ia membaca judul slide pertamanya."
+         "id": "\"Aku sedang berpikir bahwa aku akan blank.\" Lalu ia membaca judul slide pertamanya."
         },
         {
          "en": "“Stop thinking that.”",
@@ -24926,22 +24926,22 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Defusion changes your relationship with the thought, not its content. Arguing with it under pressure often backfires.",
-        "id": "Defusi mengubah hubunganmu dengan pikiran itu, bukan isinya. Berdebat dengan pikiran saat tertekan sering kali justru jadi bumerang."
+        "id": "Defusi mengubah caramu menyikapi pikiran itu, bukan isinya. Berdebat dengan pikiran saat tertekan sering kali justru memperburuk keadaan."
        }
       },
       {
        "q": {
         "en": "Maya's manager insults her publicly almost daily and demands unpaid weekend work. A friend says “just practise acceptance.” Best guidance?",
-        "id": "Atasan Maya menghinanya di depan umum hampir setiap hari dan menuntut kerja akhir pekan tanpa bayaran. Seorang teman berkata, \"Latihan menerima saja.\" Panduan terbaiknya?"
+        "id": "Atasan Maya menghinanya di depan umum hampir setiap hari dan menuntutnya bekerja di akhir pekan tanpa bayaran. Seorang teman berkata, \"Belajar menerima saja.\" Apa panduan terbaiknya?"
        },
        "options": [
         {
          "en": "Acceptance means tolerating it to keep the job",
-         "id": "Menerima berarti menoleransinya supaya tetap punya pekerjaan"
+         "id": "Menerima berarti membiarkannya supaya tetap punya pekerjaan"
         },
         {
          "en": "Use acceptance and defusion for her inner reactions, but treat the situation as a problem: document it, seek HR or other support, decide with the stay-or-go grid, and cool down daily",
-         "id": "Pakai penerimaan dan defusi untuk reaksi batinnya, tetapi perlakukan situasinya sebagai masalah: dokumentasikan, cari dukungan HR atau pihak lain, putuskan dengan tabel bertahan atau pergi, dan lakukan pendinginan setiap hari"
+         "id": "Pakai sikap menerima dan defusi untuk reaksi batinnya, tetapi perlakukan situasinya sebagai masalah: catat kejadiannya, cari dukungan HR atau pihak lain, putuskan dengan tabel bertahan atau pergi, dan lakukan pendinginan setiap hari"
         },
         {
          "en": "Quit immediately, whatever her finances",
@@ -24949,7 +24949,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Confront him in front of the team",
-         "id": "Konfrontasi atasannya di depan tim"
+         "id": "Melabrak atasannya di depan tim"
         }
        ],
        "correct": 1,
@@ -24964,11 +24964,11 @@ window.MT_LMS['the-map'] = {
       "mode": "plan",
       "title": {
        "en": "Cool-Down Menu + Values Compass: Plan section 3",
-       "id": "Menu Pendinginan + Kompas Nilai: Rencana bagian 3"
+       "id": "Daftar Pendinginan + Kompas Nilai: Rencana bagian 3"
       },
       "body": {
        "en": "Build your 2/10/30-minute menu, sort your stressors and values, and set up a weekly Flex Check. Private to this device, and part of the Sustainable Performance Plan you'll finish in 5.8.",
-       "id": "Susun daftar 2/10/30 menitmu, pilah pemicu stres dan nilai-nilaimu, lalu siapkan Cek Kelenturan mingguan. Tersimpan pribadi di perangkat ini, dan menjadi bagian dari Rencana Kinerja Berkelanjutan yang akan kamu selesaikan di 5.8."
+       "id": "Susun daftar 2/10/30 menitmu, pilah pemicu stres dan nilai-nilaimu, lalu siapkan Cek Kelenturan mingguan. Semuanya tersimpan hanya di perangkat ini, dan menjadi bagian dari Rencana Kinerja Berkelanjutan yang akan kamu selesaikan di Pelajaran 5.8."
       },
       "sections": [
        {
@@ -24986,7 +24986,7 @@ window.MT_LMS['the-map'] = {
           "id": "menu",
           "label": {
            "en": "My cool-down menu: 2 min · 10 min · 30 min (and the setting each works in)",
-           "id": "Menu pendinginanku: 2 menit · 10 menit · 30 menit (dan situasi yang cocok untuk masing-masing)"
+           "id": "Daftar pendinginanku: 2 menit · 10 menit · 30 menit (dan situasi yang cocok untuk masing-masing)"
           },
           "hint": {
            "en": "e.g. 2: six slow breaths at my desk · 10: walk to the warung · 30: Thursday futsal",
@@ -25070,11 +25070,11 @@ window.MT_LMS['the-map'] = {
           "id": "cue",
           "label": {
            "en": "My reset cue and my inner circle (3–5 names)",
-           "id": "Isyarat reset-ku dan lingkar dekatku (3–5 nama)"
+           "id": "Isyarat reset-ku dan lingkaran terdekatku (3–5 nama)"
           },
           "hint": {
            "en": "e.g. cue: exhale, feet flat, restate · inner circle: Dimas, Ibu, Mbak Ratna",
-           "id": "mis. isyarat: embuskan napas, kaki rata, ulangi pertanyaan · lingkar dekat: Dimas, Ibu, Mbak Ratna"
+           "id": "mis. isyarat: embuskan napas, kaki menapak, ulangi pertanyaan · lingkaran terdekat: Dimas, Ibu, Mbak Ratna"
           },
           "rows": 2
          }
@@ -25121,7 +25121,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Any of the professional-help signals? If yes, who do I contact this week?",
-          "id": "Adakah salah satu sinyal perlu bantuan profesional? Kalau ya, siapa yang akan kuhubungi minggu ini?"
+          "id": "Adakah tanda bahwa aku perlu bantuan profesional? Kalau ya, siapa yang akan kuhubungi minggu ini?"
          }
         ]
        },
@@ -25142,7 +25142,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Exhale: one slow breath out, feet flat on the floor",
-          "id": "Embuskan: satu embusan napas pelan, telapak kaki rata di lantai"
+          "id": "Embuskan: satu embusan napas pelan, kedua telapak kaki menapak lantai"
          },
          {
           "en": "Return: “Izin saya ulangi pertanyaannya…” then answer the restated question",
@@ -25150,7 +25150,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Defusion if a thought sticks: “I'm having the thought that…”",
-          "id": "Defusi kalau sebuah pikiran menempel: “Aku sedang punya pikiran bahwa…”"
+          "id": "Defusi kalau sebuah pikiran terus menempel: “Aku sedang berpikir bahwa…”"
          }
         ]
        },
@@ -25175,11 +25175,11 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Fairness · Generosity · Health · Independence · Creativity · Belonging",
-          "id": "Keadilan · Kemurahan hati · Kesehatan · Kemandirian · Kreativitas · Rasa memiliki"
+          "id": "Keadilan · Kemurahan hati · Kesehatan · Kemandirian · Kreativitas · Kebersamaan"
          },
          {
           "en": "Test: do I hold this with “want to”, not only “have to”?",
-          "id": "Ujiannya: apakah aku memegang ini karena \"ingin\", bukan hanya karena \"harus\"?"
+          "id": "Cara mengujinya: apakah aku memegang nilai ini karena \"mau\", bukan hanya karena \"harus\"?"
          }
         ]
        },
@@ -25191,7 +25191,7 @@ window.MT_LMS['the-map'] = {
         },
         "desc": {
          "en": "Never fill it while you are still shaking. Cool down, sleep, then decide.",
-         "id": "Jangan pernah mengisinya selagi masih gemetar. Lakukan pendinginan, tidur, lalu putuskan."
+         "id": "Jangan mengisinya saat emosimu masih tinggi. Lakukan pendinginan, tidur, baru putuskan."
         },
         "body": [
          {
@@ -25204,11 +25204,11 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Values: which option lets me act on my top three?",
-          "id": "Nilai: pilihan mana yang memungkinkanku menjalankan tiga nilai teratasku?"
+          "id": "Nilai: pilihan mana yang membuatku bisa menjalani tiga nilai terpentingku?"
          },
          {
           "en": "Safety net: savings · next option · family obligations · who I've talked to",
-          "id": "Jaring pengaman: tabungan · pilihan berikutnya · kewajiban keluarga · siapa saja yang sudah kuajak bicara"
+          "id": "Jaring pengaman: tabungan · pilihan berikutnya · kewajiban kepada keluarga · siapa saja yang sudah kuajak bicara"
          }
         ]
        },
@@ -25225,7 +25225,7 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Nagoski & Nagoski, Burnout: stress in the body, connection and rest",
-          "id": "Nagoski & Nagoski, Burnout: stres di dalam tubuh, keterhubungan, dan istirahat"
+          "id": "Nagoski & Nagoski, Burnout: stres di dalam tubuh, hubungan dengan orang lain, dan istirahat"
          },
          {
           "en": "Henriksen, Hansen & Larsen (eds.), Mindfulness and Acceptance in Sport: values and attention under pressure",
@@ -25233,7 +25233,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Harris, The Confidence Gap: acting alongside doubt",
-          "id": "Harris, The Confidence Gap: bertindak bersama keraguan"
+          "id": "Harris, The Confidence Gap: bertindak walaupun ragu"
          }
         ]
        }
@@ -27485,7 +27485,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>When to apply it.</b> Your first week on any new team, group project or organisation role. The action that feels riskiest (reporting your own mistake) usually earns the most trust.",
-         "id": "<b>Kapan menerapkannya.</b> Di minggu pertamamu di tim baru mana pun, kerja kelompok, atau peran di organisasi. Tindakan yang terasa paling berisiko (melaporkan kesalahanmu sendiri) biasanya paling banyak membangun kepercayaan."
+         "id": "<b>Kapan dipakai.</b> Di minggu pertamamu di tim baru mana pun, kerja kelompok, atau peran di organisasi. Tindakan yang terasa paling berisiko (melaporkan kesalahanmu sendiri) biasanya paling banyak membangun kepercayaan."
         }
        ]
       },
@@ -27761,7 +27761,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>When to apply it.</b> Your first week on any new team, group project or organisation role. The action that feels riskiest (reporting your own mistake) usually earns the most trust.",
-         "id": "<b>Kapan menerapkannya.</b> Di minggu pertamamu di tim baru mana pun, kerja kelompok, atau peran di organisasi. Tindakan yang terasa paling berisiko (melaporkan kesalahanmu sendiri) biasanya paling banyak membangun kepercayaan."
+         "id": "<b>Kapan dipakai.</b> Di minggu pertamamu di tim baru mana pun, kerja kelompok, atau peran di organisasi. Tindakan yang terasa paling berisiko (melaporkan kesalahanmu sendiri) biasanya paling banyak membangun kepercayaan."
         }
        ]
       },
@@ -42054,7 +42054,7 @@ window.MT_LMS['the-map'] = {
           "id": "menu",
           "label": {
            "en": "My cool-down menu: 2 min · 10 min · 30 min (and the setting each works in)",
-           "id": "Menu pendinginanku: 2 menit · 10 menit · 30 menit (dan situasi yang cocok untuk masing-masing)"
+           "id": "Daftar pendinginanku: 2 menit · 10 menit · 30 menit (dan situasi yang cocok untuk masing-masing)"
           },
           "hint": {
            "en": "e.g. 2: six slow breaths at my desk · 10: walk to the warung · 30: Thursday futsal",
@@ -42138,11 +42138,11 @@ window.MT_LMS['the-map'] = {
           "id": "cue",
           "label": {
            "en": "My reset cue and my inner circle (3–5 names)",
-           "id": "Isyarat reset-ku dan lingkar dekatku (3–5 nama)"
+           "id": "Isyarat reset-ku dan lingkaran terdekatku (3–5 nama)"
           },
           "hint": {
            "en": "e.g. cue: exhale, feet flat, restate · inner circle: Dimas, Ibu, Mbak Ratna",
-           "id": "mis. isyarat: embuskan napas, kaki rata, ulangi pertanyaan · lingkar dekat: Dimas, Ibu, Mbak Ratna"
+           "id": "mis. isyarat: embuskan napas, kaki rata, ulangi pertanyaan · lingkaran terdekat: Dimas, Ibu, Mbak Ratna"
           },
           "rows": 2
          }
