@@ -42634,7 +42634,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "The last module of The Map replaces guessing with contact: ten industry tracks, each a compressed workday of realistic tasks with model debriefs, a directory of employer-built simulations on The Forage, and a log that turns what you felt into a direction. This lesson explains how to run a simulation so it produces career signal (energy data, fit data, and evidence for your Range profile), and how employers use the same tool from the other side.",
-      "id": "Modul terakhir The Map mengganti tebak-tebakan dengan pengalaman langsung: sepuluh jalur industri, masing-masing berupa satu hari kerja yang dipadatkan berisi tugas-tugas realistis lengkap dengan contoh pembahasannya, direktori simulasi buatan pemberi kerja di The Forage, dan catatan yang mengubah apa yang kamu rasakan menjadi arah. Pelajaran ini menjelaskan cara menjalankan simulasi agar menghasilkan sinyal karier (data energi, data kecocokan, dan bukti untuk profil Range-mu), serta bagaimana pemberi kerja memakai alat yang sama dari sisi seberangnya."
+      "id": "Modul terakhir The Map mengganti tebak-tebakan dengan pengalaman langsung: sepuluh jalur industri, masing-masing berupa satu hari kerja yang dipadatkan berisi tugas-tugas realistis lengkap dengan contoh pembahasannya, direktori simulasi buatan perusahaan di The Forage, dan catatan yang mengubah apa yang kamu rasakan menjadi arah. Pelajaran ini menjelaskan cara mengerjakan simulasi agar menghasilkan petunjuk karier (data energi, data kecocokan, dan bukti untuk profil Range-mu), serta bagaimana perusahaan memakai alat yang sama dari sisi seberangnya."
      },
      "objectives": [
       {
@@ -42657,7 +42657,7 @@ window.MT_LMS['the-map'] = {
      "takeaways": [
       {
        "en": "An afternoon of simulated tasks beats a month of reading about an industry.",
-       "id": "Satu sore mengerjakan tugas-tugas simulasi mengalahkan sebulan membaca tentang sebuah industri."
+       "id": "Satu sore mengerjakan tugas-tugas simulasi lebih berguna daripada sebulan membaca tentang sebuah industri."
       },
       {
        "en": "You are measuring your reaction to the work, not your current skill at it; beginners are supposed to be slow.",
@@ -42669,7 +42669,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Employers use the same tool from the other side: a completed external simulation is evidence for an interview and a signal in their talent pool, never a substitute for the debrief.",
-       "id": "Pemberi kerja memakai alat yang sama dari sisi seberangnya: simulasi eksternal yang sudah kamu selesaikan adalah bukti untuk wawancara dan sinyal di kumpulan talenta mereka, tetapi tidak pernah menggantikan pembahasannya."
+       "id": "Perusahaan memakai alat yang sama dari sisi seberangnya: simulasi eksternal yang sudah kamu selesaikan adalah bukti untuk wawancara dan sinyal di kumpulan talenta mereka, tetapi tidak pernah menggantikan pembahasannya."
       }
      ],
      "sections": [
@@ -42681,7 +42681,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Career mistakes are expensive precisely because the information arrives late: most people discover what consulting or audit actually feels like in month two of a job they committed years to reaching. Simulations move that discovery forward to an afternoon. Global employers increasingly publish job simulations for the same reason: they filter for people who have met the real work. Each track here compresses a representative workday (the actual task types, the actual trade-offs, junior-level versions) into about 25 minutes.",
-        "id": "Kesalahan karier mahal justru karena informasinya datang terlambat: kebanyakan orang baru tahu rasanya bekerja di konsultansi atau audit di bulan kedua pekerjaan yang sudah mereka kejar bertahun-tahun. Simulasi memajukan penemuan itu menjadi satu sore saja. Pemberi kerja global makin banyak menerbitkan simulasi kerja dengan alasan yang sama: mereka menyaring orang yang sudah pernah bersentuhan dengan pekerjaan yang sebenarnya. Setiap jalur di sini memadatkan satu hari kerja yang mewakili (jenis tugas yang sebenarnya, pertimbangan untung-rugi yang sebenarnya, dalam versi tingkat junior) menjadi sekitar 25 menit."
+        "id": "Kesalahan karier mahal justru karena informasinya datang terlambat: kebanyakan orang baru tahu rasanya bekerja di konsultansi atau audit di bulan kedua pekerjaan yang sudah mereka kejar bertahun-tahun. Simulasi memajukan penemuan itu menjadi satu sore saja. Perusahaan global makin banyak menerbitkan simulasi kerja dengan alasan yang sama: mereka menyaring orang yang sudah pernah bersentuhan dengan pekerjaan yang sebenarnya. Setiap jalur di sini memadatkan satu hari kerja yang mewakili (jenis tugas yang sebenarnya, pertimbangan untung-rugi yang sebenarnya, dalam versi tingkat junior) menjadi sekitar 25 menit."
        },
        "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
        "imgPos": "center 35%"
@@ -42694,7 +42694,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "After each track, before reading anything else, write three answers. <b>Energy:</b> did the session pass quickly or crawl? Energy is the least fakeable career signal you own. <b>Competence trajectory:</b> not “was I good” (you were not; you are new) but “did I improve within the session, and did I want to?” <b>Curiosity:</b> which task would you happily do a harder version of tomorrow? A track scoring high on all three is a serious direction candidate; one scoring low on all three is an expensive mistake you just avoided for free.",
-        "id": "Setelah setiap jalur, sebelum membaca apa pun, tulis tiga jawaban. <b>Energi:</b> apakah sesinya terasa cepat berlalu atau merayap? Energi adalah sinyal karier yang paling sulit dipalsukan. <b>Arah kemampuan:</b> bukan \"apakah aku bagus\" (kamu belum bagus; kamu masih baru), melainkan \"apakah aku membaik selama sesi itu, dan apakah aku ingin terus membaik?\" <b>Rasa penasaran:</b> tugas mana yang dengan senang hati akan kamu kerjakan dalam versi yang lebih sulit besok? Jalur yang tinggi di ketiganya adalah calon arah yang serius; jalur yang rendah di ketiganya adalah kesalahan mahal yang baru saja kamu hindari secara gratis."
+        "id": "Setelah setiap jalur, sebelum membaca apa pun, tulis tiga jawaban. <b>Energi:</b> apakah sesinya terasa cepat berlalu atau merayap? Energi adalah petunjuk karier yang paling sulit dipalsukan. <b>Arah kemampuan:</b> bukan \"apakah aku bagus\" (kamu belum bagus; kamu masih baru), melainkan \"apakah aku membaik selama sesi itu, dan apakah aku ingin terus membaik?\" <b>Rasa penasaran:</b> tugas mana yang dengan senang hati akan kamu kerjakan dalam versi yang lebih sulit besok? Jalur yang tinggi di ketiganya adalah calon arah yang serius; jalur yang rendah di ketiganya adalah kesalahan mahal yang baru saja kamu hindari secara gratis."
        }
       },
       {
@@ -42712,11 +42712,11 @@ window.MT_LMS['the-map'] = {
        "icon": "briefcase",
        "h": {
         "en": "How employers use simulations: the other side of the table",
-        "id": "Bagaimana pemberi kerja memakai simulasi: sisi seberang meja"
+        "id": "Bagaimana perusahaan memakai simulasi: sisi seberang meja"
        },
        "body": {
         "en": "Recruiters have a problem you should understand: a CV says what someone has done, not how they think, and interviews reward confidence more than competence. So employers now publish their own job simulations: a set of tasks built by the team that would hire you, with model answers written by that team. On The Forage these are free, take a few hours, are open to anyone, and end with a certificate of completion. Three things follow. First, a completed simulation is evidence you can put in front of an interviewer: “I did your investment-banking simulation and the valuation task taught me X” beats “I'm passionate about finance”. Second, employers can see who completed their programme; it is not an application, but it is a signal in their talent pool. Third, the simulation shows you the firm's real house style (what they think a good memo, slide or pull request looks like), which is exactly what an interview tests. Lesson 6.12 is a directory of these programmes, mapped to the ten tracks here.",
-        "id": "Perekrut punya masalah yang perlu kamu pahami: CV menunjukkan apa yang sudah dilakukan seseorang, bukan cara ia berpikir, dan wawancara lebih menghargai rasa percaya diri daripada kemampuan. Karena itu pemberi kerja kini menerbitkan simulasi kerja mereka sendiri: serangkaian tugas yang dibuat oleh tim yang akan merekrutmu, dengan contoh jawaban yang ditulis tim itu. Di The Forage, simulasi ini gratis, butuh beberapa jam, terbuka untuk siapa saja, dan diakhiri dengan sertifikat penyelesaian. Ada tiga konsekuensinya. Pertama, simulasi yang sudah selesai adalah bukti yang bisa kamu sodorkan kepada pewawancara: \"Aku mengerjakan simulasi investment banking kalian, dan tugas valuasinya mengajariku X\" jauh lebih kuat daripada \"Aku sangat tertarik pada keuangan\". Kedua, pemberi kerja bisa melihat siapa saja yang menyelesaikan program mereka; ini bukan lamaran, tetapi menjadi sinyal di kumpulan talenta mereka. Ketiga, simulasi itu memperlihatkan gaya kerja asli perusahaan (seperti apa memo, slide, atau pull request yang bagus menurut mereka), dan itulah yang diuji dalam wawancara. Pelajaran 6.12 adalah direktori program-program ini, dipetakan ke sepuluh jalur di sini."
+        "id": "Perekrut punya masalah yang perlu kamu pahami: CV menunjukkan apa yang sudah dilakukan seseorang, bukan cara ia berpikir, dan wawancara lebih menghargai rasa percaya diri daripada kemampuan. Karena itu perusahaan kini menerbitkan simulasi kerja mereka sendiri: serangkaian tugas yang dibuat oleh tim yang akan merekrutmu, dengan contoh jawaban yang ditulis tim itu. Di The Forage, simulasi ini gratis, butuh beberapa jam, terbuka untuk siapa saja, dan diakhiri dengan sertifikat penyelesaian. Ada tiga konsekuensinya. Pertama, simulasi yang sudah selesai adalah bukti yang bisa kamu sodorkan kepada pewawancara: \"Aku mengerjakan simulasi investment banking kalian, dan tugas valuasinya mengajariku X\" jauh lebih kuat daripada \"Aku sangat tertarik pada keuangan\". Kedua, perusahaan bisa melihat siapa saja yang menyelesaikan program mereka; ini bukan lamaran, tetapi menjadi sinyal di kumpulan talenta mereka. Ketiga, simulasi itu memperlihatkan gaya kerja asli perusahaan (seperti apa memo, slide, atau pull request yang bagus menurut mereka), dan itulah yang diuji dalam wawancara. Pelajaran 6.12 adalah direktori program-program ini, dipetakan ke sepuluh jalur di sini."
        }
       },
       {
@@ -42797,7 +42797,7 @@ window.MT_LMS['the-map'] = {
        "options": [
         {
          "en": "Pursue accounting: performance is what employers pay for",
-         "id": "Kejar akuntansi: kinerja itulah yang dibayar pemberi kerja"
+         "id": "Kejar akuntansi: kinerja itulah yang dibayar perusahaan"
         },
         {
          "en": "Treat it cautiously: competence without energy predicts burnout-grade misfit over years",
@@ -42817,16 +42817,16 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "What does completing an employer's simulation on The Forage do for you?",
-        "id": "Apa yang dilakukan penyelesaian simulasi pemberi kerja di The Forage bagimu?"
+        "id": "Apa yang dilakukan penyelesaian simulasi perusahaan di The Forage bagimu?"
        },
        "options": [
         {
          "en": "It is an application; the employer will contact you",
-         "id": "Itu sebuah lamaran; pemberi kerjanya akan menghubungimu"
+         "id": "Itu sebuah lamaran; perusahaannya akan menghubungimu"
         },
         {
          "en": "It gives you evidence for interviews, shows you the firm's house style, and is visible to that employer when you apply",
-         "id": "Memberimu bukti untuk wawancara, memperlihatkan gaya kerja perusahaan, dan terlihat oleh pemberi kerja itu saat kamu melamar"
+         "id": "Memberimu bukti untuk wawancara, memperlihatkan gaya kerja perusahaan, dan terlihat oleh perusahaan itu saat kamu melamar"
         },
         {
          "en": "Nothing: certificates do not matter",
@@ -42867,7 +42867,7 @@ window.MT_LMS['the-map'] = {
      ],
      "quote": {
       "en": "An afternoon of contact beats a month of reading about the work.",
-      "id": "Satu sore bersentuhan langsung mengalahkan sebulan membaca tentang pekerjaannya."
+      "id": "Satu sore bersentuhan langsung lebih berguna daripada sebulan membaca tentang pekerjaannya."
      },
      "compare": [
       {
@@ -42939,7 +42939,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A set of realistic tasks with model answers that reproduces a role's work at junior level, built here by The Map, or by an employer on The Forage.",
-        "id": "Serangkaian tugas realistis lengkap dengan contoh jawaban yang mereproduksi pekerjaan sebuah peran di tingkat junior, dibuat di sini oleh The Map, atau oleh pemberi kerja di The Forage."
+        "id": "Serangkaian tugas realistis lengkap dengan contoh jawaban yang mereproduksi pekerjaan sebuah peran di tingkat junior, dibuat di sini oleh The Map, atau oleh perusahaan di The Forage."
        }
       },
       {
@@ -42969,7 +42969,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A platform where employers publish free, self-paced job simulations open to anyone; completion earns a certificate and is visible to that employer.",
-        "id": "Platform tempat pemberi kerja menerbitkan simulasi kerja gratis yang bisa dikerjakan sesuai kecepatan masing-masing dan terbuka untuk siapa saja; penyelesaiannya mendapat sertifikat dan terlihat oleh pemberi kerja itu."
+        "id": "Platform tempat perusahaan menerbitkan simulasi kerja gratis yang bisa dikerjakan sesuai kecepatan masing-masing dan terbuka untuk siapa saja; penyelesaiannya mendapat sertifikat dan terlihat oleh perusahaan itu."
        }
       }
      ]
@@ -42988,7 +42988,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in accounting: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang akuntansi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Jalankan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang akuntansi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
@@ -42997,7 +42997,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
@@ -43015,11 +43015,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; sinyalnya adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -43283,7 +43283,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in banking & financial services: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang perbankan & jasa keuangan yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Jalankan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang perbankan & jasa keuangan yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
@@ -43292,7 +43292,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
@@ -43310,11 +43310,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; sinyalnya adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -43578,7 +43578,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in consulting & professional services: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang konsultansi & jasa profesional yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Jalankan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang konsultansi & jasa profesional yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
@@ -43587,7 +43587,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
@@ -43605,11 +43605,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; sinyalnya adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -43873,7 +43873,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in law: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang hukum yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Jalankan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang hukum yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
@@ -43882,7 +43882,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
@@ -43900,11 +43900,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; sinyalnya adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -44168,7 +44168,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in FMCG: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang FMCG yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Jalankan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang FMCG yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
@@ -44177,7 +44177,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
@@ -44195,11 +44195,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; sinyalnya adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -44378,7 +44378,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Fast-moving consumer goods is the industry that turns marketing, sales and supply chain into one machine. The employers are household names because their products are: Unilever, Indofood, Wings, Mayora, Nestlé, P&amp;G, Danone, Kalbe, Coca-Cola Europacific Partners, L'Oréal, Mondelēz, Garudafood and Sido Muncul among them, mostly hiring through management-trainee programmes. The functions are distinct careers: <b>brand management</b> (the ‘general manager of a brand’, the desk in this track), <b>sales and key accounts</b> (traditional trade, modern trade, e-commerce), <b>trade marketing</b> (the bridge between the two), <b>supply chain</b> and <b>category and consumer insights</b>. The ladder runs assistant brand manager → brand manager → senior / group brand manager → marketing manager → marketing director; in sales, area sales → regional → national key accounts. What the work rewards is speed of decision with incomplete data, comfort with the trade (distributors, retailers, warungs), and a taste for weekly scorecards. The trade-off: the pace never drops, and a share point lost this month is on your desk on Monday. The Monday one-pager in Task 3 is the job in miniature.",
-        "id": "Barang konsumen yang cepat laku (FMCG) adalah industri yang menyatukan pemasaran, penjualan, dan rantai pasok menjadi satu mesin. Pemberi kerjanya adalah nama-nama yang akrab di rumah karena produknya memang begitu: Unilever, Indofood, Wings, Mayora, Nestlé, P&amp;G, Danone, Kalbe, Coca-Cola Europacific Partners, L'Oréal, Mondelēz, Garudafood, dan Sido Muncul di antaranya, sebagian besar merekrut lewat program management trainee. Fungsi-fungsinya adalah karier yang berbeda: <b>brand management</b> (\"general manager sebuah merek\", meja di jalur ini), <b>penjualan dan key account</b> (traditional trade, modern trade, e-commerce), <b>trade marketing</b> (jembatan di antara keduanya), <b>rantai pasok</b>, serta <b>kategori dan consumer insight</b>. Jenjangnya assistant brand manager → brand manager → senior / group brand manager → marketing manager → marketing director; di penjualan, area sales → regional → national key account. Yang dihargai pekerjaan ini adalah kecepatan mengambil keputusan dengan data yang tidak lengkap, kenyamanan berurusan dengan jalur dagang (distributor, peritel, warung), dan selera terhadap rapor mingguan. Harganya: temponya tidak pernah turun, dan poin pangsa yang hilang bulan ini sudah ada di mejamu hari Senin. Ringkasan satu halaman hari Senin di Tugas 3 adalah pekerjaan ini dalam versi mini."
+        "id": "Barang konsumen yang cepat laku (FMCG) adalah industri yang menyatukan pemasaran, penjualan, dan rantai pasok menjadi satu mesin. Perusahaannya adalah nama-nama yang akrab di rumah karena produknya memang begitu: Unilever, Indofood, Wings, Mayora, Nestlé, P&amp;G, Danone, Kalbe, Coca-Cola Europacific Partners, L'Oréal, Mondelēz, Garudafood, dan Sido Muncul di antaranya, sebagian besar merekrut lewat program management trainee. Fungsi-fungsinya adalah karier yang berbeda: <b>brand management</b> (\"general manager sebuah merek\", meja di jalur ini), <b>penjualan dan key account</b> (traditional trade, modern trade, e-commerce), <b>trade marketing</b> (jembatan di antara keduanya), <b>rantai pasok</b>, serta <b>kategori dan consumer insight</b>. Jenjangnya assistant brand manager → brand manager → senior / group brand manager → marketing manager → marketing director; di penjualan, area sales → regional → national key account. Yang dihargai pekerjaan ini adalah kecepatan mengambil keputusan dengan data yang tidak lengkap, kenyamanan berurusan dengan jalur dagang (distributor, peritel, warung), dan selera terhadap rapor mingguan. Harganya: temponya tidak pernah turun, dan poin pangsa yang hilang bulan ini sudah ada di mejamu hari Senin. Ringkasan satu halaman hari Senin di Tugas 3 adalah pekerjaan ini dalam versi mini."
        }
       }
      ],
@@ -44463,7 +44463,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in technology: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang teknologi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Jalankan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang teknologi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
@@ -44472,7 +44472,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
@@ -44490,11 +44490,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; sinyalnya adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -44673,7 +44673,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "‘Technology’ is not one industry but a set of roles that now exist in every industry. The product desk in this track (<b>product management</b>) sits between engineering, design, data and the business, and is one of a family: <b>software engineering</b> (Track 6.9), <b>data and analytics</b> (Track 6.8), <b>product design</b>, <b>QA</b>, <b>DevOps and cloud</b>, <b>cybersecurity</b> and the commercial roles that sell and support the product. Employers range from platforms and start-ups (GoTo, Grab, Shopee, Traveloka, Bukalapak, Tiket, Xendit, Kredivo, eFishery) to the technology arms of banks, telcos and conglomerates (BCA, Mandiri, Telkom, Astra) to the global firms (Google, Microsoft, Amazon, Meta) and the consultancies that serve them. Entry titles are associate product manager, junior engineer, data analyst, associate designer; progression is by scope (one feature, one product area, a product line) rather than by fixed grades, and the ‘senior’ title arrives when others come to you with the ambiguous problems. What the work rewards is the loop in this track: localise the problem in data, form a hypothesis, run a cheap experiment, tell the team what you learned. What it costs is comfort with things breaking, roadmaps changing and the funnel never quite behaving.",
-        "id": "\"Teknologi\" bukan satu industri, melainkan sekumpulan peran yang kini ada di setiap industri. Meja produk di jalur ini (<b>product management</b>) berada di antara engineering, desain, data, dan bisnis, dan merupakan satu dari sebuah keluarga: <b>rekayasa perangkat lunak</b> (Jalur 6.9), <b>data dan analitik</b> (Jalur 6.8), <b>desain produk</b>, <b>QA</b>, <b>DevOps dan cloud</b>, <b>keamanan siber</b>, serta peran-peran komersial yang menjual dan mendukung produknya. Pemberi kerjanya beragam, dari platform dan startup (GoTo, Grab, Shopee, Traveloka, Bukalapak, Tiket, Xendit, Kredivo, eFishery) sampai unit teknologi bank, operator telekomunikasi, dan konglomerat (BCA, Mandiri, Telkom, Astra), perusahaan global (Google, Microsoft, Amazon, Meta), dan firma konsultan yang melayani mereka. Jabatan pemulanya associate product manager, junior engineer, data analyst, associate designer; kenaikan jenjangnya berdasarkan cakupan (satu fitur, satu area produk, satu lini produk), bukan berdasarkan golongan yang tetap, dan gelar \"senior\" datang ketika orang lain mulai membawa masalah-masalah yang ambigu kepadamu. Yang dihargai pekerjaan ini adalah lingkaran di jalur ini: temukan letak masalahnya di data, bentuk hipotesis, jalankan eksperimen yang murah, lalu sampaikan kepada tim apa yang kamu pelajari. Harganya adalah harus nyaman dengan hal-hal yang rusak, roadmap yang berubah, dan funnel yang tidak pernah benar-benar berperilaku manis."
+        "id": "\"Teknologi\" bukan satu industri, melainkan sekumpulan peran yang kini ada di setiap industri. Meja produk di jalur ini (<b>product management</b>) berada di antara engineering, desain, data, dan bisnis, dan merupakan satu dari sebuah keluarga: <b>rekayasa perangkat lunak</b> (Jalur 6.9), <b>data dan analitik</b> (Jalur 6.8), <b>desain produk</b>, <b>QA</b>, <b>DevOps dan cloud</b>, <b>keamanan siber</b>, serta peran-peran komersial yang menjual dan mendukung produknya. Perusahaannya beragam, dari platform dan startup (GoTo, Grab, Shopee, Traveloka, Bukalapak, Tiket, Xendit, Kredivo, eFishery) sampai unit teknologi bank, operator telekomunikasi, dan konglomerat (BCA, Mandiri, Telkom, Astra), perusahaan global (Google, Microsoft, Amazon, Meta), dan firma konsultan yang melayani mereka. Jabatan pemulanya associate product manager, junior engineer, data analyst, associate designer; kenaikan jenjangnya berdasarkan cakupan (satu fitur, satu area produk, satu lini produk), bukan berdasarkan golongan yang tetap, dan gelar \"senior\" datang ketika orang lain mulai membawa masalah-masalah yang ambigu kepadamu. Yang dihargai pekerjaan ini adalah lingkaran di jalur ini: temukan letak masalahnya di data, bentuk hipotesis, jalankan eksperimen yang murah, lalu sampaikan kepada tim apa yang kamu pelajari. Harganya adalah harus nyaman dengan hal-hal yang rusak, roadmap yang berubah, dan funnel yang tidak pernah benar-benar berperilaku manis."
        }
       }
      ],
@@ -44759,7 +44759,7 @@ window.MT_LMS['the-map'] = {
      "track": "data",
      "overview": {
       "en": "A compressed junior workday as a data analyst: four realistic tasks with model debriefs: a vague request to sharpen, a dataset to distrust, a chart to choose, and a finding to defend. Run it honestly, then log the three-question debrief.",
-      "id": "Satu hari kerja junior sebagai analis data yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu permintaan samar yang perlu dipertajam, dataset yang perlu dicurigai, grafik yang perlu dipilih, dan temuan yang perlu dipertahankan. Jalankan dengan jujur, lalu catat pembahasan tiga pertanyaannya."
+      "id": "Satu hari kerja junior sebagai analis data yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu permintaan samar yang perlu dipertajam, dataset yang perlu dicurigai, grafik yang perlu dipilih, dan temuan yang perlu dipertahankan. Kerjakan dengan jujur, lalu catat pembahasan tiga pertanyaannya."
      },
      "objectives": [
       {
@@ -44772,7 +44772,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity, and log it.",
@@ -44790,7 +44790,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -44817,7 +44817,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Data roles now exist in every industry, which is why this track sits alongside banking and FMCG rather than inside technology. The family: <b>data analyst</b> (the desk in this track, answering business questions with data, SQL and a dashboard), <b>business intelligence</b> (building the reporting everyone else reads), <b>data scientist</b> (models and prediction), <b>data engineer</b> (the pipelines that make the other three possible) and <b>analytics engineering</b> in between. Employers are the platforms (GoTo, Grab, Shopee, Traveloka, Tokopedia), banks and fintechs (BCA, Mandiri, Bank Jago, Kredivo, Xendit), telcos (Telkomsel, Indosat, XL), FMCG and retail (Unilever, Indomaret's parent, Alfamart), the consultancies (Accenture, the Big Four analytics practices, Quantium-style specialists) and every state-owned enterprise building a data office. Entry is data analyst or junior BI analyst, often via a graduate programme; the ladder runs analyst → senior analyst → lead / analytics manager, or forks into data science and engineering with more technical depth. The tools change; what does not is the loop you run in this track: sharpen the question, distrust the data, choose the chart that answers, defend the finding. Salaries and demand in Indonesia have grown with the platforms, but so has the bar: SQL and one of Python or R are now assumed, and the differentiator is judgement about what the number means for the business.",
-        "id": "Peran data kini ada di setiap industri, dan karena itulah jalur ini berdiri sejajar dengan perbankan dan FMCG, bukan di dalam teknologi. Keluarganya: <b>analis data</b> (meja di jalur ini, menjawab pertanyaan bisnis dengan data, SQL, dan dasbor), <b>business intelligence</b> (membangun laporan yang dibaca semua orang), <b>data scientist</b> (model dan prediksi), <b>data engineer</b> (pipeline yang memungkinkan ketiga peran lain bekerja), dan <b>analytics engineering</b> di antaranya. Pemberi kerjanya adalah platform (GoTo, Grab, Shopee, Traveloka, Tokopedia), bank dan fintech (BCA, Mandiri, Bank Jago, Kredivo, Xendit), operator telekomunikasi (Telkomsel, Indosat, XL), FMCG dan ritel (Unilever, induk usaha Indomaret, Alfamart), firma konsultan (Accenture, praktik analitik Big Four, spesialis sejenis Quantium), dan setiap BUMN yang sedang membangun kantor data. Pintu masuknya data analyst atau junior BI analyst, sering lewat program lulusan baru; jenjangnya analyst → senior analyst → lead / analytics manager, atau bercabang ke data science dan engineering dengan kedalaman teknis yang lebih besar. Alat-alatnya berganti; yang tidak berganti adalah lingkaran yang kamu jalankan di jalur ini: pertajam pertanyaannya, curigai datanya, pilih grafik yang menjawab, pertahankan temuannya. Gaji dan permintaan di Indonesia ikut tumbuh bersama platform-platform itu, tetapi standarnya juga naik: SQL dan salah satu dari Python atau R kini dianggap wajib, dan pembedanya adalah penilaian tentang arti angka itu bagi bisnis."
+        "id": "Peran data kini ada di setiap industri, dan karena itulah jalur ini berdiri sejajar dengan perbankan dan FMCG, bukan di dalam teknologi. Keluarganya: <b>analis data</b> (meja di jalur ini, menjawab pertanyaan bisnis dengan data, SQL, dan dasbor), <b>business intelligence</b> (membangun laporan yang dibaca semua orang), <b>data scientist</b> (model dan prediksi), <b>data engineer</b> (pipeline yang memungkinkan ketiga peran lain bekerja), dan <b>analytics engineering</b> di antaranya. Perusahaannya adalah platform (GoTo, Grab, Shopee, Traveloka, Tokopedia), bank dan fintech (BCA, Mandiri, Bank Jago, Kredivo, Xendit), operator telekomunikasi (Telkomsel, Indosat, XL), FMCG dan ritel (Unilever, induk usaha Indomaret, Alfamart), firma konsultan (Accenture, praktik analitik Big Four, spesialis sejenis Quantium), dan setiap BUMN yang sedang membangun kantor data. Pintu masuknya data analyst atau junior BI analyst, sering lewat program lulusan baru; jenjangnya analyst → senior analyst → lead / analytics manager, atau bercabang ke data science dan engineering dengan kedalaman teknis yang lebih besar. Alat-alatnya berganti; yang tidak berganti adalah lingkaran yang kamu jalankan di jalur ini: pertajam pertanyaannya, curigai datanya, pilih grafik yang menjawab, pertahankan temuannya. Gaji dan permintaan di Indonesia ikut tumbuh bersama platform-platform itu, tetapi standarnya juga naik: SQL dan salah satu dari Python atau R kini dianggap wajib, dan pembedanya adalah penilaian tentang arti angka itu bagi bisnis."
        }
       }
      ],
@@ -45055,7 +45055,7 @@ window.MT_LMS['the-map'] = {
      "track": "software",
      "overview": {
       "en": "A compressed junior workday as a software engineer: four realistic tasks with model debriefs. A bug to reproduce, a fix to scope, a review to give, and a status to report. No code is required; what is tested is the way of thinking. Run it honestly, then log the debrief.",
-      "id": "Satu hari kerja junior sebagai software engineer yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu bug yang perlu direproduksi, perbaikan yang perlu dibatasi cakupannya, review yang perlu diberikan, dan status yang perlu dilaporkan. Kamu tidak perlu menulis kode; yang diuji adalah cara berpikirmu. Jalankan dengan jujur, lalu catat pembahasan tiga pertanyaannya."
+      "id": "Satu hari kerja junior sebagai software engineer yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu bug yang perlu direproduksi, perbaikan yang perlu dibatasi cakupannya, review yang perlu diberikan, dan status yang perlu dilaporkan. Kamu tidak perlu menulis kode; yang diuji adalah cara berpikirmu. Kerjakan dengan jujur, lalu catat pembahasan tiga pertanyaannya."
      },
      "objectives": [
       {
@@ -45068,7 +45068,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity, and log it.",
@@ -45086,7 +45086,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -45371,7 +45371,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity, and log it.",
@@ -45389,7 +45389,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -45416,7 +45416,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Marketing, sales and growth are one commercial family with different temperaments. <b>Brand marketing</b> builds what people feel about a product over years; <b>performance and growth marketing</b> buys and measures customers this week (paid social, search, marketplace ads, CRM); <b>content and social</b> earn attention rather than buy it; <b>sales</b> (B2B account management, key accounts, field sales, inside sales) turns interest into signed orders; <b>partnerships and business development</b> open channels that did not exist. Employers: consumer brands and FMCG (Unilever, L'Oréal, Paragon, Somethinc, Wings), platforms and marketplaces (Tokopedia, Shopee, Grab, Traveloka), banks and fintechs selling to millions (BCA, Jago, OVO, Kredivo), B2B software and services (Mekari, Moka, Xendit, the consultancies' business-development teams), agencies (Ogilvy, Dentsu, GroupM, and the growing local independents) and every company with something to sell. Entry titles: marketing associate / executive, growth analyst, account executive, business-development associate, junior copywriter or social media specialist; the ladder runs executive → manager → senior / group → head of marketing or head of growth, and in sales, account executive → key account manager → sales manager → country sales director. What the work rewards is visible in this track: a brief with a real insight, spend defended by evidence, a sales call that listens, and the honesty to read a campaign as it is. What it costs: targets that reset every month, and a market that changes faster than the plan.",
-        "id": "Pemasaran, penjualan, dan pertumbuhan adalah satu keluarga komersial dengan watak yang berbeda-beda. <b>Brand marketing</b> membangun perasaan orang terhadap sebuah produk selama bertahun-tahun. <b>Performance dan growth marketing</b> membeli dan mengukur pelanggan minggu ini (iklan media sosial, pencarian, iklan marketplace, CRM). <b>Konten dan media sosial</b> meraih perhatian tanpa membelinya. <b>Sales</b> (pengelolaan akun B2B, key account, field sales, inside sales) mengubah minat menjadi pesanan yang ditandatangani. <b>Partnership dan business development</b> membuka kanal yang sebelumnya tidak ada. Pemberi kerjanya: brand konsumen dan FMCG (Unilever, L'Oréal, Paragon, Somethinc, Wings), platform dan marketplace (Tokopedia, Shopee, Grab, Traveloka), bank dan fintech yang berjualan ke jutaan orang (BCA, Jago, OVO, Kredivo), perangkat lunak dan layanan B2B (Mekari, Moka, Xendit, tim business development di firma konsultan), agensi (Ogilvy, Dentsu, GroupM, dan agensi lokal independen yang terus bertumbuh), serta setiap perusahaan yang punya sesuatu untuk dijual. Jabatan awalnya: marketing associate / executive, growth analyst, account executive, business development associate, junior copywriter, atau social media specialist. Jenjangnya executive → manager → senior / group → head of marketing atau head of growth, dan di sales, account executive → key account manager → sales manager → country sales director. Apa yang dihargai pekerjaan ini terlihat di jalur ini: brief dengan insight yang nyata, anggaran yang dipertahankan dengan bukti, telepon penjualan yang mendengarkan, dan kejujuran untuk membaca kampanye apa adanya. Harga yang dibayar: target yang diatur ulang setiap bulan, dan pasar yang berubah lebih cepat daripada rencana."
+        "id": "Pemasaran, penjualan, dan pertumbuhan adalah satu keluarga komersial dengan watak yang berbeda-beda. <b>Brand marketing</b> membangun perasaan orang terhadap sebuah produk selama bertahun-tahun. <b>Performance dan growth marketing</b> membeli dan mengukur pelanggan minggu ini (iklan media sosial, pencarian, iklan marketplace, CRM). <b>Konten dan media sosial</b> meraih perhatian tanpa membelinya. <b>Sales</b> (pengelolaan akun B2B, key account, field sales, inside sales) mengubah minat menjadi pesanan yang ditandatangani. <b>Partnership dan business development</b> membuka kanal yang sebelumnya tidak ada. Perusahaannya: brand konsumen dan FMCG (Unilever, L'Oréal, Paragon, Somethinc, Wings), platform dan marketplace (Tokopedia, Shopee, Grab, Traveloka), bank dan fintech yang berjualan ke jutaan orang (BCA, Jago, OVO, Kredivo), perangkat lunak dan layanan B2B (Mekari, Moka, Xendit, tim business development di firma konsultan), agensi (Ogilvy, Dentsu, GroupM, dan agensi lokal independen yang terus bertumbuh), serta setiap perusahaan yang punya sesuatu untuk dijual. Jabatan awalnya: marketing associate / executive, growth analyst, account executive, business development associate, junior copywriter, atau social media specialist. Jenjangnya executive → manager → senior / group → head of marketing atau head of growth, dan di sales, account executive → key account manager → sales manager → country sales director. Apa yang dihargai pekerjaan ini terlihat di jalur ini: brief dengan insight yang nyata, anggaran yang dipertahankan dengan bukti, telepon penjualan yang mendengarkan, dan kejujuran untuk membaca kampanye apa adanya. Harga yang dibayar: target yang diatur ulang setiap bulan, dan pasar yang berubah lebih cepat daripada rencana."
        }
       }
      ],
@@ -45654,7 +45654,7 @@ window.MT_LMS['the-map'] = {
      "track": "operations",
      "overview": {
       "en": "A compressed junior workday in supply chain and operations: four realistic tasks with model debriefs (a stock-out to diagnose, a trade-off to price, a supplier to handle, and a process to fix for good). Run it honestly, then log the debrief.",
-      "id": "Satu hari kerja junior di bidang rantai pasok dan operasi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya (stok kosong yang perlu didiagnosis, pilihan yang perlu dihitung harganya, pemasok yang perlu dihadapi, dan proses yang perlu diperbaiki sampai tuntas). Jalankan dengan jujur, lalu catat pembahasan tiga pertanyaannya."
+      "id": "Satu hari kerja junior di bidang rantai pasok dan operasi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya (stok kosong yang perlu didiagnosis, pilihan yang perlu dihitung harganya, pemasok yang perlu dihadapi, dan proses yang perlu diperbaiki sampai tuntas). Kerjakan dengan jujur, lalu catat pembahasan tiga pertanyaannya."
      },
      "objectives": [
       {
@@ -45667,7 +45667,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan pemberi kerja di industri ini di petamu sendiri."
+       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity, and log it.",
@@ -45685,7 +45685,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu jalankan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -45712,7 +45712,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Supply chain and operations is the largest hidden job market on The Map: every manufacturer, retailer, logistics company, platform and hospital runs on it, and it hires far more graduates than its profile suggests. The family: <b>demand and supply planning</b> (the desk in this track: forecasting, stock and production plans), <b>procurement and sourcing</b> (suppliers, contracts, cost), <b>logistics and distribution</b> (warehouses, transport, last mile), <b>manufacturing and plant operations</b>, <b>quality</b>, and the newer <b>operations roles inside platforms</b> (fleet, fulfilment, merchant operations at GoTo, Grab, Shopee, Lazada). Employers: FMCG and manufacturers (Unilever, Indofood, Mayora, Nestlé, Astra's manufacturing arms, Semen Indonesia), retailers (Indomaret, Alfamart, MAP), logistics and 3PLs (JNE, J&amp;T, SiCepat, DHL, Pos Indonesia, Pelindo), the platforms, mining and energy operations (Pertamina, PLN, Freeport, Adaro) and consultancies with operations practices. Entry is supply planner, procurement analyst, logistics coordinator or a management-trainee rotation; progression runs analyst → planner / buyer → supply-chain manager → head of supply chain or plant manager, with certifications (APICS / ASCM) valued and a strong route into general management, because operations people understand how the whole business actually works. What the work rewards is visible in this track: diagnosing before blaming, pricing trade-offs honestly, firmness with suppliers that keeps the relationship, and fixing the process rather than the symptom. What it costs: problems arrive at 7:40 on Monday and the plan is always wrong somewhere.",
-        "id": "Rantai pasok dan operasi adalah pasar kerja tersembunyi terbesar di The Map. Setiap produsen, peritel, perusahaan logistik, platform, dan rumah sakit bergantung padanya, dan bidang ini merekrut jauh lebih banyak lulusan daripada yang terlihat dari luar. Keluarganya: <b>perencanaan permintaan dan pasokan</b> (meja di jalur ini: peramalan, rencana stok dan produksi), <b>pengadaan dan sourcing</b> (pemasok, kontrak, biaya), <b>logistik dan distribusi</b> (gudang, transportasi, last mile), <b>manufaktur dan operasi pabrik</b>, <b>mutu</b>, dan yang lebih baru, <b>peran operasi di dalam platform</b> (armada, fulfilment, operasi merchant di GoTo, Grab, Shopee, Lazada). Pemberi kerjanya: FMCG dan produsen (Unilever, Indofood, Mayora, Nestlé, unit manufaktur Astra, Semen Indonesia), peritel (Indomaret, Alfamart, MAP), perusahaan logistik dan 3PL (JNE, J&amp;T, SiCepat, DHL, Pos Indonesia, Pelindo), para platform, operasi tambang dan energi (Pertamina, PLN, Freeport, Adaro), serta firma konsultan yang punya praktik operasi. Pintu masuknya supply planner, procurement analyst, logistics coordinator, atau rotasi management trainee. Jenjangnya analyst → planner / buyer → supply chain manager → head of supply chain atau plant manager. Sertifikasi (APICS / ASCM) dihargai, dan ada jalur yang kuat ke manajemen umum, karena orang operasi paham cara seluruh bisnis benar-benar berjalan. Apa yang dihargai pekerjaan ini terlihat di jalur ini: mendiagnosis sebelum menyalahkan, menghitung harga setiap pilihan dengan jujur, tegas kepada pemasok tanpa merusak hubungan, dan memperbaiki prosesnya, bukan gejalanya. Harga yang dibayar: masalah datang Senin pukul 07:40, dan rencana selalu meleset di suatu tempat."
+        "id": "Rantai pasok dan operasi adalah pasar kerja tersembunyi terbesar di The Map. Setiap produsen, peritel, perusahaan logistik, platform, dan rumah sakit bergantung padanya, dan bidang ini merekrut jauh lebih banyak lulusan daripada yang terlihat dari luar. Keluarganya: <b>perencanaan permintaan dan pasokan</b> (meja di jalur ini: peramalan, rencana stok dan produksi), <b>pengadaan dan sourcing</b> (pemasok, kontrak, biaya), <b>logistik dan distribusi</b> (gudang, transportasi, last mile), <b>manufaktur dan operasi pabrik</b>, <b>mutu</b>, dan yang lebih baru, <b>peran operasi di dalam platform</b> (armada, fulfilment, operasi merchant di GoTo, Grab, Shopee, Lazada). Perusahaannya: FMCG dan produsen (Unilever, Indofood, Mayora, Nestlé, unit manufaktur Astra, Semen Indonesia), peritel (Indomaret, Alfamart, MAP), perusahaan logistik dan 3PL (JNE, J&amp;T, SiCepat, DHL, Pos Indonesia, Pelindo), para platform, operasi tambang dan energi (Pertamina, PLN, Freeport, Adaro), serta firma konsultan yang punya praktik operasi. Pintu masuknya supply planner, procurement analyst, logistics coordinator, atau rotasi management trainee. Jenjangnya analyst → planner / buyer → supply chain manager → head of supply chain atau plant manager. Sertifikasi (APICS / ASCM) dihargai, dan ada jalur yang kuat ke manajemen umum, karena orang operasi paham cara seluruh bisnis benar-benar berjalan. Apa yang dihargai pekerjaan ini terlihat di jalur ini: mendiagnosis sebelum menyalahkan, menghitung harga setiap pilihan dengan jujur, tegas kepada pemasok tanpa merusak hubungan, dan memperbaiki prosesnya, bukan gejalanya. Harga yang dibayar: masalah datang Senin pukul 07:40, dan rencana selalu meleset di suatu tempat."
        }
       }
      ],
@@ -45949,7 +45949,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A curated directory of employer-built job simulations on The Forage, mapped to the ten industry tracks and filterable by function. Each card explains what you actually do in the programme and which track it extends, and links to the public catalogue with a copyable search term. Read the three short sections first: what The Forage is and is not, how to run an external simulation so it counts, and how to read a programme the way a recruiter will read your completion.",
-      "id": "Direktori pilihan berisi simulasi kerja buatan perusahaan di The Forage, dipetakan ke sepuluh jalur industri dan bisa disaring menurut fungsi. Setiap kartu menjelaskan apa yang benar-benar kamu kerjakan di programnya dan jalur mana yang ia perluas, lalu menautkan ke katalog publiknya beserta kata kunci pencarian yang bisa disalin. Baca dulu tiga bagian singkatnya: apa itu The Forage dan apa yang bukan, cara menjalankan simulasi eksternal supaya benar-benar bermanfaat, dan cara membaca sebuah program seperti rekruter membaca sertifikat kelulusanmu."
+      "id": "Direktori pilihan berisi simulasi kerja buatan perusahaan di The Forage, dipetakan ke sepuluh jalur industri dan bisa disaring menurut fungsi. Setiap kartu menjelaskan apa yang benar-benar kamu kerjakan di programnya dan jalur mana yang ia perluas, lalu menautkan ke katalog publiknya beserta kata kunci pencarian yang bisa disalin. Baca dulu tiga bagian singkatnya: apa itu The Forage dan apa yang bukan, cara mengerjakan simulasi eksternal supaya benar-benar bermanfaat, dan cara membaca sebuah program seperti rekruter membaca sertifikat kelulusanmu."
      },
      "objectives": [
       {
@@ -46180,7 +46180,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "An application needs three things from a simulation, and each has a shape. The <b>CV line</b>: what you did, in the employer's vocabulary, with the skill it evidences: one line under a ‘Projects and simulations’ heading, never inflated into ‘experience’. The <b>interview story</b>: situation, task, action, result, learning (the STAR+L shape The Rope drills), built from the task where you improved most, because improvement is the story employers want to hear from a beginner. The <b>question for the interviewer</b>: something the simulation made you genuinely curious about (“Your simulation had us size the market from scratch. How much of a real engagement is that, versus working from client data?”), which proves contact with the work better than any adjective. The three tasks below build each one.",
-        "id": "Sebuah lamaran butuh tiga hal dari sebuah simulasi, dan masing-masing punya bentuknya sendiri. <b>Baris CV</b>: apa yang kamu kerjakan, dalam kosakata pemberi kerja, beserta keterampilan yang dibuktikannya. Cukup satu baris di bawah judul ‘Proyek dan simulasi’, dan jangan pernah dibesar-besarkan menjadi ‘pengalaman’. <b>Cerita wawancara</b>: situasi, tugas, tindakan, hasil, pelajaran (bentuk STAR+L yang dilatih di The Rope), dibangun dari tugas tempat kamu paling berkembang, karena perkembangan itulah cerita yang ingin didengar pemberi kerja dari seorang pemula. <b>Pertanyaan untuk pewawancara</b>: sesuatu yang benar-benar membuatmu penasaran setelah simulasi (“Di simulasi Anda, kami diminta menghitung ukuran pasar dari nol. Seberapa banyak porsi itu di proyek sungguhan, dibandingkan bekerja dari data klien?”). Pertanyaan seperti ini membuktikan bahwa kamu sudah bersentuhan dengan pekerjaannya, lebih kuat daripada kata sifat apa pun. Tiga tugas di bawah membangun masing-masing."
+        "id": "Sebuah lamaran butuh tiga hal dari sebuah simulasi, dan masing-masing punya bentuknya sendiri. <b>Baris CV</b>: apa yang kamu kerjakan, dalam kosakata perusahaan, beserta keterampilan yang dibuktikannya. Cukup satu baris di bawah judul ‘Proyek dan simulasi’, dan jangan pernah dibesar-besarkan menjadi ‘pengalaman’. <b>Cerita wawancara</b>: situasi, tugas, tindakan, hasil, pelajaran (bentuk STAR+L yang dilatih di The Rope), dibangun dari tugas tempat kamu paling berkembang, karena perkembangan itulah cerita yang ingin didengar perusahaan dari seorang pemula. <b>Pertanyaan untuk pewawancara</b>: sesuatu yang benar-benar membuatmu penasaran setelah simulasi (“Di simulasi Anda, kami diminta menghitung ukuran pasar dari nol. Seberapa banyak porsi itu di proyek sungguhan, dibandingkan bekerja dari data klien?”). Pertanyaan seperti ini membuktikan bahwa kamu sudah bersentuhan dengan pekerjaannya, lebih kuat daripada kata sifat apa pun. Tiga tugas di bawah membangun masing-masing."
        }
       },
       {
@@ -46211,7 +46211,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model: “Credit analysis simulation (The Map, Banking track): assessed a distributor's loan request from three years of financials, structured a receivable-days covenant and wrote a one-paragraph credit memo.” What it does: names the programme honestly (a simulation, not a job), uses the employer's vocabulary (covenant, credit memo), and lists three concrete actions a hiring manager can picture. What it avoids: ‘gained exposure to banking’, ‘developed analytical skills’, and any claim that it was work experience. If you completed an employer's programme, name the employer and the programme title exactly as it appears on your certificate.",
-        "id": "Contoh: “Simulasi analisis kredit (The Map, jalur Perbankan): menilai permohonan pinjaman distributor dari laporan keuangan tiga tahun, menyusun kovenan umur piutang, dan menulis memo kredit satu paragraf.” Apa yang dilakukannya: menyebut programnya dengan jujur (simulasi, bukan pekerjaan), memakai kosakata pemberi kerja (kovenan, memo kredit), dan menyebut tiga tindakan konkret yang bisa dibayangkan oleh perekrut. Apa yang dihindarinya: ‘mendapat gambaran tentang dunia perbankan’, ‘mengembangkan kemampuan analitis’, dan klaim apa pun bahwa itu pengalaman kerja. Kalau kamu menyelesaikan program buatan perusahaan, tulis nama perusahaan dan judul programnya persis seperti di sertifikatmu."
+        "id": "Contoh: “Simulasi analisis kredit (The Map, jalur Perbankan): menilai permohonan pinjaman distributor dari laporan keuangan tiga tahun, menyusun kovenan umur piutang, dan menulis memo kredit satu paragraf.” Apa yang dilakukannya: menyebut programnya dengan jujur (simulasi, bukan pekerjaan), memakai kosakata perusahaan (kovenan, memo kredit), dan menyebut tiga tindakan konkret yang bisa dibayangkan oleh perekrut. Apa yang dihindarinya: ‘mendapat gambaran tentang dunia perbankan’, ‘mengembangkan kemampuan analitis’, dan klaim apa pun bahwa itu pengalaman kerja. Kalau kamu menyelesaikan program buatan perusahaan, tulis nama perusahaan dan judul programnya persis seperti di sertifikatmu."
        }
       },
       {

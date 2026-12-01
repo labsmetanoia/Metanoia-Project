@@ -659,7 +659,7 @@ window.MT_ASSESS['the-map'] = {
     "opts": [
      {
       "en": "Because employers only hire people who work alone",
-      "id": "Karena pemberi kerja hanya merekrut orang yang bekerja sendirian"
+      "id": "Karena perusahaan hanya merekrut orang yang bekerja sendirian"
      },
      {
       "en": "Because a team of people who cannot manage themselves is not a team but a queue of emergencies",
