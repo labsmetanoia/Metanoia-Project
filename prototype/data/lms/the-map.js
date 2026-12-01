@@ -27295,12 +27295,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Most advice on relationships is written for flat, direct cultures. In workplaces and campuses, seniority (senior/junior, kakak/adik tingkat), titles (Bapak/Ibu, Mas/Mbak) and <i>sungkan</i> or <i>ewuh pakewuh</i> (reluctance to trouble or contradict someone respected) shape every element. The four elements still apply, but their <b>dose and channel</b> change.",
-        "id": "Sebagian besar nasihat tentang relasi ditulis untuk budaya yang datar dan lugas. Di tempat kerja dan kampus kita, senioritas (senior/junior, kakak/adik tingkat), sapaan (Bapak/Ibu, Mas/Mbak), serta <i>sungkan</i> atau <i>ewuh pakewuh</i> (rasa enggan merepotkan atau membantah orang yang dihormati) memengaruhi setiap unsurnya. Keempat unsur itu tetap berlaku, tetapi <b>takaran dan salurannya</b> berubah."
+        "id": "Sebagian besar nasihat tentang relasi ditulis untuk budaya yang egaliter dan blak-blakan. Di tempat kerja dan kampus kita, senioritas (senior/junior, kakak/adik tingkat), sapaan (Bapak/Ibu, Mas/Mbak), serta <i>sungkan</i> atau <i>ewuh pakewuh</i> (rasa enggan merepotkan atau membantah orang yang dihormati) memengaruhi setiap unsurnya. Keempat unsur itu tetap berlaku, tetapi <b>takaran dan salurannya</b> berubah."
        },
        "bullets": [
         {
          "en": "<b>The key adaptation: private first.</b> Disagreement and vulnerability with seniors usually work better privately (japri, a short 1:1) than in a group chat or meeting. Appreciation works better publicly. This isn't dishonesty; it respects face while keeping the substance.",
-         "id": "<b>Penyesuaian kuncinya: empat mata dulu.</b> Ketidaksetujuan dan keterbukaan dengan senior biasanya lebih berhasil secara pribadi (japri, obrolan singkat empat mata) daripada di grup chat atau rapat. Penghargaan lebih berhasil di depan umum. Ini bukan ketidakjujuran; ini cara menjaga muka orang sambil tetap menyampaikan isinya."
+         "id": "<b>Penyesuaian terpenting: empat mata dulu.</b> Perbedaan pendapat dan keterbukaan dengan senior biasanya lebih berhasil kalau disampaikan secara pribadi (japri, obrolan singkat empat mata) daripada di grup chat atau rapat. Pujian lebih baik disampaikan di depan umum. Ini bukan ketidakjujuran; ini cara menjaga muka orang lain sambil tetap menyampaikan isinya."
         },
         {
          "en": "<b>Common mistake.</b> Treating <i>sungkan</i> as respect when it is actually avoidance. Not asking a question for a week because you don't want to bother Mbak Sari costs her more later.",
@@ -27411,11 +27411,11 @@ window.MT_LMS['the-map'] = {
        "icon": "flag",
        "h": {
         "en": "Psychological safety from the junior seat: five small acts",
-        "id": "Rasa aman psikologis dari kursi junior: lima tindakan kecil"
+        "id": "Rasa aman psikologis dari posisi junior: lima tindakan kecil"
        },
        "body": {
         "en": "Most advice on psychological safety is written for leaders. Here is what it looks like when you are the intern, the trainee, or the newest member of a kelompok. Research on team learning shows that psychological safety predicts whether people speak up, admit errors and learn. It is built by everyone's behaviour, so juniors who model it change the team faster than they expect.",
-        "id": "Sebagian besar nasihat tentang rasa aman psikologis ditulis untuk pemimpin. Berikut wujudnya ketika kamu anak magang, trainee, atau anggota terbaru sebuah kelompok. Penelitian tentang pembelajaran tim menunjukkan bahwa rasa aman psikologis memprediksi apakah orang berani bersuara, mengakui kesalahan, dan belajar. Rasa aman itu dibangun oleh perilaku semua orang, jadi junior yang mencontohkannya mengubah tim lebih cepat dari yang mereka kira."
+        "id": "Sebagian besar nasihat tentang rasa aman psikologis ditulis untuk pemimpin. Berikut bentuknya kalau kamu anak magang, trainee, atau anggota terbaru di sebuah kelompok. Penelitian tentang cara tim belajar menunjukkan bahwa rasa aman psikologis menentukan apakah orang berani bersuara, mengakui kesalahan, dan belajar. Rasa aman itu dibangun oleh perilaku semua orang, jadi junior yang mencontohkannya mengubah tim lebih cepat daripada yang mereka kira."
        },
        "table": {
         "cols": [
@@ -27446,7 +27446,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Say it in the open: “Mbak, saya belum paham bagian ini. Boleh ditunjukkan?” One question asked aloud makes it normal for others to ask.",
-           "id": "Katakan terbuka: \"Mbak, saya belum paham bagian ini. Boleh ditunjukkan?\" Satu pertanyaan yang diucapkan membuat orang lain merasa wajar untuk bertanya."
+           "id": "Katakan terus terang: \"Mbak, saya belum paham bagian ini. Boleh ditunjukkan?\" Satu pertanyaan yang diucapkan membuat orang lain merasa wajar untuk ikut bertanya."
           }
          ],
          [
@@ -27456,7 +27456,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "In a group project, ask the quiet member directly and kindly; in a meeting, build on someone's point by name.",
-           "id": "Dalam kerja kelompok, tanyakan langsung dengan ramah kepada anggota yang pendiam; dalam rapat, kembangkan poin seseorang sambil menyebut namanya."
+           "id": "Dalam kerja kelompok, tanyakan langsung dengan ramah kepada anggota yang pendiam; dalam rapat, lanjutkan gagasan seseorang sambil menyebut namanya."
           }
          ],
          [
@@ -27476,7 +27476,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Notice a peer's overload signals (5.1) and offer one concrete thing; share a shortcut or a resource with your fellow trainees.",
-           "id": "Perhatikan tanda kelebihan beban pada rekanmu (5.1) dan tawarkan satu bantuan yang konkret; bagikan cara pintas atau bahan kepada sesama trainee."
+           "id": "Perhatikan tanda kelebihan beban pada rekanmu (Pelajaran 5.1) dan tawarkan satu bantuan yang konkret; bagikan cara cepat atau bahan kepada sesama trainee."
           }
          ]
         ],
@@ -27497,7 +27497,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A boundary is a clear, kind statement of what you can and can't do, so that you can keep showing up well. In 5.1, team support included “set expectations and boundaries… and communicate them”. This section adds how to do that without damaging the relationship, which matters most in collectivist settings where saying no feels rude. <b>The three-part boundary:</b> (1) <b>Commitment:</b> “I want to do this well / I care about this.” (2) <b>Limit:</b> “I can do X by Thursday; I can't also do Y this week.” (3) <b>Option:</b> “Would it work if… / Who else could help with Y?”",
-        "id": "Batasan adalah pernyataan yang jelas dan santun tentang apa yang bisa dan tidak bisa kamu lakukan, supaya kamu bisa terus hadir dengan baik. Di 5.1, dukungan tim mencakup \"tetapkan ekspektasi dan batasan… lalu komunikasikan\". Bagian ini menambahkan cara melakukannya tanpa merusak relasi, yang paling penting dalam budaya kolektif ketika menolak terasa tidak sopan. <b>Batasan tiga bagian:</b> (1) <b>Komitmen:</b> \"Aku ingin mengerjakan ini dengan baik / Aku peduli soal ini.\" (2) <b>Batas:</b> \"Aku bisa mengerjakan X sampai Kamis; aku tidak bisa sekaligus mengerjakan Y minggu ini.\" (3) <b>Pilihan:</b> \"Bagaimana kalau… / Siapa lagi yang bisa membantu Y?\""
+        "id": "Batasan adalah pernyataan yang jelas dan santun tentang apa yang bisa dan tidak bisa kamu lakukan, supaya kamu tetap bisa bekerja dengan baik. Pelajaran 5.1 menyebut bahwa dukungan tim mencakup \"tetapkan ekspektasi dan batasan… lalu komunikasikan\". Bagian ini menambahkan cara melakukannya tanpa merusak relasi. Ini paling penting dalam budaya yang menjunjung kebersamaan, ketika menolak terasa tidak sopan. <b>Batasan tiga bagian:</b> (1) <b>Komitmen:</b> \"Aku ingin mengerjakan ini dengan baik / Aku peduli soal ini.\" (2) <b>Batas:</b> \"Aku bisa mengerjakan X sampai Kamis; aku tidak bisa sekaligus mengerjakan Y minggu ini.\" (3) <b>Pilihan:</b> \"Bagaimana kalau… / Siapa lagi yang bisa membantu Y?\""
        },
        "bullets": [
         {
@@ -27506,11 +27506,11 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When relationships drain you.</b> Some relationships consistently drain your battery: a friend who only calls in crisis, an organisation role that takes everything. Before deciding anything, apply 5.2's stay/go grid and do a cool-down. Calibrate the dose: less frequent, shorter or different-format contact is often enough. For family pressures, such as <i>generasi sandwich</i> obligations or the eldest-child (<i>anak sulung</i>) role, look for both/and actions (5.2) rather than all-or-nothing choices.",
-         "id": "<b>Ketika relasi menguras energimu.</b> Sebagian relasi terus-menerus menguras bateraimu: teman yang hanya menelepon saat krisis, peran di organisasi yang menyedot segalanya. Sebelum memutuskan apa pun, pakai tabel bertahan atau pergi dari 5.2 dan lakukan pendinginan. Atur takarannya: kontak yang lebih jarang, lebih singkat, atau dalam bentuk lain sering kali sudah cukup. Untuk tekanan keluarga, seperti kewajiban <i>generasi sandwich</i> atau peran sebagai <i>anak sulung</i>, carilah tindakan yang melayani keduanya (5.2), bukan pilihan semua-atau-tidak-sama-sekali."
+         "id": "<b>Ketika relasi menguras energimu.</b> Sebagian relasi terus-menerus menguras energimu: teman yang hanya menelepon saat ada masalah, peran di organisasi yang menyita segalanya. Sebelum memutuskan apa pun, pakai tabel bertahan atau pergi dari Pelajaran 5.2 dan lakukan pendinginan. Atur takarannya: kontak yang lebih jarang, lebih singkat, atau dalam bentuk lain sering kali sudah cukup. Untuk tekanan keluarga, seperti kewajiban <i>generasi sandwich</i> atau peran sebagai <i>anak sulung</i>, carilah tindakan yang memenuhi keduanya (Pelajaran 5.2), bukan pilihan semua atau tidak sama sekali."
         },
         {
          "en": "<b>Safety line.</b> If a relationship involves harassment, threats or abuse, it is not a boundary-setting exercise. Seek help through HR, the campus, legal aid or a support service you trust.",
-         "id": "<b>Garis keselamatan.</b> Kalau sebuah relasi melibatkan pelecehan, ancaman, atau kekerasan, itu bukan latihan menetapkan batasan. Carilah bantuan lewat HR, kampus, bantuan hukum, atau layanan pendampingan yang kamu percaya."
+         "id": "<b>Batas keselamatan.</b> Kalau sebuah relasi melibatkan pelecehan, ancaman, atau kekerasan, itu bukan lagi soal berlatih menetapkan batasan. Cari bantuan lewat HR, kampus, lembaga bantuan hukum, atau layanan pendampingan yang kamu percaya."
         }
        ]
       },
@@ -27576,7 +27576,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>The key adaptation: private first.</b> Disagreement and vulnerability with seniors usually work better privately (japri, a short 1:1) than in a group chat or meeting. Appreciation works better publicly. This isn't dishonesty; it respects face while keeping the substance.",
-         "id": "<b>Penyesuaian kuncinya: empat mata dulu.</b> Ketidaksetujuan dan keterbukaan dengan senior biasanya lebih berhasil secara pribadi (japri, obrolan singkat empat mata) daripada di grup chat atau rapat. Penghargaan lebih berhasil di depan umum. Ini bukan ketidakjujuran; ini cara menjaga muka orang sambil tetap menyampaikan isinya."
+         "id": "<b>Penyesuaian terpenting: empat mata dulu.</b> Perbedaan pendapat dan keterbukaan dengan senior biasanya lebih berhasil kalau disampaikan secara pribadi (japri, obrolan singkat empat mata) daripada di grup chat atau rapat. Pujian lebih baik disampaikan di depan umum. Ini bukan ketidakjujuran; ini cara menjaga muka orang lain sambil tetap menyampaikan isinya."
         },
         {
          "en": "<b>Common mistake.</b> Treating <i>sungkan</i> as respect when it is actually avoidance. Not asking a question for a week because you don't want to bother Mbak Sari costs her more later.",
@@ -27722,7 +27722,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "In a group project, ask the quiet member directly and kindly; in a meeting, build on someone's point by name.",
-           "id": "Dalam kerja kelompok, tanyakan langsung dengan ramah kepada anggota yang pendiam; dalam rapat, kembangkan poin seseorang sambil menyebut namanya."
+           "id": "Dalam kerja kelompok, tanyakan langsung dengan ramah kepada anggota yang pendiam; dalam rapat, lanjutkan gagasan seseorang sambil menyebut namanya."
           }
          ],
          [
@@ -27773,7 +27773,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A boundary is a clear, kind statement of what you can and can't do, so that you can keep showing up well. In 5.1, team support included “set expectations and boundaries… and communicate them”. This section adds how to do that without damaging the relationship, which matters most in collectivist settings where saying no feels rude. <b>The three-part boundary:</b> (1) <b>Commitment:</b> “I want to do this well / I care about this.” (2) <b>Limit:</b> “I can do X by Thursday; I can't also do Y this week.” (3) <b>Option:</b> “Would it work if… / Who else could help with Y?”",
-        "id": "Batasan adalah pernyataan yang jelas dan santun tentang apa yang bisa dan tidak bisa kamu lakukan, supaya kamu bisa terus hadir dengan baik. Di 5.1, dukungan tim mencakup \"tetapkan ekspektasi dan batasan… lalu komunikasikan\". Bagian ini menambahkan cara melakukannya tanpa merusak relasi, yang paling penting dalam budaya kolektif ketika menolak terasa tidak sopan. <b>Batasan tiga bagian:</b> (1) <b>Komitmen:</b> \"Aku ingin mengerjakan ini dengan baik / Aku peduli soal ini.\" (2) <b>Batas:</b> \"Aku bisa mengerjakan X sampai Kamis; aku tidak bisa sekaligus mengerjakan Y minggu ini.\" (3) <b>Pilihan:</b> \"Bagaimana kalau… / Siapa lagi yang bisa membantu Y?\""
+        "id": "Batasan adalah pernyataan yang jelas dan santun tentang apa yang bisa dan tidak bisa kamu lakukan, supaya kamu tetap bisa bekerja dengan baik. Pelajaran 5.1 menyebut bahwa dukungan tim mencakup \"tetapkan ekspektasi dan batasan… lalu komunikasikan\". Bagian ini menambahkan cara melakukannya tanpa merusak relasi. Ini paling penting dalam budaya yang menjunjung kebersamaan, ketika menolak terasa tidak sopan. <b>Batasan tiga bagian:</b> (1) <b>Komitmen:</b> \"Aku ingin mengerjakan ini dengan baik / Aku peduli soal ini.\" (2) <b>Batas:</b> \"Aku bisa mengerjakan X sampai Kamis; aku tidak bisa sekaligus mengerjakan Y minggu ini.\" (3) <b>Pilihan:</b> \"Bagaimana kalau… / Siapa lagi yang bisa membantu Y?\""
        },
        "bullets": [
         {
@@ -27786,7 +27786,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Safety line.</b> If a relationship involves harassment, threats or abuse, it is not a boundary-setting exercise. Seek help through HR, the campus, legal aid or a support service you trust.",
-         "id": "<b>Garis keselamatan.</b> Kalau sebuah relasi melibatkan pelecehan, ancaman, atau kekerasan, itu bukan latihan menetapkan batasan. Carilah bantuan lewat HR, kampus, bantuan hukum, atau layanan pendampingan yang kamu percaya."
+         "id": "<b>Batas keselamatan.</b> Kalau sebuah relasi melibatkan pelecehan, ancaman, atau kekerasan, itu bukan lagi soal berlatih menetapkan batasan. Cari bantuan lewat HR, kampus, lembaga bantuan hukum, atau layanan pendampingan yang kamu percaya."
         }
        ]
       },
@@ -27929,7 +27929,7 @@ window.MT_LMS['the-map'] = {
       ],
       "longdesc": {
        "en": "A two-by-two grid of the four elements, read as one sequence. Attention (be fully present, listen without interrupting, phone away) opens the exchange; vulnerability (share honestly, acknowledge mistakes) keeps it real; empathy (see it from their side, acknowledge their feelings, respond with understanding rather than solutions) is the pause before you answer; compassion (check in, invest time and resources, support consistently) turns the exchange into an action. Each element depends on the one before it.",
-       "id": "Kisi dua kali dua berisi keempat unsur, dibaca sebagai satu rangkaian. Perhatian (hadir sepenuhnya, dengarkan tanpa memotong, ponsel disimpan) membuka percakapan; keterbukaan (berbagi dengan jujur, mengakui kesalahan) menjaganya tetap nyata; empati (melihat dari sisinya, mengakui perasaannya, menanggapi dengan pemahaman, bukan solusi) adalah jeda sebelum kamu menjawab; kepedulian (menanyakan kabar, mencurahkan waktu dan sumber daya, mendukung secara konsisten) mengubah percakapan menjadi tindakan. Setiap unsur bergantung pada unsur sebelumnya."
+       "id": "Tabel dua kali dua berisi keempat unsur, dibaca sebagai satu rangkaian. Perhatian (hadir sepenuhnya, mendengarkan tanpa memotong, ponsel disimpan) membuka percakapan; keterbukaan (berbagi dengan jujur, mengakui kesalahan) menjaganya tetap jujur; empati (melihat dari sisinya, mengakui perasaannya, menanggapi dengan pemahaman, bukan solusi) adalah jeda sebelum kamu menjawab; kepedulian (menanyakan kabar, meluangkan waktu dan tenaga, mendukung secara konsisten) mengubah percakapan menjadi tindakan. Setiap unsur bergantung pada unsur sebelumnya."
       }
      },
      "steps": [
@@ -28253,7 +28253,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Empathy names what they feel from their side before anything of yours (a fix or your own story) enters the conversation. Attention keeps the question open; compassion can follow later with an action.",
-        "id": "Empati menyebut apa yang ia rasakan dari sisinya sebelum hal apa pun milikmu (solusi atau ceritamu sendiri) masuk ke percakapan. Perhatian menjaga pertanyaannya tetap terbuka; kepedulian bisa menyusul kemudian dengan tindakan."
+        "id": "Empati menyebutkan apa yang ia rasakan, dari sudut pandangnya, sebelum kamu memasukkan apa pun dari sisimu (solusi atau ceritamu sendiri). Perhatian menjaga pertanyaannya tetap terbuka; kepedulian bisa menyusul kemudian lewat tindakan."
        }
       },
       {
@@ -28278,13 +28278,13 @@ window.MT_LMS['the-map'] = {
        "correct": 0,
        "why": {
         "en": "Knowing the words changes nothing; the lesson's whole argument is that regularity and nuance in practice are what make connections genuinely strong.",
-        "id": "Tahu kata-katanya tidak mengubah apa-apa; seluruh argumen pelajaran ini adalah bahwa keteraturan dan kepekaan dalam praktiklah yang membuat hubungan benar-benar kuat."
+        "id": "Sekadar tahu kata-katanya tidak mengubah apa-apa. Inti pelajaran ini: yang membuat hubungan benar-benar kuat adalah keteraturan dan kepekaan dalam mempraktikkannya."
        }
       },
       {
        "q": {
         "en": "In week two of an internship, your supervisor's replies to your questions are short and you've started guessing instead of asking. What fits this lesson best?",
-        "id": "Di minggu kedua magang, balasan supervisormu atas pertanyaan-pertanyaanmu selalu singkat dan kamu mulai menebak-nebak alih-alih bertanya. Mana yang paling sesuai dengan pelajaran ini?"
+        "id": "Di minggu kedua magang, supervisormu selalu membalas pertanyaanmu dengan singkat, dan kamu mulai menebak-nebak, bukan bertanya. Mana yang paling sesuai dengan pelajaran ini?"
        },
        "options": [
         {
@@ -28307,7 +28307,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Attention and vulnerability, calibrated for hierarchy. Short replies are often about load, not you.",
-        "id": "Perhatian dan keterbukaan, disesuaikan dengan hierarki. Balasan singkat sering kali soal beban kerja, bukan soal dirimu."
+        "id": "Perhatian dan keterbukaan, disesuaikan dengan hierarki. Balasan singkat sering kali disebabkan oleh beban kerja, bukan oleh dirimu."
        }
       },
       {
@@ -28361,7 +28361,7 @@ window.MT_LMS['the-map'] = {
        "correct": 0,
        "why": {
         "en": "Knowing the words changes nothing; the lesson's whole argument is that regularity and nuance in practice are what make connections genuinely strong.",
-        "id": "Tahu kata-katanya tidak mengubah apa-apa; seluruh argumen pelajaran ini adalah bahwa keteraturan dan kepekaan dalam praktiklah yang membuat hubungan benar-benar kuat."
+        "id": "Sekadar tahu kata-katanya tidak mengubah apa-apa. Inti pelajaran ini: yang membuat hubungan benar-benar kuat adalah keteraturan dan kepekaan dalam mempraktikkannya."
        }
       }
      ],
@@ -28371,7 +28371,7 @@ window.MT_LMS['the-map'] = {
      },
      "outcomeDetail": {
       "en": "By the end you can map your relationships by energy and by the four elements, run one four-element conversation with a specific person, build psychological safety from a junior position without a title, and set a boundary that protects a relationship instead of damaging it.",
-      "id": "Di akhir pelajaran ini, kamu bisa memetakan relasimu berdasarkan energi dan keempat unsur, menjalankan satu percakapan empat unsur dengan orang tertentu, membangun rasa aman psikologis dari posisi junior tanpa jabatan, dan menetapkan batasan yang melindungi relasi, bukan merusaknya."
+      "id": "Di akhir pelajaran ini, kamu bisa memetakan relasimu berdasarkan energi dan keempat unsur, menjalankan satu percakapan dengan keempat unsur itu bersama orang tertentu, membangun rasa aman psikologis dari posisi junior tanpa jabatan, dan menetapkan batasan yang melindungi relasi, bukan merusaknya."
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.4, where you'll learn to listen and disagree inside these relationships:",
@@ -28386,7 +28386,7 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "Map who charges and drains you, which of the four elements you practise, and pick the three relationships to invest in this month. Saved on this device as part of your Sustainable Performance Plan.",
-       "id": "Petakan siapa yang mengisi dan menguras energimu, unsur mana yang kamu praktikkan, lalu pilih tiga relasi untuk kamu rawat bulan ini. Tersimpan di perangkat ini sebagai bagian dari Rencana Kinerja Berkelanjutanmu."
+       "id": "Petakan siapa yang memberimu energi dan siapa yang mengurasnya, unsur mana yang sudah kamu praktikkan, lalu pilih tiga relasi untuk kamu rawat bulan ini. Tersimpan di perangkat ini sebagai bagian dari Rencana Kinerja Berkelanjutanmu."
       },
       "sections": [
        {
@@ -28404,7 +28404,7 @@ window.MT_LMS['the-map'] = {
           "id": "people",
           "label": {
            "en": "Key people: name · charging (+) or draining (−) · trust 1–5 · elements I practise · last meaningful conversation",
-           "id": "Orang-orang kunci: nama · mengisi (+) atau menguras (−) · kepercayaan 1–5 · unsur yang kupraktikkan · percakapan bermakna terakhir"
+           "id": "Orang-orang penting: nama · memberi energi (+) atau menguras (−) · kepercayaan 1–5 · unsur yang kupraktikkan · percakapan bermakna terakhir"
           },
           "hint": {
            "en": "e.g. Ibu · + · 5 · A, C · last Sunday (about her, not tasks)\nMbak Sari · − · 2 · none yet · never",
@@ -28416,7 +28416,7 @@ window.MT_LMS['the-map'] = {
           "id": "invest",
           "label": {
            "en": "Top three to invest in this month, and the element for each",
-           "id": "Tiga relasi teratas untuk dirawat bulan ini, dan unsur untuk masing-masing"
+           "id": "Tiga relasi yang paling ingin kurawat bulan ini, dan unsur untuk masing-masing"
           },
           "hint": {
            "en": "e.g. Mbak Sari (attention: ten-minute check-in) · Dimas (compassion) · Pak Arif (vulnerability: say where I'm stuck)",
@@ -28459,7 +28459,7 @@ window.MT_LMS['the-map'] = {
       },
       "lead": {
        "en": "Scripts and cards for the conversations in this lesson. Everything stays on your device.",
-       "id": "Naskah dan kartu untuk percakapan-percakapan di pelajaran ini. Semuanya tersimpan di perangkatmu."
+       "id": "Contoh kalimat dan kartu untuk percakapan di pelajaran ini. Semuanya tersimpan di perangkatmu."
       },
       "items": [
        {
@@ -28550,7 +28550,7 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Edmondson, The Fearless Organization: psychological safety and team learning",
-          "id": "Edmondson, The Fearless Organization: rasa aman psikologis dan pembelajaran tim"
+          "id": "Edmondson, The Fearless Organization: rasa aman psikologis dan cara tim belajar"
          },
          {
           "en": "Gottman Institute writing on bids for connection",
@@ -28584,7 +28584,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "The strong message uses all four elements. Attention: it noticed the silence. Vulnerability: it is direct about the need. Empathy: “semua oke?” leaves room for a reason you can't see. Compassion: a concrete offer and a clear time. It is private first, so Fajar keeps face. The weak message shames him publicly and invites defensiveness, which is the opposite of what makes a team safe.",
-        "id": "Pesan yang kuat memakai keempat unsur. Perhatian: pesan itu menyadari diamnya Fajar. Keterbukaan: pesan itu lugas soal kebutuhannya. Empati: \"semua oke?\" memberi ruang bagi alasan yang tidak bisa kamu lihat. Kepedulian: tawaran yang konkret dan waktu yang jelas. Pesan itu dikirim secara pribadi dulu, jadi Fajar tetap terjaga mukanya. Pesan yang lemah mempermalukannya di depan umum dan memancing sikap defensif, kebalikan dari hal yang membuat tim merasa aman."
+        "id": "Pesan yang kuat memakai keempat unsur. Perhatian: pengirimnya menyadari bahwa Fajar diam. Keterbukaan: ia terus terang tentang apa yang dibutuhkan. Empati: \"semua oke?\" memberi ruang bagi alasan yang tidak bisa kamu lihat. Kepedulian: tawaran bantuan yang konkret dan waktu yang jelas. Pesan itu dikirim secara pribadi dulu, sehingga Fajar tidak kehilangan muka. Pesan yang lemah mempermalukannya di depan umum dan membuatnya defensif, kebalikan dari hal yang membuat tim merasa aman."
        }
       },
       {
@@ -28606,7 +28606,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "The strong message uses all four elements. Attention: it noticed the silence. Vulnerability: it is direct about the need. Empathy: “semua oke?” leaves room for a reason you can't see (remember Marino). Compassion: a concrete offer and a clear time. It is private first, so Fajar keeps face. The weak message shames him publicly and invites defensiveness, which is the opposite of REACH.",
-        "id": "Pesan yang kuat memakai keempat unsur. Perhatian: pesan itu menyadari diamnya Fajar. Keterbukaan: pesan itu lugas soal kebutuhannya. Empati: \"semua oke?\" memberi ruang bagi alasan yang tidak bisa kamu lihat (ingat Marino). Kepedulian: tawaran yang konkret dan waktu yang jelas. Pesan itu dikirim secara pribadi dulu, jadi Fajar tetap terjaga mukanya. Pesan yang lemah mempermalukannya di depan umum dan memancing sikap defensif, kebalikan dari REACH."
+        "id": "Pesan yang kuat memakai keempat unsur. Perhatian: pengirimnya menyadari bahwa Fajar diam. Keterbukaan: ia terus terang tentang apa yang dibutuhkan. Empati: \"semua oke?\" memberi ruang bagi alasan yang tidak bisa kamu lihat (ingat Marino). Kepedulian: tawaran bantuan yang konkret dan waktu yang jelas. Pesan itu dikirim secara pribadi dulu, sehingga Fajar tidak kehilangan muka. Pesan yang lemah mempermalukannya di depan umum dan membuatnya defensif, kebalikan dari REACH."
        }
       }
      ],
@@ -28624,7 +28624,7 @@ window.MT_LMS['the-map'] = {
        },
        {
         "en": "He runs Reflection 1 and notices that his “relationship” with Sari has no attention or vulnerability in it at all. He has been reading her silence as a verdict. So he tries a small bid: on Thursday he asks if he can sit with her for ten minutes to check his approach, notebook ready. In those ten minutes he learns she is covering two people's work this month. Her short replies were about load, not him.",
-        "id": "Ia menjalankan Renungan 1 dan menyadari bahwa \"relasinya\" dengan Mbak Sari sama sekali tidak berisi perhatian atau keterbukaan. Selama ini ia membaca diamnya Mbak Sari sebagai vonis. Jadi ia mencoba satu ajakan kecil: hari Kamis ia bertanya apakah boleh duduk bersama Mbak Sari selama sepuluh menit untuk mengecek pendekatannya, dengan buku catatan siap. Dalam sepuluh menit itu ia tahu bahwa bulan ini Mbak Sari sedang menangani pekerjaan dua orang. Balasan singkatnya soal beban kerja, bukan soal dirinya."
+        "id": "Ia mengerjakan Renungan 1 dan menyadari bahwa \"relasinya\" dengan Mbak Sari sama sekali belum berisi perhatian atau keterbukaan. Selama ini ia menganggap sikap diam Mbak Sari sebagai vonis. Jadi ia mencoba satu ajakan kecil: hari Kamis ia bertanya apakah boleh duduk bersama Mbak Sari selama sepuluh menit untuk mengecek cara kerjanya, dengan buku catatan di tangan. Dalam sepuluh menit itu ia jadi tahu bahwa bulan ini Mbak Sari sedang mengerjakan pekerjaan dua orang. Balasannya singkat karena beban kerja, bukan karena Raka."
        },
        {
         "en": "He thanks her specifically the next morning, in the team group. A week later she forwards him a template she built “because you'll need this for month-end”.",
@@ -29910,24 +29910,24 @@ window.MT_LMS['the-map'] = {
      },
      "outcomeDetail": {
       "en": "By the end you can listen actively and prove it with an accurate restatement, choose the conversation type before starting, climb the Disagreement Ladder to reach agreement or understood disagreement, disagree upward respectfully, and run a meeting or study-group discussion that surfaces every voice and ends in a recorded decision.",
-      "id": "Di akhir pelajaran ini, kamu bisa mendengarkan secara aktif dan membuktikannya dengan pengulangan yang akurat, memilih jenis percakapan sebelum mulai, menaiki Tangga Berbeda Pendapat untuk mencapai kesepakatan atau ketidaksetujuan yang saling dipahami, menyampaikan ketidaksetujuan kepada atasan dengan hormat, dan memimpin rapat atau diskusi kelompok belajar yang memunculkan semua suara dan berakhir dengan keputusan yang tercatat."
+      "id": "Di akhir pelajaran ini, kamu bisa mendengarkan secara aktif dan membuktikannya dengan mengulang maksud lawan bicaramu secara akurat, memilih jenis percakapan sebelum mulai, menaiki Tangga Berbeda Pendapat sampai sepakat atau tetap berbeda tetapi saling paham, berbeda pendapat dengan atasan secara santun, dan memimpin rapat atau diskusi kelompok belajar yang mendengar semua suara dan berakhir dengan keputusan yang tercatat."
      },
      "overview": {
       "en": "Strong relationships aren't the ones without disagreement. They're the ones where disagreement is handled well. This lesson gives you four practical tools: listening as real work, choosing what kind of conversation you're having, a ladder for disagreeing well, and rules for group discussions that don't end in silent “agreement” and private complaints. You'll practise each one, including disagreeing respectfully with someone more senior.",
-      "id": "Relasi yang kuat bukan relasi tanpa perbedaan pendapat. Relasi yang kuat adalah relasi tempat perbedaan pendapat ditangani dengan baik. Pelajaran ini memberimu empat alat praktis: mendengarkan sebagai kerja yang sungguhan, memilih jenis percakapan yang sedang kamu jalani, sebuah tangga untuk berbeda pendapat dengan baik, dan aturan untuk diskusi kelompok agar tidak berakhir dengan \"kesepakatan\" dalam diam lalu keluhan di belakang. Kamu akan melatih masing-masing, termasuk menyampaikan ketidaksetujuan dengan hormat kepada orang yang lebih senior."
+      "id": "Relasi yang kuat bukan relasi tanpa perbedaan pendapat, melainkan relasi yang bisa menangani perbedaan pendapat dengan baik. Pelajaran ini memberimu empat alat praktis: mendengarkan dengan sungguh-sungguh, mengenali jenis percakapan yang sedang kamu jalani, sebuah tangga untuk berbeda pendapat dengan baik, dan aturan diskusi kelompok supaya tidak berakhir dengan \"kesepakatan\" dalam diam lalu keluhan di belakang. Kamu akan melatih keempatnya, termasuk berbeda pendapat secara santun dengan orang yang lebih senior."
      },
      "objectives": [
       {
        "en": "Listen actively and confirm understanding with a restatement the speaker accepts.",
-       "id": "Mendengarkan secara aktif dan memastikan pemahaman dengan pengulangan yang diterima oleh pembicaranya."
+       "id": "Mendengarkan secara aktif dan memastikan pemahamanmu dengan mengulang maksud pembicara sampai ia membenarkan."
       },
       {
        "en": "Identify the type and purpose of a conversation before it starts, and say what success looks like.",
-       "id": "Mengenali jenis dan tujuan sebuah percakapan sebelum dimulai, dan menyebutkan seperti apa keberhasilannya."
+       "id": "Mengenali jenis dan tujuan sebuah percakapan sebelum dimulai, dan menyebutkan apa arti berhasil untuk percakapan itu."
       },
       {
        "en": "Use the Disagreement Ladder to turn a disagreement into agreement, or into understood disagreement with a decision.",
-       "id": "Memakai Tangga Berbeda Pendapat untuk mengubah perbedaan pendapat menjadi kesepakatan, atau menjadi ketidaksetujuan yang saling dipahami lengkap dengan keputusannya."
+       "id": "Memakai Tangga Berbeda Pendapat untuk mengubah perbedaan pendapat menjadi kesepakatan, atau menjadi perbedaan yang saling dipahami dan tetap menghasilkan keputusan."
       },
       {
        "en": "Run a group discussion (rapat, study group or WhatsApp decision) that hears every voice and records the decision and any dissent.",
@@ -29943,20 +29943,20 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Hearing happens to you; listening is something you do. When you listen, your mind is rebuilding what the other person means, and that takes as much effort as speaking does. <b>Three questions a good listener keeps running:</b> (1) <b>What</b> are they saying, in one sentence, and what do <i>they</i> mean by their key words? (2) <b>Why</b> do they think so: which reasons or experiences sit underneath? (3) <b>What for:</b> what do they want from me, and why does it matter to them? You can usually answer the first while they talk. The other two often need a question.",
-        "id": "Mendengar terjadi begitu saja; mendengarkan adalah sesuatu yang kamu kerjakan. Saat mendengarkan, pikiranmu sedang membangun ulang maksud lawan bicaramu, dan itu menuntut usaha sebesar berbicara. <b>Tiga pertanyaan yang terus dipegang pendengar yang baik:</b> (1) <b>Apa</b> yang ia katakan, dalam satu kalimat, dan apa maksud<i>nya</i> dengan kata-kata kuncinya? (2) <b>Kenapa</b> ia berpikir begitu: alasan atau pengalaman apa yang ada di baliknya? (3) <b>Untuk apa:</b> apa yang ia inginkan dariku, dan kenapa itu penting baginya? Pertanyaan pertama biasanya bisa kamu jawab selama ia bicara. Dua lainnya sering butuh satu pertanyaan."
+        "id": "Mendengar terjadi begitu saja; mendengarkan adalah pekerjaan. Saat mendengarkan, kamu menyusun kembali maksud lawan bicaramu di kepalamu, dan itu butuh usaha sebesar berbicara. <b>Tiga pertanyaan yang selalu dipegang pendengar yang baik:</b> (1) <b>Apa</b> yang ia katakan, dalam satu kalimat, dan apa maksud<i>nya</i> dengan kata-kata kuncinya? (2) <b>Kenapa</b> ia berpikir begitu: alasan atau pengalaman apa yang melatarinya? (3) <b>Untuk apa:</b> apa yang ia inginkan dariku, dan kenapa itu penting baginya? Pertanyaan pertama biasanya bisa kamu jawab selama ia berbicara. Dua pertanyaan lainnya sering kali perlu kamu tanyakan."
        },
        "bullets": [
         {
          "en": "<b>What gets in the way.</b> Preparing your reply while they are still talking; judging the delivery instead of the point; nodding while reading a notification; reacting to one word and missing the sentence. You already know how to listen fully: you do it whenever the stakes are obvious, as when a lecturer says “this will be in the exam”. The skill is to bring that attention to ordinary conversations.",
-         "id": "<b>Apa yang menghalangi.</b> Menyiapkan balasan saat ia masih bicara; menilai cara penyampaiannya, bukan isinya; mengangguk sambil membaca notifikasi; bereaksi pada satu kata dan melewatkan kalimatnya. Kamu sebenarnya sudah tahu cara mendengarkan sepenuhnya: kamu melakukannya setiap kali taruhannya jelas, misalnya saat dosen berkata “ini keluar di ujian”. Keterampilannya adalah membawa perhatian itu ke percakapan sehari-hari."
+         "id": "<b>Apa yang menghalangi.</b> Menyiapkan balasan saat ia masih berbicara; menilai cara penyampaiannya, bukan isinya; mengangguk sambil membaca notifikasi; bereaksi pada satu kata dan melewatkan kalimatnya. Kamu sebenarnya sudah tahu cara mendengarkan sepenuhnya: kamu melakukannya setiap kali ada yang dipertaruhkan, misalnya saat dosen berkata “ini keluar di ujian”. Yang perlu dilatih adalah membawa perhatian seperti itu ke percakapan sehari-hari."
         },
         {
          "en": "<b>Record first, react later.</b> In a lecture, a 1:1 with a supervisor or a mentor call, note the purpose, key terms, assumptions and how they get from reasons to conclusion. Keep your reactions for a second pass afterwards: what I didn't understand, what I agree with, what I disagree with and why, and so what. Taking notes and reviewing them aids learning.",
-         "id": "<b>Catat dulu, bereaksi belakangan.</b> Di kuliah, obrolan empat mata dengan atasan, atau panggilan dengan mentor, catat tujuannya, istilah kuncinya, asumsinya, dan bagaimana ia bergerak dari alasan ke kesimpulan. Simpan reaksimu untuk putaran kedua sesudahnya: apa yang belum kupahami, apa yang kusetujui, apa yang tidak kusetujui dan kenapa, serta lalu kenapa. Mencatat dan meninjau ulang catatan membantu proses belajar."
+         "id": "<b>Catat dulu, bereaksi belakangan.</b> Di kuliah, obrolan empat mata dengan atasan, atau telepon dengan mentor, catat tujuannya, istilah kuncinya, asumsinya, dan jalan pikirannya dari alasan sampai kesimpulan. Simpan reaksimu untuk sesudahnya: apa yang belum kupahami, apa yang kusetujui, apa yang tidak kusetujui dan kenapa, serta apa artinya bagiku. Mencatat dan membaca ulang catatan membantu proses belajar."
         },
         {
          "en": "<b>How it connects to 5.3.</b> Attention is being present. This section is what you do with that presence: build an accurate picture of what they mean. Lesson 5.3's listening levels describe the stance; these questions are the method.",
-         "id": "<b>Kaitannya dengan 5.3.</b> Perhatian berarti hadir. Bagian ini membahas apa yang kamu lakukan dengan kehadiran itu: menyusun gambaran yang akurat tentang maksudnya. Tingkatan mendengarkan di Pelajaran 5.3 menjelaskan sikapnya; pertanyaan-pertanyaan ini adalah metodenya."
+         "id": "<b>Kaitannya dengan Pelajaran 5.3.</b> Perhatian berarti hadir. Bagian ini membahas apa yang kamu lakukan dengan kehadiran itu: menyusun gambaran yang akurat tentang maksudnya. Tingkatan mendengarkan di Pelajaran 5.3 menjelaskan sikapnya; pertanyaan-pertanyaan ini adalah caranya."
         }
        ]
       },
@@ -29968,16 +29968,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Conversations have different jobs, and it helps to decide before you start which job this one has. Most painful conversations are <b>type mismatches</b>. One person wants to be heard (personal) and the other offers a fix (decision). Or a meeting meant to decide becomes an endless debate (understanding). Rina tells her mentor she feels she doesn't belong at her internship, and he replies with a pros-and-cons table: that is a mismatch.",
-        "id": "Percakapan punya tugas yang berbeda-beda, dan ada baiknya kamu memutuskan sebelum mulai tugas mana yang sedang diemban percakapan ini. Kebanyakan percakapan yang menyakitkan adalah <b>salah jenis</b>. Satu orang ingin didengar (pribadi) dan yang lain menawarkan solusi (keputusan). Atau rapat yang seharusnya memutuskan malah menjadi debat tanpa ujung (pemahaman). Rina bercerita kepada mentornya bahwa ia merasa tidak cocok di tempat magangnya, dan sang mentor membalas dengan tabel untung-rugi: itu salah jenis."
+        "id": "Setiap percakapan punya tujuan yang berbeda, dan sebaiknya kamu tentukan dulu sebelum mulai: percakapan ini untuk apa? Kebanyakan percakapan yang berakhir buruk berawal dari <b>salah sambung</b>. Satu orang ingin didengarkan (percakapan pribadi), yang lain malah menawarkan solusi (percakapan keputusan). Atau rapat yang seharusnya memutuskan malah menjadi debat tanpa ujung (percakapan pemahaman). Rina bercerita kepada mentornya bahwa ia merasa tidak cocok di tempat magangnya, dan sang mentor membalas dengan tabel untung-rugi: itu salah sambung."
        },
        "bullets": [
         {
          "en": "<b>How to practise: the Purpose Picker.</b> Before any important talk, write one sentence: “This is a ___ conversation with ___; success = ___.” If it mixes types (family career talks often mix personal and decision), say so and sequence them: “Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.”",
-         "id": "<b>Cara melatihnya: Pemilih Tujuan.</b> Sebelum obrolan penting apa pun, tulis satu kalimat: \"Ini percakapan ___ dengan ___; berhasil = ___.\" Kalau jenisnya campuran (obrolan karier dengan keluarga sering mencampur yang pribadi dan keputusan), katakan dan urutkan: \"Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.\""
+         "id": "<b>Cara melatihnya: Pemilih Tujuan.</b> Sebelum obrolan penting apa pun, tulis satu kalimat: \"Ini percakapan ___ dengan ___; berhasil = ___.\" Kalau jenisnya campuran (obrolan karier dengan keluarga sering mencampur yang pribadi dan keputusan), sebutkan dan urutkan: \"Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.\""
         },
         {
          "en": "<b>Check the time and place.</b> A serious conversation needs a listener who has room for it. A senior on deadline at 17:55 is not your audience.",
-         "id": "<b>Periksa waktu dan tempatnya.</b> Percakapan serius butuh pendengar yang sedang punya ruang untuk itu. Senior yang dikejar tenggat pukul 17.55 bukan pendengar yang tepat."
+         "id": "<b>Periksa waktu dan tempatnya.</b> Percakapan serius butuh pendengar yang sedang punya waktu dan tenaga untuk itu. Senior yang dikejar tenggat pukul 17.55 bukan pendengar yang tepat."
         }
        ],
        "table": {
@@ -30065,7 +30065,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Decision, owner, deadline, by a time limit",
-           "id": "Keputusan, penanggung jawab, tenggat, dalam batas waktu"
+           "id": "Ada keputusan, penanggung jawab, dan tenggat, dalam waktu yang tersedia"
           },
           {
            "en": "Rapat on the event budget",
@@ -30084,22 +30084,22 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Don't agree or disagree until you are sure you understand the other person's position. Check by restating it in your own words, <i>with their reasons</i>, until they confirm. Disagreeing with something you have not understood is arguing with your own guess, and agreeing with it is no better. <b>The restate loop:</b> (1) They state their view. (2) You say: “Let me check I've got you: you're saying ___, because ___. Is that right?” In Indonesian: “Saya cek dulu ya, maksud Kakak/Bapak/Ibu ___, karena ___, betul?” (3) They confirm or correct. Repeat until they say yes. (4) Only then respond.",
-        "id": "Jangan setuju atau tidak setuju sebelum kamu yakin memahami posisi lawan bicaramu. Periksa dengan mengulanginya dengan kata-katamu sendiri, <i>lengkap dengan alasannya</i>, sampai ia membenarkan. Tidak setuju dengan sesuatu yang belum kamu pahami sama saja dengan mendebat tebakanmu sendiri, dan menyetujuinya pun tidak lebih baik. <b>Putaran mengulang:</b> (1) Ia menyampaikan pandangannya. (2) Kamu berkata: “Saya cek dulu ya, maksud Kakak/Bapak/Ibu ___, karena ___, betul?” (3) Ia membenarkan atau mengoreksi. Ulangi sampai ia berkata ya. (4) Baru setelah itu kamu menanggapi."
+        "id": "Jangan setuju atau tidak setuju sebelum kamu yakin memahami pandangan lawan bicaramu. Pastikan dengan mengulanginya dengan kata-katamu sendiri, <i>lengkap dengan alasannya</i>, sampai ia membenarkan. Membantah sesuatu yang belum kamu pahami sama saja dengan membantah dugaanmu sendiri, dan menyetujuinya pun tidak lebih baik. <b>Langkah mengulang:</b> (1) Ia menyampaikan pandangannya. (2) Kamu berkata: “Saya cek dulu ya, maksud Kakak/Bapak/Ibu ___, karena ___, betul?” (3) Ia membenarkan atau mengoreksi. Ulangi sampai ia berkata ya. (4) Baru setelah itu kamu menanggapi."
        },
        "bullets": [
         {
          "en": "<b>Apparent vs real disagreement.</b> Many disagreements are misunderstandings in disguise: you are answering different questions, or using the same word differently. A disagreement is real only when you both understand the question the same way and still answer differently.",
-         "id": "<b>Ketidaksetujuan semu vs nyata.</b> Banyak ketidaksetujuan sebenarnya salah paham yang menyamar: kalian menjawab pertanyaan yang berbeda, atau memakai kata yang sama dengan arti berbeda. Ketidaksetujuan baru nyata ketika kalian berdua memahami pertanyaannya dengan cara yang sama dan tetap menjawab berbeda."
+         "id": "<b>Beda pendapat semu vs nyata.</b> Banyak perbedaan pendapat sebenarnya hanya salah paham: kalian menjawab pertanyaan yang berbeda, atau memakai kata yang sama dengan arti berbeda. Perbedaan pendapat baru nyata kalau kalian berdua memahami pertanyaannya dengan cara yang sama dan jawabannya tetap berbeda."
         },
         {
          "en": "<b>Understood disagreement is a success.</b> Even when you still disagree, aim for each person being able to state the other's view and reasons in a way the other accepts. That is enough common ground to keep working together. For practical matters you still need a decision, but the relationship survives it.",
-         "id": "<b>Ketidaksetujuan yang saling dipahami adalah keberhasilan.</b> Meski kalian tetap berbeda pendapat, usahakan masing-masing bisa menyatakan pandangan dan alasan pihak lain dengan cara yang diterima pihak itu. Itu sudah cukup sebagai pijakan bersama untuk terus bekerja sama. Untuk urusan praktis kalian tetap butuh keputusan, tetapi hubungannya tetap utuh."
+         "id": "<b>Berbeda pendapat tetapi saling paham adalah keberhasilan.</b> Kalaupun kalian tetap berbeda pendapat, usahakan masing-masing bisa menyampaikan pandangan dan alasan pihak lain dengan cara yang diterima pihak itu. Itu sudah cukup sebagai dasar untuk terus bekerja sama. Untuk urusan praktis, kalian tetap perlu mengambil keputusan, tetapi hubungannya tetap terjaga."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: research on conversational receptiveness shows that acknowledging the other view before stating yours makes people evaluate you better and reduces escalation. Follow-up questions increase liking. Paraphrasing increases the speaker's sense of being understood. If it sounds mechanical it backfires, so restate in your own words, not theirs.</i>",
-         "id": "<i>Catatan bukti: penelitian tentang keterbukaan dalam percakapan menunjukkan bahwa mengakui pandangan lain sebelum menyampaikan pandanganmu membuat orang menilaimu lebih baik dan mengurangi ketegangan. Pertanyaan lanjutan membuat orang lebih menyukaimu. Parafrase membuat pembicara merasa lebih dipahami. Kalau terdengar seperti mesin, hasilnya justru berbalik, jadi ulangi dengan kata-katamu sendiri, bukan kata-katanya.</i>"
+         "id": "<i>Catatan bukti: penelitian tentang keterbukaan dalam percakapan menunjukkan bahwa mengakui pandangan lain sebelum menyampaikan pandanganmu membuat orang menilaimu lebih baik dan mengurangi ketegangan. Pertanyaan lanjutan membuat orang lebih menyukaimu. Mengulang dengan kata-kata sendiri membuat pembicara merasa lebih dipahami. Kalau terdengar seperti robot, hasilnya justru sebaliknya, jadi ulangi dengan kata-katamu sendiri, bukan kata-katanya.</i>"
         }
        ]
       },
@@ -30111,12 +30111,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A Metanoia tool. Climb in order and don't skip rungs. Exhibit 1 below shows the ladder; this table gives you what to ask yourself and what to say at each rung.",
-        "id": "Alat buatan Metanoia. Naiki berurutan dan jangan melompati anak tangga. Gambar 1 di bawah menunjukkan tangganya; tabel ini memberimu apa yang perlu kamu tanyakan pada diri sendiri dan apa yang perlu kamu ucapkan di tiap anak tangga."
+        "id": "Alat ini dibuat oleh Metanoia. Naiki secara berurutan, jangan ada anak tangga yang dilompati. Gambar 1 di bawah menunjukkan tangganya; tabel ini berisi pertanyaan untuk dirimu sendiri dan kalimat yang bisa kamu ucapkan di setiap anak tangga."
        },
        "bullets": [
         {
          "en": "<b>Why levels matter in Indonesia.</b> Agreeing first on the principle (the shared goal) keeps face for everyone. You can then differ on policy or the particular case without sounding like you're challenging the person. “Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.”",
-         "id": "<b>Kenapa tingkatan penting di Indonesia.</b> Menyepakati prinsipnya dulu (tujuan bersama) menjaga muka semua orang. Setelah itu kalian bisa berbeda soal kebijakan atau kasus tertentu tanpa terdengar seperti menantang orangnya. \"Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.\""
+         "id": "<b>Kenapa tingkatan ini penting di Indonesia.</b> Menyepakati prinsipnya dulu (tujuan bersama) menjaga muka semua orang. Setelah itu kalian bisa berbeda soal kebijakan atau kasus tertentu tanpa terdengar seperti menantang orangnya. \"Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.\""
         },
         {
          "en": "<b>Two honest habits.</b> Say out loud the point that weakens your own case, and say “I was wrong” when you are. Practise conceding one point sincerely before giving your view: “Kamu benar soal ___.”",
@@ -30124,7 +30124,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Fallacies to avoid:</b> attacking the person (“of course you'd say that, you're rich”); treating an authority's quote as the end of the argument; proof by anecdote; voting on facts.",
-         "id": "<b>Kesesatan berpikir yang perlu dihindari:</b> menyerang orangnya (\"ya jelas kamu ngomong gitu, kamu kan kaya\"); menganggap kutipan seorang tokoh sebagai akhir perdebatan; pembuktian dengan satu cerita; memutuskan fakta lewat voting."
+         "id": "<b>Kesesatan berpikir yang perlu dihindari:</b> menyerang orangnya (\"ya jelas kamu ngomong gitu, kamu kan kaya\"); menganggap kutipan seorang tokoh sebagai akhir perdebatan; membuktikan dengan satu cerita; menentukan fakta lewat voting."
         }
        ],
        "table": {
@@ -30234,7 +30234,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Agreement, understood disagreement + decision, or parked with a date?",
-           "id": "Sepakat, ketidaksetujuan yang saling dipahami + keputusan, atau ditunda dengan tanggal?"
+           "id": "Sepakat, tetap berbeda tetapi saling paham dan ada keputusan, atau ditunda dengan tanggal?"
           },
           {
            "en": "“We differ on ___ because ___; for now we'll do ___ and review on ___.”",
@@ -30334,7 +30334,7 @@ window.MT_LMS['the-map'] = {
         },
         "longdesc": {
          "en": "A seven-rung ladder for disagreeing well. Check whether the matter is arguable at all; look up facts rather than debate them; restate the other view with its reasons until confirmed; check whether the disagreement is real or a misunderstanding; name whether you differ on principle, policy or a particular case; name your ground (the evidence, the reasoning, or what follows from it) and offer it as information; close with agreement, understood disagreement plus a decision, or a parked question with a review date.",
-         "id": "Tangga tujuh anak tangga untuk berbeda pendapat dengan baik. Periksa apakah hal itu memang bisa diperdebatkan; cari faktanya, jangan diperdebatkan; ulangi pandangan pihak lain beserta alasannya sampai dibenarkan; periksa apakah ketidaksetujuannya nyata atau hanya salah paham; sebutkan apakah kalian berbeda di tingkat prinsip, kebijakan, atau kasus tertentu; sebutkan dasarmu (bukti, penalaran, atau akibat yang mengikutinya) dan tawarkan sebagai informasi; tutup dengan kesepakatan, ketidaksetujuan yang saling dipahami beserta keputusan, atau pertanyaan yang diparkir dengan tanggal tinjauan."
+         "id": "Tangga dengan tujuh anak tangga untuk berbeda pendapat dengan baik. Periksa apakah hal itu memang bisa diperdebatkan; cari faktanya, jangan diperdebatkan; ulangi pandangan pihak lain beserta alasannya sampai dibenarkan; periksa apakah perbedaan pendapatnya nyata atau hanya salah paham; sebutkan apakah kalian berbeda di tingkat prinsip, kebijakan, atau kasus tertentu; sebutkan dasarmu (bukti, penalaran, atau akibatnya) dan tawarkan sebagai informasi; tutup dengan kesepakatan, tetap berbeda tetapi saling paham dan ada keputusan, atau pertanyaan yang ditunda dengan tanggal untuk ditinjau lagi."
         }
        }
       },
@@ -30346,12 +30346,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Indonesia scores high on power distance in published cross-cultural research. Juniors often signal disagreement indirectly (“mungkin bisa dipertimbangkan lagi”) or not at all, and “iya” may mean “I heard you”, not “I agree”. The aim is <b>jujur dengan santun</b>: honest and courteous at the same time. <b>A five-step script for disagreeing with a senior:</b> (1) Shared goal: “Saya setuju tujuannya ___.” (2) Restate: “Kalau saya tangkap, Bapak/Ibu ingin ___ karena ___, betul?” (3) Offer your ground as information: “Ada satu data/pengalaman yang mungkin relevan…” (4) Propose, don't oppose: “Bagaimana kalau untuk kasus ini kita coba ___?” (5) Leave room: “Tentu keputusan di Bapak/Ibu; saya ingin masukan ini tercatat.”",
-        "id": "Dalam penelitian lintas budaya yang sudah dipublikasikan, Indonesia mendapat skor tinggi untuk jarak kuasa. Junior sering menyampaikan ketidaksetujuan secara tidak langsung (\"mungkin bisa dipertimbangkan lagi\") atau tidak sama sekali, dan \"iya\" bisa berarti \"aku dengar\", bukan \"aku setuju\". Yang dituju adalah <b>jujur dengan santun</b>: jujur dan sopan sekaligus. <b>Naskah lima langkah untuk tidak setuju dengan senior:</b> (1) Tujuan bersama: \"Saya setuju tujuannya ___.\" (2) Ulangi: \"Kalau saya tangkap, Bapak/Ibu ingin ___ karena ___, betul?\" (3) Tawarkan dasarmu sebagai informasi: \"Ada satu data/pengalaman yang mungkin relevan…\" (4) Usulkan, jangan menentang: \"Bagaimana kalau untuk kasus ini kita coba ___?\" (5) Beri ruang: \"Tentu keputusan di Bapak/Ibu; saya ingin masukan ini tercatat.\""
+        "id": "Dalam penelitian lintas budaya yang sudah dipublikasikan, Indonesia mendapat skor tinggi untuk jarak kekuasaan. Junior sering menyampaikan ketidaksetujuan secara tidak langsung (\"mungkin bisa dipertimbangkan lagi\") atau tidak menyampaikannya sama sekali, dan \"iya\" bisa berarti \"saya dengar\", bukan \"saya setuju\". Tujuannya adalah <b>jujur dengan santun</b>: jujur sekaligus sopan. <b>Lima langkah untuk berbeda pendapat dengan senior:</b> (1) Tujuan bersama: \"Saya setuju tujuannya ___.\" (2) Ulangi: \"Kalau saya tangkap, Bapak/Ibu ingin ___ karena ___, betul?\" (3) Tawarkan dasarmu sebagai informasi: \"Ada satu data/pengalaman yang mungkin relevan…\" (4) Usulkan, jangan membantah: \"Bagaimana kalau untuk kasus ini kita coba ___?\" (5) Beri ruang: \"Tentu keputusan ada di Bapak/Ibu; saya hanya ingin masukan ini tercatat.\""
        },
        "bullets": [
         {
          "en": "<b>Channel.</b> Raise it in private first (japri or a short 1:1), not in the group. Ask understanding questions in public and challenge questions in private.",
-         "id": "<b>Salurannya.</b> Sampaikan secara pribadi dulu (japri atau obrolan singkat empat mata), bukan di grup. Ajukan pertanyaan untuk memahami di depan umum, dan pertanyaan yang menantang secara pribadi."
+         "id": "<b>Salurannya.</b> Sampaikan secara pribadi dulu (japri atau obrolan singkat empat mata), bukan di grup. Pertanyaan untuk memahami boleh diajukan di depan umum; pertanyaan yang menggugat diajukan secara pribadi."
         },
         {
          "en": "<b>Correcting a misquote.</b> If someone says “You said X” and you didn't, correct it calmly before answering: “Mohon maaf Pak, maksud saya kemarin…”",
@@ -30359,7 +30359,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When it's an ethics issue, not a difference of opinion.</b> If you're asked to do something illegal or unethical, it's no longer a disagreement to manage. Escalate through proper channels (Lesson 5.5 covers the three-tier rule).",
-         "id": "<b>Ketika itu soal etika, bukan beda pendapat.</b> Kalau kamu diminta melakukan sesuatu yang melanggar hukum atau tidak etis, itu bukan lagi ketidaksetujuan yang perlu dikelola. Laporkan lewat jalur yang semestinya (Pelajaran 5.5 membahas aturan tiga tingkat)."
+         "id": "<b>Kalau itu soal etika, bukan beda pendapat.</b> Kalau kamu diminta melakukan sesuatu yang melanggar hukum atau tidak etis, itu bukan lagi perbedaan pendapat yang perlu dikelola. Laporkan lewat jalur yang semestinya (Pelajaran 5.5 membahas aturan tiga tingkat)."
         }
        ]
       },
@@ -30371,7 +30371,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "In organisation meetings and team chats, the ketua or senior speaks first and everyone else nods. Decisions are “agreed” because nobody objected. This false consensus (<i>mufakat semu</i>) is the group version of apparent agreement. Research on “hidden profiles” shows groups over-discuss what everyone already knows and miss what only one person knows. <b>Meeting Rules Card:</b> open with the question, not the topic (“The question is ___; success means ___ by ___”), and recap previous decisions in two minutes. Round-robin, juniors first: everyone answers the opening question in one minute before discussion starts, or writes their view in the chat first. Understand before you challenge: clarifying questions first, objections second. Facts get looked up; tastes get noted; arguable points get reasons. Settled is settled: write it down so it doesn't come back. Close with the decision, owner, deadline, and any dissent recorded in the notulen.",
-        "id": "Di rapat organisasi dan grup chat tim, ketua atau senior bicara lebih dulu dan semua orang lain mengangguk. Keputusan dianggap \"disepakati\" karena tidak ada yang keberatan. Kesepakatan palsu ini (<i>mufakat semu</i>) adalah versi kelompok dari kesepakatan yang hanya tampak di permukaan. Penelitian tentang \"profil tersembunyi\" menunjukkan bahwa kelompok terlalu banyak membahas hal yang sudah diketahui semua orang dan melewatkan hal yang hanya diketahui satu orang. <b>Kartu Aturan Rapat:</b> buka dengan pertanyaannya, bukan topiknya (\"Pertanyaannya ___; berhasil berarti ___ paling lambat ___\"), dan rangkum keputusan sebelumnya dalam dua menit. Giliran bicara dimulai dari yang paling junior: semua orang menjawab pertanyaan pembuka dalam satu menit sebelum diskusi dimulai, atau menulis pandangannya di chat lebih dulu. Pahami dulu sebelum menantang: pertanyaan klarifikasi dulu, keberatan belakangan. Fakta dicek; selera dicatat; poin yang bisa diperdebatkan disertai alasan. Yang sudah diputuskan tidak dibuka lagi: tulis supaya tidak muncul kembali. Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang tercatat di notulen."
+        "id": "Di rapat organisasi dan grup chat tim, ketua atau senior berbicara lebih dulu dan semua orang lain mengangguk. Keputusan dianggap \"disepakati\" karena tidak ada yang keberatan. Kesepakatan palsu ini (<i>mufakat semu</i>) adalah versi kelompok dari kesepakatan yang hanya tampak di permukaan. Penelitian tentang \"profil tersembunyi\" menunjukkan bahwa kelompok terlalu banyak membahas hal yang sudah diketahui semua orang dan melewatkan hal yang hanya diketahui satu orang. <b>Kartu Aturan Rapat:</b> buka dengan pertanyaannya, bukan topiknya (\"Pertanyaannya ___; berhasil berarti ___ paling lambat ___\"), dan rangkum keputusan sebelumnya dalam dua menit. Giliran berbicara dimulai dari yang paling junior: semua orang menjawab pertanyaan pembuka dalam satu menit sebelum diskusi dimulai, atau menulis pandangannya di chat lebih dulu. Pahami dulu sebelum membantah: pertanyaan untuk memperjelas dulu, keberatan belakangan. Fakta dicek; selera dicatat; hal yang bisa diperdebatkan harus disertai alasan. Yang sudah diputuskan tidak dibuka lagi: catat supaya tidak diperdebatkan ulang. Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang dicatat di notulen."
        },
        "bullets": [
         {
@@ -30380,7 +30380,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>WhatsApp decisions.</b> Replace “Ada yang keberatan?” with a poll or “Mohon reply: 1 setuju / 2 tidak setuju / 3 ada catatan, sebelum 20.00”. Move disagreements to japri or a call. Before replying to a long message, restate its main point in one line. For forwarded claims, look up the facts rather than arguing about them.",
-         "id": "<b>Keputusan lewat WhatsApp.</b> Ganti \"Ada yang keberatan?\" dengan polling atau \"Mohon reply: 1 setuju / 2 tidak setuju / 3 ada catatan, sebelum 20.00\". Pindahkan perbedaan pendapat ke japri atau telepon. Sebelum membalas pesan yang panjang, ulangi poin utamanya dalam satu baris. Untuk klaim yang diteruskan, cek faktanya alih-alih memperdebatkannya."
+         "id": "<b>Keputusan lewat WhatsApp.</b> Ganti \"Ada yang keberatan?\" dengan polling atau \"Mohon reply: 1 setuju / 2 tidak setuju / 3 ada catatan, sebelum 20.00\". Pindahkan perbedaan pendapat ke japri atau telepon. Sebelum membalas pesan yang panjang, ulangi poin utamanya dalam satu kalimat. Untuk klaim yang diteruskan, cek faktanya, jangan diperdebatkan."
         }
        ]
       },
@@ -30392,12 +30392,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Warning signs, in yourself or others: raised voice; repeating the same point louder; sarcasm; mocking; baiting; over-certainty; attacking the person. In John Gottman's research on couples, contempt (sarcasm, mockery) was one of the strongest predictors of a relationship breaking down. <b>You're heating up:</b> pause. “Boleh kita lanjut besok? Saya mau pikirkan dulu.” Once your heart is racing you stop thinking well, and it takes about 20 minutes to come down. Use a cool-down from 5.2. <b>They're heating up:</b> acknowledge the feeling first (empathy, from 5.3), then return to the question. <b>It has become personal:</b> suspend the topic and repair the relationship first (a personal conversation), then return to the decision.",
-        "id": "Tanda-tandanya, pada dirimu atau orang lain: suara meninggi; mengulang poin yang sama makin keras; sindiran; ejekan; memancing emosi; terlalu yakin; menyerang orangnya. Dalam penelitian John Gottman tentang pasangan, sikap merendahkan (sindiran, ejekan) adalah salah satu prediktor terkuat rusaknya hubungan. <b>Kamu mulai panas:</b> berhenti sejenak. \"Boleh kita lanjut besok? Saya mau pikirkan dulu.\" Begitu jantungmu berpacu, kamu tidak lagi berpikir jernih, dan butuh sekitar 20 menit untuk turun kembali. Pakai pendinginan dari 5.2. <b>Dia mulai panas:</b> akui perasaannya dulu (empati, dari 5.3), lalu kembali ke pertanyaannya. <b>Sudah jadi urusan pribadi:</b> tunda topiknya dan perbaiki hubungannya dulu (percakapan pribadi), lalu kembali ke keputusannya."
+        "id": "Tanda-tandanya, pada dirimu atau orang lain: suara meninggi; mengulang poin yang sama dengan makin keras; sindiran; ejekan; memancing emosi; terlalu yakin; menyerang orangnya. Dalam penelitian John Gottman tentang pasangan, sikap merendahkan (sindiran, ejekan) adalah salah satu tanda terkuat bahwa hubungan akan rusak. <b>Kamu mulai panas:</b> berhenti sejenak. \"Boleh kita lanjut besok? Saya mau pikirkan dulu.\" Begitu jantungmu berdebar kencang, kamu tidak lagi berpikir jernih, dan butuh sekitar 20 menit untuk tenang kembali. Pakai pendinginan dari Pelajaran 5.2. <b>Dia mulai panas:</b> akui perasaannya dulu (empati, dari Pelajaran 5.3), lalu kembali ke pertanyaannya. <b>Sudah menjadi masalah pribadi:</b> tunda topiknya dan perbaiki hubungannya dulu (percakapan pribadi), baru kembali ke keputusannya."
        },
        "after": [
         {
          "en": "<b>Emotion belongs in the room.</b> A common piece of advice is to keep feelings out of an argument. Research disagrees: suppressing emotion has social and physical costs, and emotions carry information (5.2). The useful part of that advice is that <i>argument is not aggression</i>. So: notice, name, cool down, then reason.",
-         "id": "<b>Emosi punya tempat di dalam ruangan.</b> Nasihat yang sering terdengar adalah menjauhkan perasaan dari perdebatan. Penelitian berkata lain: menekan emosi punya harga sosial dan fisik, dan emosi membawa informasi (5.2). Bagian yang berguna dari nasihat itu adalah bahwa <i>berdebat bukan menyerang</i>. Jadi: sadari, namai, lakukan pendinginan, baru bernalar."
+         "id": "<b>Emosi boleh ada dalam diskusi.</b> Nasihat yang sering terdengar: jauhkan perasaan dari perdebatan. Penelitian berkata lain: menekan emosi merugikan hubungan dan tubuh, dan emosi membawa informasi (Pelajaran 5.2). Bagian yang berguna dari nasihat itu: <i>berdebat bukan menyerang</i>. Jadi: sadari, sebutkan, lakukan pendinginan, baru bernalar."
         }
        ]
       },
@@ -30418,7 +30418,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Record first, react later.</b> In a lecture, a 1:1 with a supervisor or a mentor call, note the purpose, key terms, assumptions and how they get from reasons to conclusion. Keep your reactions for a second pass afterwards: what I didn't understand, what I agree with, what I disagree with and why, and so what. Taking notes and reviewing them aids learning.",
-         "id": "<b>Catat dulu, bereaksi belakangan.</b> Di kuliah, obrolan empat mata dengan atasan, atau panggilan dengan mentor, catat tujuannya, istilah kuncinya, asumsinya, dan bagaimana ia bergerak dari alasan ke kesimpulan. Simpan reaksimu untuk putaran kedua sesudahnya: apa yang belum kupahami, apa yang kusetujui, apa yang tidak kusetujui dan kenapa, serta lalu kenapa. Mencatat dan meninjau ulang catatan membantu proses belajar."
+         "id": "<b>Catat dulu, bereaksi belakangan.</b> Di kuliah, obrolan empat mata dengan atasan, atau telepon dengan mentor, catat tujuannya, istilah kuncinya, asumsinya, dan jalan pikirannya dari alasan sampai kesimpulan. Simpan reaksimu untuk sesudahnya: apa yang belum kupahami, apa yang kusetujui, apa yang tidak kusetujui dan kenapa, serta apa artinya bagiku. Mencatat dan membaca ulang catatan membantu proses belajar."
         },
         {
          "en": "<b>How it connects to AVEC.</b> Attention is being present. This section is what you do with that presence: build an accurate picture of what they mean. Lesson 5.3's listening levels describe the stance; these questions are the method.",
@@ -30434,12 +30434,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Adler sorts conversations by purpose, and one of his rules is to decide in advance which kind you're having. Most painful conversations are <b>type mismatches</b>. One person wants to be heard (personal) and the other offers a fix (decision). Or a meeting meant to decide becomes an endless debate (understanding). Rina tells her mentor she feels she doesn't belong at her internship, and he replies with a pros-and-cons table: that is a mismatch.",
-        "id": "Adler memilah percakapan berdasarkan tujuannya, dan salah satu aturannya adalah menentukan sejak awal jenis percakapan apa yang akan kamu jalani. Sebagian besar percakapan yang menyakitkan adalah <b>salah jenis</b>. Satu orang ingin didengar (pribadi), sementara yang lain menawarkan solusi (keputusan). Atau rapat yang seharusnya memutuskan malah berubah menjadi debat tanpa ujung (pemahaman). Rina bercerita kepada mentornya bahwa ia merasa tidak cocok di tempat magangnya, dan mentornya membalas dengan tabel untung-rugi: itulah salah jenis."
+        "id": "Adler memilah percakapan berdasarkan tujuannya, dan salah satu aturannya adalah menentukan sejak awal jenis percakapan apa yang akan kamu jalani. Sebagian besar percakapan yang menyakitkan adalah <b>salah sambung</b>. Satu orang ingin didengar (pribadi), sementara yang lain menawarkan solusi (keputusan). Atau rapat yang seharusnya memutuskan malah berubah menjadi debat tanpa ujung (pemahaman). Rina bercerita kepada mentornya bahwa ia merasa tidak cocok di tempat magangnya, dan mentornya membalas dengan tabel untung-rugi: itulah salah sambung."
        },
        "bullets": [
         {
          "en": "<b>How to practise: the Purpose Picker.</b> Before any important talk, write one sentence: “This is a ___ conversation with ___; success = ___.” If it mixes types (family career talks often mix personal and decision), say so and sequence them: “Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.”",
-         "id": "<b>Cara melatihnya: Pemilih Tujuan.</b> Sebelum obrolan penting apa pun, tulis satu kalimat: \"Ini percakapan ___ dengan ___; berhasil = ___.\" Kalau jenisnya campuran (obrolan karier dengan keluarga sering mencampur yang pribadi dan keputusan), katakan dan urutkan: \"Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.\""
+         "id": "<b>Cara melatihnya: Pemilih Tujuan.</b> Sebelum obrolan penting apa pun, tulis satu kalimat: \"Ini percakapan ___ dengan ___; berhasil = ___.\" Kalau jenisnya campuran (obrolan karier dengan keluarga sering mencampur yang pribadi dan keputusan), sebutkan dan urutkan: \"Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.\""
         },
         {
          "en": "<b>Check the time and place.</b> Adler's first rule is not to attempt a serious conversation with someone who is preoccupied. A senior on deadline at 17:55 is not your audience.",
@@ -30531,7 +30531,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Decision, owner, deadline, by a time limit",
-           "id": "Keputusan, penanggung jawab, tenggat, dalam batas waktu"
+           "id": "Ada keputusan, penanggung jawab, dan tenggat, dalam waktu yang tersedia"
           },
           {
            "en": "Rapat on the event budget",
@@ -30555,17 +30555,17 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Apparent vs real disagreement.</b> Many disagreements are misunderstandings in disguise: you are answering different questions, or using the same word differently. A disagreement is real only when you both understand the question the same way and still answer differently.",
-         "id": "<b>Ketidaksetujuan semu vs nyata.</b> Banyak ketidaksetujuan sebenarnya salah paham yang menyamar: kalian menjawab pertanyaan yang berbeda, atau memakai kata yang sama dengan arti berbeda. Ketidaksetujuan baru nyata ketika kalian berdua memahami pertanyaannya dengan cara yang sama dan tetap menjawab berbeda."
+         "id": "<b>Beda pendapat semu vs nyata.</b> Banyak perbedaan pendapat sebenarnya hanya salah paham: kalian menjawab pertanyaan yang berbeda, atau memakai kata yang sama dengan arti berbeda. Perbedaan pendapat baru nyata kalau kalian berdua memahami pertanyaannya dengan cara yang sama dan jawabannya tetap berbeda."
         },
         {
          "en": "<b>Understood disagreement is a success.</b> Even when you still disagree, aim for each person being able to state the other's view and reasons in a way the other accepts. Adler calls this a minimal meeting of minds. For practical matters you still need a decision, but the relationship survives it.",
-         "id": "<b>Ketidaksetujuan yang saling dipahami adalah keberhasilan.</b> Meski kalian tetap tidak setuju, usahakan agar masing-masing bisa menyebutkan pandangan dan alasan pihak lain dengan cara yang diterima pihak itu. Adler menyebutnya titik temu pikiran yang paling minimal. Untuk urusan praktis kalian tetap butuh keputusan, tetapi relasinya selamat."
+         "id": "<b>Berbeda pendapat tetapi saling paham adalah keberhasilan.</b> Meski kalian tetap tidak setuju, usahakan agar masing-masing bisa menyebutkan pandangan dan alasan pihak lain dengan cara yang diterima pihak itu. Adler menyebutnya titik temu pikiran yang paling minimal. Untuk urusan praktis kalian tetap butuh keputusan, tetapi relasinya selamat."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: research on conversational receptiveness shows that acknowledging the other view before stating yours makes people evaluate you better and reduces escalation. Follow-up questions increase liking. Paraphrasing increases the speaker's sense of being understood. If it sounds mechanical it backfires, so restate in your own words, not theirs.</i>",
-         "id": "<i>Catatan bukti: penelitian tentang keterbukaan dalam percakapan menunjukkan bahwa mengakui pandangan lain sebelum menyampaikan pandanganmu membuat orang menilaimu lebih baik dan mengurangi ketegangan. Pertanyaan lanjutan membuat orang lebih menyukaimu. Parafrase membuat pembicara merasa lebih dipahami. Kalau terdengar seperti mesin, hasilnya justru berbalik, jadi ulangi dengan kata-katamu sendiri, bukan kata-katanya.</i>"
+         "id": "<i>Catatan bukti: penelitian tentang keterbukaan dalam percakapan menunjukkan bahwa mengakui pandangan lain sebelum menyampaikan pandanganmu membuat orang menilaimu lebih baik dan mengurangi ketegangan. Pertanyaan lanjutan membuat orang lebih menyukaimu. Mengulang dengan kata-kata sendiri membuat pembicara merasa lebih dipahami. Kalau terdengar seperti robot, hasilnya justru sebaliknya, jadi ulangi dengan kata-katamu sendiri, bukan kata-katanya.</i>"
         }
        ]
       },
@@ -30582,7 +30582,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Why levels matter in Indonesia.</b> Agreeing first on the principle (the shared goal) keeps face for everyone. You can then differ on policy or the particular case without sounding like you're challenging the person. “Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.”",
-         "id": "<b>Kenapa tingkatan penting di Indonesia.</b> Menyepakati prinsipnya dulu (tujuan bersama) menjaga muka semua orang. Setelah itu kalian bisa berbeda soal kebijakan atau kasus tertentu tanpa terdengar seperti menantang orangnya. \"Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.\""
+         "id": "<b>Kenapa tingkatan ini penting di Indonesia.</b> Menyepakati prinsipnya dulu (tujuan bersama) menjaga muka semua orang. Setelah itu kalian bisa berbeda soal kebijakan atau kasus tertentu tanpa terdengar seperti menantang orangnya. \"Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.\""
         },
         {
          "en": "<b>Intellectual honesty.</b> Adler names two ways emotion corrupts argument: hiding points you can see weaken your case, and refusing to admit you're wrong when you know you are. Practise conceding one point sincerely before giving your view: “Kamu benar soal ___.”",
@@ -30590,7 +30590,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Fallacies to avoid:</b> attacking the person (“of course you'd say that, you're rich”); treating an authority's quote as the end of the argument; proof by anecdote; voting on facts.",
-         "id": "<b>Kesesatan berpikir yang perlu dihindari:</b> menyerang orangnya (\"ya jelas kamu ngomong gitu, kamu kan kaya\"); menganggap kutipan seorang tokoh sebagai akhir perdebatan; pembuktian dengan satu cerita; memutuskan fakta lewat voting."
+         "id": "<b>Kesesatan berpikir yang perlu dihindari:</b> menyerang orangnya (\"ya jelas kamu ngomong gitu, kamu kan kaya\"); menganggap kutipan seorang tokoh sebagai akhir perdebatan; membuktikan dengan satu cerita; menentukan fakta lewat voting."
         }
        ],
        "table": {
@@ -30700,7 +30700,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Agreement, understood disagreement + decision, or parked with a date?",
-           "id": "Sepakat, ketidaksetujuan yang saling dipahami + keputusan, atau ditunda dengan tanggal?"
+           "id": "Sepakat, tetap berbeda tetapi saling paham dan ada keputusan, atau ditunda dengan tanggal?"
           },
           {
            "en": "“We differ on ___ because ___; for now we'll do ___ and review on ___.”",
@@ -30800,7 +30800,7 @@ window.MT_LMS['the-map'] = {
         },
         "longdesc": {
          "en": "A seven-rung ladder for disagreeing well. Check whether the matter is arguable at all; look up facts rather than debate them; restate the other view with its reasons until confirmed; check whether the disagreement is real or a misunderstanding; name whether you differ on principle, policy or a particular case; name your ground (missing information, wrong information, a logic gap, or incomplete reasoning) and offer it as information; close with agreement, understood disagreement plus a decision, or a parked question with a review date.",
-         "id": "Tangga tujuh anak tangga untuk berbeda pendapat dengan baik. Periksa apakah persoalannya memang bisa diperdebatkan; cek faktanya alih-alih memperdebatkannya; ulangi pandangan pihak lain beserta alasannya sampai dibenarkan; periksa apakah ketidaksetujuannya nyata atau hanya salah paham; sebutkan apakah kalian berbeda soal prinsip, kebijakan, atau kasus tertentu; sebutkan dasarmu (informasi yang kurang, informasi yang keliru, celah logika, atau penalaran yang belum tuntas) dan tawarkan sebagai informasi; tutup dengan kesepakatan, ketidaksetujuan yang saling dipahami beserta keputusan, atau pertanyaan yang ditunda dengan tanggal peninjauan."
+         "id": "Tangga tujuh anak tangga untuk berbeda pendapat dengan baik. Periksa apakah persoalannya memang bisa diperdebatkan; cek faktanya alih-alih memperdebatkannya; ulangi pandangan pihak lain beserta alasannya sampai dibenarkan; periksa apakah ketidaksetujuannya nyata atau hanya salah paham; sebutkan apakah kalian berbeda soal prinsip, kebijakan, atau kasus tertentu; sebutkan dasarmu (informasi yang kurang, informasi yang keliru, celah logika, atau penalaran yang belum tuntas) dan tawarkan sebagai informasi; tutup dengan kesepakatan, berbeda pendapat tetapi saling paham beserta keputusan, atau pertanyaan yang ditunda dengan tanggal peninjauan."
         }
        }
       },
@@ -30817,7 +30817,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Channel.</b> Raise it in private first (japri or a short 1:1), not in the group. Ask understanding questions in public and challenge questions in private.",
-         "id": "<b>Salurannya.</b> Sampaikan secara pribadi dulu (japri atau obrolan singkat empat mata), bukan di grup. Ajukan pertanyaan untuk memahami di depan umum, dan pertanyaan yang menantang secara pribadi."
+         "id": "<b>Salurannya.</b> Sampaikan secara pribadi dulu (japri atau obrolan singkat empat mata), bukan di grup. Pertanyaan untuk memahami boleh diajukan di depan umum; pertanyaan yang menggugat diajukan secara pribadi."
         },
         {
          "en": "<b>Correcting a misquote.</b> If someone says “You said X” and you didn't, correct it calmly before answering: “Mohon maaf Pak, maksud saya kemarin…”",
@@ -30825,7 +30825,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When it's an ethics issue, not a difference of opinion.</b> If you're asked to do something illegal or unethical, it's no longer a disagreement to manage. Escalate through proper channels (Lesson 5.5 covers the three-tier rule).",
-         "id": "<b>Ketika itu soal etika, bukan beda pendapat.</b> Kalau kamu diminta melakukan sesuatu yang melanggar hukum atau tidak etis, itu bukan lagi ketidaksetujuan yang perlu dikelola. Laporkan lewat jalur yang semestinya (Pelajaran 5.5 membahas aturan tiga tingkat)."
+         "id": "<b>Kalau itu soal etika, bukan beda pendapat.</b> Kalau kamu diminta melakukan sesuatu yang melanggar hukum atau tidak etis, itu bukan lagi perbedaan pendapat yang perlu dikelola. Laporkan lewat jalur yang semestinya (Pelajaran 5.5 membahas aturan tiga tingkat)."
         }
        ]
       },
@@ -30872,7 +30872,7 @@ window.MT_LMS['the-map'] = {
        },
        "q": {
         "en": "In a team call, Mbak Sari proposes a weekly delivery dashboard grouped by warehouse. Raka thinks it should be grouped by customer. What does he say?",
-        "id": "Dalam panggilan tim, Mbak Sari mengusulkan dasbor pengiriman mingguan yang dikelompokkan per gudang. Raka berpikir dasbor itu sebaiknya dikelompokkan per pelanggan. Apa yang ia katakan?"
+        "id": "Dalam rapat daring tim, Mbak Sari mengusulkan dasbor pengiriman mingguan yang dikelompokkan per gudang. Menurut Raka, dasbor itu sebaiknya dikelompokkan per pelanggan. Apa yang ia katakan?"
        },
        "weak": {
         "en": "“Tapi kalau per gudang kurang berguna sih, Mbak. Mending per customer.” (Then he goes quiet and complains to Dimas on WhatsApp afterwards.)",
@@ -30884,7 +30884,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "Raka restates first (rung 2) and agrees on the principle (rung 4). He offers his ground as information (rung 5, evidence), proposes a both/and option, and leaves room for the senior's decision (rung 6). The weak version disagrees before understanding, then turns the disagreement into a private grievance.",
-        "id": "Raka mengulang dulu (anak tangga 2) dan menyepakati prinsipnya (anak tangga 4). Ia menawarkan dasarnya sebagai informasi (anak tangga 5, bukti), mengusulkan pilihan yang memadukan keduanya, dan memberi ruang bagi keputusan seniornya (anak tangga 6). Versi yang lemah tidak setuju sebelum memahami, lalu mengubah ketidaksetujuannya menjadi keluhan di belakang."
+        "id": "Raka mengulang dulu (anak tangga 2) dan menyepakati prinsipnya (anak tangga 4). Ia menawarkan dasarnya sebagai informasi (anak tangga 5, bukti), mengusulkan pilihan yang memadukan keduanya, dan memberi ruang bagi keputusan seniornya (anak tangga 6). Di versi yang lemah, ia membantah sebelum memahami, lalu mengubah perbedaan pendapatnya menjadi keluhan di belakang."
        }
       },
       {
@@ -30894,7 +30894,7 @@ window.MT_LMS['the-map'] = {
        },
        "q": {
         "en": "In a team call, Mbak Sari proposes a weekly delivery dashboard grouped by warehouse. Raka thinks it should be grouped by customer. What does he say?",
-        "id": "Dalam panggilan tim, Mbak Sari mengusulkan dasbor pengiriman mingguan yang dikelompokkan per gudang. Raka berpikir dasbor itu sebaiknya dikelompokkan per pelanggan. Apa yang ia katakan?"
+        "id": "Dalam rapat daring tim, Mbak Sari mengusulkan dasbor pengiriman mingguan yang dikelompokkan per gudang. Menurut Raka, dasbor itu sebaiknya dikelompokkan per pelanggan. Apa yang ia katakan?"
        },
        "weak": {
         "en": "“Tapi kalau per gudang kurang berguna sih, Mbak. Mending per customer.” (Then he goes quiet and complains to Dimas on WhatsApp afterwards.)",
@@ -30906,7 +30906,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "Raka restates first (rung 2) and agrees on the principle (rung 4). He offers his ground as information (rung 5, missing info), proposes a both/and option, and leaves room for the senior's decision (rung 6). The weak version disagrees before understanding, then turns the disagreement into a private grievance.",
-        "id": "Raka mengulang dulu (anak tangga 2) dan menyepakati prinsipnya (anak tangga 4). Ia menawarkan dasarnya sebagai informasi (anak tangga 5, informasi yang kurang), mengusulkan pilihan yang memadukan keduanya, dan memberi ruang bagi keputusan seniornya (anak tangga 6). Versi yang lemah tidak setuju sebelum memahami, lalu mengubah ketidaksetujuannya menjadi keluhan di belakang."
+        "id": "Raka mengulang dulu (anak tangga 2) dan menyepakati prinsipnya (anak tangga 4). Ia menawarkan dasarnya sebagai informasi (anak tangga 5, informasi yang kurang), mengusulkan pilihan yang memadukan keduanya, dan memberi ruang bagi keputusan seniornya (anak tangga 6). Di versi yang lemah, ia membantah sebelum memahami, lalu mengubah perbedaan pendapatnya menjadi keluhan di belakang."
        }
       }
      ],
@@ -30920,11 +30920,11 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "The trainees' WhatsApp group: Bu Wulan posts a new reporting schedule and asks “Ada yang keberatan?” Nobody replies, so the schedule stands. Three days later, two trainees miss the Friday deadline. The schedule clashed with the warehouse stock-count everyone knew about but nobody mentioned.",
-        "id": "Grup WhatsApp para trainee: Bu Wulan mengunggah jadwal pelaporan baru dan bertanya, \"Ada yang keberatan?\" Tidak ada yang membalas, jadi jadwalnya berlaku. Tiga hari kemudian, dua trainee melewatkan tenggat hari Jumat. Jadwalnya bentrok dengan stock opname gudang yang sebenarnya diketahui semua orang, tetapi tidak ada yang menyebutkannya."
+        "id": "Di grup WhatsApp para trainee, Bu Wulan mengunggah jadwal pelaporan baru dan bertanya, \"Ada yang keberatan?\" Tidak ada yang membalas, jadi jadwal itu berlaku. Tiga hari kemudian, dua trainee melewatkan tenggat hari Jumat. Jadwalnya bentrok dengan stock opname gudang. Semua orang sebenarnya tahu, tetapi tidak ada yang mengatakannya."
        },
        {
         "en": "At the retrospective, Raka suggests a small change: decisions in the group get a numbered reply (“1 setuju / 2 tidak / 3 ada catatan”) with a deadline, and the trainees speak first in the Monday stand-up. Bu Wulan tries it the next week. Two “3 ada catatan” replies surface a holiday clash before it costs anyone a deadline.",
-        "id": "Dalam rapat evaluasi, Raka mengusulkan perubahan kecil: keputusan di grup dijawab dengan balasan bernomor (\"1 setuju / 2 tidak / 3 ada catatan\") lengkap dengan tenggatnya, dan para trainee bicara lebih dulu di stand-up hari Senin. Bu Wulan mencobanya minggu berikutnya. Dua balasan \"3 ada catatan\" memunculkan bentrokan dengan hari libur sebelum ada yang sampai melewatkan tenggat."
+        "id": "Dalam rapat evaluasi, Raka mengusulkan perubahan kecil: keputusan di grup dijawab dengan balasan bernomor (\"1 setuju / 2 tidak / 3 ada catatan\") lengkap dengan tenggatnya, dan para trainee berbicara lebih dulu di rapat singkat hari Senin. Bu Wulan mencobanya minggu berikutnya. Dua balasan \"3 ada catatan\" mengungkap jadwal yang bentrok dengan hari libur, sebelum ada yang melewatkan tenggat."
        }
       ]
      },
@@ -30936,11 +30936,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Speaker gives a 90-second view on a mild campus issue (for example, “Should attendance count toward grades?”). Listener restates position and reasons until the speaker confirms; only then responds. Observer counts loops and notes any “smuggled rebuttal” (“so you're saying, naively…”). Rotate roles.",
-        "id": "Pembicara menyampaikan pandangan selama 90 detik tentang isu kampus yang ringan (misalnya, \"Apakah kehadiran sebaiknya dihitung dalam nilai?\"). Pendengar mengulang posisi dan alasannya sampai pembicara membenarkan, baru kemudian menanggapi. Pengamat menghitung berapa kali putaran dan mencatat \"bantahan yang diselundupkan\" (\"jadi maksudmu, dengan naifnya…\"). Bergantian peran."
+        "id": "Pembicara menyampaikan pandangannya selama 90 detik tentang isu kampus yang ringan (misalnya, \"Apakah kehadiran sebaiknya ikut dihitung dalam nilai?\"). Pendengar mengulang pandangan dan alasannya sampai pembicara membenarkan, baru kemudian menanggapi. Pengamat menghitung berapa kali pendengar harus mengulang, dan mencatat \"bantahan yang diselipkan\" (\"jadi maksudmu, dengan naifnya…\"). Lalu bertukar peran."
        },
        "debrief": {
         "en": "Most people need two or three loops at first, and leave out the reasons. If you got the conclusion but not the “because”, you haven't understood yet; you've only heard.",
-        "id": "Kebanyakan orang awalnya butuh dua atau tiga putaran, dan lupa menyertakan alasannya. Kalau kamu menangkap kesimpulannya tetapi tidak menangkap \"karena\"-nya, kamu belum memahami; kamu baru mendengar."
+        "id": "Awalnya kebanyakan orang perlu mengulang dua atau tiga kali, dan lupa menyertakan alasannya. Kalau kamu menangkap kesimpulannya tetapi tidak menangkap \"karena\"-nya, kamu belum memahami; kamu baru mendengar."
        }
       },
       {
@@ -30950,39 +30950,39 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Pick an upcoming important talk (with a parent, supervisor or teammate) and complete the planner below: type, success sentence, right time and place, opening line.",
-        "id": "Pilih satu obrolan penting yang akan datang (dengan orang tua, atasan, atau rekan tim) dan lengkapi perencana di bawah: jenis, kalimat keberhasilan, waktu dan tempat yang tepat, kalimat pembuka."
+        "id": "Pilih satu obrolan penting yang akan datang (dengan orang tua, atasan, atau rekan tim) dan lengkapi perencana di bawah: jenisnya, kalimat tentang arti berhasil, waktu dan tempat yang tepat, dan kalimat pembukanya."
        },
        "debrief": {
         "en": "Afterwards, check: did it end in the state you named? Mismatches usually happen in the first two minutes. That's why the opening line matters.",
-        "id": "Sesudahnya, periksa: apakah percakapannya berakhir di keadaan yang kamu sebutkan? Salah jenis biasanya terjadi di dua menit pertama. Karena itulah kalimat pembuka penting."
+        "id": "Sesudahnya, periksa: apakah percakapannya berakhir seperti yang kamu tuliskan? Salah sambung biasanya terjadi di dua menit pertama. Itu sebabnya kalimat pembuka penting."
        }
       },
       {
        "h": {
         "en": "Drill 3: Ladder a live disagreement (30 min)",
-        "id": "Latihan 3: Naiki tangga untuk ketidaksetujuan yang sedang terjadi (30 menit)"
+        "id": "Latihan 3: Naiki tangga untuk satu perbedaan pendapat yang sedang terjadi (30 menit)"
        },
        "body": {
         "en": "Take a real disagreement in a group project or organisation. Work through rungs 0–6 in writing, then in a short call. End with a shared statement posted to the group: “We agree on ___; we differ on ___ because ___; we'll do ___; review on ___.”",
-        "id": "Ambil satu ketidaksetujuan nyata di kerja kelompok atau organisasimu. Kerjakan anak tangga 0–6 secara tertulis, lalu dalam panggilan singkat. Akhiri dengan pernyataan bersama yang diunggah ke grup: \"Kita sepakat soal ___; kita beda soal ___ karena ___; kita akan menjalankan ___; ditinjau lagi tanggal ___.\""
+        "id": "Ambil satu perbedaan pendapat yang nyata di kerja kelompok atau organisasimu. Kerjakan anak tangga 0–6 secara tertulis, lalu bahas lewat telepon singkat. Akhiri dengan pernyataan bersama yang diunggah ke grup: \"Kita sepakat soal ___; kita beda soal ___ karena ___; kita akan menjalankan ___; ditinjau lagi tanggal ___.\""
        },
        "debrief": {
         "en": "If everyone signs off on the statement, you've reached understood disagreement, which is a real outcome, not a failure.",
-        "id": "Kalau semua orang menyetujui pernyataan itu, kalian sudah mencapai ketidaksetujuan yang saling dipahami, dan itu hasil yang nyata, bukan kegagalan."
+        "id": "Kalau semua orang menyetujui pernyataan itu, kalian berbeda pendapat tetapi saling paham, dan itu hasil yang nyata, bukan kegagalan."
        }
       },
       {
        "h": {
         "en": "Drill 4: Fact, taste or arguable? (10 min sorting drill)",
-        "id": "Latihan 4: Fakta, selera, atau bisa diperdebatkan? (latihan memilah 10 menit)"
+        "id": "Latihan 4: Fakta, selera, atau bisa diperdebatkan? (latihan memilah, 10 menit)"
        },
        "body": {
         "en": "Sort the statements in the resource-kit worksheet (for example “Kopi di kantin enak banget”, “UMP Jakarta tahun ini naik sekian persen”, “Magang tidak dibayar itu eksploitatif”, “Kita harus pakai Notion bukan Trello”) into fact to look up, taste to note, or arguable with reasons. Then check the answer key on the card.",
-        "id": "Pilah pernyataan-pernyataan di lembar kerja perlengkapan (misalnya \"Kopi di kantin enak banget\", \"UMP Jakarta tahun ini naik sekian persen\", \"Magang tidak dibayar itu eksploitatif\", \"Kita harus pakai Notion bukan Trello\") ke dalam fakta yang perlu dicek, selera yang cukup dicatat, atau hal yang bisa diperdebatkan dengan alasan. Lalu cocokkan dengan kunci jawaban di kartunya."
+        "id": "Pilah pernyataan-pernyataan di lembar kerja perlengkapan (misalnya \"Kopi di kantin enak banget\", \"UMP Jakarta tahun ini naik sekian persen\", \"Magang tidak dibayar itu eksploitatif\", \"Kita harus pakai Notion bukan Trello\") menjadi fakta yang perlu dicek, selera yang cukup dicatat, atau hal yang bisa diperdebatkan dengan alasan. Lalu cocokkan dengan kunci jawaban di kartunya."
        },
        "debrief": {
         "en": "The wage claim is a fact to look up, not a debate. The tool choice is a practical decision to make with criteria. The internship claim is genuinely arguable, so bring reasons.",
-        "id": "Klaim soal upah adalah fakta yang perlu dicek, bukan bahan debat. Pilihan alat kerja adalah keputusan praktis yang diambil dengan kriteria. Klaim soal magang memang bisa diperdebatkan, jadi bawalah alasan."
+        "id": "Klaim soal upah adalah fakta yang perlu dicek, bukan bahan debat. Pilihan aplikasi kerja adalah keputusan praktis yang diambil berdasarkan kriteria. Klaim soal magang memang bisa diperdebatkan, jadi siapkan alasanmu."
        }
       }
      ],
@@ -30999,7 +30999,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Restate with reasons first; only respond after they confirm.",
-         "id": "Ulangi beserta alasannya dulu; tanggapi hanya setelah ia membenarkan."
+         "id": "Ulangi dulu pandangan dan alasannya; tanggapi hanya setelah ia membenarkan."
         }
        },
        {
@@ -31019,7 +31019,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Round-robin, juniors first, or a numbered poll with a deadline.",
-         "id": "Giliran bicara dimulai dari yang paling junior, atau polling bernomor dengan tenggat."
+         "id": "Giliran berbicara dimulai dari yang paling junior, atau polling bernomor dengan tenggat."
         }
        },
        {
@@ -31029,7 +31029,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "A restatement the other person would happily sign. Save your view for afterwards.",
-         "id": "Ulangi dengan cara yang akan ditandatangani pihak lain dengan senang hati. Simpan pandanganmu untuk sesudahnya."
+         "id": "Ulangi dengan cara yang akan langsung dibenarkan oleh pihak lain. Simpan pandanganmu untuk sesudahnya."
         }
        },
        {
@@ -31052,7 +31052,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Working to rebuild the speaker's meaning and checking it, not just staying quiet.",
-        "id": "Bekerja menyusun ulang maksud pembicara lalu memeriksanya, bukan sekadar diam."
+        "id": "Berusaha menyusun kembali maksud pembicara lalu memastikannya, bukan sekadar diam."
        }
       },
       {
@@ -31062,7 +31062,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Saying their view and reasons in your own words until they confirm.",
-        "id": "Menyampaikan pandangan dan alasannya dengan kata-katamu sendiri sampai ia membenarkan."
+        "id": "Menyampaikan kembali pandangan dan alasan lawan bicaramu dengan kata-katamu sendiri sampai ia membenarkan."
        }
       },
       {
@@ -31078,11 +31078,11 @@ window.MT_LMS['the-map'] = {
       {
        "term": {
         "en": "understood disagreement",
-        "id": "ketidaksetujuan yang saling dipahami"
+        "id": "berbeda pendapat tetapi saling paham"
        },
        "def": {
         "en": "Each side can state the other's view and reasons; a decision can still be made.",
-        "id": "Masing-masing pihak bisa menyebutkan pandangan dan alasan pihak lain; keputusan tetap bisa diambil."
+        "id": "Masing-masing pihak bisa menyampaikan pandangan dan alasan pihak lain; keputusan tetap bisa diambil."
        }
       },
       {
@@ -31092,7 +31092,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Shared goal / general approach / this specific situation: three levels at which people can differ.",
-        "id": "Tujuan bersama / pendekatan umum / situasi spesifik ini: tiga tingkat tempat orang bisa berbeda pendapat."
+        "id": "Tujuan bersama / pendekatan umum / situasi tertentu: tiga tingkat tempat orang bisa berbeda pendapat."
        }
       },
       {
@@ -31110,7 +31110,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "In a group call, Dimas says “Let's drop the survey and just do interviews.” Sari immediately replies “No, interviews take too long.” What should Sari have done first?",
-        "id": "Dalam panggilan kelompok, Dimas berkata, \"Kita batalkan surveinya dan wawancara saja.\" Sari langsung membalas, \"Jangan, wawancara terlalu lama.\" Apa yang seharusnya dilakukan Sari lebih dulu?"
+        "id": "Dalam rapat daring kelompok, Dimas berkata, \"Kita batalkan surveinya dan wawancara saja.\" Sari langsung membalas, \"Jangan, wawancara terlalu lama.\" Apa yang seharusnya dilakukan Sari lebih dulu?"
        },
        "options": [
         {
@@ -31133,13 +31133,13 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Disagreeing before understanding risks arguing with a misunderstanding. Dimas may have reasons about data quality.",
-        "id": "Tidak setuju sebelum memahami berisiko memperdebatkan salah paham. Dimas mungkin punya alasan soal kualitas data."
+        "id": "Kalau kamu membantah sebelum memahami, bisa jadi yang kamu bantah hanyalah salah paham. Dimas mungkin punya alasan soal mutu data."
        }
       },
       {
        "q": {
         "en": "Two HIMA members argue for 30 minutes about whether last year's event had 300 or 450 attendees. Best advice?",
-        "id": "Dua anggota HIMA berdebat selama 30 menit soal apakah acara tahun lalu dihadiri 300 atau 450 orang. Saran terbaiknya?"
+        "id": "Dua anggota HIMA berdebat selama 30 menit tentang apakah acara tahun lalu dihadiri 300 atau 450 orang. Apa saran terbaiknya?"
        },
        "options": [
         {
@@ -31152,7 +31152,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Check the records; discuss only what would follow if each number were true",
-         "id": "Cek catatannya; bahas hanya apa akibatnya kalau masing-masing angka itu benar"
+         "id": "Cek catatannya; yang perlu dibahas hanya apa akibatnya untuk masing-masing angka"
         },
         {
          "en": "Vote",
@@ -31168,7 +31168,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "The ketua asks “Ada yang keberatan?” and nobody responds. Best interpretation and action?",
-        "id": "Ketua bertanya, \"Ada yang keberatan?\" dan tidak ada yang menjawab. Tafsiran dan tindakan terbaiknya?"
+        "id": "Ketua bertanya, \"Ada yang keberatan?\" dan tidak ada yang menjawab. Apa penjelasan dan tindakan terbaiknya?"
        },
        "options": [
         {
@@ -31177,7 +31177,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Possibly false consensus driven by sungkan; ask each person in turn, juniors first, or run a numbered poll",
-         "id": "Mungkin kesepakatan palsu karena sungkan; tanyakan kepada setiap orang secara bergiliran, dimulai dari yang paling junior, atau adakan polling bernomor"
+         "id": "Mungkin itu kesepakatan palsu karena sungkan; tanyakan kepada setiap orang secara bergiliran, dimulai dari yang paling junior, atau adakan polling bernomor"
         },
         {
          "en": "Members don't care; cancel",
@@ -31197,7 +31197,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "You and a teammate agree the event should be welcoming for maba but disagree on whether it should be free. What is this?",
-        "id": "Kamu dan rekan timmu sepakat bahwa acaranya harus ramah bagi maba, tetapi tidak sepakat soal apakah acaranya harus gratis. Ini termasuk apa?"
+        "id": "Kamu dan rekan timmu sepakat bahwa acaranya harus ramah bagi maba, tetapi tidak sepakat apakah acaranya harus gratis. Ini termasuk apa?"
        },
        "options": [
         {
@@ -31220,7 +31220,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Naming the level keeps the shared goal visible and the difference workable.",
-        "id": "Menyebut tingkatnya membuat tujuan bersama tetap terlihat dan perbedaannya bisa ditangani."
+        "id": "Dengan menyebutkan tingkatnya, tujuan bersama tetap terlihat dan perbedaannya bisa dibahas."
        }
       },
       {
@@ -31249,7 +31249,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Type mismatch. Attention and empathy come before problem-solving in a personal conversation.",
-        "id": "Salah jenis. Dalam percakapan pribadi, perhatian dan empati datang sebelum pemecahan masalah."
+        "id": "Salah sambung. Dalam percakapan pribadi, perhatian dan empati didahulukan sebelum pemecahan masalah."
        }
       }
      ],
@@ -31262,7 +31262,7 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "Plan the type and opening of your next important conversation, work a disagreement up the ladder, and draft the shared summary for the group. Saved on this device.",
-       "id": "Rencanakan jenis dan pembuka percakapan pentingmu berikutnya, bawa satu ketidaksetujuan menaiki tangga, dan susun draf ringkasan bersama untuk kelompok. Tersimpan di perangkat ini."
+       "id": "Rencanakan jenis dan kalimat pembuka percakapan pentingmu berikutnya, bawa satu perbedaan pendapat menaiki tangga, dan tulis draf pernyataan bersama untuk kelompokmu. Tersimpan di perangkat ini."
       },
       "sections": [
        {
@@ -31284,7 +31284,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. personal, then decision next week · Ibu · success = she feels heard · Sunday after lunch · “Bu, aku ingin cerita dulu, belum minta keputusan.”",
-           "id": "mis. pribadi, lalu keputusan minggu depan · Ibu · berhasil = Ibu merasa didengar · Minggu sesudah makan siang · \"Bu, aku ingin cerita dulu, belum minta keputusan.\""
+           "id": "mis. pribadi, lalu keputusan minggu depan · Ibu · berhasil = Ibu merasa didengarkan · Minggu sesudah makan siang · \"Bu, aku ingin cerita dulu, belum minta keputusan.\""
           },
           "rows": 3
          },
@@ -31292,7 +31292,7 @@ window.MT_LMS['the-map'] = {
           "id": "ladder",
           "label": {
            "en": "The ladder for one disagreement: rung 0 arguable? · 1 facts to check · 2 their view and reasons · 3 same question? · 4 level · 5 my ground · 6 close",
-           "id": "Tangga untuk satu ketidaksetujuan: anak tangga 0 bisa diperdebatkan? · 1 fakta yang perlu dicek · 2 pandangan dan alasannya · 3 pertanyaan yang sama? · 4 tingkat · 5 dasarku · 6 tutup"
+           "id": "Tangga untuk satu perbedaan pendapat: anak tangga 0 bisa diperdebatkan? · 1 fakta yang perlu dicek · 2 pandangan dan alasannya · 3 pertanyaan yang sama? · 4 tingkat · 5 dasarku · 6 penutup"
           },
           "hint": {
            "en": "e.g. arguable · check last year's attendance · Sari: by warehouse so heads can act · yes · agree on goal, differ on policy · complaints cluster by customer · main view by warehouse + top-5 customer tab, review in 2 weeks",
@@ -31316,11 +31316,11 @@ window.MT_LMS['the-map'] = {
           "id": "senior",
           "label": {
            "en": "My five-step script for disagreeing with a senior (shared goal · restate · ground as information · propose · leave room)",
-           "id": "Naskah lima langkahku untuk tidak setuju dengan senior (tujuan bersama · ulangi · dasar sebagai informasi · usulkan · beri ruang)"
+           "id": "Lima langkahku untuk berbeda pendapat dengan senior (tujuan bersama · ulangi · dasar sebagai informasi · usulkan · beri ruang)"
           },
           "hint": {
            "en": "e.g. “Saya setuju tujuannya…” · “Kalau saya tangkap…” · “Ada satu data…” · “Bagaimana kalau…” · “Tentu keputusan di Ibu…”",
-           "id": "mis. \"Saya setuju tujuannya…\" · \"Kalau saya tangkap…\" · \"Ada satu data…\" · \"Bagaimana kalau…\" · \"Tentu keputusan di Ibu…\""
+           "id": "mis. \"Saya setuju tujuannya…\" · \"Kalau saya tangkap…\" · \"Ada satu data…\" · \"Bagaimana kalau…\" · \"Tentu keputusan ada di Ibu…\""
           },
           "rows": 3
          }
@@ -31351,11 +31351,11 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Open with the question and what success means, by when; recap previous decisions in two minutes",
-          "id": "Buka dengan pertanyaannya dan arti berhasil, beserta tenggatnya; rangkum keputusan sebelumnya dalam dua menit"
+          "id": "Buka dengan pertanyaannya, arti berhasil, dan tenggatnya; rangkum keputusan sebelumnya dalam dua menit"
          },
          {
           "en": "Round-robin, juniors first: one minute each before discussion",
-          "id": "Giliran bicara dimulai dari yang paling junior: masing-masing satu menit sebelum diskusi"
+          "id": "Giliran berbicara dimulai dari yang paling junior: masing-masing satu menit sebelum diskusi"
          },
          {
           "en": "Clarifying questions first, objections second",
@@ -31363,7 +31363,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Facts get looked up; tastes get noted; arguable points get reasons",
-          "id": "Fakta dicek; selera dicatat; poin yang bisa diperdebatkan disertai alasan"
+          "id": "Fakta dicek; selera dicatat; hal yang bisa diperdebatkan harus disertai alasan"
          },
          {
           "en": "Settled is settled: write it down",
@@ -31371,7 +31371,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Close with decision, owner, deadline, and dissent recorded",
-          "id": "Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang tercatat"
+          "id": "Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang dicatat"
          }
         ]
        },
@@ -31396,7 +31396,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Before replying to a long message, restate its main point in one line",
-          "id": "Sebelum membalas pesan yang panjang, ulangi poin utamanya dalam satu baris"
+          "id": "Sebelum membalas pesan yang panjang, ulangi poin utamanya dalam satu kalimat"
          },
          {
           "en": "Forwarded claims: look up the facts, don't argue them",
@@ -31425,7 +31425,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "“Magang tidak dibayar itu eksploitatif” → arguable: bring reasons and definitions",
-          "id": "\"Magang tidak dibayar itu eksploitatif\" → bisa diperdebatkan: bawa alasan dan definisinya"
+          "id": "\"Magang tidak dibayar itu eksploitatif\" → bisa diperdebatkan: siapkan alasan dan definisinya"
          },
          {
           "en": "“Kita harus pakai Notion bukan Trello” → practical decision: agree criteria, then choose",
@@ -31433,7 +31433,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "“Dosen itu nggak suka sama aku” → interpretation: check the facts first (5.5)",
-          "id": "\"Dosen itu nggak suka sama aku\" → tafsiran: cek faktanya dulu (5.5)"
+          "id": "\"Dosen itu nggak suka sama aku\" → tafsiran: cek faktanya dulu (Pelajaran 5.5)"
          }
         ]
        },
@@ -31458,7 +31458,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Round-robin opening, then “Why?” and “What follows?”",
-          "id": "Dibuka dengan giliran bicara, lalu \"Kenapa?\" dan \"Lalu apa akibatnya?\""
+          "id": "Dibuka dengan giliran berbicara, lalu \"Kenapa?\" dan \"Lalu apa akibatnya?\""
          },
          {
           "en": "Point people at each other: “Rina, how does your view fit with Dimas's?”",
@@ -32151,7 +32151,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Decide which of four conversations you are in before you enter; most painful talks are type mismatches",
-          "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah jenis"
+          "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah sambung"
          },
          {
           "en": "Understand before you judge: restate their view and their reasons until they confirm, then respond",
@@ -32293,7 +32293,7 @@ window.MT_LMS['the-map'] = {
           "kind": "body",
           "t": {
            "en": "Decide which of four conversations you are in before you enter; most painful talks are type mismatches",
-           "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah jenis"
+           "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah sambung"
           },
           "layout": "grid",
           "items": [
@@ -32348,7 +32348,7 @@ window.MT_LMS['the-map'] = {
           },
           "em": {
            "en": "type mismatches",
-           "id": "salah jenis"
+           "id": "salah sambung"
           }
          },
          {
@@ -32819,7 +32819,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "Decide which of four conversations you are in before you enter; most painful talks are type mismatches Four purposes, four definitions of success. Social, personal, understanding or decision: four kinds of conversation, four kinds of success. Most painful talks are type mismatches: one person wants to be heard, the other wants to decide. Social: Success is connection Personal: Success is being heard Understanding: Success is seeing the other view Decision: Success is a settled choice One person wants to be heard, the other wants to decide: name the kind, and most of the pain goes.",
-          "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah jenis Empat tujuan, empat definisi keberhasilan. Sosial, pribadi, pemahaman, atau keputusan: empat jenis percakapan, empat jenis keberhasilan. Sebagian besar obrolan yang menyakitkan adalah salah jenis: satu orang ingin didengar, yang lain ingin memutuskan. Sosial: Berhasil berarti terhubung Personal: Berhasil berarti didengar Pemahaman: Berhasil berarti melihat pandangan lain Keputusan: Berhasil berarti pilihan yang diputuskan Yang satu ingin didengar, yang lain ingin memutuskan: sebut jenisnya, dan sebagian besar rasa sakitnya hilang."
+          "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah sambung Empat tujuan, empat definisi keberhasilan. Sosial, pribadi, pemahaman, atau keputusan: empat jenis percakapan, empat jenis keberhasilan. Sebagian besar obrolan yang menyakitkan adalah salah sambung: satu orang ingin didengar, yang lain ingin memutuskan. Sosial: Berhasil berarti terhubung Personal: Berhasil berarti didengar Pemahaman: Berhasil berarti melihat pandangan lain Keputusan: Berhasil berarti pilihan yang diputuskan Yang satu ingin didengar, yang lain ingin memutuskan: sebut jenisnya, dan sebagian besar rasa sakitnya hilang."
          },
          "points": [
           {
@@ -32828,14 +32828,14 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Most painful talks are type mismatches: one person wants to be heard, the other wants to decide.",
-           "id": "Sebagian besar obrolan yang menyakitkan adalah salah jenis: satu orang ingin didengar, yang lain ingin memutuskan."
+           "id": "Sebagian besar obrolan yang menyakitkan adalah salah sambung: satu orang ingin didengar, yang lain ingin memutuskan."
           }
          ],
          "spec": {
           "kind": "body",
           "t": {
            "en": "Decide which of four conversations you are in before you enter; most painful talks are type mismatches",
-           "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah jenis"
+           "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah sambung"
           },
           "layout": "grid",
           "items": [
@@ -32890,7 +32890,7 @@ window.MT_LMS['the-map'] = {
           },
           "em": {
            "en": "type mismatches",
-           "id": "salah jenis"
+           "id": "salah sambung"
           }
          }
         },
