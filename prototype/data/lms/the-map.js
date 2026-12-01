@@ -96,34 +96,34 @@ window.MT_LMS['the-map'] = {
      ],
      "overview": {
       "en": "Careers rarely break because of one big storm. They break because the climber never learned to recover. This lesson reframes adaptability and resilience as trainable systems (a recovery loop you run after every setback) and connects them to the personal audit you will complete in this module.",
-      "id": "Karier jarang runtuh karena satu badai besar. Karier runtuh karena orangnya tidak pernah belajar bangkit lagi. Pelajaran ini memandang adaptabilitas dan ketangguhan sebagai sistem yang bisa dilatih, bukan bakat. Sistem itu berupa putaran pemulihan yang kamu jalankan setiap kali tersandung, dan pelajaran ini mengaitkannya langsung dengan audit pribadi yang akan kamu selesaikan di modul ini."
+      "id": "Karier jarang hancur karena satu badai besar. Karier hancur karena orangnya tidak pernah belajar bangkit. Pelajaran ini mengajakmu melihat adaptabilitas dan ketangguhan sebagai hal yang bisa dilatih, bukan bakat bawaan. Bentuknya adalah siklus pemulihan yang kamu jalankan setiap kali gagal. Pelajaran ini juga terhubung langsung dengan audit pribadi yang akan kamu kerjakan di modul ini."
      },
      "objectives": [
       {
        "en": "Distinguish adaptability (changing your approach) from resilience (recovering your energy) and explain why both are skills, not traits.",
-       "id": "Membedakan adaptabilitas (mengubah cara) dari ketangguhan (memulihkan energi), dan menjelaskan kenapa keduanya keterampilan, bukan sifat bawaan."
+       "id": "Membedakan adaptabilitas (mengubah cara) dari ketangguhan (memulihkan energi), dan menjelaskan kenapa keduanya adalah keterampilan, bukan sifat bawaan."
       },
       {
        "en": "Run the four-step recovery loop (Name → Normalise → Extract → Next step) on a real setback from your own life.",
-       "id": "Menjalankan putaran pemulihan empat langkah (Namai → Normalkan → Petik → Langkah berikutnya) pada satu kemunduran nyata dalam hidupmu."
+       "id": "Menjalankan siklus pemulihan empat langkah (Namai → Bandingkan → Petik pelajaran → Langkah berikutnya) pada satu kegagalan nyata dalam hidupmu."
       },
       {
        "en": "Identify your default response under pressure so the personal audit at the end of this module starts from honest data.",
-       "id": "Mengenali respons otomatismu saat tertekan, supaya audit pribadi di akhir modul ini berangkat dari data yang jujur."
+       "id": "Mengenali reaksi spontanmu saat tertekan, supaya audit pribadi di akhir modul ini berangkat dari data yang jujur."
       }
      ],
      "takeaways": [
       {
        "en": "Adaptability is a decision about method; resilience is a discipline about energy. You can be strong at one and weak at the other; audit both.",
-       "id": "Adaptabilitas adalah keputusan soal cara; ketangguhan adalah disiplin soal energi. Kamu bisa kuat di satu sisi dan lemah di sisi lain, jadi audit keduanya."
+       "id": "Adaptabilitas adalah keputusan tentang cara; ketangguhan adalah disiplin menjaga energi. Kamu bisa kuat di yang satu dan lemah di yang lain, jadi audit keduanya."
       },
       {
        "en": "A setback processed through the recovery loop becomes data. A setback avoided becomes fear.",
-       "id": "Kemunduran yang diproses lewat putaran pemulihan berubah menjadi data. Kemunduran yang dihindari berubah menjadi rasa takut."
+       "id": "Kegagalan yang diolah lewat siklus pemulihan berubah menjadi data. Kegagalan yang dihindari berubah menjadi rasa takut."
       },
       {
        "en": "Employers probe for resilience in interviews because the first two years of any career are mostly recovery: rejected applications, failed tests, hard feedback.",
-       "id": "Pewawancara sengaja menggali ketangguhanmu, karena dua tahun pertama karier siapa pun kebanyakan berisi pemulihan: lamaran yang ditolak, tes yang gagal, masukan yang pedas."
+       "id": "Pewawancara sengaja menggali ketangguhanmu, karena dua tahun pertama karier siapa pun banyak diisi dengan bangkit dari kegagalan: lamaran ditolak, tes tidak lolos, masukan yang pedas."
       }
      ],
      "sections": [
@@ -131,11 +131,11 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "Two different muscles",
-        "id": "Dua otot yang berbeda"
+        "id": "Dua kemampuan yang berbeda"
        },
        "body": {
         "en": "Adaptability answers the question <b>“is my method still working?”</b> It is the willingness to drop a plan that reality has already rejected. Resilience answers <b>“can I keep going while I change it?”</b>: the capacity to absorb a hit without losing the week. Graduates often confuse them: they push harder with a failing method (resilient but not adaptive) or hop between methods without recovering (adaptive but not resilient). The strongest early-career pattern is boring: change the method quickly, recover the energy deliberately.",
-        "id": "Adaptabilitas menjawab pertanyaan <b>“apakah caraku masih berhasil?”</b> Ia adalah kesediaan melepas rencana yang sudah ditolak kenyataan. Ketangguhan menjawab <b>“sanggupkah aku terus melangkah sambil mengubah caranya?”</b>, yaitu kemampuan menerima pukulan tanpa kehilangan satu minggu penuh. Lulusan baru sering mencampuradukkan keduanya. Ada yang makin ngotot dengan cara yang sudah gagal (tangguh, tetapi tidak adaptif). Ada pula yang gonta-ganti cara tanpa sempat pulih (adaptif, tetapi tidak tangguh). Pola paling kuat di awal karier justru terdengar membosankan: ganti cara dengan cepat, pulihkan energi dengan sengaja."
+        "id": "Adaptabilitas menjawab pertanyaan <b>“apakah caraku masih berhasil?”</b> Intinya adalah kesediaan melepas rencana yang terbukti tidak berjalan. Ketangguhan menjawab pertanyaan <b>“sanggupkah aku terus melangkah sambil mengubah cara?”</b>, yaitu kemampuan menerima pukulan tanpa membuat seminggumu berantakan. Bayangkan keduanya seperti dua otot yang berbeda: masing-masing perlu dilatih. Lulusan baru sering mencampuradukkan keduanya. Ada yang makin ngotot dengan cara yang sudah gagal (tangguh, tetapi tidak adaptif). Ada pula yang gonta-ganti cara tanpa sempat memulihkan diri (adaptif, tetapi tidak tangguh). Pola yang paling ampuh di awal karier justru terdengar biasa saja: cepat mengganti cara, sengaja memulihkan energi."
        },
        "img": "../../assets/bg/two-different-muscles.jpg",
        "imgPos": "center 38%"
@@ -148,7 +148,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Run four steps after any setback, in order. <b>Name</b> it precisely; “I failed the numerical test at 62%” beats “I'm bad at tests”. <b>Normalise</b> it with base rates: most applicants fail most screening stages; rejection is the default outcome of a funnel, not a verdict on you. <b>Extract</b> one adjustment: a specific, small change you control before the next attempt. <b>Next step</b>: book the next attempt within 48 hours, because open loops close fastest while the details are fresh. The loop takes fifteen minutes on paper and turns an emotional event into an operational one.",
-        "id": "Setiap kali tersandung, jalankan empat langkah ini secara berurutan. <b>Namai</b> kemundurannya dengan tepat. “Aku gagal tes numerik dengan skor 62%” jauh lebih berguna daripada “aku memang payah soal tes”. <b>Normalkan</b> dengan angka dasar. Sebagian besar pelamar gugur di sebagian besar tahap seleksi, jadi penolakan adalah hasil yang wajar dari sebuah corong, bukan vonis atas dirimu. <b>Petik</b> satu penyesuaian: perubahan kecil dan spesifik yang sepenuhnya ada di tanganmu sebelum percobaan berikutnya. <b>Langkah berikutnya</b>: jadwalkan percobaan berikutnya dalam 48 jam, karena urusan yang menggantung paling mudah dituntaskan selagi detailnya masih segar. Di atas kertas, putaran ini cuma butuh lima belas menit, dan ia mengubah peristiwa yang emosional menjadi urusan yang bisa dikerjakan."
+        "id": "Setiap kali gagal, jalankan empat langkah ini secara berurutan. <b>Namai</b> kegagalannya dengan tepat. “Aku gagal tes numerik dengan skor 62%” jauh lebih berguna daripada “aku memang payah soal tes”. <b>Bandingkan</b> dengan angka rata-rata. Sebagian besar pelamar gugur di hampir setiap tahap seleksi, jadi dalam seleksi berlapis, ditolak adalah hal yang wajar, bukan vonis atas dirimu. <b>Petik</b> satu pelajaran: satu perubahan kecil dan spesifik yang sepenuhnya ada di tanganmu sebelum mencoba lagi. <b>Langkah berikutnya</b>: jadwalkan percobaan berikutnya dalam 48 jam, karena urusan yang menggantung paling mudah dituntaskan selagi detailnya masih segar. Di atas kertas, siklus ini hanya butuh lima belas menit, dan hasilnya: peristiwa yang menguras emosi berubah menjadi tugas yang bisa dikerjakan."
        }
       },
       {
@@ -159,7 +159,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Everything in The Map (the audit, the habits, the problem-solving frameworks, the industry simulations) assumes you will get things wrong and iterate. That assumption only holds if setbacks feed the system instead of stopping it. So before you map where you are going, you install the mechanism that survives the trip. In the Personal Audit tool you will rate your own recovery pattern honestly; that rating becomes one of the inputs to your development plan.",
-        "id": "Semua isi The Map (audit, kebiasaan, kerangka pemecahan masalah, simulasi industri) berangkat dari satu asumsi: kamu akan salah, lalu memperbaikinya. Asumsi itu hanya berlaku kalau setiap kemunduran justru menjadi bahan bakar bagi sistemmu, bukan menghentikannya. Karena itu, sebelum memetakan tujuanmu, kamu memasang dulu mekanisme yang akan bertahan sepanjang perjalanan. Di alat Audit Pribadi, kamu akan menilai pola pemulihanmu sendiri dengan jujur. Nilai itu menjadi salah satu masukan untuk rencana pengembanganmu."
+        "id": "Seluruh isi The Map (audit, kebiasaan, kerangka pemecahan masalah, simulasi industri) berangkat dari satu asumsi: kamu akan keliru, lalu mencoba lagi. Asumsi itu hanya berlaku kalau setiap kegagalan kamu jadikan bahan perbaikan, bukan alasan untuk berhenti. Karena itu, sebelum memetakan tujuanmu, siapkan dulu bekal yang membuatmu bertahan sepanjang perjalanan. Di alat Audit Pribadi, kamu akan menilai dengan jujur caramu bangkit selama ini. Nilai itu menjadi salah satu masukan untuk rencana pengembangan dirimu."
        }
       }
      ],
@@ -167,7 +167,7 @@ window.MT_LMS['the-map'] = {
       "type": "flow",
       "exhibit": {
        "en": "Exhibit 1: The recovery loop: fifteen minutes that turn a setback into data.",
-       "id": "Gambar 1: Putaran pemulihan, lima belas menit yang mengubah kemunduran menjadi data."
+       "id": "Gambar 1: Siklus pemulihan, lima belas menit yang mengubah kegagalan menjadi data."
       },
       "title": {
        "en": "The recovery loop",
@@ -191,7 +191,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Compare against base rates, not ideals",
-         "id": "Bandingkan dengan angka dasar, bukan dengan kondisi ideal"
+         "id": "Bandingkan dengan angka rata-rata, bukan dengan kondisi ideal"
         }
        },
        {
@@ -217,18 +217,18 @@ window.MT_LMS['the-map'] = {
       ],
       "longdesc": {
        "en": "A four-node flow. Node one, Name: state the setback precisely with numbers. Node two, Normalise: compare the outcome against base rates rather than ideals. Node three, Extract: choose one adjustment fully within your control. Node four, Next step: schedule the next attempt within 48 hours. The loop repeats after every setback.",
-       "id": "Alur empat simpul. Simpul pertama, Namai: sebutkan kemundurannya dengan tepat, pakai angka. Simpul kedua, Normalkan: bandingkan hasilnya dengan angka dasar, bukan dengan kondisi ideal. Simpul ketiga, Petik: pilih satu penyesuaian yang sepenuhnya ada di tanganmu. Simpul keempat, Langkah berikutnya: jadwalkan percobaan berikutnya dalam 48 jam. Putaran ini diulang setiap kali ada kemunduran."
+       "id": "Alur empat simpul. Simpul pertama, Namai: sebutkan kegagalannya dengan tepat, lengkap dengan angka. Simpul kedua, Bandingkan: bandingkan hasilnya dengan angka rata-rata, bukan dengan kondisi ideal. Simpul ketiga, Petik pelajaran: pilih satu penyesuaian yang sepenuhnya ada di tanganmu. Simpul keempat, Langkah berikutnya: jadwalkan percobaan berikutnya dalam 48 jam. Siklus ini diulang setiap kali kamu gagal."
       }
      },
      "glossary": [
       {
        "term": {
         "en": "base rates",
-        "id": "angka dasar"
+        "id": "angka rata-rata (base rate)"
        },
        "def": {
         "en": "How often an outcome actually happens across everyone, e.g. typical pass rates for a screening test; the honest comparison point for your own result.",
-        "id": "Seberapa sering suatu hasil benar-benar terjadi pada semua orang, misalnya tingkat kelulusan yang umum untuk sebuah tes seleksi. Inilah pembanding yang jujur untuk hasilmu sendiri."
+        "id": "Seberapa sering suatu hasil benar-benar terjadi pada semua orang yang mencoba, misalnya persentase peserta yang biasanya lolos sebuah tes seleksi. Inilah pembanding yang jujur untuk hasilmu sendiri."
        }
       }
      ],
@@ -236,26 +236,26 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "After failing a screening test, a Map student says: “I'll just apply to twice as many companies with the same CV.” What is missing?",
-        "id": "Setelah gagal di tes seleksi, seorang peserta The Map berkata: “Aku akan melamar ke dua kali lebih banyak perusahaan, dengan CV yang sama.” Apa yang terlewat?"
+        "id": "Setelah gagal di tes seleksi, seorang peserta The Map berkata: “Aku akan melamar ke perusahaan dua kali lebih banyak, dengan CV yang sama.” Apa yang terlewat?"
        },
        "options": [
         {
          "en": "Resilience: they should take a long break first",
-         "id": "Ketangguhan: ia seharusnya istirahat panjang dulu"
+         "id": "Ketangguhan: seharusnya ia beristirahat panjang dulu"
         },
         {
          "en": "Adaptability: effort is doubled but the failing method is unchanged",
-         "id": "Adaptabilitas: usahanya digandakan, tetapi cara yang gagal tidak diubah"
+         "id": "Adaptabilitas: usahanya dilipatgandakan, tetapi cara yang gagal tidak diubah"
         },
         {
          "en": "Nothing: volume is the main driver of offers",
-         "id": "Tidak ada: jumlah lamaran adalah penentu utama tawaran kerja"
+         "id": "Tidak ada: jumlah lamaran adalah penentu utama datangnya tawaran kerja"
         }
        ],
        "correct": 1,
        "why": {
         "en": "Doubling volume without extracting an adjustment repeats the failure at scale. The recovery loop demands one method change before the next attempt.",
-        "id": "Menggandakan jumlah lamaran tanpa memetik satu penyesuaian sama saja mengulang kegagalan dalam skala lebih besar. Putaran pemulihan menuntut satu perubahan cara sebelum percobaan berikutnya."
+        "id": "Memperbanyak lamaran tanpa memetik satu pelajaran pun sama saja dengan mengulang kegagalan yang sama dalam jumlah lebih besar. Siklus pemulihan menuntut satu perubahan cara sebelum mencoba lagi."
        }
       }
      ],
@@ -264,11 +264,11 @@ window.MT_LMS['the-map'] = {
       "mode": "home",
       "title": {
        "en": "Baseline yourself before you build",
-       "id": "Ukur titik awalmu sebelum membangun"
+       "id": "Ukur dulu titik awalmu"
       },
       "body": {
        "en": "The Personal Audit takes your first honest reading (energy, strengths, habits, recovery) and turns it into a development map you will refine through this module.",
-       "id": "Audit Pribadi mengambil pembacaan jujur pertamamu (energi, kekuatan, kebiasaan, pola pemulihan) lalu mengubahnya menjadi peta pengembangan yang akan kamu pertajam sepanjang modul ini."
+       "id": "Audit Pribadi merekam kondisimu yang sebenarnya saat ini (energi, kekuatan, kebiasaan, cara bangkit), lalu mengubahnya menjadi peta pengembangan diri yang akan kamu pertajam sepanjang modul ini."
       },
       "cta": {
        "en": "Open the Personal Audit →",
@@ -962,7 +962,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Before any technique, a working posture: why you are here, what you are willing to trade for it, and how you will know it is working. This short deck sets a learning intention you will reuse in every Metanoia product: one sentence that converts vague ambition into a testable commitment.",
-      "id": "Sebelum masuk ke teknik apa pun, kamu perlu sikap kerja yang jelas: untuk apa kamu di sini, apa yang rela kamu tukar demi itu, dan dari mana kamu tahu usahamu berhasil. Dek singkat ini membantumu merumuskan niat belajar yang akan kamu pakai lagi di setiap produk Metanoia, yaitu satu kalimat yang mengubah ambisi yang samar menjadi komitmen yang bisa diuji."
+      "id": "Sebelum belajar teknik apa pun, kamu perlu sikap awal yang jelas: untuk apa kamu di sini, apa yang rela kamu korbankan, dan dari mana kamu tahu usahamu berhasil. Dek singkat ini membantumu merumuskan niat belajar yang akan kamu pakai lagi di setiap produk Metanoia: satu kalimat yang mengubah ambisi yang masih samar menjadi komitmen yang bisa diperiksa."
      },
      "objectives": [
       {
@@ -971,25 +971,25 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Set a weekly time budget you can actually defend in your calendar.",
-       "id": "Menetapkan jatah waktu mingguan yang benar-benar bisa kamu jaga di kalender."
+       "id": "Menetapkan jatah waktu per minggu yang benar-benar sanggup kamu jaga di kalender."
       },
       {
        "en": "Choose one progress signal you will check every Sunday.",
-       "id": "Memilih satu tanda kemajuan yang akan kamu cek setiap hari Minggu."
+       "id": "Memilih satu ukuran kemajuan yang akan kamu cek setiap hari Minggu."
       }
      ],
      "takeaways": [
       {
        "en": "Intentions with a number and a date get finished; intentions with adjectives get abandoned.",
-       "id": "Niat yang punya angka dan tanggal biasanya selesai. Niat yang hanya berisi kata sifat biasanya ditinggalkan."
+       "id": "Niat yang punya angka dan tanggal biasanya tuntas. Niat yang hanya berisi kata sifat biasanya terbengkalai."
       },
       {
        "en": "A modest, defended time budget beats an ambitious, imaginary one.",
-       "id": "Jatah waktu yang sederhana tetapi benar-benar dijaga lebih berharga daripada jatah ambisius yang hanya ada di angan-angan."
+       "id": "Jatah waktu yang sederhana tetapi dijaga lebih berguna daripada rencana ambisius yang hanya ada di kepala."
       },
       {
        "en": "Progress you do not measure weekly will quietly stop.",
-       "id": "Kemajuan yang tidak kamu ukur setiap minggu akan berhenti diam-diam."
+       "id": "Kemajuan yang tidak kamu ukur setiap minggu akan berhenti tanpa terasa."
       }
      ],
      "videosIntro": {
@@ -1041,21 +1041,21 @@ window.MT_LMS['the-map'] = {
        "options": [
         {
          "en": "“I'll work as hard as possible on my career”",
-         "id": "“Aku akan berusaha sekeras mungkin untuk karierku”"
+         "id": "“Aku akan bekerja sekeras mungkin demi karierku”"
         },
         {
          "en": "“I'll finish one module per week until 1 June, tracked every Sunday”",
-         "id": "“Aku akan menyelesaikan satu modul per minggu sampai 1 Juni, dicek setiap hari Minggu”"
+         "id": "“Aku akan menyelesaikan satu modul per minggu sampai 1 Juni, dan kucek setiap hari Minggu”"
         },
         {
          "en": "“I'll complete the whole platform this month”",
-         "id": "“Aku akan menuntaskan seluruh platform bulan ini”"
+         "id": "“Aku akan menyelesaikan seluruh materi di platform ini bulan ini”"
         }
        ],
        "correct": 1,
        "why": {
         "en": "It has a behaviour, a frequency, a deadline and a weekly signal: modest enough to defend, concrete enough to verify.",
-        "id": "Niat ini punya perilaku, frekuensi, tenggat, dan tanda mingguan. Cukup sederhana untuk dijaga, cukup konkret untuk dibuktikan."
+        "id": "Niat ini memuat tindakan, frekuensi, tenggat, dan cek mingguan. Cukup sederhana untuk dijaga, dan cukup konkret untuk diperiksa."
        }
       }
      ],
@@ -1763,34 +1763,34 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Two beliefs decide how much you learn from this platform: whether ability grows with method and effort, and whether you are the author of your circumstances or their subject. This lesson takes both out of the self-help fog and grounds them in behaviour you can audit.",
-      "id": "Ada dua keyakinan yang menentukan seberapa banyak yang bisa kamu petik dari platform ini. Pertama, apakah kemampuan bisa tumbuh lewat cara dan usaha. Kedua, apakah kamu penulis keadaanmu sendiri atau sekadar tokoh yang menjalaninya. Pelajaran ini mengeluarkan keduanya dari kabut buku motivasi dan menjejakkannya pada perilaku yang bisa kamu audit."
+      "id": "Ada dua keyakinan yang menentukan seberapa banyak yang bisa kamu pelajari dari platform ini. Pertama, apakah kemampuan bisa tumbuh lewat cara dan usaha. Kedua, apakah kamu yang menulis jalan hidupmu, atau kamu hanya menjalaninya. Pelajaran ini melepaskan kedua keyakinan itu dari slogan-slogan motivasi dan mengaitkannya dengan perilaku yang bisa kamu periksa."
      },
      "objectives": [
       {
        "en": "Catch fixed-mindset language in your own self-talk and translate it into method language.",
-       "id": "Menangkap bahasa pola pikir tetap dalam omongan batinmu sendiri, lalu menerjemahkannya menjadi bahasa cara."
+       "id": "Menangkap kalimat bernada vonis dalam caramu berbicara kepada diri sendiri, lalu mengubahnya menjadi kalimat yang memuat cara."
       },
       {
        "en": "Separate your concern zone from your control zone for one real career worry.",
-       "id": "Memisahkan zona kekhawatiran dari zona kendali untuk satu kecemasan karier yang nyata."
+       "id": "Memisahkan zona kekhawatiran dari zona kendali untuk satu kekhawatiran nyata tentang kariermu."
       },
       {
        "en": "Define what honest self-assessment means: neither self-flagellation nor self-marketing.",
-       "id": "Merumuskan arti penilaian diri yang jujur: bukan menghukum diri, bukan pula menjual diri."
+       "id": "Merumuskan arti penilaian diri yang jujur: tidak menghukum diri, tidak pula memoles diri."
       }
      ],
      "takeaways": [
       {
        "en": "“I'm bad at X” is a full stop; “I haven't trained X with a method yet” is a to-do item.",
-       "id": "“Aku payah di X” adalah titik mati. “Aku belum melatih X dengan cara yang tepat” adalah daftar kerja."
+       "id": "“Aku payah di X” adalah jalan buntu. “Aku belum melatih X dengan cara yang benar” adalah tugas yang bisa dikerjakan."
       },
       {
        "en": "Energy spent inside your influence compounds; energy spent on concerns you cannot move evaporates.",
-       "id": "Energi yang kamu curahkan di dalam zona kendali akan berlipat ganda. Energi yang habis untuk kekhawatiran yang tidak bisa kamu ubah akan menguap begitu saja."
+       "id": "Energi yang kamu curahkan untuk hal dalam kendalimu membuahkan hasil. Energi yang habis untuk kekhawatiran yang tidak bisa kamu ubah terbuang percuma."
       },
       {
        "en": "The audit you are about to run only works at the honesty setting: kind to the person, ruthless about the data.",
-       "id": "Audit yang sebentar lagi kamu jalankan hanya berfungsi di setelan jujur: lembut pada orangnya, tegas pada datanya."
+       "id": "Audit yang sebentar lagi kamu kerjakan hanya berguna kalau diisi dengan jujur: lembut kepada dirimu, tegas kepada datanya."
       }
      ],
      "videosIntro": {
@@ -1822,22 +1822,22 @@ window.MT_LMS['the-map'] = {
        "icon": "book",
        "h": {
         "en": "Ability as a variable, not a verdict",
-        "id": "Kemampuan itu variabel, bukan vonis"
+        "id": "Kemampuan bisa berubah, bukan vonis"
        },
        "body": {
         "en": "Research on learning consistently shows that people who treat ability as improvable choose harder tasks, persist longer and recover faster from failure than those who treat it as fixed. You do not need the label “growth mindset”. You need its operating habit: every time you hear yourself say <i>I'm not a numbers person</i> or <i>I can't speak in public</i>, rewrite the sentence with a method in it. “I haven't drilled numerical tests yet.” “I haven't rehearsed a talk more than once.” The rewrite is not positive thinking; it is accurate thinking, because untrained is a different state from unable.",
-        "id": "Riset tentang belajar terus menunjukkan hal yang sama. Orang yang memandang kemampuan sebagai sesuatu yang bisa ditingkatkan lebih berani memilih tugas sulit, lebih tekun, dan lebih cepat bangkit dari kegagalan dibanding orang yang menganggap kemampuan sudah paten. Kamu tidak butuh label “growth mindset”. Yang kamu butuhkan adalah kebiasaan kerjanya. Setiap kali kamu mendengar dirimu berkata <i>aku memang tidak jago angka</i> atau <i>aku tidak bisa bicara di depan umum</i>, tulis ulang kalimat itu dengan menyisipkan sebuah cara. “Aku belum berlatih soal tes numerik.” “Aku belum pernah gladi presentasi lebih dari sekali.” Tulisan ulang ini bukan berpikir positif, melainkan berpikir akurat, karena belum terlatih dan tidak mampu adalah dua keadaan yang berbeda."
+        "id": "Riset tentang belajar berulang kali menunjukkan hal yang sama. Orang yang yakin kemampuannya bisa ditingkatkan lebih berani memilih tugas sulit, lebih tekun, dan lebih cepat bangkit dari kegagalan dibanding orang yang menganggap kemampuan sudah bawaan. Kamu tidak perlu istilah “growth mindset”. Yang kamu perlukan adalah kebiasaannya. Setiap kali kamu mendengar dirimu berkata <i>aku memang tidak jago angka</i> atau <i>aku tidak bisa bicara di depan umum</i>, tulis ulang kalimat itu dengan menyisipkan sebuah cara. “Aku belum pernah berlatih soal tes numerik.” “Aku belum pernah berlatih presentasi lebih dari sekali.” Menulis ulang seperti ini bukan berpikir positif, melainkan berpikir akurat, karena belum terlatih dan tidak mampu adalah dua hal yang berbeda."
        }
       },
       {
        "icon": "target",
        "h": {
         "en": "Concern vs influence",
-        "id": "Kekhawatiran lawan kendali"
+        "id": "Kekhawatiran dan kendali"
        },
        "body": {
         "en": "List a career worry (say, “the job market is brutal this year”) and split it. The market's condition sits in your <b>concern zone</b>: real, important, and outside your control. Your application quality, test scores, portfolio, network and interview craft sit in your <b>control zone</b>: smaller, and entirely yours. The practical rule is allocation: 90% of your working hours go to influence, and concern gets ten minutes of reading, not a night of doomscrolling. People who invert that allocation feel informed and stay stuck.",
-        "id": "Tulis satu kecemasan karier (misalnya, “pasar kerja tahun ini kejam”), lalu belah dua. Kondisi pasar ada di <b>zona kekhawatiran</b>: nyata, penting, tetapi di luar kendalimu. Kualitas lamaran, skor tes, portofolio, jaringan, dan kecakapan wawancaramu ada di <b>zona kendali</b>: lebih kecil, tetapi sepenuhnya milikmu. Aturan praktisnya soal pembagian. Sembilan puluh persen jam kerjamu untuk zona kendali, sementara kekhawatiran cukup mendapat sepuluh menit membaca berita, bukan semalaman menggulir kabar buruk. Orang yang membalik pembagian ini merasa serba tahu, tetapi tetap jalan di tempat."
+        "id": "Tulis satu kekhawatiranmu tentang karier (misalnya, “pasar kerja tahun ini berat sekali”), lalu pilah menjadi dua. Kondisi pasar kerja ada di <b>zona kekhawatiran</b>: nyata, penting, tetapi di luar kendalimu. Kualitas lamaran, skor tes, portofolio, jaringan, dan kemampuan wawancaramu ada di <b>zona kendali</b>: lebih sempit, tetapi sepenuhnya di tanganmu. Aturan praktisnya adalah soal pembagian waktu. Curahkan sembilan puluh persen jam kerjamu ke zona kendali. Zona kekhawatiran cukup diberi sepuluh menit untuk membaca berita, bukan semalaman tenggelam dalam kabar buruk di media sosial. Orang yang membalik pembagian ini merasa serba tahu, tetapi tetap jalan di tempat."
        }
       },
       {
@@ -1848,7 +1848,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The audit ahead asks you to rate energy, strengths and habits. Two failure modes corrupt it. <b>Self-flagellation</b> rates everything low to feel humble. The plan that follows overcorrects and exhausts you. <b>Self-marketing</b> rates everything high to feel ready. The plan that follows fixes nothing. The honest setting uses evidence: for each rating, ask <i>what would I show a stranger to justify this number?</i> If nothing comes to mind, the honest rating is lower, and now you know exactly what evidence to go build.",
-        "id": "Audit di depan memintamu menilai energi, kekuatan, dan kebiasaanmu. Ada dua cara gagal yang merusak hasilnya. <b>Menghukum diri</b> berarti memberi nilai rendah untuk semuanya supaya terasa rendah hati. Rencana yang lahir dari situ berlebihan dan menguras tenaga. <b>Menjual diri</b> berarti memberi nilai tinggi untuk semuanya supaya terasa siap. Rencana yang lahir dari situ tidak memperbaiki apa pun. Setelan yang jujur bertumpu pada bukti. Untuk setiap angka, tanyakan <i>apa yang akan kutunjukkan kepada orang asing untuk membuktikan angka ini?</i> Kalau tidak ada yang terlintas, nilai jujurnya lebih rendah, dan sekarang kamu tahu persis bukti apa yang perlu kamu bangun."
+        "id": "Audit berikutnya memintamu menilai energi, kekuatan, dan kebiasaanmu. Ada dua kesalahan yang merusak hasilnya. <b>Menghukum diri</b>: semua diberi nilai rendah supaya terasa rendah hati. Rencana yang lahir dari situ berlebihan dan membuatmu kelelahan. <b>Memoles diri</b>: semua diberi nilai tinggi supaya terasa siap. Rencana yang lahir dari situ tidak memperbaiki apa pun. Penilaian yang jujur bertumpu pada bukti. Untuk setiap angka, tanyakan <i>apa yang bisa kutunjukkan kepada orang yang tidak mengenalku untuk membuktikan angka ini?</i> Kalau tidak ada yang terlintas, berarti nilai jujurnya lebih rendah, dan sekarang kamu tahu persis bukti apa yang perlu kamu bangun."
        }
       }
      ],
@@ -1856,23 +1856,23 @@ window.MT_LMS['the-map'] = {
       {
        "tag": {
         "en": "Self-talk: fixed vs method",
-        "id": "Omongan batin: vonis lawan cara"
+        "id": "Bicara kepada diri sendiri: vonis atau cara"
        },
        "q": {
         "en": "Rewriting verdicts into to-do items",
-        "id": "Mengubah vonis menjadi daftar kerja"
+        "id": "Mengubah vonis menjadi tugas yang bisa dikerjakan"
        },
        "weak": {
         "en": "“I bombed the group discussion. I'm just not a leader type. I'll aim for roles where I can work alone.”",
-        "id": "“Aku kacau banget di diskusi kelompok tadi. Aku memang bukan tipe pemimpin. Mending aku cari peran yang bisa kerja sendirian.”"
+        "id": "“Aku kacau banget di diskusi kelompok tadi. Aku memang bukan tipe pemimpin. Mending aku cari posisi yang bisa kerja sendirian.”"
        },
        "strong": {
         "en": "“I bombed the group discussion; I spoke twice and never summarised. Next FGD I'll take the timekeeper role and close with a summary. That's trainable in The Pack, Module 10.”",
-        "id": "“Aku kacau di diskusi kelompok tadi: cuma bicara dua kali dan tidak pernah merangkum. Di FGD berikutnya aku ambil peran penjaga waktu dan menutup dengan rangkuman. Itu bisa dilatih di The Pack, Modul 10.”"
+        "id": "“Aku kacau di diskusi kelompok tadi: cuma bicara dua kali dan tidak pernah merangkum. Di FGD berikutnya, aku ambil peran penjaga waktu dan menutup dengan rangkuman. Ini bisa dilatih di The Pack, Modul 10.”"
        },
        "why": {
         "en": "The strong version names observable behaviour, extracts a specific adjustment, and routes it to a training ground; the verdict never gets a vote.",
-        "id": "Versi yang kuat menyebut perilaku yang bisa diamati, memetik satu penyesuaian yang spesifik, dan membawanya ke tempat berlatih. Vonisnya tidak pernah diberi hak suara."
+        "id": "Versi yang kuat menyebutkan perilaku yang bisa diamati, memetik satu penyesuaian yang spesifik, dan membawanya ke tempat berlatih. Vonisnya tidak lagi ikut menentukan."
        }
       }
      ],
@@ -1884,7 +1884,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The set of things your actions can actually move, and where invested effort compounds.",
-        "id": "Kumpulan hal yang benar-benar bisa digerakkan oleh tindakanmu, dan tempat usaha yang kamu tanam berlipat ganda."
+        "id": "Kumpulan hal yang benar-benar bisa diubah oleh tindakanmu. Di sinilah usahamu membuahkan hasil."
        }
       },
       {
@@ -1894,7 +1894,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Everything that worries you, including what you cannot move: worth knowing, not worth living in.",
-        "id": "Segala hal yang mencemaskanmu, termasuk yang tidak bisa kamu ubah: perlu diketahui, tetapi bukan tempat untuk tinggal."
+        "id": "Segala hal yang kamu cemaskan, termasuk yang tidak bisa kamu ubah. Perlu kamu ketahui, tetapi jangan sampai menyita seluruh pikiranmu."
        }
       }
      ],
@@ -1902,7 +1902,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Which statement shows the honest-assessment setting?",
-        "id": "Pernyataan mana yang menunjukkan setelan penilaian diri yang jujur?"
+        "id": "Pernyataan mana yang menunjukkan penilaian diri yang jujur?"
        },
        "options": [
         {
@@ -1911,7 +1911,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“I rate my communication 4; I have no evidence beyond casual conversation, so that's what the number says until I build some.”",
-         "id": "“Komunikasiku 4; aku belum punya bukti selain obrolan santai, jadi segitulah angkanya sampai aku membangun buktinya.”"
+         "id": "“Komunikasiku 4; aku belum punya bukti selain obrolan santai, jadi segitulah angkanya sampai aku punya buktinya.”"
         },
         {
          "en": "“I rate my communication 2; I always mess everything up.”",
@@ -1921,7 +1921,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "It anchors the number to evidence and treats the gap as buildable: neither marketing nor flagellation.",
-        "id": "Angkanya ditambatkan pada bukti, dan celahnya dipandang sebagai sesuatu yang bisa dibangun: bukan menjual diri, bukan pula menghukum diri."
+        "id": "Angkanya didasarkan pada bukti, dan kekurangannya dipandang sebagai hal yang bisa diperbaiki: tidak memoles diri, tidak pula menghukum diri."
        }
       }
      ],
@@ -2663,7 +2663,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "A film to consolidate the module before you test yourself. Play it here, with English or Bahasa Indonesia subtitles where YouTube provides them, then continue to the knowledge check below.",
-        "id": "Satu film untuk merangkum modul ini sebelum kamu menguji diri. Putar di sini, dengan teks bahasa Inggris atau Bahasa Indonesia kalau YouTube menyediakannya, lalu lanjutkan ke cek pemahaman di bawah."
+        "id": "Satu film untuk merangkum modul ini sebelum kamu menguji pemahamanmu. Putar di sini, dengan teks bahasa Inggris atau Bahasa Indonesia kalau tersedia di YouTube, lalu lanjutkan ke cek pemahaman di bawah."
        }
       }
      ]
@@ -2701,34 +2701,34 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Effectiveness is not a personality; it is an architecture. This lesson introduces the three layers of that architecture (principles, paradigms and practices) and shows why changing behaviour without changing the lens behind it never sticks.",
-      "id": "Efektivitas bukan soal kepribadian, melainkan soal arsitektur. Pelajaran ini memperkenalkan tiga lapisan arsitektur itu (prinsip, paradigma, dan praktik) dan menunjukkan kenapa mengubah perilaku tanpa mengubah cara pandang di baliknya tidak pernah bertahan lama."
+      "id": "Efektivitas bukan soal kepribadian, melainkan soal bangunan. Pelajaran ini memperkenalkan tiga lapisan bangunan itu (prinsip, paradigma, dan praktik) dan menunjukkan kenapa perubahan perilaku tidak pernah bertahan lama kalau cara pandang di baliknya tidak ikut berubah."
      },
      "objectives": [
       {
        "en": "Explain the difference between a principle (does not change), a paradigm (your lens) and a practice (your behaviour).",
-       "id": "Menjelaskan beda prinsip (tidak berubah), paradigma (cara pandangmu), dan praktik (perilakumu)."
+       "id": "Menjelaskan perbedaan antara prinsip (tidak berubah), paradigma (kacamatamu), dan praktik (perilakumu)."
       },
       {
        "en": "Identify one paradigm you currently hold about work that may be producing your least effective behaviour.",
-       "id": "Mengenali satu paradigma tentang kerja yang sedang kamu pegang, yang mungkin menjadi sumber perilakumu yang paling tidak efektif."
+       "id": "Mengenali satu paradigma tentang kerja yang sedang kamu pegang dan mungkin menjadi sumber perilakumu yang paling tidak efektif."
       },
       {
        "en": "Describe why managing yourself must come before leading or negotiating with others.",
-       "id": "Menjelaskan kenapa mengelola diri sendiri harus datang lebih dulu sebelum memimpin atau bernegosiasi dengan orang lain."
+       "id": "Menjelaskan kenapa kamu harus bisa mengelola diri sendiri dulu sebelum memimpin atau bernegosiasi dengan orang lain."
       }
      ],
      "takeaways": [
       {
        "en": "Practices copied without their underlying paradigm decay in weeks; paradigm shifts change many practices at once.",
-       "id": "Praktik yang ditiru tanpa paradigma di baliknya layu dalam hitungan minggu. Satu pergeseran paradigma justru mengubah banyak praktik sekaligus."
+       "id": "Praktik yang ditiru tanpa paradigma di baliknya akan pudar dalam hitungan minggu. Sebaliknya, satu perubahan paradigma mengubah banyak praktik sekaligus."
       },
       {
        "en": "Directed → self-directed → trusted with others is a sequence, not a menu; you cannot skip the middle.",
-       "id": "Diarahkan → mengarahkan diri → dipercaya bersama orang lain adalah urutan, bukan menu. Tahap tengahnya tidak bisa dilompati."
+       "id": "Diarahkan → mandiri → dipercaya dalam tim adalah urutan, bukan pilihan. Tahap tengahnya tidak bisa dilompati."
       },
       {
        "en": "The next three lessons are all self-management: proactivity, direction, and priority.",
-       "id": "Tiga pelajaran berikutnya semuanya tentang mengelola diri: proaktivitas, arah, dan prioritas."
+       "id": "Tiga pelajaran berikutnya semuanya tentang mengelola diri: bersikap proaktif, menentukan arah, dan menetapkan prioritas."
       }
      ],
      "sections": [
@@ -2740,29 +2740,29 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Principles</b> are cause-and-effect laws that operate whether you believe in them or not: trust is built slowly and destroyed quickly; skill follows deliberate practice; harvests follow planting seasons. <b>Paradigms</b> are the mental maps through which you see those laws: “my grades define my worth”, “networking is manipulation”, “busy means productive”. <b>Practices</b> are what you actually do. Most self-improvement fails because it edits practices while leaving the paradigm untouched, like taping a new destination label onto an old map. The habits in this module work at the paradigm layer first.",
-        "id": "<b>Prinsip</b> adalah hukum sebab-akibat yang tetap bekerja, entah kamu memercayainya atau tidak. Kepercayaan dibangun perlahan dan runtuh dalam sekejap. Keterampilan lahir dari latihan yang disengaja. Panen datang setelah musim tanam. <b>Paradigma</b> adalah peta mental yang kamu pakai untuk melihat hukum-hukum itu: “nilai kuliahku menentukan hargaku”, “networking itu manipulasi”, “sibuk berarti produktif”. <b>Praktik</b> adalah apa yang benar-benar kamu lakukan. Kebanyakan upaya memperbaiki diri gagal karena hanya mengutak-atik praktik, sementara paradigmanya dibiarkan, seperti menempelkan label tujuan baru di atas peta lama. Kebiasaan-kebiasaan di modul ini menggarap lapisan paradigma lebih dulu."
+        "id": "<b>Prinsip</b> adalah hukum sebab-akibat yang tetap berlaku, entah kamu percaya atau tidak. Kepercayaan dibangun perlahan dan runtuh dalam sekejap. Keterampilan terbentuk lewat latihan yang terarah. Panen mengikuti musim tanam. <b>Paradigma</b> adalah kacamata yang kamu pakai untuk melihat hukum-hukum itu: “nilaiku menentukan harga diriku”, “membangun jaringan itu sama saja memanfaatkan orang”, “sibuk berarti produktif”. <b>Praktik</b> adalah apa yang benar-benar kamu kerjakan. Kebanyakan upaya memperbaiki diri gagal karena hanya mengubah praktik dan membiarkan paradigmanya, ibarat menempelkan tujuan baru di atas peta lama. Kebiasaan-kebiasaan di modul ini bekerja di lapisan paradigma lebih dulu."
        }
       },
       {
        "icon": "flag",
        "h": {
         "en": "The maturity sequence",
-        "id": "Urutan kematangan"
+        "id": "Urutan kedewasaan profesional"
        },
        "body": {
         "en": "Professional growth follows a fixed order. You start <b>directed</b>: outcomes are decided by teachers, parents, luck. The next three lessons build a <b>self-directed</b> layer: you own your responses, your direction and your schedule. Only then does being <b>trusted with others</b> (teamwork, leadership, negotiation) become real, because a team of people who cannot manage themselves is not a team; it is a queue of emergencies. Employers read this sequence instinctively: interview questions about ownership, planning and prioritisation are all probes of the self-directed layer.",
-        "id": "Pertumbuhan profesional mengikuti urutan yang tetap. Kamu memulai dalam keadaan <b>diarahkan</b>: hasilmu ditentukan oleh guru, orang tua, atau keberuntungan. Tiga pelajaran berikutnya membangun lapisan <b>mengarahkan diri</b>: kamu memegang kendali atas responsmu, arahmu, dan jadwalmu. Baru setelah itu tahap <b>dipercaya bersama orang lain</b> (kerja tim, kepemimpinan, negosiasi) menjadi nyata. Tim yang berisi orang-orang yang tidak bisa mengelola diri sendiri bukanlah tim, melainkan antrean keadaan darurat. Pemberi kerja membaca urutan ini secara naluriah. Pertanyaan wawancara tentang rasa memiliki, perencanaan, dan penentuan prioritas semuanya sedang menguji lapisan mengarahkan diri."
+        "id": "Perkembangan profesional mengikuti urutan yang tetap. Awalnya kamu <b>diarahkan</b>: hasilmu ditentukan oleh guru, orang tua, atau keberuntungan. Tiga pelajaran berikutnya membangun tahap <b>mandiri</b>: respons, arah, dan jadwalmu ada di tanganmu sendiri. Baru setelah itu tahap <b>dipercaya dalam tim</b> (kerja tim, kepemimpinan, negosiasi) benar-benar bisa dijalankan. Tim berisi orang-orang yang tidak bisa mengelola diri sendiri bukanlah tim, melainkan antrean keadaan darurat. Perusahaan memahami urutan ini dengan sendirinya. Pertanyaan wawancara tentang tanggung jawab, perencanaan, dan penentuan prioritas semuanya menguji tahap mandiri."
        }
       },
       {
        "icon": "eye",
        "h": {
         "en": "Auditing a paradigm",
-        "id": "Mengaudit sebuah paradigma"
+        "id": "Memeriksa sebuah paradigma"
        },
        "body": {
         "en": "Take your least effective recurring behaviour (say, all-night cramming before deadlines). Ask: what would I have to believe for this behaviour to make sense? Perhaps “pressure is the only thing that makes me work”. That is the paradigm. Now test it against results over a semester, not a night: the pressure paradigm produces work, but also missed depth, damaged sleep and no compounding skill. A paradigm is disproven the same way any theory is: by its long-run data. Write yours down; you will rate it in the Personal Audit's habit baseline.",
-        "id": "Ambil perilaku berulangmu yang paling tidak efektif (misalnya, begadang semalaman menjelang tenggat). Lalu tanyakan: apa yang harus kupercayai supaya perilaku ini masuk akal? Mungkin “cuma tekanan yang bisa membuatku bekerja”. Itulah paradigmanya. Sekarang uji paradigma itu dengan hasil selama satu semester, bukan satu malam. Paradigma tekanan memang menghasilkan pekerjaan, tetapi juga pemahaman yang dangkal, tidur yang berantakan, dan keterampilan yang tidak pernah bertambah. Paradigma dibantah dengan cara yang sama seperti teori apa pun, yaitu lewat data jangka panjangnya. Tuliskan paradigmamu. Kamu akan menilainya di bagian titik awal kebiasaan pada Audit Pribadi."
+        "id": "Ambil satu perilakumu yang berulang dan paling tidak efektif (misalnya, sistem kebut semalam menjelang tenggat). Lalu tanyakan: apa yang kupercayai sampai perilaku ini terasa masuk akal? Mungkin jawabannya “aku baru bisa bekerja kalau sudah kepepet”. Itulah paradigmanya. Sekarang uji paradigma itu dengan hasil selama satu semester, bukan satu malam. Paradigma “kepepet” memang membuat tugas selesai, tetapi hasilnya dangkal, tidurmu berantakan, dan tidak ada keterampilan yang bertambah. Paradigma diuji seperti teori apa pun: lewat data jangka panjangnya. Tuliskan paradigmamu. Kamu akan menilainya di bagian kebiasaan awal pada Audit Pribadi."
        }
       }
      ],
@@ -2770,11 +2770,11 @@ window.MT_LMS['the-map'] = {
       "type": "ladder",
       "exhibit": {
        "en": "Exhibit 1: Self-management comes before leading others.",
-       "id": "Gambar 1: Mengelola diri datang lebih dulu sebelum memimpin orang lain."
+       "id": "Gambar 1: Mengelola diri lebih dulu, baru memimpin orang lain."
       },
       "title": {
        "en": "Directed → Self-directed → Trusted with others",
-       "id": "Diarahkan → Mengarahkan diri → Dipercaya bersama orang lain"
+       "id": "Diarahkan → Mandiri → Dipercaya dalam tim"
       },
       "items": [
        {
@@ -2784,7 +2784,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Outcomes decided by others; “you take care of me”",
-         "id": "Hasil ditentukan orang lain; “kamu yang mengurusku”"
+         "id": "Hasil ditentukan orang lain; “kamulah yang mengurusku”"
         }
        },
        {
@@ -2794,7 +2794,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Lessons 2.2–2.4: own your response, direction, priorities",
-         "id": "Pelajaran 2.2–2.4: pegang kendali atas respons, arah, dan prioritasmu"
+         "id": "Pelajaran 2.2–2.4: respons, arah, dan prioritasmu ada di tanganmu"
         }
        },
        {
@@ -2804,13 +2804,13 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Teamwork and leadership built on self-management",
-         "id": "Kerja tim dan kepemimpinan yang berdiri di atas pengelolaan diri"
+         "id": "Kerja tim dan kepemimpinan yang bertumpu pada kemampuan mengelola diri"
         }
        }
       ],
       "longdesc": {
        "en": "A three-rung ladder. Bottom rung: directed, where outcomes are decided by others. Middle rung: self-directed, built across Lessons 2.2 to 2.4 (owning your response, your direction and your priorities). Top rung: trusted with others, where teamwork and leadership become possible because each member manages themselves.",
-       "id": "Tangga tiga anak tangga. Paling bawah: diarahkan, ketika hasil ditentukan orang lain. Tengah: mengarahkan diri, yang dibangun sepanjang Pelajaran 2.2 sampai 2.4 (memegang kendali atas respons, arah, dan prioritasmu sendiri). Paling atas: dipercaya bersama orang lain, ketika kerja tim dan kepemimpinan menjadi mungkin karena setiap anggota mampu mengelola dirinya."
+       "id": "Tangga dengan tiga anak tangga. Paling bawah: diarahkan, yaitu ketika hasil ditentukan orang lain. Tengah: mandiri, yang dibangun sepanjang Pelajaran 2.2 sampai 2.4 (respons, arah, dan prioritasmu ada di tanganmu sendiri). Paling atas: dipercaya dalam tim, yaitu ketika kerja tim dan kepemimpinan bisa berjalan karena setiap anggota mampu mengelola dirinya."
       }
      },
      "glossary": [
@@ -2821,7 +2821,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The mental map through which you interpret events; it decides what a fact means before you consciously think.",
-        "id": "Peta mental yang kamu pakai untuk menafsirkan peristiwa. Peta ini sudah memutuskan arti sebuah fakta bahkan sebelum kamu sempat berpikir."
+        "id": "Kacamata yang kamu pakai untuk menafsirkan peristiwa. Kacamata ini sudah menentukan arti sebuah fakta sebelum kamu sempat berpikir."
        }
       }
      ],
@@ -2829,12 +2829,12 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "A student copies a top performer's 5 a.m. routine and quits after two weeks. What most likely went wrong?",
-        "id": "Seorang mahasiswa meniru rutinitas bangun jam 5 pagi milik orang yang berprestasi, lalu menyerah setelah dua minggu. Apa yang paling mungkin salah?"
+        "id": "Seorang mahasiswa meniru rutinitas bangun pukul 5 pagi ala orang sukses, lalu menyerah setelah dua minggu. Apa yang paling mungkin keliru?"
        },
        "options": [
         {
          "en": "The routine needs at least 66 days to work",
-         "id": "Rutinitas butuh minimal 66 hari untuk berhasil"
+         "id": "Rutinitas baru berhasil setelah dijalani minimal 66 hari"
         },
         {
          "en": "They copied a practice without the paradigm that powers it",
@@ -2848,13 +2848,13 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Practices borrowed without their underlying lens have no root system. The performer's routine expresses their paradigm about energy and priority; copying the surface copies nothing that sustains it.",
-        "id": "Praktik yang dipinjam tanpa cara pandang di baliknya tidak punya akar. Rutinitas orang berprestasi itu adalah wujud paradigmanya tentang energi dan prioritas. Meniru permukaannya berarti tidak meniru apa pun yang menopangnya."
+        "id": "Praktik yang ditiru tanpa cara pandang di baliknya tidak punya akar. Rutinitas orang sukses itu lahir dari paradigmanya tentang energi dan prioritas. Meniru kulitnya tidak ikut menyalin hal yang membuatnya bertahan."
        }
       }
      ],
      "quote": {
       "en": "Every outcome exists twice: once as the design you choose, then as the result you live.",
-      "id": "Setiap hasil tercipta dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai kenyataan yang kamu jalani."
+      "id": "Setiap hasil terwujud dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai kenyataan yang kamu jalani."
      },
      "videos": [
       {
@@ -3592,7 +3592,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "To become the leader of your own life, start by exploring Stephen Covey’s 7 Habits of Highly Effective People and the principles behind personal effectiveness through the video below.",
-        "id": "Untuk menjadi pemimpin atas hidupmu sendiri, mulailah dengan mengenal The 7 Habits of Highly Effective People dari Stephen Covey dan prinsip-prinsip di balik efektivitas pribadi lewat video di bawah ini."
+        "id": "Untuk menjadi pemimpin atas hidupmu sendiri, mulailah dengan mengenal The 7 Habits of Highly Effective People karya Stephen Covey dan prinsip-prinsip efektivitas pribadi lewat video di bawah ini."
        }
       },
       {
@@ -3615,7 +3615,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "To become the leader of your own life, explore Stephen Covey’s The 7 Habits of Highly Effective People and the principles of personal effectiveness through the videos below.",
-        "id": "Untuk menjadi pemimpin atas hidupmu sendiri, kenali The 7 Habits of Highly Effective People dari Stephen Covey dan prinsip-prinsip efektivitas pribadi lewat video-video di bawah ini."
+        "id": "Untuk menjadi pemimpin atas hidupmu sendiri, kenali The 7 Habits of Highly Effective People karya Stephen Covey dan prinsip-prinsip efektivitas pribadi lewat video-video di bawah ini."
        }
       },
       {
@@ -3631,7 +3631,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "A film to consolidate the stages of maturity and the paradigm principle before you move on. Play it here, with English or Bahasa Indonesia subtitles where YouTube provides them, then continue to Exhibit 1 below.",
-        "id": "Satu film untuk merangkum tahap-tahap kematangan dan prinsip paradigma sebelum kamu melanjutkan. Putar di sini, dengan teks bahasa Inggris atau Bahasa Indonesia kalau YouTube menyediakannya, lalu lanjutkan ke Gambar 1 di bawah."
+        "id": "Satu film untuk merangkum tahap-tahap kedewasaan profesional dan prinsip paradigma sebelum kamu lanjut. Putar di sini, dengan teks bahasa Inggris atau Bahasa Indonesia kalau tersedia di YouTube, lalu lanjutkan ke Gambar 1 di bawah."
        }
       }
      ]
@@ -3650,42 +3650,42 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Between what happens to you and what you do about it, there is a gap, and everything you build in your career is built in that gap. This lesson trains proactivity as an observable behaviour: response choice, ownership language, and initiative within your influence.",
-      "id": "Di antara apa yang terjadi padamu dan apa yang kamu lakukan terhadapnya, ada sebuah celah. Semua yang kamu bangun dalam kariermu dibangun di celah itu. Pelajaran ini melatih proaktivitas sebagai perilaku yang bisa diamati: memilih respons, memakai bahasa rasa memiliki, dan mengambil inisiatif di dalam pengaruhmu."
+      "id": "Di antara apa yang terjadi padamu dan apa yang kamu lakukan sesudahnya, ada jeda. Semua yang kamu bangun dalam kariermu dibangun di jeda itu. Pelajaran ini melatih sikap proaktif sebagai perilaku yang bisa diamati: memilih respons, memakai bahasa yang menunjukkan tanggung jawab, dan mengambil inisiatif di dalam zona kendalimu."
      },
      "objectives": [
       {
        "en": "Use the stimulus–gap–response model on one recent frustrating event.",
-       "id": "Memakai model stimulus–celah–respons pada satu kejadian menjengkelkan yang baru kamu alami."
+       "id": "Menerapkan model stimulus–jeda–respons pada satu kejadian yang baru-baru ini membuatmu kesal."
       },
       {
        "en": "Translate three reactive sentences from your own vocabulary into proactive ones.",
-       "id": "Menerjemahkan tiga kalimat reaktif dari kosakatamu sendiri menjadi kalimat proaktif."
+       "id": "Mengubah tiga kalimat reaktif yang biasa kamu ucapkan menjadi kalimat proaktif."
       },
       {
        "en": "Design one act of initiative this week that requires nobody's permission.",
-       "id": "Merancang satu inisiatif minggu ini yang tidak butuh izin siapa pun."
+       "id": "Merancang satu inisiatif untuk minggu ini yang tidak butuh izin siapa pun."
       },
       {
        "en": "Choose one learning habit and give it a cue, a routine and a reward for one week.",
-       "id": "Memilih satu kebiasaan belajar dan memberinya pemicu, rutinitas, dan imbalan selama satu minggu."
+       "id": "Memilih satu kebiasaan belajar, lalu memberinya pemicu, rutinitas, dan imbalan selama seminggu."
       }
      ],
      "takeaways": [
       {
        "en": "Proactivity is not aggression or hustle; it is refusing to let the stimulus write your response for you.",
-       "id": "Proaktif bukan berarti agresif atau sok sibuk. Proaktif berarti menolak membiarkan stimulus menuliskan responsmu."
+       "id": "Proaktif bukan berarti agresif atau ngotot. Proaktif berarti tidak membiarkan kejadian yang menentukan responsmu."
       },
       {
        "en": "Your language is a live diagnostic: “I have to” and “they made me” are reactive tells; “I choose” and “I will” are ownership tells.",
-       "id": "Bahasamu adalah alat diagnosis yang bekerja seketika. “Aku terpaksa” dan “mereka yang membuatku begini” adalah tanda reaktif. “Aku memilih” dan “aku akan” adalah tanda rasa memiliki."
+       "id": "Bahasamu adalah alat diagnosis yang selalu menyala. “Aku terpaksa” dan “aku disuruh” adalah tanda reaktif. “Aku memilih” dan “aku akan” adalah tanda orang yang bertanggung jawab."
       },
       {
        "en": "Initiative inside your influence needs no permission, which is exactly why interviewers ask for examples of it.",
-       "id": "Inisiatif di dalam pengaruhmu tidak butuh izin siapa pun, dan justru karena itulah pewawancara meminta contohnya."
+       "id": "Inisiatif di dalam zona kendalimu tidak perlu izin siapa pun. Justru karena itulah pewawancara meminta contohnya."
       },
       {
        "en": "How you learn is a habit too. Testing yourself in short, spaced sessions beats rereading the night before, and a habit sticks when its cue gets a better routine.",
-       "id": "Caramu belajar juga sebuah kebiasaan. Menguji diri dalam sesi pendek yang berjeda mengalahkan membaca ulang di malam sebelumnya, dan kebiasaan melekat ketika pemicunya diberi rutinitas yang lebih baik."
+       "id": "Cara belajar juga sebuah kebiasaan. Menguji diri dalam sesi-sesi pendek yang diberi jarak lebih efektif daripada membaca ulang semalam sebelum ujian, dan sebuah kebiasaan akan melekat kalau pemicunya diberi rutinitas yang lebih baik."
       }
      ],
      "videos": [
@@ -3725,7 +3725,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A rejection email arrives. The stimulus is fixed. What is not fixed is the two seconds after: one graduate spirals for a week; another runs the recovery loop and books the next application that evening. Same stimulus, different careers. Proactivity is the practice of noticing the gap and choosing inside it. It is easiest to see under small stimuli (a sarcastic comment, a delayed reply, a boring task), so that is where you train it, long before the big stimuli arrive.",
-        "id": "Email penolakan masuk. Stimulusnya sudah tidak bisa diubah. Yang belum ditentukan adalah dua detik sesudahnya. Seorang lulusan terpuruk selama seminggu. Lulusan lain menjalankan putaran pemulihan dan mengirim lamaran berikutnya malam itu juga. Stimulusnya sama, kariernya berbeda. Proaktivitas adalah kebiasaan menyadari celah itu dan memilih di dalamnya. Celah ini paling mudah terlihat pada stimulus kecil (komentar sinis, balasan yang lama datang, tugas yang membosankan), jadi di sanalah kamu melatihnya, jauh sebelum stimulus besar datang."
+        "id": "Email penolakan masuk. Kejadian itu tidak bisa diubah. Yang masih bisa ditentukan adalah dua detik sesudahnya. Ada lulusan baru yang terpuruk selama seminggu. Ada yang menjalankan siklus pemulihan dan mengirim lamaran berikutnya malam itu juga. Kejadiannya sama, tetapi arah kariernya berbeda. Bersikap proaktif berarti terbiasa menyadari jeda itu dan memilih respons di dalamnya. Jeda paling mudah dikenali pada kejadian-kejadian kecil (komentar sinis, balasan yang lambat, tugas yang membosankan). Jadi berlatihlah di sana, jauh sebelum kejadian besar datang."
        }
       },
       {
@@ -3736,18 +3736,18 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Reactive language outsources authorship: <i>I have to attend</i>, <i>she makes me furious</i>, <i>there's nothing I can do</i>, <i>that's just how I am</i>. Proactive language takes it back: <i>I choose to attend because the relationship matters</i>, <i>I'm choosing anger. What else is available?</i>, <i>let's look at what we can do</i>, <i>I can train a different pattern</i>. This is not wording cosmetics. Language rehearses a worldview thousands of times a day, and hiring managers hear the difference within minutes: candidates who narrate their history as a series of choices sound like owners; candidates who narrate it as weather sound like passengers.",
-        "id": "Bahasa reaktif menyerahkan kendali cerita kepada orang lain: <i>aku terpaksa hadir</i>, <i>dia bikin aku murka</i>, <i>tidak ada yang bisa kulakukan</i>, <i>aku memang begini</i>. Bahasa proaktif merebutnya kembali: <i>aku memilih hadir karena hubungan ini penting</i>, <i>aku sedang memilih marah. Adakah pilihan lain?</i>, <i>mari lihat apa yang bisa kita lakukan</i>, <i>aku bisa melatih pola yang lain</i>. Ini bukan sekadar soal pilihan kata. Bahasa melatih sebuah cara pandang ribuan kali sehari, dan perekrut bisa mendengar bedanya dalam hitungan menit. Kandidat yang menceritakan riwayatnya sebagai rangkaian pilihan terdengar seperti pemilik. Kandidat yang menceritakannya seperti cuaca terdengar seperti penumpang."
+        "id": "Bahasa reaktif menyerahkan kendali kepada pihak lain: <i>aku terpaksa datang</i>, <i>dia bikin aku emosi</i>, <i>aku tidak bisa berbuat apa-apa</i>, <i>aku memang begini orangnya</i>. Bahasa proaktif mengambil kendali itu kembali: <i>aku memilih datang karena hubungan ini penting</i>, <i>aku sedang memilih marah. Adakah pilihan lain?</i>, <i>coba kita lihat apa yang bisa kita lakukan</i>, <i>aku bisa melatih pola yang berbeda</i>. Ini bukan sekadar soal pilihan kata. Lewat bahasa, kamu melatih sebuah cara pandang ribuan kali sehari, dan rekruter bisa menangkap bedanya dalam beberapa menit. Kandidat yang menceritakan pengalamannya sebagai rangkaian pilihan terdengar seperti pengemudi. Kandidat yang menceritakannya sebagai rentetan nasib terdengar seperti penumpang."
        }
       },
       {
        "icon": "target",
        "h": {
         "en": "Permissionless initiative",
-        "id": "Inisiatif tanpa perlu izin"
+        "id": "Inisiatif tanpa menunggu izin"
        },
        "body": {
         "en": "Inside your control zone there is always a move available that requires nobody's approval: rebuild your CV against a real job description, cold-message one alum for a fifteen-minute call, prototype the spreadsheet your team keeps complaining about, run one mock interview. Proactive people keep a running list of such moves and execute one whenever they feel stuck, because motion inside influence is the antidote to anxiety about concern. This week's exercise: pick one, do it, log it in your audit.",
-        "id": "Di dalam zona kendalimu selalu ada langkah yang tidak butuh persetujuan siapa pun: menyusun ulang CV berdasarkan deskripsi lowongan yang nyata, mengirim pesan ke seorang alumni untuk ngobrol lima belas menit, membuat purwarupa spreadsheet yang selama ini dikeluhkan timmu, atau menjalankan satu simulasi wawancara. Orang proaktif menyimpan daftar langkah semacam ini dan mengerjakan satu setiap kali merasa buntu, karena bergerak di dalam pengaruhmu adalah penawar bagi kecemasan soal hal-hal yang di luar kendali. Latihan minggu ini: pilih satu, kerjakan, lalu catat di auditmu."
+        "id": "Di dalam zona kendalimu selalu ada langkah yang tidak butuh persetujuan siapa pun: merombak CV supaya sesuai dengan satu lowongan yang nyata, menghubungi seorang alumni untuk minta waktu ngobrol lima belas menit, membuat spreadsheet yang selama ini cuma dikeluhkan timmu, atau mencoba satu simulasi wawancara. Orang yang proaktif menyimpan daftar langkah semacam ini dan mengerjakan satu setiap kali merasa buntu, karena bergerak di dalam zona kendali adalah obat untuk rasa cemas terhadap hal yang tidak bisa diubah. Latihan minggu ini: pilih satu, kerjakan, lalu catat di auditmu."
        }
       }
      ],
@@ -3755,23 +3755,23 @@ window.MT_LMS['the-map'] = {
       {
        "tag": {
         "en": "Interview answer: passenger vs owner",
-        "id": "Jawaban wawancara: penumpang lawan pemilik"
+        "id": "Jawaban wawancara: penumpang atau pengemudi"
        },
        "q": {
         "en": "“Tell me about a difficult period and how you handled it.”",
-        "id": "“Ceritakan satu masa sulit dan bagaimana kamu menghadapinya.”"
+        "id": "“Ceritakan satu masa sulit yang pernah kamu alami dan cara kamu menghadapinya.”"
        },
        "weak": {
         "en": "“My thesis supervisor was never available, so my thesis got delayed a semester. It was really unfair because other students had responsive supervisors.”",
-        "id": "“Dosen pembimbing saya hampir tidak pernah bisa ditemui, jadi skripsi saya molor satu semester. Rasanya tidak adil, karena mahasiswa lain dapat pembimbing yang responsif.”"
+        "id": "“Dosen pembimbing saya susah sekali ditemui, jadi skripsi saya molor satu semester. Rasanya tidak adil, karena teman-teman lain dapat pembimbing yang cepat merespons.”"
        },
        "strong": {
         "en": "“My supervisor had very limited availability, so after two missed meetings I changed method: I sent one-page updates every Friday with three specific questions, and booked office hours two weeks ahead. Turnaround went from three weeks to four days, and I defended on schedule.”",
-        "id": "“Waktu dosen pembimbing saya sangat terbatas. Setelah dua kali pertemuan batal, saya mengubah cara. Setiap Jumat saya kirim ringkasan satu halaman berisi tiga pertanyaan spesifik, dan saya pesan jam konsultasi dua minggu di muka. Waktu tanggapannya turun dari tiga minggu menjadi empat hari, dan saya sidang sesuai jadwal.”"
+        "id": "“Waktu dosen pembimbing saya sangat terbatas. Setelah dua kali bimbingan batal, saya mengubah cara. Setiap Jumat saya mengirim laporan satu halaman berisi tiga pertanyaan spesifik, dan saya memesan jadwal bimbingan dua minggu sebelumnya. Waktu balasannya turun dari tiga minggu menjadi empat hari, dan saya sidang sesuai jadwal.”"
        },
        "why": {
         "en": "Same stimulus, but the strong answer relocates the story inside the control zone: a method change, a measurable result, ownership without blaming.",
-        "id": "Stimulusnya sama, tetapi jawaban yang kuat memindahkan ceritanya ke dalam zona kendali: ada perubahan cara, hasil yang terukur, dan rasa memiliki tanpa menyalahkan siapa pun."
+        "id": "Kejadiannya sama, tetapi jawaban yang kuat membawa ceritanya masuk ke zona kendali: ada perubahan cara, ada hasil yang terukur, dan ada tanggung jawab tanpa menyalahkan siapa pun."
        }
       }
      ],
@@ -3780,11 +3780,11 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Confusing proactivity with saying yes to everything",
-         "id": "Menyamakan proaktif dengan mengiyakan semuanya"
+         "id": "Menganggap proaktif berarti mengiyakan semuanya"
         },
         "fix": {
          "en": "Proactivity includes proactive no's: declining what pulls you out of your priorities is a chosen response too.",
-         "id": "Proaktif juga mencakup berkata tidak secara sadar. Menolak hal yang menarikmu keluar dari prioritasmu juga respons yang kamu pilih."
+         "id": "Bersikap proaktif juga berarti berani menolak. Menolak hal yang menjauhkanmu dari prioritas juga merupakan respons yang kamu pilih."
         }
        },
        {
@@ -3794,17 +3794,17 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "The gap is trained on small stimuli daily (emails, comments, queues), so it holds when a rejection or layoff arrives.",
-         "id": "Celah itu dilatih setiap hari pada stimulus kecil (email, komentar, antrean), supaya tetap kokoh saat penolakan atau PHK benar-benar datang."
+         "id": "Jeda dilatih setiap hari lewat kejadian-kejadian kecil (email, komentar, antrean), supaya tetap kuat saat penolakan atau PHK benar-benar datang."
         }
        },
        {
         "h": {
          "en": "Ownership language as self-blame",
-         "id": "Menjadikan bahasa rasa memiliki sebagai cara menyalahkan diri"
+         "id": "Mengartikan tanggung jawab sebagai menyalahkan diri"
         },
         "fix": {
          "en": "Owning your response is not owning every cause. The market, the layoff, the supervisor may be genuinely outside you; your next move never is.",
-         "id": "Bertanggung jawab atas responsmu bukan berarti bertanggung jawab atas semua penyebabnya. Pasar, PHK, atau dosen pembimbing bisa saja benar-benar di luar kendalimu, tetapi langkah berikutnya tidak pernah di luar kendalimu."
+         "id": "Bertanggung jawab atas responsmu bukan berarti menanggung semua penyebabnya. Kondisi pasar kerja, PHK, atau dosen pembimbing bisa saja benar-benar di luar kendalimu. Langkahmu berikutnya tidak pernah di luar kendalimu."
         }
        }
       ]
@@ -3813,51 +3813,51 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Which sentence is the proactive translation of “I have to work weekends, my manager gives me too much”?",
-        "id": "Mana versi proaktif dari kalimat “aku terpaksa kerja di akhir pekan, atasanku kasih beban terlalu banyak”?"
+        "id": "Mana versi proaktif dari kalimat “aku terpaksa kerja di akhir pekan, atasanku memberi terlalu banyak tugas”?"
        },
        "options": [
         {
          "en": "“Weekends are just part of proving yourself early in a career.”",
-         "id": "“Kerja akhir pekan memang bagian dari membuktikan diri di awal karier.”"
+         "id": "“Kerja di akhir pekan memang bagian dari membuktikan diri di awal karier.”"
         },
         {
          "en": "“I've been accepting weekend work without raising load; this week I'll bring my task list to my manager and ask which two items move.”",
-         "id": "“Selama ini aku menerima kerja akhir pekan tanpa pernah membicarakan bebannya. Minggu ini aku bawa daftar tugasku ke atasan dan tanya dua pekerjaan mana yang bisa digeser.”"
+         "id": "“Selama ini aku menerima kerja akhir pekan tanpa pernah membicarakan bebannya. Minggu ini aku akan membawa daftar tugasku ke atasan dan bertanya dua tugas mana yang bisa digeser.”"
         },
         {
          "en": "“I'll quietly do less until someone notices the load.”",
-         "id": "“Aku akan diam-diam mengurangi kerja sampai ada yang menyadari bebannya.”"
+         "id": "“Aku akan diam-diam mengurangi kerjaku sampai ada yang sadar bebannya terlalu berat.”"
         }
        ],
        "correct": 1,
        "why": {
         "en": "It converts a complaint about others into a specific, permissioned-by-nobody move inside the control zone, with the conversation as the chosen response.",
-        "id": "Keluhan tentang orang lain berubah menjadi satu langkah spesifik di dalam zona kendali yang tidak butuh izin siapa pun, dan percakapan itulah respons yang dipilih."
+        "id": "Keluhan tentang orang lain diubah menjadi satu langkah spesifik di dalam zona kendali yang tidak butuh izin siapa pun. Mengajak atasan berbicara adalah respons yang ia pilih."
        }
       },
       {
        "q": {
         "en": "You have a test in three days. Which plan follows what the Learning Habits deck says about how memory works?",
-        "id": "Tesmu tiga hari lagi. Rencana mana yang sesuai dengan penjelasan dek Kebiasaan Belajar tentang cara kerja ingatan?"
+        "id": "Tesmu tinggal tiga hari lagi. Rencana mana yang sesuai dengan penjelasan dek Kebiasaan Belajar tentang cara kerja ingatan?"
        },
        "options": [
         {
          "en": "Reread the notes twice tonight, highlighter in hand",
-         "id": "Membaca ulang catatan dua kali malam ini, dengan stabilo di tangan"
+         "id": "Membaca ulang catatan dua kali malam ini sambil menandai dengan stabilo"
         },
         {
          "en": "Three thirty-minute sessions, one each evening, with the notes closed while you write what you remember",
-         "id": "Tiga sesi tiga puluh menit, satu setiap malam, dengan catatan tertutup sambil menuliskan apa yang kamu ingat"
+         "id": "Tiga sesi tiga puluh menit, satu sesi setiap malam: catatan ditutup, lalu kamu menulis apa saja yang kamu ingat"
         },
         {
          "en": "One six-hour session the night before, so that everything is fresh",
-         "id": "Satu sesi enam jam di malam sebelumnya, supaya semuanya masih segar"
+         "id": "Satu sesi enam jam pada malam sebelum tes, supaya semuanya masih segar"
         }
        ],
        "correct": 1,
        "why": {
         "en": "Recalling from memory beats rereading, and short sessions spread over several days beat one long block. Sleep between the sessions is part of the method.",
-        "id": "Mengingat dari kepala mengalahkan membaca ulang, dan sesi pendek yang tersebar dalam beberapa hari mengalahkan satu blok panjang. Tidur di antara sesi adalah bagian dari caranya."
+        "id": "Mengingat tanpa melihat catatan lebih efektif daripada membaca ulang, dan sesi pendek yang tersebar di beberapa hari lebih efektif daripada satu sesi panjang. Tidur di antara sesi termasuk bagian dari caranya."
        }
       }
      ],
@@ -5995,7 +5995,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "After the slides, watch the film below to see the ideas of this lesson in motion: the space between stimulus and response, taking responsibility for what you can control, and the pause-and-respond habit that turns ownership into daily practice.",
-        "id": "Setelah slide, tonton film di bawah untuk melihat gagasan pelajaran ini bergerak: ruang di antara stimulus dan respons, bertanggung jawab atas apa yang bisa kamu kendalikan, dan kebiasaan jeda-lalu-merespons yang mengubah rasa memiliki menjadi praktik sehari-hari."
+        "id": "Setelah slide, tonton film di bawah untuk melihat gagasan pelajaran ini dalam praktik: ruang di antara stimulus dan respons, bertanggung jawab atas hal yang bisa kamu kendalikan, dan kebiasaan berhenti sejenak sebelum merespons yang mengubah tanggung jawab menjadi praktik sehari-hari."
        }
       },
       {
@@ -6007,11 +6007,11 @@ window.MT_LMS['the-map'] = {
        },
        "title": {
         "en": "Use Proactive Language: Film",
-        "id": "Pakai Bahasa yang Proaktif: Film"
+        "id": "Gunakan Bahasa yang Proaktif: Film"
        },
        "intro": {
         "en": "After the slides, watch the film below to hear proactive language in use: how the words you choose open the space between stimulus and response, and how they shape your mindset, your actions and your future.",
-        "id": "Setelah slide, tonton film di bawah untuk mendengar bahasa proaktif dipakai: bagaimana kata-kata yang kamu pilih membuka ruang di antara stimulus dan respons, dan bagaimana kata-kata itu membentuk pola pikir, tindakan, dan masa depanmu."
+        "id": "Setelah slide, tonton film di bawah untuk mendengar contoh bahasa proaktif: bagaimana kata-kata yang kamu pilih membuka ruang di antara stimulus dan respons, serta membentuk pola pikir, tindakan, dan masa depanmu."
        }
       },
       {
@@ -6027,7 +6027,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "After the slides, watch the film below to see the two circles at work: where energy spent on the Circle of Concern drains away, how focusing on the Circle of Influence makes it grow, and what it looks like to become a Transition Person for the people around you.",
-        "id": "Setelah slide, tonton film di bawah untuk melihat dua lingkaran itu bekerja: bagaimana energi yang dicurahkan pada Lingkaran Kepedulian terkuras habis, bagaimana fokus pada Lingkaran Pengaruh membuatnya tumbuh, dan seperti apa menjadi Pribadi Peralihan bagi orang-orang di sekitarmu."
+        "id": "Setelah slide, tonton film di bawah untuk melihat cara kerja kedua lingkaran itu: energi yang dicurahkan ke Lingkaran Kepedulian terkuras habis, fokus pada Lingkaran Pengaruh membuat lingkaran itu membesar, dan seperti apa menjadi “transition person”, orang yang memutus pola lama, bagi orang-orang di sekitarmu."
        }
       },
       {
@@ -6043,7 +6043,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "After the lesson video, watch this short film to take the idea one step further: how a habit is built, why small repeated actions beat bursts of motivation, and what it takes to make a good learning habit stick. Subtitles are available in English and Bahasa Indonesia where YouTube provides them. When it ends, continue to the slides that follow.",
-        "id": "Setelah video pelajaran, tonton film singkat ini untuk membawa gagasannya selangkah lebih jauh: bagaimana sebuah kebiasaan dibangun, kenapa tindakan kecil yang diulang mengalahkan ledakan motivasi sesaat, dan apa yang dibutuhkan supaya kebiasaan belajar yang baik benar-benar melekat. Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau YouTube menyediakannya. Setelah selesai, lanjutkan ke slide berikutnya."
+        "id": "Setelah video pelajaran, tonton film singkat ini untuk mendalami gagasannya: bagaimana sebuah kebiasaan terbentuk, kenapa tindakan kecil yang diulang-ulang lebih ampuh daripada semangat sesaat, dan apa yang dibutuhkan supaya kebiasaan belajar yang baik benar-benar melekat. Teks tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau disediakan YouTube. Setelah selesai, lanjutkan ke slide berikutnya."
        }
       }
      ]
@@ -6062,38 +6062,38 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Every outcome exists twice: once as the design you choose, then as the result you live. Careers that skip the design stage get designed by default: by parents' expectations, feed algorithms and whoever offers first. This lesson builds the second discipline: designing the outcome first, at the scale of a career and of a week.",
-      "id": "Setiap hasil tercipta dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai kenyataan yang kamu jalani. Karier yang melewatkan tahap rancangan akan dirancang secara otomatis: oleh harapan orang tua, algoritma linimasa, dan siapa pun yang lebih dulu memberi tawaran. Pelajaran ini membangun disiplin kedua, yaitu merancang hasil akhir lebih dulu, untuk skala karier maupun skala satu minggu."
+      "id": "Setiap hasil terwujud dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai kenyataan yang kamu jalani. Karier yang tidak dirancang tetap akan ada perancangnya: harapan orang tua, algoritma media sosial, atau siapa pun yang lebih dulu memberi tawaran. Pelajaran ini melatih disiplin kedua: merancang hasil akhir lebih dulu, baik untuk kariermu maupun untuk satu minggumu."
      },
      "objectives": [
       {
        "en": "Draft a personal mission sentence that names contribution, not titles.",
-       "id": "Menyusun draf kalimat misi pribadi yang menyebut kontribusi, bukan jabatan."
+       "id": "Menyusun draf kalimat misi pribadi yang menyebutkan kontribusi, bukan jabatan."
       },
       {
        "en": "Define a 3-year professional outcome specific enough to reverse-plan from.",
-       "id": "Merumuskan hasil profesional 3 tahun yang cukup spesifik untuk direncanakan mundur."
+       "id": "Merumuskan target profesional 3 tahun yang cukup spesifik untuk dijadikan dasar menyusun rencana dari belakang."
       },
       {
        "en": "Connect the mission to The Range: direction chosen by design, not by first offer.",
-       "id": "Mengaitkan misimu dengan The Range: arah yang dipilih lewat rancangan, bukan oleh tawaran pertama."
+       "id": "Mengaitkan misimu dengan The Range: arah yang ditentukan rancangan, bukan tawaran pertama."
       }
      ],
      "takeaways": [
       {
        "en": "Every outcome exists twice: first as a design you choose, then as a result you live. Skip the design, and someone else writes it.",
-       "id": "Setiap hasil ada dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai hasil yang kamu jalani. Lewatkan rancangannya, dan orang lain yang akan menulisnya."
+       "id": "Setiap hasil terwujud dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai kenyataan yang kamu jalani. Kalau kamu tidak merancangnya, orang lain yang akan melakukannya."
       },
       {
        "en": "A mission names a contribution, not a title. A 3-year outcome gives it a first landmark: a domain, a level, evidence, and a constraint you refuse to break.",
-       "id": "Misi menyebut kontribusi, bukan jabatan. Hasil 3 tahun memberinya penanda pertama: ranah, level, artefak bukti, dan batas yang pantang kamu langgar."
+       "id": "Misi menyebutkan kontribusi, bukan jabatan. Target 3 tahun memberinya patokan pertama: bidang, level, bukti, dan batasan yang tidak mau kamu langgar."
       },
       {
        "en": "For each big choice, ask whose script the line comes from. If you cannot trace it to your own mission, rewrite it before you act.",
-       "id": "Untuk setiap pilihan besar, tanyakan dialog ini berasal dari naskah siapa. Kalau tidak bisa kamu telusuri sampai ke misimu sendiri, tulis ulang dulu sebelum kamu jalankan."
+       "id": "Untuk setiap keputusan besar, tanyakan: ini skenario siapa? Kalau tidak bisa kamu hubungkan dengan misimu sendiri, tulis ulang dulu sebelum menjalankannya."
       },
       {
        "en": "Original version · You can define your life’s outcomes by creating a personal mission statement. To prepare for creating one, you can:",
-       "id": "Versi awal · Kamu bisa merumuskan hasil akhir hidupmu dengan menyusun pernyataan misi pribadi. Sebagai persiapan, kamu bisa:"
+       "id": "Versi awal · Kamu bisa menentukan arah hidupmu dengan menyusun pernyataan misi pribadi. Sebagai persiapan, kamu bisa:"
       },
       {
        "en": "Original version · Reflect on your whole life (past, present, and future).",
@@ -6101,11 +6101,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Original version · Consider the attributes of the people who have had the greatest influence on you.",
-       "id": "Versi awal · Memikirkan sifat-sifat orang yang paling besar pengaruhnya padamu."
+       "id": "Versi awal · Memikirkan sifat-sifat orang yang paling berpengaruh dalam hidupmu."
       },
       {
        "en": "Original version · Consider your own attributes, including your strengths, challenges, and passions.",
-       "id": "Versi awal · Memikirkan sifat-sifatmu sendiri, termasuk kekuatan, tantangan, dan hal yang paling kamu gemari."
+       "id": "Versi awal · Memikirkan sifat-sifatmu sendiri, termasuk kekuatan, tantangan, dan hal yang paling kamu minati."
       }
      ],
      "sections": [
@@ -6113,22 +6113,22 @@ window.MT_LMS['the-map'] = {
        "icon": "flag",
        "h": {
         "en": "The design stage",
-        "id": "Tahap rancangan"
+        "id": "Tahap merancang"
        },
        "body": {
         "en": "A building exists on paper before it exists in concrete; a career deserves the same courtesy. The design stage is not a fantasy about titles. It is a working answer to three questions: <b>What problems do I want to be trusted with?</b> <b>What kind of person do I want colleagues to describe when I'm not in the room?</b> <b>What does my work make possible for other people?</b> Write rough answers now, in pencil. The point of the design stage is not accuracy. It is authorship. You will revise it every year; you will never regret having one.",
-        "id": "Sebuah gedung sudah ada di atas kertas sebelum berdiri dalam beton, dan kariermu layak mendapat perlakuan yang sama. Tahap rancangan bukan khayalan tentang jabatan. Tahap ini adalah jawaban sementara atas tiga pertanyaan: <b>Masalah apa yang ingin dipercayakan orang kepadaku?</b> <b>Orang seperti apa yang ingin digambarkan rekan kerjaku saat aku tidak ada di ruangan?</b> <b>Apa yang menjadi mungkin bagi orang lain berkat pekerjaanku?</b> Tulis jawaban kasarnya sekarang, dengan pensil. Inti tahap rancangan bukan ketepatan, melainkan kepengarangan: kamulah yang menulis. Kamu akan merevisinya setiap tahun, dan kamu tidak akan pernah menyesal memilikinya."
+        "id": "Sebuah gedung sudah ada di atas kertas sebelum berdiri sebagai bangunan, dan kariermu pantas diperlakukan dengan cara yang sama. Tahap merancang bukan berkhayal tentang jabatan. Tahap ini berarti menjawab tiga pertanyaan, dan jawabannya boleh direvisi: <b>Masalah seperti apa yang ingin dipercayakan orang kepadaku?</b> <b>Seperti apa aku ingin digambarkan rekan kerja saat aku tidak ada di ruangan?</b> <b>Apa yang bisa dilakukan orang lain berkat pekerjaanku?</b> Tulis jawaban kasarnya sekarang, pakai pensil. Yang penting dari tahap ini bukan ketepatannya, melainkan bahwa kamu sendiri yang menulisnya. Rancangan ini akan kamu revisi setiap tahun, tetapi kamu tidak akan pernah menyesal memilikinya."
        }
       },
       {
        "icon": "target",
        "h": {
         "en": "From mission to 3-year outcome",
-        "id": "Dari misi ke hasil 3 tahun"
+        "id": "Dari misi ke target 3 tahun"
        },
        "body": {
         "en": "A mission is a compass; it needs a first landmark. Convert it into one 3-year outcome with four properties: a <b>domain</b> (data analytics in financial services), a <b>level</b> (trusted to own analyses end-to-end), an <b>evidence artefact</b> (a portfolio of shipped work), and a <b>constraint you refuse to violate</b> (health, integrity, family). Then reverse-plan: what must be true in 18 months for that to be reachable? In 6? This semester? The Range's career graph gives you honest data for the domain choice; the audit tracks whether this semester's row is actually happening.",
-        "id": "Misi adalah kompas, dan kompas butuh penanda pertama. Ubah misimu menjadi satu hasil 3 tahun dengan empat unsur: <b>ranah</b> (analitik data di industri jasa keuangan), <b>level</b> (dipercaya menangani analisis dari awal sampai akhir), <b>artefak bukti</b> (portofolio karya yang sudah dirilis), dan <b>batas yang pantang kamu langgar</b> (kesehatan, integritas, keluarga). Lalu rencanakan mundur. Apa yang harus sudah terjadi dalam 18 bulan supaya hasil itu terjangkau? Dalam 6 bulan? Semester ini? Peta karier di The Range memberimu data yang jujur untuk memilih ranah, dan audit memantau apakah rencana semester ini benar-benar berjalan."
+        "id": "Misi ibarat kompas, dan kompas perlu satu patokan pertama. Ubah misimu menjadi satu target 3 tahun dengan empat unsur: <b>bidang</b> (analisis data di industri jasa keuangan), <b>level</b> (dipercaya mengerjakan analisis dari awal sampai tuntas), <b>bukti</b> (portofolio berisi karya yang sudah benar-benar dipakai), dan <b>batasan yang tidak mau kamu langgar</b> (kesehatan, integritas, keluarga). Lalu susun rencananya dari belakang. Apa yang harus sudah tercapai dalam 18 bulan supaya target itu bisa dijangkau? Dalam 6 bulan? Semester ini? Peta karier di The Range memberimu data yang jujur untuk memilih bidang, dan audit memantau apakah rencana semester ini benar-benar berjalan."
        }
       },
       {
@@ -6139,7 +6139,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Without a design stage, three scripts compete to run your career. The <b>inheritance script</b>: study what the family respects, join what the family recognises. The <b>feed script</b>: chase whatever role is trending this year. The <b>first-offer script</b>: accept whoever says yes first, then let that accident define the decade. None of these are malicious. They are just unauthored. The test: for each big choice you are facing, ask <i>whose script is this line from?</i> If you cannot trace it to your own mission, it deserves a rewrite before you act on it.",
-        "id": "Tanpa tahap rancangan, ada tiga naskah yang berebut menjalankan kariermu. <b>Naskah warisan</b>: kuliah di bidang yang dihormati keluarga, masuk ke perusahaan yang dikenal keluarga. <b>Naskah linimasa</b>: kejar peran apa pun yang sedang tren tahun ini. <b>Naskah tawaran pertama</b>: terima siapa pun yang lebih dulu bilang ya, lalu biarkan kebetulan itu menentukan sepuluh tahun berikutnya. Tidak ada yang jahat dari ketiganya. Hanya saja, bukan kamu pengarangnya. Ujiannya: untuk setiap pilihan besar yang sedang kamu hadapi, tanyakan <i>dialog ini berasal dari naskah siapa?</i> Kalau tidak bisa kamu telusuri sampai ke misimu sendiri, tulis ulang dulu sebelum kamu jalankan."
+        "id": "Tanpa rancangan, ada tiga skenario yang berebut mengatur kariermu. <b>Skenario warisan</b>: kuliah di jurusan yang dibanggakan keluarga, lalu bekerja di tempat yang dikenal keluarga. <b>Skenario media sosial</b>: mengejar profesi apa pun yang sedang ramai tahun ini. <b>Skenario tawaran pertama</b>: menerima siapa pun yang lebih dulu berkata ya, lalu membiarkan kebetulan itu menentukan sepuluh tahun ke depan. Tidak ada yang berniat buruk dari ketiganya. Hanya saja, bukan kamu yang menulisnya. Cara mengujinya: untuk setiap keputusan besar yang sedang kamu hadapi, tanyakan <i>ini skenario siapa?</i> Kalau tidak bisa kamu hubungkan dengan misimu sendiri, tulis ulang dulu sebelum menjalankannya."
        }
       }
      ],
@@ -6147,11 +6147,11 @@ window.MT_LMS['the-map'] = {
       "type": "timeline",
       "exhibit": {
        "en": "Exhibit 1: Reverse planning: from a 3-year outcome back to this semester.",
-       "id": "Gambar 1: Perencanaan mundur, dari hasil 3 tahun kembali ke semester ini."
+       "id": "Gambar 1: Menyusun rencana dari belakang, dari target 3 tahun sampai ke semester ini."
       },
       "title": {
        "en": "Reverse planning",
-       "id": "Perencanaan mundur"
+       "id": "Menyusun rencana dari belakang"
       },
       "items": [
        {
@@ -6161,7 +6161,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Domain + level + evidence artefact + protected constraint",
-         "id": "Ranah + level + artefak bukti + batas yang dijaga"
+         "id": "Bidang + level + bukti + batasan yang dijaga"
         }
        },
        {
@@ -6171,7 +6171,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "First role or major project in the domain underway",
-         "id": "Peran pertama atau proyek besar di ranah itu sudah berjalan"
+         "id": "Pekerjaan pertama atau proyek besar di bidang itu sudah berjalan"
         }
        },
        {
@@ -6181,7 +6181,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Applications live, portfolio v1, network of 10 real contacts",
-         "id": "Lamaran berjalan, portofolio versi 1, jaringan 10 kontak yang nyata"
+         "id": "Lamaran sudah berjalan, portofolio versi pertama, 10 kenalan baru di bidang itu"
         }
        },
        {
@@ -6191,24 +6191,24 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Skills chosen, audit running, first artefact started",
-         "id": "Keterampilan sudah dipilih, audit berjalan, artefak pertama dimulai"
+         "id": "Keterampilan sudah dipilih, audit berjalan, karya pertama dimulai"
         }
        }
       ],
       "longdesc": {
        "en": "A four-point timeline read right to left as a plan and left to right as execution: a 3-year outcome defines an 18-month milestone, which defines a 6-month state, which defines this semester's concrete checklist.",
-       "id": "Garis waktu empat titik yang dibaca dari kanan ke kiri sebagai rencana, dan dari kiri ke kanan sebagai pelaksanaan. Hasil 3 tahun menentukan tonggak 18 bulan, tonggak itu menentukan keadaan 6 bulan, dan keadaan itu menentukan daftar periksa konkret untuk semester ini."
+       "id": "Garis waktu dengan empat titik. Dibaca dari kanan ke kiri, ini adalah rencana; dari kiri ke kanan, ini adalah pelaksanaannya. Target 3 tahun menentukan capaian 18 bulan, capaian itu menentukan kondisi 6 bulan, dan kondisi itu menentukan daftar tugas konkret untuk semester ini."
       }
      },
      "glossary": [
       {
        "term": {
         "en": "reverse planning",
-        "id": "perencanaan mundur"
+        "id": "menyusun rencana dari belakang"
        },
        "def": {
         "en": "Planning from the outcome backwards to today, so each horizon inherits its requirements from the one after it.",
-        "id": "Merencanakan dari hasil akhir ke belakang sampai hari ini, sehingga setiap rentang waktu mewarisi syaratnya dari rentang waktu sesudahnya."
+        "id": "Menyusun rencana mulai dari hasil akhir, lalu mundur sampai hari ini, sehingga setiap tahap menyiapkan syarat bagi tahap sesudahnya."
        }
       }
      ],
@@ -6216,7 +6216,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Which 3-year outcome is specific enough to reverse-plan from?",
-        "id": "Hasil 3 tahun mana yang cukup spesifik untuk direncanakan mundur?"
+        "id": "Target 3 tahun mana yang cukup spesifik untuk dijadikan dasar menyusun rencana dari belakang?"
        },
        "options": [
         {
@@ -6225,17 +6225,17 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“Own end-to-end data analyses in a financial-services team, with a portfolio of five shipped projects, without sacrificing my health”",
-         "id": "“Menangani analisis data dari awal sampai akhir di tim jasa keuangan, dengan portofolio lima proyek yang sudah dirilis, tanpa mengorbankan kesehatan”"
+         "id": "“Mengerjakan analisis data dari awal sampai tuntas di tim jasa keuangan, dengan portofolio lima proyek yang sudah dipakai, tanpa mengorbankan kesehatan”"
         },
         {
          "en": "“Work at a big-name company that people respect”",
-         "id": "“Bekerja di perusahaan ternama yang dihormati orang”"
+         "id": "“Bekerja di perusahaan ternama yang dipandang orang”"
         }
        ],
        "correct": 1,
        "why": {
         "en": "It names domain, level, evidence artefact and a protected constraint; each horizon behind it can now be derived.",
-        "id": "Ranah, level, artefak bukti, dan batas yang dijaga semuanya disebut, sehingga setiap rentang waktu di belakangnya sekarang bisa diturunkan."
+        "id": "Target ini menyebutkan bidang, level, bukti, dan batasan yang dijaga, sehingga setiap tahap sebelumnya bisa diturunkan dari situ."
        }
       }
      ],
@@ -6997,7 +6997,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "After the slides, watch this short film to see the idea in motion: why beginning with the end in mind changes the steps you take today, and how defining the outcome first turns intention into results. Subtitles are available in English and Bahasa Indonesia where YouTube provides them. When it ends, continue to the slides that follow.",
-        "id": "Setelah slide, tonton film singkat ini untuk melihat gagasannya bergerak: kenapa memulai dengan tujuan akhir dalam pikiran mengubah langkah yang kamu ambil hari ini, dan bagaimana merumuskan hasil lebih dulu mengubah niat menjadi hasil. Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau YouTube menyediakannya. Setelah selesai, lanjutkan ke slide berikutnya."
+        "id": "Setelah slide, tonton film singkat ini untuk melihat gagasannya dalam praktik: kenapa memulai dengan membayangkan hasil akhir mengubah langkah yang kamu ambil hari ini, dan bagaimana merumuskan hasil lebih dulu mengubah niat menjadi kenyataan. Teks tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau disediakan YouTube. Setelah selesai, lanjutkan ke slide berikutnya."
        }
       },
       {
@@ -7013,7 +7013,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "The slides asked you to watch the next video with your 80th birthday in mind. Here it is: as you watch, imagine what you would want your family, friends and colleagues to say about you, and note what belongs in your personal mission statement. Subtitles are available in English and Bahasa Indonesia where YouTube provides them. When it ends, continue to the second film below.",
-        "id": "Slide tadi memintamu menonton video berikutnya sambil membayangkan ulang tahunmu yang ke-80. Inilah videonya. Sambil menonton, bayangkan apa yang ingin kamu dengar dari keluarga, teman, dan rekan kerjamu tentang dirimu, lalu catat apa saja yang layak masuk ke pernyataan misi pribadimu. Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau YouTube menyediakannya. Setelah selesai, lanjutkan ke film kedua di bawah."
+        "id": "Slide tadi memintamu menonton video berikutnya sambil membayangkan ulang tahunmu yang ke-80. Inilah videonya. Sambil menonton, bayangkan apa yang ingin kamu dengar dari keluarga, teman, dan rekan kerja tentang dirimu, lalu catat hal-hal yang layak masuk ke pernyataan misi pribadimu. Teks tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau disediakan YouTube. Setelah selesai, lanjutkan ke film kedua di bawah."
        }
       },
       {
@@ -7029,7 +7029,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "A second film to close the material: what it looks like to live by a personal mission, and why purposeful use of your time is the difference between a busy life and a meaningful one. Subtitles are available in English and Bahasa Indonesia where YouTube provides them. When it ends, continue to the slides that follow.",
-        "id": "Film kedua untuk menutup materi ini: seperti apa hidup yang dijalani sesuai misi pribadi, dan kenapa memakai waktu dengan penuh tujuan membedakan hidup yang sibuk dari hidup yang bermakna. Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau YouTube menyediakannya. Setelah selesai, lanjutkan ke slide berikutnya."
+        "id": "Film kedua untuk menutup materi ini: seperti apa hidup yang dijalani sesuai misi pribadi, dan kenapa memakai waktu dengan tujuan yang jelas membedakan hidup yang sibuk dari hidup yang bermakna. Teks tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau disediakan YouTube. Setelah selesai, lanjutkan ke slide berikutnya."
        }
       },
       {
@@ -7045,7 +7045,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "The slides asked you to draft your own mission statement after the video. Here it is: watch it, then take five minutes to write a first draft. Relax, keep writing, find a quiet space, and have courage. Subtitles are available in English and Bahasa Indonesia where YouTube provides them. When it ends, continue to Exhibit 1 below.",
-        "id": "Slide tadi memintamu menulis draf pernyataan misimu sendiri setelah video ini. Inilah videonya. Tonton, lalu luangkan lima menit untuk menulis draf pertama. Santai saja, terus menulis, cari tempat yang tenang, dan beranilah. Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau YouTube menyediakannya. Setelah selesai, lanjutkan ke Gambar 1 di bawah."
+        "id": "Slide tadi memintamu menulis draf pernyataan misimu sendiri setelah menonton video ini. Inilah videonya. Tonton, lalu luangkan lima menit untuk menulis draf pertama. Santai saja, teruslah menulis, cari tempat yang tenang, dan beranilah. Teks tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau disediakan YouTube. Setelah selesai, lanjutkan ke Gambar 1 di bawah."
        }
       }
      ]
@@ -7064,34 +7064,34 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "You now have a direction; this lesson defends it. Defending the important against the urgent is the discipline of executing your design stage against the pull of everything urgent, built on one matrix, one weekly ritual, and the most underrated career skill: a graceful no.",
-      "id": "Sekarang kamu sudah punya arah, dan pelajaran ini menjaganya. Melindungi yang penting dari yang mendesak adalah disiplin menjalankan rancanganmu melawan tarikan segala hal yang terasa mendesak. Disiplin ini berdiri di atas satu matriks, satu ritual mingguan, dan keterampilan karier yang paling diremehkan: menolak dengan santun."
+      "id": "Sekarang kamu sudah punya arah, dan pelajaran ini membantumu menjaganya. Mendahulukan yang penting daripada yang mendesak berarti tetap menjalankan rancanganmu meskipun ditarik ke sana kemari oleh hal-hal yang terasa mendesak. Bekalnya tiga: satu matriks, satu rutinitas mingguan, dan keterampilan karier yang paling sering diremehkan, yaitu menolak dengan santun."
      },
      "objectives": [
       {
        "en": "Sort a real week of your tasks into the four quadrants of urgent × important.",
-       "id": "Memilah tugas-tugasmu dalam satu minggu nyata ke dalam empat kuadran mendesak × penting."
+       "id": "Memilah tugas-tugasmu selama satu minggu ke dalam empat kuadran mendesak × penting."
       },
       {
        "en": "Run a 20-minute weekly preview that schedules important-not-urgent work before anything else.",
-       "id": "Menjalankan tinjauan mingguan 20 menit yang menjadwalkan pekerjaan penting-tapi-tidak-mendesak sebelum hal lain."
+       "id": "Menjalankan tinjauan mingguan 20 menit yang menjadwalkan pekerjaan penting tetapi tidak mendesak sebelum hal lain."
       },
       {
        "en": "Deliver a graceful no that protects a priority without damaging a relationship.",
-       "id": "Menolak dengan santun untuk melindungi prioritas tanpa merusak hubungan."
+       "id": "Menolak dengan santun untuk menjaga prioritas tanpa merusak hubungan."
       }
      ],
      "takeaways": [
       {
        "en": "Important-not-urgent work is where careers are actually built: skill practice, relationships, health, planning.",
-       "id": "Pekerjaan penting-tapi-tidak-mendesak adalah tempat karier benar-benar dibangun: latihan keterampilan, hubungan, kesehatan, perencanaan."
+       "id": "Karier sebenarnya dibangun lewat pekerjaan yang penting tetapi tidak mendesak: latihan keterampilan, hubungan baik, kesehatan, dan perencanaan."
       },
       {
        "en": "Nothing defends that work except a calendar block and a rehearsed no.",
-       "id": "Tidak ada yang bisa melindungi pekerjaan itu selain blok di kalender dan penolakan yang sudah dilatih."
+       "id": "Satu-satunya pelindung pekerjaan itu adalah blok di kalender dan penolakan yang sudah dilatih."
       },
       {
        "en": "Every yes is an unpriced no to something else; price it before you give it.",
-       "id": "Setiap “ya” adalah “tidak” untuk hal lain yang belum kamu hitung harganya. Hitung harganya sebelum kamu mengiyakan."
+       "id": "Setiap “ya” berarti “tidak” untuk hal lain yang belum kamu perhitungkan. Hitung dulu harganya sebelum mengiyakan."
       }
      ],
      "sections": [
@@ -7103,7 +7103,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Urgency is a sensation, not a measure of value. Notifications, other people's deadlines and minor crises all feel urgent because they tap you on the shoulder; skill-building, relationship-building and health never tap; they wait, quietly compounding or quietly decaying. Sort any week into four quadrants: <b>I</b> urgent+important (real deadlines, real crises), <b>II</b> important, not urgent (practice, planning, people, health), <b>III</b> urgent, not important (most pings and many meetings), <b>IV</b> neither (doomscrolling). The trap: III disguises itself as I, and eats the hours II needed. People who live in I and III are always busy and never further.",
-        "id": "Rasa mendesak itu sensasi, bukan ukuran nilai. Notifikasi, tenggat orang lain, dan krisis kecil terasa mendesak karena semuanya menepuk pundakmu. Membangun keterampilan, membangun hubungan, dan menjaga kesehatan tidak pernah menepuk pundak. Semuanya menunggu, diam-diam berlipat atau diam-diam membusuk. Pilah minggu mana pun ke dalam empat kuadran: <b>I</b> mendesak dan penting (tenggat sungguhan, krisis sungguhan), <b>II</b> penting, tidak mendesak (latihan, perencanaan, orang-orang, kesehatan), <b>III</b> mendesak, tidak penting (kebanyakan notifikasi dan banyak rapat), <b>IV</b> tidak keduanya (menggulir kabar buruk tanpa henti). Jebakannya: kuadran III menyamar sebagai kuadran I, lalu melahap jam-jam yang dibutuhkan kuadran II. Orang yang hidup di kuadran I dan III selalu sibuk, tetapi tidak pernah maju."
+        "id": "Rasa mendesak hanyalah perasaan, bukan ukuran nilai. Notifikasi, tenggat orang lain, dan masalah-masalah kecil terasa mendesak karena semuanya menagih perhatianmu. Melatih keterampilan, membangun hubungan, dan menjaga kesehatan tidak pernah menagih. Semuanya diam menunggu, dan diam-diam terus bertumbuh atau diam-diam merosot. Pilah satu minggumu ke dalam empat kuadran: <b>I</b> mendesak dan penting (tenggat dan krisis yang sungguhan), <b>II</b> penting, tidak mendesak (latihan, perencanaan, hubungan baik, kesehatan), <b>III</b> mendesak, tidak penting (sebagian besar notifikasi dan banyak rapat), <b>IV</b> bukan keduanya (scrolling tanpa henti). Jebakannya: kuadran III sering menyamar sebagai kuadran I dan menghabiskan waktu yang seharusnya untuk kuadran II. Orang yang hari-harinya habis di kuadran I dan III selalu sibuk, tetapi tidak pernah maju."
        }
       },
       {
@@ -7114,7 +7114,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Once a week, twenty minutes, three moves. <b>Review</b> the mission and 3-year outcome you designed in Lesson 2.3 (thirty seconds, just to load the destination). <b>Choose</b> two or three important-not-urgent blocks for the coming week (a two-hour skill session, one coffee chat, three workouts) and put them in the calendar first, before anything else. <b>Preview</b> the known urgent-and-important items so they have space and do not metastasise into all-nighters. The order matters: schedule II before I fills the week, because I always expands to the space available.",
-        "id": "Sekali seminggu, dua puluh menit, tiga langkah. <b>Tinjau</b> misi dan hasil 3 tahun yang kamu rancang di Pelajaran 2.3 (tiga puluh detik saja, sekadar mengingat tujuanmu). <b>Pilih</b> dua atau tiga blok penting-tapi-tidak-mendesak untuk minggu depan (sesi keterampilan dua jam, satu kali ngopi bersama kenalan, tiga kali olahraga), lalu masukkan ke kalender lebih dulu, sebelum hal lain. <b>Pratinjau</b> hal-hal mendesak dan penting yang sudah kamu ketahui, supaya semuanya punya ruang dan tidak membengkak menjadi begadang semalaman. Urutannya penting. Jadwalkan kuadran II sebelum kuadran I memenuhi minggumu, karena kuadran I selalu melebar sampai memenuhi ruang yang tersedia."
+        "id": "Seminggu sekali, dua puluh menit, tiga langkah. <b>Ingat kembali</b> misi dan target 3 tahun yang kamu rancang di Pelajaran 2.3 (cukup tiga puluh detik, sekadar mengingat tujuanmu). <b>Pilih</b> dua atau tiga kegiatan penting tetapi tidak mendesak untuk minggu depan (sesi latihan keterampilan dua jam, satu kali ngopi bareng kenalan, tiga kali olahraga), lalu masukkan ke kalender paling awal, sebelum hal lain. <b>Lihat</b> pekerjaan mendesak dan penting yang sudah kamu ketahui, lalu beri ruang supaya tidak berubah menjadi begadang semalaman. Urutannya penting. Jadwalkan kuadran II sebelum kuadran I memenuhi minggumu, karena kuadran I selalu melebar mengisi waktu yang tersedia."
        }
       },
       {
@@ -7125,7 +7125,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A no has three parts: <b>appreciation</b> (thank the asker sincerely), <b>the protected reason</b> (name what the yes would damage; “I've committed Thursday evenings to test prep until June”), and <b>an alternative</b> (a later date, a smaller scope, another person, or a clean decline). “Thanks for thinking of me; I can't take this on before June because my evenings are committed to certification prep. If it can wait until July, I'm in.” Notice what it does not contain: apology spirals, fake maybes, or invented excuses. People respect a no that shows them your priorities; they resent a yes that gets delivered late and badly.",
-        "id": "Penolakan yang baik punya tiga bagian: <b>apresiasi</b> (berterima kasih dengan tulus kepada yang meminta), <b>alasan yang kamu lindungi</b> (sebutkan apa yang akan rusak kalau kamu mengiyakan; “aku sudah menyisihkan setiap Kamis malam untuk persiapan tes sampai Juni”), dan <b>alternatif</b> (tanggal lain, cakupan yang lebih kecil, orang lain, atau penolakan yang bersih). “Terima kasih sudah memikirkanku. Aku belum bisa mengambil ini sebelum Juni karena malam-malamku sudah terpakai untuk persiapan sertifikasi. Kalau bisa menunggu sampai Juli, aku ikut.” Perhatikan apa yang tidak ada di dalamnya: maaf yang berputar-putar, “mungkin” yang palsu, atau alasan karangan. Orang menghargai penolakan yang menunjukkan prioritasmu. Mereka justru kesal pada “ya” yang dikerjakan terlambat dan asal-asalan."
+        "id": "Penolakan yang santun punya tiga bagian: <b>apresiasi</b> (ucapkan terima kasih dengan tulus kepada yang meminta), <b>alasan yang sedang kamu jaga</b> (sebutkan apa yang akan terganggu kalau kamu mengiyakan; “setiap Kamis malam sudah kupakai untuk persiapan tes sampai Juni”), dan <b>alternatif</b> (tanggal lain, cakupan yang lebih kecil, orang lain, atau penolakan yang tegas). “Terima kasih sudah mengajakku. Sebelum Juni aku belum bisa, karena setiap malam sudah kupakai untuk persiapan sertifikasi. Kalau bisa menunggu sampai Juli, aku ikut.” Perhatikan apa yang tidak ada di dalamnya: permintaan maaf yang berlarut-larut, “mungkin” yang tidak sungguh-sungguh, atau alasan yang dibuat-buat. Orang menghargai penolakan yang menunjukkan prioritasmu. Mereka justru kecewa pada “ya” yang dikerjakan terlambat dan asal-asalan."
        }
       },
       {
@@ -7136,7 +7136,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Once a week, twenty minutes, three moves. <b>Review</b> the mission and 3-year outcome you designed in Lesson 2.3 (thirty seconds, just to load the destination). <b>Choose</b> two or three important-not-urgent blocks for the coming week (a two-hour skill session, one coffee chat, three workouts) and put them in the calendar first, like big rocks before gravel. <b>Preview</b> the known urgent-and-important items so they have space and do not metastasise into all-nighters. The order matters: schedule II before I fills the week, because I always expands to the space available.",
-        "id": "Sekali seminggu, dua puluh menit, tiga langkah. <b>Tinjau</b> misi dan hasil 3 tahun yang kamu rancang di Pelajaran 2.3 (tiga puluh detik saja, sekadar mengingat tujuanmu). <b>Pilih</b> dua atau tiga blok penting-tapi-tidak-mendesak untuk minggu depan (sesi keterampilan dua jam, satu kali ngopi bersama kenalan, tiga kali olahraga), lalu masukkan ke kalender lebih dulu, seperti batu besar sebelum kerikil. <b>Pratinjau</b> hal-hal mendesak dan penting yang sudah kamu ketahui, supaya semuanya punya ruang dan tidak membengkak menjadi begadang semalaman. Urutannya penting. Jadwalkan kuadran II sebelum kuadran I memenuhi minggumu, karena kuadran I selalu melebar sampai memenuhi ruang yang tersedia."
+        "id": "Seminggu sekali, dua puluh menit, tiga langkah. <b>Ingat kembali</b> misi dan target 3 tahun yang kamu rancang di Pelajaran 2.3 (cukup tiga puluh detik, sekadar mengingat tujuanmu). <b>Pilih</b> dua atau tiga kegiatan penting tetapi tidak mendesak untuk minggu depan (sesi latihan keterampilan dua jam, satu kali ngopi bareng kenalan, tiga kali olahraga), lalu masukkan ke kalender paling awal, seperti memasukkan batu besar sebelum kerikil. <b>Lihat</b> pekerjaan mendesak dan penting yang sudah kamu ketahui, lalu beri ruang supaya tidak berubah menjadi begadang semalaman. Urutannya penting. Jadwalkan kuadran II sebelum kuadran I memenuhi minggumu, karena kuadran I selalu melebar mengisi waktu yang tersedia."
        }
       }
      ],
@@ -7144,7 +7144,7 @@ window.MT_LMS['the-map'] = {
       "type": "quad",
       "exhibit": {
        "en": "Exhibit 1: The urgency–importance matrix. Careers are built in the important-not-urgent cell.",
-       "id": "Gambar 1: Matriks mendesak–penting. Karier dibangun di kotak penting-tapi-tidak-mendesak."
+       "id": "Gambar 1: Matriks mendesak–penting. Karier dibangun di kotak “penting, tidak mendesak”."
       },
       "title": {
        "en": "Urgent × Important",
@@ -7158,7 +7158,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Do now, but shrink it with planning",
-         "id": "Kerjakan sekarang, tetapi perkecil lewat perencanaan"
+         "id": "Kerjakan sekarang, lalu kurangi jumlahnya lewat perencanaan"
         }
        },
        {
@@ -7168,7 +7168,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Practice, people, health, planning: schedule first",
-         "id": "Latihan, orang-orang, kesehatan, perencanaan: jadwalkan lebih dulu"
+         "id": "Latihan, hubungan baik, kesehatan, perencanaan: jadwalkan paling awal"
         }
        },
        {
@@ -7178,7 +7178,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Urgent, not yours: decline, batch or delegate",
-         "id": "Mendesak, tetapi bukan urusanmu: tolak, kumpulkan, atau delegasikan"
+         "id": "Mendesak, tetapi bukan urusanmu: tolak, kerjakan sekaligus, atau delegasikan"
         }
        },
        {
@@ -7188,13 +7188,13 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Neither: notice the trigger, cap the time",
-         "id": "Tidak keduanya: kenali pemicunya, batasi waktunya"
+         "id": "Bukan keduanya: kenali pemicunya, batasi waktunya"
         }
        }
       ],
       "longdesc": {
        "en": "A two-by-two matrix. The urgent-and-important cell: crises and deadlines. Do them now, and shrink them over time with planning. The important-not-urgent cell: skill practice, relationships, health and planning; schedule these first. The urgent-but-not-important cell: interruptions and many meetings. Decline, batch or delegate. The neither-urgent-nor-important cell: escapes; notice the trigger and cap the time.",
-       "id": "Matriks dua kali dua. Kotak mendesak dan penting: krisis dan tenggat. Kerjakan sekarang, lalu perkecil dari waktu ke waktu lewat perencanaan. Kotak penting tetapi tidak mendesak: latihan keterampilan, hubungan, kesehatan, dan perencanaan; jadwalkan lebih dulu. Kotak mendesak tetapi tidak penting: gangguan dan banyak rapat. Tolak, kumpulkan, atau delegasikan. Kotak tidak mendesak dan tidak penting: pelarian; kenali pemicunya dan batasi waktunya."
+       "id": "Matriks dua kali dua. Kotak mendesak dan penting: krisis dan tenggat. Kerjakan sekarang, lalu kurangi jumlahnya dari waktu ke waktu lewat perencanaan. Kotak penting tetapi tidak mendesak: latihan keterampilan, hubungan baik, kesehatan, dan perencanaan; jadwalkan paling awal. Kotak mendesak tetapi tidak penting: gangguan dan banyak rapat. Tolak, kerjakan sekaligus, atau delegasikan. Kotak tidak mendesak dan tidak penting: pelarian; kenali pemicunya dan batasi waktunya."
       }
      },
      "mistakes": {
@@ -7202,41 +7202,41 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Scheduling important-not-urgent work “when there's time left”",
-         "id": "Menjadwalkan pekerjaan penting-tapi-tidak-mendesak “kalau ada sisa waktu”"
+         "id": "Menjadwalkan pekerjaan penting tetapi tidak mendesak “kalau ada waktu luang”"
         },
         "fix": {
          "en": "There is never time left. The important blocks go in the calendar first; everything else fits around them.",
-         "id": "Sisa waktu itu tidak pernah ada. Blok yang penting masuk kalender lebih dulu, lalu yang lain menyesuaikan di sekitarnya."
+         "id": "Waktu luang itu tidak pernah ada. Hal penting masuk kalender lebih dulu, lalu yang lain menyesuaikan."
         }
        },
        {
         "h": {
          "en": "Treating every request as urgent-and-important",
-         "id": "Menganggap setiap permintaan mendesak dan penting"
+         "id": "Menganggap setiap permintaan mendesak sekaligus penting"
         },
         "fix": {
          "en": "Ask “what happens if this waits 24 hours?” Most so-called urgencies survive the question.",
-         "id": "Tanyakan: “apa yang terjadi kalau ini menunggu 24 jam?” Kebanyakan hal yang katanya mendesak ternyata baik-baik saja."
+         "id": "Tanyakan: “apa yang terjadi kalau ini ditunda 24 jam?” Sebagian besar hal yang katanya mendesak ternyata bisa menunggu."
         }
        },
        {
         "h": {
          "en": "The apologetic, door-open no",
-         "id": "Penolakan penuh maaf yang membiarkan pintu terbuka"
+         "id": "Penolakan setengah hati yang penuh permintaan maaf"
         },
         "fix": {
          "en": "“Maybe later, so sorry, I'll try” invites the same request next week. Appreciate, name the protected reason, offer one alternative, stop.",
-         "id": "“Mungkin nanti ya, maaf banget, nanti kuusahakan” hanya mengundang permintaan yang sama minggu depan. Beri apresiasi, sebutkan alasan yang kamu lindungi, tawarkan satu alternatif, lalu berhenti."
+         "id": "“Mungkin nanti ya, maaf banget, nanti kuusahakan” hanya mengundang permintaan yang sama minggu depan. Ucapkan terima kasih, sebutkan alasan yang sedang kamu jaga, tawarkan satu alternatif, lalu selesai."
         }
        },
        {
         "h": {
          "en": "Original version · Scheduling important-not-urgent work “when there's time left”",
-         "id": "Versi awal · Menjadwalkan pekerjaan penting-tapi-tidak-mendesak “kalau ada sisa waktu”"
+         "id": "Versi awal · Menjadwalkan pekerjaan penting tetapi tidak mendesak “kalau ada waktu luang”"
         },
         "fix": {
          "en": "There is never time left. Big rocks go in the calendar first; gravel fills around them.",
-         "id": "Sisa waktu itu tidak pernah ada. Batu besar masuk kalender lebih dulu, lalu kerikil mengisi celah di sekitarnya."
+         "id": "Waktu luang itu tidak pernah ada. Batu besar masuk kalender lebih dulu, baru kerikil mengisi sela-selanya."
         }
        }
       ]
@@ -7245,26 +7245,26 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "A friend asks for all-evening help moving apartments on the night you reserved for interview practice, two days before a real interview. What does the important-versus-urgent discipline suggest?",
-        "id": "Seorang teman minta ditemani pindahan sepanjang malam, tepat di malam yang sudah kamu sisihkan untuk latihan wawancara, dua hari sebelum wawancara sungguhan. Apa saran disiplin penting lawan mendesak?"
+        "id": "Seorang teman minta dibantu pindahan sepanjang malam, tepat pada malam yang sudah kamu sisihkan untuk latihan wawancara, dua hari sebelum wawancara sungguhan. Apa yang disarankan prinsip mendahulukan yang penting?"
        },
        "options": [
         {
          "en": "Help: relationships are important-not-urgent, so they always win",
-         "id": "Bantu saja: hubungan itu penting-tapi-tidak-mendesak, jadi selalu menang"
+         "id": "Bantu saja: hubungan termasuk hal penting tetapi tidak mendesak, jadi harus selalu didahulukan"
         },
         {
          "en": "Decline with appreciation, the protected reason, and an alternative, e.g. two hours Saturday",
-         "id": "Tolak dengan apresiasi, alasan yang kamu lindungi, dan alternatif, misalnya dua jam di hari Sabtu"
+         "id": "Tolak dengan ucapan terima kasih, alasan yang sedang kamu jaga, dan alternatif, misalnya membantu dua jam pada hari Sabtu"
         },
         {
          "en": "Say yes, then practice after midnight to fit both",
-         "id": "Bilang ya, lalu berlatih lewat tengah malam supaya keduanya terkejar"
+         "id": "Iyakan, lalu berlatih lewat tengah malam supaya dua-duanya terkejar"
         }
        ],
        "correct": 1,
        "why": {
         "en": "Both the friendship and the interview are important; the graceful-no format protects the scheduled priority while genuinely serving the relationship with a real alternative.",
-        "id": "Persahabatan dan wawancara sama-sama penting. Format penolakan yang santun melindungi prioritas yang sudah dijadwalkan, sambil tetap sungguh-sungguh menjaga hubungan lewat alternatif yang nyata."
+        "id": "Persahabatan dan wawancara sama-sama penting. Menolak dengan santun menjaga prioritas yang sudah dijadwalkan, sekaligus tetap merawat hubungan lewat alternatif yang sungguh-sungguh."
        }
       }
      ],
@@ -8039,7 +8039,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "After the slides, watch this short film to see the Time Matrix in motion: how urgent and important pull in different directions, why careers are built in the important-but-not-urgent quadrant, and what it takes to defend that time every week. Subtitles are available in English and Bahasa Indonesia where YouTube provides them. When it ends, continue to the slides that follow.",
-        "id": "Setelah slide, tonton film singkat ini untuk melihat Matriks Waktu bergerak: bagaimana yang mendesak dan yang penting menarik ke arah yang berbeda, kenapa karier dibangun di kuadran penting-tapi-tidak-mendesak, dan apa yang dibutuhkan untuk melindungi waktu itu setiap minggu. Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau YouTube menyediakannya. Setelah selesai, lanjutkan ke slide berikutnya."
+        "id": "Setelah slide, tonton film singkat ini untuk melihat Matriks Waktu dalam praktik: bagaimana hal yang mendesak dan hal yang penting menarikmu ke arah berbeda, kenapa karier dibangun di kuadran penting tetapi tidak mendesak, dan apa yang dibutuhkan untuk menjaga waktu itu setiap minggu. Teks tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau disediakan YouTube. Setelah selesai, lanjutkan ke slide berikutnya."
        }
       },
       {
@@ -8055,7 +8055,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "The slides pointed to a video about putting the Big Rocks in first. Watch it now with your own Big Rocks in mind: which one or two things in each of your roles deserve a place on the calendar before anything else this week? Subtitles are available in English and Bahasa Indonesia where YouTube provides them. When it ends, continue to the second film that follows.",
-        "id": "Slide tadi menunjuk sebuah video tentang memasukkan Batu Besar lebih dulu. Tonton sekarang sambil memikirkan Batu Besarmu sendiri: satu atau dua hal apa di setiap peranmu yang layak masuk kalender sebelum hal lain minggu ini? Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau YouTube menyediakannya. Setelah selesai, lanjutkan ke film kedua berikutnya."
+        "id": "Slide tadi menyebut sebuah video tentang memasukkan Batu Besar lebih dulu. Tonton sekarang sambil memikirkan Batu Besarmu sendiri: di setiap peranmu, satu atau dua hal apa yang pantas masuk kalender paling awal minggu ini? Teks tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau disediakan YouTube. Setelah selesai, lanjutkan ke film kedua."
        }
       },
       {
@@ -8071,7 +8071,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "A second short film to close the slides: from Big Rocks to the weekly plan that protects them. As you watch, decide when in the coming week you will sit down to plan, and where your Big Rocks will go. Subtitles are available in English and Bahasa Indonesia where YouTube provides them. When it ends, continue to the slides that follow.",
-        "id": "Film singkat kedua untuk menutup slide: dari Batu Besar ke rencana mingguan yang melindunginya. Sambil menonton, putuskan kapan minggu depan kamu akan duduk untuk merencanakan, dan di mana Batu Besarmu akan ditempatkan. Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau YouTube menyediakannya. Setelah selesai, lanjutkan ke slide berikutnya."
+        "id": "Film singkat kedua untuk menutup slide: dari Batu Besar ke rencana mingguan yang menjaganya. Sambil menonton, tentukan kapan kamu akan menyusun rencana minggu depan, dan di mana Batu Besarmu akan ditempatkan. Teks tersedia dalam bahasa Inggris dan Bahasa Indonesia kalau disediakan YouTube. Setelah selesai, lanjutkan ke slide berikutnya."
        }
       }
      ]
