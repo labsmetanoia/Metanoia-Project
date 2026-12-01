@@ -22,14 +22,14 @@ Film `map-3-3-a-goal-you-can-count` · The Map 3.3 · collage style, with music 
 ## Bahasa Indonesia (78 s)
 
 - `00:00` Tujuan yang bisa dihitung: kesenjangan dan keputusan yang baik.
-- `00:03` Dewi ingin beasiswa ke luar negeri. Di dindingnya ada satu baris: memperbaiki bahasa Inggrisku.
-- `00:09` Itu angan. Kamu tidak bisa menghitung kesenjangan dari sebuah angan.
-- `00:15` Tujuan yang kokoh punya tiga bagian. Apa: skor tes bahasa 6,5. Kapan: tanggal satu Maret. Dan dengan syarat apa: tanpa meninggalkan kerja paruh waktunya.
-- `00:23` Sekarang kesenjangannya sebuah angka. Hari ini skornya 5,5. Dengan lajunya sekarang ia mencapai 5,9. Kesenjangannya 0,6.
-- `00:30` Ia menyusun rencananya sebagai piramida. Di puncak, kesimpulannya: aku bisa menutup kesenjangan sebelum satu Maret. Di bawahnya, alasan-alasannya: menulis, menyimak, berbicara. Menulis dan menyimak terbukti. Berbicara tidak maju kalau ia berlatih sendirian.
-- `00:39` Kalau alasan-alasannya belum genap, rencananya belum ada. Ia butuh teman berlatih bicara.
-- `00:45` Untuk berbicara ia punya dua pilihan. Daftar untung-rugi biasa akan memenangkan kursus yang lebih murah. Maka ia mendaftar kriteria yang datang dari tujuannya, lalu memberinya bobot.
-- `00:54` Setelah dibobot, tutor daring menang: enam belas lawan sebelas.
-- `01:00` Sebelum memutuskan, ia menguji kesimpulannya sendiri. Ia bertanya kepada senior yang pernah lolos beasiswa yang sama. Satu percakapan memberinya fakta yang tidak ia dapat dari seminggu cemas.
-- `01:05` Tujuan tanpa kesenjangan yang bisa dihitung hanyalah angan. Kriteria datang dari tujuan. Bobot datang dari kriteria.
+- `00:03` Dewi ingin mendapat beasiswa ke luar negeri. Di dinding kamarnya hanya ada satu baris: memperbaiki bahasa Inggrisku.
+- `00:09` Itu baru keinginan. Kesenjangan tidak bisa dihitung dari sebuah keinginan.
+- `00:15` Tujuan yang jelas punya tiga bagian. Apa: skor tes bahasa Inggris 6,5. Kapan: paling lambat 1 Maret. Dengan syarat apa: tanpa berhenti dari kerja paruh waktunya.
+- `00:23` Sekarang kesenjangannya berupa angka. Hari ini skornya 5,5. Dengan kecepatan belajarnya sekarang, ia hanya akan sampai di 5,9. Kesenjangannya 0,6.
+- `00:30` Ia menyusun rencananya seperti piramida. Di puncak ada kesimpulannya: aku bisa menutup kesenjangan itu sebelum 1 Maret. Di bawahnya ada alasan-alasannya: menulis, menyimak, berbicara. Menulis dan menyimak terbukti naik. Berbicara tidak maju kalau ia berlatih sendirian.
+- `00:39` Kalau alasan-alasannya belum menopang kesimpulan, rencana itu belum jadi. Dewi perlu teman berlatih berbicara.
+- `00:45` Untuk latihan berbicara, ia punya dua pilihan. Daftar untung-rugi biasa akan memenangkan kursus yang lebih murah. Maka ia menuliskan kriteria yang diturunkan dari tujuannya, lalu memberi bobot pada setiap kriteria.
+- `00:54` Setelah diberi bobot, tutor daring unggul: enam belas banding sebelas.
+- `01:00` Sebelum memutuskan, ia menguji kesimpulannya sendiri. Ia bertanya kepada senior yang pernah lolos beasiswa yang sama. Satu obrolan memberinya fakta yang tidak ia dapat dari seminggu cemas.
+- `01:06` Tujuan yang kesenjangannya tidak bisa dihitung hanyalah keinginan. Kriteria diturunkan dari tujuan. Bobot diturunkan dari kriteria.
 - `01:13` Sekarang giliranmu. Tulis satu tujuan lengkap dengan apa, kapan, dan syaratnya. Lalu hitung kesenjangannya.
