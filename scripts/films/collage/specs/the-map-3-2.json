@@ -9,7 +9,7 @@
  "places": {
   "start": {
    "en": "A cure in a hurry",
-   "id": "Obat terburu-buru"
+   "id": "Obat yang terburu-buru"
   },
   "goal": {
    "en": "A plan with dates",
@@ -49,7 +49,7 @@
    },
    "vtt": {
     "en": "Arga sells iced coffee from a cart near campus. Sales are down, and he already has a cure: a discount.",
-    "id": "Arga berjualan es kopi dengan gerobak di dekat kampus. Penjualan turun, dan ia sudah punya obatnya: diskon."
+    "id": "Arga berjualan es kopi dengan gerobak di dekat kampus. Penjualannya turun, dan ia sudah menyiapkan obatnya: diskon."
    }
   },
   {
@@ -60,7 +60,7 @@
    },
    "sub": {
     "en": "his friend asks first",
-    "id": "temannya bertanya dulu"
+    "id": "temannya bertanya lebih dulu"
    },
    "notes": [
     {
@@ -69,7 +69,7 @@
     },
     {
      "en": "is not a cure.",
-     "id": "bukanlah obat."
+     "id": "tetap bukan obat."
     }
    ],
    "card": {
@@ -78,23 +78,23 @@
    },
    "vtt": {
     "en": "His friend asks one question first. What is the diagnosis? A cure for the wrong cause is not a cure.",
-    "id": "Temannya mengajukan satu pertanyaan lebih dulu. Apa diagnosisnya? Obat untuk penyebab yang salah bukanlah obat."
+    "id": "Sebelum itu, temannya bertanya: diagnosisnya apa? Obat untuk penyebab yang salah tetap bukan obat."
    }
   },
   {
    "kind": "strike",
    "label": {
     "en": "A guess that data can kill",
-    "id": "Dugaan yang bisa dipatahkan data"
+    "id": "Dugaan yang bisa dibantah data"
    },
    "old": {
     "en": "people think it is too expensive.",
-    "id": "orang merasa harganya kemahalan."
+    "id": "kayaknya orang menganggap kopiku kemahalan."
    },
    "new": [
     {
      "en": "6 in 10 buyers never return,",
-     "id": "6 dari 10 pembeli tak kembali,"
+     "id": "6 dari 10 pembeli tidak datang lagi,"
     },
     {
      "en": "because of the price.",
@@ -107,7 +107,7 @@
    },
    "vtt": {
     "en": "He starts with a feeling: people think my coffee is too expensive. A feeling cannot be tested. So he writes a hypothesis with a number in it.",
-    "id": "Ia mulai dari perasaan: orang merasa kopiku kemahalan. Perasaan tidak bisa diuji. Maka ia menulis hipotesis yang memuat angka."
+    "id": "Arga berangkat dari perasaan: kayaknya orang menganggap kopiku kemahalan. Perasaan tidak bisa diuji. Maka ia menulis hipotesis yang memuat angka."
    }
   },
   {
@@ -116,7 +116,7 @@
     {
      "t": {
       "en": "1,200 walk past",
-      "id": "1.200 lewat"
+      "id": "1.200 orang lewat"
      },
      "hi": false
     },
@@ -137,7 +137,7 @@
     {
      "t": {
       "en": "120 come back",
-      "id": "120 kembali"
+      "id": "120 datang lagi"
      },
      "hi": false
     }
@@ -152,7 +152,7 @@
    },
    "vtt": {
     "en": "Before changing anything, he counts for one week. Twelve hundred people walk past the cart. Only three hundred notice it. One hundred and eighty buy, and one hundred and twenty of them come back.",
-    "id": "Sebelum mengubah apa pun, ia menghitung selama seminggu. Seribu dua ratus orang lewat di depan gerobak. Hanya tiga ratus yang melihatnya. Seratus delapan puluh membeli, dan seratus dua puluh di antaranya kembali."
+    "id": "Sebelum mengubah apa pun, ia menghitung selama seminggu. Seribu dua ratus orang lewat di depan gerobaknya. Hanya tiga ratus yang melihatnya. Seratus delapan puluh membeli, dan seratus dua puluh di antaranya datang lagi."
    }
   },
   {
@@ -160,7 +160,7 @@
    "tiles": "2/3",
    "unit": {
     "en": "of buyers come back",
-    "id": "pembeli kembali lagi"
+    "id": "pembeli datang lagi"
    },
    "note": {
     "en": "his guess was wrong.",
@@ -168,11 +168,11 @@
    },
    "card": {
     "en": "The data *kills the guess*.",
-    "id": "Data *mematahkan dugaannya*."
+    "id": "Data *membantah dugaannya*."
    },
    "vtt": {
     "en": "His guess was wrong. Two in three buyers return.",
-    "id": "Dugaannya keliru. Dua dari tiga pembeli kembali."
+    "id": "Dugaannya keliru. Dua dari tiga pembeli ternyata datang lagi."
    }
   },
   {
@@ -180,25 +180,25 @@
    "tone": "gold",
    "label": {
     "en": "The leak is earlier",
-    "id": "Bocornya lebih awal"
+    "id": "Masalahnya ada di awal"
    },
    "sub": {
     "en": "the root cause",
-    "id": "akar penyebabnya"
+    "id": "akar masalahnya"
    },
    "notes": [
     {
      "en": "most people never notice the cart.",
-     "id": "kebanyakan orang tak pernah melihat gerobaknya."
+     "id": "kebanyakan orang tidak pernah melihat gerobaknya."
     }
    ],
    "card": {
     "en": "So where is the *real* problem?",
-    "id": "Jadi di mana masalah *sebenarnya*?"
+    "id": "Jadi, di mana masalah yang *sebenarnya*?"
    },
    "vtt": {
     "en": "The leak is earlier: most people never notice the cart.",
-    "id": "Bocornya lebih awal: kebanyakan orang tak pernah melihat gerobaknya."
+    "id": "Masalahnya ada di awal: kebanyakan orang tidak pernah melihat gerobaknya."
    }
   },
   {
@@ -207,28 +207,28 @@
     {
      "t": {
       "en": "A tall sign · high impact, easy",
-      "id": "Papan tinggi · dampak besar, mudah"
+      "id": "Papan nama tinggi · dampak besar, mudah"
      },
      "ok": true
     },
     {
      "t": {
       "en": "A brighter canopy · high impact, easy",
-      "id": "Kanopi lebih terang · dampak besar, mudah"
+      "id": "Kanopi lebih cerah · dampak besar, mudah"
      },
      "ok": true
     },
     {
      "t": {
       "en": "Move to the main gate · bigger, but hard",
-      "id": "Pindah ke gerbang utama · lebih besar, tapi sulit"
+      "id": "Pindah ke gerbang utama · dampak lebih besar, tapi sulit"
      },
      "hi": false
     }
    ],
    "note": {
     "en": "the rest can wait.",
-    "id": "sisanya bisa menunggu."
+    "id": "yang lain bisa menunggu."
    },
    "card": {
     "en": "Many ideas. Then *impact × ease*.",
@@ -236,7 +236,7 @@
    },
    "vtt": {
     "en": "Now he lists ideas, and sorts them by impact and ease. A tall sign and a brighter canopy: high impact, easy. First. Moving to the main gate would help more, but it is hard.",
-    "id": "Sekarang ia mendaftar ide, lalu memilahnya menurut dampak dan kemudahan. Papan tinggi dan kanopi lebih terang: dampak besar, mudah. Dahulukan. Pindah ke gerbang utama lebih membantu, tapi sulit."
+    "id": "Sekarang ia mengumpulkan ide, lalu memilahnya menurut dampak dan kemudahan. Papan nama yang tinggi dan kanopi yang lebih cerah: dampaknya besar dan mudah dikerjakan, jadi didahulukan. Pindah ke gerbang utama dampaknya lebih besar, tetapi sulit."
    }
   },
   {
@@ -245,7 +245,7 @@
     {
      "t": {
       "en": "The sign · Arga · by Saturday",
-      "id": "Papan · Arga · paling lambat Sabtu"
+      "id": "Papan nama · Arga · paling lambat Sabtu"
      }
     },
     {
@@ -257,28 +257,28 @@
     {
      "t": {
       "en": "Count again · in two weeks",
-      "id": "Hitung lagi · dua minggu lagi"
+      "id": "Hitung ulang · dua minggu lagi"
      }
     }
    ],
    "note": {
     "en": "no owner, no date: only a wish.",
-    "id": "tanpa pemilik dan tanggal: hanya angan."
+    "id": "tanpa penanggung jawab dan tanggal: cuma angan-angan."
    },
    "card": {
     "en": "A plan has *owners and dates*.",
-    "id": "Rencana punya *pemilik dan tanggal*."
+    "id": "Rencana punya *penanggung jawab dan tanggal*."
    },
    "vtt": {
     "en": "Then every action gets an owner and a date. The sign, by Saturday. The canopy, by Monday. And in two weeks he counts again. A plan without owners and dates is only a wish.",
-    "id": "Lalu setiap tindakan diberi pemilik dan tanggal. Papan, paling lambat Sabtu. Kanopi, paling lambat Senin. Dan dua minggu lagi ia menghitung ulang. Rencana tanpa pemilik dan tanggal hanyalah angan."
+    "id": "Lalu setiap tindakan diberi penanggung jawab dan tanggal. Papan nama, paling lambat Sabtu. Kanopi, paling lambat Senin. Dua minggu lagi, ia menghitung ulang. Rencana tanpa penanggung jawab dan tanggal hanyalah angan-angan."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "Symptom, diagnosis, prescription. In that",
-    "id": "Gejala, diagnosis, resep. Sesuai"
+    "id": "Gejala, diagnosis, resep. Harus sesuai"
    },
    "tiles": {
     "en": "ORDER.",
@@ -286,18 +286,18 @@
    },
    "note": {
     "en": "write your guess with a number.",
-    "id": "tulis dugaanmu dengan angka."
+    "id": "tulis dugaanmu lengkap dengan angka."
    },
    "vtt": {
     "en": "Symptom, diagnosis, prescription. In that order. Write your guess with a number, so data can kill it.",
-    "id": "Gejala, diagnosis, resep. Sesuai urutan itu. Tulis dugaanmu dengan angka, supaya data bisa mematahkannya."
+    "id": "Gejala, diagnosis, resep. Harus sesuai urutan itu. Tulis dugaanmu lengkap dengan angka, supaya bisa dibantah oleh data."
    }
   },
   {
    "kind": "turn",
    "text": {
     "en": "Your turn: pick *one problem* you are about to fix.",
-    "id": "Giliranmu: pilih *satu masalah* yang hendak kamu perbaiki."
+    "id": "Giliranmu: pilih *satu masalah* yang ingin segera kamu perbaiki."
    },
    "stamp": {
     "en": "Hypothesis first, with a number",
@@ -305,7 +305,7 @@
    },
    "vtt": {
     "en": "Now it is your turn. Pick one problem you are about to fix. Write your hypothesis with a number before you act.",
-    "id": "Sekarang giliranmu. Pilih satu masalah yang hendak kamu perbaiki. Tulis hipotesismu dengan angka sebelum bertindak."
+    "id": "Sekarang giliranmu. Pilih satu masalah yang ingin segera kamu perbaiki. Sebelum bertindak, tulis dulu hipotesismu lengkap dengan angka."
    }
   }
  ],

@@ -4,7 +4,7 @@
  "seed": 11,
  "title": {
   "en": "Two muscles: *adaptability* and *resilience*",
-  "id": "Dua otot: *adaptabilitas* dan *ketangguhan*"
+  "id": "Dua kemampuan: *adaptabilitas* dan *ketangguhan*"
  },
  "places": {
   "start": {
@@ -29,7 +29,7 @@
    "kind": "title",
    "vtt": {
     "en": "Two muscles: adaptability and resilience.",
-    "id": "Dua otot: adaptabilitas dan ketangguhan."
+    "id": "Dua kemampuan: adaptabilitas dan ketangguhan."
    }
   },
   {
@@ -42,7 +42,7 @@
    "tiles": "9",
    "note": {
     "en": "stage two. again.",
-    "id": "tahap dua. lagi."
+    "id": "tahap dua. lagi-lagi."
    },
    "card": {
     "en": "Tuesday, 7:40. Rejection *number*",
@@ -50,18 +50,18 @@
    },
    "vtt": {
     "en": "Tuesday, 7:40. Laras opens her inbox. Rejection number nine.",
-    "id": "Selasa, 07.40. Laras membuka kotak masuknya. Penolakan nomor sembilan."
+    "id": "Selasa, 07.40. Laras membuka email. Penolakan yang kesembilan."
    }
   },
   {
    "kind": "sign",
    "old": {
     "en": "Old tool",
-    "id": "Alat lama"
+    "id": "Aplikasi lama"
    },
    "new": {
     "en": "New tool",
-    "id": "Alat baru"
+    "id": "Aplikasi baru"
    },
    "note": {
     "en": "from today.",
@@ -69,15 +69,15 @@
    },
    "card": {
     "en": "9:00. The tool she spent *a month* learning:",
-    "id": "09.00. Alat yang ia pelajari *sebulan*:"
+    "id": "09.00. Aplikasi yang ia pelajari *sebulan*:"
    },
    "hand": {
     "en": "gone.",
-    "id": "hilang."
+    "id": "tidak dipakai lagi."
    },
    "vtt": {
     "en": "At nine, the reporting tool she spent a month learning is gone. The team works in a new one.",
-    "id": "Pukul sembilan, alat pelaporan yang ia pelajari sebulan sudah tidak dipakai. Tim pindah ke alat baru."
+    "id": "Pukul sembilan, aplikasi pelaporan yang sudah sebulan ia pelajari tidak dipakai lagi. Timnya pindah ke aplikasi baru."
    }
   },
   {
@@ -88,11 +88,11 @@
    ],
    "card": {
     "en": "Two bad surprises. *Not the same* problem.",
-    "id": "Dua kejutan buruk. *Bukan* masalah yang sama."
+    "id": "Dua kabar buruk. *Bukan* masalah yang sama."
    },
    "vtt": {
     "en": "Two bad surprises in one morning. But they are not the same problem.",
-    "id": "Dua kejutan buruk dalam satu pagi. Tapi keduanya bukan masalah yang sama."
+    "id": "Dua kabar buruk dalam satu pagi. Tetapi keduanya bukan masalah yang sama."
    }
   },
   {
@@ -104,7 +104,7 @@
     },
     "sub": {
      "en": "a decision about method",
-     "id": "keputusan soal cara"
+     "id": "keputusan tentang cara"
     }
    },
    "b": {
@@ -114,20 +114,20 @@
     },
     "sub": {
      "en": "a discipline about energy",
-     "id": "disiplin soal tenaga"
+     "id": "disiplin menjaga energi"
     }
    },
    "note": {
     "en": "strong in one, weak in the other? normal.",
-    "id": "kuat di satu, lemah di lainnya? wajar."
+    "id": "kuat di satu, lemah di yang lain? wajar."
    },
    "card": {
     "en": "Two *different* muscles. Both can be trained.",
-    "id": "Dua otot yang *berbeda*. Keduanya bisa dilatih."
+    "id": "Dua kemampuan yang *berbeda*. Keduanya bisa dilatih."
    },
    "vtt": {
     "en": "The new tool asks her to change her method: adaptability. The rejection drains her energy; getting it back is resilience. Both can be trained.",
-    "id": "Alat baru menuntutnya mengubah cara: adaptabilitas. Penolakan menguras tenaganya; memulihkannya adalah ketangguhan. Keduanya bisa dilatih."
+    "id": "Aplikasi baru menuntut Laras mengubah cara kerjanya: itulah adaptabilitas. Penolakan menguras energinya, dan untuk memulihkannya ia butuh ketangguhan. Keduanya bisa dilatih."
    }
   },
   {
@@ -144,11 +144,11 @@
     },
     {
      "en": "Normalise",
-     "id": "Wajarkan"
+     "id": "Bandingkan"
     },
     {
      "en": "Take one thing",
-     "id": "Ambil satu hal"
+     "id": "Petik pelajaran"
     },
     {
      "en": "Choose a step",
@@ -157,11 +157,11 @@
    ],
    "card": {
     "en": "For the rejection: *the recovery loop.*",
-    "id": "Untuk penolakan: *lingkaran pemulihan.*"
+    "id": "Untuk penolakan: *siklus pemulihan.*"
    },
    "vtt": {
     "en": "For the rejection, Laras runs a recovery loop. Four steps, fifteen minutes.",
-    "id": "Untuk penolakan itu, Laras menjalankan lingkaran pemulihan. Empat langkah, lima belas menit."
+    "id": "Untuk penolakan itu, Laras menjalankan siklus pemulihan. Empat langkah, lima belas menit."
    }
   },
   {
@@ -190,7 +190,7 @@
    },
    "vtt": {
     "en": "Name it, precisely. Not “I am bad at this”, but “I failed the numerical test at stage two.”",
-    "id": "Namai, dengan tepat. Bukan “aku memang payah”, melainkan “aku gagal di tes numerik tahap dua.”"
+    "id": "Namai dengan tepat. Bukan “aku memang payah”, melainkan “aku gagal di tes numerik tahap dua”."
    }
   },
   {
@@ -198,19 +198,19 @@
    "icon": "people",
    "label": {
     "en": "2 · Normalise",
-    "id": "2 · Wajarkan"
+    "id": "2 · Bandingkan"
    },
    "note": {
     "en": "the terrain, not a verdict.",
-    "id": "ini medannya, bukan vonis."
+    "id": "memang begini medannya. bukan vonis."
    },
    "card": {
     "en": "Most applicants are rejected *most of the time*.",
-    "id": "Kebanyakan pelamar ditolak di *sebagian besar* lamarannya."
+    "id": "Kebanyakan pelamar *lebih sering ditolak* daripada diterima."
    },
    "vtt": {
     "en": "Normalise it. Most applicants are rejected most of the time. This is the terrain, not a verdict on her.",
-    "id": "Wajarkan. Kebanyakan pelamar ditolak di sebagian besar lamarannya. Ini medannya, bukan vonis atas dirinya."
+    "id": "Bandingkan dengan yang umum terjadi. Kebanyakan pelamar lebih sering ditolak daripada diterima. Memang begini medannya; ini bukan vonis atas diri Laras."
    }
   },
   {
@@ -222,15 +222,15 @@
    },
    "note": {
     "en": "out of time on the last ten.",
-    "id": "kehabisan waktu di sepuluh soal akhir."
+    "id": "kehabisan waktu di sepuluh soal terakhir."
    },
    "card": {
     "en": "Take *one thing* she controls.",
-    "id": "Ambil *satu hal* yang ia kendalikan."
+    "id": "Petik *satu hal* yang bisa ia kendalikan."
    },
    "vtt": {
     "en": "Take one thing she controls. She ran out of time on the last ten questions.",
-    "id": "Ambil satu hal yang ia kendalikan. Ia kehabisan waktu di sepuluh soal terakhir."
+    "id": "Petik satu hal yang bisa ia kendalikan. Ternyata ia kehabisan waktu di sepuluh soal terakhir."
    }
   },
   {
@@ -243,7 +243,7 @@
    "tiles": "20",
    "note": {
     "en": "minutes, timed. booked.",
-    "id": "menit, pakai timer. dijadwalkan."
+    "id": "menit, pakai timer. sudah dijadwalkan."
    },
    "card": {
     "en": "Choose the next step. *Book it.*",
@@ -251,7 +251,7 @@
    },
    "vtt": {
     "en": "Choose the next step, and put it in the calendar. Twenty minutes of timed practice, tomorrow at eight.",
-    "id": "Pilih langkah berikutnya, lalu masukkan ke kalender. Dua puluh menit latihan dengan timer, besok pukul delapan."
+    "id": "Pilih langkah berikutnya, lalu catat di kalender. Dua puluh menit latihan soal pakai timer, besok pukul delapan."
    }
   },
   {
@@ -263,7 +263,7 @@
    },
    "note": {
     "en": "two wrong. but finished.",
-    "id": "dua salah. tapi selesai."
+    "id": "masih salah dua. tapi selesai."
    },
    "card": {
     "en": "A timer. Ten questions.",
@@ -271,7 +271,7 @@
    },
    "vtt": {
     "en": "Wednesday, eight o'clock. A timer, ten questions. She still gets two wrong. But this time she finishes.",
-    "id": "Rabu, pukul delapan. Satu timer, sepuluh soal. Ia masih salah dua. Tapi kali ini ia selesai."
+    "id": "Rabu, pukul delapan. Satu timer, sepuluh soal. Ia masih salah dua, tetapi kali ini semua soal selesai dikerjakan."
    }
   },
   {
@@ -287,20 +287,20 @@
    "notes": [
     {
      "en": "ask a teammate for 15 minutes.",
-     "id": "minta 15 menit dari rekan setim."
+     "id": "minta waktu 15 menit ke rekan setim."
     },
     {
      "en": "rebuild one small report, alone.",
-     "id": "bangun ulang satu laporan kecil, sendiri."
+     "id": "buat ulang satu laporan kecil, sendiri."
     }
    ],
    "card": {
     "en": "For the new tool, a *different* answer.",
-    "id": "Untuk alat baru, jawabannya *berbeda*."
+    "id": "Untuk aplikasi baru, jawabannya *berbeda*."
    },
    "vtt": {
     "en": "For the new tool, the answer is different. She changes her method: fifteen minutes with a teammate, then one small report rebuilt by herself.",
-    "id": "Untuk alat baru, jawabannya berbeda. Ia mengubah caranya: lima belas menit bersama rekan setim, lalu membangun ulang satu laporan kecil sendirian."
+    "id": "Untuk aplikasi baru, jawabannya berbeda. Laras mengubah cara belajarnya: lima belas menit bertanya kepada rekan setim, lalu membuat ulang satu laporan kecil sendirian."
    }
   },
   {
@@ -312,46 +312,46 @@
    },
    "note": {
     "en": "it is just “the tool” now.",
-    "id": "sekarang cukup disebut “alatnya”."
+    "id": "kini tidak ada lagi yang menyebutnya “baru”."
    },
    "card": {
     "en": "Friday. Her first report in *the tool*.",
-    "id": "Jumat. Laporan pertamanya di *alat itu*."
+    "id": "Jumat. Laporan pertamanya di *aplikasi itu*."
    },
    "vtt": {
     "en": "Friday. Laras presents her first report in the new tool. Nobody calls it the new tool any more.",
-    "id": "Jumat. Laras mempresentasikan laporan pertamanya di alat baru. Tak ada lagi yang menyebutnya alat baru."
+    "id": "Jumat. Laras mempresentasikan laporan pertamanya yang dibuat dengan aplikasi baru. Tidak ada lagi yang menyebutnya aplikasi baru."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "A setback you process becomes",
-    "id": "Kemunduran yang kamu olah menjadi"
+    "id": "Kegagalan yang kamu olah menjadi"
    },
    "tiles": "DATA.",
    "note": {
     "en": "avoid it, and it becomes fear.",
-    "id": "dihindari, ia menjadi takut."
+    "id": "kalau dihindari, ia menjadi rasa takut."
    },
    "vtt": {
     "en": "A setback you process becomes data. A setback you avoid becomes fear.",
-    "id": "Kemunduran yang kamu olah menjadi data. Kemunduran yang kamu hindari menjadi takut."
+    "id": "Kegagalan yang kamu olah menjadi data. Kegagalan yang kamu hindari menjadi rasa takut."
    }
   },
   {
    "kind": "turn",
    "text": {
     "en": "Your turn: pick *one setback* from the last month.",
-    "id": "Giliranmu: pilih *satu kemunduran* dari sebulan terakhir."
+    "id": "Giliranmu: pilih *satu kegagalan* dari sebulan terakhir."
    },
    "stamp": {
     "en": "Run the loop",
-    "id": "Jalankan lingkarannya"
+    "id": "Jalankan siklusnya"
    },
    "vtt": {
     "en": "Now it is your turn. Pick one setback from the last month, and run the loop.",
-    "id": "Sekarang giliranmu. Pilih satu kemunduran dari sebulan terakhir, lalu jalankan lingkarannya."
+    "id": "Sekarang giliranmu. Pilih satu kegagalan dari sebulan terakhir, lalu jalankan siklusnya."
    }
   }
  ],

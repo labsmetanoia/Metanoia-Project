@@ -4,7 +4,7 @@
  "seed": 41,
  "title": {
   "en": "*Your lens*: why copied habits fade",
-  "id": "*Cara pandangmu*: kenapa kebiasaan tiruan cepat layu"
+  "id": "*Kacamatamu*: kenapa kebiasaan hasil meniru cepat pudar"
  },
  "places": {
   "start": {
@@ -29,7 +29,7 @@
    "kind": "title",
    "vtt": {
     "en": "Your lens: why copied habits fade.",
-    "id": "Cara pandangmu: kenapa kebiasaan tiruan cepat layu."
+    "id": "Kacamatamu: kenapa kebiasaan hasil meniru cepat pudar."
    }
   },
   {
@@ -41,7 +41,7 @@
    },
    "note": {
     "en": "a report. again.",
-    "id": "laporan. lagi."
+    "id": "laporan. lagi-lagi."
    },
    "card": {
     "en": "Two in the morning. Bima is *still typing*.",
@@ -49,7 +49,7 @@
    },
    "vtt": {
     "en": "It is two in the morning. Bima is finishing a report that is due at nine. Again.",
-    "id": "Pukul dua pagi. Bima sedang menyelesaikan laporan yang tenggatnya pukul sembilan. Lagi."
+    "id": "Pukul dua pagi. Bima masih mengebut laporan yang harus dikumpulkan pukul sembilan. Lagi-lagi begini."
    }
   },
   {
@@ -72,14 +72,14 @@
     {
      "t": {
       "en": "An earlier alarm",
-      "id": "Alarm lebih pagi"
+      "id": "Alarm yang lebih pagi"
      },
      "ok": false
     }
    ],
    "note": {
     "en": "each one lasted about a week.",
-    "id": "masing-masing bertahan seminggu."
+    "id": "masing-masing cuma bertahan seminggu."
    },
    "card": {
     "en": "He has tried *the fixes*.",
@@ -87,7 +87,7 @@
    },
    "vtt": {
     "en": "He has tried the fixes: a planner, an app, an earlier alarm. Each one lasted about a week.",
-    "id": "Ia sudah mencoba berbagai cara: buku agenda, aplikasi, alarm lebih pagi. Masing-masing bertahan sekitar seminggu."
+    "id": "Ia sudah mencoba berbagai cara: buku agenda, aplikasi, alarm yang lebih pagi. Masing-masing cuma bertahan sekitar seminggu."
    }
   },
   {
@@ -96,43 +96,43 @@
     {
      "t": {
       "en": "Practices · what you do",
-      "id": "Praktik · yang kamu lakukan"
+      "id": "Praktik · yang kamu kerjakan"
      },
      "hi": false
     },
     {
      "t": {
       "en": "Paradigms · the lens you see through",
-      "id": "Paradigma · cara pandangmu"
+      "id": "Paradigma · kacamatamu"
      },
      "hi": true
     },
     {
      "t": {
       "en": "Principles · true either way",
-      "id": "Prinsip · benar bagaimanapun"
+      "id": "Prinsip · tetap berlaku"
      },
      "hi": false
     }
    ],
    "note": {
     "en": "the problem sits one layer down.",
-    "id": "masalahnya ada satu lapis di bawah."
+    "id": "masalahnya ada satu lapis di bawahnya."
    },
    "card": {
     "en": "The fixes are practices. Think of *three layers*.",
-    "id": "Cara-cara itu praktik. Bayangkan *tiga lapisan*."
+    "id": "Semua cara itu baru praktik. Bayangkan *tiga lapisan*."
    },
    "vtt": {
     "en": "The fixes fail because they are practices. Think of three layers: practices are what you do, paradigms are the lens you see work through, and principles stay true whether you believe them or not.",
-    "id": "Cara-cara itu gagal karena semuanya praktik. Bayangkan tiga lapisan: praktik adalah yang kamu lakukan, paradigma adalah cara pandangmu terhadap pekerjaan, dan prinsip tetap benar entah kamu percaya atau tidak."
+    "id": "Semua cara itu gagal karena hanya menyentuh praktik. Bayangkan tiga lapisan: praktik adalah apa yang kamu kerjakan, paradigma adalah kacamata yang kamu pakai untuk memandang pekerjaan, dan prinsip tetap berlaku entah kamu percaya atau tidak."
    }
   },
   {
    "kind": "stamp",
    "label": {
     "en": "His lens",
-    "id": "Cara pandangnya"
+    "id": "Kacamatanya"
    },
    "sub": {
     "en": "the paradigm under the habit",
@@ -146,11 +146,11 @@
    ],
    "card": {
     "en": "So he *audits the lens*.",
-    "id": "Maka ia *memeriksa cara pandangnya*."
+    "id": "Maka ia *memeriksa kacamatanya*."
    },
    "vtt": {
     "en": "So he audits the lens. What would I have to believe for all-night work to make sense? Only pressure makes me work.",
-    "id": "Maka ia memeriksa cara pandangnya. Apa yang harus kupercaya supaya begadang terasa masuk akal? Aku baru bisa kerja kalau kepepet."
+    "id": "Maka ia memeriksa kacamatanya. Apa yang kupercayai sampai begadang terasa masuk akal? Jawabannya: aku baru bisa kerja kalau kepepet."
    }
   },
   {
@@ -163,7 +163,7 @@
    "tiles": "2",
    "note": {
     "en": "best pieces this year: both started early.",
-    "id": "karya terbaik tahun ini: dua-duanya dimulai awal."
+    "id": "dua karya terbaik tahun ini: sama-sama dicicil dari awal."
    },
    "card": {
     "en": "Then he tests that belief *against evidence*.",
@@ -171,14 +171,14 @@
    },
    "vtt": {
     "en": "Then he tests that belief against evidence. His two best pieces of work this year were both started early.",
-    "id": "Lalu ia menguji keyakinan itu dengan bukti. Dua karya terbaiknya tahun ini sama-sama dimulai lebih awal."
+    "id": "Lalu ia menguji keyakinan itu dengan bukti. Dua karya terbaiknya tahun ini justru sama-sama dicicil dari awal."
    }
   },
   {
    "kind": "strike",
    "label": {
     "en": "A new lens",
-    "id": "Cara pandang baru"
+    "id": "Kacamata baru"
    },
    "old": {
     "en": "only pressure makes me work.",
@@ -187,7 +187,7 @@
    "new": [
     {
      "en": "a start I schedule beats",
-     "id": "mulai yang kujadwalkan mengalahkan"
+     "id": "mulai yang kujadwalkan lebih baik daripada"
     },
     {
      "en": "a deadline I fear.",
@@ -196,11 +196,11 @@
    ],
    "card": {
     "en": "He *rewrites* it.",
-    "id": "Ia *menulis ulang*."
+    "id": "Ia *menulis ulang* keyakinannya."
    },
    "vtt": {
     "en": "A new lens: a start I schedule beats a deadline I fear. The practices follow by themselves.",
-    "id": "Cara pandang baru: mulai yang kujadwalkan mengalahkan tenggat yang kutakuti. Praktiknya menyusul dengan sendirinya."
+    "id": "Kacamata baru: mulai yang kujadwalkan lebih baik daripada tenggat yang kutakuti. Praktiknya ikut berubah dengan sendirinya."
    }
   },
   {
@@ -212,24 +212,24 @@
     },
     {
      "en": "Self-directed",
-     "id": "Mengarahkan diri"
+     "id": "Mandiri"
     },
     {
      "en": "Trusted with others",
-     "id": "Dipercaya memimpin"
+     "id": "Dipercaya dalam tim"
     }
    ],
    "note": {
     "en": "the middle step cannot be skipped.",
-    "id": "langkah tengah tidak bisa dilompati."
+    "id": "tahap tengah tidak bisa dilompati."
    },
    "card": {
     "en": "Growth at work follows *an order*.",
-    "id": "Pertumbuhan di tempat kerja punya *urutan*."
+    "id": "Berkembang di tempat kerja ada *urutannya*."
    },
    "vtt": {
     "en": "Growth at work follows an order. You start directed. Then self-directed: you own your responses, your direction and your schedule. Only then are you trusted with others.",
-    "id": "Pertumbuhan di tempat kerja punya urutan. Kamu mulai dengan diarahkan. Lalu mengarahkan diri: kamu memegang tanggapanmu, arahmu, dan jadwalmu. Baru setelah itu kamu dipercaya memimpin orang lain."
+    "id": "Berkembang di tempat kerja ada urutannya. Awalnya kamu diarahkan. Lalu kamu mandiri: respons, arah, dan jadwalmu ada di tanganmu sendiri. Baru setelah itu kamu dipercaya bekerja dengan dan memimpin orang lain."
    }
   },
   {
@@ -250,14 +250,14 @@
    },
    "vtt": {
     "en": "Three weeks later. It is Monday afternoon, the report is due on Thursday, and it is already half done. He did not find a better app. He changed the lens.",
-    "id": "Tiga minggu kemudian. Senin sore, laporan baru jatuh tempo Kamis, dan sudah setengah jadi. Ia tidak menemukan aplikasi yang lebih bagus. Ia mengubah cara pandangnya."
+    "id": "Tiga minggu kemudian. Senin sore, laporannya baru harus dikumpulkan Kamis, tetapi sudah setengah jadi. Bima tidak menemukan aplikasi yang lebih bagus. Ia mengganti kacamatanya."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "A changed lens changes many",
-    "id": "Cara pandang yang berubah mengubah banyak"
+    "id": "Kacamata yang berubah mengubah banyak"
    },
    "tiles": {
     "en": "HABITS.",
@@ -265,26 +265,26 @@
    },
    "note": {
     "en": "copied habits fade in weeks.",
-    "id": "kebiasaan tiruan layu dalam hitungan minggu."
+    "id": "kebiasaan hasil meniru pudar dalam hitungan minggu."
    },
    "vtt": {
     "en": "Practices copied without their lens fade in weeks. A changed lens changes many practices at once.",
-    "id": "Praktik yang ditiru tanpa cara pandangnya layu dalam hitungan minggu. Cara pandang yang berubah mengubah banyak praktik sekaligus."
+    "id": "Praktik yang ditiru tanpa kacamatanya akan pudar dalam hitungan minggu. Kacamata yang berubah mengubah banyak praktik sekaligus."
    }
   },
   {
    "kind": "turn",
    "text": {
     "en": "Your turn: take your *least effective habit* and ask:",
-    "id": "Giliranmu: ambil *kebiasaanmu yang paling tidak efektif* dan tanyakan:"
+    "id": "Giliranmu: pilih *kebiasaanmu yang paling tidak efektif*, lalu tanyakan:"
    },
    "stamp": {
     "en": "What would I have to believe?",
-    "id": "Apa yang harus kupercaya?"
+    "id": "Apa yang kupercayai?"
    },
    "vtt": {
     "en": "Now it is your turn. Take your least effective habit and ask: what would I have to believe for this to make sense?",
-    "id": "Sekarang giliranmu. Ambil kebiasaanmu yang paling tidak efektif dan tanyakan: apa yang harus kupercaya supaya ini masuk akal?"
+    "id": "Sekarang giliranmu. Pilih kebiasaanmu yang paling tidak efektif, lalu tanyakan: apa yang kupercayai sampai kebiasaan ini terasa masuk akal?"
    }
   }
  ],

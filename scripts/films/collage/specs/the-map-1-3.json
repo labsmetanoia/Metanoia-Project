@@ -42,15 +42,15 @@
    "tiles": "2",
    "note": {
     "en": "times she loses her place.",
-    "id": "kali ia kehilangan alur."
+    "id": "kali ia lupa mau bicara apa."
    },
    "card": {
     "en": "Nadia's first presentation goes *badly*.",
-    "id": "Presentasi pertama Nadia berjalan *buruk*."
+    "id": "Presentasi pertama Nadia *berantakan*."
    },
    "vtt": {
     "en": "Nadia's first presentation at her internship goes badly. She loses her place twice.",
-    "id": "Presentasi pertama Nadia di tempat magang berjalan buruk. Ia kehilangan alur dua kali."
+    "id": "Presentasi pertama Nadia di tempat magang berantakan. Dua kali ia lupa mau bicara apa."
    }
   },
   {
@@ -58,7 +58,7 @@
    "icon": "chat",
    "label": {
     "en": "That night, on repeat",
-    "id": "Malam itu, berulang-ulang"
+    "id": "Malam itu, terus terngiang"
    },
    "note": {
     "en": "“I am just bad at presenting.”",
@@ -66,18 +66,18 @@
    },
    "card": {
     "en": "It sounds like a fact. It is a *full stop*.",
-    "id": "Terdengar seperti fakta. Padahal itu *titik*."
+    "id": "Terdengar seperti fakta. Padahal itu *jalan buntu*."
    },
    "vtt": {
     "en": "That night, one sentence plays on repeat: I am just bad at presenting. It sounds like a fact. It is actually a full stop. Nothing comes after it.",
-    "id": "Malam itu, satu kalimat terus terulang: aku memang payah presentasi. Terdengar seperti fakta. Padahal itu titik. Tidak ada kelanjutannya."
+    "id": "Malam itu, satu kalimat terus terngiang: aku memang payah presentasi. Kalimat itu terdengar seperti fakta. Padahal itu jalan buntu: tidak ada yang bisa dilakukan setelahnya."
    }
   },
   {
    "kind": "strike",
    "label": {
     "en": "From a verdict to a method",
-    "id": "Dari vonis ke metode"
+    "id": "Dari vonis ke cara"
    },
    "old": {
     "en": "I am bad at presenting.",
@@ -86,20 +86,20 @@
    "new": [
     {
      "en": "I have not trained presenting",
-     "id": "Aku belum melatih presentasi"
+     "id": "Aku belum pernah melatih presentasi"
     },
     {
      "en": "with a method yet.",
-     "id": "dengan metode."
+     "id": "dengan cara yang benar."
     }
    ],
    "card": {
     "en": "So she *crosses it out*.",
-    "id": "Maka ia *mencoretnya*."
+    "id": "Maka ia *mencoret kalimat itu*."
    },
    "vtt": {
     "en": "A verdict about yourself leaves nothing to do next. So she crosses it out: I have not trained presenting with a method yet.",
-    "id": "Vonis tentang diri sendiri tidak menyisakan apa pun untuk dikerjakan. Maka ia mencoretnya: aku belum melatih presentasi dengan metode."
+    "id": "Vonis terhadap diri sendiri tidak menyisakan apa pun untuk dikerjakan. Maka ia mencoretnya dan menulis: aku belum pernah melatih presentasi dengan cara yang benar."
    }
   },
   {
@@ -107,11 +107,11 @@
    "items": [
     {
      "en": "Rehearse twice",
-     "id": "Latihan dua kali"
+     "id": "Berlatih dua kali"
     },
     {
      "en": "Out loud",
-     "id": "Bersuara"
+     "id": "Dengan suara lantang"
     },
     {
      "en": "With a timer",
@@ -124,11 +124,11 @@
    },
    "card": {
     "en": "A method leaves *something to do*.",
-    "id": "Metode menyisakan *sesuatu untuk dikerjakan*."
+    "id": "Kalau ada caranya, ada *yang bisa dikerjakan*."
    },
    "vtt": {
     "en": "Now there is a next step: rehearse twice, out loud, with a timer.",
-    "id": "Sekarang ada langkah berikutnya: latihan dua kali, bersuara, pakai timer."
+    "id": "Sekarang ada langkah berikutnya: berlatih dua kali, dengan suara lantang, pakai timer."
    }
   },
   {
@@ -158,15 +158,15 @@
    ],
    "note": {
     "en": "none of it moves when she pushes.",
-    "id": "tak satu pun bergerak saat ia dorong."
+    "id": "tidak satu pun berubah, sekeras apa pun ia berusaha."
    },
    "card": {
     "en": "The second belief: *where her energy goes*.",
-    "id": "Keyakinan kedua: *ke mana tenaganya pergi*."
+    "id": "Keyakinan kedua: *ke mana energinya dipakai*."
    },
    "vtt": {
     "en": "The second belief is about energy. Nadia worries about the job market, the other interns, and what her supervisor thinks of her. None of that moves when she pushes.",
-    "id": "Keyakinan kedua menyangkut tenaga. Nadia mencemaskan pasar kerja, anak magang lain, dan penilaian atasannya. Tak satu pun bergerak saat ia dorong."
+    "id": "Keyakinan kedua menyangkut energi. Nadia mencemaskan pasar kerja, anak magang lain, dan penilaian atasannya. Tidak satu pun dari ketiganya berubah, sekeras apa pun ia berusaha."
    }
   },
   {
@@ -175,7 +175,7 @@
     {
      "t": {
       "en": "Her rehearsals",
-      "id": "Latihannya"
+      "id": "Latihannya sendiri"
      },
      "ok": true
     },
@@ -189,15 +189,15 @@
    ],
    "note": {
     "en": "these move.",
-    "id": "yang ini bergerak."
+    "id": "yang ini bisa ia ubah."
    },
    "card": {
     "en": "Inside her control:",
-    "id": "Di dalam kendalinya:"
+    "id": "Yang ada dalam kendalinya:"
    },
    "vtt": {
     "en": "Her rehearsals do. So do the questions she asks.",
-    "id": "Latihannya bergerak. Begitu juga pertanyaan yang ia ajukan."
+    "id": "Latihannya bisa ia ubah. Begitu juga pertanyaan yang ia ajukan."
    }
   },
   {
@@ -210,26 +210,26 @@
     },
     "sub": {
      "en": "energy compounds",
-     "id": "tenaga berlipat"
+     "id": "energi berbuah"
     }
    },
    "b": {
     "label": {
      "en": "Everything else",
-     "id": "Sisanya"
+     "id": "Hal lain"
     },
     "sub": {
      "en": "energy evaporates",
-     "id": "tenaga menguap"
+     "id": "energi terbuang"
     }
    },
    "card": {
     "en": "Energy *compounds* in one place only.",
-    "id": "Tenaga hanya *berlipat* di satu tempat."
+    "id": "Energi hanya *berbuah* di satu tempat."
    },
    "vtt": {
     "en": "Energy spent inside your control compounds. Energy spent on the rest evaporates.",
-    "id": "Tenaga yang dipakai di dalam kendalimu berlipat. Tenaga yang dipakai untuk sisanya menguap."
+    "id": "Energi yang kamu pakai untuk hal dalam kendalimu membuahkan hasil. Energi untuk hal lain terbuang percuma."
    }
   },
   {
@@ -242,15 +242,15 @@
    "tiles": "2",
    "note": {
     "en": "“where did you lose me?”",
-    "id": "“di bagian mana aku membuatmu bingung?”"
+    "id": "“di bagian mana kamu mulai bingung?”"
    },
    "card": {
     "en": "She rehearses *twice*, and asks one question.",
-    "id": "Ia latihan *dua kali*, dan mengajukan satu pertanyaan."
+    "id": "Ia berlatih *dua kali*, lalu mengajukan satu pertanyaan."
    },
    "vtt": {
     "en": "So she rehearses twice with a teammate and a timer, and asks him one question: where did you lose me?",
-    "id": "Maka ia latihan dua kali bersama rekan setim dan sebuah timer, lalu mengajukan satu pertanyaan: di bagian mana aku membuatmu bingung?"
+    "id": "Maka ia berlatih dua kali bersama seorang rekan, pakai timer, lalu bertanya: di bagian mana kamu mulai bingung?"
    }
   },
   {
@@ -262,15 +262,15 @@
    },
    "note": {
     "en": "not perfect. clearly better.",
-    "id": "belum sempurna. jelas lebih baik."
+    "id": "belum sempurna. tapi jelas lebih baik."
    },
    "card": {
     "en": "Ability turned out to be *a variable*.",
-    "id": "Kemampuan ternyata *sebuah variabel*."
+    "id": "Ternyata kemampuan itu *bisa berubah*."
    },
    "vtt": {
     "en": "Her second presentation is not perfect. It is clearly better. Ability turned out to be a variable.",
-    "id": "Presentasi keduanya belum sempurna. Tapi jelas lebih baik. Kemampuan ternyata sebuah variabel."
+    "id": "Presentasi keduanya belum sempurna, tetapi jelas lebih baik. Ternyata kemampuan itu bisa berubah."
    }
   },
   {
@@ -281,7 +281,7 @@
    },
    "sub": {
     "en": "the only setting for your audit",
-    "id": "satu-satunya setelan untuk auditmu"
+    "id": "satu-satunya cara mengisi auditmu"
    },
    "notes": [
     {
@@ -290,23 +290,23 @@
     },
     {
      "en": "no self-promotion.",
-     "id": "tanpa memuji diri."
+     "id": "tanpa memoles diri."
     }
    ],
    "card": {
     "en": "Next: your personal audit. One setting:",
-    "id": "Berikutnya: audit pribadimu. Satu setelan:"
+    "id": "Berikutnya: audit pribadimu. Syaratnya satu:"
    },
    "vtt": {
     "en": "Your personal audit comes next. It only works at one setting: honest. That means no self-punishment and no self-promotion.",
-    "id": "Berikutnya audit pribadimu. Audit itu hanya bekerja di satu setelan: jujur. Artinya tanpa menghukum diri dan tanpa memuji diri."
+    "id": "Berikutnya adalah audit pribadimu. Audit itu hanya berguna kalau kamu mengisinya dengan jujur: tanpa menghukum diri dan tanpa memoles diri."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "Kind to the person, ruthless about the",
-    "id": "Ramah pada orangnya, tegas pada"
+    "id": "Lembut kepada dirimu, tegas kepada"
    },
    "tiles": {
     "en": "DATA.",
@@ -314,26 +314,26 @@
    },
    "note": {
     "en": "“bad at X” is a full stop.",
-    "id": "“payah di X” adalah titik."
+    "id": "“payah di X” adalah jalan buntu."
    },
    "vtt": {
     "en": "Kind to the person, ruthless about the data. “I am bad at X” is a full stop. “I have not trained X with a method yet” is a to-do.",
-    "id": "Ramah pada orangnya, tegas pada datanya. “Aku payah di X” adalah titik. “Aku belum melatih X dengan metode” adalah daftar kerja."
+    "id": "Lembut kepada dirimu, tegas kepada datanya. “Aku payah di X” adalah jalan buntu. “Aku belum melatih X dengan cara yang benar” adalah tugas yang bisa dikerjakan."
    }
   },
   {
    "kind": "turn",
    "text": {
     "en": "Your turn: catch *one verdict* in your self-talk today.",
-    "id": "Giliranmu: tangkap *satu vonis* dalam omongan batinmu hari ini."
+    "id": "Giliranmu: tangkap *satu vonis* yang kamu ucapkan kepada dirimu hari ini."
    },
    "stamp": {
     "en": "Rewrite it as a method",
-    "id": "Tulis ulang jadi metode"
+    "id": "Ubah menjadi tugas"
    },
    "vtt": {
     "en": "Now it is your turn. Catch one verdict in your own self-talk today, and rewrite it as a method.",
-    "id": "Sekarang giliranmu. Tangkap satu vonis dalam omongan batinmu hari ini, lalu tulis ulang menjadi metode."
+    "id": "Sekarang giliranmu. Tangkap satu vonis yang kamu ucapkan kepada dirimu sendiri hari ini, lalu ubah menjadi tugas yang bisa dikerjakan."
    }
   }
  ],
