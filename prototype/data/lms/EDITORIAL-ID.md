@@ -113,7 +113,20 @@ compassion → kepedulian · vulnerability → keterbukaan · boundary → batas
 Disagreement Ladder → Tangga Berbeda Pendapat · fundamentals → ilmu dasar ·
 tools expire → alat cepat usang · learning loop → siklus belajar · three
 gates → tiga pintu · human in the loop → manusia yang tetap memegang kendali ·
-tool (software) → aplikasi · employer → perusahaan · feedback → masukan.
+tool (software) → aplikasi · employer → perusahaan · feedback → masukan ·
+perceived effort → rasa berat · effort template → templat usaha · committed
+action → tindakan berkomitmen · inner circle → lingkaran terdekat · cool-down
+menu → daftar pendinginan · mismatch (conversation types) → salah sambung ·
+understood disagreement → berbeda pendapat tetapi saling paham · restating →
+mengulang dengan kata-kata sendiri · stakes → risiko · Task Exposure Map →
+Peta Tugas dan AI · future scan → pemindaian masa depan · skill bets →
+taruhan keterampilan · three chairs → tiga kursi · capture → penampung.
+
+**Modul 6.** three-question debrief → refleksi tiga pertanyaan · worked
+answer → contoh pembahasan · career signal → petunjuk karier · signal (to an
+employer) → tanda minat · run (a track, a simulation) → kerjakan · direction
+hypothesis → hipotesis arah · status call → rapat status · break point (in a
+funnel) → titik macet · talent pool → daftar kandidat.
 
 ## Glosarium umum (semua produk)
 
