@@ -2,11 +2,12 @@
 /**
  * Apply an editorial patch to the Indonesian text of an LMS registry.
  *
- *   node scripts/i18n/apply.js <slug> <patch.txt> [--dry]
+ *   node scripts/i18n/apply.js <slug> <patch.txt> [--lesson <n>] [--dry]
  *
  * A patch is plain text: a line "#<key>" (the key extract.js printed), then the new Indonesian text on
  * the following line(s) up to the next "#<key>" or a blank line. "\n" stands for a line break inside a
- * text. Every occurrence of the pair is updated. The English is never changed.
+ * text. Every occurrence of the pair is updated (with --lesson, only inside that lesson: short labels such
+ * as "Attention" recur across lessons with different meanings). The English is never changed.
  *
  * Refuses a patch whose text loses or gains an HTML tag, an arrow, or a {placeholder} compared with the
  * text it replaces, and reports keys it could not find (already changed, or mistyped).
@@ -16,6 +17,7 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const ROOT = path.join(__dirname, '..', '..', 'prototype', 'data', 'lms');
 const [slug, patchFile] = process.argv.slice(2);
 const dry = process.argv.includes('--dry');
+const li = process.argv.indexOf('--lesson'), only = li > 0 ? process.argv[li + 1] : null;
 if (!slug || !patchFile) { console.error('usage: apply.js <slug> <patch.txt> [--dry]'); process.exit(2); }
 const file = path.join(ROOT, slug + '.js');
 const src = fs.readFileSync(file, 'utf8');
@@ -50,7 +52,7 @@ function walk(o) {
   }
   for (const k of Object.keys(o)) if (k !== 'en' && k !== 'id') walk(o[k]);
 }
-walk(C);
+if (only) C.modules.forEach(m => m.lessons.forEach(l => { if (l.n === only) walk(l); })); else walk(C);
 const missing = [...patch.keys()].filter(k => !used.has(k));
 if (missing.length) console.error('not found: ' + missing.join(' '));
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
