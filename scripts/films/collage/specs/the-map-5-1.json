@@ -167,7 +167,7 @@
    "notes": [
     {
      "en": "it may shrink: six hours, one walk.",
-     "id": "boleh diperkecil: enam jam, satu kali jalan kaki."
+     "id": "boleh diperkecil: enam jam, sekali jalan."
     },
     {
      "en": "it never goes to zero.",
@@ -345,7 +345,7 @@
    "kind": "quote",
    "text": {
     "en": "A floor you never break beats a ceiling you never",
-    "id": "Batas minimum yang terpenuhi lebih baik daripada target tinggi yang tak pernah"
+    "id": "Batas minimum yang terpenuhi lebih baik daripada target tinggi yang tidak pernah"
    },
    "tiles": {
     "en": "REACH.",

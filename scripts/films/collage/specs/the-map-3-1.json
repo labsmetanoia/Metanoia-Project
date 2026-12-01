@@ -128,7 +128,7 @@
     {
      "t": {
       "en": "Judges every plan, makes none",
-      "id": "Mengkritik semua rencana, tak pernah membuat sendiri"
+      "id": "Mengkritik semua rencana, tidak pernah membuat"
      },
      "ok": false
     },
@@ -204,7 +204,7 @@
    },
    "note": {
     "en": "first-years. after midterms. signed up, then absent.",
-    "id": "mahasiswa tahun pertama. setelah UTS. mendaftar, tapi tidak hadir."
+    "id": "mahasiswa baru. setelah UTS. daftar, tapi tidak hadir."
    },
    "card": {
     "en": "Every student sits on *exactly one branch*.",
@@ -220,7 +220,7 @@
    "tiles": "9→30",
    "unit": {
     "en": "first-years a week, by end of term",
-    "id": "mahasiswa tahun pertama per minggu, pada akhir semester"
+    "id": "mahasiswa per minggu, di akhir semester"
    },
    "note": {
     "en": "current state. desired state.",
@@ -244,7 +244,7 @@
    },
    "note": {
     "en": "sessions clash with the new lab schedule.",
-    "id": "sesi tutor bentrok dengan jadwal praktikum yang baru."
+    "id": "sesi tutor bentrok dengan jadwal praktikum."
    },
    "card": {
     "en": "And she names what is *in the way*.",
