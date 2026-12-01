@@ -11419,58 +11419,58 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Not every problem is something broken; many are somewhere you want to get to. This lesson turns the method towards goals (set a solid goal, calculate the gap, work out how to close it, check your reasons with data) and then towards choices between options, first with pros and cons and then with weighted criteria. One case carries it: Dewi, who needs a language score for a scholarship and has to choose how to prepare. Three cases at the end are yours to work. <b>Original version.</b> Not every problem is something broken; many are somewhere you want to get to. This lesson turns the method towards goals (set a solid goal, calculate the gap, hypothesise how to close it, check the hypothesis with data) and then towards choices between options with pros-and-cons and a weighted criteria table. Two cases carry it: a student saving for a laptop, and a footballer choosing between two academies. Three cases of your own close the module.",
-      "id": "Tidak semua masalah berupa sesuatu yang rusak; banyak yang berupa tempat yang ingin kamu tuju. Pelajaran ini mengarahkan metodenya ke tujuan (tetapkan tujuan yang kokoh, hitung kesenjangannya, cari cara menutupnya, periksa alasan-alasanmu dengan data) lalu ke pilihan di antara beberapa opsi, mula-mula dengan untung-rugi lalu dengan kriteria berbobot. Satu kasus membawanya: Dewi, yang membutuhkan skor bahasa untuk beasiswa dan harus memilih cara mempersiapkannya. Tiga kasus di akhir menjadi bagianmu untuk dikerjakan. <b>Versi awal.</b> Tidak semua masalah berupa sesuatu yang rusak. Banyak masalah berupa tempat yang ingin kamu tuju. Pelajaran ini mengarahkan metodenya ke tujuan (tetapkan tujuan yang kokoh, hitung kesenjangannya, rumuskan hipotesis cara menutupnya, cek hipotesis itu dengan data), lalu ke pilihan di antara beberapa opsi dengan daftar untung-rugi dan tabel kriteria berbobot. Ada dua kasus yang menopangnya: seorang mahasiswa yang menabung untuk membeli laptop, dan seorang pemain sepak bola yang harus memilih di antara dua akademi. Tiga kasusmu sendiri menutup modul ini."
+      "id": "Tidak semua masalah berupa sesuatu yang rusak; banyak yang berupa tempat yang ingin kamu tuju. Pelajaran ini mengarahkan metodenya ke tujuan (tetapkan tujuan yang jelas, hitung kesenjangannya, cari cara menutupnya, periksa alasan-alasanmu dengan data) lalu ke pilihan di antara beberapa pilihan, mula-mula dengan untung-rugi lalu dengan kriteria berbobot. Satu kasus membawanya: Dewi, yang membutuhkan skor bahasa untuk beasiswa dan harus memilih cara mempersiapkannya. Tiga kasus di akhir menjadi bagianmu untuk dikerjakan. <b>Versi awal.</b> Tidak semua masalah berupa sesuatu yang rusak. Banyak masalah berupa tempat yang ingin kamu tuju. Pelajaran ini mengarahkan metodenya ke tujuan (tetapkan tujuan yang jelas, hitung kesenjangannya, rumuskan hipotesis cara menutupnya, cek hipotesis itu dengan data), lalu ke pilihan di antara beberapa pilihan dengan daftar untung-rugi dan tabel kriteria berbobot. Ada dua kasus yang menopangnya: seorang mahasiswa yang menabung untuk membeli laptop, dan seorang pemain sepak bola yang harus memilih di antara dua akademi. Tiga kasusmu sendiri menutup modul ini."
      },
      "objectives": [
       {
        "en": "Write a solid goal (what, by when, under which conditions) and calculate the gap between it and the do-nothing forecast.",
-       "id": "Menulis tujuan yang kokoh (apa, kapan, dengan syarat apa), lalu menghitung kesenjangannya terhadap perkiraan kalau tidak ada yang berubah."
+       "id": "Menulis tujuan yang jelas (apa, kapan, dengan syarat apa), lalu menghitung kesenjangannya dibandingkan perkiraan hasil kalau tidak ada yang berubah."
       },
       {
        "en": "Stack your plan as a pyramid of reasons that add up to the conclusion, and check each reason with data.",
-       "id": "Menyusun rencanamu sebagai piramida alasan yang menjumlah ke kesimpulan, dan memeriksa setiap alasan dengan data."
+       "id": "Menyusun rencanamu sebagai piramida alasan yang jumlahnya cukup untuk menopang kesimpulan, lalu menguji setiap alasan dengan data."
       },
       {
        "en": "Decide between options with a pros-and-cons list, then with a table of weighted criteria.",
-       "id": "Memilih di antara opsi dengan daftar untung-rugi, lalu dengan tabel kriteria berbobot."
+       "id": "Memilih di antara beberapa pilihan dengan daftar untung-rugi, lalu dengan tabel kriteria berbobot."
       },
       {
        "en": "Challenge your own conclusion before acting: ask people who have done it, test assumptions, look for the overlooked option.",
-       "id": "Menantang kesimpulanmu sendiri sebelum bertindak: bertanya kepada orang yang sudah pernah menjalaninya, menguji asumsi, dan mencari opsi yang terlewat."
+       "id": "Menguji kesimpulanmu sendiri sebelum bertindak: bertanya kepada orang yang sudah pernah menjalaninya, menguji asumsi, dan mencari pilihan yang terlewat."
       },
       {
        "en": "Original version · Build a hypothesis pyramid whose reasons add up to the conclusion, and check each reason with data.",
-       "id": "Versi awal · Menyusun piramida hipotesis yang alasan-alasannya menjumlah menjadi kesimpulannya, lalu mengecek setiap alasan dengan data."
+       "id": "Versi awal · Menyusun piramida hipotesis yang alasan-alasannya cukup untuk menopang kesimpulannya, lalu mengecek setiap alasan dengan data."
       },
       {
        "en": "Original version · Decide between options with a pros-and-cons list, then a criteria-and-evaluation table with weights.",
-       "id": "Versi awal · Memutuskan di antara beberapa opsi dengan daftar untung-rugi, lalu dengan tabel kriteria dan penilaian yang berbobot."
+       "id": "Versi awal · Memutuskan di antara beberapa pilihan dengan daftar untung-rugi, lalu dengan tabel kriteria dan penilaian yang berbobot."
       }
      ],
      "takeawaysLead": {
       "en": "Four things to carry out of Module 3 into the rest of The Map:",
-      "id": "Empat hal yang perlu kamu bawa dari Modul 3 ke bagian The Map selanjutnya:"
+      "id": "Empat hal dari Modul 3 yang perlu kamu bawa ke bagian The Map selanjutnya:"
      },
      "takeaways": [
       {
        "en": "A goal you cannot calculate a gap for is a wish; add the what, the when and the constraints, and the gap becomes a number you can plan against.",
-       "id": "Tujuan yang kesenjangannya tidak bisa dihitung hanyalah keinginan. Tambahkan apa, kapan, dan batasannya, maka kesenjangannya menjadi angka yang bisa direncanakan."
+       "id": "Tujuan yang kesenjangannya tidak bisa dihitung hanyalah keinginan. Tambahkan apa, kapan, dan syaratnya, maka kesenjangannya menjadi angka yang bisa direncanakan."
       },
       {
        "en": "A pyramid of reasons keeps you honest: if the reasons do not add up to the conclusion, you do not have a plan yet.",
-       "id": "Piramida alasan menjagamu tetap jujur: jika alasan-alasannya tidak menjumlah ke kesimpulan, kamu belum punya rencana."
+       "id": "Piramida alasan membuatmu tetap jujur: kalau alasan-alasannya tidak cukup untuk menopang kesimpulan, kamu belum punya rencana."
       },
       {
        "en": "Criteria come from the goal, and weights come from the criteria; the moment cost outweighs speaking practice, the goal has quietly changed.",
-       "id": "Kriteria datang dari tujuan, dan bobot datang dari kriteria; begitu biaya lebih berat daripada latihan berbicara, tujuannya diam-diam sudah berubah."
+       "id": "Kriteria diturunkan dari tujuan, dan bobot diturunkan dari kriteria; kalau biaya mulai dianggap lebih penting daripada latihan berbicara, berarti tujuannya diam-diam sudah berubah."
       },
       {
        "en": "One message to someone who has done it beats a week of anxious thinking.",
-       "id": "Satu pesan kepada orang yang sudah menjalaninya mengalahkan seminggu berpikir dengan cemas."
+       "id": "Satu pesan kepada orang yang sudah pernah menjalaninya lebih berguna daripada seminggu berpikir sambil cemas."
       },
       {
        "en": "Original version · The hypothesis pyramid keeps you honest: if the reasons do not add up to the conclusion, you do not have a plan yet.",
-       "id": "Versi awal · Piramida hipotesis menjaga kejujuranmu. Kalau alasan-alasannya tidak menjumlah menjadi kesimpulannya, kamu belum punya rencana."
+       "id": "Versi awal · Piramida hipotesis menjaga kejujuranmu. Kalau alasan-alasannya tidak cukup untuk menopang kesimpulannya, kamu belum punya rencana."
       },
       {
        "en": "Original version · Criteria come from the goal, and weights come from the criteria; the moment “exciting city” outweighs “chance to play”, the goal has quietly changed.",
@@ -11478,7 +11478,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Original version · Worry less, act more: three e-mails and one conversation with someone who has done it beat a week of anxious thinking.",
-       "id": "Versi awal · Kurangi cemas, perbanyak bertindak. Tiga email dan satu obrolan dengan orang yang sudah pernah menjalaninya mengalahkan seminggu berpikir sambil cemas."
+       "id": "Versi awal · Kurangi cemas, perbanyak bertindak. Tiga email dan satu obrolan dengan orang yang sudah pernah menjalaninya lebih berguna daripada seminggu berpikir sambil cemas."
       }
      ],
      "diagram": {
@@ -11495,11 +11495,11 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Set a solid goal",
-         "id": "Tetapkan tujuan yang kokoh"
+         "id": "Tetapkan tujuan yang jelas"
         },
         "sub": {
          "en": "What, by when, under which conditions: a score of 6.5, by 1 March, without leaving her job",
-         "id": "Apa, kapan, dengan syarat apa: skor 6,5, sebelum 1 Maret, tanpa meninggalkan pekerjaannya"
+         "id": "Apa, kapan, dengan syarat apa: skor 6,5, paling lambat 1 Maret, tanpa berhenti dari pekerjaannya"
         }
        },
        {
@@ -11509,23 +11509,23 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Goal minus the do-nothing forecast: 6.5 − 5.9 = 0.6",
-         "id": "Tujuan dikurangi perkiraan jika tak berbuat apa-apa: 6,5 − 5,9 = 0,6"
+         "id": "Tujuan dikurangi perkiraan hasil kalau tidak berbuat apa-apa: 6,5 − 5,9 = 0,6"
         }
        },
        {
         "h": {
          "en": "Hypothesise how to close it",
-         "id": "Rumuskan hipotesis cara menutupnya"
+         "id": "Susun hipotesis cara menutupnya"
         },
         "sub": {
          "en": "A logic tree of options, pruned by the conditions, stacked into a pyramid of reasons",
-         "id": "Pohon logika berisi opsi, dipangkas oleh syaratnya, disusun menjadi piramida alasan"
+         "id": "Pohon logika berisi pilihan, dipangkas sesuai syaratnya, lalu disusun menjadi piramida alasan"
         }
        },
        {
         "h": {
          "en": "Check, plan, act",
-         "id": "Cek, rencanakan, bertindak"
+         "id": "Cek, rencanakan, jalankan"
         },
         "sub": {
          "en": "Test each reason with data, then schedule, monitor and revise",
@@ -11535,11 +11535,11 @@ window.MT_LMS['the-map'] = {
       ],
       "note": {
        "en": "Compare with Exhibit 1 in 3.1: the loop is the same, but step 1 now sets a destination instead of describing a breakdown, and step 2 measures distance instead of hunting a cause.",
-       "id": "Bandingkan dengan Gambar 1 di Pelajaran 3.1: putarannya sama, tetapi langkah 1 sekarang menetapkan tujuan alih-alih menggambarkan kerusakan, dan langkah 2 mengukur jarak alih-alih memburu penyebab."
+       "id": "Bandingkan dengan Gambar 1 di Pelajaran 3.1: siklusnya sama, tetapi di langkah 1 kamu sekarang menetapkan tujuan, bukan menggambarkan apa yang rusak, dan di langkah 2 kamu mengukur jarak, bukan mencari penyebab."
       },
       "longdesc": {
        "en": "A four-node flow read left to right. Node one, set a solid goal with what, when and conditions. Node two, calculate the gap between the goal and the forecast if nothing changes. Node three, work out how to close the gap with a pruned logic tree of options stacked into a pyramid of reasons. Node four, check each reason with data, then plan, monitor and revise.",
-       "id": "Alur empat simpul yang dibaca dari kiri ke kanan. Simpul satu, tetapkan tujuan yang kokoh dengan apa, kapan, dan syaratnya. Simpul dua, hitung kesenjangan antara tujuan dan perkiraan jika tak ada yang berubah. Simpul tiga, cari cara menutup kesenjangan dengan pohon logika berisi opsi yang sudah dipangkas, lalu susun menjadi piramida alasan. Simpul empat, periksa setiap alasan dengan data, lalu rencanakan, pantau, dan perbaiki."
+       "id": "Alur empat simpul yang dibaca dari kiri ke kanan. Simpul satu, tetapkan tujuan yang jelas dengan apa, kapan, dan syaratnya. Simpul dua, hitung kesenjangan antara tujuan dan perkiraan hasil kalau tidak ada yang berubah. Simpul tiga, cari cara menutup kesenjangan dengan pohon logika berisi pilihan yang sudah dipangkas, lalu susun menjadi piramida alasan. Simpul empat, uji setiap alasan dengan data, lalu rencanakan, pantau, dan perbaiki."
       }
      },
      "sections": [
@@ -11547,11 +11547,11 @@ window.MT_LMS['the-map'] = {
        "icon": "target",
        "h": {
         "en": "Steps 1–2: a solid goal and a gap you can count",
-        "id": "Langkah 1–2: tujuan yang kokoh dan kesenjangan yang bisa dihitung"
+        "id": "Langkah 1–2: tujuan yang jelas dan kesenjangan yang bisa dihitung"
        },
        "body": {
         "en": "A <b>solid goal</b> has three parts: what (a language test score of 6.5), by when (1 March), and under which conditions (without leaving her part-time job). The conditions matter as much as the number. They are what let you cut options later without agonising: an intensive course that needs her afternoons is out before it is even discussed. Then forecast the do-nothing case honestly. Dewi scores 5.5 today, and at her current pace of self-study she gains about 0.1 a month, so by 1 March she reaches 5.9. The <b>gap</b> is 6.5 − 5.9 = 0.6. The number does two things. It ends the vague hope that “it will probably work out” (it will not), and it sets the size of the change needed, so you know whether one lever is enough or three are required. The same arithmetic works for money (savings today plus monthly saving, against a price and a date), for a GPA (3.0 now, 3.4 needed, four semesters left) or for a job search (three applications a week now, twelve interviews needed by June).",
-        "id": "<b>Tujuan yang kokoh</b> punya tiga bagian: apa (skor tes bahasa 6,5), kapan (1 Maret), dan dengan syarat apa (tanpa meninggalkan kerja paruh waktunya). Syaratnya sama penting dengan angkanya. Syarat itulah yang kelak membuatmu bisa memangkas pilihan tanpa bimbang: kursus intensif yang menyita sorenya gugur bahkan sebelum dibahas. Lalu perkirakan dengan jujur apa yang terjadi jika kamu tak berbuat apa-apa. Skor Dewi hari ini 5,5, dan dengan laju belajar mandirinya sekarang ia naik sekitar 0,1 per bulan, sehingga pada 1 Maret ia mencapai 5,9. <b>Kesenjangannya</b> adalah 6,5 − 5,9 = 0,6. Angka itu melakukan dua hal. Ia mengakhiri harapan samar bahwa “sepertinya nanti juga beres” (tidak akan), dan ia menetapkan besarnya perubahan yang dibutuhkan, sehingga kamu tahu cukup satu tuas atau perlu tiga. Hitungan yang sama berlaku untuk uang (tabungan hari ini ditambah tabungan bulanan, dibandingkan dengan harga dan tanggal), untuk IPK (3,0 sekarang, butuh 3,4, tersisa empat semester), atau untuk pencarian kerja (tiga lamaran seminggu sekarang, butuh dua belas wawancara sebelum Juni)."
+        "id": "<b>Tujuan yang jelas</b> punya tiga bagian: apa (skor tes bahasa Inggris 6,5), kapan (1 Maret), dan dengan syarat apa (tanpa berhenti dari kerja paruh waktunya). Syarat sama pentingnya dengan angka. Berkat syarat itu, nanti kamu bisa mencoret pilihan tanpa bimbang: kursus intensif yang menyita waktu sorenya langsung gugur, bahkan sebelum dibahas. Lalu perkirakan dengan jujur apa yang terjadi kalau kamu tidak berbuat apa-apa. Skor Dewi hari ini 5,5. Dengan kecepatan belajar mandirinya sekarang, skornya naik sekitar 0,1 per bulan, sehingga pada 1 Maret ia akan sampai di 5,9. <b>Kesenjangannya</b> adalah 6,5 − 5,9 = 0,6. Angka itu berguna untuk dua hal. Pertama, angka itu menghentikan pikiran “nanti juga beres sendiri” (tidak akan). Kedua, angka itu menunjukkan seberapa besar perubahan yang diperlukan, sehingga kamu tahu apakah cukup satu cara atau perlu tiga. Hitungan yang sama berlaku untuk uang (tabungan hari ini ditambah tabungan bulanan, dibandingkan dengan harga dan tanggalnya), untuk IPK (sekarang 3,0, butuh 3,4, tersisa empat semester), atau untuk mencari kerja (sekarang tiga lamaran seminggu, butuh dua belas wawancara sebelum Juni)."
        }
       },
       {
@@ -11562,40 +11562,40 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "List the options with a logic tree (improve writing, listening, reading or speaking; study alone, with a partner or with a teacher) and cut the branches that break your conditions. Then stack the survivors into a <b>pyramid of reasons</b>: the conclusion on top (“I can close 0.6 by 1 March”), and under it the reasons that add up to it (writing +0.2, listening +0.2, speaking +0.2). The pyramid is only as good as its arithmetic: if the reasons sum to 0.4, you do not have a plan yet. Then check each reason with the analysis plan from 3.2. Dewi took two timed practice tests three weeks apart. Writing and listening improved as she had assumed. Speaking did not move at all: practising alone, she had nobody to answer. One reason had failed its check, so the plan changed before the deadline arrived. She needed a speaking partner. Data before willpower: the check costs two afternoons, and it saves you from working hard on a plan that could never add up.",
-        "id": "Daftar opsinya dengan pohon logika (memperbaiki menulis, menyimak, membaca, atau berbicara; belajar sendiri, dengan teman, atau dengan pengajar) dan pangkas cabang yang melanggar syaratmu. Lalu susun yang tersisa menjadi <b>piramida alasan</b>: kesimpulan di puncak (“Aku bisa menutup 0,6 sebelum 1 Maret”), dan di bawahnya alasan-alasan yang menjumlah ke sana (menulis +0,2, menyimak +0,2, berbicara +0,2). Piramida hanya sebaik hitungannya: jika alasan-alasannya hanya berjumlah 0,4, kamu belum punya rencana. Lalu periksa setiap alasan dengan rencana analisis dari 3.2. Dewi mengerjakan dua tes latihan berwaktu dengan jarak tiga minggu. Menulis dan menyimak membaik seperti dugaannya. Berbicara tidak bergerak sama sekali: saat berlatih sendirian, tak ada yang menanggapinya. Satu alasan gagal dalam pengecekan, maka rencananya berubah sebelum tenggatnya tiba. Ia butuh teman berlatih bicara. Data dulu, baru tekad: pengecekan itu hanya makan dua sore, dan menyelamatkanmu dari kerja keras untuk rencana yang memang tak akan pernah menjumlah."
+        "id": "Tuliskan semua pilihannya dengan pohon logika (memperbaiki menulis, menyimak, membaca, atau berbicara; belajar sendiri, dengan teman, atau dengan pengajar), lalu pangkas cabang yang melanggar syaratmu. Susun yang tersisa menjadi <b>piramida alasan</b>: kesimpulan di puncak (“Aku bisa menutup selisih 0,6 sebelum 1 Maret”), dan di bawahnya alasan-alasan yang kalau dijumlahkan sampai ke angka itu (menulis +0,2, menyimak +0,2, berbicara +0,2). Piramida hanya sekuat hitungannya: kalau alasan-alasannya hanya berjumlah 0,4, kamu belum punya rencana. Setelah itu, uji setiap alasan dengan rencana analisis dari Pelajaran 3.2. Dewi mengerjakan dua tes latihan dengan batas waktu, berjarak tiga minggu. Menulis dan menyimak membaik seperti dugaannya. Berbicara tidak naik sama sekali: kalau ia berlatih sendirian, tidak ada yang menanggapinya. Satu alasan tidak lolos pengecekan, jadi rencananya berubah sebelum tenggatnya tiba: ia perlu teman berlatih berbicara. Data dulu, baru tekad. Pengecekan itu hanya memakan dua sore, dan menyelamatkanmu dari kerja keras untuk rencana yang hitungannya memang tidak akan pernah cukup."
        }
       },
       {
        "icon": "gear",
        "h": {
         "en": "Deciding between options: pros and cons, then weighted criteria",
-        "id": "Memilih di antara opsi: untung-rugi, lalu kriteria berbobot"
+        "id": "Memilih di antara beberapa pilihan: untung-rugi, lalu kriteria berbobot"
        },
        "body": {
         "en": "For a choice between a few options, start simple: list the options, list the <b>pros and cons</b> of each, mark the ones that matter most, and see which wins. For a speaking partner Dewi had two options, an evening course near her home and an online tutor. Her first list picked the evening course: cheaper, close, and a friend already goes there. The upgrade is a table of <b>weighted criteria</b>: list the criteria that matter for the goal, give each a weight, score every option against each criterion with evidence, then choose. The weights are where honesty lives. Her goal was a speaking score, so minutes of actual speaking per session weighs most. Fitting her work hours comes second, because that was her condition. Cost comes third. Scored that way, the online tutor wins 16 to 11: forty minutes of one-to-one speaking against six minutes in a class of twelve, at times she can choose. The cheaper option was cheaper at something she did not need.",
-        "id": "Untuk memilih di antara beberapa opsi, mulailah dari yang sederhana: daftar opsinya, daftar <b>untung-rugi</b> masing-masing, tandai yang paling penting, dan lihat mana yang menang. Untuk teman berlatih bicara, Dewi punya dua opsi: kursus malam dekat rumahnya dan tutor daring. Daftar pertamanya memilih kursus malam: lebih murah, dekat, dan seorang temannya sudah ikut di sana. Peningkatannya adalah tabel <b>kriteria berbobot</b>: daftar kriteria yang penting bagi tujuannya, beri bobot pada masing-masing, nilai setiap opsi terhadap setiap kriteria dengan bukti, lalu pilih. Di bobot itulah kejujuran diuji. Tujuannya adalah skor berbicara, maka jumlah menit benar-benar berbicara per sesi berbobot paling besar. Kecocokan dengan jam kerjanya di urutan kedua, karena itulah syaratnya. Biaya di urutan ketiga. Dinilai dengan cara itu, tutor daring menang 16 lawan 11: empat puluh menit berbicara empat mata dibanding enam menit di kelas berisi dua belas orang, pada jam yang bisa ia pilih. Opsi yang lebih murah ternyata lebih murah untuk hal yang tidak ia butuhkan."
+        "id": "Untuk memilih di antara beberapa pilihan, mulailah dari yang sederhana: tuliskan pilihannya, tuliskan <b>untung-rugi</b> masing-masing, tandai yang paling penting, lalu lihat mana yang unggul. Untuk teman berlatih berbicara, Dewi punya dua pilihan: kursus malam di dekat rumahnya dan tutor daring. Daftar pertamanya memenangkan kursus malam: lebih murah, dekat, dan seorang temannya sudah ikut di sana. Versi yang lebih baik adalah tabel <b>kriteria berbobot</b>: tuliskan kriteria yang penting bagi tujuannya, beri bobot pada masing-masing, nilai setiap pilihan pada setiap kriteria berdasarkan bukti, lalu pilih. Kejujuranmu diuji saat memberi bobot. Tujuan Dewi adalah skor berbicara, jadi jumlah menit ia benar-benar berbicara di setiap sesi mendapat bobot paling besar. Kesesuaian dengan jam kerjanya ada di urutan kedua, karena itulah syaratnya. Biaya di urutan ketiga. Dengan penilaian seperti itu, tutor daring unggul 16 banding 11: empat puluh menit berbicara empat mata, dibandingkan enam menit di kelas berisi dua belas orang, pada jam yang bisa ia pilih sendiri. Pilihan yang lebih murah ternyata murah untuk hal yang tidak ia butuhkan."
        }
       },
       {
        "icon": "eye",
        "h": {
         "en": "Before you commit: challenge your thinking",
-        "id": "Sebelum berkomitmen: tantang pemikiranmu"
+        "id": "Sebelum memutuskan: uji pemikiranmu sendiri"
        },
        "body": {
         "en": "A decision made alone, in your head, has only been checked by the person most attached to it. Three checks change that, and they apply to every choice in your career. <b>Ask someone who has done it</b> (a senior, an alumnus, a coach): they hold criteria you do not know exist. Dewi messaged a senior who had won the same scholarship, and learned that the interview counts as much as the test score. <b>Test the assumption your choice depends on</b>: “a higher score is all that matters” sounded obviously true until someone who had been through it said otherwise. <b>Look for the option nobody listed</b>: the senior mentioned a free weekly speaking circle run by scholarship alumni, which had never been on the list. Then give the checks a deadline. Write them as a short to-do list before any big decision, because checks without a date turn into worry, and a week of worrying produces nothing that one conversation would not.",
-        "id": "Keputusan yang diambil sendirian, di dalam kepala, baru diperiksa oleh orang yang paling terikat padanya. Tiga pengecekan mengubah itu, dan ketiganya berlaku untuk setiap pilihan dalam kariermu. <b>Tanya orang yang sudah menjalaninya</b> (senior, alumni, pelatih): mereka punya kriteria yang tak kamu tahu ada. Dewi mengirim pesan kepada seorang senior yang pernah meraih beasiswa yang sama, dan mengetahui bahwa wawancaranya sama penting dengan skor tesnya. <b>Uji asumsi yang menjadi sandaran pilihanmu</b>: “skor yang lebih tinggi adalah segalanya” terdengar jelas benar sampai orang yang sudah melewatinya berkata lain. <b>Cari opsi yang tak ada di daftar</b>: sang senior menyebut lingkar latihan bicara mingguan gratis yang dikelola para alumni beasiswa, yang tak pernah masuk daftar siapa pun. Lalu beri tenggat untuk pengecekan itu. Tulis sebagai daftar tugas singkat sebelum keputusan besar apa pun, karena pengecekan tanpa tanggal berubah menjadi kecemasan, dan seminggu mencemaskan tidak menghasilkan apa pun yang tak bisa dihasilkan satu percakapan."
+        "id": "Keputusan yang diambil sendirian, di dalam kepala, baru diperiksa oleh satu orang: orang yang paling ingin keputusan itu benar. Tiga pengecekan bisa mengubahnya, dan ketiganya berlaku untuk setiap keputusan dalam kariermu. <b>Tanya orang yang sudah pernah menjalaninya</b> (senior, alumni, pelatih): mereka tahu kriteria yang tidak terpikir olehmu. Dewi mengirim pesan kepada seorang senior yang pernah meraih beasiswa yang sama, dan baru tahu bahwa wawancara sama pentingnya dengan skor tes. <b>Uji asumsi yang mendasari pilihanmu</b>: “yang penting skornya tinggi” terdengar pasti benar, sampai orang yang sudah melewatinya berkata lain. <b>Cari pilihan yang belum ada di daftar</b>: senior itu menyebut kelompok latihan berbicara mingguan yang gratis, dikelola para alumni penerima beasiswa, yang tidak pernah masuk daftar siapa pun. Terakhir, beri tenggat untuk pengecekan itu. Tuliskan sebagai daftar tugas singkat sebelum mengambil keputusan besar apa pun, karena pengecekan tanpa tanggal hanya berubah menjadi kecemasan, dan seminggu cemas tidak menghasilkan apa pun yang tidak bisa dihasilkan oleh satu percakapan."
        }
       },
       {
        "icon": "target",
        "h": {
         "en": "Original version · Steps 1–2: a solid goal and a gap you can count",
-        "id": "Versi awal · Langkah 1–2: tujuan yang kokoh dan kesenjangan yang bisa dihitung"
+        "id": "Versi awal · Langkah 1–2: tujuan yang jelas dan kesenjangan yang bisa dihitung"
        },
        "body": {
         "en": "A solid goal has three parts: <b>what</b> (a used laptop worth Rp 5,000,000), <b>by when</b> (six months), and <b>under which conditions</b> (no borrowing). The conditions matter as much as the number. They are what let you prune the options tree later without agonising. Then forecast the do-nothing case honestly: savings today plus six months of (income − spending). Rp 1,500,000 + 6 × Rp 170,000 = Rp 2,520,000, so the gap is Rp 2,480,000. The number does two things. It ends the vague hope that “it will probably work out” (it will not), and it sets the size of the change needed, so you know whether one lever is enough or three are required. The same arithmetic works for a GPA (3.0 now, 3.4 needed, four semesters left) or a job search (three applications a week now, twelve interviews needed by June).",
-        "id": "Tujuan yang kokoh punya tiga bagian: <b>apa</b> (laptop bekas seharga Rp5.000.000), <b>kapan</b> (enam bulan), dan <b>dengan syarat apa</b> (tanpa berutang). Syaratnya sama pentingnya dengan angkanya. Syarat itulah yang nanti membuatmu bisa memangkas pohon opsi tanpa pusing. Lalu perkirakan dengan jujur keadaanmu kalau tidak ada yang berubah: tabungan hari ini ditambah enam bulan (pemasukan − pengeluaran). Rp1.500.000 + 6 × Rp170.000 = Rp2.520.000, jadi kesenjangannya Rp2.480.000. Angka itu melakukan dua hal. Angka itu mengakhiri harapan samar bahwa “mungkin nanti beres sendiri” (tidak akan), dan menetapkan besarnya perubahan yang dibutuhkan, sehingga kamu tahu apakah satu tuas cukup atau butuh tiga. Hitungan yang sama berlaku untuk IPK (3,0 sekarang, butuh 3,4, sisa empat semester) atau pencarian kerja (tiga lamaran seminggu sekarang, butuh dua belas wawancara sebelum Juni)."
+        "id": "Tujuan yang jelas punya tiga bagian: <b>apa</b> (laptop bekas seharga Rp5.000.000), <b>kapan</b> (enam bulan), dan <b>dengan syarat apa</b> (tanpa berutang). Syaratnya sama pentingnya dengan angkanya. Syarat itulah yang nanti membuatmu bisa memangkas pohon pilihan tanpa pusing. Lalu perkirakan dengan jujur keadaanmu kalau tidak ada yang berubah: tabungan hari ini ditambah enam bulan (pemasukan − pengeluaran). Rp1.500.000 + 6 × Rp170.000 = Rp2.520.000, jadi kesenjangannya Rp2.480.000. Angka itu melakukan dua hal. Angka itu mengakhiri harapan samar bahwa “mungkin nanti beres sendiri” (tidak akan), dan menetapkan besarnya perubahan yang dibutuhkan, sehingga kamu tahu apakah cukup satu cara atau perlu tiga. Hitungan yang sama berlaku untuk IPK (3,0 sekarang, butuh 3,4, sisa empat semester) atau pencarian kerja (tiga lamaran seminggu sekarang, butuh dua belas wawancara sebelum Juni)."
        }
       },
       {
@@ -11606,29 +11606,29 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "List options with a logic tree (increase income from others, from a job or self-generated, or reduce spending with less per item or fewer items) and cut the branches that break your conditions. Then stack the survivors into a <b>hypothesis pyramid</b>: the conclusion on top (“I can close Rp 2.48 M in six months”), and under it the reasons that add up to it (cut Rp 600 k of spending, sell Rp 500 k of unused things, earn Rp 1.4 M more by tutoring two pupils at once). The pyramid is only as good as its arithmetic: if the reasons sum to Rp 1.5 M, you do not have a plan yet. Then check each reason with the design plan from 3.2. The laptop-saver assumed games were his biggest expense; a month of receipts showed sports drinks and comics were 70% of it. The cut went where the data pointed, and a powdered drink plus a shared comic subscription did more than any amount of willpower about games.",
-        "id": "Daftar opsinya dengan pohon logika (tambah pemasukan dari orang lain, dari kerja, atau dari usaha sendiri, atau kurangi pengeluaran dengan membayar lebih murah per barang atau membeli lebih sedikit barang), lalu potong cabang yang melanggar syaratmu. Setelah itu, susun opsi yang tersisa menjadi <b>piramida hipotesis</b>: kesimpulan di atas (“aku bisa menutup Rp2,48 juta dalam enam bulan”), dan di bawahnya alasan-alasan yang menjumlah menjadi kesimpulan itu (memangkas pengeluaran Rp600 ribu, menjual barang tak terpakai senilai Rp500 ribu, mendapat tambahan Rp1,4 juta dengan mengajar les dua murid sekaligus). Piramida itu hanya sebaik hitungannya. Kalau alasan-alasannya hanya berjumlah Rp1,5 juta, kamu belum punya rencana. Lalu cek setiap alasan dengan rencana rancangan dari Pelajaran 3.2. Si penabung laptop mengira gim adalah pengeluaran terbesarnya, tetapi struk sebulan menunjukkan minuman olahraga dan komik mencakup 70% pengeluarannya. Pemangkasannya diarahkan ke tempat yang ditunjuk data, dan minuman bubuk ditambah langganan komik bersama ternyata lebih ampuh daripada tekad sebesar apa pun soal gim."
+        "id": "Tuliskan pilihannya dengan pohon logika (tambah pemasukan dari orang lain, dari kerja, atau dari usaha sendiri, atau kurangi pengeluaran dengan membayar lebih murah per barang atau membeli lebih sedikit barang), lalu potong cabang yang melanggar syaratmu. Setelah itu, susun pilihan yang tersisa menjadi <b>piramida hipotesis</b>: kesimpulan di atas (“aku bisa menutup Rp2,48 juta dalam enam bulan”), dan di bawahnya alasan-alasan yang kalau dijumlahkan sampai ke angka itu (memangkas pengeluaran Rp600 ribu, menjual barang tidak terpakai senilai Rp500 ribu, mendapat tambahan Rp1,4 juta dengan mengajar les dua murid sekaligus). Piramida itu hanya sebaik hitungannya. Kalau alasan-alasannya hanya berjumlah Rp1,5 juta, kamu belum punya rencana. Lalu cek setiap alasan dengan rencana analisis dari Pelajaran 3.2. Si penabung laptop mengira gim adalah pengeluaran terbesarnya, tetapi struk sebulan menunjukkan minuman olahraga dan komik mencakup 70% pengeluarannya. Pemangkasannya diarahkan ke tempat yang ditunjuk data, dan minuman bubuk ditambah langganan komik bersama ternyata lebih ampuh daripada tekad sebesar apa pun soal gim."
        }
       },
       {
        "icon": "gear",
        "h": {
         "en": "Original version · Deciding between options: pros and cons, then criteria and evaluation",
-        "id": "Versi awal · Memilih di antara opsi: untung-rugi, lalu kriteria dan penilaian"
+        "id": "Versi awal · Memilih di antara beberapa pilihan: untung-rugi, lalu kriteria dan penilaian"
        },
        "body": {
         "en": "For a choice between a few options, start simple: list the options, list the pros and cons of each, weight the big ones with +, ++ or +++, and see which wins. The striker's first list picked Academy A: famous programme, exciting city, cheaper. The upgrade is the <b>criteria and evaluation</b> table: list the criteria that matter <i>for the goal</i>, weight each high, medium or low, score every option against each criterion with evidence, then choose. The weights are where honesty lives. Her goal was to become a better player; a coach told her what actually does that: quality of teammates, chance to play many matches, quality of coaching. Once those were weighted high, Academy B won two of the three high-weight rows, playing time and coaching: everyone plays, more time with coaches. The weighted decision matrix from consulting is the same tool with numbers instead of pluses; the point is identical: expose what you are really weighing so others can challenge it.",
-        "id": "Untuk pilihan di antara beberapa opsi, mulailah sederhana: daftar opsinya, daftar untung dan rugi masing-masing, beri bobot pada yang besar dengan +, ++, atau +++, lalu lihat mana yang menang. Daftar pertama si penyerang memilih Akademi A: program terkenal, kotanya seru, lebih murah. Versi yang lebih matang adalah tabel <b>kriteria dan penilaian</b>: daftar kriteria yang penting <i>bagi tujuannya</i>, beri bobot tinggi, sedang, atau rendah untuk setiap kriteria, nilai setiap opsi terhadap setiap kriteria dengan bukti, lalu pilih. Di bobotlah kejujuran diuji. Tujuannya adalah menjadi pemain yang lebih baik, dan seorang pelatih memberitahunya apa yang benar-benar membuat itu terjadi: mutu rekan setim, kesempatan bermain di banyak pertandingan, mutu pelatihan. Begitu ketiganya diberi bobot tinggi, Akademi B menang di dua dari tiga baris berbobot tinggi, yaitu kesempatan bermain dan pelatihan: semua pemain dapat main, lebih banyak waktu bersama pelatih. Matriks keputusan berbobot ala konsultan adalah alat yang sama, hanya memakai angka alih-alih tanda plus. Intinya sama persis: perlihatkan apa yang sebenarnya sedang kamu timbang, supaya orang lain bisa menantangnya."
+        "id": "Untuk memilih di antara beberapa pilihan, mulailah sederhana: tuliskan pilihannya, daftar untung dan rugi masing-masing, beri bobot pada yang besar dengan +, ++, atau +++, lalu lihat mana yang menang. Daftar pertama si penyerang memilih Akademi A: program terkenal, kotanya seru, lebih murah. Versi yang lebih matang adalah tabel <b>kriteria dan penilaian</b>: daftar kriteria yang penting <i>bagi tujuannya</i>, beri bobot tinggi, sedang, atau rendah untuk setiap kriteria, nilai setiap pilihan terhadap setiap kriteria dengan bukti, lalu pilih. Di bobotlah kejujuran diuji. Tujuannya adalah menjadi pemain yang lebih baik, dan seorang pelatih memberitahunya apa yang benar-benar membuat itu terjadi: mutu rekan setim, kesempatan bermain di banyak pertandingan, mutu pelatihan. Begitu ketiganya diberi bobot tinggi, Akademi B menang di dua dari tiga baris berbobot tinggi, yaitu kesempatan bermain dan pelatihan: semua pemain dapat main, lebih banyak waktu bersama pelatih. Matriks keputusan berbobot ala konsultan adalah alat yang sama, hanya memakai angka alih-alih tanda plus. Intinya sama persis: perlihatkan apa yang sebenarnya sedang kamu timbang, supaya orang lain bisa mengujinya."
        }
       },
       {
        "icon": "eye",
        "h": {
         "en": "Original version · Before you commit: challenge your thinking",
-        "id": "Versi awal · Sebelum berkomitmen: tantang pemikiranmu"
+        "id": "Versi awal · Sebelum memutuskan: uji pemikiranmu sendiri"
        },
        "body": {
         "en": "Watanabe ends the book with four habits that changed the striker's decision, and they apply to every choice in your career. <b>Worry less, act more</b>: a week of anxiety produced nothing; three e-mails produced two facts. <b>Ask for advice</b> from people who have done it (a coach, a senior, an alumnus of the company); they hold criteria you do not know exist. <b>Challenge your assumptions and conclusions</b>: “a strong team means a great place to grow” sounded obviously true until someone who had been there said the opposite. <b>Look for overlooked options</b>: nobody had mentioned scholarships; one question removed the cost objection entirely. Write a to-do list of these checks before any big decision, and give it a deadline, because the checks are the part the Dreamer never gets round to. The line often attributed to Seneca fits: luck is what happens when preparation meets opportunity.",
-        "id": "Watanabe menutup bukunya dengan empat kebiasaan yang mengubah keputusan si penyerang, dan semuanya berlaku untuk setiap pilihan dalam kariermu. <b>Kurangi cemas, perbanyak bertindak</b>: seminggu cemas tidak menghasilkan apa-apa, sedangkan tiga email menghasilkan dua fakta. <b>Minta saran</b> dari orang yang sudah pernah menjalaninya (pelatih, senior, alumni perusahaannya), karena mereka memegang kriteria yang belum kamu ketahui keberadaannya. <b>Tantang asumsi dan kesimpulanmu</b>: “tim yang kuat berarti tempat yang bagus untuk berkembang” terdengar jelas benar, sampai seseorang yang pernah di sana berkata sebaliknya. <b>Cari opsi yang terlewat</b>: tidak ada yang menyebut soal beasiswa, dan satu pertanyaan saja menghapus keberatan soal biaya sepenuhnya. Tulis daftar kerja berisi pengecekan-pengecekan ini sebelum mengambil keputusan besar apa pun, dan beri tenggat, karena pengecekan inilah bagian yang tidak pernah sempat dikerjakan Si Pemimpi. Kalimat yang sering dikaitkan dengan Seneca terasa pas: keberuntungan adalah saat persiapan bertemu kesempatan."
+        "id": "Watanabe menutup bukunya dengan empat kebiasaan yang mengubah keputusan si penyerang, dan semuanya berlaku untuk setiap pilihan dalam kariermu. <b>Kurangi cemas, perbanyak bertindak</b>: seminggu cemas tidak menghasilkan apa-apa, sedangkan tiga email menghasilkan dua fakta. <b>Minta saran</b> dari orang yang sudah pernah menjalaninya (pelatih, senior, alumni perusahaannya), karena mereka memegang kriteria yang belum kamu ketahui keberadaannya. <b>Uji asumsi dan kesimpulanmu</b>: “tim yang kuat berarti tempat yang bagus untuk berkembang” terdengar jelas benar, sampai seseorang yang pernah di sana berkata sebaliknya. <b>Cari pilihan yang terlewat</b>: tidak ada yang menyebut soal beasiswa, dan satu pertanyaan saja menghapus keberatan soal biaya sepenuhnya. Tulis daftar kerja berisi pengecekan-pengecekan ini sebelum mengambil keputusan besar apa pun, dan beri tenggat, karena pengecekan inilah bagian yang tidak pernah sempat dikerjakan Si Pemimpi. Kalimat yang sering dikaitkan dengan Seneca terasa pas: keberuntungan adalah saat persiapan bertemu kesempatan."
        }
       },
       {
@@ -11646,7 +11646,7 @@ window.MT_LMS['the-map'] = {
          {
           "h": {
            "en": "Set a solid goal",
-           "id": "Tetapkan tujuan yang kokoh"
+           "id": "Tetapkan tujuan yang jelas"
           },
           "sub": {
            "en": "What, by when, under which conditions: Rp 5 M laptop, six months, no borrowing",
@@ -11666,17 +11666,17 @@ window.MT_LMS['the-map'] = {
          {
           "h": {
            "en": "Hypothesise how to close it",
-           "id": "Rumuskan hipotesis cara menutupnya"
+           "id": "Susun hipotesis cara menutupnya"
           },
           "sub": {
            "en": "A logic tree of options, pruned by constraints, stacked into a pyramid",
-           "id": "Pohon logika berisi opsi-opsi, dipangkas sesuai batasan, lalu disusun menjadi piramida"
+           "id": "Pohon logika berisi pilihan, dipangkas sesuai batasan, lalu disusun menjadi piramida"
           }
          },
          {
           "h": {
            "en": "Check, plan, act",
-           "id": "Cek, rencanakan, bertindak"
+           "id": "Cek, rencanakan, jalankan"
           },
           "sub": {
            "en": "Test each reason with data, then schedule, monitor and revise",
@@ -11686,11 +11686,11 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "Compare with Exhibit 1 in 3.1: the loop is the same, but step 1 now sets a destination instead of describing a breakdown, and step 2 measures distance instead of hunting a cause.",
-         "id": "Bandingkan dengan Gambar 1 di Pelajaran 3.1: putarannya sama, tetapi langkah 1 sekarang menetapkan tujuan alih-alih menggambarkan kerusakan, dan langkah 2 mengukur jarak alih-alih memburu penyebab."
+         "id": "Bandingkan dengan Gambar 1 di Pelajaran 3.1: siklusnya sama, tetapi di langkah 1 kamu sekarang menetapkan tujuan, bukan menggambarkan apa yang rusak, dan di langkah 2 kamu mengukur jarak, bukan mencari penyebab."
         },
         "longdesc": {
          "en": "A four-node flow read left to right. Node one, set a solid goal with what, when and conditions. Node two, calculate the gap between the goal and the forecast if nothing changes. Node three, hypothesise how to close the gap with a pruned logic tree of options stacked into a hypothesis pyramid. Node four, check each reason with data, then plan, monitor and revise.",
-         "id": "Alur empat simpul yang dibaca dari kiri ke kanan. Simpul pertama, tetapkan tujuan yang kokoh dengan apa, kapan, dan syaratnya. Simpul kedua, hitung kesenjangan antara tujuan dan perkiraan kalau tidak ada yang berubah. Simpul ketiga, rumuskan hipotesis cara menutup kesenjangan dengan pohon logika berisi opsi yang sudah dipangkas, lalu susun menjadi piramida hipotesis. Simpul keempat, cek setiap alasan dengan data, lalu rencanakan, pantau, dan perbaiki."
+         "id": "Alur empat simpul yang dibaca dari kiri ke kanan. Simpul pertama, tetapkan tujuan yang jelas dengan apa, kapan, dan syaratnya. Simpul kedua, hitung kesenjangan antara tujuan dan perkiraan kalau tidak ada yang berubah. Simpul ketiga, rumuskan hipotesis cara menutup kesenjangan dengan pohon logika berisi pilihan yang sudah dipangkas, lalu susun menjadi piramida hipotesis. Simpul keempat, cek setiap alasan dengan data, lalu rencanakan, pantau, dan perbaiki."
         }
        }
       }
@@ -11703,11 +11703,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Your GPA fell from 3.5 to 3.0 over two semesters while you took on a part-time job and an organisation role. Graduating with honours needs 3.4 and you have four semesters left. Write the solid goal, calculate the gap per semester, cut a logic tree of ways to close it, and stack a pyramid of reasons. Then reveal.",
-        "id": "IPK-mu turun dari 3,5 menjadi 3,0 selama dua semester, sementara kamu mengambil kerja paruh waktu dan peran di organisasi. Untuk lulus dengan predikat cum laude, kamu butuh 3,4, dan masih ada empat semester. Tulis tujuan yang kokoh, hitung kesenjangan per semesternya, potong pohon logika berisi cara menutupnya, dan susun piramida alasannya. Lalu buka jawabannya."
+        "id": "IPK-mu turun dari 3,5 menjadi 3,0 dalam dua semester, sejak kamu mengambil kerja paruh waktu dan menjadi pengurus organisasi. Untuk lulus dengan predikat cum laude, kamu butuh 3,4, dan masih ada empat semester. Tulis tujuan yang jelas, hitung kesenjangan per semesternya, pangkas pohon logika berisi cara menutupnya, lalu susun piramida alasannya. Setelah itu, buka jawabannya."
        },
        "debrief": {
         "en": "Goal: cumulative 3.4 at graduation, four semesters, without dropping the job. Gap: with 3.0 across the first four semesters, the last four must average about 3.8. A large gap, which tells you one lever will not do. Tree: raise grade-per-hour (method: active recall over rereading; office hours; study group) × raise hours (cut organisation hours, not job hours; move study earlier in the day). Pyramid: “3.8 is reachable because (1) method changes typically lift my problem courses by a grade, (2) eight hours a week return from the organisation role, (3) morning study replaces late-night study.” Check (1) with last semester's marks by course, (2) with a week's time log, data before willpower.",
-        "id": "Tujuan: IPK kumulatif 3,4 saat lulus, empat semester, tanpa melepas pekerjaan. Kesenjangan: dengan 3,0 di empat semester pertama, empat semester terakhir harus rata-rata sekitar 3,8. Kesenjangannya besar, dan itu memberitahumu bahwa satu tuas tidak akan cukup. Pohonnya: naikkan nilai per jam belajar (cara: mengingat aktif alih-alih membaca ulang; jam konsultasi dosen; kelompok belajar) × tambah jam belajar (kurangi jam organisasi, bukan jam kerja; pindahkan jam belajar ke waktu yang lebih awal). Piramidanya: “3,8 bisa dicapai karena (1) perubahan cara belajar biasanya menaikkan mata kuliah bermasalahku satu tingkat nilai, (2) delapan jam seminggu kembali dari peran organisasi, (3) belajar pagi menggantikan belajar larut malam.” Cek (1) dengan nilai per mata kuliah semester lalu, dan (2) dengan catatan waktu selama seminggu. Data dulu, baru tekad."
+        "id": "Tujuan: IPK kumulatif 3,4 saat lulus, dalam empat semester, tanpa berhenti bekerja. Kesenjangan: karena empat semester pertama rata-ratanya 3,0, empat semester terakhir harus rata-rata sekitar 3,8. Kesenjangannya besar, dan itu artinya satu cara saja tidak akan cukup. Pohonnya: naikkan nilai yang didapat per jam belajar (caranya: berlatih mengingat, bukan membaca ulang; memanfaatkan jam konsultasi dosen; kelompok belajar) × tambah jam belajar (kurangi jam untuk organisasi, bukan jam kerja; pindahkan jam belajar ke waktu yang lebih awal). Piramidanya: “3,8 bisa dicapai karena (1) mengubah cara belajar biasanya menaikkan nilai mata kuliah yang bermasalah satu tingkat, (2) aku mendapat kembali delapan jam seminggu dari kegiatan organisasi, (3) belajar pagi menggantikan belajar larut malam.” Cek (1) dengan nilai per mata kuliah semester lalu, dan (2) dengan catatan penggunaan waktu selama seminggu. Data dulu, baru tekad."
        }
       },
       {
@@ -11717,11 +11717,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Offer A: a well-known bank, brand-name on the CV, Rp 3 million a month, rotation through three departments as an observer. Offer B: a 40-person logistics start-up, Rp 2 million a month, you own one project end-to-end with the operations lead. Your goal: an analyst job at graduation in fourteen months. Build a table of weighted criteria before you look at the debrief.",
-        "id": "Tawaran A: bank ternama, nama besar untuk CV, Rp3 juta sebulan, rotasi di tiga departemen sebagai pengamat. Tawaran B: perusahaan rintisan logistik dengan 40 karyawan, Rp2 juta sebulan, kamu memegang satu proyek dari awal sampai akhir bersama kepala operasional. Tujuanmu: pekerjaan sebagai analis saat lulus, empat belas bulan lagi. Susun tabel kriteria berbobot sebelum kamu membaca pembahasannya."
+        "id": "Tawaran A: bank ternama, nama besar untuk CV, Rp3 juta sebulan, rotasi di tiga departemen sebagai pengamat. Tawaran B: perusahaan rintisan logistik dengan 40 karyawan, Rp2 juta sebulan, kamu memegang satu proyek dari awal sampai akhir bersama kepala operasionalnya. Tujuanmu: bekerja sebagai analis setelah lulus, empat belas bulan lagi. Susun tabel kriteria berbobot sebelum kamu membaca pembahasannya."
        },
        "debrief": {
         "en": "Criteria from the goal: evidence of ownership to talk about in interviews (high), skills practised in data, tools and presenting (high), a manager who will give a reference (high), brand recognition (medium), pay (medium), commute (low). Scored honestly, B wins the high-weight rows; A wins brand and pay. The overlooked option: ask A whether the rotation can include one owned deliverable. One e-mail may change A's score. And challenge the assumption that “big name” equals “strong signal”: recruiters ask what you did, not where you sat.",
-        "id": "Kriteria dari tujuannya: bukti memegang tanggung jawab untuk diceritakan di wawancara (tinggi), keterampilan yang dilatih dalam data, alat, dan presentasi (tinggi), atasan yang mau memberi rekomendasi (tinggi), pengenalan merek (sedang), gaji (sedang), perjalanan ke kantor (rendah). Kalau dinilai dengan jujur, B menang di baris-baris berbobot tinggi, sedangkan A menang di merek dan gaji. Opsi yang terlewat: tanyakan ke A apakah rotasinya bisa memuat satu hasil kerja yang kamu pegang sendiri. Satu email bisa mengubah nilai A. Dan tantang asumsi bahwa “nama besar” sama dengan “sinyal yang kuat”: perekrut menanyakan apa yang kamu kerjakan, bukan di mana kamu duduk."
+        "id": "Kriteria yang diturunkan dari tujuannya: bukti pernah memegang tanggung jawab, untuk diceritakan saat wawancara (tinggi); keterampilan yang terlatih, yaitu mengolah data, memakai aplikasi, dan presentasi (tinggi); atasan yang bersedia memberi rekomendasi (tinggi); nama besar perusahaan (sedang); gaji (sedang); jarak ke kantor (rendah). Kalau dinilai dengan jujur, B unggul di baris-baris berbobot tinggi, sedangkan A unggul di nama besar dan gaji. Pilihan yang terlewat: tanyakan ke A apakah dalam rotasi itu kamu bisa memegang sendiri satu hasil kerja. Satu email bisa mengubah nilai A. Uji juga asumsi bahwa “nama besar” sama dengan “nilai jual yang kuat”: perekrut menanyakan apa yang kamu kerjakan, bukan di mana kamu magang."
        }
       },
       {
@@ -11731,11 +11731,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A friend's online thrift shop has 4,000 followers, 60 sellers consigning clothes and 30 orders a month; the goal is 150 orders a month in six months to make it a full-time income. Set the goal solidly, run the gap, and decide which side, buyers or sellers, you would work on first, with the hypothesis you would test. Then reveal.",
-        "id": "Toko baju bekas daring milik temanmu punya 4.000 pengikut, 60 penjual yang menitipkan pakaian, dan 30 pesanan sebulan. Tujuannya 150 pesanan sebulan dalam enam bulan supaya bisa menjadi penghasilan penuh waktu. Tetapkan tujuannya dengan kokoh, hitung kesenjangannya, lalu putuskan sisi mana (pembeli atau penjual) yang akan kamu garap lebih dulu, beserta hipotesis yang akan kamu uji. Lalu buka jawabannya."
+        "id": "Toko baju bekas daring milik temanmu punya 4.000 pengikut, 60 penjual yang menitipkan pakaian, dan 30 pesanan sebulan. Tujuannya 150 pesanan sebulan dalam enam bulan, supaya toko itu bisa menjadi penghasilan utamanya. Rumuskan tujuannya dengan jelas, hitung kesenjangannya, lalu putuskan sisi mana (pembeli atau penjual) yang akan kamu garap lebih dulu, beserta hipotesis yang akan kamu uji. Setelah itu, buka jawabannya."
        },
        "debrief": {
         "en": "Goal: 150 orders a month by month six, without paid ads (the condition). Gap: 120 orders a month. A 5× jump, so both levers will be needed, but not at once. The funnel for buyers: 4,000 followers → how many visited the shop this month → how many ordered. If 4,000 → 800 → 30, the leak is conversion (3.75%), not reach, and the hypothesis is “listings are the problem: photos, sizes, prices”, checked by comparing the ten best-selling listings with the rest. Only if visits are the bottleneck do sellers or reach come first. Most people start with “get more followers”; the funnel usually says otherwise.",
-        "id": "Tujuan: 150 pesanan sebulan di bulan keenam, tanpa iklan berbayar (syaratnya). Kesenjangan: 120 pesanan sebulan. Lompatannya 5 kali lipat, jadi kedua tuas akan dibutuhkan, tetapi tidak sekaligus. Corong untuk pembeli: 4.000 pengikut → berapa yang mengunjungi toko bulan ini → berapa yang memesan. Kalau 4.000 → 800 → 30, kebocorannya ada di konversi (3,75%), bukan jangkauan, dan hipotesisnya “masalahnya di daftar produknya: foto, ukuran, harga”, yang dicek dengan membandingkan sepuluh produk terlaris dengan sisanya. Hanya kalau kunjungan yang menjadi titik sumbat, sisi penjual atau jangkauan yang didahulukan. Kebanyakan orang mulai dari “tambah pengikut”, padahal corongnya biasanya berkata lain."
+        "id": "Tujuan: 150 pesanan sebulan pada bulan keenam, tanpa iklan berbayar (syaratnya). Kesenjangan: 120 pesanan sebulan. Kenaikannya 5 kali lipat, jadi kedua sisi harus digarap, tetapi tidak sekaligus. Funnel untuk pembeli: 4.000 pengikut → berapa yang mengunjungi toko bulan ini → berapa yang memesan. Kalau angkanya 4.000 → 800 → 30, titik macetnya ada di konversi (3,75%), bukan di jangkauan. Hipotesisnya: “masalahnya ada di tampilan produknya: foto, ukuran, harga”, yang dicek dengan membandingkan sepuluh produk terlaris dengan sisanya. Sisi penjual atau jangkauan baru didahulukan kalau titik macetnya ternyata ada di kunjungan. Kebanyakan orang mulai dari “tambah pengikut”, padahal funnel-nya biasanya menunjukkan hal lain."
        }
       },
       {
@@ -11745,11 +11745,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Your GPA fell from 3.5 to 3.0 over two semesters while you took on a part-time job and an organisation role. Graduating with honours needs 3.4 and you have four semesters left. Write the solid goal, calculate the gap per semester, cut a logic tree of ways to close it, and stack a hypothesis pyramid. Then reveal.",
-        "id": "IPK-mu turun dari 3,5 menjadi 3,0 selama dua semester, sementara kamu mengambil kerja paruh waktu dan peran di organisasi. Untuk lulus dengan predikat cum laude, kamu butuh 3,4, dan masih ada empat semester. Tulis tujuan yang kokoh, hitung kesenjangan per semesternya, potong pohon logika berisi cara menutupnya, dan susun piramida hipotesisnya. Lalu buka jawabannya."
+        "id": "IPK-mu turun dari 3,5 menjadi 3,0 selama dua semester, sementara kamu mengambil kerja paruh waktu dan peran di organisasi. Untuk lulus dengan predikat cum laude, kamu butuh 3,4, dan masih ada empat semester. Tulis tujuan yang jelas, hitung kesenjangan per semesternya, potong pohon logika berisi cara menutupnya, dan susun piramida hipotesisnya. Lalu buka jawabannya."
        },
        "debrief": {
         "en": "Goal: cumulative 3.4 at graduation, four semesters, without dropping the job. Gap: with 3.0 across the first four semesters, the last four must average about 3.8. A large gap, which tells you one lever will not do. Tree: raise grade-per-hour (method: active recall over rereading; office hours; study group) × raise hours (cut organisation hours, not job hours; move study earlier in the day). Pyramid: “3.8 is reachable because (1) method changes typically lift my problem courses by a grade, (2) eight hours a week return from the organisation role, (3) morning study replaces late-night study.” Check (1) with last semester's marks by course, (2) with a week's time log, data before willpower.",
-        "id": "Tujuan: IPK kumulatif 3,4 saat lulus, empat semester, tanpa melepas pekerjaan. Kesenjangan: dengan 3,0 di empat semester pertama, empat semester terakhir harus rata-rata sekitar 3,8. Kesenjangannya besar, dan itu memberitahumu bahwa satu tuas tidak akan cukup. Pohonnya: naikkan nilai per jam belajar (cara: mengingat aktif alih-alih membaca ulang; jam konsultasi dosen; kelompok belajar) × tambah jam belajar (kurangi jam organisasi, bukan jam kerja; pindahkan jam belajar ke waktu yang lebih awal). Piramidanya: “3,8 bisa dicapai karena (1) perubahan cara belajar biasanya menaikkan mata kuliah bermasalahku satu tingkat nilai, (2) delapan jam seminggu kembali dari peran organisasi, (3) belajar pagi menggantikan belajar larut malam.” Cek (1) dengan nilai per mata kuliah semester lalu, dan (2) dengan catatan waktu selama seminggu. Data dulu, baru tekad."
+        "id": "Tujuan: IPK kumulatif 3,4 saat lulus, dalam empat semester, tanpa berhenti bekerja. Kesenjangan: karena empat semester pertama rata-ratanya 3,0, empat semester terakhir harus rata-rata sekitar 3,8. Kesenjangannya besar, dan itu artinya satu cara saja tidak akan cukup. Pohonnya: naikkan nilai yang didapat per jam belajar (caranya: berlatih mengingat, bukan membaca ulang; memanfaatkan jam konsultasi dosen; kelompok belajar) × tambah jam belajar (kurangi jam untuk organisasi, bukan jam kerja; pindahkan jam belajar ke waktu yang lebih awal). Piramidanya: “3,8 bisa dicapai karena (1) mengubah cara belajar biasanya menaikkan nilai mata kuliah yang bermasalah satu tingkat, (2) aku mendapat kembali delapan jam seminggu dari kegiatan organisasi, (3) belajar pagi menggantikan belajar larut malam.” Cek (1) dengan nilai per mata kuliah semester lalu, dan (2) dengan catatan penggunaan waktu selama seminggu. Data dulu, baru tekad."
        }
       },
       {
@@ -11763,7 +11763,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Criteria from the goal: evidence of ownership to talk about in interviews (high), skills practised in data, tools and presenting (high), a manager who will give a reference (high), brand recognition (medium), pay (medium), commute (low). Scored honestly, B wins the high-weight rows; A wins brand and pay. The overlooked option, as in the book: ask A whether the rotation can include one owned deliverable. One e-mail may change A's score. And challenge the assumption that “big name” equals “strong signal”: recruiters ask what you did, not where you sat.",
-        "id": "Kriteria dari tujuannya: bukti memegang tanggung jawab untuk diceritakan di wawancara (tinggi), keterampilan yang dilatih dalam data, alat, dan presentasi (tinggi), atasan yang mau memberi rekomendasi (tinggi), pengenalan merek (sedang), gaji (sedang), perjalanan ke kantor (rendah). Kalau dinilai dengan jujur, B menang di baris-baris berbobot tinggi, sedangkan A menang di merek dan gaji. Opsi yang terlewat, seperti di buku Watanabe: tanyakan ke A apakah rotasinya bisa memuat satu hasil kerja yang kamu pegang sendiri. Satu email bisa mengubah nilai A. Dan tantang asumsi bahwa “nama besar” sama dengan “sinyal yang kuat”: perekrut menanyakan apa yang kamu kerjakan, bukan di mana kamu duduk."
+        "id": "Kriteria dari tujuannya: bukti memegang tanggung jawab untuk diceritakan di wawancara (tinggi), keterampilan yang dilatih dalam data, alat, dan presentasi (tinggi), atasan yang mau memberi rekomendasi (tinggi), pengenalan merek (sedang), gaji (sedang), perjalanan ke kantor (rendah). Kalau dinilai dengan jujur, B menang di baris-baris berbobot tinggi, sedangkan A menang di merek dan gaji. Pilihan yang terlewat, seperti di buku Watanabe: tanyakan ke A apakah rotasinya bisa memuat satu hasil kerja yang kamu pegang sendiri. Satu email bisa mengubah nilai A. Dan uji asumsi bahwa “nama besar” sama dengan “nilai jual yang kuat”: perekrut menanyakan apa yang kamu kerjakan, bukan di mana kamu magang."
        }
       },
       {
@@ -11773,11 +11773,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A friend's online thrift shop has 4,000 followers, 60 sellers consigning clothes and 30 orders a month; the goal is 150 orders a month in six months to make it a full-time income. Set the goal solidly, run the gap, and decide which side, buyers or sellers, you would work on first, with the hypothesis you would test. Then reveal.",
-        "id": "Toko baju bekas daring milik temanmu punya 4.000 pengikut, 60 penjual yang menitipkan pakaian, dan 30 pesanan sebulan. Tujuannya 150 pesanan sebulan dalam enam bulan supaya bisa menjadi penghasilan penuh waktu. Tetapkan tujuannya dengan kokoh, hitung kesenjangannya, lalu putuskan sisi mana (pembeli atau penjual) yang akan kamu garap lebih dulu, beserta hipotesis yang akan kamu uji. Lalu buka jawabannya."
+        "id": "Toko baju bekas daring milik temanmu punya 4.000 pengikut, 60 penjual yang menitipkan pakaian, dan 30 pesanan sebulan. Tujuannya 150 pesanan sebulan dalam enam bulan, supaya toko itu bisa menjadi penghasilan utamanya. Rumuskan tujuannya dengan jelas, hitung kesenjangannya, lalu putuskan sisi mana (pembeli atau penjual) yang akan kamu garap lebih dulu, beserta hipotesis yang akan kamu uji. Setelah itu, buka jawabannya."
        },
        "debrief": {
         "en": "Goal: 150 orders a month by month six, without paid ads (the condition). Gap: 120 orders a month. A 5× jump, so both levers will be needed, but not at once. The yes/no funnel for buyers: 4,000 followers → how many visited the shop this month → how many ordered. If 4,000 → 800 → 30, the leak is conversion (3.75%), not reach, and the hypothesis is “listings are the problem: photos, sizes, prices”, checked by comparing the ten best-selling listings with the rest. Only if visits are the bottleneck do sellers or reach come first. Most people start with “get more followers”; the funnel usually says otherwise.",
-        "id": "Tujuan: 150 pesanan sebulan di bulan keenam, tanpa iklan berbayar (syaratnya). Kesenjangan: 120 pesanan sebulan. Lompatannya 5 kali lipat, jadi kedua tuas akan dibutuhkan, tetapi tidak sekaligus. Corong ya/tidak untuk pembeli: 4.000 pengikut → berapa yang mengunjungi toko bulan ini → berapa yang memesan. Kalau 4.000 → 800 → 30, kebocorannya ada di konversi (3,75%), bukan jangkauan, dan hipotesisnya “masalahnya di daftar produknya: foto, ukuran, harga”, yang dicek dengan membandingkan sepuluh produk terlaris dengan sisanya. Hanya kalau kunjungan yang menjadi titik sumbat, sisi penjual atau jangkauan yang didahulukan. Kebanyakan orang mulai dari “tambah pengikut”, padahal corongnya biasanya berkata lain."
+        "id": "Tujuan: 150 pesanan sebulan di bulan keenam, tanpa iklan berbayar (syaratnya). Kesenjangan: 120 pesanan sebulan. Lompatannya 5 kali lipat, jadi kedua sisi harus digarap, tetapi tidak sekaligus. Funnel ya/tidak untuk pembeli: 4.000 pengikut → berapa yang mengunjungi toko bulan ini → berapa yang memesan. Kalau 4.000 → 800 → 30, titik macetnya ada di konversi (3,75%), bukan jangkauan, dan hipotesisnya “masalahnya di daftar produknya: foto, ukuran, harga”, yang dicek dengan membandingkan sepuluh produk terlaris dengan sisanya. Hanya kalau kunjungan yang menjadi titik macet, sisi penjual atau jangkauan yang didahulukan. Kebanyakan orang mulai dari “tambah pengikut”, padahal funnel-nya biasanya berkata lain."
        }
       }
      ],
@@ -11790,27 +11790,27 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Add the “how” (no borrowing, no dropping the job), so the options tree can be pruned by rule instead of by mood.",
-         "id": "Tambahkan “bagaimana”-nya (tanpa berutang, tanpa melepas pekerjaan), supaya pohon opsinya bisa dipangkas menurut aturan, bukan menurut suasana hati."
+         "id": "Tambahkan syaratnya (tanpa berutang, tanpa berhenti bekerja), supaya pohon pilihannya bisa dipangkas berdasarkan aturan, bukan berdasarkan suasana hati."
         }
        },
        {
         "h": {
          "en": "A pyramid whose reasons do not add up",
-         "id": "Piramida yang alasan-alasannya tidak menjumlah"
+         "id": "Piramida yang alasannya tidak cukup"
         },
         "fix": {
          "en": "Do the arithmetic under the conclusion. If the reasons sum to less than the gap, add a lever or extend the deadline; do not hope.",
-         "id": "Hitung di bawah kesimpulannya. Kalau alasan-alasannya berjumlah kurang dari kesenjangannya, tambah tuas atau mundurkan tenggatnya. Jangan cuma berharap."
+         "id": "Jumlahkan alasan-alasan di bawah kesimpulannya. Kalau jumlahnya kurang dari kesenjangannya, tambah cara lain atau mundurkan tenggatnya. Jangan hanya berharap."
         }
        },
        {
         "h": {
          "en": "Weights that come from the option you already like",
-         "id": "Bobot yang berasal dari opsi yang sudah kamu sukai"
+         "id": "Bobot yang ditentukan oleh pilihan yang sudah kamu sukai"
         },
         "fix": {
          "en": "Write the criteria and weights before scoring any option, and derive them from the goal. Then let someone else check them.",
-         "id": "Tulis kriteria dan bobotnya sebelum menilai opsi apa pun, dan turunkan dari tujuannya. Lalu minta orang lain mengeceknya."
+         "id": "Tulis kriteria dan bobotnya sebelum menilai pilihan mana pun, dan turunkan dari tujuannya. Lalu minta orang lain memeriksanya."
         }
        },
        {
@@ -11820,7 +11820,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Three checks before committing: ask someone who has done it, test the assumption your choice depends on, hunt for the overlooked option.",
-         "id": "Tiga pengecekan sebelum berkomitmen: bertanya kepada orang yang sudah pernah menjalaninya, menguji asumsi yang menjadi dasar pilihanmu, dan memburu opsi yang terlewat."
+         "id": "Tiga pengecekan sebelum memutuskan: bertanya kepada orang yang sudah pernah menjalaninya, menguji asumsi yang mendasari pilihanmu, dan mencari pilihan yang terlewat."
         }
        }
       ]
@@ -11829,11 +11829,11 @@ window.MT_LMS['the-map'] = {
       {
        "term": {
         "en": "solid goal",
-        "id": "tujuan yang kokoh"
+        "id": "tujuan yang jelas"
        },
        "def": {
         "en": "A goal with a what, a by-when and the conditions it must respect, specific enough that the gap to it can be calculated.",
-        "id": "Tujuan yang punya apa, kapan, dan syarat yang harus dipatuhi, cukup spesifik sehingga kesenjangannya bisa dihitung."
+        "id": "Tujuan yang memuat apa, kapan, dan syarat yang harus dipenuhi, cukup spesifik sehingga kesenjangannya bisa dihitung."
        }
       },
       {
@@ -11843,7 +11843,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The goal minus the honest forecast of where you will be if nothing changes.",
-        "id": "Tujuan dikurangi perkiraan jujur tentang posisimu kalau tidak ada yang berubah."
+        "id": "Tujuan dikurangi perkiraan yang jujur tentang posisimu kalau tidak ada yang berubah."
        }
       },
       {
@@ -11853,7 +11853,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A conclusion on top and, underneath, the reasons that support it: each one checkable, and together enough to add up to the conclusion.",
-        "id": "Kesimpulan di puncak dan, di bawahnya, alasan-alasan yang menopangnya: masing-masing bisa diperiksa, dan bersama-sama cukup untuk menjumlah ke kesimpulan."
+        "id": "Kesimpulan di puncak dan, di bawahnya, alasan-alasan yang menopangnya: masing-masing bisa diuji, dan kalau dijumlahkan cukup untuk sampai ke kesimpulan itu."
        }
       },
       {
@@ -11863,7 +11863,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The simple decision tool: list the options, list each one's advantages and disadvantages, mark the ones that matter most, and compare.",
-        "id": "Alat keputusan yang sederhana: daftar opsinya, daftar kelebihan dan kekurangan masing-masing, tandai yang paling penting, lalu bandingkan."
+        "id": "Alat sederhana untuk mengambil keputusan: tuliskan pilihannya, tuliskan kelebihan dan kekurangan masing-masing, tandai yang paling penting, lalu bandingkan."
        }
       },
       {
@@ -11873,7 +11873,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A table of options against criteria derived from the goal, each criterion given a weight, each cell scored with evidence.",
-        "id": "Tabel opsi terhadap kriteria yang diturunkan dari tujuan, setiap kriteria diberi bobot, setiap sel dinilai dengan bukti."
+        "id": "Tabel yang membandingkan setiap pilihan dengan kriteria yang diturunkan dari tujuan; setiap kriteria diberi bobot, dan setiap sel dinilai berdasarkan bukti."
        }
       },
       {
@@ -11893,7 +11893,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The simple decision tool: list options, list each one's advantages and disadvantages, weight the big ones with +, ++ or +++, and compare.",
-        "id": "Alat keputusan yang sederhana: daftar opsinya, daftar kelebihan dan kekurangan masing-masing, beri bobot pada yang besar dengan +, ++, atau +++, lalu bandingkan."
+        "id": "Alat keputusan yang sederhana: tuliskan pilihannya, daftar kelebihan dan kekurangan masing-masing, beri bobot pada yang besar dengan +, ++, atau +++, lalu bandingkan."
        }
       },
       {
@@ -11903,7 +11903,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A table of options against criteria derived from the goal, each criterion weighted high, medium or low, each cell scored with evidence.",
-        "id": "Tabel berisi opsi-opsi terhadap kriteria yang diturunkan dari tujuan, dengan setiap kriteria diberi bobot tinggi, sedang, atau rendah, dan setiap selnya dinilai dengan bukti."
+        "id": "Tabel berisi pilihan terhadap kriteria yang diturunkan dari tujuan, dengan setiap kriteria diberi bobot tinggi, sedang, atau rendah, dan setiap selnya dinilai dengan bukti."
        }
       }
      ],
@@ -11949,7 +11949,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "The weights have come from the option you already prefer, not from the goal",
-         "id": "Bobotnya berasal dari opsi yang sudah kamu sukai, bukan dari tujuannya"
+         "id": "Bobotnya ditentukan oleh pilihan yang sudah kamu sukai, bukan oleh tujuannya"
         },
         {
          "en": "You need more criteria",
@@ -11963,7 +11963,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Criteria come from the goal and weights from the criteria. When a convenience outranks the thing that advances the goal, the goal has quietly been replaced.",
-        "id": "Kriteria datang dari tujuan dan bobot datang dari kriteria. Ketika sebuah kenyamanan mengalahkan hal yang memajukan tujuan, tujuannya diam-diam sudah tergantikan."
+        "id": "Kriteria diturunkan dari tujuan, dan bobot diturunkan dari kriteria. Kalau sebuah kenyamanan dianggap lebih penting daripada hal yang mendekatkanmu ke tujuan, berarti tujuannya diam-diam sudah berganti."
        }
       },
       {
@@ -11982,7 +11982,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Contact someone who has held the role, and ask both employers one question that could change a high-weight score",
-         "id": "Hubungi orang yang pernah memegang peran itu, dan ajukan satu pertanyaan ke kedua pemberi kerja yang bisa mengubah nilai di baris berbobot tinggi"
+         "id": "Hubungi orang yang pernah bekerja di posisi itu, dan ajukan kepada kedua perusahaan satu pertanyaan yang bisa mengubah nilai di baris berbobot tinggi"
         },
         {
          "en": "Flip a coin to test your gut",
@@ -11992,7 +11992,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Ask people who have done it, test the assumption your choice depends on, and look for the option nobody listed. One conversation often changes a score that a week of thinking alone could not.",
-        "id": "Tanya orang yang sudah menjalaninya, uji asumsi yang menjadi sandaran pilihanmu, dan cari opsi yang tak ada di daftar. Satu percakapan sering mengubah nilai yang tak bisa diubah oleh seminggu berpikir sendirian."
+        "id": "Tanya orang yang sudah pernah menjalaninya, uji asumsi yang mendasari pilihanmu, dan cari pilihan yang belum ada di daftar. Satu percakapan sering mengubah penilaian yang tidak berubah oleh seminggu berpikir sendirian."
        }
       },
       {
@@ -12011,7 +12011,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Contact someone who has held the role, and ask both employers one question that could change a high-weight score",
-         "id": "Hubungi orang yang pernah memegang peran itu, dan ajukan satu pertanyaan ke kedua pemberi kerja yang bisa mengubah nilai di baris berbobot tinggi"
+         "id": "Hubungi orang yang pernah bekerja di posisi itu, dan ajukan kepada kedua perusahaan satu pertanyaan yang bisa mengubah nilai di baris berbobot tinggi"
         },
         {
          "en": "Flip a coin to test your gut",
@@ -12021,7 +12021,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Worry less, act more; ask people who have done it; look for the overlooked option. Two of the striker's three checks changed her decision; a week of thinking had changed nothing.",
-        "id": "Kurangi cemas, perbanyak bertindak; tanyakan kepada orang yang sudah pernah menjalaninya; cari opsi yang terlewat. Dua dari tiga pengecekan si penyerang mengubah keputusannya, sedangkan seminggu berpikir tidak mengubah apa-apa."
+        "id": "Kurangi cemas, perbanyak bertindak; tanyakan kepada orang yang sudah pernah menjalaninya; cari pilihan yang terlewat. Dua dari tiga pengecekan si penyerang mengubah keputusannya, sedangkan seminggu berpikir tidak mengubah apa-apa."
        }
       }
      ],
@@ -12578,7 +12578,7 @@ window.MT_LMS['the-map'] = {
         {
          "title": {
           "en": "Fishy goals, solid goals",
-          "id": "Tujuan yang mengambang, tujuan yang kokoh"
+          "id": "Tujuan yang mengambang, tujuan yang jelas"
          },
          "text": {
           "en": "“Someday I'll get a laptop” is a wish. A goal says what, by when, and under what conditions, so you can measure the distance to it. Fishy: “I want a laptop for my design course.” No amount, no date, no constraint. You cannot tell how far away it is, so you cannot plan, and the Dreamer stays a dreamer. Solid: “Buy a used laptop worth Rp 5,000,000 within six months, without borrowing.” What: a Rp 5,000,000 used laptop. When: six months. How: no loans, no gambling. Now the gap can be calculated.",
@@ -12592,7 +12592,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "When the problem is “I want to get somewhere” rather than “something is broken”, the four steps change shape but not spirit. Step 1, set a clear goal: what, by when, under which conditions. Step 2, determine the gap: goal minus where you will be if nothing changes. Step 3, form a hypothesis: 3A list the options, 3B pick the best ones. Step 4, check it, then act: 4A decide the analyses, 4B analyse and build the plan. The arithmetic: savings today Rp 1,500,000; monthly allowance + Rp 200,000; weekend job + Rp 120,000; monthly spending − Rp 150,000; saved per month = Rp 170,000; × 6 months = Rp 1,020,000; position in six months Rp 2,520,000. The gap: Rp 2,480,000, the Rp 5,000,000 goal minus Rp 2,520,000 expected. Without a change of plan, the laptop is not happening.",
-          "id": "Saat masalahnya berbunyi “aku ingin sampai ke suatu tempat”, bukan “ada yang rusak”, keempat langkahnya berubah bentuk tetapi semangatnya tetap sama. Langkah 1, tetapkan tujuan yang jelas: apa, kapan, dengan syarat apa. Langkah 2, tentukan kesenjangannya: tujuan dikurangi posisimu kalau tidak ada yang berubah. Langkah 3, rumuskan hipotesis: 3A daftar opsinya, 3B pilih yang terbaik. Langkah 4, cek, lalu bertindak: 4A tentukan analisisnya, 4B lakukan analisis dan susun rencananya. Hitungannya: tabungan hari ini Rp1.500.000; uang saku bulanan + Rp200.000; kerja akhir pekan + Rp120.000; pengeluaran bulanan − Rp150.000; tabungan per bulan = Rp170.000; × 6 bulan = Rp1.020.000; posisi dalam enam bulan Rp2.520.000. Kesenjangannya: Rp2.480.000, yaitu tujuan Rp5.000.000 dikurangi perkiraan Rp2.520.000. Tanpa mengubah rencana, laptop itu tidak akan terbeli."
+          "id": "Saat masalahnya berbunyi “aku ingin sampai ke suatu tempat”, bukan “ada yang rusak”, keempat langkahnya berubah bentuk tetapi semangatnya tetap sama. Langkah 1, tetapkan tujuan yang jelas: apa, kapan, dengan syarat apa. Langkah 2, tentukan kesenjangannya: tujuan dikurangi posisimu kalau tidak ada yang berubah. Langkah 3, rumuskan hipotesis: 3A tuliskan pilihannya, 3B pilih yang terbaik. Langkah 4, cek, lalu bertindak: 4A tentukan analisisnya, 4B lakukan analisis dan susun rencananya. Hitungannya: tabungan hari ini Rp1.500.000; uang saku bulanan + Rp200.000; kerja akhir pekan + Rp120.000; pengeluaran bulanan − Rp150.000; tabungan per bulan = Rp170.000; × 6 bulan = Rp1.020.000; posisi dalam enam bulan Rp2.520.000. Kesenjangannya: Rp2.480.000, yaitu tujuan Rp5.000.000 dikurangi perkiraan Rp2.520.000. Tanpa mengubah rencana, laptop itu tidak akan terbeli."
          }
         },
         {
@@ -12602,7 +12602,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "List every branch first, even the silly ones, then prune against your constraints. Pruning early is how good options get missed. Close a Rp 2.48 million gap in six months: increase income, or reduce spending. Increase income: money from others (gifts, a raised allowance); job income (hours × rate: more hours or a higher rate, or overtime at the same rate); self-generated (sell things, invest: sell unused books and sports gear; lottery and day-trading are cut because they break the “how”). Reduce spending: spend less per item, or buy fewer items.",
-          "id": "Daftar semua cabangnya dulu, termasuk yang konyol, lalu pangkas sesuai batasanmu. Memangkas terlalu cepat adalah cara opsi-opsi bagus terlewat. Tutup kesenjangan Rp2,48 juta dalam enam bulan: tambah pemasukan, atau kurangi pengeluaran. Tambah pemasukan: uang dari orang lain (hadiah, uang saku yang dinaikkan); penghasilan dari kerja (jam × tarif: lebih banyak jam atau tarif lebih tinggi, atau lembur dengan tarif yang sama); dari usaha sendiri (jual barang, berinvestasi: jual buku dan alat olahraga yang tidak terpakai; lotre dan trading harian dicoret karena melanggar syarat “bagaimana”). Kurangi pengeluaran: bayar lebih murah per barang, atau beli lebih sedikit barang."
+          "id": "Daftar semua cabangnya dulu, termasuk yang konyol, lalu pangkas sesuai batasanmu. Memangkas terlalu cepat adalah cara pilihan bagus terlewat. Tutup kesenjangan Rp2,48 juta dalam enam bulan: tambah pemasukan, atau kurangi pengeluaran. Tambah pemasukan: uang dari orang lain (hadiah, uang saku yang dinaikkan); penghasilan dari kerja (jam × tarif: lebih banyak jam atau tarif lebih tinggi, atau lembur dengan tarif yang sama); dari usaha sendiri (jual barang, berinvestasi: jual buku dan alat olahraga yang tidak terpakai; lotre dan trading harian dicoret karena melanggar syarat “bagaimana”). Kurangi pengeluaran: bayar lebih murah per barang, atau beli lebih sedikit barang."
          }
         },
         {
@@ -12622,7 +12622,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "A striker must choose an academy. Academy A: a famous city programme, cheaper. Academy B: all local players, pricier. Her first pros-and-cons list picked A. Then she asked a coach what actually makes players better. Criteria and weights: quality of teammates (high), A +++, B ++; chance to play many matches (high), A +, B +++; quality of coaching (high), A ++, B +++; cost within budget (medium), A +++, B +; exciting city (low), A +++, B +. Four moves: list the options; list the criteria that matter for the goal; weight each criterion high, medium or low; score each option with evidence, then pick. What changed: “exciting city” and “cheap” were doing the deciding. Once the goal (become a better player) set the weights, B won two of the three high-weight rows, playing time and coaching: everyone plays, more time with coaches.",
-          "id": "Seorang penyerang harus memilih akademi. Akademi A: program terkenal di kota besar, lebih murah. Akademi B: semua pemainnya dari daerah setempat, lebih mahal. Daftar untung-rugi pertamanya memilih A. Lalu ia bertanya kepada seorang pelatih tentang apa yang benar-benar membuat pemain jadi lebih baik. Kriteria dan bobotnya: mutu rekan setim (tinggi), A +++, B ++; kesempatan bermain di banyak pertandingan (tinggi), A +, B +++; mutu pelatihan (tinggi), A ++, B +++; biaya sesuai anggaran (sedang), A +++, B +; kotanya seru (rendah), A +++, B +. Empat langkahnya: daftar opsinya; daftar kriteria yang penting bagi tujuannya; beri bobot tinggi, sedang, atau rendah untuk setiap kriteria; nilai setiap opsi dengan bukti, lalu pilih. Apa yang berubah: ternyata “kotanya seru” dan “murah” yang tadinya menentukan keputusan. Begitu tujuannya (menjadi pemain yang lebih baik) yang menentukan bobot, B menang di dua dari tiga baris berbobot tinggi, yaitu kesempatan bermain dan pelatihan: semua pemain dapat main, lebih banyak waktu bersama pelatih."
+          "id": "Seorang penyerang harus memilih akademi. Akademi A: program terkenal di kota besar, lebih murah. Akademi B: semua pemainnya dari daerah setempat, lebih mahal. Daftar untung-rugi pertamanya memilih A. Lalu ia bertanya kepada seorang pelatih tentang apa yang benar-benar membuat pemain jadi lebih baik. Kriteria dan bobotnya: mutu rekan setim (tinggi), A +++, B ++; kesempatan bermain di banyak pertandingan (tinggi), A +, B +++; mutu pelatihan (tinggi), A ++, B +++; biaya sesuai anggaran (sedang), A +++, B +; kotanya seru (rendah), A +++, B +. Empat langkahnya: tuliskan pilihannya; daftar kriteria yang penting bagi tujuannya; beri bobot tinggi, sedang, atau rendah untuk setiap kriteria; nilai setiap pilihan dengan bukti, lalu pilih. Apa yang berubah: ternyata “kotanya seru” dan “murah” yang tadinya menentukan keputusan. Begitu tujuannya (menjadi pemain yang lebih baik) yang menentukan bobot, B menang di dua dari tiga baris berbobot tinggi, yaitu kesempatan bermain dan pelatihan: semua pemain dapat main, lebih banyak waktu bersama pelatih."
          }
         },
         {
@@ -12632,7 +12632,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "The striker's to-do list before choosing: ask the coach, e-mail two current players, ask both academies about scholarships. Two of the three changed the decision. 1 · Worry less, act more: a week of anxious thinking produced nothing; three e-mails produced two facts. 2 · Ask people who have done it: a coach, a senior, an alumnus. They hold criteria you do not know exist yet. 3 · Test your assumptions: “a strong team means a great place to grow” sounded true, until someone who had been there said otherwise. 4 · Look for the overlooked option: nobody had mentioned scholarships; one question removed the cost objection entirely.",
-          "id": "Daftar kerja si penyerang sebelum memilih: bertanya kepada pelatih, mengirim email ke dua pemain yang sedang berlatih di sana, dan menanyakan soal beasiswa ke kedua akademi. Dua dari tiga langkah itu mengubah keputusannya. 1 · Kurangi cemas, perbanyak bertindak: seminggu berpikir sambil cemas tidak menghasilkan apa-apa, sedangkan tiga email menghasilkan dua fakta. 2 · Bertanyalah kepada orang yang sudah pernah menjalaninya: pelatih, senior, alumni. Mereka memegang kriteria yang bahkan belum kamu ketahui keberadaannya. 3 · Uji asumsimu: “tim yang kuat berarti tempat yang bagus untuk berkembang” terdengar benar, sampai seseorang yang pernah di sana berkata lain. 4 · Cari opsi yang terlewat: tidak ada yang menyebut soal beasiswa, dan satu pertanyaan saja menghapus keberatan soal biaya sepenuhnya."
+          "id": "Daftar kerja si penyerang sebelum memilih: bertanya kepada pelatih, mengirim email ke dua pemain yang sedang berlatih di sana, dan menanyakan soal beasiswa ke kedua akademi. Dua dari tiga langkah itu mengubah keputusannya. 1 · Kurangi cemas, perbanyak bertindak: seminggu berpikir sambil cemas tidak menghasilkan apa-apa, sedangkan tiga email menghasilkan dua fakta. 2 · Bertanyalah kepada orang yang sudah pernah menjalaninya: pelatih, senior, alumni. Mereka memegang kriteria yang bahkan belum kamu ketahui keberadaannya. 3 · Uji asumsimu: “tim yang kuat berarti tempat yang bagus untuk berkembang” terdengar benar, sampai seseorang yang pernah di sana berkata lain. 4 · Cari pilihan yang terlewat: tidak ada yang menyebut soal beasiswa, dan satu pertanyaan saja menghapus keberatan soal biaya sepenuhnya."
          }
         }
        ]
@@ -12706,7 +12706,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "Module 3 · Think like a problem solver. Introduction to logic trees and sub-issues: a logic tree helps break a complex problem into its key components, so you can explore possible causes in a structured way. Breaking down a problem: structuring a problem requires a clear approach to breaking it down into constituent parts. One tool that can help is a logic tree, or the issue tree. CarneCarne's issue tree: the CarneCarne team needs to organize their problem-solving effort and is using an issue tree to help. Elena has asked them to identify the root cause of the E. coli infection in the frozen beef samples in the northwest distribution center. CarneCarne's supply chain: 1 Five individual family farms raise cattle and process their beef onsite. 2 A packaging facility packages the beef from the farms. 3 CarneCarne's northwest distribution center prepares the beef for distribution. 4 The beef is distributed to three CarneCarne stores, where consumers buy it. 5 Consumers buy the beef. CarneCarne's issue tree. What is the root cause of the E. coli infection? 1 Supplier / input: could the contamination originate from the farms or incoming cattle? 2 Processing / packaging: could the contamination occur during the packaging process? 3 Distribution / handling: could the contamination occur at the northwest distribution center or during distribution to stores? They have begun structuring the problem by creating an issue tree and thinking about three options for the first-level branching. They are now deciding among these options. Keep in mind that structuring a problem is a process that is constantly being improved on: new information or experience can allow a team to see the problem in a different light. Case exercise · Structuring the problem.",
-          "id": "Modul 3 · Berpikir seperti pemecah masalah. Pengantar pohon logika dan sub-isu: pohon logika membantu memecah masalah yang rumit menjadi komponen-komponen kuncinya, supaya kamu bisa menelusuri kemungkinan penyebabnya secara terstruktur. Memecah masalah: menyusun struktur masalah butuh cara yang jelas untuk memecahnya menjadi bagian-bagian penyusunnya. Salah satu alat yang bisa membantu adalah pohon logika, atau pohon isu. Pohon isu CarneCarne: tim CarneCarne perlu menata upaya pemecahan masalahnya dan sedang memakai pohon isu untuk membantunya. Elena meminta mereka menemukan akar masalah infeksi E. coli pada sampel daging sapi beku di pusat distribusi barat laut. Rantai pasok CarneCarne: 1 Lima peternakan keluarga memelihara sapi dan mengolah dagingnya di tempat. 2 Sebuah fasilitas pengemasan mengemas daging dari peternakan-peternakan itu. 3 Pusat distribusi barat laut CarneCarne menyiapkan daging untuk didistribusikan. 4 Daging didistribusikan ke tiga toko CarneCarne, tempat konsumen membelinya. 5 Konsumen membeli dagingnya. Pohon isu CarneCarne. Apa akar masalah infeksi E. coli? 1 Pemasok / bahan masuk: mungkinkah kontaminasinya berasal dari peternakan atau sapi yang masuk? 2 Pengolahan / pengemasan: mungkinkah kontaminasinya terjadi selama proses pengemasan? 3 Distribusi / penanganan: mungkinkah kontaminasinya terjadi di pusat distribusi barat laut atau selama distribusi ke toko? Mereka sudah mulai menyusun struktur masalahnya dengan membuat pohon isu dan memikirkan tiga opsi untuk cabang tingkat pertamanya. Sekarang mereka sedang memilih di antara opsi-opsi ini. Ingat bahwa menyusun struktur masalah adalah proses yang terus diperbaiki: informasi atau pengalaman baru bisa membuat tim melihat masalahnya dari sudut yang berbeda. Latihan kasus · Menyusun struktur masalah."
+          "id": "Modul 3 · Berpikir seperti pemecah masalah. Pengantar pohon logika dan sub-isu: pohon logika membantu memecah masalah yang rumit menjadi komponen-komponen kuncinya, supaya kamu bisa menelusuri kemungkinan penyebabnya secara terstruktur. Memecah masalah: menyusun struktur masalah butuh cara yang jelas untuk memecahnya menjadi bagian-bagian penyusunnya. Salah satu alat yang bisa membantu adalah pohon logika, atau pohon isu. Pohon isu CarneCarne: tim CarneCarne perlu menata upaya pemecahan masalahnya dan sedang memakai pohon isu untuk membantunya. Elena meminta mereka menemukan akar masalah infeksi E. coli pada sampel daging sapi beku di pusat distribusi barat laut. Rantai pasok CarneCarne: 1 Lima peternakan keluarga memelihara sapi dan mengolah dagingnya di tempat. 2 Sebuah fasilitas pengemasan mengemas daging dari peternakan-peternakan itu. 3 Pusat distribusi barat laut CarneCarne menyiapkan daging untuk didistribusikan. 4 Daging didistribusikan ke tiga toko CarneCarne, tempat konsumen membelinya. 5 Konsumen membeli dagingnya. Pohon isu CarneCarne. Apa akar masalah infeksi E. coli? 1 Pemasok / bahan masuk: mungkinkah kontaminasinya berasal dari peternakan atau sapi yang masuk? 2 Pengolahan / pengemasan: mungkinkah kontaminasinya terjadi selama proses pengemasan? 3 Distribusi / penanganan: mungkinkah kontaminasinya terjadi di pusat distribusi barat laut atau selama distribusi ke toko? Mereka sudah mulai menyusun struktur masalahnya dengan membuat pohon isu dan memikirkan tiga pilihan untuk cabang tingkat pertamanya. Sekarang mereka sedang memilih di antara pilihan ini. Ingat bahwa menyusun struktur masalah adalah proses yang terus diperbaiki: informasi atau pengalaman baru bisa membuat tim melihat masalahnya dari sudut yang berbeda. Latihan kasus · Menyusun struktur masalah."
          }
         },
         {
@@ -13404,7 +13404,7 @@ window.MT_LMS['the-map'] = {
      "n": "3.4",
      "title": {
       "en": "Case Assignment: Problem Solving Analysis Case",
-      "id": "Tugas Kasus: Kasus Analisis Pemecahan Masalah"
+      "id": "Tugas Kasus: Analisis Pemecahan Masalah"
      },
      "dur": {
       "en": "60 min",
@@ -13430,7 +13430,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Place the sub-issues on an impact-versus-feasibility matrix and defend the two the agency should analyse first.",
-       "id": "Menempatkan sub-isu pada matriks dampak lawan kelayakan dan mempertahankan dua yang perlu ditelaah dinas lebih dulu."
+       "id": "Menempatkan sub-isu pada matriks dampak-kelayakan dan mempertahankan dua yang perlu ditelaah dinas lebih dulu."
       },
       {
        "en": "Review your own work against the tools of lessons 3.1–3.3 before you submit it.",
@@ -13446,7 +13446,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Original version · Place the sub-issues on an impact-versus-feasibility matrix and defend the two the Mayor’s team should analyse first.",
-       "id": "Versi awal · Menempatkan sub-isu di matriks dampak lawan kelayakan dan mempertahankan dua sub-isu yang sebaiknya dianalisis lebih dulu oleh tim Wali Kota."
+       "id": "Versi awal · Menempatkan sub-isu di matriks dampak-kelayakan dan mempertahankan dua sub-isu yang sebaiknya dianalisis lebih dulu oleh tim Wali Kota."
       },
       {
        "en": "Original version · Review your own work against the frameworks of lessons 3.1–3.3 before you submit it.",
@@ -13466,7 +13466,7 @@ window.MT_LMS['the-map'] = {
       },
       "lead": {
        "en": "You advise the Environment Agency of Sagara. Read the brief, then work the case in three steps and submit your answers. This is an applied assessment of lessons 3.1–3.3: the tools are yours to apply, and there is no single right answer. A well-defined problem, a clean tree and a defensible prioritisation are what count.",
-       "id": "Kamu adalah penasihat Dinas Lingkungan Hidup Kota Sagara. Baca arahannya, lalu kerjakan kasusnya dalam tiga langkah dan kirim jawabanmu. Ini adalah asesmen terapan untuk Pelajaran 3.1–3.3: alat-alatnya bebas kamu terapkan, dan tidak ada satu jawaban yang paling benar. Yang dihitung adalah masalah yang dirumuskan dengan baik, pohon yang rapi, dan prioritas yang bisa dipertanggungjawabkan."
+       "id": "Kamu adalah penasihat Dinas Lingkungan Hidup Kota Sagara. Baca arahannya, lalu kerjakan kasusnya dalam tiga langkah dan kirim jawabanmu. Ini adalah asesmen terapan untuk Pelajaran 3.1–3.3: kamu bebas memilih cara menerapkan alat-alatnya, dan tidak ada satu jawaban yang paling benar. Yang dinilai adalah rumusan masalah yang jelas, pohon yang rapi, dan prioritas yang bisa kamu pertanggungjawabkan."
       },
       "practice": [
        {
@@ -13479,7 +13479,7 @@ window.MT_LMS['the-map'] = {
        },
        {
         "en": "Choose which issues to analyse before proposing any solution",
-        "id": "Memilih isu yang ditelaah sebelum mengusulkan solusi apa pun"
+        "id": "Memilih isu yang perlu ditelaah sebelum mengusulkan solusi apa pun"
        }
       ],
       "goal": {
@@ -13490,7 +13490,7 @@ window.MT_LMS['the-map'] = {
        "quote": {
         "text": {
          "en": "Every option we have takes longer than the landfill has left. Tell me where to look first.",
-         "id": "Setiap pilihan yang kami punya butuh waktu lebih lama daripada sisa umur TPA. Tunjukkan ke mana kami harus melihat lebih dulu."
+         "id": "Semua pilihan yang kami punya butuh waktu lebih lama daripada sisa umur TPA. Tunjukkan dari mana kami harus mulai."
         },
         "who": {
          "en": "Head of the Environment Agency, City of Sagara",
@@ -13522,21 +13522,21 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "The city sends about <b>600 tonnes a day</b> to the Karangjati landfill, the only one we have. At this rate it will be <b>full in four years</b>, and a new site would take at least seven years to open.",
-          "id": "Kota ini mengirim sekitar <b>600 ton per hari</b> ke TPA Karangjati, satu-satunya yang kami punya. Dengan laju ini TPA itu akan <b>penuh dalam empat tahun</b>, sedangkan lokasi baru butuh paling cepat tujuh tahun untuk dibuka."
+          "id": "Kota ini mengirim sekitar <b>600 ton per hari</b> ke TPA Karangjati, satu-satunya TPA yang kami punya. Kalau terus seperti ini, TPA itu akan <b>penuh dalam empat tahun</b>, sedangkan membuka lokasi baru butuh paling cepat tujuh tahun."
          },
          {
           "en": "We want to bring what goes to the landfill down to <b>300 tonnes a day</b> within <b>three years</b>. That would double the life of the site and buy us the time we need.",
-          "id": "Kami ingin menurunkan sampah yang masuk ke TPA menjadi <b>300 ton per hari</b> dalam <b>tiga tahun</b>. Itu akan melipatgandakan umur TPA dan memberi kami waktu yang dibutuhkan."
+          "id": "Kami ingin menurunkan sampah yang masuk ke TPA menjadi <b>300 ton per hari</b> dalam <b>tiga tahun</b>. Dengan begitu umur TPA menjadi dua kali lipat, dan kami punya cukup waktu."
          },
          {
           "en": "There are many possible causes and my team is small, so we cannot work on all of them. I need <b>three things</b> from you:",
-          "id": "Kemungkinan penyebabnya banyak dan tim saya kecil, jadi kami tidak bisa menggarap semuanya. Saya butuh <b>tiga hal</b> dari Anda:"
+          "id": "Kemungkinan penyebabnya banyak dan tim saya kecil, jadi kami tidak bisa menangani semuanya. Saya butuh <b>tiga hal</b> dari Anda:"
          }
         ],
         "asks": [
          {
           "en": "State the problem so that every office in city hall <b>reads it the same way</b>.",
-          "id": "Rumuskan masalahnya supaya setiap bagian di balai kota <b>membacanya dengan cara yang sama</b>."
+          "id": "Rumuskan masalahnya supaya setiap bagian di balai kota <b>memahaminya dengan cara yang sama</b>."
          },
          {
           "en": "Lay out the <b>issues that could be behind it</b>.",
@@ -13550,11 +13550,11 @@ window.MT_LMS['the-map'] = {
         "closing": [
          {
           "en": "Your choice decides where my team spends the next three months, so <b>make it defensible</b>.",
-          "id": "Pilihan Anda menentukan ke mana tim saya memakai tiga bulan ke depan, jadi <b>pastikan bisa dipertanggungjawabkan</b>."
+          "id": "Pilihan Anda menentukan apa yang dikerjakan tim saya selama tiga bulan ke depan, jadi <b>pastikan bisa dipertanggungjawabkan</b>."
          },
          {
           "en": "To get you started, I attach what we know about <b>where household waste goes</b> and the <b>four services</b> that handle it.",
-          "id": "Sebagai bekal awal, saya lampirkan apa yang kami ketahui tentang <b>ke mana sampah rumah tangga pergi</b> dan <b>empat layanan</b> yang menanganinya."
+          "id": "Sebagai bekal awal, saya lampirkan data yang kami punya tentang <b>ke mana sampah rumah tangga berakhir</b> dan <b>empat layanan</b> yang menanganinya."
          },
          {
           "en": "Regards,<br>Head of the Environment Agency, City of Sagara",
@@ -13593,7 +13593,7 @@ window.MT_LMS['the-map'] = {
          },
          "v": {
           "en": "The landfill is full by then; a new site needs seven",
-          "id": "Saat itu TPA penuh; lokasi baru butuh tujuh tahun"
+          "id": "Setelah itu TPA penuh; lokasi baru butuh tujuh tahun"
          }
         },
         {
@@ -13612,11 +13612,11 @@ window.MT_LMS['the-map'] = {
        "chart": {
         "title": {
          "en": "Where Sagara's household waste goes",
-         "id": "Ke mana sampah rumah tangga Sagara pergi"
+         "id": "Ke mana sampah rumah tangga Sagara berakhir"
         },
         "unit": {
          "en": "% share of household waste",
-         "id": "% pangsa sampah rumah tangga"
+         "id": "% porsi sampah rumah tangga"
         },
         "years": [
          "2024",
@@ -13681,18 +13681,18 @@ window.MT_LMS['the-map'] = {
           },
           "p": {
            "en": "The share sent to landfill rose from 70% in 2024 to 82% in 2026 (+12 percentage points).",
-           "id": "Pangsa yang masuk ke TPA naik dari 70% pada 2024 menjadi 82% pada 2026 (+12 poin persentase)."
+           "id": "Porsi yang masuk ke TPA naik dari 70% pada 2024 menjadi 82% pada 2026 (+12 poin persentase)."
           },
           "dir": "up"
          },
          {
           "h": {
            "en": "Recycling and composting have almost halved",
-           "id": "Daur ulang dan pengomposan hampir tinggal separuh"
+           "id": "Daur ulang dan pengomposan turun hampir separuh"
           },
           "p": {
            "en": "The share recycled or composted fell from 18% in 2024 to 10% in 2026 (−8 percentage points).",
-           "id": "Pangsa yang didaur ulang atau dikomposkan turun dari 18% pada 2024 menjadi 10% pada 2026 (−8 poin persentase)."
+           "id": "Porsi yang didaur ulang atau dikomposkan turun dari 18% pada 2024 menjadi 10% pada 2026 (−8 poin persentase)."
           },
           "dir": "down"
          },
@@ -13703,14 +13703,14 @@ window.MT_LMS['the-map'] = {
           },
           "p": {
            "en": "The share burned or dumped fell from 12% to 8% (−4 percentage points) as truck collection reached more neighbourhoods.",
-           "id": "Pangsa yang dibakar atau dibuang sembarangan turun dari 12% menjadi 8% (−4 poin persentase) seiring truk menjangkau lebih banyak lingkungan."
+           "id": "Porsi yang dibakar atau dibuang sembarangan turun dari 12% menjadi 8% (−4 poin persentase) seiring truk menjangkau lebih banyak lingkungan."
           },
           "dir": "down"
          }
         ],
         "note": {
          "en": "Collection has improved, but almost everything collected goes straight to the landfill. Sorting and recovery have not kept up with it.",
-         "id": "Pengangkutan membaik, tetapi hampir semua yang diangkut langsung masuk ke TPA. Pemilahan dan pemanfaatan kembali tidak mengimbanginya."
+         "id": "Pengangkutan membaik, tetapi hampir semua yang diangkut langsung masuk ke TPA. Pemilahan dan pengolahan kembali masih tertinggal."
         }
        },
        "modes": {
@@ -13775,7 +13775,7 @@ window.MT_LMS['the-map'] = {
            },
            {
             "en": "Reliable. But everything goes into one truck, so “why sort at all?”",
-            "id": "Bisa diandalkan. Tapi semuanya masuk ke satu truk, jadi “buat apa memilah?”"
+            "id": "Bisa diandalkan. Tapi semuanya masuk ke truk yang sama, jadi “buat apa memilah?”"
            }
           ]
          },
@@ -13789,7 +13789,7 @@ window.MT_LMS['the-map'] = {
           "cells": [
            {
             "en": "Buy sorted plastic, paper and metal from residents",
-            "id": "Membeli plastik, kertas, dan logam terpilah dari warga"
+            "id": "Membeli plastik, kertas, dan logam yang sudah dipilah warga"
            },
            {
             "en": "About one neighbourhood in five",
@@ -13805,7 +13805,7 @@ window.MT_LMS['the-map'] = {
            },
            {
             "en": "Liked by members. Many closed in 2025 when their volunteers left.",
-            "id": "Disukai anggotanya. Banyak yang tutup pada 2025 saat relawannya pergi."
+            "id": "Disukai anggotanya. Banyak yang tutup pada 2025 setelah relawannya berhenti."
            }
           ]
          },
@@ -13835,7 +13835,7 @@ window.MT_LMS['the-map'] = {
            },
            {
             "en": "Works well where it exists. The units run at half capacity because the waste arrives mixed.",
-            "id": "Berjalan baik di tempat yang ada. Unitnya hanya terpakai setengah kapasitas karena sampahnya datang tercampur."
+            "id": "Berjalan baik di pasar yang memilikinya. Unitnya hanya terpakai setengah kapasitas karena sampahnya datang tercampur."
            }
           ]
          },
@@ -13853,7 +13853,7 @@ window.MT_LMS['the-map'] = {
            },
            {
             "en": "Wherever the material is",
-            "id": "Di mana pun barangnya ada"
+            "id": "Di mana pun ada barangnya"
            },
            {
             "en": "Every day",
@@ -13885,7 +13885,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Start by saying what the problem is, in a way every office in city hall would agree with. A sharp question changes all the work that follows: it says what must change, by how much, for whom and by when, and it hides no solution inside. Use the brief to write it.",
-         "id": "Mulailah dengan menyebutkan apa masalahnya, dengan cara yang akan disepakati setiap bagian di balai kota. Pertanyaan yang tajam mengubah seluruh pekerjaan sesudahnya: ia menyebut apa yang harus berubah, seberapa besar, bagi siapa, dan kapan, tanpa menyembunyikan solusi di dalamnya. Pakai arahannya untuk menuliskannya."
+         "id": "Mulailah dengan merumuskan masalahnya, dengan rumusan yang disepakati setiap bagian di balai kota. Pertanyaan yang tajam menentukan mutu seluruh pekerjaan sesudahnya: pertanyaan itu menyebut apa yang harus berubah, seberapa besar, bagi siapa, dan kapan, tanpa menyelipkan solusi di dalamnya. Pakai arahannya untuk menuliskannya."
         },
         "questions": [
          {
@@ -13897,7 +13897,7 @@ window.MT_LMS['the-map'] = {
           },
           "help": {
            "en": "Write one question that city hall could rally behind. Name the outcome, the measure, the people or place concerned and the deadline. Leave the solution out.",
-           "id": "Tulis satu pertanyaan yang bisa menjadi pegangan seluruh balai kota. Sebutkan hasilnya, ukurannya, orang atau tempat yang terkait, dan tenggatnya. Jangan masukkan solusi."
+           "id": "Tulis satu pertanyaan yang bisa menjadi pegangan seluruh balai kota. Sebutkan hasilnya, ukurannya, orang atau tempat yang terkait, dan tenggatnya. Jangan menyelipkan solusi."
           },
           "stem": {
            "en": "How can the city of Sagara",
@@ -13910,7 +13910,7 @@ window.MT_LMS['the-map'] = {
           "example": {
            "label": {
             "en": "A sharp question from another case, for the shape only",
-            "id": "Pertanyaan tajam dari kasus lain, hanya sebagai contoh bentuk"
+            "id": "Pertanyaan tajam dari kasus lain, hanya sebagai contoh bentuknya"
            },
            "text": {
             "en": "How can the campus library raise weekly study-room bookings by second-year students from 40 to 70 by June, without extending its opening hours?",
@@ -13928,7 +13928,7 @@ window.MT_LMS['the-map'] = {
           },
           "help": {
            "en": "Read your question against each test. Tick a test only when the question itself passes it. If one fails, go back to Q1 and reword it until all five pass.",
-           "id": "Baca pertanyaanmu terhadap setiap uji. Centang sebuah uji hanya jika pertanyaannya sendiri memenuhinya. Jika ada yang gagal, kembali ke Q1 dan perbaiki kalimatnya sampai kelimanya terpenuhi."
+           "id": "Periksa pertanyaanmu dengan setiap uji. Centang sebuah uji hanya kalau pertanyaanmu sendiri memenuhinya. Kalau ada yang tidak lolos, kembali ke Q1 dan perbaiki kalimatnya sampai kelimanya terpenuhi."
           },
           "items": [
            {
@@ -13939,11 +13939,11 @@ window.MT_LMS['the-map'] = {
             },
             "ask": {
              "en": "Does it say exactly what must change, and for whom?",
-             "id": "Apakah menyebut persis apa yang harus berubah, dan bagi siapa?"
+             "id": "Apakah pertanyaanmu menyebut dengan tepat apa yang harus berubah, dan bagi siapa?"
             },
             "hint": {
              "en": "“Waste” is a topic. “Household waste the city of Sagara sends to landfill” is specific.",
-             "id": "“Sampah” adalah topik. “Sampah rumah tangga yang dikirim Kota Sagara ke TPA” itu spesifik."
+             "id": "“Sampah” adalah topik. “Sampah rumah tangga yang dikirim Kota Sagara ke TPA” baru spesifik."
             }
            },
            {
@@ -13954,11 +13954,11 @@ window.MT_LMS['the-map'] = {
             },
             "ask": {
              "en": "Is there a number you could check next year?",
-             "id": "Adakah angka yang bisa kamu periksa tahun depan?"
+             "id": "Adakah angka yang bisa kamu cek tahun depan?"
             },
             "hint": {
              "en": "From about 600 to 300 tonnes a day is a measure. “Less waste” is not.",
-             "id": "Dari sekitar 600 menjadi 300 ton per hari adalah ukuran. “Sampah berkurang” bukan."
+             "id": "“Dari sekitar 600 menjadi 300 ton per hari” adalah ukuran. “Sampah berkurang” bukan."
             }
            },
            {
@@ -13969,7 +13969,7 @@ window.MT_LMS['the-map'] = {
             },
             "ask": {
              "en": "Does it point to something the city can act on?",
-             "id": "Apakah mengarah ke sesuatu yang bisa ditindaklanjuti kota?"
+             "id": "Apakah pertanyaanmu mengarah ke sesuatu yang bisa dilakukan kota?"
             },
             "hint": {
              "en": "“How can the city cut…” invites action. A statement of fact does not.",
@@ -13984,7 +13984,7 @@ window.MT_LMS['the-map'] = {
             },
             "ask": {
              "en": "Does it answer what the brief asked for?",
-             "id": "Apakah menjawab apa yang diminta arahan?"
+             "id": "Apakah pertanyaanmu menjawab yang diminta dalam arahan?"
             },
             "hint": {
              "en": "The brief is about the landfill filling up, not about litter in the parks, however worthy.",
@@ -13999,11 +13999,11 @@ window.MT_LMS['the-map'] = {
             },
             "ask": {
              "en": "Is the deadline in the question?",
-             "id": "Apakah tenggatnya ada dalam pertanyaan?"
+             "id": "Apakah tenggatnya disebut dalam pertanyaan?"
             },
             "hint": {
              "en": "The brief gives three years. The question should say so.",
-             "id": "Arahannya memberi tiga tahun. Pertanyaannya perlu menyebutkannya."
+             "id": "Arahannya memberi waktu tiga tahun. Pertanyaanmu perlu menyebutkannya."
             }
            }
           ],
@@ -14026,7 +14026,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Next, break the question into the issues behind it. Write three issues, each as a question that starts with “How can we…”, then split each into two smaller sub-issues. Expect to redraw the tree: the first draft shows you the overlaps and the gaps, and the second is the one you keep.",
-         "id": "Berikutnya, pecah pertanyaannya menjadi isu-isu di baliknya. Tulis tiga isu, masing-masing sebagai pertanyaan yang diawali “Bagaimana kita bisa…”, lalu pecah setiap isu menjadi dua sub-isu yang lebih kecil. Bersiaplah menggambar ulang pohonnya: draf pertama menunjukkan tumpang tindih dan celahnya, dan draf kedualah yang kamu simpan."
+         "id": "Berikutnya, pecah pertanyaannya menjadi isu-isu di baliknya. Tulis tiga isu, masing-masing sebagai pertanyaan yang diawali “Bagaimana kita bisa…”, lalu pecah setiap isu menjadi dua sub-isu yang lebih kecil. Bersiaplah menggambar ulang pohonnya: draf pertama memperlihatkan tumpang tindih dan celahnya, dan draf kedualah yang kamu pakai."
         },
         "stem": {
          "en": "How can we",
@@ -14054,7 +14054,7 @@ window.MT_LMS['the-map'] = {
           },
           "placeholder": {
            "en": "… get more waste sorted where it is thrown away?",
-           "id": "… membuat lebih banyak sampah terpilah di tempat dibuangnya?"
+           "id": "… membuat lebih banyak sampah dipilah sejak dari rumah?"
           }
          },
          {
@@ -14066,7 +14066,7 @@ window.MT_LMS['the-map'] = {
           },
           "placeholder": {
            "en": "… recover more of what is collected before it reaches the landfill?",
-           "id": "… memanfaatkan kembali lebih banyak sampah yang diangkut sebelum sampai ke TPA?"
+           "id": "… mengolah kembali lebih banyak sampah yang sudah diangkut sebelum sampai ke TPA?"
           }
          }
         ],
@@ -14086,16 +14086,16 @@ window.MT_LMS['the-map'] = {
          },
          "help": {
           "en": "Read the three issues side by side and answer both questions honestly. The signals under the tree come from a rule-based check of your wording: they can point at a possible overlap or a part of the problem you have not touched, but only you can judge the logic.",
-          "id": "Baca ketiga isu berdampingan dan jawab kedua pertanyaan dengan jujur. Sinyal di bawah pohon berasal dari pemeriksaan berbasis aturan atas kata-katamu: sinyal itu bisa menunjuk kemungkinan tumpang tindih atau bagian masalah yang belum tersentuh, tetapi hanya kamu yang bisa menilai logikanya."
+          "id": "Baca ketiga isu berdampingan dan jawab kedua pertanyaan dengan jujur. Sinyal di bawah pohon berasal dari pemeriksaan otomatis atas kata-kata yang kamu tulis: sinyal itu bisa menunjukkan kemungkinan tumpang tindih atau bagian masalah yang belum tersentuh, tetapi hanya kamu yang bisa menilai logikanya."
          },
          "overlap": {
           "ask": {
            "en": "Overlaps: do any two issues ask the same underlying question?",
-           "id": "Tumpang tindih: adakah dua isu yang sebenarnya mengajukan pertanyaan dasar yang sama?"
+           "id": "Tumpang tindih: adakah dua isu yang sebenarnya menanyakan hal yang sama?"
           },
           "yes": {
            "en": "No: each issue asks a different question",
-           "id": "Tidak: setiap isu mengajukan pertanyaan yang berbeda"
+           "id": "Tidak: setiap isu menanyakan hal yang berbeda"
           },
           "fixed": {
            "en": "I found an overlap and redrew the tree",
@@ -14113,11 +14113,11 @@ window.MT_LMS['the-map'] = {
           },
           "yes": {
            "en": "No: together the issues cover the problem",
-           "id": "Tidak: bersama-sama, isu-isunya mencakup masalahnya"
+           "id": "Tidak: kalau digabung, isu-isunya sudah mencakup seluruh masalah"
           },
           "fixed": {
            "en": "I found a gap and added or reworded an issue",
-           "id": "Aku menemukan celah dan menambah atau merumuskan ulang sebuah isu"
+           "id": "Aku menemukan celah, lalu menambah atau merumuskan ulang sebuah isu"
           },
           "note": {
            "en": "Which part was missing? (optional)",
@@ -14138,7 +14138,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Last, choose the two sub-issues the agency should analyse first. Place all six (A1, A2, B1, B2, C1 and C2) on a two-by-two matrix of impact against feasibility. Impact asks how far solving the sub-issue would move the city towards 300 tonnes a day. Feasibility asks whether the city could realistically act on it within three years. The agency's next step is the two that are high on both.",
-         "id": "Terakhir, pilih dua sub-isu yang perlu ditelaah dinas lebih dulu. Tempatkan keenamnya (A1, A2, B1, B2, C1, dan C2) pada matriks dua kali dua antara dampak dan kelayakan. Dampak menanyakan seberapa jauh penyelesaian sub-isu itu menggerakkan kota menuju 300 ton per hari. Kelayakan menanyakan apakah kota secara realistis bisa bertindak dalam tiga tahun. Langkah dinas berikutnya adalah dua sub-isu yang tinggi di keduanya."
+         "id": "Terakhir, pilih dua sub-isu yang perlu ditelaah dinas lebih dulu. Tempatkan keenamnya (A1, A2, B1, B2, C1, dan C2) pada matriks dua kali dua: dampak dan kelayakan. Dampak berarti seberapa jauh penyelesaian sub-isu itu mendekatkan kota ke 300 ton per hari. Kelayakan berarti apakah kota secara realistis bisa bertindak dalam tiga tahun. Langkah dinas berikutnya adalah dua sub-isu yang tinggi di keduanya."
         },
         "matrix": {
          "id": "q7",
@@ -14152,7 +14152,7 @@ window.MT_LMS['the-map'] = {
          },
          "help": {
           "en": "Place every sub-issue: tap a card, then the quadrant it belongs in (or use the selector on the card). The matrix redraws as you go. Exactly two should end up top right. If more do, you have not prioritised yet. If fewer do, ask whether one of the others is really out of reach.",
-          "id": "Tempatkan setiap sub-isu: ketuk kartunya, lalu kuadran tempatnya (atau pakai pemilih di kartu). Matriksnya digambar ulang selama kamu bekerja. Harus tepat dua yang berakhir di kanan atas. Jika lebih, kamu belum memprioritaskan. Jika kurang, tanyakan apakah salah satu dari yang lain memang benar-benar di luar jangkauan."
+          "id": "Tempatkan setiap sub-isu: ketuk kartunya, lalu ketuk kuadran tempatnya (atau pakai pemilih di kartu). Matriksnya digambar ulang selama kamu bekerja. Harus tepat dua kartu yang berada di kanan atas. Kalau lebih, kamu belum memprioritaskan. Kalau kurang, tanyakan apakah salah satu kartu lainnya memang benar-benar di luar jangkauan."
          },
          "axes": {
           "x": {
@@ -14197,7 +14197,7 @@ window.MT_LMS['the-map'] = {
           },
           "hl": {
            "en": "Worth it, but hard: later",
-           "id": "Layak, tapi sulit: nanti"
+           "id": "Penting, tapi sulit: nanti"
           },
           "lh": {
            "en": "Quick, but a small dent",
@@ -14205,7 +14205,7 @@ window.MT_LMS['the-map'] = {
           },
           "ll": {
            "en": "Leave",
-           "id": "Tinggalkan"
+           "id": "Kesampingkan"
           }
          }
         },
@@ -14217,19 +14217,19 @@ window.MT_LMS['the-map'] = {
          },
          "ask": {
           "en": "Are these two really the strongest on both impact and feasibility among your six sub-issues?",
-          "id": "Apakah dua ini memang yang terkuat dari sisi dampak dan kelayakan di antara keenam sub-isumu?"
+          "id": "Apakah dua sub-isu ini memang yang terkuat dari sisi dampak dan kelayakan di antara keenam sub-isumu?"
          },
          "help": {
           "en": "Before you submit, argue against yourself for a minute. Would a sceptical council member agree that your two cards beat the other four on both axes? If a “high impact, low feasibility” card becomes doable with the agency's backing, move it. Then write the case in the agency head's language: what each would change, and why the city can act on it.",
-          "id": "Sebelum mengirim, bantah dirimu sendiri selama semenit. Apakah anggota dewan yang skeptis akan setuju bahwa dua kartumu mengungguli empat lainnya di kedua sumbu? Jika kartu “dampak tinggi, kelayakan rendah” ternyata bisa dikerjakan dengan dukungan dinas, pindahkan. Lalu tulis alasannya dengan bahasa kepala dinas: apa yang akan berubah, dan kenapa kota bisa menindaklanjutinya."
+          "id": "Sebelum mengirim, luangkan satu menit untuk membantah dirimu sendiri. Apakah anggota dewan yang skeptis akan setuju bahwa dua kartumu lebih unggul daripada empat lainnya di kedua sumbu? Kalau kartu “dampak tinggi, kelayakan rendah” ternyata bisa dikerjakan dengan dukungan dinas, pindahkan. Lalu tulis alasannya dengan bahasa yang dipahami kepala dinas: apa yang akan berubah, dan kenapa kota bisa melakukannya."
          },
          "confirm": {
           "en": "Yes: I reconsidered the other four and these two still lead on impact and feasibility",
-          "id": "Ya: aku menimbang ulang empat lainnya dan dua ini tetap unggul dari sisi dampak dan kelayakan"
+          "id": "Ya: aku menimbang ulang empat lainnya, dan dua ini tetap unggul dari sisi dampak dan kelayakan"
          },
          "changed": {
           "en": "I reconsidered and changed one or both picks before confirming",
-          "id": "Aku menimbang ulang dan mengganti satu atau kedua pilihanku sebelum mengonfirmasi"
+          "id": "Aku menimbang ulang, lalu mengganti satu atau kedua pilihanku sebelum mengonfirmasi"
          },
          "rationale": {
           "en": "Why these two? Write the case for the agency head (at least 25 words).",
@@ -14237,7 +14237,7 @@ window.MT_LMS['the-map'] = {
          },
          "placeholder": {
           "en": "Sub-issue B1 would move the most tonnes because… and the city already controls…; C2 is feasible because…",
-          "id": "Sub-isu B1 akan menggerakkan ton terbanyak karena… dan kota sudah mengendalikan…; C2 layak karena…"
+          "id": "Sub-isu B1 akan mengurangi ton terbanyak karena… dan kota sudah memegang kendali atas…; C2 layak karena…"
          },
          "min": 25
         }
@@ -14306,7 +14306,7 @@ window.MT_LMS['the-map'] = {
         {
          "name": {
           "en": "Waste produced at the source",
-          "id": "Sampah yang dihasilkan di sumbernya"
+          "id": "Sampah yang dihasilkan dari sumbernya"
          },
          "words": [
           "produce",
@@ -14420,7 +14420,7 @@ window.MT_LMS['the-map'] = {
        },
        "lead": {
         "en": "Everything you wrote, in one place. Open any step to edit it. Nothing is locked until you submit. The check below reads your answers against the SMART, MECE and prioritisation rules from lessons 3.1–3.3. It is rule-based guidance, not a grade, and it cannot judge whether your logic is right. When you are satisfied, submit the case.",
-        "id": "Semua yang kamu tulis, di satu tempat. Buka langkah mana pun untuk menyuntingnya. Tidak ada yang terkunci sampai kamu mengirimnya. Cek kerangka di bawah membaca jawabanmu dengan aturan SMART, MECE, dan prioritas dari Pelajaran 3.1–3.3. Cek ini panduan berbasis aturan, bukan nilai, dan tidak bisa menilai apakah logikamu benar. Kalau sudah puas, kirim kasusnya."
+        "id": "Semua yang kamu tulis ada di satu tempat. Buka langkah mana pun untuk menyuntingnya. Tidak ada yang terkunci sampai kamu mengirimnya. Pemeriksaan kerangka di bawah membaca jawabanmu berdasarkan aturan SMART, MECE, dan prioritas dari Pelajaran 3.1–3.3. Pemeriksaan ini hanya panduan otomatis, bukan nilai, dan tidak bisa menilai apakah logikamu benar. Kalau sudah puas, kirim kasusnya."
        },
        "button": {
         "en": "Submit case assignment",
@@ -14432,7 +14432,7 @@ window.MT_LMS['the-map'] = {
        },
        "confirmBody": {
         "en": "Submitting locks your eight answers on this device and marks the assignment as delivered. You can still read them, copy them, and reopen the lesson.",
-        "id": "Mengirim akan mengunci delapan jawabanmu di perangkat ini dan menandai tugasnya sebagai terkirim. Kamu tetap bisa membacanya, menyalinnya, dan membuka ulang pelajarannya."
+        "id": "Setelah dikirim, delapan jawabanmu terkunci di perangkat ini dan tugasnya ditandai sebagai terkirim. Kamu tetap bisa membacanya, menyalinnya, dan membuka kembali pelajarannya."
        },
        "confirmYes": {
         "en": "Yes, submit",
@@ -14448,7 +14448,7 @@ window.MT_LMS['the-map'] = {
        },
        "doneBody": {
         "en": "Your problem question, issue tree and prioritisation are locked and saved on this device. You have taken a vague brief from define to decide, with the same tools you practised in 3.1 to 3.3. Use “Mark complete” below to close Module 3.",
-        "id": "Pertanyaan masalah, pohon isu, dan prioritasmu sudah terkunci dan tersimpan di perangkat ini. Kamu sudah membawa arahan yang samar dari tahap merumuskan sampai memutuskan, dengan alat yang sama dengan yang kamu latih di Pelajaran 3.1 sampai 3.3. Pakai “Tandai selesai” di bawah untuk menutup Modul 3."
+        "id": "Pertanyaan masalah, pohon isu, dan prioritasmu sudah terkunci dan tersimpan di perangkat ini. Kamu sudah mengolah arahan yang samar, dari merumuskan sampai memutuskan, dengan alat yang sama seperti yang kamu latih di Pelajaran 3.1 sampai 3.3. Pakai “Tandai selesai” di bawah untuk menutup Modul 3."
        },
        "copy": {
         "en": "Copy my submission",
@@ -14479,19 +14479,19 @@ window.MT_LMS['the-map'] = {
      "takeaways": [
       {
        "en": "A sharp problem question is the first deliverable, not a formality: the tree, the matrix and the agency's team all inherit its precision or its vagueness.",
-       "id": "Pertanyaan masalah yang tajam adalah hasil kerja pertama, bukan formalitas: pohon, matriks, dan tim dinas semuanya mewarisi ketajaman atau kekaburannya."
+       "id": "Pertanyaan masalah yang tajam adalah hasil kerja pertama, bukan formalitas: pohon, matriks, dan tim dinas semuanya ikut tajam atau ikut kabur bersamanya."
       },
       {
        "en": "An issue tree is drawn at least twice. The first draft shows you the overlaps and gaps; the second is the one you keep.",
-       "id": "Pohon isu digambar setidaknya dua kali. Draf pertama menunjukkan tumpang tindih dan celahnya; draf kedualah yang kamu simpan."
+       "id": "Pohon isu digambar setidaknya dua kali. Draf pertama memperlihatkan tumpang tindih dan celahnya; draf kedualah yang kamu pakai."
       },
       {
        "en": "Prioritising means saying no: two sub-issues go forward, four wait, and the reasons have to survive a sceptical council member.",
-       "id": "Memprioritaskan berarti berani berkata tidak: dua sub-isu maju, empat menunggu, dan alasannya harus tahan menghadapi anggota dewan yang skeptis."
+       "id": "Memprioritaskan berarti berani berkata tidak: dua sub-isu didahulukan, empat menunggu, dan alasannya harus kuat di hadapan anggota dewan yang skeptis."
       },
       {
        "en": "Define, structure, prioritise, decide: the same loop for a city, a company or your own next career move.",
-       "id": "Rumuskan, susun, prioritaskan, putuskan: putaran yang sama untuk sebuah kota, perusahaan, atau langkah kariermu sendiri berikutnya."
+       "id": "Rumuskan, susun, prioritaskan, putuskan: siklus yang sama berlaku untuk sebuah kota, sebuah perusahaan, atau langkah kariermu berikutnya."
       },
       {
        "en": "Original version · A SMART problem statement is the first deliverable, not a formality: everyone downstream (the tree, the matrix, the Mayor’s team) inherits its precision or its vagueness.",
@@ -14507,7 +14507,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Original version · Define → structure → prioritise → decide is the same loop for a city, a company or your own next career move.",
-       "id": "Versi awal · Rumuskan → susun struktur → prioritaskan → putuskan adalah putaran yang sama, entah untuk sebuah kota, sebuah perusahaan, atau langkah kariermu berikutnya."
+       "id": "Versi awal · Rumuskan → susun struktur → prioritaskan → putuskan adalah siklus yang sama, entah untuk sebuah kota, sebuah perusahaan, atau langkah kariermu berikutnya."
       }
      ],
      "readFirst": {
@@ -15546,7 +15546,7 @@ window.MT_LMS['the-map'] = {
           },
           "yes": {
            "en": "No: each issue asks a different question",
-           "id": "Tidak: setiap isu mengajukan pertanyaan yang berbeda"
+           "id": "Tidak: setiap isu menanyakan hal yang berbeda"
           },
           "fixed": {
            "en": "I found an overlap and redrew the tree",
@@ -15564,7 +15564,7 @@ window.MT_LMS['the-map'] = {
           },
           "yes": {
            "en": "No: together the issues cover the problem",
-           "id": "Tidak: bersama-sama, isu-isunya mencakup masalahnya"
+           "id": "Tidak: kalau digabung, isu-isunya sudah mencakup seluruh masalah"
           },
           "fixed": {
            "en": "I found a gap and added or reworded an issue",
@@ -15589,7 +15589,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Your third step is to identify the two sub-issues that the Mayor’s team should analyse more deeply. Evaluate all six sub-issues (A1, A2, B1, B2, C1 and C2) on a 2×2 prioritisation matrix of impact against feasibility. Impact asks how much resolving the sub-issue would move the commute towards thirty minutes; feasibility asks whether the city could realistically act on it within five years. The Mayor’s next step is the two sub-issues that are both high impact and highly feasible.",
-         "id": "Langkah ketigamu adalah mengenali dua sub-isu yang sebaiknya dianalisis lebih dalam oleh tim Wali Kota. Nilai keenam sub-isu (A1, A2, B1, B2, C1, dan C2) di matriks prioritas 2×2 dampak lawan kelayakan. Dampak menanyakan seberapa jauh penyelesaian sebuah sub-isu akan menggeser waktu tempuh ke arah tiga puluh menit; kelayakan menanyakan apakah kota bisa benar-benar bertindak atasnya dalam lima tahun. Langkah berikutnya sang Wali Kota adalah dua sub-isu yang dampaknya tinggi sekaligus sangat layak dijalankan."
+         "id": "Langkah ketigamu adalah mengenali dua sub-isu yang sebaiknya dianalisis lebih dalam oleh tim Wali Kota. Nilai keenam sub-isu (A1, A2, B1, B2, C1, dan C2) di matriks prioritas 2×2 dampak-kelayakan. Dampak menanyakan seberapa jauh penyelesaian sebuah sub-isu akan menggeser waktu tempuh ke arah tiga puluh menit; kelayakan menanyakan apakah kota bisa benar-benar bertindak atasnya dalam lima tahun. Langkah berikutnya sang Wali Kota adalah dua sub-isu yang dampaknya tinggi sekaligus sangat layak dijalankan."
         },
         "matrix": {
          "id": "q7",
@@ -15656,7 +15656,7 @@ window.MT_LMS['the-map'] = {
           },
           "ll": {
            "en": "Leave",
-           "id": "Tinggalkan"
+           "id": "Kesampingkan"
           }
          }
         },
@@ -15717,7 +15717,7 @@ window.MT_LMS['the-map'] = {
        },
        "confirmBody": {
         "en": "Submitting locks your eight answers on this device and marks the assignment as delivered. You can still read them, copy them, and reopen the lesson.",
-        "id": "Mengirim akan mengunci delapan jawabanmu di perangkat ini dan menandai tugasnya sebagai terkirim. Kamu tetap bisa membacanya, menyalinnya, dan membuka ulang pelajarannya."
+        "id": "Setelah dikirim, delapan jawabanmu terkunci di perangkat ini dan tugasnya ditandai sebagai terkirim. Kamu tetap bisa membacanya, menyalinnya, dan membuka kembali pelajarannya."
        },
        "confirmYes": {
         "en": "Yes, submit",
