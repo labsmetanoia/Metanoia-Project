@@ -23359,7 +23359,7 @@ window.MT_LMS['the-map'] = {
      },
      "overview": {
       "en": "Lesson 5.1 gave you the energy systems. This lesson is about what happens when pressure hits them: a sidang, a rejection email, a supervisor's sharp comment, three deadlines in one week. You'll learn why finishing the task doesn't switch off the stress, how to cool your body down, how to pick the right response for problems you can and can't control, and how to keep acting on what matters to you even when you don't feel confident. These are trainable skills. Elite performers practise them, and so can you. <b>Original version.</b> Lesson 5.1 gave you the energy systems. This lesson is about what happens when pressure hits them: a sidang, a rejection email, a supervisor's sharp comment, three deadlines in one week. You'll learn why finishing the task doesn't switch off the stress, how to let your body finish, how to pick the right response for problems you can and can't control, and how to keep acting on what matters to you even when you don't feel confident. These are trainable skills. Elite performers practise them, and so can you.",
-      "id": "Pelajaran 5.1 memberimu sistem-sistem energi. Pelajaran ini membahas apa yang terjadi ketika tekanan menghantam sistem itu: sidang, email penolakan, komentar tajam dosen pembimbing, tiga tenggat dalam satu minggu. Kamu akan belajar kenapa menyelesaikan tugas tidak otomatis mematikan stres, cara mendinginkan tubuhmu, cara memilih respons yang tepat untuk masalah yang bisa dan tidak bisa kamu kendalikan, dan cara terus bertindak sesuai hal yang penting bagimu meski kamu sedang tidak percaya diri. Semua ini keterampilan yang bisa dilatih. Para atlet elite melatihnya, dan kamu juga bisa. <b>Versi awal.</b> Pelajaran 5.1 memberimu sistem-sistem energi. Pelajaran ini membahas apa yang terjadi ketika tekanan menghantam sistem itu: sidang, email penolakan, komentar tajam dosen pembimbing, tiga tenggat dalam satu minggu. Kamu akan belajar kenapa menyelesaikan tugas tidak otomatis mematikan stres, cara membiarkan tubuhmu menuntaskannya, cara memilih respons yang tepat untuk masalah yang bisa dan tidak bisa kamu kendalikan, dan cara terus bertindak sesuai hal yang penting bagimu meski kamu sedang tidak percaya diri. Semua ini keterampilan yang bisa dilatih. Para atlet elite melatihnya, dan kamu juga bisa."
+      "id": "Pelajaran 5.1 membahas empat sistem energimu. Pelajaran ini membahas apa yang terjadi ketika sistem itu dihantam tekanan: sidang, email penolakan, komentar tajam dari dosen pembimbing, tiga tenggat dalam satu minggu. Kamu akan belajar kenapa stres tidak otomatis hilang setelah tugasnya selesai, cara menenangkan tubuhmu, cara memilih respons yang tepat untuk masalah yang bisa dan tidak bisa kamu kendalikan, dan cara tetap bertindak sesuai hal yang penting bagimu walaupun sedang tidak percaya diri. Semua ini keterampilan yang bisa dilatih. Para atlet elite melatihnya, dan kamu juga bisa. <b>Versi awal.</b> Pelajaran 5.1 membahas empat sistem energimu. Pelajaran ini membahas apa yang terjadi ketika sistem itu dihantam tekanan: sidang, email penolakan, komentar tajam dari dosen pembimbing, tiga tenggat dalam satu minggu. Kamu akan belajar kenapa stres tidak otomatis hilang setelah tugasnya selesai, cara membantu tubuhmu menuntaskan stres itu, cara memilih respons yang tepat untuk masalah yang bisa dan tidak bisa kamu kendalikan, dan cara tetap bertindak sesuai hal yang penting bagimu walaupun sedang tidak percaya diri. Semua ini keterampilan yang bisa dilatih. Para atlet elite melatihnya, dan kamu juga bisa."
      },
      "objectives": [
       {
@@ -23392,11 +23392,11 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "Stressor and stress: two problems, two fixes",
-        "id": "Pemicu stres dan stres: dua masalah, dua penyelesaian"
+        "id": "Pemicu stres dan stres: dua masalah, dua cara mengatasinya"
        },
        "body": {
         "en": "A <b>stressor</b> is what sets you off: a final-year thesis deadline, a dosen's comment, rent, a family question about your future, your own self-criticism. <b>Stress</b> is what your body does in response: faster heart, tense muscles, shallow breathing, a racing mind, poor sleep. They are two separate problems, and fixing the first does not fix the second. You can submit the chapter at 4 p.m. and still be wired at midnight. The body's alarm was built for dangers that end with you moving: you run, you get away, and the running itself tells the body it is over. An email gives you nothing to run from and nothing to finish, so the alarm stays half on, and the leftovers pile up from one day to the next.",
-        "id": "<b>Pemicu stres</b> adalah hal yang menyulutmu: tenggat skripsi, komentar dosen, uang kos, pertanyaan keluarga tentang masa depanmu, kritik dari dirimu sendiri. <b>Stres</b> adalah apa yang dilakukan tubuhmu sebagai tanggapan: jantung lebih cepat, otot tegang, napas pendek, pikiran berpacu, tidur terganggu. Keduanya masalah yang terpisah, dan membereskan yang pertama tidak membereskan yang kedua. Kamu bisa mengumpulkan bab pukul 4 sore dan masih tegang tengah malam. Alarm tubuh dirancang untuk bahaya yang berakhir dengan gerak: kamu lari, kamu lolos, dan lari itu sendiri memberi tahu tubuh bahwa semuanya sudah lewat. Sebuah email tidak memberimu apa pun untuk dihindari dengan lari dan tidak ada yang dituntaskan, jadi alarm itu tetap setengah menyala, dan sisanya menumpuk dari hari ke hari."
+        "id": "<b>Pemicu stres</b> adalah hal yang memicunya: tenggat skripsi, komentar dosen, uang kos, pertanyaan keluarga tentang masa depanmu, kritik dari dirimu sendiri. <b>Stres</b> adalah reaksi tubuhmu: jantung berdebar lebih cepat, otot tegang, napas pendek, pikiran tidak bisa tenang, tidur terganggu. Keduanya masalah yang berbeda, dan menyelesaikan yang pertama tidak otomatis menyelesaikan yang kedua. Kamu bisa mengumpulkan bab skripsi pukul 4 sore dan masih tegang sampai tengah malam. Alarm di tubuh kita dirancang untuk bahaya yang selesai dengan bergerak: kamu lari, kamu selamat, dan dengan berlari itu tubuhmu tahu bahwa bahayanya sudah lewat. Email penolakan tidak bisa kamu hindari dengan berlari, dan tidak ada yang terasa tuntas, sehingga alarm itu tetap setengah menyala dan sisanya menumpuk dari hari ke hari."
        },
        "bullets": [
         {
@@ -23423,11 +23423,11 @@ window.MT_LMS['the-map'] = {
        "icon": "target",
        "h": {
         "en": "The cool-down: three routes, three sizes",
-        "id": "Pendinginan: tiga jalur, tiga ukuran"
+        "id": "Pendinginan: tiga cara, tiga durasi"
        },
        "body": {
         "en": "Athletes do not walk off the pitch and sit straight down; they cool down. Do the same after pressure. A <b>cool-down</b> is anything deliberate that tells the body the hard part is over, and three routes do most of the work: <b>move</b>, <b>breathe</b> and <b>connect</b>. The table gives each one in three sizes, because the version you will actually use on a Tuesday night in a kos is the 2-minute one, not the ideal one.",
-        "id": "Atlet tidak keluar lapangan lalu langsung duduk; mereka melakukan pendinginan. Lakukan hal yang sama setelah tekanan. <b>Pendinginan</b> adalah apa pun yang sengaja kamu lakukan untuk memberi tahu tubuh bahwa bagian beratnya sudah lewat, dan tiga jalur mengerjakan sebagian besarnya: <b>gerak</b>, <b>napas</b>, dan <b>terhubung</b>. Tabel ini memberi tiap jalur dalam tiga ukuran, karena versi yang benar-benar akan kamu pakai pada Selasa malam di kos adalah yang 2 menit, bukan yang ideal."
+        "id": "Atlet tidak langsung duduk begitu keluar lapangan; mereka melakukan pendinginan. Lakukan hal yang sama setelah melewati tekanan. <b>Pendinginan</b> adalah apa pun yang sengaja kamu lakukan supaya tubuhmu tahu bahwa bagian beratnya sudah lewat. Ada tiga cara yang paling ampuh: <b>bergerak</b>, <b>bernapas</b>, dan <b>terhubung dengan orang lain</b>. Tabel ini menyajikan setiap cara dalam tiga durasi, karena versi yang benar-benar akan kamu pakai pada Selasa malam di kos adalah versi 2 menit, bukan versi ideal."
        },
        "bullets": [
         {
@@ -23447,7 +23447,7 @@ window.MT_LMS['the-map'] = {
         "cols": [
          {
           "en": "Route",
-          "id": "Jalur"
+          "id": "Cara"
          },
          {
           "en": "2 minutes",
@@ -23521,7 +23521,7 @@ window.MT_LMS['the-map'] = {
         "rowHead": true,
         "caption": {
          "en": "Three routes in three sizes. Movement and slow breathing are the best studied; choose by what you will really do.",
-         "id": "Tiga jalur dalam tiga ukuran. Gerak dan napas pelan paling banyak diteliti; pilih berdasarkan apa yang benar-benar akan kamu lakukan."
+         "id": "Tiga cara dalam tiga durasi. Gerak dan napas pelan paling banyak diteliti; pilih berdasarkan apa yang benar-benar akan kamu lakukan."
         }
        },
        "after": [
@@ -23535,11 +23535,11 @@ window.MT_LMS['the-map'] = {
        "icon": "compass",
        "h": {
         "en": "Control decides the tool: plan, reframe, move the finish line",
-        "id": "Kendali menentukan alatnya: rencanakan, ubah cara pandang, dekatkan garis finis"
+        "id": "Kendali menentukan caranya: rencanakan, ubah cara pandang, dekatkan garis finis"
        },
        "body": {
         "en": "Two ways of coping, matched to how much control you have. <b>What you can control, plan:</b> analyse, plan, act, and put a cool-down inside the plan itself, because a plan that runs on no sleep is a bad plan. <b>What you cannot control, reframe:</b> first admit that it is hard, then ask what the difficulty is for and what it might build. Psychologists call this positive reappraisal. It is not “look on the bright side”, which skips the first step.",
-        "id": "Dua cara menghadapi, disesuaikan dengan seberapa besar kendalimu. <b>Yang bisa kamu kendalikan, rencanakan:</b> analisis, susun rencana, bertindak, dan masukkan pendinginan ke dalam rencana itu sendiri, karena rencana yang berjalan tanpa tidur adalah rencana yang buruk. <b>Yang tidak bisa kamu kendalikan, ubah cara pandangmu:</b> akui dulu bahwa ini berat, lalu tanyakan untuk apa kesulitan ini dan apa yang mungkin dibangunnya. Para psikolog menyebutnya cara pandang baru yang positif. Ini bukan “lihat sisi baiknya”, yang melompati langkah pertama."
+        "id": "Ada dua cara menghadapi masalah, dan pilihannya bergantung pada seberapa besar kendalimu. <b>Yang bisa kamu kendalikan, rencanakan:</b> analisis, susun rencana, bertindak, dan masukkan pendinginan ke dalam rencana itu, karena rencana yang dijalankan tanpa tidur adalah rencana yang buruk. <b>Yang tidak bisa kamu kendalikan, ubah cara pandangmu:</b> akui dulu bahwa ini berat, lalu tanyakan apa gunanya kesulitan ini dan kemampuan apa yang mungkin terbentuk darinya. Para psikolog menyebutnya cara pandang baru yang positif. Ini berbeda dengan “lihat sisi baiknya saja”, yang melompati langkah pertama."
        },
        "bullets": [
         {
@@ -23566,11 +23566,11 @@ window.MT_LMS['the-map'] = {
        "icon": "flag",
        "h": {
         "en": "The full flexibility sequence: from feeling to action",
-        "id": "Rangkaian kelenturan yang utuh: dari perasaan ke tindakan"
+        "id": "Enam langkah kelenturan emosi: dari perasaan ke tindakan"
        },
        "body": {
         "en": "Lesson 5.1 introduced emotional flexibility: tune into an emotion, then choose to address it or let it go. Here that becomes six steps. Exhibit 1 below shows the whole sequence; this table gives you one line of practice per step.",
-        "id": "Pelajaran 5.1 memperkenalkan kelenturan emosi: dengarkan sebuah emosi, lalu pilih untuk menanganinya atau melepaskannya. Di sini hal itu menjadi enam langkah. Gambar 1 di bawah menunjukkan seluruh rangkaiannya; tabel ini memberimu satu baris latihan untuk tiap langkah."
+        "id": "Pelajaran 5.1 memperkenalkan kelenturan emosi: dengarkan emosimu, lalu pilih untuk menanganinya atau melepaskannya. Di sini, proses itu dijabarkan menjadi enam langkah. Gambar 1 di bawah menunjukkan seluruh rangkaiannya, dan tabel ini memberimu satu kalimat latihan untuk setiap langkah."
        },
        "table": {
         "cols": [
@@ -23929,7 +23929,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The authors list seven channels that tell your nervous system the threat has passed. The first two have the strongest evidence. The table gives each one in three sizes, because the version you will actually use on a Tuesday night in a kos is the 2-minute one, not the ideal one.",
-        "id": "Kedua penulis itu menyebut tujuh jalur yang memberi tahu sistem sarafmu bahwa ancamannya sudah lewat. Dua yang pertama punya bukti paling kuat. Tabel di bawah memberi setiap jalur dalam tiga ukuran, karena versi yang benar-benar akan kamu pakai di malam Selasa di kamar kos adalah versi 2 menit, bukan versi idealnya."
+        "id": "Kedua penulis itu menyebut tujuh cara yang memberi tahu sistem sarafmu bahwa ancamannya sudah lewat. Dua yang pertama punya bukti paling kuat. Tabel di bawah menyajikan setiap cara dalam tiga durasi, karena versi yang benar-benar akan kamu pakai di malam Selasa di kamar kos adalah versi 2 menit, bukan versi idealnya."
        },
        "bullets": [
         {
@@ -23949,7 +23949,7 @@ window.MT_LMS['the-map'] = {
         "cols": [
          {
           "en": "Channel",
-          "id": "Jalur"
+          "id": "Cara"
          },
          {
           "en": "2 minutes",
@@ -24127,7 +24127,7 @@ window.MT_LMS['the-map'] = {
         "rowHead": true,
         "caption": {
          "en": "Seven channels in three durations. “Evidence” summarises how well each channel is supported by research; the first two are the best studied.",
-         "id": "Tujuh jalur dalam tiga durasi. Kolom \"Bukti\" merangkum seberapa kuat setiap jalur didukung penelitian; dua yang pertama paling banyak diteliti."
+         "id": "Tujuh cara dalam tiga durasi. Kolom \"Bukti\" merangkum seberapa kuat setiap cara didukung penelitian; dua yang pertama paling banyak diteliti."
         }
        },
        "after": [
@@ -24574,7 +24574,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "In the plan section below, choose one option per size (2, 10 and 30 minutes) from at least two routes, noting your setting and constraints (kos, office, Ramadan, injury). Use one today and rate stress 0–10 before and after.",
-        "id": "Di bagian rencana di bawah, pilih satu pilihan per ukuran (2, 10, dan 30 menit) dari setidaknya dua jalur, sambil mencatat situasi dan batasanmu (kos, kantor, Ramadan, cedera). Pakai satu hari ini dan beri nilai stres 0–10 sebelum dan sesudahnya."
+        "id": "Di bagian rencana di bawah, pilih satu pilihan per ukuran (2, 10, dan 30 menit) dari setidaknya dua cara, sambil mencatat situasi dan batasanmu (kos, kantor, Ramadan, cedera). Pakai satu hari ini dan beri nilai stres 0–10 sebelum dan sesudahnya."
        },
        "debrief": {
         "en": "If your drop was under 2 points, it's not failure. It's data. Try a different route tomorrow. People who cool down daily for two weeks usually report sleeping better before they notice feeling calmer.",
@@ -24630,7 +24630,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "In the plan section below, choose one option per duration (2, 10 and 30 minutes) across at least two channels, noting your setting and constraints (kos, office, Ramadan, injury). Use one today and rate stress 0–10 before and after.",
-        "id": "Di bagian rencana di bawah, pilih satu pilihan untuk setiap durasi (2, 10, dan 30 menit) dari setidaknya dua jalur, sambil mencatat situasi dan batasanmu (kos, kantor, Ramadan, cedera). Pakai salah satunya hari ini dan beri nilai stresmu 0–10 sebelum dan sesudahnya."
+        "id": "Di bagian rencana di bawah, pilih satu pilihan untuk setiap durasi (2, 10, dan 30 menit) dari setidaknya dua cara, sambil mencatat situasi dan batasanmu (kos, kantor, Ramadan, cedera). Pakai salah satunya hari ini dan beri nilai stresmu 0–10 sebelum dan sesudahnya."
        },
        "debrief": {
         "en": "If your drop was under 2 points, it's not failure. It's data. Try a different channel tomorrow. People who stick with daily completion for two weeks usually report sleeping better before they notice feeling calmer.",
