@@ -4,7 +4,7 @@
  "seed": 127,
  "title": {
   "en": "*Energy first*: sleep, a minimum protocol and how capacity grows",
-  "id": "*Energi dulu*: tidur, protokol minimum, dan cara kapasitas tumbuh"
+  "id": "*Energi lebih dulu*: tidur, batas minimum, dan cara kapasitas bertambah"
  },
  "places": {
   "start": {
@@ -29,7 +29,7 @@
    "kind": "title",
    "vtt": {
     "en": "Energy first: sleep, a minimum protocol and how capacity grows.",
-    "id": "Energi dulu: tidur, protokol minimum, dan cara kapasitas tumbuh."
+    "id": "Energi lebih dulu: tidur, batas minimum, dan cara kapasitas bertambah."
    }
   },
   {
@@ -42,15 +42,15 @@
    "tiles": "5",
    "note": {
     "en": "hours of sleep a night.",
-    "id": "jam tidur semalam."
+    "id": "jam tidur setiap malam."
    },
    "card": {
     "en": "Galih has an interview on *Friday*.",
-    "id": "Galih punya wawancara hari *Jumat*."
+    "id": "Galih ada wawancara hari *Jumat*."
    },
    "vtt": {
     "en": "It is half past one. Galih has an interview on Friday and a thesis chapter due, and for a week he has slept five hours a night.",
-    "id": "Pukul setengah dua. Galih punya wawancara hari Jumat dan tenggat bab skripsi, dan sudah seminggu ia tidur lima jam semalam."
+    "id": "Pukul setengah dua dini hari. Galih ada wawancara hari Jumat dan satu bab skripsi yang harus dikumpulkan, dan sudah seminggu ia hanya tidur lima jam setiap malam."
    }
   },
   {
@@ -59,28 +59,28 @@
     {
      "t": {
       "en": "Attention",
-      "id": "Perhatian"
+      "id": "Konsentrasi"
      },
      "ok": false
     },
     {
      "t": {
       "en": "Working memory",
-      "id": "Memori kerja"
+      "id": "Daya ingat jangka pendek"
      },
      "ok": false
     },
     {
      "t": {
       "en": "Control of mood",
-      "id": "Kendali suasana hati"
+      "id": "Pengendalian suasana hati"
      },
      "ok": false
     }
    ],
    "note": {
     "en": "exactly what an interview tests.",
-    "id": "persis yang diuji wawancara."
+    "id": "justru itu yang diuji dalam wawancara."
    },
    "card": {
     "en": "A tired brain loses *these first*.",
@@ -88,7 +88,7 @@
    },
    "vtt": {
     "en": "The trouble is what a tired brain loses first: attention, working memory and control of mood. Exactly the skills an interview tests.",
-    "id": "Masalahnya ada pada apa yang lebih dulu hilang dari otak yang lelah: perhatian, memori kerja, dan kendali suasana hati. Persis keterampilan yang diuji wawancara."
+    "id": "Masalahnya, otak yang lelah lebih dulu kehilangan konsentrasi, daya ingat jangka pendek, dan pengendalian suasana hati. Justru kemampuan itulah yang diuji dalam wawancara."
    }
   },
   {
@@ -118,69 +118,69 @@
    ],
    "card": {
     "en": "Usable energy comes from *four systems*.",
-    "id": "Energi yang bisa dipakai datang dari *empat sistem*."
+    "id": "Energi yang siap dipakai berasal dari *empat sistem*."
    },
    "vtt": {
     "en": "Usable energy comes from four systems. Sleep stores what you studied. Movement lifts mood and focus. Fuel: regular meals, and coffee early. And recovery: a real off-switch. Scrolling does not count.",
-    "id": "Energi yang bisa dipakai datang dari empat sistem. Tidur menyimpan yang kamu pelajari. Gerak mengangkat suasana hati dan fokus. Asupan: makan teratur, kopi di awal hari. Dan pemulihan: jeda yang sungguh-sungguh. Menggulir layar tidak dihitung."
+    "id": "Energi yang siap dipakai berasal dari empat sistem. Tidur menyimpan apa yang kamu pelajari. Gerak memperbaiki suasana hati dan fokus. Asupan: makan teratur, dan kopi cukup di pagi hari. Pemulihan: benar-benar lepas dari pekerjaan. Scrolling media sosial tidak termasuk."
    }
   },
   {
    "kind": "strike",
    "label": {
     "en": "A plan for your worst week",
-    "id": "Rencana untuk minggu terburukmu"
+    "id": "Rencana untuk minggu tersibukmu"
    },
    "old": {
     "en": "gym daily. 8 hours. cook everything.",
-    "id": "gym tiap hari. 8 jam. masak semua."
+    "id": "gym tiap hari. tidur 8 jam. masak sendiri."
    },
    "new": [
     {
      "en": "a sleep window. one walk.",
-     "id": "jendela tidur. satu kali jalan kaki."
+     "id": "jam tidur tetap. satu kali jalan kaki."
     },
     {
      "en": "one real meal. one person.",
-     "id": "satu makan sungguhan. satu orang."
+     "id": "satu kali makan lengkap. satu orang."
     }
    ],
    "card": {
     "en": "His perfect plan lasted *two days*.",
-    "id": "Rencana sempurnanya bertahan *dua hari*."
+    "id": "Rencana sempurnanya hanya bertahan *dua hari*."
    },
    "vtt": {
     "en": "Galih has made a health plan before. It was perfect, and it lasted two days. A plan built for your best week breaks in your worst one.",
-    "id": "Galih pernah membuat rencana kesehatan. Sempurna, dan bertahan dua hari. Rencana yang dibuat untuk minggu terbaikmu patah di minggu terburukmu."
+    "id": "Galih pernah membuat rencana hidup sehat. Rencananya sempurna, dan hanya bertahan dua hari. Rencana yang dibuat untuk minggu terbaikmu akan runtuh di minggu tersibukmu."
    }
   },
   {
    "kind": "stamp",
    "label": {
     "en": "A floor",
-    "id": "Batas bawah"
+    "id": "Batas minimum"
    },
    "sub": {
     "en": "small enough for a bad week",
-    "id": "cukup kecil untuk minggu yang buruk"
+    "id": "cukup kecil untuk minggu yang berat"
    },
    "notes": [
     {
      "en": "it may shrink: six hours, one walk.",
-     "id": "boleh mengecil: enam jam, satu kali jalan."
+     "id": "boleh diperkecil: enam jam, satu kali jalan kaki."
     },
     {
      "en": "it never goes to zero.",
-     "id": "tapi tidak pernah nol."
+     "id": "tetapi jangan pernah sampai nol."
     }
    ],
    "card": {
     "en": "So this time he writes *a floor*.",
-    "id": "Maka kali ini ia menulis *batas bawah*."
+    "id": "Maka kali ini ia menulis *batas minimum*."
    },
    "vtt": {
     "en": "So this time he writes a floor: four lines small enough to keep in a bad week. In a crunch week the floor may shrink. But it never goes to zero.",
-    "id": "Maka kali ini ia menulis batas bawah: empat baris yang cukup kecil untuk dijaga di minggu yang buruk. Di minggu padat batas itu boleh mengecil. Tapi tidak pernah nol."
+    "id": "Maka kali ini ia menulis batas minimum: empat baris yang cukup kecil untuk tetap dipenuhi di minggu yang berat. Di minggu yang padat, batas itu boleh diperkecil. Tetapi jangan pernah sampai nol."
    }
   },
   {
@@ -188,7 +188,7 @@
    "items": [
     {
      "en": "Stretch",
-     "id": "Regangkan"
+     "id": "Dorong"
     },
     {
      "en": "Recover",
@@ -196,20 +196,20 @@
     },
     {
      "en": "Adapt",
-     "id": "Beradaptasi"
+     "id": "Meningkat"
     }
    ],
    "note": {
     "en": "the growth happens in the rest.",
-    "id": "pertumbuhannya terjadi saat beristirahat."
+    "id": "peningkatannya terjadi saat beristirahat."
    },
    "card": {
     "en": "Capacity grows *the way a muscle does*.",
-    "id": "Kapasitas tumbuh *seperti otot*."
+    "id": "Kapasitas bertambah *seperti otot*."
    },
    "vtt": {
     "en": "Capacity grows the way a muscle does: a demand that stretches you a little, then enough rest to adapt. The growth happens in the rest, not in the effort.",
-    "id": "Kapasitas tumbuh seperti otot: tuntutan yang sedikit meregangkanmu, lalu istirahat yang cukup untuk beradaptasi. Pertumbuhannya terjadi saat beristirahat, bukan saat berusaha."
+    "id": "Kapasitas bertambah seperti otot: beri tuntutan yang sedikit melampaui kemampuanmu, lalu istirahat yang cukup supaya tubuh menyesuaikan diri. Peningkatannya terjadi saat beristirahat, bukan saat berusaha."
    }
   },
   {
@@ -218,36 +218,36 @@
     {
      "t": {
       "en": "Sleep that no longer refreshes",
-      "id": "Tidur yang tak lagi menyegarkan"
+      "id": "Tidur tidak lagi menyegarkan"
      },
      "ok": false
     },
     {
      "t": {
       "en": "Irritation at small things",
-      "id": "Mudah kesal pada hal kecil"
+      "id": "Mudah kesal karena hal kecil"
      },
      "ok": false
     },
     {
      "t": {
       "en": "Pulling away from people",
-      "id": "Menjauh dari orang-orang"
+      "id": "Menarik diri dari orang lain"
      },
      "ok": false
     }
    ],
    "note": {
     "en": "weeks before real trouble.",
-    "id": "berminggu-minggu sebelum masalah besar."
+    "id": "berminggu-minggu sebelum masalah serius."
    },
    "card": {
     "en": "Overload sends *early signals*.",
-    "id": "Kelebihan beban mengirim *sinyal awal*."
+    "id": "Kelebihan beban memberi *tanda-tanda awal*."
    },
    "vtt": {
     "en": "Overload sends early signals, weeks before real trouble. Sleep that no longer refreshes you. Irritation at small things. And pulling away from people you normally enjoy.",
-    "id": "Kelebihan beban mengirim sinyal awal, berminggu-minggu sebelum masalah besar. Tidur yang tak lagi menyegarkan. Mudah kesal pada hal kecil. Dan menjauh dari orang-orang yang biasanya kamu sukai."
+    "id": "Kelebihan beban memberi tanda-tanda awal, berminggu-minggu sebelum masalah yang serius muncul. Tidur tidak lagi menyegarkan. Mudah kesal karena hal kecil. Menarik diri dari orang-orang yang biasanya kamu senangi."
    }
   },
   {
@@ -259,24 +259,24 @@
     },
     {
      "en": "Protect your sleep",
-     "id": "Lindungi tidurmu"
+     "id": "Jaga jam tidurmu"
     },
     {
      "en": "Talk to someone",
-     "id": "Bicaralah dengan seseorang"
+     "id": "Bicarakan dengan seseorang"
     }
    ],
    "note": {
     "en": "low mood for two weeks: see a professional.",
-    "id": "murung dua minggu: temui profesional."
+    "id": "murung selama dua minggu: temui profesional."
    },
    "card": {
     "en": "The response: *subtract first*.",
-    "id": "Tanggapannya: *kurangi dulu*."
+    "id": "Langkah pertamanya: *kurangi dulu*."
    },
    "vtt": {
     "en": "Subtract first: drop one commitment for two weeks and protect your sleep. Then talk, to a friend, a mentor or a counsellor. And if a low mood stays most days for two weeks, seeing a professional is the competent move.",
-    "id": "Kurangi dulu: lepas satu komitmen selama dua minggu dan lindungi tidurmu. Lalu bicaralah, dengan teman, mentor, atau konselor. Dan kalau suasana hati yang rendah bertahan hampir setiap hari selama dua minggu, menemui profesional adalah langkah yang tepat."
+    "id": "Kurangi dulu: lepaskan satu komitmen selama dua minggu dan jaga jam tidurmu. Setelah itu, bicarakan dengan teman, mentor, atau konselor. Kalau rasa murung bertahan hampir setiap hari selama dua minggu, menemui profesional adalah langkah yang tepat."
    }
   },
   {
@@ -289,15 +289,15 @@
    "tiles": "4",
    "note": {
     "en": "nights inside his sleep window.",
-    "id": "malam di dalam jendela tidurnya."
+    "id": "malam dengan jam tidur yang terjaga."
    },
    "card": {
     "en": "The interview is the same. *His brain is not.*",
-    "id": "Wawancaranya sama. *Otaknya tidak.*"
+    "id": "Wawancaranya sama. *Kondisi otaknya berbeda.*"
    },
    "vtt": {
     "en": "Friday morning. Four nights inside his sleep window, and a walk to campus. The interview is the same. The brain he brings to it is not.",
-    "id": "Jumat pagi. Empat malam di dalam jendela tidurnya, dan jalan kaki ke kampus. Wawancaranya sama. Otak yang ia bawa tidak."
+    "id": "Jumat pagi. Empat malam dengan jam tidur yang terjaga, ditambah jalan kaki ke kampus. Wawancaranya sama, tetapi kondisi otak yang ia bawa berbeda."
    }
   },
   {
@@ -312,7 +312,7 @@
     {
      "t": {
       "en": "Heat",
-      "id": "Panas"
+      "id": "Cuaca panas"
      }
     },
     {
@@ -330,22 +330,22 @@
    ],
    "note": {
     "en": "check the levers before you blame yourself.",
-    "id": "cek tuasnya sebelum menyalahkan diri."
+    "id": "periksa dulu faktornya sebelum menyalahkan dirimu."
    },
    "card": {
     "en": "On a day that feels *harder than it should*:",
-    "id": "Di hari yang terasa *lebih berat dari semestinya*:"
+    "id": "Saat sebuah hari terasa *lebih berat dari biasanya*:"
    },
    "vtt": {
     "en": "And on a day that feels harder than it should, he checks his levers before he blames his character: sleep, heat, food, mental load.",
-    "id": "Dan di hari yang terasa lebih berat dari semestinya, ia mengecek tuasnya sebelum menyalahkan karakternya: tidur, panas, makan, beban pikiran."
+    "id": "Saat sebuah hari terasa lebih berat dari biasanya, ia memeriksa dulu empat faktor sebelum menyalahkan dirinya: tidur, cuaca panas, makan, dan beban pikiran."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "A floor you never break beats a ceiling you never",
-    "id": "Batas bawah yang terjaga mengalahkan batas atas yang tak pernah"
+    "id": "Batas minimum yang terpenuhi lebih baik daripada target tinggi yang tak pernah"
    },
    "tiles": {
     "en": "REACH.",
@@ -353,18 +353,18 @@
    },
    "note": {
     "en": "capacity grows in the rest.",
-    "id": "kapasitas tumbuh saat beristirahat."
+    "id": "kapasitas bertambah saat beristirahat."
    },
    "vtt": {
     "en": "A floor you never break beats a ceiling you never reach. Capacity grows in the rest after effort.",
-    "id": "Batas bawah yang tak pernah kamu langgar mengalahkan batas atas yang tak pernah kamu capai. Kapasitas tumbuh saat beristirahat setelah berusaha."
+    "id": "Batas minimum yang selalu kamu penuhi lebih berguna daripada target tinggi yang tidak pernah tercapai. Kapasitas bertambah saat beristirahat setelah berusaha."
    }
   },
   {
    "kind": "turn",
    "text": {
     "en": "Your turn: write *your four lines*.",
-    "id": "Giliranmu: tulis *empat barismu*."
+    "id": "Giliranmu: tulis *empat baris batas minimummu*."
    },
    "stamp": {
     "en": "Sleep · movement · a meal · a person",
@@ -372,7 +372,7 @@
    },
    "vtt": {
     "en": "Now it is your turn. Write your four lines: a sleep window, movement, one real meal, one person.",
-    "id": "Sekarang giliranmu. Tulis empat barismu: jendela tidur, gerak, satu kali makan sungguhan, satu orang."
+    "id": "Sekarang giliranmu. Tulis empat baris batas minimummu: jam tidur, gerak, satu kali makan lengkap, dan satu orang untuk ditemui."
    }
   }
  ],

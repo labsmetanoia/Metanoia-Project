@@ -9,7 +9,7 @@
  "places": {
   "start": {
    "en": "Wishes",
-   "id": "Angan-angan"
+   "id": "Keinginan"
   },
   "goal": {
    "en": "A scholarship abroad",
@@ -21,7 +21,7 @@
   },
   "dot": {
    "en": "Her wall",
-   "id": "Dindingnya"
+   "id": "Dinding kamarnya"
   }
  },
  "figs": [
@@ -37,7 +37,7 @@
    "icon": "note",
    "label": {
     "en": "On her wall",
-    "id": "Di dindingnya"
+    "id": "Di dinding kamarnya"
    },
    "note": {
     "en": "“improve my English.”",
@@ -45,22 +45,22 @@
    },
    "card": {
     "en": "Dewi wants a scholarship abroad. Her plan is *one line*.",
-    "id": "Dewi ingin beasiswa ke luar negeri. Rencananya *satu baris*."
+    "id": "Dewi ingin beasiswa ke luar negeri. Rencananya baru *satu baris*."
    },
    "vtt": {
     "en": "Dewi wants a scholarship abroad. On her wall there is one line: improve my English.",
-    "id": "Dewi ingin beasiswa ke luar negeri. Di dindingnya ada satu baris: memperbaiki bahasa Inggrisku."
+    "id": "Dewi ingin mendapat beasiswa ke luar negeri. Di dinding kamarnya hanya ada satu baris: memperbaiki bahasa Inggrisku."
    }
   },
   {
    "kind": "stamp",
    "label": {
     "en": "A wish",
-    "id": "Angan"
+    "id": "Keinginan"
    },
    "sub": {
     "en": "no gap to calculate",
-    "id": "tak ada kesenjangan yang bisa dihitung"
+    "id": "kesenjangannya tidak bisa dihitung"
    },
    "notes": [
     {
@@ -70,11 +70,11 @@
    ],
    "card": {
     "en": "You cannot calculate a gap for *a wish*.",
-    "id": "Kamu tidak bisa menghitung kesenjangan dari *sebuah angan*."
+    "id": "Kesenjangan tidak bisa dihitung dari *sebuah keinginan*."
    },
    "vtt": {
     "en": "That is a wish. You cannot calculate a gap for a wish.",
-    "id": "Itu angan. Kamu tidak bisa menghitung kesenjangan dari sebuah angan."
+    "id": "Itu baru keinginan. Kesenjangan tidak bisa dihitung dari sebuah keinginan."
    }
   },
   {
@@ -95,15 +95,15 @@
    ],
    "note": {
     "en": "a solid goal has three parts.",
-    "id": "tujuan yang kokoh punya tiga bagian."
+    "id": "tujuan yang jelas punya tiga bagian."
    },
    "card": {
     "en": "So she makes it *solid*.",
-    "id": "Maka ia membuatnya *kokoh*."
+    "id": "Maka ia membuatnya *jelas*."
    },
    "vtt": {
     "en": "A solid goal has three parts. What: a language test score of 6.5. By when: the first of March. And under which conditions: without leaving her part-time job.",
-    "id": "Tujuan yang kokoh punya tiga bagian. Apa: skor tes bahasa 6,5. Kapan: tanggal satu Maret. Dan dengan syarat apa: tanpa meninggalkan kerja paruh waktunya."
+    "id": "Tujuan yang jelas punya tiga bagian. Apa: skor tes bahasa Inggris 6,5. Kapan: paling lambat 1 Maret. Dengan syarat apa: tanpa berhenti dari kerja paruh waktunya."
    }
   },
   {
@@ -115,15 +115,15 @@
    },
    "note": {
     "en": "today 5.5. at this pace, 5.9.",
-    "id": "hari ini 5,5. dengan laju ini, 5,9."
+    "id": "hari ini 5,5. dengan kecepatan sekarang, 5,9."
    },
    "card": {
     "en": "Now the gap is *a number*.",
-    "id": "Sekarang kesenjangannya *sebuah angka*."
+    "id": "Sekarang kesenjangannya *berupa angka*."
    },
    "vtt": {
     "en": "Now the gap is a number. Today she scores 5.5. At her current pace she reaches 5.9. The gap is 0.6.",
-    "id": "Sekarang kesenjangannya sebuah angka. Hari ini skornya 5,5. Dengan lajunya sekarang ia mencapai 5,9. Kesenjangannya 0,6."
+    "id": "Sekarang kesenjangannya berupa angka. Hari ini skornya 5,5. Dengan kecepatan belajarnya sekarang, ia hanya akan sampai di 5,9. Kesenjangannya 0,6."
    }
   },
   {
@@ -132,7 +132,7 @@
     {
      "t": {
       "en": "I can close the gap by 1 March",
-      "id": "Aku bisa menutup kesenjangan sebelum 1 Maret"
+      "id": "Aku bisa menutup kesenjangan itu sebelum 1 Maret"
      },
      "hi": true
     },
@@ -153,22 +153,22 @@
     {
      "t": {
       "en": "Speaking · no progress alone",
-      "id": "Berbicara · tak maju kalau sendirian"
+      "id": "Berbicara · tidak maju kalau sendirian"
      },
      "ok": false
     }
    ],
    "note": {
     "en": "two timed tests check each reason.",
-    "id": "dua tes berwaktu menguji tiap alasan."
+    "id": "dua tes dengan batas waktu menguji setiap alasan."
    },
    "card": {
     "en": "She stacks her plan as a *pyramid of reasons*.",
-    "id": "Ia menyusun rencananya sebagai *piramida alasan*."
+    "id": "Ia menyusun rencananya seperti *piramida alasan*."
    },
    "vtt": {
     "en": "She stacks her plan as a pyramid. On top, the conclusion: I can close the gap by the first of March. Underneath, the reasons: writing, listening, speaking. Writing and listening hold. Speaking does not improve when she practises alone.",
-    "id": "Ia menyusun rencananya sebagai piramida. Di puncak, kesimpulannya: aku bisa menutup kesenjangan sebelum satu Maret. Di bawahnya, alasan-alasannya: menulis, menyimak, berbicara. Menulis dan menyimak terbukti. Berbicara tidak maju kalau ia berlatih sendirian."
+    "id": "Ia menyusun rencananya seperti piramida. Di puncak ada kesimpulannya: aku bisa menutup kesenjangan itu sebelum 1 Maret. Di bawahnya ada alasan-alasannya: menulis, menyimak, berbicara. Menulis dan menyimak terbukti naik. Berbicara tidak maju kalau ia berlatih sendirian."
    }
   },
   {
@@ -176,29 +176,29 @@
    "tone": "gold",
    "label": {
     "en": "A speaking partner",
-    "id": "Teman berlatih bicara"
+    "id": "Teman berlatih berbicara"
    },
    "sub": {
     "en": "the missing reason",
-    "id": "alasan yang belum ada"
+    "id": "alasan yang belum terpenuhi"
    },
    "notes": [
     {
      "en": "if the reasons do not add up,",
-     "id": "kalau alasannya belum genap,"
+     "id": "kalau alasannya belum menopang kesimpulan,"
     },
     {
      "en": "there is no plan yet.",
-     "id": "rencananya belum ada."
+     "id": "rencana itu belum jadi."
     }
    ],
    "card": {
     "en": "One reason *fails*.",
-    "id": "Satu alasan *gagal*."
+    "id": "Satu alasan *tidak lolos*."
    },
    "vtt": {
     "en": "If the reasons do not add up, there is no plan yet. She needs a speaking partner.",
-    "id": "Kalau alasan-alasannya belum genap, rencananya belum ada. Ia butuh teman berlatih bicara."
+    "id": "Kalau alasan-alasannya belum menopang kesimpulan, rencana itu belum jadi. Dewi perlu teman berlatih berbicara."
    }
   },
   {
@@ -207,14 +207,14 @@
     {
      "t": {
       "en": "Speaking practice · weight 3",
-      "id": "Latihan bicara · bobot 3"
+      "id": "Latihan berbicara · bobot 3"
      },
      "hi": true
     },
     {
      "t": {
       "en": "Fits her work hours · weight 2",
-      "id": "Cocok dengan jam kerjanya · bobot 2"
+      "id": "Sesuai dengan jam kerjanya · bobot 2"
      },
      "hi": false
     },
@@ -228,15 +228,15 @@
    ],
    "note": {
     "en": "criteria come from the goal.",
-    "id": "kriteria datang dari tujuannya."
+    "id": "kriteria diturunkan dari tujuan."
    },
    "card": {
     "en": "Two options. Weigh them *against the goal*.",
-    "id": "Dua pilihan. Timbang *terhadap tujuannya*."
+    "id": "Dua pilihan. Timbang *berdasarkan tujuannya*."
    },
    "vtt": {
     "en": "For speaking she has two options. A plain list of pros and cons would favour the cheaper course. So she lists criteria that come from the goal, and gives them weights.",
-    "id": "Untuk berbicara ia punya dua pilihan. Daftar untung-rugi biasa akan memenangkan kursus yang lebih murah. Maka ia mendaftar kriteria yang datang dari tujuannya, lalu memberinya bobot."
+    "id": "Untuk latihan berbicara, ia punya dua pilihan. Daftar untung-rugi biasa akan memenangkan kursus yang lebih murah. Maka ia menuliskan kriteria yang diturunkan dari tujuannya, lalu memberi bobot pada setiap kriteria."
    }
   },
   {
@@ -244,19 +244,19 @@
    "tiles": "16–11",
    "unit": {
     "en": "online tutor against the cheaper course",
-    "id": "tutor daring melawan kursus yang lebih murah"
+    "id": "tutor daring dibanding kursus yang lebih murah"
    },
    "note": {
     "en": "weighted, the tutor wins.",
-    "id": "setelah dibobot, tutor menang."
+    "id": "setelah diberi bobot, tutor unggul."
    },
    "card": {
     "en": "The weights *change the answer*.",
-    "id": "Bobotnya *mengubah jawabannya*."
+    "id": "Bobot *mengubah jawabannya*."
    },
    "vtt": {
     "en": "Weighted, the online tutor wins: sixteen to eleven.",
-    "id": "Setelah dibobot, tutor daring menang: enam belas lawan sebelas."
+    "id": "Setelah diberi bobot, tutor daring unggul: enam belas banding sebelas."
    }
   },
   {
@@ -276,33 +276,33 @@
    },
    "vtt": {
     "en": "Before she commits, she challenges her own conclusion. She asks a senior who won the same scholarship. One conversation gives her a fact that a week of worrying never did.",
-    "id": "Sebelum memutuskan, ia menguji kesimpulannya sendiri. Ia bertanya kepada senior yang pernah lolos beasiswa yang sama. Satu percakapan memberinya fakta yang tidak ia dapat dari seminggu cemas."
+    "id": "Sebelum memutuskan, ia menguji kesimpulannya sendiri. Ia bertanya kepada senior yang pernah lolos beasiswa yang sama. Satu obrolan memberinya fakta yang tidak ia dapat dari seminggu cemas."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "A goal without a gap you can count is a",
-    "id": "Tujuan tanpa kesenjangan yang bisa dihitung hanyalah"
+    "id": "Tujuan yang kesenjangannya tak bisa dihitung hanyalah"
    },
    "tiles": {
     "en": "WISH.",
-    "id": "ANGAN."
+    "id": "KEINGINAN."
    },
    "note": {
     "en": "weights come from the criteria.",
-    "id": "bobot datang dari kriteria."
+    "id": "bobot diturunkan dari kriteria."
    },
    "vtt": {
     "en": "A goal without a gap you can count is a wish. Criteria come from the goal. Weights come from the criteria.",
-    "id": "Tujuan tanpa kesenjangan yang bisa dihitung hanyalah angan. Kriteria datang dari tujuan. Bobot datang dari kriteria."
+    "id": "Tujuan yang kesenjangannya tidak bisa dihitung hanyalah keinginan. Kriteria diturunkan dari tujuan. Bobot diturunkan dari kriteria."
    }
   },
   {
    "kind": "turn",
    "text": {
     "en": "Your turn: write *one goal*: what, by when, conditions.",
-    "id": "Giliranmu: tulis *satu tujuan*: apa, kapan, syaratnya."
+    "id": "Giliranmu: tulis *satu tujuan*: apa, kapan, dengan syarat apa."
    },
    "stamp": {
     "en": "Then calculate the gap",

@@ -41,7 +41,7 @@
    },
    "note": {
     "en": "Yudha puts down the phone and sighs.",
-    "id": "Yudha menaruh telepon dan menghela napas."
+    "id": "Yudha menutup telepon lalu menghela napas."
    },
    "card": {
     "en": "Salma is three months into her *first job*.",
@@ -49,7 +49,7 @@
    },
    "vtt": {
     "en": "Salma is three months into her first job. At the next desk, Yudha puts down the phone and sighs.",
-    "id": "Salma baru tiga bulan di pekerjaan pertamanya. Di meja sebelah, Yudha menaruh telepon dan menghela napas."
+    "id": "Salma baru tiga bulan bekerja di pekerjaan pertamanya. Di meja sebelah, Yudha menutup telepon lalu menghela napas."
    }
   },
   {
@@ -70,11 +70,11 @@
    ],
    "card": {
     "en": "A sigh like that is *a request*.",
-    "id": "Helaan napas seperti itu adalah *permintaan*."
+    "id": "Helaan napas seperti itu adalah *sebuah permintaan*."
    },
    "vtt": {
     "en": "A sigh like that is a small request for attention. The psychologist John Gottman calls it a bid for connection.",
-    "id": "Helaan napas seperti itu adalah permintaan kecil untuk diperhatikan. Psikolog John Gottman menyebutnya ajakan untuk terhubung."
+    "id": "Helaan napas seperti itu adalah permintaan kecil untuk diperhatikan. Psikolog John Gottman menyebutnya “bid for connection”: ajakan untuk terhubung."
    }
   },
   {
@@ -83,14 +83,14 @@
     {
      "t": {
       "en": "Turn toward it",
-      "id": "Menghadapnya"
+      "id": "Menanggapi"
      },
      "ok": true
     },
     {
      "t": {
       "en": "Miss it",
-      "id": "Melewatkannya"
+      "id": "Tidak menyadarinya"
      },
      "ok": false
     },
@@ -104,7 +104,7 @@
    ],
    "note": {
     "en": "trust is built in these seconds.",
-    "id": "kepercayaan dibangun di detik-detik ini."
+    "id": "kepercayaan dibangun pada detik-detik seperti ini."
    },
    "card": {
     "en": "She has *three choices*.",
@@ -112,7 +112,7 @@
    },
    "vtt": {
     "en": "She can turn toward it, miss it, or brush it off. Trust is built in these seconds, many times a day.",
-    "id": "Ia bisa menghadapnya, melewatkannya, atau menepisnya. Kepercayaan dibangun di detik-detik ini, berkali-kali sehari."
+    "id": "Salma bisa menanggapi, tidak menyadarinya, atau menepisnya. Kepercayaan dibangun pada detik-detik seperti ini, berkali-kali dalam sehari."
    }
   },
   {
@@ -137,7 +137,7 @@
     },
     {
      "en": "Compassion",
-     "id": "Welas asih"
+     "id": "Kepedulian"
     }
    ],
    "card": {
@@ -146,7 +146,7 @@
    },
    "vtt": {
     "en": "She turns toward it. One conversation, four moves: attention, vulnerability, empathy and compassion.",
-    "id": "Ia menghadapnya. Satu percakapan, empat langkah: perhatian, keterbukaan, empati, dan welas asih."
+    "id": "Ia memilih menanggapi. Satu percakapan, empat langkah: perhatian, keterbukaan, empati, dan kepedulian."
    }
   },
   {
@@ -155,25 +155,25 @@
     {
      "t": {
       "en": "Phone face down. She lets him finish.",
-      "id": "Ponsel ditelungkupkan. Ia biarkan selesai."
+      "id": "Ponsel ditelungkupkan. Ia membiarkan Yudha selesai."
      }
     },
     {
      "t": {
       "en": "“I froze on my first call too.”",
-      "id": "“Aku juga membeku di telepon pertamaku.”"
+      "id": "“Aku juga sempat blank di telepon pertamaku.”"
      }
     },
     {
      "t": {
       "en": "“Sounds like it hit harder than you expected.”",
-      "id": "“Sepertinya itu lebih berat dari yang Mas kira.”"
+      "id": "“Kayaknya itu lebih berat dari yang Mas bayangkan, ya.”"
      }
     },
     {
      "t": {
       "en": "“Shall we rehearse the next one at four?”",
-      "id": "“Mau latihan untuk telepon berikutnya jam empat?”"
+      "id": "“Mau kita latihan dulu jam empat untuk telepon berikutnya?”"
      }
     }
    ],
@@ -183,11 +183,11 @@
    },
    "card": {
     "en": "What each move *sounds like*:",
-    "id": "Seperti apa *bunyi* tiap langkah:"
+    "id": "Seperti apa *bunyi* setiap langkahnya:"
    },
    "vtt": {
     "en": "Phone face down, and she lets him finish. Then something true about herself: I froze on my first call too. Before any advice, what she heard: sounds like it hit harder than you expected. And she closes with an act: shall we rehearse the next one at four?",
-    "id": "Ponsel ditelungkupkan, dan ia membiarkannya selesai. Lalu sesuatu yang jujur tentang dirinya: aku juga membeku di telepon pertamaku. Sebelum memberi saran, apa yang ia dengar: sepertinya itu lebih berat dari yang Mas kira. Dan ia menutup dengan tindakan: mau latihan untuk telepon berikutnya jam empat?"
+    "id": "Ponsel ditelungkupkan, dan ia membiarkan Yudha selesai bercerita. Lalu ia terbuka tentang dirinya: aku juga sempat blank di telepon pertamaku. Sebelum memberi saran, ia menyebutkan apa yang ia tangkap: kayaknya itu lebih berat dari yang Mas bayangkan. Lalu ia menutup dengan tindakan: mau kita latihan dulu jam empat untuk telepon berikutnya?"
    }
   },
   {
@@ -204,20 +204,20 @@
    "notes": [
     {
      "en": "everyone agrees with the four words.",
-     "id": "semua orang setuju dengan empat kata itu."
+     "id": "semua orang setuju dengan keempat kata itu."
     },
     {
      "en": "few practise them in an ordinary week.",
-     "id": "sedikit yang melatihnya di minggu biasa."
+     "id": "sedikit yang mempraktikkannya sehari-hari."
     }
    ],
    "card": {
     "en": "None of this is *new*.",
-    "id": "Tak satu pun dari ini *baru*."
+    "id": "Tidak ada yang *baru* dari semua ini."
    },
    "vtt": {
     "en": "Everyone agrees with the four words. Few practise them in an ordinary week. So pick one person and one move.",
-    "id": "Semua orang setuju dengan empat kata itu. Sedikit yang melatihnya di minggu biasa. Maka pilih satu orang dan satu langkah."
+    "id": "Semua orang setuju dengan keempat kata itu. Tetapi sedikit yang mempraktikkannya sehari-hari. Karena itu, pilih satu orang dan satu langkah."
    }
   },
   {
@@ -225,11 +225,11 @@
    "items": [
     {
      "en": "Ask when you don't follow",
-     "id": "Bertanya saat belum paham"
+     "id": "Bertanya kalau belum paham"
     },
     {
      "en": "Own a mistake early",
-     "id": "Akui kesalahan lebih awal"
+     "id": "Akui kesalahan sejak awal"
     },
     {
      "en": "Thank who corrected you",
@@ -238,7 +238,7 @@
    ],
    "note": {
     "en": "small acts from the junior seat.",
-    "id": "tindakan kecil dari kursi junior."
+    "id": "tindakan kecil dari posisi junior."
    },
    "card": {
     "en": "A team learns fastest when people can *speak up*.",
@@ -246,47 +246,47 @@
    },
    "vtt": {
     "en": "A team learns fastest when people can speak up and admit mistakes. From the junior seat it starts with asking, owning a mistake early, and thanking the person who corrected you.",
-    "id": "Tim belajar paling cepat ketika orang berani bersuara dan mengakui kesalahan. Dari kursi junior, itu dimulai dengan bertanya, mengakui kesalahan lebih awal, dan berterima kasih kepada orang yang mengoreksimu."
+    "id": "Tim paling cepat belajar kalau anggotanya berani bersuara dan mengakui kesalahan. Dari posisi junior, caranya: bertanya, mengakui kesalahan sejak awal, dan berterima kasih kepada orang yang mengoreksimu."
    }
   },
   {
    "kind": "strike",
    "label": {
     "en": "A boundary in three parts",
-    "id": "Batasan dalam tiga bagian"
+    "id": "Tiga bagian dalam menyampaikan batasan"
    },
    "old": {
     "en": "yes to both. somehow.",
-    "id": "iya dua-duanya. entah bagaimana."
+    "id": "iya, dua-duanya. entah bagaimana caranya."
    },
    "new": [
     {
      "en": "I want to do this well.",
-     "id": "saya ingin mengerjakannya dengan baik."
+     "id": "saya ingin mengerjakan ini dengan baik."
     },
     {
      "en": "the report by Thursday, not the slides.",
-     "id": "laporan Kamis, tapi bukan slidenya."
+     "id": "laporannya bisa Kamis, tapi tidak dengan slide-nya."
     },
     {
      "en": "could the slides wait until Monday?",
-     "id": "bolehkah slidenya menunggu Senin?"
+     "id": "apakah slide-nya bisa menunggu Senin?"
     }
    ],
    "card": {
     "en": "A yes she cannot keep *hurts more* than a limit.",
-    "id": "“Iya” yang tak bisa ia tepati *lebih merusak* daripada batasan."
+    "id": "“Iya” yang tidak bisa ditepati *lebih merusak* daripada batasan."
    },
    "vtt": {
     "en": "On Tuesday her supervisor adds a second task to a full week. A yes she cannot keep will hurt the relationship more than an honest limit. So she states a boundary in three parts: a commitment, a limit and an option.",
-    "id": "Hari Selasa atasannya menambah tugas kedua di minggu yang sudah penuh. “Iya” yang tak bisa ia tepati lebih merusak hubungan daripada batasan yang jujur. Maka ia menyampaikan batasan dalam tiga bagian: komitmen, batas, dan pilihan."
+    "id": "Hari Selasa, atasannya menambah satu tugas lagi di minggu yang sudah penuh. “Iya” yang tidak bisa ditepati lebih merusak relasi daripada batasan yang jujur. Maka Salma menyampaikan batasannya dalam tiga bagian: komitmen, batasan, dan pilihan."
    }
   },
   {
    "kind": "quote",
    "text": {
     "en": "Trust is built in seconds, with one person at a",
-    "id": "Kepercayaan dibangun dalam hitungan detik, satu orang setiap"
+    "id": "Kepercayaan dibangun dalam hitungan detik, dengan satu orang setiap"
    },
    "tiles": {
     "en": "TIME.",
@@ -294,11 +294,11 @@
    },
    "note": {
     "en": "a boundary stated early protects it.",
-    "id": "batasan yang disampaikan awal menjaganya."
+    "id": "batasan yang disampaikan sejak awal menjaganya."
    },
    "vtt": {
     "en": "Trust is built in seconds, with one person at a time. A boundary stated early and kindly protects the relationship.",
-    "id": "Kepercayaan dibangun dalam hitungan detik, satu orang setiap kali. Batasan yang disampaikan lebih awal dan dengan baik melindungi relasi."
+    "id": "Kepercayaan dibangun dalam hitungan detik, dengan satu orang setiap kali. Batasan yang disampaikan sejak awal dengan cara yang baik justru menjaga relasi."
    }
   },
   {
@@ -309,11 +309,11 @@
    },
    "stamp": {
     "en": "Practise it this week",
-    "id": "Latih minggu ini"
+    "id": "Praktikkan minggu ini"
    },
    "vtt": {
     "en": "Now it is your turn. Name one person, and choose one of the four moves to practise with them this week.",
-    "id": "Sekarang giliranmu. Sebut satu orang, lalu pilih satu dari empat langkah itu untuk dilatih bersamanya minggu ini."
+    "id": "Sekarang giliranmu. Sebut satu orang, lalu pilih satu dari empat langkah tadi untuk kamu praktikkan dengannya minggu ini."
    }
   }
  ],
