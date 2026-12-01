@@ -8109,7 +8109,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "Problem solving is not a gift; it is a habit of thinking and acting that anyone can learn. This lesson introduces a four-step method (understand the situation, find the root cause, make a plan, execute and adjust) and the first tool for running it: the logic tree. You will also meet four common ways of getting stuck, each of which skips a step, and learn why practical intelligence in the workplace is measured by outcomes reached, not knowledge held. <b>Original version.</b> Problem solving is not a gift; it is a habit of thinking and acting that anyone can learn. This lesson introduces the four-step method at the heart of Problem Solving 101 (understand the situation, identify the root cause, develop an action plan, execute and adjust) and the first tool for running it: the logic tree. You will also meet four familiar characters who each skip a step, and learn why practical intelligence in the workplace is measured by outcomes reached, not knowledge held.",
-      "id": "Memecahkan masalah bukan bakat; ini kebiasaan berpikir dan bertindak yang bisa dipelajari siapa saja. Pelajaran ini memperkenalkan metode empat langkah (pahami situasinya, temukan akar masalahnya, susun rencana, jalankan dan sesuaikan) dan alat pertama untuk menjalankannya: pohon logika. Kamu juga akan mengenal empat cara umum menjadi buntu, yang masing-masing melompati satu langkah, dan memahami kenapa kecerdasan praktis di tempat kerja diukur dari hasil yang tercapai, bukan dari pengetahuan yang dimiliki. <b>Versi awal.</b> Memecahkan masalah bukan bakat bawaan. Ini kebiasaan berpikir dan bertindak yang bisa dipelajari siapa pun. Pelajaran ini memperkenalkan metode empat langkah yang menjadi inti Problem Solving 101 (pahami situasinya, temukan akar masalahnya, susun rencana tindakan, jalankan lalu sesuaikan), beserta alat pertama untuk menjalankannya: pohon logika. Kamu juga akan bertemu empat tokoh yang akrab, yang masing-masing melompati satu langkah, dan belajar kenapa kecerdasan praktis di tempat kerja diukur dari hasil yang tercapai, bukan dari pengetahuan yang dimiliki."
+      "id": "Memecahkan masalah bukan bakat, melainkan kebiasaan berpikir dan bertindak yang bisa dipelajari siapa saja. Pelajaran ini memperkenalkan metode empat langkah (pahami situasinya, temukan akar masalahnya, susun rencana, jalankan dan sesuaikan) beserta alat pertama untuk menjalankannya: pohon logika. Kamu juga akan mengenal empat cara orang tersangkut, yang masing-masing melewatkan satu langkah, dan memahami kenapa kecerdasan praktis di tempat kerja diukur dari hasil yang dicapai, bukan dari banyaknya pengetahuan. <b>Versi awal.</b> Memecahkan masalah bukan bakat bawaan, melainkan kebiasaan berpikir dan bertindak yang bisa dipelajari siapa pun. Pelajaran ini memperkenalkan metode empat langkah yang menjadi inti Problem Solving 101 (pahami situasinya, temukan akar masalahnya, susun rencana tindakan, jalankan lalu sesuaikan) beserta alat pertama untuk menjalankannya: pohon logika. Kamu juga akan bertemu empat tokoh yang tidak asing, yang masing-masing melewatkan satu langkah, dan memahami kenapa kecerdasan praktis di tempat kerja diukur dari hasil yang dicapai, bukan dari banyaknya pengetahuan."
      },
      "objectives": [
       {
@@ -8118,50 +8118,50 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Recognise four common ways of getting stuck, and which step each one skips.",
-       "id": "Mengenali empat cara umum menjadi buntu, dan langkah mana yang dilompati masing-masing."
+       "id": "Mengenali empat cara orang tersangkut, dan langkah mana yang dilewatkan masing-masing."
       },
       {
        "en": "Break a vague complaint into a specific problem with a logic tree that has no gaps and no overlaps.",
-       "id": "Memecah keluhan yang samar menjadi masalah yang spesifik dengan pohon logika yang tidak punya celah dan tidak tumpang tindih."
+       "id": "Memecah keluhan yang kabur menjadi masalah yang spesifik dengan pohon logika yang tanpa celah dan tanpa tumpang tindih."
       },
       {
        "en": "Write a problem as a gap statement: current state, desired state, obstacle.",
-       "id": "Menulis masalah sebagai pernyataan kesenjangan: kondisi sekarang, kondisi yang diinginkan, dan hambatannya."
+       "id": "Menulis masalah sebagai rumusan kesenjangan: kondisi sekarang, kondisi yang diinginkan, dan hambatannya."
       },
       {
        "en": "Original version · Recognise the Sigher, the Critic, the Dreamer and the Go-Getter, and which step each one skips.",
-       "id": "Versi awal · Mengenali Si Pengeluh, Si Pengkritik, Si Pemimpi, dan Si Tancap Gas, serta langkah mana yang dilompati masing-masing."
+       "id": "Versi awal · Mengenali Si Pengeluh, Si Pengkritik, Si Pemimpi, dan Si Tancap Gas, serta langkah mana yang dilewatkan masing-masing."
       }
      ],
      "takeawaysLead": {
       "en": "Three things to carry into 3.2, where the method meets real data:",
-      "id": "Hal-hal yang perlu kamu bawa ke Pelajaran 3.2, tempat metode ini bertemu data nyata:"
+      "id": "Hal-hal yang perlu kamu bawa ke Pelajaran 3.2, saat metode ini mulai dipakai dengan data nyata:"
      },
      "takeaways": [
       {
        "en": "Problem solving is a loop you walk in order (understand, root cause, plan, execute and adjust), not a flash of insight.",
-       "id": "Memecahkan masalah adalah putaran yang dijalani secara berurutan (pahami, akar masalah, rencana, jalankan lalu sesuaikan), bukan kilatan ide."
+       "id": "Memecahkan masalah adalah langkah-langkah yang dijalani berurutan (pahami, cari akar masalah, susun rencana, jalankan lalu sesuaikan), bukan ilham yang datang tiba-tiba."
       },
       {
        "en": "The four ways of getting stuck are not personality types but habits of skipping a step; the fix is to notice which step you skip.",
-       "id": "Empat cara menjadi buntu itu bukan tipe kepribadian, melainkan kebiasaan melompati satu langkah; perbaikannya adalah menyadari langkah mana yang kamu lompati."
+       "id": "Empat cara tersangkut itu bukan tipe kepribadian, melainkan kebiasaan melewatkan satu langkah. Cara memperbaikinya: kenali langkah mana yang sering kamu lewatkan."
       },
       {
        "en": "A logic tree earns trust when its branches have no gaps and no overlaps; that is what makes it safe to divide work by.",
-       "id": "Pohon logika layak dipercaya kalau cabang-cabangnya tidak punya celah dan tidak tumpang tindih. Itulah yang membuatnya aman dipakai untuk membagi pekerjaan."
+       "id": "Pohon logika bisa diandalkan kalau cabang-cabangnya tanpa celah dan tanpa tumpang tindih. Karena itulah pohon ini aman dipakai untuk membagi pekerjaan."
       },
       {
        "en": "In the workplace nobody asks how much you know; they ask what happened to the thing you owned.",
-       "id": "Di tempat kerja, tidak ada yang bertanya seberapa banyak yang kamu tahu. Yang ditanyakan adalah bagaimana nasib urusan yang kamu pegang."
+       "id": "Di tempat kerja, tidak ada yang bertanya seberapa banyak yang kamu tahu. Yang ditanyakan: bagaimana kabar pekerjaan yang jadi tanggung jawabmu?"
       },
       {
        "en": "Original version · The four characters are not personality types but habits of skipping a step; the fix is to notice which step you skip.",
-       "id": "Versi awal · Keempat tokoh itu bukan tipe kepribadian, melainkan kebiasaan melompati satu langkah. Obatnya adalah menyadari langkah mana yang biasa kamu lompati."
+       "id": "Versi awal · Keempat tokoh itu bukan tipe kepribadian, melainkan kebiasaan melewatkan satu langkah. Cara memperbaikinya: kenali langkah mana yang sering kamu lewatkan."
       }
      ],
      "quote": {
       "en": "A method you can run beats a talent you hope you have.",
-      "id": "Metode yang bisa kamu jalankan mengalahkan bakat yang kamu harap kamu punya."
+      "id": "Metode yang bisa kamu jalankan lebih berguna daripada bakat yang kamu harap kamu punya."
      },
      "videos": [
       {
@@ -8199,7 +8199,7 @@ window.MT_LMS['the-map'] = {
       },
       "title": {
        "en": "One loop for every problem in this module",
-       "id": "Satu putaran untuk setiap masalah di modul ini"
+       "id": "Satu siklus untuk setiap masalah di modul ini"
       },
       "items": [
        {
@@ -8209,7 +8209,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Break the complaint into specifics: where, since when, how much",
-         "id": "Pecah keluhannya menjadi hal spesifik: di mana, sejak kapan, seberapa banyak"
+         "id": "Uraikan keluhannya menjadi hal-hal spesifik: di mana, sejak kapan, seberapa banyak"
         }
        },
        {
@@ -8219,7 +8219,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "List causes, form a hypothesis, test it with information",
-         "id": "Daftar penyebabnya, rumuskan hipotesis, uji dengan informasi"
+         "id": "Daftar kemungkinan penyebabnya, rumuskan hipotesis, lalu uji dengan informasi"
         }
        },
        {
@@ -8245,11 +8245,11 @@ window.MT_LMS['the-map'] = {
       ],
       "note": {
        "en": "The arrow from step 4 points back to step 1: measuring the result gives you a new “current situation”. Each of the four ways of getting stuck drops out at a different step.",
-       "id": "Panah dari langkah 4 kembali ke langkah 1: mengukur hasil memberimu “kondisi sekarang” yang baru. Empat cara menjadi buntu masing-masing berhenti di langkah yang berbeda."
+       "id": "Panah dari langkah 4 kembali ke langkah 1: hasil pengukuran menjadi “kondisi sekarang” yang baru. Empat cara tersangkut masing-masing berhenti di langkah yang berbeda."
       },
       "longdesc": {
        "en": "A four-node flow diagram read left to right. Node one, understand the situation: break the complaint into specifics. Node two, identify the root cause: list causes, form a hypothesis, test it. Node three, develop an action plan: many options prioritised by impact and ease, with owners and dates. Node four, execute and adjust: run, measure and rework until the outcome is reached, which feeds back into node one.",
-       "id": "Diagram alur empat simpul yang dibaca dari kiri ke kanan. Simpul pertama, pahami situasinya: pecah keluhannya menjadi hal-hal spesifik. Simpul kedua, temukan akar masalahnya: daftar penyebabnya, rumuskan hipotesis, lalu uji. Simpul ketiga, susun rencana tindakan: banyak pilihan yang diprioritaskan menurut dampak dan kemudahan, lengkap dengan penanggung jawab dan tanggalnya. Simpul keempat, jalankan dan sesuaikan: jalankan, ukur, dan perbaiki sampai hasilnya tercapai, lalu kembali ke simpul pertama."
+       "id": "Diagram alur empat simpul yang dibaca dari kiri ke kanan. Simpul pertama, pahami situasinya: uraikan keluhannya menjadi hal-hal spesifik. Simpul kedua, temukan akar masalahnya: daftar kemungkinan penyebabnya, rumuskan hipotesis, lalu uji. Simpul ketiga, susun rencana tindakan: banyak pilihan yang diprioritaskan menurut dampak dan kemudahan, lengkap dengan penanggung jawab dan tanggal. Simpul keempat, jalankan dan sesuaikan: jalankan, ukur, dan perbaiki sampai hasilnya tercapai, lalu kembali ke simpul pertama."
       }
      },
      "sections": [
@@ -8257,33 +8257,33 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "Practical intelligence is outcomes reached",
-        "id": "Kecerdasan praktis adalah hasil yang tercapai"
+        "id": "Kecerdasan praktis diukur dari hasil yang dicapai"
        },
        "body": {
         "en": "School measures how well you absorb and reproduce knowledge. Work measures something else: given a fuzzy goal, limited information and other people, how reliably do you produce the intended result? The people who do this well are not necessarily the cleverest in the room. They have a <b>habit</b>: they understand before they act, they look for causes rather than culprits, they write plans, and they keep adjusting until the outcome arrives. Grades correlate weakly with this habit; deliberate practice correlates strongly. People who solve problems for a living describe the same thing: good problem solving is <b>structured</b>. It has a deliberate way of breaking the problem apart, a choice about which few parts matter most, and a plan for carrying the answer out. That is why this module teaches a method rather than a set of tips: a method is something you can run again on the next problem, and on the one after that.",
-        "id": "Sekolah mengukur seberapa baik kamu menyerap dan mengulang pengetahuan. Dunia kerja mengukur hal lain: dengan tujuan yang masih kabur, informasi terbatas, dan orang lain di sekitarmu, seberapa bisa diandalkan kamu menghasilkan apa yang dituju? Orang yang pandai dalam hal ini belum tentu yang paling pintar di ruangan. Mereka punya <b>kebiasaan</b>: memahami dulu sebelum bertindak, mencari penyebab alih-alih mencari siapa yang salah, menulis rencana, dan terus menyesuaikan sampai hasilnya tercapai. Nilai kuliah hanya berkaitan lemah dengan kebiasaan ini; latihan yang disengaja berkaitan kuat. Orang yang pekerjaannya memecahkan masalah menggambarkan hal yang sama: pemecahan masalah yang baik itu <b>terstruktur</b>. Ada cara yang disengaja untuk memecah masalahnya, ada pilihan tentang beberapa bagian yang paling menentukan, dan ada rencana untuk menjalankan jawabannya. Karena itulah modul ini mengajarkan metode, bukan kumpulan kiat: metode bisa kamu jalankan lagi pada masalah berikutnya, dan berikutnya lagi."
+        "id": "Sekolah mengukur seberapa baik kamu menyerap dan mengulang pengetahuan. Dunia kerja mengukur hal lain: kalau tujuannya masih kabur, informasinya terbatas, dan kamu harus bekerja dengan orang lain, seberapa bisa kamu diandalkan untuk mencapai hasil yang diharapkan? Orang yang pandai dalam hal ini belum tentu yang paling pintar di ruangan. Mereka punya <b>kebiasaan</b>: memahami dulu sebelum bertindak, mencari penyebab alih-alih mencari siapa yang salah, menuliskan rencana, dan terus menyesuaikan sampai hasilnya tercapai. Nilai kuliah hanya sedikit berkaitan dengan kebiasaan ini; latihan yang terarah sangat berkaitan. Orang yang pekerjaannya memecahkan masalah menggambarkan hal yang sama: pemecahan masalah yang baik itu <b>terstruktur</b>. Ada cara yang jelas untuk menguraikan masalahnya, ada keputusan tentang bagian mana yang paling menentukan, dan ada rencana untuk menjalankan jawabannya. Karena itulah modul ini mengajarkan metode, bukan kumpulan kiat: metode bisa kamu pakai lagi untuk masalah berikutnya, dan berikutnya lagi."
        }
       },
       {
        "icon": "target",
        "h": {
         "en": "Four ways to get stuck, and the step each one skips",
-        "id": "Empat cara menjadi buntu, dan langkah yang dilompati masing-masing"
+        "id": "Empat cara orang tersangkut, dan langkah yang dilewatkan masing-masing"
        },
        "body": {
         "en": "<b>Stopping at the complaint.</b> “Nothing works here, it's the system.” The problem is never defined, so step 1 never starts. <b>Judging every plan.</b> Some people analyse well, but only other people's ideas; they never write a plan of their own, so step 3 is missing. <b>Ideas all day.</b> Others produce ideas easily and skip step 4: no dates, no owner, nothing executed. <b>Acting at once.</b> This one is the most dangerous because it looks productive: straight from complaint to action with no diagnosis, and when the action fails, the answer is more effort in the same direction. Watch a student organisation for a week and you will see all four at one table. The point is not to label people. It is to notice, in yourself, which step you habitually skip, because that is the one to slow down on.",
-        "id": "<b>Berhenti di keluhan.</b> “Di sini tak ada yang beres, sistemnya yang salah.” Masalahnya tak pernah dirumuskan, sehingga langkah 1 tak pernah dimulai. <b>Menilai semua rencana.</b> Ada orang yang pandai menganalisis, tetapi hanya ide orang lain; mereka tak pernah menulis rencana sendiri, sehingga langkah 3 hilang. <b>Ide sepanjang hari.</b> Ada pula yang mudah menghasilkan ide dan melompati langkah 4: tanpa tanggal, tanpa penanggung jawab, tak ada yang dijalankan. <b>Langsung bertindak.</b> Inilah yang paling berbahaya karena terlihat produktif: dari keluhan langsung ke tindakan tanpa diagnosis, dan ketika tindakannya gagal, jawabannya adalah usaha lebih keras ke arah yang sama. Amati sebuah organisasi mahasiswa selama seminggu dan kamu akan melihat keempatnya di satu meja. Tujuannya bukan melabeli orang, melainkan menyadari, dalam dirimu sendiri, langkah mana yang biasa kamu lompati, karena di situlah kamu perlu memperlambat."
+        "id": "<b>Berhenti di keluhan.</b> “Di sini tidak ada yang beres, sistemnya yang salah.” Masalahnya tidak pernah dirumuskan, jadi langkah 1 tidak pernah dimulai. <b>Mengkritik semua rencana.</b> Ada orang yang pandai menganalisis, tetapi hanya ide orang lain; mereka tidak pernah menulis rencana sendiri, jadi langkah 3 hilang. <b>Banjir ide.</b> Ada pula yang mudah sekali menghasilkan ide, tetapi melewatkan langkah 4: tanpa tanggal, tanpa penanggung jawab, tidak ada yang dijalankan. <b>Langsung bertindak.</b> Inilah yang paling berbahaya karena terlihat produktif: dari keluhan langsung ke tindakan tanpa diagnosis, dan ketika tindakannya gagal, jawabannya adalah berusaha lebih keras ke arah yang sama. Amati sebuah organisasi mahasiswa selama seminggu, dan kamu akan menemukan keempatnya di satu meja. Tujuannya bukan memberi label pada orang lain, melainkan mengenali langkah mana yang sering kamu lewatkan sendiri, karena di langkah itulah kamu perlu memperlambat diri."
        }
       },
       {
        "icon": "gear",
        "h": {
         "en": "Step 1 done well: from complaint to gap statement",
-        "id": "Langkah 1 yang dijalani dengan baik: dari keluhan ke pernyataan kesenjangan"
+        "id": "Langkah 1 yang dikerjakan dengan baik: dari keluhan ke rumusan kesenjangan"
        },
        "body": {
         "en": "Most stated problems are symptoms or complaints: “our student organisation is dying”. Two moves turn that into something you can work on. First, <b>narrow it</b> with a logic tree: which members are leaving, since when, at which stage? Second, write a <b>gap statement</b>: <b>current state</b> (12 active members, down from 40 last year), <b>desired state</b> (30 active members by December), <b>obstacle</b> (we do not know why members leave after their first month). The discipline is refusing to discuss solutions until the three parts are written down, because a solution to an undefined problem is a lottery ticket. The gap statement is your ticket into step 2.",
-        "id": "Kebanyakan masalah yang disampaikan orang sebenarnya gejala atau keluhan: “organisasi mahasiswa kita sekarat”. Ada dua langkah untuk mengubahnya menjadi sesuatu yang bisa digarap. Pertama, <b>persempit</b> dengan pohon logika: anggota mana yang keluar, sejak kapan, di tahap apa? Kedua, tulis <b>pernyataan kesenjangan</b>: <b>kondisi sekarang</b> (12 anggota aktif, turun dari 40 tahun lalu), <b>kondisi yang diinginkan</b> (30 anggota aktif pada bulan Desember), dan <b>hambatannya</b> (kita tidak tahu kenapa anggota keluar setelah bulan pertama mereka). Disiplinnya adalah menolak membahas solusi sebelum ketiga bagian itu tertulis, karena solusi untuk masalah yang belum dirumuskan sama saja dengan tiket lotre. Pernyataan kesenjangan adalah tiketmu untuk masuk ke langkah 2."
+        "id": "Sebagian besar masalah yang disampaikan orang sebenarnya baru gejala atau keluhan: “organisasi mahasiswa kita sekarat”. Ada dua langkah untuk mengubahnya menjadi hal yang bisa dikerjakan. Pertama, <b>persempit</b> dengan pohon logika: anggota mana yang keluar, sejak kapan, di tahap apa? Kedua, tulis <b>rumusan kesenjangan</b>: <b>kondisi sekarang</b> (12 anggota aktif, turun dari 40 tahun lalu), <b>kondisi yang diinginkan</b> (30 anggota aktif pada bulan Desember), dan <b>hambatannya</b> (kita belum tahu kenapa anggota keluar setelah bulan pertama). Yang perlu disiplin: jangan membahas solusi sebelum ketiga bagian itu tertulis, karena solusi untuk masalah yang belum dirumuskan sama saja dengan membeli undian. Rumusan kesenjangan adalah tiketmu untuk masuk ke langkah 2."
        }
       },
       {
@@ -8294,7 +8294,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A logic tree breaks a problem into branches that are <b>mutually exclusive</b> (no item belongs to two branches) and <b>collectively exhaustive</b> (together they cover every possibility); consultants call this MECE. Grow it left to right by asking “specifically what?” or “specifically how?”; check it right to left by asking “what can I call this group?”. The test of a good tree is delegation: could four teammates each take a branch without duplicating work or leaving territory uncovered? Revenue problems split cleanly into price × volume, volume into new × returning customers; each leaf becomes a question someone can go and answer. Where this meets hiring: case interviews and group discussions are largely a test of whether you can cut a tree like this out loud, under time pressure, without a template.",
-        "id": "Pohon logika memecah masalah menjadi cabang-cabang yang <b>saling lepas</b> (tidak ada butir yang masuk ke dua cabang) dan <b>lengkap menyeluruh</b> (bersama-sama mencakup semua kemungkinan). Para konsultan menyebutnya MECE. Tumbuhkan pohonnya dari kiri ke kanan dengan bertanya “tepatnya apa?” atau “tepatnya bagaimana?”, lalu cek dari kanan ke kiri dengan bertanya “kelompok ini bisa kuberi nama apa?”. Ujian pohon yang baik adalah pembagian tugas: bisakah empat rekan tim masing-masing mengambil satu cabang tanpa pekerjaan yang dobel atau wilayah yang tidak tergarap? Masalah pendapatan terbagi rapi menjadi harga × volume, lalu volume menjadi pelanggan baru × pelanggan lama. Setiap ujung cabang menjadi pertanyaan yang bisa dicari jawabannya oleh seseorang. Kaitannya dengan rekrutmen: wawancara kasus dan diskusi kelompok sebagian besar menguji apakah kamu bisa memotong pohon seperti ini sambil bicara, di bawah tekanan waktu, tanpa templat."
+        "id": "Pohon logika menguraikan masalah menjadi cabang-cabang yang <b>tidak tumpang tindih</b> (tidak ada hal yang masuk ke dua cabang) dan <b>mencakup semuanya</b> (bersama-sama meliputi semua kemungkinan). Konsultan menyebutnya MECE. Kembangkan pohonnya dari kiri ke kanan dengan bertanya “persisnya apa?” atau “persisnya bagaimana?”, lalu periksa dari kanan ke kiri dengan bertanya “kelompok ini bisa kuberi nama apa?”. Cara menguji pohon yang baik adalah dengan membagi tugas: bisakah empat rekan tim masing-masing mengerjakan satu cabang, tanpa pekerjaan ganda dan tanpa bagian yang terlewat? Masalah pendapatan bisa diuraikan dengan rapi menjadi harga × volume, lalu volume menjadi pelanggan baru dan pelanggan lama. Setiap ujung cabang menjadi pertanyaan yang jawabannya bisa dicari oleh seseorang. Kaitannya dengan rekrutmen: wawancara kasus dan diskusi kelompok pada dasarnya menguji apakah kamu bisa menyusun pohon seperti ini sambil berbicara, di bawah tekanan waktu, tanpa templat."
        }
       },
       {
@@ -8305,29 +8305,29 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "School measures how well you absorb and reproduce knowledge. Work measures something else: given a fuzzy goal, limited information and other people, how reliably do you produce the intended result? Watanabe calls the people who do this <b>problem-solving kids</b>: not because they are clever, but because they have a habit: they understand before they act, they look for causes rather than culprits, they write plans, and they keep adjusting until the outcome arrives. Grades correlate weakly with this; deliberate practice correlates strongly. The film above says the same thing from inside a consulting firm: good problem solving is <b>structured</b>: a deliberate way of breaking the problem apart, an 80/20 choice of what to tackle, and a plan for implementation. That is why this module is built from cases you can actually run, not theory you can recite.",
-        "id": "Sekolah mengukur seberapa baik kamu menyerap dan mengulang pengetahuan. Dunia kerja mengukur hal lain: dengan tujuan yang samar, informasi yang terbatas, dan orang-orang lain, seberapa andal kamu menghasilkan hasil yang dimaksud? Watanabe menyebut orang-orang seperti ini <b>anak pemecah masalah</b>. Bukan karena mereka pintar, melainkan karena mereka punya kebiasaan. Mereka memahami dulu sebelum bertindak, mencari penyebab alih-alih kambing hitam, menulis rencana, dan terus menyesuaikan sampai hasilnya datang. Nilai sekolah hanya sedikit berkaitan dengan kebiasaan ini, sedangkan latihan yang disengaja sangat berkaitan. Film di atas mengatakan hal yang sama dari dalam sebuah firma konsultan: pemecahan masalah yang baik itu <b>terstruktur</b>, yaitu punya cara yang disengaja untuk memecah masalah, pilihan 80/20 tentang apa yang digarap, dan rencana pelaksanaan. Itulah kenapa modul ini dibangun dari kasus-kasus yang benar-benar bisa kamu jalankan, bukan teori yang bisa kamu hafalkan."
+        "id": "Sekolah mengukur seberapa baik kamu menyerap dan mengulang pengetahuan. Dunia kerja mengukur hal lain: kalau tujuannya masih kabur, informasinya terbatas, dan kamu harus bekerja dengan orang lain, seberapa bisa kamu diandalkan untuk mencapai hasil yang diharapkan? Watanabe menyebut orang-orang seperti ini <b>anak pemecah masalah</b>. Bukan karena mereka pintar, melainkan karena mereka punya kebiasaan: memahami dulu sebelum bertindak, mencari penyebab alih-alih kambing hitam, menuliskan rencana, dan terus menyesuaikan sampai hasilnya tercapai. Nilai sekolah hanya sedikit berkaitan dengan kebiasaan ini, sedangkan latihan yang terarah sangat berkaitan. Film di atas menyampaikan hal yang sama dari dalam sebuah firma konsultan: pemecahan masalah yang baik itu <b>terstruktur</b>, yaitu punya cara yang jelas untuk menguraikan masalah, pilihan 80/20 tentang apa yang dikerjakan, dan rencana pelaksanaan. Karena itulah modul ini disusun dari kasus-kasus yang benar-benar bisa kamu kerjakan, bukan teori untuk dihafal."
        }
       },
       {
        "icon": "target",
        "h": {
         "en": "Original version · Four ways to get stuck, and the step each one skips",
-        "id": "Versi awal · Empat cara menjadi buntu, dan langkah yang dilompati masing-masing"
+        "id": "Versi awal · Empat cara orang tersangkut, dan langkah yang dilewatkan masing-masing"
        },
        "body": {
         "en": "The <b>Sigher</b> stops at the complaint: “nothing works, it's the system”. Never reaches step 1. The <b>Critic</b> does analyse (other people's plans) but never produces a plan of their own, so step 3 is missing. The <b>Dreamer</b> generates ideas all day and skips step 4: no dates, no owner, nothing executed. The <b>Go-Getter</b> is the most dangerous because they look productive: straight from complaint to action, no diagnosis, and when it fails the answer is more effort in the same direction. Watch a student organisation for a week and you will see all four at one table. The point is not to label people; it is to notice, in yourself, which step you habitually skip, because that is the one to slow down on.",
-        "id": "<b>Si Pengeluh</b> berhenti di keluhan: “tidak ada yang berhasil, sistemnya memang begitu”. Ia tidak pernah sampai ke langkah 1. <b>Si Pengkritik</b> memang menganalisis (rencana orang lain), tetapi tidak pernah membuat rencananya sendiri, jadi langkah 3 hilang. <b>Si Pemimpi</b> memunculkan ide sepanjang hari dan melompati langkah 4: tidak ada tanggal, tidak ada penanggung jawab, tidak ada yang dijalankan. <b>Si Tancap Gas</b> paling berbahaya karena terlihat produktif. Ia langsung loncat dari keluhan ke tindakan tanpa diagnosis, dan saat gagal, jawabannya adalah usaha lebih keras ke arah yang sama. Amati sebuah organisasi mahasiswa selama seminggu, dan kamu akan melihat keempatnya di satu meja. Intinya bukan memberi label pada orang lain, melainkan menyadari, di dalam dirimu sendiri, langkah mana yang biasa kamu lompati, karena di langkah itulah kamu perlu memperlambat diri."
+        "id": "<b>Si Pengeluh</b> berhenti di keluhan: “tidak ada yang beres, memang sistemnya begitu”. Ia tidak pernah sampai ke langkah 1. <b>Si Pengkritik</b> memang menganalisis (rencana orang lain), tetapi tidak pernah membuat rencana sendiri, jadi langkah 3 hilang. <b>Si Pemimpi</b> terus menghasilkan ide dan melewatkan langkah 4: tanpa tanggal, tanpa penanggung jawab, tidak ada yang dijalankan. <b>Si Tancap Gas</b> paling berbahaya karena terlihat produktif. Ia langsung melompat dari keluhan ke tindakan tanpa diagnosis, dan ketika gagal, jawabannya adalah berusaha lebih keras ke arah yang sama. Amati sebuah organisasi mahasiswa selama seminggu, dan kamu akan menemukan keempatnya di satu meja. Tujuannya bukan memberi label pada orang lain, melainkan mengenali langkah mana yang sering kamu lewatkan sendiri, karena di langkah itulah kamu perlu memperlambat diri."
        }
       },
       {
        "icon": "gear",
        "h": {
         "en": "Original version · Step 1 done well: from complaint to gap statement",
-        "id": "Versi awal · Langkah 1 yang dijalani dengan baik: dari keluhan ke pernyataan kesenjangan"
+        "id": "Versi awal · Langkah 1 yang dikerjakan dengan baik: dari keluhan ke rumusan kesenjangan"
        },
        "body": {
         "en": "Most stated problems are symptoms or complaints: “our student organisation is dying”. Two moves turn that into something you can work on. First, <b>narrow it</b> with a logic tree, as the maths example did: which members are leaving, since when, at which stage? Second, write a <b>gap statement</b>: <b>current state</b> (12 active members, down from 40 last year), <b>desired state</b> (30 active members by December), <b>obstacle</b> (we do not know why members leave after their first month). The discipline is refusing to discuss solutions until the three parts are written down, because a solution to an undefined problem is a lottery ticket. The gap statement is your ticket into step 2.",
-        "id": "Kebanyakan masalah yang disampaikan orang sebenarnya gejala atau keluhan: “organisasi mahasiswa kita sekarat”. Ada dua langkah untuk mengubahnya menjadi sesuatu yang bisa digarap. Pertama, <b>persempit</b> dengan pohon logika, seperti contoh matematika tadi: anggota mana yang keluar, sejak kapan, di tahap apa? Kedua, tulis <b>pernyataan kesenjangan</b>: <b>kondisi sekarang</b> (12 anggota aktif, turun dari 40 tahun lalu), <b>kondisi yang diinginkan</b> (30 anggota aktif pada bulan Desember), dan <b>hambatannya</b> (kita tidak tahu kenapa anggota keluar setelah bulan pertama mereka). Disiplinnya adalah menolak membahas solusi sebelum ketiga bagian itu tertulis, karena solusi untuk masalah yang belum dirumuskan sama saja dengan tiket lotre. Pernyataan kesenjangan adalah tiketmu untuk masuk ke langkah 2."
+        "id": "Sebagian besar masalah yang disampaikan orang sebenarnya baru gejala atau keluhan: “organisasi mahasiswa kita sekarat”. Ada dua langkah untuk mengubahnya menjadi hal yang bisa dikerjakan. Pertama, <b>persempit</b> dengan pohon logika, seperti pada contoh matematika tadi: anggota mana yang keluar, sejak kapan, di tahap apa? Kedua, tulis <b>rumusan kesenjangan</b>: <b>kondisi sekarang</b> (12 anggota aktif, turun dari 40 tahun lalu), <b>kondisi yang diinginkan</b> (30 anggota aktif pada bulan Desember), dan <b>hambatannya</b> (kita belum tahu kenapa anggota keluar setelah bulan pertama). Yang perlu disiplin: jangan membahas solusi sebelum ketiga bagian itu tertulis, karena solusi untuk masalah yang belum dirumuskan sama saja dengan membeli undian. Rumusan kesenjangan adalah tiketmu untuk masuk ke langkah 2."
        }
       },
       {
@@ -8339,7 +8339,7 @@ window.MT_LMS['the-map'] = {
         },
         "title": {
          "en": "Original version · One loop for every problem in this module",
-         "id": "Versi awal · Satu putaran untuk setiap masalah di modul ini"
+         "id": "Versi awal · Satu siklus untuk setiap masalah di modul ini"
         },
         "items": [
          {
@@ -8349,7 +8349,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Break the complaint into specifics: where, since when, how much",
-           "id": "Pecah keluhannya menjadi hal spesifik: di mana, sejak kapan, seberapa banyak"
+           "id": "Uraikan keluhannya menjadi hal-hal spesifik: di mana, sejak kapan, seberapa banyak"
           }
          },
          {
@@ -8359,7 +8359,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "List causes, form a hypothesis, test it with information",
-           "id": "Daftar penyebabnya, rumuskan hipotesis, uji dengan informasi"
+           "id": "Daftar kemungkinan penyebabnya, rumuskan hipotesis, lalu uji dengan informasi"
           }
          },
          {
@@ -8385,11 +8385,11 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "The arrow from step 4 points back to step 1: measuring the result is a new “current situation”. The four stuck characters each drop out at a different step.",
-         "id": "Panah dari langkah 4 kembali ke langkah 1: hasil yang diukur menjadi “situasi saat ini” yang baru. Keempat tokoh yang buntu itu masing-masing tersingkir di langkah yang berbeda."
+         "id": "Panah dari langkah 4 kembali ke langkah 1: hasil pengukuran menjadi “situasi saat ini” yang baru. Keempat tokoh tadi masing-masing berhenti di langkah yang berbeda."
         },
         "longdesc": {
          "en": "A four-node flow diagram read left to right. Node one, understand the situation: break the complaint into specifics. Node two, identify the root cause: list causes, form a hypothesis, test it. Node three, develop an action plan: many options prioritised by impact and ease, with owners and dates. Node four, execute and adjust: run, measure and rework until the outcome is reached, which feeds back into node one.",
-         "id": "Diagram alur empat simpul yang dibaca dari kiri ke kanan. Simpul pertama, pahami situasinya: pecah keluhannya menjadi hal-hal spesifik. Simpul kedua, temukan akar masalahnya: daftar penyebabnya, rumuskan hipotesis, lalu uji. Simpul ketiga, susun rencana tindakan: banyak pilihan yang diprioritaskan menurut dampak dan kemudahan, lengkap dengan penanggung jawab dan tanggalnya. Simpul keempat, jalankan dan sesuaikan: jalankan, ukur, dan perbaiki sampai hasilnya tercapai, lalu kembali ke simpul pertama."
+         "id": "Diagram alur empat simpul yang dibaca dari kiri ke kanan. Simpul pertama, pahami situasinya: uraikan keluhannya menjadi hal-hal spesifik. Simpul kedua, temukan akar masalahnya: daftar kemungkinan penyebabnya, rumuskan hipotesis, lalu uji. Simpul ketiga, susun rencana tindakan: banyak pilihan yang diprioritaskan menurut dampak dan kemudahan, lengkap dengan penanggung jawab dan tanggal. Simpul keempat, jalankan dan sesuaikan: jalankan, ukur, dan perbaiki sampai hasilnya tercapai, lalu kembali ke simpul pertama."
         }
        }
       },
@@ -8401,16 +8401,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The earlier wording of this lesson's short texts, where it differs from the current one.",
-        "id": "Rumusan awal teks-teks pendek di pelajaran ini, di bagian yang berbeda dari versi sekarang."
+        "id": "Bunyi awal teks-teks pendek di pelajaran ini, khusus bagian yang berbeda dari versi sekarang."
        },
        "after": [
         {
          "en": "<b>Module title and overview.</b> (1) Problem Solving 101: Improve Our Life (2) Module 3 turns problem solving from a talent you either have or lack into a method you run. Built on Ken Watanabe's Problem Solving 101, its three lessons follow one loop (understand the situation, find the root cause, plan, execute and adjust): first for things that are broken, then for goals you want to reach, then for decisions between options. A case assignment closes the module: you advise the Mayor of Hustleton City on its traffic problem, from problem statement to issue tree to prioritised issues. Work the lessons in order; each case reuses the tools of the one before.",
-         "id": "<b>Judul dan gambaran umum modul.</b> (1) Pemecahan Masalah 101: Memperbaiki Hidup Kita (2) Modul 3 mengubah pemecahan masalah dari bakat yang dimiliki sebagian orang menjadi metode yang bisa dijalankan siapa saja. Berpijak pada buku Problem Solving 101 karya Ken Watanabe, tiga pelajarannya mengikuti satu putaran yang sama (pahami situasinya, temukan akar masalahnya, susun rencana, jalankan lalu sesuaikan). Pertama untuk hal yang rusak, lalu untuk tujuan yang ingin kamu capai, lalu untuk keputusan di antara beberapa pilihan. Modul ini ditutup dengan tugas kasus: kamu menjadi penasihat Wali Kota Hustleton City untuk masalah kemacetannya, mulai dari pernyataan masalah, pohon isu, sampai isu-isu yang diprioritaskan. Kerjakan pelajarannya berurutan, karena setiap kasus memakai lagi alat dari pelajaran sebelumnya."
+         "id": "<b>Judul dan gambaran umum modul.</b> (1) Pemecahan Masalah 101: Memperbaiki Hidup Kita (2) Modul 3 mengubah pemecahan masalah dari bakat yang hanya dimiliki sebagian orang menjadi metode yang bisa dijalankan siapa saja. Berdasarkan buku Problem Solving 101 karya Ken Watanabe, ketiga pelajarannya mengikuti satu siklus yang sama (pahami situasinya, temukan akar masalahnya, susun rencana, jalankan lalu sesuaikan): pertama untuk hal yang tidak beres, lalu untuk tujuan yang ingin kamu capai, lalu untuk memilih di antara beberapa pilihan. Modul ini ditutup dengan tugas kasus: kamu menjadi penasihat Wali Kota Hustleton City untuk masalah kemacetan kotanya, mulai dari rumusan masalah, pohon isu, sampai isu-isu yang diprioritaskan. Kerjakan pelajarannya secara berurutan, karena setiap kasus memakai lagi alat dari pelajaran sebelumnya."
         },
         {
          "en": "<b>Quote.</b> Problem solving isn't a talent that some people have and others don't. It's a habit.",
-         "id": "<b>Kutipan.</b> Memecahkan masalah bukan bakat yang dimiliki sebagian orang saja. Ini kebiasaan."
+         "id": "<b>Kutipan.</b> Memecahkan masalah bukan bakat yang hanya dimiliki sebagian orang. Ini kebiasaan."
         }
        ]
       }
@@ -8419,45 +8419,45 @@ window.MT_LMS['the-map'] = {
       {
        "tag": {
         "en": "Sample answers: weak vs strong",
-        "id": "Contoh jawaban: lemah lawan kuat"
+        "id": "Contoh jawaban: lemah dan kuat"
        },
        "q": {
         "en": "Interviewer: “Our campus café's revenue fell 20% this semester. How would you approach it?”",
-        "id": "Pewawancara: “Pendapatan kafe kampus kami turun 20% semester ini. Bagaimana kamu akan mendekatinya?”"
+        "id": "Pewawancara: “Pendapatan kafe kampus kami turun 20% semester ini. Bagaimana kamu akan menanganinya?”"
        },
        "weak": {
         "en": "“I'd run a promotion, maybe a loyalty card and a discount for students, and post more on Instagram to bring people back.”",
-        "id": "“Saya akan bikin promo, mungkin kartu loyalitas dan diskon untuk mahasiswa, lalu lebih sering posting di Instagram supaya orang kembali datang.”"
+        "id": "“Saya akan bikin promo, mungkin kartu member dan diskon untuk mahasiswa, lalu lebih sering posting di Instagram supaya orang datang lagi.”"
        },
        "strong": {
         "en": "“First I'd understand where the 20% went. Revenue is price × volume, so: did prices change? If not, volume fell. Is it fewer customers or fewer purchases per customer? Fewer customers could be new or returning. I'd pull the till data for those splits before proposing anything, because a promotion only helps if the cause is demand, not, say, opening hours or a competitor.”",
-        "id": "“Pertama, saya ingin memahami ke mana 20% itu hilang. Pendapatan adalah harga × volume, jadi: apakah harganya berubah? Kalau tidak, volumenya yang turun. Apakah pelanggannya berkurang, atau pembelian per pelanggannya yang berkurang? Pelanggan yang berkurang bisa jadi pelanggan baru atau pelanggan lama. Saya akan menarik data kasir untuk pemilahan itu sebelum mengusulkan apa pun, karena promo hanya membantu kalau penyebabnya permintaan, bukan, misalnya, jam buka atau pesaing.”"
+        "id": "“Pertama, saya ingin memahami dulu dari mana penurunan 20% itu berasal. Pendapatan adalah harga × volume. Jadi, apakah harganya berubah? Kalau tidak, berarti volumenya yang turun. Apakah jumlah pelanggannya berkurang, atau jumlah pembelian per pelanggan yang berkurang? Kalau pelanggannya berkurang, itu pelanggan baru atau pelanggan lama? Saya akan mengambil data kasir untuk melihat pembagian itu sebelum mengusulkan apa pun, karena promo hanya membantu kalau penyebabnya ada di permintaan, bukan, misalnya, jam buka atau munculnya pesaing.”"
        },
        "why": {
         "en": "The weak answer goes from complaint straight to action. The strong answer walks step 1 out loud with a two-level logic tree, names the data it needs, and shows it can hold off on solutions, which is exactly what a case interview is testing.",
-        "id": "Jawaban yang lemah melompat dari keluhan langsung ke tindakan. Jawaban yang kuat menjalani langkah 1 dengan suara lantang lewat pohon logika dua tingkat, menyebut data yang dibutuhkannya, dan menunjukkan bahwa ia bisa menahan diri dari solusi, tepat hal yang diuji dalam wawancara kasus."
+        "id": "Jawaban yang lemah melompat dari keluhan langsung ke tindakan. Jawaban yang kuat mengerjakan langkah 1 sambil berbicara dengan pohon logika dua tingkat, menyebutkan data yang dibutuhkan, dan menunjukkan kemampuan menahan diri untuk tidak buru-buru menawarkan solusi. Itulah yang diuji dalam wawancara kasus."
        }
       },
       {
        "tag": {
         "en": "Original version · Sample answers: weak vs strong",
-        "id": "Versi awal · Contoh jawaban: lemah lawan kuat"
+        "id": "Versi awal · Contoh jawaban: lemah dan kuat"
        },
        "q": {
         "en": "Interviewer: “Our campus café's revenue fell 20% this semester. How would you approach it?”",
-        "id": "Pewawancara: “Pendapatan kafe kampus kami turun 20% semester ini. Bagaimana kamu akan mendekatinya?”"
+        "id": "Pewawancara: “Pendapatan kafe kampus kami turun 20% semester ini. Bagaimana kamu akan menanganinya?”"
        },
        "weak": {
         "en": "“I'd run a promotion, maybe a loyalty card and a discount for students, and post more on Instagram to bring people back.”",
-        "id": "“Saya akan bikin promo, mungkin kartu loyalitas dan diskon untuk mahasiswa, lalu lebih sering posting di Instagram supaya orang kembali datang.”"
+        "id": "“Saya akan bikin promo, mungkin kartu member dan diskon untuk mahasiswa, lalu lebih sering posting di Instagram supaya orang datang lagi.”"
        },
        "strong": {
         "en": "“First I'd understand where the 20% went. Revenue is price × volume, so: did prices change? If not, volume fell. Is it fewer customers or fewer purchases per customer? Fewer customers could be new or returning. I'd pull the till data for those splits before proposing anything, because a promotion only helps if the cause is demand, not, say, opening hours or a competitor.”",
-        "id": "“Pertama, saya ingin memahami ke mana 20% itu hilang. Pendapatan adalah harga × volume, jadi: apakah harganya berubah? Kalau tidak, volumenya yang turun. Apakah pelanggannya berkurang, atau pembelian per pelanggannya yang berkurang? Pelanggan yang berkurang bisa jadi pelanggan baru atau pelanggan lama. Saya akan menarik data kasir untuk pemilahan itu sebelum mengusulkan apa pun, karena promo hanya membantu kalau penyebabnya permintaan, bukan, misalnya, jam buka atau pesaing.”"
+        "id": "“Pertama, saya ingin memahami dulu dari mana penurunan 20% itu berasal. Pendapatan adalah harga × volume. Jadi, apakah harganya berubah? Kalau tidak, berarti volumenya yang turun. Apakah jumlah pelanggannya berkurang, atau jumlah pembelian per pelanggan yang berkurang? Kalau pelanggannya berkurang, itu pelanggan baru atau pelanggan lama? Saya akan mengambil data kasir untuk melihat pembagian itu sebelum mengusulkan apa pun, karena promo hanya membantu kalau penyebabnya ada di permintaan, bukan, misalnya, jam buka atau munculnya pesaing.”"
        },
        "why": {
         "en": "The weak answer is the Go-Getter: complaint straight to action. The strong answer walks step 1 out loud with a two-level logic tree, names the data it needs, and shows it can hold off on solutions, which is exactly what a case interview is testing.",
-        "id": "Jawaban lemah adalah Si Tancap Gas: dari keluhan langsung ke tindakan. Jawaban kuat menjalani langkah 1 sambil bicara dengan pohon logika dua tingkat, menyebut data yang dibutuhkan, dan menunjukkan bahwa ia bisa menahan diri dari solusi, persis hal yang diuji dalam wawancara kasus."
+        "id": "Jawaban yang lemah adalah Si Tancap Gas: dari keluhan langsung ke tindakan. Jawaban yang kuat mengerjakan langkah 1 sambil berbicara dengan pohon logika dua tingkat, menyebutkan data yang dibutuhkan, dan menunjukkan kemampuan menahan diri untuk tidak buru-buru menawarkan solusi. Itulah yang diuji dalam wawancara kasus."
        }
       }
      ],
@@ -8470,17 +8470,17 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "List at least three candidate causes before choosing one to test; the shortcut costs weeks later.",
-         "id": "Daftar setidaknya tiga kemungkinan penyebab sebelum memilih satu untuk diuji; jalan pintas ini memakan waktu berminggu-minggu di belakang hari."
+         "id": "Tulis setidaknya tiga kemungkinan penyebab sebelum memilih satu untuk diuji. Mengambil jalan pintas di sini akan memakan waktu berminggu-minggu di kemudian hari."
         }
        },
        {
         "h": {
          "en": "A tree with an “other” bucket at every level",
-         "id": "Pohon dengan ember “lain-lain” di setiap tingkat"
+         "id": "Pohon yang punya cabang “lain-lain” di setiap tingkat"
         },
         "fix": {
          "en": "“Other” means you have not found the cut yet. Try a different first split (by time, by place, by type of person) until the branches cover everything cleanly.",
-         "id": "“Lain-lain” berarti kamu belum menemukan potongan yang tepat. Coba potongan pertama yang lain (menurut waktu, tempat, atau jenis orang) sampai cabang-cabangnya mencakup semuanya dengan rapi."
+         "id": "“Lain-lain” berarti kamu belum menemukan cara membagi yang tepat. Coba dasar pembagian lain (menurut waktu, tempat, atau jenis orang) sampai cabang-cabangnya mencakup semuanya dengan rapi."
         }
        },
        {
@@ -8490,7 +8490,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "“Members feel engaged” cannot be measured. “30 active members by December” can, and it tells you when you are done.",
-         "id": "“Anggota merasa terlibat” tidak bisa diukur. “30 anggota aktif pada bulan Desember” bisa diukur, dan memberitahumu kapan pekerjaannya selesai."
+         "id": "“Anggota merasa terlibat” tidak bisa diukur. “30 anggota aktif pada bulan Desember” bisa diukur, dan dari situ kamu tahu kapan pekerjaanmu selesai."
         }
        },
        {
@@ -8500,7 +8500,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "List at least three candidate causes before choosing one to test; the Go-Getter's shortcut costs weeks later.",
-         "id": "Daftar setidaknya tiga kemungkinan penyebab sebelum memilih satu untuk diuji. Jalan pintas Si Tancap Gas akan mahal harganya beberapa minggu kemudian."
+         "id": "Tulis setidaknya tiga kemungkinan penyebab sebelum memilih satu untuk diuji. Jalan pintas Si Tancap Gas akan memakan waktu berminggu-minggu di kemudian hari."
         }
        }
       ]
@@ -8513,7 +8513,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Understand the current situation, identify the root cause, develop an effective action plan, execute and modify until the problem is solved.",
-        "id": "Pahami situasi saat ini, temukan akar masalahnya, susun rencana tindakan yang efektif, lalu jalankan dan ubah sampai masalahnya tuntas."
+        "id": "Pahami situasi saat ini, temukan akar masalahnya, susun rencana tindakan yang efektif, lalu jalankan dan sesuaikan sampai masalahnya tuntas."
        }
       },
       {
@@ -8523,7 +8523,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The underlying reason a symptom keeps appearing; fix it and the symptom stays gone.",
-        "id": "Alasan mendasar sebuah gejala terus muncul. Perbaiki akarnya, dan gejalanya tidak kembali."
+        "id": "Penyebab mendasar yang membuat sebuah gejala terus muncul. Kalau akarnya diperbaiki, gejalanya tidak kembali."
        }
       },
       {
@@ -8533,7 +8533,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A breakdown of a problem into branches with no gaps and no overlaps, grown by asking “specifically what or how?”.",
-        "id": "Penguraian masalah menjadi cabang-cabang tanpa celah dan tanpa tumpang tindih, yang ditumbuhkan dengan bertanya “tepatnya apa atau bagaimana?”."
+        "id": "Penguraian masalah menjadi cabang-cabang tanpa celah dan tanpa tumpang tindih, yang dikembangkan dengan bertanya “persisnya apa atau bagaimana?”."
        }
       },
       {
@@ -8543,13 +8543,13 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Mutually exclusive, collectively exhaustive; the quality test for a logic tree's branches.",
-        "id": "Mutually exclusive, collectively exhaustive (saling lepas dan lengkap menyeluruh): ujian mutu untuk cabang-cabang pohon logika."
+        "id": "Mutually exclusive, collectively exhaustive (tidak tumpang tindih dan mencakup semuanya): alat uji mutu untuk cabang-cabang pohon logika."
        }
       },
       {
        "term": {
         "en": "gap statement",
-        "id": "pernyataan kesenjangan"
+        "id": "rumusan kesenjangan"
        },
        "def": {
         "en": "Current state, desired state and the obstacle between them, written down before any solution is discussed.",
@@ -8561,36 +8561,36 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "A teammate says: “Attendance at our weekly meeting is terrible. Let's just make it mandatory.” Which way of getting stuck is this, and which step is being skipped?",
-        "id": "Seorang rekan berkata: “Kehadiran di rapat mingguan kita parah. Wajibkan saja.” Ini cara menjadi buntu yang mana, dan langkah apa yang dilompati?"
+        "id": "Seorang rekan berkata: “Kehadiran di rapat mingguan kita parah. Wajibkan saja.” Ini termasuk cara tersangkut yang mana, dan langkah apa yang dilewatkan?"
        },
        "options": [
         {
          "en": "Ideas all day, skipping execution",
-         "id": "Ide sepanjang hari, melompati pelaksanaan"
+         "id": "Banjir ide, melewatkan pelaksanaan"
         },
         {
          "en": "Acting at once, skipping the diagnosis of why people stop coming",
-         "id": "Langsung bertindak, melompati diagnosis kenapa orang berhenti datang"
+         "id": "Langsung bertindak, melewatkan diagnosis tentang kenapa orang berhenti datang"
         },
         {
          "en": "Judging every plan, skipping the plan",
-         "id": "Menilai semua rencana, melompati rencana"
+         "id": "Mengkritik semua rencana, melewatkan penyusunan rencana"
         },
         {
          "en": "None of them: making it mandatory is the root-cause fix",
-         "id": "Bukan salah satunya: mewajibkan kehadiran adalah perbaikan akar masalahnya"
+         "id": "Bukan salah satunya: mewajibkan kehadiran sudah memperbaiki akar masalahnya"
         }
        ],
        "correct": 1,
        "why": {
         "en": "Complaint straight to action, with no attempt to understand where attendance dropped or why. Mandatory attendance treats the symptom; the cause (timing, relevance, length) is untouched.",
-        "id": "Dari keluhan langsung ke tindakan, tanpa upaya memahami di mana kehadiran turun atau kenapa. Mewajibkan kehadiran hanya mengobati gejala; penyebabnya (waktu, relevansi, durasi) tidak tersentuh."
+        "id": "Dari keluhan langsung ke tindakan, tanpa upaya memahami di mana kehadiran turun atau kenapa. Mewajibkan kehadiran hanya mengobati gejala; penyebabnya (waktu, relevansi, durasi rapat) tidak tersentuh."
        }
       },
       {
        "q": {
         "en": "Which split of a café's customers is MECE?",
-        "id": "Pemilahan pelanggan kafe mana yang MECE?"
+        "id": "Pembagian pelanggan kafe mana yang MECE?"
        },
        "options": [
         {
@@ -8603,7 +8603,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "First-time visitors / returning visitors",
-         "id": "Pengunjung pertama kali / pengunjung yang kembali"
+         "id": "Pengunjung baru / pengunjung yang pernah datang"
         },
         {
          "en": "Happy customers / loyal customers",
@@ -8613,13 +8613,13 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Every customer is exactly one of first-time or returning: no overlap, nothing left out. The other splits overlap (a student can be a regular who orders coffee) or leave people uncovered.",
-        "id": "Setiap pelanggan pasti salah satu dari pengunjung pertama kali atau pengunjung yang kembali: tidak tumpang tindih, tidak ada yang tertinggal. Pemilahan lainnya tumpang tindih (seorang mahasiswa bisa jadi pelanggan tetap yang memesan kopi) atau ada orang yang tidak tercakup."
+        "id": "Setiap pelanggan pasti termasuk salah satu: pengunjung baru atau pengunjung yang pernah datang. Tidak ada yang tumpang tindih, tidak ada yang terlewat. Pembagian lainnya tumpang tindih (seorang mahasiswa bisa sekaligus pelanggan tetap yang memesan kopi) atau menyisakan orang yang tidak tercakup."
        }
       },
       {
        "q": {
         "en": "A café's revenue fell from Rp 40 million to Rp 32 million a month; the owner wants Rp 45 million by year end. Which gap statement is complete?",
-        "id": "Pendapatan sebuah kafe turun dari Rp40 juta menjadi Rp32 juta sebulan, dan pemiliknya ingin Rp45 juta sebelum akhir tahun. Pernyataan kesenjangan mana yang lengkap?"
+        "id": "Pendapatan sebuah kafe turun dari Rp40 juta menjadi Rp32 juta sebulan, dan pemiliknya ingin mencapai Rp45 juta sebelum akhir tahun. Rumusan kesenjangan mana yang lengkap?"
        },
        "options": [
         {
@@ -8628,7 +8628,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“Rp 32 million now; Rp 45 million by December; we do not yet know whether the drop is fewer customers or smaller orders.”",
-         "id": "“Sekarang Rp32 juta; Rp45 juta pada bulan Desember; kita belum tahu apakah penurunannya karena pelanggan berkurang atau pesanannya mengecil.”"
+         "id": "“Sekarang Rp32 juta; target Rp45 juta pada bulan Desember; kita belum tahu apakah penurunannya karena pelanggan berkurang atau karena nilai pesanannya mengecil.”"
         },
         {
          "en": "“We need Rp 45 million, so let's run a promotion.”",
@@ -8642,36 +8642,36 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Current state, desired state with a date, and a named obstacle. The others are complaints, solutions or history; none of them can be worked on yet.",
-        "id": "Kondisi sekarang, kondisi yang diinginkan beserta tanggalnya, dan hambatan yang disebutkan. Pilihan lainnya adalah keluhan, solusi, atau sejarah, dan tidak ada yang bisa digarap."
+        "id": "Ada kondisi sekarang, kondisi yang diinginkan lengkap dengan tanggal, dan hambatan yang disebutkan dengan jelas. Pilihan lainnya adalah keluhan, solusi, atau riwayat, dan belum ada yang bisa dikerjakan."
        }
       },
       {
        "q": {
         "en": "Original version · A teammate says: “Attendance at our weekly meeting is terrible. Let's just make it mandatory.” Which character is speaking, and which step is being skipped?",
-        "id": "Versi awal · Seorang rekan tim berkata: “Kehadiran di rapat mingguan kita parah. Kita wajibkan saja.” Tokoh mana yang sedang bicara, dan langkah mana yang dilompati?"
+        "id": "Versi awal · Seorang rekan tim berkata: “Kehadiran di rapat mingguan kita parah. Kita wajibkan saja.” Tokoh mana yang sedang berbicara, dan langkah mana yang dilewatkan?"
        },
        "options": [
         {
          "en": "The Dreamer, skipping execution",
-         "id": "Si Pemimpi, melompati pelaksanaan"
+         "id": "Si Pemimpi, melewatkan pelaksanaan"
         },
         {
          "en": "The Go-Getter, skipping the diagnosis of why people stop coming",
-         "id": "Si Tancap Gas, melompati diagnosis tentang kenapa orang berhenti datang"
+         "id": "Si Tancap Gas, melewatkan diagnosis tentang kenapa orang berhenti datang"
         },
         {
          "en": "The Critic, skipping the plan",
-         "id": "Si Pengkritik, melompati rencana"
+         "id": "Si Pengkritik, melewatkan penyusunan rencana"
         },
         {
          "en": "Nobody: making it mandatory is the root-cause fix",
-         "id": "Tidak ada: mewajibkan kehadiran adalah perbaikan pada akar masalahnya"
+         "id": "Tidak ada: mewajibkan kehadiran sudah memperbaiki akar masalahnya"
         }
        ],
        "correct": 1,
        "why": {
         "en": "Complaint straight to action, with no attempt to understand where attendance dropped or why. Mandatory attendance treats the symptom; the cause (timing, relevance, length) is untouched.",
-        "id": "Dari keluhan langsung ke tindakan, tanpa usaha memahami di mana kehadirannya turun atau kenapa. Mewajibkan kehadiran hanya mengobati gejala, sementara penyebabnya (waktu, relevansi, durasi) tidak tersentuh."
+        "id": "Dari keluhan langsung ke tindakan, tanpa upaya memahami di mana kehadiran turun atau kenapa. Mewajibkan kehadiran hanya mengobati gejala; penyebabnya (waktu, relevansi, durasi rapat) tidak tersentuh."
        }
       }
      ],
@@ -9750,7 +9750,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A good doctor does not prescribe for a fever; she finds what is causing it. This lesson runs steps 2 and 3 of the method in full on one case, a coffee cart whose sales are falling, with four tools: a funnel, a written hypothesis, an analysis plan, and an impact-versus-ease matrix for choosing what to do. Then you run the same tools yourself in three drills. <b>Original version.</b> A good doctor does not prescribe for a fever; she finds what is causing it. This lesson runs steps 2 and 3 of the method in full on one case (a campus band whose free concerts draw fifteen people) using Watanabe's diagnostic tools: the yes/no tree, a written hypothesis, the problem-solving design plan, and an impact-versus-ease matrix for choosing what to do. Then you run the same tools yourself in three drills.",
-      "id": "Dokter yang baik tidak meresepkan obat untuk demam; ia mencari apa penyebabnya. Pelajaran ini menjalankan langkah 2 dan 3 dari metodenya secara utuh pada satu kasus, yaitu gerobak kopi yang penjualannya turun, dengan empat alat: corong, hipotesis tertulis, rencana analisis, dan matriks dampak lawan kemudahan untuk memilih tindakan. Setelah itu kamu menjalankan alat yang sama sendiri dalam tiga latihan. <b>Versi awal.</b> Dokter yang baik tidak sekadar memberi obat penurun demam. Ia mencari tahu apa penyebabnya. Pelajaran ini menjalankan langkah 2 dan 3 dari metode empat langkah secara utuh pada satu kasus (sebuah band kampus yang konser gratisnya hanya didatangi lima belas orang) dengan alat-alat diagnosis dari Watanabe: pohon ya/tidak, hipotesis yang tertulis, rencana rancangan pemecahan masalah, dan matriks dampak lawan kemudahan untuk memilih apa yang dikerjakan. Setelah itu, kamu menjalankan alat-alat yang sama sendiri dalam tiga latihan."
+      "id": "Dokter yang baik tidak langsung memberi obat penurun demam; ia mencari apa penyebabnya. Pelajaran ini menjalankan langkah 2 dan 3 dari metodenya secara utuh pada satu kasus, yaitu gerobak kopi yang penjualannya turun, dengan empat alat: funnel, hipotesis tertulis, rencana analisis, dan matriks dampak-kemudahan untuk memilih tindakan. Setelah itu kamu menjalankan alat yang sama sendiri dalam tiga latihan. <b>Versi awal.</b> Dokter yang baik tidak sekadar memberi obat penurun demam. Ia mencari tahu apa penyebabnya. Pelajaran ini menjalankan langkah 2 dan 3 dari metode empat langkah secara utuh pada satu kasus (sebuah band kampus yang konser gratisnya hanya didatangi lima belas orang) dengan alat-alat diagnosis dari Watanabe: pohon ya/tidak, hipotesis yang tertulis, rencana rancangan pemecahan masalah, dan matriks dampak-kemudahan untuk memilih apa yang dikerjakan. Setelah itu, kamu menjalankan alat-alat yang sama sendiri dalam tiga latihan."
      },
      "objectives": [
       {
@@ -9759,7 +9759,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Build a funnel that shows where people drop off, and read the bottleneck from it.",
-       "id": "Menyusun corong yang menunjukkan di mana orang berguguran, dan membaca sumbatannya dari sana."
+       "id": "Menyusun funnel yang menunjukkan di mana orang berhenti, dan membaca titik macetnya dari sana."
       },
       {
        "en": "Write an analysis plan (issue, hypothesis and reason, analysis and information needed) before collecting any data.",
@@ -9767,7 +9767,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Turn a wide list of ideas into a prioritised plan with an impact-versus-ease matrix and a who-what-when line for each action.",
-       "id": "Mengubah daftar ide yang panjang menjadi rencana yang diprioritaskan dengan matriks dampak lawan kemudahan, lengkap dengan baris siapa-apa-kapan untuk setiap tindakan."
+       "id": "Mengubah daftar ide yang panjang menjadi rencana yang diprioritaskan dengan matriks dampak-kemudahan, lengkap dengan baris siapa-apa-kapan untuk setiap tindakan."
       },
       {
        "en": "Original version · Run the diagnosis sequence 1A–1D: list causes, hypothesise, decide the analyses, analyse.",
@@ -9775,7 +9775,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Original version · Build a yes/no tree that shows where a population drops off, and read the bottleneck from it.",
-       "id": "Versi awal · Membuat pohon ya/tidak yang menunjukkan di titik mana sebuah kelompok orang berguguran, lalu membaca titik sumbatnya."
+       "id": "Versi awal · Membuat pohon ya/tidak yang menunjukkan di titik mana sebuah kelompok orang berhenti, lalu membaca titik macetnya."
       },
       {
        "en": "Original version · Write a problem-solving design plan (issue, hypothesis and rationale, analysis and information needed) before collecting any data.",
@@ -9789,23 +9789,23 @@ window.MT_LMS['the-map'] = {
      "takeaways": [
       {
        "en": "Symptom, diagnosis, prescription: in that order. A cure for the wrong cause is not a cure, however energetically applied.",
-       "id": "Gejala, diagnosis, resep: dengan urutan itu. Obat untuk penyebab yang salah bukanlah obat, seberapa pun semangat orang memberikannya."
+       "id": "Gejala, diagnosis, resep: harus dalam urutan itu. Obat untuk penyebab yang salah bukanlah obat, sesungguh apa pun kamu memberikannya."
       },
       {
        "en": "A hypothesis is a guess written down so that data can kill it. Arga's first guess was wrong, and finding that out in one week of counting was the win.",
-       "id": "Hipotesis adalah tebakan yang ditulis supaya data bisa mematahkannya. Tebakan pertama Arga keliru, dan mengetahuinya dalam seminggu menghitung justru kemenangan."
+       "id": "Hipotesis adalah dugaan yang ditulis supaya bisa dibantah oleh data. Dugaan pertama Arga keliru, dan justru menguntungkan bahwa ia mengetahuinya hanya dalam seminggu menghitung."
       },
       {
        "en": "Impact × ease decides what to do first, and asking for help is a legitimate way to move an idea into the easy column.",
-       "id": "Dampak × kemudahan menentukan apa yang dikerjakan lebih dulu, dan meminta bantuan adalah cara yang sah untuk memindahkan sebuah ide ke kolom yang mudah."
+       "id": "Dampak × kemudahan menentukan apa yang dikerjakan lebih dulu. Meminta bantuan adalah cara yang sah untuk membuat ide yang sulit menjadi mudah."
       },
       {
        "en": "A plan without owners and dates has not started, and a good plan carried out badly still fails.",
-       "id": "Rencana tanpa penanggung jawab dan tanggal belum dimulai, dan rencana yang bagus tetapi dijalankan dengan buruk tetap gagal."
+       "id": "Rencana tanpa penanggung jawab dan tanggal belum bisa disebut berjalan, dan rencana yang bagus pun tetap gagal kalau pelaksanaannya buruk."
       },
       {
        "en": "Original version · A hypothesis is a guess written down so that data can kill it; the band's first guess was wrong by a factor of six, and finding that out early was the win.",
-       "id": "Versi awal · Hipotesis adalah tebakan yang ditulis supaya bisa dipatahkan oleh data. Tebakan pertama band itu meleset sampai enam kali lipat, dan mengetahuinya sejak awal justru menjadi kemenangannya."
+       "id": "Versi awal · Hipotesis adalah dugaan yang ditulis supaya bisa dibantah oleh data. Dugaan pertama band itu meleset sampai enam kali lipat, dan mengetahuinya sejak awal justru menjadi kemenangannya."
       },
       {
        "en": "Original version · Outcome = quality of the plan × quality of the execution; a plan without owners and dates has an execution score of zero.",
@@ -9831,7 +9831,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "A logic tree or a funnel of where the problem could live",
-         "id": "Pohon logika atau corong tentang di mana masalahnya bisa berada"
+         "id": "Pohon logika atau funnel tentang di mana masalahnya bisa berada"
         }
        },
        {
@@ -9842,7 +9842,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Your best guess, written so that data can prove it wrong",
-         "id": "Tebakan terbaikmu, ditulis supaya data bisa membuktikannya keliru"
+         "id": "Dugaan terbaikmu, ditulis supaya data bisa membuktikannya keliru"
         }
        },
        {
@@ -9896,7 +9896,7 @@ window.MT_LMS['the-map'] = {
       },
       "longdesc": {
        "en": "A six-stage timeline. Stages one to four are the diagnosis: list possible causes with a tree or a funnel; form a hypothesis written so that data can disprove it; plan the analysis with an issue, hypothesis and evidence table; analyse and decide whether to keep or replace the hypothesis. Stages five and six are the cure: generate many ideas and prioritise them by impact and ease; then write a who-what-when plan.",
-       "id": "Lini masa enam tahap. Tahap satu sampai empat adalah diagnosis: mendaftar kemungkinan penyebab dengan pohon atau corong; menyusun hipotesis yang ditulis supaya data bisa membantahnya; merencanakan analisis dengan tabel isu, hipotesis, dan bukti; menganalisis lalu memutuskan apakah hipotesisnya dipertahankan atau diganti. Tahap lima dan enam adalah pengobatan: mengumpulkan banyak ide dan memprioritaskannya menurut dampak dan kemudahan; lalu menulis rencana siapa-apa-kapan."
+       "id": "Lini masa enam tahap. Tahap satu sampai empat adalah diagnosis: mendaftar kemungkinan penyebab dengan pohon atau funnel; menyusun hipotesis yang ditulis supaya data bisa membantahnya; merencanakan analisis dengan tabel isu, hipotesis, dan bukti; menganalisis lalu memutuskan apakah hipotesisnya dipertahankan atau diganti. Tahap lima dan enam adalah pengobatan: mengumpulkan banyak ide dan memprioritaskannya menurut dampak dan kemudahan; lalu menulis rencana siapa-apa-kapan."
       }
      },
      "sections": [
@@ -9904,22 +9904,22 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "List the causes, then commit to a guess",
-        "id": "Daftar penyebabnya, lalu berani menebak"
+        "id": "Daftar penyebabnya, lalu berani menulis dugaan"
        },
        "body": {
         "en": "Diagnosis starts wide and then narrows on purpose. <b>Wide:</b> draw every place the problem could live. For Arga's coffee cart, that is a funnel of the people on his street: who walks past, who notices the cart, who buys, who comes back. For a shop it might be price × volume, then new × returning customers. <b>Narrow:</b> pick the branch you believe is the bottleneck and write it as a <b>hypothesis</b> with a number attached. Arga wrote: “about 6 in 10 buyers never return, because of the price.” There are two reasons to commit to a guess before you have data. It tells you which data to collect, so you do not survey everything. And it can be wrong in a way you notice. Arga's count showed that two in three buyers do return, which redirected the whole plan before he had cut a single price. You already do this in daily life: “the road will be jammed after five, so I will leave at four” is a hypothesis, and one look at a traffic app checks it.",
-        "id": "Diagnosis dimulai lebar lalu sengaja dipersempit. <b>Lebar:</b> gambarkan setiap tempat masalahnya bisa berada. Untuk gerobak kopi Arga, itu berarti corong orang-orang di jalannya: siapa yang lewat, siapa yang melihat gerobaknya, siapa yang membeli, siapa yang kembali. Untuk sebuah toko, bisa berupa harga × volume, lalu pelanggan baru × pelanggan lama. <b>Sempit:</b> pilih cabang yang kamu yakini sebagai sumbatannya dan tulis sebagai <b>hipotesis</b> dengan angka. Arga menulis: “sekitar 6 dari 10 pembeli tidak kembali, karena harganya.” Ada dua alasan untuk berani menebak sebelum punya data. Tebakan memberi tahu data mana yang perlu dikumpulkan, sehingga kamu tidak menyurvei semuanya. Dan tebakan bisa keliru dengan cara yang kamu sadari. Hitungan Arga menunjukkan dua dari tiga pembeli ternyata kembali, dan itu membelokkan seluruh rencana sebelum ia menurunkan satu harga pun. Kamu sudah melakukan ini sehari-hari: “jalanan akan macet setelah jam lima, jadi aku berangkat jam empat” adalah hipotesis, dan sekali melihat aplikasi lalu lintas sudah cukup untuk mengeceknya."
+        "id": "Diagnosis dimulai dengan melihat selebar mungkin, lalu sengaja dipersempit. <b>Melebar:</b> gambarkan semua tempat yang mungkin menjadi sumber masalah. Untuk gerobak kopi Arga, bentuknya funnel (corong) orang-orang di jalan itu: berapa yang lewat, berapa yang melihat gerobaknya, berapa yang membeli, berapa yang datang lagi. Untuk sebuah toko, bentuknya bisa harga × volume, lalu pelanggan baru dan pelanggan lama. <b>Menyempit:</b> pilih cabang yang kamu duga sebagai titik macetnya, lalu tulis sebagai <b>hipotesis</b> yang memuat angka. Arga menulis: “sekitar 6 dari 10 pembeli tidak datang lagi karena harganya.” Ada dua alasan untuk berani menulis dugaan sebelum punya data. Pertama, dugaan menunjukkan data apa yang perlu dikumpulkan, sehingga kamu tidak perlu menyurvei semuanya. Kedua, kalau dugaan itu keliru, kamu akan menyadarinya. Hitungan Arga menunjukkan bahwa dua dari tiga pembeli ternyata datang lagi, dan seluruh rencananya berubah sebelum ia sempat menurunkan harga. Sehari-hari pun kamu sudah melakukannya: “jalanan pasti macet setelah jam lima, jadi aku berangkat jam empat” adalah hipotesis, dan cukup sekali membuka aplikasi peta untuk mengeceknya."
        }
       },
       {
        "icon": "book",
        "h": {
         "en": "The analysis plan, and reading the funnel",
-        "id": "Rencana analisis, dan cara membaca corong"
+        "id": "Rencana analisis, dan cara membaca funnel"
        },
        "body": {
         "en": "The <b>analysis plan</b> is a small table with three columns: the issue, your hypothesis and why you hold it, and the analysis or information that would settle it. Writing it first keeps you from collecting data you will never use, and from quietly collecting only the data that agrees with you. Arga's plan had one row: why are sales falling; buyers do not return because of the price; count one week of who passes, notices, buys and returns. Then read the result as a <b>funnel</b>: 1,200 walk past → 300 notice the cart → 180 buy → 120 come back. The biggest proportional drop is the bottleneck. Three in four people never notice the cart, while two in three buyers return. That single reading rules out half the ideas (nobody needs a discount or a loyalty card) and points the conversations at the right people: those who walk past. A few short conversations then explain the number: “I did not know there was coffee here”, “I thought it was a parked motorbike”. Numbers tell you where; conversations tell you why.",
-        "id": "<b>Rencana analisis</b> adalah tabel kecil dengan tiga kolom: isunya, hipotesismu beserta alasannya, dan analisis atau informasi yang bisa memastikannya. Menuliskannya lebih dulu mencegahmu mengumpulkan data yang tak akan dipakai, dan diam-diam mengumpulkan hanya data yang sejalan dengan dugaanmu. Rencana Arga hanya satu baris: kenapa penjualan turun; pembeli tidak kembali karena harganya; hitung selama seminggu siapa yang lewat, melihat, membeli, dan kembali. Lalu baca hasilnya sebagai <b>corong</b>: 1.200 orang lewat → 300 melihat gerobaknya → 180 membeli → 120 kembali. Penurunan terbesar secara proporsi adalah sumbatannya. Tiga dari empat orang tak pernah melihat gerobaknya, sedangkan dua dari tiga pembeli kembali. Satu bacaan itu menggugurkan separuh ide (tak perlu diskon atau kartu pelanggan) dan mengarahkan percakapan ke orang yang tepat: mereka yang lewat begitu saja. Beberapa percakapan singkat kemudian menjelaskan angkanya: “Aku tidak tahu di sini ada kopi”, “Kukira itu motor yang diparkir”. Angka memberi tahu di mana; percakapan memberi tahu kenapa."
+        "id": "<b>Rencana analisis</b> adalah tabel kecil dengan tiga kolom: persoalannya, hipotesismu beserta alasannya, dan analisis atau informasi yang bisa memastikannya. Dengan menuliskannya lebih dulu, kamu tidak akan mengumpulkan data yang tidak terpakai, dan tidak akan diam-diam hanya mengumpulkan data yang mendukung dugaanmu. Rencana Arga hanya satu baris: kenapa penjualan turun; pembeli tidak datang lagi karena harganya; hitung selama seminggu berapa yang lewat, melihat, membeli, dan datang lagi. Lalu baca hasilnya sebagai <b>funnel</b>: 1.200 orang lewat → 300 melihat gerobaknya → 180 membeli → 120 datang lagi. Tahap dengan penurunan terbesar secara persentase adalah titik macetnya. Tiga dari empat orang tidak pernah melihat gerobaknya, padahal dua dari tiga pembeli datang lagi. Dari satu pembacaan itu, separuh ide langsung gugur (tidak perlu diskon atau kartu member), dan obrolan bisa diarahkan ke orang yang tepat: mereka yang lewat begitu saja. Beberapa obrolan singkat lalu menjelaskan angkanya: “Aku tidak tahu di sini ada yang jual kopi”, “Kukira itu motor yang lagi parkir”. Angka menunjukkan di mana masalahnya; obrolan menjelaskan kenapa."
        }
       },
       {
@@ -9930,7 +9930,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Generate before you judge. Arga listed every way to be noticed: a tall sign, a brighter canopy, moving to the main gate, a new cup design, a delivery app. Then place each idea on the <b>impact × ease matrix</b> and run the top-right corner first: the sign and the canopy help a lot and cost little. Two habits make the matrix honest. Ask “what would move this idea into the easy column?” Often the answer is a person: moving to the main gate looked hard until a friend who runs a stall there offered to share the spot. And write the plan as <b>who does what by when</b>; an idea without an owner is still an idea. The sign by Saturday, the canopy by Monday. Finally, measure with the same instrument you diagnosed with. Arga counts again in two weeks with the same sheet, keeps what moved the number and reworks what did not. The loop closes on the outcome, not on the effort.",
-        "id": "Kumpulkan dulu, baru nilai. Arga mendaftar semua cara agar terlihat: papan nama yang tinggi, kanopi yang lebih terang, pindah ke gerbang utama, desain gelas baru, aplikasi pesan antar. Lalu tempatkan setiap ide pada <b>matriks dampak × kemudahan</b> dan jalankan sudut kanan atas lebih dulu: papan nama dan kanopi banyak membantu dan murah. Dua kebiasaan membuat matriks ini jujur. Tanyakan “apa yang bisa memindahkan ide ini ke kolom mudah?” Sering kali jawabannya adalah seseorang: pindah ke gerbang utama terlihat sulit sampai seorang teman yang punya lapak di sana menawarkan berbagi tempat. Dan tulis rencananya sebagai <b>siapa mengerjakan apa paling lambat kapan</b>; ide tanpa penanggung jawab tetaplah ide. Papan nama paling lambat Sabtu, kanopi paling lambat Senin. Terakhir, ukur dengan alat yang sama dengan yang kamu pakai saat mendiagnosis. Arga menghitung lagi dua minggu kemudian dengan lembar yang sama, mempertahankan yang menggerakkan angkanya dan memperbaiki yang tidak. Putarannya ditutup oleh hasil, bukan oleh usaha."
+        "id": "Kumpulkan ide dulu, baru nilai. Arga menuliskan semua cara supaya gerobaknya terlihat: papan nama yang tinggi, kanopi yang lebih cerah, pindah ke gerbang utama, desain gelas baru, aplikasi pesan antar. Lalu tempatkan setiap ide pada <b>matriks dampak × kemudahan</b> dan kerjakan dulu yang ada di pojok kanan atas: papan nama dan kanopi dampaknya besar dan biayanya kecil. Ada dua kebiasaan supaya matriks ini tidak menipumu. Pertama, tanyakan “apa yang bisa membuat ide ini menjadi mudah?” Sering kali jawabannya adalah bantuan seseorang: pindah ke gerbang utama terlihat sulit, sampai seorang teman yang punya lapak di sana menawarkan berbagi tempat. Kedua, tulis rencananya dalam bentuk <b>siapa mengerjakan apa, paling lambat kapan</b>; ide tanpa penanggung jawab tetap sekadar ide. Papan nama paling lambat Sabtu, kanopi paling lambat Senin. Terakhir, ukur hasilnya dengan alat yang sama seperti saat mendiagnosis. Dua minggu kemudian, Arga menghitung lagi dengan lembar yang sama, mempertahankan yang menaikkan angkanya dan memperbaiki yang tidak. Siklus ini baru selesai kalau hasilnya tercapai, bukan kalau usahanya sudah dikeluarkan."
        }
       },
       {
@@ -9941,18 +9941,18 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "When the tree points at a process rather than a population, dig with <b>5 Whys</b>: sales fell → fewer repeat customers → wait times doubled → one barista per shift quit → schedules published one day ahead make shifts unplannable. Notice where it landed: a scheduling process, ownable and fixable. Two corruption modes to avoid. <b>Blame-jumping</b>: stopping at “because Andi is lazy”; persons are rarely root causes, incentives and processes are. <b>Convenient stopping</b>: stopping at the cause you already know how to fix. Follow the chain where the evidence goes, not where your favourite solution lives. The fifth why usually lands on a decision or a process; that is how you know you dug deep enough.",
-        "id": "Saat pohonnya menunjuk ke sebuah proses, bukan sekelompok orang, galilah dengan <b>5 Whys</b>: penjualan turun → pelanggan yang kembali berkurang → waktu tunggu jadi dua kali lipat → satu barista per sif keluar → jadwal yang baru diumumkan sehari sebelumnya membuat sif tidak bisa direncanakan. Perhatikan di mana rantainya berhenti: pada sebuah proses penjadwalan, yang punya pemilik dan bisa diperbaiki. Ada dua cara yang merusak teknik ini. <b>Langsung menyalahkan</b>: berhenti di “karena Andi malas”. Orang jarang menjadi akar masalah; insentif dan proseslah yang biasanya menjadi akarnya. <b>Berhenti di tempat yang nyaman</b>: berhenti di penyebab yang kebetulan sudah kamu tahu cara memperbaikinya. Ikuti rantainya ke mana buktinya mengarah, bukan ke tempat solusi favoritmu berada. Why kelima biasanya berakhir di sebuah keputusan atau proses, dan dari situlah kamu tahu galianmu sudah cukup dalam."
+        "id": "Kalau pohonnya menunjuk ke sebuah proses, bukan ke sekelompok orang, gali dengan <b>5 Whys</b>, yaitu bertanya “kenapa” lima kali: penjualan turun → pelanggan yang datang lagi berkurang → waktu tunggu jadi dua kali lebih lama → satu barista di setiap sif mengundurkan diri → jadwal baru diumumkan sehari sebelumnya, sehingga sif sulit direncanakan. Perhatikan di mana rantainya berakhir: pada proses penjadwalan, yang jelas penanggung jawabnya dan bisa diperbaiki. Ada dua kesalahan yang merusak teknik ini. <b>Langsung menyalahkan orang</b>: berhenti di “karena Andi malas”. Orang jarang menjadi akar masalah; biasanya akarnya ada pada insentif dan proses. <b>Berhenti di tempat yang nyaman</b>: berhenti di penyebab yang kebetulan sudah kamu tahu cara memperbaikinya. Ikuti rantainya ke arah yang ditunjukkan bukti, bukan ke arah solusi favoritmu. “Kenapa” yang kelima biasanya berakhir di sebuah keputusan atau proses. Dari situ kamu tahu bahwa kamu sudah menggali cukup dalam."
        }
       },
       {
        "icon": "eye",
        "h": {
         "en": "Original version · 1A–1B: list the causes, then commit to a guess",
-        "id": "Versi awal · 1A–1B: daftar penyebabnya, lalu berani menebak"
+        "id": "Versi awal · 1A–1B: daftar penyebabnya, lalu berani menulis dugaan"
        },
        "body": {
         "en": "Diagnosis starts wide and then narrows on purpose. Wide: a tree of every place the problem could live (for the band, the yes/no tree of aware → attended → keeps coming; for a shop, price × volume, new × returning). Narrow: pick the branch you believe is the bottleneck and write it as a <b>hypothesis</b> with a number attached: “about 5% are aware”. Two reasons to commit to a guess before you have data. It tells you which data to collect, so you do not survey everything. And it can be wrong in a way you notice: the band's 5% turned out to be 30%, which redirected the whole plan. Watanabe's grandmother did the same with Thanksgiving traffic: “the highway will be jammed after four; leave at two” is a hypothesis, and one phone call to the traffic line checks it.",
-        "id": "Diagnosis dimulai dengan lebar, lalu sengaja menyempit. Lebar berarti membuat pohon dari setiap tempat masalah itu mungkin berada (untuk band tadi, pohon ya/tidak dari tahu → pernah datang → terus datang; untuk sebuah toko, harga × volume, pelanggan baru × pelanggan lama). Menyempit berarti memilih cabang yang kamu yakini sebagai titik sumbatnya, lalu menuliskannya sebagai <b>hipotesis</b> dengan angka: “sekitar 5% yang tahu”. Ada dua alasan untuk berani menebak sebelum kamu punya data. Tebakan itu memberitahumu data mana yang perlu dikumpulkan, jadi kamu tidak menyurvei segalanya. Dan tebakan itu bisa salah dengan cara yang kamu sadari: angka 5% band itu ternyata 30%, dan hal itu mengubah arah seluruh rencananya. Nenek Watanabe melakukan hal yang sama soal macet saat Thanksgiving: “jalan tol pasti macet setelah jam empat, jadi berangkat jam dua” adalah sebuah hipotesis, dan satu telepon ke layanan info lalu lintas sudah cukup untuk mengeceknya."
+        "id": "Diagnosis dimulai dengan lebar, lalu sengaja menyempit. Lebar berarti membuat pohon dari setiap tempat masalah itu mungkin berada (untuk band tadi, pohon ya/tidak dari tahu → pernah datang → terus datang; untuk sebuah toko, harga × volume, pelanggan baru × pelanggan lama). Menyempit berarti memilih cabang yang kamu yakini sebagai titik macetnya, lalu menuliskannya sebagai <b>hipotesis</b> dengan angka: “sekitar 5% yang tahu”. Ada dua alasan untuk berani menulis dugaan sebelum kamu punya data. Dugaan itu memberitahumu data mana yang perlu dikumpulkan, jadi kamu tidak menyurvei segalanya. Dan dugaan itu bisa salah dengan cara yang kamu sadari: angka 5% band itu ternyata 30%, dan hal itu mengubah arah seluruh rencananya. Nenek Watanabe melakukan hal yang sama soal macet saat Thanksgiving: “jalan tol pasti macet setelah jam empat, jadi berangkat jam dua” adalah sebuah hipotesis, dan satu telepon ke layanan info lalu lintas sudah cukup untuk mengeceknya."
        }
       },
       {
@@ -9963,7 +9963,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The <b>problem-solving design plan</b> is a three-column table: the issue, your hypothesis and why you hold it, and the analysis or information that would settle it. Writing it first keeps you from collecting data you will never use, and from quietly collecting only the data that agrees with you. Then read the yes/no tree as a funnel: 500 → 150 aware → 15 attended → 12 repeat. The biggest proportional drop is the bottleneck: 90% of aware students never attended, while 80% of attendees came back. That single reading rules out half the ideas (nobody needs a retention fix) and points the interviews at the right people (non-attendees). Interviews then explain the number: “I don't know what you play”, “Saturday noon clashes with training”. Numbers tell you where; conversations tell you why.",
-        "id": "<b>Rencana rancangan pemecahan masalah</b> adalah tabel tiga kolom: isunya, hipotesismu beserta alasannya, dan analisis atau informasi yang akan menjawabnya. Menulisnya lebih dulu mencegahmu mengumpulkan data yang tidak akan pernah kamu pakai, dan mencegahmu diam-diam hanya mengumpulkan data yang sependapat denganmu. Lalu baca pohon ya/tidak itu seperti corong: 500 → 150 tahu → 15 pernah datang → 12 datang lagi. Penurunan proporsional terbesar adalah titik sumbatnya: 90% mahasiswa yang tahu belum pernah datang, sementara 80% yang pernah datang kembali lagi. Satu pembacaan itu menyingkirkan separuh ide (tidak ada yang butuh perbaikan soal penonton yang kembali) dan mengarahkan wawancara ke orang yang tepat (yang belum pernah datang). Wawancara lalu menjelaskan angkanya: “aku tidak tahu kalian main musik apa”, “Sabtu siang bentrok dengan latihan”. Angka memberitahumu di mana. Percakapan memberitahumu kenapa."
+        "id": "<b>Rencana rancangan pemecahan masalah</b> adalah tabel tiga kolom: isunya, hipotesismu beserta alasannya, dan analisis atau informasi yang akan menjawabnya. Menulisnya lebih dulu mencegahmu mengumpulkan data yang tidak akan pernah kamu pakai, dan mencegahmu diam-diam hanya mengumpulkan data yang sependapat denganmu. Lalu baca pohon ya/tidak itu seperti funnel: 500 → 150 tahu → 15 pernah datang → 12 datang lagi. Penurunan proporsional terbesar adalah titik macetnya: 90% mahasiswa yang tahu belum pernah datang, sementara 80% yang pernah datang kembali lagi. Satu pembacaan itu menyingkirkan separuh ide (tidak ada yang butuh perbaikan soal penonton yang kembali) dan mengarahkan wawancara ke orang yang tepat (yang belum pernah datang). Wawancara lalu menjelaskan angkanya: “aku tidak tahu kalian main musik apa”, “Sabtu siang bentrok dengan latihan”. Angka memberitahumu di mana. Percakapan memberitahumu kenapa."
        }
       },
       {
@@ -9974,7 +9974,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Generate before you judge: the band's thirteen ideas came from a logic tree of communication channels (in person, print, broadcast, online) plus a branch for “reasons to return”. Then place each idea on the <b>impact × ease</b> matrix and run the top-right corner first. Two habits make the matrix honest. Ask “what would move this idea into the easy column?” Often the answer is a person: the design student who makes the poster, the teacher who lends five minutes of homeroom. And write the plan as <b>who does what by when</b>; an idea without an owner is still an idea. Finally, measure with the same instrument you diagnosed with. The band re-ran the survey two months later (90% aware, 50% attended, 90% repeat, 200 in the hall) and kept the loop running with new songs each show.",
-        "id": "Munculkan ide dulu sebelum menilai. Tiga belas ide band itu lahir dari pohon logika saluran komunikasi (tatap muka, cetak, siaran, daring) ditambah satu cabang untuk “alasan untuk kembali”. Lalu tempatkan setiap ide di matriks <b>dampak × kemudahan</b> dan jalankan pojok kanan atas lebih dulu. Ada dua kebiasaan yang membuat matriks ini jujur. Tanyakan “apa yang bisa memindahkan ide ini ke kolom yang mudah?” Sering kali jawabannya adalah seseorang: mahasiswa desain yang membuatkan poster, guru yang meminjamkan lima menit jam kelasnya. Lalu tulis rencananya sebagai <b>siapa mengerjakan apa paling lambat kapan</b>. Ide tanpa penanggung jawab tetaplah sekadar ide. Terakhir, ukur dengan alat yang sama dengan yang kamu pakai untuk mendiagnosis. Band itu menjalankan ulang surveinya dua bulan kemudian (90% tahu, 50% pernah datang, 90% datang lagi, 200 orang di aula) dan terus menjalankan putarannya dengan lagu-lagu baru di setiap konser."
+        "id": "Munculkan ide dulu sebelum menilai. Tiga belas ide band itu lahir dari pohon logika saluran komunikasi (tatap muka, cetak, siaran, daring) ditambah satu cabang untuk “alasan untuk kembali”. Lalu tempatkan setiap ide di matriks <b>dampak × kemudahan</b> dan jalankan pojok kanan atas lebih dulu. Ada dua kebiasaan yang membuat matriks ini jujur. Tanyakan “apa yang bisa memindahkan ide ini ke kolom yang mudah?” Sering kali jawabannya adalah seseorang: mahasiswa desain yang membuatkan poster, guru yang meminjamkan lima menit jam kelasnya. Lalu tulis rencananya sebagai <b>siapa mengerjakan apa paling lambat kapan</b>. Ide tanpa penanggung jawab tetaplah sekadar ide. Terakhir, ukur dengan alat yang sama dengan yang kamu pakai untuk mendiagnosis. Band itu menjalankan ulang surveinya dua bulan kemudian (90% tahu, 50% pernah datang, 90% datang lagi, 200 orang di aula) dan terus menjalankan siklusnya dengan lagu-lagu baru di setiap konser."
        }
       },
       {
@@ -10008,7 +10008,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Your best guess, written so that data can prove it wrong",
-           "id": "Tebakan terbaikmu, ditulis supaya data bisa membuktikannya salah"
+           "id": "Dugaan terbaikmu, ditulis supaya data bisa membuktikannya salah"
           }
          },
          {
@@ -10062,7 +10062,7 @@ window.MT_LMS['the-map'] = {
         },
         "longdesc": {
          "en": "A six-stage timeline. Stages one to four are the diagnosis: list potential causes with a tree; form a hypothesis written so data can disprove it; design the analysis with an issue, hypothesis and evidence table; analyse and decide whether to keep or replace the hypothesis. Stages five and six are the cure: generate many ideas and prioritise by impact and ease; then write a who-what-when implementation plan.",
-         "id": "Garis waktu enam tahap. Tahap satu sampai empat adalah diagnosis: daftar kemungkinan penyebab dengan sebuah pohon; rumuskan hipotesis yang ditulis supaya data bisa mematahkannya; rancang analisisnya dengan tabel isu, hipotesis, dan bukti; lalu analisis dan putuskan apakah hipotesisnya dipertahankan atau diganti. Tahap lima dan enam adalah pengobatan: munculkan banyak ide dan prioritaskan menurut dampak dan kemudahan, lalu tulis rencana pelaksanaan siapa-apa-kapan."
+         "id": "Garis waktu enam tahap. Tahap satu sampai empat adalah diagnosis: daftar kemungkinan penyebab dengan sebuah pohon; rumuskan hipotesis yang ditulis supaya data bisa membantahnya; rancang analisisnya dengan tabel isu, hipotesis, dan bukti; lalu analisis dan putuskan apakah hipotesisnya dipertahankan atau diganti. Tahap lima dan enam adalah pengobatan: munculkan banyak ide dan prioritaskan menurut dampak dan kemudahan, lalu tulis rencana pelaksanaan siapa-apa-kapan."
         }
        }
       }
@@ -10071,15 +10071,15 @@ window.MT_LMS['the-map'] = {
       {
        "h": {
         "en": "Drill 1: Read the funnel",
-        "id": "Latihan 1: Baca corongnya"
+        "id": "Latihan 1: Baca funnel-nya"
        },
        "body": {
         "en": "A student podcast has this funnel for its 2,000-student campus: 1,200 have heard of it; 600 of those have listened to one episode; 90 of those listen every week. Where is the bottleneck, what hypothesis would you write, and who would you interview first? Decide, then reveal.",
-        "id": "Sebuah podcast mahasiswa punya corong ini untuk kampusnya yang berisi 2.000 mahasiswa: 1.200 pernah mendengar podcast itu; 600 di antaranya pernah mendengarkan satu episode; 90 di antaranya mendengarkan setiap minggu. Di mana titik sumbatnya, hipotesis apa yang akan kamu tulis, dan siapa yang akan kamu wawancarai lebih dulu? Putuskan, lalu buka jawabannya."
+        "id": "Sebuah podcast mahasiswa punya funnel ini untuk kampusnya yang berisi 2.000 mahasiswa: 1.200 pernah mendengar podcast itu; 600 di antaranya pernah mendengarkan satu episode; 90 di antaranya mendengarkan setiap minggu. Di mana titik macetnya, hipotesis apa yang akan kamu tulis, dan siapa yang akan kamu wawancarai lebih dulu? Putuskan, lalu buka jawabannya."
        },
        "debrief": {
         "en": "Awareness 60%, trial 50% of aware, retention 15% of triers; the collapse is retention. Hypothesis: “episodes are too long or too irregular for a weekly habit” (with a number: median episode 55 minutes). Interview one-time listeners, not fans. A poster campaign here would pour more people into a leaking bucket.",
-        "id": "Yang tahu 60%, yang mencoba 50% dari yang tahu, yang bertahan 15% dari yang mencoba. Ambruknya ada di sisi bertahan. Hipotesis: “episodenya terlalu panjang atau terlalu tidak teratur untuk menjadi kebiasaan mingguan” (dengan angka: rata-rata durasi episode 55 menit). Wawancarai pendengar yang baru sekali mendengarkan, bukan penggemarnya. Kampanye poster di sini sama saja dengan menuang lebih banyak orang ke ember yang bocor."
+        "id": "Yang pernah dengar 60%, yang mencoba 50% dari yang pernah dengar, dan yang bertahan hanya 15% dari yang mencoba. Penurunan terbesarnya ada di tahap bertahan. Hipotesis: “episodenya terlalu panjang atau jadwalnya terlalu tidak teratur untuk dijadikan kebiasaan mingguan” (dengan angka: durasi tengah episode 55 menit). Wawancarai pendengar yang baru sekali mendengarkan, bukan penggemar setianya. Memasang poster di sini sama saja dengan menuang air ke ember yang bocor."
        }
       },
       {
@@ -10107,17 +10107,17 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Top-right: shorter episodes and a fixed Monday slot; both attack the hypothesis directly and cost nothing. Weekly guests: high impact, harder (booking). Video version and launch party: hard, and they address awareness, which is not the problem. Summary e-mail: easy, modest. Plan lines: “Ayu re-edits the next three episodes to under 20 minutes by the 14th; Bima schedules releases for 7 a.m. Mondays starting the 21st; re-survey the 600 triers on the 30th.”",
-        "id": "Kanan atas: episode yang lebih pendek dan jadwal tetap hari Senin. Keduanya langsung menyerang hipotesisnya dan tanpa biaya. Bintang tamu mingguan: dampak tinggi, lebih sulit (soal mengatur jadwal tamu). Versi video dan pesta peluncuran: sulit, dan keduanya menyasar soal orang yang tahu, padahal itu bukan masalahnya. Email ringkasan: mudah, dampaknya sedang. Baris rencananya: “Ayu menyunting ulang tiga episode berikutnya jadi di bawah 20 menit paling lambat tanggal 14; Bima menjadwalkan penayangan jam 7 pagi setiap Senin mulai tanggal 21; survei ulang ke-600 pendengar yang pernah mencoba pada tanggal 30.”"
+        "id": "Pojok kanan atas: episode yang lebih pendek dan jadwal tetap setiap Senin. Keduanya langsung menjawab hipotesisnya dan tidak butuh biaya. Bintang tamu mingguan: dampaknya besar, tetapi lebih sulit (harus mengatur jadwal tamu). Versi video dan pesta peluncuran: sulit, dan keduanya menyasar tahap “pernah dengar”, padahal masalahnya bukan di sana. Email ringkasan: mudah, dampaknya sedang. Baris rencananya: “Ayu menyunting ulang tiga episode berikutnya menjadi di bawah 20 menit paling lambat tanggal 14; Bima menjadwalkan penayangan pukul 7 pagi setiap Senin mulai tanggal 21; survei ulang kepada 600 orang yang pernah mencoba pada tanggal 30.”"
        }
       },
       {
        "h": {
         "en": "Original version · Drill 1: Read the funnel",
-        "id": "Versi awal · Latihan 1: Baca corongnya"
+        "id": "Versi awal · Latihan 1: Baca funnel-nya"
        },
        "body": {
         "en": "A student podcast has this yes/no tree for its 2,000-student campus: 1,200 have heard of it; 600 of those have listened to one episode; 90 of those listen every week. Where is the bottleneck, what hypothesis would you write, and who would you interview first? Decide, then reveal.",
-        "id": "Sebuah podcast mahasiswa punya pohon ya/tidak ini untuk kampusnya yang berisi 2.000 mahasiswa: 1.200 pernah mendengar podcast itu; 600 di antaranya pernah mendengarkan satu episode; 90 di antaranya mendengarkan setiap minggu. Di mana titik sumbatnya, hipotesis apa yang akan kamu tulis, dan siapa yang akan kamu wawancarai lebih dulu? Putuskan, lalu buka jawabannya."
+        "id": "Sebuah podcast mahasiswa punya pohon ya/tidak ini untuk kampusnya yang berisi 2.000 mahasiswa: 1.200 pernah mendengar podcast itu; 600 di antaranya pernah mendengarkan satu episode; 90 di antaranya mendengarkan setiap minggu. Di mana titik macetnya, hipotesis apa yang akan kamu tulis, dan siapa yang akan kamu wawancarai lebih dulu? Putuskan, lalu buka jawabannya."
        },
        "debrief": {
         "en": "Awareness 60%, trial 50% of aware, retention 15% of triers; the collapse is retention, the opposite of the band. Hypothesis: “episodes are too long or too irregular for a weekly habit” (with a number: median episode 55 minutes). Interview one-time listeners, not fans. A poster campaign here would pour more people into a leaking bucket.",
@@ -10158,7 +10158,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Read the funnel for the largest proportional drop, not the branch you find most interesting.",
-         "id": "Baca corongnya untuk menemukan penurunan proporsional terbesar, bukan cabang yang menurutmu paling menarik."
+         "id": "Baca funnel-nya untuk menemukan penurunan proporsional terbesar, bukan cabang yang menurutmu paling menarik."
         }
        },
        {
@@ -10178,7 +10178,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "The loop closes when the measured number moves. Re-run the diagnosis survey; keep what worked, rework what did not.",
-         "id": "Putarannya selesai saat angka yang diukur bergerak. Jalankan ulang survei diagnosisnya; pertahankan yang berhasil, perbaiki yang tidak."
+         "id": "Siklusnya selesai saat angka yang diukur bergerak. Jalankan ulang survei diagnosisnya; pertahankan yang berhasil, perbaiki yang tidak."
         }
        },
        {
@@ -10211,17 +10211,17 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Your best guess at the cause or the answer, written with a number so that data can prove it wrong.",
-        "id": "Tebakan terbaikmu tentang penyebab atau jawabannya, ditulis dengan angka supaya data bisa membuktikannya salah."
+        "id": "Dugaan terbaikmu tentang penyebab atau jawabannya, ditulis dengan angka supaya data bisa membuktikannya salah."
        }
       },
       {
        "term": {
         "en": "funnel",
-        "id": "corong"
+        "id": "funnel"
        },
        "def": {
         "en": "A chain of yes-or-no stages (heard of it, tried it, came back) with a count at each one, used to see where people drop off.",
-        "id": "Rangkaian tahap ya-atau-tidak (pernah dengar, pernah mencoba, kembali lagi) dengan hitungan di setiap tahap, dipakai untuk melihat di mana orang berguguran."
+        "id": "Rangkaian tahap ya-atau-tidak (pernah dengar, pernah mencoba, datang lagi) dengan jumlah orang di setiap tahap, dipakai untuk melihat di tahap mana orang berhenti."
        }
       },
       {
@@ -10261,7 +10261,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A logic tree whose branches are yes-or-no questions, used to see where a population drops off.",
-        "id": "Pohon logika yang cabang-cabangnya berupa pertanyaan ya atau tidak, dipakai untuk melihat di titik mana sekelompok orang berguguran."
+        "id": "Pohon logika yang cabang-cabangnya berupa pertanyaan ya atau tidak, dipakai untuk melihat di titik mana sekelompok orang berhenti."
        }
       },
       {
@@ -10288,7 +10288,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Discard the hypothesis, re-read the funnel for the biggest drop, and aim the conversations there",
-         "id": "Buang hipotesisnya, baca ulang corongnya untuk mencari penurunan terbesar, dan arahkan percakapan ke sana"
+         "id": "Buang hipotesisnya, baca ulang funnel-nya untuk mencari penurunan terbesar, dan arahkan percakapan ke sana"
         },
         {
          "en": "Distrust the count: he knows his customers best",
@@ -10302,7 +10302,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "A hypothesis exists to be killed by data. The funnel showed that the leak was earlier (three in four people never noticed the cart), so the conversations went to people who walk past, and the plan changed.",
-        "id": "Hipotesis memang ada untuk dipatahkan oleh data. Corongnya menunjukkan bahwa bocornya lebih awal (tiga dari empat orang tak pernah melihat gerobaknya), sehingga percakapan diarahkan ke orang yang lewat begitu saja, dan rencananya berubah."
+        "id": "Hipotesis memang ada untuk dibantah oleh data. Corongnya menunjukkan bahwa bocornya lebih awal (tiga dari empat orang tidak pernah melihat gerobaknya), sehingga percakapan diarahkan ke orang yang lewat begitu saja, dan rencananya berubah."
        }
       },
       {
@@ -10375,7 +10375,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Discard the hypothesis, re-read the funnel for the biggest drop, and aim the interviews there",
-         "id": "Buang hipotesisnya, baca ulang corongnya untuk menemukan penurunan terbesar, dan arahkan wawancara ke sana"
+         "id": "Buang hipotesisnya, baca ulang funnel-nya untuk menemukan penurunan terbesar, dan arahkan wawancara ke sana"
         },
         {
          "en": "Distrust the survey: the hypothesis came from the people who know the band best",
@@ -10389,7 +10389,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "A hypothesis exists to be killed by data. The funnel showed trial (10% of aware) was the leak, not awareness, so the interviews went to non-attendees and the plan changed.",
-        "id": "Hipotesis ada untuk dipatahkan oleh data. Corongnya menunjukkan bahwa kebocorannya ada di soal mencoba (10% dari yang tahu), bukan soal tahu, jadi wawancara diarahkan ke yang belum pernah datang dan rencananya berubah."
+        "id": "Hipotesis ada untuk dibantah oleh data. Corongnya menunjukkan bahwa kebocorannya ada di soal mencoba (10% dari yang tahu), bukan soal tahu, jadi wawancara diarahkan ke yang belum pernah datang dan rencananya berubah."
        }
       },
       {
@@ -10503,7 +10503,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Read the funnel",
-         "id": "Baca tahap demi tahap"
+         "id": "Baca funnel-nya"
         },
         "points": [
          {
@@ -10630,7 +10630,7 @@ window.MT_LMS['the-map'] = {
         {
          "h": {
           "en": "Read the funnel",
-          "id": "Baca tahap demi tahap"
+          "id": "Baca funnel-nya"
          },
          "p": {
           "en": "Three in four never notice the cart, while two in three buyers return. The leak is at the start, not at the price.",
@@ -11037,7 +11037,7 @@ window.MT_LMS['the-map'] = {
        },
        "intro": {
         "en": "This is the original version of the lesson material, kept beside the new one. Start with the deck. Six slides follow one case from symptom to result: the doctor's logic of symptom, diagnosis and prescription; a campus band's yes/no tree and first hypothesis; the survey that overturned it; the problem-solving design plan; thirteen ideas sorted by impact and ease; and the numbers two months later. Read them, then continue to the slides that follow.",
-        "id": "Ini versi awal materi pelajaran, tersedia berdampingan dengan versi yang baru. Mulai dari deknya. Enam slide mengikuti satu kasus dari gejala sampai hasil: logika dokter tentang gejala, diagnosis, dan resep; pohon ya/tidak sebuah band kampus beserta hipotesis pertamanya; survei yang mematahkannya; rencana rancangan pemecahan masalah; tiga belas ide yang dipilah menurut dampak dan kemudahan; dan angka-angkanya dua bulan kemudian. Baca semuanya, lalu lanjutkan ke slide berikutnya."
+        "id": "Ini versi awal materi pelajaran, tersedia berdampingan dengan versi yang baru. Mulai dari deknya. Enam slide mengikuti satu kasus dari gejala sampai hasil: logika dokter tentang gejala, diagnosis, dan resep; pohon ya/tidak sebuah band kampus beserta hipotesis pertamanya; survei yang membantahnya; rencana rancangan pemecahan masalah; tiga belas ide yang dipilah menurut dampak dan kemudahan; dan angka-angkanya dua bulan kemudian. Baca semuanya, lalu lanjutkan ke slide berikutnya."
        },
        "base": "../../assets/lms/the-map/slides/ps-root-",
        "slides": [
@@ -11058,17 +11058,17 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "Three friends play free lunchtime concerts. Attendance: 10, 15, 15. Their goal: fill the 200-seat hall. First question: where are the 500 students actually dropping off? A yes/no tree: of 500 students, aware of the band or not; of those aware, ever attended or never; of those who attended, keep coming or stopped. Each question splits the crowd into two groups with no overlap; where the “yes” branch gets thin is where the problem lives. Their hypothesis (1B): “only about 5% know we exist; of those, 60% come; everyone who comes keeps coming”, so the fix is awareness, if the hypothesis holds. A hypothesis is a guess written down so it can be tested, not a conclusion.",
-          "id": "Tiga sahabat memainkan konser gratis di jam makan siang. Jumlah penontonnya: 10, 15, 15. Tujuan mereka: memenuhi aula berkapasitas 200 kursi. Pertanyaan pertama: di titik mana 500 mahasiswa itu sebenarnya berguguran? Sebuah pohon ya/tidak: dari 500 mahasiswa, tahu band ini atau tidak; dari yang tahu, pernah datang atau belum pernah; dari yang pernah datang, terus datang atau berhenti. Setiap pertanyaan membelah kerumunan menjadi dua kelompok yang tidak tumpang tindih. Di cabang “ya” yang mulai menipis, di situlah masalahnya berada. Hipotesis mereka (1B): “hanya sekitar 5% yang tahu kami ada; dari mereka, 60% datang; semua yang pernah datang terus datang”. Jadi perbaikannya adalah membuat orang tahu, kalau hipotesisnya benar. Hipotesis adalah tebakan yang ditulis supaya bisa diuji, bukan kesimpulan."
+          "id": "Tiga sahabat memainkan konser gratis di jam makan siang. Jumlah penontonnya: 10, 15, 15. Tujuan mereka: memenuhi aula berkapasitas 200 kursi. Pertanyaan pertama: di titik mana 500 mahasiswa itu sebenarnya berhenti? Sebuah pohon ya/tidak: dari 500 mahasiswa, tahu band ini atau tidak; dari yang tahu, pernah datang atau belum pernah; dari yang pernah datang, terus datang atau berhenti. Setiap pertanyaan membelah kerumunan menjadi dua kelompok yang tidak tumpang tindih. Di cabang “ya” yang mulai menipis, di situlah masalahnya berada. Hipotesis mereka (1B): “hanya sekitar 5% yang tahu kami ada; dari mereka, 60% datang; semua yang pernah datang terus datang”. Jadi perbaikannya adalah membuat orang tahu, kalau hipotesisnya benar. Hipotesis adalah dugaan yang ditulis supaya bisa diuji, bukan kesimpulan."
          }
         },
         {
          "title": {
           "en": "Data kills the first hypothesis",
-          "id": "Data mematahkan hipotesis pertama"
+          "id": "Data membantah hipotesis pertama"
          },
          "text": {
           "en": "A five-question survey through homeroom teachers reached all 500 students. The numbers did not match the guess: 500 students on campus; 150 aware of the band (30%); 15 have attended (10% of those aware); 12 attend consistently (80% repeat). Awareness was six times higher than assumed. The real leak: 90% of people who knew the band had never tried a concert. Interviews: why not? “I don't know what kind of music you play.” “I can't tell if you're any good.” “Saturday noon clashes with my sports club.” Repeaters: “It's good, but the same songs every time get boring.” Root cause (1D): people do not know what they would get, and the timing blocks them. Retention is fine.",
-          "id": "Survei lima pertanyaan lewat para wali kelas menjangkau ke-500 mahasiswa. Angkanya tidak cocok dengan tebakan: 500 mahasiswa di kampus; 150 tahu band itu (30%); 15 pernah datang (10% dari yang tahu); 12 datang secara rutin (80% datang lagi). Yang tahu ternyata enam kali lebih banyak dari dugaan. Kebocoran yang sebenarnya: 90% orang yang tahu band itu belum pernah mencoba datang ke konsernya. Wawancara: kenapa tidak datang? “Aku tidak tahu kalian main musik jenis apa.” “Aku tidak tahu kalian bagus atau tidak.” “Sabtu siang bentrok dengan klub olahragaku.” Yang datang lagi bilang: “Bagus, tapi lagunya itu-itu saja, jadi bosan.” Akar masalahnya (1D): orang tidak tahu apa yang akan mereka dapat, dan waktunya menghalangi mereka. Soal penonton yang kembali, tidak ada masalah."
+          "id": "Survei lima pertanyaan lewat para wali kelas menjangkau ke-500 mahasiswa. Angkanya tidak cocok dengan dugaan: 500 mahasiswa di kampus; 150 tahu band itu (30%); 15 pernah datang (10% dari yang tahu); 12 datang secara rutin (80% datang lagi). Yang tahu ternyata enam kali lebih banyak dari dugaan. Kebocoran yang sebenarnya: 90% orang yang tahu band itu belum pernah mencoba datang ke konsernya. Wawancara: kenapa tidak datang? “Aku tidak tahu kalian main musik jenis apa.” “Aku tidak tahu kalian bagus atau tidak.” “Sabtu siang bentrok dengan klub olahragaku.” Yang datang lagi bilang: “Bagus, tapi lagunya itu-itu saja, jadi bosan.” Akar masalahnya (1D): orang tidak tahu apa yang akan mereka dapat, dan waktunya menghalangi mereka. Soal penonton yang kembali, tidak ada masalah."
          }
         },
         {
@@ -11078,7 +11078,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "Before collecting any data, write the issues, your best guess for each, and exactly what evidence would settle it. It keeps research short and honest. Issue: how many students know the band exists? Hypothesis: about 5%. We have never advertised. Analysis: survey all 500 via homeroom teachers, count “aware”. Issue: of those aware, how many have come? Hypothesis: around 60%. A free concert is an easy yes. Analysis: same survey, cross-checked with our own headcounts. Issue: why do aware students not come? Hypothesis: timing, or they assume we are not good. Analysis: ten short interviews with non-attendees. Issue: why do some attendees stop coming? Hypothesis: nothing new to hear. Analysis: five interviews with one-time attendees. Rule: if you cannot say what result would change your mind, you are not testing a hypothesis; you are decorating a decision you already made.",
-          "id": "Sebelum mengumpulkan data apa pun, tuliskan isu-isunya, tebakan terbaikmu untuk masing-masing, dan bukti persis apa yang akan menjawabnya. Cara ini membuat risetnya singkat dan jujur. Isu: berapa banyak mahasiswa yang tahu band ini ada? Hipotesis: sekitar 5%. Kami belum pernah berpromosi. Analisis: survei ke-500 mahasiswa lewat wali kelas, hitung yang “tahu”. Isu: dari yang tahu, berapa yang pernah datang? Hipotesis: sekitar 60%. Konser gratis gampang diiyakan. Analisis: survei yang sama, dicocokkan dengan hitungan penonton kami sendiri. Isu: kenapa mahasiswa yang tahu tidak datang? Hipotesis: soal waktu, atau mereka mengira kami tidak bagus. Analisis: sepuluh wawancara singkat dengan yang belum pernah datang. Isu: kenapa sebagian penonton berhenti datang? Hipotesis: tidak ada yang baru untuk didengar. Analisis: lima wawancara dengan yang baru sekali datang. Aturannya: kalau kamu tidak bisa menyebut hasil apa yang akan mengubah pikiranmu, kamu tidak sedang menguji hipotesis. Kamu hanya menghias keputusan yang sudah kamu ambil."
+          "id": "Sebelum mengumpulkan data apa pun, tuliskan isu-isunya, dugaan terbaikmu untuk masing-masing, dan bukti persis apa yang akan menjawabnya. Cara ini membuat risetnya singkat dan jujur. Isu: berapa banyak mahasiswa yang tahu band ini ada? Hipotesis: sekitar 5%. Kami belum pernah berpromosi. Analisis: survei ke-500 mahasiswa lewat wali kelas, hitung yang “tahu”. Isu: dari yang tahu, berapa yang pernah datang? Hipotesis: sekitar 60%. Konser gratis gampang diiyakan. Analisis: survei yang sama, dicocokkan dengan hitungan penonton kami sendiri. Isu: kenapa mahasiswa yang tahu tidak datang? Hipotesis: soal waktu, atau mereka mengira kami tidak bagus. Analisis: sepuluh wawancara singkat dengan yang belum pernah datang. Isu: kenapa sebagian penonton berhenti datang? Hipotesis: tidak ada yang baru untuk didengar. Analisis: lima wawancara dengan yang baru sekali datang. Aturannya: kalau kamu tidak bisa menyebut hasil apa yang akan mengubah pikiranmu, kamu tidak sedang menguji hipotesis. Kamu hanya menghias keputusan yang sudah kamu ambil."
          }
         },
         {
@@ -11098,7 +11098,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "Two months later the same survey was run again. Aware: 30% to 90% of 500 students. Have attended: 10% to 50% of those aware. Keep coming: 80% to 90% of attendees. In the hall: 15 to 200+ seats filled. The plan worked because the diagnosis was right, and because they kept fixing what did not land. Outcome = quality of the plan × quality of the execution; a brilliant plan run half-heartedly scores like a poor one. The loop never quite closes: measure the same numbers you used to diagnose; keep what moved the numbers, rework what did not; write down what you learned; success teaches as much as failure.",
-          "id": "Dua bulan kemudian, survei yang sama dijalankan lagi. Yang tahu: dari 30% menjadi 90% dari 500 mahasiswa. Yang pernah datang: dari 10% menjadi 50% dari yang tahu. Yang terus datang: dari 80% menjadi 90% dari yang pernah datang. Di aula: dari 15 menjadi lebih dari 200 kursi terisi. Rencananya berhasil karena diagnosisnya tepat, dan karena mereka terus memperbaiki bagian yang belum berhasil. Hasil = mutu rencana × mutu pelaksanaan. Rencana yang cemerlang tetapi dijalankan setengah hati hasilnya sama saja dengan rencana yang buruk. Putarannya tidak pernah benar-benar selesai: ukur angka yang sama dengan yang kamu pakai untuk mendiagnosis; pertahankan yang menggerakkan angka, perbaiki yang tidak; catat apa yang kamu pelajari. Keberhasilan mengajarkan sama banyaknya dengan kegagalan."
+          "id": "Dua bulan kemudian, survei yang sama dijalankan lagi. Yang tahu: dari 30% menjadi 90% dari 500 mahasiswa. Yang pernah datang: dari 10% menjadi 50% dari yang tahu. Yang terus datang: dari 80% menjadi 90% dari yang pernah datang. Di aula: dari 15 menjadi lebih dari 200 kursi terisi. Rencananya berhasil karena diagnosisnya tepat, dan karena mereka terus memperbaiki bagian yang belum berhasil. Hasil = mutu rencana × mutu pelaksanaan. Rencana yang cemerlang tetapi dijalankan setengah hati hasilnya sama saja dengan rencana yang buruk. Siklusnya tidak pernah benar-benar selesai: ukur angka yang sama dengan yang kamu pakai untuk mendiagnosis; pertahankan yang menggerakkan angka, perbaiki yang tidak; catat apa yang kamu pelajari. Keberhasilan mengajarkan sama banyaknya dengan kegagalan."
          }
         }
        ]
@@ -11249,7 +11249,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "Module 3 · Think like a problem solver. Debiasing techniques: be more aware, think more clearly, make better decisions. Recognize your biases (anchoring, confirmation bias, recency bias, overconfidence, status quo bias) and make clearer choices. 01 What biases do you bring to the table? Especially in the throes of time pressure, the temptation to “go with your gut” can run high. Debiasing techniques can help you break this habit and think about the biases you're bringing to the table. 02 Taming your biases: can you identify the bias? When problem solving, we are all prone to biases that color our perceptions. Biases aren't always bad. They can be useful as a means of incorporating knowledge and experience into problem solving. But some types of biases color our thinking in ways that are not useful. In all parts of the problem-solving process, keep these types of biases, and techniques to control their impact, in mind. You will be introduced to each of these biases throughout this course, as they apply to the hypothesis-led approach. Key takeaway: by recognizing and managing your biases, you can make clearer decisions, solve problems more effectively, and achieve better outcomes. Same problems, a bigger perspective.",
-          "id": "Modul 3 · Berpikir seperti pemecah masalah. Teknik mengurangi bias: lebih sadar, berpikir lebih jernih, mengambil keputusan yang lebih baik. Kenali bias-biasmu (penjangkaran, bias konfirmasi, bias kebaruan, terlalu percaya diri, bias status quo) dan buat pilihan yang lebih jernih. 01 Bias apa yang kamu bawa? Terutama saat dikejar waktu, godaan untuk “ikut naluri saja” bisa sangat kuat. Teknik mengurangi bias bisa membantumu mematahkan kebiasaan ini dan memikirkan bias-bias yang kamu bawa. 02 Menjinakkan bias-biasmu: bisakah kamu mengenali biasnya? Saat memecahkan masalah, kita semua rentan terhadap bias yang mewarnai cara pandang kita. Bias tidak selalu buruk. Bias bisa berguna sebagai cara memasukkan pengetahuan dan pengalaman ke dalam pemecahan masalah. Tetapi sebagian jenis bias mewarnai pikiran kita dengan cara yang tidak berguna. Di semua tahap proses pemecahan masalah, ingatlah jenis-jenis bias ini dan teknik untuk mengendalikan dampaknya. Kamu akan dikenalkan pada setiap bias ini sepanjang kursus, sesuai penerapannya dalam pendekatan berbasis hipotesis. Intinya: dengan mengenali dan mengelola bias-biasmu, kamu bisa mengambil keputusan yang lebih jernih, memecahkan masalah dengan lebih efektif, dan meraih hasil yang lebih baik. Masalah yang sama, sudut pandang yang lebih luas."
+          "id": "Modul 3 · Berpikir seperti pemecah masalah. Teknik mengurangi bias: lebih sadar, berpikir lebih jernih, mengambil keputusan yang lebih baik. Kenali bias-biasmu (penjangkaran, bias konfirmasi, bias kebaruan, terlalu percaya diri, bias status quo) dan buat pilihan yang lebih jernih. 01 Bias apa yang kamu bawa? Terutama saat dikejar waktu, godaan untuk “ikut naluri saja” bisa sangat kuat. Teknik mengurangi bias bisa membantumu membantah kebiasaan ini dan memikirkan bias-bias yang kamu bawa. 02 Menjinakkan bias-biasmu: bisakah kamu mengenali biasnya? Saat memecahkan masalah, kita semua rentan terhadap bias yang mewarnai cara pandang kita. Bias tidak selalu buruk. Bias bisa berguna sebagai cara memasukkan pengetahuan dan pengalaman ke dalam pemecahan masalah. Tetapi sebagian jenis bias mewarnai pikiran kita dengan cara yang tidak berguna. Di semua tahap proses pemecahan masalah, ingatlah jenis-jenis bias ini dan teknik untuk mengendalikan dampaknya. Kamu akan dikenalkan pada setiap bias ini sepanjang kursus, sesuai penerapannya dalam pendekatan berbasis hipotesis. Intinya: dengan mengenali dan mengelola bias-biasmu, kamu bisa mengambil keputusan yang lebih jernih, memecahkan masalah dengan lebih efektif, dan meraih hasil yang lebih baik. Masalah yang sama, sudut pandang yang lebih luas."
          }
         },
         {
