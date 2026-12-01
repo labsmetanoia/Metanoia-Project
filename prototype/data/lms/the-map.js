@@ -39293,7 +39293,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The five stations need maintenance. The evening process from the Capture station handles the daily part (capture into calendar or list). The weekly review is the 20-minute version that also connects the rest of Module 5. <b>The 20-minute weekly review:</b> (1) <b>Clear (5 min):</b> empty capture, chats and screenshots into calendar or list; archive finished files. (2) <b>Look back (5 min):</b> what got done; focus blocks completed; battery score this week (5.1); stress-cycle days (5.2). (3) <b>Look ahead (7 min):</b> deadlines for the next two weeks. Plan the shape of the week: hard days, easy days and one off-block (the Growth Equation). Book focus blocks in your peak hours. Book one relationship action (5.3) and one learning-loop hour (5.5). (4) <b>Adjust (3 min):</b> if something keeps slipping, shrink it, delegate it, or decide it's not a priority. Don't keep scheduling it to fail.",
-        "id": "Kelima pos itu butuh perawatan. Proses malam hari dari pos Penampung menangani bagian hariannya (memindahkan isi penampung ke kalender atau daftar). Tinjauan mingguan adalah versi 20 menit yang juga menghubungkan bagian-bagian lain dari Modul 5. <b>Tinjauan mingguan 20 menit:</b> (1) <b>Bersihkan (5 menit):</b> kosongkan penampung, chat, dan tangkapan layar ke kalender atau daftar; arsipkan berkas yang sudah selesai. (2) <b>Lihat ke belakang (5 menit):</b> apa yang sudah selesai; blok fokus yang berhasil dijalankan; skor baterai minggu ini (5.1); hari-hari penuntasan siklus stres (5.2). (3) <b>Lihat ke depan (7 menit):</b> tenggat dua minggu ke depan. Rencanakan bentuk minggunya: hari berat, hari ringan, dan satu blok libur (Persamaan Pertumbuhan). Jadwalkan blok fokus di jam puncakmu. Jadwalkan satu tindakan relasi (5.3) dan satu jam siklus belajar (5.5). (4) <b>Sesuaikan (3 menit):</b> kalau ada yang terus tergelincir, kecilkan, delegasikan, atau putuskan bahwa itu bukan prioritas. Jangan terus menjadwalkannya hanya untuk gagal lagi."
+        "id": "Kelima pos itu butuh perawatan. Proses malam hari dari pos Penampung menangani bagian hariannya (memindahkan isi penampung ke kalender atau daftar). Tinjauan mingguan adalah versi 20 menit yang juga menghubungkan bagian-bagian lain dari Modul 5. <b>Tinjauan mingguan 20 menit:</b> (1) <b>Bersihkan (5 menit):</b> kosongkan penampung, chat, dan tangkapan layar ke kalender atau daftar; arsipkan berkas yang sudah selesai. (2) <b>Lihat ke belakang (5 menit):</b> apa yang sudah selesai; blok fokus yang berhasil dijalankan; skor baterai minggu ini (5.1); hari-hari penuntasan siklus stres (5.2). (3) <b>Lihat ke depan (7 menit):</b> tenggat dua minggu ke depan. Rencanakan bentuk minggunya: hari berat, hari ringan, dan satu blok libur (Persamaan Pertumbuhan). Jadwalkan blok fokus di jam puncakmu. Jadwalkan satu tindakan relasi (5.3) dan satu jam siklus belajar (5.5). (4) <b>Sesuaikan (3 menit):</b> kalau ada yang terus tergelincir, perkecil, delegasikan, atau putuskan bahwa itu bukan prioritas. Jangan terus menjadwalkannya hanya untuk gagal lagi."
        },
        "after": [
         {
@@ -39454,7 +39454,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Planner text.</b> This week's review: cleared? · done / blocks / battery / cycle days · next two weeks' shape · relationship action · learning hour · what I'll shrink",
-         "id": "<b>Teks alat bantu.</b> Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / baterai / hari siklus · bentuk dua minggu ke depan · tindakan relasi · jam belajar · apa yang akan kukecilkan"
+         "id": "<b>Teks alat bantu.</b> Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / baterai / hari siklus · bentuk dua minggu ke depan · tindakan relasi · jam belajar · apa yang akan kuperkecil"
         },
         {
          "en": "<b>Resource kit.</b> (1) Look back (5): done · blocks completed · battery score (5.1) · stress-cycle days (5.2) (2) Sources behind the new sections. (3) Pennington, Make Change Work: the tool is not the goal (4) Russell & Norvig, Artificial Intelligence: A Modern Approach: attention systems and personal tools",
@@ -39867,7 +39867,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Adjust (3): shrink, delegate or drop what keeps slipping",
-          "id": "Sesuaikan (3): kecilkan, delegasikan, atau lepaskan yang terus tergelincir"
+          "id": "Sesuaikan (3): perkecil, delegasikan, atau lepaskan yang terus tergelincir"
          }
         ]
        },
@@ -40658,15 +40658,15 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "outcome": {
       "en": "Advise a trainee on energy, people and AI in one realistic situation, then turn the same analysis on yourself to finish your Sustainable Performance Plan.",
-      "id": "Memberi saran kepada seorang trainee soal energi, orang, dan AI dalam satu situasi yang realistis, lalu mengarahkan analisis yang sama kepada dirimu sendiri untuk menyelesaikan Rencana Kinerja Berkelanjutanmu."
+      "id": "Memberi saran kepada seorang trainee tentang energi, orang, dan AI dalam satu situasi yang realistis, lalu menerapkan analisis yang sama pada dirimu sendiri untuk menyelesaikan Rencana Kinerja Berkelanjutanmu."
      },
      "outcomeDetail": {
       "en": "By the end you have diagnosed energy and stress signals from evidence, planned a repair conversation and a disagreement in a hierarchy, sorted a job's tasks by AI exposure with responsible-use rules, written a keepable 30-day plan for Raka, and saved three measurable commitments of your own.",
-      "id": "Di akhir pelajaran ini, kamu sudah mendiagnosis tanda-tanda energi dan stres berdasarkan bukti, merencanakan percakapan perbaikan dan sebuah perbedaan pendapat di tengah hierarki, memilah tugas-tugas sebuah pekerjaan berdasarkan seberapa besar pengaruh AI lengkap dengan aturan penggunaan yang bertanggung jawab, menulis rencana 30 hari yang bisa dijalankan Raka, dan menyimpan tiga komitmen terukur milikmu sendiri."
+      "id": "Di akhir pelajaran ini, kamu sudah mendiagnosis tanda-tanda energi dan stres berdasarkan bukti, merencanakan percakapan untuk memperbaiki hubungan dan sebuah perbedaan pendapat dengan senior, memilah tugas-tugas sebuah pekerjaan berdasarkan seberapa besar pengaruh AI lengkap dengan aturan penggunaan yang bertanggung jawab, menulis rencana 30 hari yang bisa dijalankan Raka, dan menyimpan tiga komitmen terukur milikmu sendiri."
      },
      "overview": {
       "en": "You'll advise Raka, a data and operations trainee in his first 100 days, then turn the same analysis on yourself. Everything you learned in Module 5 meets one realistic situation: a falling battery, a clash with a senior, a supervisor you've never really talked to, and an AI tool with no written policy yet. Your answers stay on this device. The model notes open after you submit.",
-      "id": "Kamu akan memberi saran kepada Raka, seorang trainee data dan operasional di 100 hari pertamanya, lalu mengarahkan analisis yang sama kepada dirimu sendiri. Semua yang kamu pelajari di Modul 5 bertemu dalam satu situasi yang realistis: baterai yang terus turun, bentrok dengan senior, atasan yang belum pernah benar-benar ia ajak bicara, dan aplikasi AI yang belum punya kebijakan tertulis. Jawabanmu tersimpan di perangkat ini. Catatan contoh jawaban terbuka setelah kamu mengirimkan jawabanmu."
+      "id": "Kamu akan memberi saran kepada Raka, seorang trainee data dan operasional di 100 hari pertamanya, lalu menerapkan analisis yang sama pada dirimu sendiri. Semua yang kamu pelajari di Modul 5 dipakai dalam satu situasi yang realistis: energi yang terus turun, bentrok dengan senior, atasan yang belum pernah benar-benar ia ajak bicara, dan aplikasi AI yang belum punya kebijakan tertulis. Jawabanmu tersimpan di perangkat ini. Catatan contoh jawaban terbuka setelah kamu mengirimkan jawabanmu."
      },
      "objectives": [
       {
@@ -40782,7 +40782,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "<b>How to handle Mbak Sari</b> and get a real 1:1 with Bu Wulan",
-          "id": "<b>Bagaimana menghadapi Mbak Sari</b> dan mendapat obrolan empat mata yang sungguhan dengan Bu Wulan"
+          "id": "<b>Bagaimana menghadapi Mbak Sari</b> dan bisa mengobrol empat mata dengan Bu Wulan"
          },
          {
           "en": "<b>How to use the AI tool</b> without risking anything",
@@ -40954,7 +40954,7 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "When sleep and movement fall, focus usually follows a week or two later. Raka is reading this as being “too slow”.",
-         "id": "Ketika tidur dan gerak badan turun, fokus biasanya ikut turun satu atau dua minggu kemudian. Raka membacanya sebagai \"terlalu lambat\"."
+         "id": "Ketika tidur dan gerak badan turun, fokus biasanya ikut turun satu atau dua minggu kemudian. Raka menganggapnya sebagai tanda bahwa ia \"terlalu lambat\"."
         }
        },
        "docs": [
@@ -41061,7 +41061,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Use 5.1 and 5.2: the energy ring, overload signals, the four “body first” signals, the stretch-and-recover cycle and the effort dial. Separate stressors from stress.",
-         "id": "Pakai 5.1 dan 5.2: lingkaran energi, tanda kelebihan beban, empat sinyal “tubuh dulu”, siklus dorong-pulih, dan penentu rasa berat. Pisahkan pemicu stres dari stresnya."
+         "id": "Pakai Pelajaran 5.1 dan 5.2: lingkaran energi, tanda kelebihan beban, empat sinyal “tubuh dulu”, siklus dorong-pulih, dan penentu rasa berat. Pisahkan pemicu stres dari stresnya."
         },
         "questions": [
          {
@@ -41181,11 +41181,11 @@ window.MT_LMS['the-map'] = {
           "id": "q3",
           "title": {
            "en": "Involve a professional now?",
-           "id": "Perlu melibatkan tenaga profesional sekarang?"
+           "id": "Perlu menemui tenaga profesional sekarang?"
           },
           "help": {
            "en": "Is anything here a reason to involve a professional now? Answer Yes, Not yet (and what to watch for), or No, and explain why.",
-           "id": "Adakah hal di sini yang menjadi alasan untuk melibatkan tenaga profesional sekarang? Jawab Ya, Belum (dan apa yang perlu diwaspadai), atau Tidak, lalu jelaskan alasannya."
+           "id": "Adakah hal di sini yang menjadi alasan untuk menemui tenaga profesional sekarang? Jawab Ya, Belum (dan apa yang perlu diwaspadai), atau Tidak, lalu jelaskan alasannya."
           },
           "placeholder": {
            "en": "Not yet, because … I would watch for … and tell him about …",
@@ -41220,7 +41220,7 @@ window.MT_LMS['the-map'] = {
           "prompts": [
            {
             "en": "Use 5.1's two-week rule and 5.2's list of professional-help signals.",
-            "id": "Pakai aturan dua minggu di 5.1 dan daftar sinyal perlu bantuan profesional di 5.2."
+            "id": "Pakai aturan dua minggu di Pelajaran 5.1 dan daftar tanda perlu bantuan profesional di Pelajaran 5.2."
            },
            {
             "en": "Remember: this course never diagnoses.",
@@ -41242,7 +41242,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Use 5.3 and 5.4: the four elements across hierarchy, small acts from the junior seat, the Purpose Picker, the Disagreement Ladder and the senior script. Remember the screenshot that reached Mbak Sari.",
-         "id": "Pakai 5.3 dan 5.4: empat unsur di tengah hierarki, tindakan kecil dari posisi junior, Pemilih Tujuan, Tangga Berbeda Pendapat, dan naskah untuk senior. Ingat tangkapan layar yang sampai ke Mbak Sari."
+         "id": "Pakai Pelajaran 5.3 dan 5.4: empat unsur di tengah hierarki, tindakan kecil dari posisi junior, Pemilih Tujuan, Tangga Berbeda Pendapat, dan lima langkah untuk senior. Ingat tangkapan layar yang sampai ke Mbak Sari."
         },
         "questions": [
          {
@@ -41416,7 +41416,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Use 5.5 and 5.6: tasks not titles, the three gates, CEK-5, the three-tier rule and asking before you argue. The Role tasks tab lists what Raka actually does.",
-         "id": "Pakai 5.5 dan 5.6: tugas, bukan jabatan; tiga pintu; CEK-5; aturan tiga tingkat; serta bertanya dulu sebelum berdebat. Tab Tugas peran mendaftar apa yang sebenarnya dikerjakan Raka."
+         "id": "Pakai Pelajaran 5.5 dan 5.6: tugas, bukan jabatan; tiga pintu; CEK-5; aturan tiga tingkat; serta bertanya dulu sebelum berdebat. Tab Tugas peran memuat apa yang sebenarnya dikerjakan Raka."
         },
         "questions": [
          {
@@ -41427,7 +41427,7 @@ window.MT_LMS['the-map'] = {
           },
           "help": {
            "en": "List six tasks from the Role tasks tab and sort each into human-led, AI-assisted (verification-critical) or AI can do with light checking. Give a one-line reason for each.",
-           "id": "Tulis enam tugas dari tab Tugas peran dan pilah masing-masing ke dalam dipimpin manusia, dibantu AI (verifikasinya krusial), atau bisa dikerjakan AI dengan pengecekan ringan. Beri alasan satu baris untuk masing-masing."
+           "id": "Tulis enam tugas dari tab Tugas peran dan pilah masing-masing: dipimpin manusia, dibantu AI (verifikasinya penting), atau bisa dikerjakan AI dengan pengecekan ringan. Beri alasan satu kalimat untuk masing-masing."
           },
           "placeholder": {
            "en": "1. Interpret anomalies with warehouse heads: human-led, because …\n2. …",
@@ -41475,11 +41475,11 @@ window.MT_LMS['the-map'] = {
           },
           "help": {
            "en": "Write five rules for the period before the written policy exists: tool, data, think-first, verification, disclosure.",
-           "id": "Tulis lima aturan untuk masa sebelum kebijakan tertulisnya ada: alat, data, berpikir dulu, verifikasi, keterbukaan."
+           "id": "Tulis lima aturan untuk dipakai sebelum kebijakan tertulisnya ada: aplikasi, data, berpikir dulu, verifikasi, keterbukaan."
           },
           "placeholder": {
            "en": "1. Approved tool only … 2. No personal or customer data … 3. … 4. … 5. …",
-           "id": "1. Hanya alat yang disetujui … 2. Tanpa data pribadi atau data pelanggan … 3. … 4. … 5. …"
+           "id": "1. Hanya aplikasi yang disetujui … 2. Tidak memasukkan data pribadi atau data pelanggan … 3. … 4. … 5. …"
           },
           "min": 50,
           "rows": 7,
@@ -41526,7 +41526,7 @@ window.MT_LMS['the-map'] = {
           },
           "help": {
            "en": "Dimas is pasting customer data into a free chatbot. Consider the relationship (5.3–5.4) and the three-tier rule.",
-           "id": "Dimas menempelkan data pelanggan ke chatbot gratis. Pertimbangkan relasinya (5.3–5.4) dan aturan tiga tingkat."
+           "id": "Dimas menempelkan data pelanggan ke chatbot gratis. Pertimbangkan relasinya (Pelajaran 5.3–5.4) dan aturan tiga tingkat."
           },
           "placeholder": {
            "en": "First, privately, … If it continues, … without naming or blaming, because …",
@@ -41589,7 +41589,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Make it keepable: a floor and a target, few commitments, measurable, with a review date. Raka dropped his last plan in a week. Then answer the last question about yourself; it completes your Sustainable Performance Plan.",
-         "id": "Buat agar bisa dijalankan: ada batas minimum dan target, sedikit komitmen, terukur, dengan tanggal peninjauan. Raka meninggalkan rencananya yang terakhir dalam seminggu. Lalu jawab pertanyaan terakhir tentang dirimu sendiri; jawaban itu melengkapi Rencana Kinerja Berkelanjutanmu."
+         "id": "Buat rencana yang bisa dijalankan: ada batas minimum dan target, komitmennya sedikit, terukur, dan punya tanggal peninjauan. Raka meninggalkan rencananya yang terakhir dalam seminggu. Lalu jawab pertanyaan terakhir tentang dirimu sendiri; jawaban itu melengkapi Rencana Kinerja Berkelanjutanmu."
         },
         "questions": [
          {
@@ -41803,7 +41803,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "People plan repairs first, calibrates for hierarchy, and climbs the Ladder in order",
-         "id": "Rencana soal orang memperbaiki hubungan dulu, disesuaikan dengan hierarki, dan menaiki Tangga secara berurutan"
+         "id": "Rencana soal orang memperbaiki hubungan lebih dulu, disesuaikan dengan hierarki, dan menaiki Tangga secara berurutan"
         },
         "w": "25%"
        },
@@ -41817,7 +41817,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Plan is small, measurable, with a floor, a review slot and a fallback",
-         "id": "Rencananya kecil, terukur, punya batas minimum, slot peninjauan, dan aturan cadangan"
+         "id": "Rencananya kecil, terukur, punya batas minimum, jadwal peninjauan, dan aturan cadangan"
         },
         "w": "25%"
        }
@@ -41836,11 +41836,11 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Sleep fell from 6.4 to 5.5 hours, movement fell to zero, and he eats at his desk with no recovery block, so all four systems are degrading. Two colds in five weeks are a body signal. Withdrawal from futsal is one of the overload trio. His falling battery and focus follow the sleep and movement decline. His belief that he'll rest after probation is the “rest as a reward” mistake from 5.1.",
-         "id": "Tidur turun dari 6,4 menjadi 5,5 jam, gerak badan turun sampai nol, dan ia makan di meja kerja tanpa blok pemulihan, jadi keempat sistemnya melemah. Dua kali pilek dalam lima minggu adalah sinyal dari tubuh. Berhenti futsal adalah salah satu dari tiga tanda kelebihan beban. Baterai dan fokusnya yang turun mengikuti penurunan tidur dan gerak badannya. Keyakinannya bahwa ia baru akan istirahat setelah masa percobaan adalah kesalahan \"istirahat sebagai hadiah\" dari 5.1."
+         "id": "Tidur turun dari 6,4 menjadi 5,5 jam, gerak badan turun sampai nol, dan ia makan di meja kerja tanpa waktu pemulihan, jadi keempat sistemnya melemah. Dua kali pilek dalam lima minggu adalah sinyal dari tubuh. Berhenti futsal adalah salah satu dari tiga tanda kelebihan beban. Skor energi dan fokusnya turun mengikuti penurunan tidur dan gerak badannya. Keyakinannya bahwa ia baru boleh beristirahat setelah masa percobaan adalah kesalahan \"istirahat sebagai hadiah\" dari Pelajaran 5.1."
         },
         {
          "en": "Stressors: probation, final-year thesis revisions and the commute are partly controllable; the conflict with Sari is controllable on his side; the lack of an AI policy and Dimas's behaviour are partly controllable; the company's rollout is not. The stress problem: his body never gets a cool-down: no movement, no social recovery, no rest. Escalation: not yet a clinical concern on these facts. Watch for low mood or loss of interest lasting two weeks or more and continuing sleep problems, and tell him about the counselling or employee-assistance route if his company has one.",
-         "id": "Pemicu stres: masa percobaan, revisi skripsi, dan perjalanan sebagian bisa dikendalikan; konflik dengan Mbak Sari bisa dikendalikan dari sisinya; tidak adanya kebijakan AI dan perilaku Dimas sebagian bisa dikendalikan; peluncuran alat oleh perusahaan tidak bisa dikendalikan. Masalah stresnya: tubuhnya tidak pernah mendapat pendinginan: tanpa gerak badan, tanpa pemulihan sosial, tanpa istirahat. Melibatkan tenaga profesional: berdasarkan fakta-fakta ini, belum menjadi kekhawatiran klinis. Waspadai suasana hati yang buruk atau hilangnya minat selama dua minggu atau lebih serta masalah tidur yang terus berlanjut, dan beri tahu dia tentang jalur konseling atau program bantuan karyawan kalau perusahaannya punya."
+         "id": "Pemicu stres: masa percobaan, revisi skripsi, dan perjalanan sebagian bisa dikendalikan; konflik dengan Mbak Sari bisa dikendalikan dari sisinya; tidak adanya kebijakan AI dan perilaku Dimas sebagian bisa dikendalikan; peluncuran aplikasi oleh perusahaan tidak bisa dikendalikan. Masalah stresnya: tubuhnya tidak pernah mendapat pendinginan: tidak ada gerak badan, tidak ada pemulihan bersama orang lain, tidak ada istirahat. Perlu tenaga profesional? Berdasarkan fakta-fakta ini, belum ada tanda yang mengkhawatirkan secara klinis. Waspadai suasana hati yang murung atau hilangnya minat selama dua minggu atau lebih serta gangguan tidur yang terus berlanjut, dan beri tahu dia tentang layanan konseling atau program bantuan karyawan kalau perusahaannya punya."
         },
         {
          "h": {
@@ -41850,11 +41850,11 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Repair first: a personal conversation, privately. Acknowledge the WhatsApp comment: “Mbak, soal komentar saya di grup minggu lalu, saya minta maaf. Itu tidak adil buat Mbak.” Then a decision conversation about the dashboard: restate Sari's reasoning (grouping by warehouse lets warehouse heads act); agree on the principle (improving operations); offer his ground as missing information (complaints cluster by customer); propose a both/and (the warehouse view plus a top-5 customer tab, or log it for the next version); close with a decision and a review date.",
-         "id": "Perbaiki dulu: percakapan pribadi, empat mata. Akui komentarnya di WhatsApp: \"Mbak, soal komentar saya di grup minggu lalu, saya minta maaf. Itu tidak adil buat Mbak.\" Lalu percakapan keputusan soal dasbor: ulangi alasan Mbak Sari (pengelompokan per gudang memungkinkan kepala gudang bertindak); sepakati prinsipnya (memperbaiki operasional); tawarkan dasarnya sebagai informasi yang kurang (komplain menumpuk per pelanggan); usulkan pilihan yang memadukan keduanya (tampilan per gudang ditambah tab lima pelanggan teratas, atau catat untuk versi berikutnya); tutup dengan keputusan dan tanggal peninjauan."
+         "id": "Perbaiki hubungannya dulu: percakapan pribadi, empat mata. Akui komentarnya di WhatsApp: \"Mbak, soal komentar saya di grup minggu lalu, saya minta maaf. Itu tidak adil buat Mbak.\" Lalu percakapan keputusan soal dasbor: ulangi alasan Mbak Sari (pengelompokan per gudang memungkinkan kepala gudang bertindak); sepakati prinsipnya (memperbaiki operasional); tawarkan dasarnya sebagai informasi yang kurang (komplain menumpuk per pelanggan); usulkan pilihan yang memadukan keduanya (tampilan per gudang ditambah tab lima pelanggan teratas, atau catat untuk versi berikutnya); tutup dengan keputusan dan tanggal peninjauan."
         },
         {
          "en": "The 1:1 request: “Bu, boleh saya minta waktu 20 menit minggu ini untuk menanyakan ekspektasi kelulusan probation dan prioritas saya sebulan ke depan?” This is a bid and an attention move. Sari's load (she covers two roles) also calls for empathy in the repair conversation.",
-         "id": "Permintaan obrolan empat mata: \"Bu, boleh saya minta waktu 20 menit minggu ini untuk menanyakan ekspektasi kelulusan probation dan prioritas saya sebulan ke depan?\" Ini sebuah ajakan dan langkah perhatian. Beban kerja Mbak Sari (ia merangkap dua peran) juga menuntut empati dalam percakapan perbaikannya."
+         "id": "Permintaan obrolan empat mata: \"Bu, boleh saya minta waktu 20 menit minggu ini untuk menanyakan ekspektasi kelulusan probation dan prioritas saya sebulan ke depan?\" Ini sebuah ajakan untuk terhubung sekaligus bentuk perhatian. Beban kerja Mbak Sari (ia merangkap dua peran) juga menuntut empati dalam percakapan untuk memperbaiki hubungan itu."
         },
         {
          "h": {
@@ -41864,11 +41864,11 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Human-led: interpreting anomalies with warehouse heads; presenting findings to clients; judging data-quality exceptions. AI-assisted (verification-critical): drafting the weekly narrative; writing formulas or queries; first-pass summaries of complaints. AI can do with light checking: formatting tables; renaming files; drafting meeting agendas.",
-         "id": "Dipimpin manusia: menafsirkan anomali bersama kepala gudang; mempresentasikan temuan kepada klien; menilai pengecualian kualitas data. Dibantu AI (verifikasinya krusial): menyusun draf laporan naratif mingguan; menulis rumus atau kueri; ringkasan tahap awal atas komplain. Bisa dikerjakan AI dengan pengecekan ringan: merapikan tabel; mengganti nama berkas; menyusun draf agenda rapat."
+         "id": "Dipimpin manusia: menafsirkan anomali bersama kepala gudang; mempresentasikan temuan kepada klien; menilai pengecualian mutu data. Dibantu AI (verifikasinya penting): menyusun draf laporan naratif mingguan; menulis rumus atau kueri; ringkasan tahap awal atas komplain. Bisa dikerjakan AI dengan pengecekan ringan: merapikan tabel; mengganti nama berkas; menyusun draf agenda rapat."
         },
         {
          "en": "Rules: (1) approved tool only; (2) no personal or customer data without explicit approval, aggregated where possible; (3) think first, then prompt; (4) CEK-5 before anything leaves his desk; (5) note AI use in the file or report and log it. Dimas: talk to him privately first, with empathy (he's under the same pressure), and share the gates. If it continues, ask Bu Wulan for clarity on approved tools for the team, without naming or blaming Dimas. This is a policy question, and the “voice it, then escalate” part of the three-tier rule applies if customer data keeps being exposed.",
-         "id": "Aturan: (1) hanya alat yang disetujui; (2) tanpa data pribadi atau data pelanggan kecuali ada persetujuan yang jelas, dan diagregasi bila memungkinkan; (3) berpikir dulu, baru menulis prompt; (4) CEK-5 sebelum apa pun keluar dari mejanya; (5) catat pemakaian AI di berkas atau laporan dan di lognya. Soal Dimas: bicara dengannya secara pribadi dulu, dengan empati (ia menghadapi tekanan yang sama), dan bagikan tiga pintunya. Kalau terus berlanjut, minta kejelasan dari Bu Wulan soal alat yang disetujui untuk tim, tanpa menyebut nama atau menyalahkan Dimas. Ini soal kebijakan, dan bagian \"sampaikan, lalu laporkan ke atas\" dari aturan tiga tingkat berlaku kalau data pelanggan terus terekspos."
+         "id": "Aturan: (1) hanya aplikasi yang disetujui; (2) tidak memasukkan data pribadi atau data pelanggan kecuali ada persetujuan yang jelas, dan sebisa mungkin memakai data yang sudah dijumlahkan; (3) berpikir dulu, baru menulis prompt; (4) CEK-5 sebelum mengirim apa pun; (5) catat pemakaian AI di berkas atau laporan dan di lognya. Soal Dimas: bicara dengannya secara pribadi dulu, dengan empati (ia menghadapi tekanan yang sama), dan ceritakan tiga pintu itu. Kalau terus berlanjut, minta kejelasan dari Bu Wulan soal aplikasi yang disetujui untuk tim, tanpa menyebut nama atau menyalahkan Dimas. Ini soal kebijakan, dan bagian \"sampaikan, lalu laporkan ke tingkat yang lebih tinggi\" dari aturan tiga tingkat berlaku kalau data pelanggan terus terbuka."
         },
         {
          "h": {
@@ -41878,12 +41878,12 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Floor protocol: sleep 23:00–05:45 on weeknights, phone charging outside the room; a 15-minute walk from the KRL station on three days; one proper lunch away from the desk, with a colleague; one Saturday futsal session. Commitments: battery ≥ 6/9 for two consecutive weeks (measured weekly); repair conversation with Sari done this week, 1:1 with Bu Wulan booked, one turn-toward per day logged; ten AI uses logged with CEK-5 and zero data incidents, Task Exposure Map shared with Bu Wulan. Review: Friday 16:30 weekly review. If he falls behind, shrink the plan but never to zero, and talk to his mentor.",
-         "id": "Protokol batas minimum: tidur 23:00–05:45 di malam hari kerja, ponsel diisi daya di luar kamar; jalan kaki 15 menit dari stasiun KRL tiga hari seminggu; satu kali makan siang yang layak jauh dari meja kerja, bersama rekan; satu sesi futsal hari Sabtu. Komitmen: baterai ≥ 6/9 selama dua minggu berturut-turut (diukur setiap minggu); percakapan perbaikan dengan Mbak Sari selesai minggu ini, obrolan empat mata dengan Bu Wulan sudah dijadwalkan, satu kali menanggapi ajakan per hari dicatat; sepuluh pemakaian AI dicatat dengan CEK-5 dan nol insiden data, Peta Tugas dan AI dibagikan kepada Bu Wulan. Peninjauan: tinjauan mingguan setiap Jumat 16:30. Kalau tertinggal, kecilkan rencananya tetapi jangan pernah sampai nol, dan bicaralah dengan mentornya."
+         "id": "Protokol batas minimum: tidur 23:00–05:45 di malam hari kerja, ponsel diisi daya di luar kamar; jalan kaki 15 menit dari stasiun KRL tiga hari seminggu; satu kali makan siang lengkap jauh dari meja kerja, bersama rekan; satu sesi futsal hari Sabtu. Komitmen: skor energi ≥ 6/9 selama dua minggu berturut-turut (diukur setiap minggu); percakapan untuk memperbaiki hubungan dengan Mbak Sari selesai minggu ini, obrolan empat mata dengan Bu Wulan sudah dijadwalkan, satu kali menanggapi ajakan per hari dicatat; sepuluh pemakaian AI dicatat dengan CEK-5 dan nol insiden data, Peta Tugas dan AI dibagikan kepada Bu Wulan. Peninjauan: tinjauan mingguan setiap Jumat 16:30. Kalau tertinggal, perkecil rencananya tetapi jangan pernah sampai nol, dan bicarakan dengan mentornya."
         }
        ],
        "after": {
         "en": "Your answers for Raka will differ in detail; what matters is the method: evidence, repair before decision, gates before speed, and a plan small enough to keep. Now copy your own three commitments into plan section 9 below.",
-        "id": "Jawabanmu untuk Raka pasti berbeda dalam detailnya; yang penting adalah metodenya: bukti, perbaiki hubungan sebelum memutuskan, pintu sebelum kecepatan, dan rencana yang cukup kecil untuk dijalankan. Sekarang salin tiga komitmenmu sendiri ke bagian rencana 9 di bawah."
+        "id": "Jawabanmu untuk Raka pasti berbeda dalam detailnya; yang penting adalah caranya: berdasarkan bukti, perbaiki hubungan sebelum memutuskan, lewati tiga pintu sebelum mengejar kecepatan, dan buat rencana yang cukup kecil untuk dijalankan. Sekarang salin tiga komitmenmu sendiri ke bagian rencana 9 di bawah."
        }
       },
       "submit": {
@@ -41897,7 +41897,7 @@ window.MT_LMS['the-map'] = {
        },
        "lead": {
         "en": "Read every answer once more. Submitting locks your answers on this device and reveals the model notes. Nothing is uploaded.",
-        "id": "Baca setiap jawaban sekali lagi. Mengirim akan mengunci jawabanmu di perangkat ini dan membuka catatan contoh jawabannya. Tidak ada yang diunggah."
+        "id": "Baca setiap jawaban sekali lagi. Setelah dikirim, jawabanmu terkunci di perangkat ini dan catatan contoh jawabannya terbuka. Tidak ada yang diunggah."
        },
        "button": {
         "en": "Submit the case",
@@ -41926,14 +41926,14 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "Everything you saved in lessons 5.1–5.7, on this device, in one place. Add your three commitments in section 9, then copy or save the whole plan as text. Review it in 30 days.",
-       "id": "Semua yang kamu simpan di pelajaran 5.1–5.7, di perangkat ini, dalam satu tempat. Tambahkan tiga komitmenmu di bagian 9, lalu salin atau simpan seluruh rencana sebagai teks. Tinjau lagi dalam 30 hari."
+       "id": "Semua yang kamu simpan di Pelajaran 5.1–5.7 terkumpul di sini, di perangkat ini. Tambahkan tiga komitmenmu di bagian 9, lalu salin atau simpan seluruh rencana sebagai teks. Tinjau lagi dalam 30 hari."
       },
       "sections": [
        {
         "id": "energy",
         "title": {
          "en": "1 · Energy baseline",
-         "id": "1 · Catatan dasar energi"
+         "id": "1 · Catatan awal kondisi energi"
         },
         "lead": {
          "en": "Take the reading today; take it again in seven days.",
@@ -41956,7 +41956,7 @@ window.MT_LMS['the-map'] = {
           "id": "battery",
           "label": {
            "en": "Energy score (statements rated 4–5 count as true, out of 9)",
-           "id": "Skor energi (pernyataan bernilai 4–5 dihitung benar, dari 9)"
+           "id": "Skor energi (jumlah pernyataan yang kamu beri nilai 4–5, dari 9)"
           },
           "hint": {
            "en": "e.g. 5/9 · running low",
@@ -41980,11 +41980,11 @@ window.MT_LMS['the-map'] = {
           "id": "signals",
           "label": {
            "en": "Overload signals present right now",
-           "id": "Tanda kelebihan beban yang ada saat ini"
+           "id": "Tanda kelebihan beban yang kamu alami saat ini"
           },
           "hint": {
            "en": "unrefreshing sleep · irritability · withdrawing from people you like · repetitive loops · body symptoms",
-           "id": "tidur tidak menyegarkan · mudah tersinggung · menarik diri dari orang yang kamu sukai · pikiran berputar-putar · keluhan fisik"
+           "id": "tidur tidak menyegarkan · mudah kesal · menarik diri dari orang yang kamu sukai · pikiran berputar-putar · keluhan fisik"
           },
           "rows": 2
          }
@@ -42009,7 +42009,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. sleep 23:30–06:00 · one 15-min walk · one real lunch · 10 min outside",
-           "id": "mis. tidur 23:30–06:00 · satu kali jalan kaki 15 menit · satu kali makan siang yang layak · 10 menit di luar ruangan"
+           "id": "mis. tidur 23:30–06:00 · jalan kaki 15 menit satu kali · makan siang lengkap satu kali · 10 menit di luar ruangan"
           },
           "rows": 3
          },
@@ -42029,11 +42029,11 @@ window.MT_LMS['the-map'] = {
           "id": "template",
           "label": {
            "en": "Effort template for my next long task (start / middle / end, self-talk, turn-back rules)",
-           "id": "Templat usaha untuk tugas panjangku berikutnya (awal / tengah / akhir, kata-kata penyemangat, aturan putar balik)"
+           "id": "Templat usaha untuk tugas panjangku berikutnya (awal / tengah / akhir, kalimat penyemangat, aturan putar balik)"
           },
           "hint": {
            "en": "e.g. 4/10 → 7/10 → 8/10 · “Santai, ritme dulu” · stop at dizziness or two nights without sleep",
-           "id": "mis. 4/10 → 7/10 → 8/10 · \"Santai, ritme dulu\" · berhenti kalau pusing atau dua malam tidak tidur"
+           "id": "mis. 4/10 → 7/10 → 8/10 · \"Santai, cari ritme dulu\" · berhenti kalau pusing atau dua malam tidak tidur"
           },
           "rows": 3
          }
@@ -42142,7 +42142,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. cue: exhale, feet flat, restate · inner circle: Dimas, Ibu, Mbak Ratna",
-           "id": "mis. isyarat: embuskan napas, kaki rata, ulangi pertanyaan · lingkaran terdekat: Dimas, Ibu, Mbak Ratna"
+           "id": "mis. isyarat: embuskan napas, kaki menapak, ulangi pertanyaan · lingkaran terdekat: Dimas, Ibu, Mbak Ratna"
           },
           "rows": 2
          }
@@ -42163,7 +42163,7 @@ window.MT_LMS['the-map'] = {
           "id": "people",
           "label": {
            "en": "Key people: name · charging (+) or draining (−) · trust 1–5 · elements I practise · last meaningful conversation",
-           "id": "Orang-orang kunci: nama · mengisi (+) atau menguras (−) · kepercayaan 1–5 · unsur yang kupraktikkan · percakapan bermakna terakhir"
+           "id": "Orang-orang penting: nama · memberi energi (+) atau menguras (−) · kepercayaan 1–5 · unsur yang kupraktikkan · percakapan bermakna terakhir"
           },
           "hint": {
            "en": "e.g. Ibu · + · 5 · A, C · last Sunday (about her, not tasks)\nMbak Sari · − · 2 · none yet · never",
@@ -42175,7 +42175,7 @@ window.MT_LMS['the-map'] = {
           "id": "invest",
           "label": {
            "en": "Top three to invest in this month, and the element for each",
-           "id": "Tiga relasi teratas untuk dirawat bulan ini, dan unsur untuk masing-masing"
+           "id": "Tiga relasi yang paling ingin kurawat bulan ini, dan unsur untuk masing-masing"
           },
           "hint": {
            "en": "e.g. Mbak Sari (attention: ten-minute check-in) · Dimas (compassion) · Pak Arif (vulnerability: say where I'm stuck)",
@@ -42228,7 +42228,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. personal, then decision next week · Ibu · success = she feels heard · Sunday after lunch · “Bu, aku ingin cerita dulu, belum minta keputusan.”",
-           "id": "mis. pribadi, lalu keputusan minggu depan · Ibu · berhasil = Ibu merasa didengar · Minggu sesudah makan siang · \"Bu, aku ingin cerita dulu, belum minta keputusan.\""
+           "id": "mis. pribadi, lalu keputusan minggu depan · Ibu · berhasil = Ibu merasa didengarkan · Minggu sesudah makan siang · \"Bu, aku ingin cerita dulu, belum minta keputusan.\""
           },
           "rows": 3
          },
@@ -42236,7 +42236,7 @@ window.MT_LMS['the-map'] = {
           "id": "ladder",
           "label": {
            "en": "The ladder for one disagreement: rung 0 arguable? · 1 facts to check · 2 their view and reasons · 3 same question? · 4 level · 5 my ground · 6 close",
-           "id": "Tangga untuk satu ketidaksetujuan: anak tangga 0 bisa diperdebatkan? · 1 fakta yang perlu dicek · 2 pandangan dan alasannya · 3 pertanyaan yang sama? · 4 tingkat · 5 dasarku · 6 tutup"
+           "id": "Tangga untuk satu perbedaan pendapat: anak tangga 0 bisa diperdebatkan? · 1 fakta yang perlu dicek · 2 pandangan dan alasannya · 3 pertanyaan yang sama? · 4 tingkat · 5 dasarku · 6 penutup"
           },
           "hint": {
            "en": "e.g. arguable · check last year's attendance · Sari: by warehouse so heads can act · yes · agree on goal, differ on policy · complaints cluster by customer · main view by warehouse + top-5 customer tab, review in 2 weeks",
@@ -42260,11 +42260,11 @@ window.MT_LMS['the-map'] = {
           "id": "senior",
           "label": {
            "en": "My five-step script for disagreeing with a senior (shared goal · restate · ground as information · propose · leave room)",
-           "id": "Naskah lima langkahku untuk tidak setuju dengan senior (tujuan bersama · ulangi · dasar sebagai informasi · usulkan · beri ruang)"
+           "id": "Lima langkahku untuk berbeda pendapat dengan senior (tujuan bersama · ulangi · dasar sebagai informasi · usulkan · beri ruang)"
           },
           "hint": {
            "en": "e.g. “Saya setuju tujuannya…” · “Kalau saya tangkap…” · “Ada satu data…” · “Bagaimana kalau…” · “Tentu keputusan di Ibu…”",
-           "id": "mis. \"Saya setuju tujuannya…\" · \"Kalau saya tangkap…\" · \"Ada satu data…\" · \"Bagaimana kalau…\" · \"Tentu keputusan di Ibu…\""
+           "id": "mis. \"Saya setuju tujuannya…\" · \"Kalau saya tangkap…\" · \"Ada satu data…\" · \"Bagaimana kalau…\" · \"Tentu keputusan ada di Ibu…\""
           },
           "rows": 3
          }
@@ -42285,11 +42285,11 @@ window.MT_LMS['the-map'] = {
           "id": "fundamentals",
           "label": {
            "en": "Three tools I use → the fundamental beneath each (mark the one under 30% of my learning time)",
-           "id": "Tiga alat yang kupakai → dasar di balik masing-masing (tandai yang mendapat kurang dari 30% waktu belajarku)"
+           "id": "Tiga alat yang kupakai → ilmu dasar di balik masing-masing (tandai yang mendapat kurang dari 30% waktu belajarku)"
           },
           "hint": {
            "en": "e.g. Power BI → statistics and clear charts (*) · Excel → data cleaning logic · Canva → audience and structure",
-           "id": "mis. Power BI → statistika dan grafik yang jelas (*) · Excel → logika membersihkan data · Canva → audiens dan struktur"
+           "id": "mis. Power BI → statistika dan grafik yang jelas (*) · Excel → logika merapikan data · Canva → audiens dan struktur"
           },
           "rows": 3
          },
@@ -42297,7 +42297,7 @@ window.MT_LMS['the-map'] = {
           "id": "loop",
           "label": {
            "en": "My learning loop: one source · one project · log location · defended hour · 30-min future scan slot",
-           "id": "Siklus belajarku: satu sumber · satu proyek · tempat catatan · satu jam yang dilindungi · slot pemindaian masa depan 30 menit"
+           "id": "Siklus belajarku: satu sumber · satu proyek · tempat catatan · satu jam yang kujaga · jadwal pemindaian masa depan 30 menit"
           },
           "hint": {
            "en": "e.g. one newsletter · dashboard for HIMA finances · Notes app · Sat 09:00 · Sun 20:00",
@@ -42309,7 +42309,7 @@ window.MT_LMS['the-map'] = {
           "id": "log1",
           "label": {
            "en": "This week's first log entry: learned · built · result",
-           "id": "Catatan pertama minggu ini: yang kupelajari · yang kubangun · hasilnya"
+           "id": "Catatan pertama minggu ini: yang kupelajari · yang kubuat · hasilnya"
           },
           "hint": {
            "en": "",
@@ -42321,7 +42321,7 @@ window.MT_LMS['the-map'] = {
           "id": "bets",
           "label": {
            "en": "My three 90-day skill bets (one fundamental, one AI-assisted workflow, one public artefact), each with a metric",
-           "id": "Tiga taruhan keterampilanku untuk 90 hari (satu dasar, satu alur kerja berbantuan AI, satu karya publik), masing-masing dengan ukurannya"
+           "id": "Tiga taruhan keterampilanku untuk 90 hari (satu ilmu dasar, satu alur kerja berbantuan AI, satu karya publik), masing-masing dengan ukurannya"
           },
           "hint": {
            "en": "",
@@ -42333,7 +42333,7 @@ window.MT_LMS['the-map'] = {
           "id": "change",
           "label": {
            "en": "One real change I face: facts | interpretations · the story I was telling myself · “from ___ to ___” · one action within my control",
-           "id": "Satu perubahan nyata yang kuhadapi: fakta | tafsiran · cerita yang selama ini kuceritakan · “dari ___ ke ___” · satu tindakan dalam kendaliku"
+           "id": "Satu perubahan nyata yang kuhadapi: fakta | tafsiran · cerita yang selama ini kukatakan kepada diriku · “dari ___ ke ___” · satu tindakan dalam kendaliku"
           },
           "hint": {
            "en": "e.g. new AI tool from March | “they're replacing us” · the alarm · from waiting to testing · test it on last month's report",
@@ -42382,7 +42382,7 @@ window.MT_LMS['the-map'] = {
           "id": "bets",
           "label": {
            "en": "Three skill bets: one human-led · one verification-critical AI-assisted · one AI-literacy",
-           "id": "Tiga taruhan keterampilan: satu dipimpin manusia · satu dibantu AI yang verifikasinya krusial · satu literasi AI"
+           "id": "Tiga taruhan keterampilan: satu dipimpin manusia · satu dibantu AI yang verifikasinya harus kukuasai · satu literasi AI"
           },
           "hint": {
            "en": "",
@@ -42410,7 +42410,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 12 Oct · meeting agenda draft · yes (approved tool) · yes · noted in file · one wrong date",
-           "id": "mis. 12 Okt · draf agenda rapat · ya (alat yang disetujui) · ya · dicatat di berkas · satu tanggal salah"
+           "id": "mis. 12 Okt · draf agenda rapat · ya (aplikasi yang disetujui) · ya · dicatat di berkas · satu tanggal salah"
           },
           "rows": 4
          },
@@ -42422,7 +42422,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 1) check the RPS before any graded use · 2) approved tool only at work · 3) never other people's personal data · 4) one disclosure line in every file · 5) 10 minutes of my own outline first",
-           "id": "mis. 1) cek RPS sebelum memakai AI untuk tugas yang dinilai · 2) di tempat kerja hanya alat yang disetujui · 3) tidak pernah data pribadi orang lain · 4) satu kalimat keterbukaan di setiap berkas · 5) 10 menit kerangka sendiri lebih dulu"
+           "id": "mis. 1) cek RPS sebelum memakai AI untuk tugas yang dinilai · 2) di tempat kerja hanya aplikasi yang disetujui · 3) tidak pernah mengunggah data pribadi orang lain · 4) satu kalimat keterbukaan di setiap berkas · 5) 10 menit menulis kerangka sendiri lebih dulu"
           },
           "rows": 5
          }
@@ -42479,7 +42479,7 @@ window.MT_LMS['the-map'] = {
           "id": "review",
           "label": {
            "en": "This week's review: cleared? · done / blocks / energy / cool-down days · next two weeks' shape · relationship action · learning hour · what I'll shrink",
-           "id": "Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / energi / hari pendinginan · bentuk dua minggu ke depan · tindakan relasi · jam belajar · apa yang akan kukecilkan"
+           "id": "Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / energi / hari pendinginan · pola dua minggu ke depan · tindakan untuk relasi · jam belajar · apa yang akan kuperkecil"
           },
           "hint": {
            "en": "",
@@ -42520,7 +42520,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. battery ≥ 6/9 for two consecutive weeks",
-           "id": "mis. baterai ≥ 6/9 selama dua minggu berturut-turut"
+           "id": "mis. skor energi ≥ 6/9 selama dua minggu berturut-turut"
           },
           "rows": 2
          },
@@ -42556,7 +42556,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 30 days from today; if I fall behind, shrink but never to zero",
-           "id": "mis. 30 hari dari hari ini; kalau tertinggal, kecilkan tetapi jangan pernah sampai nol"
+           "id": "mis. 30 hari dari hari ini; kalau tertinggal, perkecil tetapi jangan pernah sampai nol"
           },
           "rows": 1
          }
@@ -42580,11 +42580,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "AI and digital: gates before speed, verification before sending, the system before the tool.",
-       "id": "AI dan digital: pintu sebelum kecepatan, verifikasi sebelum mengirim, sistem sebelum alat."
+       "id": "AI dan digital: tiga pintu sebelum kecepatan, verifikasi sebelum mengirim, sistem sebelum alat."
       },
       {
        "en": "Your plan is a draft you'll review in 30 days. Shrink it if you must, but never to zero.",
-       "id": "Rencanamu adalah draf yang akan kamu tinjau dalam 30 hari. Kecilkan kalau perlu, tetapi jangan pernah sampai nol."
+       "id": "Rencanamu adalah draf yang akan kamu tinjau dalam 30 hari. Perkecil kalau perlu, tetapi jangan pernah sampai nol."
       }
      ]
     }
