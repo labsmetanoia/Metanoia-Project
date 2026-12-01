@@ -3568,7 +3568,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "The four elements, bids, hierarchy, small acts from the junior seat, boundaries",
-     "id": "Empat unsur, ajakan untuk terhubung, hierarki, tindakan kecil dari kursi junior, batasan"
+     "id": "Empat unsur, ajakan untuk terhubung, hierarki, tindakan kecil dari posisi junior, batasan"
     }
    },
    {
@@ -3645,7 +3645,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Elite athlete routines, scaled down",
-      "id": "Rutinitas atlet elite, dalam versi yang dikecilkan"
+      "id": "Rutinitas atlet elite, dalam versi yang diperkecil"
      },
      {
       "en": "Whatever fits after work is done",
@@ -3835,7 +3835,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 2,
     "expl": {
      "en": "Illness and heat weaken the body's protective brakes.",
-     "id": "Sakit dan panas melemahkan rem pelindung alami tubuh."
+     "id": "Sakit dan panas melemahkan mekanisme pelindung alami tubuh."
     }
    },
    {
@@ -4142,7 +4142,7 @@ window.MT_ASSESS['the-map'] = {
     "type": "scen",
     "q": {
      "en": "An AI tool gives Dina five neatly formatted citations for her skripsi. First step?",
-     "id": "Sebuah alat AI memberi Dina lima sitasi yang rapi untuk skripsinya. Langkah pertamanya?"
+     "id": "Sebuah aplikasi AI memberi Dina lima sitasi yang rapi untuk skripsinya. Langkah pertamanya?"
     },
     "opts": [
      {
@@ -4181,7 +4181,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Ask your supervisor whether, and which, AI tool is approved for client documents first",
-      "id": "Tanyakan dulu ke atasanmu apakah ada alat AI yang disetujui untuk dokumen klien, dan yang mana"
+      "id": "Tanyakan dulu ke atasanmu apakah ada aplikasi AI yang disetujui untuk dokumen klien, dan yang mana"
      },
      {
       "en": "Delete the client name, then paste it anywhere",
@@ -4257,7 +4257,7 @@ window.MT_ASSESS['the-map'] = {
     "type": "know",
     "q": {
      "en": "The three-question debrief after every industry track asks:",
-     "id": "Pembahasan tiga pertanyaan setelah setiap jalur industri menanyakan:"
+     "id": "Refleksi tiga pertanyaan setelah setiap jalur industri menanyakan:"
     },
     "opts": [
      {
@@ -4280,7 +4280,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Did the time pass quickly? Did you improve within the session and want to? Which task would you do a harder version of tomorrow? Behavioural signal, not brochure impressions.",
-     "id": "Apakah waktunya terasa cepat berlalu? Apakah kamu berkembang selama sesi itu dan ingin terus berkembang? Tugas mana yang ingin kamu kerjakan versi sulitnya besok? Ini sinyal perilaku, bukan kesan dari brosur."
+     "id": "Apakah waktunya terasa cepat berlalu? Apakah kamu berkembang selama sesi itu dan ingin terus berkembang? Tugas mana yang ingin kamu kerjakan versi sulitnya besok? Ini data tentang reaksimu sendiri, bukan kesan dari brosur."
     }
    },
    {
@@ -4494,7 +4494,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "Operations decisions are margin arithmetic with a relationship attached: the transfer nets +Rp 7.5m, and a customer who is told is a customer kept.",
-     "id": "Keputusan operasi adalah hitungan margin yang membawa serta sebuah hubungan: transfer menghasilkan bersih +Rp 7,5 juta, dan pelanggan yang diberi tahu adalah pelanggan yang bertahan."
+     "id": "Keputusan operasi adalah hitungan margin yang juga menyangkut hubungan dengan pelanggan: transfer menghasilkan bersih +Rp 7,5 juta, dan pelanggan yang diberi tahu adalah pelanggan yang bertahan."
     }
    },
    {
@@ -4511,7 +4511,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Evidence for interviews and a signal visible to the employer, not an application",
-      "id": "Memiliki bukti untuk wawancara dan sinyal yang terlihat oleh perusahaan itu, tetapi bukan lamaran"
+      "id": "Memiliki bukti untuk wawancara dan tanda minat yang terlihat oleh perusahaan itu, tetapi bukan lamaran"
      },
      {
       "en": "A guaranteed interview",
@@ -4525,7 +4525,7 @@ window.MT_ASSESS['the-map'] = {
     "correct": 1,
     "expl": {
      "en": "It is the firm's real work in its own voice; its value for an application depends on the debrief and the sentence you write about it.",
-     "id": "Ini adalah pekerjaan nyata firma itu dengan suaranya sendiri. Nilainya untuk lamaranmu bergantung pada pembahasan yang kamu tulis dan satu kalimat yang kamu susun tentangnya."
+     "id": "Ini adalah pekerjaan nyata firma itu dengan gayanya sendiri. Nilainya untuk lamaranmu bergantung pada pembahasan yang kamu tulis dan satu kalimat yang kamu susun tentangnya."
     }
    },
    {
@@ -4542,7 +4542,7 @@ window.MT_ASSESS['the-map'] = {
      },
      {
       "en": "Under Projects and simulations, named honestly, with concrete actions in the desk's vocabulary",
-      "id": "Di bawah Proyek dan simulasi, dengan nama yang jujur, disertai tindakan konkret dalam kosakata meja kerjanya"
+      "id": "Di bawah Proyek dan simulasi, dengan nama yang jujur, disertai tindakan konkret dengan istilah yang dipakai di pekerjaan itu"
      },
      {
       "en": "In the summary paragraph only",
@@ -4563,7 +4563,7 @@ window.MT_ASSESS['the-map'] = {
   "reflect": {
    "prompt": {
     "en": "Paste the summary from your simulation log (lesson 6.13). Pick the two tracks that scored highest. For each, write what specifically energised you, the matching external simulation you will run on The Forage, and the single next step (a Range company to research, an application to send) with a date.",
-    "id": "Tempel ringkasan dari log simulasimu (pelajaran 6.13). Pilih dua jalur dengan nilai tertinggi. Untuk masing-masing, tulis apa yang secara spesifik memberimu energi, simulasi eksternal yang sesuai yang akan kamu jalankan di The Forage, dan satu langkah berikutnya (perusahaan di The Range untuk diriset, lamaran untuk dikirim) beserta tanggalnya."
+    "id": "Tempel ringkasan dari log simulasimu (pelajaran 6.13). Pilih dua jalur dengan nilai tertinggi. Untuk masing-masing, tulis apa yang secara spesifik memberimu energi, simulasi eksternal yang sesuai yang akan kamu kerjakan di The Forage, dan satu langkah berikutnya (perusahaan di The Range untuk diriset, lamaran untuk dikirim) beserta tanggalnya."
    },
    "min": 25
   }

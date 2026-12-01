@@ -21112,21 +21112,21 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Stretch, then recover, at three scales.</b> Daily: a hard focus block, then a real break. Weekly: hard days and easy days, not seven grey ones. Semester: an intense UAS fortnight, then a genuinely lighter week.",
-         "id": "<b>Dorong, lalu pulihkan, di tiga skala.</b> Harian: satu blok fokus yang berat, lalu rehat yang sungguhan. Mingguan: ada hari berat dan hari ringan, bukan tujuh hari yang serba abu-abu. Semester: dua minggu UAS yang intens, lalu satu minggu yang benar-benar lebih ringan."
+         "id": "<b>Dorong, lalu pulihkan, dalam tiga rentang waktu.</b> Harian: satu blok fokus yang berat, lalu istirahat sungguhan. Mingguan: ada hari berat dan hari ringan, bukan tujuh hari yang semuanya setengah-setengah. Semester: dua minggu UAS yang intens, lalu satu minggu yang benar-benar lebih ringan."
         },
         {
          "en": "<b>One notch harder.</b> Growth happens when a task is about one notch harder than your current skill: a little out of control, not panicked. Bored and fully in control? Raise the challenge. Too anxious to think? Lower it. Rate challenge and skill from 1 to 10 and aim for challenge ≈ skill + 1.",
-         "id": "<b>Satu tingkat lebih sulit.</b> Pertumbuhan terjadi ketika sebuah tugas kira-kira satu tingkat lebih sulit dari kemampuanmu saat ini: sedikit di luar kendali, tetapi tidak panik. Bosan dan sepenuhnya terkendali? Naikkan tantangannya. Terlalu cemas untuk berpikir? Turunkan. Beri nilai tantangan dan kemampuan dari 1 sampai 10, lalu arahkan agar tantangan ≈ kemampuan + 1."
+         "id": "<b>Satu tingkat lebih sulit.</b> Kemampuan bertambah ketika tugasnya kira-kira satu tingkat lebih sulit dari kemampuanmu sekarang: agak kewalahan, tetapi tidak panik. Bosan karena terlalu mudah? Naikkan tantangannya. Terlalu cemas sampai tidak bisa berpikir? Turunkan. Beri nilai 1 sampai 10 untuk tantangan dan kemampuanmu, lalu atur supaya tantangan ≈ kemampuan + 1."
         },
         {
          "en": "<b>Struggle before you ask.</b> Learning sticks better when you wrestle with a problem before getting help. Give yourself a timed struggle, say 20 minutes, then ask your senior, lecturer or AI tool a <i>specific</i> question.",
-         "id": "<b>Bergulat dulu sebelum bertanya.</b> Pelajaran lebih melekat kalau kamu bergulat dengan sebuah soal sebelum mendapat bantuan. Beri dirimu waktu bergulat yang dibatasi, misalnya 20 menit, lalu ajukan pertanyaan yang <i>spesifik</i> kepada seniormu, dosenmu, atau alat AI."
+         "id": "<b>Berusaha sendiri dulu sebelum bertanya.</b> Pelajaran lebih melekat kalau kamu berusaha memecahkan sebuah soal sebelum mendapat bantuan. Beri dirimu batas waktu, misalnya 20 menit, lalu ajukan pertanyaan yang <i>spesifik</i> kepada senior, dosen, atau aplikasi AI."
         }
        ],
        "after": [
         {
          "en": "<b>When to apply it.</b> When you plan any week with a big demand (UAS, sidang, probation, a product launch), and whenever you notice the grey-zone feeling.",
-         "id": "<b>Kapan menerapkannya.</b> Saat kamu merencanakan minggu apa pun dengan tuntutan besar (UAS, sidang, masa percobaan, peluncuran produk), dan setiap kali kamu merasakan perasaan zona abu-abu itu."
+         "id": "<b>Kapan dipakai.</b> Saat merencanakan minggu apa pun yang tuntutannya besar (UAS, sidang, masa percobaan, peluncuran produk), dan setiap kali kamu merasa semuanya berjalan serba setengah-setengah."
         },
         {
          "en": "<b>Common mistake.</b> Treating rest as a reward you earn only after everything is finished. In the stretch-and-recover cycle, rest is half of the training.",
@@ -21134,7 +21134,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<i>Evidence note: the stress–recovery–adaptation cycle is well established in exercise science. Its extension to cognitive and emotional skills is a reasonable analogy with good partial support.</i>",
-         "id": "<i>Catatan bukti: siklus stres, pemulihan, dan adaptasi sudah mapan dalam ilmu olahraga. Perluasannya ke keterampilan kognitif dan emosional adalah analogi yang masuk akal dengan dukungan sebagian yang cukup baik.</i>"
+         "id": "<i>Catatan bukti: siklus tekanan, pemulihan, dan adaptasi sudah mapan dalam ilmu olahraga. Penerapannya pada keterampilan berpikir dan emosi adalah analogi yang masuk akal, dan sebagian sudah didukung penelitian.</i>"
         }
        ]
       },
@@ -21177,7 +21177,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Capacity grows",
-           "id": "Kapasitas bertumbuh"
+           "id": "Kapasitas bertambah"
           }
          },
          {
@@ -21193,11 +21193,11 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "Skipping recovery turns the cycle into the downward slope of the stress curve; skipping the stretch leaves you in a grey zone with no growth.",
-         "id": "Melewatkan pemulihan mengubah siklus ini menjadi lereng turun pada kurva stres; melewatkan dorongan membuatmu tertahan di zona abu-abu tanpa pertumbuhan."
+         "id": "Tanpa pemulihan, siklus ini berubah menjadi kelelahan yang makin dalam; tanpa dorongan, kamu tertahan di kondisi serba setengah-setengah dan tidak berkembang."
         },
         "longdesc": {
          "en": "A four-step cycle. A demand one notch above your level is followed by deliberate recovery, during which capacity adapts. The next demand is set slightly higher. Skipping recovery turns the cycle into the downward slope of the stress curve; skipping the stretch leaves you in a grey zone with no growth.",
-         "id": "Siklus empat langkah. Tuntutan satu tingkat di atas kemampuanmu diikuti pemulihan yang disengaja, dan selama itu kapasitas beradaptasi. Tuntutan berikutnya dinaikkan sedikit. Melewatkan pemulihan mengubah siklus ini menjadi lereng turun pada kurva stres; melewatkan dorongan membuatmu tertahan di zona abu-abu tanpa pertumbuhan."
+         "id": "Siklus empat langkah. Tuntutan satu tingkat di atas kemampuanmu diikuti pemulihan yang disengaja, dan selama pemulihan itulah kapasitasmu bertambah. Tuntutan berikutnya dinaikkan sedikit. Tanpa pemulihan, siklus ini berubah menjadi kelelahan yang makin dalam; tanpa dorongan, kamu tertahan di kondisi serba setengah-setengah dan tidak berkembang."
         }
        }
       },
@@ -21205,32 +21205,32 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "Sleep: find your number, then defend the window",
-        "id": "Tidur: temukan angkamu, lalu lindungi jamnya"
+        "id": "Tidur: temukan kebutuhanmu, lalu jaga jamnya"
        },
        "body": {
         "en": "The earlier section said sleep consolidates learning and restores self-control, and that chronic short sleep produces deficits comparable to alcohol impairment. This section turns that into practice. Most adults need <b>7–9 hours</b>, and young adults usually sit toward the upper end. To find your own number: during a semester break, not during term, go to bed when sleepy and wake without an alarm for 10–14 nights, then average the <i>second</i> week. The gap between that number and your term-time average is your weekly <b>sleep debt</b>.",
-        "id": "Bagian sebelumnya menyebut bahwa tidur memantapkan hasil belajar dan memulihkan kendali diri, dan bahwa kurang tidur yang terus-menerus menimbulkan penurunan kemampuan yang sebanding dengan pengaruh alkohol. Bagian ini mengubahnya menjadi praktik. Sebagian besar orang dewasa butuh <b>7–9 jam</b>, dan dewasa muda biasanya ada di ujung atas rentang itu. Untuk menemukan angkamu sendiri: saat libur semester, bukan saat kuliah berjalan, tidurlah ketika mengantuk dan bangun tanpa alarm selama 10–14 malam, lalu hitung rata-rata minggu <i>kedua</i>. Selisih antara angka itu dan rata-rata tidurmu selama semester adalah <b>utang tidur</b> mingguanmu."
+        "id": "Bagian sebelumnya menyebut bahwa tidur menguatkan ingatan atas apa yang kamu pelajari dan memulihkan kendali diri, dan bahwa kurang tidur yang terus-menerus menurunkan kemampuan setara dengan pengaruh alkohol. Bagian ini mengubahnya menjadi praktik. Sebagian besar orang dewasa butuh tidur <b>7–9 jam</b>, dan dewasa muda biasanya butuh mendekati 9 jam. Cara menemukan kebutuhanmu sendiri: saat libur semester, bukan saat kuliah berjalan, tidurlah ketika mengantuk dan bangun tanpa alarm selama 10–14 malam, lalu hitung rata-rata pada minggu <i>kedua</i>. Selisih antara angka itu dan rata-rata tidurmu selama semester adalah <b>utang tidur</b> mingguanmu."
        },
        "bullets": [
         {
          "en": "<b>Caffeine cut-off:</b> none in the 5–6 hours before your planned sleep. Morning coffee is fine.",
-         "id": "<b>Batas kafein:</b> tidak ada kafein dalam 5–6 jam sebelum jam tidur yang kamu rencanakan. Kopi pagi tidak masalah."
+         "id": "<b>Batas kafein:</b> jangan minum kafein dalam 5–6 jam sebelum jam tidur yang kamu rencanakan. Kopi di pagi hari tidak masalah."
         },
         {
          "en": "<b>Phone out of reach,</b> plus a physical alarm clock if your phone is your alarm.",
-         "id": "<b>Ponsel di luar jangkauan,</b> ditambah jam weker kalau selama ini ponselmu yang jadi alarm."
+         "id": "<b>Ponsel di luar jangkauan.</b> Pakai jam weker kalau selama ini ponselmu yang menjadi alarm."
         },
         {
          "en": "<b>Light:</b> daylight in the morning; dim screens in the last hour.",
-         "id": "<b>Cahaya:</b> cahaya matahari di pagi hari; redupkan layar di satu jam terakhir sebelum tidur."
+         "id": "<b>Cahaya:</b> kena sinar matahari di pagi hari; redupkan layar pada satu jam terakhir sebelum tidur."
         },
         {
          "en": "<b>Naps:</b> 10–30 minutes restore alertness. Long naps late in the afternoon steal from the night.",
-         "id": "<b>Tidur siang:</b> 10–30 menit memulihkan kewaspadaan. Tidur siang yang panjang di sore hari mencuri jatah tidur malam."
+         "id": "<b>Tidur siang:</b> 10–30 menit sudah cukup untuk memulihkan kewaspadaan. Tidur siang yang panjang di sore hari mengurangi kantuk di malam hari."
         },
         {
          "en": "<b>Exam truth:</b> an all-nighter before UAS trades the consolidation of everything you studied for a few hours of shallow review. Sustained high stress hormones make it harder to store new material and to recall what you know.",
-         "id": "<b>Kenyataan soal ujian:</b> begadang semalaman sebelum UAS menukar pemantapan semua yang sudah kamu pelajari dengan beberapa jam mengulang materi secara dangkal. Hormon stres yang terus tinggi membuat materi baru lebih sulit disimpan dan yang sudah kamu tahu lebih sulit diingat."
+         "id": "<b>Soal begadang sebelum ujian:</b> begadang semalaman sebelum UAS berarti mengorbankan penguatan ingatan atas semua yang sudah kamu pelajari, demi beberapa jam mengulang materi secara dangkal. Hormon stres yang terus tinggi membuat materi baru lebih sulit disimpan dan materi lama lebih sulit diingat."
         }
        ],
        "table": {
@@ -21253,7 +21253,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "A core sleep block plus one 20-minute nap; demanding thinking in your clearest window; no long late-afternoon naps.",
-           "id": "Satu blok tidur inti ditambah satu kali tidur singkat 20 menit; kerjakan tugas yang butuh pikiran berat di jam paling jernihmu; hindari tidur panjang di sore hari."
+           "id": "Satu waktu tidur utama ditambah satu kali tidur singkat 20 menit; kerjakan tugas yang butuh banyak berpikir pada jam ketika pikiranmu paling jernih; hindari tidur panjang di sore hari."
           }
          ],
          [
@@ -21263,7 +21263,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Keep an anchor of at least 4 hours of sleep at the same time on work and off days; a 20-minute nap before the shift; never ride a motorbike drowsy.",
-           "id": "Pertahankan jangkar tidur setidaknya 4 jam di jam yang sama pada hari kerja maupun hari libur; tidur singkat 20 menit sebelum sif; jangan pernah mengendarai motor saat mengantuk."
+           "id": "Pertahankan tidur inti minimal 4 jam pada jam yang sama, baik di hari kerja maupun hari libur; tidur singkat 20 menit sebelum sif; jangan pernah mengendarai motor saat mengantuk."
           }
          ],
          [
@@ -21273,7 +21273,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Earplugs and an eye mask are the cheapest performance tools you will ever buy.",
-           "id": "Penyumbat telinga dan penutup mata adalah alat peningkat kinerja termurah yang akan pernah kamu beli."
+           "id": "Penyumbat telinga dan penutup mata adalah alat penunjang kinerja termurah yang bisa kamu beli."
           }
          ]
         ],
@@ -21285,11 +21285,11 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>When to get help.</b> Persistent insomnia, loud snoring with daytime sleepiness, or sleeping more than 9 hours and still waking unrefreshed are worth a doctor's visit.",
-         "id": "<b>Kapan perlu bantuan.</b> Sulit tidur yang terus-menerus, mendengkur keras disertai kantuk di siang hari, atau tidur lebih dari 9 jam tetapi tetap bangun tidak segar, layak diperiksakan ke dokter."
+         "id": "<b>Kapan perlu bantuan.</b> Sulit tidur yang terus-menerus, mendengkur keras disertai kantuk di siang hari, atau tidur lebih dari 9 jam tetapi tetap bangun tidak segar: semua itu perlu diperiksakan ke dokter."
         },
         {
          "en": "<b>Common mistake.</b> Testing your sleep need during term time, when alarms and deadlines decide your nights for you.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menguji kebutuhan tidur saat semester berjalan, ketika alarm dan tenggat yang menentukan malam-malammu."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Mengukur kebutuhan tidur saat kuliah sedang berjalan, ketika alarm dan tenggat yang menentukan jam tidurmu."
         }
        ]
       },
@@ -21301,35 +21301,35 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The energy ring says to move about 30 brisk minutes most days. Movement is also a <b>thinking tool</b>: a short bout of moderate movement improves mood, alertness and attention for a window afterwards, which is why some schools schedule physical activity before their hardest classes. The single-bout effect is small to moderate; the effect of regular exercise on mood is robust. Living in a hot, humid city changes how you should do it, so the heat rules below are part of the method, not an afterthought.",
-        "id": "Lingkaran energi menyarankan gerak cepat sekitar 30 menit hampir setiap hari. Gerak juga merupakan <b>alat berpikir</b>: satu sesi gerak sedang yang singkat memperbaiki suasana hati, kewaspadaan, dan perhatian untuk beberapa waktu sesudahnya. Karena itulah ada sekolah yang menjadwalkan aktivitas fisik sebelum pelajaran tersulitnya. Efek dari satu sesi itu kecil sampai sedang; efek olahraga rutin terhadap suasana hati jauh lebih kuat. Tinggal di kota yang panas dan lembap mengubah cara kamu sebaiknya bergerak, jadi aturan cuaca panas di bawah ini bagian dari metodenya, bukan tambahan belakangan."
+        "id": "Lingkaran energi menyarankan bergerak cukup cepat sekitar 30 menit hampir setiap hari. Bergerak juga <b>alat bantu berpikir</b>: satu sesi singkat dengan intensitas sedang memperbaiki suasana hati, kewaspadaan, dan konsentrasi selama beberapa waktu sesudahnya. Itu sebabnya ada sekolah yang menjadwalkan aktivitas fisik sebelum pelajaran tersulit. Efek satu sesi itu kecil sampai sedang; efek olahraga rutin terhadap suasana hati jauh lebih kuat. Di kota yang panas dan lembap, cara bergerak perlu disesuaikan, jadi aturan cuaca panas di bawah ini adalah bagian dari caranya, bukan tambahan."
        },
        "bullets": [
         {
          "en": "<b>Move-then-learn.</b> Do 10–20 minutes of brisk walking, stairs or skipping rope, then start your hardest task within the next hour. Don't try to memorise during hard effort; the benefit comes afterwards.",
-         "id": "<b>Bergerak dulu, lalu belajar.</b> Jalan cepat, naik turun tangga, atau lompat tali selama 10–20 menit, lalu mulai tugas tersulitmu dalam satu jam berikutnya. Jangan mencoba menghafal saat sedang bergerak berat; manfaatnya datang sesudahnya."
+         "id": "<b>Bergerak dulu, baru belajar.</b> Jalan cepat, naik turun tangga, atau lompat tali selama 10–20 menit, lalu mulai tugas tersulitmu dalam satu jam berikutnya. Jangan mencoba menghafal sambil bergerak berat; manfaatnya baru terasa sesudahnya."
         },
         {
          "en": "<b>Judge intensity by feel: the talk test.</b> Easy: you could sing. Moderate: you can talk in sentences but not sing. Vigorous: only a few words at a time. More reliable for you than the “220 minus age” formula.",
-         "id": "<b>Nilai intensitas dari rasanya: uji bicara.</b> Ringan: kamu masih bisa bernyanyi. Sedang: kamu bisa bicara dalam kalimat, tetapi tidak bisa bernyanyi. Berat: hanya bisa mengucapkan beberapa kata sekaligus. Cara ini lebih andal untukmu daripada rumus \"220 dikurangi usia\"."
+         "id": "<b>Ukur intensitas dengan uji bicara.</b> Ringan: kamu masih bisa bernyanyi. Sedang: kamu bisa berbicara dalam kalimat utuh, tetapi tidak bisa bernyanyi. Berat: kamu hanya bisa mengucapkan beberapa kata. Cara ini lebih bisa diandalkan daripada rumus \"220 dikurangi usia\"."
         },
         {
          "en": "<b>The weekly target (WHO, 2020):</b> 150–300 minutes of moderate activity, or 75–150 of vigorous, plus two days of muscle strengthening. The minimum viable protocol is the floor; this is the target.",
-         "id": "<b>Target mingguan (WHO, 2020):</b> 150–300 menit aktivitas sedang, atau 75–150 menit aktivitas berat, ditambah dua hari latihan penguatan otot. Protokol minimum adalah batas minimumnya; inilah targetnya."
+         "id": "<b>Target mingguan (WHO, 2020):</b> 150–300 menit aktivitas sedang, atau 75–150 menit aktivitas berat, ditambah dua hari latihan penguatan otot. Protokol minimum adalah batas minimumnya; yang ini targetnya."
         },
         {
          "en": "<b>Start easier than you can.</b> About half of new exercisers drop out within six months, often because they started at an intensity that felt bad. Missing a day is fine. Don't miss two in a row.",
-         "id": "<b>Mulai lebih ringan dari kemampuanmu.</b> Sekitar separuh orang yang baru mulai berolahraga berhenti dalam enam bulan, sering kali karena mereka mulai dengan intensitas yang terasa tidak enak. Melewatkan satu hari tidak apa-apa. Jangan melewatkan dua hari berturut-turut."
+         "id": "<b>Mulai lebih ringan dari kemampuanmu.</b> Sekitar separuh orang yang baru mulai berolahraga berhenti dalam enam bulan, sering kali karena memulai dengan intensitas yang terasa menyiksa. Bolong satu hari tidak apa-apa. Jangan bolong dua hari berturut-turut."
         },
         {
          "en": "<b>Move with people.</b> A futsal group, a UKM, badminton with kos mates. Social exercise is easier to stick to, and it charges the social battery at the same time.",
-         "id": "<b>Bergerak bersama orang lain.</b> Kelompok futsal, UKM, atau main badminton dengan teman satu kos. Olahraga bersama lebih mudah dijalani terus, dan sekaligus mengisi baterai sosialmu."
+         "id": "<b>Bergerak bersama orang lain.</b> Tim futsal, UKM, atau main bulu tangkis dengan teman satu kos. Olahraga bersama lebih mudah dijalani terus, dan sekaligus mengisi baterai sosialmu."
         }
        ],
        "table": {
         "cols": [
          {
           "en": "Heat-smart rule",
-          "id": "Aturan cerdas cuaca panas"
+          "id": "Aturan berolahraga di cuaca panas"
          },
          {
           "en": "Why",
@@ -21341,27 +21341,27 @@ window.MT_LMS['the-map'] = {
          [
           {
            "en": "Train early (before 07:00), late (after 17:00) or indoors",
-           "id": "Berlatih pagi (sebelum 07:00), sore (setelah 17:00), atau di dalam ruangan"
+           "id": "Berolahraga pagi (sebelum 07:00), sore (setelah 17:00), atau di dalam ruangan"
           },
           {
            "en": "Midday heat and humidity raise strain faster than it feels.",
-           "id": "Panas dan kelembapan siang hari menaikkan beban tubuh lebih cepat daripada yang terasa."
+           "id": "Panas dan kelembapan di siang hari membebani tubuh lebih cepat daripada yang terasa."
           }
          ],
          [
           {
            "en": "Give yourself about two weeks of gradual sessions to acclimatise",
-           "id": "Beri dirimu sekitar dua minggu sesi bertahap untuk menyesuaikan diri"
+           "id": "Beri tubuhmu sekitar dua minggu latihan bertahap untuk menyesuaikan diri"
           },
           {
            "en": "Living in a hot city is not the same as training in it.",
-           "id": "Tinggal di kota yang panas tidak sama dengan berlatih di dalamnya."
+           "id": "Tinggal di kota yang panas tidak sama dengan berolahraga di kota itu."
           }
          ],
          [
           {
            "en": "Arrive hydrated, carry water, drink to thirst, add salty food after heavy sweating",
-           "id": "Datang dalam keadaan cukup minum, bawa air, minum saat haus, tambah makanan asin setelah berkeringat banyak"
+           "id": "Pastikan sudah cukup minum sebelum mulai, bawa air, minum saat haus, dan makan makanan asin setelah banyak berkeringat"
           },
           {
            "en": "Don't force large volumes of water: overdrinking is also dangerous.",
@@ -21375,7 +21375,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Cool down and seek help. These are warning signs, not effort.",
-           "id": "Dinginkan tubuh dan cari bantuan. Ini tanda bahaya, bukan tanda sedang berusaha keras."
+           "id": "Dinginkan tubuh dan cari bantuan. Ini tanda bahaya, bukan tanda bahwa kamu sedang berusaha keras."
           }
          ],
          [
@@ -21385,19 +21385,19 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Illness and stimulants weaken the body's protective brakes.",
-           "id": "Penyakit dan stimulan melemahkan rem pelindung tubuh."
+           "id": "Penyakit dan obat stimulan melemahkan mekanisme pelindung tubuh."
           }
          ]
         ],
         "caption": {
          "en": "Heat-smart rules for the tropics.",
-         "id": "Aturan cerdas cuaca panas untuk daerah tropis."
+         "id": "Aturan berolahraga di cuaca panas untuk daerah tropis."
         }
        },
        "after": [
         {
          "en": "<b>Common mistake.</b> Treating movement as a luxury that competes with study time. Twenty minutes before the hardest topic usually buys back more than twenty minutes of focus.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menganggap gerak badan sebagai kemewahan yang bersaing dengan waktu belajar. Dua puluh menit sebelum topik tersulit biasanya mengembalikan lebih dari dua puluh menit fokus."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Menganggap olahraga sebagai kemewahan yang mengambil waktu belajar. Dua puluh menit bergerak sebelum topik tersulit biasanya menghasilkan lebih dari dua puluh menit fokus."
         }
        ]
       },
@@ -21405,34 +21405,34 @@ window.MT_LMS['the-map'] = {
        "icon": "gear",
        "h": {
         "en": "The effort dial: why some days feel harder, and how to pace a long push",
-        "id": "Penentu rasa berat: kenapa beberapa hari terasa lebih berat, dan cara mengatur tempo saat berjuang lama"
+        "id": "Penentu rasa berat: kenapa ada hari yang terasa lebih berat, dan cara mengatur tenaga untuk perjuangan panjang"
        },
        "body": {
         "en": "Research on endurance increasingly suggests that what limits us in everyday efforts is less often an empty tank than <b>how hard the effort feels</b>, weighed against <b>how much it matters to us</b>. When perceived effort climbs above what we are willing to tolerate, we slow down or stop. The brain behaves more like a <b>dimmer</b> than an off switch: it turns effort down early and protectively. Some limits are real, though: illness, heat and stimulants weaken the brakes. Writing a final-year thesis, working through probation or a long shift is an endurance event, and two things follow. Hard days have causes you can check: poor sleep, heat, an empty stomach, a long day of mental work and suppressing emotions all turn the dial up, while fitness, sleep, food, a coffee, company, purpose and good self-talk turn it down. And mental fatigue makes physical work feel harder: if your evening futsal feels heavy after sidang preparation, plan it lighter. You have not lost fitness.",
-        "id": "Penelitian tentang daya tahan makin menunjukkan bahwa yang membatasi kita dalam usaha sehari-hari lebih jarang berupa tangki yang kosong, dan lebih sering berupa <b>seberapa berat usaha itu terasa</b>, ditimbang dengan <b>seberapa penting usaha itu bagi kita</b>. Ketika usaha yang dirasakan naik melampaui batas yang mau kita tanggung, kita melambat atau berhenti. Otak bekerja lebih mirip <b>peredup lampu</b> daripada sakelar mati: ia menurunkan usaha lebih awal untuk melindungi kita. Namun sebagian batas memang nyata: penyakit, panas, dan stimulan melemahkan remnya. Menulis skripsi, menjalani masa percobaan kerja, atau sif yang panjang adalah ajang daya tahan, dan ada dua konsekuensinya. Pertama, hari yang berat punya penyebab yang bisa kamu periksa: tidur yang buruk, panas, perut kosong, seharian kerja pikiran, dan memendam emosi semuanya menambah rasa berat itu, sedangkan kebugaran, tidur, makanan, secangkir kopi, teman, tujuan, dan cara bicara yang baik pada diri sendiri memutarnya ke bawah. Kedua, kelelahan mental membuat kerja fisik terasa lebih berat: kalau futsal malammu terasa berat setelah menyiapkan sidang, rencanakan sesi yang lebih ringan. Kebugaranmu tidak hilang."
+        "id": "Penelitian tentang daya tahan makin menunjukkan bahwa dalam kegiatan sehari-hari, kita jarang berhenti karena tenaga benar-benar habis. Kita lebih sering berhenti karena <b>usaha itu terasa terlalu berat</b>, dibandingkan dengan <b>seberapa penting usaha itu bagi kita</b>. Begitu rasa berat itu melampaui batas yang mau kita tanggung, kita melambat atau berhenti. Cara kerja otak lebih mirip <b>peredup lampu</b> daripada sakelar: otak mengurangi tenaga lebih awal untuk melindungi kita. Namun sebagian batas memang nyata: penyakit, panas, dan obat stimulan melemahkan mekanisme pelindung itu. Menulis skripsi, menjalani masa percobaan kerja, atau sif yang panjang adalah ujian daya tahan, dan ada dua hal yang perlu kamu ingat. Pertama, hari yang berat punya penyebab yang bisa diperiksa: kurang tidur, panas, perut kosong, seharian berpikir keras, dan memendam emosi semuanya menambah rasa berat itu, sedangkan kebugaran, tidur, makanan, secangkir kopi, teman, tujuan, dan cara berbicara yang baik kepada diri sendiri menguranginya. Kedua, lelah pikiran membuat kegiatan fisik terasa lebih berat: kalau futsal malam terasa berat setelah seharian menyiapkan sidang, rencanakan sesi yang lebih ringan. Kebugaranmu tidak hilang."
        },
        "bullets": [
         {
          "en": "<b>Morning dial check (60 seconds):</b> rate sleep, food, heat and yesterday's mental load. If two or more are poor, plan shorter focus blocks and easy movement today.",
-         "id": "<b>Cek rasa berat di pagi hari (60 detik):</b> beri nilai pada tidur, makanan, panas, dan beban pikiran kemarin. Kalau dua atau lebih buruk, rencanakan blok fokus yang lebih pendek dan gerak ringan hari ini."
+         "id": "<b>Cek rasa berat di pagi hari (60 detik):</b> beri nilai untuk tidur, makanan, panas, dan beban pikiranmu kemarin. Kalau dua atau lebih nilainya buruk, rencanakan blok fokus yang lebih pendek dan gerak ringan untuk hari ini."
         },
         {
          "en": "<b>Effort template for long tasks.</b> Before a long push, write how hard each stage should feel. For a final-year thesis chapter: start 4/10, middle 7/10, final stretch 8/10. When the middle feels like a 7, you are on plan, not failing.",
-         "id": "<b>Templat usaha untuk tugas panjang.</b> Sebelum berjuang lama, tulis seberapa berat setiap tahap seharusnya terasa. Untuk satu bab skripsi: awal 4/10, tengah 7/10, tahap akhir 8/10. Ketika bagian tengah terasa seperti 7, kamu sesuai rencana, bukan sedang gagal."
+         "id": "<b>Templat usaha untuk tugas panjang.</b> Sebelum memulai tugas yang panjang, tulis seberapa berat setiap tahap seharusnya terasa. Untuk satu bab skripsi: awal 4/10, tengah 7/10, akhir 8/10. Jadi, kalau bagian tengah terasa seperti 7, kamu sedang sesuai rencana, bukan sedang gagal."
         },
         {
          "en": "<b>Staged self-talk.</b> Prepare two short phrases per stage, in the language that feels natural, and rehearse them for two weeks. Start: “Santai, ritme dulu.” Middle: “Satu paragraf lagi.” End: “Ini untuk keluarga.” Notice the feeling first, then choose the phrase. Self-talk is not a way to bury emotions.",
-         "id": "<b>Kata-kata penyemangat bertahap.</b> Siapkan dua frasa pendek untuk setiap tahap, dalam bahasa yang terasa paling alami bagimu, lalu latih selama dua minggu. Awal: \"Santai, ritme dulu.\" Tengah: \"Satu paragraf lagi.\" Akhir: \"Ini untuk keluarga.\" Sadari perasaannya dulu, baru pilih frasanya. Bicara pada diri sendiri bukan cara untuk mengubur emosi."
+         "id": "<b>Kalimat penyemangat untuk setiap tahap.</b> Siapkan dua kalimat pendek untuk setiap tahap, dalam bahasa yang paling alami bagimu, lalu latih selama dua minggu. Awal: \"Santai, cari ritme dulu.\" Tengah: \"Satu paragraf lagi.\" Akhir: \"Ini untuk keluarga.\" Sadari dulu perasaanmu, baru pilih kalimatnya. Berbicara kepada diri sendiri bukan cara untuk memendam emosi."
         },
         {
          "en": "<b>Turn-back rules.</b> Before any push, write the signals that make you stop: “dizziness, chest pain, confusion, or no sleep two nights running.” Effort is a general “this is hard” feeling. Warning pain is sharp, local, worsening, or changes how you move. Never take painkillers to train or work through pain.",
-         "id": "<b>Aturan putar balik.</b> Sebelum berjuang keras, tulis tanda-tanda yang membuatmu berhenti: \"pusing, nyeri dada, bingung, atau tidak tidur dua malam berturut-turut.\" Usaha adalah perasaan umum \"ini berat\". Nyeri tanda bahaya terasa tajam, di satu titik, makin parah, atau mengubah caramu bergerak. Jangan pernah minum obat pereda nyeri supaya bisa terus berlatih atau bekerja sambil menahan sakit."
+         "id": "<b>Aturan putar balik.</b> Sebelum berjuang keras, tulis tanda-tanda yang mengharuskanmu berhenti: \"pusing, nyeri dada, bingung, atau tidak tidur dua malam berturut-turut.\" Rasa berat adalah perasaan umum bahwa \"ini berat\". Nyeri yang menjadi tanda bahaya terasa tajam, terpusat di satu titik, makin parah, atau mengubah caramu bergerak. Jangan pernah minum obat pereda nyeri supaya bisa terus berlatih atau bekerja sambil menahan sakit."
         }
        ],
        "after": [
         {
          "en": "<b>Common mistake.</b> Reading the dimmer idea as “limits are all in your head, so push through”. The honest version is that early fatigue often leaves some reserve, <i>and</i> that reserve is not something to spend when you are ill, overheated or sleep-deprived. Purpose raises your willingness to tolerate effort; it does not suspend biology.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Mengartikan gagasan peredup sebagai \"semua batas itu cuma ada di kepala, jadi paksakan saja\". Versi yang jujur: kelelahan di awal sering masih menyisakan cadangan, <i>dan</i> cadangan itu bukan untuk dihabiskan saat kamu sakit, kepanasan, atau kurang tidur. Tujuan meningkatkan kesediaanmu menanggung usaha; tujuan tidak membatalkan hukum biologi."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Mengartikan gagasan peredup lampu sebagai \"semua batas itu cuma ada di kepala, jadi paksakan saja\". Yang benar: saat mulai lelah, kamu sering masih punya cadangan tenaga, <i>tetapi</i> cadangan itu bukan untuk dihabiskan saat kamu sakit, kepanasan, atau kurang tidur. Tujuan yang kuat membuatmu lebih sanggup menanggung rasa berat, tetapi tidak membatalkan hukum biologi."
         }
        ]
       },
@@ -21445,17 +21445,17 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Module 5 teaches skills for energy, stress and relationships. It is not therapy and it does not diagnose. If low mood, loss of interest or hopelessness has lasted most days for two weeks or more, or if you ever think about harming yourself, please talk to a professional or to someone you trust now. Using support early is how strong performers stay strong.",
-          "id": "Modul 5 mengajarkan keterampilan untuk energi, stres, dan relasi. Modul ini bukan terapi dan tidak mendiagnosis. Kalau suasana hati yang buruk, hilangnya minat, atau rasa putus asa sudah berlangsung hampir setiap hari selama dua minggu atau lebih, atau kalau kamu pernah berpikir untuk menyakiti diri sendiri, bicaralah dengan tenaga profesional atau orang yang kamu percaya sekarang juga. Mencari dukungan lebih awal adalah cara orang-orang berkinerja tinggi tetap kuat."
+          "id": "Modul 5 mengajarkan keterampilan untuk mengelola energi, stres, dan relasi. Modul ini bukan terapi dan tidak memberi diagnosis. Kalau suasana hati yang murung, hilangnya minat, atau rasa putus asa sudah berlangsung hampir setiap hari selama dua minggu atau lebih, atau kalau kamu pernah berpikir untuk menyakiti diri sendiri, bicaralah sekarang juga dengan tenaga profesional atau orang yang kamu percaya. Orang-orang yang kinerjanya tinggi tetap kuat justru karena mencari dukungan lebih awal."
          }
         ],
         "routes": [
          {
           "en": "Your campus counselling service (most universities run one; ask the faculty office).",
-          "id": "Layanan konseling di kampusmu (sebagian besar universitas punya; tanyakan ke kantor fakultas)."
+          "id": "Layanan konseling di kampusmu (sebagian besar universitas memilikinya; tanyakan ke kantor fakultas)."
          },
          {
           "en": "A Puskesmas, a licensed psychologist or a psychiatrist. Faith practice and professional help work well together.",
-          "id": "Puskesmas, psikolog berizin, atau psikiater. Praktik keagamaan dan bantuan profesional bisa berjalan beriringan dengan baik."
+          "id": "Puskesmas, psikolog berizin, atau psikiater. Ibadah dan bantuan profesional bisa berjalan beriringan."
          },
          {
           "en": "If you are in immediate danger, contact emergency services. Metanoia Labs will add a verified list of national mental-health lines here, with a last-checked date.",
@@ -21464,7 +21464,7 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "Bersyukur dan berjuang berjalan bersama: gratitude never replaces naming a problem.",
-         "id": "Bersyukur dan berjuang berjalan bersama: rasa syukur tidak pernah menggantikan keberanian menyebut masalah."
+         "id": "Bersyukur dan berjuang bisa berjalan bersama: rasa syukur tidak menggantikan keberanian untuk mengakui masalah."
         }
        }
       },
@@ -21481,7 +21481,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Stretch, then recover, at three scales.</b> Daily: a hard focus block, then a real break. Weekly: hard days and easy days, not seven grey ones. Semester: an intense UAS fortnight, then a genuinely lighter week.",
-         "id": "<b>Dorong, lalu pulihkan, di tiga skala.</b> Harian: satu blok fokus yang berat, lalu rehat yang sungguhan. Mingguan: ada hari berat dan hari ringan, bukan tujuh hari yang serba abu-abu. Semester: dua minggu UAS yang intens, lalu satu minggu yang benar-benar lebih ringan."
+         "id": "<b>Dorong, lalu pulihkan, dalam tiga rentang waktu.</b> Harian: satu blok fokus yang berat, lalu istirahat sungguhan. Mingguan: ada hari berat dan hari ringan, bukan tujuh hari yang semuanya setengah-setengah. Semester: dua minggu UAS yang intens, lalu satu minggu yang benar-benar lebih ringan."
         },
         {
          "en": "<b>The just-manageable stretch.</b> Growth happens when a task is about one notch harder than your current skill: a little out of control, not panicked. Bored and fully in control? Raise the challenge. Too anxious to think? Lower it. Rate challenge and skill from 1 to 10 and aim for challenge ≈ skill + 1.",
@@ -21489,13 +21489,13 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Struggle before you ask.</b> Learning sticks better when you wrestle with a problem before getting help. Give yourself a timed struggle, say 20 minutes, then ask your senior, lecturer or AI tool a <i>specific</i> question.",
-         "id": "<b>Bergulat dulu sebelum bertanya.</b> Pelajaran lebih melekat kalau kamu bergulat dengan sebuah soal sebelum mendapat bantuan. Beri dirimu waktu bergulat yang dibatasi, misalnya 20 menit, lalu ajukan pertanyaan yang <i>spesifik</i> kepada seniormu, dosenmu, atau alat AI."
+         "id": "<b>Berusaha sendiri dulu sebelum bertanya.</b> Pelajaran lebih melekat kalau kamu berusaha memecahkan sebuah soal sebelum mendapat bantuan. Beri dirimu batas waktu, misalnya 20 menit, lalu ajukan pertanyaan yang <i>spesifik</i> kepada senior, dosen, atau aplikasi AI."
         }
        ],
        "after": [
         {
          "en": "<b>When to apply it.</b> When you plan any week with a big demand (UAS, sidang, probation, a product launch), and whenever you notice the grey-zone feeling.",
-         "id": "<b>Kapan menerapkannya.</b> Saat kamu merencanakan minggu apa pun dengan tuntutan besar (UAS, sidang, masa percobaan, peluncuran produk), dan setiap kali kamu merasakan perasaan zona abu-abu itu."
+         "id": "<b>Kapan dipakai.</b> Saat merencanakan minggu apa pun yang tuntutannya besar (UAS, sidang, masa percobaan, peluncuran produk), dan setiap kali kamu merasa semuanya berjalan serba setengah-setengah."
         },
         {
          "en": "<b>Common mistake.</b> Treating rest as a reward you earn only after everything is finished. In the Growth Equation, rest is half of the training.",
@@ -21503,7 +21503,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<i>Evidence note: the stress–recovery–adaptation cycle is well established in exercise science. Its extension to cognitive and emotional skills is a reasonable analogy with good partial support.</i>",
-         "id": "<i>Catatan bukti: siklus stres, pemulihan, dan adaptasi sudah mapan dalam ilmu olahraga. Perluasannya ke keterampilan kognitif dan emosional adalah analogi yang masuk akal dengan dukungan sebagian yang cukup baik.</i>"
+         "id": "<i>Catatan bukti: siklus tekanan, pemulihan, dan adaptasi sudah mapan dalam ilmu olahraga. Penerapannya pada keterampilan berpikir dan emosi adalah analogi yang masuk akal, dan sebagian sudah didukung penelitian.</i>"
         }
        ]
       },
@@ -21546,7 +21546,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Capacity grows",
-           "id": "Kapasitas bertumbuh"
+           "id": "Kapasitas bertambah"
           }
          },
          {
@@ -21562,7 +21562,7 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "Skipping recovery turns the cycle into the downward slope of the stress curve; skipping the stretch leaves you in a grey zone with no growth.",
-         "id": "Melewatkan pemulihan mengubah siklus ini menjadi lereng turun pada kurva stres; melewatkan dorongan membuatmu tertahan di zona abu-abu tanpa pertumbuhan."
+         "id": "Tanpa pemulihan, siklus ini berubah menjadi kelelahan yang makin dalam; tanpa dorongan, kamu tertahan di kondisi serba setengah-setengah dan tidak berkembang."
         },
         "longdesc": {
          "en": "A four-step cycle. A just-manageable demand is followed by deliberate recovery, during which capacity adapts. The next demand is set slightly higher. Skipping recovery turns the cycle into the downward slope of the stress curve; skipping the stretch leaves you in a grey zone with no growth.",
@@ -21583,30 +21583,30 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Move-then-learn.</b> Do 10–20 minutes of brisk walking, stairs or skipping rope, then start your hardest task within the next hour. Don't try to memorise during hard effort; the benefit comes afterwards.",
-         "id": "<b>Bergerak dulu, lalu belajar.</b> Jalan cepat, naik turun tangga, atau lompat tali selama 10–20 menit, lalu mulai tugas tersulitmu dalam satu jam berikutnya. Jangan mencoba menghafal saat sedang bergerak berat; manfaatnya datang sesudahnya."
+         "id": "<b>Bergerak dulu, baru belajar.</b> Jalan cepat, naik turun tangga, atau lompat tali selama 10–20 menit, lalu mulai tugas tersulitmu dalam satu jam berikutnya. Jangan mencoba menghafal sambil bergerak berat; manfaatnya baru terasa sesudahnya."
         },
         {
          "en": "<b>Judge intensity by feel: the talk test.</b> Easy: you could sing. Moderate: you can talk in sentences but not sing. Vigorous: only a few words at a time. More reliable for you than the “220 minus age” formula.",
-         "id": "<b>Nilai intensitas dari rasanya: uji bicara.</b> Ringan: kamu masih bisa bernyanyi. Sedang: kamu bisa bicara dalam kalimat, tetapi tidak bisa bernyanyi. Berat: hanya bisa mengucapkan beberapa kata sekaligus. Cara ini lebih andal untukmu daripada rumus \"220 dikurangi usia\"."
+         "id": "<b>Ukur intensitas dengan uji bicara.</b> Ringan: kamu masih bisa bernyanyi. Sedang: kamu bisa berbicara dalam kalimat utuh, tetapi tidak bisa bernyanyi. Berat: kamu hanya bisa mengucapkan beberapa kata. Cara ini lebih bisa diandalkan daripada rumus \"220 dikurangi usia\"."
         },
         {
          "en": "<b>The weekly target (WHO, 2020):</b> 150–300 minutes of moderate activity, or 75–150 of vigorous, plus two days of muscle strengthening. The minimum viable protocol is the floor; this is the target.",
-         "id": "<b>Target mingguan (WHO, 2020):</b> 150–300 menit aktivitas sedang, atau 75–150 menit aktivitas berat, ditambah dua hari latihan penguatan otot. Protokol minimum adalah batas minimumnya; inilah targetnya."
+         "id": "<b>Target mingguan (WHO, 2020):</b> 150–300 menit aktivitas sedang, atau 75–150 menit aktivitas berat, ditambah dua hari latihan penguatan otot. Protokol minimum adalah batas minimumnya; yang ini targetnya."
         },
         {
          "en": "<b>Start easier than you can.</b> About half of new exercisers drop out within six months, often because they started at an intensity that felt bad. Missing a day is fine. Don't miss two in a row.",
-         "id": "<b>Mulai lebih ringan dari kemampuanmu.</b> Sekitar separuh orang yang baru mulai berolahraga berhenti dalam enam bulan, sering kali karena mereka mulai dengan intensitas yang terasa tidak enak. Melewatkan satu hari tidak apa-apa. Jangan melewatkan dua hari berturut-turut."
+         "id": "<b>Mulai lebih ringan dari kemampuanmu.</b> Sekitar separuh orang yang baru mulai berolahraga berhenti dalam enam bulan, sering kali karena memulai dengan intensitas yang terasa menyiksa. Bolong satu hari tidak apa-apa. Jangan bolong dua hari berturut-turut."
         },
         {
          "en": "<b>Move with people.</b> A futsal group, a UKM, badminton with kos mates. Social exercise is easier to stick to, and it charges the social battery at the same time.",
-         "id": "<b>Bergerak bersama orang lain.</b> Kelompok futsal, UKM, atau main badminton dengan teman satu kos. Olahraga bersama lebih mudah dijalani terus, dan sekaligus mengisi baterai sosialmu."
+         "id": "<b>Bergerak bersama orang lain.</b> Tim futsal, UKM, atau main bulu tangkis dengan teman satu kos. Olahraga bersama lebih mudah dijalani terus, dan sekaligus mengisi baterai sosialmu."
         }
        ],
        "table": {
         "cols": [
          {
           "en": "Heat-smart rule",
-          "id": "Aturan cerdas cuaca panas"
+          "id": "Aturan berolahraga di cuaca panas"
          },
          {
           "en": "Why",
@@ -21618,27 +21618,27 @@ window.MT_LMS['the-map'] = {
          [
           {
            "en": "Train early (before 07:00), late (after 17:00) or indoors",
-           "id": "Berlatih pagi (sebelum 07:00), sore (setelah 17:00), atau di dalam ruangan"
+           "id": "Berolahraga pagi (sebelum 07:00), sore (setelah 17:00), atau di dalam ruangan"
           },
           {
            "en": "Midday heat and humidity raise strain faster than it feels.",
-           "id": "Panas dan kelembapan siang hari menaikkan beban tubuh lebih cepat daripada yang terasa."
+           "id": "Panas dan kelembapan di siang hari membebani tubuh lebih cepat daripada yang terasa."
           }
          ],
          [
           {
            "en": "Give yourself about two weeks of gradual sessions to acclimatise",
-           "id": "Beri dirimu sekitar dua minggu sesi bertahap untuk menyesuaikan diri"
+           "id": "Beri tubuhmu sekitar dua minggu latihan bertahap untuk menyesuaikan diri"
           },
           {
            "en": "Living in a hot city is not the same as training in it.",
-           "id": "Tinggal di kota yang panas tidak sama dengan berlatih di dalamnya."
+           "id": "Tinggal di kota yang panas tidak sama dengan berolahraga di kota itu."
           }
          ],
          [
           {
            "en": "Arrive hydrated, carry water, drink to thirst, add salty food after heavy sweating",
-           "id": "Datang dalam keadaan cukup minum, bawa air, minum saat haus, tambah makanan asin setelah berkeringat banyak"
+           "id": "Pastikan sudah cukup minum sebelum mulai, bawa air, minum saat haus, dan makan makanan asin setelah banyak berkeringat"
           },
           {
            "en": "Don't force large volumes of water: overdrinking is also dangerous.",
@@ -21652,7 +21652,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Cool down and seek help. These are warning signs, not effort.",
-           "id": "Dinginkan tubuh dan cari bantuan. Ini tanda bahaya, bukan tanda sedang berusaha keras."
+           "id": "Dinginkan tubuh dan cari bantuan. Ini tanda bahaya, bukan tanda bahwa kamu sedang berusaha keras."
           }
          ],
          [
@@ -21662,7 +21662,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Illness and stimulants weaken the body's protective brakes.",
-           "id": "Penyakit dan stimulan melemahkan rem pelindung tubuh."
+           "id": "Penyakit dan obat stimulan melemahkan mekanisme pelindung tubuh."
           }
          ]
         ],
@@ -21674,7 +21674,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Common mistake.</b> Treating movement as a luxury that competes with study time. Twenty minutes before the hardest topic usually buys back more than twenty minutes of focus.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menganggap gerak badan sebagai kemewahan yang bersaing dengan waktu belajar. Dua puluh menit sebelum topik tersulit biasanya mengembalikan lebih dari dua puluh menit fokus."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Menganggap olahraga sebagai kemewahan yang mengambil waktu belajar. Dua puluh menit bergerak sebelum topik tersulit biasanya menghasilkan lebih dari dua puluh menit fokus."
         }
        ]
       },
@@ -21708,7 +21708,7 @@ window.MT_LMS['the-map'] = {
       "type": "ring",
       "exhibit": {
        "en": "Exhibit 1: Four systems, one output, usable energy.",
-       "id": "Gambar 1: Empat sistem, satu hasil: energi yang bisa dipakai."
+       "id": "Gambar 1: Empat sistem, satu hasil: energi yang siap dipakai."
       },
       "title": {
        "en": "The energy ring",
@@ -21722,7 +21722,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "A defended window, most nights",
-         "id": "Jam tidur yang dilindungi, hampir setiap malam"
+         "id": "Jam tidur yang dijaga, hampir setiap malam"
         }
        },
        {
@@ -21732,7 +21732,7 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "30 brisk minutes, most days",
-         "id": "30 menit gerak cepat, hampir setiap hari"
+         "id": "30 menit bergerak cukup cepat, hampir setiap hari"
         }
        },
        {
@@ -21752,45 +21752,45 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "Real off-switches: people, nature, play",
-         "id": "Rehat yang sungguhan: orang, alam, bermain"
+         "id": "Istirahat sungguhan: bertemu orang, ke alam, bermain"
         }
        }
       ],
       "longdesc": {
        "en": "A ring of four mutually reinforcing systems (sleep, movement, fuel, recovery) whose combined output is usable energy. Weakening any one degrades the others; the minimum viable protocol sets a floor for each.",
-       "id": "Lingkaran berisi empat sistem yang saling menguatkan (tidur, gerak, asupan, pemulihan) yang hasil gabungannya adalah energi yang bisa dipakai. Melemahnya satu sistem menurunkan yang lain; protokol minimum menetapkan batas minimum untuk masing-masing."
+       "id": "Lingkaran berisi empat sistem yang saling menguatkan: tidur, gerak, asupan, dan pemulihan. Gabungan keempatnya menghasilkan energi yang siap dipakai. Kalau satu sistem melemah, yang lain ikut turun; protokol minimum menetapkan batas minimum untuk masing-masing."
       }
      },
      "checks": [
       {
        "q": {
         "en": "Exam week collides with two interviews. Under this lesson, what happens to your health protocol?",
-        "id": "Minggu ujian bertabrakan dengan dua wawancara. Menurut pelajaran ini, apa yang terjadi pada protokol kesehatanmu?"
+        "id": "Minggu ujianmu bertabrakan dengan dua wawancara. Menurut pelajaran ini, apa yang harus kamu lakukan dengan protokol kesehatanmu?"
        },
        "options": [
         {
          "en": "Pause it: extraordinary weeks justify all-nighters, recover after",
-         "id": "Hentikan dulu: minggu yang luar biasa membenarkan begadang, pulihkan nanti"
+         "id": "Hentikan dulu: minggu yang luar biasa padat membenarkan begadang, pemulihannya nanti saja"
         },
         {
          "en": "Shrink it to its floor (shorter sleep window, one walk) but never to zero",
-         "id": "Kecilkan sampai batas minimumnya (jam tidur lebih pendek, satu kali jalan kaki), tetapi jangan pernah sampai nol"
+         "id": "Perkecil sampai batas minimumnya (tidur lebih pendek, jalan kaki satu kali), tetapi jangan pernah sampai nol"
         },
         {
          "en": "Double it: health matters most under pressure",
-         "id": "Gandakan: kesehatan paling penting saat tertekan"
+         "id": "Lipat gandakan: kesehatan paling penting saat sedang tertekan"
         }
        ],
        "correct": 1,
        "why": {
         "en": "The protocol is designed for worst weeks: it flexes down to a defended floor, because the interviews themselves run on the energy it produces.",
-        "id": "Protokol ini dirancang untuk minggu terburuk: ia bisa mengecil sampai batas minimum yang dilindungi, karena wawancaranya sendiri berjalan dengan energi yang dihasilkan protokol itu."
+        "id": "Protokol ini dirancang untuk minggu terburuk: boleh diperkecil sampai batas minimum yang tetap kamu jaga, karena wawancaramu sendiri bergantung pada energi yang dihasilkan protokol itu."
        }
       },
       {
        "q": {
         "en": "Dina has a statistics exam tomorrow and two hours of good focus left. She also wants to exercise. What fits this lesson best?",
-        "id": "Dina ujian statistik besok dan masih punya dua jam fokus yang baik. Ia juga ingin berolahraga. Mana yang paling sesuai dengan pelajaran ini?"
+        "id": "Dina ujian statistik besok dan masih punya dua jam dengan fokus yang baik. Ia juga ingin berolahraga. Mana yang paling sesuai dengan pelajaran ini?"
        },
        "options": [
         {
@@ -21803,7 +21803,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Skip movement; it wastes study time",
-         "id": "Lewati olahraga; itu membuang waktu belajar"
+         "id": "Tidak usah berolahraga; itu membuang waktu belajar"
         },
         {
          "en": "A 90-minute high-intensity session to reset",
@@ -21813,13 +21813,13 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Complex learning suffers during hard effort; the benefit comes in the window after moderate movement.",
-        "id": "Belajar materi yang rumit terganggu saat bergerak berat; manfaatnya datang sesudah gerak yang sedang."
+        "id": "Mempelajari materi yang rumit sambil bergerak berat tidak efektif; manfaatnya baru terasa setelah bergerak dengan intensitas sedang."
        }
       },
       {
        "q": {
         "en": "Raka's evening futsal feels unusually heavy after a full day of thesis revisions, although he slept well. The best interpretation is:",
-        "id": "Futsal malam Raka terasa luar biasa berat setelah seharian merevisi skripsi, padahal tidurnya cukup. Tafsiran terbaiknya adalah:"
+        "id": "Futsal malam Raka terasa luar biasa berat setelah seharian merevisi skripsi, padahal tidurnya cukup. Penjelasan terbaiknya adalah:"
        },
        "options": [
         {
@@ -21828,7 +21828,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Mental fatigue has turned up his perceived effort; plan the session lighter and don't read it as decline",
-         "id": "Kelelahan mental menaikkan usaha yang ia rasakan; rencanakan sesi yang lebih ringan dan jangan menganggapnya sebagai kemunduran"
+         "id": "Lelah pikiran menambah rasa beratnya; rencanakan sesi yang lebih ringan dan jangan menganggapnya sebagai kemunduran"
         },
         {
          "en": "He should take a painkiller before games",
@@ -21836,24 +21836,24 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "He is unmotivated and should quit futsal",
-         "id": "Ia tidak termotivasi dan sebaiknya berhenti futsal"
+         "id": "Ia tidak punya motivasi dan sebaiknya berhenti futsal"
         }
        ],
        "correct": 1,
        "why": {
         "en": "Perceived effort rises after demanding mental work; the right lever is the plan, not the verdict.",
-        "id": "Usaha yang dirasakan naik setelah kerja pikiran yang berat; cara yang tepat adalah rencananya, bukan vonisnya."
+        "id": "Rasa berat bertambah setelah seharian berpikir keras; yang perlu diubah adalah rencananya, bukan penilaian atas dirinya."
        }
       },
       {
        "q": {
         "en": "It is 1 p.m. in Surabaya, very hot and humid. Sari recovered from a fever yesterday and wants to “push through” a run with self-talk. Best advice?",
-        "id": "Pukul 13.00 di Surabaya, sangat panas dan lembap. Sari baru sembuh dari demam kemarin dan ingin \"memaksakan diri\" lari sambil menyemangati diri sendiri. Saran terbaiknya?"
+        "id": "Pukul 13.00 di Surabaya, cuaca sangat panas dan lembap. Sari baru sembuh dari demam kemarin dan ingin \"memaksakan diri\" lari sambil menyemangati diri sendiri. Apa saran terbaiknya?"
        },
        "options": [
         {
          "en": "Self-talk will raise her heat tolerance safely",
-         "id": "Kata-kata penyemangat akan menaikkan daya tahannya terhadap panas dengan aman"
+         "id": "Kalimat penyemangat akan menaikkan daya tahannya terhadap panas dengan aman"
         },
         {
          "en": "Drink as much water as possible and go",
@@ -21861,7 +21861,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Postpone. Illness plus heat raises heatstroke risk. Run easy, early, once she's well",
-         "id": "Tunda dulu. Sakit ditambah panas menaikkan risiko sengatan panas. Lari santai, di pagi hari, setelah ia benar-benar sehat"
+         "id": "Tunda dulu. Baru sembuh ditambah cuaca panas menaikkan risiko sengatan panas. Lari santai saja di pagi hari, setelah ia benar-benar sehat"
         },
         {
          "en": "Run in extra layers to sweat more",
@@ -21871,7 +21871,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Illness and heat weaken the body's protective brakes; self-talk must never override heat warning signs.",
-        "id": "Penyakit dan panas melemahkan rem pelindung tubuh; kata-kata penyemangat tidak boleh mengalahkan tanda bahaya akibat panas."
+        "id": "Penyakit dan panas melemahkan mekanisme pelindung tubuh; kalimat penyemangat tidak boleh mengalahkan tanda bahaya akibat panas."
        }
       }
      ],
@@ -21881,7 +21881,7 @@ window.MT_LMS['the-map'] = {
      },
      "outcomeDetail": {
       "en": "By the end you can take a dated reading of your own energy, explain how capacity grows (stress plus rest), find your sleep need, use movement to think better, plan a demanding week with the effort dial, and save a Minimum Viable Protocol with a floor and a target version.",
-      "id": "Di akhir pelajaran ini, kamu bisa mencatat kondisi energimu sendiri lengkap dengan tanggalnya, menjelaskan bagaimana kapasitas tumbuh (stres ditambah istirahat), menemukan kebutuhan tidurmu, memakai gerak badan agar berpikir lebih baik, merencanakan minggu yang berat dengan penentu rasa berat, dan menyimpan Protokol Minimum dalam versi batas minimum dan versi target."
+      "id": "Di akhir pelajaran ini, kamu bisa mencatat kondisi energimu lengkap dengan tanggalnya, menjelaskan cara kapasitas bertambah (tekanan ditambah istirahat), menemukan kebutuhan tidurmu, memakai gerak badan untuk berpikir lebih baik, merencanakan minggu yang berat dengan penentu rasa berat, dan menyimpan Protokol Minimum dalam versi batas minimum dan versi target."
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.2, where the energy you protect here meets real pressure:",
@@ -21896,14 +21896,14 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "The first two sections of your Sustainable Performance Plan: a dated energy baseline and your Minimum Viable Protocol in floor and target versions. Written here, kept on this device, and reviewed weekly.",
-       "id": "Dua bagian pertama Rencana Kinerja Berkelanjutanmu: catatan dasar energi lengkap dengan tanggal, dan Protokol Minimum dalam versi batas minimum dan versi target. Ditulis di sini, disimpan di perangkat ini, dan ditinjau setiap minggu."
+       "id": "Dua bagian pertama Rencana Kinerja Berkelanjutanmu: catatan awal kondisi energimu lengkap dengan tanggal, dan Protokol Minimum dalam versi batas minimum dan versi target. Kamu menulisnya di sini, tersimpan di perangkat ini, dan kamu tinjau setiap minggu."
       },
       "sections": [
        {
         "id": "energy",
         "title": {
          "en": "1 · Energy baseline",
-         "id": "1 · Catatan dasar energi"
+         "id": "1 · Catatan awal kondisi energi"
         },
         "lead": {
          "en": "Take the reading today; take it again in seven days.",
@@ -21926,7 +21926,7 @@ window.MT_LMS['the-map'] = {
           "id": "battery",
           "label": {
            "en": "Energy score (statements rated 4–5 count as true, out of 9)",
-           "id": "Skor energi (pernyataan bernilai 4–5 dihitung benar, dari 9)"
+           "id": "Skor energi (jumlah pernyataan yang kamu beri nilai 4–5, dari 9)"
           },
           "hint": {
            "en": "e.g. 5/9 · running low",
@@ -21950,11 +21950,11 @@ window.MT_LMS['the-map'] = {
           "id": "signals",
           "label": {
            "en": "Overload signals present right now",
-           "id": "Tanda kelebihan beban yang ada saat ini"
+           "id": "Tanda kelebihan beban yang kamu alami saat ini"
           },
           "hint": {
            "en": "unrefreshing sleep · irritability · withdrawing from people you like · repetitive loops · body symptoms",
-           "id": "tidur tidak menyegarkan · mudah tersinggung · menarik diri dari orang yang kamu sukai · pikiran berputar-putar · keluhan fisik"
+           "id": "tidur tidak menyegarkan · mudah kesal · menarik diri dari orang yang kamu sukai · pikiran berputar-putar · keluhan fisik"
           },
           "rows": 2
          }
@@ -21979,7 +21979,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. sleep 23:30–06:00 · one 15-min walk · one real lunch · 10 min outside",
-           "id": "mis. tidur 23:30–06:00 · satu kali jalan kaki 15 menit · satu kali makan siang yang layak · 10 menit di luar ruangan"
+           "id": "mis. tidur 23:30–06:00 · jalan kaki 15 menit satu kali · makan siang lengkap satu kali · 10 menit di luar ruangan"
           },
           "rows": 3
          },
@@ -21999,11 +21999,11 @@ window.MT_LMS['the-map'] = {
           "id": "template",
           "label": {
            "en": "Effort template for my next long task (start / middle / end, self-talk, turn-back rules)",
-           "id": "Templat usaha untuk tugas panjangku berikutnya (awal / tengah / akhir, kata-kata penyemangat, aturan putar balik)"
+           "id": "Templat usaha untuk tugas panjangku berikutnya (awal / tengah / akhir, kalimat penyemangat, aturan putar balik)"
           },
           "hint": {
            "en": "e.g. 4/10 → 7/10 → 8/10 · “Santai, ritme dulu” · stop at dizziness or two nights without sleep",
-           "id": "mis. 4/10 → 7/10 → 8/10 · \"Santai, ritme dulu\" · berhenti kalau pusing atau dua malam tidak tidur"
+           "id": "mis. 4/10 → 7/10 → 8/10 · \"Santai, cari ritme dulu\" · berhenti kalau pusing atau dua malam tidak tidur"
           },
           "rows": 3
          }
@@ -22025,7 +22025,7 @@ window.MT_LMS['the-map'] = {
         "kind": "checklist",
         "title": {
          "en": "Defend the sleep window",
-         "id": "Lindungi jam tidurmu"
+         "id": "Jaga jam tidurmu"
         },
         "desc": {
          "en": "Five habits, one week.",
@@ -22034,7 +22034,7 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "No caffeine in the 5–6 hours before planned sleep",
-          "id": "Tanpa kafein dalam 5–6 jam sebelum jam tidur yang direncanakan"
+          "id": "Tidak minum kafein dalam 5–6 jam sebelum jam tidur yang direncanakan"
          },
          {
           "en": "Phone charging out of reach; a physical alarm clock",
@@ -22042,7 +22042,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Daylight in the morning; dim screens in the last hour",
-          "id": "Cahaya matahari di pagi hari; layar diredupkan di satu jam terakhir"
+          "id": "Kena sinar matahari di pagi hari; layar diredupkan pada satu jam terakhir"
          },
          {
           "en": "Naps of 10–30 minutes only, never late afternoon",
@@ -22058,7 +22058,7 @@ window.MT_LMS['the-map'] = {
         "kind": "guide",
         "title": {
          "en": "Heat-smart card",
-         "id": "Kartu cerdas cuaca panas"
+         "id": "Kartu olahraga di cuaca panas"
         },
         "desc": {
          "en": "Keep it on your phone.",
@@ -22067,15 +22067,15 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Train before 07:00, after 17:00, or indoors",
-          "id": "Berlatih sebelum 07:00, setelah 17:00, atau di dalam ruangan"
+          "id": "Berolahraga sebelum 07:00, setelah 17:00, atau di dalam ruangan"
          },
          {
           "en": "Two weeks of gradual sessions to acclimatise",
-          "id": "Dua minggu sesi bertahap untuk menyesuaikan diri"
+          "id": "Dua minggu latihan bertahap untuk menyesuaikan diri"
          },
          {
           "en": "Arrive hydrated; drink to thirst; salty food after heavy sweating; never force water",
-          "id": "Datang dalam keadaan cukup minum; minum saat haus; makanan asin setelah berkeringat banyak; jangan memaksakan minum"
+          "id": "Cukup minum sebelum mulai; minum saat haus; makanan asin setelah banyak berkeringat; jangan memaksakan minum"
          },
          {
           "en": "STOP at dizziness, confusion, nausea, severe headache, cramps, or when sweating stops",
@@ -22095,24 +22095,24 @@ window.MT_LMS['the-map'] = {
         },
         "desc": {
          "en": "If you want to go further.",
-         "id": "Kalau kamu ingin mendalami."
+         "id": "Kalau kamu ingin mendalaminya."
         },
         "body": [
          {
           "en": "WHO guidelines on physical activity and sedentary behaviour (2020): the 150–300 minute target",
-          "id": "Pedoman WHO tentang aktivitas fisik dan perilaku menetap (2020): target 150–300 menit"
+          "id": "Pedoman WHO tentang aktivitas fisik dan perilaku kurang gerak (2020): target 150–300 menit"
          },
          {
           "en": "Stulberg & Magness, Peak Performance: stress, rest and sleep",
-          "id": "Stulberg & Magness, Peak Performance: stres, istirahat, dan tidur"
+          "id": "Stulberg & Magness, Peak Performance: tekanan, istirahat, dan tidur"
          },
          {
           "en": "Hutchinson, Endure: perceived effort and heat",
-          "id": "Hutchinson, Endure: usaha yang dirasakan dan panas"
+          "id": "Hutchinson, Endure: rasa berat dan panas"
          },
          {
           "en": "Ratey, Spark: movement and learning, starting and sticking with exercise",
-          "id": "Ratey, Spark: gerak dan belajar, memulai dan bertahan berolahraga"
+          "id": "Ratey, Spark: gerak dan belajar, cara memulai dan terus berolahraga"
          }
         ]
        }
@@ -22130,15 +22130,15 @@ window.MT_LMS['the-map'] = {
        },
        "weak": {
         "en": "“I'll cut sleep to five hours, skip tutoring prep, study until 2 a.m. every night and catch up on rest after Friday. Coffee will carry me.”",
-        "id": "\"Aku akan memangkas tidur jadi lima jam, tidak menyiapkan bahan les, belajar sampai jam 2 pagi setiap malam, dan membayar utang istirahat setelah Jumat. Kopi yang akan menolongku.\""
+        "id": "\"Aku akan tidur lima jam saja, tidak menyiapkan bahan les, belajar sampai jam 2 pagi setiap malam, dan baru istirahat setelah Jumat. Kopi yang akan menolongku.\""
        },
        "strong": {
         "en": "“Protocol at its floor: sleep 23:30–06:00, no caffeine after 15:00. Each day starts with a 15-minute walk, then the hardest subject first. Two 50-minute focus blocks before lunch with the phone in my bag. Tutoring stays, but I'll reuse last term's worksheets. Bab 4 gets one 45-minute block on Tuesday and Thursday, and I'll message Pak Arif on Wednesday with progress. Saturday afternoon is off: futsal and makan bareng.”",
-        "id": "\"Protokol di batas minimumnya: tidur 23:30–06:00, tanpa kafein setelah 15:00. Setiap hari dimulai dengan jalan kaki 15 menit, lalu mata kuliah tersulit lebih dulu. Dua blok fokus 50 menit sebelum makan siang dengan ponsel di dalam tas. Les tetap jalan, tapi aku pakai lagi lembar kerja semester lalu. Bab 4 dapat satu blok 45 menit hari Selasa dan Kamis, dan aku akan mengabari Pak Arif soal perkembangannya hari Rabu. Sabtu sore libur: futsal dan makan bareng.\""
+        "id": "\"Protokol di batas minimumnya: tidur 23:30–06:00, tanpa kafein setelah 15:00. Setiap hari kumulai dengan jalan kaki 15 menit, lalu mata kuliah tersulit lebih dulu. Dua blok fokus 50 menit sebelum makan siang, dengan ponsel di dalam tas. Les tetap jalan, tapi aku pakai lagi lembar kerja semester lalu. Bab 4 kukerjakan dalam satu blok 45 menit hari Selasa dan Kamis, dan aku akan mengabari Pak Arif soal perkembangannya hari Rabu. Sabtu sore libur: futsal dan makan bareng.\""
        },
        "why": {
         "en": "The strong plan shrinks the protocol to a floor but keeps it above zero, puts movement before demanding study, protects consolidation sleep, sizes the challenges, and puts recovery in after the peak. The weak plan borrows energy from the days the exams need it most.",
-        "id": "Rencana yang kuat mengecilkan protokol sampai batas minimum tetapi tetap di atas nol, menaruh gerak badan sebelum belajar yang berat, melindungi tidur yang memantapkan hasil belajar, mengukur besar tantangannya, dan menaruh pemulihan setelah puncaknya. Rencana yang lemah meminjam energi dari hari-hari ketika ujian paling membutuhkannya."
+        "id": "Rencana yang kuat memperkecil protokol sampai batas minimum tetapi tidak sampai nol, menaruh gerak badan sebelum belajar yang berat, menjaga tidur yang menguatkan ingatan, memperhitungkan besarnya tantangan, dan menaruh pemulihan setelah puncaknya. Rencana yang lemah menghabiskan energi justru di hari-hari ketika ujian paling membutuhkannya."
        }
       }
      ],
@@ -22147,7 +22147,7 @@ window.MT_LMS['the-map'] = {
       "placement": "after-sections",
       "title": {
        "en": "In focus: Raka's 3/9",
-       "id": "Sorotan: Raka di angka 3/9"
+       "id": "Sorotan: Raka di skor 3/9"
       },
       "body": [
        {
@@ -22156,11 +22156,11 @@ window.MT_LMS['the-map'] = {
        },
        {
         "en": "He does what the two-step response says. <i>Subtract first:</i> he moves one tutoring session to the following week and defends 23:30–06:00 for four nights. <i>Then talk:</i> he tells his kos mate Dimas how the week is going, and they walk to the warung together each evening.",
-        "id": "Ia menjalankan respons dua langkah. <i>Kurangi dulu:</i> ia memindahkan satu sesi les ke minggu berikutnya dan melindungi jam tidur 23:30–06:00 selama empat malam. <i>Lalu bicara:</i> ia bercerita kepada Dimas, teman satu kosnya, tentang minggu yang sedang ia jalani, dan setiap malam mereka berjalan kaki bersama ke warung."
+        "id": "Ia menjalankan dua langkah itu. <i>Kurangi dulu:</i> ia memindahkan satu sesi les ke minggu berikutnya dan menjaga jam tidur 23:30–06:00 selama empat malam. <i>Lalu bicarakan:</i> ia bercerita kepada Dimas, teman satu kosnya, tentang minggu yang sedang ia jalani, dan setiap malam mereka berjalan kaki bersama ke warung."
        },
        {
         "en": "On Saturday his score is <b>6/9</b>. He also notices something the lesson predicted: his Bab 4 writing on Friday went faster after the evening walk than after the coffee.",
-        "id": "Hari Sabtu skornya naik menjadi <b>6/9</b>. Ia juga memperhatikan sesuatu yang sudah diperkirakan pelajaran ini: menulis Bab 4 hari Jumat terasa lebih lancar setelah jalan kaki sore daripada setelah minum kopi."
+        "id": "Hari Sabtu skornya naik menjadi <b>6/9</b>. Ia juga menyadari sesuatu yang sudah dibahas di pelajaran ini: menulis Bab 4 hari Jumat terasa lebih lancar setelah jalan kaki sore daripada setelah minum kopi."
        }
       ]
      },
@@ -22172,11 +22172,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "In the Energy Planner below, take the nine-statement energy check from the slides above (count a statement as true if you rated it 4 or 5), rate each energy-ring system 1–5, and tick any overload signals present. Decide what your lowest-rated system is before you reveal.",
-        "id": "Di Perencana Energi di bawah, isi cek energi sembilan pernyataan dari slide di atas (hitung sebuah pernyataan benar kalau kamu memberinya nilai 4 atau 5), beri nilai 1–5 untuk setiap sistem dalam lingkaran energi, lalu centang tanda kelebihan beban yang sedang ada. Tentukan sistem mana yang nilainya paling rendah sebelum membuka pembahasan."
+        "id": "Di Perencana Energi di bawah, isi cek energi berisi sembilan pernyataan dari slide di atas (hitung sebuah pernyataan kalau kamu memberinya nilai 4 atau 5), beri nilai 1–5 untuk setiap sistem dalam lingkaran energi, lalu centang tanda kelebihan beban yang sedang kamu alami. Tentukan sistem mana yang nilainya paling rendah sebelum membuka pembahasan."
        },
        "debrief": {
         "en": "Your lowest-rated system is usually where the next 10% of energy is hiding. A single reading is a snapshot. The trend over four weekly readings is what tells you something, so take it again in seven days and compare.",
-        "id": "Sistem dengan nilai terendah biasanya menjadi tempat 10% energi berikutnya bersembunyi. Satu kali pencatatan hanyalah potret sesaat. Pola dari empat kali pencatatan mingguan itulah yang memberi tahu sesuatu, jadi catat lagi tujuh hari kemudian dan bandingkan."
+        "id": "Sistem dengan nilai terendah biasanya menjadi sumber tambahan energi yang paling mudah kamu dapat. Satu kali pencatatan hanyalah potret sesaat. Polanya baru terlihat dari empat kali pencatatan mingguan, jadi catat lagi tujuh hari kemudian dan bandingkan."
        }
       },
       {
@@ -22190,21 +22190,21 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "If your floor is something you would actually skip in a hard week, it isn't a floor. Make it smaller until you'd keep it on your worst day. The target can be ambitious; the floor must be unbreakable.",
-        "id": "Kalau batas minimummu masih sesuatu yang akan kamu lewatkan di minggu yang berat, itu bukan batas minimum. Perkecil sampai kamu yakin tetap menjalankannya di hari terburukmu. Targetnya boleh ambisius; batas minimumnya harus tidak bisa dilanggar."
+        "id": "Kalau batas minimummu masih mungkin kamu lewatkan di minggu yang berat, itu belum batas minimum. Perkecil sampai kamu yakin tetap menjalankannya di hari terburukmu. Targetnya boleh ambisius; batas minimumnya tidak boleh dilanggar."
        }
       },
       {
        "h": {
         "en": "Drill 3: Run the move-then-learn experiment (over six study sessions)",
-        "id": "Latihan 3: Jalankan eksperimen bergerak dulu, lalu belajar (selama enam sesi belajar)"
+        "id": "Latihan 3: Coba bergerak dulu, baru belajar (selama enam sesi belajar)"
        },
        "body": {
         "en": "On three sessions, take 15 minutes of brisk movement before the hardest topic. On three, start without it. End each with the same 10-question self-quiz and note minutes-to-focus.",
-        "id": "Di tiga sesi, bergeraklah cepat selama 15 menit sebelum topik tersulit. Di tiga sesi lainnya, langsung mulai tanpa bergerak. Tutup setiap sesi dengan kuis mandiri 10 soal yang sama dan catat berapa menit sampai kamu fokus."
+        "id": "Di tiga sesi, bergeraklah cukup cepat selama 15 menit sebelum mengerjakan topik tersulit. Di tiga sesi lainnya, langsung mulai tanpa bergerak. Tutup setiap sesi dengan kuis mandiri 10 soal yang sama, dan catat berapa menit yang kamu butuhkan sampai bisa fokus."
        },
        "debrief": {
         "en": "One person's six sessions aren't proof of anything general, but they are good evidence about you. Most learners find minutes-to-focus drops even when quiz scores barely move. Keep whichever version works for you.",
-        "id": "Enam sesi dari satu orang tidak membuktikan apa pun secara umum, tetapi itu bukti yang bagus tentang dirimu. Sebagian besar pelajar mendapati waktu untuk mulai fokus berkurang meski skor kuisnya hampir tidak berubah. Pertahankan versi mana pun yang paling cocok untukmu."
+        "id": "Enam sesi dari satu orang tidak membuktikan apa pun secara umum, tetapi cukup sebagai bukti tentang dirimu sendiri. Kebanyakan pelajar mendapati bahwa mereka lebih cepat fokus, walaupun skor kuisnya hampir tidak berubah. Pertahankan cara yang paling cocok untukmu."
        }
       },
       {
@@ -22214,11 +22214,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "For your next long task, write the expected effort at the start, middle and end, two self-talk phrases per stage, and two turn-back rules.",
-        "id": "Untuk tugas panjangmu berikutnya, tulis seberapa berat usaha yang kamu perkirakan di awal, tengah, dan akhir, dua frasa penyemangat untuk setiap tahap, dan dua aturan putar balik."
+        "id": "Untuk tugas panjangmu berikutnya, tulis perkiraan rasa beratnya di awal, tengah, dan akhir, dua kalimat penyemangat untuk setiap tahap, dan dua aturan putar balik."
        },
        "debrief": {
         "en": "When the middle feels hard, check it against the template before you decide anything. Most people quit in the middle because they hadn't expected the middle.",
-        "id": "Ketika bagian tengah terasa berat, cocokkan dulu dengan templatnya sebelum memutuskan apa pun. Kebanyakan orang menyerah di tengah karena mereka tidak mengira bagian tengah akan seberat itu."
+        "id": "Ketika bagian tengah terasa berat, cocokkan dulu dengan templatmu sebelum memutuskan apa pun. Kebanyakan orang menyerah di tengah karena tidak menyangka bagian tengah akan seberat itu."
        }
       },
       {
@@ -22232,7 +22232,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Your lowest-rated system is usually where the next 10% of energy is hiding. A single reading is a snapshot. The trend over four weekly readings is what tells you something, so take it again in seven days and compare.",
-        "id": "Sistem dengan nilai terendah biasanya menjadi tempat 10% energi berikutnya bersembunyi. Satu kali pencatatan hanyalah potret sesaat. Pola dari empat kali pencatatan mingguan itulah yang memberi tahu sesuatu, jadi catat lagi tujuh hari kemudian dan bandingkan."
+        "id": "Sistem dengan nilai terendah biasanya menjadi sumber tambahan energi yang paling mudah kamu dapat. Satu kali pencatatan hanyalah potret sesaat. Polanya baru terlihat dari empat kali pencatatan mingguan, jadi catat lagi tujuh hari kemudian dan bandingkan."
        }
       }
      ],
@@ -22241,21 +22241,21 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Saving recovery for “after everything is done”",
-         "id": "Menyimpan pemulihan untuk \"setelah semuanya selesai\""
+         "id": "Menunda pemulihan sampai \"semuanya selesai\""
         },
         "fix": {
          "en": "Put recovery in after each peak: daily, weekly, after exams. It is half the training.",
-         "id": "Taruh pemulihan setelah setiap puncak: harian, mingguan, setelah ujian. Pemulihan adalah separuh dari latihannya."
+         "id": "Jadwalkan pemulihan setelah setiap puncak: harian, mingguan, setelah ujian. Pemulihan adalah separuh dari latihannya."
         }
        },
        {
         "h": {
          "en": "Reading a hard day as a character flaw",
-         "id": "Menganggap hari yang berat sebagai cacat karakter"
+         "id": "Menganggap hari yang berat sebagai kelemahan diri"
         },
         "fix": {
          "en": "Check the dial (sleep, heat, food, mental load) first, then adjust the plan rather than the verdict.",
-         "id": "Periksa dulu penyebabnya (tidur, panas, makanan, beban pikiran), lalu sesuaikan rencananya, bukan vonisnya."
+         "id": "Periksa dulu penyebabnya (tidur, panas, makanan, beban pikiran), lalu ubah rencananya, bukan penilaian atas dirimu."
         }
        },
        {
@@ -22265,7 +22265,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Start easier than you can; use the talk test; don't miss two days in a row.",
-         "id": "Mulai lebih ringan dari kemampuanmu; pakai uji bicara; jangan melewatkan dua hari berturut-turut."
+         "id": "Mulai lebih ringan dari kemampuanmu; pakai uji bicara; jangan bolong dua hari berturut-turut."
         }
        },
        {
@@ -22275,7 +22275,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Drink to thirst, arrive hydrated, train in the cool hours, and stop at the warning signs.",
-         "id": "Minum saat haus, datang dalam keadaan cukup minum, berlatih di jam-jam yang sejuk, dan berhenti saat muncul tanda bahaya."
+         "id": "Minum saat haus, pastikan cukup minum sebelum mulai, berolahraga pada jam yang sejuk, dan berhenti saat muncul tanda bahaya."
         }
        }
       ]
@@ -22288,7 +22288,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Capacity grows when a demand one notch above your level is followed by enough recovery to adapt.",
-        "id": "Kapasitas tumbuh ketika tuntutan satu tingkat di atas kemampuanmu diikuti pemulihan yang cukup untuk beradaptasi."
+        "id": "Kapasitas bertambah ketika tuntutan satu tingkat di atas kemampuanmu diikuti pemulihan yang cukup."
        }
       },
       {
@@ -22298,7 +22298,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The gap between your natural sleep need and the sleep you actually get, accumulated across a week.",
-        "id": "Selisih antara kebutuhan tidur alamimu dan tidur yang benar-benar kamu dapat, yang menumpuk sepanjang minggu."
+        "id": "Selisih antara kebutuhan tidurmu dan tidur yang benar-benar kamu dapat, yang menumpuk sepanjang minggu."
        }
       },
       {
@@ -22308,17 +22308,17 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A free way to judge exercise intensity: you can sing (easy), talk (moderate) or say only a few words (vigorous).",
-        "id": "Cara gratis untuk menilai intensitas olahraga: kamu masih bisa bernyanyi (ringan), bicara (sedang), atau hanya bisa mengucapkan beberapa kata (berat)."
+        "id": "Cara gratis untuk mengukur intensitas olahraga: kamu masih bisa bernyanyi (ringan), berbicara (sedang), atau hanya bisa mengucapkan beberapa kata (berat)."
        }
       },
       {
        "term": {
         "en": "perceived effort",
-        "id": "usaha yang dirasakan"
+        "id": "rasa berat"
        },
        "def": {
         "en": "How hard a task feels, which, together with motivation, decides how long you keep going.",
-        "id": "Seberapa berat sebuah tugas terasa, yang bersama motivasi menentukan berapa lama kamu terus bertahan."
+        "id": "Seberapa berat sebuah tugas terasa. Bersama motivasi, rasa berat menentukan berapa lama kamu sanggup bertahan."
        }
       },
       {
@@ -22328,7 +22328,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Your written expectation of how hard each stage of a long task will feel, used to pace it.",
-        "id": "Perkiraan tertulismu tentang seberapa berat setiap tahap tugas panjang akan terasa, yang dipakai untuk mengatur temponya."
+        "id": "Perkiraan tertulis tentang seberapa berat setiap tahap sebuah tugas panjang akan terasa, yang kamu pakai untuk mengatur tenaga."
        }
       },
       {
@@ -22338,7 +22338,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Stress + rest = growth: capacity grows when a just-manageable demand is followed by enough recovery to adapt.",
-        "id": "Stres + istirahat = pertumbuhan: kapasitas tumbuh ketika tuntutan yang masih tertangani diikuti pemulihan yang cukup untuk beradaptasi."
+        "id": "Tekanan + istirahat = pertumbuhan: kapasitas bertambah ketika tuntutan yang masih sanggup kamu tangani diikuti pemulihan yang cukup."
        }
       }
      ],
@@ -23355,7 +23355,7 @@ window.MT_LMS['the-map'] = {
      },
      "outcomeDetail": {
       "en": "By the end you can separate a stressor from the stress it causes, do a cool-down in 2, 10 or 30 minutes, plan what you control and reframe what you cannot, name three values and act on one on a low-energy day, regain focus with the ten-second reset and defusion, and recognise when to involve someone else.",
-      "id": "Di akhir pelajaran kamu bisa memisahkan pemicu stres dari stres yang ditimbulkannya, melakukan pendinginan dalam 2, 10, atau 30 menit, merencanakan yang bisa kamu kendalikan dan meubah cara pandangmu terhadap yang tidak, menyebutkan tiga nilai dan bertindak sesuai salah satunya di hari yang lesu, kembali fokus dengan reset sepuluh detik dan defusi, serta mengenali kapan perlu melibatkan orang lain."
+      "id": "Di akhir pelajaran kamu bisa memisahkan pemicu stres dari stres yang ditimbulkannya, melakukan pendinginan dalam 2, 10, atau 30 menit, merencanakan yang bisa kamu kendalikan dan mengubah cara pandangmu terhadap yang tidak, menyebutkan tiga nilai dan bertindak sesuai salah satunya di hari yang lesu, kembali fokus dengan reset sepuluh detik dan defusi, serta mengenali kapan perlu melibatkan orang lain."
      },
      "overview": {
       "en": "Lesson 5.1 gave you the energy systems. This lesson is about what happens when pressure hits them: a sidang, a rejection email, a supervisor's sharp comment, three deadlines in one week. You'll learn why finishing the task doesn't switch off the stress, how to cool your body down, how to pick the right response for problems you can and can't control, and how to keep acting on what matters to you even when you don't feel confident. These are trainable skills. Elite performers practise them, and so can you. <b>Original version.</b> Lesson 5.1 gave you the energy systems. This lesson is about what happens when pressure hits them: a sidang, a rejection email, a supervisor's sharp comment, three deadlines in one week. You'll learn why finishing the task doesn't switch off the stress, how to let your body finish, how to pick the right response for problems you can and can't control, and how to keep acting on what matters to you even when you don't feel confident. These are trainable skills. Elite performers practise them, and so can you.",
@@ -23401,11 +23401,11 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>What it looks like.</b> You finish UAS week and expect relief. Instead you get sick on the first day of the holiday, can't sleep, or feel flat for days. That isn't weakness. It is an alarm nobody switched off.",
-         "id": "<b>Seperti apa wujudnya.</b> Kamu menyelesaikan minggu UAS dan berharap lega. Yang terjadi malah jatuh sakit di hari pertama libur, susah tidur, atau merasa hampa berhari-hari. Itu bukan kelemahan. Itu alarm yang belum dimatikan siapa pun."
+         "id": "<b>Seperti apa contohnya.</b> Kamu melewati minggu UAS dan berharap merasa lega. Yang terjadi malah jatuh sakit di hari pertama libur, susah tidur, atau merasa hampa berhari-hari. Itu bukan kelemahan. Itu alarm yang belum dimatikan."
         },
         {
          "en": "<b>When to apply it.</b> After any stressful event, whether or not the problem is solved.",
-         "id": "<b>Kapan menerapkannya.</b> Setelah setiap peristiwa yang menegangkan, entah masalahnya sudah selesai atau belum."
+         "id": "<b>Kapan dipakai.</b> Setelah setiap peristiwa yang menegangkan, entah masalahnya sudah selesai atau belum."
         },
         {
          "en": "<b>Common mistake.</b> Thinking “it's done now, I should feel fine” and blaming yourself when you don't.",
@@ -23415,7 +23415,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<i>Evidence note: the difference between a stressor and the stress response is standard stress physiology. “Switching the alarm off” is a picture, not a measured endpoint. Read it as “help your body come down”.</i>",
-         "id": "<i>Catatan bukti: perbedaan antara pemicu stres dan respons stres adalah fisiologi stres yang baku. “Mematikan alarm” adalah gambaran, bukan titik akhir yang terukur. Bacalah sebagai “bantu tubuhmu turun kembali”.</i>"
+         "id": "<i>Catatan bukti: perbedaan antara pemicu stres dan respons stres sudah baku dalam ilmu fisiologi. “Mematikan alarm” hanyalah perumpamaan, bukan titik akhir yang bisa diukur. Artinya: “bantu tubuhmu kembali tenang”.</i>"
         }
        ]
       },
@@ -23432,15 +23432,15 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Other things that help some people.</b> A good cry somewhere safe, music, drawing, cooking, time with a pet. For many Indonesian learners, prayer, dzikir and worship are how the body settles. Put on your menu what is yours; nobody here prescribes it.",
-         "id": "<b>Hal lain yang menolong sebagian orang.</b> Menangis sepuasnya di tempat yang aman, musik, menggambar, memasak, bermain dengan hewan peliharaan. Bagi banyak pembelajar Indonesia, doa, dzikir, dan ibadah adalah cara tubuh menjadi tenang. Masukkan ke menumu apa yang memang milikmu; tidak ada yang mewajibkannya di sini."
+         "id": "<b>Hal lain yang menolong sebagian orang.</b> Menangis sepuasnya di tempat yang aman, mendengarkan musik, menggambar, memasak, bermain dengan hewan peliharaan. Bagi banyak pembelajar di Indonesia, doa, zikir, dan ibadah juga menenangkan tubuh. Masukkan ke daftarmu apa yang memang cocok untukmu; tidak ada yang wajib di sini."
         },
         {
          "en": "<b>How to practise.</b> Build a personal menu with one option per size and use one every day, not only at weekends. Rate stress 0–10 before and after. A drop of two points or more means it works for you. If an option does nothing after three tries, pick another. People differ.",
-         "id": "<b>Cara berlatih.</b> Susun menu pribadi dengan satu pilihan per ukuran dan pakai satu setiap hari, bukan hanya di akhir pekan. Beri nilai stres 0–10 sebelum dan sesudahnya. Turun dua poin atau lebih berarti cara itu cocok untukmu. Kalau sebuah pilihan tidak berpengaruh setelah tiga kali dicoba, ganti dengan yang lain. Tiap orang berbeda."
+         "id": "<b>Cara berlatih.</b> Susun daftar pribadimu dengan satu pilihan untuk setiap durasi, dan pakai satu setiap hari, bukan hanya di akhir pekan. Beri nilai stresmu 0–10 sebelum dan sesudahnya. Kalau turun dua poin atau lebih, cara itu cocok untukmu. Kalau sebuah pilihan tidak berpengaruh setelah tiga kali dicoba, ganti dengan yang lain. Setiap orang berbeda."
         },
         {
          "en": "<b>How this connects to 5.1.</b> Scrolling, snacking and binge-watching numb the feeling without ending it. A cool-down goes <i>through</i> the stress rather than around it. The test is simple: if an evening of scrolling leaves you no lighter, it was not a cool-down.",
-         "id": "<b>Kaitannya dengan 5.1.</b> Menggulir layar, ngemil, dan maraton tontonan membius perasaannya tanpa mengakhirinya. Pendinginan berjalan <i>melewati</i> stres, bukan memutarinya. Ujinya sederhana: kalau semalaman menggulir layar tidak membuatmu lebih ringan, itu bukan pendinginan."
+         "id": "<b>Kaitannya dengan Pelajaran 5.1.</b> Menggulir layar, ngemil, dan menonton maraton hanya meredam perasaannya, tidak menuntaskannya. Pendinginan <i>menuntaskan</i> stres, bukan menghindarinya. Cara mengujinya sederhana: kalau semalaman menggulir layar tidak membuatmu merasa lebih ringan, itu bukan pendinginan."
         }
        ],
        "table": {
@@ -23527,7 +23527,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Common mistakes.</b> Waiting for the weekend; choosing an option you hate; expecting one walk to clear a month of backlog. A month of leftovers takes weeks of daily cool-downs.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menunggu akhir pekan; memilih cara yang kamu benci; berharap sekali jalan kaki menghapus tumpukan sebulan. Sisa sebulan butuh pendinginan harian selama berminggu-minggu."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Menunggu akhir pekan; memilih cara yang tidak kamu sukai; berharap satu kali jalan kaki bisa menghapus stres yang menumpuk sebulan. Tumpukan sebulan butuh pendinginan harian selama berminggu-minggu."
         }
        ]
       },
@@ -23544,21 +23544,21 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Frustration is a gauge.</b> Part of your mind keeps comparing the effort you put in with the progress you see. When effort keeps running ahead of progress you feel frustrated; if the gap stays open long enough, frustration turns into “why bother”. Read it as a number on the gauge, not a verdict on your worth.",
-         "id": "<b>Frustrasi adalah alat ukur.</b> Sebagian pikiranmu terus membandingkan usaha yang kamu keluarkan dengan kemajuan yang kamu lihat. Ketika usaha terus melampaui kemajuan, kamu merasa frustrasi; kalau jaraknya dibiarkan terbuka cukup lama, frustrasi berubah menjadi “buat apa lagi”. Bacalah itu sebagai angka di alat ukur, bukan vonis atas nilai dirimu."
+         "id": "<b>Frustrasi adalah alat ukur.</b> Sebagian pikiranmu terus membandingkan usaha yang kamu keluarkan dengan kemajuan yang terlihat. Kalau usaha terus lebih besar daripada kemajuan, kamu merasa frustrasi; kalau keadaan itu berlangsung cukup lama, frustrasi berubah menjadi “buat apa lagi”. Anggap itu sebagai angka pada alat ukur, bukan penilaian atas harga dirimu."
         },
         {
          "en": "<b>Move the finish line closer.</b> When progress is real but slower than you expected, change what counts as done this week. Pick a finish line that is near, concrete and yours to reach. “Finish my final-year thesis” becomes “Send Pak Arif five cleaned references and a one-paragraph progress note by Thursday.”",
-         "id": "<b>Dekatkan garis finisnya.</b> Ketika kemajuanmu nyata tetapi lebih lambat dari perkiraan, ubah apa yang dihitung selesai minggu ini. Pilih garis finis yang dekat, konkret, dan bisa kamu capai sendiri. “Menyelesaikan skripsi” menjadi “Mengirim lima referensi yang sudah rapi dan catatan kemajuan satu paragraf ke Pak Arif paling lambat Kamis.”"
+         "id": "<b>Dekatkan garis finisnya.</b> Ketika kemajuanmu nyata tetapi lebih lambat dari perkiraan, ubah ukuran “selesai” untuk minggu ini. Pilih garis finis yang dekat, konkret, dan bisa kamu capai sendiri. “Menyelesaikan skripsi” menjadi “Mengirim lima referensi yang sudah rapi dan catatan kemajuan satu paragraf ke Pak Arif paling lambat Kamis.”"
         },
         {
          "en": "<b>Stay or go.</b> For a role that takes more than it gives (an organisation, a side job, a toxic internship), decide on paper. Write what staying gives you and costs you, now and a year from now; do the same for leaving; then add two rows: values and safety net (savings, next option, family obligations). Never decide while you are still shaking. Cool down first and sleep on it.",
-         "id": "<b>Bertahan atau pergi.</b> Untuk peran yang mengambil lebih banyak daripada yang diberikannya (organisasi, kerja sampingan, magang yang toksik), putuskan di atas kertas. Tulis apa yang kamu dapat dan apa yang kamu bayar kalau bertahan, sekarang dan setahun lagi; lakukan hal yang sama untuk pergi; lalu tambahkan dua baris: nilai dan jaring pengaman (tabungan, pilihan berikutnya, kewajiban keluarga). Jangan pernah memutuskan selagi masih gemetar. Lakukan pendinginan dulu, lalu tidur."
+         "id": "<b>Bertahan atau pergi.</b> Untuk peran yang lebih banyak mengambil daripada memberi (organisasi, kerja sampingan, magang yang tidak sehat), putuskan di atas kertas. Tulis apa yang kamu dapat dan apa yang kamu korbankan kalau bertahan, sekarang dan setahun lagi; lakukan hal yang sama untuk pilihan pergi; lalu tambahkan dua baris: nilai dan jaring pengaman (tabungan, pilihan berikutnya, kewajiban kepada keluarga). Jangan pernah memutuskan saat emosimu masih tinggi. Lakukan pendinginan dulu, lalu tidur."
         }
        ],
        "after": [
         {
          "en": "<b>Example.</b> A wave of rejections during a hiring freeze. The market is outside your control, so reframe it: “This is hard, and it is teaching me to tailor applications properly.” Your CV, portfolio and network are inside it, so plan for them. Do a cool-down tonight either way.",
-         "id": "<b>Contoh.</b> Rentetan penolakan di tengah pembekuan rekrutmen. Pasar kerja di luar kendalimu, jadi ubah cara pandangmu: “Ini berat, dan ini mengajariku menyesuaikan lamaran dengan sungguh-sungguh.” CV, portofolio, dan jaringanmu ada di dalam kendalimu, jadi rencanakan. Apa pun pilihanmu, lakukan pendinginan malam ini."
+         "id": "<b>Contoh.</b> Penolakan beruntun ketika banyak perusahaan menahan rekrutmen. Pasar kerja ada di luar kendalimu, jadi ubah cara pandangmu: “Ini berat, dan ini mengajariku menyesuaikan lamaran dengan sungguh-sungguh.” CV, portofolio, dan jaringanmu ada di dalam kendalimu, jadi buat rencana. Apa pun pilihanmu, lakukan pendinginan malam ini."
         }
        ]
       },
@@ -23584,7 +23584,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "One-line practice",
-          "id": "Latihan satu baris"
+          "id": "Latihan satu kalimat"
          }
         ],
         "rows": [
@@ -23623,11 +23623,11 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Ask what the feeling is protecting, and what your usual reaction gets you short-term and costs you long-term",
-           "id": "Tanyakan apa yang sedang dilindungi perasaan itu, dan apa yang kamu dapat dari reaksi biasamu dalam jangka pendek serta apa kerugiannya dalam jangka panjang"
+           "id": "Tanyakan apa yang sedang dilindungi perasaan itu, apa yang kamu dapat dari reaksimu yang biasa dalam jangka pendek, dan apa kerugiannya dalam jangka panjang"
           },
           {
            "en": "“It's protecting my wish to do well. My usual reaction is avoiding Bu Wulan.”",
-           "id": "\"Rasa ini melindungi keinginanku untuk tampil baik. Reaksiku biasanya menghindari Bu Wulan.\""
+           "id": "\"Rasa ini melindungi keinginanku untuk terlihat baik. Biasanya aku bereaksi dengan menghindari Bu Wulan.\""
           }
          ],
          [
@@ -23647,15 +23647,15 @@ window.MT_LMS['the-map'] = {
          [
           {
            "en": "5 · Choose toward",
-           "id": "5 · Pilih ke arah nilai"
+           "id": "5 · Pilih sesuai nilaimu"
           },
           {
            "en": "Address it or let it go, but either way take the next action that moves you toward a value",
-           "id": "Tanggapi atau lepaskan, tetapi apa pun pilihannya, ambil tindakan berikutnya yang membawamu ke arah sebuah nilai"
+           "id": "Tangani atau lepaskan; apa pun pilihanmu, ambil tindakan berikutnya yang sesuai dengan salah satu nilaimu"
           },
           {
            "en": "“Ask one clarifying question, because I value learning.”",
-           "id": "\"Ajukan satu pertanyaan klarifikasi, karena aku menghargai belajar.\""
+           "id": "\"Ajukan satu pertanyaan untuk memperjelas, karena bagiku belajar itu penting.\""
           }
          ],
          [
@@ -23665,18 +23665,18 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Come back to people and recovery",
-           "id": "Kembali ke orang-orang dan ke pemulihan"
+           "id": "Kembali kepada orang-orang terdekat, lalu beristirahat"
           },
           {
            "en": "Message one person in your inner circle",
-           "id": "Kirim pesan ke satu orang di lingkar dekatmu"
+           "id": "Kirim pesan ke satu orang di lingkaran terdekatmu"
           }
          ]
         ],
         "rowHead": true,
         "caption": {
          "en": "Steps 1–3 work on the feeling; step 4 on the body; steps 5 and 6 on what you do next.",
-         "id": "Langkah 1–3 mengolah rasanya; langkah 4 tubuhnya; langkah 5 dan 6 apa yang kamu lakukan berikutnya."
+         "id": "Langkah 1–3 mengolah perasaannya; langkah 4 menenangkan tubuh; langkah 5 dan 6 menentukan apa yang kamu lakukan berikutnya."
         }
        },
        "after": [
@@ -23695,7 +23695,7 @@ window.MT_LMS['the-map'] = {
         },
         "title": {
          "en": "The six-step flexibility sequence",
-         "id": "Rangkaian kelenturan enam langkah"
+         "id": "Enam langkah kelenturan emosi"
         },
         "items": [
          {
@@ -23705,7 +23705,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Name it, locate it, rate it",
-           "id": "Sebutkan, temukan letaknya, beri nilai"
+           "id": "Sebutkan, cari letaknya, beri nilai"
           }
          },
          {
@@ -23741,11 +23741,11 @@ window.MT_LMS['the-map'] = {
          {
           "h": {
            "en": "Choose toward",
-           "id": "Pilih ke arah nilai"
+           "id": "Pilih sesuai nilaimu"
           },
           "sub": {
            "en": "Next action toward a value",
-           "id": "Tindakan berikutnya ke arah sebuah nilai"
+           "id": "Tindakan berikutnya yang sesuai dengan nilaimu"
           }
          },
          {
@@ -23755,17 +23755,17 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "People, then recovery",
-           "id": "Orang-orang dulu, lalu pemulihan"
+           "id": "Orang-orang terdekat dulu, lalu pemulihan"
           }
          }
         ],
         "note": {
          "en": "Steps 1–3 work on the feeling; step 4 on the body; steps 5 and 6 on what you do next.",
-         "id": "Langkah 1–3 mengolah rasanya; langkah 4 tubuhnya; langkah 5 dan 6 apa yang kamu lakukan berikutnya."
+         "id": "Langkah 1–3 mengolah perasaannya; langkah 4 menenangkan tubuh; langkah 5 dan 6 menentukan apa yang kamu lakukan berikutnya."
         },
         "longdesc": {
          "en": "A six-step sequence. The first three steps (notice, make room, get curious) work on the feeling itself. Step four, cool down, settles the body before any big decision. Step five, choose toward, takes the next action toward a named value, whether you address the feeling or let it go. Step six returns you to people and rest.",
-         "id": "Rangkaian enam langkah. Tiga langkah pertama (sadari, beri ruang, cari tahu) menggarap perasaannya sendiri. Langkah keempat, pendinginan, menenangkan tubuh sebelum keputusan besar apa pun. Langkah kelima, pilih arah, mengambil tindakan berikutnya menuju sebuah nilai yang kamu sebut, entah kamu menangani perasaan itu atau melepaskannya. Langkah keenam mengembalikanmu kepada orang-orang dan istirahat."
+         "id": "Rangkaian enam langkah. Tiga langkah pertama (sadari, beri ruang, cari tahu) mengolah perasaannya. Langkah keempat, pendinginan, menenangkan tubuh sebelum kamu mengambil keputusan besar apa pun. Langkah kelima, pilih sesuai nilaimu: ambil tindakan berikutnya yang sesuai dengan nilai yang kamu sebutkan, entah kamu menangani perasaan itu atau melepaskannya. Langkah keenam membawamu kembali kepada orang-orang terdekat dan istirahat."
         }
        }
       },
@@ -23773,24 +23773,24 @@ window.MT_LMS['the-map'] = {
        "icon": "compass",
        "h": {
         "en": "Values and committed action: what to choose toward",
-        "id": "Nilai dan tindakan berkomitmen: ke mana kamu memilih melangkah"
+        "id": "Nilai dan tindakan berkomitmen: ke arah mana kamu memilih melangkah"
        },
        "body": {
         "en": "A goal is a destination you can reach: “get into a management trainee programme”, “GPA 3.5”. A value is a <b>direction</b> you keep travelling: “being a reliable teammate”, “learning bravely”, “caring for my family”. You never finish a value, but you can take a step toward it at any moment. Mental strength is not the absence of doubt. It is doing what you planned, for the reason you chose, <i>while</i> the doubt is still talking. You do not need to feel confident to act. Prepare as if confidence matters; act as if it does not have to be there.",
-        "id": "Tujuan adalah tempat yang bisa kamu capai: “lolos program management trainee”, “IPK 3,5”. Nilai adalah <b>arah</b> yang terus kamu tempuh: “menjadi rekan tim yang bisa diandalkan”, “belajar dengan berani”, “merawat keluargaku”. Sebuah nilai tidak pernah selesai, tetapi kamu bisa melangkah ke arahnya kapan saja. Kekuatan mental bukan berarti tidak ada keraguan. Kekuatan mental adalah mengerjakan yang sudah kamu rencanakan, karena alasan yang kamu pilih, <i>sementara</i> keraguan itu masih berbicara. Kamu tidak perlu merasa percaya diri untuk bertindak. Bersiaplah seolah rasa percaya diri itu penting; bertindaklah seolah ia tidak harus hadir."
+        "id": "Tujuan adalah tempat yang bisa kamu capai: “lolos program management trainee”, “IPK 3,5”. Nilai adalah <b>arah</b> yang terus kamu tempuh: “menjadi rekan tim yang bisa diandalkan”, “belajar dengan berani”, “merawat keluargaku”. Sebuah nilai tidak pernah selesai, tetapi kamu bisa melangkah ke arahnya kapan saja. Kekuatan mental bukan berarti tidak pernah ragu. Kekuatan mental berarti tetap mengerjakan yang sudah kamu rencanakan, dengan alasan yang kamu pilih sendiri, <i>walaupun</i> keraguan itu masih terdengar. Kamu tidak perlu merasa percaya diri dulu untuk bertindak. Bersiaplah sebaik mungkin supaya lebih percaya diri, tetapi bertindaklah meskipun rasa percaya diri itu belum datang."
        },
        "bullets": [
         {
          "en": "<b>Commitment is behaviour; motivation is a feeling.</b> Motivation comes and goes; commitment is the step you take toward a value anyway. On a low-energy day, shrink the task, not the effort: do your minimum committed action with everything you have today, then stop without guilt. Rest is itself a committed action toward health.",
-         "id": "<b>Komitmen adalah perilaku; motivasi adalah perasaan.</b> Motivasi datang dan pergi; komitmen adalah langkah menuju sebuah nilai yang tetap kamu ambil. Di hari yang lesu, kecilkan tugasnya, bukan kesungguhannya: kerjakan tindakan berkomitmen minimummu dengan seluruh tenaga yang kamu punya hari ini, lalu berhenti tanpa rasa bersalah. Istirahat sendiri adalah tindakan berkomitmen demi kesehatan."
+         "id": "<b>Komitmen adalah perilaku; motivasi adalah perasaan.</b> Motivasi datang dan pergi; komitmen adalah langkah yang tetap kamu ambil ke arah nilaimu. Di hari yang lesu, perkecil tugasnya, bukan kesungguhannya: kerjakan tindakan berkomitmen minimummu dengan seluruh tenaga yang kamu punya hari itu, lalu berhenti tanpa rasa bersalah. Beristirahat juga tindakan berkomitmen, demi kesehatan."
         },
         {
          "en": "<b>Three visitors, and what to do with each.</b> When you commit to something, expect three visitors. A thought that says you can't: let it talk while you start (defusion, below). A wish to wait until it feels easier: start uncomfortable; the feeling follows the action more often than it leads it. A plan that was too big: cut it in half and keep the reason.",
-         "id": "<b>Tiga tamu, dan cara menghadapinya.</b> Ketika kamu berkomitmen pada sesuatu, bersiaplah kedatangan tiga tamu. Pikiran yang berkata kamu tidak bisa: biarkan ia bicara sementara kamu mulai (defusi, di bawah). Keinginan menunggu sampai terasa lebih mudah: mulailah dalam keadaan tidak nyaman; perasaan lebih sering mengikuti tindakan daripada mendahuluinya. Rencana yang terlalu besar: potong separuhnya dan pertahankan alasannya."
+         "id": "<b>Tiga tamu, dan cara menghadapinya.</b> Begitu kamu berkomitmen pada sesuatu, bersiaplah kedatangan tiga tamu. Pikiran yang berkata kamu tidak bisa: biarkan ia berbicara sementara kamu mulai bekerja (lihat defusi di bawah). Keinginan untuk menunggu sampai terasa lebih mudah: mulailah walaupun tidak nyaman; perasaan lebih sering mengikuti tindakan daripada mendahuluinya. Rencana yang terlalu besar: potong separuhnya, tetapi pertahankan alasannya."
         },
         {
          "en": "<b>Both/and values.</b> Much writing about values assumes they are purely personal. In many Asian settings people hold duties to parents, teachers and community alongside personal wishes, and both are real values. This fits Indonesia well. <i>Berbakti</i>, <i>menjaga nama keluarga</i> and <i>bermanfaat bagi orang lain</i> are values too. When your parents want PNS or a state-owned enterprise and you want a startup, look for a both/and action rather than a forced choice: apply to three of each, and share a monthly progress update with Ibu. The test of a freely chosen value is whether you hold it with “want to”, not only a fear-based “have to”.",
-         "id": "<b>Nilai “dua-duanya”.</b> Banyak tulisan tentang nilai mengandaikan bahwa nilai itu murni urusan pribadi. Di banyak masyarakat Asia, orang memegang kewajiban kepada orang tua, guru, dan komunitas berdampingan dengan keinginan pribadi, dan keduanya sama-sama nilai yang nyata. Ini cocok dengan Indonesia. <i>Berbakti</i>, <i>menjaga nama keluarga</i>, dan <i>bermanfaat bagi orang lain</i> juga nilai. Ketika orang tuamu menginginkan PNS atau BUMN dan kamu menginginkan startup, carilah tindakan “dua-duanya”, bukan pilihan yang dipaksakan: lamar tiga di masing-masing, dan kabari Ibu perkembangannya setiap bulan. Uji sebuah nilai yang dipilih dengan bebas adalah apakah kamu memegangnya dengan “aku mau”, bukan hanya “aku harus” yang lahir dari rasa takut."
+         "id": "<b>Nilai “dua-duanya”.</b> Banyak tulisan tentang nilai menganggap nilai sebagai urusan pribadi semata. Di banyak masyarakat Asia, orang memegang kewajiban kepada orang tua, guru, dan komunitas berdampingan dengan keinginan pribadi, dan keduanya sama-sama nilai yang nyata. Begitu juga di Indonesia. <i>Berbakti</i>, <i>menjaga nama keluarga</i>, dan <i>bermanfaat bagi orang lain</i> juga nilai. Kalau orang tuamu ingin kamu menjadi PNS atau bekerja di BUMN sedangkan kamu ingin bekerja di startup, carilah tindakan “dua-duanya”, bukan pilihan yang dipaksakan: lamar tiga lowongan di masing-masing jalur, dan kabari Ibu perkembangannya setiap bulan. Tanda bahwa sebuah nilai benar-benar kamu pilih sendiri: kamu memegangnya karena “aku mau”, bukan hanya karena “aku harus” yang lahir dari rasa takut."
         }
        ]
       },
@@ -23802,26 +23802,26 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Under pressure your attention is in one of four places. <b>On the task:</b> the question in front of you and your plan for it. This is where you want to be. <b>On the noise:</b> the phone, the room, the examiner's frown. <b>On the score:</b> judging how it is going (“that answer was bad”) or what it will cost (“if I fail, my GPA…”). <b>Elsewhere:</b> life outside this moment. This is your <b>attention map</b>. The <b>ten-second reset</b> brings you back to the task in three moves: <b>Spot</b> (where am I on the map?), <b>Exhale</b> (one slow breath out, feet flat on the floor), <b>Return</b> (back to the task, for example by restating the question in your own words).",
-        "id": "Di bawah tekanan, perhatianmu ada di salah satu dari empat tempat. <b>Pada tugas:</b> pertanyaan di depanmu dan rencanamu untuk menjawabnya. Di sinilah kamu ingin berada. <b>Pada gangguan:</b> ponsel, ruangan, kerutan dahi penguji. <b>Pada skor:</b> menilai bagaimana jalannya (“jawaban tadi jelek”) atau apa akibatnya (“kalau gagal, IPK-ku…”). <b>Di tempat lain:</b> hidup di luar momen ini. Inilah <b>peta perhatianmu</b>. <b>Reset sepuluh detik</b> membawamu kembali ke tugas dalam tiga gerakan: <b>Sadari</b> (aku sedang di mana di peta?), <b>Embuskan</b> (satu embusan napas pelan, telapak kaki rata di lantai), <b>Kembali</b> (balik ke tugas, misalnya dengan mengulang pertanyaannya dengan kata-katamu sendiri)."
+        "id": "Di bawah tekanan, perhatianmu berada di salah satu dari empat tempat. <b>Pada tugas:</b> pertanyaan di depanmu dan rencanamu untuk menjawabnya. Di sinilah seharusnya perhatianmu berada. <b>Pada gangguan:</b> ponsel, suasana ruangan, kerutan di dahi penguji. <b>Pada skor:</b> menilai jalannya ujian (“jawaban tadi jelek”) atau memikirkan akibatnya (“kalau gagal, IPK-ku…”). <b>Di tempat lain:</b> memikirkan hal di luar momen ini. Inilah <b>peta perhatianmu</b>. <b>Reset sepuluh detik</b> membawamu kembali ke tugas dalam tiga langkah: <b>Sadari</b> (perhatianku sedang di mana?), <b>Embuskan</b> (satu embusan napas pelan, kedua telapak kaki menapak lantai), <b>Kembali</b> (kembali ke tugas, misalnya dengan mengulang pertanyaannya dengan kata-katamu sendiri)."
        },
        "bullets": [
         {
          "en": "<b>Defusion: thoughts are events, not instructions.</b> Trying to suppress a thought makes it return more often. Defusion changes your relationship to the thought instead of arguing with it. Prefix it: “I'm having the thought that I'll blank out.” Name the story: “Ah, the ‘not good enough’ channel again.” Say it slowly, or in a silly voice, until it is just sound. Thank your mind (“thanks, mind, for trying to protect me”), then take the next task action.",
-         "id": "<b>Defusi: pikiran adalah peristiwa, bukan perintah.</b> Berusaha menekan sebuah pikiran justru membuatnya lebih sering kembali. Defusi mengubah hubunganmu dengan pikiran itu alih-alih berdebat dengannya. Beri awalan: \"Aku sedang punya pikiran bahwa aku akan blank.\" Beri nama ceritanya: \"Ah, saluran 'aku tidak cukup baik' lagi.\" Ucapkan pelan-pelan, atau dengan suara konyol, sampai pikiran itu hanya jadi bunyi. Berterima kasihlah pada pikiranmu (\"makasih, pikiran, sudah mencoba melindungiku\"), lalu kerjakan langkah berikutnya dari tugasmu."
+         "id": "<b>Defusi: pikiran adalah peristiwa, bukan perintah.</b> Makin kamu berusaha menekan sebuah pikiran, makin sering pikiran itu kembali. Dengan defusi, kamu tidak berdebat dengan pikiran itu, melainkan mengubah caramu menyikapinya. Tambahkan awalan: \"Aku sedang berpikir bahwa aku akan blank.\" Beri nama ceritanya: \"Ah, cerita 'aku tidak cukup baik' lagi.\" Ucapkan pelan-pelan, atau dengan suara lucu, sampai pikiran itu tinggal bunyi. Berterima kasihlah kepada pikiranmu (\"makasih, sudah mencoba melindungiku\"), lalu kerjakan langkah berikutnya dari tugasmu."
         },
         {
          "en": "<b>When to use which.</b> Use positive reappraisal when a new meaning feels genuinely true and you have time to reflect. Use defusion when a thought is sticky, pressure is acute, or you notice you're arguing with your own mind. Before sidang, defusion usually works better than trying to convince yourself.",
-         "id": "<b>Kapan memakai yang mana.</b> Pakai cara pandang baru yang positif ketika makna baru itu terasa sungguh benar dan kamu punya waktu untuk merenung. Pakai defusi ketika sebuah pikiran terus melekat, tekanannya sedang tinggi, atau kamu sadar sedang berdebat dengan pikiranmu sendiri. Sebelum sidang, defusi biasanya lebih berhasil daripada mencoba meyakinkan diri sendiri."
+         "id": "<b>Kapan memakai yang mana.</b> Pakai cara pandang baru yang positif ketika makna baru itu terasa benar-benar masuk akal dan kamu punya waktu untuk merenung. Pakai defusi ketika sebuah pikiran terus menempel, tekanannya sedang tinggi, atau kamu sadar sedang berdebat dengan pikiranmu sendiri. Sebelum sidang, defusi biasanya lebih berhasil daripada mencoba meyakinkan diri sendiri."
         },
         {
          "en": "<b>Practise little and often.</b> Start with five minutes of breath-anchored attention a day. In studies with soldiers and students, building toward about 12 minutes a day protected attention under demanding conditions. Self-guided practice in this module is always 10 minutes or less, optional, eyes-open allowed, with an exit. Mindfulness can stir up difficult feelings; if it does, stop and talk to someone.",
-         "id": "<b>Berlatih sedikit tapi sering.</b> Mulailah dengan lima menit melatih perhatian yang berpijak pada napas setiap hari. Dalam penelitian dengan tentara dan mahasiswa, latihan yang ditingkatkan sampai sekitar 12 menit sehari melindungi perhatian dalam kondisi yang berat. Latihan mandiri di modul ini selalu 10 menit atau kurang, boleh dilewati, boleh dengan mata terbuka, dan selalu ada jalan keluar. Mindfulness bisa memunculkan perasaan yang sulit; kalau itu terjadi, berhentilah dan bicaralah dengan seseorang."
+         "id": "<b>Berlatih sedikit tapi sering.</b> Mulailah dengan lima menit sehari melatih perhatian dengan berfokus pada napas. Dalam penelitian terhadap tentara dan mahasiswa, latihan yang ditingkatkan sampai sekitar 12 menit sehari menjaga konsentrasi dalam kondisi yang berat. Latihan mandiri di modul ini selalu 10 menit atau kurang, boleh dilewati, boleh dilakukan dengan mata terbuka, dan boleh dihentikan kapan saja. Mindfulness bisa memunculkan perasaan yang sulit; kalau itu terjadi, berhentilah dan bicaralah dengan seseorang."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the attention map is a teaching device, not a tested instrument. The rebound effect of suppressing thoughts is well supported. The attention-training findings are promising but limited.</i>",
-         "id": "<i>Catatan bukti: peta perhatian adalah alat bantu mengajar, bukan instrumen yang sudah diuji. Efek berbalik dari menekan pikiran didukung bukti yang kuat. Temuan tentang latihan perhatian menjanjikan tetapi masih terbatas.</i>"
+         "id": "<i>Catatan bukti: peta perhatian adalah alat bantu belajar, bukan instrumen yang sudah teruji. Bahwa menekan pikiran justru membuatnya makin sering muncul sudah didukung bukti yang kuat. Temuan tentang latihan perhatian menjanjikan, tetapi masih terbatas.</i>"
         }
        ]
       },
@@ -23829,32 +23829,32 @@ window.MT_LMS['the-map'] = {
        "icon": "users",
        "h": {
         "en": "Rest, connection, the inner critic, and knowing when to get help",
-        "id": "Istirahat, keterhubungan, kritikus dalam diri, dan tahu kapan perlu bantuan"
+        "id": "Istirahat, orang-orang terdekat, kritikus dalam diri, dan kapan perlu bantuan"
        },
        "body": {
         "en": "Rest has types: sleep (non-negotiable), mind-wandering time, and active rest (switching gears, for example from analysis to cooking). Guilt about resting is a slow leak that lowers the value of the rest you do take. Nobody can give you an exact number of hours for rest; the strong evidence is for sleep itself, so protect that first.",
-        "id": "Istirahat ada jenisnya: tidur (tidak bisa ditawar), waktu membiarkan pikiran mengembara, dan istirahat aktif (ganti gigi, misalnya dari analisis ke memasak). Rasa bersalah karena beristirahat adalah kebocoran pelan yang menurunkan nilai istirahat yang kamu ambil. Tidak ada yang bisa memberimu angka pasti berapa jam harus beristirahat; bukti yang kuat ada pada tidur itu sendiri, jadi lindungi itu lebih dulu."
+        "id": "Istirahat ada beberapa jenis: tidur (tidak bisa ditawar), waktu untuk membiarkan pikiran mengembara, dan istirahat aktif (berganti kegiatan, misalnya dari menganalisis ke memasak). Rasa bersalah saat beristirahat pelan-pelan mengurangi manfaat istirahat itu. Tidak ada angka pasti berapa jam kamu harus beristirahat; bukti yang paling kuat ada pada tidur, jadi jaga tidurmu lebih dulu."
        },
        "bullets": [
         {
          "en": "<b>Some feelings are a call for company.</b> Feeling “not enough”, sadness, anger and feeling brushed aside are often signals to reach out rather than push harder alone. Name your <b>inner circle</b>: the 3–5 people who return your trust and try to understand your situation. Text one of them when those feelings show up.",
-         "id": "<b>Sebagian perasaan adalah panggilan untuk ditemani.</b> Merasa “tidak cukup”, sedih, marah, dan merasa diabaikan sering kali merupakan sinyal untuk menghubungi seseorang, bukan untuk memaksa diri lebih keras sendirian. Sebut <b>lingkar dekatmu</b>: 3–5 orang yang membalas kepercayaanmu dan berusaha memahami keadaanmu. Kirimi salah satu dari mereka pesan ketika perasaan itu muncul."
+         "id": "<b>Sebagian perasaan adalah tanda bahwa kamu butuh ditemani.</b> Merasa “tidak cukup baik”, sedih, marah, dan merasa diabaikan sering kali merupakan tanda untuk menghubungi seseorang, bukan untuk berusaha lebih keras sendirian. Tentukan <b>lingkaran terdekatmu</b>: 3–5 orang yang bisa kamu percaya dan yang berusaha memahami keadaanmu. Kirim pesan kepada salah satu dari mereka ketika perasaan itu muncul."
         },
         {
          "en": "<b>Befriend the inner critic.</b> Give the critical voice a name and a face (“Satpam Gengsi” or “Bu Perfek”). Ask what it is afraid of, thank it for trying to protect you, and answer it in the voice of a kind friend. Self-compassion has three parts: kindness to yourself, common humanity (“many fresh graduates go through this”), and noticing without exaggerating. It supports courage, not softness. If being kind to yourself feels threatening at first, start by being kind to someone else.",
-         "id": "<b>Berteman dengan kritikus dalam dirimu.</b> Beri suara kritis itu nama dan wajah (\"Satpam Gengsi\" atau \"Bu Perfek\"). Tanyakan apa yang ia takutkan, berterima kasihlah karena ia berusaha melindungimu, lalu jawab ia dengan suara seorang sahabat yang baik hati. Berbelas kasih pada diri sendiri punya tiga bagian: bersikap baik pada diri sendiri, kesadaran bahwa semua manusia mengalaminya (\"banyak lulusan baru juga mengalami ini\"), dan menyadari tanpa membesar-besarkan. Berbelas kasih pada diri sendiri mendukung keberanian, bukan kelembekan. Kalau bersikap baik pada diri sendiri awalnya terasa mengancam, mulailah dengan bersikap baik pada orang lain."
+         "id": "<b>Berteman dengan kritikus dalam dirimu.</b> Beri suara kritis itu nama dan wajah (\"Satpam Gengsi\" atau \"Bu Perfek\"). Tanyakan apa yang ia takutkan, berterima kasihlah karena ia berusaha melindungimu, lalu jawablah dengan suara seorang sahabat yang baik hati. Berbelas kasih pada diri sendiri punya tiga bagian: bersikap baik pada diri sendiri, menyadari bahwa semua orang mengalaminya (\"banyak lulusan baru juga mengalami ini\"), dan menyadari perasaanmu tanpa membesar-besarkannya. Berbelas kasih pada diri sendiri membuatmu lebih berani, bukan lebih lembek. Kalau bersikap baik pada diri sendiri awalnya terasa sulit, mulailah dengan bersikap baik pada orang lain."
         },
         {
          "en": "<b>Make gratitude specific.</b> Name the person and what they did (“Mbak Ratna stayed late to check my slides”), or trace how something good came about. Gratitude never replaces naming a problem. <i>Bersyukur dan berjuang berjalan bersama.</i>",
-         "id": "<b>Buat rasa syukurmu spesifik.</b> Sebut orangnya dan apa yang ia lakukan (“Mbak Ratna pulang lebih larut untuk memeriksa slide-ku”), atau telusuri bagaimana sesuatu yang baik bisa terjadi. Rasa syukur tidak pernah menggantikan keberanian menyebut sebuah masalah. <i>Bersyukur dan berjuang berjalan bersama.</i>"
+         "id": "<b>Buat rasa syukurmu spesifik.</b> Sebut orangnya dan apa yang ia lakukan (“Mbak Ratna pulang lebih larut untuk memeriksa slide-ku”), atau telusuri bagaimana sebuah hal baik bisa terjadi. Rasa syukur tidak menggantikan keberanian untuk mengakui masalah. <i>Bersyukur dan berjuang bisa berjalan bersama.</i>"
         },
         {
          "en": "<b>Four “body first” signals</b>, adding to 5.1's three overload signals: going round in circles (checking, picking, replaying the same scene); blowing up over small things; hiding from life (the whole weekend in bed); the body complaining (falling ill again and again, aches). When you see them, stop problem-solving and do a cool-down first.",
-         "id": "<b>Empat sinyal “tubuh dulu”</b>, melengkapi tiga tanda kelebihan beban di 5.1: berputar-putar di tempat (mengecek, mengorek, memutar ulang adegan yang sama); meledak karena hal kecil; bersembunyi dari hidup (seharian di kasur sepanjang akhir pekan); tubuh yang mengeluh (sakit berulang, pegal-pegal). Ketika melihatnya, hentikan dulu pemecahan masalah dan lakukan pendinginan."
+         "id": "<b>Empat sinyal “tubuh dulu”</b>, melengkapi tiga tanda kelebihan beban di Pelajaran 5.1: pikiran berputar-putar di tempat (terus mengecek, mengungkit, mengulang kejadian yang sama); meledak karena hal kecil; menghindar dari kehidupan (seharian di kasur sepanjang akhir pekan); tubuh yang mengeluh (sering sakit, pegal-pegal). Kalau melihat sinyal-sinyal ini, berhenti dulu memecahkan masalah dan lakukan pendinginan."
         },
         {
          "en": "<b>When to involve a professional</b> (reinforcing 5.1's two-week rule): low mood or loss of interest most days for two weeks or more; sleep trouble for 2–3 weeks; using alcohol or other substances to cope; panic that stops daily life; any thoughts of self-harm. Campus counselling, a Puskesmas, a licensed psychologist or psychiatrist. Faith practice and professional help work well together.",
-         "id": "<b>Kapan perlu melibatkan tenaga profesional</b> (memperkuat aturan dua minggu di 5.1): suasana hati yang buruk atau hilangnya minat hampir setiap hari selama dua minggu atau lebih; masalah tidur selama 2–3 minggu; memakai alkohol atau zat lain untuk bertahan; serangan panik yang mengganggu kehidupan sehari-hari; pikiran apa pun untuk menyakiti diri sendiri. Layanan konseling kampus, Puskesmas, psikolog berizin, atau psikiater. Praktik keagamaan dan bantuan profesional bisa berjalan beriringan dengan baik."
+         "id": "<b>Kapan perlu menemui tenaga profesional</b> (menegaskan aturan dua minggu di Pelajaran 5.1): suasana hati yang murung atau hilangnya minat hampir setiap hari selama dua minggu atau lebih; gangguan tidur selama 2–3 minggu; memakai alkohol atau zat lain supaya bisa bertahan; serangan panik yang mengganggu kehidupan sehari-hari; pikiran apa pun untuk menyakiti diri sendiri. Pilihannya: layanan konseling kampus, Puskesmas, psikolog berizin, atau psikiater. Ibadah dan bantuan profesional bisa berjalan beriringan."
         }
        ]
       },
@@ -23867,17 +23867,17 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Module 5 teaches skills for energy, stress and relationships. It is not therapy and it does not diagnose. If low mood, loss of interest or hopelessness has lasted most days for two weeks or more, or if you ever think about harming yourself, please talk to a professional or to someone you trust now. Using support early is how strong performers stay strong.",
-          "id": "Modul 5 mengajarkan keterampilan untuk energi, stres, dan relasi. Modul ini bukan terapi dan tidak mendiagnosis. Kalau suasana hati yang buruk, hilangnya minat, atau rasa putus asa sudah berlangsung hampir setiap hari selama dua minggu atau lebih, atau kalau kamu pernah berpikir untuk menyakiti diri sendiri, bicaralah dengan tenaga profesional atau orang yang kamu percaya sekarang juga. Mencari dukungan lebih awal adalah cara orang-orang berkinerja tinggi tetap kuat."
+          "id": "Modul 5 mengajarkan keterampilan untuk mengelola energi, stres, dan relasi. Modul ini bukan terapi dan tidak memberi diagnosis. Kalau suasana hati yang murung, hilangnya minat, atau rasa putus asa sudah berlangsung hampir setiap hari selama dua minggu atau lebih, atau kalau kamu pernah berpikir untuk menyakiti diri sendiri, bicaralah sekarang juga dengan tenaga profesional atau orang yang kamu percaya. Orang-orang yang kinerjanya tinggi tetap kuat justru karena mencari dukungan lebih awal."
          }
         ],
         "routes": [
          {
           "en": "Your campus counselling service (most universities run one; ask the faculty office).",
-          "id": "Layanan konseling di kampusmu (sebagian besar universitas punya; tanyakan ke kantor fakultas)."
+          "id": "Layanan konseling di kampusmu (sebagian besar universitas memilikinya; tanyakan ke kantor fakultas)."
          },
          {
           "en": "A Puskesmas, a licensed psychologist or a psychiatrist. Faith practice and professional help work well together.",
-          "id": "Puskesmas, psikolog berizin, atau psikiater. Praktik keagamaan dan bantuan profesional bisa berjalan beriringan dengan baik."
+          "id": "Puskesmas, psikolog berizin, atau psikiater. Ibadah dan bantuan profesional bisa berjalan beriringan."
          },
          {
           "en": "If you are in immediate danger, contact emergency services. Metanoia Labs will add a verified list of national mental-health lines here, with a last-checked date.",
@@ -23886,7 +23886,7 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "Bersyukur dan berjuang berjalan bersama: gratitude never replaces naming a problem.",
-         "id": "Bersyukur dan berjuang berjalan bersama: rasa syukur tidak pernah menggantikan keberanian menyebut masalah."
+         "id": "Bersyukur dan berjuang bisa berjalan bersama: rasa syukur tidak menggantikan keberanian untuk mengakui masalah."
         }
        }
       },
@@ -23907,7 +23907,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When to apply it.</b> After any stressful event, whether or not the problem is solved.",
-         "id": "<b>Kapan menerapkannya.</b> Setelah setiap peristiwa yang menegangkan, entah masalahnya sudah selesai atau belum."
+         "id": "<b>Kapan dipakai.</b> Setelah setiap peristiwa yang menegangkan, entah masalahnya sudah selesai atau belum."
         },
         {
          "en": "<b>Common mistake.</b> Thinking “it's done now, I should feel fine” and blaming yourself when you don't.",
@@ -24190,7 +24190,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "One-line practice",
-          "id": "Latihan satu baris"
+          "id": "Latihan satu kalimat"
          }
         ],
         "rows": [
@@ -24229,11 +24229,11 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Ask what the feeling is protecting, and what your usual reaction gets you short-term and costs you long-term",
-           "id": "Tanyakan apa yang sedang dilindungi perasaan itu, dan apa yang kamu dapat dari reaksi biasamu dalam jangka pendek serta apa kerugiannya dalam jangka panjang"
+           "id": "Tanyakan apa yang sedang dilindungi perasaan itu, apa yang kamu dapat dari reaksimu yang biasa dalam jangka pendek, dan apa kerugiannya dalam jangka panjang"
           },
           {
            "en": "“It's protecting my wish to do well. My usual reaction is avoiding Bu Wulan.”",
-           "id": "\"Rasa ini melindungi keinginanku untuk tampil baik. Reaksiku biasanya menghindari Bu Wulan.\""
+           "id": "\"Rasa ini melindungi keinginanku untuk terlihat baik. Biasanya aku bereaksi dengan menghindari Bu Wulan.\""
           }
          ],
          [
@@ -24253,15 +24253,15 @@ window.MT_LMS['the-map'] = {
          [
           {
            "en": "5 · Choose toward",
-           "id": "5 · Pilih ke arah nilai"
+           "id": "5 · Pilih sesuai nilaimu"
           },
           {
            "en": "Address it or let it go, but either way take the next action that moves you toward a value",
-           "id": "Tanggapi atau lepaskan, tetapi apa pun pilihannya, ambil tindakan berikutnya yang membawamu ke arah sebuah nilai"
+           "id": "Tangani atau lepaskan; apa pun pilihanmu, ambil tindakan berikutnya yang sesuai dengan salah satu nilaimu"
           },
           {
            "en": "“Ask one clarifying question, because I value learning.”",
-           "id": "\"Ajukan satu pertanyaan klarifikasi, karena aku menghargai belajar.\""
+           "id": "\"Ajukan satu pertanyaan untuk memperjelas, karena bagiku belajar itu penting.\""
           }
          ],
          [
@@ -24271,7 +24271,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Come back to people and recovery",
-           "id": "Kembali ke orang-orang dan ke pemulihan"
+           "id": "Kembali kepada orang-orang terdekat, lalu beristirahat"
           },
           {
            "en": "Message one person in your “bubble”",
@@ -24311,7 +24311,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Name it, locate it, rate it",
-           "id": "Sebutkan, temukan letaknya, beri nilai"
+           "id": "Sebutkan, cari letaknya, beri nilai"
           }
          },
          {
@@ -24347,11 +24347,11 @@ window.MT_LMS['the-map'] = {
          {
           "h": {
            "en": "Choose toward",
-           "id": "Pilih ke arah nilai"
+           "id": "Pilih sesuai nilaimu"
           },
           "sub": {
            "en": "Next action toward a value",
-           "id": "Tindakan berikutnya ke arah sebuah nilai"
+           "id": "Tindakan berikutnya yang sesuai dengan nilaimu"
           }
          },
          {
@@ -24361,7 +24361,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "People, then recovery",
-           "id": "Orang-orang dulu, lalu pemulihan"
+           "id": "Orang-orang terdekat dulu, lalu pemulihan"
           }
          }
         ],
@@ -24413,15 +24413,15 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Defusion: thoughts are events, not instructions.</b> Trying to suppress a thought makes it return more often. Defusion changes your relationship to the thought instead of arguing with it. Prefix it: “I'm having the thought that I'll blank out.” Name the story: “Ah, the ‘not good enough’ channel again.” Say it slowly, or in a silly voice, until it is just sound. Thank your mind (“thanks, mind, for trying to protect me”), then take the next task action.",
-         "id": "<b>Defusi: pikiran adalah peristiwa, bukan perintah.</b> Berusaha menekan sebuah pikiran justru membuatnya lebih sering kembali. Defusi mengubah hubunganmu dengan pikiran itu alih-alih berdebat dengannya. Beri awalan: \"Aku sedang punya pikiran bahwa aku akan blank.\" Beri nama ceritanya: \"Ah, saluran 'aku tidak cukup baik' lagi.\" Ucapkan pelan-pelan, atau dengan suara konyol, sampai pikiran itu hanya jadi bunyi. Berterima kasihlah pada pikiranmu (\"makasih, pikiran, sudah mencoba melindungiku\"), lalu kerjakan langkah berikutnya dari tugasmu."
+         "id": "<b>Defusi: pikiran adalah peristiwa, bukan perintah.</b> Makin kamu berusaha menekan sebuah pikiran, makin sering pikiran itu kembali. Dengan defusi, kamu tidak berdebat dengan pikiran itu, melainkan mengubah caramu menyikapinya. Tambahkan awalan: \"Aku sedang berpikir bahwa aku akan blank.\" Beri nama ceritanya: \"Ah, cerita 'aku tidak cukup baik' lagi.\" Ucapkan pelan-pelan, atau dengan suara lucu, sampai pikiran itu tinggal bunyi. Berterima kasihlah kepada pikiranmu (\"makasih, sudah mencoba melindungiku\"), lalu kerjakan langkah berikutnya dari tugasmu."
         },
         {
          "en": "<b>When to use which.</b> Use positive reappraisal when a new meaning feels genuinely true and you have time to reflect. Use defusion when a thought is sticky, pressure is acute, or you notice you're arguing with your own mind. Before sidang, defusion usually works better than trying to convince yourself.",
-         "id": "<b>Kapan memakai yang mana.</b> Pakai cara pandang baru yang positif ketika makna baru itu terasa sungguh benar dan kamu punya waktu untuk merenung. Pakai defusi ketika sebuah pikiran terus melekat, tekanannya sedang tinggi, atau kamu sadar sedang berdebat dengan pikiranmu sendiri. Sebelum sidang, defusi biasanya lebih berhasil daripada mencoba meyakinkan diri sendiri."
+         "id": "<b>Kapan memakai yang mana.</b> Pakai cara pandang baru yang positif ketika makna baru itu terasa benar-benar masuk akal dan kamu punya waktu untuk merenung. Pakai defusi ketika sebuah pikiran terus menempel, tekanannya sedang tinggi, atau kamu sadar sedang berdebat dengan pikiranmu sendiri. Sebelum sidang, defusi biasanya lebih berhasil daripada mencoba meyakinkan diri sendiri."
         },
         {
          "en": "<b>Practise little and often.</b> Start with five minutes of breath-anchored attention a day. In studies with soldiers and students, building toward about 12 minutes a day protected attention under demanding conditions. Self-guided practice in this module is always 10 minutes or less, optional, eyes-open allowed, with an exit. Mindfulness can stir up difficult feelings; if it does, stop and talk to someone.",
-         "id": "<b>Berlatih sedikit tapi sering.</b> Mulailah dengan lima menit melatih perhatian yang berpijak pada napas setiap hari. Dalam penelitian dengan tentara dan mahasiswa, latihan yang ditingkatkan sampai sekitar 12 menit sehari melindungi perhatian dalam kondisi yang berat. Latihan mandiri di modul ini selalu 10 menit atau kurang, boleh dilewati, boleh dengan mata terbuka, dan selalu ada jalan keluar. Mindfulness bisa memunculkan perasaan yang sulit; kalau itu terjadi, berhentilah dan bicaralah dengan seseorang."
+         "id": "<b>Berlatih sedikit tapi sering.</b> Mulailah dengan lima menit sehari melatih perhatian dengan berfokus pada napas. Dalam penelitian terhadap tentara dan mahasiswa, latihan yang ditingkatkan sampai sekitar 12 menit sehari menjaga konsentrasi dalam kondisi yang berat. Latihan mandiri di modul ini selalu 10 menit atau kurang, boleh dilewati, boleh dilakukan dengan mata terbuka, dan boleh dihentikan kapan saja. Mindfulness bisa memunculkan perasaan yang sulit; kalau itu terjadi, berhentilah dan bicaralah dengan seseorang."
         }
        ],
        "after": [
@@ -24448,7 +24448,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Befriend the inner critic.</b> Give the critical voice a name and a face (“Satpam Gengsi” or “Bu Perfek”). Ask what it is afraid of, thank it for trying to protect you, and answer it in the voice of a kind friend. Self-compassion has three parts: kindness to yourself, common humanity (“many fresh graduates go through this”), and noticing without exaggerating. It supports courage, not softness. If being kind to yourself feels threatening at first, start by being kind to someone else.",
-         "id": "<b>Berteman dengan kritikus dalam dirimu.</b> Beri suara kritis itu nama dan wajah (\"Satpam Gengsi\" atau \"Bu Perfek\"). Tanyakan apa yang ia takutkan, berterima kasihlah karena ia berusaha melindungimu, lalu jawab ia dengan suara seorang sahabat yang baik hati. Berbelas kasih pada diri sendiri punya tiga bagian: bersikap baik pada diri sendiri, kesadaran bahwa semua manusia mengalaminya (\"banyak lulusan baru juga mengalami ini\"), dan menyadari tanpa membesar-besarkan. Berbelas kasih pada diri sendiri mendukung keberanian, bukan kelembekan. Kalau bersikap baik pada diri sendiri awalnya terasa mengancam, mulailah dengan bersikap baik pada orang lain."
+         "id": "<b>Berteman dengan kritikus dalam dirimu.</b> Beri suara kritis itu nama dan wajah (\"Satpam Gengsi\" atau \"Bu Perfek\"). Tanyakan apa yang ia takutkan, berterima kasihlah karena ia berusaha melindungimu, lalu jawablah dengan suara seorang sahabat yang baik hati. Berbelas kasih pada diri sendiri punya tiga bagian: bersikap baik pada diri sendiri, menyadari bahwa semua orang mengalaminya (\"banyak lulusan baru juga mengalami ini\"), dan menyadari perasaanmu tanpa membesar-besarkannya. Berbelas kasih pada diri sendiri membuatmu lebih berani, bukan lebih lembek. Kalau bersikap baik pada diri sendiri awalnya terasa sulit, mulailah dengan bersikap baik pada orang lain."
         },
         {
          "en": "<b>Gratitude done right.</b> Write to a <i>who</i> (someone who helped you grow), or note <i>how</i> something good came about. Gratitude never replaces naming a problem. <i>Bersyukur dan berjuang berjalan bersama.</i>",
@@ -24460,7 +24460,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When to involve a professional</b> (reinforcing 5.1's two-week rule): low mood or loss of interest most days for two weeks or more; sleep trouble for 2–3 weeks; using alcohol or other substances to cope; panic that stops daily life; any thoughts of self-harm. Campus counselling, a Puskesmas, a licensed psychologist or psychiatrist. Faith practice and professional help work well together.",
-         "id": "<b>Kapan perlu melibatkan tenaga profesional</b> (memperkuat aturan dua minggu di 5.1): suasana hati yang buruk atau hilangnya minat hampir setiap hari selama dua minggu atau lebih; masalah tidur selama 2–3 minggu; memakai alkohol atau zat lain untuk bertahan; serangan panik yang mengganggu kehidupan sehari-hari; pikiran apa pun untuk menyakiti diri sendiri. Layanan konseling kampus, Puskesmas, psikolog berizin, atau psikiater. Praktik keagamaan dan bantuan profesional bisa berjalan beriringan dengan baik."
+         "id": "<b>Kapan perlu menemui tenaga profesional</b> (menegaskan aturan dua minggu di Pelajaran 5.1): suasana hati yang murung atau hilangnya minat hampir setiap hari selama dua minggu atau lebih; gangguan tidur selama 2–3 minggu; memakai alkohol atau zat lain supaya bisa bertahan; serangan panik yang mengganggu kehidupan sehari-hari; pikiran apa pun untuk menyakiti diri sendiri. Pilihannya: layanan konseling kampus, Puskesmas, psikolog berizin, atau psikiater. Ibadah dan bantuan profesional bisa berjalan beriringan."
         }
        ]
       },
@@ -24514,11 +24514,11 @@ window.MT_LMS['the-map'] = {
        },
        "strong": {
         "en": "He names it (“disappointed and anxious, 8/10”) and lets the feeling be there. He walks for 15 minutes and calls Dimas about anything but the email. Back home: “The programme decision is outside my control; tomorrow's sidang is in it.” He writes one line for later (“Thursday: ask the recruiter for feedback”), does a final 20-minute slide check, writes his reset cue on a sticky note, and is in bed by 23:00.",
-        "id": "Ia menamainya (“kecewa dan cemas, 8/10”) dan membiarkan perasaan itu ada. Ia berjalan kaki 15 menit dan menelepon Dimas tentang apa saja selain email itu. Sesampainya di rumah: “Keputusan program itu di luar kendaliku; sidang besok ada di dalam kendaliku.” Ia menulis satu baris untuk nanti (“Kamis: minta masukan dari perekrut”), memeriksa slide terakhir kali selama 20 menit, menulis isyarat reset-nya di kertas tempel, dan sudah di kasur pukul 23.00."
+        "id": "Ia menyebutkan perasaannya (“kecewa dan cemas, 8/10”) dan membiarkan perasaan itu ada. Ia berjalan kaki 15 menit dan menelepon Dimas untuk mengobrol tentang apa saja selain email itu. Sesampainya di kos: “Keputusan program itu di luar kendaliku; sidang besok ada di dalam kendaliku.” Ia menulis satu catatan untuk nanti (“Kamis: minta masukan dari perekrut”), memeriksa slide untuk terakhir kali selama 20 menit, menulis isyarat reset-nya di kertas tempel, dan sudah di kasur pukul 23.00."
        },
        "why": {
         "en": "In the strong version Raka separates stressor from stress, cools down before deciding anything, matches each problem to the right tool, parks the uncontrollable one with a date, and protects the sleep tomorrow depends on. The weak version loops, avoids and borrows from the sleep tomorrow needs.",
-        "id": "Di versi yang kuat, Raka memisahkan pemicu stres dari stresnya, melakukan pendinginan sebelum memutuskan apa pun, mencocokkan tiap masalah dengan alat yang tepat, memarkir yang tidak terkendali lengkap dengan tanggalnya, dan melindungi tidur yang menentukan hari esok. Versi yang lemah berputar-putar, menghindar, dan meminjam dari tidur yang dibutuhkan esok."
+        "id": "Di versi yang kuat, Raka memisahkan pemicu stres dari stresnya, melakukan pendinginan sebelum memutuskan apa pun, memilih cara yang tepat untuk setiap masalah, menunda masalah yang di luar kendalinya ke tanggal yang jelas, dan menjaga tidur yang menentukan hari esok. Di versi yang lemah, ia berputar-putar, menghindar, dan mengorbankan tidur yang ia butuhkan untuk besok."
        }
       },
       {
@@ -24554,15 +24554,15 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "At 09:12, the second examiner asks Raka a question he hadn't prepared: why he excluded weekend ridership. His chest tightens; the thought “I'm going to blank out” arrives at full volume.",
-        "id": "Pukul 09:12, penguji kedua mengajukan pertanyaan yang tidak ia siapkan: kenapa data penumpang akhir pekan tidak dimasukkan. Dadanya sesak; pikiran \"aku bakal blank\" muncul dengan suara paling keras."
+        "id": "Pukul 09:12, penguji kedua mengajukan pertanyaan yang tidak ia siapkan: kenapa data penumpang akhir pekan tidak dimasukkan. Dadanya sesak; pikiran \"aku bakal blank\" muncul paling keras."
        },
        {
         "en": "He has rehearsed the ten-second reset three times with Dimas playing a hostile examiner. <i>Spot:</i> on the score, counting what a bad answer will cost. <i>Exhale:</i> one slow breath out, feet flat. <i>Return:</i> “Izin saya ulangi pertanyaannya, Bu: why weekends were excluded…” Restating the question buys him four seconds and puts him back on the task. His answer isn't perfect, but it is honest and structured: data availability, and a limitation he names himself.",
-        "id": "Ia sudah tiga kali melatih reset sepuluh detik dengan Dimas yang berperan sebagai penguji galak. <i>Sadari:</i> di skor, sedang menghitung akibat jawaban yang jelek. <i>Embuskan:</i> satu embusan napas pelan, telapak kaki rata. <i>Kembali:</i> “Izin saya ulangi pertanyaannya, Bu: mengapa akhir pekan tidak disertakan…” Mengulang pertanyaan memberinya empat detik dan mengembalikannya ke tugas. Jawabannya tidak sempurna, tetapi jujur dan terstruktur: ketersediaan data, dan satu keterbatasan yang ia sebut sendiri."
+        "id": "Ia sudah tiga kali melatih reset sepuluh detik dengan Dimas yang berperan sebagai penguji galak. <i>Sadari:</i> perhatiannya ada pada skor, sedang membayangkan akibat jawaban yang jelek. <i>Embuskan:</i> satu embusan napas pelan, kedua telapak kaki menapak lantai. <i>Kembali:</i> “Izin saya ulangi pertanyaannya, Bu: mengapa akhir pekan tidak disertakan…” Mengulang pertanyaan memberinya waktu empat detik dan membawanya kembali ke tugas. Jawabannya tidak sempurna, tetapi jujur dan runtut: ketersediaan data, dan satu keterbatasan yang ia sebutkan sendiri."
        },
        {
         "en": "That evening he does the thing he would have skipped a month ago. He goes to futsal, then writes one line for Thursday: “Email the recruiter and ask for feedback.”",
-        "id": "Malamnya ia melakukan hal yang sebulan lalu pasti ia lewatkan. Ia berangkat futsal, lalu menulis satu baris untuk hari Kamis: \"Kirim email ke perekrut dan minta masukan.\""
+        "id": "Malamnya ia melakukan hal yang sebulan lalu pasti ia lewatkan. Ia berangkat futsal, lalu menulis satu catatan untuk hari Kamis: \"Kirim email ke perekrut dan minta masukan.\""
        }
       ]
      },
@@ -24570,15 +24570,15 @@ window.MT_LMS['the-map'] = {
       {
        "h": {
         "en": "Drill 1: Build your cool-down menu (10 min)",
-        "id": "Latihan 1: Susun menu pendinginanmu (10 menit)"
+        "id": "Latihan 1: Susun daftar pendinginanmu (10 menit)"
        },
        "body": {
         "en": "In the plan section below, choose one option per size (2, 10 and 30 minutes) from at least two routes, noting your setting and constraints (kos, office, Ramadan, injury). Use one today and rate stress 0–10 before and after.",
-        "id": "Di bagian rencana di bawah, pilih satu pilihan per ukuran (2, 10, dan 30 menit) dari setidaknya dua cara, sambil mencatat situasi dan batasanmu (kos, kantor, Ramadan, cedera). Pakai satu hari ini dan beri nilai stres 0–10 sebelum dan sesudahnya."
+        "id": "Di bagian rencana di bawah, pilih satu untuk setiap durasi (2, 10, dan 30 menit) dari setidaknya dua cara, dan catat situasi serta keterbatasanmu (kos, kantor, Ramadan, cedera). Pakai satu hari ini, dan beri nilai stresmu 0–10 sebelum dan sesudahnya."
        },
        "debrief": {
         "en": "If your drop was under 2 points, it's not failure. It's data. Try a different route tomorrow. People who cool down daily for two weeks usually report sleeping better before they notice feeling calmer.",
-        "id": "Kalau turunnya kurang dari 2 poin, itu bukan kegagalan. Itu data. Coba jalur lain besok. Orang yang melakukan pendinginan setiap hari selama dua minggu biasanya melaporkan tidur lebih nyenyak sebelum merasa lebih tenang."
+        "id": "Kalau turunnya kurang dari 2 poin, itu bukan kegagalan, melainkan data. Coba cara lain besok. Orang yang melakukan pendinginan setiap hari selama dua minggu biasanya lebih dulu merasakan tidur yang lebih nyenyak, baru kemudian merasa lebih tenang."
        }
       },
       {
@@ -24592,7 +24592,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Most people find they've been problem-solving the uncontrollable ones (other people's decisions, the job market) and avoiding the controllable ones. Swap your energy.",
-        "id": "Kebanyakan orang mendapati bahwa selama ini mereka sibuk memecahkan masalah yang tidak bisa dikendalikan (keputusan orang lain, pasar kerja) dan menghindari yang bisa dikendalikan. Tukar arah energimu."
+        "id": "Kebanyakan orang mendapati bahwa selama ini mereka sibuk memikirkan masalah yang tidak bisa dikendalikan (keputusan orang lain, pasar kerja) dan menghindari masalah yang bisa dikendalikan. Balik arah tenagamu."
        }
       },
       {
@@ -24602,11 +24602,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Pick five values from the list in the resource kit and mark each individual or relational. Rate how well your actions matched each of four life areas this week (1–7): Study/Work · Learning · Recovery · Relationships & Faith. For the lowest area, write a minimum committed action you'll do even on a low day.",
-        "id": "Pilih lima nilai dari daftar di perlengkapan, lalu tandai masing-masing sebagai pribadi atau relasional. Beri nilai seberapa sesuai tindakanmu minggu ini di empat bidang hidup (1–7): Kuliah/Kerja · Belajar · Pemulihan · Relasi & Iman. Untuk bidang dengan nilai terendah, tulis tindakan berkomitmen minimum yang tetap akan kamu jalankan meski di hari yang lesu."
+        "id": "Pilih lima nilai dari daftar di perlengkapan, lalu tandai masing-masing sebagai nilai pribadi atau nilai dalam hubungan dengan orang lain. Beri nilai 1–7 untuk seberapa sesuai tindakanmu minggu ini dengan nilaimu di empat bidang hidup: Kuliah/Kerja · Belajar · Pemulihan · Relasi & Iman. Untuk bidang dengan nilai terendah, tulis tindakan berkomitmen minimum yang tetap akan kamu jalankan meski di hari yang lesu."
        },
        "debrief": {
         "en": "If one of your “values” is a destination (a job title, a grade), ask what it's for. “Get a state-owned enterprise job” often turns out to be “security for my family”, which you can act on in many ways.",
-        "id": "Kalau salah satu \"nilaimu\" ternyata sebuah tempat tujuan (jabatan, nilai ujian), tanyakan untuk apa. \"Kerja di BUMN\" sering kali ternyata berarti \"rasa aman untuk keluargaku\", dan itu bisa kamu wujudkan dengan banyak cara."
+        "id": "Kalau salah satu \"nilaimu\" ternyata sebuah tujuan (jabatan, nilai ujian), tanyakan untuk apa. \"Kerja di BUMN\" sering kali ternyata berarti \"rasa aman untuk keluargaku\", dan itu bisa kamu wujudkan dengan banyak cara."
        }
       },
       {
@@ -24616,11 +24616,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Ask a friend to play a tough examiner or interviewer. Each time you notice your attention leave the task, name the place silently (noise, score, elsewhere), exhale, and restate the question before answering. Count successful returns.",
-        "id": "Minta seorang teman berperan sebagai penguji atau pewawancara yang galak. Setiap kali kamu sadar perhatianmu meninggalkan tugas, sebut tempatnya dalam hati (gangguan, skor, tempat lain), embuskan napas, dan ulangi pertanyaannya sebelum menjawab. Hitung berapa kali kamu berhasil kembali."
+        "id": "Minta seorang teman berperan sebagai penguji atau pewawancara yang galak. Setiap kali kamu sadar perhatianmu lepas dari tugas, sebutkan tempatnya dalam hati (gangguan, skor, tempat lain), embuskan napas, dan ulangi pertanyaannya sebelum menjawab. Hitung berapa kali kamu berhasil kembali."
        },
        "debrief": {
         "en": "Attention isn't about never drifting. It's about how fast you come back. Three rehearsals usually halve the time it takes.",
-        "id": "Perhatian bukan soal tidak pernah melayang. Perhatian adalah soal seberapa cepat kamu kembali. Tiga kali latihan biasanya memangkas waktunya sampai separuh."
+        "id": "Fokus bukan berarti pikiran tidak pernah melantur. Yang penting adalah seberapa cepat kamu kembali. Tiga kali latihan biasanya memangkas waktunya sampai separuh."
        }
       },
       {
@@ -24648,7 +24648,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Attention isn't about never drifting. It's about how fast you come back. Three rehearsals usually halve the time it takes.",
-        "id": "Perhatian bukan soal tidak pernah melayang. Perhatian adalah soal seberapa cepat kamu kembali. Tiga kali latihan biasanya memangkas waktunya sampai separuh."
+        "id": "Fokus bukan berarti pikiran tidak pernah melantur. Yang penting adalah seberapa cepat kamu kembali. Tiga kali latihan biasanya memangkas waktunya sampai separuh."
        }
       }
      ],
@@ -24661,7 +24661,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Expecting relief because the task is done",
-         "id": "Berharap lega karena tugasnya sudah selesai"
+         "id": "Berharap langsung lega karena tugasnya sudah selesai"
         },
         "fix": {
          "en": "The task is done; the alarm may not be. Schedule a cool-down anyway.",
@@ -24675,7 +24675,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Reappraisal starts with “this is hard because…”. Skip that step and it becomes suppression.",
-         "id": "Cara pandang baru dimulai dengan \"ini berat karena…\". Lewati langkah itu, dan yang terjadi adalah menekan perasaan."
+         "id": "Cara pandang baru dimulai dengan \"ini berat karena…\". Kalau langkah itu dilewati, kamu hanya menekan perasaanmu."
         }
        },
        {
@@ -24685,27 +24685,27 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Ask “what is this for?” until you reach a direction you can act on today.",
-         "id": "Terus tanyakan \"ini untuk apa?\" sampai kamu menemukan arah yang bisa kamu jalankan hari ini."
+         "id": "Terus tanyakan \"ini untuk apa?\" sampai kamu menemukan arah yang bisa mulai kamu jalani hari ini."
         }
        },
        {
         "h": {
          "en": "Using “acceptance” to tolerate mistreatment",
-         "id": "Memakai \"menerima\" untuk menoleransi perlakuan buruk"
+         "id": "Memakai \"menerima\" sebagai alasan untuk membiarkan perlakuan buruk"
         },
         "fix": {
          "en": "Acceptance is for inner experience. Mistreatment is a problem to document and escalate.",
-         "id": "Menerima berlaku untuk pengalaman batin. Perlakuan buruk adalah masalah yang harus didokumentasikan dan dilaporkan ke atas."
+         "id": "Menerima berlaku untuk pengalaman batin. Perlakuan buruk adalah masalah yang harus dicatat dan dilaporkan."
         }
        },
        {
         "h": {
          "en": "Long, silent meditations alone when you're very distressed",
-         "id": "Meditasi panjang dalam diam seorang diri saat kamu sangat tertekan"
+         "id": "Bermeditasi lama sendirian dalam diam saat kamu sedang sangat tertekan"
         },
         "fix": {
          "en": "Keep practice short and eyes-open, and talk to someone if it stirs strong feelings.",
-         "id": "Buat latihannya singkat dengan mata terbuka, dan bicaralah dengan seseorang kalau latihan itu memunculkan perasaan yang kuat."
+         "id": "Buat latihannya singkat dan dengan mata terbuka, dan bicaralah dengan seseorang kalau latihan itu memunculkan perasaan yang kuat."
         }
        },
        {
@@ -24728,7 +24728,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The trigger, and the body's response to it.",
-        "id": "Pemicunya, dan respons tubuh terhadapnya."
+        "id": "Hal yang memicunya, dan reaksi tubuh terhadapnya."
        }
       },
       {
@@ -24738,7 +24738,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Something deliberate (moving, slow breathing, time with someone) that tells the body the pressure is over.",
-        "id": "Sesuatu yang sengaja kamu lakukan (bergerak, napas pelan, bersama seseorang) untuk memberi tahu tubuh bahwa tekanannya sudah lewat."
+        "id": "Sesuatu yang sengaja kamu lakukan (bergerak, bernapas pelan, bersama seseorang) supaya tubuhmu tahu bahwa tekanannya sudah lewat."
        }
       },
       {
@@ -24748,7 +24748,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Acknowledging a difficulty, then finding why it is worth it or what it builds.",
-        "id": "Mengakui sebuah kesulitan, lalu menemukan kenapa kesulitan itu sepadan atau apa yang dibangunnya."
+        "id": "Mengakui sebuah kesulitan, lalu menemukan apa gunanya atau kemampuan apa yang terbentuk darinya."
        }
       },
       {
@@ -24788,7 +24788,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Spot, Exhale, Return: three moves that bring attention back to the task.",
-        "id": "Sadari, Embuskan, Kembali: tiga gerakan yang membawa perhatian kembali ke tugas."
+        "id": "Sadari, Embuskan, Kembali: tiga langkah yang membawa perhatianmu kembali ke tugas."
        }
       },
       {
@@ -24798,7 +24798,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Doing something body-based (movement, breathing, connection…) that signals the threat has passed.",
-        "id": "Melakukan sesuatu yang melibatkan tubuh (gerak, napas, keterhubungan…) yang memberi sinyal bahwa ancamannya sudah lewat."
+        "id": "Melakukan sesuatu yang melibatkan tubuh (bergerak, bernapas, bersama orang lain…) supaya tubuh tahu bahwa ancamannya sudah lewat."
        }
       },
       {
@@ -24825,7 +24825,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "The stressor is gone but the body's alarm is still on; a cool-down such as a walk or slow-exhale breathing helps",
-         "id": "Pemicu stresnya sudah hilang tetapi alarm tubuhnya masih menyala; pendinginan seperti jalan kaki atau napas dengan embusan pelan akan membantu"
+         "id": "Pemicu stresnya sudah hilang, tetapi alarm tubuhnya masih menyala; pendinginan seperti jalan kaki atau bernapas dengan embusan pelan akan membantu"
         },
         {
          "en": "She should start the next task to use the energy",
@@ -24839,7 +24839,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Dealing with the stressor is not dealing with the stress. The last option is a diagnosis; this course never makes one.",
-        "id": "Menangani pemicu stres tidak sama dengan menangani stresnya. Pilihan terakhir adalah diagnosis; kursus ini tidak pernah membuat diagnosis."
+        "id": "Mengatasi pemicu stres tidak sama dengan mengatasi stresnya. Pilihan terakhir adalah diagnosis; kursus ini tidak pernah memberi diagnosis."
        }
       },
       {
@@ -24850,11 +24850,11 @@ window.MT_LMS['the-map'] = {
        "options": [
         {
          "en": "Problem-solve everything, including the freeze",
-         "id": "Pecahkan semua masalahnya, termasuk soal penahanan rekrutmen itu"
+         "id": "Selesaikan semua masalahnya, termasuk soal perusahaan yang menahan rekrutmen"
         },
         {
          "en": "Reframe the uncontrollable part (the market), plan for the controllable part (CV, network), and do a cool-down",
-         "id": "Ubah cara pandangmu terhadap bagian yang tidak bisa dikendalikan (pasar kerja), rencanakan bagian yang bisa (CV, jaringan), dan lakukan pendinginan"
+         "id": "Ubah cara pandangmu terhadap bagian yang tidak bisa dikendalikan (pasar kerja), buat rencana untuk bagian yang bisa (CV, jaringan), dan lakukan pendinginan"
         },
         {
          "en": "Suppress the disappointment to stay professional",
@@ -24868,7 +24868,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Match the tool to what you control; suppression leaves the alarm on.",
-        "id": "Cocokkan alatnya dengan apa yang kamu kendalikan; menekan perasaan membuat alarmnya tetap menyala."
+        "id": "Sesuaikan caranya dengan apa yang bisa kamu kendalikan; menekan perasaan membuat alarmnya tetap menyala."
        }
       },
       {
@@ -24897,7 +24897,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Values are ongoing qualities of action that you never complete.",
-        "id": "Nilai adalah kualitas tindakan yang terus berlangsung dan tidak pernah selesai."
+        "id": "Nilai adalah cara bertindak yang terus kamu jalani dan tidak pernah selesai."
        }
       },
       {
@@ -24912,7 +24912,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“I'm having the thought that I'll blank out.” Then she reads her first slide title.",
-         "id": "\"Aku sedang punya pikiran bahwa aku akan blank.\" Lalu ia membaca judul slide pertamanya."
+         "id": "\"Aku sedang berpikir bahwa aku akan blank.\" Lalu ia membaca judul slide pertamanya."
         },
         {
          "en": "“Stop thinking that.”",
@@ -24926,22 +24926,22 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Defusion changes your relationship with the thought, not its content. Arguing with it under pressure often backfires.",
-        "id": "Defusi mengubah hubunganmu dengan pikiran itu, bukan isinya. Berdebat dengan pikiran saat tertekan sering kali justru jadi bumerang."
+        "id": "Defusi mengubah caramu menyikapi pikiran itu, bukan isinya. Berdebat dengan pikiran saat tertekan sering kali justru memperburuk keadaan."
        }
       },
       {
        "q": {
         "en": "Maya's manager insults her publicly almost daily and demands unpaid weekend work. A friend says “just practise acceptance.” Best guidance?",
-        "id": "Atasan Maya menghinanya di depan umum hampir setiap hari dan menuntut kerja akhir pekan tanpa bayaran. Seorang teman berkata, \"Latihan menerima saja.\" Panduan terbaiknya?"
+        "id": "Atasan Maya menghinanya di depan umum hampir setiap hari dan menuntutnya bekerja di akhir pekan tanpa bayaran. Seorang teman berkata, \"Belajar menerima saja.\" Apa panduan terbaiknya?"
        },
        "options": [
         {
          "en": "Acceptance means tolerating it to keep the job",
-         "id": "Menerima berarti menoleransinya supaya tetap punya pekerjaan"
+         "id": "Menerima berarti membiarkannya supaya tetap punya pekerjaan"
         },
         {
          "en": "Use acceptance and defusion for her inner reactions, but treat the situation as a problem: document it, seek HR or other support, decide with the stay-or-go grid, and cool down daily",
-         "id": "Pakai penerimaan dan defusi untuk reaksi batinnya, tetapi perlakukan situasinya sebagai masalah: dokumentasikan, cari dukungan HR atau pihak lain, putuskan dengan tabel bertahan atau pergi, dan lakukan pendinginan setiap hari"
+         "id": "Pakai sikap menerima dan defusi untuk reaksi batinnya, tetapi perlakukan situasinya sebagai masalah: catat kejadiannya, cari dukungan HR atau pihak lain, putuskan dengan tabel bertahan atau pergi, dan lakukan pendinginan setiap hari"
         },
         {
          "en": "Quit immediately, whatever her finances",
@@ -24949,7 +24949,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Confront him in front of the team",
-         "id": "Konfrontasi atasannya di depan tim"
+         "id": "Melabrak atasannya di depan tim"
         }
        ],
        "correct": 1,
@@ -24964,11 +24964,11 @@ window.MT_LMS['the-map'] = {
       "mode": "plan",
       "title": {
        "en": "Cool-Down Menu + Values Compass: Plan section 3",
-       "id": "Menu Pendinginan + Kompas Nilai: Rencana bagian 3"
+       "id": "Daftar Pendinginan + Kompas Nilai: Rencana bagian 3"
       },
       "body": {
        "en": "Build your 2/10/30-minute menu, sort your stressors and values, and set up a weekly Flex Check. Private to this device, and part of the Sustainable Performance Plan you'll finish in 5.8.",
-       "id": "Susun daftar 2/10/30 menitmu, pilah pemicu stres dan nilai-nilaimu, lalu siapkan Cek Kelenturan mingguan. Tersimpan pribadi di perangkat ini, dan menjadi bagian dari Rencana Kinerja Berkelanjutan yang akan kamu selesaikan di 5.8."
+       "id": "Susun daftar 2/10/30 menitmu, pilah pemicu stres dan nilai-nilaimu, lalu siapkan Cek Kelenturan mingguan. Semuanya tersimpan hanya di perangkat ini, dan menjadi bagian dari Rencana Kinerja Berkelanjutan yang akan kamu selesaikan di Pelajaran 5.8."
       },
       "sections": [
        {
@@ -24986,7 +24986,7 @@ window.MT_LMS['the-map'] = {
           "id": "menu",
           "label": {
            "en": "My cool-down menu: 2 min · 10 min · 30 min (and the setting each works in)",
-           "id": "Menu pendinginanku: 2 menit · 10 menit · 30 menit (dan situasi yang cocok untuk masing-masing)"
+           "id": "Daftar pendinginanku: 2 menit · 10 menit · 30 menit (dan situasi yang cocok untuk masing-masing)"
           },
           "hint": {
            "en": "e.g. 2: six slow breaths at my desk · 10: walk to the warung · 30: Thursday futsal",
@@ -25070,11 +25070,11 @@ window.MT_LMS['the-map'] = {
           "id": "cue",
           "label": {
            "en": "My reset cue and my inner circle (3–5 names)",
-           "id": "Isyarat reset-ku dan lingkar dekatku (3–5 nama)"
+           "id": "Isyarat reset-ku dan lingkaran terdekatku (3–5 nama)"
           },
           "hint": {
            "en": "e.g. cue: exhale, feet flat, restate · inner circle: Dimas, Ibu, Mbak Ratna",
-           "id": "mis. isyarat: embuskan napas, kaki rata, ulangi pertanyaan · lingkar dekat: Dimas, Ibu, Mbak Ratna"
+           "id": "mis. isyarat: embuskan napas, kaki menapak, ulangi pertanyaan · lingkaran terdekat: Dimas, Ibu, Mbak Ratna"
           },
           "rows": 2
          }
@@ -25121,7 +25121,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Any of the professional-help signals? If yes, who do I contact this week?",
-          "id": "Adakah salah satu sinyal perlu bantuan profesional? Kalau ya, siapa yang akan kuhubungi minggu ini?"
+          "id": "Adakah tanda bahwa aku perlu bantuan profesional? Kalau ya, siapa yang akan kuhubungi minggu ini?"
          }
         ]
        },
@@ -25142,7 +25142,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Exhale: one slow breath out, feet flat on the floor",
-          "id": "Embuskan: satu embusan napas pelan, telapak kaki rata di lantai"
+          "id": "Embuskan: satu embusan napas pelan, kedua telapak kaki menapak lantai"
          },
          {
           "en": "Return: “Izin saya ulangi pertanyaannya…” then answer the restated question",
@@ -25150,7 +25150,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Defusion if a thought sticks: “I'm having the thought that…”",
-          "id": "Defusi kalau sebuah pikiran menempel: “Aku sedang punya pikiran bahwa…”"
+          "id": "Defusi kalau sebuah pikiran terus menempel: “Aku sedang berpikir bahwa…”"
          }
         ]
        },
@@ -25175,11 +25175,11 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Fairness · Generosity · Health · Independence · Creativity · Belonging",
-          "id": "Keadilan · Kemurahan hati · Kesehatan · Kemandirian · Kreativitas · Rasa memiliki"
+          "id": "Keadilan · Kemurahan hati · Kesehatan · Kemandirian · Kreativitas · Kebersamaan"
          },
          {
           "en": "Test: do I hold this with “want to”, not only “have to”?",
-          "id": "Ujiannya: apakah aku memegang ini karena \"ingin\", bukan hanya karena \"harus\"?"
+          "id": "Cara mengujinya: apakah aku memegang nilai ini karena \"mau\", bukan hanya karena \"harus\"?"
          }
         ]
        },
@@ -25191,7 +25191,7 @@ window.MT_LMS['the-map'] = {
         },
         "desc": {
          "en": "Never fill it while you are still shaking. Cool down, sleep, then decide.",
-         "id": "Jangan pernah mengisinya selagi masih gemetar. Lakukan pendinginan, tidur, lalu putuskan."
+         "id": "Jangan mengisinya saat emosimu masih tinggi. Lakukan pendinginan, tidur, baru putuskan."
         },
         "body": [
          {
@@ -25204,11 +25204,11 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Values: which option lets me act on my top three?",
-          "id": "Nilai: pilihan mana yang memungkinkanku menjalankan tiga nilai teratasku?"
+          "id": "Nilai: pilihan mana yang membuatku bisa menjalani tiga nilai terpentingku?"
          },
          {
           "en": "Safety net: savings · next option · family obligations · who I've talked to",
-          "id": "Jaring pengaman: tabungan · pilihan berikutnya · kewajiban keluarga · siapa saja yang sudah kuajak bicara"
+          "id": "Jaring pengaman: tabungan · pilihan berikutnya · kewajiban kepada keluarga · siapa saja yang sudah kuajak bicara"
          }
         ]
        },
@@ -25225,7 +25225,7 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Nagoski & Nagoski, Burnout: stress in the body, connection and rest",
-          "id": "Nagoski & Nagoski, Burnout: stres di dalam tubuh, keterhubungan, dan istirahat"
+          "id": "Nagoski & Nagoski, Burnout: stres di dalam tubuh, hubungan dengan orang lain, dan istirahat"
          },
          {
           "en": "Henriksen, Hansen & Larsen (eds.), Mindfulness and Acceptance in Sport: values and attention under pressure",
@@ -25233,7 +25233,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Harris, The Confidence Gap: acting alongside doubt",
-          "id": "Harris, The Confidence Gap: bertindak bersama keraguan"
+          "id": "Harris, The Confidence Gap: bertindak walaupun ragu"
          }
         ]
        }
@@ -27295,12 +27295,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Most advice on relationships is written for flat, direct cultures. In workplaces and campuses, seniority (senior/junior, kakak/adik tingkat), titles (Bapak/Ibu, Mas/Mbak) and <i>sungkan</i> or <i>ewuh pakewuh</i> (reluctance to trouble or contradict someone respected) shape every element. The four elements still apply, but their <b>dose and channel</b> change.",
-        "id": "Sebagian besar nasihat tentang relasi ditulis untuk budaya yang datar dan lugas. Di tempat kerja dan kampus kita, senioritas (senior/junior, kakak/adik tingkat), sapaan (Bapak/Ibu, Mas/Mbak), serta <i>sungkan</i> atau <i>ewuh pakewuh</i> (rasa enggan merepotkan atau membantah orang yang dihormati) memengaruhi setiap unsurnya. Keempat unsur itu tetap berlaku, tetapi <b>takaran dan salurannya</b> berubah."
+        "id": "Sebagian besar nasihat tentang relasi ditulis untuk budaya yang egaliter dan blak-blakan. Di tempat kerja dan kampus kita, senioritas (senior/junior, kakak/adik tingkat), sapaan (Bapak/Ibu, Mas/Mbak), serta <i>sungkan</i> atau <i>ewuh pakewuh</i> (rasa enggan merepotkan atau membantah orang yang dihormati) memengaruhi setiap unsurnya. Keempat unsur itu tetap berlaku, tetapi <b>takaran dan salurannya</b> berubah."
        },
        "bullets": [
         {
          "en": "<b>The key adaptation: private first.</b> Disagreement and vulnerability with seniors usually work better privately (japri, a short 1:1) than in a group chat or meeting. Appreciation works better publicly. This isn't dishonesty; it respects face while keeping the substance.",
-         "id": "<b>Penyesuaian kuncinya: empat mata dulu.</b> Ketidaksetujuan dan keterbukaan dengan senior biasanya lebih berhasil secara pribadi (japri, obrolan singkat empat mata) daripada di grup chat atau rapat. Penghargaan lebih berhasil di depan umum. Ini bukan ketidakjujuran; ini cara menjaga muka orang sambil tetap menyampaikan isinya."
+         "id": "<b>Penyesuaian terpenting: empat mata dulu.</b> Perbedaan pendapat dan keterbukaan dengan senior biasanya lebih berhasil kalau disampaikan secara pribadi (japri, obrolan singkat empat mata) daripada di grup chat atau rapat. Pujian lebih baik disampaikan di depan umum. Ini bukan ketidakjujuran; ini cara menjaga muka orang lain sambil tetap menyampaikan isinya."
         },
         {
          "en": "<b>Common mistake.</b> Treating <i>sungkan</i> as respect when it is actually avoidance. Not asking a question for a week because you don't want to bother Mbak Sari costs her more later.",
@@ -27411,11 +27411,11 @@ window.MT_LMS['the-map'] = {
        "icon": "flag",
        "h": {
         "en": "Psychological safety from the junior seat: five small acts",
-        "id": "Rasa aman psikologis dari kursi junior: lima tindakan kecil"
+        "id": "Rasa aman psikologis dari posisi junior: lima tindakan kecil"
        },
        "body": {
         "en": "Most advice on psychological safety is written for leaders. Here is what it looks like when you are the intern, the trainee, or the newest member of a kelompok. Research on team learning shows that psychological safety predicts whether people speak up, admit errors and learn. It is built by everyone's behaviour, so juniors who model it change the team faster than they expect.",
-        "id": "Sebagian besar nasihat tentang rasa aman psikologis ditulis untuk pemimpin. Berikut wujudnya ketika kamu anak magang, trainee, atau anggota terbaru sebuah kelompok. Penelitian tentang pembelajaran tim menunjukkan bahwa rasa aman psikologis memprediksi apakah orang berani bersuara, mengakui kesalahan, dan belajar. Rasa aman itu dibangun oleh perilaku semua orang, jadi junior yang mencontohkannya mengubah tim lebih cepat dari yang mereka kira."
+        "id": "Sebagian besar nasihat tentang rasa aman psikologis ditulis untuk pemimpin. Berikut bentuknya kalau kamu anak magang, trainee, atau anggota terbaru di sebuah kelompok. Penelitian tentang cara tim belajar menunjukkan bahwa rasa aman psikologis menentukan apakah orang berani bersuara, mengakui kesalahan, dan belajar. Rasa aman itu dibangun oleh perilaku semua orang, jadi junior yang mencontohkannya mengubah tim lebih cepat daripada yang mereka kira."
        },
        "table": {
         "cols": [
@@ -27446,7 +27446,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Say it in the open: “Mbak, saya belum paham bagian ini. Boleh ditunjukkan?” One question asked aloud makes it normal for others to ask.",
-           "id": "Katakan terbuka: \"Mbak, saya belum paham bagian ini. Boleh ditunjukkan?\" Satu pertanyaan yang diucapkan membuat orang lain merasa wajar untuk bertanya."
+           "id": "Katakan terus terang: \"Mbak, saya belum paham bagian ini. Boleh ditunjukkan?\" Satu pertanyaan yang diucapkan membuat orang lain merasa wajar untuk ikut bertanya."
           }
          ],
          [
@@ -27456,7 +27456,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "In a group project, ask the quiet member directly and kindly; in a meeting, build on someone's point by name.",
-           "id": "Dalam kerja kelompok, tanyakan langsung dengan ramah kepada anggota yang pendiam; dalam rapat, kembangkan poin seseorang sambil menyebut namanya."
+           "id": "Dalam kerja kelompok, tanyakan langsung dengan ramah kepada anggota yang pendiam; dalam rapat, lanjutkan gagasan seseorang sambil menyebut namanya."
           }
          ],
          [
@@ -27476,7 +27476,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Notice a peer's overload signals (5.1) and offer one concrete thing; share a shortcut or a resource with your fellow trainees.",
-           "id": "Perhatikan tanda kelebihan beban pada rekanmu (5.1) dan tawarkan satu bantuan yang konkret; bagikan cara pintas atau bahan kepada sesama trainee."
+           "id": "Perhatikan tanda kelebihan beban pada rekanmu (Pelajaran 5.1) dan tawarkan satu bantuan yang konkret; bagikan cara cepat atau bahan kepada sesama trainee."
           }
          ]
         ],
@@ -27485,7 +27485,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>When to apply it.</b> Your first week on any new team, group project or organisation role. The action that feels riskiest (reporting your own mistake) usually earns the most trust.",
-         "id": "<b>Kapan menerapkannya.</b> Di minggu pertamamu di tim baru mana pun, kerja kelompok, atau peran di organisasi. Tindakan yang terasa paling berisiko (melaporkan kesalahanmu sendiri) biasanya paling banyak membangun kepercayaan."
+         "id": "<b>Kapan dipakai.</b> Di minggu pertamamu di tim baru mana pun, kerja kelompok, atau peran di organisasi. Tindakan yang terasa paling berisiko (melaporkan kesalahanmu sendiri) biasanya paling banyak membangun kepercayaan."
         }
        ]
       },
@@ -27497,7 +27497,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A boundary is a clear, kind statement of what you can and can't do, so that you can keep showing up well. In 5.1, team support included “set expectations and boundaries… and communicate them”. This section adds how to do that without damaging the relationship, which matters most in collectivist settings where saying no feels rude. <b>The three-part boundary:</b> (1) <b>Commitment:</b> “I want to do this well / I care about this.” (2) <b>Limit:</b> “I can do X by Thursday; I can't also do Y this week.” (3) <b>Option:</b> “Would it work if… / Who else could help with Y?”",
-        "id": "Batasan adalah pernyataan yang jelas dan santun tentang apa yang bisa dan tidak bisa kamu lakukan, supaya kamu bisa terus hadir dengan baik. Di 5.1, dukungan tim mencakup \"tetapkan ekspektasi dan batasan… lalu komunikasikan\". Bagian ini menambahkan cara melakukannya tanpa merusak relasi, yang paling penting dalam budaya kolektif ketika menolak terasa tidak sopan. <b>Batasan tiga bagian:</b> (1) <b>Komitmen:</b> \"Aku ingin mengerjakan ini dengan baik / Aku peduli soal ini.\" (2) <b>Batas:</b> \"Aku bisa mengerjakan X sampai Kamis; aku tidak bisa sekaligus mengerjakan Y minggu ini.\" (3) <b>Pilihan:</b> \"Bagaimana kalau… / Siapa lagi yang bisa membantu Y?\""
+        "id": "Batasan adalah pernyataan yang jelas dan santun tentang apa yang bisa dan tidak bisa kamu lakukan, supaya kamu tetap bisa bekerja dengan baik. Pelajaran 5.1 menyebut bahwa dukungan tim mencakup \"tetapkan ekspektasi dan batasan… lalu komunikasikan\". Bagian ini menambahkan cara melakukannya tanpa merusak relasi. Ini paling penting dalam budaya yang menjunjung kebersamaan, ketika menolak terasa tidak sopan. <b>Batasan tiga bagian:</b> (1) <b>Komitmen:</b> \"Aku ingin mengerjakan ini dengan baik / Aku peduli soal ini.\" (2) <b>Batas:</b> \"Aku bisa mengerjakan X sampai Kamis; aku tidak bisa sekaligus mengerjakan Y minggu ini.\" (3) <b>Pilihan:</b> \"Bagaimana kalau… / Siapa lagi yang bisa membantu Y?\""
        },
        "bullets": [
         {
@@ -27506,11 +27506,11 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When relationships drain you.</b> Some relationships consistently drain your battery: a friend who only calls in crisis, an organisation role that takes everything. Before deciding anything, apply 5.2's stay/go grid and do a cool-down. Calibrate the dose: less frequent, shorter or different-format contact is often enough. For family pressures, such as <i>generasi sandwich</i> obligations or the eldest-child (<i>anak sulung</i>) role, look for both/and actions (5.2) rather than all-or-nothing choices.",
-         "id": "<b>Ketika relasi menguras energimu.</b> Sebagian relasi terus-menerus menguras bateraimu: teman yang hanya menelepon saat krisis, peran di organisasi yang menyedot segalanya. Sebelum memutuskan apa pun, pakai tabel bertahan atau pergi dari 5.2 dan lakukan pendinginan. Atur takarannya: kontak yang lebih jarang, lebih singkat, atau dalam bentuk lain sering kali sudah cukup. Untuk tekanan keluarga, seperti kewajiban <i>generasi sandwich</i> atau peran sebagai <i>anak sulung</i>, carilah tindakan yang melayani keduanya (5.2), bukan pilihan semua-atau-tidak-sama-sekali."
+         "id": "<b>Ketika relasi menguras energimu.</b> Sebagian relasi terus-menerus menguras energimu: teman yang hanya menelepon saat ada masalah, peran di organisasi yang menyita segalanya. Sebelum memutuskan apa pun, pakai tabel bertahan atau pergi dari Pelajaran 5.2 dan lakukan pendinginan. Atur takarannya: kontak yang lebih jarang, lebih singkat, atau dalam bentuk lain sering kali sudah cukup. Untuk tekanan keluarga, seperti kewajiban <i>generasi sandwich</i> atau peran sebagai <i>anak sulung</i>, carilah tindakan yang memenuhi keduanya (Pelajaran 5.2), bukan pilihan semua atau tidak sama sekali."
         },
         {
          "en": "<b>Safety line.</b> If a relationship involves harassment, threats or abuse, it is not a boundary-setting exercise. Seek help through HR, the campus, legal aid or a support service you trust.",
-         "id": "<b>Garis keselamatan.</b> Kalau sebuah relasi melibatkan pelecehan, ancaman, atau kekerasan, itu bukan latihan menetapkan batasan. Carilah bantuan lewat HR, kampus, bantuan hukum, atau layanan pendampingan yang kamu percaya."
+         "id": "<b>Batas keselamatan.</b> Kalau sebuah relasi melibatkan pelecehan, ancaman, atau kekerasan, itu bukan lagi soal berlatih menetapkan batasan. Cari bantuan lewat HR, kampus, lembaga bantuan hukum, atau layanan pendampingan yang kamu percaya."
         }
        ]
       },
@@ -27576,7 +27576,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>The key adaptation: private first.</b> Disagreement and vulnerability with seniors usually work better privately (japri, a short 1:1) than in a group chat or meeting. Appreciation works better publicly. This isn't dishonesty; it respects face while keeping the substance.",
-         "id": "<b>Penyesuaian kuncinya: empat mata dulu.</b> Ketidaksetujuan dan keterbukaan dengan senior biasanya lebih berhasil secara pribadi (japri, obrolan singkat empat mata) daripada di grup chat atau rapat. Penghargaan lebih berhasil di depan umum. Ini bukan ketidakjujuran; ini cara menjaga muka orang sambil tetap menyampaikan isinya."
+         "id": "<b>Penyesuaian terpenting: empat mata dulu.</b> Perbedaan pendapat dan keterbukaan dengan senior biasanya lebih berhasil kalau disampaikan secara pribadi (japri, obrolan singkat empat mata) daripada di grup chat atau rapat. Pujian lebih baik disampaikan di depan umum. Ini bukan ketidakjujuran; ini cara menjaga muka orang lain sambil tetap menyampaikan isinya."
         },
         {
          "en": "<b>Common mistake.</b> Treating <i>sungkan</i> as respect when it is actually avoidance. Not asking a question for a week because you don't want to bother Mbak Sari costs her more later.",
@@ -27687,7 +27687,7 @@ window.MT_LMS['the-map'] = {
        "icon": "flag",
        "h": {
         "en": "Original version · REACH without a title: psychological safety from the junior seat",
-        "id": "Versi awal · REACH tanpa jabatan: rasa aman psikologis dari kursi junior"
+        "id": "Versi awal · REACH tanpa jabatan: rasa aman psikologis dari posisi junior"
        },
        "body": {
         "en": "The REACH slides are written for anyone on a team, but most examples feature a leader. Here is what each action looks like when you are the intern, the trainee, or the newest member of a kelompok. Research on team learning shows that psychological safety predicts whether people speak up, admit errors and learn. It is built by everyone's behaviour, so juniors who model it change the team faster than they expect.",
@@ -27722,7 +27722,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "In a group project, ask the quiet member directly and kindly; in a meeting, build on someone's point by name.",
-           "id": "Dalam kerja kelompok, tanyakan langsung dengan ramah kepada anggota yang pendiam; dalam rapat, kembangkan poin seseorang sambil menyebut namanya."
+           "id": "Dalam kerja kelompok, tanyakan langsung dengan ramah kepada anggota yang pendiam; dalam rapat, lanjutkan gagasan seseorang sambil menyebut namanya."
           }
          ],
          [
@@ -27761,7 +27761,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>When to apply it.</b> Your first week on any new team, group project or organisation role. The action that feels riskiest (reporting your own mistake) usually earns the most trust.",
-         "id": "<b>Kapan menerapkannya.</b> Di minggu pertamamu di tim baru mana pun, kerja kelompok, atau peran di organisasi. Tindakan yang terasa paling berisiko (melaporkan kesalahanmu sendiri) biasanya paling banyak membangun kepercayaan."
+         "id": "<b>Kapan dipakai.</b> Di minggu pertamamu di tim baru mana pun, kerja kelompok, atau peran di organisasi. Tindakan yang terasa paling berisiko (melaporkan kesalahanmu sendiri) biasanya paling banyak membangun kepercayaan."
         }
        ]
       },
@@ -27773,7 +27773,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A boundary is a clear, kind statement of what you can and can't do, so that you can keep showing up well. In 5.1, team support included “set expectations and boundaries… and communicate them”. This section adds how to do that without damaging the relationship, which matters most in collectivist settings where saying no feels rude. <b>The three-part boundary:</b> (1) <b>Commitment:</b> “I want to do this well / I care about this.” (2) <b>Limit:</b> “I can do X by Thursday; I can't also do Y this week.” (3) <b>Option:</b> “Would it work if… / Who else could help with Y?”",
-        "id": "Batasan adalah pernyataan yang jelas dan santun tentang apa yang bisa dan tidak bisa kamu lakukan, supaya kamu bisa terus hadir dengan baik. Di 5.1, dukungan tim mencakup \"tetapkan ekspektasi dan batasan… lalu komunikasikan\". Bagian ini menambahkan cara melakukannya tanpa merusak relasi, yang paling penting dalam budaya kolektif ketika menolak terasa tidak sopan. <b>Batasan tiga bagian:</b> (1) <b>Komitmen:</b> \"Aku ingin mengerjakan ini dengan baik / Aku peduli soal ini.\" (2) <b>Batas:</b> \"Aku bisa mengerjakan X sampai Kamis; aku tidak bisa sekaligus mengerjakan Y minggu ini.\" (3) <b>Pilihan:</b> \"Bagaimana kalau… / Siapa lagi yang bisa membantu Y?\""
+        "id": "Batasan adalah pernyataan yang jelas dan santun tentang apa yang bisa dan tidak bisa kamu lakukan, supaya kamu tetap bisa bekerja dengan baik. Pelajaran 5.1 menyebut bahwa dukungan tim mencakup \"tetapkan ekspektasi dan batasan… lalu komunikasikan\". Bagian ini menambahkan cara melakukannya tanpa merusak relasi. Ini paling penting dalam budaya yang menjunjung kebersamaan, ketika menolak terasa tidak sopan. <b>Batasan tiga bagian:</b> (1) <b>Komitmen:</b> \"Aku ingin mengerjakan ini dengan baik / Aku peduli soal ini.\" (2) <b>Batas:</b> \"Aku bisa mengerjakan X sampai Kamis; aku tidak bisa sekaligus mengerjakan Y minggu ini.\" (3) <b>Pilihan:</b> \"Bagaimana kalau… / Siapa lagi yang bisa membantu Y?\""
        },
        "bullets": [
         {
@@ -27786,7 +27786,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Safety line.</b> If a relationship involves harassment, threats or abuse, it is not a boundary-setting exercise. Seek help through HR, the campus, legal aid or a support service you trust.",
-         "id": "<b>Garis keselamatan.</b> Kalau sebuah relasi melibatkan pelecehan, ancaman, atau kekerasan, itu bukan latihan menetapkan batasan. Carilah bantuan lewat HR, kampus, bantuan hukum, atau layanan pendampingan yang kamu percaya."
+         "id": "<b>Batas keselamatan.</b> Kalau sebuah relasi melibatkan pelecehan, ancaman, atau kekerasan, itu bukan lagi soal berlatih menetapkan batasan. Cari bantuan lewat HR, kampus, lembaga bantuan hukum, atau layanan pendampingan yang kamu percaya."
         }
        ]
       },
@@ -27929,7 +27929,7 @@ window.MT_LMS['the-map'] = {
       ],
       "longdesc": {
        "en": "A two-by-two grid of the four elements, read as one sequence. Attention (be fully present, listen without interrupting, phone away) opens the exchange; vulnerability (share honestly, acknowledge mistakes) keeps it real; empathy (see it from their side, acknowledge their feelings, respond with understanding rather than solutions) is the pause before you answer; compassion (check in, invest time and resources, support consistently) turns the exchange into an action. Each element depends on the one before it.",
-       "id": "Kisi dua kali dua berisi keempat unsur, dibaca sebagai satu rangkaian. Perhatian (hadir sepenuhnya, dengarkan tanpa memotong, ponsel disimpan) membuka percakapan; keterbukaan (berbagi dengan jujur, mengakui kesalahan) menjaganya tetap nyata; empati (melihat dari sisinya, mengakui perasaannya, menanggapi dengan pemahaman, bukan solusi) adalah jeda sebelum kamu menjawab; kepedulian (menanyakan kabar, mencurahkan waktu dan sumber daya, mendukung secara konsisten) mengubah percakapan menjadi tindakan. Setiap unsur bergantung pada unsur sebelumnya."
+       "id": "Tabel dua kali dua berisi keempat unsur, dibaca sebagai satu rangkaian. Perhatian (hadir sepenuhnya, mendengarkan tanpa memotong, ponsel disimpan) membuka percakapan; keterbukaan (berbagi dengan jujur, mengakui kesalahan) menjaganya tetap jujur; empati (melihat dari sisinya, mengakui perasaannya, menanggapi dengan pemahaman, bukan solusi) adalah jeda sebelum kamu menjawab; kepedulian (menanyakan kabar, meluangkan waktu dan tenaga, mendukung secara konsisten) mengubah percakapan menjadi tindakan. Setiap unsur bergantung pada unsur sebelumnya."
       }
      },
      "steps": [
@@ -27992,7 +27992,7 @@ window.MT_LMS['the-map'] = {
       {
        "h": {
         "en": "A small act from the junior seat (this week)",
-        "id": "Satu tindakan kecil dari kursi junior (minggu ini)"
+        "id": "Satu tindakan kecil dari posisi junior (minggu ini)"
        },
        "body": {
         "en": "Choose one act from the table above and do it once with your team, class or organisation. Afterwards, note how people responded.",
@@ -28062,7 +28062,7 @@ window.MT_LMS['the-map'] = {
       {
        "h": {
         "en": "Original version · REACH from the junior seat (this week)",
-        "id": "Versi awal · REACH dari kursi junior (minggu ini)"
+        "id": "Versi awal · REACH dari posisi junior (minggu ini)"
        },
        "body": {
         "en": "Choose one REACH action from the table above and do it once with your team, class or organisation. Afterwards, note how people responded.",
@@ -28253,7 +28253,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Empathy names what they feel from their side before anything of yours (a fix or your own story) enters the conversation. Attention keeps the question open; compassion can follow later with an action.",
-        "id": "Empati menyebut apa yang ia rasakan dari sisinya sebelum hal apa pun milikmu (solusi atau ceritamu sendiri) masuk ke percakapan. Perhatian menjaga pertanyaannya tetap terbuka; kepedulian bisa menyusul kemudian dengan tindakan."
+        "id": "Empati menyebutkan apa yang ia rasakan, dari sudut pandangnya, sebelum kamu memasukkan apa pun dari sisimu (solusi atau ceritamu sendiri). Perhatian menjaga pertanyaannya tetap terbuka; kepedulian bisa menyusul kemudian lewat tindakan."
        }
       },
       {
@@ -28278,13 +28278,13 @@ window.MT_LMS['the-map'] = {
        "correct": 0,
        "why": {
         "en": "Knowing the words changes nothing; the lesson's whole argument is that regularity and nuance in practice are what make connections genuinely strong.",
-        "id": "Tahu kata-katanya tidak mengubah apa-apa; seluruh argumen pelajaran ini adalah bahwa keteraturan dan kepekaan dalam praktiklah yang membuat hubungan benar-benar kuat."
+        "id": "Sekadar tahu kata-katanya tidak mengubah apa-apa. Inti pelajaran ini: yang membuat hubungan benar-benar kuat adalah keteraturan dan kepekaan dalam mempraktikkannya."
        }
       },
       {
        "q": {
         "en": "In week two of an internship, your supervisor's replies to your questions are short and you've started guessing instead of asking. What fits this lesson best?",
-        "id": "Di minggu kedua magang, balasan supervisormu atas pertanyaan-pertanyaanmu selalu singkat dan kamu mulai menebak-nebak alih-alih bertanya. Mana yang paling sesuai dengan pelajaran ini?"
+        "id": "Di minggu kedua magang, supervisormu selalu membalas pertanyaanmu dengan singkat, dan kamu mulai menebak-nebak, bukan bertanya. Mana yang paling sesuai dengan pelajaran ini?"
        },
        "options": [
         {
@@ -28307,7 +28307,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Attention and vulnerability, calibrated for hierarchy. Short replies are often about load, not you.",
-        "id": "Perhatian dan keterbukaan, disesuaikan dengan hierarki. Balasan singkat sering kali soal beban kerja, bukan soal dirimu."
+        "id": "Perhatian dan keterbukaan, disesuaikan dengan hierarki. Balasan singkat sering kali disebabkan oleh beban kerja, bukan oleh dirimu."
        }
       },
       {
@@ -28361,7 +28361,7 @@ window.MT_LMS['the-map'] = {
        "correct": 0,
        "why": {
         "en": "Knowing the words changes nothing; the lesson's whole argument is that regularity and nuance in practice are what make connections genuinely strong.",
-        "id": "Tahu kata-katanya tidak mengubah apa-apa; seluruh argumen pelajaran ini adalah bahwa keteraturan dan kepekaan dalam praktiklah yang membuat hubungan benar-benar kuat."
+        "id": "Sekadar tahu kata-katanya tidak mengubah apa-apa. Inti pelajaran ini: yang membuat hubungan benar-benar kuat adalah keteraturan dan kepekaan dalam mempraktikkannya."
        }
       }
      ],
@@ -28371,7 +28371,7 @@ window.MT_LMS['the-map'] = {
      },
      "outcomeDetail": {
       "en": "By the end you can map your relationships by energy and by the four elements, run one four-element conversation with a specific person, build psychological safety from a junior position without a title, and set a boundary that protects a relationship instead of damaging it.",
-      "id": "Di akhir pelajaran ini, kamu bisa memetakan relasimu berdasarkan energi dan keempat unsur, menjalankan satu percakapan empat unsur dengan orang tertentu, membangun rasa aman psikologis dari posisi junior tanpa jabatan, dan menetapkan batasan yang melindungi relasi, bukan merusaknya."
+      "id": "Di akhir pelajaran ini, kamu bisa memetakan relasimu berdasarkan energi dan keempat unsur, menjalankan satu percakapan dengan keempat unsur itu bersama orang tertentu, membangun rasa aman psikologis dari posisi junior tanpa jabatan, dan menetapkan batasan yang melindungi relasi, bukan merusaknya."
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.4, where you'll learn to listen and disagree inside these relationships:",
@@ -28386,7 +28386,7 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "Map who charges and drains you, which of the four elements you practise, and pick the three relationships to invest in this month. Saved on this device as part of your Sustainable Performance Plan.",
-       "id": "Petakan siapa yang mengisi dan menguras energimu, unsur mana yang kamu praktikkan, lalu pilih tiga relasi untuk kamu rawat bulan ini. Tersimpan di perangkat ini sebagai bagian dari Rencana Kinerja Berkelanjutanmu."
+       "id": "Petakan siapa yang memberimu energi dan siapa yang mengurasnya, unsur mana yang sudah kamu praktikkan, lalu pilih tiga relasi untuk kamu rawat bulan ini. Tersimpan di perangkat ini sebagai bagian dari Rencana Kinerja Berkelanjutanmu."
       },
       "sections": [
        {
@@ -28404,7 +28404,7 @@ window.MT_LMS['the-map'] = {
           "id": "people",
           "label": {
            "en": "Key people: name · charging (+) or draining (−) · trust 1–5 · elements I practise · last meaningful conversation",
-           "id": "Orang-orang kunci: nama · mengisi (+) atau menguras (−) · kepercayaan 1–5 · unsur yang kupraktikkan · percakapan bermakna terakhir"
+           "id": "Orang-orang penting: nama · memberi energi (+) atau menguras (−) · kepercayaan 1–5 · unsur yang kupraktikkan · percakapan bermakna terakhir"
           },
           "hint": {
            "en": "e.g. Ibu · + · 5 · A, C · last Sunday (about her, not tasks)\nMbak Sari · − · 2 · none yet · never",
@@ -28416,7 +28416,7 @@ window.MT_LMS['the-map'] = {
           "id": "invest",
           "label": {
            "en": "Top three to invest in this month, and the element for each",
-           "id": "Tiga relasi teratas untuk dirawat bulan ini, dan unsur untuk masing-masing"
+           "id": "Tiga relasi yang paling ingin kurawat bulan ini, dan unsur untuk masing-masing"
           },
           "hint": {
            "en": "e.g. Mbak Sari (attention: ten-minute check-in) · Dimas (compassion) · Pak Arif (vulnerability: say where I'm stuck)",
@@ -28459,7 +28459,7 @@ window.MT_LMS['the-map'] = {
       },
       "lead": {
        "en": "Scripts and cards for the conversations in this lesson. Everything stays on your device.",
-       "id": "Naskah dan kartu untuk percakapan-percakapan di pelajaran ini. Semuanya tersimpan di perangkatmu."
+       "id": "Contoh kalimat dan kartu untuk percakapan di pelajaran ini. Semuanya tersimpan di perangkatmu."
       },
       "items": [
        {
@@ -28550,7 +28550,7 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Edmondson, The Fearless Organization: psychological safety and team learning",
-          "id": "Edmondson, The Fearless Organization: rasa aman psikologis dan pembelajaran tim"
+          "id": "Edmondson, The Fearless Organization: rasa aman psikologis dan cara tim belajar"
          },
          {
           "en": "Gottman Institute writing on bids for connection",
@@ -28584,7 +28584,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "The strong message uses all four elements. Attention: it noticed the silence. Vulnerability: it is direct about the need. Empathy: “semua oke?” leaves room for a reason you can't see. Compassion: a concrete offer and a clear time. It is private first, so Fajar keeps face. The weak message shames him publicly and invites defensiveness, which is the opposite of what makes a team safe.",
-        "id": "Pesan yang kuat memakai keempat unsur. Perhatian: pesan itu menyadari diamnya Fajar. Keterbukaan: pesan itu lugas soal kebutuhannya. Empati: \"semua oke?\" memberi ruang bagi alasan yang tidak bisa kamu lihat. Kepedulian: tawaran yang konkret dan waktu yang jelas. Pesan itu dikirim secara pribadi dulu, jadi Fajar tetap terjaga mukanya. Pesan yang lemah mempermalukannya di depan umum dan memancing sikap defensif, kebalikan dari hal yang membuat tim merasa aman."
+        "id": "Pesan yang kuat memakai keempat unsur. Perhatian: pengirimnya menyadari bahwa Fajar diam. Keterbukaan: ia terus terang tentang apa yang dibutuhkan. Empati: \"semua oke?\" memberi ruang bagi alasan yang tidak bisa kamu lihat. Kepedulian: tawaran bantuan yang konkret dan waktu yang jelas. Pesan itu dikirim secara pribadi dulu, sehingga Fajar tidak kehilangan muka. Pesan yang lemah mempermalukannya di depan umum dan membuatnya defensif, kebalikan dari hal yang membuat tim merasa aman."
        }
       },
       {
@@ -28606,7 +28606,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "The strong message uses all four elements. Attention: it noticed the silence. Vulnerability: it is direct about the need. Empathy: “semua oke?” leaves room for a reason you can't see (remember Marino). Compassion: a concrete offer and a clear time. It is private first, so Fajar keeps face. The weak message shames him publicly and invites defensiveness, which is the opposite of REACH.",
-        "id": "Pesan yang kuat memakai keempat unsur. Perhatian: pesan itu menyadari diamnya Fajar. Keterbukaan: pesan itu lugas soal kebutuhannya. Empati: \"semua oke?\" memberi ruang bagi alasan yang tidak bisa kamu lihat (ingat Marino). Kepedulian: tawaran yang konkret dan waktu yang jelas. Pesan itu dikirim secara pribadi dulu, jadi Fajar tetap terjaga mukanya. Pesan yang lemah mempermalukannya di depan umum dan memancing sikap defensif, kebalikan dari REACH."
+        "id": "Pesan yang kuat memakai keempat unsur. Perhatian: pengirimnya menyadari bahwa Fajar diam. Keterbukaan: ia terus terang tentang apa yang dibutuhkan. Empati: \"semua oke?\" memberi ruang bagi alasan yang tidak bisa kamu lihat (ingat Marino). Kepedulian: tawaran bantuan yang konkret dan waktu yang jelas. Pesan itu dikirim secara pribadi dulu, sehingga Fajar tidak kehilangan muka. Pesan yang lemah mempermalukannya di depan umum dan membuatnya defensif, kebalikan dari REACH."
        }
       }
      ],
@@ -28624,7 +28624,7 @@ window.MT_LMS['the-map'] = {
        },
        {
         "en": "He runs Reflection 1 and notices that his “relationship” with Sari has no attention or vulnerability in it at all. He has been reading her silence as a verdict. So he tries a small bid: on Thursday he asks if he can sit with her for ten minutes to check his approach, notebook ready. In those ten minutes he learns she is covering two people's work this month. Her short replies were about load, not him.",
-        "id": "Ia menjalankan Renungan 1 dan menyadari bahwa \"relasinya\" dengan Mbak Sari sama sekali tidak berisi perhatian atau keterbukaan. Selama ini ia membaca diamnya Mbak Sari sebagai vonis. Jadi ia mencoba satu ajakan kecil: hari Kamis ia bertanya apakah boleh duduk bersama Mbak Sari selama sepuluh menit untuk mengecek pendekatannya, dengan buku catatan siap. Dalam sepuluh menit itu ia tahu bahwa bulan ini Mbak Sari sedang menangani pekerjaan dua orang. Balasan singkatnya soal beban kerja, bukan soal dirinya."
+        "id": "Ia mengerjakan Renungan 1 dan menyadari bahwa \"relasinya\" dengan Mbak Sari sama sekali belum berisi perhatian atau keterbukaan. Selama ini ia menganggap sikap diam Mbak Sari sebagai vonis. Jadi ia mencoba satu ajakan kecil: hari Kamis ia bertanya apakah boleh duduk bersama Mbak Sari selama sepuluh menit untuk mengecek cara kerjanya, dengan buku catatan di tangan. Dalam sepuluh menit itu ia jadi tahu bahwa bulan ini Mbak Sari sedang mengerjakan pekerjaan dua orang. Balasannya singkat karena beban kerja, bukan karena Raka."
        },
        {
         "en": "He thanks her specifically the next morning, in the team group. A week later she forwards him a template she built “because you'll need this for month-end”.",
@@ -29910,24 +29910,24 @@ window.MT_LMS['the-map'] = {
      },
      "outcomeDetail": {
       "en": "By the end you can listen actively and prove it with an accurate restatement, choose the conversation type before starting, climb the Disagreement Ladder to reach agreement or understood disagreement, disagree upward respectfully, and run a meeting or study-group discussion that surfaces every voice and ends in a recorded decision.",
-      "id": "Di akhir pelajaran ini, kamu bisa mendengarkan secara aktif dan membuktikannya dengan pengulangan yang akurat, memilih jenis percakapan sebelum mulai, menaiki Tangga Berbeda Pendapat untuk mencapai kesepakatan atau ketidaksetujuan yang saling dipahami, menyampaikan ketidaksetujuan kepada atasan dengan hormat, dan memimpin rapat atau diskusi kelompok belajar yang memunculkan semua suara dan berakhir dengan keputusan yang tercatat."
+      "id": "Di akhir pelajaran ini, kamu bisa mendengarkan secara aktif dan membuktikannya dengan mengulang maksud lawan bicaramu secara akurat, memilih jenis percakapan sebelum mulai, menaiki Tangga Berbeda Pendapat sampai sepakat atau tetap berbeda tetapi saling paham, berbeda pendapat dengan atasan secara santun, dan memimpin rapat atau diskusi kelompok belajar yang mendengar semua suara dan berakhir dengan keputusan yang tercatat."
      },
      "overview": {
       "en": "Strong relationships aren't the ones without disagreement. They're the ones where disagreement is handled well. This lesson gives you four practical tools: listening as real work, choosing what kind of conversation you're having, a ladder for disagreeing well, and rules for group discussions that don't end in silent “agreement” and private complaints. You'll practise each one, including disagreeing respectfully with someone more senior.",
-      "id": "Relasi yang kuat bukan relasi tanpa perbedaan pendapat. Relasi yang kuat adalah relasi tempat perbedaan pendapat ditangani dengan baik. Pelajaran ini memberimu empat alat praktis: mendengarkan sebagai kerja yang sungguhan, memilih jenis percakapan yang sedang kamu jalani, sebuah tangga untuk berbeda pendapat dengan baik, dan aturan untuk diskusi kelompok agar tidak berakhir dengan \"kesepakatan\" dalam diam lalu keluhan di belakang. Kamu akan melatih masing-masing, termasuk menyampaikan ketidaksetujuan dengan hormat kepada orang yang lebih senior."
+      "id": "Relasi yang kuat bukan relasi tanpa perbedaan pendapat, melainkan relasi yang bisa menangani perbedaan pendapat dengan baik. Pelajaran ini memberimu empat alat praktis: mendengarkan dengan sungguh-sungguh, mengenali jenis percakapan yang sedang kamu jalani, sebuah tangga untuk berbeda pendapat dengan baik, dan aturan diskusi kelompok supaya tidak berakhir dengan \"kesepakatan\" dalam diam lalu keluhan di belakang. Kamu akan melatih keempatnya, termasuk berbeda pendapat secara santun dengan orang yang lebih senior."
      },
      "objectives": [
       {
        "en": "Listen actively and confirm understanding with a restatement the speaker accepts.",
-       "id": "Mendengarkan secara aktif dan memastikan pemahaman dengan pengulangan yang diterima oleh pembicaranya."
+       "id": "Mendengarkan secara aktif dan memastikan pemahamanmu dengan mengulang maksud pembicara sampai ia membenarkan."
       },
       {
        "en": "Identify the type and purpose of a conversation before it starts, and say what success looks like.",
-       "id": "Mengenali jenis dan tujuan sebuah percakapan sebelum dimulai, dan menyebutkan seperti apa keberhasilannya."
+       "id": "Mengenali jenis dan tujuan sebuah percakapan sebelum dimulai, dan menyebutkan apa arti berhasil untuk percakapan itu."
       },
       {
        "en": "Use the Disagreement Ladder to turn a disagreement into agreement, or into understood disagreement with a decision.",
-       "id": "Memakai Tangga Berbeda Pendapat untuk mengubah perbedaan pendapat menjadi kesepakatan, atau menjadi ketidaksetujuan yang saling dipahami lengkap dengan keputusannya."
+       "id": "Memakai Tangga Berbeda Pendapat untuk mengubah perbedaan pendapat menjadi kesepakatan, atau menjadi perbedaan yang saling dipahami dan tetap menghasilkan keputusan."
       },
       {
        "en": "Run a group discussion (rapat, study group or WhatsApp decision) that hears every voice and records the decision and any dissent.",
@@ -29943,20 +29943,20 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Hearing happens to you; listening is something you do. When you listen, your mind is rebuilding what the other person means, and that takes as much effort as speaking does. <b>Three questions a good listener keeps running:</b> (1) <b>What</b> are they saying, in one sentence, and what do <i>they</i> mean by their key words? (2) <b>Why</b> do they think so: which reasons or experiences sit underneath? (3) <b>What for:</b> what do they want from me, and why does it matter to them? You can usually answer the first while they talk. The other two often need a question.",
-        "id": "Mendengar terjadi begitu saja; mendengarkan adalah sesuatu yang kamu kerjakan. Saat mendengarkan, pikiranmu sedang membangun ulang maksud lawan bicaramu, dan itu menuntut usaha sebesar berbicara. <b>Tiga pertanyaan yang terus dipegang pendengar yang baik:</b> (1) <b>Apa</b> yang ia katakan, dalam satu kalimat, dan apa maksud<i>nya</i> dengan kata-kata kuncinya? (2) <b>Kenapa</b> ia berpikir begitu: alasan atau pengalaman apa yang ada di baliknya? (3) <b>Untuk apa:</b> apa yang ia inginkan dariku, dan kenapa itu penting baginya? Pertanyaan pertama biasanya bisa kamu jawab selama ia bicara. Dua lainnya sering butuh satu pertanyaan."
+        "id": "Mendengar terjadi begitu saja; mendengarkan adalah pekerjaan. Saat mendengarkan, kamu menyusun kembali maksud lawan bicaramu di kepalamu, dan itu butuh usaha sebesar berbicara. <b>Tiga pertanyaan yang selalu dipegang pendengar yang baik:</b> (1) <b>Apa</b> yang ia katakan, dalam satu kalimat, dan apa maksud<i>nya</i> dengan kata-kata kuncinya? (2) <b>Kenapa</b> ia berpikir begitu: alasan atau pengalaman apa yang melatarinya? (3) <b>Untuk apa:</b> apa yang ia inginkan dariku, dan kenapa itu penting baginya? Pertanyaan pertama biasanya bisa kamu jawab selama ia berbicara. Dua pertanyaan lainnya sering kali perlu kamu tanyakan."
        },
        "bullets": [
         {
          "en": "<b>What gets in the way.</b> Preparing your reply while they are still talking; judging the delivery instead of the point; nodding while reading a notification; reacting to one word and missing the sentence. You already know how to listen fully: you do it whenever the stakes are obvious, as when a lecturer says “this will be in the exam”. The skill is to bring that attention to ordinary conversations.",
-         "id": "<b>Apa yang menghalangi.</b> Menyiapkan balasan saat ia masih bicara; menilai cara penyampaiannya, bukan isinya; mengangguk sambil membaca notifikasi; bereaksi pada satu kata dan melewatkan kalimatnya. Kamu sebenarnya sudah tahu cara mendengarkan sepenuhnya: kamu melakukannya setiap kali taruhannya jelas, misalnya saat dosen berkata “ini keluar di ujian”. Keterampilannya adalah membawa perhatian itu ke percakapan sehari-hari."
+         "id": "<b>Apa yang menghalangi.</b> Menyiapkan balasan saat ia masih berbicara; menilai cara penyampaiannya, bukan isinya; mengangguk sambil membaca notifikasi; bereaksi pada satu kata dan melewatkan kalimatnya. Kamu sebenarnya sudah tahu cara mendengarkan sepenuhnya: kamu melakukannya setiap kali ada yang dipertaruhkan, misalnya saat dosen berkata “ini keluar di ujian”. Yang perlu dilatih adalah membawa perhatian seperti itu ke percakapan sehari-hari."
         },
         {
          "en": "<b>Record first, react later.</b> In a lecture, a 1:1 with a supervisor or a mentor call, note the purpose, key terms, assumptions and how they get from reasons to conclusion. Keep your reactions for a second pass afterwards: what I didn't understand, what I agree with, what I disagree with and why, and so what. Taking notes and reviewing them aids learning.",
-         "id": "<b>Catat dulu, bereaksi belakangan.</b> Di kuliah, obrolan empat mata dengan atasan, atau panggilan dengan mentor, catat tujuannya, istilah kuncinya, asumsinya, dan bagaimana ia bergerak dari alasan ke kesimpulan. Simpan reaksimu untuk putaran kedua sesudahnya: apa yang belum kupahami, apa yang kusetujui, apa yang tidak kusetujui dan kenapa, serta lalu kenapa. Mencatat dan meninjau ulang catatan membantu proses belajar."
+         "id": "<b>Catat dulu, bereaksi belakangan.</b> Di kuliah, obrolan empat mata dengan atasan, atau telepon dengan mentor, catat tujuannya, istilah kuncinya, asumsinya, dan jalan pikirannya dari alasan sampai kesimpulan. Simpan reaksimu untuk sesudahnya: apa yang belum kupahami, apa yang kusetujui, apa yang tidak kusetujui dan kenapa, serta apa artinya bagiku. Mencatat dan membaca ulang catatan membantu proses belajar."
         },
         {
          "en": "<b>How it connects to 5.3.</b> Attention is being present. This section is what you do with that presence: build an accurate picture of what they mean. Lesson 5.3's listening levels describe the stance; these questions are the method.",
-         "id": "<b>Kaitannya dengan 5.3.</b> Perhatian berarti hadir. Bagian ini membahas apa yang kamu lakukan dengan kehadiran itu: menyusun gambaran yang akurat tentang maksudnya. Tingkatan mendengarkan di Pelajaran 5.3 menjelaskan sikapnya; pertanyaan-pertanyaan ini adalah metodenya."
+         "id": "<b>Kaitannya dengan Pelajaran 5.3.</b> Perhatian berarti hadir. Bagian ini membahas apa yang kamu lakukan dengan kehadiran itu: menyusun gambaran yang akurat tentang maksudnya. Tingkatan mendengarkan di Pelajaran 5.3 menjelaskan sikapnya; pertanyaan-pertanyaan ini adalah caranya."
         }
        ]
       },
@@ -29968,16 +29968,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Conversations have different jobs, and it helps to decide before you start which job this one has. Most painful conversations are <b>type mismatches</b>. One person wants to be heard (personal) and the other offers a fix (decision). Or a meeting meant to decide becomes an endless debate (understanding). Rina tells her mentor she feels she doesn't belong at her internship, and he replies with a pros-and-cons table: that is a mismatch.",
-        "id": "Percakapan punya tugas yang berbeda-beda, dan ada baiknya kamu memutuskan sebelum mulai tugas mana yang sedang diemban percakapan ini. Kebanyakan percakapan yang menyakitkan adalah <b>salah jenis</b>. Satu orang ingin didengar (pribadi) dan yang lain menawarkan solusi (keputusan). Atau rapat yang seharusnya memutuskan malah menjadi debat tanpa ujung (pemahaman). Rina bercerita kepada mentornya bahwa ia merasa tidak cocok di tempat magangnya, dan sang mentor membalas dengan tabel untung-rugi: itu salah jenis."
+        "id": "Setiap percakapan punya tujuan yang berbeda, dan sebaiknya kamu tentukan dulu sebelum mulai: percakapan ini untuk apa? Kebanyakan percakapan yang berakhir buruk berawal dari <b>salah sambung</b>. Satu orang ingin didengarkan (percakapan pribadi), yang lain malah menawarkan solusi (percakapan keputusan). Atau rapat yang seharusnya memutuskan malah menjadi debat tanpa ujung (percakapan pemahaman). Rina bercerita kepada mentornya bahwa ia merasa tidak cocok di tempat magangnya, dan sang mentor membalas dengan tabel untung-rugi: itu salah sambung."
        },
        "bullets": [
         {
          "en": "<b>How to practise: the Purpose Picker.</b> Before any important talk, write one sentence: “This is a ___ conversation with ___; success = ___.” If it mixes types (family career talks often mix personal and decision), say so and sequence them: “Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.”",
-         "id": "<b>Cara melatihnya: Pemilih Tujuan.</b> Sebelum obrolan penting apa pun, tulis satu kalimat: \"Ini percakapan ___ dengan ___; berhasil = ___.\" Kalau jenisnya campuran (obrolan karier dengan keluarga sering mencampur yang pribadi dan keputusan), katakan dan urutkan: \"Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.\""
+         "id": "<b>Cara melatihnya: Pemilih Tujuan.</b> Sebelum obrolan penting apa pun, tulis satu kalimat: \"Ini percakapan ___ dengan ___; berhasil = ___.\" Kalau jenisnya campuran (obrolan karier dengan keluarga sering mencampur yang pribadi dan keputusan), sebutkan dan urutkan: \"Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.\""
         },
         {
          "en": "<b>Check the time and place.</b> A serious conversation needs a listener who has room for it. A senior on deadline at 17:55 is not your audience.",
-         "id": "<b>Periksa waktu dan tempatnya.</b> Percakapan serius butuh pendengar yang sedang punya ruang untuk itu. Senior yang dikejar tenggat pukul 17.55 bukan pendengar yang tepat."
+         "id": "<b>Periksa waktu dan tempatnya.</b> Percakapan serius butuh pendengar yang sedang punya waktu dan tenaga untuk itu. Senior yang dikejar tenggat pukul 17.55 bukan pendengar yang tepat."
         }
        ],
        "table": {
@@ -30065,7 +30065,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Decision, owner, deadline, by a time limit",
-           "id": "Keputusan, penanggung jawab, tenggat, dalam batas waktu"
+           "id": "Ada keputusan, penanggung jawab, dan tenggat, dalam waktu yang tersedia"
           },
           {
            "en": "Rapat on the event budget",
@@ -30084,22 +30084,22 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Don't agree or disagree until you are sure you understand the other person's position. Check by restating it in your own words, <i>with their reasons</i>, until they confirm. Disagreeing with something you have not understood is arguing with your own guess, and agreeing with it is no better. <b>The restate loop:</b> (1) They state their view. (2) You say: “Let me check I've got you: you're saying ___, because ___. Is that right?” In Indonesian: “Saya cek dulu ya, maksud Kakak/Bapak/Ibu ___, karena ___, betul?” (3) They confirm or correct. Repeat until they say yes. (4) Only then respond.",
-        "id": "Jangan setuju atau tidak setuju sebelum kamu yakin memahami posisi lawan bicaramu. Periksa dengan mengulanginya dengan kata-katamu sendiri, <i>lengkap dengan alasannya</i>, sampai ia membenarkan. Tidak setuju dengan sesuatu yang belum kamu pahami sama saja dengan mendebat tebakanmu sendiri, dan menyetujuinya pun tidak lebih baik. <b>Putaran mengulang:</b> (1) Ia menyampaikan pandangannya. (2) Kamu berkata: “Saya cek dulu ya, maksud Kakak/Bapak/Ibu ___, karena ___, betul?” (3) Ia membenarkan atau mengoreksi. Ulangi sampai ia berkata ya. (4) Baru setelah itu kamu menanggapi."
+        "id": "Jangan setuju atau tidak setuju sebelum kamu yakin memahami pandangan lawan bicaramu. Pastikan dengan mengulanginya dengan kata-katamu sendiri, <i>lengkap dengan alasannya</i>, sampai ia membenarkan. Membantah sesuatu yang belum kamu pahami sama saja dengan membantah dugaanmu sendiri, dan menyetujuinya pun tidak lebih baik. <b>Langkah mengulang:</b> (1) Ia menyampaikan pandangannya. (2) Kamu berkata: “Saya cek dulu ya, maksud Kakak/Bapak/Ibu ___, karena ___, betul?” (3) Ia membenarkan atau mengoreksi. Ulangi sampai ia berkata ya. (4) Baru setelah itu kamu menanggapi."
        },
        "bullets": [
         {
          "en": "<b>Apparent vs real disagreement.</b> Many disagreements are misunderstandings in disguise: you are answering different questions, or using the same word differently. A disagreement is real only when you both understand the question the same way and still answer differently.",
-         "id": "<b>Ketidaksetujuan semu vs nyata.</b> Banyak ketidaksetujuan sebenarnya salah paham yang menyamar: kalian menjawab pertanyaan yang berbeda, atau memakai kata yang sama dengan arti berbeda. Ketidaksetujuan baru nyata ketika kalian berdua memahami pertanyaannya dengan cara yang sama dan tetap menjawab berbeda."
+         "id": "<b>Beda pendapat semu vs nyata.</b> Banyak perbedaan pendapat sebenarnya hanya salah paham: kalian menjawab pertanyaan yang berbeda, atau memakai kata yang sama dengan arti berbeda. Perbedaan pendapat baru nyata kalau kalian berdua memahami pertanyaannya dengan cara yang sama dan jawabannya tetap berbeda."
         },
         {
          "en": "<b>Understood disagreement is a success.</b> Even when you still disagree, aim for each person being able to state the other's view and reasons in a way the other accepts. That is enough common ground to keep working together. For practical matters you still need a decision, but the relationship survives it.",
-         "id": "<b>Ketidaksetujuan yang saling dipahami adalah keberhasilan.</b> Meski kalian tetap berbeda pendapat, usahakan masing-masing bisa menyatakan pandangan dan alasan pihak lain dengan cara yang diterima pihak itu. Itu sudah cukup sebagai pijakan bersama untuk terus bekerja sama. Untuk urusan praktis kalian tetap butuh keputusan, tetapi hubungannya tetap utuh."
+         "id": "<b>Berbeda pendapat tetapi saling paham adalah keberhasilan.</b> Kalaupun kalian tetap berbeda pendapat, usahakan masing-masing bisa menyampaikan pandangan dan alasan pihak lain dengan cara yang diterima pihak itu. Itu sudah cukup sebagai dasar untuk terus bekerja sama. Untuk urusan praktis, kalian tetap perlu mengambil keputusan, tetapi hubungannya tetap terjaga."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: research on conversational receptiveness shows that acknowledging the other view before stating yours makes people evaluate you better and reduces escalation. Follow-up questions increase liking. Paraphrasing increases the speaker's sense of being understood. If it sounds mechanical it backfires, so restate in your own words, not theirs.</i>",
-         "id": "<i>Catatan bukti: penelitian tentang keterbukaan dalam percakapan menunjukkan bahwa mengakui pandangan lain sebelum menyampaikan pandanganmu membuat orang menilaimu lebih baik dan mengurangi ketegangan. Pertanyaan lanjutan membuat orang lebih menyukaimu. Parafrase membuat pembicara merasa lebih dipahami. Kalau terdengar seperti mesin, hasilnya justru berbalik, jadi ulangi dengan kata-katamu sendiri, bukan kata-katanya.</i>"
+         "id": "<i>Catatan bukti: penelitian tentang keterbukaan dalam percakapan menunjukkan bahwa mengakui pandangan lain sebelum menyampaikan pandanganmu membuat orang menilaimu lebih baik dan mengurangi ketegangan. Pertanyaan lanjutan membuat orang lebih menyukaimu. Mengulang dengan kata-kata sendiri membuat pembicara merasa lebih dipahami. Kalau terdengar seperti robot, hasilnya justru sebaliknya, jadi ulangi dengan kata-katamu sendiri, bukan kata-katanya.</i>"
         }
        ]
       },
@@ -30111,12 +30111,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A Metanoia tool. Climb in order and don't skip rungs. Exhibit 1 below shows the ladder; this table gives you what to ask yourself and what to say at each rung.",
-        "id": "Alat buatan Metanoia. Naiki berurutan dan jangan melompati anak tangga. Gambar 1 di bawah menunjukkan tangganya; tabel ini memberimu apa yang perlu kamu tanyakan pada diri sendiri dan apa yang perlu kamu ucapkan di tiap anak tangga."
+        "id": "Alat ini dibuat oleh Metanoia. Naiki secara berurutan, jangan ada anak tangga yang dilompati. Gambar 1 di bawah menunjukkan tangganya; tabel ini berisi pertanyaan untuk dirimu sendiri dan kalimat yang bisa kamu ucapkan di setiap anak tangga."
        },
        "bullets": [
         {
          "en": "<b>Why levels matter in Indonesia.</b> Agreeing first on the principle (the shared goal) keeps face for everyone. You can then differ on policy or the particular case without sounding like you're challenging the person. “Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.”",
-         "id": "<b>Kenapa tingkatan penting di Indonesia.</b> Menyepakati prinsipnya dulu (tujuan bersama) menjaga muka semua orang. Setelah itu kalian bisa berbeda soal kebijakan atau kasus tertentu tanpa terdengar seperti menantang orangnya. \"Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.\""
+         "id": "<b>Kenapa tingkatan ini penting di Indonesia.</b> Menyepakati prinsipnya dulu (tujuan bersama) menjaga muka semua orang. Setelah itu kalian bisa berbeda soal kebijakan atau kasus tertentu tanpa terdengar seperti menantang orangnya. \"Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.\""
         },
         {
          "en": "<b>Two honest habits.</b> Say out loud the point that weakens your own case, and say “I was wrong” when you are. Practise conceding one point sincerely before giving your view: “Kamu benar soal ___.”",
@@ -30124,7 +30124,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Fallacies to avoid:</b> attacking the person (“of course you'd say that, you're rich”); treating an authority's quote as the end of the argument; proof by anecdote; voting on facts.",
-         "id": "<b>Kesesatan berpikir yang perlu dihindari:</b> menyerang orangnya (\"ya jelas kamu ngomong gitu, kamu kan kaya\"); menganggap kutipan seorang tokoh sebagai akhir perdebatan; pembuktian dengan satu cerita; memutuskan fakta lewat voting."
+         "id": "<b>Kesesatan berpikir yang perlu dihindari:</b> menyerang orangnya (\"ya jelas kamu ngomong gitu, kamu kan kaya\"); menganggap kutipan seorang tokoh sebagai akhir perdebatan; membuktikan dengan satu cerita; menentukan fakta lewat voting."
         }
        ],
        "table": {
@@ -30234,7 +30234,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Agreement, understood disagreement + decision, or parked with a date?",
-           "id": "Sepakat, ketidaksetujuan yang saling dipahami + keputusan, atau ditunda dengan tanggal?"
+           "id": "Sepakat, tetap berbeda tetapi saling paham dan ada keputusan, atau ditunda dengan tanggal?"
           },
           {
            "en": "“We differ on ___ because ___; for now we'll do ___ and review on ___.”",
@@ -30334,7 +30334,7 @@ window.MT_LMS['the-map'] = {
         },
         "longdesc": {
          "en": "A seven-rung ladder for disagreeing well. Check whether the matter is arguable at all; look up facts rather than debate them; restate the other view with its reasons until confirmed; check whether the disagreement is real or a misunderstanding; name whether you differ on principle, policy or a particular case; name your ground (the evidence, the reasoning, or what follows from it) and offer it as information; close with agreement, understood disagreement plus a decision, or a parked question with a review date.",
-         "id": "Tangga tujuh anak tangga untuk berbeda pendapat dengan baik. Periksa apakah hal itu memang bisa diperdebatkan; cari faktanya, jangan diperdebatkan; ulangi pandangan pihak lain beserta alasannya sampai dibenarkan; periksa apakah ketidaksetujuannya nyata atau hanya salah paham; sebutkan apakah kalian berbeda di tingkat prinsip, kebijakan, atau kasus tertentu; sebutkan dasarmu (bukti, penalaran, atau akibat yang mengikutinya) dan tawarkan sebagai informasi; tutup dengan kesepakatan, ketidaksetujuan yang saling dipahami beserta keputusan, atau pertanyaan yang diparkir dengan tanggal tinjauan."
+         "id": "Tangga dengan tujuh anak tangga untuk berbeda pendapat dengan baik. Periksa apakah hal itu memang bisa diperdebatkan; cari faktanya, jangan diperdebatkan; ulangi pandangan pihak lain beserta alasannya sampai dibenarkan; periksa apakah perbedaan pendapatnya nyata atau hanya salah paham; sebutkan apakah kalian berbeda di tingkat prinsip, kebijakan, atau kasus tertentu; sebutkan dasarmu (bukti, penalaran, atau akibatnya) dan tawarkan sebagai informasi; tutup dengan kesepakatan, tetap berbeda tetapi saling paham dan ada keputusan, atau pertanyaan yang ditunda dengan tanggal untuk ditinjau lagi."
         }
        }
       },
@@ -30346,12 +30346,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Indonesia scores high on power distance in published cross-cultural research. Juniors often signal disagreement indirectly (“mungkin bisa dipertimbangkan lagi”) or not at all, and “iya” may mean “I heard you”, not “I agree”. The aim is <b>jujur dengan santun</b>: honest and courteous at the same time. <b>A five-step script for disagreeing with a senior:</b> (1) Shared goal: “Saya setuju tujuannya ___.” (2) Restate: “Kalau saya tangkap, Bapak/Ibu ingin ___ karena ___, betul?” (3) Offer your ground as information: “Ada satu data/pengalaman yang mungkin relevan…” (4) Propose, don't oppose: “Bagaimana kalau untuk kasus ini kita coba ___?” (5) Leave room: “Tentu keputusan di Bapak/Ibu; saya ingin masukan ini tercatat.”",
-        "id": "Dalam penelitian lintas budaya yang sudah dipublikasikan, Indonesia mendapat skor tinggi untuk jarak kuasa. Junior sering menyampaikan ketidaksetujuan secara tidak langsung (\"mungkin bisa dipertimbangkan lagi\") atau tidak sama sekali, dan \"iya\" bisa berarti \"aku dengar\", bukan \"aku setuju\". Yang dituju adalah <b>jujur dengan santun</b>: jujur dan sopan sekaligus. <b>Naskah lima langkah untuk tidak setuju dengan senior:</b> (1) Tujuan bersama: \"Saya setuju tujuannya ___.\" (2) Ulangi: \"Kalau saya tangkap, Bapak/Ibu ingin ___ karena ___, betul?\" (3) Tawarkan dasarmu sebagai informasi: \"Ada satu data/pengalaman yang mungkin relevan…\" (4) Usulkan, jangan menentang: \"Bagaimana kalau untuk kasus ini kita coba ___?\" (5) Beri ruang: \"Tentu keputusan di Bapak/Ibu; saya ingin masukan ini tercatat.\""
+        "id": "Dalam penelitian lintas budaya yang sudah dipublikasikan, Indonesia mendapat skor tinggi untuk jarak kekuasaan. Junior sering menyampaikan ketidaksetujuan secara tidak langsung (\"mungkin bisa dipertimbangkan lagi\") atau tidak menyampaikannya sama sekali, dan \"iya\" bisa berarti \"saya dengar\", bukan \"saya setuju\". Tujuannya adalah <b>jujur dengan santun</b>: jujur sekaligus sopan. <b>Lima langkah untuk berbeda pendapat dengan senior:</b> (1) Tujuan bersama: \"Saya setuju tujuannya ___.\" (2) Ulangi: \"Kalau saya tangkap, Bapak/Ibu ingin ___ karena ___, betul?\" (3) Tawarkan dasarmu sebagai informasi: \"Ada satu data/pengalaman yang mungkin relevan…\" (4) Usulkan, jangan membantah: \"Bagaimana kalau untuk kasus ini kita coba ___?\" (5) Beri ruang: \"Tentu keputusan ada di Bapak/Ibu; saya hanya ingin masukan ini tercatat.\""
        },
        "bullets": [
         {
          "en": "<b>Channel.</b> Raise it in private first (japri or a short 1:1), not in the group. Ask understanding questions in public and challenge questions in private.",
-         "id": "<b>Salurannya.</b> Sampaikan secara pribadi dulu (japri atau obrolan singkat empat mata), bukan di grup. Ajukan pertanyaan untuk memahami di depan umum, dan pertanyaan yang menantang secara pribadi."
+         "id": "<b>Salurannya.</b> Sampaikan secara pribadi dulu (japri atau obrolan singkat empat mata), bukan di grup. Pertanyaan untuk memahami boleh diajukan di depan umum; pertanyaan yang menggugat diajukan secara pribadi."
         },
         {
          "en": "<b>Correcting a misquote.</b> If someone says “You said X” and you didn't, correct it calmly before answering: “Mohon maaf Pak, maksud saya kemarin…”",
@@ -30359,7 +30359,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When it's an ethics issue, not a difference of opinion.</b> If you're asked to do something illegal or unethical, it's no longer a disagreement to manage. Escalate through proper channels (Lesson 5.5 covers the three-tier rule).",
-         "id": "<b>Ketika itu soal etika, bukan beda pendapat.</b> Kalau kamu diminta melakukan sesuatu yang melanggar hukum atau tidak etis, itu bukan lagi ketidaksetujuan yang perlu dikelola. Laporkan lewat jalur yang semestinya (Pelajaran 5.5 membahas aturan tiga tingkat)."
+         "id": "<b>Kalau itu soal etika, bukan beda pendapat.</b> Kalau kamu diminta melakukan sesuatu yang melanggar hukum atau tidak etis, itu bukan lagi perbedaan pendapat yang perlu dikelola. Laporkan lewat jalur yang semestinya (Pelajaran 5.5 membahas aturan tiga tingkat)."
         }
        ]
       },
@@ -30371,7 +30371,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "In organisation meetings and team chats, the ketua or senior speaks first and everyone else nods. Decisions are “agreed” because nobody objected. This false consensus (<i>mufakat semu</i>) is the group version of apparent agreement. Research on “hidden profiles” shows groups over-discuss what everyone already knows and miss what only one person knows. <b>Meeting Rules Card:</b> open with the question, not the topic (“The question is ___; success means ___ by ___”), and recap previous decisions in two minutes. Round-robin, juniors first: everyone answers the opening question in one minute before discussion starts, or writes their view in the chat first. Understand before you challenge: clarifying questions first, objections second. Facts get looked up; tastes get noted; arguable points get reasons. Settled is settled: write it down so it doesn't come back. Close with the decision, owner, deadline, and any dissent recorded in the notulen.",
-        "id": "Di rapat organisasi dan grup chat tim, ketua atau senior bicara lebih dulu dan semua orang lain mengangguk. Keputusan dianggap \"disepakati\" karena tidak ada yang keberatan. Kesepakatan palsu ini (<i>mufakat semu</i>) adalah versi kelompok dari kesepakatan yang hanya tampak di permukaan. Penelitian tentang \"profil tersembunyi\" menunjukkan bahwa kelompok terlalu banyak membahas hal yang sudah diketahui semua orang dan melewatkan hal yang hanya diketahui satu orang. <b>Kartu Aturan Rapat:</b> buka dengan pertanyaannya, bukan topiknya (\"Pertanyaannya ___; berhasil berarti ___ paling lambat ___\"), dan rangkum keputusan sebelumnya dalam dua menit. Giliran bicara dimulai dari yang paling junior: semua orang menjawab pertanyaan pembuka dalam satu menit sebelum diskusi dimulai, atau menulis pandangannya di chat lebih dulu. Pahami dulu sebelum menantang: pertanyaan klarifikasi dulu, keberatan belakangan. Fakta dicek; selera dicatat; poin yang bisa diperdebatkan disertai alasan. Yang sudah diputuskan tidak dibuka lagi: tulis supaya tidak muncul kembali. Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang tercatat di notulen."
+        "id": "Di rapat organisasi dan grup chat tim, ketua atau senior berbicara lebih dulu dan semua orang lain mengangguk. Keputusan dianggap \"disepakati\" karena tidak ada yang keberatan. Kesepakatan palsu ini (<i>mufakat semu</i>) adalah versi kelompok dari kesepakatan yang hanya tampak di permukaan. Penelitian tentang \"profil tersembunyi\" menunjukkan bahwa kelompok terlalu banyak membahas hal yang sudah diketahui semua orang dan melewatkan hal yang hanya diketahui satu orang. <b>Kartu Aturan Rapat:</b> buka dengan pertanyaannya, bukan topiknya (\"Pertanyaannya ___; berhasil berarti ___ paling lambat ___\"), dan rangkum keputusan sebelumnya dalam dua menit. Giliran berbicara dimulai dari yang paling junior: semua orang menjawab pertanyaan pembuka dalam satu menit sebelum diskusi dimulai, atau menulis pandangannya di chat lebih dulu. Pahami dulu sebelum membantah: pertanyaan untuk memperjelas dulu, keberatan belakangan. Fakta dicek; selera dicatat; hal yang bisa diperdebatkan harus disertai alasan. Yang sudah diputuskan tidak dibuka lagi: catat supaya tidak diperdebatkan ulang. Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang dicatat di notulen."
        },
        "bullets": [
         {
@@ -30380,7 +30380,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>WhatsApp decisions.</b> Replace “Ada yang keberatan?” with a poll or “Mohon reply: 1 setuju / 2 tidak setuju / 3 ada catatan, sebelum 20.00”. Move disagreements to japri or a call. Before replying to a long message, restate its main point in one line. For forwarded claims, look up the facts rather than arguing about them.",
-         "id": "<b>Keputusan lewat WhatsApp.</b> Ganti \"Ada yang keberatan?\" dengan polling atau \"Mohon reply: 1 setuju / 2 tidak setuju / 3 ada catatan, sebelum 20.00\". Pindahkan perbedaan pendapat ke japri atau telepon. Sebelum membalas pesan yang panjang, ulangi poin utamanya dalam satu baris. Untuk klaim yang diteruskan, cek faktanya alih-alih memperdebatkannya."
+         "id": "<b>Keputusan lewat WhatsApp.</b> Ganti \"Ada yang keberatan?\" dengan polling atau \"Mohon reply: 1 setuju / 2 tidak setuju / 3 ada catatan, sebelum 20.00\". Pindahkan perbedaan pendapat ke japri atau telepon. Sebelum membalas pesan yang panjang, ulangi poin utamanya dalam satu kalimat. Untuk klaim yang diteruskan, cek faktanya, jangan diperdebatkan."
         }
        ]
       },
@@ -30392,12 +30392,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Warning signs, in yourself or others: raised voice; repeating the same point louder; sarcasm; mocking; baiting; over-certainty; attacking the person. In John Gottman's research on couples, contempt (sarcasm, mockery) was one of the strongest predictors of a relationship breaking down. <b>You're heating up:</b> pause. “Boleh kita lanjut besok? Saya mau pikirkan dulu.” Once your heart is racing you stop thinking well, and it takes about 20 minutes to come down. Use a cool-down from 5.2. <b>They're heating up:</b> acknowledge the feeling first (empathy, from 5.3), then return to the question. <b>It has become personal:</b> suspend the topic and repair the relationship first (a personal conversation), then return to the decision.",
-        "id": "Tanda-tandanya, pada dirimu atau orang lain: suara meninggi; mengulang poin yang sama makin keras; sindiran; ejekan; memancing emosi; terlalu yakin; menyerang orangnya. Dalam penelitian John Gottman tentang pasangan, sikap merendahkan (sindiran, ejekan) adalah salah satu prediktor terkuat rusaknya hubungan. <b>Kamu mulai panas:</b> berhenti sejenak. \"Boleh kita lanjut besok? Saya mau pikirkan dulu.\" Begitu jantungmu berpacu, kamu tidak lagi berpikir jernih, dan butuh sekitar 20 menit untuk turun kembali. Pakai pendinginan dari 5.2. <b>Dia mulai panas:</b> akui perasaannya dulu (empati, dari 5.3), lalu kembali ke pertanyaannya. <b>Sudah jadi urusan pribadi:</b> tunda topiknya dan perbaiki hubungannya dulu (percakapan pribadi), lalu kembali ke keputusannya."
+        "id": "Tanda-tandanya, pada dirimu atau orang lain: suara meninggi; mengulang poin yang sama dengan makin keras; sindiran; ejekan; memancing emosi; terlalu yakin; menyerang orangnya. Dalam penelitian John Gottman tentang pasangan, sikap merendahkan (sindiran, ejekan) adalah salah satu tanda terkuat bahwa hubungan akan rusak. <b>Kamu mulai panas:</b> berhenti sejenak. \"Boleh kita lanjut besok? Saya mau pikirkan dulu.\" Begitu jantungmu berdebar kencang, kamu tidak lagi berpikir jernih, dan butuh sekitar 20 menit untuk tenang kembali. Pakai pendinginan dari Pelajaran 5.2. <b>Dia mulai panas:</b> akui perasaannya dulu (empati, dari Pelajaran 5.3), lalu kembali ke pertanyaannya. <b>Sudah menjadi masalah pribadi:</b> tunda topiknya dan perbaiki hubungannya dulu (percakapan pribadi), baru kembali ke keputusannya."
        },
        "after": [
         {
          "en": "<b>Emotion belongs in the room.</b> A common piece of advice is to keep feelings out of an argument. Research disagrees: suppressing emotion has social and physical costs, and emotions carry information (5.2). The useful part of that advice is that <i>argument is not aggression</i>. So: notice, name, cool down, then reason.",
-         "id": "<b>Emosi punya tempat di dalam ruangan.</b> Nasihat yang sering terdengar adalah menjauhkan perasaan dari perdebatan. Penelitian berkata lain: menekan emosi punya harga sosial dan fisik, dan emosi membawa informasi (5.2). Bagian yang berguna dari nasihat itu adalah bahwa <i>berdebat bukan menyerang</i>. Jadi: sadari, namai, lakukan pendinginan, baru bernalar."
+         "id": "<b>Emosi boleh ada dalam diskusi.</b> Nasihat yang sering terdengar: jauhkan perasaan dari perdebatan. Penelitian berkata lain: menekan emosi merugikan hubungan dan tubuh, dan emosi membawa informasi (Pelajaran 5.2). Bagian yang berguna dari nasihat itu: <i>berdebat bukan menyerang</i>. Jadi: sadari, sebutkan, lakukan pendinginan, baru bernalar."
         }
        ]
       },
@@ -30418,7 +30418,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Record first, react later.</b> In a lecture, a 1:1 with a supervisor or a mentor call, note the purpose, key terms, assumptions and how they get from reasons to conclusion. Keep your reactions for a second pass afterwards: what I didn't understand, what I agree with, what I disagree with and why, and so what. Taking notes and reviewing them aids learning.",
-         "id": "<b>Catat dulu, bereaksi belakangan.</b> Di kuliah, obrolan empat mata dengan atasan, atau panggilan dengan mentor, catat tujuannya, istilah kuncinya, asumsinya, dan bagaimana ia bergerak dari alasan ke kesimpulan. Simpan reaksimu untuk putaran kedua sesudahnya: apa yang belum kupahami, apa yang kusetujui, apa yang tidak kusetujui dan kenapa, serta lalu kenapa. Mencatat dan meninjau ulang catatan membantu proses belajar."
+         "id": "<b>Catat dulu, bereaksi belakangan.</b> Di kuliah, obrolan empat mata dengan atasan, atau telepon dengan mentor, catat tujuannya, istilah kuncinya, asumsinya, dan jalan pikirannya dari alasan sampai kesimpulan. Simpan reaksimu untuk sesudahnya: apa yang belum kupahami, apa yang kusetujui, apa yang tidak kusetujui dan kenapa, serta apa artinya bagiku. Mencatat dan membaca ulang catatan membantu proses belajar."
         },
         {
          "en": "<b>How it connects to AVEC.</b> Attention is being present. This section is what you do with that presence: build an accurate picture of what they mean. Lesson 5.3's listening levels describe the stance; these questions are the method.",
@@ -30434,12 +30434,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Adler sorts conversations by purpose, and one of his rules is to decide in advance which kind you're having. Most painful conversations are <b>type mismatches</b>. One person wants to be heard (personal) and the other offers a fix (decision). Or a meeting meant to decide becomes an endless debate (understanding). Rina tells her mentor she feels she doesn't belong at her internship, and he replies with a pros-and-cons table: that is a mismatch.",
-        "id": "Adler memilah percakapan berdasarkan tujuannya, dan salah satu aturannya adalah menentukan sejak awal jenis percakapan apa yang akan kamu jalani. Sebagian besar percakapan yang menyakitkan adalah <b>salah jenis</b>. Satu orang ingin didengar (pribadi), sementara yang lain menawarkan solusi (keputusan). Atau rapat yang seharusnya memutuskan malah berubah menjadi debat tanpa ujung (pemahaman). Rina bercerita kepada mentornya bahwa ia merasa tidak cocok di tempat magangnya, dan mentornya membalas dengan tabel untung-rugi: itulah salah jenis."
+        "id": "Adler memilah percakapan berdasarkan tujuannya, dan salah satu aturannya adalah menentukan sejak awal jenis percakapan apa yang akan kamu jalani. Sebagian besar percakapan yang menyakitkan adalah <b>salah sambung</b>. Satu orang ingin didengar (pribadi), sementara yang lain menawarkan solusi (keputusan). Atau rapat yang seharusnya memutuskan malah berubah menjadi debat tanpa ujung (pemahaman). Rina bercerita kepada mentornya bahwa ia merasa tidak cocok di tempat magangnya, dan mentornya membalas dengan tabel untung-rugi: itulah salah sambung."
        },
        "bullets": [
         {
          "en": "<b>How to practise: the Purpose Picker.</b> Before any important talk, write one sentence: “This is a ___ conversation with ___; success = ___.” If it mixes types (family career talks often mix personal and decision), say so and sequence them: “Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.”",
-         "id": "<b>Cara melatihnya: Pemilih Tujuan.</b> Sebelum obrolan penting apa pun, tulis satu kalimat: \"Ini percakapan ___ dengan ___; berhasil = ___.\" Kalau jenisnya campuran (obrolan karier dengan keluarga sering mencampur yang pribadi dan keputusan), katakan dan urutkan: \"Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.\""
+         "id": "<b>Cara melatihnya: Pemilih Tujuan.</b> Sebelum obrolan penting apa pun, tulis satu kalimat: \"Ini percakapan ___ dengan ___; berhasil = ___.\" Kalau jenisnya campuran (obrolan karier dengan keluarga sering mencampur yang pribadi dan keputusan), sebutkan dan urutkan: \"Hari ini aku cuma ingin kita saling paham dulu; keputusannya kita bahas minggu depan.\""
         },
         {
          "en": "<b>Check the time and place.</b> Adler's first rule is not to attempt a serious conversation with someone who is preoccupied. A senior on deadline at 17:55 is not your audience.",
@@ -30531,7 +30531,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Decision, owner, deadline, by a time limit",
-           "id": "Keputusan, penanggung jawab, tenggat, dalam batas waktu"
+           "id": "Ada keputusan, penanggung jawab, dan tenggat, dalam waktu yang tersedia"
           },
           {
            "en": "Rapat on the event budget",
@@ -30555,17 +30555,17 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Apparent vs real disagreement.</b> Many disagreements are misunderstandings in disguise: you are answering different questions, or using the same word differently. A disagreement is real only when you both understand the question the same way and still answer differently.",
-         "id": "<b>Ketidaksetujuan semu vs nyata.</b> Banyak ketidaksetujuan sebenarnya salah paham yang menyamar: kalian menjawab pertanyaan yang berbeda, atau memakai kata yang sama dengan arti berbeda. Ketidaksetujuan baru nyata ketika kalian berdua memahami pertanyaannya dengan cara yang sama dan tetap menjawab berbeda."
+         "id": "<b>Beda pendapat semu vs nyata.</b> Banyak perbedaan pendapat sebenarnya hanya salah paham: kalian menjawab pertanyaan yang berbeda, atau memakai kata yang sama dengan arti berbeda. Perbedaan pendapat baru nyata kalau kalian berdua memahami pertanyaannya dengan cara yang sama dan jawabannya tetap berbeda."
         },
         {
          "en": "<b>Understood disagreement is a success.</b> Even when you still disagree, aim for each person being able to state the other's view and reasons in a way the other accepts. Adler calls this a minimal meeting of minds. For practical matters you still need a decision, but the relationship survives it.",
-         "id": "<b>Ketidaksetujuan yang saling dipahami adalah keberhasilan.</b> Meski kalian tetap tidak setuju, usahakan agar masing-masing bisa menyebutkan pandangan dan alasan pihak lain dengan cara yang diterima pihak itu. Adler menyebutnya titik temu pikiran yang paling minimal. Untuk urusan praktis kalian tetap butuh keputusan, tetapi relasinya selamat."
+         "id": "<b>Berbeda pendapat tetapi saling paham adalah keberhasilan.</b> Meski kalian tetap tidak setuju, usahakan agar masing-masing bisa menyebutkan pandangan dan alasan pihak lain dengan cara yang diterima pihak itu. Adler menyebutnya titik temu pikiran yang paling minimal. Untuk urusan praktis kalian tetap butuh keputusan, tetapi relasinya selamat."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: research on conversational receptiveness shows that acknowledging the other view before stating yours makes people evaluate you better and reduces escalation. Follow-up questions increase liking. Paraphrasing increases the speaker's sense of being understood. If it sounds mechanical it backfires, so restate in your own words, not theirs.</i>",
-         "id": "<i>Catatan bukti: penelitian tentang keterbukaan dalam percakapan menunjukkan bahwa mengakui pandangan lain sebelum menyampaikan pandanganmu membuat orang menilaimu lebih baik dan mengurangi ketegangan. Pertanyaan lanjutan membuat orang lebih menyukaimu. Parafrase membuat pembicara merasa lebih dipahami. Kalau terdengar seperti mesin, hasilnya justru berbalik, jadi ulangi dengan kata-katamu sendiri, bukan kata-katanya.</i>"
+         "id": "<i>Catatan bukti: penelitian tentang keterbukaan dalam percakapan menunjukkan bahwa mengakui pandangan lain sebelum menyampaikan pandanganmu membuat orang menilaimu lebih baik dan mengurangi ketegangan. Pertanyaan lanjutan membuat orang lebih menyukaimu. Mengulang dengan kata-kata sendiri membuat pembicara merasa lebih dipahami. Kalau terdengar seperti robot, hasilnya justru sebaliknya, jadi ulangi dengan kata-katamu sendiri, bukan kata-katanya.</i>"
         }
        ]
       },
@@ -30582,7 +30582,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Why levels matter in Indonesia.</b> Agreeing first on the principle (the shared goal) keeps face for everyone. You can then differ on policy or the particular case without sounding like you're challenging the person. “Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.”",
-         "id": "<b>Kenapa tingkatan penting di Indonesia.</b> Menyepakati prinsipnya dulu (tujuan bersama) menjaga muka semua orang. Setelah itu kalian bisa berbeda soal kebijakan atau kasus tertentu tanpa terdengar seperti menantang orangnya. \"Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.\""
+         "id": "<b>Kenapa tingkatan ini penting di Indonesia.</b> Menyepakati prinsipnya dulu (tujuan bersama) menjaga muka semua orang. Setelah itu kalian bisa berbeda soal kebijakan atau kasus tertentu tanpa terdengar seperti menantang orangnya. \"Kita sama-sama ingin acaranya inklusif untuk maba; bedanya cuma soal tiket gratis atau tidak.\""
         },
         {
          "en": "<b>Intellectual honesty.</b> Adler names two ways emotion corrupts argument: hiding points you can see weaken your case, and refusing to admit you're wrong when you know you are. Practise conceding one point sincerely before giving your view: “Kamu benar soal ___.”",
@@ -30590,7 +30590,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Fallacies to avoid:</b> attacking the person (“of course you'd say that, you're rich”); treating an authority's quote as the end of the argument; proof by anecdote; voting on facts.",
-         "id": "<b>Kesesatan berpikir yang perlu dihindari:</b> menyerang orangnya (\"ya jelas kamu ngomong gitu, kamu kan kaya\"); menganggap kutipan seorang tokoh sebagai akhir perdebatan; pembuktian dengan satu cerita; memutuskan fakta lewat voting."
+         "id": "<b>Kesesatan berpikir yang perlu dihindari:</b> menyerang orangnya (\"ya jelas kamu ngomong gitu, kamu kan kaya\"); menganggap kutipan seorang tokoh sebagai akhir perdebatan; membuktikan dengan satu cerita; menentukan fakta lewat voting."
         }
        ],
        "table": {
@@ -30700,7 +30700,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Agreement, understood disagreement + decision, or parked with a date?",
-           "id": "Sepakat, ketidaksetujuan yang saling dipahami + keputusan, atau ditunda dengan tanggal?"
+           "id": "Sepakat, tetap berbeda tetapi saling paham dan ada keputusan, atau ditunda dengan tanggal?"
           },
           {
            "en": "“We differ on ___ because ___; for now we'll do ___ and review on ___.”",
@@ -30800,7 +30800,7 @@ window.MT_LMS['the-map'] = {
         },
         "longdesc": {
          "en": "A seven-rung ladder for disagreeing well. Check whether the matter is arguable at all; look up facts rather than debate them; restate the other view with its reasons until confirmed; check whether the disagreement is real or a misunderstanding; name whether you differ on principle, policy or a particular case; name your ground (missing information, wrong information, a logic gap, or incomplete reasoning) and offer it as information; close with agreement, understood disagreement plus a decision, or a parked question with a review date.",
-         "id": "Tangga tujuh anak tangga untuk berbeda pendapat dengan baik. Periksa apakah persoalannya memang bisa diperdebatkan; cek faktanya alih-alih memperdebatkannya; ulangi pandangan pihak lain beserta alasannya sampai dibenarkan; periksa apakah ketidaksetujuannya nyata atau hanya salah paham; sebutkan apakah kalian berbeda soal prinsip, kebijakan, atau kasus tertentu; sebutkan dasarmu (informasi yang kurang, informasi yang keliru, celah logika, atau penalaran yang belum tuntas) dan tawarkan sebagai informasi; tutup dengan kesepakatan, ketidaksetujuan yang saling dipahami beserta keputusan, atau pertanyaan yang ditunda dengan tanggal peninjauan."
+         "id": "Tangga tujuh anak tangga untuk berbeda pendapat dengan baik. Periksa apakah persoalannya memang bisa diperdebatkan; cek faktanya alih-alih memperdebatkannya; ulangi pandangan pihak lain beserta alasannya sampai dibenarkan; periksa apakah ketidaksetujuannya nyata atau hanya salah paham; sebutkan apakah kalian berbeda soal prinsip, kebijakan, atau kasus tertentu; sebutkan dasarmu (informasi yang kurang, informasi yang keliru, celah logika, atau penalaran yang belum tuntas) dan tawarkan sebagai informasi; tutup dengan kesepakatan, berbeda pendapat tetapi saling paham beserta keputusan, atau pertanyaan yang ditunda dengan tanggal peninjauan."
         }
        }
       },
@@ -30817,7 +30817,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Channel.</b> Raise it in private first (japri or a short 1:1), not in the group. Ask understanding questions in public and challenge questions in private.",
-         "id": "<b>Salurannya.</b> Sampaikan secara pribadi dulu (japri atau obrolan singkat empat mata), bukan di grup. Ajukan pertanyaan untuk memahami di depan umum, dan pertanyaan yang menantang secara pribadi."
+         "id": "<b>Salurannya.</b> Sampaikan secara pribadi dulu (japri atau obrolan singkat empat mata), bukan di grup. Pertanyaan untuk memahami boleh diajukan di depan umum; pertanyaan yang menggugat diajukan secara pribadi."
         },
         {
          "en": "<b>Correcting a misquote.</b> If someone says “You said X” and you didn't, correct it calmly before answering: “Mohon maaf Pak, maksud saya kemarin…”",
@@ -30825,7 +30825,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>When it's an ethics issue, not a difference of opinion.</b> If you're asked to do something illegal or unethical, it's no longer a disagreement to manage. Escalate through proper channels (Lesson 5.5 covers the three-tier rule).",
-         "id": "<b>Ketika itu soal etika, bukan beda pendapat.</b> Kalau kamu diminta melakukan sesuatu yang melanggar hukum atau tidak etis, itu bukan lagi ketidaksetujuan yang perlu dikelola. Laporkan lewat jalur yang semestinya (Pelajaran 5.5 membahas aturan tiga tingkat)."
+         "id": "<b>Kalau itu soal etika, bukan beda pendapat.</b> Kalau kamu diminta melakukan sesuatu yang melanggar hukum atau tidak etis, itu bukan lagi perbedaan pendapat yang perlu dikelola. Laporkan lewat jalur yang semestinya (Pelajaran 5.5 membahas aturan tiga tingkat)."
         }
        ]
       },
@@ -30872,7 +30872,7 @@ window.MT_LMS['the-map'] = {
        },
        "q": {
         "en": "In a team call, Mbak Sari proposes a weekly delivery dashboard grouped by warehouse. Raka thinks it should be grouped by customer. What does he say?",
-        "id": "Dalam panggilan tim, Mbak Sari mengusulkan dasbor pengiriman mingguan yang dikelompokkan per gudang. Raka berpikir dasbor itu sebaiknya dikelompokkan per pelanggan. Apa yang ia katakan?"
+        "id": "Dalam rapat daring tim, Mbak Sari mengusulkan dasbor pengiriman mingguan yang dikelompokkan per gudang. Menurut Raka, dasbor itu sebaiknya dikelompokkan per pelanggan. Apa yang ia katakan?"
        },
        "weak": {
         "en": "“Tapi kalau per gudang kurang berguna sih, Mbak. Mending per customer.” (Then he goes quiet and complains to Dimas on WhatsApp afterwards.)",
@@ -30884,7 +30884,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "Raka restates first (rung 2) and agrees on the principle (rung 4). He offers his ground as information (rung 5, evidence), proposes a both/and option, and leaves room for the senior's decision (rung 6). The weak version disagrees before understanding, then turns the disagreement into a private grievance.",
-        "id": "Raka mengulang dulu (anak tangga 2) dan menyepakati prinsipnya (anak tangga 4). Ia menawarkan dasarnya sebagai informasi (anak tangga 5, bukti), mengusulkan pilihan yang memadukan keduanya, dan memberi ruang bagi keputusan seniornya (anak tangga 6). Versi yang lemah tidak setuju sebelum memahami, lalu mengubah ketidaksetujuannya menjadi keluhan di belakang."
+        "id": "Raka mengulang dulu (anak tangga 2) dan menyepakati prinsipnya (anak tangga 4). Ia menawarkan dasarnya sebagai informasi (anak tangga 5, bukti), mengusulkan pilihan yang memadukan keduanya, dan memberi ruang bagi keputusan seniornya (anak tangga 6). Di versi yang lemah, ia membantah sebelum memahami, lalu mengubah perbedaan pendapatnya menjadi keluhan di belakang."
        }
       },
       {
@@ -30894,7 +30894,7 @@ window.MT_LMS['the-map'] = {
        },
        "q": {
         "en": "In a team call, Mbak Sari proposes a weekly delivery dashboard grouped by warehouse. Raka thinks it should be grouped by customer. What does he say?",
-        "id": "Dalam panggilan tim, Mbak Sari mengusulkan dasbor pengiriman mingguan yang dikelompokkan per gudang. Raka berpikir dasbor itu sebaiknya dikelompokkan per pelanggan. Apa yang ia katakan?"
+        "id": "Dalam rapat daring tim, Mbak Sari mengusulkan dasbor pengiriman mingguan yang dikelompokkan per gudang. Menurut Raka, dasbor itu sebaiknya dikelompokkan per pelanggan. Apa yang ia katakan?"
        },
        "weak": {
         "en": "“Tapi kalau per gudang kurang berguna sih, Mbak. Mending per customer.” (Then he goes quiet and complains to Dimas on WhatsApp afterwards.)",
@@ -30906,7 +30906,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "Raka restates first (rung 2) and agrees on the principle (rung 4). He offers his ground as information (rung 5, missing info), proposes a both/and option, and leaves room for the senior's decision (rung 6). The weak version disagrees before understanding, then turns the disagreement into a private grievance.",
-        "id": "Raka mengulang dulu (anak tangga 2) dan menyepakati prinsipnya (anak tangga 4). Ia menawarkan dasarnya sebagai informasi (anak tangga 5, informasi yang kurang), mengusulkan pilihan yang memadukan keduanya, dan memberi ruang bagi keputusan seniornya (anak tangga 6). Versi yang lemah tidak setuju sebelum memahami, lalu mengubah ketidaksetujuannya menjadi keluhan di belakang."
+        "id": "Raka mengulang dulu (anak tangga 2) dan menyepakati prinsipnya (anak tangga 4). Ia menawarkan dasarnya sebagai informasi (anak tangga 5, informasi yang kurang), mengusulkan pilihan yang memadukan keduanya, dan memberi ruang bagi keputusan seniornya (anak tangga 6). Di versi yang lemah, ia membantah sebelum memahami, lalu mengubah perbedaan pendapatnya menjadi keluhan di belakang."
        }
       }
      ],
@@ -30920,11 +30920,11 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "The trainees' WhatsApp group: Bu Wulan posts a new reporting schedule and asks “Ada yang keberatan?” Nobody replies, so the schedule stands. Three days later, two trainees miss the Friday deadline. The schedule clashed with the warehouse stock-count everyone knew about but nobody mentioned.",
-        "id": "Grup WhatsApp para trainee: Bu Wulan mengunggah jadwal pelaporan baru dan bertanya, \"Ada yang keberatan?\" Tidak ada yang membalas, jadi jadwalnya berlaku. Tiga hari kemudian, dua trainee melewatkan tenggat hari Jumat. Jadwalnya bentrok dengan stock opname gudang yang sebenarnya diketahui semua orang, tetapi tidak ada yang menyebutkannya."
+        "id": "Di grup WhatsApp para trainee, Bu Wulan mengunggah jadwal pelaporan baru dan bertanya, \"Ada yang keberatan?\" Tidak ada yang membalas, jadi jadwal itu berlaku. Tiga hari kemudian, dua trainee melewatkan tenggat hari Jumat. Jadwalnya bentrok dengan stock opname gudang. Semua orang sebenarnya tahu, tetapi tidak ada yang mengatakannya."
        },
        {
         "en": "At the retrospective, Raka suggests a small change: decisions in the group get a numbered reply (“1 setuju / 2 tidak / 3 ada catatan”) with a deadline, and the trainees speak first in the Monday stand-up. Bu Wulan tries it the next week. Two “3 ada catatan” replies surface a holiday clash before it costs anyone a deadline.",
-        "id": "Dalam rapat evaluasi, Raka mengusulkan perubahan kecil: keputusan di grup dijawab dengan balasan bernomor (\"1 setuju / 2 tidak / 3 ada catatan\") lengkap dengan tenggatnya, dan para trainee bicara lebih dulu di stand-up hari Senin. Bu Wulan mencobanya minggu berikutnya. Dua balasan \"3 ada catatan\" memunculkan bentrokan dengan hari libur sebelum ada yang sampai melewatkan tenggat."
+        "id": "Dalam rapat evaluasi, Raka mengusulkan perubahan kecil: keputusan di grup dijawab dengan balasan bernomor (\"1 setuju / 2 tidak / 3 ada catatan\") lengkap dengan tenggatnya, dan para trainee berbicara lebih dulu di rapat singkat hari Senin. Bu Wulan mencobanya minggu berikutnya. Dua balasan \"3 ada catatan\" mengungkap jadwal yang bentrok dengan hari libur, sebelum ada yang melewatkan tenggat."
        }
       ]
      },
@@ -30936,11 +30936,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Speaker gives a 90-second view on a mild campus issue (for example, “Should attendance count toward grades?”). Listener restates position and reasons until the speaker confirms; only then responds. Observer counts loops and notes any “smuggled rebuttal” (“so you're saying, naively…”). Rotate roles.",
-        "id": "Pembicara menyampaikan pandangan selama 90 detik tentang isu kampus yang ringan (misalnya, \"Apakah kehadiran sebaiknya dihitung dalam nilai?\"). Pendengar mengulang posisi dan alasannya sampai pembicara membenarkan, baru kemudian menanggapi. Pengamat menghitung berapa kali putaran dan mencatat \"bantahan yang diselundupkan\" (\"jadi maksudmu, dengan naifnya…\"). Bergantian peran."
+        "id": "Pembicara menyampaikan pandangannya selama 90 detik tentang isu kampus yang ringan (misalnya, \"Apakah kehadiran sebaiknya ikut dihitung dalam nilai?\"). Pendengar mengulang pandangan dan alasannya sampai pembicara membenarkan, baru kemudian menanggapi. Pengamat menghitung berapa kali pendengar harus mengulang, dan mencatat \"bantahan yang diselipkan\" (\"jadi maksudmu, dengan naifnya…\"). Lalu bertukar peran."
        },
        "debrief": {
         "en": "Most people need two or three loops at first, and leave out the reasons. If you got the conclusion but not the “because”, you haven't understood yet; you've only heard.",
-        "id": "Kebanyakan orang awalnya butuh dua atau tiga putaran, dan lupa menyertakan alasannya. Kalau kamu menangkap kesimpulannya tetapi tidak menangkap \"karena\"-nya, kamu belum memahami; kamu baru mendengar."
+        "id": "Awalnya kebanyakan orang perlu mengulang dua atau tiga kali, dan lupa menyertakan alasannya. Kalau kamu menangkap kesimpulannya tetapi tidak menangkap \"karena\"-nya, kamu belum memahami; kamu baru mendengar."
        }
       },
       {
@@ -30950,39 +30950,39 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Pick an upcoming important talk (with a parent, supervisor or teammate) and complete the planner below: type, success sentence, right time and place, opening line.",
-        "id": "Pilih satu obrolan penting yang akan datang (dengan orang tua, atasan, atau rekan tim) dan lengkapi perencana di bawah: jenis, kalimat keberhasilan, waktu dan tempat yang tepat, kalimat pembuka."
+        "id": "Pilih satu obrolan penting yang akan datang (dengan orang tua, atasan, atau rekan tim) dan lengkapi perencana di bawah: jenisnya, kalimat tentang arti berhasil, waktu dan tempat yang tepat, dan kalimat pembukanya."
        },
        "debrief": {
         "en": "Afterwards, check: did it end in the state you named? Mismatches usually happen in the first two minutes. That's why the opening line matters.",
-        "id": "Sesudahnya, periksa: apakah percakapannya berakhir di keadaan yang kamu sebutkan? Salah jenis biasanya terjadi di dua menit pertama. Karena itulah kalimat pembuka penting."
+        "id": "Sesudahnya, periksa: apakah percakapannya berakhir seperti yang kamu tuliskan? Salah sambung biasanya terjadi di dua menit pertama. Itu sebabnya kalimat pembuka penting."
        }
       },
       {
        "h": {
         "en": "Drill 3: Ladder a live disagreement (30 min)",
-        "id": "Latihan 3: Naiki tangga untuk ketidaksetujuan yang sedang terjadi (30 menit)"
+        "id": "Latihan 3: Naiki tangga untuk satu perbedaan pendapat yang sedang terjadi (30 menit)"
        },
        "body": {
         "en": "Take a real disagreement in a group project or organisation. Work through rungs 0–6 in writing, then in a short call. End with a shared statement posted to the group: “We agree on ___; we differ on ___ because ___; we'll do ___; review on ___.”",
-        "id": "Ambil satu ketidaksetujuan nyata di kerja kelompok atau organisasimu. Kerjakan anak tangga 0–6 secara tertulis, lalu dalam panggilan singkat. Akhiri dengan pernyataan bersama yang diunggah ke grup: \"Kita sepakat soal ___; kita beda soal ___ karena ___; kita akan menjalankan ___; ditinjau lagi tanggal ___.\""
+        "id": "Ambil satu perbedaan pendapat yang nyata di kerja kelompok atau organisasimu. Kerjakan anak tangga 0–6 secara tertulis, lalu bahas lewat telepon singkat. Akhiri dengan pernyataan bersama yang diunggah ke grup: \"Kita sepakat soal ___; kita beda soal ___ karena ___; kita akan menjalankan ___; ditinjau lagi tanggal ___.\""
        },
        "debrief": {
         "en": "If everyone signs off on the statement, you've reached understood disagreement, which is a real outcome, not a failure.",
-        "id": "Kalau semua orang menyetujui pernyataan itu, kalian sudah mencapai ketidaksetujuan yang saling dipahami, dan itu hasil yang nyata, bukan kegagalan."
+        "id": "Kalau semua orang menyetujui pernyataan itu, kalian berbeda pendapat tetapi saling paham, dan itu hasil yang nyata, bukan kegagalan."
        }
       },
       {
        "h": {
         "en": "Drill 4: Fact, taste or arguable? (10 min sorting drill)",
-        "id": "Latihan 4: Fakta, selera, atau bisa diperdebatkan? (latihan memilah 10 menit)"
+        "id": "Latihan 4: Fakta, selera, atau bisa diperdebatkan? (latihan memilah, 10 menit)"
        },
        "body": {
         "en": "Sort the statements in the resource-kit worksheet (for example “Kopi di kantin enak banget”, “UMP Jakarta tahun ini naik sekian persen”, “Magang tidak dibayar itu eksploitatif”, “Kita harus pakai Notion bukan Trello”) into fact to look up, taste to note, or arguable with reasons. Then check the answer key on the card.",
-        "id": "Pilah pernyataan-pernyataan di lembar kerja perlengkapan (misalnya \"Kopi di kantin enak banget\", \"UMP Jakarta tahun ini naik sekian persen\", \"Magang tidak dibayar itu eksploitatif\", \"Kita harus pakai Notion bukan Trello\") ke dalam fakta yang perlu dicek, selera yang cukup dicatat, atau hal yang bisa diperdebatkan dengan alasan. Lalu cocokkan dengan kunci jawaban di kartunya."
+        "id": "Pilah pernyataan-pernyataan di lembar kerja perlengkapan (misalnya \"Kopi di kantin enak banget\", \"UMP Jakarta tahun ini naik sekian persen\", \"Magang tidak dibayar itu eksploitatif\", \"Kita harus pakai Notion bukan Trello\") menjadi fakta yang perlu dicek, selera yang cukup dicatat, atau hal yang bisa diperdebatkan dengan alasan. Lalu cocokkan dengan kunci jawaban di kartunya."
        },
        "debrief": {
         "en": "The wage claim is a fact to look up, not a debate. The tool choice is a practical decision to make with criteria. The internship claim is genuinely arguable, so bring reasons.",
-        "id": "Klaim soal upah adalah fakta yang perlu dicek, bukan bahan debat. Pilihan alat kerja adalah keputusan praktis yang diambil dengan kriteria. Klaim soal magang memang bisa diperdebatkan, jadi bawalah alasan."
+        "id": "Klaim soal upah adalah fakta yang perlu dicek, bukan bahan debat. Pilihan aplikasi kerja adalah keputusan praktis yang diambil berdasarkan kriteria. Klaim soal magang memang bisa diperdebatkan, jadi siapkan alasanmu."
        }
       }
      ],
@@ -30999,7 +30999,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Restate with reasons first; only respond after they confirm.",
-         "id": "Ulangi beserta alasannya dulu; tanggapi hanya setelah ia membenarkan."
+         "id": "Ulangi dulu pandangan dan alasannya; tanggapi hanya setelah ia membenarkan."
         }
        },
        {
@@ -31019,7 +31019,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Round-robin, juniors first, or a numbered poll with a deadline.",
-         "id": "Giliran bicara dimulai dari yang paling junior, atau polling bernomor dengan tenggat."
+         "id": "Giliran berbicara dimulai dari yang paling junior, atau polling bernomor dengan tenggat."
         }
        },
        {
@@ -31029,7 +31029,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "A restatement the other person would happily sign. Save your view for afterwards.",
-         "id": "Ulangi dengan cara yang akan ditandatangani pihak lain dengan senang hati. Simpan pandanganmu untuk sesudahnya."
+         "id": "Ulangi dengan cara yang akan langsung dibenarkan oleh pihak lain. Simpan pandanganmu untuk sesudahnya."
         }
        },
        {
@@ -31052,7 +31052,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Working to rebuild the speaker's meaning and checking it, not just staying quiet.",
-        "id": "Bekerja menyusun ulang maksud pembicara lalu memeriksanya, bukan sekadar diam."
+        "id": "Berusaha menyusun kembali maksud pembicara lalu memastikannya, bukan sekadar diam."
        }
       },
       {
@@ -31062,7 +31062,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Saying their view and reasons in your own words until they confirm.",
-        "id": "Menyampaikan pandangan dan alasannya dengan kata-katamu sendiri sampai ia membenarkan."
+        "id": "Menyampaikan kembali pandangan dan alasan lawan bicaramu dengan kata-katamu sendiri sampai ia membenarkan."
        }
       },
       {
@@ -31078,11 +31078,11 @@ window.MT_LMS['the-map'] = {
       {
        "term": {
         "en": "understood disagreement",
-        "id": "ketidaksetujuan yang saling dipahami"
+        "id": "berbeda pendapat tetapi saling paham"
        },
        "def": {
         "en": "Each side can state the other's view and reasons; a decision can still be made.",
-        "id": "Masing-masing pihak bisa menyebutkan pandangan dan alasan pihak lain; keputusan tetap bisa diambil."
+        "id": "Masing-masing pihak bisa menyampaikan pandangan dan alasan pihak lain; keputusan tetap bisa diambil."
        }
       },
       {
@@ -31092,7 +31092,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Shared goal / general approach / this specific situation: three levels at which people can differ.",
-        "id": "Tujuan bersama / pendekatan umum / situasi spesifik ini: tiga tingkat tempat orang bisa berbeda pendapat."
+        "id": "Tujuan bersama / pendekatan umum / situasi tertentu: tiga tingkat tempat orang bisa berbeda pendapat."
        }
       },
       {
@@ -31110,7 +31110,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "In a group call, Dimas says “Let's drop the survey and just do interviews.” Sari immediately replies “No, interviews take too long.” What should Sari have done first?",
-        "id": "Dalam panggilan kelompok, Dimas berkata, \"Kita batalkan surveinya dan wawancara saja.\" Sari langsung membalas, \"Jangan, wawancara terlalu lama.\" Apa yang seharusnya dilakukan Sari lebih dulu?"
+        "id": "Dalam rapat daring kelompok, Dimas berkata, \"Kita batalkan surveinya dan wawancara saja.\" Sari langsung membalas, \"Jangan, wawancara terlalu lama.\" Apa yang seharusnya dilakukan Sari lebih dulu?"
        },
        "options": [
         {
@@ -31133,13 +31133,13 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Disagreeing before understanding risks arguing with a misunderstanding. Dimas may have reasons about data quality.",
-        "id": "Tidak setuju sebelum memahami berisiko memperdebatkan salah paham. Dimas mungkin punya alasan soal kualitas data."
+        "id": "Kalau kamu membantah sebelum memahami, bisa jadi yang kamu bantah hanyalah salah paham. Dimas mungkin punya alasan soal mutu data."
        }
       },
       {
        "q": {
         "en": "Two HIMA members argue for 30 minutes about whether last year's event had 300 or 450 attendees. Best advice?",
-        "id": "Dua anggota HIMA berdebat selama 30 menit soal apakah acara tahun lalu dihadiri 300 atau 450 orang. Saran terbaiknya?"
+        "id": "Dua anggota HIMA berdebat selama 30 menit tentang apakah acara tahun lalu dihadiri 300 atau 450 orang. Apa saran terbaiknya?"
        },
        "options": [
         {
@@ -31152,7 +31152,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Check the records; discuss only what would follow if each number were true",
-         "id": "Cek catatannya; bahas hanya apa akibatnya kalau masing-masing angka itu benar"
+         "id": "Cek catatannya; yang perlu dibahas hanya apa akibatnya untuk masing-masing angka"
         },
         {
          "en": "Vote",
@@ -31168,7 +31168,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "The ketua asks “Ada yang keberatan?” and nobody responds. Best interpretation and action?",
-        "id": "Ketua bertanya, \"Ada yang keberatan?\" dan tidak ada yang menjawab. Tafsiran dan tindakan terbaiknya?"
+        "id": "Ketua bertanya, \"Ada yang keberatan?\" dan tidak ada yang menjawab. Apa penjelasan dan tindakan terbaiknya?"
        },
        "options": [
         {
@@ -31177,7 +31177,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Possibly false consensus driven by sungkan; ask each person in turn, juniors first, or run a numbered poll",
-         "id": "Mungkin kesepakatan palsu karena sungkan; tanyakan kepada setiap orang secara bergiliran, dimulai dari yang paling junior, atau adakan polling bernomor"
+         "id": "Mungkin itu kesepakatan palsu karena sungkan; tanyakan kepada setiap orang secara bergiliran, dimulai dari yang paling junior, atau adakan polling bernomor"
         },
         {
          "en": "Members don't care; cancel",
@@ -31197,7 +31197,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "You and a teammate agree the event should be welcoming for maba but disagree on whether it should be free. What is this?",
-        "id": "Kamu dan rekan timmu sepakat bahwa acaranya harus ramah bagi maba, tetapi tidak sepakat soal apakah acaranya harus gratis. Ini termasuk apa?"
+        "id": "Kamu dan rekan timmu sepakat bahwa acaranya harus ramah bagi maba, tetapi tidak sepakat apakah acaranya harus gratis. Ini termasuk apa?"
        },
        "options": [
         {
@@ -31220,7 +31220,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Naming the level keeps the shared goal visible and the difference workable.",
-        "id": "Menyebut tingkatnya membuat tujuan bersama tetap terlihat dan perbedaannya bisa ditangani."
+        "id": "Dengan menyebutkan tingkatnya, tujuan bersama tetap terlihat dan perbedaannya bisa dibahas."
        }
       },
       {
@@ -31249,7 +31249,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Type mismatch. Attention and empathy come before problem-solving in a personal conversation.",
-        "id": "Salah jenis. Dalam percakapan pribadi, perhatian dan empati datang sebelum pemecahan masalah."
+        "id": "Salah sambung. Dalam percakapan pribadi, perhatian dan empati didahulukan sebelum pemecahan masalah."
        }
       }
      ],
@@ -31262,7 +31262,7 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "Plan the type and opening of your next important conversation, work a disagreement up the ladder, and draft the shared summary for the group. Saved on this device.",
-       "id": "Rencanakan jenis dan pembuka percakapan pentingmu berikutnya, bawa satu ketidaksetujuan menaiki tangga, dan susun draf ringkasan bersama untuk kelompok. Tersimpan di perangkat ini."
+       "id": "Rencanakan jenis dan kalimat pembuka percakapan pentingmu berikutnya, bawa satu perbedaan pendapat menaiki tangga, dan tulis draf pernyataan bersama untuk kelompokmu. Tersimpan di perangkat ini."
       },
       "sections": [
        {
@@ -31284,7 +31284,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. personal, then decision next week · Ibu · success = she feels heard · Sunday after lunch · “Bu, aku ingin cerita dulu, belum minta keputusan.”",
-           "id": "mis. pribadi, lalu keputusan minggu depan · Ibu · berhasil = Ibu merasa didengar · Minggu sesudah makan siang · \"Bu, aku ingin cerita dulu, belum minta keputusan.\""
+           "id": "mis. pribadi, lalu keputusan minggu depan · Ibu · berhasil = Ibu merasa didengarkan · Minggu sesudah makan siang · \"Bu, aku ingin cerita dulu, belum minta keputusan.\""
           },
           "rows": 3
          },
@@ -31292,7 +31292,7 @@ window.MT_LMS['the-map'] = {
           "id": "ladder",
           "label": {
            "en": "The ladder for one disagreement: rung 0 arguable? · 1 facts to check · 2 their view and reasons · 3 same question? · 4 level · 5 my ground · 6 close",
-           "id": "Tangga untuk satu ketidaksetujuan: anak tangga 0 bisa diperdebatkan? · 1 fakta yang perlu dicek · 2 pandangan dan alasannya · 3 pertanyaan yang sama? · 4 tingkat · 5 dasarku · 6 tutup"
+           "id": "Tangga untuk satu perbedaan pendapat: anak tangga 0 bisa diperdebatkan? · 1 fakta yang perlu dicek · 2 pandangan dan alasannya · 3 pertanyaan yang sama? · 4 tingkat · 5 dasarku · 6 penutup"
           },
           "hint": {
            "en": "e.g. arguable · check last year's attendance · Sari: by warehouse so heads can act · yes · agree on goal, differ on policy · complaints cluster by customer · main view by warehouse + top-5 customer tab, review in 2 weeks",
@@ -31316,11 +31316,11 @@ window.MT_LMS['the-map'] = {
           "id": "senior",
           "label": {
            "en": "My five-step script for disagreeing with a senior (shared goal · restate · ground as information · propose · leave room)",
-           "id": "Naskah lima langkahku untuk tidak setuju dengan senior (tujuan bersama · ulangi · dasar sebagai informasi · usulkan · beri ruang)"
+           "id": "Lima langkahku untuk berbeda pendapat dengan senior (tujuan bersama · ulangi · dasar sebagai informasi · usulkan · beri ruang)"
           },
           "hint": {
            "en": "e.g. “Saya setuju tujuannya…” · “Kalau saya tangkap…” · “Ada satu data…” · “Bagaimana kalau…” · “Tentu keputusan di Ibu…”",
-           "id": "mis. \"Saya setuju tujuannya…\" · \"Kalau saya tangkap…\" · \"Ada satu data…\" · \"Bagaimana kalau…\" · \"Tentu keputusan di Ibu…\""
+           "id": "mis. \"Saya setuju tujuannya…\" · \"Kalau saya tangkap…\" · \"Ada satu data…\" · \"Bagaimana kalau…\" · \"Tentu keputusan ada di Ibu…\""
           },
           "rows": 3
          }
@@ -31351,11 +31351,11 @@ window.MT_LMS['the-map'] = {
         "body": [
          {
           "en": "Open with the question and what success means, by when; recap previous decisions in two minutes",
-          "id": "Buka dengan pertanyaannya dan arti berhasil, beserta tenggatnya; rangkum keputusan sebelumnya dalam dua menit"
+          "id": "Buka dengan pertanyaannya, arti berhasil, dan tenggatnya; rangkum keputusan sebelumnya dalam dua menit"
          },
          {
           "en": "Round-robin, juniors first: one minute each before discussion",
-          "id": "Giliran bicara dimulai dari yang paling junior: masing-masing satu menit sebelum diskusi"
+          "id": "Giliran berbicara dimulai dari yang paling junior: masing-masing satu menit sebelum diskusi"
          },
          {
           "en": "Clarifying questions first, objections second",
@@ -31363,7 +31363,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Facts get looked up; tastes get noted; arguable points get reasons",
-          "id": "Fakta dicek; selera dicatat; poin yang bisa diperdebatkan disertai alasan"
+          "id": "Fakta dicek; selera dicatat; hal yang bisa diperdebatkan harus disertai alasan"
          },
          {
           "en": "Settled is settled: write it down",
@@ -31371,7 +31371,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Close with decision, owner, deadline, and dissent recorded",
-          "id": "Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang tercatat"
+          "id": "Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang dicatat"
          }
         ]
        },
@@ -31396,7 +31396,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Before replying to a long message, restate its main point in one line",
-          "id": "Sebelum membalas pesan yang panjang, ulangi poin utamanya dalam satu baris"
+          "id": "Sebelum membalas pesan yang panjang, ulangi poin utamanya dalam satu kalimat"
          },
          {
           "en": "Forwarded claims: look up the facts, don't argue them",
@@ -31425,7 +31425,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "“Magang tidak dibayar itu eksploitatif” → arguable: bring reasons and definitions",
-          "id": "\"Magang tidak dibayar itu eksploitatif\" → bisa diperdebatkan: bawa alasan dan definisinya"
+          "id": "\"Magang tidak dibayar itu eksploitatif\" → bisa diperdebatkan: siapkan alasan dan definisinya"
          },
          {
           "en": "“Kita harus pakai Notion bukan Trello” → practical decision: agree criteria, then choose",
@@ -31433,7 +31433,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "“Dosen itu nggak suka sama aku” → interpretation: check the facts first (5.5)",
-          "id": "\"Dosen itu nggak suka sama aku\" → tafsiran: cek faktanya dulu (5.5)"
+          "id": "\"Dosen itu nggak suka sama aku\" → tafsiran: cek faktanya dulu (Pelajaran 5.5)"
          }
         ]
        },
@@ -31458,7 +31458,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Round-robin opening, then “Why?” and “What follows?”",
-          "id": "Dibuka dengan giliran bicara, lalu \"Kenapa?\" dan \"Lalu apa akibatnya?\""
+          "id": "Dibuka dengan giliran berbicara, lalu \"Kenapa?\" dan \"Lalu apa akibatnya?\""
          },
          {
           "en": "Point people at each other: “Rina, how does your view fit with Dimas's?”",
@@ -32151,7 +32151,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Decide which of four conversations you are in before you enter; most painful talks are type mismatches",
-          "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah jenis"
+          "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah sambung"
          },
          {
           "en": "Understand before you judge: restate their view and their reasons until they confirm, then respond",
@@ -32293,7 +32293,7 @@ window.MT_LMS['the-map'] = {
           "kind": "body",
           "t": {
            "en": "Decide which of four conversations you are in before you enter; most painful talks are type mismatches",
-           "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah jenis"
+           "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah sambung"
           },
           "layout": "grid",
           "items": [
@@ -32348,7 +32348,7 @@ window.MT_LMS['the-map'] = {
           },
           "em": {
            "en": "type mismatches",
-           "id": "salah jenis"
+           "id": "salah sambung"
           }
          },
          {
@@ -32819,7 +32819,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "Decide which of four conversations you are in before you enter; most painful talks are type mismatches Four purposes, four definitions of success. Social, personal, understanding or decision: four kinds of conversation, four kinds of success. Most painful talks are type mismatches: one person wants to be heard, the other wants to decide. Social: Success is connection Personal: Success is being heard Understanding: Success is seeing the other view Decision: Success is a settled choice One person wants to be heard, the other wants to decide: name the kind, and most of the pain goes.",
-          "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah jenis Empat tujuan, empat definisi keberhasilan. Sosial, pribadi, pemahaman, atau keputusan: empat jenis percakapan, empat jenis keberhasilan. Sebagian besar obrolan yang menyakitkan adalah salah jenis: satu orang ingin didengar, yang lain ingin memutuskan. Sosial: Berhasil berarti terhubung Personal: Berhasil berarti didengar Pemahaman: Berhasil berarti melihat pandangan lain Keputusan: Berhasil berarti pilihan yang diputuskan Yang satu ingin didengar, yang lain ingin memutuskan: sebut jenisnya, dan sebagian besar rasa sakitnya hilang."
+          "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah sambung Empat tujuan, empat definisi keberhasilan. Sosial, pribadi, pemahaman, atau keputusan: empat jenis percakapan, empat jenis keberhasilan. Sebagian besar obrolan yang menyakitkan adalah salah sambung: satu orang ingin didengar, yang lain ingin memutuskan. Sosial: Berhasil berarti terhubung Personal: Berhasil berarti didengar Pemahaman: Berhasil berarti melihat pandangan lain Keputusan: Berhasil berarti pilihan yang diputuskan Yang satu ingin didengar, yang lain ingin memutuskan: sebut jenisnya, dan sebagian besar rasa sakitnya hilang."
          },
          "points": [
           {
@@ -32828,14 +32828,14 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Most painful talks are type mismatches: one person wants to be heard, the other wants to decide.",
-           "id": "Sebagian besar obrolan yang menyakitkan adalah salah jenis: satu orang ingin didengar, yang lain ingin memutuskan."
+           "id": "Sebagian besar obrolan yang menyakitkan adalah salah sambung: satu orang ingin didengar, yang lain ingin memutuskan."
           }
          ],
          "spec": {
           "kind": "body",
           "t": {
            "en": "Decide which of four conversations you are in before you enter; most painful talks are type mismatches",
-           "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah jenis"
+           "id": "Putuskan kamu berada di percakapan mana dari empat jenis sebelum masuk; kebanyakan percakapan menyakitkan adalah salah sambung"
           },
           "layout": "grid",
           "items": [
@@ -32890,7 +32890,7 @@ window.MT_LMS['the-map'] = {
           },
           "em": {
            "en": "type mismatches",
-           "id": "salah jenis"
+           "id": "salah sambung"
           }
          }
         },
@@ -33500,7 +33500,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "A new AI tool sweeps your target industry. What does the fundamentals-first stance prescribe?",
-        "id": "Sebuah alat AI baru melanda industri yang kamu incar. Apa yang dianjurkan sikap mendahulukan ilmu dasar?"
+        "id": "Sebuah aplikasi AI baru ramai dipakai di industri yang kamu incar. Apa yang dianjurkan sikap mendahulukan ilmu dasar?"
        },
        "options": [
         {
@@ -33509,23 +33509,23 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Learn it through a small real project while identifying which underlying skill it amplifies or replaces",
-         "id": "Pelajari lewat satu proyek kecil yang nyata sambil mengenali keterampilan dasar mana yang diperkuat atau digantikannya"
+         "id": "Pelajari lewat satu proyek kecil yang nyata, sambil mengenali ilmu dasar mana yang diperkuat atau digantikannya"
         },
         {
          "en": "Drop current studies and retrain around the tool full-time",
-         "id": "Tinggalkan kuliahmu sekarang dan belajar ulang sepenuhnya di seputar alat itu"
+         "id": "Tinggalkan kuliahmu sekarang dan belajar ulang semuanya di seputar aplikasi itu"
         }
        ],
        "correct": 1,
        "why": {
         "en": "The loop metabolises new tools through projects; the fundamentals lens tells you how much of your stack it actually changes, usually less than the headlines claim.",
-        "id": "Siklus belajar mencerna alat baru lewat proyek; kacamata ilmu dasar memberi tahu seberapa banyak bagian dari kemampuanmu yang benar-benar diubahnya, biasanya lebih sedikit dari klaim berita utama."
+        "id": "Dengan siklus belajar, kamu mempelajari alat baru lewat proyek; dengan kacamata ilmu dasar, kamu tahu seberapa banyak kemampuanmu yang benar-benar terpengaruh, biasanya lebih sedikit daripada kesan di berita."
        }
       },
       {
        "q": {
         "en": "Which reaction to AI is “the test”, the stance this lesson aims for?",
-        "id": "Reaksi terhadap AI mana yang merupakan “uji coba”, sikap yang dituju pelajaran ini?"
+        "id": "Reaksi terhadap AI mana yang termasuk “uji coba”, sikap yang dituju pelajaran ini?"
        },
        "options": [
         {
@@ -33538,7 +33538,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“Some tasks in my target role are exposed; I'll test where AI helps, strengthen what it can't do, and get good at checking it”",
-         "id": "\"Sebagian tugas di peran yang kuincar terpapar AI; aku akan menguji di mana AI membantu, memperkuat apa yang tidak bisa dilakukannya, dan menjadi mahir memeriksa hasilnya\""
+         "id": "\"Sebagian tugas di peran yang kuincar terpengaruh AI; aku akan menguji di mana AI membantu, memperkuat hal yang tidak bisa dilakukannya, dan menjadi mahir memeriksa hasilnya\""
         },
         {
          "en": "“There's nothing I can do”",
@@ -33554,7 +33554,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Your team will adopt a new workflow. A senior says, “The last system failed too.” Best first response?",
-        "id": "Timmu akan memakai alur kerja baru. Seorang senior berkata, \"Sistem yang dulu juga gagal.\" Tanggapan pertama terbaik?"
+        "id": "Timmu akan memakai alur kerja baru. Seorang senior berkata, \"Sistem yang dulu juga gagal.\" Apa tanggapan pertama yang terbaik?"
        },
        "options": [
         {
@@ -33577,7 +33577,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Ask before you argue. Questions surface real concerns and context.",
-        "id": "Bertanya dulu sebelum berdebat. Pertanyaan memunculkan kekhawatiran dan konteks yang sebenarnya."
+        "id": "Bertanya dulu sebelum berdebat. Pertanyaan mengungkap kekhawatiran dan konteks yang sebenarnya."
        }
       },
       {
@@ -33606,7 +33606,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "The four moves start by separating the event from the story about it. Waiting for “back to normal” is the shrug in another form.",
-        "id": "Empat langkah itu dimulai dengan memisahkan peristiwa dari cerita tentangnya. Menunggu semuanya “kembali normal” adalah angkat bahu dalam bentuk lain."
+        "id": "Empat langkah itu dimulai dengan memisahkan kejadiannya dari cerita tentang kejadian itu. Menunggu semuanya “kembali normal” adalah sikap angkat bahu dalam bentuk lain."
        }
       },
       {
@@ -33625,7 +33625,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“Some tasks in my target role are exposed; I'll test where AI helps, strengthen what it can't do, and get good at checking it”",
-         "id": "\"Sebagian tugas di peran yang kuincar terpapar AI; aku akan menguji di mana AI membantu, memperkuat apa yang tidak bisa dilakukannya, dan menjadi mahir memeriksa hasilnya\""
+         "id": "\"Sebagian tugas di peran yang kuincar terpengaruh AI; aku akan menguji di mana AI membantu, memperkuat hal yang tidak bisa dilakukannya, dan menjadi mahir memeriksa hasilnya\""
         },
         {
          "en": "“There's nothing I can do”",
@@ -33641,7 +33641,7 @@ window.MT_LMS['the-map'] = {
      ],
      "outcomeDetail": {
       "en": "By the end you can name the durable fundamentals beneath your field's tools, run a weekly learning loop, read your own reaction to change honestly, cope with a change you didn't choose, and contribute usefully to an organisation's change from a junior position.",
-      "id": "Di akhir pelajaran ini, kamu bisa menyebutkan ilmu dasar yang awet di balik alat-alat di bidangmu, menjalankan siklus belajar mingguan, membaca reaksimu sendiri terhadap perubahan dengan jujur, menghadapi perubahan yang tidak kamu pilih, dan berkontribusi dengan berguna dalam perubahan organisasi dari posisi junior."
+      "id": "Di akhir pelajaran ini, kamu bisa menyebutkan ilmu dasar yang awet di balik alat-alat di bidangmu, menjalankan siklus belajar mingguan, membaca reaksimu sendiri terhadap perubahan dengan jujur, menghadapi perubahan yang tidak kamu pilih, dan memberi kontribusi yang berguna dalam perubahan organisasi dari posisi junior."
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.6, where we look at the change that's moving fastest (AI), task by task:",
@@ -33674,11 +33674,11 @@ window.MT_LMS['the-map'] = {
           "id": "fundamentals",
           "label": {
            "en": "Three tools I use → the fundamental beneath each (mark the one under 30% of my learning time)",
-           "id": "Tiga alat yang kupakai → dasar di balik masing-masing (tandai yang mendapat kurang dari 30% waktu belajarku)"
+           "id": "Tiga alat yang kupakai → ilmu dasar di balik masing-masing (tandai yang mendapat kurang dari 30% waktu belajarku)"
           },
           "hint": {
            "en": "e.g. Power BI → statistics and clear charts (*) · Excel → data cleaning logic · Canva → audience and structure",
-           "id": "mis. Power BI → statistika dan grafik yang jelas (*) · Excel → logika membersihkan data · Canva → audiens dan struktur"
+           "id": "mis. Power BI → statistika dan grafik yang jelas (*) · Excel → logika merapikan data · Canva → audiens dan struktur"
           },
           "rows": 3
          },
@@ -33686,7 +33686,7 @@ window.MT_LMS['the-map'] = {
           "id": "loop",
           "label": {
            "en": "My learning loop: one source · one project · log location · defended hour · 30-min future scan slot",
-           "id": "Siklus belajarku: satu sumber · satu proyek · tempat catatan · satu jam yang dilindungi · slot pemindaian masa depan 30 menit"
+           "id": "Siklus belajarku: satu sumber · satu proyek · tempat catatan · satu jam yang kujaga · jadwal pemindaian masa depan 30 menit"
           },
           "hint": {
            "en": "e.g. one newsletter · dashboard for HIMA finances · Notes app · Sat 09:00 · Sun 20:00",
@@ -33698,7 +33698,7 @@ window.MT_LMS['the-map'] = {
           "id": "log1",
           "label": {
            "en": "This week's first log entry: learned · built · result",
-           "id": "Catatan pertama minggu ini: yang kupelajari · yang kubangun · hasilnya"
+           "id": "Catatan pertama minggu ini: yang kupelajari · yang kubuat · hasilnya"
           },
           "hint": {
            "en": "",
@@ -33710,7 +33710,7 @@ window.MT_LMS['the-map'] = {
           "id": "bets",
           "label": {
            "en": "My three 90-day skill bets (one fundamental, one AI-assisted workflow, one public artefact), each with a metric",
-           "id": "Tiga taruhan keterampilanku untuk 90 hari (satu dasar, satu alur kerja berbantuan AI, satu karya publik), masing-masing dengan ukurannya"
+           "id": "Tiga taruhan keterampilanku untuk 90 hari (satu ilmu dasar, satu alur kerja berbantuan AI, satu karya publik), masing-masing dengan ukurannya"
           },
           "hint": {
            "en": "",
@@ -33722,11 +33722,11 @@ window.MT_LMS['the-map'] = {
           "id": "change",
           "label": {
            "en": "One real change I face: facts | interpretations · the story I was telling myself · “from ___ to ___” · one action within my control",
-           "id": "Satu perubahan nyata yang kuhadapi: fakta | tafsiran · cerita yang selama ini kuceritakan · “dari ___ ke ___” · satu tindakan dalam kendaliku"
+           "id": "Satu perubahan nyata yang kuhadapi: fakta | tafsiran · cerita yang selama ini kukatakan kepada diriku · “dari ___ ke ___” · satu tindakan dalam kendaliku"
           },
           "hint": {
            "en": "e.g. new AI tool from March | “they're replacing us” · the alarm · from waiting to testing · test it on last month's report",
-           "id": "mis. alat AI baru mulai Maret | “kita akan digantikan” · alarm · dari menunggu ke menguji · uji pada laporan bulan lalu"
+           "id": "mis. aplikasi AI baru mulai Maret | “kita akan digantikan” · alarm · dari menunggu ke menguji · uji pada laporan bulan lalu"
           },
           "rows": 4
          }
@@ -33752,7 +33752,7 @@ window.MT_LMS['the-map'] = {
         },
         "desc": {
          "en": "Rate each 1–5. Two statements per anchor; not a validated test.",
-         "id": "Beri nilai 1–5. Dua pernyataan per jangkar; bukan tes yang tervalidasi."
+         "id": "Beri nilai 1–5. Dua pernyataan per jangkar; bukan tes yang sudah divalidasi."
         },
         "body": [
          {
@@ -33761,11 +33761,11 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Fundamentals: most of my learning time goes to things that will still matter in five years",
-          "id": "Ilmu dasar: sebagian besar waktu belajarku tercurah pada hal yang masih penting lima tahun lagi"
+          "id": "Ilmu dasar: sebagian besar waktu belajarku kupakai untuk hal yang masih penting lima tahun lagi"
          },
          {
           "en": "Learning loop: I have one learning hour a week that survives a busy week",
-          "id": "Siklus belajar: aku punya satu jam belajar seminggu yang tetap bertahan di minggu sibuk"
+          "id": "Siklus belajar: aku punya satu jam belajar seminggu yang tetap berjalan di minggu sibuk"
          },
          {
           "en": "Learning loop: I keep a log of what I learn and build",
@@ -33773,7 +33773,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Public evidence: a stranger in my field could see proof of my main skill in five minutes",
-          "id": "Bukti publik: orang asing di bidangku bisa melihat bukti keterampilan utamaku dalam lima menit"
+          "id": "Bukti publik: orang yang tidak mengenalku di bidangku bisa melihat bukti keterampilan utamaku dalam lima menit"
          },
          {
           "en": "Public evidence: I finished one visible piece of work in the last three months",
@@ -33789,7 +33789,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Add each pair. The lowest pair is where this month's learning hour goes.",
-          "id": "Jumlahkan tiap pasangan. Pasangan terendah adalah tempat jam belajarmu bulan ini."
+          "id": "Jumlahkan setiap pasangan. Pasangan terendah menunjukkan ke mana jam belajarmu bulan ini sebaiknya diarahkan."
          }
         ]
        },
@@ -33882,7 +33882,7 @@ window.MT_LMS['the-map'] = {
        },
        "q": {
         "en": "PT Nusantara Logistik announces that from next month, weekly reports will be drafted with an AI-assisted tool. In the trainees' group, people are anxious. What does Raka post?",
-        "id": "PT Nusantara Logistik mengumumkan bahwa mulai bulan depan, laporan mingguan akan didraf dengan alat berbantuan AI. Di grup para trainee, semua orang cemas. Apa yang diunggah Raka?"
+        "id": "PT Nusantara Logistik mengumumkan bahwa mulai bulan depan, draf laporan mingguan akan dibuat dengan aplikasi berbantuan AI. Di grup para trainee, semua orang cemas. Apa yang ditulis Raka?"
        },
        "weak": {
         "en": "“Wah, berarti kita trainee nggak dibutuhin lagi dong 😅 siap-siap cari kerja baru guys.”",
@@ -33894,7 +33894,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "The strong post separates fact from interpretation, turns anxiety into questions, uses the proper channel (a 1:1 with the supervisor), and moves toward the task-level analysis that 5.6 teaches. The weak post spreads an interpretation as fact. It's an understandable reaction, but it raises everyone's stress and helps no one.",
-        "id": "Unggahan yang kuat memisahkan fakta dari tafsiran, mengubah kecemasan menjadi pertanyaan, memakai jalur yang tepat (obrolan empat mata dengan atasan), dan bergerak ke arah analisis per tugas yang diajarkan di 5.6. Unggahan yang lemah menyebarkan tafsiran sebagai fakta. Reaksi itu bisa dimengerti, tetapi menaikkan stres semua orang dan tidak membantu siapa pun."
+        "id": "Pesan yang kuat memisahkan fakta dari tafsiran, mengubah kecemasan menjadi pertanyaan, memakai jalur yang tepat (obrolan empat mata dengan atasan), dan mengarah ke analisis per tugas yang diajarkan di Pelajaran 5.6. Pesan yang lemah menyebarkan tafsiran sebagai fakta. Reaksi itu bisa dimengerti, tetapi menambah stres semua orang dan tidak membantu siapa pun."
        }
       }
      ],
@@ -33908,15 +33908,15 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "The email lands on a Tuesday. By lunch, three versions of the story are circulating: the tool will replace the trainees, it's just a pilot, and it will double everyone's workload.",
-        "id": "Emailnya masuk hari Selasa. Menjelang makan siang, sudah beredar tiga versi cerita: alat itu akan menggantikan para trainee, itu hanya uji coba, dan beban kerja semua orang akan berlipat dua."
+        "id": "Emailnya masuk hari Selasa. Menjelang makan siang, sudah beredar tiga versi cerita: aplikasi itu akan menggantikan para trainee, itu hanya uji coba, dan beban kerja semua orang akan berlipat dua."
        },
        {
         "en": "Raka notices his own reflex. He has already half-drafted an anxious message to his mother. He uses the pause cue on his lock screen, writes facts and interpretations in two columns, and answers the four honest questions for himself. Two answers surprise him: he would lose more by avoiding the tool than by learning it, and he has more influence than he thought, because nobody on the team has tried it yet.",
-        "id": "Raka menyadari refleksnya sendiri. Ia sudah setengah menulis pesan cemas untuk ibunya. Ia memakai pengingat jeda di layar kuncinya, menulis fakta dan tafsiran dalam dua kolom, dan menjawab empat pertanyaan jujur itu untuk dirinya sendiri. Dua jawaban mengejutkannya: ia akan kehilangan lebih banyak kalau menghindari alat itu daripada kalau mempelajarinya, dan pengaruhnya lebih besar dari yang ia kira, karena belum ada seorang pun di tim yang mencobanya."
+        "id": "Raka menyadari refleksnya sendiri. Ia sudah setengah jalan menulis pesan cemas untuk ibunya. Ia memakai pengingat jeda di layar kuncinya, menulis fakta dan tafsiran dalam dua kolom, dan menjawab empat pertanyaan jujur itu untuk dirinya sendiri. Dua jawabannya mengejutkan: ia akan lebih rugi kalau menghindari aplikasi itu daripada kalau mempelajarinya, dan pengaruhnya lebih besar daripada yang ia kira, karena belum ada seorang pun di tim yang mencobanya."
        },
        {
         "en": "He volunteers to test the tool on last month's reports, using the verification checklist from Lesson 5.6, and to share what he finds. Three weeks later Bu Wulan asks him to show the team. He has moved from the first seat to the third.",
-        "id": "Ia menawarkan diri untuk menguji alat itu pada laporan bulan lalu, memakai daftar periksa verifikasi dari Pelajaran 5.6, dan membagikan temuannya. Tiga minggu kemudian Bu Wulan memintanya menunjukkannya kepada tim. Ia sudah pindah dari kursi pertama ke kursi ketiga."
+        "id": "Ia menawarkan diri untuk menguji aplikasi itu pada laporan bulan lalu, memakai daftar periksa verifikasi dari Pelajaran 5.6, dan membagikan temuannya. Tiga minggu kemudian Bu Wulan memintanya memperagakannya kepada tim. Ia sudah pindah dari kursi pertama ke kursi ketiga."
        }
       ]
      },
@@ -33929,16 +33929,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A new tool does not make a person unnecessary overnight. What it changes is which parts of a job are still worth giving to a person. So the useful question is not “will my job exist?” but <b>“which problem do I solve, and for whom, that still needs solving?”</b> Three checks keep the answer honest. <b>Who uses it?</b> Name the person who receives your work. <b>What do they do with it?</b> A report nobody acts on is not value yet. <b>What would they miss?</b> If your part disappeared tomorrow, what would become slower, riskier or worse? Write the answer as one <b>value sentence</b>: “I turn ___ into ___ so that ___ can ___.”",
-        "id": "Alat baru tidak membuat seseorang tidak dibutuhkan dalam semalam. Yang berubah adalah bagian mana dari sebuah pekerjaan yang masih layak diserahkan kepada manusia. Jadi pertanyaan yang berguna bukan “apakah pekerjaanku masih ada?”, melainkan <b>“masalah apa yang kuselesaikan, untuk siapa, yang masih perlu diselesaikan?”</b> Tiga pemeriksaan menjaga jawabanmu tetap jujur. <b>Siapa yang memakainya?</b> Sebut orang yang menerima hasil kerjamu. <b>Dipakai untuk apa?</b> Laporan yang tidak ditindaklanjuti siapa pun belum menjadi nilai. <b>Apa yang akan hilang?</b> Kalau bagianmu lenyap besok, apa yang jadi lebih lambat, lebih berisiko, atau lebih buruk? Tulis jawabannya sebagai satu <b>kalimat nilai</b>: “Saya mengubah ___ menjadi ___ supaya ___ bisa ___.”"
+        "id": "Alat baru tidak membuat seseorang langsung tidak dibutuhkan dalam semalam. Yang berubah adalah bagian mana dari sebuah pekerjaan yang masih perlu dikerjakan manusia. Jadi pertanyaan yang berguna bukan “apakah pekerjaanku masih ada?”, melainkan <b>“masalah apa yang kuselesaikan, untuk siapa, yang masih perlu diselesaikan?”</b> Tiga pertanyaan menjaga jawabanmu tetap jujur. <b>Siapa yang memakainya?</b> Sebutkan orang yang menerima hasil kerjamu. <b>Dipakai untuk apa?</b> Laporan yang tidak ditindaklanjuti siapa pun belum bernilai. <b>Apa yang akan hilang?</b> Kalau bagianmu hilang besok, apa yang menjadi lebih lambat, lebih berisiko, atau lebih buruk? Tulis jawabannya dalam satu <b>kalimat nilai</b>: “Saya mengubah ___ menjadi ___ supaya ___ bisa ___.”"
        },
        "bullets": [
         {
          "en": "<b>Why it matters for fresh graduates.</b> The four anchors on the system map (fundamentals, learning loop, public evidence, sensing network) are how you back the value sentence with evidence rather than adjectives. A recruiter's “why should we hire you?” (The Rope, Module 4) is asking for exactly this sentence.",
-         "id": "<b>Kenapa ini penting bagi lulusan baru.</b> Empat jangkar di peta sistem (ilmu dasar, siklus belajar, bukti publik, jaringan pemantau) adalah caramu menopang kalimat nilai itu dengan bukti, bukan dengan kata sifat. Pertanyaan perekrut “kenapa kami harus menerimamu?” (The Rope, Modul 4) sebenarnya meminta kalimat ini."
+         "id": "<b>Kenapa ini penting bagi lulusan baru.</b> Empat jangkar di peta sistem (ilmu dasar, siklus belajar, bukti publik, jaringan pemantau) adalah caramu mendukung kalimat nilai itu dengan bukti, bukan dengan kata sifat. Pertanyaan perekrut “kenapa kami harus menerimamu?” (The Rope, Modul 4) sebenarnya meminta kalimat ini."
         },
         {
          "en": "<b>Common mistake.</b> Answering with tools (“I know Canva, ChatGPT and Excel”). Tools are the how. The value sentence is the what for: “I turn messy operations data into a weekly dashboard managers actually use.”",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Menjawab dengan nama alat (“Saya bisa Canva, ChatGPT, dan Excel”). Alat hanyalah caranya. Kalimat nilai menjawab untuk apa: “Saya mengubah data operasional yang berantakan menjadi dasbor mingguan yang benar-benar dipakai para manajer.”"
+         "id": "<b>Kesalahan yang sering terjadi.</b> Menjawab dengan nama aplikasi (“Saya bisa Canva, ChatGPT, dan Excel”). Aplikasi hanyalah caranya. Kalimat nilai menjawab untuk apa: “Saya mengubah data operasional yang berantakan menjadi dasbor mingguan yang benar-benar dipakai para manajer.”"
         }
        ]
       },
@@ -33950,7 +33950,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The <i>Fundamentals first</i> hotspot asks: which part of what I'm learning survives the tool's replacement? This table is a starting point for each field. Edit your own version in the plan section below.",
-        "id": "Jangkar <i>Ilmu dasar dulu</i> bertanya: bagian mana dari yang sedang kupelajari yang tetap bertahan ketika alatnya diganti? Tabel ini titik awal untuk setiap bidang. Sunting versimu sendiri di bagian rencana di bawah."
+        "id": "Jangkar <i>Ilmu dasar dulu</i> bertanya: bagian mana dari yang sedang kupelajari yang tetap berguna ketika alatnya diganti? Tabel ini titik awal untuk setiap bidang. Sunting versimu sendiri di bagian rencana di bawah."
        },
        "table": {
         "cols": [
@@ -33993,7 +33993,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Customer insight, positioning, persuasion ethics, measuring what worked",
-           "id": "Wawasan pelanggan, positioning, etika persuasi, mengukur apa yang berhasil"
+           "id": "Pemahaman tentang pelanggan, positioning, etika persuasi, mengukur apa yang berhasil"
           }
          ],
          [
@@ -34007,7 +34007,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Statistics, data cleaning logic, causal thinking, clear charts",
-           "id": "Statistika, logika membersihkan data, berpikir sebab-akibat, grafik yang jelas"
+           "id": "Statistika, logika merapikan data, berpikir sebab-akibat, grafik yang jelas"
           }
          ],
          [
@@ -34035,7 +34035,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Flow, bottlenecks, inventory logic, root-cause analysis (Module 3)",
-           "id": "Aliran kerja, titik sumbat, logika persediaan, analisis akar masalah (Modul 3)"
+           "id": "Alur kerja, titik macet, logika persediaan, analisis akar masalah (Modul 3)"
           }
          ],
          [
@@ -34049,7 +34049,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Fair selection, motivation, employment-law basics, difficult conversations (5.3–5.4)",
-           "id": "Seleksi yang adil, motivasi, dasar-dasar hukum ketenagakerjaan, percakapan sulit (5.3–5.4)"
+           "id": "Seleksi yang adil, motivasi, dasar-dasar hukum ketenagakerjaan, percakapan sulit (Pelajaran 5.3–5.4)"
           }
          ],
          [
@@ -34063,7 +34063,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Legal reasoning, reading statutes, drafting precision, ethics",
-           "id": "Penalaran hukum, membaca peraturan, ketepatan menyusun naskah, etika"
+           "id": "Penalaran hukum, membaca peraturan, ketelitian menyusun dokumen, etika"
           }
          ],
          [
@@ -34090,7 +34090,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>How to use it.</b> Spend most of your learning time on the right-hand column (the hotspot says about 70%). Learn tools <i>through</i> projects (the learning loop). When a new tool arrives, ask which fundamental it amplifies.",
-         "id": "<b>Cara memakainya.</b> Habiskan sebagian besar waktu belajarmu di kolom kanan (menurut jangkar tadi, sekitar 70%). Pelajari alat <i>lewat</i> proyek (siklus belajar). Ketika alat baru datang, tanyakan dasar mana yang diperkuatnya."
+         "id": "<b>Cara memakainya.</b> Habiskan sebagian besar waktu belajarmu di kolom kanan (menurut jangkar tadi, sekitar 70%). Pelajari alat <i>lewat</i> proyek (siklus belajar). Ketika alat baru datang, tanyakan ilmu dasar mana yang diperkuatnya."
         }
        ]
       },
@@ -34102,18 +34102,18 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The hotspot defines the loop: one source, one project, one log, one defended hour a week. Three refinements make it last. <b>Expect weeks, not days, for a habit.</b> The popular “21 days” figure is a myth. In a UCL study, new daily habits took a median of about two months to become automatic, with wide variation. Plan in 90-day sprints. <b>Look ahead on purpose.</b> Nobody finds spare time to think about where their field is going; the time has to be booked. Put a 30-minute weekly future scan in your calendar: two credible sources (one Indonesian, one global), one trend, one task in your field that is changing, one opportunity. <b>Make the log your evidence bank.</b> Each weekly entry (“learned X, built Y, result Z”) becomes raw material for your CV (The Pack), interview stories (The Rope) and the public-evidence hotspot.",
-        "id": "Jangkar tadi mendefinisikan siklusnya: satu sumber, satu proyek, satu catatan, satu jam seminggu yang dilindungi. Tiga penyempurnaan membuatnya bertahan. <b>Bersiaplah butuh berminggu-minggu, bukan berhari-hari, untuk sebuah kebiasaan.</b> Angka populer \"21 hari\" adalah mitos. Dalam sebuah penelitian dari UCL, kebiasaan harian yang baru butuh waktu median sekitar dua bulan sampai menjadi otomatis, dengan variasi yang lebar. Rencanakan dalam sprint 90 hari. <b>Lihat ke depan dengan sengaja.</b> Tidak ada orang yang kebetulan punya waktu luang untuk memikirkan arah bidangnya; waktunya harus dijadwalkan. Masukkan pemindaian masa depan mingguan selama 30 menit ke kalendermu: dua sumber yang kredibel (satu dari Indonesia, satu dari luar negeri), satu tren, satu tugas di bidangmu yang sedang berubah, satu peluang. <b>Jadikan catatanmu bank bukti.</b> Setiap catatan mingguan (\"belajar X, membangun Y, hasilnya Z\") menjadi bahan mentah untuk CV-mu (The Pack), cerita wawancara (The Rope), dan jangkar bukti publik."
+        "id": "Jangkar tadi mendefinisikan siklusnya: satu sumber, satu proyek, satu catatan, satu jam seminggu yang kamu jaga. Ada tiga hal yang membuatnya bertahan. <b>Kebiasaan butuh berminggu-minggu, bukan berhari-hari.</b> Angka populer \"21 hari\" adalah mitos. Dalam sebuah penelitian di UCL, kebiasaan harian yang baru butuh waktu sekitar dua bulan (nilai tengah) sampai menjadi otomatis, dengan rentang yang lebar. Rencanakan dalam sprint 90 hari. <b>Sengaja luangkan waktu untuk melihat ke depan.</b> Tidak ada orang yang kebetulan punya waktu luang untuk memikirkan arah bidangnya; waktunya harus dijadwalkan. Masukkan pemindaian masa depan mingguan selama 30 menit ke kalendermu: dua sumber yang tepercaya (satu dari Indonesia, satu dari luar negeri), satu tren, satu tugas di bidangmu yang sedang berubah, satu peluang. <b>Jadikan catatanmu kumpulan bukti.</b> Setiap catatan mingguan (\"belajar X, membuat Y, hasilnya Z\") menjadi bahan untuk CV-mu (The Pack), cerita wawancaramu (The Rope), dan jangkar bukti publik."
        },
        "bullets": [
         {
          "en": "<b>The 90-day relevance sprint.</b> Pick three skill bets: one fundamental, one AI-assisted workflow (5.6), one artefact for public evidence. Give each a metric and a visible output. Review at day 45 and show the result at day 90.",
-         "id": "<b>Sprint relevansi 90 hari.</b> Pilih tiga taruhan keterampilan: satu dasar, satu alur kerja berbantuan AI (5.6), satu karya untuk bukti publik. Beri masing-masing ukuran dan hasil yang terlihat. Tinjau di hari ke-45 dan tunjukkan hasilnya di hari ke-90."
+         "id": "<b>Sprint relevansi 90 hari.</b> Pilih tiga taruhan keterampilan: satu ilmu dasar, satu alur kerja berbantuan AI (Pelajaran 5.6), dan satu karya untuk bukti publik. Tentukan ukuran dan hasil yang terlihat untuk masing-masing. Tinjau di hari ke-45, dan tunjukkan hasilnya di hari ke-90."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the habit-formation study is Lally and colleagues (2010), which reported a median of 66 days, with a range of 18 to 254.</i>",
-         "id": "<i>Catatan bukti: penelitian pembentukan kebiasaan ini dilakukan oleh Lally dan rekan-rekan (2010), yang melaporkan median 66 hari, dengan rentang 18 sampai 254 hari.</i>"
+         "id": "<i>Catatan bukti: penelitian pembentukan kebiasaan ini dilakukan oleh Lally dan rekan-rekan (2010), yang melaporkan nilai tengah 66 hari, dengan rentang 18 sampai 254 hari.</i>"
         }
        ]
       },
@@ -34121,26 +34121,26 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "How people react to change, starting with you",
-        "id": "Bagaimana orang bereaksi terhadap perubahan, dimulai dari dirimu"
+        "id": "Cara orang bereaksi terhadap perubahan, dimulai dari dirimu"
        },
        "body": {
         "en": "<b>Four honest questions.</b> When your campus changes its curriculum, your internship introduces a new AI tool, or your team is reorganised, the first feeling is usually a vague unease. Four questions turn it into something you can work with: (1) <b>What exactly is changing, and what stays the same?</b> (2) <b>What could I lose, and what could I gain?</b> (3) <b>Which part of this can I influence?</b> (4) <b>What is the smallest test I can run this month?</b> Write the answers down. Unease on paper is usually smaller than unease in your head, and always more specific.",
-        "id": "<b>Empat pertanyaan jujur.</b> Ketika kampusmu mengganti kurikulum, tempat magangmu memperkenalkan alat AI baru, atau timmu dirombak, yang pertama muncul biasanya rasa tidak enak yang samar. Empat pertanyaan mengubahnya menjadi sesuatu yang bisa dikerjakan: (1) <b>Apa persisnya yang berubah, dan apa yang tetap?</b> (2) <b>Apa yang bisa hilang dariku, dan apa yang bisa kudapat?</b> (3) <b>Bagian mana yang bisa kupengaruhi?</b> (4) <b>Uji coba terkecil apa yang bisa kulakukan bulan ini?</b> Tuliskan jawabannya. Rasa tidak enak yang sudah ditulis biasanya lebih kecil daripada yang masih di kepala, dan selalu lebih spesifik."
+        "id": "<b>Empat pertanyaan jujur.</b> Ketika kampusmu mengganti kurikulum, tempat magangmu mulai memakai aplikasi AI baru, atau timmu dirombak, yang pertama muncul biasanya rasa tidak nyaman yang samar. Empat pertanyaan mengubahnya menjadi sesuatu yang bisa dikerjakan: (1) <b>Apa persisnya yang berubah, dan apa yang tetap?</b> (2) <b>Apa yang mungkin hilang dariku, dan apa yang mungkin kudapat?</b> (3) <b>Bagian mana yang bisa kupengaruhi?</b> (4) <b>Percobaan terkecil apa yang bisa kulakukan bulan ini?</b> Tuliskan jawabannya. Rasa tidak nyaman yang sudah ditulis biasanya terasa lebih kecil daripada yang masih di kepala, dan pasti lebih spesifik."
        },
        "bullets": [
         {
          "en": "<b>Four stories people tell themselves.</b> <b>The alarm:</b> “AI will take every job; there is nothing I can do.” <b>The shrug:</b> “It's hype; it won't touch my field.” <b>The free ride:</b> “AI will do everything, so I don't need to learn.” <b>The test (the one to aim for):</b> “Some of my tasks will change. I'll find out which, and get good at what remains.” The first three are comfortable because they ask nothing of you. Only the fourth produces evidence.",
-         "id": "<b>Empat cerita yang biasa kita ceritakan kepada diri sendiri.</b> <b>Alarm:</b> “AI akan mengambil semua pekerjaan; aku tidak bisa berbuat apa-apa.” <b>Angkat bahu:</b> “Itu cuma heboh sesaat; bidangku tidak akan tersentuh.” <b>Menumpang gratis:</b> “AI akan mengerjakan semuanya, jadi aku tidak perlu belajar.” <b>Uji coba (yang dituju):</b> “Sebagian tugasku akan berubah. Aku akan cari tahu yang mana, lalu memperkuat yang tersisa.” Tiga yang pertama terasa nyaman karena tidak menuntut apa pun darimu. Hanya yang keempat yang menghasilkan bukti."
+         "id": "<b>Empat cerita yang biasa kita katakan kepada diri sendiri.</b> <b>Alarm:</b> “AI akan mengambil semua pekerjaan; aku tidak bisa berbuat apa-apa.” <b>Angkat bahu:</b> “Itu cuma tren sesaat; bidangku tidak akan terpengaruh.” <b>Menumpang gratis:</b> “AI akan mengerjakan semuanya, jadi aku tidak perlu belajar.” <b>Uji coba (inilah yang dituju):</b> “Sebagian tugasku akan berubah. Aku akan cari tahu yang mana, lalu memperkuat sisanya.” Tiga yang pertama terasa nyaman karena tidak menuntut apa pun darimu. Hanya yang keempat yang menghasilkan bukti."
         },
         {
          "en": "<b>A readiness check built on the four anchors.</b> The resource kit has eight statements, two for each anchor on the system map. Rate each from 1 to 5 and add each pair. The pair with the lowest total is where this month's learning hour goes. It is a reflection aid, not a validated test.",
-         "id": "<b>Cek kesiapan yang dibangun dari empat jangkar.</b> Kit sumber daya berisi delapan pernyataan, dua untuk setiap jangkar di peta sistem. Beri nilai 1 sampai 5 untuk masing-masing, lalu jumlahkan tiap pasangan. Pasangan dengan jumlah terendah adalah tempat jam belajarmu bulan ini. Ini alat bantu refleksi, bukan tes yang tervalidasi."
+         "id": "<b>Cek kesiapan berdasarkan empat jangkar.</b> Perlengkapan berisi delapan pernyataan, dua untuk setiap jangkar di peta sistem. Beri nilai 1 sampai 5 untuk masing-masing, lalu jumlahkan setiap pasangan. Pasangan dengan jumlah terendah menunjukkan ke mana jam belajarmu bulan ini sebaiknya diarahkan. Ini alat bantu refleksi, bukan tes yang sudah divalidasi."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the widely repeated claim that “70% of change efforts fail” has no solid empirical basis and is not taught here.</i>",
-         "id": "<i>Catatan bukti: klaim yang sering diulang bahwa “70% upaya perubahan gagal” tidak punya dasar empiris yang kuat dan tidak diajarkan di sini.</i>"
+         "id": "<i>Catatan bukti: klaim yang sering diulang bahwa “70% upaya perubahan gagal” tidak punya dasar penelitian yang kuat dan tidak diajarkan di sini.</i>"
         }
        ]
       },
@@ -34152,16 +34152,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Some changes arrive without asking you: a restructuring, a new manager, a cancelled programme, a hiring freeze, an AI tool that changes half your tasks. Four moves, in order. (1) <b>Pause.</b> The first reaction is fast, and usually wrong about the size of the threat. Put a cue where you will see it; a lock-screen phrase works: “Jeda. Pikir. Pilih.” (2) <b>Sort.</b> Two columns. “The team will use the new tool from March” is a fact. “They're replacing us” is an interpretation. (3) <b>Count what has not changed.</b> Your fundamentals, your relationships and your track record are usually all still there. (4) <b>Choose one action inside your control this week,</b> however small: one question for your supervisor, one test of the tool on old work. Then look after the stress itself with the tools from 5.2, because a change you did not choose keeps pressing for weeks, not days.",
-        "id": "Ada perubahan yang datang tanpa meminta izinmu: restrukturisasi, atasan baru, program yang dibatalkan, pembekuan rekrutmen, alat AI yang mengubah separuh tugasmu. Empat langkah, berurutan. (1) <b>Jeda.</b> Reaksi pertama itu cepat, dan biasanya keliru menakar besarnya ancaman. Pasang pengingat di tempat yang pasti terlihat; kalimat di layar kunci cukup: “Jeda. Pikir. Pilih.” (2) <b>Pilah.</b> Dua kolom. “Tim akan memakai alat baru mulai Maret” adalah fakta. “Kita akan digantikan” adalah tafsiran. (3) <b>Hitung yang tidak berubah.</b> Ilmu dasarmu, relasimu, dan rekam jejakmu biasanya masih utuh. (4) <b>Pilih satu tindakan dalam kendalimu minggu ini,</b> sekecil apa pun: satu pertanyaan untuk atasanmu, satu uji coba alat itu pada pekerjaan lama. Setelah itu urus stresnya sendiri dengan alat dari 5.2, karena perubahan yang tidak kamu pilih terus menekan selama berminggu-minggu, bukan berhari-hari."
+        "id": "Ada perubahan yang datang tanpa meminta izinmu: restrukturisasi, atasan baru, program yang dibatalkan, rekrutmen yang ditahan, aplikasi AI yang mengubah separuh tugasmu. Ada empat langkah, berurutan. (1) <b>Jeda.</b> Reaksi pertama itu cepat, dan biasanya salah menakar besarnya ancaman. Pasang pengingat di tempat yang pasti terlihat; kalimat di layar kunci sudah cukup: “Jeda. Pikir. Pilih.” (2) <b>Pilah.</b> Buat dua kolom. “Tim akan memakai aplikasi baru mulai Maret” adalah fakta. “Kita akan digantikan” adalah tafsiran. (3) <b>Hitung yang tidak berubah.</b> Ilmu dasarmu, relasimu, dan rekam jejakmu biasanya masih utuh. (4) <b>Pilih satu tindakan yang ada dalam kendalimu minggu ini,</b> sekecil apa pun: satu pertanyaan untuk atasanmu, satu percobaan memakai aplikasi itu pada pekerjaan lama. Setelah itu, tangani stresnya secara terpisah dengan cara dari Pelajaran 5.2, karena perubahan yang tidak kamu pilih menekan selama berminggu-minggu, bukan berhari-hari."
        },
        "bullets": [
         {
          "en": "<b>Supporting a decision you disagreed with: the three-tier rule.</b> You disagree → voice it through the proper channel (5.4's senior script), then support the decision. It seems unethical → escalate (supervisor's supervisor, compliance, HR). It's clearly illegal or harmful (for example, being asked to collect personal data without consent) → refuse, and seek advice.",
-         "id": "<b>Mendukung keputusan yang tidak kamu setujui: aturan tiga tingkat.</b> Kamu tidak setuju → sampaikan lewat jalur yang semestinya (naskah untuk senior di 5.4), lalu dukung keputusannya. Keputusannya tampak tidak etis → laporkan ke atas (atasan dari atasanmu, bagian kepatuhan, HR). Keputusannya jelas melanggar hukum atau membahayakan (misalnya diminta mengumpulkan data pribadi tanpa persetujuan) → tolak, dan cari nasihat."
+         "id": "<b>Mendukung keputusan yang tidak kamu setujui: aturan tiga tingkat.</b> Kamu tidak setuju → sampaikan lewat jalur yang semestinya (lima langkah untuk senior di Pelajaran 5.4), lalu dukung keputusannya. Keputusannya tampak tidak etis → laporkan ke tingkat yang lebih tinggi (atasan dari atasanmu, bagian kepatuhan, HR). Keputusannya jelas melanggar hukum atau membahayakan (misalnya diminta mengumpulkan data pribadi tanpa persetujuan) → tolak, dan cari nasihat."
         },
         {
          "en": "<b>Indonesian note.</b> For layoffs (PHK) or contract changes, formal rights exist under Indonesian labour law. Check official sources (Kemnaker) or legal aid rather than social-media advice. This lesson does not give legal advice.",
-         "id": "<b>Catatan untuk Indonesia.</b> Untuk PHK atau perubahan kontrak, ada hak-hak formal yang diatur hukum ketenagakerjaan Indonesia. Cek sumber resmi (Kemnaker) atau bantuan hukum, bukan saran dari media sosial. Pelajaran ini tidak memberikan nasihat hukum."
+         "id": "<b>Catatan untuk Indonesia.</b> Untuk PHK atau perubahan kontrak, ada hak-hak formal yang diatur hukum ketenagakerjaan Indonesia. Cek sumber resmi (Kemnaker) atau lembaga bantuan hukum, bukan saran dari media sosial. Pelajaran ini tidak memberikan nasihat hukum."
         }
        ]
       },
@@ -34173,12 +34173,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Ask before you argue.</b> A change lands better with people who had a say in it than with people who were only told. When a senior says “the last system failed too”, ask: “Waktu itu kendalanya di mana, Mbak?” Questions bring real concerns to the surface. Repeating the benefits louder rarely does. <b>Three seats in a change.</b> In any change you sit in one of three seats: <i>told</i> (you hear about it), <i>asked</i> (your view is wanted), or <i>trusted with a piece</i> (you run part of it). Interns usually start in the first seat. You move up by bringing small, well-checked improvements, for example a 20-minute time saving you've tested on your own work, with the verification steps from 5.6.",
-        "id": "<b>Bertanya dulu sebelum berdebat.</b> Perubahan lebih mudah diterima oleh orang yang ikut bersuara daripada oleh orang yang hanya diberi tahu. Ketika seorang senior berkata “sistem yang dulu juga gagal”, bertanyalah: “Waktu itu kendalanya di mana, Mbak?” Pertanyaan memunculkan kekhawatiran yang sebenarnya. Mengulang manfaatnya dengan suara lebih keras jarang berhasil. <b>Tiga kursi dalam sebuah perubahan.</b> Dalam perubahan apa pun kamu duduk di salah satu dari tiga kursi: <i>diberi tahu</i> (kamu mendengar kabarnya), <i>ditanya</i> (pendapatmu diminta), atau <i>dipercaya memegang satu bagian</i> (kamu menjalankan sebagian). Anak magang biasanya mulai dari kursi pertama. Kamu naik kursi dengan membawa perbaikan kecil yang sudah diperiksa baik-baik, misalnya penghematan waktu 20 menit yang sudah kamu uji pada pekerjaanmu sendiri, dengan langkah verifikasi dari 5.6."
+        "id": "<b>Bertanya dulu sebelum berdebat.</b> Perubahan lebih mudah diterima oleh orang yang ikut bersuara daripada oleh orang yang hanya diberi tahu. Ketika seorang senior berkata “sistem yang dulu juga gagal”, bertanyalah: “Waktu itu kendalanya di mana, Mbak?” Pertanyaan mengungkap kekhawatiran yang sebenarnya. Mengulang manfaatnya dengan suara lebih keras jarang berhasil. <b>Tiga kursi dalam sebuah perubahan.</b> Dalam perubahan apa pun, kamu duduk di salah satu dari tiga kursi: <i>diberi tahu</i> (kamu mendengar kabarnya), <i>ditanya</i> (pendapatmu diminta), atau <i>dipercaya memegang satu bagian</i> (kamu menjalankan sebagian). Anak magang biasanya mulai dari kursi pertama. Kamu pindah ke kursi berikutnya dengan membawa perbaikan kecil yang sudah kamu periksa dengan teliti, misalnya penghematan waktu 20 menit yang sudah kamu uji pada pekerjaanmu sendiri, dengan langkah verifikasi dari Pelajaran 5.6."
        },
        "bullets": [
         {
          "en": "<b>Why juniors matter in tech change.</b> Graduates often know new tools better than their teams do, because technology moves faster than organisations. That is a chance to add value, if you offer it with humility, within policy, and through your supervisor rather than around them.",
-         "id": "<b>Kenapa junior penting dalam perubahan teknologi.</b> Lulusan baru sering lebih menguasai alat baru daripada timnya, karena teknologi bergerak lebih cepat daripada organisasi. Itu kesempatan untuk menambah nilai, asalkan kamu menawarkannya dengan rendah hati, sesuai kebijakan, dan lewat atasanmu, bukan melangkahinya."
+         "id": "<b>Kenapa junior penting dalam perubahan teknologi.</b> Lulusan baru sering lebih menguasai aplikasi baru daripada timnya, karena teknologi bergerak lebih cepat daripada organisasi. Itu kesempatan untuk memberi nilai tambah, asalkan kamu menawarkannya dengan rendah hati, sesuai kebijakan, dan melalui atasanmu, bukan melangkahinya."
         }
        ]
       },
@@ -34216,13 +34216,13 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>The 90-day relevance sprint.</b> Pick three skill bets: one fundamental, one AI-assisted workflow (5.6), one artefact for public evidence. Give each a metric and a visible output. Review at day 45 and show the result at day 90.",
-         "id": "<b>Sprint relevansi 90 hari.</b> Pilih tiga taruhan keterampilan: satu dasar, satu alur kerja berbantuan AI (5.6), satu karya untuk bukti publik. Beri masing-masing ukuran dan hasil yang terlihat. Tinjau di hari ke-45 dan tunjukkan hasilnya di hari ke-90."
+         "id": "<b>Sprint relevansi 90 hari.</b> Pilih tiga taruhan keterampilan: satu ilmu dasar, satu alur kerja berbantuan AI (Pelajaran 5.6), dan satu karya untuk bukti publik. Tentukan ukuran dan hasil yang terlihat untuk masing-masing. Tinjau di hari ke-45, dan tunjukkan hasilnya di hari ke-90."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the habit-formation study is Lally and colleagues (2010), which reported a median of 66 days, with a range of 18 to 254.</i>",
-         "id": "<i>Catatan bukti: penelitian pembentukan kebiasaan ini dilakukan oleh Lally dan rekan-rekan (2010), yang melaporkan median 66 hari, dengan rentang 18 sampai 254 hari.</i>"
+         "id": "<i>Catatan bukti: penelitian pembentukan kebiasaan ini dilakukan oleh Lally dan rekan-rekan (2010), yang melaporkan nilai tengah 66 hari, dengan rentang 18 sampai 254 hari.</i>"
         }
        ]
       },
@@ -34234,7 +34234,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Seven questions everyone asks about a change.</b> When your campus changes its curriculum, your internship introduces a new AI tool, or your team is reorganised, people ask, consciously or not: (1) How does it affect me? (2) Does it move us toward something I want? (3) Is the cost of changing lower than the cost of staying the same? (4) What do I know about it, and do I trust the messenger? (5) How much influence do I have? (6) Has it produced real results? (7) Does it add to or drain my ability to cope? Answering them honestly for yourself turns vague anxiety into specific questions you can act on.",
-        "id": "<b>Tujuh pertanyaan yang diajukan semua orang tentang sebuah perubahan.</b> Ketika kampusmu mengganti kurikulum, tempat magangmu memperkenalkan alat AI baru, atau timmu direorganisasi, orang bertanya, sadar atau tidak: (1) Bagaimana perubahan ini memengaruhiku? (2) Apakah perubahan ini membawa kita ke arah yang kuinginkan? (3) Apakah biaya untuk berubah lebih rendah daripada biaya untuk tetap sama? (4) Apa yang kuketahui tentangnya, dan apakah aku percaya pada pembawa pesannya? (5) Seberapa besar pengaruhku? (6) Apakah perubahan ini sudah menghasilkan sesuatu yang nyata? (7) Apakah perubahan ini menambah atau menguras kemampuanku untuk bertahan? Menjawabnya dengan jujur untuk dirimu sendiri mengubah kecemasan yang samar menjadi pertanyaan-pertanyaan spesifik yang bisa kamu tindak lanjuti."
+        "id": "<b>Tujuh pertanyaan yang diajukan semua orang tentang sebuah perubahan.</b> Ketika kampusmu mengganti kurikulum, tempat magangmu memperkenalkan aplikasi AI baru, atau timmu direorganisasi, orang bertanya, sadar atau tidak: (1) Bagaimana perubahan ini memengaruhiku? (2) Apakah perubahan ini membawa kita ke arah yang kuinginkan? (3) Apakah biaya untuk berubah lebih rendah daripada biaya untuk tetap sama? (4) Apa yang kuketahui tentangnya, dan apakah aku percaya pada pembawa pesannya? (5) Seberapa besar pengaruhku? (6) Apakah perubahan ini sudah menghasilkan sesuatu yang nyata? (7) Apakah perubahan ini menambah atau menguras kemampuanku untuk bertahan? Menjawabnya dengan jujur untuk dirimu sendiri mengubah kecemasan yang samar menjadi pertanyaan-pertanyaan spesifik yang bisa kamu tindak lanjuti."
        },
        "bullets": [
         {
@@ -34261,16 +34261,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Some changes arrive without asking you: a restructuring, a new manager, a cancelled programme, a hiring freeze, an AI tool that changes half your tasks. Pennington's steps, adapted: (1) <b>Slow down.</b> Don't react on reflex. Pennington calls reflexive reaction “spineating” and suggests a physical cue to pause. Make yours a lock-screen phrase: “Jeda. Pikir. Pilih.” (2) <b>Separate fact from interpretation.</b> “The team will use the new tool from March” is a fact. “They're replacing us” is an interpretation. (3) <b>Take stock.</b> What has changed, and what hasn't? Your fundamentals, your relationships and your track record usually haven't. (4) <b>Explore one different future.</b> What could go well? (5) <b>Take one small step this week.</b> (6) <b>Celebrate the step.</b> Then complete the stress cycle (5.2), because imposed change is a chronic stressor.",
-        "id": "Sebagian perubahan datang tanpa bertanya kepadamu: restrukturisasi, atasan baru, program yang dibatalkan, penahanan rekrutmen, alat AI yang mengubah separuh tugasmu. Langkah-langkah Pennington, disesuaikan: (1) <b>Pelankan dirimu.</b> Jangan bereaksi secara refleks. Pennington menyebut reaksi refleks itu \"spineating\" dan menyarankan satu isyarat fisik untuk berhenti sejenak. Jadikan milikmu sebuah frasa di layar kunci: \"Jeda. Pikir. Pilih.\" (2) <b>Pisahkan fakta dari tafsiran.</b> \"Tim akan memakai alat baru mulai Maret\" adalah fakta. \"Kita bakal digantikan\" adalah tafsiran. (3) <b>Periksa keadaannya.</b> Apa yang berubah, dan apa yang tidak? Ilmu dasarmu, relasimu, dan rekam jejakmu biasanya tidak berubah. (4) <b>Jelajahi satu masa depan yang berbeda.</b> Apa yang bisa berjalan baik? (5) <b>Ambil satu langkah kecil minggu ini.</b> (6) <b>Rayakan langkah itu.</b> Lalu tuntaskan siklus stresnya (5.2), karena perubahan yang dipaksakan adalah pemicu stres yang menahun."
+        "id": "Sebagian perubahan datang tanpa bertanya kepadamu: restrukturisasi, atasan baru, program yang dibatalkan, penahanan rekrutmen, aplikasi AI yang mengubah separuh tugasmu. Langkah-langkah Pennington, disesuaikan: (1) <b>Pelankan dirimu.</b> Jangan bereaksi secara refleks. Pennington menyebut reaksi refleks itu \"spineating\" dan menyarankan satu isyarat fisik untuk berhenti sejenak. Jadikan milikmu sebuah frasa di layar kunci: \"Jeda. Pikir. Pilih.\" (2) <b>Pisahkan fakta dari tafsiran.</b> \"Tim akan memakai alat baru mulai Maret\" adalah fakta. \"Kita bakal digantikan\" adalah tafsiran. (3) <b>Periksa keadaannya.</b> Apa yang berubah, dan apa yang tidak? Ilmu dasarmu, relasimu, dan rekam jejakmu biasanya tidak berubah. (4) <b>Jelajahi satu masa depan yang berbeda.</b> Apa yang bisa berjalan baik? (5) <b>Ambil satu langkah kecil minggu ini.</b> (6) <b>Rayakan langkah itu.</b> Lalu tuntaskan siklus stresnya (5.2), karena perubahan yang dipaksakan adalah pemicu stres yang menahun."
        },
        "bullets": [
         {
          "en": "<b>Supporting a decision you disagreed with: the three-tier rule.</b> You disagree → voice it through the proper channel (5.4's senior script), then support the decision. It seems unethical → escalate (supervisor's supervisor, compliance, HR). It's clearly illegal or harmful (for example, being asked to collect personal data without consent) → refuse, and seek advice.",
-         "id": "<b>Mendukung keputusan yang tidak kamu setujui: aturan tiga tingkat.</b> Kamu tidak setuju → sampaikan lewat jalur yang semestinya (naskah untuk senior di 5.4), lalu dukung keputusannya. Keputusannya tampak tidak etis → laporkan ke atas (atasan dari atasanmu, bagian kepatuhan, HR). Keputusannya jelas melanggar hukum atau membahayakan (misalnya diminta mengumpulkan data pribadi tanpa persetujuan) → tolak, dan cari nasihat."
+         "id": "<b>Mendukung keputusan yang tidak kamu setujui: aturan tiga tingkat.</b> Kamu tidak setuju → sampaikan lewat jalur yang semestinya (lima langkah untuk senior di Pelajaran 5.4), lalu dukung keputusannya. Keputusannya tampak tidak etis → laporkan ke tingkat yang lebih tinggi (atasan dari atasanmu, bagian kepatuhan, HR). Keputusannya jelas melanggar hukum atau membahayakan (misalnya diminta mengumpulkan data pribadi tanpa persetujuan) → tolak, dan cari nasihat."
         },
         {
          "en": "<b>Indonesian note.</b> For layoffs (PHK) or contract changes, formal rights exist under Indonesian labour law. Check official sources (Kemnaker) or legal aid rather than social-media advice. This lesson does not give legal advice.",
-         "id": "<b>Catatan untuk Indonesia.</b> Untuk PHK atau perubahan kontrak, ada hak-hak formal yang diatur hukum ketenagakerjaan Indonesia. Cek sumber resmi (Kemnaker) atau bantuan hukum, bukan saran dari media sosial. Pelajaran ini tidak memberikan nasihat hukum."
+         "id": "<b>Catatan untuk Indonesia.</b> Untuk PHK atau perubahan kontrak, ada hak-hak formal yang diatur hukum ketenagakerjaan Indonesia. Cek sumber resmi (Kemnaker) atau lembaga bantuan hukum, bukan saran dari media sosial. Pelajaran ini tidak memberikan nasihat hukum."
         }
        ]
       },
@@ -34287,7 +34287,7 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Why juniors matter in tech change.</b> Graduates often know new tools better than their teams do, because technology moves faster than organisations. That is a chance to add value, if you offer it with humility, within policy, and through your supervisor rather than around them.",
-         "id": "<b>Kenapa junior penting dalam perubahan teknologi.</b> Lulusan baru sering lebih menguasai alat baru daripada timnya, karena teknologi bergerak lebih cepat daripada organisasi. Itu kesempatan untuk menambah nilai, asalkan kamu menawarkannya dengan rendah hati, sesuai kebijakan, dan lewat atasanmu, bukan melangkahinya."
+         "id": "<b>Kenapa junior penting dalam perubahan teknologi.</b> Lulusan baru sering lebih menguasai aplikasi baru daripada timnya, karena teknologi bergerak lebih cepat daripada organisasi. Itu kesempatan untuk memberi nilai tambah, asalkan kamu menawarkannya dengan rendah hati, sesuai kebijakan, dan melalui atasanmu, bukan melangkahinya."
         }
        ]
       },
@@ -34308,7 +34308,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Planner text.</b> (1) One real change I face: facts | interpretations · my reaction type · “from ___ to ___” · one action within my control (2) e.g. new AI tool from March | “they're replacing us” · realistic pessimist · from waiting to testing · test it on last month's report",
-         "id": "<b>Teks alat bantu.</b> (1) Satu perubahan nyata yang kuhadapi: fakta | tafsiran · jenis reaksiku · \"dari ___ menjadi ___\" · satu tindakan dalam kendaliku (2) mis. alat AI baru mulai Maret | \"kita bakal digantikan\" · pesimis yang realistis · dari menunggu menjadi menguji · uji pada laporan bulan lalu"
+         "id": "<b>Teks alat bantu.</b> (1) Satu perubahan nyata yang kuhadapi: fakta | tafsiran · jenis reaksiku · \"dari ___ menjadi ___\" · satu tindakan dalam kendaliku (2) mis. aplikasi AI baru mulai Maret | \"kita bakal digantikan\" · pesimis yang realistis · dari menunggu menjadi menguji · uji pada laporan bulan lalu"
         },
         {
          "en": "<b>Resource kit.</b> (1) Dodo or coyote? (reflection aid) (2) Rate yourself 1–5 on each; not a validated test. (3) I notice changes in my field before they affect me (4) I try new tools on real work within a month of hearing about them (5) I ask people outside my circle what they're seeing (6) I can name what I'd do if my current plan failed (7) I separate facts from interpretations before reacting (8) I keep a log of what I learn and build (9) I collaborate with people whose skills differ from mine (10) I spend time each week thinking ahead (11) I see problems in a change and still look for a way through (12) I take one small step rather than waiting for certainty (13) Mostly 4–5: coyote habits. Mostly 1–2: dodo risk. Pick one statement to move by one point this month. (14) Seven questions about a change (15) Answer honestly, for yourself. (16) How does it affect me? (17) Does it move us toward something I want? (18) Is the cost of changing lower than the cost of staying the same? (19) What do I know about it, and do I trust the messenger? (20) How much influence do I have? (21) Has it produced real results? (22) Does it add to or drain my ability to cope? (23) Sources behind the new sections. (24) Pennington, Make Change Work: the seven questions, four reactions, imposed change (25) Bridges, Managing Transitions (summary) (26) Lally et al. (2010) on habit formation",
@@ -34325,11 +34325,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "In the plan section below, start from your field's row in the table and edit it: list three tools you use and the fundamental beneath each. Mark which fundamental gets less than 30% of your learning time.",
-        "id": "Di bagian rencana di bawah, mulai dari baris bidangmu di tabel lalu sunting: tulis tiga alat yang kamu pakai dan dasar di balik masing-masing. Tandai dasar mana yang mendapat kurang dari 30% waktu belajarmu."
+        "id": "Di bagian rencana di bawah, mulai dari baris bidangmu di tabel lalu sunting: tulis tiga alat yang kamu pakai dan ilmu dasar di balik masing-masing. Tandai ilmu dasar mana yang mendapat kurang dari 30% waktu belajarmu."
        },
        "debrief": {
         "en": "Most students spend their energy on the perishable column because it feels productive and has certificates. Move one hour a week to the fundamental you marked.",
-        "id": "Sebagian besar mahasiswa menghabiskan energinya di kolom yang cepat usang karena terasa produktif dan ada sertifikatnya. Pindahkan satu jam seminggu ke dasar yang kamu tandai."
+        "id": "Sebagian besar mahasiswa menghabiskan tenaganya di kolom yang cepat usang, karena terasa produktif dan ada sertifikatnya. Pindahkan satu jam seminggu ke ilmu dasar yang kamu tandai."
        }
       },
       {
@@ -34343,7 +34343,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "The log is the part people drop first and regret most. Keep entries to three lines: learned, built, result.",
-        "id": "Catatan adalah bagian yang paling dulu ditinggalkan orang dan paling disesali kemudian. Buat setiap catatan cukup tiga baris: yang dipelajari, yang dibangun, hasilnya."
+        "id": "Catatan adalah bagian yang paling dulu ditinggalkan orang dan paling disesali kemudian. Buat setiap catatan cukup tiga baris: yang dipelajari, yang dibuat, hasilnya."
        }
       },
       {
@@ -34353,11 +34353,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Take the readiness check in the resource kit and answer the four honest questions for one real change you face (new curriculum, an AI tool at your internship, a move). Decide which of the four stories you have been telling yourself. Write one “from ___ to ___” sentence and one action within your control.",
-        "id": "Kerjakan cek kesiapan di kit sumber daya dan jawab empat pertanyaan jujur untuk satu perubahan nyata yang sedang kamu hadapi (kurikulum baru, alat AI di tempat magang, pindah kota). Tentukan mana dari empat cerita itu yang selama ini kamu ceritakan kepada dirimu sendiri. Tulis satu kalimat “dari ___ ke ___” dan satu tindakan dalam kendalimu."
+        "id": "Kerjakan cek kesiapan di perlengkapan dan jawab empat pertanyaan jujur untuk satu perubahan nyata yang sedang kamu hadapi (kurikulum baru, aplikasi AI di tempat magang, pindah kota). Tentukan mana dari empat cerita itu yang selama ini kamu katakan kepada dirimu sendiri. Tulis satu kalimat “dari ___ ke ___” dan satu tindakan dalam kendalimu."
        },
        "debrief": {
         "en": "If you caught yourself in the alarm, the shrug or the free ride, look for one sentence you can back with evidence. Lesson 5.6's task map will give you that evidence.",
-        "id": "Kalau kamu mendapati dirimu di cerita alarm, angkat bahu, atau menumpang gratis, cari satu kalimat yang bisa kamu dukung dengan bukti. Peta tugas di Pelajaran 5.6 akan memberimu bukti itu."
+        "id": "Kalau ternyata kamu ada di cerita alarm, angkat bahu, atau menumpang gratis, cari satu kalimat yang bisa kamu dukung dengan bukti. Peta tugas di Pelajaran 5.6 akan memberimu bukti itu."
        }
       },
       {
@@ -34367,7 +34367,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Take the Dodo/Coyote self-rating in the resource kit and answer the seven questions for one real change you face (new curriculum, an AI tool at your internship, a move). Place yourself among the four reactions. Write one “from ___ to ___” sentence and one action within your control.",
-        "id": "Isi penilaian diri Dodo/Koyote di perlengkapan dan jawab tujuh pertanyaan untuk satu perubahan nyata yang kamu hadapi (kurikulum baru, alat AI di tempat magangmu, pindah tempat). Tempatkan dirimu di antara empat reaksi. Tulis satu kalimat \"dari ___ menjadi ___\" dan satu tindakan dalam kendalimu."
+        "id": "Isi penilaian diri Dodo/Koyote di perlengkapan dan jawab tujuh pertanyaan untuk satu perubahan nyata yang kamu hadapi (kurikulum baru, aplikasi AI di tempat magangmu, pindah tempat). Tempatkan dirimu di antara empat reaksi. Tulis satu kalimat \"dari ___ menjadi ___\" dan satu tindakan dalam kendalimu."
        },
        "debrief": {
         "en": "If you placed yourself as an unrealistic pessimist or optimist, look for one sentence you can back with evidence. Lesson 5.6's task map will give you that evidence.",
@@ -34398,7 +34398,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Weekly loop plus a project; ask which fundamental the tool amplifies.",
-         "id": "Siklus mingguan ditambah satu proyek; tanyakan dasar mana yang diperkuat alat itu."
+         "id": "Siklus mingguan ditambah satu proyek; tanyakan ilmu dasar mana yang diperkuat alat itu."
         }
        },
        {
@@ -34418,7 +34418,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Ask first: what went wrong last time, and what are they worried about now?",
-         "id": "Bertanya dulu: apa yang salah waktu itu, dan apa yang mereka khawatirkan sekarang?"
+         "id": "Bertanya dulu: apa yang gagal waktu itu, dan apa yang mereka khawatirkan sekarang?"
         }
        },
        {
@@ -34441,7 +34441,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "One line that says what you turn into what, and for whom.",
-        "id": "Satu kalimat yang menyebut apa yang kamu ubah menjadi apa, dan untuk siapa."
+        "id": "Satu kalimat yang menyebutkan apa yang kamu ubah menjadi apa, dan untuk siapa."
        }
       },
       {
@@ -34471,7 +34471,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A deliberate stop between an announcement and your reaction to it.",
-        "id": "Berhenti dengan sengaja di antara sebuah pengumuman dan reaksimu terhadapnya."
+        "id": "Sengaja berhenti sejenak di antara sebuah pengumuman dan reaksimu terhadapnya."
        }
       },
       {
@@ -34481,7 +34481,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Told, asked, trusted with a piece: where you sit in a change.",
-        "id": "Diberi tahu, ditanya, dipercaya memegang satu bagian: di mana kamu duduk dalam sebuah perubahan."
+        "id": "Diberi tahu, ditanya, dipercaya memegang satu bagian: tiga posisimu dalam sebuah perubahan."
        }
       },
       {
@@ -34491,7 +34491,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The value you add compared with what you cost, as seen by the people you serve.",
-        "id": "Nilai yang kamu tambahkan dibandingkan biayamu, menurut orang-orang yang kamu layani."
+        "id": "Nilai yang kamu berikan dibandingkan dengan biayamu, menurut orang-orang yang kamu layani."
        }
       },
       {
@@ -34531,7 +34531,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Awareness → input → participation → collaboration → empowerment in a change.",
-        "id": "Sadar → memberi masukan → berpartisipasi → berkolaborasi → berdaya dalam sebuah perubahan."
+        "id": "Tahu → memberi masukan → ikut serta → bekerja sama → diberi wewenang dalam sebuah perubahan."
        }
       }
      ],
@@ -35215,7 +35215,7 @@ window.MT_LMS['the-map'] = {
          },
          "text": {
           "en": "Artificial intelligence (AI) refers to machines that have been programmed to imitate human intelligence. Examples include speech recognition, image analysis, and predictive analytics that help solve complex problems such as customer retention. AI in everyday life and business. AI is already part of our daily lives, from virtual assistants like Siri to personalized recommendations on streaming platforms. Organizations across industries use AI to make better decisions, improve efficiency, and create more personalized experiences for their customers. Generative AI. Generative AI tools (AI systems capable of creating new and diverse content such as text, images, videos, music, code, and even 3D models) have rapidly advanced and become widely accessible. These tools not only generate creative works but also assist with workflow management, complex problem-solving, personalized learning, and interactive experiences. Lesson 5.6 goes deeper into working with AI. Real-world example. How do retailers manage same day delivery using artificial intelligence? Retailers use AI to predict demand, optimize inventory, and plan delivery routes in real time. By analyzing customer data, traffic conditions, and store inventory, AI helps ensure products can be delivered faster and more efficiently. Real-world example. How does generative AI help office workers structure documents in a clear and concise way? Generative AI can analyze existing data and generate well-structured document drafts, summaries, and key insights. It helps office workers save time, improve clarity, and communicate their ideas more effectively. Examples of generative AI capabilities: text (write, summarize, and brainstorm ideas), image (create visuals from a simple description), video (generate videos from text or images), code (generate and explain code), 3D models (create 3D models from text or images).",
-          "id": "Kecerdasan buatan (AI) adalah mesin yang diprogram untuk meniru kecerdasan manusia. Contohnya pengenalan suara, analisis gambar, dan analitik prediktif yang membantu memecahkan masalah rumit seperti mempertahankan pelanggan. AI dalam kehidupan sehari-hari dan bisnis. AI sudah menjadi bagian dari kehidupan sehari-hari kita, dari asisten virtual seperti Siri sampai rekomendasi yang dipersonalisasi di platform streaming. Organisasi di berbagai industri memakai AI untuk mengambil keputusan yang lebih baik, meningkatkan efisiensi, dan menciptakan pengalaman yang lebih personal bagi pelanggannya. AI generatif. Alat-alat AI generatif (sistem AI yang mampu menciptakan konten baru dan beragam seperti teks, gambar, video, musik, kode, bahkan model 3D) berkembang pesat dan makin mudah diakses. Alat-alat ini tidak hanya menghasilkan karya kreatif, tetapi juga membantu mengelola alur kerja, memecahkan masalah yang rumit, belajar secara personal, dan menciptakan pengalaman interaktif. Pelajaran 5.6 membahas lebih dalam cara bekerja dengan AI. Contoh nyata. Bagaimana peritel mengelola pengiriman di hari yang sama dengan kecerdasan buatan? Peritel memakai AI untuk memprediksi permintaan, mengoptimalkan stok, dan merencanakan rute pengiriman secara langsung. Dengan menganalisis data pelanggan, kondisi lalu lintas, dan stok toko, AI membantu memastikan produk bisa dikirim lebih cepat dan efisien. Contoh nyata. Bagaimana AI generatif membantu pekerja kantoran menyusun dokumen yang jelas dan ringkas? AI generatif bisa menganalisis data yang ada dan menghasilkan draf dokumen, ringkasan, serta wawasan kunci yang tersusun rapi. Ini membantu pekerja kantoran menghemat waktu, memperjelas tulisan, dan menyampaikan ide dengan lebih efektif. Contoh kemampuan AI generatif: teks (menulis, meringkas, dan mencari ide), gambar (membuat visual dari deskripsi sederhana), video (menghasilkan video dari teks atau gambar), kode (menghasilkan dan menjelaskan kode), model 3D (membuat model 3D dari teks atau gambar)."
+          "id": "Kecerdasan buatan (AI) adalah mesin yang diprogram untuk meniru kecerdasan manusia. Contohnya pengenalan suara, analisis gambar, dan analitik prediktif yang membantu memecahkan masalah rumit seperti mempertahankan pelanggan. AI dalam kehidupan sehari-hari dan bisnis. AI sudah menjadi bagian dari kehidupan sehari-hari kita, dari asisten virtual seperti Siri sampai rekomendasi yang dipersonalisasi di platform streaming. Organisasi di berbagai industri memakai AI untuk mengambil keputusan yang lebih baik, meningkatkan efisiensi, dan menciptakan pengalaman yang lebih personal bagi pelanggannya. AI generatif. Alat-aplikasi AI generatif (sistem AI yang mampu menciptakan konten baru dan beragam seperti teks, gambar, video, musik, kode, bahkan model 3D) berkembang pesat dan makin mudah diakses. Alat-alat ini tidak hanya menghasilkan karya kreatif, tetapi juga membantu mengelola alur kerja, memecahkan masalah yang rumit, belajar secara personal, dan menciptakan pengalaman interaktif. Pelajaran 5.6 membahas lebih dalam cara bekerja dengan AI. Contoh nyata. Bagaimana peritel mengelola pengiriman di hari yang sama dengan kecerdasan buatan? Peritel memakai AI untuk memprediksi permintaan, mengoptimalkan stok, dan merencanakan rute pengiriman secara langsung. Dengan menganalisis data pelanggan, kondisi lalu lintas, dan stok toko, AI membantu memastikan produk bisa dikirim lebih cepat dan efisien. Contoh nyata. Bagaimana AI generatif membantu pekerja kantoran menyusun dokumen yang jelas dan ringkas? AI generatif bisa menganalisis data yang ada dan menghasilkan draf dokumen, ringkasan, serta wawasan kunci yang tersusun rapi. Ini membantu pekerja kantoran menghemat waktu, memperjelas tulisan, dan menyampaikan ide dengan lebih efektif. Contoh kemampuan AI generatif: teks (menulis, meringkas, dan mencari ide), gambar (membuat visual dari deskripsi sederhana), video (menghasilkan video dari teks atau gambar), kode (menghasilkan dan menjelaskan kode), model 3D (membuat model 3D dari teks atau gambar)."
          },
          "caption": {
           "en": "Editorial note: the examples on this slide describe AI as of the source course's date; capabilities change every few months. Lesson 5.6 teaches how to test current tools yourself.",
@@ -35357,7 +35357,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "The film closed on a question: when unexpected change reaches your world, how will you answer the call to act, and what choices will you make? Three closing slides below turn that question on you (one app, device or service that changed your life, and what the source course means by digital), and then the knowledge check asks the same thing in one concrete case: a new AI tool sweeping your industry. Answer it as the person the film describes.",
-          "id": "Film ini ditutup dengan sebuah pertanyaan: ketika perubahan tidak terduga sampai ke duniamu, bagaimana kamu akan menjawab panggilan untuk bertindak, dan pilihan apa yang akan kamu buat? Tiga slide penutup di bawah mengarahkan pertanyaan itu kepadamu (satu aplikasi, perangkat, atau layanan yang mengubah hidupmu, dan apa yang dimaksud kursus sumber dengan digital), lalu cek pemahaman menanyakan hal yang sama dalam satu kasus konkret: alat AI baru yang melanda industrimu. Jawablah sebagai orang yang digambarkan film ini."
+          "id": "Film ini ditutup dengan sebuah pertanyaan: ketika perubahan tidak terduga sampai ke duniamu, bagaimana kamu akan menjawab panggilan untuk bertindak, dan pilihan apa yang akan kamu buat? Tiga slide penutup di bawah mengarahkan pertanyaan itu kepadamu (satu aplikasi, perangkat, atau layanan yang mengubah hidupmu, dan apa yang dimaksud kursus sumber dengan digital), lalu cek pemahaman menanyakan hal yang sama dalam satu kasus konkret: aplikasi AI baru yang melanda industrimu. Jawablah sebagai orang yang digambarkan film ini."
          }
         ]
        }
@@ -35400,7 +35400,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Nine closing slides below show that use in practice (Victor and his streaming service, cloud, AI, connected devices, design thinking and Agile) and complete the digital toolkit, and a last film plays out the Agile slide. Then the knowledge check gives you one concrete case (a new AI tool sweeping your industry) and asks what the fundamentals-first stance prescribes. Answer it the way the film's creative people would.",
-          "id": "Sembilan slide penutup di bawah menunjukkan cara memakainya dalam praktik (Victor dan layanan streaming-nya, cloud, AI, perangkat terhubung, design thinking, dan Agile) dan melengkapi perangkat digitalnya, lalu satu film terakhir memperagakan slide Agile. Setelah itu cek pemahaman memberimu satu kasus konkret (alat AI baru yang melanda industrimu) dan menanyakan apa yang dianjurkan sikap mendahulukan ilmu dasar. Jawablah seperti orang-orang kreatif dalam film itu akan menjawab."
+          "id": "Sembilan slide penutup di bawah menunjukkan cara memakainya dalam praktik (Victor dan layanan streaming-nya, cloud, AI, perangkat terhubung, design thinking, dan Agile) dan melengkapi perangkat digitalnya, lalu satu film terakhir memperagakan slide Agile. Setelah itu cek pemahaman memberimu satu kasus konkret (aplikasi AI baru yang melanda industrimu) dan menanyakan apa yang dianjurkan sikap mendahulukan ilmu dasar. Jawablah seperti orang-orang kreatif dalam film itu akan menjawab."
          }
         ]
        }
@@ -35443,7 +35443,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "The knowledge check below asks what the fundamentals-first stance prescribes when a new AI tool sweeps your industry. The Agile team already answered it: build one real thing with it, show it to someone, adjust.",
-          "id": "Cek pemahaman di bawah menanyakan apa yang dianjurkan sikap mendahulukan ilmu dasar ketika alat AI baru melanda industrimu. Tim Agile sudah menjawabnya: bangun satu hal nyata dengan alat itu, tunjukkan kepada seseorang, lalu sesuaikan."
+          "id": "Cek pemahaman di bawah menanyakan apa yang dianjurkan sikap mendahulukan ilmu dasar ketika aplikasi AI baru melanda industrimu. Tim Agile sudah menjawabnya: bangun satu hal nyata dengan alat itu, tunjukkan kepada seseorang, lalu sesuaikan."
          }
         ]
        }
@@ -35464,11 +35464,11 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "outcome": {
       "en": "Explain what AI is, map a target job by task exposure, test where AI helps on your own work, verify output with CEK-5, and follow your own rules for integrity, confidentiality, privacy and disclosure.",
-      "id": "Menjelaskan apa itu AI, memetakan pekerjaan incaran berdasarkan paparan tugasnya terhadap AI, menguji di mana AI membantu pekerjaanmu sendiri, memverifikasi hasilnya dengan CEK-5, dan menjalankan aturan pribadimu soal integritas, kerahasiaan, privasi, dan keterbukaan."
+      "id": "Menjelaskan apa itu AI, memetakan pekerjaan incaran berdasarkan seberapa besar AI memengaruhi tugas-tugasnya, menguji di mana AI membantu pekerjaanmu sendiri, memverifikasi hasilnya dengan CEK-5, dan menjalankan aturan pribadimu soal integritas, kerahasiaan, privasi, dan keterbukaan."
      },
      "outcomeDetail": {
       "en": "By the end you can explain five AI basics in plain Bahasa Indonesia, break a target job into tasks and sort them by AI exposure, test where AI helps on your own work, run a five-step verification on any AI output that matters, write clear prompts, and follow personal AI use rules covering integrity, confidentiality, privacy and disclosure.",
-      "id": "Di akhir pelajaran ini, kamu bisa menjelaskan lima dasar AI dalam Bahasa Indonesia yang sederhana, memecah pekerjaan incaran menjadi tugas-tugas dan memilahnya berdasarkan paparan terhadap AI, menguji di mana AI membantu pekerjaanmu sendiri, menjalankan verifikasi lima langkah pada hasil AI apa pun yang penting, menulis prompt yang jelas, dan menjalankan aturan pribadi penggunaan AI yang mencakup integritas, kerahasiaan, privasi, dan keterbukaan."
+      "id": "Di akhir pelajaran ini, kamu bisa menjelaskan lima dasar AI dalam Bahasa Indonesia yang sederhana, memecah pekerjaan incaran menjadi tugas-tugas dan memilahnya berdasarkan seberapa besar pengaruh AI, menguji di mana AI membantu pekerjaanmu sendiri, menjalankan verifikasi lima langkah pada hasil AI apa pun yang penting, menulis prompt yang jelas, dan menjalankan aturan pribadi penggunaan AI yang mencakup integritas, kerahasiaan, privasi, dan keterbukaan."
      },
      "overview": {
       "en": "AI won't replace most jobs whole. It changes the tasks inside them, unevenly and fast. This lesson shows you how to see that clearly for the job you want: what AI actually is, where it helps and where it quietly fails, how to check its work, and the rules that keep your final-year thesis, your employer and other people safe. You'll leave with a task map for your target role and your own AI use rules. The lesson names no specific AI products: capabilities change every few months, and the skill that lasts is judgement.",
@@ -35485,7 +35485,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Test an AI tool on real tasks from your field and verify any output that matters with the CEK-5 checklist.",
-       "id": "Menguji alat AI pada tugas nyata di bidangmu dan memverifikasi hasil apa pun yang penting dengan daftar periksa CEK-5."
+       "id": "Menguji aplikasi AI pada tugas nyata di bidangmu dan memverifikasi hasil apa pun yang penting dengan daftar periksa CEK-5."
       },
       {
        "en": "Apply personal rules for academic integrity, workplace confidentiality, personal-data privacy and disclosure.",
@@ -35497,16 +35497,16 @@ window.MT_LMS['the-map'] = {
        "icon": "book",
        "h": {
         "en": "What AI actually is: five ideas everyone should be able to explain",
-        "id": "Apa sebenarnya AI itu: lima gagasan yang seharusnya bisa dijelaskan semua orang"
+        "id": "Apa sebenarnya AI itu: lima gagasan yang sebaiknya bisa dijelaskan semua orang"
        },
        "body": {
         "en": "(1) <b>AI is a broad field; machine learning is one part of it.</b> AI is the wider effort to build systems that do things we would call intelligent if a person did them. Machine learning (systems that improve from data) is one subfield. (2) <b>Large language models predict the next piece of text.</b> They are trained on huge amounts of writing to predict what comes next, then tuned with human feedback to be more helpful. A useful image: a very well-read autocomplete. (3) <b>That's why they “hallucinate”.</b> They produce plausible text and don't check it against reality unless connected to sources, and even then they can err. Invented citations are the classic failure. (4) <b>Bias comes in through data, raters and builders.</b> Training data is mostly English and US-centric, so stereotypes and Western assumptions can appear. Output in Bahasa Indonesia or about Indonesian law may be weaker or wrongly “Westernised”. (5) <b>What you type may be stored.</b> Depending on the tool and settings, inputs may be kept or used to improve systems. Removing a name doesn't make data anonymous: date of birth, gender and area can be enough to identify a person.",
-        "id": "(1) <b>AI adalah bidang yang luas; machine learning adalah salah satu bagiannya.</b> AI adalah upaya yang lebih luas untuk membangun sistem yang melakukan hal-hal yang akan kita sebut cerdas kalau dilakukan manusia. Machine learning (sistem yang makin baik dari data) adalah salah satu subbidangnya. (2) <b>Model bahasa besar menebak potongan teks berikutnya.</b> Model ini dilatih dengan tulisan dalam jumlah sangat besar untuk menebak apa yang muncul berikutnya, lalu disetel dengan masukan manusia agar lebih membantu. Gambaran yang berguna: fitur pelengkap kata otomatis yang sangat banyak membaca. (3) <b>Karena itulah model ini bisa \"berhalusinasi\".</b> Model ini menghasilkan teks yang masuk akal dan tidak mencocokkannya dengan kenyataan kecuali terhubung ke sumber, dan bahkan saat itu pun masih bisa keliru. Rujukan karangan adalah kegagalan klasiknya. (4) <b>Bias masuk lewat data, penilai, dan pembuatnya.</b> Data latihnya sebagian besar berbahasa Inggris dan berpusat pada Amerika Serikat, sehingga stereotip dan asumsi Barat bisa muncul. Hasil dalam Bahasa Indonesia atau tentang hukum Indonesia bisa lebih lemah atau keliru dibuat \"kebarat-baratan\". (5) <b>Apa yang kamu ketik mungkin disimpan.</b> Tergantung alat dan pengaturannya, masukanmu bisa disimpan atau dipakai untuk memperbaiki sistem. Menghapus nama tidak membuat data menjadi anonim: tanggal lahir, jenis kelamin, dan daerah bisa cukup untuk mengenali seseorang."
+        "id": "(1) <b>AI adalah bidang yang luas; machine learning adalah salah satu bagiannya.</b> AI adalah upaya membuat sistem yang mampu melakukan hal-hal yang kita anggap cerdas kalau dilakukan manusia. Machine learning (sistem yang makin baik karena belajar dari data) adalah salah satu cabangnya. (2) <b>Model bahasa besar menebak teks berikutnya.</b> Model ini dilatih dengan tulisan dalam jumlah sangat besar untuk menebak apa yang muncul berikutnya, lalu disempurnakan dengan masukan manusia supaya lebih membantu. Bayangkan fitur prediksi kata di ponsel, tetapi yang sudah membaca sangat banyak tulisan. (3) <b>Karena itulah model ini bisa \"berhalusinasi\".</b> Model ini menghasilkan teks yang terdengar masuk akal, dan tidak mencocokkannya dengan kenyataan kecuali terhubung ke sumber; itu pun masih bisa keliru. Contoh klasiknya: rujukan yang dikarang. (4) <b>Bias masuk lewat data, penilai, dan pembuatnya.</b> Data latihnya sebagian besar berbahasa Inggris dan berpusat pada Amerika Serikat, sehingga stereotip dan asumsi Barat bisa muncul. Hasil dalam Bahasa Indonesia atau tentang hukum Indonesia bisa lebih lemah, atau keliru karena memakai sudut pandang Barat. (5) <b>Yang kamu ketik mungkin disimpan.</b> Bergantung pada aplikasi dan pengaturannya, masukanmu bisa disimpan atau dipakai untuk memperbaiki sistem. Menghapus nama tidak membuat data menjadi anonim: tanggal lahir, jenis kelamin, dan daerah bisa cukup untuk mengenali seseorang."
        },
        "after": [
         {
          "en": "<b>Practice.</b> Explain one of these ideas to a parent or grandparent in three minutes using an everyday comparison (phone autocomplete; a chatty friend who never says “saya tidak tahu”). If they can repeat it back, you understand it.",
-         "id": "<b>Latihan.</b> Jelaskan salah satu gagasan ini kepada orang tua atau kakek-nenekmu dalam tiga menit dengan perbandingan sehari-hari (fitur tebak kata di ponsel; teman yang suka mengobrol tapi tidak pernah bilang \"saya tidak tahu\"). Kalau mereka bisa mengulanginya, berarti kamu sudah paham."
+         "id": "<b>Latihan.</b> Jelaskan salah satu gagasan ini kepada orang tua atau kakek-nenekmu dalam tiga menit dengan perumpamaan sehari-hari (fitur prediksi kata di ponsel; teman yang pandai bicara tetapi tidak pernah bilang \"saya tidak tahu\"). Kalau mereka bisa mengulanginya, berarti kamu sudah paham."
         }
        ]
       },
@@ -35518,7 +35518,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Automation mostly removes or reshapes <b>tasks</b> within jobs, and only occasionally whole jobs. One widely cited estimate from before generative AI put about 5% of occupations as fully automatable, while about 60% had roughly a third of their tasks automatable. A later study of 1,016 US occupations found only 36 with no overlap with AI capabilities. Overlap is not replacement. <b>Three task categories:</b> <b>Human-led</b>: AI is unhelpful, or you choose to keep it human: values, care, key judgements, relationships, anything you must be able to defend personally. <b>AI-assisted</b>: AI helps and you check carefully; the task is inside its strengths, but the stakes or your context mean judgement is needed. <b>AI can do, with light checking</b>: tedious, low-stakes and easy to verify, like formatting a table or tidying references you then confirm.",
-        "id": "Otomatisasi sebagian besar menghapus atau membentuk ulang <b>tugas</b> di dalam pekerjaan, dan hanya sesekali seluruh pekerjaan. Satu perkiraan yang banyak dikutip dari masa sebelum AI generatif menyebut sekitar 5% jenis pekerjaan bisa diotomatisasi sepenuhnya, sementara sekitar 60% punya kira-kira sepertiga tugas yang bisa diotomatisasi. Penelitian yang lebih baru atas 1.016 jenis pekerjaan di Amerika Serikat menemukan hanya 36 yang sama sekali tidak bersinggungan dengan kemampuan AI. Bersinggungan tidak sama dengan digantikan. <b>Tiga kategori tugas:</b> <b>Dipimpin manusia</b>: AI tidak membantu, atau kamu memilih untuk tetap mengerjakannya sendiri: nilai, kepedulian, penilaian kunci, relasi, apa pun yang harus bisa kamu pertanggungjawabkan secara pribadi. <b>Dibantu AI</b>: AI membantu dan kamu mengecek dengan teliti; tugasnya ada dalam kekuatan AI, tetapi taruhannya atau konteksmu menuntut penilaian. <b>Bisa dikerjakan AI, dengan pengecekan ringan</b>: membosankan, taruhannya kecil, dan mudah diverifikasi, misalnya merapikan tabel atau merapikan daftar referensi yang kemudian kamu pastikan sendiri."
+        "id": "Otomatisasi umumnya menghapus atau mengubah <b>tugas</b> di dalam pekerjaan, dan jarang menghapus seluruh pekerjaan. Satu perkiraan yang banyak dikutip dari masa sebelum AI generatif menyebut sekitar 5% jenis pekerjaan bisa diotomatisasi sepenuhnya, sementara sekitar 60% punya kira-kira sepertiga tugas yang bisa diotomatisasi. Penelitian yang lebih baru atas 1.016 jenis pekerjaan di Amerika Serikat menemukan hanya 36 yang sama sekali tidak tersentuh kemampuan AI. Tersentuh tidak sama dengan digantikan. <b>Tiga kategori tugas:</b> <b>Dipimpin manusia</b>: AI tidak membantu, atau kamu memilih tetap mengerjakannya sendiri: nilai, kepedulian, keputusan penting, relasi, apa pun yang harus bisa kamu pertanggungjawabkan secara pribadi. <b>Dibantu AI</b>: AI membantu dan kamu memeriksa dengan teliti; AI menguasai tugasnya, tetapi risikonya atau konteksmu menuntut pertimbanganmu. <b>Bisa dikerjakan AI, dengan pengecekan ringan</b>: membosankan, risikonya kecil, dan mudah diverifikasi, misalnya merapikan tabel atau daftar referensi yang kemudian kamu periksa sendiri."
        },
        "bullets": [
         {
@@ -35527,13 +35527,13 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>What it means for entry-level roles.</b> Many entry tasks (drafting, summarising, formatting, first-pass analysis) sit where AI is strong. Employers may expect juniors to use AI and check it. One real risk is that this removes the practice tasks through which beginners become experts. Treat this as a risk to prepare for, not a measured local trend. The answer is to use AI to work faster and keep deliberately building the expertise that lets you check it.",
-         "id": "<b>Artinya bagi posisi pemula.</b> Banyak tugas pemula (membuat draf, meringkas, merapikan format, analisis tahap awal) berada di wilayah tempat AI kuat. Perusahaan mungkin berharap junior memakai AI dan mengecek hasilnya. Risiko nyatanya: hal ini bisa menghilangkan tugas-tugas latihan yang selama ini menjadi jalan pemula menjadi ahli. Anggap ini risiko yang perlu diantisipasi, bukan tren lokal yang sudah terukur. Jawabannya: pakai AI untuk bekerja lebih cepat, dan tetap sengaja membangun keahlian yang membuatmu mampu mengecek hasilnya."
+         "id": "<b>Artinya bagi posisi pemula.</b> Banyak tugas pemula (membuat draf, meringkas, merapikan format, analisis tahap awal) termasuk tugas yang dikuasai AI. Perusahaan mungkin berharap junior memakai AI dan memeriksa hasilnya. Risikonya nyata: tugas-tugas latihan yang selama ini menjadi jalan pemula untuk menjadi ahli bisa hilang. Anggap ini risiko yang perlu diantisipasi, bukan tren di Indonesia yang sudah terukur. Jawabannya: pakai AI untuk bekerja lebih cepat, dan tetap sengaja membangun keahlian yang membuatmu mampu memeriksa hasilnya."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the task-share figures are dated estimates; the concept (tasks, not jobs) is well supported.</i>",
-         "id": "<i>Catatan bukti: angka porsi tugas itu adalah perkiraan yang sudah lama; konsepnya (tugas, bukan pekerjaan) didukung dengan baik.</i>"
+         "id": "<i>Catatan bukti: angka porsi tugas itu perkiraan lama; konsepnya (tugas, bukan pekerjaan) didukung bukti yang kuat.</i>"
         }
        ]
       },
@@ -35542,7 +35542,7 @@ window.MT_LMS['the-map'] = {
         "type": "pair",
         "exhibit": {
          "en": "Exhibit 1: The Task Exposure Map",
-         "id": "Gambar 1: Peta Paparan Tugas"
+         "id": "Gambar 1: Peta Tugas dan AI"
         },
         "title": {
          "en": "Sort the tasks of a job, not the job",
@@ -35612,7 +35612,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Tedious, low-stakes, easy to verify",
-           "id": "Membosankan, taruhannya kecil, mudah diverifikasi"
+           "id": "Membosankan, risikonya kecil, mudah diverifikasi"
           },
           "items": [
            {
@@ -35640,7 +35640,7 @@ window.MT_LMS['the-map'] = {
         },
         "longdesc": {
          "en": "A three-column map for sorting the tasks of a job by how AI affects them. Human-led tasks stay with people by necessity or by choice. AI-assisted tasks benefit from AI but need careful human checking, especially when the stakes are high. A third column holds tedious, low-stakes, easily verified tasks AI can largely do. Beneath all three sits a system layer of regulation, trust, liability and language requirements that slows full automation.",
-         "id": "Peta tiga kolom untuk memilah tugas-tugas sebuah pekerjaan berdasarkan pengaruh AI terhadapnya. Tugas yang dipimpin manusia tetap di tangan orang, karena harus atau karena dipilih. Tugas yang dibantu AI mendapat manfaat dari AI tetapi butuh pengecekan manusia yang teliti, terutama saat taruhannya tinggi. Kolom ketiga berisi tugas-tugas yang membosankan, taruhannya kecil, dan mudah diverifikasi, yang sebagian besar bisa dikerjakan AI. Di bawah ketiganya ada lapisan sistem berupa regulasi, kepercayaan, tanggung jawab hukum, dan kebutuhan bahasa yang memperlambat otomatisasi penuh."
+         "id": "Peta tiga kolom untuk memilah tugas-tugas sebuah pekerjaan berdasarkan pengaruh AI terhadapnya. Tugas yang dipimpin manusia tetap di tangan orang, karena harus atau karena dipilih. Tugas yang dibantu AI mendapat manfaat dari AI tetapi butuh pengecekan manusia yang teliti, terutama saat risikonya tinggi. Kolom ketiga berisi tugas-tugas yang membosankan, risikonya kecil, dan mudah diverifikasi, yang sebagian besar bisa dikerjakan AI. Di bawah ketiganya ada lapisan sistem berupa regulasi, kepercayaan, tanggung jawab hukum, dan kebutuhan bahasa yang memperlambat otomatisasi penuh."
         }
        }
       },
@@ -35652,16 +35652,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "AI's abilities do not rise evenly. Two tasks that look equally hard to you can sit on opposite sides of what it does well, and that edge moves as models improve. In a field experiment with several hundred consultants at a global consulting firm, those using AI finished realistic tasks faster and produced higher-rated work on tasks inside the edge. On one task designed to fall outside it, consultants using AI got the answer right noticeably less often than those working alone. A related study found that recruiters given a very good AI made worse judgements, because they stopped paying attention.",
-        "id": "Kemampuan AI tidak naik secara merata. Dua tugas yang bagimu tampak sama sulitnya bisa berada di sisi yang berlawanan dari apa yang dikuasainya, dan batas itu bergeser seiring model membaik. Dalam sebuah eksperimen lapangan dengan beberapa ratus konsultan di sebuah firma konsultan global, mereka yang memakai AI menyelesaikan tugas realistis lebih cepat dan menghasilkan pekerjaan yang dinilai lebih tinggi untuk tugas di dalam batas itu. Pada satu tugas yang sengaja dirancang berada di luarnya, konsultan yang memakai AI jauh lebih jarang menjawab benar dibanding yang bekerja sendiri. Penelitian lain yang berkaitan menemukan bahwa perekrut yang diberi AI yang sangat bagus justru menilai lebih buruk, karena mereka berhenti memperhatikan."
+        "id": "Kemampuan AI tidak merata. Dua tugas yang bagimu tampak sama sulitnya bisa berada di dalam dan di luar batas kemampuannya, dan batas itu bergeser seiring model membaik. Dalam sebuah eksperimen lapangan dengan beberapa ratus konsultan di sebuah firma konsultan global, mereka yang memakai AI menyelesaikan tugas realistis lebih cepat dan menghasilkan pekerjaan yang dinilai lebih baik untuk tugas di dalam batas itu. Pada satu tugas yang sengaja dirancang berada di luar batas, konsultan yang memakai AI jauh lebih jarang menjawab benar dibandingkan yang bekerja sendiri. Penelitian lain yang berkaitan menemukan bahwa perekrut yang diberi AI yang sangat bagus justru menilai lebih buruk, karena mereka berhenti memperhatikan."
        },
        "bullets": [
         {
          "en": "<b>What to do with it.</b> Map your own edge. Take 8–10 real tasks from your field, run each through an AI tool twice, and score accuracy, usefulness and fit for your context (1–5). Mark each task Inside (4–5), Edge (3) or Outside (1–2). Re-test every three months. <b>Only test tasks you can judge yourself.</b> If you can't tell whether the output is right, you can't map it.",
-         "id": "<b>Apa yang perlu dilakukan.</b> Petakan batasmu sendiri. Ambil 8–10 tugas nyata dari bidangmu, jalankan masing-masing dua kali lewat alat AI, lalu beri nilai akurasi, kegunaan, dan kesesuaian dengan konteksmu (1–5). Tandai setiap tugas sebagai Di dalam (4–5), Di tepi (3), atau Di luar (1–2). Uji ulang setiap tiga bulan. <b>Uji hanya tugas yang bisa kamu nilai sendiri.</b> Kalau kamu tidak bisa memastikan apakah hasilnya benar, kamu tidak bisa memetakannya."
+         "id": "<b>Apa yang perlu dilakukan.</b> Petakan batasmu sendiri. Ambil 8–10 tugas nyata dari bidangmu, kerjakan masing-masing dua kali dengan aplikasi AI, lalu beri nilai 1–5 untuk akurasi, kegunaan, dan kesesuaian dengan konteksmu. Tandai setiap tugas sebagai Di dalam (4–5), Di tepi (3), atau Di luar (1–2). Uji ulang setiap tiga bulan. <b>Uji hanya tugas yang bisa kamu nilai sendiri.</b> Kalau kamu tidak bisa memastikan apakah hasilnya benar, kamu tidak bisa memetakannya."
         },
         {
          "en": "<b>AI raises your floor; expertise raises your ceiling.</b> Several studies found weaker performers gained most from AI. That's good news, but only if you keep building the expertise that lets you notice when it's wrong.",
-         "id": "<b>AI menaikkan kemampuan minimalmu; keahlian menaikkan kemampuan maksimalmu.</b> Beberapa penelitian menemukan bahwa orang dengan kinerja lebih lemah mendapat manfaat paling besar dari AI. Itu kabar baik, tetapi hanya kalau kamu terus membangun keahlian yang membuatmu bisa menyadari ketika AI salah."
+         "id": "<b>AI menaikkan kemampuan minimalmu; keahlian menaikkan kemampuan maksimalmu.</b> Beberapa penelitian menemukan bahwa orang yang kinerjanya lebih lemah mendapat manfaat paling besar dari AI. Itu kabar baik, tetapi hanya kalau kamu terus membangun keahlian yang membuatmu sadar ketika AI salah."
         }
        ],
        "after": [
@@ -35679,12 +35679,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Before any AI use, three gates. <b>Gate 1 · Allowed?</b> Does your course syllabus (RPS), faculty, university or employer permit AI for this task? If unclear, ask in writing (template in the kit). <b>Gate 2 · Safe to share?</b> Does the input contain personal data, client data, unreleased figures, source code or anything confidential? If yes, stop. Use only an approved tool and account, and only with permission. <b>Gate 3 · Can I check it?</b> If you can't verify the output, don't use it for anything that matters. Past the gates, three habits. <b>Brief it properly:</b> say what you need, who it is for and what form the answer should take; a vague request gets a vague answer. <b>You sign it:</b> the tool does not know what is true, so every line that leaves your desk is yours to defend. <b>Re-test on a schedule:</b> these tools change every few months, so what failed last term may work now, and the reverse.",
-        "id": "Sebelum memakai AI untuk apa pun, ada tiga pintu. <b>Pintu 1 · Diizinkan?</b> Apakah RPS mata kuliahmu, fakultas, universitas, atau tempat kerjamu mengizinkan AI untuk tugas ini? Kalau tidak jelas, tanyakan secara tertulis (templatnya ada di kit). <b>Pintu 2 · Aman dibagikan?</b> Apakah masukannya memuat data pribadi, data klien, angka yang belum dirilis, kode sumber, atau apa pun yang rahasia? Kalau ya, berhenti. Pakai hanya alat dan akun yang disetujui, dan hanya dengan izin. <b>Pintu 3 · Bisakah aku mengeceknya?</b> Kalau kamu tidak bisa memverifikasi hasilnya, jangan pakai untuk hal yang penting. Setelah melewati pintu, ada tiga kebiasaan. <b>Beri arahan yang layak:</b> sebutkan apa yang kamu butuhkan, untuk siapa, dan dalam bentuk apa jawabannya; permintaan yang kabur menghasilkan jawaban yang kabur. <b>Kamu yang menandatangani:</b> alat itu tidak tahu mana yang benar, jadi setiap baris yang keluar dari mejamu adalah tanggung jawabmu. <b>Uji ulang secara berkala:</b> alat-alat ini berubah setiap beberapa bulan, jadi yang gagal semester lalu mungkin kini berhasil, begitu pula sebaliknya."
+        "id": "Sebelum memakai AI untuk apa pun, ada tiga pintu. <b>Pintu 1 · Diizinkan?</b> Apakah RPS mata kuliahmu, fakultas, universitas, atau tempat kerjamu mengizinkan AI untuk tugas ini? Kalau tidak jelas, tanyakan secara tertulis (templatnya ada di perlengkapan). <b>Pintu 2 · Aman dibagikan?</b> Apakah masukannya memuat data pribadi, data klien, angka yang belum dirilis, kode sumber, atau apa pun yang rahasia? Kalau ya, berhenti. Pakai hanya aplikasi dan akun yang disetujui, dan hanya dengan izin. <b>Pintu 3 · Bisakah aku mengeceknya?</b> Kalau kamu tidak bisa memverifikasi hasilnya, jangan pakai untuk hal yang penting. Setelah melewati ketiga pintu, ada tiga kebiasaan. <b>Beri arahan yang jelas:</b> sebutkan apa yang kamu butuhkan, untuk siapa, dan dalam bentuk apa jawabannya; permintaan yang kabur menghasilkan jawaban yang kabur. <b>Kamu yang bertanggung jawab:</b> AI tidak tahu mana yang benar, jadi setiap kalimat yang kamu kirim adalah tanggung jawabmu. <b>Uji ulang secara berkala:</b> aplikasi-aplikasi ini berubah setiap beberapa bulan, jadi yang gagal semester lalu mungkin kini berhasil, begitu pula sebaliknya."
        },
        "after": [
         {
          "en": "<b>A persona is a technique, not a belief.</b> Giving AI a persona (“act as a strict HR manager at a multinational”) improves output, but the system is not a person. Don't trust it like a friend, don't confide sensitive information, and don't take its explanation of its own reasoning as a true account.",
-         "id": "<b>Persona adalah teknik, bukan keyakinan.</b> Memberi AI sebuah persona (\"berperanlah sebagai manajer HR yang tegas di sebuah perusahaan multinasional\") memperbaiki hasilnya, tetapi sistem itu bukan manusia. Jangan memercayainya seperti teman, jangan menceritakan informasi sensitif kepadanya, dan jangan menganggap penjelasannya tentang cara berpikirnya sendiri sebagai penjelasan yang benar."
+         "id": "<b>Persona adalah teknik, bukan keyakinan.</b> Memberi AI sebuah persona (\"berperanlah sebagai manajer HR yang tegas di sebuah perusahaan multinasional\") memperbaiki hasilnya, tetapi sistem itu bukan manusia. Jangan memercayainya seperti teman, jangan menceritakan informasi sensitif kepadanya, dan jangan menganggap penjelasannya tentang cara ia berpikir sebagai penjelasan yang benar."
         }
        ]
       },
@@ -35696,16 +35696,16 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Two ways to share the work.</b> <b>Hand-off:</b> a clear division. You keep the parts AI does badly or that you must own (designing the analysis, judging); AI gets the parts it does well (formatting, first drafts of routine text). <b>Back-and-forth:</b> the work passes to and fro. AI suggests ten openings, you choose and rewrite, AI critiques as a tough examiner, you revise. Start with hand-offs on tasks you dislike but can easily check, then experiment.",
-        "id": "<b>Dua cara berbagi pekerjaan.</b> <b>Serah-terima:</b> pembagian yang jelas. Kamu memegang bagian yang dikerjakan AI dengan buruk atau yang harus kamu miliki sendiri (merancang analisis, menilai); AI mendapat bagian yang dikuasainya (merapikan format, draf pertama teks rutin). <b>Bolak-balik:</b> pekerjaannya berpindah tangan berulang kali. AI mengusulkan sepuluh kalimat pembuka, kamu memilih dan menulis ulang, AI mengkritik seperti penguji yang galak, kamu merevisi. Mulailah dengan serah-terima pada tugas yang tidak kamu sukai tetapi mudah kamu cek, lalu bereksperimen."
+        "id": "<b>Dua cara berbagi pekerjaan.</b> <b>Serah-terima:</b> pembagian yang jelas. Kamu memegang bagian yang tidak dikuasai AI atau yang harus kamu kerjakan sendiri (merancang analisis, menilai); AI mendapat bagian yang dikuasainya (merapikan format, draf pertama untuk teks rutin). <b>Bolak-balik:</b> pekerjaannya berpindah tangan berulang kali. AI mengusulkan sepuluh kalimat pembuka, kamu memilih dan menulis ulang, AI mengkritik seperti penguji yang galak, kamu merevisi. Mulailah dengan serah-terima pada tugas yang tidak kamu sukai tetapi mudah kamu cek, lalu coba cara lain."
        },
        "bullets": [
         {
          "en": "<b>Think first, then prompt.</b> Before asking AI, spend 10 minutes writing your own outline, answer or hypothesis. Then compare: what did you miss, and what did AI miss or get wrong? This protects your thinking from anchoring on the first AI draft and keeps the productive struggle that builds skill (5.1).",
-         "id": "<b>Berpikir dulu, baru menulis prompt.</b> Sebelum bertanya pada AI, luangkan 10 menit untuk menulis kerangka, jawaban, atau hipotesismu sendiri. Lalu bandingkan: apa yang kamu lewatkan, dan apa yang dilewatkan atau disalahkan AI? Cara ini melindungi pikiranmu agar tidak terpaku pada draf AI yang pertama, dan menjaga pergulatan produktif yang membangun keterampilan (5.1)."
+         "id": "<b>Berpikir dulu, baru menulis prompt.</b> Sebelum bertanya kepada AI, luangkan 10 menit untuk menulis kerangka, jawaban, atau hipotesismu sendiri. Lalu bandingkan: apa yang kamu lewatkan, dan apa yang dilewatkan atau keliru dalam jawaban AI? Cara ini mencegahmu terpaku pada draf pertama AI, dan mempertahankan usaha berpikir yang membangun keterampilan (Pelajaran 5.1)."
         },
         {
          "en": "<b>Use AI as a tutor and coach, not a ghostwriter.</b> Ask it to quiz you, explain a concept three ways, or critique your draft. Your final-year thesis findings, analysis and citations must be yours and verified.",
-         "id": "<b>Pakai AI sebagai tutor dan pelatih, bukan penulis bayangan.</b> Minta AI mengujimu, menjelaskan sebuah konsep dengan tiga cara, atau mengkritik drafmu. Temuan, analisis, dan sitasi skripsimu harus milikmu dan sudah diverifikasi."
+         "id": "<b>Pakai AI sebagai tutor dan pelatih, bukan penulis bayangan.</b> Minta AI mengujimu, menjelaskan sebuah konsep dengan tiga cara, atau mengkritik drafmu. Temuan, analisis, dan sitasi skripsimu harus hasil kerjamu sendiri dan sudah diverifikasi."
         }
        ]
       },
@@ -35717,7 +35717,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Run this before submitting, sending or deciding with any AI output.",
-        "id": "Jalankan ini sebelum mengumpulkan, mengirim, atau memutuskan dengan hasil AI apa pun."
+        "id": "Jalankan lima langkah ini sebelum mengumpulkan, mengirim, atau mengambil keputusan berdasarkan hasil AI apa pun."
        },
        "table": {
         "cols": [
@@ -35787,7 +35787,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Common mistakes.</b> Asking the AI “are you sure?” and accepting its self-check (it may justify a wrong answer); checking only the obvious claims (small errors are the dangerous ones); “verifying” with another AI only.",
-         "id": "<b>Kesalahan yang sering terjadi.</b> Bertanya pada AI \"kamu yakin?\" lalu menerima pengecekannya sendiri (AI bisa membenarkan jawaban yang salah); hanya mengecek klaim yang jelas-jelas penting (kesalahan kecil justru yang berbahaya); \"memverifikasi\" hanya dengan AI lain."
+         "id": "<b>Kesalahan yang sering terjadi.</b> Bertanya kepada AI \"kamu yakin?\" lalu menerima begitu saja jawabannya (AI bisa membenarkan jawaban yang salah); hanya mengecek klaim yang jelas-jelas penting (kesalahan kecil justru yang berbahaya); \"memverifikasi\" hanya dengan AI lain."
         }
        ]
       },
@@ -35799,32 +35799,32 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Academic integrity (final-year thesis, assignments).</b> Your institution's and lecturer's rules decide what's allowed. Before using AI on graded work, check the syllabus (RPS), the faculty's final-year thesis guidelines and the university's integrity rules. If unclear, ask politely in writing: “Mohon izin bertanya, Bapak/Ibu: untuk tugas ini, apakah diperbolehkan menggunakan AI untuk [brainstorming/merapikan bahasa/meringkas literatur], dan bagaimana cara mencantumkannya?” <b>Keep process evidence.</b> Keep your version history, notes and drafts. AI detectors are unreliable and have been reported to wrongly flag non-native English writers more often. Your drafting history is your best evidence of authorship. Never use “humaniser” tools to disguise AI text.",
-        "id": "<b>Integritas akademik (skripsi, tugas).</b> Aturan kampus dan dosenmu yang menentukan apa yang boleh. Sebelum memakai AI untuk tugas yang dinilai, cek RPS, pedoman skripsi fakultas, dan aturan integritas kampus. Kalau belum jelas, tanyakan dengan sopan secara tertulis: \"Mohon izin bertanya, Bapak/Ibu: untuk tugas ini, apakah diperbolehkan menggunakan AI untuk [brainstorming/merapikan bahasa/meringkas literatur], dan bagaimana cara mencantumkannya?\" <b>Simpan bukti proses.</b> Simpan riwayat versi, catatan, dan drafmu. Detektor AI tidak bisa diandalkan dan dilaporkan lebih sering salah menandai tulisan penutur bahasa Inggris non-asli. Riwayat penulisanmu adalah bukti terbaik bahwa tulisan itu karyamu. Jangan pernah memakai alat \"humaniser\" untuk menyamarkan teks AI."
+        "id": "<b>Integritas akademik (skripsi, tugas).</b> Aturan kampus dan dosenmu yang menentukan apa yang boleh. Sebelum memakai AI untuk tugas yang dinilai, cek RPS, pedoman skripsi fakultas, dan aturan integritas kampus. Kalau belum jelas, tanyakan dengan sopan secara tertulis: \"Mohon izin bertanya, Bapak/Ibu: untuk tugas ini, apakah diperbolehkan menggunakan AI untuk [brainstorming/merapikan bahasa/meringkas literatur], dan bagaimana cara mencantumkannya?\" <b>Simpan bukti proses.</b> Simpan riwayat versi, catatan, dan drafmu. Detektor AI tidak bisa diandalkan, dan dilaporkan lebih sering salah menandai tulisan orang yang bukan penutur asli bahasa Inggris. Riwayat penulisanmu adalah bukti terbaik bahwa tulisan itu karyamu. Jangan pernah memakai aplikasi \"humaniser\" untuk menyamarkan teks AI."
        },
        "bullets": [
         {
          "en": "<b>Confidentiality at work and internships.</b> Follow the employer's AI policy, and ask if there is none. Never paste client data, unreleased financials, source code, HR files or personal data into a consumer AI tool without approval. Use the company-approved tool and account. Hidden AI use that breaks policy is a trust and job risk for a junior employee.",
-         "id": "<b>Kerahasiaan di tempat kerja dan magang.</b> Ikuti kebijakan AI perusahaan, dan tanyakan kalau belum ada. Jangan pernah menempelkan data klien, laporan keuangan yang belum dirilis, kode sumber, berkas HR, atau data pribadi ke alat AI konsumen tanpa persetujuan. Pakai alat dan akun yang disetujui perusahaan. Pemakaian AI secara diam-diam yang melanggar kebijakan adalah risiko kepercayaan dan risiko pekerjaan bagi karyawan junior."
+         "id": "<b>Kerahasiaan di tempat kerja dan magang.</b> Ikuti kebijakan AI perusahaan, dan tanyakan kalau belum ada. Jangan pernah menempelkan data klien, laporan keuangan yang belum dirilis, kode sumber, berkas HR, atau data pribadi ke aplikasi AI umum tanpa persetujuan. Pakai aplikasi dan akun yang disetujui perusahaan. Memakai AI secara diam-diam dengan melanggar kebijakan membahayakan kepercayaan orang kepadamu dan pekerjaanmu sebagai karyawan junior."
         },
         {
          "en": "<b>Personal data.</b> Indonesia's Personal Data Protection Law (UU No. 27/2022, UU PDP) sets rules for processing personal data. Practical rule: don't upload other people's personal data (classmates' CVs, survey respondents, customer records) to AI tools without a lawful basis and consent. This lesson gives questions to ask your supervisor, not legal advice.",
-         "id": "<b>Data pribadi.</b> Undang-Undang Pelindungan Data Pribadi Indonesia (UU No. 27/2022, UU PDP) mengatur pemrosesan data pribadi. Aturan praktisnya: jangan mengunggah data pribadi orang lain (CV teman kuliah, data responden survei, catatan pelanggan) ke alat AI tanpa dasar hukum yang sah dan persetujuan. Pelajaran ini memberimu pertanyaan untuk ditanyakan kepada atasanmu, bukan nasihat hukum."
+         "id": "<b>Data pribadi.</b> Undang-Undang Pelindungan Data Pribadi Indonesia (UU No. 27/2022, UU PDP) mengatur pemrosesan data pribadi. Aturan praktisnya: jangan mengunggah data pribadi orang lain (CV teman kuliah, data responden survei, catatan pelanggan) ke aplikasi AI tanpa dasar hukum yang sah dan persetujuan. Pelajaran ini memberimu pertanyaan untuk ditanyakan kepada atasanmu, bukan nasihat hukum."
         },
         {
          "en": "<b>Disclosure.</b> Disclose AI use as your lecturer or employer requires. A simple standard line: “AI tool used for [purpose]; all content verified and revised by me.” An AI-polished CV is fine. Invented experience is not (The Pack).",
-         "id": "<b>Keterbukaan.</b> Ungkapkan pemakaian AI sesuai ketentuan dosen atau tempat kerjamu. Satu kalimat standar yang sederhana: \"Alat AI dipakai untuk [tujuan]; seluruh isi sudah saya verifikasi dan revisi.\" CV yang dipoles dengan AI tidak masalah. Pengalaman yang dikarang tidak boleh (The Pack)."
+         "id": "<b>Keterbukaan.</b> Ungkapkan pemakaian AI sesuai ketentuan dosen atau tempat kerjamu. Satu kalimat standar yang sederhana: \"Aplikasi AI dipakai untuk [tujuan]; seluruh isi sudah saya verifikasi dan revisi.\" CV yang dipoles dengan AI tidak masalah. Pengalaman yang dikarang tidak boleh (The Pack)."
         },
         {
          "en": "<b>Bias.</b> When AI informs decisions about people (screening, grading, recommendations), run a <b>swap test</b>: give it two identical profiles that differ only in name, gender, home region or campus, and compare the results. “Fairness through unawareness” fails, because models infer hidden attributes from correlated ones.",
-         "id": "<b>Bias.</b> Ketika AI menjadi dasar keputusan tentang orang (penyaringan, penilaian, rekomendasi), jalankan <b>uji tukar</b>: berikan dua profil identik yang hanya berbeda nama, jenis kelamin, daerah asal, atau kampus, lalu bandingkan hasilnya. \"Adil karena tidak tahu\" tidak berhasil, karena model bisa menyimpulkan atribut tersembunyi dari atribut lain yang berkaitan."
+         "id": "<b>Bias.</b> Ketika AI menjadi dasar keputusan tentang orang (penyaringan, penilaian, rekomendasi), jalankan <b>uji tukar</b>: berikan dua profil identik yang hanya berbeda nama, jenis kelamin, daerah asal, atau kampus, lalu bandingkan hasilnya. \"Adil karena tidak tahu\" tidak berhasil, karena model bisa menebak atribut yang disembunyikan dari atribut lain yang berkaitan."
         },
         {
          "en": "<b>Scams and deepfakes.</b> Voice cloning and realistic fake images make impersonation cheap. Verify any urgent request for money or data through a second channel, and agree a family code word. Be wary of “job offers” that ask for fees or ID documents over chat.",
-         "id": "<b>Penipuan dan deepfake.</b> Kloning suara dan gambar palsu yang realistis membuat peniruan identitas jadi murah. Verifikasi setiap permintaan mendesak soal uang atau data lewat saluran kedua, dan sepakati kata sandi keluarga. Waspadai \"tawaran kerja\" yang meminta biaya atau dokumen identitas lewat chat."
+         "id": "<b>Penipuan dan deepfake.</b> Kloning suara dan gambar palsu yang realistis membuat penyamaran identitas menjadi murah. Verifikasi setiap permintaan mendesak soal uang atau data lewat saluran kedua, dan sepakati kata sandi keluarga. Waspadai \"tawaran kerja\" yang meminta biaya atau dokumen identitas lewat chat."
         },
         {
          "en": "<b>The three-tier rule (from 5.5) applied to AI.</b> If you're asked to use AI in a way you think is unwise, voice it. If it's unethical, escalate. If it's illegal or clearly harmful (for example, scraping personal data without consent), refuse.",
-         "id": "<b>Aturan tiga tingkat (dari 5.5) untuk AI.</b> Kalau kamu diminta memakai AI dengan cara yang menurutmu tidak bijak, sampaikan. Kalau tidak etis, laporkan ke atas. Kalau melanggar hukum atau jelas membahayakan (misalnya mengambil data pribadi tanpa persetujuan), tolak."
+         "id": "<b>Aturan tiga tingkat (dari Pelajaran 5.5) untuk AI.</b> Kalau kamu diminta memakai AI dengan cara yang menurutmu tidak bijak, sampaikan. Kalau tidak etis, laporkan ke tingkat yang lebih tinggi. Kalau melanggar hukum atau jelas membahayakan (misalnya mengambil data pribadi tanpa persetujuan), tolak."
         }
        ]
       },
@@ -35836,7 +35836,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Prompting tricks date quickly. What lasts is clear thinking about the task. A good request names seven things: <b>goal</b>; <b>role</b> for the AI; <b>context</b> (who, where, why); <b>audience</b>; <b>constraints</b> (length, tone, register); <b>output format</b>; <b>examples or steps</b> (for instance, “list your assumptions first”).",
-        "id": "Trik menulis prompt cepat usang. Yang bertahan adalah berpikir jernih tentang tugasnya. Permintaan yang baik menyebut tujuh hal: <b>tujuan</b>; <b>peran</b> untuk AI; <b>konteks</b> (siapa, di mana, kenapa); <b>audiens</b>; <b>batasan</b> (panjang, nada, ragam bahasa); <b>format hasil</b>; <b>contoh atau langkah-langkah</b> (misalnya, \"sebutkan asumsimu dulu\")."
+        "id": "Trik menulis prompt cepat usang. Yang bertahan adalah kemampuan berpikir jernih tentang tugasnya. Permintaan yang baik memuat tujuh hal: <b>tujuan</b>; <b>peran</b> untuk AI; <b>konteks</b> (siapa, di mana, kenapa); <b>audiens</b>; <b>batasan</b> (panjang, nada, ragam bahasa); <b>format hasil</b>; <b>contoh atau langkah-langkah</b> (misalnya, \"sebutkan asumsimu dulu\")."
        },
        "bullets": [
         {
@@ -35845,7 +35845,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Low-data habit.</b> Draft your prompt offline in your notes app and send one good prompt instead of ten lazy ones. Use campus Wi-Fi for heavy tasks. No exercise in this lesson requires a paid tool.",
-         "id": "<b>Kebiasaan hemat kuota.</b> Susun prompt-mu secara offline di aplikasi catatan, lalu kirim satu prompt yang bagus alih-alih sepuluh prompt asal-asalan. Pakai Wi-Fi kampus untuk tugas yang berat. Tidak ada latihan di pelajaran ini yang membutuhkan alat berbayar."
+         "id": "<b>Kebiasaan hemat kuota.</b> Susun prompt-mu secara offline di aplikasi catatan, lalu kirim satu prompt yang bagus, bukan sepuluh prompt asal-asalan. Pakai Wi-Fi kampus untuk tugas yang berat. Tidak ada latihan di pelajaran ini yang membutuhkan aplikasi berbayar."
         }
        ]
       },
@@ -35862,7 +35862,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Practice.</b> Explain one of these ideas to a parent or grandparent in three minutes using an everyday comparison (phone autocomplete; a chatty friend who never says “saya tidak tahu”). If they can repeat it back, you understand it.",
-         "id": "<b>Latihan.</b> Jelaskan salah satu gagasan ini kepada orang tua atau kakek-nenekmu dalam tiga menit dengan perbandingan sehari-hari (fitur tebak kata di ponsel; teman yang suka mengobrol tapi tidak pernah bilang \"saya tidak tahu\"). Kalau mereka bisa mengulanginya, berarti kamu sudah paham."
+         "id": "<b>Latihan.</b> Jelaskan salah satu gagasan ini kepada orang tua atau kakek-nenekmu dalam tiga menit dengan perumpamaan sehari-hari (fitur prediksi kata di ponsel; teman yang pandai bicara tetapi tidak pernah bilang \"saya tidak tahu\"). Kalau mereka bisa mengulanginya, berarti kamu sudah paham."
         }
        ]
       },
@@ -35874,7 +35874,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Automation mostly removes or reshapes <b>tasks</b> within jobs, and only occasionally whole jobs. The textbook reports a pre-generative-AI estimate that about 5% of occupations were fully automatable, while about 60% had roughly a third of their tasks automatable. Mollick reports research finding that only 36 of 1,016 US occupations had no overlap with AI capabilities. Overlap is not replacement. <b>Three task categories:</b> <b>Human-led (“just me”)</b>: AI is unhelpful, or you choose to keep it human: values, care, key judgements, relationships, anything you must be able to defend personally. <b>AI-assisted</b>: AI helps and you check carefully; the task is inside its strengths, but the stakes or your context mean judgement is needed. <b>AI can do, with light checking</b>: tedious, low-stakes and easy to verify, like formatting a table or tidying references you then confirm.",
-        "id": "Otomatisasi sebagian besar menghapus atau membentuk ulang <b>tugas</b> di dalam pekerjaan, dan hanya sesekali seluruh pekerjaan. Buku teksnya melaporkan perkiraan dari masa sebelum AI generatif bahwa sekitar 5% jenis pekerjaan bisa diotomatisasi sepenuhnya, sementara sekitar 60% punya kira-kira sepertiga tugas yang bisa diotomatisasi. Mollick melaporkan penelitian yang menemukan bahwa hanya 36 dari 1.016 jenis pekerjaan di Amerika Serikat yang sama sekali tidak bersinggungan dengan kemampuan AI. Bersinggungan tidak sama dengan digantikan. <b>Tiga kategori tugas:</b> <b>Dipimpin manusia (\"hanya aku\")</b>: AI tidak membantu, atau kamu memilih untuk tetap mengerjakannya sendiri: nilai, kepedulian, penilaian kunci, relasi, apa pun yang harus bisa kamu pertanggungjawabkan secara pribadi. <b>Dibantu AI</b>: AI membantu dan kamu mengecek dengan teliti; tugasnya ada dalam kekuatan AI, tetapi taruhannya atau konteksmu menuntut penilaian. <b>Bisa dikerjakan AI, dengan pengecekan ringan</b>: membosankan, taruhannya kecil, dan mudah diverifikasi, misalnya merapikan tabel atau merapikan daftar referensi yang kemudian kamu pastikan sendiri."
+        "id": "Otomatisasi sebagian besar menghapus atau membentuk ulang <b>tugas</b> di dalam pekerjaan, dan hanya sesekali seluruh pekerjaan. Buku teksnya melaporkan perkiraan dari masa sebelum AI generatif bahwa sekitar 5% jenis pekerjaan bisa diotomatisasi sepenuhnya, sementara sekitar 60% punya kira-kira sepertiga tugas yang bisa diotomatisasi. Mollick melaporkan penelitian yang menemukan bahwa hanya 36 dari 1.016 jenis pekerjaan di Amerika Serikat yang sama sekali tidak bersinggungan dengan kemampuan AI. Bersinggungan tidak sama dengan digantikan. <b>Tiga kategori tugas:</b> <b>Dipimpin manusia (\"hanya aku\")</b>: AI tidak membantu, atau kamu memilih untuk tetap mengerjakannya sendiri: nilai, kepedulian, penilaian kunci, relasi, apa pun yang harus bisa kamu pertanggungjawabkan secara pribadi. <b>Dibantu AI</b>: AI membantu dan kamu mengecek dengan teliti; tugasnya ada dalam kekuatan AI, tetapi risikonya atau konteksmu menuntut penilaian. <b>Bisa dikerjakan AI, dengan pengecekan ringan</b>: membosankan, risikonya kecil, dan mudah diverifikasi, misalnya merapikan tabel atau merapikan daftar referensi yang kemudian kamu pastikan sendiri."
        },
        "bullets": [
         {
@@ -35889,7 +35889,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<i>Evidence note: the task-share figures are dated estimates; the concept (tasks, not jobs) is well supported.</i>",
-         "id": "<i>Catatan bukti: angka porsi tugas itu adalah perkiraan yang sudah lama; konsepnya (tugas, bukan pekerjaan) didukung dengan baik.</i>"
+         "id": "<i>Catatan bukti: angka porsi tugas itu perkiraan lama; konsepnya (tugas, bukan pekerjaan) didukung bukti yang kuat.</i>"
         }
        ]
       },
@@ -35898,7 +35898,7 @@ window.MT_LMS['the-map'] = {
         "type": "pair",
         "exhibit": {
          "en": "Original version · Exhibit 1: The Task Exposure Map",
-         "id": "Versi awal · Gambar 1: Peta Paparan Tugas"
+         "id": "Versi awal · Gambar 1: Peta Tugas dan AI"
         },
         "title": {
          "en": "Original version · Sort the tasks of a job, not the job",
@@ -35968,7 +35968,7 @@ window.MT_LMS['the-map'] = {
           },
           "sub": {
            "en": "Tedious, low-stakes, easy to verify",
-           "id": "Membosankan, taruhannya kecil, mudah diverifikasi"
+           "id": "Membosankan, risikonya kecil, mudah diverifikasi"
           },
           "items": [
            {
@@ -35996,7 +35996,7 @@ window.MT_LMS['the-map'] = {
         },
         "longdesc": {
          "en": "A three-column map for sorting the tasks of a job by how AI affects them. Human-led tasks stay with people by necessity or by choice. AI-assisted tasks benefit from AI but need careful human checking, especially when the stakes are high. A third column holds tedious, low-stakes, easily verified tasks AI can largely do. Beneath all three sits a system layer of regulation, trust, liability and language requirements that slows full automation.",
-         "id": "Peta tiga kolom untuk memilah tugas-tugas sebuah pekerjaan berdasarkan pengaruh AI terhadapnya. Tugas yang dipimpin manusia tetap di tangan orang, karena harus atau karena dipilih. Tugas yang dibantu AI mendapat manfaat dari AI tetapi butuh pengecekan manusia yang teliti, terutama saat taruhannya tinggi. Kolom ketiga berisi tugas-tugas yang membosankan, taruhannya kecil, dan mudah diverifikasi, yang sebagian besar bisa dikerjakan AI. Di bawah ketiganya ada lapisan sistem berupa regulasi, kepercayaan, tanggung jawab hukum, dan kebutuhan bahasa yang memperlambat otomatisasi penuh."
+         "id": "Peta tiga kolom untuk memilah tugas-tugas sebuah pekerjaan berdasarkan pengaruh AI terhadapnya. Tugas yang dipimpin manusia tetap di tangan orang, karena harus atau karena dipilih. Tugas yang dibantu AI mendapat manfaat dari AI tetapi butuh pengecekan manusia yang teliti, terutama saat risikonya tinggi. Kolom ketiga berisi tugas-tugas yang membosankan, risikonya kecil, dan mudah diverifikasi, yang sebagian besar bisa dikerjakan AI. Di bawah ketiganya ada lapisan sistem berupa regulasi, kepercayaan, tanggung jawab hukum, dan kebutuhan bahasa yang memperlambat otomatisasi penuh."
         }
        }
       },
@@ -36013,11 +36013,11 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>What to do with it.</b> Map your own frontier. Take 8–10 real tasks from your field, run each through an AI tool twice, and score accuracy, usefulness and fit for your context (1–5). Mark each task Inside (4–5), Edge (3) or Outside (1–2). Re-test every three months. <b>Only test tasks you can judge yourself.</b> If you can't tell whether the output is right, you can't map it.",
-         "id": "<b>Apa yang perlu dilakukan.</b> Petakan batasmu sendiri. Ambil 8–10 tugas nyata dari bidangmu, jalankan masing-masing dua kali lewat alat AI, lalu beri nilai akurasi, kegunaan, dan kesesuaian dengan konteksmu (1–5). Tandai setiap tugas sebagai Di dalam (4–5), Di tepi (3), atau Di luar (1–2). Uji ulang setiap tiga bulan. <b>Uji hanya tugas yang bisa kamu nilai sendiri.</b> Kalau kamu tidak bisa memastikan apakah hasilnya benar, kamu tidak bisa memetakannya."
+         "id": "<b>Apa yang perlu dilakukan.</b> Petakan batasmu sendiri. Ambil 8–10 tugas nyata dari bidangmu, jalankan masing-masing dua kali lewat aplikasi AI, lalu beri nilai akurasi, kegunaan, dan kesesuaian dengan konteksmu (1–5). Tandai setiap tugas sebagai Di dalam (4–5), Di tepi (3), atau Di luar (1–2). Uji ulang setiap tiga bulan. <b>Uji hanya tugas yang bisa kamu nilai sendiri.</b> Kalau kamu tidak bisa memastikan apakah hasilnya benar, kamu tidak bisa memetakannya."
         },
         {
          "en": "<b>AI raises your floor; expertise raises your ceiling.</b> Several studies found weaker performers gained most from AI. That's good news, but only if you keep building the expertise that lets you notice when it's wrong.",
-         "id": "<b>AI menaikkan kemampuan minimalmu; keahlian menaikkan kemampuan maksimalmu.</b> Beberapa penelitian menemukan bahwa orang dengan kinerja lebih lemah mendapat manfaat paling besar dari AI. Itu kabar baik, tetapi hanya kalau kamu terus membangun keahlian yang membuatmu bisa menyadari ketika AI salah."
+         "id": "<b>AI menaikkan kemampuan minimalmu; keahlian menaikkan kemampuan maksimalmu.</b> Beberapa penelitian menemukan bahwa orang yang kinerjanya lebih lemah mendapat manfaat paling besar dari AI. Itu kabar baik, tetapi hanya kalau kamu terus membangun keahlian yang membuatmu sadar ketika AI salah."
         }
        ],
        "after": [
@@ -36057,11 +36057,11 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Think first, then prompt.</b> Before asking AI, spend 10 minutes writing your own outline, answer or hypothesis. Then compare: what did you miss, and what did AI miss or get wrong? This protects your thinking from anchoring on the first AI draft and keeps the productive struggle that builds skill (5.1).",
-         "id": "<b>Berpikir dulu, baru menulis prompt.</b> Sebelum bertanya pada AI, luangkan 10 menit untuk menulis kerangka, jawaban, atau hipotesismu sendiri. Lalu bandingkan: apa yang kamu lewatkan, dan apa yang dilewatkan atau disalahkan AI? Cara ini melindungi pikiranmu agar tidak terpaku pada draf AI yang pertama, dan menjaga pergulatan produktif yang membangun keterampilan (5.1)."
+         "id": "<b>Berpikir dulu, baru menulis prompt.</b> Sebelum bertanya kepada AI, luangkan 10 menit untuk menulis kerangka, jawaban, atau hipotesismu sendiri. Lalu bandingkan: apa yang kamu lewatkan, dan apa yang dilewatkan atau keliru dalam jawaban AI? Cara ini mencegahmu terpaku pada draf pertama AI, dan mempertahankan usaha berpikir yang membangun keterampilan (Pelajaran 5.1)."
         },
         {
          "en": "<b>Use AI as a tutor and coach, not a ghostwriter.</b> Ask it to quiz you, explain a concept three ways, or critique your draft. Your final-year thesis findings, analysis and citations must be yours and verified.",
-         "id": "<b>Pakai AI sebagai tutor dan pelatih, bukan penulis bayangan.</b> Minta AI mengujimu, menjelaskan sebuah konsep dengan tiga cara, atau mengkritik drafmu. Temuan, analisis, dan sitasi skripsimu harus milikmu dan sudah diverifikasi."
+         "id": "<b>Pakai AI sebagai tutor dan pelatih, bukan penulis bayangan.</b> Minta AI mengujimu, menjelaskan sebuah konsep dengan tiga cara, atau mengkritik drafmu. Temuan, analisis, dan sitasi skripsimu harus hasil kerjamu sendiri dan sudah diverifikasi."
         }
        ]
       },
@@ -36082,7 +36082,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>Low-data habit.</b> Draft your prompt offline in your notes app and send one good prompt instead of ten lazy ones. Use campus Wi-Fi for heavy tasks. No exercise in this lesson requires a paid tool.",
-         "id": "<b>Kebiasaan hemat kuota.</b> Susun prompt-mu secara offline di aplikasi catatan, lalu kirim satu prompt yang bagus alih-alih sepuluh prompt asal-asalan. Pakai Wi-Fi kampus untuk tugas yang berat. Tidak ada latihan di pelajaran ini yang membutuhkan alat berbayar."
+         "id": "<b>Kebiasaan hemat kuota.</b> Susun prompt-mu secara offline di aplikasi catatan, lalu kirim satu prompt yang bagus, bukan sepuluh prompt asal-asalan. Pakai Wi-Fi kampus untuk tugas yang berat. Tidak ada latihan di pelajaran ini yang membutuhkan aplikasi berbayar."
         }
        ]
       },
@@ -36099,7 +36099,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Planner text.</b> (1) Task Exposure Map, frontier test, AI Use Log with CEK-5 and your AI Use Rules. Stored on this device; no AI is called from this page. (2) Frontier test: five tasks · scores (1–5) · Inside / Edge / Outside · two surprises · re-test date",
-         "id": "<b>Teks alat bantu.</b> (1) Peta Paparan Tugas, uji batas kemampuan AI, Log Penggunaan AI dengan CEK-5, dan Aturan Penggunaan AI-mu. Tersimpan di perangkat ini; halaman ini tidak memanggil AI apa pun. (2) Uji batas kemampuan AI: lima tugas · nilai (1–5) · Di dalam / Di tepi / Di luar · dua kejutan · tanggal uji ulang"
+         "id": "<b>Teks alat bantu.</b> (1) Peta Tugas dan AI, uji batas kemampuan AI, Log Penggunaan AI dengan CEK-5, dan Aturan Penggunaan AI-mu. Tersimpan di perangkat ini; halaman ini tidak memanggil AI apa pun. (2) Uji batas kemampuan AI: lima tugas · nilai (1–5) · Di dalam / Di tepi / Di luar · dua kejutan · tanggal uji ulang"
         },
         {
          "en": "<b>Resource kit.</b> (1) Sources behind this lesson. (2) Mollick, Co-Intelligence, ch. 1–3, 5–8: how LLMs work, four principles, the jagged frontier, education and expertise (3) Russell & Norvig, Artificial Intelligence: A Modern Approach, ch. 1, 27 and 28: what AI is, ethics, privacy and fairness",
@@ -36124,11 +36124,11 @@ window.MT_LMS['the-map'] = {
        },
        "strong": {
         "en": "He checks the gates. Allowed? He asks Bu Wulan which AI tool is approved for client data; it's the company's licensed workspace tool. Safe to share? He removes personal columns anyway and works from aggregated delivery figures. Can I check it? Yes, against the spreadsheet. He writes his own three key findings first, then asks the tool for a first draft in formal Indonesian. He runs CEK-5: one percentage is wrong and one sentence assumes a holiday that isn't Indonesian. He fixes both, notes “draft assisted by [approved tool], figures verified” in the file, and logs the use.",
-        "id": "Ia mengecek ketiga pintu. Diizinkan? Ia bertanya kepada Bu Wulan alat AI mana yang disetujui untuk data klien; jawabannya alat di workspace berlisensi milik perusahaan. Aman dibagikan? Ia tetap menghapus kolom-kolom data pribadi dan bekerja dari angka pengiriman yang sudah diagregasi. Bisa kucek? Ya, dengan spreadsheet-nya. Ia menulis tiga temuan utamanya sendiri lebih dulu, lalu meminta alat itu membuat draf pertama dalam bahasa Indonesia formal. Ia menjalankan CEK-5: satu persentase salah dan satu kalimat mengasumsikan hari libur yang bukan hari libur Indonesia. Ia memperbaiki keduanya, menulis \"draf dibantu [alat yang disetujui], angka sudah diverifikasi\" di berkasnya, dan mencatat pemakaiannya."
+        "id": "Ia mengecek ketiga pintu. Diizinkan? Ia bertanya kepada Bu Wulan aplikasi AI mana yang disetujui untuk data klien; jawabannya: aplikasi di workspace berlisensi milik perusahaan. Aman dibagikan? Ia tetap menghapus kolom-kolom data pribadi dan bekerja dengan angka pengiriman yang sudah dijumlahkan. Bisa kucek? Ya, dengan spreadsheet-nya. Ia menulis tiga temuan utamanya sendiri lebih dulu, lalu meminta aplikasi itu membuat draf pertama dalam bahasa Indonesia formal. Ia menjalankan CEK-5: satu persentase salah, dan satu kalimat menganggap sebuah tanggal sebagai hari libur padahal bukan hari libur di Indonesia. Ia memperbaiki keduanya, menulis \"draf dibantu [aplikasi yang disetujui], angka sudah diverifikasi\" di berkasnya, dan mencatat pemakaiannya."
        },
        "why": {
         "en": "The strong version passes all three gates, protects personal data (UU PDP), thinks first, verifies, and discloses. The weak version breaks confidentiality, skips verification, and makes Raka accountable for errors he never checked.",
-        "id": "Versi yang kuat melewati ketiga pintu, melindungi data pribadi (UU PDP), berpikir dulu, memverifikasi, dan terbuka soal pemakaiannya. Versi yang lemah melanggar kerahasiaan, melewatkan verifikasi, dan membuat Raka harus bertanggung jawab atas kesalahan yang tidak pernah ia cek."
+        "id": "Di versi yang kuat, Raka melewati ketiga pintu, melindungi data pribadi (UU PDP), berpikir dulu, memverifikasi, dan terbuka soal pemakaian AI. Di versi yang lemah, ia melanggar kerahasiaan, melewatkan verifikasi, dan harus bertanggung jawab atas kesalahan yang tidak pernah ia cek."
        }
       }
      ],
@@ -36142,15 +36142,15 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "Raka's friend Dina is finishing her final-year thesis literature review at 01:00. She asks an AI tool for “five recent local studies on bus ridership”, and gets five neatly formatted citations. She almost pastes them in.",
-        "id": "Dina, teman Raka, sedang menyelesaikan tinjauan pustaka skripsinya jam 01:00. Ia meminta alat AI memberinya \"lima penelitian lokal terbaru tentang jumlah penumpang bus\", dan mendapat lima sitasi yang formatnya rapi. Ia hampir saja menempelkannya."
+        "id": "Dina, teman Raka, sedang menyelesaikan tinjauan pustaka skripsinya pada pukul 01:00. Ia meminta aplikasi AI memberinya \"lima penelitian lokal terbaru tentang jumlah penumpang bus\", dan mendapat lima sitasi dengan format yang rapi. Ia hampir saja menyalinnya."
        },
        {
         "en": "Raka, fresh from this lesson, sends her the CEK-5 card. She checks each reference in Google Scholar and the Garuda portal. Two don't exist. One exists but says the opposite of the AI's summary. Two are real and relevant.",
-        "id": "Raka, yang baru selesai mempelajari pelajaran ini, mengirimkan kartu CEK-5 kepadanya. Dina mengecek setiap referensi di Google Scholar dan portal Garuda. Dua tidak ada. Satu ada, tetapi isinya bertolak belakang dengan ringkasan AI. Dua lainnya nyata dan relevan."
+        "id": "Raka, yang baru selesai mempelajari pelajaran ini, mengirimkan kartu CEK-5 kepadanya. Dina mengecek setiap referensi di Google Scholar dan portal Garuda. Dua referensi tidak ada. Satu ada, tetapi isinya bertolak belakang dengan ringkasan AI. Dua lainnya benar-benar ada dan relevan."
        },
        {
         "en": "She uses those two, reads them properly, and writes a note in her process log. At her sidang, the examiner asks about one of them. She has read it, so she can answer.",
-        "id": "Ia memakai kedua referensi itu, membacanya dengan benar, dan menulis catatan di log prosesnya. Saat sidang, penguji bertanya tentang salah satunya. Ia sudah membacanya, jadi ia bisa menjawab."
+        "id": "Ia memakai kedua referensi itu, membacanya sampai paham, dan mencatatnya di log prosesnya. Saat sidang, penguji bertanya tentang salah satunya. Karena sudah membacanya, ia bisa menjawab."
        }
       ]
      },
@@ -36162,11 +36162,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Pick a target role and read 2–3 real Indonesian job ads. Extract at least 12 tasks and, in the plan section below, mark each task's category and importance. Choose three skill bets: one human-led skill, one verification-critical AI-assisted task to master, and one AI-literacy skill.",
-        "id": "Pilih satu peran incaran dan baca 2–3 lowongan kerja sungguhan di Indonesia. Ambil setidaknya 12 tugas, lalu di bagian rencana di bawah, tandai kategori dan tingkat kepentingan setiap tugas. Pilih tiga taruhan keterampilan: satu keterampilan yang dipimpin manusia, satu tugas berbantuan AI yang verifikasinya krusial untuk kamu kuasai, dan satu keterampilan literasi AI."
+        "id": "Pilih satu peran incaran dan baca 2–3 lowongan kerja sungguhan di Indonesia. Ambil setidaknya 12 tugas, lalu di bagian rencana di bawah, tandai kategori dan tingkat kepentingan setiap tugas. Pilih tiga taruhan keterampilan: satu keterampilan yang dipimpin manusia, satu tugas berbantuan AI yang verifikasinya harus kamu kuasai, dan satu keterampilan literasi AI."
        },
        "debrief": {
         "en": "Look at the AI-assisted column. These are the tasks where your value is judgement plus checking. Recruiters increasingly want proof of both, so put one of them in your 90-day sprint (5.5).",
-        "id": "Perhatikan kolom tugas yang dibantu AI. Di sanalah nilaimu berupa penilaian ditambah pengecekan. Perekrut makin ingin melihat bukti keduanya, jadi masukkan salah satunya ke sprint 90 harimu (5.5)."
+        "id": "Perhatikan kolom tugas yang dibantu AI. Di kolom itu, nilaimu terletak pada pertimbangan dan pengecekan. Perekrut makin ingin melihat bukti keduanya, jadi masukkan salah satunya ke sprint 90 harimu (Pelajaran 5.5)."
        }
       },
       {
@@ -36176,11 +36176,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Choose five of your mapped tasks that you can judge yourself. Run each through an AI tool twice, score each output 1–5, and mark Inside, Edge or Outside. Note two surprises.",
-        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Jalankan masing-masing dua kali lewat alat AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkan."
+        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Kerjakan masing-masing dua kali dengan aplikasi AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkanmu."
        },
        "debrief": {
         "en": "Surprises are the point. Most people find AI better than expected at one thing and worse at something that looked easier. Set a reminder to re-test in three months.",
-        "id": "Justru kejutan itulah intinya. Sebagian besar orang mendapati AI lebih bagus dari dugaan di satu hal dan lebih buruk di hal yang tampak lebih mudah. Pasang pengingat untuk menguji ulang tiga bulan lagi."
+        "id": "Hal yang mengejutkan itulah intinya. Kebanyakan orang mendapati bahwa AI lebih bagus dari dugaan di satu hal, dan lebih buruk di hal lain yang tampak lebih mudah. Pasang pengingat untuk menguji ulang tiga bulan lagi."
        }
       },
       {
@@ -36190,11 +36190,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Ask an AI tool for a 200-word summary of a topic in your major, with five references. Check every reference and number. Colour-code them: verified, wrong, or can't verify.",
-        "id": "Minta alat AI membuat ringkasan 200 kata tentang satu topik di jurusanmu, lengkap dengan lima referensi. Cek setiap referensi dan angkanya. Beri kode warna: terverifikasi, salah, atau tidak bisa diverifikasi."
+        "id": "Minta aplikasi AI membuat ringkasan 200 kata tentang satu topik di jurusanmu, lengkap dengan lima referensi. Cek setiap referensi dan angkanya. Beri kode warna: terverifikasi, salah, atau tidak bisa diverifikasi."
        },
        "debrief": {
         "en": "If you found zero errors, check again more carefully, or try a more specific local topic. Errors cluster in references, numbers and local details. That's where your checking should concentrate.",
-        "id": "Kalau kamu tidak menemukan satu kesalahan pun, cek lagi dengan lebih teliti, atau coba topik lokal yang lebih spesifik. Kesalahan menumpuk di referensi, angka, dan detail lokal. Di sanalah pengecekanmu sebaiknya dipusatkan."
+        "id": "Kalau kamu tidak menemukan satu kesalahan pun, cek lagi dengan lebih teliti, atau coba topik lokal yang lebih spesifik. Kesalahan paling banyak muncul pada referensi, angka, dan detail lokal. Pusatkan pengecekanmu di sana."
        }
       },
       {
@@ -36208,7 +36208,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Rules you write yourself are rules you'll remember under deadline pressure. Review them when you start any new course, internship or job.",
-        "id": "Aturan yang kamu tulis sendiri adalah aturan yang akan kamu ingat saat dikejar tenggat. Tinjau lagi setiap kali kamu memulai mata kuliah, magang, atau pekerjaan baru."
+        "id": "Aturan yang kamu tulis sendiri adalah aturan yang kamu ingat saat dikejar tenggat. Tinjau lagi setiap kali kamu memulai mata kuliah, magang, atau pekerjaan baru."
        }
       },
       {
@@ -36218,11 +36218,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Choose five of your mapped tasks that you can judge yourself. Run each through an AI tool twice, score each output 1–5, and mark Inside, Edge or Outside. Note two surprises.",
-        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Jalankan masing-masing dua kali lewat alat AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkan."
+        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Kerjakan masing-masing dua kali dengan aplikasi AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkanmu."
        },
        "debrief": {
         "en": "Surprises are the point. Most people find AI better than expected at one thing and worse at something that looked easier. Set a reminder to re-test in three months.",
-        "id": "Justru kejutan itulah intinya. Sebagian besar orang mendapati AI lebih bagus dari dugaan di satu hal dan lebih buruk di hal yang tampak lebih mudah. Pasang pengingat untuk menguji ulang tiga bulan lagi."
+        "id": "Hal yang mengejutkan itulah intinya. Kebanyakan orang mendapati bahwa AI lebih bagus dari dugaan di satu hal, dan lebih buruk di hal lain yang tampak lebih mudah. Pasang pengingat untuk menguji ulang tiga bulan lagi."
        }
       }
      ],
@@ -36302,7 +36302,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Confident, plausible output that is false: invented facts or references.",
-        "id": "Hasil yang disampaikan dengan yakin dan terdengar masuk akal tetapi salah: fakta atau referensi karangan."
+        "id": "Hasil yang disampaikan dengan yakin dan terdengar masuk akal, tetapi salah: fakta atau referensi yang dikarang."
        }
       },
       {
@@ -36312,7 +36312,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The uneven boundary between tasks AI does well and tasks it quietly fails at.",
-        "id": "Batas tidak rata antara tugas yang dikerjakan AI dengan baik dan tugas yang diam-diam gagal dikerjakannya."
+        "id": "Batas yang tidak rata antara tugas yang dikerjakan AI dengan baik dan tugas yang gagal dikerjakannya tanpa terlihat."
        }
       },
       {
@@ -36328,11 +36328,11 @@ window.MT_LMS['the-map'] = {
       {
        "term": {
         "en": "task exposure",
-        "id": "paparan tugas"
+        "id": "pengaruh AI pada tugas"
        },
        "def": {
         "en": "How much a task is affected by AI: do, assist, or human-led.",
-        "id": "Seberapa besar sebuah tugas dipengaruhi AI: dikerjakan, dibantu, atau dipimpin manusia."
+        "id": "Seberapa besar AI memengaruhi sebuah tugas: bisa dikerjakan AI, dibantu AI, atau dipimpin manusia."
        }
       },
       {
@@ -36362,7 +36362,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The uneven boundary between tasks AI does well and tasks it quietly fails at.",
-        "id": "Batas tidak rata antara tugas yang dikerjakan AI dengan baik dan tugas yang diam-diam gagal dikerjakannya."
+        "id": "Batas yang tidak rata antara tugas yang dikerjakan AI dengan baik dan tugas yang gagal dikerjakannya tanpa terlihat."
        }
       }
      ],
@@ -36370,7 +36370,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Dina asks an AI tool for five journal articles supporting her hypothesis and gets five well-formatted citations. What should she do first?",
-        "id": "Dina meminta alat AI memberinya lima artikel jurnal yang mendukung hipotesisnya dan mendapat lima sitasi yang formatnya rapi. Apa yang sebaiknya ia lakukan lebih dulu?"
+        "id": "Dina meminta aplikasi AI memberinya lima artikel jurnal yang mendukung hipotesisnya, dan mendapat lima sitasi dengan format yang rapi. Apa yang sebaiknya ia lakukan lebih dulu?"
        },
        "options": [
         {
@@ -36393,7 +36393,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Models generate plausible text and can invent references; their self-checks can rationalise errors.",
-        "id": "Model menghasilkan teks yang masuk akal dan bisa mengarang referensi; pengecekan oleh model itu sendiri bisa membenarkan kesalahan."
+        "id": "Model menghasilkan teks yang terdengar masuk akal dan bisa mengarang referensi; kalau diminta mengecek dirinya sendiri, model bisa membenarkan kesalahannya."
        }
       },
       {
@@ -36408,7 +36408,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "AI mainly changes tasks within jobs; systems such as regulation and trust slow full replacement",
-         "id": "AI terutama mengubah tugas di dalam pekerjaan; sistem seperti regulasi dan kepercayaan memperlambat penggantian penuh"
+         "id": "AI terutama mengubah tugas di dalam pekerjaan; hal-hal seperti regulasi dan kepercayaan memperlambat penggantian seluruh pekerjaan"
         },
         {
          "en": "AI affects only low-paid manual jobs",
@@ -36428,7 +36428,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "At your internship you're asked to summarise a client contract quickly. There's no stated AI policy. Best action?",
-        "id": "Di tempat magang, kamu diminta meringkas kontrak klien dengan cepat. Tidak ada kebijakan AI yang tertulis. Tindakan terbaiknya?"
+        "id": "Di tempat magang, kamu diminta meringkas kontrak klien dengan cepat. Tidak ada kebijakan AI yang tertulis. Apa tindakan terbaiknya?"
        },
        "options": [
         {
@@ -36437,7 +36437,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Ask your supervisor whether, and which, AI tool is approved for client documents first",
-         "id": "Tanyakan dulu kepada atasanmu apakah boleh memakai AI, dan alat mana yang disetujui untuk dokumen klien"
+         "id": "Tanyakan dulu kepada atasanmu apakah boleh memakai AI, dan aplikasi mana yang disetujui untuk dokumen klien"
         },
         {
          "en": "Delete the client name, then paste it anywhere",
@@ -36457,7 +36457,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "A lecturer says a detector flagged your self-written essay as “80% AI”. Best response?",
-        "id": "Seorang dosen bilang detektor menandai esai yang kamu tulis sendiri sebagai \"80% AI\". Tanggapan terbaiknya?"
+        "id": "Seorang dosen mengatakan bahwa detektor menandai esai yang kamu tulis sendiri sebagai \"80% AI\". Apa tanggapan terbaiknya?"
        },
        "options": [
         {
@@ -36509,13 +36509,13 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "It is tedious, low-stakes and easy to verify. Personal and value-laden decisions stay human by choice.",
-        "id": "Tugas itu membosankan, taruhannya kecil, dan mudah diverifikasi. Keputusan yang bersifat pribadi dan sarat nilai tetap di tangan manusia karena dipilih."
+        "id": "Tugas itu membosankan, risikonya kecil, dan mudah diverifikasi. Keputusan yang bersifat pribadi dan sarat nilai tetap di tangan manusia karena dipilih."
        }
       },
       {
        "q": {
         "en": "An AI screening tool rates candidates from certain regions lower, although region isn't an input. Most likely explanation?",
-        "id": "Sebuah alat AI penyaring kandidat memberi nilai lebih rendah kepada kandidat dari daerah tertentu, padahal daerah tidak dimasukkan sebagai data. Penjelasan yang paling mungkin?"
+        "id": "Sebuah aplikasi AI penyaring kandidat memberi nilai lebih rendah kepada kandidat dari daerah tertentu, padahal daerah tidak dimasukkan sebagai data. Apa penjelasan yang paling mungkin?"
        },
        "options": [
         {
@@ -36538,7 +36538,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Fairness through unawareness fails; run swap tests and keep human review.",
-        "id": "\"Adil karena tidak tahu\" tidak berhasil; jalankan uji tukar dan pertahankan tinjauan oleh manusia."
+        "id": "\"Adil karena tidak tahu\" tidak berhasil; jalankan uji tukar dan tetap libatkan manusia untuk meninjau hasilnya."
        }
       }
      ],
@@ -36551,7 +36551,7 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "Task Exposure Map, edge test, AI Use Log with CEK-5 and your AI Use Rules. Stored on this device; no AI is called from this page.",
-       "id": "Peta Paparan Tugas, uji batas kemampuan AI, Log Penggunaan AI dengan CEK-5, dan Aturan Penggunaan AI-mu. Tersimpan di perangkat ini; halaman ini tidak memanggil AI apa pun."
+       "id": "Peta Tugas dan AI, uji batas kemampuan AI, Log Penggunaan AI dengan CEK-5, dan Aturan Penggunaan AI-mu. Tersimpan di perangkat ini; halaman ini tidak memanggil AI apa pun."
       },
       "sections": [
        {
@@ -36593,7 +36593,7 @@ window.MT_LMS['the-map'] = {
           "id": "bets",
           "label": {
            "en": "Three skill bets: one human-led · one verification-critical AI-assisted · one AI-literacy",
-           "id": "Tiga taruhan keterampilan: satu dipimpin manusia · satu dibantu AI yang verifikasinya krusial · satu literasi AI"
+           "id": "Tiga taruhan keterampilan: satu dipimpin manusia · satu dibantu AI yang verifikasinya harus kukuasai · satu literasi AI"
           },
           "hint": {
            "en": "",
@@ -36621,7 +36621,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 12 Oct · meeting agenda draft · yes (approved tool) · yes · noted in file · one wrong date",
-           "id": "mis. 12 Okt · draf agenda rapat · ya (alat yang disetujui) · ya · dicatat di berkas · satu tanggal salah"
+           "id": "mis. 12 Okt · draf agenda rapat · ya (aplikasi yang disetujui) · ya · dicatat di berkas · satu tanggal salah"
           },
           "rows": 4
          },
@@ -36633,7 +36633,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 1) check the RPS before any graded use · 2) approved tool only at work · 3) never other people's personal data · 4) one disclosure line in every file · 5) 10 minutes of my own outline first",
-           "id": "mis. 1) cek RPS sebelum memakai AI untuk tugas yang dinilai · 2) di tempat kerja hanya alat yang disetujui · 3) tidak pernah data pribadi orang lain · 4) satu kalimat keterbukaan di setiap berkas · 5) 10 menit kerangka sendiri lebih dulu"
+           "id": "mis. 1) cek RPS sebelum memakai AI untuk tugas yang dinilai · 2) di tempat kerja hanya aplikasi yang disetujui · 3) tidak pernah mengunggah data pribadi orang lain · 4) satu kalimat keterbukaan di setiap berkas · 5) 10 menit menulis kerangka sendiri lebih dulu"
           },
           "rows": 5
          }
@@ -36648,7 +36648,7 @@ window.MT_LMS['the-map'] = {
       },
       "lead": {
        "en": "Cards, templates and scripts. Everything stays on your device; nothing here calls an AI.",
-       "id": "Kartu, templat, dan naskah. Semuanya tersimpan di perangkatmu; tidak ada yang memanggil AI di sini."
+       "id": "Kartu, templat, dan contoh kalimat. Semuanya tersimpan di perangkatmu; tidak ada yang memanggil AI di sini."
       },
       "items": [
        {
@@ -36701,7 +36701,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Disclosure line: “AI tool used for [purpose]; all content verified and revised by me.”",
-          "id": "Kalimat keterbukaan: \"Alat AI dipakai untuk [tujuan]; seluruh isi sudah saya verifikasi dan revisi.\""
+          "id": "Kalimat keterbukaan: \"Aplikasi AI dipakai untuk [tujuan]; seluruh isi sudah saya verifikasi dan revisi.\""
          }
         ]
        },
@@ -39006,7 +39006,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A working professional's digital toolkit has five stations: capture, calendar, files, focus, and a professional inbox. This lesson sets up each one in under an hour in total, using free tools you already have, then drills the habits that keep them running.",
-      "id": "Perangkat digital seorang profesional punya lima pos: penampung, kalender, berkas, fokus, dan kotak masuk profesional. Pelajaran ini menyiapkan masing-masing dalam waktu kurang dari satu jam secara keseluruhan, dengan alat gratis yang sudah kamu punya, lalu melatih kebiasaan yang membuat semuanya terus berjalan."
+      "id": "Perangkat kerja digital seorang profesional terdiri atas lima pos: penampung, kalender, berkas, fokus, dan kotak masuk profesional. Pelajaran ini membantumu menyiapkan kelimanya dalam waktu kurang dari satu jam, dengan aplikasi gratis yang sudah kamu punya, lalu melatih kebiasaan yang membuat semuanya terus berjalan."
      },
      "objectives": [
       {
@@ -39015,7 +39015,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Make the calendar the single source of truth for time, including important-not-urgent blocks.",
-       "id": "Menjadikan kalender satu-satunya sumber kebenaran soal waktu, termasuk blok penting-tapi-tidak-mendesak."
+       "id": "Menjadikan kalender satu-satunya acuan soal waktu, termasuk blok untuk hal yang penting tetapi tidak mendesak."
       },
       {
        "en": "Set up file hygiene and a distraction-resistant focus configuration.",
@@ -39023,13 +39023,13 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Hold a weekly review and run focus blocks sized to your current capacity, with AI placed inside your stations under your own rules.",
-       "id": "Menjalankan tinjauan mingguan dan blok fokus yang disesuaikan dengan kapasitasmu saat ini, dengan AI ditempatkan di dalam pos-posmu sesuai aturanmu sendiri."
+       "id": "Menjalankan tinjauan mingguan dan blok fokus yang disesuaikan dengan kemampuanmu saat ini, dengan AI ditempatkan di dalam pos-posmu sesuai aturanmu sendiri."
       }
      ],
      "takeaways": [
       {
        "en": "The system's job is to be trusted: one capture point, processed daily, is what lets your brain stop rehearsing commitments.",
-       "id": "Tugas sistem ini adalah untuk dipercaya: satu titik penampung yang diolah setiap hari itulah yang membuat otakmu berhenti terus mengingat-ingat komitmen."
+       "id": "Sebuah sistem harus bisa dipercaya: satu tempat penampung yang diolah setiap hari membuat otakmu berhenti mengingat-ingat semua janji."
       },
       {
        "en": "If it is not in the calendar, it is not real; if it is, defend it.",
@@ -39041,11 +39041,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Train focus like fitness: start with the block length you can actually hold, then add five minutes a week.",
-       "id": "Latih fokus seperti melatih kebugaran: mulai dari panjang blok yang benar-benar bisa kamu jalani, lalu tambah lima menit setiap minggu."
+       "id": "Latih fokus seperti melatih kebugaran: mulai dari durasi yang sanggup kamu jalani, lalu tambah lima menit seminggu."
       },
       {
        "en": "The weekly review is where the system, your energy and your relationships meet. Twenty minutes, every week.",
-       "id": "Tinjauan mingguan adalah tempat sistem, energi, dan relasimu bertemu. Dua puluh menit, setiap minggu."
+       "id": "Tinjauan mingguan menghubungkan sistem, energi, dan relasimu. Dua puluh menit, setiap minggu."
       }
      ],
      "sections": [
@@ -39057,7 +39057,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Capture:</b> one notes app inbox where every task, promise and idea lands within ten seconds of arriving, processed into the calendar or a list every evening. <b>Calendar:</b> classes, deadlines, important-not-urgent blocks, and travel time between them; anything with a date lives here, nowhere else. <b>Files:</b> one cloud root with a shallow, predictable structure (Career/CV, Career/Applications, Uni/Semester-6, Projects/x) and filenames that sort: 2026-08-cv-dataanalyst-v3. <b>Focus:</b> notifications off by default with a small allowlist of humans, phone physically away during blocks, one site-blocker profile for deep work. <b>Professional inbox:</b> an email address that would look fine on a CV, checked twice daily at set times rather than continuously.",
-        "id": "<b>Penampung:</b> satu kotak masuk di aplikasi catatan tempat setiap tugas, janji, dan ide mendarat dalam sepuluh detik sejak muncul, lalu diolah ke kalender atau daftar setiap malam. <b>Kalender:</b> jadwal kuliah, tenggat, blok penting-tapi-tidak-mendesak, dan waktu perjalanan di antaranya; apa pun yang punya tanggal tinggal di sini, tidak di tempat lain. <b>Berkas:</b> satu folder utama di cloud dengan struktur yang dangkal dan mudah ditebak (Career/CV, Career/Applications, Uni/Semester-6, Projects/x) dan nama berkas yang bisa diurutkan: 2026-08-cv-dataanalyst-v3. <b>Fokus:</b> notifikasi mati secara bawaan dengan daftar kecil orang yang boleh menghubungi, ponsel disimpan jauh secara fisik selama blok fokus, dan satu profil pemblokir situs untuk kerja mendalam. <b>Kotak masuk profesional:</b> alamat email yang pantas dicantumkan di CV, dicek dua kali sehari di jam yang sudah ditentukan, bukan terus-menerus."
+        "id": "<b>Penampung:</b> satu tempat di aplikasi catatan untuk mencatat setiap tugas, janji, dan ide dalam sepuluh detik sejak muncul, lalu dipindahkan ke kalender atau daftar tugas setiap malam. <b>Kalender:</b> jadwal kuliah, tenggat, blok untuk hal yang penting tetapi tidak mendesak, dan waktu perjalanan; semua yang punya tanggal dicatat di sini, tidak di tempat lain. <b>Berkas:</b> satu folder utama di cloud dengan struktur yang sederhana dan mudah ditebak (Career/CV, Career/Applications, Uni/Semester-6, Projects/x) dan nama berkas yang bisa diurutkan: 2026-08-cv-dataanalyst-v3. <b>Fokus:</b> notifikasi dimatikan, kecuali dari beberapa orang yang kamu tentukan; ponsel dijauhkan selama blok fokus; dan satu profil pemblokir situs untuk kerja yang butuh konsentrasi. <b>Kotak masuk profesional:</b> alamat email yang pantas dicantumkan di CV, dicek dua kali sehari pada jam yang sudah ditentukan, bukan terus-menerus."
        }
       },
       {
@@ -39068,26 +39068,26 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The <i>Focus</i> station sets up the environment. This section is about the work done inside it. Studies of expert performers find the same pattern again and again: they work in blocks of concentrated effort, rarely hold intense concentration much beyond about two hours, and take real breaks between blocks. <b>How to run a block:</b> (1) Write one concrete objective (“draft 300 words of Section 2.3”, not “work on final-year thesis”). (2) Put the phone out of sight, in a bag, another room or a library locker. Face-down on the desk is weaker. (3) Run a timer. (4) Take a real break: water, a short walk, a stretch. Not a feed. (5) Log your output and effort (1–10).",
-        "id": "Pos <i>Fokus</i> menyiapkan lingkungannya. Bagian ini membahas pekerjaan yang dilakukan di dalamnya. Penelitian tentang para ahli berulang kali menemukan pola yang sama: mereka bekerja dalam blok-blok usaha yang terkonsentrasi, jarang mempertahankan konsentrasi tinggi lebih lama dari sekitar dua jam, dan mengambil jeda yang sungguhan di antara blok. <b>Cara menjalankan satu blok:</b> (1) Tulis satu sasaran yang konkret (\"menulis draf 300 kata untuk Subbab 2.3\", bukan \"mengerjakan skripsi\"). (2) Simpan ponsel di luar pandangan: di dalam tas, di ruangan lain, atau di loker perpustakaan. Ditelungkupkan di meja kurang ampuh. (3) Nyalakan pengatur waktu. (4) Ambil jeda yang sungguhan: minum air, jalan sebentar, peregangan. Bukan menggulir media sosial. (5) Catat hasil dan usahamu (1–10)."
+        "id": "Pos <i>Fokus</i> menyiapkan lingkungannya. Bagian ini membahas cara bekerja di dalamnya. Penelitian tentang para ahli berulang kali menemukan pola yang sama: mereka bekerja dalam blok-blok dengan konsentrasi penuh, jarang bisa mempertahankan konsentrasi tinggi lebih dari sekitar dua jam, dan benar-benar beristirahat di antara blok. <b>Cara menjalankan satu blok:</b> (1) Tulis satu sasaran yang konkret (\"menulis draf 300 kata untuk Subbab 2.3\", bukan \"mengerjakan skripsi\"). (2) Simpan ponsel di tempat yang tidak terlihat: di dalam tas, di ruangan lain, atau di loker perpustakaan. Menelungkupkannya di meja kurang ampuh. (3) Nyalakan pengatur waktu. (4) Ambil jeda sungguhan: minum air, jalan sebentar, peregangan, bukan menggulir media sosial. (5) Catat hasilnya dan seberapa berat usahanya (1–10)."
        },
        "bullets": [
         {
          "en": "<b>Size it to your real capacity.</b> If you can currently hold 15 minutes, start at 15–25 and add five minutes a week when you complete 80% of your blocks. Starting with 90-minute blocks is like starting a running plan with a marathon (5.1). Cap it at about four or five deep blocks a day.",
-         "id": "<b>Sesuaikan dengan kapasitasmu yang sebenarnya.</b> Kalau saat ini kamu bisa bertahan 15 menit, mulailah dari 15–25 menit dan tambahkan lima menit setiap minggu ketika kamu berhasil menyelesaikan 80% blokmu. Memulai dengan blok 90 menit sama seperti memulai program lari dengan maraton (5.1). Batasi sekitar empat atau lima blok kerja mendalam sehari."
+         "id": "<b>Sesuaikan dengan kemampuanmu yang sebenarnya.</b> Kalau saat ini kamu sanggup fokus 15 menit, mulailah dari 15–25 menit dan tambah lima menit setiap minggu kalau kamu berhasil menyelesaikan 80% blokmu. Memulai dengan blok 90 menit sama seperti memulai program lari dengan maraton (Pelajaran 5.1). Batasi sekitar empat atau lima blok kerja mendalam sehari."
         },
         {
          "en": "<b>Put hard work in your alert hours.</b> For three days, rate your alertness 1–5 every two hours. Then put deep blocks in your peaks and admin in your troughs. Larks and owls are both real. Don't copy a CEO's 4:30 a.m. routine if you're an owl.",
-         "id": "<b>Taruh pekerjaan berat di jam-jam paling segarmu.</b> Selama tiga hari, beri nilai kesegaranmu 1–5 setiap dua jam. Lalu taruh blok kerja mendalam di jam puncakmu dan urusan administrasi di jam-jam lesu. Tipe pagi dan tipe malam sama-sama nyata. Jangan meniru rutinitas jam 4.30 pagi seorang CEO kalau kamu tipe malam."
+         "id": "<b>Kerjakan tugas berat pada jam ketika kamu paling segar.</b> Selama tiga hari, beri nilai kesegaranmu 1–5 setiap dua jam. Lalu jadwalkan blok kerja mendalam pada jam puncakmu, dan urusan administrasi pada jam lesumu. Ada orang yang lebih segar di pagi hari, ada yang di malam hari; keduanya wajar. Jangan meniru rutinitas jam 4.30 pagi seorang CEO kalau kamu lebih segar di malam hari."
         },
         {
          "en": "<b>Single-task.</b> Switching between tasks has real costs. During a block, close everything that isn't the task.",
-         "id": "<b>Kerjakan satu hal.</b> Berpindah-pindah tugas punya biaya yang nyata. Selama satu blok, tutup semua yang bukan tugas itu."
+         "id": "<b>Kerjakan satu hal.</b> Berpindah-pindah tugas menguras waktu dan tenaga. Selama satu blok, tutup semua yang bukan tugas itu."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the principle of concentrated blocks with real breaks is well supported; the precise durations are practitioner estimates. The research on a phone's mere presence is mixed, but the habit is cheap and harmless.</i>",
-         "id": "<i>Catatan bukti: prinsip blok konsentrasi dengan jeda yang sungguhan didukung dengan baik; durasi tepatnya adalah perkiraan para praktisi. Penelitian tentang pengaruh sekadar keberadaan ponsel masih beragam, tetapi kebiasaan ini murah dan tidak merugikan.</i>"
+         "id": "<i>Catatan bukti: prinsip blok konsentrasi dengan jeda sungguhan didukung bukti yang kuat; durasi persisnya adalah perkiraan para praktisi. Hasil penelitian tentang pengaruh keberadaan ponsel di dekatmu masih beragam, tetapi kebiasaan ini murah dan tidak merugikan.</i>"
         }
        ]
       },
@@ -39099,12 +39099,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The five stations need maintenance. The evening process from the Capture station handles the daily part (capture into calendar or list). The weekly review is the 20-minute version that also connects the rest of Module 5. <b>The 20-minute weekly review:</b> (1) <b>Clear (5 min):</b> empty capture, chats and screenshots into calendar or list; archive finished files. (2) <b>Look back (5 min):</b> what got done; focus blocks completed; energy score this week (5.1); cool-down days (5.2). (3) <b>Look ahead (7 min):</b> deadlines for the next two weeks. Plan the shape of the week: hard days, easy days and one off-block (the stretch-and-recover cycle). Book focus blocks in your peak hours. Book one relationship action (5.3) and one learning-loop hour (5.5). (4) <b>Adjust (3 min):</b> if something keeps slipping, shrink it, delegate it, or decide it's not a priority. Don't keep scheduling it to fail.",
-        "id": "Kelima pos itu butuh perawatan. Proses malam hari dari pos Penampung menangani bagian hariannya (memindahkan isi penampung ke kalender atau daftar). Tinjauan mingguan adalah versi 20 menit yang juga menghubungkan bagian-bagian lain dari Modul 5. <b>Tinjauan mingguan 20 menit:</b> (1) <b>Bersihkan (5 menit):</b> kosongkan penampung, chat, dan tangkapan layar ke kalender atau daftar; arsipkan berkas yang sudah selesai. (2) <b>Lihat ke belakang (5 menit):</b> apa yang sudah selesai; blok fokus yang berhasil dijalankan; skor energi minggu ini (5.1); hari-hari pendinginan (5.2). (3) <b>Lihat ke depan (7 menit):</b> tenggat dua minggu ke depan. Rencanakan bentuk minggunya: hari berat, hari ringan, dan satu blok libur (siklus dorong-pulih). Jadwalkan blok fokus di jam puncakmu. Jadwalkan satu tindakan relasi (5.3) dan satu jam siklus belajar (5.5). (4) <b>Sesuaikan (3 menit):</b> kalau ada yang terus tergelincir, kecilkan, delegasikan, atau putuskan bahwa itu bukan prioritas. Jangan terus menjadwalkannya hanya untuk gagal lagi."
+        "id": "Kelima pos itu perlu dirawat. Rutinitas malam di pos Penampung mengurus bagian hariannya (memindahkan isi penampung ke kalender atau daftar tugas). Tinjauan mingguan adalah versi 20 menit yang sekaligus menghubungkan bagian lain di Modul 5. <b>Tinjauan mingguan 20 menit:</b> (1) <b>Bersihkan (5 menit):</b> pindahkan isi penampung, chat, dan tangkapan layar ke kalender atau daftar tugas; arsipkan berkas yang sudah selesai. (2) <b>Lihat ke belakang (5 menit):</b> apa yang sudah selesai; blok fokus yang berhasil dijalankan; skor energi minggu ini (Pelajaran 5.1); berapa hari kamu melakukan pendinginan (Pelajaran 5.2). (3) <b>Lihat ke depan (7 menit):</b> tenggat dua minggu ke depan. Rencanakan pola minggumu: hari berat, hari ringan, dan satu blok libur (siklus dorong-pulih). Jadwalkan blok fokus pada jam puncakmu. Jadwalkan satu tindakan untuk menjaga relasi (Pelajaran 5.3) dan satu jam siklus belajar (Pelajaran 5.5). (4) <b>Sesuaikan (3 menit):</b> kalau ada yang terus tertunda, perkecil, serahkan kepada orang lain, atau putuskan bahwa itu bukan prioritas. Jangan terus menjadwalkannya hanya untuk gagal lagi."
        },
        "after": [
         {
          "en": "<b>When:</b> the same slot every week (for example, Sunday 19:00 or Friday 16:30), with the phone away.",
-         "id": "<b>Kapan:</b> di slot yang sama setiap minggu (misalnya Minggu 19:00 atau Jumat 16:30), dengan ponsel disimpan jauh."
+         "id": "<b>Kapan:</b> pada waktu yang sama setiap minggu (misalnya Minggu 19:00 atau Jumat 16:30), dengan ponsel dijauhkan."
         }
        ]
       },
@@ -39116,7 +39116,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A tool is not a goal. AI is not a station. It is a helper inside each station, under the three gates and CEK-5 from Lesson 5.6.",
-        "id": "Alat bukanlah tujuan. AI bukan sebuah pos. AI adalah pembantu di dalam setiap pos, di bawah tiga pintu dan CEK-5 dari Pelajaran 5.6."
+        "id": "Aplikasi bukanlah tujuan. AI bukan sebuah pos. AI adalah pembantu di dalam setiap pos, dan tetap tunduk pada tiga pintu dan CEK-5 dari Pelajaran 5.6."
        },
        "table": {
         "cols": [
@@ -39183,7 +39183,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Quiz you at the end of a block; explain a concept you're stuck on after your timed struggle",
-           "id": "Mengujimu di akhir blok; menjelaskan konsep yang membuatmu mentok setelah waktu bergulatmu habis"
+           "id": "Mengujimu di akhir blok; menjelaskan konsep yang masih membuatmu buntu setelah kamu berusaha sendiri"
           },
           {
            "en": "Think first; use it as a tutor, not a ghostwriter",
@@ -39201,7 +39201,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Read every word before sending; no client data in consumer tools; disclose where required",
-           "id": "Baca setiap kata sebelum mengirim; tanpa data klien di alat konsumen; ungkapkan pemakaiannya bila diwajibkan"
+           "id": "Baca setiap kata sebelum mengirim; jangan masukkan data klien ke aplikasi umum; ungkapkan pemakaiannya kalau diwajibkan"
           }
          ]
         ],
@@ -39210,7 +39210,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Log it.</b> The AI Use Log (5.6) records each meaningful use: the task, whether policy was checked, whether CEK-5 was run, and whether use was disclosed. It also builds the record you may need for a final-year thesis supervisor or an internship review.",
-         "id": "<b>Catat.</b> Log Penggunaan AI (5.6) merekam setiap pemakaian yang berarti: tugasnya, apakah kebijakan sudah dicek, apakah CEK-5 sudah dijalankan, dan apakah pemakaiannya sudah diungkapkan. Log ini juga membangun catatan yang mungkin kamu perlukan untuk dosen pembimbing skripsi atau evaluasi magang."
+         "id": "<b>Catat.</b> Log Penggunaan AI (Pelajaran 5.6) mencatat setiap pemakaian yang penting: tugasnya, apakah kebijakan sudah dicek, apakah CEK-5 sudah dijalankan, dan apakah pemakaiannya sudah diungkapkan. Log ini sekaligus menjadi catatan yang mungkin kamu perlukan untuk dosen pembimbing skripsi atau evaluasi magang."
         }
        ]
       },
@@ -39222,24 +39222,24 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Many recommendation and notification systems are built to maximise the time you spend on them, not your long-term interest. Your settings can do some of the protecting today.",
-        "id": "Banyak sistem rekomendasi dan notifikasi dibangun untuk memaksimalkan waktu yang kamu habiskan di dalamnya, bukan kepentingan jangka panjangmu. Pengaturan ponselmu bisa melakukan sebagian perlindungan itu sejak hari ini."
+        "id": "Banyak sistem rekomendasi dan notifikasi dirancang supaya kamu menghabiskan waktu selama mungkin di dalamnya, bukan demi kepentingan jangka panjangmu. Pengaturan ponselmu bisa memberi sebagian perlindungan itu mulai hari ini."
        },
        "bullets": [
         {
          "en": "<b>Notifications off by default</b>, with a small allowlist of humans (already in the Focus station). Group chats muted except for named mentions.",
-         "id": "<b>Notifikasi mati secara bawaan</b>, dengan daftar kecil orang yang boleh menghubungi (sudah ada di pos Fokus). Grup chat dibisukan kecuali kalau namamu disebut."
+         "id": "<b>Notifikasi dimatikan</b>, kecuali dari beberapa orang yang kamu tentukan (sudah ada di pos Fokus). Grup chat dibisukan kecuali kalau namamu disebut."
         },
         {
          "en": "<b>A wind-down boundary.</b> No screens in bed; a physical alarm clock (5.1). Phone charging outside the room if possible.",
-         "id": "<b>Batas sebelum tidur.</b> Tanpa layar di tempat tidur; pakai jam weker (5.1). Isi daya ponsel di luar kamar kalau memungkinkan."
+         "id": "<b>Batas sebelum tidur.</b> Tidak ada layar di tempat tidur; pakai jam weker (Pelajaran 5.1). Isi daya ponsel di luar kamar kalau memungkinkan."
         },
         {
          "en": "<b>Comparison audit.</b> For one week, after each LinkedIn or Instagram session, note whether your attention went to the score: comparing yourself with others, or worrying about how things will turn out (5.2's attention map). Mute the five accounts that most reliably take you there. Replace one scroll a day with a toward action: message one person in your network, or spend 20 minutes on your portfolio.",
-         "id": "<b>Audit perbandingan.</b> Selama satu minggu, setiap selesai membuka LinkedIn atau Instagram, catat apakah perhatianmu pindah ke skor: membandingkan diri dengan orang lain, atau mengkhawatirkan hasil akhirnya (peta perhatian di 5.2). Bisukan lima akun yang paling sering membawamu ke sana. Ganti satu sesi menggulir per hari dengan satu tindakan ke arah nilaimu: kirim pesan ke satu orang di jaringanmu, atau habiskan 20 menit untuk portofoliomu."
+         "id": "<b>Audit membanding-bandingkan.</b> Selama satu minggu, setiap selesai membuka LinkedIn atau Instagram, catat apakah perhatianmu berpindah ke skor: membandingkan diri dengan orang lain, atau mengkhawatirkan hasil (peta perhatian di Pelajaran 5.2). Bisukan lima akun yang paling sering membuatmu begitu. Ganti satu sesi menggulir per hari dengan satu tindakan yang sesuai dengan nilaimu: kirim pesan ke satu orang di jaringanmu, atau luangkan 20 menit untuk portofoliomu."
         },
         {
          "en": "<b>WhatsApp group hygiene.</b> Use numbered replies for decisions (5.4), batch your group reading into your two inbox times, and leave or mute groups that no longer serve you, politely.",
-         "id": "<b>Kebersihan grup WhatsApp.</b> Pakai balasan bernomor untuk keputusan (5.4), kumpulkan waktu membaca grup ke dua jam cek kotak masuk, dan keluar atau bisukan grup yang sudah tidak berguna bagimu, dengan sopan."
+         "id": "<b>Tertib di grup WhatsApp.</b> Pakai balasan bernomor untuk keputusan (Pelajaran 5.4), baca grup hanya pada dua jam cek kotak masukmu, dan keluar dari atau bisukan grup yang sudah tidak berguna bagimu, dengan sopan."
         }
        ]
       },
@@ -39251,7 +39251,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "(1) <b>Turn on two-factor authentication</b> for email, cloud storage, banking and LinkedIn. (2) <b>Use a password manager</b>, or at least unique passwords for email and banking. (3) <b>Back up</b> the Career and Uni folders (3 copies, 2 places, 1 offline or another account). (4) <b>Recognise phishing and job scams.</b> Watch for urgency, requests for fees, requests for your ID (national ID card), OTP codes or bank details over chat, and offers that seem too good. Verify through a second channel. (5) <b>On shared devices</b> (warnet, campus lab, a family laptop), use a private window and log out. (6) <b>Low-data habits.</b> Download large files on Wi-Fi, set cloud sync to “Wi-Fi only”, and use offline-capable notes.",
-        "id": "(1) <b>Aktifkan autentikasi dua faktor</b> untuk email, penyimpanan cloud, perbankan, dan LinkedIn. (2) <b>Pakai pengelola kata sandi</b>, atau setidaknya kata sandi yang berbeda untuk email dan perbankan. (3) <b>Cadangkan</b> folder Career dan Uni (3 salinan, 2 tempat, 1 offline atau di akun lain). (4) <b>Kenali phishing dan penipuan lowongan kerja.</b> Waspadai desakan, permintaan biaya, permintaan KTP, kode OTP, atau data rekening lewat chat, dan tawaran yang terlalu bagus untuk jadi kenyataan. Verifikasi lewat saluran kedua. (5) <b>Di perangkat bersama</b> (warnet, lab kampus, laptop keluarga), pakai jendela pribadi dan keluar dari akun. (6) <b>Kebiasaan hemat kuota.</b> Unduh berkas besar saat terhubung Wi-Fi, atur sinkronisasi cloud ke \"hanya Wi-Fi\", dan pakai aplikasi catatan yang bisa dipakai offline."
+        "id": "(1) <b>Aktifkan autentikasi dua faktor</b> untuk email, penyimpanan cloud, perbankan, dan LinkedIn. (2) <b>Pakai pengelola kata sandi</b>, atau setidaknya kata sandi yang berbeda untuk email dan perbankan. (3) <b>Cadangkan</b> folder Career dan Uni (3 salinan, 2 tempat, 1 offline atau di akun lain). (4) <b>Kenali phishing dan penipuan lowongan kerja.</b> Waspadai desakan, permintaan biaya, permintaan KTP, kode OTP, atau data rekening lewat chat, dan tawaran yang terlalu bagus untuk dipercaya. Verifikasi lewat saluran kedua. (5) <b>Di perangkat bersama</b> (warnet, lab kampus, laptop keluarga), pakai jendela pribadi dan keluar dari akun. (6) <b>Kebiasaan hemat kuota.</b> Unduh berkas besar saat terhubung Wi-Fi, atur sinkronisasi cloud ke \"hanya Wi-Fi\", dan pakai aplikasi catatan yang bisa dipakai offline."
        }
       },
       {
@@ -39267,21 +39267,21 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Size it to your real capacity.</b> If you can currently hold 15 minutes, start at 15–25 and add five minutes a week when you complete 80% of your blocks. Starting with 90-minute blocks is like starting a running plan with a marathon (5.1). Cap it at about four or five deep blocks a day.",
-         "id": "<b>Sesuaikan dengan kapasitasmu yang sebenarnya.</b> Kalau saat ini kamu bisa bertahan 15 menit, mulailah dari 15–25 menit dan tambahkan lima menit setiap minggu ketika kamu berhasil menyelesaikan 80% blokmu. Memulai dengan blok 90 menit sama seperti memulai program lari dengan maraton (5.1). Batasi sekitar empat atau lima blok kerja mendalam sehari."
+         "id": "<b>Sesuaikan dengan kemampuanmu yang sebenarnya.</b> Kalau saat ini kamu sanggup fokus 15 menit, mulailah dari 15–25 menit dan tambah lima menit setiap minggu kalau kamu berhasil menyelesaikan 80% blokmu. Memulai dengan blok 90 menit sama seperti memulai program lari dengan maraton (Pelajaran 5.1). Batasi sekitar empat atau lima blok kerja mendalam sehari."
         },
         {
          "en": "<b>Put hard work in your alert hours.</b> For three days, rate your alertness 1–5 every two hours. Then put deep blocks in your peaks and admin in your troughs. Larks and owls are both real. Don't copy a CEO's 4:30 a.m. routine if you're an owl.",
-         "id": "<b>Taruh pekerjaan berat di jam-jam paling segarmu.</b> Selama tiga hari, beri nilai kesegaranmu 1–5 setiap dua jam. Lalu taruh blok kerja mendalam di jam puncakmu dan urusan administrasi di jam-jam lesu. Tipe pagi dan tipe malam sama-sama nyata. Jangan meniru rutinitas jam 4.30 pagi seorang CEO kalau kamu tipe malam."
+         "id": "<b>Kerjakan tugas berat pada jam ketika kamu paling segar.</b> Selama tiga hari, beri nilai kesegaranmu 1–5 setiap dua jam. Lalu jadwalkan blok kerja mendalam pada jam puncakmu, dan urusan administrasi pada jam lesumu. Ada orang yang lebih segar di pagi hari, ada yang di malam hari; keduanya wajar. Jangan meniru rutinitas jam 4.30 pagi seorang CEO kalau kamu lebih segar di malam hari."
         },
         {
          "en": "<b>Single-task.</b> Switching between tasks has real costs. During a block, close everything that isn't the task.",
-         "id": "<b>Kerjakan satu hal.</b> Berpindah-pindah tugas punya biaya yang nyata. Selama satu blok, tutup semua yang bukan tugas itu."
+         "id": "<b>Kerjakan satu hal.</b> Berpindah-pindah tugas menguras waktu dan tenaga. Selama satu blok, tutup semua yang bukan tugas itu."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the principle of concentrated blocks with real breaks is well supported; the precise durations are practitioner estimates. The research on a phone's mere presence is mixed, but the habit is cheap and harmless.</i>",
-         "id": "<i>Catatan bukti: prinsip blok konsentrasi dengan jeda yang sungguhan didukung dengan baik; durasi tepatnya adalah perkiraan para praktisi. Penelitian tentang pengaruh sekadar keberadaan ponsel masih beragam, tetapi kebiasaan ini murah dan tidak merugikan.</i>"
+         "id": "<i>Catatan bukti: prinsip blok konsentrasi dengan jeda sungguhan didukung bukti yang kuat; durasi persisnya adalah perkiraan para praktisi. Hasil penelitian tentang pengaruh keberadaan ponsel di dekatmu masih beragam, tetapi kebiasaan ini murah dan tidak merugikan.</i>"
         }
        ]
       },
@@ -39293,12 +39293,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The five stations need maintenance. The evening process from the Capture station handles the daily part (capture into calendar or list). The weekly review is the 20-minute version that also connects the rest of Module 5. <b>The 20-minute weekly review:</b> (1) <b>Clear (5 min):</b> empty capture, chats and screenshots into calendar or list; archive finished files. (2) <b>Look back (5 min):</b> what got done; focus blocks completed; battery score this week (5.1); stress-cycle days (5.2). (3) <b>Look ahead (7 min):</b> deadlines for the next two weeks. Plan the shape of the week: hard days, easy days and one off-block (the Growth Equation). Book focus blocks in your peak hours. Book one relationship action (5.3) and one learning-loop hour (5.5). (4) <b>Adjust (3 min):</b> if something keeps slipping, shrink it, delegate it, or decide it's not a priority. Don't keep scheduling it to fail.",
-        "id": "Kelima pos itu butuh perawatan. Proses malam hari dari pos Penampung menangani bagian hariannya (memindahkan isi penampung ke kalender atau daftar). Tinjauan mingguan adalah versi 20 menit yang juga menghubungkan bagian-bagian lain dari Modul 5. <b>Tinjauan mingguan 20 menit:</b> (1) <b>Bersihkan (5 menit):</b> kosongkan penampung, chat, dan tangkapan layar ke kalender atau daftar; arsipkan berkas yang sudah selesai. (2) <b>Lihat ke belakang (5 menit):</b> apa yang sudah selesai; blok fokus yang berhasil dijalankan; skor baterai minggu ini (5.1); hari-hari penuntasan siklus stres (5.2). (3) <b>Lihat ke depan (7 menit):</b> tenggat dua minggu ke depan. Rencanakan bentuk minggunya: hari berat, hari ringan, dan satu blok libur (Persamaan Pertumbuhan). Jadwalkan blok fokus di jam puncakmu. Jadwalkan satu tindakan relasi (5.3) dan satu jam siklus belajar (5.5). (4) <b>Sesuaikan (3 menit):</b> kalau ada yang terus tergelincir, kecilkan, delegasikan, atau putuskan bahwa itu bukan prioritas. Jangan terus menjadwalkannya hanya untuk gagal lagi."
+        "id": "Kelima pos itu butuh perawatan. Proses malam hari dari pos Penampung menangani bagian hariannya (memindahkan isi penampung ke kalender atau daftar). Tinjauan mingguan adalah versi 20 menit yang juga menghubungkan bagian-bagian lain dari Modul 5. <b>Tinjauan mingguan 20 menit:</b> (1) <b>Bersihkan (5 menit):</b> kosongkan penampung, chat, dan tangkapan layar ke kalender atau daftar; arsipkan berkas yang sudah selesai. (2) <b>Lihat ke belakang (5 menit):</b> apa yang sudah selesai; blok fokus yang berhasil dijalankan; skor baterai minggu ini (5.1); hari-hari penuntasan siklus stres (5.2). (3) <b>Lihat ke depan (7 menit):</b> tenggat dua minggu ke depan. Rencanakan bentuk minggunya: hari berat, hari ringan, dan satu blok libur (Persamaan Pertumbuhan). Jadwalkan blok fokus di jam puncakmu. Jadwalkan satu tindakan relasi (5.3) dan satu jam siklus belajar (5.5). (4) <b>Sesuaikan (3 menit):</b> kalau ada yang terus tergelincir, perkecil, delegasikan, atau putuskan bahwa itu bukan prioritas. Jangan terus menjadwalkannya hanya untuk gagal lagi."
        },
        "after": [
         {
          "en": "<b>When:</b> the same slot every week (for example, Sunday 19:00 or Friday 16:30), with the phone away.",
-         "id": "<b>Kapan:</b> di slot yang sama setiap minggu (misalnya Minggu 19:00 atau Jumat 16:30), dengan ponsel disimpan jauh."
+         "id": "<b>Kapan:</b> pada waktu yang sama setiap minggu (misalnya Minggu 19:00 atau Jumat 16:30), dengan ponsel dijauhkan."
         }
        ]
       },
@@ -39377,7 +39377,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Quiz you at the end of a block; explain a concept you're stuck on after your timed struggle",
-           "id": "Mengujimu di akhir blok; menjelaskan konsep yang membuatmu mentok setelah waktu bergulatmu habis"
+           "id": "Mengujimu di akhir blok; menjelaskan konsep yang masih membuatmu buntu setelah kamu berusaha sendiri"
           },
           {
            "en": "Think first; use it as a tutor, not a ghostwriter",
@@ -39395,7 +39395,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Read every word before sending; no client data in consumer tools; disclose where required",
-           "id": "Baca setiap kata sebelum mengirim; tanpa data klien di alat konsumen; ungkapkan pemakaiannya bila diwajibkan"
+           "id": "Baca setiap kata sebelum mengirim; jangan masukkan data klien ke aplikasi umum; ungkapkan pemakaiannya kalau diwajibkan"
           }
          ]
         ],
@@ -39404,7 +39404,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Log it.</b> The AI Use Log (5.6) records each meaningful use: the task, whether policy was checked, whether CEK-5 was run, and whether use was disclosed. It also builds the record you may need for a final-year thesis supervisor or an internship review.",
-         "id": "<b>Catat.</b> Log Penggunaan AI (5.6) merekam setiap pemakaian yang berarti: tugasnya, apakah kebijakan sudah dicek, apakah CEK-5 sudah dijalankan, dan apakah pemakaiannya sudah diungkapkan. Log ini juga membangun catatan yang mungkin kamu perlukan untuk dosen pembimbing skripsi atau evaluasi magang."
+         "id": "<b>Catat.</b> Log Penggunaan AI (Pelajaran 5.6) mencatat setiap pemakaian yang penting: tugasnya, apakah kebijakan sudah dicek, apakah CEK-5 sudah dijalankan, dan apakah pemakaiannya sudah diungkapkan. Log ini sekaligus menjadi catatan yang mungkin kamu perlukan untuk dosen pembimbing skripsi atau evaluasi magang."
         }
        ]
       },
@@ -39421,11 +39421,11 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Notifications off by default</b>, with a small allowlist of humans (already in the Focus station). Group chats muted except for named mentions.",
-         "id": "<b>Notifikasi mati secara bawaan</b>, dengan daftar kecil orang yang boleh menghubungi (sudah ada di pos Fokus). Grup chat dibisukan kecuali kalau namamu disebut."
+         "id": "<b>Notifikasi dimatikan</b>, kecuali dari beberapa orang yang kamu tentukan (sudah ada di pos Fokus). Grup chat dibisukan kecuali kalau namamu disebut."
         },
         {
          "en": "<b>A wind-down boundary.</b> No screens in bed; a physical alarm clock (5.1). Phone charging outside the room if possible.",
-         "id": "<b>Batas sebelum tidur.</b> Tanpa layar di tempat tidur; pakai jam weker (5.1). Isi daya ponsel di luar kamar kalau memungkinkan."
+         "id": "<b>Batas sebelum tidur.</b> Tidak ada layar di tempat tidur; pakai jam weker (Pelajaran 5.1). Isi daya ponsel di luar kamar kalau memungkinkan."
         },
         {
          "en": "<b>Comparison audit.</b> For one week, after each LinkedIn or Instagram session, note whether your attention went orange (comparing yourself to others) or red (worrying about outcomes) (5.2's Focus Circle). Mute the five accounts that most reliably take you there. Replace one scroll a day with a toward action: message one person in your network, or spend 20 minutes on your portfolio.",
@@ -39433,7 +39433,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>WhatsApp group hygiene.</b> Use numbered replies for decisions (5.4), batch your group reading into your two inbox times, and leave or mute groups that no longer serve you, politely.",
-         "id": "<b>Kebersihan grup WhatsApp.</b> Pakai balasan bernomor untuk keputusan (5.4), kumpulkan waktu membaca grup ke dua jam cek kotak masuk, dan keluar atau bisukan grup yang sudah tidak berguna bagimu, dengan sopan."
+         "id": "<b>Tertib di grup WhatsApp.</b> Pakai balasan bernomor untuk keputusan (Pelajaran 5.4), baca grup hanya pada dua jam cek kotak masukmu, dan keluar dari atau bisukan grup yang sudah tidak berguna bagimu, dengan sopan."
         }
        ]
       },
@@ -39450,11 +39450,11 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Scenario.</b> On Monday he messages Bu Wulan: “Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.” That is Reframe from REACH (5.3), from the junior seat.",
-         "id": "<b>Skenario.</b> Hari Senin ia mengirim pesan kepada Bu Wulan: \"Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.\" Itulah mengubah cara pandang terhadap kesalahan dari REACH (5.3), dari kursi junior."
+         "id": "<b>Skenario.</b> Hari Senin ia mengirim pesan kepada Bu Wulan: \"Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.\" Itulah mengubah cara pandang terhadap kesalahan dari REACH (5.3), dari posisi junior."
         },
         {
          "en": "<b>Planner text.</b> This week's review: cleared? · done / blocks / battery / cycle days · next two weeks' shape · relationship action · learning hour · what I'll shrink",
-         "id": "<b>Teks alat bantu.</b> Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / baterai / hari siklus · bentuk dua minggu ke depan · tindakan relasi · jam belajar · apa yang akan kukecilkan"
+         "id": "<b>Teks alat bantu.</b> Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / baterai / hari siklus · bentuk dua minggu ke depan · tindakan relasi · jam belajar · apa yang akan kuperkecil"
         },
         {
          "en": "<b>Resource kit.</b> (1) Look back (5): done · blocks completed · battery score (5.1) · stress-cycle days (5.2) (2) Sources behind the new sections. (3) Pennington, Make Change Work: the tool is not the goal (4) Russell & Norvig, Artificial Intelligence: A Modern Approach: attention systems and personal tools",
@@ -39471,11 +39471,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Create the capture inbox; move every floating commitment from your head, chats and screenshots into it; then transfer everything dated into the calendar, including next week's two important-not-urgent blocks. Reveal the debrief when done.",
-        "id": "Buat kotak masuk penampung; pindahkan setiap komitmen yang masih mengambang di kepala, chat, dan tangkapan layarmu ke sana; lalu pindahkan semua yang bertanggal ke kalender, termasuk dua blok penting-tapi-tidak-mendesak untuk minggu depan. Buka pembahasannya setelah selesai."
+        "id": "Buat penampung; pindahkan ke sana setiap janji dan tugas yang masih tersimpan di kepala, chat, dan tangkapan layarmu; lalu pindahkan semua yang punya tanggal ke kalender, termasuk dua blok untuk hal yang penting tetapi tidak mendesak minggu depan. Buka pembahasannya setelah selesai."
        },
        "debrief": {
         "en": "The uncomfortable part is the first sweep: most people find 20–40 floating commitments and feel the exact moment their background anxiety drops. That relief is the system working. The brain stops using working memory as a to-do list. The maintenance cost is one five-minute evening process; the failure mode is capturing into three places, which recreates the distrust the system exists to remove.",
-        "id": "Bagian yang tidak nyaman adalah sapuan pertamanya: kebanyakan orang menemukan 20–40 komitmen yang mengambang dan merasakan saat yang tepat ketika kecemasan di latar belakang pikirannya turun. Rasa lega itu tanda sistemnya bekerja. Otak berhenti memakai daya ingat jangka pendek sebagai daftar tugas. Biaya perawatannya hanya satu proses malam lima menit; kegagalannya terjadi ketika kamu menampung di tiga tempat, yang menghidupkan lagi rasa tidak percaya yang ingin dihapus sistem ini."
+        "id": "Bagian yang tidak nyaman adalah pengumpulan pertama: kebanyakan orang menemukan 20–40 janji dan tugas yang belum tercatat, dan merasakan kecemasan di latar belakang pikirannya mereda saat itu juga. Rasa lega itu tanda sistemnya bekerja: otak berhenti memakai daya ingat jangka pendek sebagai daftar tugas. Perawatannya hanya rutinitas malam lima menit. Sistem ini gagal kalau kamu menampung di tiga tempat, karena rasa tidak percaya yang ingin dihilangkan sistem ini muncul lagi."
        }
       },
       {
@@ -39485,11 +39485,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Build the folder skeleton, rename your five most-used files to the dated convention, then configure focus: notifications off, human allowlist, one blocker profile. Reveal when done.",
-        "id": "Buat kerangka foldernya, ganti nama lima berkas yang paling sering kamu pakai dengan format bertanggal, lalu atur fokusnya: notifikasi mati, daftar orang yang boleh menghubungi, satu profil pemblokir. Buka pembahasannya setelah selesai."
+        "id": "Buat kerangka foldernya, ganti nama lima berkas yang paling sering kamu pakai dengan format bertanggal, lalu atur fokusnya: notifikasi dimatikan, daftar orang yang tetap boleh menghubungi, satu profil pemblokir. Buka pembahasannya setelah selesai."
        },
        "debrief": {
         "en": "File hygiene pays at exactly two moments: the interview where you need last year's project in ten seconds, and the application deadline where you need cv-v3, not cv-final-final-REAL. The focus configuration does more of the heavy lifting than it appears to: environment design removes hundreds of daily micro-decisions, and each removed decision is willpower saved for actual work.",
-        "id": "Kerapian berkas terbayar tepat di dua momen: wawancara ketika kamu harus menemukan proyek tahun lalu dalam sepuluh detik, dan tenggat lamaran ketika kamu butuh cv-v3, bukan cv-final-final-BENERAN. Pengaturan fokus justru memikul beban yang lebih berat dari kelihatannya: merancang lingkungan menghapus ratusan keputusan kecil setiap hari, dan setiap keputusan yang terhapus berarti tekad yang tersimpan untuk pekerjaan yang sebenarnya."
+        "id": "Kerapian berkas terasa manfaatnya di dua momen: saat wawancara, ketika kamu harus menemukan proyek tahun lalu dalam sepuluh detik, dan saat tenggat lamaran, ketika kamu butuh cv-v3, bukan cv-final-final-BENERAN. Pengaturan fokus lebih besar pengaruhnya daripada kelihatannya: lingkungan yang sudah diatur menghapus ratusan keputusan kecil setiap hari, dan setiap keputusan yang terhapus berarti tenaga yang tersimpan untuk pekerjaan yang sebenarnya."
        }
       },
       {
@@ -39503,7 +39503,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Recruiters meet your digital surface before they meet you. The bar is modest (name-based address, clear photo, signature with name, degree and phone), but missing it is disproportionately expensive because it is read as a preview of your work habits. Batched inbox times are the deeper win: continuous checking fragments attention all day for a message volume that two sessions handle in twenty minutes.",
-        "id": "Perekrut melihat wajah digitalmu sebelum bertemu denganmu. Standarnya sederhana (alamat email berbasis nama, foto yang jelas, tanda tangan berisi nama, gelar, dan nomor telepon), tetapi tidak memenuhinya bisa sangat merugikan karena dianggap gambaran awal kebiasaan kerjamu. Jam cek kotak masuk yang dikumpulkan adalah keuntungan yang lebih dalam: mengecek terus-menerus memecah perhatian sepanjang hari untuk jumlah pesan yang bisa diselesaikan dalam dua sesi selama dua puluh menit."
+        "id": "Perekrut melihat jejak digitalmu sebelum bertemu denganmu. Standarnya sederhana (alamat email berbasis nama, foto yang jelas, tanda tangan berisi nama, gelar, dan nomor telepon), tetapi kalau tidak terpenuhi kerugiannya besar, karena itu dianggap gambaran awal kebiasaan kerjamu. Manfaat yang lebih besar datang dari jam cek kotak masuk yang tetap: mengecek terus-menerus memecah perhatian sepanjang hari, padahal semua pesannya bisa diselesaikan dalam dua sesi dua puluh menit."
        }
       },
       {
@@ -39513,11 +39513,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Rate your alertness every two hours for three days, set your starting block length honestly, and book this week's blocks in your peaks in the plan section below. Add five minutes when you complete 80% of your blocks.",
-        "id": "Beri nilai kesegaranmu setiap dua jam selama tiga hari, tetapkan panjang blok awalmu dengan jujur, lalu jadwalkan blok-blok minggu ini di jam puncakmu di bagian rencana di bawah. Tambahkan lima menit ketika kamu berhasil menyelesaikan 80% blokmu."
+        "id": "Beri nilai kesegaranmu setiap dua jam selama tiga hari, tentukan durasi blok awalmu dengan jujur, lalu jadwalkan blok-blok minggu ini pada jam puncakmu di bagian rencana di bawah. Tambah lima menit kalau kamu berhasil menyelesaikan 80% blokmu."
        },
        "debrief": {
         "en": "Most people overestimate their starting block length by about double. Starting where you are is what makes the next five minutes possible.",
-        "id": "Kebanyakan orang menaksir panjang blok awalnya sekitar dua kali lipat dari kenyataan. Mulai dari posisimu yang sebenarnya itulah yang membuat tambahan lima menit berikutnya mungkin dicapai."
+        "id": "Kebanyakan orang memperkirakan durasi blok awalnya dua kali lebih panjang dari kenyataan. Dengan memulai dari kemampuanmu yang sebenarnya, tambahan lima menit berikutnya menjadi mungkin."
        }
       },
       {
@@ -39527,11 +39527,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Run the four-part review using the card in the resource kit. Pull in your energy reading (5.1), cool-down days (5.2), your chosen relationship action (5.3) and learning-loop hour (5.5), and write the result in the plan section below.",
-        "id": "Jalankan tinjauan empat bagian dengan kartu di perlengkapan. Masukkan catatan energi (5.1), hari-hari pendinginan (5.2), tindakan relasi yang kamu pilih (5.3), dan jam siklus belajar (5.5), lalu tulis hasilnya di bagian rencana di bawah."
+        "id": "Jalankan tinjauan empat bagian dengan kartu di perlengkapan. Masukkan catatan energi (Pelajaran 5.1), jumlah hari pendinginan (5.2), tindakan untuk relasi yang kamu pilih (5.3), dan jam siklus belajar (5.5), lalu tulis hasilnya di bagian rencana di bawah."
        },
        "debrief": {
         "en": "The review often shows that the week was planned for a version of you with a full battery. Plan for the real one. Shrink, but never to zero.",
-        "id": "Tinjauan ini sering menunjukkan bahwa minggumu direncanakan untuk versi dirimu yang baterainya penuh. Rencanakan untuk versi yang sebenarnya. Kecilkan, tetapi jangan pernah sampai nol."
+        "id": "Tinjauan ini sering menunjukkan bahwa minggumu direncanakan untuk dirimu yang sedang penuh tenaga. Rencanakan untuk dirimu yang sebenarnya. Perkecil, tetapi jangan pernah sampai nol."
        }
       },
       {
@@ -39545,7 +39545,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "The review often shows that the week was planned for a version of you with a full battery. Plan for the real one. Shrink, but never to zero.",
-        "id": "Tinjauan ini sering menunjukkan bahwa minggumu direncanakan untuk versi dirimu yang baterainya penuh. Rencanakan untuk versi yang sebenarnya. Kecilkan, tetapi jangan pernah sampai nol."
+        "id": "Tinjauan ini sering menunjukkan bahwa minggumu direncanakan untuk dirimu yang sedang penuh tenaga. Rencanakan untuk dirimu yang sebenarnya. Perkecil, tetapi jangan pernah sampai nol."
        }
       }
      ],
@@ -39558,7 +39558,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Any notes app plus any calendar wins if processed daily. Switching tools is procrastination wearing a productivity costume.",
-         "id": "Aplikasi catatan apa pun ditambah kalender apa pun akan berhasil kalau diolah setiap hari. Gonta-ganti alat adalah menunda pekerjaan yang menyamar sebagai produktivitas."
+         "id": "Aplikasi catatan apa pun ditambah kalender apa pun akan berhasil kalau diolah setiap hari. Gonta-ganti aplikasi adalah menunda pekerjaan yang terlihat seperti produktif."
         }
        },
        {
@@ -39578,7 +39578,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Busy weeks are what the system is for. Shrink the evening process to two minutes, never to zero.",
-         "id": "Minggu yang sibuk justru menjadi alasan sistem ini ada. Kecilkan proses malamnya menjadi dua menit, jangan pernah sampai nol."
+         "id": "Justru untuk minggu yang sibuk sistem ini dibuat. Perkecil rutinitas malamnya menjadi dua menit, jangan pernah sampai nol."
         }
        },
        {
@@ -39608,7 +39608,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Busy weeks are what it's for; do the 5-minute “clear” step at minimum.",
-         "id": "Minggu yang sibuk justru menjadi alasan tinjauan ini ada; setidaknya jalankan langkah \"bersihkan\" 5 menit."
+         "id": "Justru untuk minggu yang sibuk tinjauan ini dibuat; setidaknya jalankan langkah \"bersihkan\" 5 menit."
         }
        },
        {
@@ -39627,7 +39627,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Why does the lesson insist on a single capture point rather than notes scattered across apps?",
-        "id": "Kenapa pelajaran ini menekankan satu titik penampung, bukan catatan yang tersebar di berbagai aplikasi?"
+        "id": "Kenapa pelajaran ini menekankan satu tempat penampung, bukan catatan yang tersebar di berbagai aplikasi?"
        },
        "options": [
         {
@@ -39636,7 +39636,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Because the brain only releases a commitment when it trusts the place it was written will be seen again",
-         "id": "Karena otak baru melepaskan sebuah komitmen ketika ia percaya tempat komitmen itu ditulis akan dilihat lagi"
+         "id": "Karena otak baru mau melepaskan sebuah janji kalau ia percaya catatannya akan dilihat lagi"
         },
         {
          "en": "Because backups are easier from one app",
@@ -39646,7 +39646,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Scattered capture recreates distrust, so the brain keeps rehearsing tasks: the exact load the system exists to remove.",
-        "id": "Penampung yang tersebar menghidupkan lagi rasa tidak percaya, sehingga otak terus mengingat-ingat tugas: tepat beban yang ingin dihapus oleh sistem ini."
+        "id": "Penampung yang tersebar memunculkan lagi rasa tidak percaya, sehingga otak terus mengingat-ingat tugas: justru beban itulah yang ingin dihilangkan sistem ini."
        }
       },
       {
@@ -39661,7 +39661,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Start at 20–25 minutes and add five minutes a week when you complete most blocks",
-         "id": "Mulai dari 20–25 menit dan tambah lima menit setiap minggu ketika kamu berhasil menyelesaikan sebagian besar blok"
+         "id": "Mulai dari 20–25 menit dan tambah lima menit setiap minggu kalau kamu berhasil menyelesaikan sebagian besar blok"
         },
         {
          "en": "Avoid blocks; work whenever you feel focused",
@@ -39710,7 +39710,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "A WhatsApp message offers you a “paid internship” if you send a registration fee and a photo of your national ID card today. Best action?",
-        "id": "Sebuah pesan WhatsApp menawarkan \"magang berbayar\" kalau kamu mengirim biaya pendaftaran dan foto KTP hari ini. Tindakan terbaiknya?"
+        "id": "Sebuah pesan WhatsApp menawarkan \"magang berbayar\" kalau kamu mengirim biaya pendaftaran dan foto KTP hari ini. Apa tindakan terbaiknya?"
        },
        "options": [
         {
@@ -39719,7 +39719,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Treat it as a likely scam: don't pay or send ID; verify through the company's official channel",
-         "id": "Anggap kemungkinan besar penipuan: jangan bayar atau mengirim KTP; verifikasi lewat saluran resmi perusahaan"
+         "id": "Anggap kemungkinan besar penipuan: jangan membayar atau mengirim KTP; verifikasi lewat saluran resmi perusahaan"
         },
         {
          "en": "Send the national ID card but not the fee",
@@ -39739,11 +39739,11 @@ window.MT_LMS['the-map'] = {
      ],
      "outcomeDetail": {
       "en": "By the end you have all five stations working, run focus blocks sized to your real capacity, hold a 20-minute weekly review that connects energy, people and learning, have placed AI responsibly inside each station, and have a basic digital-safety setup.",
-      "id": "Di akhir pelajaran ini, kelima posmu sudah berjalan, kamu menjalankan blok fokus sesuai kapasitasmu yang sebenarnya, melakukan tinjauan mingguan 20 menit yang menghubungkan energi, orang, dan belajar, sudah menempatkan AI secara bertanggung jawab di dalam setiap pos, dan punya pengaturan keamanan digital dasar."
+      "id": "Di akhir pelajaran ini, kelima posmu sudah berjalan, kamu menjalankan blok fokus sesuai kemampuanmu yang sebenarnya, melakukan tinjauan mingguan 20 menit yang menghubungkan energi, relasi, dan belajar, sudah menempatkan AI secara bertanggung jawab di dalam setiap pos, dan punya pengaturan keamanan digital dasar."
      },
      "takeawaysLead": {
       "en": "Three things to carry into the case assignment, where all of Module 5 meets one realistic situation:",
-      "id": "Tiga hal untuk dibawa ke tugas kasus, tempat seluruh Modul 5 bertemu dalam satu situasi yang realistis:"
+      "id": "Tiga hal untuk dibawa ke tugas kasus, saat seluruh Modul 5 dipakai dalam satu situasi yang realistis:"
      },
      "tool": {
       "id": "plan",
@@ -39808,7 +39808,7 @@ window.MT_LMS['the-map'] = {
           "id": "review",
           "label": {
            "en": "This week's review: cleared? · done / blocks / energy / cool-down days · next two weeks' shape · relationship action · learning hour · what I'll shrink",
-           "id": "Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / energi / hari pendinginan · bentuk dua minggu ke depan · tindakan relasi · jam belajar · apa yang akan kukecilkan"
+           "id": "Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / energi / hari pendinginan · pola dua minggu ke depan · tindakan untuk relasi · jam belajar · apa yang akan kuperkecil"
           },
           "hint": {
            "en": "",
@@ -39867,7 +39867,7 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "Adjust (3): shrink, delegate or drop what keeps slipping",
-          "id": "Sesuaikan (3): kecilkan, delegasikan, atau lepaskan yang terus tergelincir"
+          "id": "Sesuaikan (3): perkecil, delegasikan, atau lepaskan yang terus tergelincir"
          }
         ]
        },
@@ -39984,11 +39984,11 @@ window.MT_LMS['the-map'] = {
        },
        "strong": {
         "en": "Sunday 19:00 weekly review: everything captured, deadlines in the calendar, three 50-minute focus blocks booked in her morning peak, Bab 3 saved as 2026-10-bab3-v4. Two inbox times a day; groups muted except mentions. AI drafts her meeting agenda for the supervisor, and she checks and edits it. On Wednesday she notices her battery is low, so she shrinks to two blocks and walks with a friend. On Thursday she opens the right file in ten seconds.",
-        "id": "Tinjauan mingguan Minggu 19:00: semua sudah ditampung, tenggat sudah di kalender, tiga blok fokus 50 menit dijadwalkan di jam puncak paginya, Bab 3 disimpan sebagai 2026-10-bab3-v4. Dua kali cek kotak masuk sehari; grup dibisukan kecuali kalau namanya disebut. AI membuat draf agenda bimbingannya, lalu ia mengecek dan menyuntingnya. Hari Rabu ia sadar baterainya rendah, jadi ia mengecilkan rencananya menjadi dua blok dan berjalan kaki bersama teman. Hari Kamis ia membuka berkas yang benar dalam sepuluh detik."
+        "id": "Tinjauan mingguan Minggu 19:00: semua sudah ditampung, tenggat sudah di kalender, tiga blok fokus 50 menit dijadwalkan pada jam puncaknya di pagi hari, Bab 3 disimpan sebagai 2026-10-bab3-v4. Dua kali cek kotak masuk sehari; grup dibisukan kecuali kalau namanya disebut. AI membuat draf agenda bimbingannya, lalu ia mengecek dan menyuntingnya. Hari Rabu ia sadar tenaganya tinggal sedikit, jadi ia memperkecil rencananya menjadi dua blok dan berjalan kaki bersama teman. Hari Kamis ia membuka berkas yang benar dalam sepuluh detik."
        },
        "why": {
         "en": "The strong week uses all five stations, sizes focus to real capacity, schedules recovery, and keeps AI inside a station with a human check. The weak week runs on urgency and willpower, which fails exactly when it's needed.",
-        "id": "Minggu yang kuat memakai kelima pos, menyesuaikan fokus dengan kapasitas yang sebenarnya, menjadwalkan pemulihan, dan menjaga AI tetap di dalam pos dengan pengecekan oleh manusia. Minggu yang lemah berjalan dengan rasa mendesak dan tekad, yang justru gagal tepat saat paling dibutuhkan."
+        "id": "Minggu yang kuat memakai kelima pos, menyesuaikan fokus dengan kemampuan yang sebenarnya, menjadwalkan pemulihan, dan menempatkan AI di dalam pos dengan pengecekan oleh manusia. Minggu yang lemah mengandalkan rasa mendesak dan tekad, yang justru gagal saat paling dibutuhkan."
        }
       }
      ],
@@ -40006,11 +40006,11 @@ window.MT_LMS['the-map'] = {
        },
        {
         "en": "He doesn't beat himself up (5.2). He does the setup sprints from this lesson that evening: one capture inbox, a calendar he actually trusts, files renamed to the dated convention, and group chats muted except mentions. He adds a Friday 16:30 weekly review.",
-        "id": "Ia tidak menyalahkan dirinya habis-habisan (5.2). Malam itu juga ia menjalankan sprint penyiapan dari pelajaran ini: satu kotak masuk penampung, kalender yang benar-benar ia percayai, berkas yang diganti nama dengan format bertanggal, dan grup chat yang dibisukan kecuali kalau namanya disebut. Ia menambahkan tinjauan mingguan setiap Jumat 16:30."
+        "id": "Ia tidak menyalahkan dirinya habis-habisan (Pelajaran 5.2). Malam itu juga ia menyiapkan sistem dari pelajaran ini: satu penampung, kalender yang benar-benar ia percayai, berkas yang diganti nama dengan format bertanggal, dan grup chat yang dibisukan kecuali kalau namanya disebut. Ia menambahkan tinjauan mingguan setiap Jumat 16:30."
        },
        {
         "en": "On Monday he messages Bu Wulan: “Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.” That is owning a mistake early (5.3), from the junior seat.",
-        "id": "Hari Senin ia mengirim pesan kepada Bu Wulan: \"Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.\" Itulah mengakui kesalahan lebih awal (5.3), dari kursi junior."
+        "id": "Hari Senin ia mengirim pesan kepada Bu Wulan: \"Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.\" Itulah mengakui kesalahan lebih awal (Pelajaran 5.3), dari posisi junior."
        }
       ]
      },
@@ -40658,15 +40658,15 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "outcome": {
       "en": "Advise a trainee on energy, people and AI in one realistic situation, then turn the same analysis on yourself to finish your Sustainable Performance Plan.",
-      "id": "Memberi saran kepada seorang trainee soal energi, orang, dan AI dalam satu situasi yang realistis, lalu mengarahkan analisis yang sama kepada dirimu sendiri untuk menyelesaikan Rencana Kinerja Berkelanjutanmu."
+      "id": "Memberi saran kepada seorang trainee tentang energi, orang, dan AI dalam satu situasi yang realistis, lalu menerapkan analisis yang sama pada dirimu sendiri untuk menyelesaikan Rencana Kinerja Berkelanjutanmu."
      },
      "outcomeDetail": {
       "en": "By the end you have diagnosed energy and stress signals from evidence, planned a repair conversation and a disagreement in a hierarchy, sorted a job's tasks by AI exposure with responsible-use rules, written a keepable 30-day plan for Raka, and saved three measurable commitments of your own.",
-      "id": "Di akhir pelajaran ini, kamu sudah mendiagnosis tanda-tanda energi dan stres berdasarkan bukti, merencanakan percakapan perbaikan dan sebuah perbedaan pendapat di tengah hierarki, memilah tugas-tugas sebuah pekerjaan berdasarkan paparan terhadap AI lengkap dengan aturan penggunaan yang bertanggung jawab, menulis rencana 30 hari yang bisa dijalankan Raka, dan menyimpan tiga komitmen terukur milikmu sendiri."
+      "id": "Di akhir pelajaran ini, kamu sudah mendiagnosis tanda-tanda energi dan stres berdasarkan bukti, merencanakan percakapan untuk memperbaiki hubungan dan sebuah perbedaan pendapat dengan senior, memilah tugas-tugas sebuah pekerjaan berdasarkan seberapa besar pengaruh AI lengkap dengan aturan penggunaan yang bertanggung jawab, menulis rencana 30 hari yang bisa dijalankan Raka, dan menyimpan tiga komitmen terukur milikmu sendiri."
      },
      "overview": {
       "en": "You'll advise Raka, a data and operations trainee in his first 100 days, then turn the same analysis on yourself. Everything you learned in Module 5 meets one realistic situation: a falling battery, a clash with a senior, a supervisor you've never really talked to, and an AI tool with no written policy yet. Your answers stay on this device. The model notes open after you submit.",
-      "id": "Kamu akan memberi saran kepada Raka, seorang trainee data dan operasional di 100 hari pertamanya, lalu mengarahkan analisis yang sama kepada dirimu sendiri. Semua yang kamu pelajari di Modul 5 bertemu dalam satu situasi yang realistis: baterai yang terus turun, bentrok dengan senior, atasan yang belum pernah benar-benar ia ajak bicara, dan alat AI yang belum punya kebijakan tertulis. Jawabanmu tersimpan di perangkat ini. Catatan contoh jawaban terbuka setelah kamu mengirimkan jawabanmu."
+      "id": "Kamu akan memberi saran kepada Raka, seorang trainee data dan operasional di 100 hari pertamanya, lalu menerapkan analisis yang sama pada dirimu sendiri. Semua yang kamu pelajari di Modul 5 dipakai dalam satu situasi yang realistis: energi yang terus turun, bentrok dengan senior, atasan yang belum pernah benar-benar ia ajak bicara, dan aplikasi AI yang belum punya kebijakan tertulis. Jawabanmu tersimpan di perangkat ini. Catatan contoh jawaban terbuka setelah kamu mengirimkan jawabanmu."
      },
      "objectives": [
       {
@@ -40679,7 +40679,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Map tasks for AI exposure and write responsible-use rules.",
-       "id": "Memetakan tugas berdasarkan paparan terhadap AI dan menulis aturan penggunaan yang bertanggung jawab."
+       "id": "Memetakan tugas berdasarkan seberapa besar pengaruh AI dan menulis aturan penggunaan yang bertanggung jawab."
       },
       {
        "en": "Build a 30-day plan with measurable commitments.",
@@ -40782,11 +40782,11 @@ window.MT_LMS['the-map'] = {
          },
          {
           "en": "<b>How to handle Mbak Sari</b> and get a real 1:1 with Bu Wulan",
-          "id": "<b>Bagaimana menghadapi Mbak Sari</b> dan mendapat obrolan empat mata yang sungguhan dengan Bu Wulan"
+          "id": "<b>Bagaimana menghadapi Mbak Sari</b> dan bisa mengobrol empat mata dengan Bu Wulan"
          },
          {
           "en": "<b>How to use the AI tool</b> without risking anything",
-          "id": "<b>Bagaimana memakai alat AI itu</b> tanpa mempertaruhkan apa pun"
+          "id": "<b>Bagaimana memakai aplikasi AI itu</b> tanpa mempertaruhkan apa pun"
          }
         ],
         "closing": [
@@ -40954,7 +40954,7 @@ window.MT_LMS['the-map'] = {
         ],
         "note": {
          "en": "When sleep and movement fall, focus usually follows a week or two later. Raka is reading this as being “too slow”.",
-         "id": "Ketika tidur dan gerak badan turun, fokus biasanya ikut turun satu atau dua minggu kemudian. Raka membacanya sebagai \"terlalu lambat\"."
+         "id": "Ketika tidur dan gerak badan turun, fokus biasanya ikut turun satu atau dua minggu kemudian. Raka menganggapnya sebagai tanda bahwa ia \"terlalu lambat\"."
         }
        },
        "docs": [
@@ -41061,7 +41061,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Use 5.1 and 5.2: the energy ring, overload signals, the four “body first” signals, the stretch-and-recover cycle and the effort dial. Separate stressors from stress.",
-         "id": "Pakai 5.1 dan 5.2: lingkaran energi, tanda kelebihan beban, empat sinyal “tubuh dulu”, siklus dorong-pulih, dan penentu rasa berat. Pisahkan pemicu stres dari stresnya."
+         "id": "Pakai Pelajaran 5.1 dan 5.2: lingkaran energi, tanda kelebihan beban, empat sinyal “tubuh dulu”, siklus dorong-pulih, dan penentu rasa berat. Pisahkan pemicu stres dari stresnya."
         },
         "questions": [
          {
@@ -41181,11 +41181,11 @@ window.MT_LMS['the-map'] = {
           "id": "q3",
           "title": {
            "en": "Involve a professional now?",
-           "id": "Perlu melibatkan tenaga profesional sekarang?"
+           "id": "Perlu menemui tenaga profesional sekarang?"
           },
           "help": {
            "en": "Is anything here a reason to involve a professional now? Answer Yes, Not yet (and what to watch for), or No, and explain why.",
-           "id": "Adakah hal di sini yang menjadi alasan untuk melibatkan tenaga profesional sekarang? Jawab Ya, Belum (dan apa yang perlu diwaspadai), atau Tidak, lalu jelaskan alasannya."
+           "id": "Adakah hal di sini yang menjadi alasan untuk menemui tenaga profesional sekarang? Jawab Ya, Belum (dan apa yang perlu diwaspadai), atau Tidak, lalu jelaskan alasannya."
           },
           "placeholder": {
            "en": "Not yet, because … I would watch for … and tell him about …",
@@ -41220,7 +41220,7 @@ window.MT_LMS['the-map'] = {
           "prompts": [
            {
             "en": "Use 5.1's two-week rule and 5.2's list of professional-help signals.",
-            "id": "Pakai aturan dua minggu di 5.1 dan daftar sinyal perlu bantuan profesional di 5.2."
+            "id": "Pakai aturan dua minggu di Pelajaran 5.1 dan daftar tanda perlu bantuan profesional di Pelajaran 5.2."
            },
            {
             "en": "Remember: this course never diagnoses.",
@@ -41242,7 +41242,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Use 5.3 and 5.4: the four elements across hierarchy, small acts from the junior seat, the Purpose Picker, the Disagreement Ladder and the senior script. Remember the screenshot that reached Mbak Sari.",
-         "id": "Pakai 5.3 dan 5.4: empat unsur di tengah hierarki, tindakan kecil dari kursi junior, Pemilih Tujuan, Tangga Berbeda Pendapat, dan naskah untuk senior. Ingat tangkapan layar yang sampai ke Mbak Sari."
+         "id": "Pakai Pelajaran 5.3 dan 5.4: empat unsur di tengah hierarki, tindakan kecil dari posisi junior, Pemilih Tujuan, Tangga Berbeda Pendapat, dan lima langkah untuk senior. Ingat tangkapan layar yang sampai ke Mbak Sari."
         },
         "questions": [
          {
@@ -41416,7 +41416,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Use 5.5 and 5.6: tasks not titles, the three gates, CEK-5, the three-tier rule and asking before you argue. The Role tasks tab lists what Raka actually does.",
-         "id": "Pakai 5.5 dan 5.6: tugas, bukan jabatan; tiga pintu; CEK-5; aturan tiga tingkat; serta bertanya dulu sebelum berdebat. Tab Tugas peran mendaftar apa yang sebenarnya dikerjakan Raka."
+         "id": "Pakai Pelajaran 5.5 dan 5.6: tugas, bukan jabatan; tiga pintu; CEK-5; aturan tiga tingkat; serta bertanya dulu sebelum berdebat. Tab Tugas peran memuat apa yang sebenarnya dikerjakan Raka."
         },
         "questions": [
          {
@@ -41427,7 +41427,7 @@ window.MT_LMS['the-map'] = {
           },
           "help": {
            "en": "List six tasks from the Role tasks tab and sort each into human-led, AI-assisted (verification-critical) or AI can do with light checking. Give a one-line reason for each.",
-           "id": "Tulis enam tugas dari tab Tugas peran dan pilah masing-masing ke dalam dipimpin manusia, dibantu AI (verifikasinya krusial), atau bisa dikerjakan AI dengan pengecekan ringan. Beri alasan satu baris untuk masing-masing."
+           "id": "Tulis enam tugas dari tab Tugas peran dan pilah masing-masing: dipimpin manusia, dibantu AI (verifikasinya penting), atau bisa dikerjakan AI dengan pengecekan ringan. Beri alasan satu kalimat untuk masing-masing."
           },
           "placeholder": {
            "en": "1. Interpret anomalies with warehouse heads: human-led, because …\n2. …",
@@ -41475,11 +41475,11 @@ window.MT_LMS['the-map'] = {
           },
           "help": {
            "en": "Write five rules for the period before the written policy exists: tool, data, think-first, verification, disclosure.",
-           "id": "Tulis lima aturan untuk masa sebelum kebijakan tertulisnya ada: alat, data, berpikir dulu, verifikasi, keterbukaan."
+           "id": "Tulis lima aturan untuk dipakai sebelum kebijakan tertulisnya ada: aplikasi, data, berpikir dulu, verifikasi, keterbukaan."
           },
           "placeholder": {
            "en": "1. Approved tool only … 2. No personal or customer data … 3. … 4. … 5. …",
-           "id": "1. Hanya alat yang disetujui … 2. Tanpa data pribadi atau data pelanggan … 3. … 4. … 5. …"
+           "id": "1. Hanya aplikasi yang disetujui … 2. Tidak memasukkan data pribadi atau data pelanggan … 3. … 4. … 5. …"
           },
           "min": 50,
           "rows": 7,
@@ -41526,7 +41526,7 @@ window.MT_LMS['the-map'] = {
           },
           "help": {
            "en": "Dimas is pasting customer data into a free chatbot. Consider the relationship (5.3–5.4) and the three-tier rule.",
-           "id": "Dimas menempelkan data pelanggan ke chatbot gratis. Pertimbangkan relasinya (5.3–5.4) dan aturan tiga tingkat."
+           "id": "Dimas menempelkan data pelanggan ke chatbot gratis. Pertimbangkan relasinya (Pelajaran 5.3–5.4) dan aturan tiga tingkat."
           },
           "placeholder": {
            "en": "First, privately, … If it continues, … without naming or blaming, because …",
@@ -41589,7 +41589,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Make it keepable: a floor and a target, few commitments, measurable, with a review date. Raka dropped his last plan in a week. Then answer the last question about yourself; it completes your Sustainable Performance Plan.",
-         "id": "Buat agar bisa dijalankan: ada batas minimum dan target, sedikit komitmen, terukur, dengan tanggal peninjauan. Raka meninggalkan rencananya yang terakhir dalam seminggu. Lalu jawab pertanyaan terakhir tentang dirimu sendiri; jawaban itu melengkapi Rencana Kinerja Berkelanjutanmu."
+         "id": "Buat rencana yang bisa dijalankan: ada batas minimum dan target, komitmennya sedikit, terukur, dan punya tanggal peninjauan. Raka meninggalkan rencananya yang terakhir dalam seminggu. Lalu jawab pertanyaan terakhir tentang dirimu sendiri; jawaban itu melengkapi Rencana Kinerja Berkelanjutanmu."
         },
         "questions": [
          {
@@ -41803,7 +41803,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "People plan repairs first, calibrates for hierarchy, and climbs the Ladder in order",
-         "id": "Rencana soal orang memperbaiki hubungan dulu, disesuaikan dengan hierarki, dan menaiki Tangga secara berurutan"
+         "id": "Rencana soal orang memperbaiki hubungan lebih dulu, disesuaikan dengan hierarki, dan menaiki Tangga secara berurutan"
         },
         "w": "25%"
        },
@@ -41817,7 +41817,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Plan is small, measurable, with a floor, a review slot and a fallback",
-         "id": "Rencananya kecil, terukur, punya batas minimum, slot peninjauan, dan aturan cadangan"
+         "id": "Rencananya kecil, terukur, punya batas minimum, jadwal peninjauan, dan aturan cadangan"
         },
         "w": "25%"
        }
@@ -41836,11 +41836,11 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Sleep fell from 6.4 to 5.5 hours, movement fell to zero, and he eats at his desk with no recovery block, so all four systems are degrading. Two colds in five weeks are a body signal. Withdrawal from futsal is one of the overload trio. His falling battery and focus follow the sleep and movement decline. His belief that he'll rest after probation is the “rest as a reward” mistake from 5.1.",
-         "id": "Tidur turun dari 6,4 menjadi 5,5 jam, gerak badan turun sampai nol, dan ia makan di meja kerja tanpa blok pemulihan, jadi keempat sistemnya melemah. Dua kali pilek dalam lima minggu adalah sinyal dari tubuh. Berhenti futsal adalah salah satu dari tiga tanda kelebihan beban. Baterai dan fokusnya yang turun mengikuti penurunan tidur dan gerak badannya. Keyakinannya bahwa ia baru akan istirahat setelah masa percobaan adalah kesalahan \"istirahat sebagai hadiah\" dari 5.1."
+         "id": "Tidur turun dari 6,4 menjadi 5,5 jam, gerak badan turun sampai nol, dan ia makan di meja kerja tanpa waktu pemulihan, jadi keempat sistemnya melemah. Dua kali pilek dalam lima minggu adalah sinyal dari tubuh. Berhenti futsal adalah salah satu dari tiga tanda kelebihan beban. Skor energi dan fokusnya turun mengikuti penurunan tidur dan gerak badannya. Keyakinannya bahwa ia baru boleh beristirahat setelah masa percobaan adalah kesalahan \"istirahat sebagai hadiah\" dari Pelajaran 5.1."
         },
         {
          "en": "Stressors: probation, final-year thesis revisions and the commute are partly controllable; the conflict with Sari is controllable on his side; the lack of an AI policy and Dimas's behaviour are partly controllable; the company's rollout is not. The stress problem: his body never gets a cool-down: no movement, no social recovery, no rest. Escalation: not yet a clinical concern on these facts. Watch for low mood or loss of interest lasting two weeks or more and continuing sleep problems, and tell him about the counselling or employee-assistance route if his company has one.",
-         "id": "Pemicu stres: masa percobaan, revisi skripsi, dan perjalanan sebagian bisa dikendalikan; konflik dengan Mbak Sari bisa dikendalikan dari sisinya; tidak adanya kebijakan AI dan perilaku Dimas sebagian bisa dikendalikan; peluncuran alat oleh perusahaan tidak bisa dikendalikan. Masalah stresnya: tubuhnya tidak pernah mendapat pendinginan: tanpa gerak badan, tanpa pemulihan sosial, tanpa istirahat. Melibatkan tenaga profesional: berdasarkan fakta-fakta ini, belum menjadi kekhawatiran klinis. Waspadai suasana hati yang buruk atau hilangnya minat selama dua minggu atau lebih serta masalah tidur yang terus berlanjut, dan beri tahu dia tentang jalur konseling atau program bantuan karyawan kalau perusahaannya punya."
+         "id": "Pemicu stres: masa percobaan, revisi skripsi, dan perjalanan sebagian bisa dikendalikan; konflik dengan Mbak Sari bisa dikendalikan dari sisinya; tidak adanya kebijakan AI dan perilaku Dimas sebagian bisa dikendalikan; peluncuran aplikasi oleh perusahaan tidak bisa dikendalikan. Masalah stresnya: tubuhnya tidak pernah mendapat pendinginan: tidak ada gerak badan, tidak ada pemulihan bersama orang lain, tidak ada istirahat. Perlu tenaga profesional? Berdasarkan fakta-fakta ini, belum ada tanda yang mengkhawatirkan secara klinis. Waspadai suasana hati yang murung atau hilangnya minat selama dua minggu atau lebih serta gangguan tidur yang terus berlanjut, dan beri tahu dia tentang layanan konseling atau program bantuan karyawan kalau perusahaannya punya."
         },
         {
          "h": {
@@ -41850,11 +41850,11 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Repair first: a personal conversation, privately. Acknowledge the WhatsApp comment: “Mbak, soal komentar saya di grup minggu lalu, saya minta maaf. Itu tidak adil buat Mbak.” Then a decision conversation about the dashboard: restate Sari's reasoning (grouping by warehouse lets warehouse heads act); agree on the principle (improving operations); offer his ground as missing information (complaints cluster by customer); propose a both/and (the warehouse view plus a top-5 customer tab, or log it for the next version); close with a decision and a review date.",
-         "id": "Perbaiki dulu: percakapan pribadi, empat mata. Akui komentarnya di WhatsApp: \"Mbak, soal komentar saya di grup minggu lalu, saya minta maaf. Itu tidak adil buat Mbak.\" Lalu percakapan keputusan soal dasbor: ulangi alasan Mbak Sari (pengelompokan per gudang memungkinkan kepala gudang bertindak); sepakati prinsipnya (memperbaiki operasional); tawarkan dasarnya sebagai informasi yang kurang (komplain menumpuk per pelanggan); usulkan pilihan yang memadukan keduanya (tampilan per gudang ditambah tab lima pelanggan teratas, atau catat untuk versi berikutnya); tutup dengan keputusan dan tanggal peninjauan."
+         "id": "Perbaiki hubungannya dulu: percakapan pribadi, empat mata. Akui komentarnya di WhatsApp: \"Mbak, soal komentar saya di grup minggu lalu, saya minta maaf. Itu tidak adil buat Mbak.\" Lalu percakapan keputusan soal dasbor: ulangi alasan Mbak Sari (pengelompokan per gudang memungkinkan kepala gudang bertindak); sepakati prinsipnya (memperbaiki operasional); tawarkan dasarnya sebagai informasi yang kurang (komplain menumpuk per pelanggan); usulkan pilihan yang memadukan keduanya (tampilan per gudang ditambah tab lima pelanggan teratas, atau catat untuk versi berikutnya); tutup dengan keputusan dan tanggal peninjauan."
         },
         {
          "en": "The 1:1 request: “Bu, boleh saya minta waktu 20 menit minggu ini untuk menanyakan ekspektasi kelulusan probation dan prioritas saya sebulan ke depan?” This is a bid and an attention move. Sari's load (she covers two roles) also calls for empathy in the repair conversation.",
-         "id": "Permintaan obrolan empat mata: \"Bu, boleh saya minta waktu 20 menit minggu ini untuk menanyakan ekspektasi kelulusan probation dan prioritas saya sebulan ke depan?\" Ini sebuah ajakan dan langkah perhatian. Beban kerja Mbak Sari (ia merangkap dua peran) juga menuntut empati dalam percakapan perbaikannya."
+         "id": "Permintaan obrolan empat mata: \"Bu, boleh saya minta waktu 20 menit minggu ini untuk menanyakan ekspektasi kelulusan probation dan prioritas saya sebulan ke depan?\" Ini sebuah ajakan untuk terhubung sekaligus bentuk perhatian. Beban kerja Mbak Sari (ia merangkap dua peran) juga menuntut empati dalam percakapan untuk memperbaiki hubungan itu."
         },
         {
          "h": {
@@ -41864,11 +41864,11 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Human-led: interpreting anomalies with warehouse heads; presenting findings to clients; judging data-quality exceptions. AI-assisted (verification-critical): drafting the weekly narrative; writing formulas or queries; first-pass summaries of complaints. AI can do with light checking: formatting tables; renaming files; drafting meeting agendas.",
-         "id": "Dipimpin manusia: menafsirkan anomali bersama kepala gudang; mempresentasikan temuan kepada klien; menilai pengecualian kualitas data. Dibantu AI (verifikasinya krusial): menyusun draf laporan naratif mingguan; menulis rumus atau kueri; ringkasan tahap awal atas komplain. Bisa dikerjakan AI dengan pengecekan ringan: merapikan tabel; mengganti nama berkas; menyusun draf agenda rapat."
+         "id": "Dipimpin manusia: menafsirkan anomali bersama kepala gudang; mempresentasikan temuan kepada klien; menilai pengecualian mutu data. Dibantu AI (verifikasinya penting): menyusun draf laporan naratif mingguan; menulis rumus atau kueri; ringkasan tahap awal atas komplain. Bisa dikerjakan AI dengan pengecekan ringan: merapikan tabel; mengganti nama berkas; menyusun draf agenda rapat."
         },
         {
          "en": "Rules: (1) approved tool only; (2) no personal or customer data without explicit approval, aggregated where possible; (3) think first, then prompt; (4) CEK-5 before anything leaves his desk; (5) note AI use in the file or report and log it. Dimas: talk to him privately first, with empathy (he's under the same pressure), and share the gates. If it continues, ask Bu Wulan for clarity on approved tools for the team, without naming or blaming Dimas. This is a policy question, and the “voice it, then escalate” part of the three-tier rule applies if customer data keeps being exposed.",
-         "id": "Aturan: (1) hanya alat yang disetujui; (2) tanpa data pribadi atau data pelanggan kecuali ada persetujuan yang jelas, dan diagregasi bila memungkinkan; (3) berpikir dulu, baru menulis prompt; (4) CEK-5 sebelum apa pun keluar dari mejanya; (5) catat pemakaian AI di berkas atau laporan dan di lognya. Soal Dimas: bicara dengannya secara pribadi dulu, dengan empati (ia menghadapi tekanan yang sama), dan bagikan tiga pintunya. Kalau terus berlanjut, minta kejelasan dari Bu Wulan soal alat yang disetujui untuk tim, tanpa menyebut nama atau menyalahkan Dimas. Ini soal kebijakan, dan bagian \"sampaikan, lalu laporkan ke atas\" dari aturan tiga tingkat berlaku kalau data pelanggan terus terekspos."
+         "id": "Aturan: (1) hanya aplikasi yang disetujui; (2) tidak memasukkan data pribadi atau data pelanggan kecuali ada persetujuan yang jelas, dan sebisa mungkin memakai data yang sudah dijumlahkan; (3) berpikir dulu, baru menulis prompt; (4) CEK-5 sebelum mengirim apa pun; (5) catat pemakaian AI di berkas atau laporan dan di lognya. Soal Dimas: bicara dengannya secara pribadi dulu, dengan empati (ia menghadapi tekanan yang sama), dan ceritakan tiga pintu itu. Kalau terus berlanjut, minta kejelasan dari Bu Wulan soal aplikasi yang disetujui untuk tim, tanpa menyebut nama atau menyalahkan Dimas. Ini soal kebijakan, dan bagian \"sampaikan, lalu laporkan ke tingkat yang lebih tinggi\" dari aturan tiga tingkat berlaku kalau data pelanggan terus terbuka."
         },
         {
          "h": {
@@ -41878,12 +41878,12 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Floor protocol: sleep 23:00–05:45 on weeknights, phone charging outside the room; a 15-minute walk from the KRL station on three days; one proper lunch away from the desk, with a colleague; one Saturday futsal session. Commitments: battery ≥ 6/9 for two consecutive weeks (measured weekly); repair conversation with Sari done this week, 1:1 with Bu Wulan booked, one turn-toward per day logged; ten AI uses logged with CEK-5 and zero data incidents, Task Exposure Map shared with Bu Wulan. Review: Friday 16:30 weekly review. If he falls behind, shrink the plan but never to zero, and talk to his mentor.",
-         "id": "Protokol batas minimum: tidur 23:00–05:45 di malam hari kerja, ponsel diisi daya di luar kamar; jalan kaki 15 menit dari stasiun KRL tiga hari seminggu; satu kali makan siang yang layak jauh dari meja kerja, bersama rekan; satu sesi futsal hari Sabtu. Komitmen: baterai ≥ 6/9 selama dua minggu berturut-turut (diukur setiap minggu); percakapan perbaikan dengan Mbak Sari selesai minggu ini, obrolan empat mata dengan Bu Wulan sudah dijadwalkan, satu kali menanggapi ajakan per hari dicatat; sepuluh pemakaian AI dicatat dengan CEK-5 dan nol insiden data, Peta Paparan Tugas dibagikan kepada Bu Wulan. Peninjauan: tinjauan mingguan setiap Jumat 16:30. Kalau tertinggal, kecilkan rencananya tetapi jangan pernah sampai nol, dan bicaralah dengan mentornya."
+         "id": "Protokol batas minimum: tidur 23:00–05:45 di malam hari kerja, ponsel diisi daya di luar kamar; jalan kaki 15 menit dari stasiun KRL tiga hari seminggu; satu kali makan siang lengkap jauh dari meja kerja, bersama rekan; satu sesi futsal hari Sabtu. Komitmen: skor energi ≥ 6/9 selama dua minggu berturut-turut (diukur setiap minggu); percakapan untuk memperbaiki hubungan dengan Mbak Sari selesai minggu ini, obrolan empat mata dengan Bu Wulan sudah dijadwalkan, satu kali menanggapi ajakan per hari dicatat; sepuluh pemakaian AI dicatat dengan CEK-5 dan nol insiden data, Peta Tugas dan AI dibagikan kepada Bu Wulan. Peninjauan: tinjauan mingguan setiap Jumat 16:30. Kalau tertinggal, perkecil rencananya tetapi jangan pernah sampai nol, dan bicarakan dengan mentornya."
         }
        ],
        "after": {
         "en": "Your answers for Raka will differ in detail; what matters is the method: evidence, repair before decision, gates before speed, and a plan small enough to keep. Now copy your own three commitments into plan section 9 below.",
-        "id": "Jawabanmu untuk Raka pasti berbeda dalam detailnya; yang penting adalah metodenya: bukti, perbaiki hubungan sebelum memutuskan, pintu sebelum kecepatan, dan rencana yang cukup kecil untuk dijalankan. Sekarang salin tiga komitmenmu sendiri ke bagian rencana 9 di bawah."
+        "id": "Jawabanmu untuk Raka pasti berbeda dalam detailnya; yang penting adalah caranya: berdasarkan bukti, perbaiki hubungan sebelum memutuskan, lewati tiga pintu sebelum mengejar kecepatan, dan buat rencana yang cukup kecil untuk dijalankan. Sekarang salin tiga komitmenmu sendiri ke bagian rencana 9 di bawah."
        }
       },
       "submit": {
@@ -41897,7 +41897,7 @@ window.MT_LMS['the-map'] = {
        },
        "lead": {
         "en": "Read every answer once more. Submitting locks your answers on this device and reveals the model notes. Nothing is uploaded.",
-        "id": "Baca setiap jawaban sekali lagi. Mengirim akan mengunci jawabanmu di perangkat ini dan membuka catatan contoh jawabannya. Tidak ada yang diunggah."
+        "id": "Baca setiap jawaban sekali lagi. Setelah dikirim, jawabanmu terkunci di perangkat ini dan catatan contoh jawabannya terbuka. Tidak ada yang diunggah."
        },
        "button": {
         "en": "Submit the case",
@@ -41926,14 +41926,14 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "Everything you saved in lessons 5.1–5.7, on this device, in one place. Add your three commitments in section 9, then copy or save the whole plan as text. Review it in 30 days.",
-       "id": "Semua yang kamu simpan di pelajaran 5.1–5.7, di perangkat ini, dalam satu tempat. Tambahkan tiga komitmenmu di bagian 9, lalu salin atau simpan seluruh rencana sebagai teks. Tinjau lagi dalam 30 hari."
+       "id": "Semua yang kamu simpan di Pelajaran 5.1–5.7 terkumpul di sini, di perangkat ini. Tambahkan tiga komitmenmu di bagian 9, lalu salin atau simpan seluruh rencana sebagai teks. Tinjau lagi dalam 30 hari."
       },
       "sections": [
        {
         "id": "energy",
         "title": {
          "en": "1 · Energy baseline",
-         "id": "1 · Catatan dasar energi"
+         "id": "1 · Catatan awal kondisi energi"
         },
         "lead": {
          "en": "Take the reading today; take it again in seven days.",
@@ -41956,7 +41956,7 @@ window.MT_LMS['the-map'] = {
           "id": "battery",
           "label": {
            "en": "Energy score (statements rated 4–5 count as true, out of 9)",
-           "id": "Skor energi (pernyataan bernilai 4–5 dihitung benar, dari 9)"
+           "id": "Skor energi (jumlah pernyataan yang kamu beri nilai 4–5, dari 9)"
           },
           "hint": {
            "en": "e.g. 5/9 · running low",
@@ -41980,11 +41980,11 @@ window.MT_LMS['the-map'] = {
           "id": "signals",
           "label": {
            "en": "Overload signals present right now",
-           "id": "Tanda kelebihan beban yang ada saat ini"
+           "id": "Tanda kelebihan beban yang kamu alami saat ini"
           },
           "hint": {
            "en": "unrefreshing sleep · irritability · withdrawing from people you like · repetitive loops · body symptoms",
-           "id": "tidur tidak menyegarkan · mudah tersinggung · menarik diri dari orang yang kamu sukai · pikiran berputar-putar · keluhan fisik"
+           "id": "tidur tidak menyegarkan · mudah kesal · menarik diri dari orang yang kamu sukai · pikiran berputar-putar · keluhan fisik"
           },
           "rows": 2
          }
@@ -42009,7 +42009,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. sleep 23:30–06:00 · one 15-min walk · one real lunch · 10 min outside",
-           "id": "mis. tidur 23:30–06:00 · satu kali jalan kaki 15 menit · satu kali makan siang yang layak · 10 menit di luar ruangan"
+           "id": "mis. tidur 23:30–06:00 · jalan kaki 15 menit satu kali · makan siang lengkap satu kali · 10 menit di luar ruangan"
           },
           "rows": 3
          },
@@ -42029,11 +42029,11 @@ window.MT_LMS['the-map'] = {
           "id": "template",
           "label": {
            "en": "Effort template for my next long task (start / middle / end, self-talk, turn-back rules)",
-           "id": "Templat usaha untuk tugas panjangku berikutnya (awal / tengah / akhir, kata-kata penyemangat, aturan putar balik)"
+           "id": "Templat usaha untuk tugas panjangku berikutnya (awal / tengah / akhir, kalimat penyemangat, aturan putar balik)"
           },
           "hint": {
            "en": "e.g. 4/10 → 7/10 → 8/10 · “Santai, ritme dulu” · stop at dizziness or two nights without sleep",
-           "id": "mis. 4/10 → 7/10 → 8/10 · \"Santai, ritme dulu\" · berhenti kalau pusing atau dua malam tidak tidur"
+           "id": "mis. 4/10 → 7/10 → 8/10 · \"Santai, cari ritme dulu\" · berhenti kalau pusing atau dua malam tidak tidur"
           },
           "rows": 3
          }
@@ -42054,7 +42054,7 @@ window.MT_LMS['the-map'] = {
           "id": "menu",
           "label": {
            "en": "My cool-down menu: 2 min · 10 min · 30 min (and the setting each works in)",
-           "id": "Menu pendinginanku: 2 menit · 10 menit · 30 menit (dan situasi yang cocok untuk masing-masing)"
+           "id": "Daftar pendinginanku: 2 menit · 10 menit · 30 menit (dan situasi yang cocok untuk masing-masing)"
           },
           "hint": {
            "en": "e.g. 2: six slow breaths at my desk · 10: walk to the warung · 30: Thursday futsal",
@@ -42138,11 +42138,11 @@ window.MT_LMS['the-map'] = {
           "id": "cue",
           "label": {
            "en": "My reset cue and my inner circle (3–5 names)",
-           "id": "Isyarat reset-ku dan lingkar dekatku (3–5 nama)"
+           "id": "Isyarat reset-ku dan lingkaran terdekatku (3–5 nama)"
           },
           "hint": {
            "en": "e.g. cue: exhale, feet flat, restate · inner circle: Dimas, Ibu, Mbak Ratna",
-           "id": "mis. isyarat: embuskan napas, kaki rata, ulangi pertanyaan · lingkar dekat: Dimas, Ibu, Mbak Ratna"
+           "id": "mis. isyarat: embuskan napas, kaki menapak, ulangi pertanyaan · lingkaran terdekat: Dimas, Ibu, Mbak Ratna"
           },
           "rows": 2
          }
@@ -42163,7 +42163,7 @@ window.MT_LMS['the-map'] = {
           "id": "people",
           "label": {
            "en": "Key people: name · charging (+) or draining (−) · trust 1–5 · elements I practise · last meaningful conversation",
-           "id": "Orang-orang kunci: nama · mengisi (+) atau menguras (−) · kepercayaan 1–5 · unsur yang kupraktikkan · percakapan bermakna terakhir"
+           "id": "Orang-orang penting: nama · memberi energi (+) atau menguras (−) · kepercayaan 1–5 · unsur yang kupraktikkan · percakapan bermakna terakhir"
           },
           "hint": {
            "en": "e.g. Ibu · + · 5 · A, C · last Sunday (about her, not tasks)\nMbak Sari · − · 2 · none yet · never",
@@ -42175,7 +42175,7 @@ window.MT_LMS['the-map'] = {
           "id": "invest",
           "label": {
            "en": "Top three to invest in this month, and the element for each",
-           "id": "Tiga relasi teratas untuk dirawat bulan ini, dan unsur untuk masing-masing"
+           "id": "Tiga relasi yang paling ingin kurawat bulan ini, dan unsur untuk masing-masing"
           },
           "hint": {
            "en": "e.g. Mbak Sari (attention: ten-minute check-in) · Dimas (compassion) · Pak Arif (vulnerability: say where I'm stuck)",
@@ -42228,7 +42228,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. personal, then decision next week · Ibu · success = she feels heard · Sunday after lunch · “Bu, aku ingin cerita dulu, belum minta keputusan.”",
-           "id": "mis. pribadi, lalu keputusan minggu depan · Ibu · berhasil = Ibu merasa didengar · Minggu sesudah makan siang · \"Bu, aku ingin cerita dulu, belum minta keputusan.\""
+           "id": "mis. pribadi, lalu keputusan minggu depan · Ibu · berhasil = Ibu merasa didengarkan · Minggu sesudah makan siang · \"Bu, aku ingin cerita dulu, belum minta keputusan.\""
           },
           "rows": 3
          },
@@ -42236,7 +42236,7 @@ window.MT_LMS['the-map'] = {
           "id": "ladder",
           "label": {
            "en": "The ladder for one disagreement: rung 0 arguable? · 1 facts to check · 2 their view and reasons · 3 same question? · 4 level · 5 my ground · 6 close",
-           "id": "Tangga untuk satu ketidaksetujuan: anak tangga 0 bisa diperdebatkan? · 1 fakta yang perlu dicek · 2 pandangan dan alasannya · 3 pertanyaan yang sama? · 4 tingkat · 5 dasarku · 6 tutup"
+           "id": "Tangga untuk satu perbedaan pendapat: anak tangga 0 bisa diperdebatkan? · 1 fakta yang perlu dicek · 2 pandangan dan alasannya · 3 pertanyaan yang sama? · 4 tingkat · 5 dasarku · 6 penutup"
           },
           "hint": {
            "en": "e.g. arguable · check last year's attendance · Sari: by warehouse so heads can act · yes · agree on goal, differ on policy · complaints cluster by customer · main view by warehouse + top-5 customer tab, review in 2 weeks",
@@ -42260,11 +42260,11 @@ window.MT_LMS['the-map'] = {
           "id": "senior",
           "label": {
            "en": "My five-step script for disagreeing with a senior (shared goal · restate · ground as information · propose · leave room)",
-           "id": "Naskah lima langkahku untuk tidak setuju dengan senior (tujuan bersama · ulangi · dasar sebagai informasi · usulkan · beri ruang)"
+           "id": "Lima langkahku untuk berbeda pendapat dengan senior (tujuan bersama · ulangi · dasar sebagai informasi · usulkan · beri ruang)"
           },
           "hint": {
            "en": "e.g. “Saya setuju tujuannya…” · “Kalau saya tangkap…” · “Ada satu data…” · “Bagaimana kalau…” · “Tentu keputusan di Ibu…”",
-           "id": "mis. \"Saya setuju tujuannya…\" · \"Kalau saya tangkap…\" · \"Ada satu data…\" · \"Bagaimana kalau…\" · \"Tentu keputusan di Ibu…\""
+           "id": "mis. \"Saya setuju tujuannya…\" · \"Kalau saya tangkap…\" · \"Ada satu data…\" · \"Bagaimana kalau…\" · \"Tentu keputusan ada di Ibu…\""
           },
           "rows": 3
          }
@@ -42285,11 +42285,11 @@ window.MT_LMS['the-map'] = {
           "id": "fundamentals",
           "label": {
            "en": "Three tools I use → the fundamental beneath each (mark the one under 30% of my learning time)",
-           "id": "Tiga alat yang kupakai → dasar di balik masing-masing (tandai yang mendapat kurang dari 30% waktu belajarku)"
+           "id": "Tiga alat yang kupakai → ilmu dasar di balik masing-masing (tandai yang mendapat kurang dari 30% waktu belajarku)"
           },
           "hint": {
            "en": "e.g. Power BI → statistics and clear charts (*) · Excel → data cleaning logic · Canva → audience and structure",
-           "id": "mis. Power BI → statistika dan grafik yang jelas (*) · Excel → logika membersihkan data · Canva → audiens dan struktur"
+           "id": "mis. Power BI → statistika dan grafik yang jelas (*) · Excel → logika merapikan data · Canva → audiens dan struktur"
           },
           "rows": 3
          },
@@ -42297,7 +42297,7 @@ window.MT_LMS['the-map'] = {
           "id": "loop",
           "label": {
            "en": "My learning loop: one source · one project · log location · defended hour · 30-min future scan slot",
-           "id": "Siklus belajarku: satu sumber · satu proyek · tempat catatan · satu jam yang dilindungi · slot pemindaian masa depan 30 menit"
+           "id": "Siklus belajarku: satu sumber · satu proyek · tempat catatan · satu jam yang kujaga · jadwal pemindaian masa depan 30 menit"
           },
           "hint": {
            "en": "e.g. one newsletter · dashboard for HIMA finances · Notes app · Sat 09:00 · Sun 20:00",
@@ -42309,7 +42309,7 @@ window.MT_LMS['the-map'] = {
           "id": "log1",
           "label": {
            "en": "This week's first log entry: learned · built · result",
-           "id": "Catatan pertama minggu ini: yang kupelajari · yang kubangun · hasilnya"
+           "id": "Catatan pertama minggu ini: yang kupelajari · yang kubuat · hasilnya"
           },
           "hint": {
            "en": "",
@@ -42321,7 +42321,7 @@ window.MT_LMS['the-map'] = {
           "id": "bets",
           "label": {
            "en": "My three 90-day skill bets (one fundamental, one AI-assisted workflow, one public artefact), each with a metric",
-           "id": "Tiga taruhan keterampilanku untuk 90 hari (satu dasar, satu alur kerja berbantuan AI, satu karya publik), masing-masing dengan ukurannya"
+           "id": "Tiga taruhan keterampilanku untuk 90 hari (satu ilmu dasar, satu alur kerja berbantuan AI, satu karya publik), masing-masing dengan ukurannya"
           },
           "hint": {
            "en": "",
@@ -42333,11 +42333,11 @@ window.MT_LMS['the-map'] = {
           "id": "change",
           "label": {
            "en": "One real change I face: facts | interpretations · the story I was telling myself · “from ___ to ___” · one action within my control",
-           "id": "Satu perubahan nyata yang kuhadapi: fakta | tafsiran · cerita yang selama ini kuceritakan · “dari ___ ke ___” · satu tindakan dalam kendaliku"
+           "id": "Satu perubahan nyata yang kuhadapi: fakta | tafsiran · cerita yang selama ini kukatakan kepada diriku · “dari ___ ke ___” · satu tindakan dalam kendaliku"
           },
           "hint": {
            "en": "e.g. new AI tool from March | “they're replacing us” · the alarm · from waiting to testing · test it on last month's report",
-           "id": "mis. alat AI baru mulai Maret | “kita akan digantikan” · alarm · dari menunggu ke menguji · uji pada laporan bulan lalu"
+           "id": "mis. aplikasi AI baru mulai Maret | “kita akan digantikan” · alarm · dari menunggu ke menguji · uji pada laporan bulan lalu"
           },
           "rows": 4
          }
@@ -42382,7 +42382,7 @@ window.MT_LMS['the-map'] = {
           "id": "bets",
           "label": {
            "en": "Three skill bets: one human-led · one verification-critical AI-assisted · one AI-literacy",
-           "id": "Tiga taruhan keterampilan: satu dipimpin manusia · satu dibantu AI yang verifikasinya krusial · satu literasi AI"
+           "id": "Tiga taruhan keterampilan: satu dipimpin manusia · satu dibantu AI yang verifikasinya harus kukuasai · satu literasi AI"
           },
           "hint": {
            "en": "",
@@ -42410,7 +42410,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 12 Oct · meeting agenda draft · yes (approved tool) · yes · noted in file · one wrong date",
-           "id": "mis. 12 Okt · draf agenda rapat · ya (alat yang disetujui) · ya · dicatat di berkas · satu tanggal salah"
+           "id": "mis. 12 Okt · draf agenda rapat · ya (aplikasi yang disetujui) · ya · dicatat di berkas · satu tanggal salah"
           },
           "rows": 4
          },
@@ -42422,7 +42422,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 1) check the RPS before any graded use · 2) approved tool only at work · 3) never other people's personal data · 4) one disclosure line in every file · 5) 10 minutes of my own outline first",
-           "id": "mis. 1) cek RPS sebelum memakai AI untuk tugas yang dinilai · 2) di tempat kerja hanya alat yang disetujui · 3) tidak pernah data pribadi orang lain · 4) satu kalimat keterbukaan di setiap berkas · 5) 10 menit kerangka sendiri lebih dulu"
+           "id": "mis. 1) cek RPS sebelum memakai AI untuk tugas yang dinilai · 2) di tempat kerja hanya aplikasi yang disetujui · 3) tidak pernah mengunggah data pribadi orang lain · 4) satu kalimat keterbukaan di setiap berkas · 5) 10 menit menulis kerangka sendiri lebih dulu"
           },
           "rows": 5
          }
@@ -42479,7 +42479,7 @@ window.MT_LMS['the-map'] = {
           "id": "review",
           "label": {
            "en": "This week's review: cleared? · done / blocks / energy / cool-down days · next two weeks' shape · relationship action · learning hour · what I'll shrink",
-           "id": "Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / energi / hari pendinginan · bentuk dua minggu ke depan · tindakan relasi · jam belajar · apa yang akan kukecilkan"
+           "id": "Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / energi / hari pendinginan · pola dua minggu ke depan · tindakan untuk relasi · jam belajar · apa yang akan kuperkecil"
           },
           "hint": {
            "en": "",
@@ -42520,7 +42520,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. battery ≥ 6/9 for two consecutive weeks",
-           "id": "mis. baterai ≥ 6/9 selama dua minggu berturut-turut"
+           "id": "mis. skor energi ≥ 6/9 selama dua minggu berturut-turut"
           },
           "rows": 2
          },
@@ -42556,7 +42556,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 30 days from today; if I fall behind, shrink but never to zero",
-           "id": "mis. 30 hari dari hari ini; kalau tertinggal, kecilkan tetapi jangan pernah sampai nol"
+           "id": "mis. 30 hari dari hari ini; kalau tertinggal, perkecil tetapi jangan pernah sampai nol"
           },
           "rows": 1
          }
@@ -42580,11 +42580,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "AI and digital: gates before speed, verification before sending, the system before the tool.",
-       "id": "AI dan digital: pintu sebelum kecepatan, verifikasi sebelum mengirim, sistem sebelum alat."
+       "id": "AI dan digital: tiga pintu sebelum kecepatan, verifikasi sebelum mengirim, sistem sebelum alat."
       },
       {
        "en": "Your plan is a draft you'll review in 30 days. Shrink it if you must, but never to zero.",
-       "id": "Rencanamu adalah draf yang akan kamu tinjau dalam 30 hari. Kecilkan kalau perlu, tetapi jangan pernah sampai nol."
+       "id": "Rencanamu adalah draf yang akan kamu tinjau dalam 30 hari. Perkecil kalau perlu, tetapi jangan pernah sampai nol."
       }
      ]
     }
@@ -42634,16 +42634,16 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "The last module of The Map replaces guessing with contact: ten industry tracks, each a compressed workday of realistic tasks with model debriefs, a directory of employer-built simulations on The Forage, and a log that turns what you felt into a direction. This lesson explains how to run a simulation so it produces career signal (energy data, fit data, and evidence for your Range profile), and how employers use the same tool from the other side.",
-      "id": "Modul terakhir The Map mengganti tebak-tebakan dengan pengalaman langsung: sepuluh jalur industri, masing-masing berupa satu hari kerja yang dipadatkan berisi tugas-tugas realistis lengkap dengan contoh pembahasannya, direktori simulasi buatan perusahaan di The Forage, dan catatan yang mengubah apa yang kamu rasakan menjadi arah. Pelajaran ini menjelaskan cara mengerjakan simulasi agar menghasilkan petunjuk karier (data energi, data kecocokan, dan bukti untuk profil Range-mu), serta bagaimana perusahaan memakai alat yang sama dari sisi seberangnya."
+      "id": "Modul terakhir The Map mengganti tebak-tebakan dengan pengalaman langsung: sepuluh jalur industri, masing-masing berupa satu hari kerja yang dipadatkan menjadi beberapa tugas realistis lengkap dengan contoh pembahasannya, direktori simulasi buatan perusahaan di The Forage, dan catatan yang mengubah pengalamanmu menjadi arah karier. Pelajaran ini menjelaskan cara mengerjakan simulasi supaya kamu mendapat petunjuk karier (data energi, data kecocokan, dan bukti untuk profil Range-mu), serta bagaimana perusahaan memakai simulasi yang sama untuk menilai kandidat."
      },
      "objectives": [
       {
        "en": "Explain what a simulation can and cannot tell you about a career direction.",
-       "id": "Menjelaskan apa yang bisa dan tidak bisa diceritakan sebuah simulasi tentang arah karier."
+       "id": "Menjelaskan apa yang bisa dan tidak bisa kamu ketahui tentang arah kariermu dari sebuah simulasi."
       },
       {
        "en": "Use the three-question debrief after every track: energised? competent? curious?",
-       "id": "Memakai pembahasan tiga pertanyaan setelah setiap jalur: bersemangat? mampu? penasaran?"
+       "id": "Memakai refleksi tiga pertanyaan setelah setiap jalur: bersemangat? mampu? penasaran?"
       },
       {
        "en": "Feed simulation results into The Range's fit model honestly.",
@@ -42651,7 +42651,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Choose an external simulation on The Forage that matches a track, and know what completing it does and does not do for an application.",
-       "id": "Memilih simulasi eksternal di The Forage yang sesuai dengan sebuah jalur, dan tahu apa yang dilakukan dan tidak dilakukan penyelesaiannya bagi sebuah lamaran."
+       "id": "Memilih simulasi eksternal di The Forage yang sesuai dengan sebuah jalur, dan tahu apa manfaat dan batas sebuah simulasi yang sudah selesai bagi lamaranmu."
       }
      ],
      "takeaways": [
@@ -42661,15 +42661,15 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "You are measuring your reaction to the work, not your current skill at it; beginners are supposed to be slow.",
-       "id": "Kamu sedang mengukur reaksimu terhadap pekerjaannya, bukan keterampilanmu saat ini; pemula memang wajar lambat."
+       "id": "Yang kamu ukur adalah reaksimu terhadap pekerjaannya, bukan keterampilanmu saat ini; wajar kalau pemula masih lambat."
       },
       {
        "en": "Two tracks that energised you are a direction hypothesis; test it next in The Range's company data.",
-       "id": "Dua jalur yang membuatmu bersemangat adalah hipotesis arah; uji berikutnya dengan data perusahaan di The Range."
+       "id": "Dua jalur yang membuatmu bersemangat adalah hipotesis arah; langkah berikutnya, uji dengan data perusahaan di The Range."
       },
       {
        "en": "Employers use the same tool from the other side: a completed external simulation is evidence for an interview and a signal in their talent pool, never a substitute for the debrief.",
-       "id": "Perusahaan memakai alat yang sama dari sisi seberangnya: simulasi eksternal yang sudah kamu selesaikan adalah bukti untuk wawancara dan sinyal di kumpulan talenta mereka, tetapi tidak pernah menggantikan pembahasannya."
+       "id": "Perusahaan memakai simulasi yang sama untuk menilai kandidat: simulasi eksternal yang sudah kamu selesaikan menjadi bukti untuk wawancara dan membuatmu terlihat di daftar kandidat mereka, tetapi tidak pernah menggantikan refleksinya."
       }
      ],
      "sections": [
@@ -42681,7 +42681,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Career mistakes are expensive precisely because the information arrives late: most people discover what consulting or audit actually feels like in month two of a job they committed years to reaching. Simulations move that discovery forward to an afternoon. Global employers increasingly publish job simulations for the same reason: they filter for people who have met the real work. Each track here compresses a representative workday (the actual task types, the actual trade-offs, junior-level versions) into about 25 minutes.",
-        "id": "Kesalahan karier mahal justru karena informasinya datang terlambat: kebanyakan orang baru tahu rasanya bekerja di konsultansi atau audit di bulan kedua pekerjaan yang sudah mereka kejar bertahun-tahun. Simulasi memajukan penemuan itu menjadi satu sore saja. Perusahaan global makin banyak menerbitkan simulasi kerja dengan alasan yang sama: mereka menyaring orang yang sudah pernah bersentuhan dengan pekerjaan yang sebenarnya. Setiap jalur di sini memadatkan satu hari kerja yang mewakili (jenis tugas yang sebenarnya, pertimbangan untung-rugi yang sebenarnya, dalam versi tingkat junior) menjadi sekitar 25 menit."
+        "id": "Kesalahan memilih karier mahal karena informasinya datang terlambat: kebanyakan orang baru tahu rasanya bekerja di konsultansi atau audit pada bulan kedua, di pekerjaan yang sudah mereka kejar bertahun-tahun. Dengan simulasi, kamu bisa mengetahuinya dalam satu sore. Perusahaan global makin banyak menerbitkan simulasi kerja dengan alasan yang sama: mereka mencari orang yang sudah pernah mencoba pekerjaan yang sebenarnya. Setiap jalur di sini memadatkan satu hari kerja yang khas (jenis tugas yang sebenarnya, pertimbangan untung-rugi yang sebenarnya, di tingkat junior) menjadi sekitar 25 menit."
        },
        "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
        "imgPos": "center 35%"
@@ -42690,11 +42690,11 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "The three-question debrief",
-        "id": "Pembahasan tiga pertanyaan"
+        "id": "Refleksi tiga pertanyaan"
        },
        "body": {
         "en": "After each track, before reading anything else, write three answers. <b>Energy:</b> did the session pass quickly or crawl? Energy is the least fakeable career signal you own. <b>Competence trajectory:</b> not “was I good” (you were not; you are new) but “did I improve within the session, and did I want to?” <b>Curiosity:</b> which task would you happily do a harder version of tomorrow? A track scoring high on all three is a serious direction candidate; one scoring low on all three is an expensive mistake you just avoided for free.",
-        "id": "Setelah setiap jalur, sebelum membaca apa pun, tulis tiga jawaban. <b>Energi:</b> apakah sesinya terasa cepat berlalu atau merayap? Energi adalah petunjuk karier yang paling sulit dipalsukan. <b>Arah kemampuan:</b> bukan \"apakah aku bagus\" (kamu belum bagus; kamu masih baru), melainkan \"apakah aku membaik selama sesi itu, dan apakah aku ingin terus membaik?\" <b>Rasa penasaran:</b> tugas mana yang dengan senang hati akan kamu kerjakan dalam versi yang lebih sulit besok? Jalur yang tinggi di ketiganya adalah calon arah yang serius; jalur yang rendah di ketiganya adalah kesalahan mahal yang baru saja kamu hindari secara gratis."
+        "id": "Setelah setiap jalur, sebelum membaca apa pun, tulis tiga jawaban. <b>Energi:</b> apakah waktunya terasa cepat berlalu atau lambat sekali? Energi adalah petunjuk karier yang paling sulit dipalsukan. <b>Arah kemampuan:</b> bukan \"apakah aku bagus\" (kamu belum bagus; kamu masih baru), melainkan \"apakah aku membaik selama mengerjakannya, dan apakah aku ingin terus membaik?\" <b>Rasa penasaran:</b> tugas mana yang dengan senang hati akan kamu kerjakan lagi besok dalam versi yang lebih sulit? Jalur yang nilainya tinggi di ketiganya adalah calon arah yang serius; jalur yang nilainya rendah di ketiganya adalah kesalahan mahal yang baru saja kamu hindari secara gratis."
        }
       },
       {
@@ -42705,18 +42705,18 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Simulation results are evidence, and evidence belongs in your profile: log each track's three answers in the Personal Audit, then revisit your Range questionnaire. Does the direction it suggested survive contact with the simulated work? Where simulation and questionnaire disagree, trust the simulation more: stated preferences predict less well than behaviour. Two energising tracks → explore those industries' companies in Range's database and read the role pages with new eyes.",
-        "id": "Hasil simulasi adalah bukti, dan bukti layak masuk ke profilmu: catat tiga jawaban dari setiap jalur di Audit Pribadi, lalu buka lagi kuesioner Range-mu. Apakah arah yang disarankannya tetap bertahan setelah bersentuhan dengan pekerjaan simulasinya? Kalau simulasi dan kuesioner tidak sejalan, lebih percayalah pada simulasinya: preferensi yang diucapkan lebih lemah dalam memprediksi daripada perilaku. Dua jalur yang memberimu energi → jelajahi perusahaan-perusahaan di industri itu dalam database Range dan baca halaman perannya dengan mata yang baru."
+        "id": "Hasil simulasi adalah bukti, dan bukti perlu dicatat di profilmu: tulis tiga jawaban dari setiap jalur di Audit Pribadi, lalu buka lagi kuesioner Range-mu. Apakah arah yang disarankannya masih cocok setelah kamu mencoba pekerjaannya di simulasi? Kalau simulasi dan kuesioner tidak sejalan, lebih percayalah pada simulasi: perilaku lebih bisa diandalkan untuk memprediksi daripada preferensi yang diucapkan. Dua jalur yang memberimu energi → jelajahi perusahaan-perusahaan di industri itu dalam database Range dan baca halaman perannya dengan pemahaman baru."
        }
       },
       {
        "icon": "briefcase",
        "h": {
         "en": "How employers use simulations: the other side of the table",
-        "id": "Bagaimana perusahaan memakai simulasi: sisi seberang meja"
+        "id": "Bagaimana perusahaan memakai simulasi: dari sisi perekrut"
        },
        "body": {
         "en": "Recruiters have a problem you should understand: a CV says what someone has done, not how they think, and interviews reward confidence more than competence. So employers now publish their own job simulations: a set of tasks built by the team that would hire you, with model answers written by that team. On The Forage these are free, take a few hours, are open to anyone, and end with a certificate of completion. Three things follow. First, a completed simulation is evidence you can put in front of an interviewer: “I did your investment-banking simulation and the valuation task taught me X” beats “I'm passionate about finance”. Second, employers can see who completed their programme; it is not an application, but it is a signal in their talent pool. Third, the simulation shows you the firm's real house style (what they think a good memo, slide or pull request looks like), which is exactly what an interview tests. Lesson 6.12 is a directory of these programmes, mapped to the ten tracks here.",
-        "id": "Perekrut punya masalah yang perlu kamu pahami: CV menunjukkan apa yang sudah dilakukan seseorang, bukan cara ia berpikir, dan wawancara lebih menghargai rasa percaya diri daripada kemampuan. Karena itu perusahaan kini menerbitkan simulasi kerja mereka sendiri: serangkaian tugas yang dibuat oleh tim yang akan merekrutmu, dengan contoh jawaban yang ditulis tim itu. Di The Forage, simulasi ini gratis, butuh beberapa jam, terbuka untuk siapa saja, dan diakhiri dengan sertifikat penyelesaian. Ada tiga konsekuensinya. Pertama, simulasi yang sudah selesai adalah bukti yang bisa kamu sodorkan kepada pewawancara: \"Aku mengerjakan simulasi investment banking kalian, dan tugas valuasinya mengajariku X\" jauh lebih kuat daripada \"Aku sangat tertarik pada keuangan\". Kedua, perusahaan bisa melihat siapa saja yang menyelesaikan program mereka; ini bukan lamaran, tetapi menjadi sinyal di kumpulan talenta mereka. Ketiga, simulasi itu memperlihatkan gaya kerja asli perusahaan (seperti apa memo, slide, atau pull request yang bagus menurut mereka), dan itulah yang diuji dalam wawancara. Pelajaran 6.12 adalah direktori program-program ini, dipetakan ke sepuluh jalur di sini."
+        "id": "Perekrut punya masalah yang perlu kamu pahami: CV menunjukkan apa yang sudah dilakukan seseorang, bukan cara ia berpikir, dan dalam wawancara, orang yang percaya diri sering lebih menonjol daripada orang yang mampu. Karena itu perusahaan kini menerbitkan simulasi kerja mereka sendiri: serangkaian tugas yang dibuat oleh tim yang akan merekrutmu, dengan contoh jawaban yang ditulis tim itu. Di The Forage, simulasi ini gratis, butuh beberapa jam, terbuka untuk siapa saja, dan diakhiri dengan sertifikat. Ada tiga akibatnya. Pertama, simulasi yang sudah selesai adalah bukti yang bisa kamu tunjukkan kepada pewawancara: \"Saya mengerjakan simulasi investment banking perusahaan ini, dan dari tugas valuasinya saya belajar X\" jauh lebih kuat daripada \"Saya sangat tertarik pada keuangan\". Kedua, perusahaan bisa melihat siapa saja yang menyelesaikan program mereka; ini bukan lamaran, tetapi membuatmu terlihat di daftar kandidat mereka. Ketiga, simulasi itu memperlihatkan gaya kerja perusahaan yang sebenarnya (seperti apa memo, slide, atau pull request yang bagus menurut mereka), dan itulah yang diuji dalam wawancara. Pelajaran 6.12 adalah direktori program-program ini, dipetakan ke sepuluh jalur di sini."
        }
       },
       {
@@ -42727,7 +42727,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Run a track here first; it costs 25 minutes and tells you whether the industry deserves three hours of your evening. Then pick an external programme by <b>function, not brand</b>: a data-analytics simulation at a consultancy teaches you more about analytics work than a consulting one at a famous name teaches you about consulting. Prefer programmes whose tasks match the track that energised you, and do the debrief again afterwards (the same three questions), because the external version is longer and closer to the real thing, so its signal is worth more. One warning: completing eight simulations in a fortnight produces certificates, not signal. Two well-chosen programmes, each followed by an honest debrief and one written CV line (lesson 6.13), is the whole method.",
-        "id": "Jalankan satu jalur di sini lebih dulu; biayanya 25 menit dan hasilnya memberi tahu apakah industri itu layak mendapat tiga jam dari malammu. Lalu pilih program eksternal berdasarkan <b>fungsi, bukan merek</b>: simulasi analitik data di sebuah firma konsultan mengajarimu lebih banyak tentang pekerjaan analitik daripada simulasi konsultansi di nama besar mengajarimu tentang konsultansi. Utamakan program yang tugas-tugasnya cocok dengan jalur yang memberimu energi, dan jalankan lagi pembahasannya sesudahnya (tiga pertanyaan yang sama), karena versi eksternalnya lebih panjang dan lebih dekat dengan kenyataan, sehingga sinyalnya lebih berharga. Satu peringatan: menyelesaikan delapan simulasi dalam dua minggu menghasilkan sertifikat, bukan sinyal. Dua program yang dipilih dengan baik, masing-masing diikuti pembahasan yang jujur dan satu baris CV yang tertulis (pelajaran 6.13), itulah seluruh metodenya."
+        "id": "Kerjakan satu jalur di sini lebih dulu; kamu hanya butuh 25 menit, dan hasilnya memberi tahu apakah industri itu layak mendapat tiga jam di malam harimu. Lalu pilih program eksternal berdasarkan <b>fungsi, bukan merek</b>: simulasi analitik data di sebuah firma konsultan mengajarkan lebih banyak tentang pekerjaan analitik daripada yang diajarkan simulasi konsultansi di perusahaan ternama tentang konsultansi. Utamakan program yang tugas-tugasnya cocok dengan jalur yang memberimu energi, dan lakukan lagi refleksinya sesudahnya (tiga pertanyaan yang sama), karena versi eksternalnya lebih panjang dan lebih dekat dengan kenyataan, sehingga petunjuknya lebih berharga. Satu peringatan: menyelesaikan delapan simulasi dalam dua minggu hanya menghasilkan sertifikat, bukan petunjuk. Dua program yang dipilih dengan baik, masing-masing diikuti refleksi yang jujur dan satu baris CV (Pelajaran 6.13): hanya itu caranya."
        }
       }
      ],
@@ -42735,7 +42735,7 @@ window.MT_LMS['the-map'] = {
       "type": "flow",
       "exhibit": {
        "en": "Exhibit 1: The simulation loop: contact before commitment.",
-       "id": "Gambar 1: Lingkaran simulasi: bersentuhan dulu sebelum berkomitmen."
+       "id": "Gambar 1: Siklus simulasi: coba dulu sebelum memutuskan."
       },
       "title": {
        "en": "Run → Debrief → Compare → Decide",
@@ -42785,14 +42785,14 @@ window.MT_LMS['the-map'] = {
       ],
       "longdesc": {
        "en": "A four-step loop: run a 25-minute track of realistic junior tasks; debrief on energy, competence trajectory and curiosity; compare results across tracks and against your Range questionnaire; decide which one or two directions advance into company research.",
-       "id": "Lingkaran empat langkah: jalankan jalur 25 menit berisi tugas junior yang realistis; bahas energi, arah kemampuan, dan rasa penasaran; bandingkan hasilnya antarjalur dan dengan kuesioner Range-mu; putuskan satu atau dua arah yang maju ke riset perusahaan."
+       "id": "Siklus empat langkah: kerjakan jalur 25 menit berisi tugas junior yang realistis; refleksikan energi, arah kemampuan, dan rasa penasaranmu; bandingkan hasilnya antarjalur dan dengan kuesioner Range-mu; putuskan satu atau dua arah yang berlanjut ke riset perusahaan."
       }
      },
      "checks": [
       {
        "q": {
         "en": "You found the accounting track slow and draining but scored well on its tasks. How should this weigh on your direction?",
-        "id": "Kamu merasa jalur akuntansi lambat dan menguras energi, tetapi nilaimu bagus di tugas-tugasnya. Bagaimana ini memengaruhi arahmu?"
+        "id": "Jalur akuntansi terasa lambat dan menguras energimu, tetapi nilaimu bagus di tugas-tugasnya. Apa artinya bagi arahmu?"
        },
        "options": [
         {
@@ -42801,7 +42801,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Treat it cautiously: competence without energy predicts burnout-grade misfit over years",
-         "id": "Sikapi dengan hati-hati: kemampuan tanpa energi menandakan ketidakcocokan yang bisa berujung burnout selama bertahun-tahun"
+         "id": "Sikapi dengan hati-hati: mampu tetapi tidak berenergi adalah tanda ketidakcocokan yang bisa berujung burnout selama bertahun-tahun"
         },
         {
          "en": "Ignore the session: one afternoon proves nothing",
@@ -42811,13 +42811,13 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Skill can be built almost anywhere; energy cannot be faked for a decade. High-competence, low-energy tracks are the classic trap the debrief exists to catch.",
-        "id": "Keterampilan bisa dibangun hampir di mana saja; energi tidak bisa dipalsukan selama sepuluh tahun. Jalur dengan kemampuan tinggi tetapi energi rendah adalah jebakan klasik yang ingin ditangkap pembahasan ini."
+        "id": "Keterampilan bisa dibangun hampir di mana saja; energi tidak bisa dipalsukan selama sepuluh tahun. Jalur dengan kemampuan tinggi tetapi energi rendah adalah jebakan klasik yang ingin ditangkap refleksi ini."
        }
       },
       {
        "q": {
         "en": "What does completing an employer's simulation on The Forage do for you?",
-        "id": "Apa yang dilakukan penyelesaian simulasi perusahaan di The Forage bagimu?"
+        "id": "Apa manfaat menyelesaikan simulasi perusahaan di The Forage bagimu?"
        },
        "options": [
         {
@@ -42836,7 +42836,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Not an application, but real evidence and a real signal, as long as it is followed by a debrief and a written CV line.",
-        "id": "Bukan lamaran, tetapi bukti yang nyata dan sinyal yang nyata, asalkan diikuti pembahasan dan satu baris CV yang tertulis."
+        "id": "Bukan lamaran, tetapi bukti yang nyata dan membuatmu terlihat oleh perusahaan, asalkan diikuti refleksi dan satu baris CV."
        }
       },
       {
@@ -42861,13 +42861,13 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Function, not brand: the tasks are what produce signal, and the signal is what you are there for.",
-        "id": "Fungsi, bukan merek: tugas-tugasnya yang menghasilkan sinyal, dan sinyal itulah alasanmu ada di sana."
+        "id": "Fungsi, bukan merek: tugas-tugasnyalah yang memberimu petunjuk, dan petunjuk itulah yang kamu cari."
        }
       }
      ],
      "quote": {
       "en": "An afternoon of contact beats a month of reading about the work.",
-      "id": "Satu sore bersentuhan langsung lebih berguna daripada sebulan membaca tentang pekerjaannya."
+      "id": "Satu sore mencoba langsung lebih berguna daripada sebulan membaca tentang pekerjaannya."
      },
      "compare": [
       {
@@ -42877,7 +42877,7 @@ window.MT_LMS['the-map'] = {
        },
        "q": {
         "en": "Write your three-question debrief after the consulting track.",
-        "id": "Tulis pembahasan tiga pertanyaanmu setelah jalur konsultansi."
+        "id": "Tulis refleksi tiga pertanyaanmu setelah jalur konsultansi."
        },
        "weak": {
         "en": "Energy: good. Competence: I think I did okay, the slide task was hard. Curiosity: yes, consulting seems interesting and prestigious.",
@@ -42885,11 +42885,11 @@ window.MT_LMS['the-map'] = {
        },
        "strong": {
         "en": "Energy 4/5: the session went fast during Tasks 1 and 4 (structuring, sizing) and slowed badly in Task 2 (making the slide). Competence 3/5: my second issue tree was clearly better than my first, and I wanted a third go. Curiosity 4/5: I'd happily do a harder sizing tomorrow, but I would not choose to do more slides. Reading: the analysis half of consulting pulls me, the presentation half does not; check whether that pattern repeats in the data track.",
-        "id": "Energi 4/5: sesinya terasa cepat di Tugas 1 dan 4 (menyusun struktur, menaksir ukuran) dan sangat melambat di Tugas 2 (membuat slide). Kemampuan 3/5: pohon isu keduaku jelas lebih bagus dari yang pertama, dan aku ingin mencoba yang ketiga. Rasa penasaran 4/5: dengan senang hati besok aku akan mengerjakan penaksiran yang lebih sulit, tetapi aku tidak akan memilih membuat slide lagi. Kesimpulannya: separuh bagian analisis dari konsultansi menarikku, separuh bagian presentasinya tidak; cek apakah pola ini terulang di jalur data."
+        "id": "Energi 4/5: waktunya terasa cepat di Tugas 1 dan 4 (menyusun struktur, menaksir ukuran) dan terasa sangat lambat di Tugas 2 (membuat slide). Kemampuan 3/5: pohon isu keduaku jelas lebih bagus daripada yang pertama, dan aku ingin mencoba yang ketiga. Rasa penasaran 4/5: besok aku mau mengerjakan penaksiran yang lebih sulit, tetapi tidak mau membuat slide lagi. Kesimpulannya: bagian analisis dari konsultansi menarik bagiku, bagian presentasinya tidak; cek apakah pola ini terulang di jalur data."
        },
        "why": {
         "en": "The strong version rates each question, names the task that drove the rating, and ends with a hypothesis to test in the next track. ‘Interesting and prestigious’ is a brochure impression, not behavioural data.",
-        "id": "Versi yang kuat memberi nilai untuk setiap pertanyaan, menyebut tugas yang mendorong nilai itu, dan diakhiri dengan hipotesis untuk diuji di jalur berikutnya. \"Menarik dan bergengsi\" adalah kesan dari brosur, bukan data perilaku."
+        "id": "Versi yang kuat memberi nilai untuk setiap pertanyaan, menyebutkan tugas yang menghasilkan nilai itu, dan diakhiri dengan hipotesis untuk diuji di jalur berikutnya. \"Menarik dan bergengsi\" adalah kesan dari brosur, bukan data perilaku."
        }
       }
      ],
@@ -42906,7 +42906,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "The signal is in your attempt, not the answer. Set a soft time-box, attempt, then reveal.",
-         "id": "Sinyalnya ada pada usahamu, bukan pada jawabannya. Pasang batas waktu yang longgar, coba dulu, baru buka jawabannya."
+         "id": "Petunjuknya datang dari usahamu, bukan dari jawabannya. Pasang batas waktu yang longgar, coba dulu, baru buka jawabannya."
         }
        },
        {
@@ -42916,17 +42916,17 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "You are new; slow is normal. Score energy, trajectory and curiosity: the three things that predict a decade.",
-         "id": "Kamu masih baru; lambat itu wajar. Nilai energi, arah kemampuan, dan rasa penasaran: tiga hal yang memprediksi sepuluh tahun ke depan."
+         "id": "Kamu masih baru; lambat itu wajar. Nilailah energi, arah kemampuan, dan rasa penasaranmu: tiga hal yang menentukan sepuluh tahun ke depan."
         }
        },
        {
         "h": {
          "en": "Collecting certificates instead of signal",
-         "id": "Mengumpulkan sertifikat alih-alih sinyal"
+         "id": "Mengumpulkan sertifikat, bukan petunjuk"
         },
         "fix": {
          "en": "Two well-chosen programmes with honest debriefs and a written CV line each beat eight completions.",
-         "id": "Dua program yang dipilih dengan baik, masing-masing dengan pembahasan yang jujur dan satu baris CV yang tertulis, mengalahkan delapan penyelesaian."
+         "id": "Dua program yang dipilih dengan baik, masing-masing dengan refleksi yang jujur dan satu baris CV, lebih berguna daripada delapan sertifikat."
         }
        }
       ]
@@ -42939,17 +42939,17 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A set of realistic tasks with model answers that reproduces a role's work at junior level, built here by The Map, or by an employer on The Forage.",
-        "id": "Serangkaian tugas realistis lengkap dengan contoh jawaban yang mereproduksi pekerjaan sebuah peran di tingkat junior, dibuat di sini oleh The Map, atau oleh perusahaan di The Forage."
+        "id": "Serangkaian tugas realistis lengkap dengan contoh jawaban, yang meniru pekerjaan sebuah peran di tingkat junior, dibuat di sini oleh The Map, atau oleh perusahaan di The Forage."
        }
       },
       {
        "term": {
         "en": "three-question debrief",
-        "id": "pembahasan tiga pertanyaan"
+        "id": "refleksi tiga pertanyaan"
        },
        "def": {
         "en": "Energy, competence trajectory and curiosity, each rated 1–5 with the task that drove it, written before the impression fades.",
-        "id": "Energi, arah kemampuan, dan rasa penasaran, masing-masing dinilai 1–5 beserta tugas yang mendorong nilainya, ditulis sebelum kesannya memudar."
+        "id": "Energi, arah kemampuan, dan rasa penasaran, masing-masing dinilai 1–5 beserta tugas yang menghasilkan nilai itu, ditulis sebelum kesannya memudar."
        }
       },
       {
@@ -42959,7 +42959,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A track that scored high on all three questions: not a decision, but a candidate worth testing against company data in The Range.",
-        "id": "Jalur yang mendapat nilai tinggi di ketiga pertanyaan: bukan keputusan, melainkan calon arah yang layak diuji dengan data perusahaan di The Range."
+        "id": "Jalur yang mendapat nilai tinggi di ketiga pertanyaan: bukan keputusan, melainkan calon arah yang perlu diuji dengan data perusahaan di The Range."
        }
       },
       {
@@ -42969,7 +42969,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "A platform where employers publish free, self-paced job simulations open to anyone; completion earns a certificate and is visible to that employer.",
-        "id": "Platform tempat perusahaan menerbitkan simulasi kerja gratis yang bisa dikerjakan sesuai kecepatan masing-masing dan terbuka untuk siapa saja; penyelesaiannya mendapat sertifikat dan terlihat oleh perusahaan itu."
+        "id": "Platform tempat perusahaan menerbitkan simulasi kerja gratis yang bisa dikerjakan sesuai kecepatan masing-masing dan terbuka untuk siapa saja; yang menyelesaikannya mendapat sertifikat dan terlihat oleh perusahaan itu."
        }
       }
      ]
@@ -42988,38 +42988,38 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in accounting: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang akuntansi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang akuntansi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur: selesaikan setiap tugas sebelum membuka jawabannya, lalu catat refleksi tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from accounting.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang akuntansi."
+       "id": "Mencoba empat tugas junior yang khas di bidang akuntansi."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity.",
-       "id": "Beri nilai jalur ini untuk energi, arah kemampuan, dan rasa penasaran."
+       "id": "Menilai jalur ini dari sisi energi, arah kemampuan, dan rasa penasaran."
       }
      ],
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu membuatmu ingin terus mengerjakannya atau ingin menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -43032,7 +43032,7 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "You are a first-week junior at a mid-size accounting firm. Your senior hands you a client's messy records an hour before a status call: “Give me something I can trust.” Accounting's real product is not numbers; it is confidence in numbers.",
-        "id": "Kamu junior di minggu pertama di sebuah kantor akuntan berukuran menengah. Satu jam sebelum panggilan status, seniormu menyerahkan catatan keuangan klien yang berantakan: \"Kasih aku sesuatu yang bisa kupercaya.\" Produk akuntansi yang sebenarnya bukan angka; produknya adalah keyakinan pada angka."
+        "id": "Kamu junior di minggu pertama di sebuah kantor akuntan berukuran menengah. Satu jam sebelum rapat status, seniormu menyerahkan catatan keuangan klien yang berantakan: \"Kasih aku sesuatu yang bisa kupercaya.\" Produk akuntansi yang sebenarnya bukan angka; produknya adalah keyakinan pada angka."
        }
       ]
      },
@@ -43058,11 +43058,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Three items need classification before the call: (a) Rp 15m spent renovating the leased shop, (b) Rp 8m deposit received for goods delivering next month, (c) the owner's personal car fuel routinely paid from the business account. Decide how each is treated and why, then reveal.",
-        "id": "Tiga pos perlu diklasifikasikan sebelum panggilan: (a) Rp15 juta untuk merenovasi toko yang disewa, (b) uang muka Rp8 juta yang diterima untuk barang yang dikirim bulan depan, (c) bensin mobil pribadi pemilik yang rutin dibayar dari rekening usaha. Tentukan perlakuan masing-masing dan alasannya, lalu buka jawabannya."
+        "id": "Tiga pos perlu diklasifikasikan sebelum rapat: (a) Rp15 juta untuk merenovasi toko yang disewa, (b) uang muka Rp8 juta yang diterima untuk barang yang dikirim bulan depan, (c) bensin mobil pribadi pemilik yang rutin dibayar dari rekening usaha. Tentukan perlakuan masing-masing dan alasannya, lalu buka jawabannya."
        },
        "debrief": {
         "en": "(a) Leasehold improvement: an asset depreciated over the lease term, not an expense today: it buys benefit across years. (b) Not revenue yet: it is a liability (unearned revenue) until delivery, because the obligation is still open. Recognising it now would inflate this month's performance. (c) Not a business expense at all: an owner's draw, and mixing it in misstates both profit and tax. The pattern across all three: accounting keeps asking “whose money, which period, what obligation?” If those questions felt satisfying rather than pedantic, that is real signal.",
-        "id": "(a) Perbaikan atas aset sewaan: aset yang disusutkan sepanjang masa sewa, bukan beban hari ini, karena manfaatnya dinikmati bertahun-tahun. (b) Belum menjadi pendapatan: ini kewajiban (pendapatan diterima di muka) sampai barangnya dikirim, karena kewajibannya masih terbuka. Mengakuinya sekarang akan menggelembungkan kinerja bulan ini. (c) Sama sekali bukan beban usaha: ini prive pemilik, dan mencampurnya akan menyajikan laba maupun pajak secara keliru. Pola di ketiganya: akuntansi terus bertanya \"uang siapa, periode yang mana, kewajiban apa?\" Kalau pertanyaan-pertanyaan itu terasa memuaskan alih-alih rewel, itu sinyal yang nyata."
+        "id": "(a) Perbaikan atas aset sewaan: aset yang disusutkan sepanjang masa sewa, bukan beban hari ini, karena manfaatnya dinikmati bertahun-tahun. (b) Belum menjadi pendapatan: ini kewajiban (pendapatan diterima di muka) sampai barangnya dikirim, karena kewajibannya masih terbuka. Mengakuinya sekarang akan menggelembungkan kinerja bulan ini. (c) Sama sekali bukan beban usaha: ini prive pemilik, dan mencampurnya akan menyajikan laba maupun pajak secara keliru. Pola di ketiganya: akuntansi terus bertanya \"uang siapa, periode yang mana, kewajiban apa?\" Kalau pertanyaan-pertanyaan itu terasa memuaskan alih-alih rewel, itu petunjuk yang nyata."
        }
       },
       {
@@ -43072,7 +43072,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Draft the two-sentence status you would give on the call: what is solid, what is open, what you need. Then reveal.",
-        "id": "Susun status dua kalimat yang akan kamu sampaikan di panggilan: apa yang sudah pasti, apa yang masih terbuka, apa yang kamu butuhkan. Lalu buka jawabannya."
+        "id": "Susun status dua kalimat yang akan kamu sampaikan di rapat: apa yang sudah pasti, apa yang masih terbuka, apa yang kamu butuhkan. Lalu buka jawabannya."
        },
        "debrief": {
         "en": "Model: “Your cash position is Rp 61.8m confirmed against the bank; there's a Rp 2.5m recording gap I'm itemising; I'll have it closed by Thursday. To finish, I need the bank's fee advice slips and the delivery date for the Rp 8m advance order.” Notice the shape: verified number first, the open item with an owner and a date, a specific request. Accounting communication is the pyramid from Module 4 with a fiduciary spine.",
@@ -43165,7 +43165,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Revenue rises three months running while gross margin and cash both fall. The most useful first reading is:",
-        "id": "Pendapatan naik tiga bulan berturut-turut, sementara margin kotor dan kas sama-sama turun. Bacaan pertama yang paling berguna adalah:"
+        "id": "Pendapatan naik tiga bulan berturut-turut, sementara margin kotor dan kas sama-sama turun. Kesimpulan pertama yang paling berguna adalah:"
        },
        "options": [
         {
@@ -43198,7 +43198,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Accounting is three professions wearing one name. <b>Audit &amp; assurance</b> checks other people's numbers (the Big Four of Deloitte, EY, KPMG and PwC, and mid-tier firms such as BDO, Grant Thornton, RSM and Crowe, hire the largest graduate intakes here). <b>Tax</b> advises on what is owed and how to structure it. <b>Corporate finance and accounting</b> sits inside companies: the finance team at a bank, a state-owned enterprise, a Unilever or a Gojek, closing the books and producing the management reports leaders decide on. Entry roles are junior auditor / associate, tax consultant and finance staff or management trainee; the ladder runs associate → senior → manager → senior manager → partner or, in-house, staff → supervisor → finance manager → controller → CFO. The route most people underrate: two to three years in audit, then a move in-house at a client, arriving already knowing how a whole company fits together. Professional credentials (CPA, CA, ACCA) are the currency of promotion, and the busy season (year-end to March) is the trade-off everyone should feel before signing up.",
-        "id": "Akuntansi sebenarnya tiga profesi dengan satu nama. <b>Audit &amp; asurans</b> memeriksa angka milik orang lain (Big Four, yaitu Deloitte, EY, KPMG, dan PwC, serta firma menengah seperti BDO, Grant Thornton, RSM, dan Crowe, menyerap lulusan baru dalam jumlah terbesar di sini). <b>Pajak</b> memberi nasihat tentang berapa yang terutang dan cara menyusunnya. <b>Keuangan dan akuntansi perusahaan</b> berada di dalam perusahaan: tim keuangan di bank, BUMN, Unilever, atau Gojek, yang menutup buku dan menyusun laporan manajemen yang menjadi dasar keputusan para pemimpin. Posisi pemulanya adalah auditor junior / associate, konsultan pajak, dan staf keuangan atau management trainee; jenjangnya associate → senior → manager → senior manager → partner, atau di dalam perusahaan, staf → supervisor → manajer keuangan → controller → CFO. Jalur yang paling sering diremehkan: dua sampai tiga tahun di audit, lalu pindah ke dalam salah satu perusahaan klien, dengan bekal pemahaman tentang bagaimana sebuah perusahaan berjalan secara utuh. Sertifikasi profesi (CPA, CA, ACCA) adalah mata uang untuk naik jabatan, dan musim sibuk (akhir tahun sampai Maret) adalah harga yang perlu dirasakan semua orang sebelum memutuskan bergabung."
+        "id": "Akuntansi sebenarnya tiga profesi dengan satu nama. <b>Audit &amp; asurans</b> memeriksa angka milik orang lain (Big Four, yaitu Deloitte, EY, KPMG, dan PwC, serta firma menengah seperti BDO, Grant Thornton, RSM, dan Crowe, menyerap lulusan baru dalam jumlah terbesar di sini). <b>Pajak</b> memberi nasihat tentang berapa yang terutang dan cara menyusunnya. <b>Keuangan dan akuntansi perusahaan</b> berada di dalam perusahaan: tim keuangan di bank, BUMN, Unilever, atau Gojek, yang menutup buku dan menyusun laporan manajemen yang menjadi dasar keputusan para pemimpin. Posisi pemulanya adalah auditor junior / associate, konsultan pajak, dan staf keuangan atau management trainee; jenjangnya associate → senior → manager → senior manager → partner, atau di dalam perusahaan, staf → supervisor → manajer keuangan → controller → CFO. Jalur yang paling sering diremehkan: dua sampai tiga tahun di audit, lalu pindah ke dalam salah satu perusahaan klien, dengan bekal pemahaman tentang bagaimana sebuah perusahaan berjalan secara utuh. Sertifikasi profesi (CPA, CA, ACCA) adalah modal untuk naik jabatan, dan musim sibuk (akhir tahun sampai Maret) adalah harga yang perlu dirasakan semua orang sebelum memutuskan bergabung."
        }
       }
      ],
@@ -43225,7 +43225,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "The status call exists to reduce the client's uncertainty. Lead with what is confirmed, then the open item with an owner and date.",
-         "id": "Panggilan status ada untuk mengurangi ketidakpastian klien. Buka dengan apa yang sudah pasti, lalu pos yang masih terbuka beserta penanggung jawab dan tanggalnya."
+         "id": "Rapat status ada untuk mengurangi ketidakpastian klien. Buka dengan apa yang sudah pasti, lalu pos yang masih terbuka beserta penanggung jawab dan tanggalnya."
         }
        },
        {
@@ -43246,7 +43246,7 @@ window.MT_LMS['the-map'] = {
         "id": "pwc-consulting",
         "fit": {
          "en": "The closest public look at how a Big Four advisory team scopes and structures a client problem; useful if you are weighing audit against advisory.",
-         "id": "Pandangan publik yang paling dekat tentang cara tim advisory Big Four memetakan dan menyusun masalah klien; berguna kalau kamu sedang menimbang antara audit dan advisory."
+         "id": "Gambaran terdekat yang tersedia untuk umum tentang cara tim advisory Big Four memetakan dan menyusun masalah klien; berguna kalau kamu sedang menimbang antara audit dan advisory."
         }
        },
        {
@@ -43283,38 +43283,38 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in banking & financial services: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang perbankan & jasa keuangan yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang perbankan & jasa keuangan yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur: selesaikan setiap tugas sebelum membuka jawabannya, lalu catat refleksi tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from banking & financial services.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang perbankan & jasa keuangan."
+       "id": "Mencoba empat tugas junior yang khas di bidang perbankan & jasa keuangan."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity.",
-       "id": "Beri nilai jalur ini untuk energi, arah kemampuan, dan rasa penasaran."
+       "id": "Menilai jalur ini dari sisi energi, arah kemampuan, dan rasa penasaran."
       }
      ],
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu membuatmu ingin terus mengerjakannya atau ingin menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -43343,7 +43343,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "The killers are the trend, not the levels: receivables stretching from 51 to 74 days means customers pay ever later (the classic early sign of channel stress or disguised bad debts), and flat revenue means the stretch is not growth-driven. Together they say the requested loan may be funding other people's unpaid bills, not expansion. Lending lives on this asymmetry: upside is a few percent interest, downside is the principal, so analysts are professionally paid to find the uncomfortable trend first.",
-        "id": "Yang mematikan adalah trennya, bukan levelnya: piutang yang memanjang dari 51 ke 74 hari berarti pelanggan membayar makin lambat (tanda awal klasik tekanan di jalur distribusi atau piutang macet yang tersamar), dan pendapatan yang stagnan berarti pemanjangan itu bukan karena pertumbuhan. Keduanya bersama-sama menunjukkan bahwa pinjaman yang diajukan mungkin akan membiayai tagihan orang lain yang belum dibayar, bukan ekspansi. Bisnis pinjaman hidup dari ketimpangan ini: keuntungannya hanya beberapa persen bunga, kerugiannya pokok pinjaman, jadi analis memang dibayar untuk menemukan tren yang tidak enak lebih dulu."
+        "id": "Yang berbahaya adalah trennya, bukan angkanya: piutang yang memanjang dari 51 ke 74 hari berarti pelanggan membayar makin lambat (tanda awal klasik tekanan di jalur distribusi atau piutang macet yang tersamar), dan pendapatan yang stagnan berarti pemanjangan itu bukan karena pertumbuhan. Keduanya bersama-sama menunjukkan bahwa pinjaman yang diajukan mungkin akan membiayai tagihan orang lain yang belum dibayar, bukan ekspansi. Bisnis pinjaman hidup dari ketimpangan ini: keuntungannya hanya beberapa persen bunga, kerugiannya pokok pinjaman, jadi analis memang dibayar untuk menemukan tren yang tidak enak lebih dulu."
        }
       },
       {
@@ -43357,7 +43357,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Standard toolkit: lend against the receivables themselves (an assignment of receivables, advancing only 70–80% of invoices under 60 days) so collateral shrinks in step with the risk; and a covenant (for example, receivable days must stay under 80, tested quarterly, with a breach triggering a review), perhaps with a personal guarantee given flat revenue. The intellectual move worth noticing: bankers rarely reject risk; they price and cage it. If designing the cage felt like a puzzle you enjoyed, that is banking signal.",
-        "id": "Perangkat standarnya: memberi pinjaman dengan jaminan piutang itu sendiri (pengalihan piutang, hanya membiayai 70–80% faktur yang berumur di bawah 60 hari) sehingga jaminannya menyusut seiring risikonya; dan satu covenant (misalnya, umur piutang harus tetap di bawah 80 hari, diuji setiap kuartal, dan pelanggarannya memicu peninjauan), mungkin dengan jaminan pribadi mengingat pendapatannya stagnan. Langkah berpikir yang patut diperhatikan: bankir jarang menolak risiko; mereka memberinya harga dan mengurungnya. Kalau merancang kurungan itu terasa seperti teka-teki yang kamu nikmati, itu sinyal untuk perbankan."
+        "id": "Cara yang umum dipakai: memberi pinjaman dengan jaminan piutang itu sendiri (pengalihan piutang, hanya membiayai 70–80% faktur yang berumur di bawah 60 hari) sehingga jaminannya menyusut seiring risikonya; dan satu covenant (misalnya, umur piutang harus tetap di bawah 80 hari, diuji setiap kuartal, dan pelanggarannya memicu peninjauan), mungkin dengan jaminan pribadi mengingat pendapatannya stagnan. Langkah berpikir yang patut diperhatikan: bankir jarang menolak risiko; mereka memberinya harga dan membatasinya. Kalau merancang batasan itu terasa seperti teka-teki yang kamu nikmati, itu petunjuk untuk perbankan."
        }
       },
       {
@@ -43371,7 +43371,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model: “Recommend approval of Rp 2bn working capital, structured as receivables financing at 75% advance on invoices <60 days. Rationale: 15-year relationship with unblemished repayment; cash cycle stress is real (receivables 51→74 days) but the structure self-limits our exposure to it. Conditions: quarterly receivables ageing report; covenant DSO <80; personal guarantee. Decline unstructured term lending until collection trend reverses.” Decision first, risk acknowledged not hidden, protection doing the arguing.",
-        "id": "Contoh: \"Merekomendasikan persetujuan modal kerja Rp2 miliar, disusun sebagai pembiayaan piutang dengan pencairan 75% atas faktur <60 hari. Alasan: hubungan 15 tahun dengan riwayat pembayaran tanpa cela; tekanan pada siklus kas memang nyata (piutang 51→74 hari), tetapi strukturnya membatasi sendiri paparan kita terhadapnya. Syarat: laporan umur piutang setiap kuartal; covenant DSO <80; jaminan pribadi. Tolak pinjaman berjangka tanpa struktur sampai tren penagihannya berbalik.\" Keputusan lebih dulu, risiko diakui dan tidak disembunyikan, perlindungannya yang berargumen."
+        "id": "Contoh: \"Merekomendasikan persetujuan modal kerja Rp2 miliar, disusun sebagai pembiayaan piutang dengan pencairan 75% atas faktur <60 hari. Alasan: hubungan 15 tahun dengan riwayat pembayaran tanpa cela; tekanan pada siklus kas memang nyata (piutang 51→74 hari), tetapi strukturnya dengan sendirinya membatasi risiko kita. Syarat: laporan umur piutang setiap kuartal; covenant DSO <80; jaminan pribadi. Tolak pinjaman berjangka tanpa struktur sampai tren penagihannya berbalik.\" Keputusan lebih dulu, risiko diakui dan tidak disembunyikan, dan perlindungannyalah yang menjadi argumennya."
        }
       },
       {
@@ -43381,11 +43381,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The distributor's finance director calls: “Your covenant on receivable days is unfair. Our two biggest customers simply pay slowly, and they always have. Drop it or we go to another bank.” You have ninety seconds before your manager joins the call. What do you say, and what do you offer? Work it, then reveal.",
-        "id": "Direktur keuangan distributor itu menelepon: \"Covenant umur piutang kalian tidak adil. Dua pelanggan terbesar kami memang lambat bayar, dan dari dulu selalu begitu. Hapus syaratnya atau kami pindah ke bank lain.\" Kamu punya sembilan puluh detik sebelum atasanmu bergabung di panggilan itu. Apa yang kamu katakan, dan apa yang kamu tawarkan? Kerjakan, lalu buka jawabannya."
+        "id": "Direktur keuangan distributor itu menelepon: \"Covenant umur piutang kalian tidak adil. Dua pelanggan terbesar kami memang lambat bayar, dan dari dulu selalu begitu. Hapus syaratnya atau kami pindah ke bank lain.\" Kamu punya sembilan puluh detik sebelum atasanmu bergabung di rapat itu. Apa yang kamu katakan, dan apa yang kamu tawarkan? Kerjakan, lalu buka jawabannya."
        },
        "debrief": {
         "en": "Model: “I hear you, and if those two customers have always paid at 70-plus days, that is exactly what I want to see in writing: send me their ageing for the last two years and I will set the covenant against your real baseline, not the industry's. What I cannot do is drop the trigger entirely, because the loan is sized on your receivables converting to cash.” You gave ground on the level, not the principle, and asked for evidence instead of arguing. Lenders who can do this keep clients and keep their bank safe; the ones who cannot either lose the deal or write the loan that goes bad. If that negotiation felt like a puzzle rather than a fight, that is signal for a client-facing credit path.",
-        "id": "Contoh: \"Saya paham, Pak, dan kalau dua pelanggan itu memang dari dulu membayar di atas 70 hari, justru itulah yang ingin saya lihat secara tertulis: kirimkan data umur piutang mereka dua tahun terakhir, dan saya akan menetapkan covenant-nya berdasarkan angka dasar Bapak yang sebenarnya, bukan angka industri. Yang tidak bisa saya lakukan adalah menghapus pemicunya sama sekali, karena besaran pinjamannya dihitung dari piutang Bapak yang berubah menjadi kas.\" Kamu memberi kelonggaran soal levelnya, bukan prinsipnya, dan meminta bukti alih-alih berdebat. Pemberi pinjaman yang bisa melakukan ini mempertahankan kliennya sekaligus menjaga banknya tetap aman; yang tidak bisa akan kehilangan kesepakatannya atau mengucurkan pinjaman yang berujung macet. Kalau negosiasi itu terasa seperti teka-teki alih-alih pertengkaran, itu sinyal untuk jalur kredit yang berhadapan langsung dengan klien."
+        "id": "Contoh: \"Saya paham, Pak, dan kalau dua pelanggan itu memang dari dulu membayar di atas 70 hari, justru itulah yang ingin saya lihat secara tertulis: kirimkan data umur piutang mereka dua tahun terakhir, dan saya akan menetapkan covenant-nya berdasarkan angka dasar Bapak yang sebenarnya, bukan angka industri. Yang tidak bisa saya lakukan adalah menghapus pemicunya sama sekali, karena besaran pinjamannya dihitung dari piutang Bapak yang berubah menjadi kas.\" Kamu memberi kelonggaran soal angkanya, bukan prinsipnya, dan meminta bukti alih-alih berdebat. Pemberi pinjaman yang bisa melakukan ini mempertahankan kliennya sekaligus menjaga banknya tetap aman; yang tidak bisa akan kehilangan kesepakatannya atau mengucurkan pinjaman yang berujung macet. Kalau negosiasi itu terasa seperti teka-teki alih-alih pertengkaran, itu petunjuk untuk jalur kredit yang berhadapan langsung dengan klien."
        }
       }
      ],
@@ -43479,7 +43479,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Give ground on the level against evidence, never on the principle. That is how a lender keeps both the client and the bank safe.",
-        "id": "Beri kelonggaran soal level berdasarkan bukti, jangan pernah soal prinsip. Begitulah pemberi pinjaman mempertahankan klien sekaligus menjaga banknya tetap aman."
+        "id": "Beri kelonggaran soal angkanya berdasarkan bukti, jangan pernah soal prinsip. Begitulah pemberi pinjaman mempertahankan klien sekaligus menjaga banknya tetap aman."
        }
       }
      ],
@@ -43493,7 +43493,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Banking is several very different jobs sharing a lobby. <b>Commercial and corporate banking</b> lends to businesses (the credit-analyst desk in this track) at Bank Mandiri, BCA, BRI, BNI, CIMB Niaga, Danamon, Permata and the foreign banks. <b>Retail and digital banking</b> designs products for millions of customers (and increasingly lives in fintechs and digital banks such as Bank Jago, SeaBank and Blu). <b>Investment banking and capital markets</b> advises on deals and raises capital (Mandiri Sekuritas, BCA Sekuritas, and the global houses). <b>Asset management, insurance and payments</b> round out the sector, and <b>risk, compliance and treasury</b> run through all of it. Entry is usually an officer development programme or management trainee scheme, then analyst → associate → assistant VP → VP → director. The signal to notice in yourself: whether the pleasure lies in judging one counterparty deeply (credit, deals), in designing for many (retail, product), or in the controls that keep the system safe (risk, compliance). Those are three different careers, and the track's memo task tells you which one you were doing.",
-        "id": "Perbankan adalah beberapa pekerjaan yang sangat berbeda di bawah satu atap. <b>Perbankan komersial dan korporat</b> memberi pinjaman kepada usaha (meja analis kredit di jalur ini) di Bank Mandiri, BCA, BRI, BNI, CIMB Niaga, Danamon, Permata, dan bank-bank asing. <b>Perbankan ritel dan digital</b> merancang produk untuk jutaan nasabah (dan makin banyak berada di fintech serta bank digital seperti Bank Jago, SeaBank, dan Blu). <b>Investment banking dan pasar modal</b> memberi nasihat soal transaksi dan menghimpun modal (Mandiri Sekuritas, BCA Sekuritas, dan firma-firma global). <b>Manajemen aset, asuransi, dan pembayaran</b> melengkapi sektor ini, dan <b>risiko, kepatuhan, dan treasury</b> mengalir di seluruhnya. Pintu masuknya biasanya officer development programme atau program management trainee, lalu analyst → associate → assistant VP → VP → director. Sinyal yang perlu kamu perhatikan dalam dirimu: apakah kenikmatannya ada pada menilai satu pihak secara mendalam (kredit, transaksi), pada merancang untuk banyak orang (ritel, produk), atau pada pengendalian yang menjaga sistemnya tetap aman (risiko, kepatuhan). Itu tiga karier yang berbeda, dan tugas memo di jalur ini memberi tahu mana yang sedang kamu kerjakan."
+        "id": "Perbankan adalah beberapa pekerjaan yang sangat berbeda di bawah satu atap. <b>Perbankan komersial dan korporat</b> memberi pinjaman kepada usaha (meja analis kredit di jalur ini) di Bank Mandiri, BCA, BRI, BNI, CIMB Niaga, Danamon, Permata, dan bank-bank asing. <b>Perbankan ritel dan digital</b> merancang produk untuk jutaan nasabah (dan makin banyak berada di fintech serta bank digital seperti Bank Jago, SeaBank, dan Blu). <b>Investment banking dan pasar modal</b> memberi nasihat soal transaksi dan menghimpun modal (Mandiri Sekuritas, BCA Sekuritas, dan firma-firma global). <b>Manajemen aset, asuransi, dan pembayaran</b> melengkapi sektor ini, dan <b>risiko, kepatuhan, dan treasury</b> ada di semua bagian itu. Pintu masuknya biasanya officer development programme atau program management trainee, lalu analyst → associate → assistant VP → VP → director. Petunjuk yang perlu kamu perhatikan dalam dirimu: apakah kamu menikmati menilai satu pihak secara mendalam (kredit, transaksi), merancang untuk banyak orang (ritel, produk), atau pengendalian yang menjaga sistemnya tetap aman (risiko, kepatuhan). Itu tiga karier yang berbeda, dan tugas memo di jalur ini memberi tahu mana yang sedang kamu kerjakan."
        }
       }
      ],
@@ -43578,38 +43578,38 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in consulting & professional services: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang konsultansi & jasa profesional yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang konsultansi & jasa profesional yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur: selesaikan setiap tugas sebelum membuka jawabannya, lalu catat refleksi tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from consulting & professional services.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang konsultansi & jasa profesional."
+       "id": "Mencoba empat tugas junior yang khas di bidang konsultansi & jasa profesional."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity.",
-       "id": "Beri nilai jalur ini untuk energi, arah kemampuan, dan rasa penasaran."
+       "id": "Menilai jalur ini dari sisi energi, arah kemampuan, dan rasa penasaran."
       }
      ],
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu membuatmu ingin terus mengerjakannya atau ingin menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -43622,7 +43622,7 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "You are a first-month analyst at a consulting firm. The engagement manager walks past your desk: “Client call moved up; I need a first-cut structure on their retail revenue problem in 45 minutes, and one slide I could actually show.”",
-        "id": "Kamu analis di bulan pertama di sebuah firma konsultan. Engagement manager-mu lewat di depan mejamu: \"Panggilan klien dimajukan; aku butuh struktur awal untuk masalah pendapatan ritel mereka dalam 45 menit, dan satu slide yang benar-benar bisa kutunjukkan.\""
+        "id": "Kamu analis di bulan pertama di sebuah firma konsultan. Engagement manager-mu lewat di depan mejamu: \"Rapat dengan klien dimajukan; aku butuh struktur awal untuk masalah pendapatan ritel mereka dalam 45 menit, dan satu slide yang benar-benar bisa kutunjukkan.\""
        }
       ]
      },
@@ -43638,7 +43638,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "First cut: the −12% splits into market effect (−3%, everyone's problem) and company effect (−9%, our problem). The company effect splits by driver: fewer visitors × lower conversion × smaller baskets, and by cut: which stores, which categories, which channels. The consulting move is asking for the split before theorising: “is the −9% concentrated in 5 stores or spread across 40?” concentrates the entire engagement. Speed came from the Module 3 engine, not from knowing retail.",
-        "id": "Potongan pertama: −12% itu terbagi menjadi efek pasar (−3%, masalah semua orang) dan efek perusahaan (−9%, masalah kita). Efek perusahaan terbagi menurut pendorongnya: pengunjung lebih sedikit × konversi lebih rendah × belanjaan lebih kecil, dan menurut irisannya: toko mana, kategori mana, kanal mana. Langkah khas konsultan adalah meminta irisannya sebelum berteori: \"apakah −9% itu terpusat di 5 toko atau tersebar di 40 toko?\" memfokuskan seluruh penugasan. Kecepatannya datang dari mesin Modul 3, bukan dari menguasai seluk-beluk ritel."
+        "id": "Pembagian pertama: −12% itu terbagi menjadi efek pasar (−3%, masalah semua orang) dan efek perusahaan (−9%, masalah kita). Efek perusahaan terbagi menurut pendorongnya: pengunjung lebih sedikit × konversi lebih rendah × belanjaan lebih kecil, dan menurut kelompoknya: toko mana, kategori mana, kanal mana. Langkah khas konsultan adalah meminta rinciannya sebelum berteori: \"apakah −9% itu terpusat di 5 toko atau tersebar di 40 toko?\" memfokuskan seluruh penugasan. Kecepatannya datang dari metode di Modul 3, bukan dari menguasai seluk-beluk ritel."
        }
       },
       {
@@ -43662,11 +43662,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "On the call, the client's retail director says: “Your analysis ignores that malls themselves are dying; this is not our execution.” Script a consultant's response, then reveal.",
-        "id": "Dalam panggilan, direktur ritel klien berkata, \"Analisis kalian mengabaikan fakta bahwa mal-malnya sendiri sedang sekarat; ini bukan soal eksekusi kami.\" Susun tanggapan seorang konsultan, lalu buka jawabannya."
+        "id": "Dalam rapat daring, direktur ritel klien berkata, \"Analisis kalian mengabaikan fakta bahwa mal-malnya sendiri sedang sekarat; ini bukan soal eksekusi kami.\" Susun tanggapan seorang konsultan, lalu buka jawabannya."
        },
        "debrief": {
         "en": "Model: “You may be right; let's test it. If mall decline explains it, our 6 stores should track their malls' footfall. Two of them do. The other four declined 2–3× faster than their malls, and those four share a category mix and a store manager turnover problem. So the data says: partly the tide, partly the boat.” The shape: honour the objection, convert it to a testable claim, bring the test, land on the split. Consulting sells exactly this: disagreement conducted through evidence at client-relationship temperature.",
-        "id": "Contoh: \"Bapak mungkin benar; ayo kita uji. Kalau penurunan mal yang menjelaskannya, 6 toko kita seharusnya bergerak seiring jumlah pengunjung malnya. Dua di antaranya memang begitu. Empat lainnya turun 2–3× lebih cepat dari malnya, dan keempatnya punya komposisi kategori yang sama serta masalah pergantian kepala toko yang sama. Jadi datanya berkata: sebagian karena arus, sebagian karena perahunya.\" Bentuknya: hargai keberatannya, ubah menjadi klaim yang bisa diuji, bawa ujiannya, lalu mendarat di pembagiannya. Inilah yang dijual konsultansi: perbedaan pendapat yang dijalankan lewat bukti dengan suhu yang tetap menjaga hubungan dengan klien."
+        "id": "Contoh: \"Bapak mungkin benar; ayo kita uji. Kalau penurunan mal yang menjelaskannya, 6 toko kita seharusnya bergerak seiring jumlah pengunjung malnya. Dua di antaranya memang begitu. Empat lainnya turun 2–3× lebih cepat dari malnya, dan keempatnya punya komposisi kategori yang sama serta masalah pergantian kepala toko yang sama. Jadi datanya berkata: sebagian karena arus, sebagian karena perahunya.\" Bentuknya: hargai keberatannya, ubah menjadi klaim yang bisa diuji, bawa ujiannya, lalu simpulkan pembagiannya. Inilah yang dijual konsultansi: perbedaan pendapat yang dijalankan lewat bukti dengan cara yang tetap menjaga hubungan dengan klien."
        }
       },
       {
@@ -43676,7 +43676,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The partner drops by: “Before we recommend anything, how big is the Surabaya opportunity for the client's premium coffee line? Rough number, back of the envelope, ten minutes.” No data. Write the logic chain you would use and a defensible estimate, then reveal.",
-        "id": "Partner-mu mampir: \"Sebelum kita merekomendasikan apa pun, seberapa besar peluang di Surabaya untuk lini kopi premium klien? Angka kasar saja, hitungan di balik amplop, sepuluh menit.\" Tanpa data. Tulis rantai logika yang akan kamu pakai dan perkiraan yang bisa dipertanggungjawabkan, lalu buka jawabannya."
+        "id": "Partner-mu mampir: \"Sebelum kita merekomendasikan apa pun, seberapa besar peluang di Surabaya untuk lini kopi premium klien? Angka kasar saja, hitungan cepat, sepuluh menit.\" Tanpa data. Tulis rantai logika yang akan kamu pakai dan perkiraan yang bisa dipertanggungjawabkan, lalu buka jawabannya."
        },
        "debrief": {
         "en": "A defensible chain, not a right answer: Surabaya metro population → share that is working-age and urban middle class → share who buy packaged coffee at all → share who would pay a premium → cups or packs per month → price. Each step is a stated assumption someone can challenge, and the point is the chain, not the digits. The partner is testing whether you can decompose an unknown into knowable pieces and say your assumptions out loud. Two habits matter: sanity-check the result against something known (does the number imply a share of the whole city's coffee spend that is plausible?), and state the range, not a false-precision point. If that felt like a game you would happily play again, note it; market sizing is the daily bread of strategy work.",
@@ -43722,7 +43722,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The promotion clock at most strategy firms: progress to the next level within a set window or transition out, usually to a good corporate role.",
-        "id": "Jam promosi di sebagian besar firma strategi: naik ke jenjang berikutnya dalam jangka waktu tertentu atau keluar, biasanya ke posisi korporat yang bagus."
+        "id": "Aturan promosi di sebagian besar firma strategi: naik ke jenjang berikutnya dalam jangka waktu tertentu atau keluar, biasanya ke posisi korporat yang bagus."
        }
       }
      ],
@@ -43788,7 +43788,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Professional services sells judgement by the hour, and the firms differ mainly in what kind. <b>Strategy consulting</b> (McKinsey, BCG, Bain, and the strategy arms of Kearney, Oliver Wyman, Roland Berger) works on a CEO's few biggest questions, in small teams, under intense time pressure. <b>Management and technology consulting</b> (Accenture, the Big Four advisory practices, IBM, Capgemini) is larger, longer and more about making change actually happen (process, systems, operating models). <b>Boutiques and in-house strategy teams</b> at conglomerates, state-owned enterprises and tech companies are the third route, and often where consultants go next. Entry titles are analyst / business analyst / associate consultant; the ladder is analyst → consultant → engagement manager → principal → partner, with an ‘up or out’ clock at most firms and a well-trodden exit into corporate strategy, product, private equity or founding something. What the work rewards is visible in this track: structure under the clock, a slide that says one thing, and holding a position under pushback without becoming rigid. What it costs is also visible: the clock never really stops.",
-        "id": "Jasa profesional menjual penilaian per jam, dan firma-firmanya terutama berbeda dalam jenis penilaian yang dijualnya. <b>Konsultansi strategi</b> (McKinsey, BCG, Bain, dan unit strategi Kearney, Oliver Wyman, Roland Berger) menangani beberapa pertanyaan terbesar seorang CEO, dalam tim kecil, di bawah tekanan waktu yang tinggi. <b>Konsultansi manajemen dan teknologi</b> (Accenture, praktik advisory Big Four, IBM, Capgemini) lebih besar, lebih panjang, dan lebih banyak soal membuat perubahan benar-benar terjadi (proses, sistem, model operasional). <b>Firma butik dan tim strategi internal</b> di konglomerat, BUMN, dan perusahaan teknologi adalah jalur ketiga, dan sering menjadi tempat para konsultan berlabuh berikutnya. Jabatan pemulanya analyst / business analyst / associate consultant; jenjangnya analyst → consultant → engagement manager → principal → partner, dengan jam \"up or out\" di sebagian besar firma dan jalan keluar yang sudah banyak dilalui ke strategi korporat, produk, private equity, atau mendirikan usaha sendiri. Apa yang dihargai pekerjaan ini terlihat di jalur ini: menyusun struktur dikejar waktu, slide yang menyampaikan satu hal, dan mempertahankan posisi di bawah bantahan tanpa menjadi kaku. Harganya juga terlihat: jamnya tidak pernah benar-benar berhenti."
+        "id": "Jasa profesional menjual pertimbangan profesional per jam, dan firma-firmanya terutama berbeda dalam jenis pertimbangan yang dijualnya. <b>Konsultansi strategi</b> (McKinsey, BCG, Bain, dan unit strategi Kearney, Oliver Wyman, Roland Berger) menangani beberapa pertanyaan terbesar seorang CEO, dalam tim kecil, di bawah tekanan waktu yang tinggi. <b>Konsultansi manajemen dan teknologi</b> (Accenture, praktik advisory Big Four, IBM, Capgemini) lebih besar, lebih panjang, dan lebih banyak soal membuat perubahan benar-benar terjadi (proses, sistem, model operasional). <b>Firma butik dan tim strategi internal</b> di konglomerat, BUMN, dan perusahaan teknologi adalah jalur ketiga, dan sering menjadi tempat para konsultan berlabuh berikutnya. Jabatan pemulanya analyst / business analyst / associate consultant; jenjangnya analyst → consultant → engagement manager → principal → partner, dengan aturan \"up or out\" di sebagian besar firma dan jalur pindah yang sudah umum ke strategi korporat, produk, private equity, atau mendirikan usaha sendiri. Apa yang dihargai pekerjaan ini terlihat di jalur ini: menyusun struktur dikejar waktu, slide yang menyampaikan satu hal, dan mempertahankan posisi di bawah bantahan tanpa menjadi kaku. Harganya juga terlihat: jam kerjanya nyaris tidak ada habisnya."
        }
       }
      ],
@@ -43873,38 +43873,38 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in law: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang hukum yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang hukum yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur: selesaikan setiap tugas sebelum membuka jawabannya, lalu catat refleksi tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from law.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang hukum."
+       "id": "Mencoba empat tugas junior yang khas di bidang hukum."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity.",
-       "id": "Beri nilai jalur ini untuk energi, arah kemampuan, dan rasa penasaran."
+       "id": "Menilai jalur ini dari sisi energi, arah kemampuan, dan rasa penasaran."
       }
      ],
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu membuatmu ingin terus mengerjakannya atau ingin menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -43933,7 +43933,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "(a) A unilateral price-change right with no cap or consent converts a fixed deal into an open cheque: cap it, or grant a termination right on any increase. (b) The indemnity is backwards: the client would pay for the provider's own failures; indemnities should follow fault, each party covering harm it causes. (c) Termination looks mutual but non-refundable prepayment makes it one-sided: the provider can exit holding the client's money; unearned fees must be refunded pro-rata. Pattern: read every clause asking “who bears the risk if things go wrong, and who controls the lever?”",
-        "id": "(a) Hak mengubah harga secara sepihak tanpa batas atau persetujuan mengubah kesepakatan tetap menjadi cek kosong: beri batas atas, atau beri hak mengakhiri perjanjian setiap kali ada kenaikan. (b) Klausul ganti ruginya terbalik: klien akan membayar kegagalan penyedia sendiri; ganti rugi seharusnya mengikuti kesalahan, dengan masing-masing pihak menanggung kerugian yang ia timbulkan. (c) Pengakhirannya tampak seimbang, tetapi pembayaran di muka yang tidak bisa dikembalikan membuatnya berat sebelah: penyedia bisa keluar sambil memegang uang klien; biaya yang belum dinikmati harus dikembalikan secara proporsional. Polanya: baca setiap klausul sambil bertanya \"siapa yang menanggung risikonya kalau ada yang salah, dan siapa yang memegang tuasnya?\""
+        "id": "(a) Hak mengubah harga secara sepihak tanpa batas atau persetujuan mengubah kesepakatan tetap menjadi cek kosong: beri batas atas, atau beri hak mengakhiri perjanjian setiap kali ada kenaikan. (b) Klausul ganti ruginya terbalik: klien akan membayar kegagalan penyedia sendiri; ganti rugi seharusnya mengikuti kesalahan, dengan masing-masing pihak menanggung kerugian yang ia timbulkan. (c) Pengakhirannya tampak seimbang, tetapi pembayaran di muka yang tidak bisa dikembalikan membuatnya berat sebelah: penyedia bisa keluar sambil memegang uang klien; biaya yang belum dinikmati harus dikembalikan secara proporsional. Polanya: baca setiap klausul sambil bertanya \"siapa yang menanggung risikonya kalau ada yang salah, dan siapa yang memegang kendalinya?\""
        }
       },
       {
@@ -43947,7 +43947,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model: “Provider may revise fees once per contract year, with 60 days' written notice, by no more than 5% or CPI, whichever is lower. If Client objects, Client may terminate without penalty before the revision takes effect, with unused prepaid fees refunded.” Notice the trade: the provider keeps a legitimate inflation valve; the client gains a cap, notice, and an exit. Deal-saving redlines offer the counterparty something reasonable while closing the abuse: lawyers who only strike clauses kill deals; lawyers who rebalance them close deals.",
-        "id": "Contoh: \"Penyedia dapat mengubah biaya satu kali per tahun kontrak, dengan pemberitahuan tertulis 60 hari sebelumnya, paling tinggi 5% atau sebesar inflasi (IHK), mana yang lebih rendah. Jika Klien keberatan, Klien dapat mengakhiri perjanjian tanpa denda sebelum perubahan berlaku, dan biaya di muka yang belum terpakai dikembalikan.\" Perhatikan pertukarannya: penyedia tetap punya katup inflasi yang wajar; klien mendapat batas atas, pemberitahuan, dan jalan keluar. Redline yang menyelamatkan kesepakatan menawarkan sesuatu yang masuk akal kepada pihak lawan sambil menutup celah penyalahgunaannya: pengacara yang hanya mencoret klausul membunuh kesepakatan; pengacara yang menyeimbangkannya menuntaskan kesepakatan."
+        "id": "Contoh: \"Penyedia dapat mengubah biaya satu kali per tahun kontrak, dengan pemberitahuan tertulis 60 hari sebelumnya, paling tinggi 5% atau sebesar inflasi (IHK), mana yang lebih rendah. Jika Klien keberatan, Klien dapat mengakhiri perjanjian tanpa denda sebelum perubahan berlaku, dan biaya di muka yang belum terpakai dikembalikan.\" Perhatikan pertukarannya: penyedia tetap punya ruang penyesuaian inflasi yang wajar; klien mendapat batas atas, pemberitahuan, dan jalan keluar. Redline yang menyelamatkan kesepakatan menawarkan sesuatu yang masuk akal kepada pihak lawan sambil menutup celah penyalahgunaannya: pengacara yang hanya mencoret klausul menggagalkan kesepakatan; pengacara yang menyeimbangkannya menyelamatkan kesepakatan."
        }
       },
       {
@@ -43975,7 +43975,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model: “Signing as drafted means one contractual failure could expose you to losses far beyond the Rp 40bn the contract earns. That is the risk, stated plainly. Two middle paths remain: cap the indemnity at one or two years' contract value, or carve out consequential loss; both are market-standard and I would expect at least one to land. Whether Rp 40bn a year is worth the residual exposure is a commercial decision that is yours to make, and I will make sure you make it with the risk in full view.” Lawyers advise; clients decide. The junior mistake is either to answer ‘sign’ (taking a decision that is not yours) or to bury the CEO in caveats (giving no advice at all). The professional move quantifies the exposure, offers routes, and hands the decision back clearly labelled.",
-        "id": "Contoh: \"Menandatangani sesuai draf berarti satu kegagalan kontraktual bisa membuat Bapak/Ibu menanggung kerugian yang jauh melampaui Rp40 miliar yang dihasilkan kontrak ini. Itulah risikonya, dinyatakan dengan terus terang. Masih ada dua jalan tengah: batasi ganti ruginya sebesar satu atau dua tahun nilai kontrak, atau kecualikan kerugian tidak langsung; keduanya standar pasar dan saya perkirakan setidaknya satu akan diterima. Apakah Rp40 miliar setahun sepadan dengan sisa paparan risikonya adalah keputusan bisnis yang menjadi wewenang Bapak/Ibu, dan saya akan memastikan Bapak/Ibu mengambilnya dengan risiko yang terlihat utuh.\" Pengacara memberi nasihat; klien yang memutuskan. Kesalahan junior adalah menjawab \"tanda tangan\" (mengambil keputusan yang bukan wewenangnya) atau menenggelamkan CEO dalam segudang catatan (sama sekali tidak memberi nasihat). Langkah profesionalnya: mengukur paparan risikonya, menawarkan jalan, dan mengembalikan keputusannya dengan label yang jelas."
+        "id": "Contoh: \"Menandatangani sesuai draf berarti satu kegagalan kontraktual bisa membuat Bapak/Ibu menanggung kerugian yang jauh melampaui Rp40 miliar yang dihasilkan kontrak ini. Itulah risikonya, dinyatakan dengan terus terang. Masih ada dua jalan tengah: batasi ganti ruginya sebesar satu atau dua tahun nilai kontrak, atau kecualikan kerugian tidak langsung; keduanya standar pasar dan saya perkirakan setidaknya satu akan diterima. Apakah Rp40 miliar setahun sepadan dengan risiko yang tersisa adalah keputusan bisnis yang menjadi wewenang Bapak/Ibu, dan saya akan memastikan Bapak/Ibu mengambilnya dengan risiko yang terlihat utuh.\" Pengacara memberi nasihat; klien yang memutuskan. Kesalahan junior adalah menjawab \"tanda tangan\" (mengambil keputusan yang bukan wewenangnya) atau menenggelamkan CEO dalam segudang catatan (sama sekali tidak memberi nasihat). Langkah profesionalnya: mengukur besar risikonya, menawarkan jalan, dan mengembalikan keputusannya kepada klien dengan jelas."
        }
       }
      ],
@@ -44034,7 +44034,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "“Who bears the risk if things go wrong, and who controls the lever?”",
-         "id": "\"Siapa yang menanggung risikonya kalau ada yang salah, dan siapa yang memegang tuasnya?\""
+         "id": "\"Siapa yang menanggung risikonya kalau ada yang salah, dan siapa yang memegang kendalinya?\""
         },
         {
          "en": "“Does the contract match the standard template?”",
@@ -44083,7 +44083,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Legal careers fork early, and the fork matters more than the firm. <b>Private practice</b> at law firms (in Indonesia, firms such as ABNR, Hadiputranto Hadinoto &amp; Partners, Assegaf Hamzah &amp; Partners, SSEK, Makarim &amp; Taira and Ginting &amp; Reksodiputro; globally the magic-circle and US firms) serves clients on transactions, disputes or regulatory matters: junior associate → associate → senior associate → partner. <b>In-house</b> counsel sits inside a company (a bank, a state-owned enterprise, a tech platform, a mining group), where the job is less about drafting and more about judgement: which risks the business can live with. <b>Public service, the judiciary and prosecution, and policy or compliance roles</b> are the third branch. The contract-review track you just ran is private-practice work; the client email in Task 3 is in-house thinking. Two realities to weigh honestly: the first years in practice are heavy on document work and hours, and the profession rewards precision over speed, because every word carries a consequence. If finding the tilted clause felt like a treasure hunt, that is real signal; if it felt like proof-reading, that is signal too.",
-        "id": "Karier hukum bercabang sejak awal, dan percabangannya lebih penting daripada firmanya. <b>Praktik swasta</b> di firma hukum (di Indonesia, firma seperti ABNR, Hadiputranto Hadinoto &amp; Partners, Assegaf Hamzah &amp; Partners, SSEK, Makarim &amp; Taira, dan Ginting &amp; Reksodiputro; secara global, firma-firma magic circle dan firma Amerika) melayani klien dalam transaksi, sengketa, atau urusan regulasi: junior associate → associate → senior associate → partner. <b>In-house</b> counsel berada di dalam perusahaan (bank, BUMN, platform teknologi, grup tambang), dan pekerjaannya lebih sedikit soal menyusun naskah dan lebih banyak soal penilaian: risiko mana yang bisa ditanggung bisnisnya. <b>Pelayanan publik, kehakiman dan kejaksaan, serta peran kebijakan atau kepatuhan</b> adalah cabang ketiga. Jalur peninjauan kontrak yang baru kamu jalankan adalah pekerjaan praktik swasta; email untuk klien di Tugas 3 adalah cara berpikir in-house. Dua kenyataan yang perlu ditimbang dengan jujur: tahun-tahun pertama di praktik banyak diisi pekerjaan dokumen dan jam kerja panjang, dan profesi ini menghargai ketelitian di atas kecepatan, karena setiap kata membawa konsekuensi. Kalau menemukan klausul yang berat sebelah terasa seperti berburu harta karun, itu sinyal yang nyata; kalau terasa seperti mengoreksi salah ketik, itu juga sinyal."
+        "id": "Karier hukum bercabang sejak awal, dan percabangannya lebih penting daripada firmanya. <b>Praktik swasta</b> di firma hukum (di Indonesia, firma seperti ABNR, Hadiputranto Hadinoto &amp; Partners, Assegaf Hamzah &amp; Partners, SSEK, Makarim &amp; Taira, dan Ginting &amp; Reksodiputro; secara global, firma-firma magic circle dan firma Amerika) melayani klien dalam transaksi, sengketa, atau urusan regulasi: junior associate → associate → senior associate → partner. <b>In-house</b> counsel berada di dalam perusahaan (bank, BUMN, platform teknologi, grup tambang), dan pekerjaannya lebih sedikit menyusun dokumen dan lebih banyak menimbang: risiko mana yang bisa ditanggung bisnisnya. <b>Pelayanan publik, kehakiman dan kejaksaan, serta peran kebijakan atau kepatuhan</b> adalah cabang ketiga. Jalur peninjauan kontrak yang baru kamu kerjakan adalah pekerjaan praktik swasta; email untuk klien di Tugas 3 adalah cara berpikir in-house. Dua kenyataan yang perlu ditimbang dengan jujur: tahun-tahun pertama di praktik banyak diisi pekerjaan dokumen dan jam kerja panjang, dan profesi ini lebih menghargai ketelitian daripada kecepatan, karena setiap kata membawa konsekuensi. Kalau menemukan klausul yang berat sebelah terasa seperti berburu harta karun, itu petunjuk yang nyata; kalau terasa seperti mengoreksi salah ketik, itu juga petunjuk."
        }
       }
      ],
@@ -44168,38 +44168,38 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in FMCG: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang FMCG yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang FMCG yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur: selesaikan setiap tugas sebelum membuka jawabannya, lalu catat refleksi tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from FMCG.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang FMCG."
+       "id": "Mencoba empat tugas junior yang khas di bidang FMCG."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity.",
-       "id": "Beri nilai jalur ini untuk energi, arah kemampuan, dan rasa penasaran."
+       "id": "Menilai jalur ini dari sisi energi, arah kemampuan, dan rasa penasaran."
       }
      ],
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu membuatmu ingin terus mengerjakannya atau ingin menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -44224,11 +44224,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Data: your share 14.3% → 13.1%. Numeric distribution flat at 78% of stores. Competitor B launched a Rp 500 cheaper sachet and gained 1.5 points. Your price held; promo depth was cut 30% this quarter to protect margin. Where did the share go, mechanically? Work it, then reveal.",
-        "id": "Data: pangsamu 14,3% → 13,1%. Distribusi numerik stagnan di 78% toko. Pesaing B meluncurkan sachet yang Rp500 lebih murah dan naik 1,5 poin. Hargamu tetap; kedalaman promo dipangkas 30% kuartal ini untuk menjaga margin. Secara mekanis, ke mana pangsanya pergi? Kerjakan, lalu buka jawabannya."
+        "id": "Data: pangsamu 14,3% → 13,1%. Distribusi numerik stagnan di 78% toko. Pesaing B meluncurkan sachet yang Rp500 lebih murah dan naik 1,5 poin. Hargamu tetap; kedalaman promo dipangkas 30% kuartal ini untuk menjaga margin. Lewat mekanisme apa pangsa itu hilang? Kerjakan, lalu buka jawabannya."
        },
        "debrief": {
         "en": "Share moves through four gates: distribution (can shoppers find you?), visibility (do they see you?), trial (does the price of entry work?), repeat (does the product deliver?). Distribution is flat, so the loss is in-store: the competitor's cheaper sachet attacks trial at exactly the moment your promo cut lowered your own visibility and price competitiveness. The mechanical answer: price-sensitive light buyers switched at shelf. FMCG's discipline is this decomposition; share never “just falls”; it leaks through a specific gate you can name.",
-        "id": "Pangsa pasar bergerak melewati empat gerbang: distribusi (bisakah pembeli menemukanmu?), visibilitas (apakah mereka melihatmu?), coba-coba (apakah harga untuk mencoba masuk akal?), pembelian ulang (apakah produknya sesuai janji?). Distribusinya stagnan, jadi kehilangannya terjadi di dalam toko: sachet pesaing yang lebih murah menyerang tahap coba-coba tepat saat pemangkasan promomu menurunkan visibilitas dan daya saing harga produkmu sendiri. Jawaban mekanisnya: pembeli ringan yang peka harga berpindah di depan rak. Disiplin FMCG adalah penguraian seperti ini: pangsa pasar tidak pernah \"turun begitu saja\"; ia bocor lewat satu gerbang tertentu yang bisa kamu sebutkan."
+        "id": "Pangsa pasar bergerak melewati empat gerbang: distribusi (bisakah pembeli menemukanmu?), visibilitas (apakah mereka melihatmu?), coba-coba (apakah harga untuk mencoba masuk akal?), pembelian ulang (apakah produknya sesuai janji?). Distribusinya stagnan, jadi kehilangannya terjadi di dalam toko: sachet pesaing yang lebih murah menyerang tahap coba-coba tepat saat pemangkasan promomu menurunkan visibilitas dan daya saing harga produkmu sendiri. Mekanismenya: pembeli yang jarang membeli dan peka harga berpindah di depan rak. Disiplin FMCG adalah penguraian seperti ini: pangsa pasar tidak pernah \"turun begitu saja\"; pangsa itu bocor lewat satu gerbang tertentu yang bisa kamu sebutkan."
        }
       },
       {
@@ -44242,7 +44242,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model answer: (b). It counters the actual leak (trial/visibility at shelf) at the highest-leverage stores, is reversible, and defends volume without repricing the whole brand. (a) is the tempting trap: permanent price moves against a structurally cheaper attacker start margin wars you fund from a weaker position. Fighter packs take months to do well. (c) targets heavy loyal buyers, who are not the ones leaving. The FMCG reflex being trained: match the intervention to the leaking gate, prefer reversible moves, and respect the 80/20 of stores.",
-        "id": "Contoh jawaban: (b). Pilihan ini membalas kebocoran yang sebenarnya (coba-coba dan visibilitas di rak) di toko-toko yang paling berpengaruh, bisa dibatalkan, dan mempertahankan volume tanpa mengubah harga seluruh merek. (a) adalah jebakan yang menggoda: perubahan harga permanen melawan penyerang yang struktur biayanya memang lebih murah memicu perang margin yang kamu biayai dari posisi yang lebih lemah. Fighter pack butuh berbulan-bulan untuk dikerjakan dengan baik. (c) menyasar pembeli setia yang berat, padahal bukan mereka yang pergi. Refleks FMCG yang sedang dilatih: cocokkan intervensinya dengan gerbang yang bocor, utamakan langkah yang bisa dibatalkan, dan hormati hukum 80/20 di toko-toko."
+        "id": "Contoh jawaban: (b). Pilihan ini menangani kebocoran yang sebenarnya (coba-coba dan visibilitas di rak) di toko-toko yang paling berpengaruh, bisa dibatalkan, dan mempertahankan volume tanpa mengubah harga seluruh merek. (a) adalah jebakan yang menggoda: perubahan harga permanen melawan penyerang yang struktur biayanya memang lebih murah memicu perang margin yang kamu biayai dari posisi yang lebih lemah. Fighter pack butuh berbulan-bulan untuk dikerjakan dengan baik. (c) menyasar pembeli setia yang banyak membeli, padahal bukan mereka yang pergi. Refleks FMCG yang sedang dilatih: cocokkan intervensinya dengan gerbang yang bocor, utamakan langkah yang bisa dibatalkan, dan hormati hukum 80/20 di toko-toko."
        }
       },
       {
@@ -44256,7 +44256,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model: “Share −1.2pts, fully in-store: distribution flat, Competitor B's Rp500-cheaper sachet won price-sensitive trial while our promo depth fell 30%. Move: restore promo depth in the top-quintile stores (60% of volume) for 6 weeks, holding national price. Success metric: share in those stores back above 14% by week 6; if not, escalate fighter-pack evaluation. Cost: within quarter's trade budget.” Diagnosis, mechanism, action, measurable exit: the four sentences every commercial function speaks.",
-        "id": "Contoh: \"Pangsa −1,2 poin, sepenuhnya di dalam toko: distribusi stagnan, sachet Pesaing B yang Rp500 lebih murah memenangkan pembeli peka harga yang mencoba, sementara kedalaman promo kita turun 30%. Langkah: pulihkan kedalaman promo di toko-toko kuintil teratas (60% volume) selama 6 minggu, dengan harga nasional tetap. Ukuran keberhasilan: pangsa di toko-toko itu kembali di atas 14% di minggu ke-6; kalau tidak, naikkan ke evaluasi fighter pack. Biaya: masih dalam anggaran trade kuartal ini.\" Diagnosis, mekanisme, tindakan, dan jalan keluar yang terukur: empat kalimat yang diucapkan setiap fungsi komersial."
+        "id": "Contoh: \"Pangsa −1,2 poin, sepenuhnya di dalam toko: distribusi stagnan, sachet Pesaing B yang Rp500 lebih murah memenangkan pembeli peka harga yang mencoba, sementara kedalaman promo kita turun 30%. Langkah: pulihkan kedalaman promo di 20% toko teratas (60% volume) selama 6 minggu, dengan harga nasional tetap. Ukuran keberhasilan: pangsa di toko-toko itu kembali di atas 14% di minggu ke-6; kalau tidak, lanjutkan ke evaluasi fighter pack. Biaya: masih dalam anggaran trade kuartal ini.\" Diagnosis, mekanisme, tindakan, dan jalan keluar yang terukur: empat hal yang selalu disampaikan setiap fungsi komersial."
        }
       },
       {
@@ -44270,7 +44270,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Counter, not yes. The data you want first: which outlets were lost: if the competitor's gains came from the 30% of warungs that drive 70% of volume, a targeted programme at a fraction of Rp 400m does more than a blanket one. Then structure the money so it buys what you actually want: pay per outlet re-listed and still stocking at week eight (not per outlet ‘visited’), release in tranches against verified distribution data, and trade exclusivity on the new pack size for a specific distribution commitment with a review date. Brand managers who say yes to keep the distributor happy burn the quarter's budget on one province; those who say no lose the six weeks. The instinct being trained is the FMCG one: every rupiah of trade spend has to buy a measurable behaviour.",
-        "id": "Tawaran balik, bukan ya. Data yang ingin kamu lihat lebih dulu adalah gerai mana yang hilang: kalau kenaikan pesaing datang dari 30% warung yang menyumbang 70% volume, program yang terarah dengan sebagian kecil dari Rp400 juta akan lebih berhasil daripada program yang menyeluruh. Lalu susun uangnya agar membeli apa yang benar-benar kamu inginkan: bayar per gerai yang kembali menjual dan masih menyetok di minggu kedelapan (bukan per gerai yang \"dikunjungi\"), cairkan bertahap berdasarkan data distribusi yang sudah diverifikasi, dan tukar eksklusivitas ukuran kemasan baru dengan komitmen distribusi yang spesifik beserta tanggal peninjauannya. Brand manager yang mengiyakan demi menyenangkan distributor menghabiskan anggaran sekuartal untuk satu provinsi; yang menolak kehilangan enam minggu. Naluri yang sedang dilatih adalah naluri FMCG: setiap rupiah anggaran trade harus membeli perilaku yang terukur."
+        "id": "Tawaran balik, bukan ya. Data yang ingin kamu lihat lebih dulu adalah gerai mana yang hilang: kalau kenaikan pesaing datang dari 30% warung yang menyumbang 70% volume, program yang terarah dengan sebagian kecil dari Rp400 juta akan lebih berhasil daripada program yang menyeluruh. Lalu atur pembayarannya supaya kamu membayar untuk hasil yang benar-benar kamu inginkan: bayar per gerai yang kembali menjual dan masih menyetok di minggu kedelapan (bukan per gerai yang \"dikunjungi\"), cairkan bertahap berdasarkan data distribusi yang sudah diverifikasi, dan tukar eksklusivitas ukuran kemasan baru dengan komitmen distribusi yang spesifik beserta tanggal peninjauannya. Brand manager yang mengiyakan demi menyenangkan distributor menghabiskan anggaran sekuartal untuk satu provinsi; yang menolak kehilangan enam minggu. Naluri yang sedang dilatih adalah naluri FMCG: setiap rupiah anggaran trade harus membeli perilaku yang terukur."
        }
       }
      ],
@@ -44378,7 +44378,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Fast-moving consumer goods is the industry that turns marketing, sales and supply chain into one machine. The employers are household names because their products are: Unilever, Indofood, Wings, Mayora, Nestlé, P&amp;G, Danone, Kalbe, Coca-Cola Europacific Partners, L'Oréal, Mondelēz, Garudafood and Sido Muncul among them, mostly hiring through management-trainee programmes. The functions are distinct careers: <b>brand management</b> (the ‘general manager of a brand’, the desk in this track), <b>sales and key accounts</b> (traditional trade, modern trade, e-commerce), <b>trade marketing</b> (the bridge between the two), <b>supply chain</b> and <b>category and consumer insights</b>. The ladder runs assistant brand manager → brand manager → senior / group brand manager → marketing manager → marketing director; in sales, area sales → regional → national key accounts. What the work rewards is speed of decision with incomplete data, comfort with the trade (distributors, retailers, warungs), and a taste for weekly scorecards. The trade-off: the pace never drops, and a share point lost this month is on your desk on Monday. The Monday one-pager in Task 3 is the job in miniature.",
-        "id": "Barang konsumen yang cepat laku (FMCG) adalah industri yang menyatukan pemasaran, penjualan, dan rantai pasok menjadi satu mesin. Perusahaannya adalah nama-nama yang akrab di rumah karena produknya memang begitu: Unilever, Indofood, Wings, Mayora, Nestlé, P&amp;G, Danone, Kalbe, Coca-Cola Europacific Partners, L'Oréal, Mondelēz, Garudafood, dan Sido Muncul di antaranya, sebagian besar merekrut lewat program management trainee. Fungsi-fungsinya adalah karier yang berbeda: <b>brand management</b> (\"general manager sebuah merek\", meja di jalur ini), <b>penjualan dan key account</b> (traditional trade, modern trade, e-commerce), <b>trade marketing</b> (jembatan di antara keduanya), <b>rantai pasok</b>, serta <b>kategori dan consumer insight</b>. Jenjangnya assistant brand manager → brand manager → senior / group brand manager → marketing manager → marketing director; di penjualan, area sales → regional → national key account. Yang dihargai pekerjaan ini adalah kecepatan mengambil keputusan dengan data yang tidak lengkap, kenyamanan berurusan dengan jalur dagang (distributor, peritel, warung), dan selera terhadap rapor mingguan. Harganya: temponya tidak pernah turun, dan poin pangsa yang hilang bulan ini sudah ada di mejamu hari Senin. Ringkasan satu halaman hari Senin di Tugas 3 adalah pekerjaan ini dalam versi mini."
+        "id": "Barang konsumen yang cepat laku (FMCG) adalah industri yang menyatukan pemasaran, penjualan, dan rantai pasok menjadi satu mesin. Perusahaannya adalah nama-nama yang akrab di rumah karena produknya memang begitu: Unilever, Indofood, Wings, Mayora, Nestlé, P&amp;G, Danone, Kalbe, Coca-Cola Europacific Partners, L'Oréal, Mondelēz, Garudafood, dan Sido Muncul di antaranya, sebagian besar merekrut lewat program management trainee. Fungsi-fungsinya adalah karier yang berbeda: <b>brand management</b> (\"general manager sebuah merek\", meja di jalur ini), <b>penjualan dan key account</b> (traditional trade, modern trade, e-commerce), <b>trade marketing</b> (jembatan di antara keduanya), <b>rantai pasok</b>, serta <b>kategori dan consumer insight</b>. Jenjangnya assistant brand manager → brand manager → senior / group brand manager → marketing manager → marketing director; di penjualan, area sales → regional → national key account. Yang dihargai pekerjaan ini adalah kecepatan mengambil keputusan dengan data yang tidak lengkap, kenyamanan berurusan dengan jalur dagang (distributor, peritel, warung), dan kesiapan dinilai setiap minggu. Harganya: temponya tidak pernah turun, dan poin pangsa yang hilang bulan ini sudah ada di mejamu hari Senin. Ringkasan satu halaman hari Senin di Tugas 3 adalah pekerjaan ini dalam versi mini."
        }
       }
      ],
@@ -44463,38 +44463,38 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A compressed junior workday in technology: four realistic tasks with model debriefs. Run it honestly, attempt each task before revealing, then log the three-question debrief in your audit.",
-      "id": "Satu hari kerja junior di bidang teknologi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur, kerjakan setiap tugas sebelum membuka jawabannya, lalu catat pembahasan tiga pertanyaan di auditmu."
+      "id": "Satu hari kerja junior di bidang teknologi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya. Kerjakan dengan jujur: selesaikan setiap tugas sebelum membuka jawabannya, lalu catat refleksi tiga pertanyaan di auditmu."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from technology.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang teknologi."
+       "id": "Mencoba empat tugas junior yang khas di bidang teknologi."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity.",
-       "id": "Beri nilai jalur ini untuk energi, arah kemampuan, dan rasa penasaran."
+       "id": "Menilai jalur ini dari sisi energi, arah kemampuan, dan rasa penasaran."
       }
      ],
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "Slow is normal; the signal is whether the work pulled you in or pushed you away.",
-       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu menarikmu masuk atau mendorongmu menjauh."
+       "id": "Lambat itu wajar; yang perlu kamu perhatikan adalah apakah pekerjaan itu membuatmu ingin terus mengerjakannya atau ingin menjauh."
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -44515,15 +44515,15 @@ window.MT_LMS['the-map'] = {
       {
        "h": {
         "en": "Task 1: Localise the funnel break",
-        "id": "Tugas 1: Temukan titik patah di funnel-nya"
+        "id": "Tugas 1: Temukan titik macet di funnel-nya"
        },
        "body": {
         "en": "Funnel data per release: install → signup 62% → 61%; signup → first search 80% → 79%; search → add-to-cart 34% → 33%; cart → payment started 58% → 44%; payment → success 91% → 90%. Where is the break, and what changed in those releases would you check first? Work it, then reveal.",
-        "id": "Data funnel per rilis: instal → daftar 62% → 61%; daftar → pencarian pertama 80% → 79%; pencarian → masukkan ke keranjang 34% → 33%; keranjang → mulai bayar 58% → 44%; bayar → berhasil 91% → 90%. Di mana titik patahnya, dan apa yang berubah di rilis-rilis itu yang akan kamu cek lebih dulu? Kerjakan, lalu buka jawabannya."
+        "id": "Data funnel per rilis: instal → daftar 62% → 61%; daftar → pencarian pertama 80% → 79%; pencarian → masukkan ke keranjang 34% → 33%; keranjang → mulai bayar 58% → 44%; bayar → berhasil 91% → 90%. Di mana titik macetnya, dan apa yang berubah di rilis-rilis itu yang akan kamu cek lebih dulu? Kerjakan, lalu buka jawabannya."
        },
        "debrief": {
         "en": "Every stage wobbled a point except cart → payment-started: 58% → 44%, a 14-point cliff that alone explains most of the activation drop (0.61×0.79×0.33×0.44×0.90 ≈ 6.3% install-to-purchase, against the old 0.62×0.80×0.34×0.58×0.91 ≈ 8.9%). Suspects in the release notes: a new address-verification step, a shipping-cost reveal moved earlier, a payment-method list reordered. The tech reflex: funnels localise problems the way MECE trees do: never debug the whole app when one stage owns the cliff, and always check what shipped between the two measurements.",
-        "id": "Setiap tahap bergoyang satu poin kecuali keranjang → mulai bayar: 58% → 44%, jurang 14 poin yang sendirian menjelaskan sebagian besar penurunan aktivasi (0,61×0,79×0,33×0,44×0,90 ≈ 6,3% dari instal sampai pembelian, dibandingkan sebelumnya 0,62×0,80×0,34×0,58×0,91 ≈ 8,9%). Tersangka di catatan rilis: langkah verifikasi alamat yang baru, tampilan ongkos kirim yang dimajukan, urutan metode pembayaran yang diubah. Refleks teknologi: funnel menemukan letak masalah seperti pohon MECE: jangan pernah men-debug seluruh aplikasi kalau satu tahap yang memegang jurangnya, dan selalu cek apa yang dirilis di antara dua pengukuran itu."
+        "id": "Setiap tahap hanya berubah satu poin kecuali keranjang → mulai bayar: 58% → 44%, selisih 14 poin yang sudah menjelaskan sebagian besar penurunan aktivasi (0,61×0,79×0,33×0,44×0,90 ≈ 6,3% dari instal sampai pembelian, dibandingkan sebelumnya 0,62×0,80×0,34×0,58×0,91 ≈ 8,9%). Tersangka di catatan rilis: langkah verifikasi alamat yang baru, tampilan ongkos kirim yang dimajukan, urutan metode pembayaran yang diubah. Refleks teknologi: funnel menemukan letak masalah seperti pohon MECE: jangan pernah men-debug seluruh aplikasi kalau masalahnya ada di satu tahap, dan selalu cek apa yang dirilis di antara dua pengukuran itu."
        }
       },
       {
@@ -44533,7 +44533,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The release notes show a new mandatory address-verification step at checkout, added to cut failed deliveries. Design the test that proves or clears it, and name the metric that could make “fixing” activation a mistake. Think, then reveal.",
-        "id": "Catatan rilis menunjukkan langkah verifikasi alamat wajib yang baru di tahap checkout, ditambahkan untuk mengurangi pengiriman gagal. Rancang uji yang membuktikan atau membersihkan tuduhan itu, dan sebutkan ukuran yang bisa membuat \"memperbaiki\" aktivasi justru menjadi kesalahan. Pikirkan, lalu buka jawabannya."
+        "id": "Catatan rilis menunjukkan langkah verifikasi alamat wajib yang baru di tahap checkout, ditambahkan untuk mengurangi pengiriman gagal. Rancang uji yang membuktikan atau membantah dugaan itu, dan sebutkan ukuran yang bisa membuat \"memperbaiki\" aktivasi justru menjadi kesalahan. Pikirkan, lalu buka jawabannya."
        },
        "debrief": {
         "en": "A/B test: 50% of new users get the verification step, 50% get the old flow; measure cart → payment-started and activation, plus the guardrail: failed-delivery rate over 30 days. The verification step was added for a reason: if removing it recovers 14 points of conversion but doubles failed deliveries, the company may be trading real money for vanity activation. Model outcome: keep verification but move it after payment method selection, or make it async. The signature tech trade-off: nearly every fix moves two metrics in opposite directions, and guardrail metrics are how grown-up teams stay honest.",
@@ -44561,11 +44561,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The experiment won: showing the estimated delivery fee before the address step lifted activation by 6% with no rise in failed deliveries. Engineering has capacity for one ticket this sprint. Write the ticket title and its acceptance criteria (three bullet points at most), then reveal.",
-        "id": "Eksperimennya menang: menampilkan perkiraan ongkos kirim sebelum langkah alamat menaikkan aktivasi 6% tanpa kenaikan pengiriman gagal. Tim engineering punya kapasitas untuk satu tiket di sprint ini. Tulis judul tiket dan kriteria penerimaannya (paling banyak tiga poin), lalu buka jawabannya."
+        "id": "Eksperimennya berhasil: menampilkan perkiraan ongkos kirim sebelum langkah alamat menaikkan aktivasi 6% tanpa kenaikan pengiriman gagal. Tim engineering punya kapasitas untuk satu tiket di sprint ini. Tulis judul tiket dan kriteria penerimaannya (paling banyak tiga poin), lalu buka jawabannya."
        },
        "debrief": {
         "en": "Model: Title: “Show estimated delivery fee on the cart screen before address entry (ship winning variant B to 100%).” Acceptance criteria: (1) fee estimate appears on the cart screen for all users using the same calculation as variant B, within 300 ms; (2) if the estimate cannot be computed, the screen falls back to the current flow with no error shown; (3) activation and failed-delivery rate remain on the existing dashboard so the roll-out can be watched for a week. Notice what a good ticket does: it names the outcome, not the code; it says what happens when things fail; and it keeps the guardrail metric visible after shipping. Engineers can start on this without a meeting. If writing it felt like clarity rather than chores, product work may suit you; if you wanted to build it yourself, look at Track 6.9.",
-        "id": "Contoh: Judul: \"Tampilkan perkiraan ongkos kirim di layar keranjang sebelum alamat diisi (rilis varian B yang menang ke 100% pengguna).\" Kriteria penerimaan: (1) perkiraan ongkos kirim muncul di layar keranjang untuk semua pengguna dengan perhitungan yang sama seperti varian B, dalam 300 ms; (2) kalau perkiraannya tidak bisa dihitung, layar kembali ke alur yang sekarang tanpa menampilkan pesan error; (3) aktivasi dan tingkat pengiriman gagal tetap ada di dasbor yang sudah ada sehingga peluncurannya bisa dipantau selama seminggu. Perhatikan apa yang dilakukan tiket yang bagus: menyebut hasilnya, bukan kodenya; menyebut apa yang terjadi saat ada yang gagal; dan menjaga guardrail metric tetap terlihat setelah dirilis. Para engineer bisa mulai mengerjakannya tanpa rapat. Kalau menulisnya terasa seperti kejelasan alih-alih tugas rutin, pekerjaan produk mungkin cocok untukmu; kalau kamu ingin membangunnya sendiri, lihat Jalur 6.9."
+        "id": "Contoh: Judul: \"Tampilkan perkiraan ongkos kirim di layar keranjang sebelum alamat diisi (rilis varian B yang menang ke 100% pengguna).\" Kriteria penerimaan: (1) perkiraan ongkos kirim muncul di layar keranjang untuk semua pengguna dengan perhitungan yang sama seperti varian B, dalam 300 ms; (2) kalau perkiraannya tidak bisa dihitung, layar kembali ke alur yang sekarang tanpa menampilkan pesan error; (3) aktivasi dan tingkat pengiriman gagal tetap ada di dasbor yang sudah ada sehingga peluncurannya bisa dipantau selama seminggu. Perhatikan apa yang dilakukan tiket yang bagus: menyebut hasilnya, bukan kodenya; menyebut apa yang terjadi saat ada yang gagal; dan menjaga guardrail metric tetap terlihat setelah dirilis. Para engineer bisa mulai mengerjakannya tanpa rapat. Kalau menulisnya terasa memuaskan, bukan sekadar tugas rutin, pekerjaan produk mungkin cocok untukmu; kalau kamu ingin membangunnya sendiri, lihat Jalur 6.9."
        }
       }
      ],
@@ -44673,7 +44673,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "‘Technology’ is not one industry but a set of roles that now exist in every industry. The product desk in this track (<b>product management</b>) sits between engineering, design, data and the business, and is one of a family: <b>software engineering</b> (Track 6.9), <b>data and analytics</b> (Track 6.8), <b>product design</b>, <b>QA</b>, <b>DevOps and cloud</b>, <b>cybersecurity</b> and the commercial roles that sell and support the product. Employers range from platforms and start-ups (GoTo, Grab, Shopee, Traveloka, Bukalapak, Tiket, Xendit, Kredivo, eFishery) to the technology arms of banks, telcos and conglomerates (BCA, Mandiri, Telkom, Astra) to the global firms (Google, Microsoft, Amazon, Meta) and the consultancies that serve them. Entry titles are associate product manager, junior engineer, data analyst, associate designer; progression is by scope (one feature, one product area, a product line) rather than by fixed grades, and the ‘senior’ title arrives when others come to you with the ambiguous problems. What the work rewards is the loop in this track: localise the problem in data, form a hypothesis, run a cheap experiment, tell the team what you learned. What it costs is comfort with things breaking, roadmaps changing and the funnel never quite behaving.",
-        "id": "\"Teknologi\" bukan satu industri, melainkan sekumpulan peran yang kini ada di setiap industri. Meja produk di jalur ini (<b>product management</b>) berada di antara engineering, desain, data, dan bisnis, dan merupakan satu dari sebuah keluarga: <b>rekayasa perangkat lunak</b> (Jalur 6.9), <b>data dan analitik</b> (Jalur 6.8), <b>desain produk</b>, <b>QA</b>, <b>DevOps dan cloud</b>, <b>keamanan siber</b>, serta peran-peran komersial yang menjual dan mendukung produknya. Perusahaannya beragam, dari platform dan startup (GoTo, Grab, Shopee, Traveloka, Bukalapak, Tiket, Xendit, Kredivo, eFishery) sampai unit teknologi bank, operator telekomunikasi, dan konglomerat (BCA, Mandiri, Telkom, Astra), perusahaan global (Google, Microsoft, Amazon, Meta), dan firma konsultan yang melayani mereka. Jabatan pemulanya associate product manager, junior engineer, data analyst, associate designer; kenaikan jenjangnya berdasarkan cakupan (satu fitur, satu area produk, satu lini produk), bukan berdasarkan golongan yang tetap, dan gelar \"senior\" datang ketika orang lain mulai membawa masalah-masalah yang ambigu kepadamu. Yang dihargai pekerjaan ini adalah lingkaran di jalur ini: temukan letak masalahnya di data, bentuk hipotesis, jalankan eksperimen yang murah, lalu sampaikan kepada tim apa yang kamu pelajari. Harganya adalah harus nyaman dengan hal-hal yang rusak, roadmap yang berubah, dan funnel yang tidak pernah benar-benar berperilaku manis."
+        "id": "\"Teknologi\" bukan satu industri, melainkan sekumpulan peran yang kini ada di setiap industri. Meja produk di jalur ini (<b>product management</b>) berada di antara engineering, desain, data, dan bisnis, dan hanyalah satu dari sekelompok peran: <b>rekayasa perangkat lunak</b> (Jalur 6.9), <b>data dan analitik</b> (Jalur 6.8), <b>desain produk</b>, <b>QA</b>, <b>DevOps dan cloud</b>, <b>keamanan siber</b>, serta peran-peran komersial yang menjual dan mendukung produknya. Perusahaannya beragam, dari platform dan startup (GoTo, Grab, Shopee, Traveloka, Bukalapak, Tiket, Xendit, Kredivo, eFishery) sampai unit teknologi bank, operator telekomunikasi, dan konglomerat (BCA, Mandiri, Telkom, Astra), perusahaan global (Google, Microsoft, Amazon, Meta), dan firma konsultan yang melayani mereka. Jabatan pemulanya associate product manager, junior engineer, data analyst, associate designer; kenaikan jenjangnya berdasarkan cakupan (satu fitur, satu area produk, satu lini produk), bukan berdasarkan golongan yang tetap, dan gelar \"senior\" datang ketika orang lain mulai membawa masalah-masalah yang ambigu kepadamu. Yang dihargai pekerjaan ini adalah siklus di jalur ini: temukan letak masalahnya di data, bentuk hipotesis, jalankan eksperimen yang murah, lalu sampaikan kepada tim apa yang kamu pelajari. Harganya adalah harus nyaman dengan hal-hal yang rusak, roadmap yang berubah, dan funnel yang tidak pernah berjalan sesuai harapan."
        }
       }
      ],
@@ -44759,20 +44759,20 @@ window.MT_LMS['the-map'] = {
      "track": "data",
      "overview": {
       "en": "A compressed junior workday as a data analyst: four realistic tasks with model debriefs: a vague request to sharpen, a dataset to distrust, a chart to choose, and a finding to defend. Run it honestly, then log the three-question debrief.",
-      "id": "Satu hari kerja junior sebagai analis data yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu permintaan samar yang perlu dipertajam, dataset yang perlu dicurigai, grafik yang perlu dipilih, dan temuan yang perlu dipertahankan. Kerjakan dengan jujur, lalu catat pembahasan tiga pertanyaannya."
+      "id": "Satu hari kerja junior sebagai analis data yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu permintaan samar yang perlu dipertajam, dataset yang perlu dicurigai, grafik yang perlu dipilih, dan temuan yang perlu dipertahankan. Kerjakan dengan jujur, lalu catat refleksi tiga pertanyaannya."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from data and analytics.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang data dan analitik."
+       "id": "Mencoba empat tugas junior yang khas di bidang data dan analitik."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity, and log it.",
@@ -44782,7 +44782,7 @@ window.MT_LMS['the-map'] = {
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "The tools will change every few years; the loop (sharpen, distrust, choose, defend) is the career.",
@@ -44790,7 +44790,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -44817,7 +44817,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Data roles now exist in every industry, which is why this track sits alongside banking and FMCG rather than inside technology. The family: <b>data analyst</b> (the desk in this track, answering business questions with data, SQL and a dashboard), <b>business intelligence</b> (building the reporting everyone else reads), <b>data scientist</b> (models and prediction), <b>data engineer</b> (the pipelines that make the other three possible) and <b>analytics engineering</b> in between. Employers are the platforms (GoTo, Grab, Shopee, Traveloka, Tokopedia), banks and fintechs (BCA, Mandiri, Bank Jago, Kredivo, Xendit), telcos (Telkomsel, Indosat, XL), FMCG and retail (Unilever, Indomaret's parent, Alfamart), the consultancies (Accenture, the Big Four analytics practices, Quantium-style specialists) and every state-owned enterprise building a data office. Entry is data analyst or junior BI analyst, often via a graduate programme; the ladder runs analyst → senior analyst → lead / analytics manager, or forks into data science and engineering with more technical depth. The tools change; what does not is the loop you run in this track: sharpen the question, distrust the data, choose the chart that answers, defend the finding. Salaries and demand in Indonesia have grown with the platforms, but so has the bar: SQL and one of Python or R are now assumed, and the differentiator is judgement about what the number means for the business.",
-        "id": "Peran data kini ada di setiap industri, dan karena itulah jalur ini berdiri sejajar dengan perbankan dan FMCG, bukan di dalam teknologi. Keluarganya: <b>analis data</b> (meja di jalur ini, menjawab pertanyaan bisnis dengan data, SQL, dan dasbor), <b>business intelligence</b> (membangun laporan yang dibaca semua orang), <b>data scientist</b> (model dan prediksi), <b>data engineer</b> (pipeline yang memungkinkan ketiga peran lain bekerja), dan <b>analytics engineering</b> di antaranya. Perusahaannya adalah platform (GoTo, Grab, Shopee, Traveloka, Tokopedia), bank dan fintech (BCA, Mandiri, Bank Jago, Kredivo, Xendit), operator telekomunikasi (Telkomsel, Indosat, XL), FMCG dan ritel (Unilever, induk usaha Indomaret, Alfamart), firma konsultan (Accenture, praktik analitik Big Four, spesialis sejenis Quantium), dan setiap BUMN yang sedang membangun kantor data. Pintu masuknya data analyst atau junior BI analyst, sering lewat program lulusan baru; jenjangnya analyst → senior analyst → lead / analytics manager, atau bercabang ke data science dan engineering dengan kedalaman teknis yang lebih besar. Alat-alatnya berganti; yang tidak berganti adalah lingkaran yang kamu jalankan di jalur ini: pertajam pertanyaannya, curigai datanya, pilih grafik yang menjawab, pertahankan temuannya. Gaji dan permintaan di Indonesia ikut tumbuh bersama platform-platform itu, tetapi standarnya juga naik: SQL dan salah satu dari Python atau R kini dianggap wajib, dan pembedanya adalah penilaian tentang arti angka itu bagi bisnis."
+        "id": "Peran data kini ada di setiap industri, dan karena itulah jalur ini berdiri sejajar dengan perbankan dan FMCG, bukan di dalam teknologi. Peran-perannya: <b>analis data</b> (meja di jalur ini, menjawab pertanyaan bisnis dengan data, SQL, dan dasbor), <b>business intelligence</b> (membangun laporan yang dibaca semua orang), <b>data scientist</b> (model dan prediksi), <b>data engineer</b> (pipeline yang memungkinkan ketiga peran lain bekerja), dan <b>analytics engineering</b> di antaranya. Perusahaannya adalah platform (GoTo, Grab, Shopee, Traveloka, Tokopedia), bank dan fintech (BCA, Mandiri, Bank Jago, Kredivo, Xendit), operator telekomunikasi (Telkomsel, Indosat, XL), FMCG dan ritel (Unilever, induk usaha Indomaret, Alfamart), firma konsultan (Accenture, praktik analitik Big Four, spesialis sejenis Quantium), dan setiap BUMN yang sedang membangun unit data. Pintu masuknya data analyst atau junior BI analyst, sering lewat program lulusan baru; jenjangnya analyst → senior analyst → lead / analytics manager, atau bercabang ke data science dan engineering dengan kedalaman teknis yang lebih besar. Alat-alatnya berganti; yang tidak berganti adalah siklus yang kamu jalani di jalur ini: pertajam pertanyaannya, curigai datanya, pilih grafik yang menjawab, pertahankan temuannya. Gaji dan permintaan di Indonesia ikut tumbuh bersama platform-platform itu, tetapi standarnya juga naik: SQL dan salah satu dari Python atau R kini dianggap wajib, dan yang membedakan adalah kemampuan menilai arti angka itu bagi bisnis."
        }
       }
      ],
@@ -44833,7 +44833,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model questions: down compared with what (last week, last month, the same week last year)? Orders placed or orders completed? All of Bandung or a district, and all merchants or a category? Working definition if silence: completed orders, last 4 weeks versus the 4 before, whole city, then broken down by district and cuisine so the 2 pm has both the headline and the first layer of ‘where’. The habit on display is the one analysts are paid for: a vague request has a dozen possible questions inside it, and the wrong one produces a beautiful chart of nothing. Ten minutes of sharpening saves the afternoon.",
-        "id": "Contoh pertanyaannya: turun dibandingkan dengan apa (minggu lalu, bulan lalu, minggu yang sama tahun lalu)? Order yang dibuat atau order yang selesai? Seluruh Bandung atau satu kecamatan, dan semua merchant atau satu kategori? Definisi kerja kalau tidak ada balasan: order yang selesai, 4 minggu terakhir dibandingkan 4 minggu sebelumnya, seluruh kota, lalu dipecah menurut kecamatan dan jenis masakan supaya rapat jam 2 mendapat angka utama sekaligus lapisan pertama soal \"di mana\". Kebiasaan yang diperlihatkan adalah kebiasaan yang membuat analis dibayar: permintaan yang samar menyimpan selusin kemungkinan pertanyaan, dan pertanyaan yang salah menghasilkan grafik indah yang tidak berisi apa-apa. Sepuluh menit mempertajam pertanyaan menyelamatkan satu sore."
+        "id": "Contoh pertanyaannya: turun dibandingkan dengan apa (minggu lalu, bulan lalu, minggu yang sama tahun lalu)? Order yang dibuat atau order yang selesai? Seluruh Bandung atau satu kecamatan, dan semua merchant atau satu kategori? Definisi kerja kalau tidak ada balasan: order yang selesai, 4 minggu terakhir dibandingkan 4 minggu sebelumnya, seluruh kota, lalu dipecah menurut kecamatan dan jenis masakan supaya rapat jam 2 mendapat angka utama sekaligus lapisan pertama soal \"di mana\". Kebiasaan inilah yang membuat analis dibutuhkan: permintaan yang samar menyimpan selusin kemungkinan pertanyaan, dan pertanyaan yang salah menghasilkan grafik indah yang tidak berisi apa-apa. Sepuluh menit mempertajam pertanyaan menyelamatkan satu sore."
        }
       },
       {
@@ -44875,7 +44875,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model: “Fair challenge, so I checked: over the previous 26 weeks those two districts never moved more than 4% against the city; this week they moved 15% and 12%, in the same direction, in the same week. That does not prove the competitor caused it, but it makes ‘random fluctuation’ the less likely explanation. To settle it, I'd compare new-customer orders against repeat orders in those districts (free delivery should pull new customers first), and I can have that by tomorrow morning.” You accepted the challenge as a fair one, answered it with a number you had prepared, stated the limit of your evidence honestly, and proposed a cheap test. Analysts who fold at ‘correlation’ or who overclaim causation both lose the room; the one who says exactly how sure they are keeps it.",
-        "id": "Contoh: \"Pertanyaan yang adil, jadi saya sudah mengeceknya: selama 26 minggu sebelumnya, dua kecamatan itu tidak pernah bergerak lebih dari 4% dibanding kota; minggu ini keduanya bergerak 15% dan 12%, ke arah yang sama, di minggu yang sama. Itu tidak membuktikan bahwa pesaing penyebabnya, tetapi membuat \"naik turun acak\" menjadi penjelasan yang kurang mungkin. Untuk memastikannya, saya akan membandingkan order dari pelanggan baru dengan order berulang di kedua kecamatan itu (gratis ongkir seharusnya menarik pelanggan baru lebih dulu), dan hasilnya bisa saya siapkan besok pagi.\" Kamu menerima tantangannya sebagai tantangan yang adil, menjawabnya dengan angka yang sudah kamu siapkan, menyebut batas buktimu dengan jujur, dan mengusulkan uji yang murah. Analis yang langsung menyerah saat mendengar \"korelasi\" dan analis yang mengklaim sebab-akibat secara berlebihan sama-sama kehilangan ruangan; yang menyebutkan persis seberapa yakin dirinya akan tetap didengar."
+        "id": "Contoh: \"Pertanyaan yang wajar, jadi saya sudah mengeceknya: selama 26 minggu sebelumnya, dua kecamatan itu tidak pernah bergerak lebih dari 4% dibanding kota; minggu ini keduanya bergerak 15% dan 12%, ke arah yang sama, di minggu yang sama. Itu tidak membuktikan bahwa pesaing penyebabnya, tetapi membuat \"naik turun acak\" menjadi penjelasan yang kurang mungkin. Untuk memastikannya, saya akan membandingkan order dari pelanggan baru dengan order berulang di kedua kecamatan itu (gratis ongkir seharusnya menarik pelanggan baru lebih dulu), dan hasilnya bisa saya siapkan besok pagi.\" Kamu menerima keberatannya sebagai keberatan yang wajar, menjawabnya dengan angka yang sudah kamu siapkan, menyebut batas buktimu dengan jujur, dan mengusulkan uji yang murah. Analis yang langsung menyerah saat mendengar \"korelasi\" dan analis yang mengklaim sebab-akibat secara berlebihan sama-sama kehilangan kepercayaan forum; yang menyebutkan persis seberapa yakin dirinya akan tetap didengar."
        }
       }
      ],
@@ -45055,20 +45055,20 @@ window.MT_LMS['the-map'] = {
      "track": "software",
      "overview": {
       "en": "A compressed junior workday as a software engineer: four realistic tasks with model debriefs. A bug to reproduce, a fix to scope, a review to give, and a status to report. No code is required; what is tested is the way of thinking. Run it honestly, then log the debrief.",
-      "id": "Satu hari kerja junior sebagai software engineer yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu bug yang perlu direproduksi, perbaikan yang perlu dibatasi cakupannya, review yang perlu diberikan, dan status yang perlu dilaporkan. Kamu tidak perlu menulis kode; yang diuji adalah cara berpikirmu. Kerjakan dengan jujur, lalu catat pembahasan tiga pertanyaannya."
+      "id": "Satu hari kerja junior sebagai software engineer yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu bug yang perlu direproduksi, perbaikan yang perlu dibatasi cakupannya, review yang perlu diberikan, dan status yang perlu dilaporkan. Kamu tidak perlu menulis kode; yang diuji adalah cara berpikirmu. Kerjakan dengan jujur, lalu catat refleksi tiga pertanyaannya."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from software engineering.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang rekayasa perangkat lunak."
+       "id": "Mencoba empat tugas junior yang khas di bidang rekayasa perangkat lunak."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity, and log it.",
@@ -45078,7 +45078,7 @@ window.MT_LMS['the-map'] = {
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "Code is the visible part; the career is judgement about what to change, how safely, and how to say so.",
@@ -45086,7 +45086,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -45143,7 +45143,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "(b) is the real fix (it makes the double charge impossible rather than less likely), but it touches the client, the API and the gateway's storage, and needs a migration; that is not a same-day P1 change from a third-week engineer. Ship today: the narrowest safe mitigation: the client checks the transaction's status before retrying (one endpoint that already exists), with a feature flag so it can be switched off. File the idempotency-key work as the follow-up with a clear owner. The judgement being trained: the ‘right’ fix and the ‘safe today’ fix are often different, and a P1 wants the second, with the first written down so it is not forgotten. Saying that out loud at stand-up is what separates a junior who is trusted from one who is watched.",
-        "id": "(b) adalah perbaikan yang sebenarnya (membuat tagihan ganda mustahil terjadi, bukan sekadar lebih jarang), tetapi menyentuh klien, API, dan penyimpanan gateway, serta butuh migrasi. Itu bukan perubahan P1 di hari yang sama untuk engineer di minggu ketiga. Rilis hari ini: mitigasi paling sempit yang aman, yaitu klien mengecek status transaksi sebelum retry (endpoint-nya sudah ada), dengan feature flag supaya bisa dimatikan. Catat pekerjaan idempotency key sebagai tindak lanjut dengan penanggung jawab yang jelas. Penilaian yang sedang dilatih: perbaikan yang ‘benar’ dan perbaikan yang ‘aman hari ini’ sering berbeda, dan P1 butuh yang kedua, dengan yang pertama tercatat supaya tidak terlupakan. Mengatakannya dengan lantang saat stand-up itulah yang membedakan junior yang dipercaya dari junior yang terus diawasi."
+        "id": "(b) adalah perbaikan yang sebenarnya (membuat tagihan ganda mustahil terjadi, bukan sekadar lebih jarang), tetapi menyentuh klien, API, dan penyimpanan gateway, serta butuh migrasi. Itu bukan perubahan P1 di hari yang sama untuk engineer di minggu ketiga. Rilis hari ini: mitigasi paling sempit yang aman, yaitu klien mengecek status transaksi sebelum retry (endpoint-nya sudah ada), dengan feature flag supaya bisa dimatikan. Catat pekerjaan idempotency key sebagai tindak lanjut dengan penanggung jawab yang jelas. Pertimbangan yang sedang dilatih: perbaikan yang ‘benar’ dan perbaikan yang ‘aman hari ini’ sering berbeda, dan P1 butuh yang kedua, dengan yang pertama tercatat supaya tidak terlupakan. Mengatakannya dengan jelas saat stand-up itulah yang membedakan junior yang dipercaya dari junior yang terus diawasi."
        }
       },
       {
@@ -45358,20 +45358,20 @@ window.MT_LMS['the-map'] = {
      "track": "marketing",
      "overview": {
       "en": "A compressed junior workday in marketing and growth: four realistic tasks with model debriefs. A brief to write, a channel budget to defend, a sales conversation to run, and a campaign to read honestly. Run it, then log the debrief.",
-      "id": "Satu hari kerja junior di bidang pemasaran dan pertumbuhan yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu brief yang perlu ditulis, pembagian anggaran kanal yang perlu dipertahankan, percakapan penjualan yang perlu dijalankan, dan kampanye yang perlu dibaca dengan jujur. Jalankan, lalu catat pembahasan tiga pertanyaannya."
+      "id": "Satu hari kerja junior di bidang pemasaran dan pertumbuhan yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya, yaitu brief yang perlu ditulis, pembagian anggaran kanal yang perlu dipertahankan, percakapan penjualan yang perlu dijalankan, dan kampanye yang perlu dibaca dengan jujur. Kerjakan, lalu catat refleksi tiga pertanyaannya."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from marketing, sales and growth.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang pemasaran, penjualan, dan pertumbuhan."
+       "id": "Mencoba empat tugas junior yang khas di bidang pemasaran, penjualan, dan pertumbuhan."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity, and log it.",
@@ -45381,7 +45381,7 @@ window.MT_LMS['the-map'] = {
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "Attention is easy to buy and easy to report; a customer who comes back is the only number that compounds.",
@@ -45389,7 +45389,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -45416,7 +45416,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Marketing, sales and growth are one commercial family with different temperaments. <b>Brand marketing</b> builds what people feel about a product over years; <b>performance and growth marketing</b> buys and measures customers this week (paid social, search, marketplace ads, CRM); <b>content and social</b> earn attention rather than buy it; <b>sales</b> (B2B account management, key accounts, field sales, inside sales) turns interest into signed orders; <b>partnerships and business development</b> open channels that did not exist. Employers: consumer brands and FMCG (Unilever, L'Oréal, Paragon, Somethinc, Wings), platforms and marketplaces (Tokopedia, Shopee, Grab, Traveloka), banks and fintechs selling to millions (BCA, Jago, OVO, Kredivo), B2B software and services (Mekari, Moka, Xendit, the consultancies' business-development teams), agencies (Ogilvy, Dentsu, GroupM, and the growing local independents) and every company with something to sell. Entry titles: marketing associate / executive, growth analyst, account executive, business-development associate, junior copywriter or social media specialist; the ladder runs executive → manager → senior / group → head of marketing or head of growth, and in sales, account executive → key account manager → sales manager → country sales director. What the work rewards is visible in this track: a brief with a real insight, spend defended by evidence, a sales call that listens, and the honesty to read a campaign as it is. What it costs: targets that reset every month, and a market that changes faster than the plan.",
-        "id": "Pemasaran, penjualan, dan pertumbuhan adalah satu keluarga komersial dengan watak yang berbeda-beda. <b>Brand marketing</b> membangun perasaan orang terhadap sebuah produk selama bertahun-tahun. <b>Performance dan growth marketing</b> membeli dan mengukur pelanggan minggu ini (iklan media sosial, pencarian, iklan marketplace, CRM). <b>Konten dan media sosial</b> meraih perhatian tanpa membelinya. <b>Sales</b> (pengelolaan akun B2B, key account, field sales, inside sales) mengubah minat menjadi pesanan yang ditandatangani. <b>Partnership dan business development</b> membuka kanal yang sebelumnya tidak ada. Perusahaannya: brand konsumen dan FMCG (Unilever, L'Oréal, Paragon, Somethinc, Wings), platform dan marketplace (Tokopedia, Shopee, Grab, Traveloka), bank dan fintech yang berjualan ke jutaan orang (BCA, Jago, OVO, Kredivo), perangkat lunak dan layanan B2B (Mekari, Moka, Xendit, tim business development di firma konsultan), agensi (Ogilvy, Dentsu, GroupM, dan agensi lokal independen yang terus bertumbuh), serta setiap perusahaan yang punya sesuatu untuk dijual. Jabatan awalnya: marketing associate / executive, growth analyst, account executive, business development associate, junior copywriter, atau social media specialist. Jenjangnya executive → manager → senior / group → head of marketing atau head of growth, dan di sales, account executive → key account manager → sales manager → country sales director. Apa yang dihargai pekerjaan ini terlihat di jalur ini: brief dengan insight yang nyata, anggaran yang dipertahankan dengan bukti, telepon penjualan yang mendengarkan, dan kejujuran untuk membaca kampanye apa adanya. Harga yang dibayar: target yang diatur ulang setiap bulan, dan pasar yang berubah lebih cepat daripada rencana."
+        "id": "Pemasaran, penjualan, dan pertumbuhan adalah satu keluarga komersial dengan watak yang berbeda-beda. <b>Brand marketing</b> membangun perasaan orang terhadap sebuah produk selama bertahun-tahun. <b>Performance dan growth marketing</b> membeli dan mengukur pelanggan minggu ini (iklan media sosial, pencarian, iklan marketplace, CRM). <b>Konten dan media sosial</b> meraih perhatian tanpa membelinya. <b>Sales</b> (pengelolaan akun B2B, key account, field sales, inside sales) mengubah minat menjadi pesanan yang ditandatangani. <b>Partnership dan business development</b> membuka kanal yang sebelumnya tidak ada. Perusahaannya: brand konsumen dan FMCG (Unilever, L'Oréal, Paragon, Somethinc, Wings), platform dan marketplace (Tokopedia, Shopee, Grab, Traveloka), bank dan fintech yang berjualan ke jutaan orang (BCA, Jago, OVO, Kredivo), perangkat lunak dan layanan B2B (Mekari, Moka, Xendit, tim business development di firma konsultan), agensi (Ogilvy, Dentsu, GroupM, dan agensi lokal independen yang terus bertumbuh), serta setiap perusahaan yang punya sesuatu untuk dijual. Jabatan awalnya: marketing associate / executive, growth analyst, account executive, business development associate, junior copywriter, atau social media specialist. Jenjangnya executive → manager → senior / group → head of marketing atau head of growth, dan di sales, account executive → key account manager → sales manager → country sales director. Apa yang dihargai pekerjaan ini terlihat di jalur ini: brief dengan insight yang nyata, anggaran yang dipertahankan dengan bukti, percakapan penjualan yang diawali dengan mendengarkan, dan kejujuran untuk membaca kampanye apa adanya. Harga yang dibayar: target yang diatur ulang setiap bulan, dan pasar yang berubah lebih cepat daripada rencana."
        }
       }
      ],
@@ -45654,20 +45654,20 @@ window.MT_LMS['the-map'] = {
      "track": "operations",
      "overview": {
       "en": "A compressed junior workday in supply chain and operations: four realistic tasks with model debriefs (a stock-out to diagnose, a trade-off to price, a supplier to handle, and a process to fix for good). Run it honestly, then log the debrief.",
-      "id": "Satu hari kerja junior di bidang rantai pasok dan operasi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya (stok kosong yang perlu didiagnosis, pilihan yang perlu dihitung harganya, pemasok yang perlu dihadapi, dan proses yang perlu diperbaiki sampai tuntas). Kerjakan dengan jujur, lalu catat pembahasan tiga pertanyaannya."
+      "id": "Satu hari kerja junior di bidang rantai pasok dan operasi yang dipadatkan: empat tugas realistis lengkap dengan contoh pembahasannya (stok kosong yang perlu didiagnosis, pilihan yang perlu dihitung harganya, pemasok yang perlu dihadapi, dan proses yang perlu diperbaiki sampai tuntas). Kerjakan dengan jujur, lalu catat refleksi tiga pertanyaannya."
      },
      "objectives": [
       {
        "en": "Experience four representative junior tasks from supply chain and operations.",
-       "id": "Merasakan empat tugas junior yang mewakili bidang rantai pasok dan operasi."
+       "id": "Mencoba empat tugas junior yang khas di bidang rantai pasok dan operasi."
       },
       {
        "en": "Attempt each task under a soft time-box before reading the model answer.",
-       "id": "Kerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
+       "id": "Mengerjakan setiap tugas dengan batas waktu yang longgar sebelum membaca contoh jawabannya."
       },
       {
        "en": "Place the roles, routes and employers of this industry on your own map.",
-       "id": "Tempatkan peran, jalur karier, dan perusahaan di industri ini di petamu sendiri."
+       "id": "Mengenali peran, jenjang karier, dan perusahaan di industri ini."
       },
       {
        "en": "Score the track on energy, competence trajectory and curiosity, and log it.",
@@ -45677,7 +45677,7 @@ window.MT_LMS['the-map'] = {
      "takeaways": [
       {
        "en": "You now have behavioural data about this industry that no brochure could give you.",
-       "id": "Kini kamu punya data perilaku tentang industri ini yang tidak bisa diberikan brosur mana pun."
+       "id": "Sekarang kamu punya data tentang reaksimu sendiri terhadap industri ini, yang tidak bisa diberikan brosur mana pun."
       },
       {
        "en": "Operations looks like logistics from outside; inside, it is margin arithmetic, relationships and process design: the career of keeping promises.",
@@ -45685,7 +45685,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Log the three-question debrief before the impression fades, then run the matching Forage simulation if the track energised you.",
-       "id": "Catat pembahasan tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
+       "id": "Catat refleksi tiga pertanyaan sebelum kesannya memudar, lalu kerjakan simulasi Forage yang sesuai kalau jalur ini memberimu energi."
       }
      ],
      "scenario": {
@@ -45712,7 +45712,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Supply chain and operations is the largest hidden job market on The Map: every manufacturer, retailer, logistics company, platform and hospital runs on it, and it hires far more graduates than its profile suggests. The family: <b>demand and supply planning</b> (the desk in this track: forecasting, stock and production plans), <b>procurement and sourcing</b> (suppliers, contracts, cost), <b>logistics and distribution</b> (warehouses, transport, last mile), <b>manufacturing and plant operations</b>, <b>quality</b>, and the newer <b>operations roles inside platforms</b> (fleet, fulfilment, merchant operations at GoTo, Grab, Shopee, Lazada). Employers: FMCG and manufacturers (Unilever, Indofood, Mayora, Nestlé, Astra's manufacturing arms, Semen Indonesia), retailers (Indomaret, Alfamart, MAP), logistics and 3PLs (JNE, J&amp;T, SiCepat, DHL, Pos Indonesia, Pelindo), the platforms, mining and energy operations (Pertamina, PLN, Freeport, Adaro) and consultancies with operations practices. Entry is supply planner, procurement analyst, logistics coordinator or a management-trainee rotation; progression runs analyst → planner / buyer → supply-chain manager → head of supply chain or plant manager, with certifications (APICS / ASCM) valued and a strong route into general management, because operations people understand how the whole business actually works. What the work rewards is visible in this track: diagnosing before blaming, pricing trade-offs honestly, firmness with suppliers that keeps the relationship, and fixing the process rather than the symptom. What it costs: problems arrive at 7:40 on Monday and the plan is always wrong somewhere.",
-        "id": "Rantai pasok dan operasi adalah pasar kerja tersembunyi terbesar di The Map. Setiap produsen, peritel, perusahaan logistik, platform, dan rumah sakit bergantung padanya, dan bidang ini merekrut jauh lebih banyak lulusan daripada yang terlihat dari luar. Keluarganya: <b>perencanaan permintaan dan pasokan</b> (meja di jalur ini: peramalan, rencana stok dan produksi), <b>pengadaan dan sourcing</b> (pemasok, kontrak, biaya), <b>logistik dan distribusi</b> (gudang, transportasi, last mile), <b>manufaktur dan operasi pabrik</b>, <b>mutu</b>, dan yang lebih baru, <b>peran operasi di dalam platform</b> (armada, fulfilment, operasi merchant di GoTo, Grab, Shopee, Lazada). Perusahaannya: FMCG dan produsen (Unilever, Indofood, Mayora, Nestlé, unit manufaktur Astra, Semen Indonesia), peritel (Indomaret, Alfamart, MAP), perusahaan logistik dan 3PL (JNE, J&amp;T, SiCepat, DHL, Pos Indonesia, Pelindo), para platform, operasi tambang dan energi (Pertamina, PLN, Freeport, Adaro), serta firma konsultan yang punya praktik operasi. Pintu masuknya supply planner, procurement analyst, logistics coordinator, atau rotasi management trainee. Jenjangnya analyst → planner / buyer → supply chain manager → head of supply chain atau plant manager. Sertifikasi (APICS / ASCM) dihargai, dan ada jalur yang kuat ke manajemen umum, karena orang operasi paham cara seluruh bisnis benar-benar berjalan. Apa yang dihargai pekerjaan ini terlihat di jalur ini: mendiagnosis sebelum menyalahkan, menghitung harga setiap pilihan dengan jujur, tegas kepada pemasok tanpa merusak hubungan, dan memperbaiki prosesnya, bukan gejalanya. Harga yang dibayar: masalah datang Senin pukul 07:40, dan rencana selalu meleset di suatu tempat."
+        "id": "Rantai pasok dan operasi adalah pasar kerja tersembunyi terbesar di The Map. Setiap produsen, peritel, perusahaan logistik, platform, dan rumah sakit bergantung padanya, dan bidang ini merekrut jauh lebih banyak lulusan daripada yang terlihat dari luar. Bidang-bidangnya: <b>perencanaan permintaan dan pasokan</b> (meja di jalur ini: peramalan, rencana stok dan produksi), <b>pengadaan dan sourcing</b> (pemasok, kontrak, biaya), <b>logistik dan distribusi</b> (gudang, transportasi, last mile), <b>manufaktur dan operasi pabrik</b>, <b>mutu</b>, dan yang lebih baru, <b>peran operasi di dalam platform</b> (armada, fulfilment, operasi merchant di GoTo, Grab, Shopee, Lazada). Perusahaannya: FMCG dan produsen (Unilever, Indofood, Mayora, Nestlé, unit manufaktur Astra, Semen Indonesia), peritel (Indomaret, Alfamart, MAP), perusahaan logistik dan 3PL (JNE, J&amp;T, SiCepat, DHL, Pos Indonesia, Pelindo), para platform, operasi tambang dan energi (Pertamina, PLN, Freeport, Adaro), serta firma konsultan yang punya praktik operasi. Pintu masuknya supply planner, procurement analyst, logistics coordinator, atau rotasi management trainee. Jenjangnya analyst → planner / buyer → supply chain manager → head of supply chain atau plant manager. Sertifikasi (APICS / ASCM) dihargai, dan ada jalur yang kuat ke manajemen umum, karena orang operasi paham cara seluruh bisnis benar-benar berjalan. Apa yang dihargai pekerjaan ini terlihat di jalur ini: mendiagnosis sebelum menyalahkan, menghitung harga setiap pilihan dengan jujur, tegas kepada pemasok tanpa merusak hubungan, dan memperbaiki prosesnya, bukan gejalanya. Harga yang dibayar: masalah datang Senin pukul 07:40, dan rencana selalu meleset di suatu tempat."
        }
       }
      ],
@@ -45724,11 +45724,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The facts: Makassar's forecast for the 1-litre SKU was 18,000 cases for the month; actual demand ran at 24,000 pace after a customer promotion nobody told planning about; the replenishment lead time from the Surabaya plant is 9 days by sea; safety stock was set at 5 days. Where did the system fail? Name the two failures in order of importance, then reveal.",
-        "id": "Faktanya: ramalan Makassar untuk SKU 1 liter adalah 18.000 karton sebulan; permintaan aktual melaju dengan kecepatan 24.000 setelah ada promosi pelanggan yang tidak pernah diberitahukan ke tim perencanaan; lead time pengisian ulang dari pabrik Surabaya 9 hari lewat laut; safety stock diatur 5 hari. Di mana sistemnya gagal? Sebutkan dua kegagalannya, urut dari yang paling penting, lalu buka pembahasannya."
+        "id": "Faktanya: ramalan Makassar untuk SKU 1 liter adalah 18.000 karton sebulan; permintaan aktual berjalan di angka 24.000 setelah ada promosi pelanggan yang tidak pernah diberitahukan ke tim perencanaan; lead time pengisian ulang dari pabrik Surabaya 9 hari lewat laut; safety stock diatur 5 hari. Di mana sistemnya gagal? Sebutkan dua kegagalannya, urut dari yang paling penting, lalu buka pembahasannya."
        },
        "debrief": {
         "en": "Failure one is information, not maths: a promotion that lifts demand a third was agreed by sales and never reached planning, so the forecast was wrong from the day it was signed. Failure two is design: five days of safety stock against a nine-day sea lead time means any surprise larger than the buffer becomes a stock-out before the next ship arrives. The buffer was sized for a calm world. The junior instinct is to blame the forecast (it was only wrong because of failure one) or the ship (it was on time). The planner's habit: separate what was unknowable from what was simply not communicated, and fix the communication first because it is cheapest.",
-        "id": "Kegagalan pertama ada di informasi, bukan di hitungan: promosi yang menaikkan permintaan sepertiga disepakati oleh tim sales dan tidak pernah sampai ke tim perencanaan, jadi ramalannya sudah salah sejak hari promosi itu ditandatangani. Kegagalan kedua ada di desain: safety stock lima hari untuk lead time laut sembilan hari berarti setiap kejutan yang lebih besar dari penyangganya akan menjadi stok kosong sebelum kapal berikutnya tiba. Penyangganya dirancang untuk dunia yang tenang. Naluri junior adalah menyalahkan ramalannya (yang salah hanya karena kegagalan pertama) atau kapalnya (yang datang tepat waktu). Kebiasaan seorang planner: pisahkan apa yang memang tidak bisa diketahui dari apa yang sekadar tidak dikomunikasikan, lalu perbaiki komunikasinya lebih dulu karena itu yang paling murah."
+        "id": "Kegagalan pertama ada di informasi, bukan di hitungan: promosi yang menaikkan permintaan sepertiga disepakati oleh tim sales dan tidak pernah sampai ke tim perencanaan, jadi ramalannya sudah salah sejak hari promosi itu ditandatangani. Kegagalan kedua ada di desain: safety stock lima hari untuk lead time laut sembilan hari berarti setiap kejutan yang lebih besar dari penyangganya akan menjadi stok kosong sebelum kapal berikutnya tiba. Penyangganya dirancang untuk kondisi yang tenang. Naluri junior adalah menyalahkan ramalannya (yang salah hanya karena kegagalan pertama) atau kapalnya (yang datang tepat waktu). Kebiasaan seorang planner: pisahkan apa yang memang tidak bisa diketahui dari apa yang sekadar tidak dikomunikasikan, lalu perbaiki komunikasinya lebih dulu karena itu yang paling murah."
        }
       },
       {
@@ -45742,7 +45742,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "(a) costs Rp 27m to protect Rp 18m of margin. You lose Rp 9m to keep the shelf full. (b) costs Rp 10.5m to protect the same Rp 18m (net +Rp 7.5m) and drains Balikpapan's surplus, which is fine if their forecast holds. (c) costs Rp 22m and the margin, plus a customer who now doubts you. Recommend (b), with two conditions: confirm Balikpapan stays above its own safety stock after the transfer, and tell the customer today that the first 4 days will be short and the rest arrives Friday. A customer who is told is a customer kept. Air freight is the answer only if the penalty and the relationship were both larger. Operations decisions look like logistics but are really margin arithmetic with a relationship attached.",
-        "id": "(a) menghabiskan Rp 27 juta untuk melindungi margin Rp 18 juta. Kamu rugi Rp 9 juta demi menjaga rak tetap penuh. (b) menghabiskan Rp 10,5 juta untuk melindungi Rp 18 juta yang sama (bersih +Rp 7,5 juta) dan menguras kelebihan stok Balikpapan, yang tidak masalah selama ramalan mereka sendiri bertahan. (c) menghabiskan Rp 22 juta ditambah marginnya, plus pelanggan yang kini meragukanmu. Rekomendasikan (b) dengan dua syarat: pastikan stok Balikpapan tetap di atas safety stock-nya sendiri setelah transfer, dan beri tahu pelanggan hari ini bahwa pengiriman 4 hari pertama akan kurang dan sisanya tiba hari Jumat. Pelanggan yang diberi tahu adalah pelanggan yang bertahan. Kiriman udara baru menjadi jawaban kalau denda dan hubungannya sama-sama lebih besar. Keputusan operasi terlihat seperti urusan logistik, padahal sebenarnya hitungan margin yang membawa serta sebuah hubungan."
+        "id": "(a) menghabiskan Rp 27 juta untuk melindungi margin Rp 18 juta. Kamu rugi Rp 9 juta demi menjaga rak tetap penuh. (b) menghabiskan Rp 10,5 juta untuk melindungi Rp 18 juta yang sama (bersih +Rp 7,5 juta) dan menguras kelebihan stok Balikpapan, yang tidak masalah selama ramalan mereka sendiri bertahan. (c) menghabiskan Rp 22 juta ditambah marginnya, plus pelanggan yang kini meragukanmu. Rekomendasikan (b) dengan dua syarat: pastikan stok Balikpapan tetap di atas safety stock-nya sendiri setelah transfer, dan beri tahu pelanggan hari ini bahwa pengiriman 4 hari pertama akan kurang dan sisanya tiba hari Jumat. Pelanggan yang diberi tahu adalah pelanggan yang bertahan. Kiriman udara baru menjadi jawaban kalau denda dan hubungannya sama-sama lebih besar. Keputusan operasi terlihat seperti urusan logistik, padahal sebenarnya hitungan margin yang juga menyangkut hubungan dengan pelanggan."
        }
       },
       {
@@ -45877,7 +45877,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Operations decisions are margin arithmetic with a relationship attached; a customer who is told is a customer kept.",
-        "id": "Keputusan operasi adalah hitungan margin yang membawa serta sebuah hubungan. Pelanggan yang diberi tahu adalah pelanggan yang bertahan."
+        "id": "Keputusan operasi adalah hitungan margin yang juga menyangkut hubungan dengan pelanggan. Pelanggan yang diberi tahu adalah pelanggan yang bertahan."
        }
       },
       {
@@ -45949,7 +45949,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A curated directory of employer-built job simulations on The Forage, mapped to the ten industry tracks and filterable by function. Each card explains what you actually do in the programme and which track it extends, and links to the public catalogue with a copyable search term. Read the three short sections first: what The Forage is and is not, how to run an external simulation so it counts, and how to read a programme the way a recruiter will read your completion.",
-      "id": "Direktori pilihan berisi simulasi kerja buatan perusahaan di The Forage, dipetakan ke sepuluh jalur industri dan bisa disaring menurut fungsi. Setiap kartu menjelaskan apa yang benar-benar kamu kerjakan di programnya dan jalur mana yang ia perluas, lalu menautkan ke katalog publiknya beserta kata kunci pencarian yang bisa disalin. Baca dulu tiga bagian singkatnya: apa itu The Forage dan apa yang bukan, cara mengerjakan simulasi eksternal supaya benar-benar bermanfaat, dan cara membaca sebuah program seperti rekruter membaca sertifikat kelulusanmu."
+      "id": "Direktori pilihan berisi simulasi kerja buatan perusahaan di The Forage, dipetakan ke sepuluh jalur industri dan bisa disaring menurut fungsi. Setiap kartu menjelaskan apa yang benar-benar kamu kerjakan di programnya dan jalur mana yang dilanjutkannya, lalu menautkan ke katalog publiknya beserta kata kunci pencarian yang bisa disalin. Baca dulu tiga bagian singkatnya: apa itu The Forage dan apa yang bukan, cara mengerjakan simulasi eksternal supaya benar-benar bermanfaat, dan cara membaca sebuah program seperti perekrut membaca sertifikatmu."
      },
      "objectives": [
       {
@@ -45958,21 +45958,21 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Run an external simulation with the same discipline as a Map track: attempt, reveal, debrief, log.",
-       "id": "Jalankan simulasi eksternal dengan disiplin yang sama seperti jalur di The Map: coba, buka pembahasan, renungkan, catat."
+       "id": "Mengerjakan simulasi eksternal dengan disiplin yang sama seperti jalur di The Map: coba, buka pembahasan, renungkan, catat."
       },
       {
        "en": "Turn a completion into one interview-ready sentence.",
-       "id": "Ubah sebuah sertifikat kelulusan menjadi satu kalimat yang siap dipakai saat wawancara."
+       "id": "Ubah sebuah sertifikat menjadi satu kalimat yang siap dipakai saat wawancara."
       }
      ],
      "takeaways": [
       {
        "en": "Pick by function, run two, debrief both, write one line each; that is the whole external method.",
-       "id": "Pilih berdasarkan fungsi, jalankan dua, renungkan keduanya, tulis satu kalimat untuk masing-masing. Itulah seluruh metode eksternalnya."
+       "id": "Pilih berdasarkan fungsi, kerjakan dua, renungkan keduanya, tulis satu kalimat untuk masing-masing. Hanya itu caranya."
       },
       {
        "en": "Completion is evidence and a signal, not an application; the debrief is where the career value lives.",
-       "id": "Menyelesaikan simulasi adalah bukti dan sinyal, bukan lamaran. Nilai kariernya ada di pembahasan yang kamu tulis sesudahnya."
+       "id": "Menyelesaikan simulasi adalah bukti dan tanda minat, bukan lamaran. Nilai kariernya ada di refleksi yang kamu tulis sesudahnya."
       },
       {
        "en": "Titles on the catalogue change; the company and the function do not: search by those.",
@@ -45988,18 +45988,18 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The Forage hosts job simulations built by employers: a firm's own team writes a short brief, a set of tasks (a valuation, a data analysis, a client email, a pull request) and the model answers, and anyone can complete it, free, at their own pace, usually in a few hours. It ends with a certificate of completion and the employer can see who finished their programme. It is not a course with a grade, not an internship, and not an application. Nobody is obliged to contact you. What it is: the closest you can get to a firm's real work before you are inside it, in that firm's own voice. The directory below lists programmes by company and function, mapped to the ten tracks in this module; titles are as they appeared on the catalogue and do change, which is why every card links to the catalogue itself with a search term rather than to a page that may have moved.",
-        "id": "The Forage menampung simulasi kerja yang dibuat oleh perusahaan: tim internal sebuah firma menulis brief singkat, serangkaian tugas (valuasi, analisis data, email untuk klien, pull request), dan contoh jawabannya, lalu siapa pun bisa mengerjakannya secara gratis, sesuai kecepatannya sendiri, biasanya dalam beberapa jam. Di akhir ada sertifikat kelulusan, dan perusahaan pembuatnya bisa melihat siapa saja yang menyelesaikan programnya. Ini bukan kursus bernilai, bukan magang, dan bukan lamaran. Tidak ada yang wajib menghubungimu. Yang ditawarkannya: gambaran paling dekat tentang pekerjaan nyata sebuah firma sebelum kamu masuk ke dalamnya, dengan suara firma itu sendiri. Direktori di bawah mendaftar program menurut perusahaan dan fungsi, dipetakan ke sepuluh jalur di modul ini. Judulnya ditulis seperti yang tampil di katalog saat itu dan bisa berubah. Karena itulah setiap kartu menautkan ke katalognya langsung dengan kata kunci pencarian, bukan ke halaman yang mungkin sudah pindah."
+        "id": "The Forage menampung simulasi kerja yang dibuat oleh perusahaan: tim internal sebuah firma menulis brief singkat, serangkaian tugas (valuasi, analisis data, email untuk klien, pull request), dan contoh jawabannya, lalu siapa pun bisa mengerjakannya secara gratis, sesuai kecepatannya sendiri, biasanya dalam beberapa jam. Di akhir ada sertifikat, dan perusahaan pembuatnya bisa melihat siapa saja yang menyelesaikan programnya. Ini bukan kursus bernilai, bukan magang, dan bukan lamaran. Tidak ada yang wajib menghubungimu. Yang ditawarkannya: gambaran paling dekat tentang pekerjaan nyata sebuah firma sebelum kamu masuk ke dalamnya, dengan gaya firma itu sendiri. Direktori di bawah memuat program menurut perusahaan dan fungsi, dipetakan ke sepuluh jalur di modul ini. Judulnya ditulis seperti yang tampil di katalog saat itu dan bisa berubah. Karena itulah setiap kartu menautkan ke katalognya langsung dengan kata kunci pencarian, bukan ke halaman yang mungkin sudah pindah."
        }
       },
       {
        "icon": "target",
        "h": {
         "en": "Running an external simulation so it counts",
-        "id": "Menjalankan simulasi eksternal supaya benar-benar bermanfaat"
+        "id": "Menkerjakan simulasi eksternal supaya benar-benar bermanfaat"
        },
        "body": {
         "en": "The same discipline as a Map track, stretched over an evening. Read the brief and write, before starting, what you expect to find hard. Attempt each task properly before opening the model answer. The platform lets you skip ahead; do not. Compare your attempt against the model in writing: not ‘theirs was better’ but the two specific things it did that yours did not. Then the three-question debrief, rated and logged in lesson 6.13's simulation log as an external entry, so it ranks alongside the tracks. Finally, one sentence for an interview: what you did, what it taught you, what you would do differently. That sentence, not the certificate, is the deliverable.",
-        "id": "Disiplinnya sama dengan jalur di The Map, hanya direntangkan sepanjang satu malam. Baca brief-nya, lalu sebelum mulai, tulis bagian mana yang kamu duga akan sulit. Kerjakan setiap tugas dengan sungguh-sungguh sebelum membuka contoh jawabannya. Platformnya membolehkanmu melompat ke depan; jangan lakukan. Bandingkan hasilmu dengan contohnya secara tertulis: bukan ‘punya mereka lebih bagus’, melainkan dua hal spesifik yang dilakukan contoh itu dan tidak kamu lakukan. Lalu jalankan pembahasan tiga pertanyaan, beri nilai, dan catat di log simulasi pelajaran 6.13 sebagai entri eksternal, supaya bisa diperingkat bersama jalur-jalur lainnya. Terakhir, satu kalimat untuk wawancara: apa yang kamu kerjakan, apa yang kamu pelajari, dan apa yang akan kamu lakukan secara berbeda. Kalimat itulah hasil akhirnya, bukan sertifikatnya."
+        "id": "Disiplinnya sama dengan jalur di The Map, hanya lebih panjang, sekitar satu malam. Baca brief-nya, lalu sebelum mulai, tulis bagian mana yang kamu duga akan sulit. Kerjakan setiap tugas dengan sungguh-sungguh sebelum membuka contoh jawabannya. Platformnya membolehkanmu melompat ke depan; jangan lakukan. Bandingkan hasilmu dengan contohnya secara tertulis: bukan ‘punya mereka lebih bagus’, melainkan dua hal spesifik yang dilakukan contoh itu dan tidak kamu lakukan. Lalu lakukan refleksi tiga pertanyaan, beri nilai, dan catat di log simulasi pelajaran 6.13 sebagai entri eksternal, supaya bisa diurutkan bersama jalur-jalur lainnya. Terakhir, satu kalimat untuk wawancara: apa yang kamu kerjakan, apa yang kamu pelajari, dan apa yang akan kamu lakukan dengan cara berbeda. Kalimat itulah hasil akhirnya, bukan sertifikatnya."
        }
       },
       {
@@ -46010,7 +46010,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A recruiter who sees ‘Completed the X simulation’ on a CV asks one question: so what? Answer it before they do. The programme's tasks tell you which skills the firm cares about. A simulation that is three parts analysis and one part client email is telling you the job is mostly analysis. The model answers tell you the house style: how long a memo should be, what a good slide title looks like, how much hedging is acceptable. And the gap between your first attempt and the model tells you where you stand today, which is exactly the kind of honest self-assessment interviewers reward when it comes with a plan. Pick programmes whose tasks look like the job you want, not whose logo looks best on a certificate.",
-        "id": "Rekruter yang melihat ‘Menyelesaikan simulasi X’ di CV akan bertanya satu hal: lalu kenapa? Jawab sebelum mereka bertanya. Tugas-tugas dalam program menunjukkan keterampilan apa yang dipedulikan firma itu. Simulasi yang tiga perempatnya analisis dan seperempatnya email klien sedang memberitahumu bahwa pekerjaannya sebagian besar analisis. Contoh jawabannya menunjukkan gaya kerja firma: seberapa panjang memo yang pas, seperti apa judul slide yang baik, seberapa banyak kalimat berjaga-jaga yang masih bisa diterima. Jarak antara percobaan pertamamu dan contohnya menunjukkan posisimu hari ini, dan penilaian diri sejujur itulah yang dihargai pewawancara, asalkan datang bersama rencana. Pilih program yang tugas-tugasnya mirip dengan pekerjaan yang kamu inginkan, bukan yang logonya paling bagus di sertifikat."
+        "id": "Perekrut yang melihat ‘Menyelesaikan simulasi X’ di CV akan bertanya satu hal: lalu kenapa? Jawab sebelum mereka bertanya. Tugas-tugas dalam program menunjukkan keterampilan apa yang dipedulikan firma itu. Simulasi yang tiga perempatnya analisis dan seperempatnya email klien sedang memberitahumu bahwa pekerjaannya sebagian besar analisis. Contoh jawabannya menunjukkan gaya kerja firma: seberapa panjang memo yang pas, seperti apa judul slide yang baik, seberapa banyak kalimat berjaga-jaga yang masih bisa diterima. Jarak antara percobaan pertamamu dan contohnya menunjukkan posisimu hari ini, dan penilaian diri sejujur itulah yang dihargai pewawancara, asalkan datang bersama rencana. Pilih program yang tugas-tugasnya mirip dengan pekerjaan yang kamu inginkan, bukan yang logonya paling bagus di sertifikat."
        }
       }
      ],
@@ -46018,7 +46018,7 @@ window.MT_LMS['the-map'] = {
       "directory": true,
       "lead": {
        "en": "Every programme below is mapped to the track it extends. Filter by track or function, search by company, and use the search term on the catalogue; the card's ‘why it fits’ appears on the track lesson itself.",
-       "id": "Setiap program di bawah dipetakan ke jalur yang diperluasnya. Saring menurut jalur atau fungsi, cari berdasarkan nama perusahaan, lalu pakai kata kunci pencarian di katalognya. Penjelasan ‘kenapa cocok’ dari setiap kartu ada di pelajaran jalurnya masing-masing."
+       "id": "Setiap program di bawah dipetakan ke jalur yang dilanjutkannya. Saring menurut jalur atau fungsi, cari berdasarkan nama perusahaan, lalu pakai kata kunci pencarian di katalognya. Penjelasan ‘kenapa cocok’ dari setiap kartu ada di pelajaran jalurnya masing-masing."
       }
      },
      "mistakes": {
@@ -46072,7 +46072,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Evidence and a signal: a firm's real work in its own voice, visible to that firm, not an application",
-         "id": "Bukti dan sinyal: pekerjaan nyata sebuah firma dengan suaranya sendiri, terlihat oleh firma itu, tetapi bukan lamaran"
+         "id": "Bukti dan tanda minat: pekerjaan nyata sebuah firma dengan gayanya sendiri, terlihat oleh firma itu, tetapi bukan lamaran"
         },
         {
          "en": "A guarantee of an interview",
@@ -46113,7 +46113,7 @@ window.MT_LMS['the-map'] = {
      ],
      "quote": {
       "en": "Pick by the tasks, not the logo; the signal is in the attempt, not the certificate.",
-      "id": "Pilih berdasarkan tugasnya, bukan logonya. Sinyalnya ada di percobaanmu, bukan di sertifikatnya."
+      "id": "Pilih berdasarkan tugasnya, bukan logonya. Petunjuknya ada pada usahamu, bukan di sertifikatnya."
      }
     },
     {
@@ -46130,7 +46130,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "The module's closing lesson turns what you felt into what you will do. Your simulation log ranks every track you debriefed and names your two direction hypotheses; three short tasks convert a simulation into the three things an application needs (a CV line, an interview story and a question for the interviewer); and a 30-day plan carries the hypotheses into The Range, The Pack and The Rope.",
-      "id": "Pelajaran penutup modul ini mengubah apa yang kamu rasakan menjadi apa yang akan kamu lakukan. Log simulasimu memeringkat setiap jalur yang sudah kamu renungkan dan menyebutkan dua hipotesis arahmu. Tiga tugas singkat mengubah satu simulasi menjadi tiga hal yang dibutuhkan sebuah lamaran (satu baris CV, satu cerita wawancara, dan satu pertanyaan untuk pewawancara). Lalu rencana 30 hari membawa hipotesis itu ke The Range, The Pack, dan The Rope."
+      "id": "Pelajaran penutup modul ini mengubah apa yang kamu rasakan menjadi apa yang akan kamu lakukan. Log simulasimu mengurutkan setiap jalur yang sudah kamu renungkan dan menyebutkan dua hipotesis arahmu. Tiga tugas singkat mengubah satu simulasi menjadi tiga hal yang dibutuhkan sebuah lamaran (satu baris CV, satu cerita wawancara, dan satu pertanyaan untuk pewawancara). Lalu rencana 30 hari membawa hipotesis itu ke The Range, The Pack, dan The Rope."
      },
      "objectives": [
       {
@@ -46157,7 +46157,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Thirty days: research the companies, run one external simulation, send the first applications, drill the story in The Rope.",
-       "id": "Tiga puluh hari: riset perusahaannya, jalankan satu simulasi eksternal, kirim lamaran pertama, latih ceritanya di The Rope."
+       "id": "Tiga puluh hari: riset perusahaannya, kerjakan satu simulasi eksternal, kirim lamaran pertama, latih ceritanya di The Rope."
       }
      ],
      "sections": [
@@ -46169,7 +46169,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The log below ranks every track by the sum of its three ratings. Read it the way lesson 6.1 taught: the top two are hypotheses, not decisions. Look for two patterns before you trust the ranking. <b>High competence, low energy</b> (the track you were good at and disliked) is the classic trap, and the log flags it. <b>The same task type scoring high across tracks</b> (analysis in consulting and in data, negotiation in banking and in FMCG) tells you your direction may be a function, not an industry, which changes which companies you research. If fewer than two tracks are logged, go back and run two more before this lesson can do its job.",
-        "id": "Log di bawah memeringkat setiap jalur berdasarkan jumlah ketiga nilainya. Bacalah seperti yang diajarkan pelajaran 6.1: dua teratas adalah hipotesis, bukan keputusan. Cari dua pola sebelum kamu memercayai peringkatnya. <b>Kemampuan tinggi, energi rendah</b> (jalur yang kamu kuasai tetapi tidak kamu sukai) adalah jebakan klasik, dan log akan menandainya. <b>Jenis tugas yang sama mendapat nilai tinggi di beberapa jalur</b> (analisis di konsultansi dan di data, negosiasi di perbankan dan di FMCG) memberitahumu bahwa arahmu mungkin sebuah fungsi, bukan industri, dan itu mengubah perusahaan mana yang perlu kamu riset. Kalau jalur yang tercatat kurang dari dua, kembalilah dan jalankan dua lagi supaya pelajaran ini bisa bekerja."
+        "id": "Log di bawah mengurutkan setiap jalur berdasarkan jumlah ketiga nilainya. Bacalah seperti yang diajarkan pelajaran 6.1: dua teratas adalah hipotesis, bukan keputusan. Cari dua pola sebelum kamu memercayai peringkatnya. <b>Kemampuan tinggi, energi rendah</b> (jalur yang kamu kuasai tetapi tidak kamu sukai) adalah jebakan klasik, dan log akan menandainya. <b>Jenis tugas yang sama mendapat nilai tinggi di beberapa jalur</b> (analisis di konsultansi dan di data, negosiasi di perbankan dan di FMCG) memberitahumu bahwa arahmu mungkin sebuah fungsi, bukan industri, dan itu mengubah perusahaan mana yang perlu kamu riset. Kalau jalur yang tercatat kurang dari dua, kembalilah dan kerjakan dua lagi supaya pelajaran ini bisa bekerja."
        }
       },
       {
@@ -46180,7 +46180,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "An application needs three things from a simulation, and each has a shape. The <b>CV line</b>: what you did, in the employer's vocabulary, with the skill it evidences: one line under a ‘Projects and simulations’ heading, never inflated into ‘experience’. The <b>interview story</b>: situation, task, action, result, learning (the STAR+L shape The Rope drills), built from the task where you improved most, because improvement is the story employers want to hear from a beginner. The <b>question for the interviewer</b>: something the simulation made you genuinely curious about (“Your simulation had us size the market from scratch. How much of a real engagement is that, versus working from client data?”), which proves contact with the work better than any adjective. The three tasks below build each one.",
-        "id": "Sebuah lamaran butuh tiga hal dari sebuah simulasi, dan masing-masing punya bentuknya sendiri. <b>Baris CV</b>: apa yang kamu kerjakan, dalam kosakata perusahaan, beserta keterampilan yang dibuktikannya. Cukup satu baris di bawah judul ‘Proyek dan simulasi’, dan jangan pernah dibesar-besarkan menjadi ‘pengalaman’. <b>Cerita wawancara</b>: situasi, tugas, tindakan, hasil, pelajaran (bentuk STAR+L yang dilatih di The Rope), dibangun dari tugas tempat kamu paling berkembang, karena perkembangan itulah cerita yang ingin didengar perusahaan dari seorang pemula. <b>Pertanyaan untuk pewawancara</b>: sesuatu yang benar-benar membuatmu penasaran setelah simulasi (“Di simulasi Anda, kami diminta menghitung ukuran pasar dari nol. Seberapa banyak porsi itu di proyek sungguhan, dibandingkan bekerja dari data klien?”). Pertanyaan seperti ini membuktikan bahwa kamu sudah bersentuhan dengan pekerjaannya, lebih kuat daripada kata sifat apa pun. Tiga tugas di bawah membangun masing-masing."
+        "id": "Sebuah lamaran butuh tiga hal dari sebuah simulasi, dan masing-masing punya bentuknya sendiri. <b>Baris CV</b>: apa yang kamu kerjakan, dengan istilah yang dipakai perusahaan, beserta keterampilan yang dibuktikannya. Cukup satu baris di bawah judul ‘Proyek dan simulasi’, dan jangan pernah dibesar-besarkan menjadi ‘pengalaman’. <b>Cerita wawancara</b>: situasi, tugas, tindakan, hasil, pelajaran (bentuk STAR+L yang dilatih di The Rope), dibangun dari tugas tempat kamu paling berkembang, karena perkembangan itulah cerita yang ingin didengar perusahaan dari seorang pemula. <b>Pertanyaan untuk pewawancara</b>: sesuatu yang benar-benar membuatmu penasaran setelah simulasi (“Di simulasi Anda, kami diminta menghitung ukuran pasar dari nol. Seberapa banyak porsi itu di proyek sungguhan, dibandingkan bekerja dari data klien?”). Pertanyaan seperti ini membuktikan bahwa kamu sudah mencoba pekerjaannya, lebih kuat daripada kata sifat apa pun. Tiga tugas di bawah melatih ketiganya."
        }
       },
       {
@@ -46191,7 +46191,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Days 1–7: in The Range, open the industry pages for both hypotheses and shortlist six companies (three per direction), reading role pages for the junior title you would actually apply to. Days 8–14: run one external simulation from lesson 6.12 for the top hypothesis; debrief and log it. Days 15–21: write the CV line, the story and the question; rebuild your CV in The Pack with the simulation under its own heading; send the first three applications. Days 22–30: drill the story in The Rope until it lands in under two minutes; run the second hypothesis's external simulation; review the log. Has the ranking changed? A plan with dates is a plan; without them it is a wish.",
-        "id": "Hari 1–7: di The Range, buka halaman industri untuk kedua hipotesis dan pilih enam perusahaan (tiga per arah), sambil membaca halaman peran untuk jabatan junior yang benar-benar akan kamu lamar. Hari 8–14: jalankan satu simulasi eksternal dari pelajaran 6.12 untuk hipotesis teratas, lalu renungkan dan catat. Hari 15–21: tulis baris CV, cerita, dan pertanyaannya; susun ulang CV-mu di The Pack dengan simulasi di bawah judulnya sendiri; kirim tiga lamaran pertama. Hari 22–30: latih ceritanya di The Rope sampai bisa disampaikan dalam kurang dari dua menit; jalankan simulasi eksternal untuk hipotesis kedua; tinjau lognya. Apakah peringkatnya berubah? Rencana dengan tanggal adalah rencana. Tanpa tanggal, itu hanya angan-angan."
+        "id": "Hari 1–7: di The Range, buka halaman industri untuk kedua hipotesis dan pilih enam perusahaan (tiga per arah), sambil membaca halaman peran untuk jabatan junior yang benar-benar akan kamu lamar. Hari 8–14: kerjakan satu simulasi eksternal dari pelajaran 6.12 untuk hipotesis teratas, lalu renungkan dan catat. Hari 15–21: tulis baris CV, cerita, dan pertanyaannya; susun ulang CV-mu di The Pack dengan simulasi di bawah judulnya sendiri; kirim tiga lamaran pertama. Hari 22–30: latih ceritanya di The Rope sampai bisa disampaikan dalam kurang dari dua menit; kerjakan simulasi eksternal untuk hipotesis kedua; tinjau lognya. Apakah peringkatnya berubah? Rencana dengan tanggal adalah rencana. Tanpa tanggal, itu hanya angan-angan."
        }
       }
      ],
@@ -46211,7 +46211,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model: “Credit analysis simulation (The Map, Banking track): assessed a distributor's loan request from three years of financials, structured a receivable-days covenant and wrote a one-paragraph credit memo.” What it does: names the programme honestly (a simulation, not a job), uses the employer's vocabulary (covenant, credit memo), and lists three concrete actions a hiring manager can picture. What it avoids: ‘gained exposure to banking’, ‘developed analytical skills’, and any claim that it was work experience. If you completed an employer's programme, name the employer and the programme title exactly as it appears on your certificate.",
-        "id": "Contoh: “Simulasi analisis kredit (The Map, jalur Perbankan): menilai permohonan pinjaman distributor dari laporan keuangan tiga tahun, menyusun kovenan umur piutang, dan menulis memo kredit satu paragraf.” Apa yang dilakukannya: menyebut programnya dengan jujur (simulasi, bukan pekerjaan), memakai kosakata perusahaan (kovenan, memo kredit), dan menyebut tiga tindakan konkret yang bisa dibayangkan oleh perekrut. Apa yang dihindarinya: ‘mendapat gambaran tentang dunia perbankan’, ‘mengembangkan kemampuan analitis’, dan klaim apa pun bahwa itu pengalaman kerja. Kalau kamu menyelesaikan program buatan perusahaan, tulis nama perusahaan dan judul programnya persis seperti di sertifikatmu."
+        "id": "Contoh: “Simulasi analisis kredit (The Map, jalur Perbankan): menilai permohonan pinjaman distributor dari laporan keuangan tiga tahun, menyusun kovenan umur piutang, dan menulis memo kredit satu paragraf.” Apa yang dilakukannya: menyebut programnya dengan jujur (simulasi, bukan pekerjaan), memakai istilah perusahaan (kovenan, memo kredit), dan menyebut tiga tindakan konkret yang bisa dibayangkan oleh perekrut. Apa yang dihindarinya: ‘mendapat gambaran tentang dunia perbankan’, ‘mengembangkan kemampuan analitis’, dan klaim apa pun bahwa itu pengalaman kerja. Kalau kamu menyelesaikan program buatan perusahaan, tulis nama perusahaan dan judul programnya persis seperti di sertifikatmu."
        }
       },
       {
@@ -46225,7 +46225,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model: “In a consulting simulation I had ten minutes to structure a client's profit decline (S). The task was an issue tree a partner could use (T). My first tree mixed causes and symptoms; I rebuilt it splitting market effect from company effect, then price from volume (A). The second version isolated the real driver in two branches instead of six (R). What I learned is that structuring is worth the first ten minutes even under a clock, and I now do it before any analysis (L).” The result is honest (a better second attempt, not a triumph) and the learning is a habit an interviewer can believe. Drill it in The Rope until it runs under two minutes.",
-        "id": "Contoh: “Dalam sebuah simulasi konsultansi, saya punya sepuluh menit untuk menstrukturkan penurunan laba seorang klien (S). Tugasnya membuat issue tree yang bisa dipakai seorang partner (T). Pohon pertama saya mencampur penyebab dengan gejala, jadi saya menyusunnya ulang dengan memisahkan efek pasar dari efek perusahaan, lalu harga dari volume (A). Versi kedua menemukan penggerak utamanya dalam dua cabang, bukan enam (R). Yang saya pelajari: menstrukturkan masalah layak memakan sepuluh menit pertama meski waktunya mepet, dan sekarang saya selalu melakukannya sebelum analisis apa pun (L).” Hasilnya jujur (percobaan kedua yang lebih baik, bukan kemenangan besar), dan pelajarannya berupa kebiasaan yang bisa dipercaya pewawancara. Latih di The Rope sampai bisa disampaikan dalam kurang dari dua menit."
+        "id": "Contoh: “Dalam sebuah simulasi konsultansi, saya punya sepuluh menit untuk menyusun struktur masalah penurunan laba seorang klien (S). Tugasnya membuat issue tree yang bisa dipakai seorang partner (T). Pohon pertama saya mencampur penyebab dengan gejala, jadi saya menyusunnya ulang dengan memisahkan efek pasar dari efek perusahaan, lalu harga dari volume (A). Versi kedua menemukan penggerak utamanya dalam dua cabang, bukan enam (R). Yang saya pelajari: menyusun struktur masalah layak mendapat sepuluh menit pertama meski waktunya mepet, dan sekarang saya selalu melakukannya sebelum analisis apa pun (L).” Hasilnya jujur (percobaan kedua yang lebih baik, bukan kemenangan besar), dan pelajarannya berupa kebiasaan yang bisa dipercaya pewawancara. Latih di The Rope sampai bisa disampaikan dalam kurang dari dua menit."
        }
       },
       {
@@ -46239,7 +46239,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Model: “The credit simulation had us negotiate a covenant level against the client's own history. In your team, how much room does a first-year analyst actually get in that conversation, and what would you expect them to escalate?” It shows contact with the work, asks about the reality of the junior role rather than the brochure, and gives the interviewer something they enjoy answering. Avoid questions you could have answered from the website, and questions about pay or hours in a first interview; those belong later in the process.",
-        "id": "Contoh: “Di simulasi kredit, kami diminta menegosiasikan batas kovenan berdasarkan riwayat klien itu sendiri. Di tim Anda, seberapa besar ruang yang sebenarnya dimiliki analis tahun pertama dalam percakapan seperti itu, dan hal apa yang Anda harapkan mereka eskalasikan?” Pertanyaan ini menunjukkan bahwa kamu sudah bersentuhan dengan pekerjaannya, menanyakan kenyataan peran junior alih-alih isi brosur, dan memberi pewawancara sesuatu yang senang mereka jawab. Hindari pertanyaan yang jawabannya ada di situs web, juga pertanyaan soal gaji atau jam kerja di wawancara pertama; itu untuk tahap berikutnya."
+        "id": "Contoh: “Di simulasi kredit, kami diminta menegosiasikan batas kovenan berdasarkan riwayat klien itu sendiri. Di tim Anda, seberapa besar ruang yang sebenarnya dimiliki analis tahun pertama dalam percakapan seperti itu, dan hal apa yang Anda harapkan mereka eskalasikan?” Pertanyaan ini menunjukkan bahwa kamu sudah mencoba pekerjaannya, menanyakan kenyataan peran junior, bukan isi brosur, dan memberi pewawancara sesuatu yang senang mereka jawab. Hindari pertanyaan yang jawabannya ada di situs web, juga pertanyaan soal gaji atau jam kerja di wawancara pertama; itu untuk tahap berikutnya."
        }
       }
      ],
@@ -46263,7 +46263,7 @@ window.MT_LMS['the-map'] = {
        },
        "why": {
         "en": "The weak version mislabels a simulation as experience and lists adjectives; the strong version is honest about what it was and concrete about what was done, in the vocabulary of the desk.",
-        "id": "Versi lemah salah melabeli simulasi sebagai pengalaman dan hanya berisi kata sifat. Versi kuat jujur tentang apa sebenarnya kegiatan itu dan konkret tentang apa yang dikerjakan, dengan kosakata meja kerjanya."
+        "id": "Versi lemah salah melabeli simulasi sebagai pengalaman dan hanya berisi kata sifat. Versi kuat jujur tentang apa sebenarnya kegiatan itu dan konkret tentang apa yang dikerjakan, dengan istilah yang dipakai di pekerjaan itu."
        }
       }
      ],
@@ -46280,7 +46280,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "‘Projects and simulations’, named honestly. Interviewers respect accuracy and punish inflation.",
-         "id": "Tulis di bawah ‘Proyek dan simulasi’, dengan nama yang jujur. Pewawancara menghargai ketepatan dan menghukum kesan yang dibesar-besarkan."
+         "id": "Tulis di bawah ‘Proyek dan simulasi’, dengan nama yang jujur. Pewawancara menghargai ketepatan dan tidak menyukai kesan yang dibesar-besarkan."
         }
        },
        {
@@ -46357,7 +46357,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Your log shows consulting and data both scoring high, driven by the analysis tasks in each. The most useful reading:",
-        "id": "Log-mu menunjukkan konsultansi dan data sama-sama bernilai tinggi, didorong oleh tugas analisis di keduanya. Cara membacanya yang paling berguna:"
+        "id": "Log-mu menunjukkan konsultansi dan data sama-sama bernilai tinggi, didorong oleh tugas analisis di keduanya. Kesimpulan yang paling berguna:"
        },
        "options": [
         {
@@ -46391,7 +46391,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Under ‘Projects and simulations’, named honestly, with three concrete actions in the desk's vocabulary",
-         "id": "Di bawah ‘Proyek dan simulasi’, dengan nama yang jujur, disertai tiga tindakan konkret dalam kosakata meja kerjanya"
+         "id": "Di bawah ‘Proyek dan simulasi’, dengan nama yang jujur, disertai tiga tindakan konkret dengan istilah yang dipakai di pekerjaan itu"
         },
         {
          "en": "Left off: simulations are not worth listing",
