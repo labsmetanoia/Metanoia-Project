@@ -657,7 +657,7 @@ window.MT_LMS['the-map'] = {
            "id": "“Aku gagal tes numerik dengan skor 62%.”",
            "l": {
             "en": "A precise name",
-            "id": "disebut dengan tepat"
+            "id": "Disebut dengan tepat"
            },
            "img": "../../assets/bg/fg-stage-ascent.jpg"
           }
@@ -30371,7 +30371,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "In organisation meetings and team chats, the ketua or senior speaks first and everyone else nods. Decisions are “agreed” because nobody objected. This false consensus (<i>mufakat semu</i>) is the group version of apparent agreement. Research on “hidden profiles” shows groups over-discuss what everyone already knows and miss what only one person knows. <b>Meeting Rules Card:</b> open with the question, not the topic (“The question is ___; success means ___ by ___”), and recap previous decisions in two minutes. Round-robin, juniors first: everyone answers the opening question in one minute before discussion starts, or writes their view in the chat first. Understand before you challenge: clarifying questions first, objections second. Facts get looked up; tastes get noted; arguable points get reasons. Settled is settled: write it down so it doesn't come back. Close with the decision, owner, deadline, and any dissent recorded in the notulen.",
-        "id": "Di rapat organisasi dan grup chat tim, ketua atau senior bicara lebih dulu dan semua orang lain mengangguk. Keputusan dianggap \"disepakati\" karena tidak ada yang keberatan. Kesepakatan palsu ini (mufakat semu) adalah versi kelompok dari kesepakatan semu. Penelitian tentang \"profil tersembunyi\" menunjukkan bahwa kelompok terlalu banyak membahas hal yang sudah diketahui semua orang dan melewatkan hal yang hanya diketahui satu orang. <b>Kartu Aturan Rapat:</b> buka dengan pertanyaannya, bukan topiknya (\"Pertanyaannya ___; berhasil berarti ___ paling lambat ___\"), dan rangkum keputusan sebelumnya dalam dua menit. Giliran bicara dimulai dari yang paling junior: semua orang menjawab pertanyaan pembuka dalam satu menit sebelum diskusi dimulai, atau menulis pandangannya di chat lebih dulu. Pahami dulu sebelum menantang: pertanyaan klarifikasi dulu, keberatan belakangan. Fakta dicek; selera dicatat; poin yang bisa diperdebatkan disertai alasan. Yang sudah diputuskan tidak dibuka lagi: tulis supaya tidak muncul kembali. Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang tercatat di notulen."
+        "id": "Di rapat organisasi dan grup chat tim, ketua atau senior bicara lebih dulu dan semua orang lain mengangguk. Keputusan dianggap \"disepakati\" karena tidak ada yang keberatan. Kesepakatan palsu ini (<i>mufakat semu</i>) adalah versi kelompok dari kesepakatan yang hanya tampak di permukaan. Penelitian tentang \"profil tersembunyi\" menunjukkan bahwa kelompok terlalu banyak membahas hal yang sudah diketahui semua orang dan melewatkan hal yang hanya diketahui satu orang. <b>Kartu Aturan Rapat:</b> buka dengan pertanyaannya, bukan topiknya (\"Pertanyaannya ___; berhasil berarti ___ paling lambat ___\"), dan rangkum keputusan sebelumnya dalam dua menit. Giliran bicara dimulai dari yang paling junior: semua orang menjawab pertanyaan pembuka dalam satu menit sebelum diskusi dimulai, atau menulis pandangannya di chat lebih dulu. Pahami dulu sebelum menantang: pertanyaan klarifikasi dulu, keberatan belakangan. Fakta dicek; selera dicatat; poin yang bisa diperdebatkan disertai alasan. Yang sudah diputuskan tidak dibuka lagi: tulis supaya tidak muncul kembali. Tutup dengan keputusan, penanggung jawab, tenggat, dan perbedaan pendapat yang tercatat di notulen."
        },
        "bullets": [
         {
@@ -36980,23 +36980,23 @@ window.MT_LMS['the-map'] = {
        "story": [
         {
          "en": "A language model predicts the next piece of text, which is why it can be fluent and wrong at once",
-         "id": "Model bahasa menebak potongan teks berikutnya; karena itulah jawabannya bisa lancar sekaligus keliru"
+         "id": "Model bahasa menebak teks berikutnya, sehingga jawabannya bisa lancar sekaligus keliru"
         },
         {
          "en": "AI changes the tasks inside a job long before it replaces the job",
-         "id": "AI mengubah tugas-tugas di dalam sebuah pekerjaan jauh sebelum menggantikan pekerjaan itu"
+         "id": "AI mengubah tugas-tugas di dalam sebuah pekerjaan jauh sebelum menggantikannya"
         },
         {
          "en": "AI is brilliant at one task and quietly wrong at a similar one, and you only find the edge by testing",
-         "id": "AI bisa sangat andal di satu tugas dan keliru di tugas yang mirip; batasnya hanya bisa kamu temukan dengan menguji"
+         "id": "AI andal di satu tugas tetapi keliru di tugas serupa; batasnya hanya bisa kamu temukan dengan menguji"
         },
         {
          "en": "Before any AI use, pass three gates: allowed, safe to share, checkable",
-         "id": "Sebelum memakai AI untuk apa pun, lewati tiga pintu: boleh, aman dibagikan, bisa diperiksa"
+         "id": "Sebelum memakai AI, lewati tiga pintu: boleh, aman dibagikan, bisa diperiksa"
         },
         {
          "en": "Hand off the parts you can check, and think first on the parts that build your skill",
-         "id": "Serahkan bagian yang hasilnya bisa kamu periksa, dan berpikirlah dulu sendiri untuk bagian yang mengasah keahlianmu"
+         "id": "Serahkan bagian yang bisa kamu periksa, dan berpikirlah dulu sendiri di bagian yang mengasah keahlianmu"
         },
         {
          "en": "Check anything that matters in five steps before it leaves your desk",
@@ -37004,7 +37004,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Integrity comes first: your institution's rules decide what is allowed, and your drafts prove the work is yours",
-         "id": "Integritas lebih dulu: aturan kampus atau kantormu menentukan apa yang boleh, dan draf-drafmu membuktikan bahwa karya itu milikmu"
+         "id": "Integritas lebih dulu: aturan kampus atau kantor menentukan yang boleh, dan drafmu membuktikan karya itu milikmu"
         },
         {
          "en": "A good prompt is clear thinking written down",
@@ -37098,7 +37098,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "A language model predicts the next piece of text, which is why it can be fluent and wrong at once",
-          "id": "Model bahasa menebak potongan teks berikutnya; karena itulah jawabannya bisa lancar sekaligus keliru"
+          "id": "Model bahasa menebak teks berikutnya, sehingga jawabannya bisa lancar sekaligus keliru"
          },
          "em": {
           "en": "fluent and wrong at once",
@@ -37152,7 +37152,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "AI changes the tasks inside a job long before it replaces the job",
-          "id": "AI mengubah tugas-tugas di dalam sebuah pekerjaan jauh sebelum menggantikan pekerjaan itu"
+          "id": "AI mengubah tugas-tugas di dalam sebuah pekerjaan jauh sebelum menggantikannya"
          },
          "em": {
           "en": "the tasks inside a job",
@@ -37200,7 +37200,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "AI is brilliant at one task and quietly wrong at a similar one, and you only find the edge by testing",
-          "id": "AI bisa sangat andal di satu tugas dan keliru di tugas yang mirip; batasnya hanya bisa kamu temukan dengan menguji"
+          "id": "AI andal di satu tugas tetapi keliru di tugas serupa; batasnya hanya bisa kamu temukan dengan menguji"
          },
          "em": {
           "en": "you only find the edge by testing",
@@ -37255,7 +37255,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Before any AI use, pass three gates: allowed, safe to share, checkable",
-          "id": "Sebelum memakai AI untuk apa pun, lewati tiga pintu: boleh, aman dibagikan, bisa diperiksa"
+          "id": "Sebelum memakai AI, lewati tiga pintu: boleh, aman dibagikan, bisa diperiksa"
          },
          "em": {
           "en": "three gates",
@@ -37299,7 +37299,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Hand off the parts you can check, and think first on the parts that build your skill",
-          "id": "Serahkan bagian yang hasilnya bisa kamu periksa, dan berpikirlah dulu sendiri untuk bagian yang mengasah keahlianmu"
+          "id": "Serahkan bagian yang bisa kamu periksa, dan berpikirlah dulu sendiri di bagian yang mengasah keahlianmu"
          },
          "em": {
           "en": "think first",
@@ -37401,7 +37401,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Integrity comes first: your institution's rules decide what is allowed, and your drafts prove the work is yours",
-          "id": "Integritas lebih dulu: aturan kampus atau kantormu menentukan apa yang boleh, dan draf-drafmu membuktikan bahwa karya itu milikmu"
+          "id": "Integritas lebih dulu: aturan kampus atau kantor menentukan yang boleh, dan drafmu membuktikan karya itu milikmu"
          },
          "em": {
           "en": "Integrity comes first",
