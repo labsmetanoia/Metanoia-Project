@@ -22,16 +22,16 @@ Film `map-5-1-energy-first` · The Map 5.1 · collage style, with music and soun
 
 ## Bahasa Indonesia (95 s)
 
-- `00:00` Energi dulu: tidur, protokol minimum, dan cara kapasitas tumbuh.
-- `00:03` Pukul setengah dua. Galih punya wawancara hari Jumat dan tenggat bab skripsi, dan sudah seminggu ia tidur lima jam semalam.
-- `00:09` Masalahnya ada pada apa yang lebih dulu hilang dari otak yang lelah: perhatian, memori kerja, dan kendali suasana hati. Persis keterampilan yang diuji wawancara.
-- `00:18` Energi yang bisa dipakai datang dari empat sistem. Tidur menyimpan yang kamu pelajari. Gerak mengangkat suasana hati dan fokus. Asupan: makan teratur, kopi di awal hari. Dan pemulihan: jeda yang sungguh-sungguh. Menggulir layar tidak dihitung.
-- `00:27` Galih pernah membuat rencana kesehatan. Sempurna, dan bertahan dua hari. Rencana yang dibuat untuk minggu terbaikmu patah di minggu terburukmu.
-- `00:35` Maka kali ini ia menulis batas bawah: empat baris yang cukup kecil untuk dijaga di minggu yang buruk. Di minggu padat batas itu boleh mengecil. Tapi tidak pernah nol.
-- `00:42` Kapasitas tumbuh seperti otot: tuntutan yang sedikit meregangkanmu, lalu istirahat yang cukup untuk beradaptasi. Pertumbuhannya terjadi saat beristirahat, bukan saat berusaha.
-- `00:50` Kelebihan beban mengirim sinyal awal, berminggu-minggu sebelum masalah besar. Tidur yang tak lagi menyegarkan. Mudah kesal pada hal kecil. Dan menjauh dari orang-orang yang biasanya kamu sukai.
-- `00:59` Kurangi dulu: lepas satu komitmen selama dua minggu dan lindungi tidurmu. Lalu bicaralah, dengan teman, mentor, atau konselor. Dan kalau suasana hati yang rendah bertahan hampir setiap hari selama dua minggu, menemui profesional adalah langkah yang tepat.
-- `01:07` Jumat pagi. Empat malam di dalam jendela tidurnya, dan jalan kaki ke kampus. Wawancaranya sama. Otak yang ia bawa tidak.
-- `01:13` Dan di hari yang terasa lebih berat dari semestinya, ia mengecek tuasnya sebelum menyalahkan karakternya: tidur, panas, makan, beban pikiran.
-- `01:22` Batas bawah yang tak pernah kamu langgar mengalahkan batas atas yang tak pernah kamu capai. Kapasitas tumbuh saat beristirahat setelah berusaha.
-- `01:30` Sekarang giliranmu. Tulis empat barismu: jendela tidur, gerak, satu kali makan sungguhan, satu orang.
+- `00:00` Energi lebih dulu: tidur, batas minimum, dan cara kapasitas bertambah.
+- `00:03` Pukul setengah dua dini hari. Galih ada wawancara hari Jumat dan satu bab skripsi yang harus dikumpulkan, dan sudah seminggu ia hanya tidur lima jam setiap malam.
+- `00:09` Masalahnya, otak yang lelah lebih dulu kehilangan konsentrasi, daya ingat jangka pendek, dan pengendalian suasana hati. Justru kemampuan itulah yang diuji dalam wawancara.
+- `00:18` Energi yang siap dipakai berasal dari empat sistem. Tidur menyimpan apa yang kamu pelajari. Gerak memperbaiki suasana hati dan fokus. Asupan: makan teratur, dan kopi cukup di pagi hari. Pemulihan: benar-benar lepas dari pekerjaan. Scrolling media sosial tidak termasuk.
+- `00:27` Galih pernah membuat rencana hidup sehat. Rencananya sempurna, dan hanya bertahan dua hari. Rencana yang dibuat untuk minggu terbaikmu akan runtuh di minggu tersibukmu.
+- `00:35` Maka kali ini ia menulis batas minimum: empat baris yang cukup kecil untuk tetap dipenuhi di minggu yang berat. Di minggu yang padat, batas itu boleh diperkecil. Tetapi jangan pernah sampai nol.
+- `00:42` Kapasitas bertambah seperti otot: beri tuntutan yang sedikit melampaui kemampuanmu, lalu istirahat yang cukup supaya tubuh menyesuaikan diri. Peningkatannya terjadi saat beristirahat, bukan saat berusaha.
+- `00:50` Kelebihan beban memberi tanda-tanda awal, berminggu-minggu sebelum masalah yang serius muncul. Tidur tidak lagi menyegarkan. Mudah kesal karena hal kecil. Menarik diri dari orang-orang yang biasanya kamu senangi.
+- `00:59` Kurangi dulu: lepaskan satu komitmen selama dua minggu dan jaga jam tidurmu. Setelah itu, bicarakan dengan teman, mentor, atau konselor. Kalau rasa murung bertahan hampir setiap hari selama dua minggu, menemui profesional adalah langkah yang tepat.
+- `01:07` Jumat pagi. Empat malam dengan jam tidur yang terjaga, ditambah jalan kaki ke kampus. Wawancaranya sama, tetapi kondisi otak yang ia bawa berbeda.
+- `01:13` Saat sebuah hari terasa lebih berat dari biasanya, ia memeriksa dulu empat faktor sebelum menyalahkan dirinya: tidur, cuaca panas, makan, dan beban pikiran.
+- `01:22` Batas minimum yang selalu kamu penuhi lebih berguna daripada target tinggi yang tidak pernah tercapai. Kapasitas bertambah saat beristirahat setelah berusaha.
+- `01:30` Sekarang giliranmu. Tulis empat baris batas minimummu: jam tidur, gerak, satu kali makan lengkap, dan satu orang untuk ditemui.
