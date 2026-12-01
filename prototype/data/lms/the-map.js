@@ -144,7 +144,7 @@ window.MT_LMS['the-map'] = {
        "icon": "gear",
        "h": {
         "en": "The recovery loop",
-        "id": "Putaran pemulihan"
+        "id": "Siklus pemulihan"
        },
        "body": {
         "en": "Run four steps after any setback, in order. <b>Name</b> it precisely; “I failed the numerical test at 62%” beats “I'm bad at tests”. <b>Normalise</b> it with base rates: most applicants fail most screening stages; rejection is the default outcome of a funnel, not a verdict on you. <b>Extract</b> one adjustment: a specific, small change you control before the next attempt. <b>Next step</b>: book the next attempt within 48 hours, because open loops close fastest while the details are fresh. The loop takes fifteen minutes on paper and turns an emotional event into an operational one.",
@@ -155,7 +155,7 @@ window.MT_LMS['the-map'] = {
        "icon": "target",
        "h": {
         "en": "Why this opens The Map",
-        "id": "Kenapa The Map dibuka dengan ini"
+        "id": "Kenapa The Map dibuka dengan pelajaran ini"
        },
        "body": {
         "en": "Everything in The Map (the audit, the habits, the problem-solving frameworks, the industry simulations) assumes you will get things wrong and iterate. That assumption only holds if setbacks feed the system instead of stopping it. So before you map where you are going, you install the mechanism that survives the trip. In the Personal Audit tool you will rate your own recovery pattern honestly; that rating becomes one of the inputs to your development plan.",
@@ -171,7 +171,7 @@ window.MT_LMS['the-map'] = {
       },
       "title": {
        "en": "The recovery loop",
-       "id": "Putaran pemulihan"
+       "id": "Siklus pemulihan"
       },
       "items": [
        {
@@ -181,13 +181,13 @@ window.MT_LMS['the-map'] = {
         },
         "sub": {
          "en": "State the setback precisely, with numbers",
-         "id": "Sebutkan kemundurannya dengan tepat, pakai angka"
+         "id": "Sebutkan kegagalannya dengan tepat, lengkap dengan angka"
         }
        },
        {
         "h": {
          "en": "Normalise",
-         "id": "Normalkan"
+         "id": "Bandingkan"
         },
         "sub": {
          "en": "Compare against base rates, not ideals",
@@ -197,7 +197,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Extract",
-         "id": "Petik"
+         "id": "Petik pelajaran"
         },
         "sub": {
          "en": "One adjustment you control",
@@ -277,7 +277,7 @@ window.MT_LMS['the-map'] = {
      },
      "quote": {
       "en": "A setback processed becomes data. A setback avoided becomes fear.",
-      "id": "Kemunduran yang diproses menjadi data. Kemunduran yang dihindari menjadi rasa takut."
+      "id": "Kegagalan yang diolah menjadi data. Kegagalan yang dihindari menjadi rasa takut."
      },
      "readFirst": {
       "kicker": {
@@ -286,46 +286,46 @@ window.MT_LMS['the-map'] = {
       },
       "title": {
        "en": "Two Muscles, One Loop",
-       "id": "Dua Otot, Satu Putaran"
+       "id": "Dua Kemampuan, Satu Siklus"
       },
       "intro": {
        "en": "Seven ideas in a few minutes. Then a short film, and the reading below turns the loop into something you run on a setback of your own.",
-       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu satu film singkat, lalu bacaan di bawah mengubah putarannya menjadi sesuatu yang kamu jalankan pada kemunduranmu sendiri."
+       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu ada satu film singkat, lalu bacaan di bawahnya mengajakmu mempraktikkan siklus ini pada kegagalanmu sendiri."
       },
       "slides": [
        {
         "h": {
          "en": "Two muscles",
-         "id": "Dua otot"
+         "id": "Dua kemampuan"
         },
         "points": [
          {
           "en": "They are two different skills. You can be strong at one and weak at the other.",
-          "id": "Keduanya keterampilan yang berbeda. Kamu bisa kuat di satu sisi dan lemah di sisi lain."
+          "id": "Keduanya kemampuan yang berbeda. Kamu bisa kuat di yang satu, tetapi lemah di yang lain."
          }
         ]
        },
        {
         "h": {
          "en": "Two ways to get it wrong",
-         "id": "Dua cara keliru"
+         "id": "Dua pola yang keliru"
         },
         "points": [
          {
           "en": "Notice which of the two sounds more like your last hard month.",
-          "id": "Perhatikan mana dari keduanya yang lebih mirip bulan beratmu yang terakhir."
+          "id": "Perhatikan: pola mana yang lebih mirip dengan bulan terberatmu belakangan ini?"
          }
         ]
        },
        {
         "h": {
          "en": "The recovery loop",
-         "id": "Putaran pemulihan"
+         "id": "Siklus pemulihan"
         },
         "points": [
          {
           "en": "Run the four steps in order, after every setback.",
-          "id": "Jalankan keempat langkah secara berurutan, setiap kali tersandung."
+          "id": "Jalankan keempat langkahnya secara berurutan, setiap kali kamu gagal."
          }
         ]
        },
@@ -337,43 +337,43 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Put a number in the sentence. A setback you can measure is a setback you can move.",
-          "id": "Masukkan angka ke dalam kalimatnya. Kemunduran yang bisa diukur adalah kemunduran yang bisa digeser."
+          "id": "Masukkan angka ke dalam kalimatmu. Kegagalan yang bisa diukur adalah kegagalan yang bisa diperbaiki."
          }
         ]
        },
        {
         "h": {
          "en": "Normalise with base rates",
-         "id": "Normalkan dengan angka dasar"
+         "id": "Bandingkan dengan angka rata-rata"
         },
         "points": [
          {
           "en": "Compare your result with what usually happens, not with the one friend who got in.",
-          "id": "Bandingkan hasilmu dengan yang biasanya terjadi, bukan dengan satu teman yang lolos."
+          "id": "Bandingkan hasilmu dengan yang umumnya terjadi, bukan dengan satu teman yang lolos."
          }
         ]
        },
        {
         "h": {
          "en": "Extract and book",
-         "id": "Petik dan jadwalkan"
+         "id": "Petik pelajarannya, lalu jadwalkan"
         },
         "points": [
          {
           "en": "Doubling the volume without changing the method repeats the failure at scale.",
-          "id": "Menggandakan jumlah tanpa mengubah cara hanya mengulang kegagalan dalam skala lebih besar."
+          "id": "Memperbanyak lamaran tanpa mengubah cara hanya mengulang kegagalan yang sama dalam jumlah yang lebih besar."
          }
         ]
        },
        {
         "h": {
          "en": "Why this opens The Map",
-         "id": "Kenapa The Map dibuka dengan ini"
+         "id": "Kenapa The Map dibuka dengan pelajaran ini"
         },
         "points": [
          {
           "en": "Before you map where you are going, install the mechanism that survives the trip.",
-          "id": "Sebelum memetakan tujuanmu, pasang dulu mekanisme yang akan bertahan sepanjang perjalanan."
+          "id": "Sebelum memetakan tujuanmu, siapkan dulu bekal yang membuatmu bertahan sepanjang perjalanan."
          }
         ]
        }
@@ -398,62 +398,62 @@ window.MT_LMS['the-map'] = {
        "story": [
         {
          "en": "Adaptability changes the method; resilience protects the energy to keep going",
-         "id": "Adaptabilitas mengubah caranya; ketangguhan menjaga energi untuk terus melangkah"
+         "id": "Adaptabilitas mengubah cara; ketangguhan menjaga energimu untuk terus melangkah"
         },
         {
          "en": "Most graduates lean on one muscle and neglect the other",
-         "id": "Kebanyakan lulusan baru bertumpu pada satu otot dan mengabaikan yang lain"
+         "id": "Kebanyakan lulusan baru mengandalkan satu kemampuan dan mengabaikan yang satunya"
         },
         {
          "en": "Four steps turn a setback into data, in fifteen minutes on paper",
-         "id": "Empat langkah mengubah kemunduran menjadi data, dalam lima belas menit di atas kertas"
+         "id": "Empat langkah, lima belas menit di atas kertas: kegagalan pun berubah menjadi data"
         },
         {
          "en": "A precise name can be worked on; a verdict cannot",
-         "id": "Nama yang tepat bisa dikerjakan; vonis tidak"
+         "id": "Masalah yang disebut dengan tepat bisa diperbaiki; vonis tidak bisa"
         },
         {
          "en": "Rejection is the default outcome of a funnel, not a verdict on you",
-         "id": "Penolakan adalah hasil yang wajar dari sebuah corong, bukan vonis atas dirimu"
+         "id": "Dalam seleksi berlapis, ditolak adalah hal yang wajar, bukan vonis atas dirimu"
         },
         {
          "en": "One small change you control, then a date for the next attempt",
-         "id": "Satu perubahan kecil yang kamu kendalikan, lalu tanggal untuk percobaan berikutnya"
+         "id": "Satu perubahan kecil yang bisa kamu kendalikan, lalu tanggal untuk mencoba lagi"
         },
         {
          "en": "Everything in The Map assumes you will get things wrong and try again",
-         "id": "Semua isi The Map berangkat dari satu asumsi: kamu akan salah, lalu mencoba lagi"
+         "id": "Seluruh isi The Map berangkat dari satu asumsi: kamu akan keliru, lalu mencoba lagi"
         }
        ],
        "takes": [
         {
          "h": {
           "en": "Two muscles",
-          "id": "Dua otot"
+          "id": "Dua kemampuan"
          },
          "p": {
           "en": "Adaptability is a decision about method. Resilience is a discipline about energy. Audit both.",
-          "id": "Adaptabilitas adalah keputusan soal cara. Ketangguhan adalah disiplin soal energi. Audit keduanya."
+          "id": "Adaptabilitas adalah keputusan tentang cara. Ketangguhan adalah disiplin menjaga energi. Audit keduanya."
          }
         },
         {
          "h": {
           "en": "Two ways to get it wrong",
-          "id": "Dua cara keliru"
+          "id": "Dua pola yang keliru"
          },
          "p": {
           "en": "The strongest pattern sounds boring: change the method quickly, recover the energy deliberately.",
-          "id": "Pola paling kuat justru terdengar membosankan: ganti cara dengan cepat, pulihkan energi dengan sengaja."
+          "id": "Pola yang paling ampuh justru terdengar biasa saja: cepat mengganti cara, sengaja memulihkan energi."
          }
         },
         {
          "h": {
           "en": "The recovery loop",
-          "id": "Putaran pemulihan"
+          "id": "Siklus pemulihan"
          },
          "p": {
           "en": "A setback processed becomes data. A setback avoided becomes fear.",
-          "id": "Kemunduran yang diproses menjadi data. Kemunduran yang dihindari menjadi rasa takut."
+          "id": "Kegagalan yang diolah menjadi data. Kegagalan yang dihindari menjadi rasa takut."
          }
         },
         {
@@ -463,37 +463,37 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "The second sentence tells you where to start. The first one tells you to stop.",
-          "id": "Kalimat kedua memberi tahu dari mana harus mulai. Kalimat pertama menyuruhmu berhenti."
+          "id": "Kalimat kedua menunjukkan dari mana kamu harus mulai. Kalimat pertama hanya menyuruhmu berhenti."
          }
         },
         {
          "h": {
           "en": "Normalise with base rates",
-          "id": "Normalkan dengan angka dasar"
+          "id": "Bandingkan dengan angka rata-rata"
          },
          "p": {
           "en": "Compare your result with what usually happens, not with the one friend who got in.",
-          "id": "Bandingkan hasilmu dengan yang biasanya terjadi, bukan dengan satu teman yang lolos."
+          "id": "Bandingkan hasilmu dengan yang umumnya terjadi, bukan dengan satu teman yang lolos."
          }
         },
         {
          "h": {
           "en": "Extract and book",
-          "id": "Petik dan jadwalkan"
+          "id": "Petik pelajarannya, lalu jadwalkan"
          },
          "p": {
           "en": "The loop turns an emotional event into a task you can do.",
-          "id": "Putaran ini mengubah peristiwa yang emosional menjadi urusan yang bisa dikerjakan."
+          "id": "Siklus ini mengubah peristiwa yang menguras emosi menjadi tugas yang bisa dikerjakan."
          }
         },
         {
          "h": {
           "en": "Why this opens The Map",
-          "id": "Kenapa The Map dibuka dengan ini"
+          "id": "Kenapa The Map dibuka dengan pelajaran ini"
          },
          "p": {
           "en": "Before you map where you are going, install the mechanism that survives the trip.",
-          "id": "Sebelum memetakan tujuanmu, pasang dulu mekanisme yang akan bertahan sepanjang perjalanan."
+          "id": "Sebelum memetakan tujuanmu, siapkan dulu bekal yang membuatmu bertahan sepanjang perjalanan."
          }
         }
        ],
@@ -502,18 +502,18 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Adaptability changes the method; resilience protects the energy to keep going",
-          "id": "Adaptabilitas mengubah caranya; ketangguhan menjaga energi untuk terus melangkah"
+          "id": "Adaptabilitas mengubah cara; ketangguhan menjaga energimu untuk terus melangkah"
          },
          "em": {
           "en": "changes the method",
-          "id": "mengubah caranya"
+          "id": "mengubah cara"
          },
          "layout": "compare",
          "items": [
           {
            "icon": "route",
            "en": "“Is my method still working?” The willingness to drop a plan that reality has already rejected.",
-           "id": "“Apakah caraku masih berhasil?” Kesediaan melepas rencana yang sudah ditolak kenyataan.",
+           "id": "“Apakah caraku masih berhasil?” Kesediaan melepas rencana yang terbukti tidak berjalan.",
            "l": {
             "en": "Adaptability",
             "id": "Adaptabilitas"
@@ -523,7 +523,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "heart",
            "en": "“Can I keep going while I change it?” The capacity to take a hit without losing the week.",
-           "id": "“Sanggupkah aku terus melangkah sambil mengubah caranya?” Kemampuan menerima pukulan tanpa kehilangan satu minggu penuh.",
+           "id": "“Sanggupkah aku terus melangkah sambil mengubah cara?” Kemampuan menerima pukulan tanpa membuat seminggumu berantakan.",
            "l": {
             "en": "Resilience",
             "id": "Ketangguhan"
@@ -533,52 +533,52 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "Adaptability is a decision about method. Resilience is a discipline about energy. Audit both.",
-          "id": "Adaptabilitas adalah keputusan soal cara. Ketangguhan adalah disiplin soal energi. Audit keduanya."
+          "id": "Adaptabilitas adalah keputusan tentang cara. Ketangguhan adalah disiplin menjaga energi. Audit keduanya."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Most graduates lean on one muscle and neglect the other",
-          "id": "Kebanyakan lulusan baru bertumpu pada satu otot dan mengabaikan yang lain"
+          "id": "Kebanyakan lulusan baru mengandalkan satu kemampuan dan mengabaikan yang satunya"
          },
          "em": {
           "en": "neglect the other",
-          "id": "mengabaikan yang lain"
+          "id": "mengabaikan yang satunya"
          },
          "layout": "compare",
          "items": [
           {
            "icon": "refresh",
            "en": "The same CV, sent to twice as many companies. The effort doubles and the failing method stays.",
-           "id": "CV yang sama, dikirim ke dua kali lebih banyak perusahaan. Usahanya berlipat, cara yang gagal tetap dipakai.",
+           "id": "CV yang sama dikirim ke perusahaan dua kali lebih banyak. Usahanya berlipat, tetapi cara yang gagal tetap dipakai.",
            "l": {
             "en": "Resilient, not adaptive",
-            "id": "Tangguh, tidak adaptif"
+            "id": "Tangguh, tetapi tidak adaptif"
            },
            "img": "../../assets/bg/stage-execution.jpg"
           },
           {
            "icon": "bolt",
            "en": "A new plan every week, and no energy left to finish any of them.",
-           "id": "Rencana baru setiap minggu, dan tak ada energi tersisa untuk menuntaskan satu pun.",
+           "id": "Rencana baru setiap minggu, tetapi tidak ada energi tersisa untuk menuntaskan satu pun.",
            "l": {
             "en": "Adaptive, not resilient",
-            "id": "Adaptif, tidak tangguh"
+            "id": "Adaptif, tetapi tidak tangguh"
            },
            "img": "../../assets/bg/ep-stage-transition.jpg"
           }
          ],
          "band": {
           "en": "The strongest pattern sounds boring: change the method quickly, recover the energy deliberately.",
-          "id": "Pola paling kuat justru terdengar membosankan: ganti cara dengan cepat, pulihkan energi dengan sengaja."
+          "id": "Pola yang paling ampuh justru terdengar biasa saja: cepat mengganti cara, sengaja memulihkan energi."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Four steps turn a setback into data, in fifteen minutes on paper",
-          "id": "Empat langkah mengubah kemunduran menjadi data, dalam lima belas menit di atas kertas"
+          "id": "Empat langkah, lima belas menit di atas kertas: kegagalan pun berubah menjadi data"
          },
          "em": {
           "en": "Four steps",
@@ -592,22 +592,22 @@ window.MT_LMS['the-map'] = {
            "id": "Namai",
            "d": {
             "en": "State the setback precisely, with numbers",
-            "id": "Sebutkan kemundurannya dengan tepat, pakai angka"
+            "id": "Sebutkan kegagalannya dengan tepat, lengkap dengan angka"
            }
           },
           {
            "icon": "scale",
            "en": "Normalise",
-           "id": "Normalkan",
+           "id": "Bandingkan",
            "d": {
             "en": "Compare with base rates, not with ideals",
-            "id": "Bandingkan dengan angka dasar, bukan dengan kondisi ideal"
+            "id": "Bandingkan dengan angka rata-rata, bukan dengan kondisi ideal"
            }
           },
           {
            "icon": "search",
            "en": "Extract",
-           "id": "Petik",
+           "id": "Petik pelajaran",
            "d": {
             "en": "One adjustment that is in your hands",
             "id": "Satu penyesuaian yang ada di tanganmu"
@@ -625,7 +625,7 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "A setback processed becomes data. A setback avoided becomes fear.",
-          "id": "Kemunduran yang diproses menjadi data. Kemunduran yang dihindari menjadi rasa takut."
+          "id": "Kegagalan yang diolah menjadi data. Kegagalan yang dihindari menjadi rasa takut."
          },
          "img": "../../assets/bg/journey-start.jpg"
         },
@@ -633,11 +633,11 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "A precise name can be worked on; a verdict cannot",
-          "id": "Nama yang tepat bisa dikerjakan; vonis tidak"
+          "id": "Masalah yang disebut dengan tepat bisa diperbaiki; vonis tidak bisa"
          },
          "em": {
           "en": "A precise name",
-          "id": "Nama yang tepat"
+          "id": "disebut dengan tepat"
          },
          "layout": "compare",
          "items": [
@@ -657,25 +657,25 @@ window.MT_LMS['the-map'] = {
            "id": "“Aku gagal tes numerik dengan skor 62%.”",
            "l": {
             "en": "A precise name",
-            "id": "Nama yang tepat"
+            "id": "disebut dengan tepat"
            },
            "img": "../../assets/bg/fg-stage-ascent.jpg"
           }
          ],
          "band": {
           "en": "The second sentence tells you where to start. The first one tells you to stop.",
-          "id": "Kalimat kedua memberi tahu dari mana harus mulai. Kalimat pertama menyuruhmu berhenti."
+          "id": "Kalimat kedua menunjukkan dari mana kamu harus mulai. Kalimat pertama hanya menyuruhmu berhenti."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Rejection is the default outcome of a funnel, not a verdict on you",
-          "id": "Penolakan adalah hasil yang wajar dari sebuah corong, bukan vonis atas dirimu"
+          "id": "Dalam seleksi berlapis, ditolak adalah hal yang wajar, bukan vonis atas dirimu"
          },
          "em": {
           "en": "the default outcome of a funnel",
-          "id": "hasil yang wajar dari sebuah corong"
+          "id": "ditolak adalah hal yang wajar"
          },
          "layout": "list",
          "items": [
@@ -685,25 +685,25 @@ window.MT_LMS['the-map'] = {
            "id": "Seberapa sering suatu hasil benar-benar terjadi pada semua orang yang mencoba.",
            "l": {
             "en": "Base rate",
-            "id": "Angka dasar"
+            "id": "Angka rata-rata"
            }
           },
           {
            "icon": "filter",
            "en": "Most applicants fail most screening stages. That is how a funnel works.",
-           "id": "Sebagian besar pelamar gugur di sebagian besar tahap seleksi. Begitulah cara kerja sebuah corong.",
+           "id": "Sebagian besar pelamar gugur di hampir setiap tahap seleksi. Memang begitulah cara kerja seleksi berlapis.",
            "l": {
             "en": "The funnel",
-            "id": "Corongnya"
+            "id": "Seleksi berlapis"
            }
           },
           {
            "icon": "users",
            "en": "The first two years of any career are mostly recovery, which is why interviewers ask about it.",
-           "id": "Dua tahun pertama karier siapa pun kebanyakan berisi pemulihan, dan itulah sebabnya pewawancara menanyakannya.",
+           "id": "Dua tahun pertama karier siapa pun banyak diisi dengan bangkit dari kegagalan. Itu sebabnya pewawancara menanyakannya.",
            "l": {
             "en": "Why employers care",
-            "id": "Kenapa pemberi kerja peduli"
+            "id": "Kenapa perusahaan peduli"
            }
           }
          ],
@@ -713,7 +713,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "One small change you control, then a date for the next attempt",
-          "id": "Satu perubahan kecil yang kamu kendalikan, lalu tanggal untuk percobaan berikutnya"
+          "id": "Satu perubahan kecil yang bisa kamu kendalikan, lalu tanggal untuk mencoba lagi"
          },
          "em": {
           "en": "One small change",
@@ -724,17 +724,17 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "sliders",
            "en": "Small, specific and fully in your hands: “Twenty timed numerical questions a day for a week.”",
-           "id": "Kecil, spesifik, dan sepenuhnya di tanganmu: “Dua puluh soal numerik berwaktu setiap hari selama seminggu.”",
+           "id": "Kecil, spesifik, dan sepenuhnya di tanganmu: “Dua puluh soal numerik dengan batas waktu, setiap hari selama seminggu.”",
            "l": {
             "en": "Extract",
-            "id": "Petik"
+            "id": "Petik pelajaran"
            },
            "img": "../../assets/bg/stage-foundation.jpg"
           },
           {
            "icon": "calendar",
            "en": "Within 48 hours, while the details are fresh: “Next test booked for Thursday.”",
-           "id": "Dalam 48 jam, selagi detailnya masih segar: “Tes berikutnya dijadwalkan hari Kamis.”",
+           "id": "Dalam 48 jam, selagi detailnya masih segar: “Tes berikutnya sudah kujadwalkan hari Kamis.”",
            "l": {
             "en": "Next step",
             "id": "Langkah berikutnya"
@@ -744,18 +744,18 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "The loop turns an emotional event into a task you can do.",
-          "id": "Putaran ini mengubah peristiwa yang emosional menjadi urusan yang bisa dikerjakan."
+          "id": "Siklus ini mengubah peristiwa yang menguras emosi menjadi tugas yang bisa dikerjakan."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Everything in The Map assumes you will get things wrong and try again",
-          "id": "Semua isi The Map berangkat dari satu asumsi: kamu akan salah, lalu mencoba lagi"
+          "id": "Seluruh isi The Map berangkat dari satu asumsi: kamu akan keliru, lalu mencoba lagi"
          },
          "em": {
           "en": "get things wrong and try again",
-          "id": "kamu akan salah, lalu mencoba lagi"
+          "id": "kamu akan keliru, lalu mencoba lagi"
          },
          "layout": "grid",
          "items": [
@@ -765,17 +765,17 @@ window.MT_LMS['the-map'] = {
            "id": "Audit Pribadi",
            "d": {
             "en": "You rate your own recovery pattern, honestly",
-            "id": "Kamu menilai pola pemulihanmu sendiri, dengan jujur"
+            "id": "Kamu menilai sendiri caramu bangkit, dengan jujur"
            },
            "img": "../../assets/bg/ch1-realization.jpg"
           },
           {
            "icon": "layers",
            "en": "The frameworks",
-           "id": "Kerangka-kerangkanya",
+           "id": "Kerangka kerjanya",
            "d": {
             "en": "Each one expects a first attempt that misses",
-            "id": "Semuanya mengandaikan percobaan pertama yang meleset"
+            "id": "Semuanya dirancang dengan asumsi percobaan pertamamu meleset"
            },
            "img": "../../assets/bg/stage-exploration.jpg"
           },
@@ -785,7 +785,7 @@ window.MT_LMS['the-map'] = {
            "id": "Simulasinya",
            "d": {
             "en": "Feedback helps only if a setback feeds the system",
-            "id": "Masukan baru berguna kalau kemunduran menjadi bahan bakar sistemmu"
+            "id": "Masukan hanya berguna kalau kegagalan kamu jadikan bahan perbaikan"
            },
            "img": "../../assets/bg/stage-activation.jpg"
           }
@@ -1070,18 +1070,18 @@ window.MT_LMS['the-map'] = {
       },
       "intro": {
        "en": "Seven ideas on turning a vague ambition into one sentence you can check. Then a short film, and you write your own.",
-       "id": "Tujuh gagasan untuk mengubah ambisi yang kabur menjadi satu kalimat yang bisa kamu cek. Setelah itu satu film singkat, lalu kamu menulis kalimatmu sendiri."
+       "id": "Tujuh gagasan untuk mengubah ambisi yang masih samar menjadi satu kalimat yang bisa kamu periksa. Setelah itu ada satu film singkat, lalu kamu menulis kalimatmu sendiri."
       },
       "slides": [
        {
         "h": {
          "en": "A working posture",
-         "id": "Sikap kerja"
+         "id": "Sikap awal"
         },
         "points": [
          {
           "en": "One sentence can answer all three questions.",
-          "id": "Satu kalimat bisa menjawab ketiga pertanyaan ini."
+          "id": "Satu kalimat bisa menjawab ketiga pertanyaan ini sekaligus."
          }
         ]
        },
@@ -1093,7 +1093,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Read your own intention aloud. If nobody could check it, it is still a wish.",
-          "id": "Bacakan niatmu sendiri. Kalau tak seorang pun bisa mengeceknya, itu masih angan-angan."
+          "id": "Bacakan niatmu dengan suara keras. Kalau tidak ada orang yang bisa memeriksanya, itu masih sekadar angan-angan."
          }
         ]
        },
@@ -1105,55 +1105,55 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "If one part is missing, the sentence is not finished yet.",
-          "id": "Kalau satu bagian hilang, kalimatnya belum selesai."
+          "id": "Kalau ada satu bagian yang hilang, kalimatmu belum selesai."
          }
         ]
        },
        {
         "h": {
          "en": "A budget you can defend",
-         "id": "Jatah yang bisa dijaga"
+         "id": "Jatah waktu yang bisa kamu jaga"
         },
         "points": [
          {
           "en": "If the hours are not in your calendar, they do not exist.",
-          "id": "Kalau jamnya tidak ada di kalendermu, jam itu tidak ada."
+          "id": "Kalau jamnya tidak tercatat di kalendermu, anggap saja jam itu tidak ada."
          }
         ]
        },
        {
         "h": {
          "en": "The Sunday signal",
-         "id": "Tanda hari Minggu"
+         "id": "Cek hari Minggu"
         },
         "points": [
          {
           "en": "Two minutes on Sunday evening is enough.",
-          "id": "Dua menit di Minggu malam sudah cukup."
+          "id": "Dua menit pada Minggu malam sudah cukup."
          }
         ]
        },
        {
         "h": {
          "en": "Learn first, perform later",
-         "id": "Belajar dulu, unjuk hasil kemudian"
+         "id": "Kuasai dulu, kejar hasil kemudian"
         },
         "points": [
          {
           "en": "Choose the kind of goal that fits where you are with the skill.",
-          "id": "Pilih jenis tujuan yang sesuai dengan posisimu dalam keterampilan itu."
+          "id": "Pilih jenis target yang sesuai dengan tingkat penguasaanmu saat ini."
          }
         ]
        },
        {
         "h": {
          "en": "Write yours",
-         "id": "Tulis punyamu"
+         "id": "Tulis kalimatmu"
         },
         "points": [
          {
           "en": "Twenty words and two minutes. You will reuse the sentence in every Metanoia product.",
-          "id": "Dua puluh kata dan dua menit. Kalimat ini akan kamu pakai lagi di setiap produk Metanoia."
+          "id": "Dua puluh kata, dua menit. Kalimat ini akan kamu pakai lagi di setiap produk Metanoia."
          }
         ]
        }
@@ -1178,42 +1178,42 @@ window.MT_LMS['the-map'] = {
        "story": [
         {
          "en": "Before any technique, decide why you are here and what you will trade for it",
-         "id": "Sebelum teknik apa pun, putuskan kenapa kamu di sini dan apa yang rela kamu tukar"
+         "id": "Sebelum belajar teknik apa pun, putuskan kenapa kamu di sini dan apa yang rela kamu korbankan"
         },
         {
          "en": "Intentions with a number and a date get finished; intentions with adjectives get abandoned",
-         "id": "Niat yang punya angka dan tanggal biasanya selesai; niat yang hanya berisi kata sifat biasanya ditinggalkan"
+         "id": "Niat yang punya angka dan tanggal biasanya tuntas; niat yang hanya berisi kata sifat biasanya terbengkalai"
         },
         {
          "en": "A working intention has four parts, and each one can be checked",
-         "id": "Niat yang bekerja punya empat bagian, dan masing-masing bisa dicek"
+         "id": "Niat yang efektif punya empat bagian, dan setiap bagiannya bisa diperiksa"
         },
         {
          "en": "A modest, defended time budget beats an ambitious, imaginary one",
-         "id": "Jatah waktu yang sederhana tetapi dijaga mengalahkan jatah ambisius yang hanya ada di angan-angan"
+         "id": "Jatah waktu yang sederhana tetapi dijaga lebih berguna daripada rencana ambisius yang hanya ada di kepala"
         },
         {
          "en": "Progress you do not measure weekly will quietly stop",
-         "id": "Kemajuan yang tidak kamu ukur setiap minggu akan berhenti diam-diam"
+         "id": "Kemajuan yang tidak kamu ukur setiap minggu akan berhenti tanpa terasa"
         },
         {
          "en": "When a skill is new, aim to learn it; once you have it, aim to perform",
-         "id": "Saat sebuah keterampilan masih baru, bidik belajarnya; setelah kamu menguasainya, bidik hasilnya"
+         "id": "Selagi keterampilannya masih baru, targetkan untuk menguasainya; setelah mahir, baru kejar hasilnya"
         },
         {
          "en": "Write your own sentence for The Map before you move on",
-         "id": "Tulis kalimatmu sendiri untuk The Map sebelum melangkah lagi"
+         "id": "Tulis kalimatmu sendiri untuk The Map sebelum lanjut"
         }
        ],
        "takes": [
         {
          "h": {
           "en": "A working posture",
-          "id": "Sikap kerja"
+          "id": "Sikap awal"
          },
          "p": {
           "en": "One sentence can answer all three questions.",
-          "id": "Satu kalimat bisa menjawab ketiga pertanyaan ini."
+          "id": "Satu kalimat bisa menjawab ketiga pertanyaan ini sekaligus."
          }
         },
         {
@@ -1223,7 +1223,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "“Hard” and “more” cannot be checked. “One module” and “1 June” can.",
-          "id": "“Keras” dan “lebih” tidak bisa dicek. “Satu modul” dan “1 Juni” bisa."
+          "id": "“Keras” dan “lebih” tidak bisa diperiksa. “Satu modul” dan “1 Juni” bisa."
          }
         },
         {
@@ -1233,47 +1233,47 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "“I'll finish one module per week until 1 June, three hours on Tuesday evenings, checked every Sunday.”",
-          "id": "“Aku akan menyelesaikan satu modul per minggu sampai 1 Juni, tiga jam setiap Selasa malam, dicek setiap hari Minggu.”"
+          "id": "“Aku akan menyelesaikan satu modul per minggu sampai 1 Juni, tiga jam setiap Selasa malam, dan kucek setiap hari Minggu.”"
          }
         },
         {
          "h": {
           "en": "A budget you can defend",
-          "id": "Jatah yang bisa dijaga"
+          "id": "Jatah waktu yang bisa kamu jaga"
          },
          "p": {
           "en": "Start with the budget you can keep in your worst week, not your best one.",
-          "id": "Mulai dari jatah yang bisa kamu jaga di minggu terburukmu, bukan minggu terbaikmu."
+          "id": "Mulailah dari jatah waktu yang tetap bisa kamu jaga di minggu tersibukmu, bukan di minggu terbaikmu."
          }
         },
         {
          "h": {
           "en": "The Sunday signal",
-          "id": "Tanda hari Minggu"
+          "id": "Cek hari Minggu"
          },
          "p": {
           "en": "Two minutes on Sunday evening is enough.",
-          "id": "Dua menit di Minggu malam sudah cukup."
+          "id": "Dua menit pada Minggu malam sudah cukup."
          }
         },
         {
          "h": {
           "en": "Learn first, perform later",
-          "id": "Belajar dulu, unjuk hasil kemudian"
+          "id": "Kuasai dulu, kejar hasil kemudian"
          },
          "p": {
           "en": "Research on motivation finds that learners who aim to master a skill persist longer after a setback than those who aim to prove it.",
-          "id": "Riset tentang motivasi menemukan bahwa orang yang membidik penguasaan lebih tekun setelah tersandung daripada yang membidik pembuktian."
+          "id": "Riset tentang motivasi menunjukkan: orang yang bertujuan menguasai suatu keterampilan lebih tahan setelah gagal dibanding orang yang bertujuan membuktikan diri."
          }
         },
         {
          "h": {
           "en": "Write yours",
-          "id": "Tulis punyamu"
+          "id": "Tulis kalimatmu"
          },
          "p": {
           "en": "Twenty words and two minutes. You will reuse the sentence in every Metanoia product.",
-          "id": "Dua puluh kata dan dua menit. Kalimat ini akan kamu pakai lagi di setiap produk Metanoia."
+          "id": "Dua puluh kata, dua menit. Kalimat ini akan kamu pakai lagi di setiap produk Metanoia."
          }
         }
        ],
@@ -1282,7 +1282,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Before any technique, decide why you are here and what you will trade for it",
-          "id": "Sebelum teknik apa pun, putuskan kenapa kamu di sini dan apa yang rela kamu tukar"
+          "id": "Sebelum belajar teknik apa pun, putuskan kenapa kamu di sini dan apa yang rela kamu korbankan"
          },
          "em": {
           "en": "why you are here",
@@ -1296,17 +1296,17 @@ window.MT_LMS['the-map'] = {
            "id": "Kenapa",
            "d": {
             "en": "What would this unlock for you, and for the people who count on you?",
-            "id": "Apa yang akan terbuka bagimu, dan bagi orang-orang yang mengandalkanmu?"
+            "id": "Kalau ini berhasil, apa yang akan terbuka bagimu dan bagi orang-orang yang mengandalkanmu?"
            },
            "img": "../../assets/bg/fg-stage-horizon.jpg"
           },
           {
            "icon": "clock",
            "en": "Trade",
-           "id": "Tukar",
+           "id": "Pengorbanan",
            "d": {
             "en": "Which hours of your week will you give to it?",
-            "id": "Jam mana dalam seminggu yang akan kamu berikan untuknya?"
+            "id": "Jam mana dalam seminggumu yang akan kamu sisihkan untuk ini?"
            },
            "img": "../../assets/bg/stage-execution.jpg"
           },
@@ -1316,7 +1316,7 @@ window.MT_LMS['the-map'] = {
            "id": "Bukti",
            "d": {
             "en": "How will you know that it is working?",
-            "id": "Bagaimana kamu tahu bahwa ini berhasil?"
+            "id": "Dari mana kamu tahu bahwa usahamu berhasil?"
            },
            "img": "../../assets/bg/visibility.jpg"
           }
@@ -1326,7 +1326,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Intentions with a number and a date get finished; intentions with adjectives get abandoned",
-          "id": "Niat yang punya angka dan tanggal biasanya selesai; niat yang hanya berisi kata sifat biasanya ditinggalkan"
+          "id": "Niat yang punya angka dan tanggal biasanya tuntas; niat yang hanya berisi kata sifat biasanya terbengkalai"
          },
          "em": {
           "en": "a number and a date",
@@ -1337,7 +1337,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "x",
            "en": "“I'll work as hard as possible on my career.”",
-           "id": "“Aku akan berusaha sekeras mungkin untuk karierku.”",
+           "id": "“Aku akan bekerja sekeras mungkin demi karierku.”",
            "l": {
             "en": "Adjectives",
             "id": "Kata sifat"
@@ -1357,14 +1357,14 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "“Hard” and “more” cannot be checked. “One module” and “1 June” can.",
-          "id": "“Keras” dan “lebih” tidak bisa dicek. “Satu modul” dan “1 Juni” bisa."
+          "id": "“Keras” dan “lebih” tidak bisa diperiksa. “Satu modul” dan “1 Juni” bisa."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "A working intention has four parts, and each one can be checked",
-          "id": "Niat yang bekerja punya empat bagian, dan masing-masing bisa dicek"
+          "id": "Niat yang efektif punya empat bagian, dan setiap bagiannya bisa diperiksa"
          },
          "em": {
           "en": "four parts",
@@ -1387,7 +1387,7 @@ window.MT_LMS['the-map'] = {
            "id": "Tanggal",
            "d": {
             "en": "A deadline on the calendar",
-            "id": "Tenggat di kalender"
+            "id": "Tenggat yang tercatat di kalender"
            }
           },
           {
@@ -1396,13 +1396,13 @@ window.MT_LMS['the-map'] = {
            "id": "Jatah waktu",
            "d": {
             "en": "Hours per week you can defend",
-            "id": "Jam per minggu yang bisa kamu jaga"
+            "id": "Jam per minggu yang sanggup kamu jaga"
            }
           },
           {
            "icon": "eye",
            "en": "A Sunday signal",
-           "id": "Tanda hari Minggu",
+           "id": "Cek hari Minggu",
            "d": {
             "en": "One thing you check every week",
             "id": "Satu hal yang kamu cek setiap minggu"
@@ -1411,7 +1411,7 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "“I'll finish one module per week until 1 June, three hours on Tuesday evenings, checked every Sunday.”",
-          "id": "“Aku akan menyelesaikan satu modul per minggu sampai 1 Juni, tiga jam setiap Selasa malam, dicek setiap hari Minggu.”"
+          "id": "“Aku akan menyelesaikan satu modul per minggu sampai 1 Juni, tiga jam setiap Selasa malam, dan kucek setiap hari Minggu.”"
          },
          "img": "../../assets/bg/map-hero.jpg"
         },
@@ -1419,7 +1419,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "A modest, defended time budget beats an ambitious, imaginary one",
-          "id": "Jatah waktu yang sederhana tetapi dijaga mengalahkan jatah ambisius yang hanya ada di angan-angan"
+          "id": "Jatah waktu yang sederhana tetapi dijaga lebih berguna daripada rencana ambisius yang hanya ada di kepala"
          },
          "em": {
           "en": "modest, defended",
@@ -1430,7 +1430,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "x",
            "en": "“Ten hours a week, starting Monday.” No slot, no day, nobody told.",
-           "id": "“Sepuluh jam seminggu, mulai Senin.” Tanpa slot, tanpa hari, tanpa ada yang diberi tahu.",
+           "id": "“Sepuluh jam seminggu, mulai Senin.” Tanpa jadwal, tanpa hari yang pasti, tanpa memberi tahu siapa pun.",
            "l": {
             "en": "Imaginary",
             "id": "Angan-angan"
@@ -1440,7 +1440,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "shield",
            "en": "“Three hours, Tuesday 19.00 to 22.00.” Blocked in the calendar and said out loud.",
-           "id": "“Tiga jam, Selasa pukul 19.00 sampai 22.00.” Diblok di kalender dan diucapkan terang-terangan.",
+           "id": "“Tiga jam, setiap Selasa pukul 19.00 sampai 22.00.” Tercatat di kalender dan sudah kamu sampaikan ke orang lain.",
            "l": {
             "en": "Defended",
             "id": "Dijaga"
@@ -1450,14 +1450,14 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "Start with the budget you can keep in your worst week, not your best one.",
-          "id": "Mulai dari jatah yang bisa kamu jaga di minggu terburukmu, bukan minggu terbaikmu."
+          "id": "Mulailah dari jatah waktu yang tetap bisa kamu jaga di minggu tersibukmu, bukan di minggu terbaikmu."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Progress you do not measure weekly will quietly stop",
-          "id": "Kemajuan yang tidak kamu ukur setiap minggu akan berhenti diam-diam"
+          "id": "Kemajuan yang tidak kamu ukur setiap minggu akan berhenti tanpa terasa"
          },
          "em": {
           "en": "measure weekly",
@@ -1468,10 +1468,10 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "target",
            "en": "Modules finished, pages written, practice tests taken: pick one and keep it.",
-           "id": "Modul yang selesai, halaman yang ditulis, tes latihan yang dikerjakan: pilih satu dan pertahankan.",
+           "id": "Modul yang selesai, halaman yang ditulis, atau latihan tes yang dikerjakan: pilih satu, lalu pakai terus.",
            "l": {
             "en": "One signal",
-            "id": "Satu tanda"
+            "id": "Satu ukuran"
            }
           },
           {
@@ -1486,7 +1486,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "route",
            "en": "On track: carry on. Behind: make next week's step smaller and keep the habit.",
-           "id": "Sesuai rencana: lanjutkan. Tertinggal: perkecil langkah minggu depan dan pertahankan kebiasaannya.",
+           "id": "Sesuai rencana: lanjutkan. Tertinggal: perkecil langkah minggu depan, tetapi jangan putus kebiasaannya.",
            "l": {
             "en": "One decision",
             "id": "Satu keputusan"
@@ -1499,18 +1499,18 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "When a skill is new, aim to learn it; once you have it, aim to perform",
-          "id": "Saat sebuah keterampilan masih baru, bidik belajarnya; setelah kamu menguasainya, bidik hasilnya"
+          "id": "Selagi keterampilannya masih baru, targetkan untuk menguasainya; setelah mahir, baru kejar hasilnya"
          },
          "em": {
           "en": "aim to learn it",
-          "id": "bidik belajarnya"
+          "id": "targetkan untuk menguasainya"
          },
          "layout": "compare",
          "items": [
           {
            "icon": "book",
            "en": "“Get fluent enough in spreadsheets to build a budget model without help.” The focus is the process.",
-           "id": "“Cukup lancar memakai spreadsheet untuk membuat model anggaran tanpa bantuan.” Fokusnya pada proses.",
+           "id": "“Cukup lancar memakai spreadsheet sampai bisa menyusun model anggaran tanpa bantuan.” Fokusnya pada proses.",
            "l": {
             "en": "A learning intention",
             "id": "Niat belajar"
@@ -1520,24 +1520,24 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "chart",
            "en": "“Score 80% on the spreadsheet screening test.” Useful once the skill is there.",
-           "id": "“Meraih skor 80% di tes seleksi spreadsheet.” Berguna setelah keterampilannya ada.",
+           "id": "“Meraih skor 80% di tes seleksi spreadsheet.” Berguna setelah keterampilannya terbentuk.",
            "l": {
             "en": "A performance goal",
-            "id": "Target kinerja"
+            "id": "Target hasil"
            },
            "img": "../../assets/bg/fg-sprint-interview.jpg"
           }
          ],
          "band": {
           "en": "Research on motivation finds that learners who aim to master a skill persist longer after a setback than those who aim to prove it.",
-          "id": "Riset tentang motivasi menemukan bahwa orang yang membidik penguasaan lebih tekun setelah tersandung daripada yang membidik pembuktian."
+          "id": "Riset tentang motivasi menunjukkan: orang yang bertujuan menguasai suatu keterampilan lebih tahan setelah gagal dibanding orang yang bertujuan membuktikan diri."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Write your own sentence for The Map before you move on",
-          "id": "Tulis kalimatmu sendiri untuk The Map sebelum melangkah lagi"
+          "id": "Tulis kalimatmu sendiri untuk The Map sebelum lanjut"
          },
          "em": {
           "en": "your own sentence",
@@ -1551,7 +1551,7 @@ window.MT_LMS['the-map'] = {
            "id": "Tulis drafnya",
            "d": {
             "en": "A result, a date, weekly hours, a Sunday signal",
-            "id": "Hasil, tanggal, jam mingguan, tanda hari Minggu"
+            "id": "Hasil, tanggal, jam per minggu, dan cek hari Minggu"
            },
            "img": "../../assets/bg/ch1-realization.jpg"
           },
@@ -1571,7 +1571,7 @@ window.MT_LMS['the-map'] = {
            "id": "Pakai lagi",
            "d": {
             "en": "The same four parts work for any course you start",
-            "id": "Empat bagian yang sama berlaku untuk kursus apa pun yang kamu mulai"
+            "id": "Empat bagian yang sama bisa dipakai untuk kursus apa pun yang kamu ikuti"
            },
            "img": "../../assets/bg/journey-bg.jpg"
           }
@@ -1936,7 +1936,7 @@ window.MT_LMS['the-map'] = {
       },
       "intro": {
        "en": "Seven ideas in a few minutes. Then a short film, and the reading below has you practise on your own self-talk.",
-       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu satu film singkat, lalu bacaan di bawah mengajakmu berlatih pada omongan batinmu sendiri."
+       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu ada satu film singkat, lalu bacaan di bawahnya mengajakmu berlatih dengan cara kamu berbicara kepada diri sendiri."
       },
       "slides": [
        {
@@ -1947,7 +1947,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Both show up in behaviour you can observe and audit.",
-          "id": "Keduanya tampak dalam perilaku yang bisa kamu amati dan audit."
+          "id": "Keduanya terlihat dari perilaku yang bisa kamu amati dan periksa."
          }
         ]
        },
@@ -1959,19 +1959,19 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "This is what research on learning keeps finding.",
-          "id": "Inilah yang terus ditemukan riset tentang belajar."
+          "id": "Inilah temuan yang terus berulang dalam riset tentang belajar."
          }
         ]
        },
        {
         "h": {
          "en": "Verdict or to-do",
-         "id": "Vonis atau daftar kerja"
+         "id": "Vonis atau tugas"
         },
         "points": [
          {
           "en": "Untrained and unable are two different states.",
-          "id": "Belum terlatih dan tidak mampu adalah dua keadaan yang berbeda."
+          "id": "Belum terlatih dan tidak mampu adalah dua hal yang berbeda."
          }
         ]
        },
@@ -1983,7 +1983,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Three moves, and the verdict never gets a vote.",
-          "id": "Tiga gerakan, dan vonis itu tak pernah ikut memutuskan."
+          "id": "Tiga langkah, dan vonis itu tidak lagi ikut menentukan."
          }
         ]
        },
@@ -1995,7 +1995,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Take one real worry and split it in two.",
-          "id": "Ambil satu kecemasan nyata, lalu belah dua."
+          "id": "Ambil satu kekhawatiranmu yang nyata, lalu pilah menjadi dua."
          }
         ]
        },
@@ -2007,19 +2007,19 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Two failure modes spoil an audit. The honest setting sits between them.",
-          "id": "Ada dua cara gagal yang merusak sebuah audit. Setelan jujur berada di antara keduanya."
+          "id": "Ada dua kesalahan yang merusak sebuah audit. Penilaian yang jujur berada di antara keduanya."
          }
         ]
        },
        {
         "h": {
          "en": "Into the audit",
-         "id": "Menuju audit"
+         "id": "Masuk ke audit"
         },
         "points": [
          {
           "en": "You are about to rate your energy, strengths and habits. Use these three moves on each number.",
-          "id": "Sebentar lagi kamu menilai energi, kekuatan, dan kebiasaanmu. Pakai tiga gerakan ini pada setiap angka."
+          "id": "Sebentar lagi kamu akan menilai energi, kekuatan, dan kebiasaanmu. Terapkan tiga langkah ini pada setiap angka."
          }
         ]
        }
@@ -2044,31 +2044,31 @@ window.MT_LMS['the-map'] = {
        "story": [
         {
          "en": "Two beliefs decide how much you learn from anything, including this course",
-         "id": "Dua keyakinan menentukan seberapa banyak kamu belajar dari apa pun, termasuk kursus ini"
+         "id": "Dua keyakinan menentukan seberapa banyak yang kamu pelajari dari apa pun, termasuk kursus ini"
         },
         {
          "en": "People who treat ability as improvable choose harder tasks, persist longer and recover faster",
-         "id": "Orang yang memandang kemampuan bisa ditingkatkan memilih tugas lebih sulit, lebih tekun, dan lebih cepat bangkit"
+         "id": "Orang yang yakin kemampuannya bisa ditingkatkan berani memilih tugas yang lebih sulit, lebih tekun, dan lebih cepat bangkit"
         },
         {
          "en": "“I'm bad at X” is a full stop; “I haven't trained X yet” is a to-do item",
-         "id": "“Aku payah di X” adalah titik mati; “aku belum melatih X” adalah daftar kerja"
+         "id": "“Aku payah di X” adalah jalan buntu; “aku belum melatih X” adalah tugas yang bisa dikerjakan"
         },
         {
          "en": "Catch the verdict, name what happened, and send it to a place where you can train",
-         "id": "Tangkap vonisnya, sebutkan apa yang terjadi, lalu kirim ke tempat kamu bisa berlatih"
+         "id": "Tangkap vonisnya, sebutkan apa yang sebenarnya terjadi, lalu bawa ke tempat kamu bisa berlatih"
         },
         {
          "en": "Split every career worry into what you cannot move and what you can",
-         "id": "Belah setiap kecemasan karier menjadi yang tidak bisa kamu ubah dan yang bisa"
+         "id": "Pilah setiap kekhawatiran soal karier: mana yang tidak bisa kamu ubah, dan mana yang bisa"
         },
         {
          "en": "Rate yourself on evidence: neither self-punishment nor self-marketing",
-         "id": "Nilai dirimu berdasarkan bukti: bukan menghukum diri, bukan pula menjual diri"
+         "id": "Nilai dirimu berdasarkan bukti: jangan menghukum diri, jangan pula memoles diri"
         },
         {
          "en": "The Personal Audit only works at the honesty setting",
-         "id": "Audit Pribadi hanya berfungsi di setelan jujur"
+         "id": "Audit Pribadi hanya berguna kalau kamu mengisinya dengan jujur"
         }
        ],
        "takes": [
@@ -2079,7 +2079,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "You do not need a label for either belief. You need its working habit.",
-          "id": "Kamu tidak butuh label untuk kedua keyakinan itu. Yang kamu butuhkan adalah kebiasaan kerjanya."
+          "id": "Kamu tidak perlu istilah untuk kedua keyakinan itu. Yang kamu perlukan adalah kebiasaan yang menyertainya."
          }
         },
         {
@@ -2089,17 +2089,17 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "This is what research on learning keeps finding.",
-          "id": "Inilah yang terus ditemukan riset tentang belajar."
+          "id": "Inilah temuan yang terus berulang dalam riset tentang belajar."
          }
         },
         {
          "h": {
           "en": "Verdict or to-do",
-          "id": "Vonis atau daftar kerja"
+          "id": "Vonis atau tugas"
          },
          "p": {
           "en": "The rewrite is not positive thinking. It is accurate thinking.",
-          "id": "Tulisan ulang ini bukan berpikir positif. Ini berpikir akurat."
+          "id": "Menulis ulang kalimat ini bukan berpikir positif. Ini berpikir akurat."
          }
         },
         {
@@ -2109,7 +2109,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "Observable behaviour, one specific adjustment, and a training ground for it.",
-          "id": "Perilaku yang bisa diamati, satu penyesuaian spesifik, dan tempat untuk melatihnya."
+          "id": "Perilaku yang bisa diamati, satu penyesuaian yang spesifik, dan tempat untuk melatihnya."
          }
         },
         {
@@ -2119,7 +2119,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "Ninety percent of your working hours go to the control zone. Concern gets ten minutes of reading.",
-          "id": "Sembilan puluh persen jam kerjamu untuk zona kendali. Kekhawatiran cukup mendapat sepuluh menit membaca."
+          "id": "Curahkan sembilan puluh persen jam kerjamu ke zona kendali. Zona kekhawatiran cukup diberi sepuluh menit membaca."
          }
         },
         {
@@ -2129,17 +2129,17 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "Kind to the person, ruthless about the data.",
-          "id": "Lembut pada orangnya, tegas pada datanya."
+          "id": "Lembut kepada dirimu, tegas kepada datanya."
          }
         },
         {
          "h": {
           "en": "Into the audit",
-          "id": "Menuju audit"
+          "id": "Masuk ke audit"
          },
          "p": {
           "en": "You are about to rate your energy, strengths and habits. Use these three moves on each number.",
-          "id": "Sebentar lagi kamu menilai energi, kekuatan, dan kebiasaanmu. Pakai tiga gerakan ini pada setiap angka."
+          "id": "Sebentar lagi kamu akan menilai energi, kekuatan, dan kebiasaanmu. Terapkan tiga langkah ini pada setiap angka."
          }
         }
        ],
@@ -2148,7 +2148,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Two beliefs decide how much you learn from anything, including this course",
-          "id": "Dua keyakinan menentukan seberapa banyak kamu belajar dari apa pun, termasuk kursus ini"
+          "id": "Dua keyakinan menentukan seberapa banyak yang kamu pelajari dari apa pun, termasuk kursus ini"
          },
          "em": {
           "en": "Two beliefs",
@@ -2159,7 +2159,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "chart",
            "en": "Does ability grow with method and effort, or is it fixed?",
-           "id": "Apakah kemampuan tumbuh lewat cara dan usaha, atau sudah paten?",
+           "id": "Apakah kemampuan bisa tumbuh lewat cara dan usaha, atau sudah bawaan?",
            "l": {
             "en": "About ability",
             "id": "Tentang kemampuan"
@@ -2169,24 +2169,24 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "pen",
            "en": "Are you the author of your circumstances, or their subject?",
-           "id": "Apakah kamu pengarang keadaanmu, atau sekadar tokoh di dalamnya?",
+           "id": "Apakah kamu yang menulis jalan hidupmu, atau kamu hanya menjalaninya?",
            "l": {
             "en": "About authorship",
-            "id": "Tentang kepengarangan"
+            "id": "Tentang peranmu"
            },
            "img": "../../assets/bg/mp-stage-author.jpg"
           }
          ],
          "band": {
           "en": "You do not need a label for either belief. You need its working habit.",
-          "id": "Kamu tidak butuh label untuk kedua keyakinan itu. Yang kamu butuhkan adalah kebiasaan kerjanya."
+          "id": "Kamu tidak perlu istilah untuk kedua keyakinan itu. Yang kamu perlukan adalah kebiasaan yang menyertainya."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "People who treat ability as improvable choose harder tasks, persist longer and recover faster",
-          "id": "Orang yang memandang kemampuan bisa ditingkatkan memilih tugas lebih sulit, lebih tekun, dan lebih cepat bangkit"
+          "id": "Orang yang yakin kemampuannya bisa ditingkatkan berani memilih tugas yang lebih sulit, lebih tekun, dan lebih cepat bangkit"
          },
          "em": {
           "en": "improvable",
@@ -2197,20 +2197,20 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "mountain",
            "en": "Harder tasks",
-           "id": "Tugas lebih sulit",
+           "id": "Tugas yang lebih sulit",
            "d": {
             "en": "They pick the stretch over the safe option",
-            "id": "Mereka memilih tantangan, bukan pilihan yang aman"
+            "id": "Mereka memilih yang menantang, bukan yang aman"
            },
            "img": "../../assets/bg/fg-stage-ascent.jpg"
           },
           {
            "icon": "timer",
            "en": "Longer effort",
-           "id": "Usaha lebih lama",
+           "id": "Usaha yang lebih lama",
            "d": {
             "en": "They keep going after it stops being easy",
-            "id": "Mereka terus berjalan setelah semuanya tak lagi mudah"
+            "id": "Mereka tetap bertahan ketika semuanya tidak lagi mudah"
            },
            "img": "../../assets/bg/stage-execution.jpg"
           },
@@ -2220,7 +2220,7 @@ window.MT_LMS['the-map'] = {
            "id": "Bangkit lebih cepat",
            "d": {
             "en": "A failure is information about the method",
-            "id": "Kegagalan adalah informasi tentang caranya"
+            "id": "Kegagalan adalah informasi tentang cara yang dipakai"
            },
            "img": "../../assets/bg/resilience.jpg"
           }
@@ -2230,11 +2230,11 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "“I'm bad at X” is a full stop; “I haven't trained X yet” is a to-do item",
-          "id": "“Aku payah di X” adalah titik mati; “aku belum melatih X” adalah daftar kerja"
+          "id": "“Aku payah di X” adalah jalan buntu; “aku belum melatih X” adalah tugas yang bisa dikerjakan"
          },
          "em": {
           "en": "a to-do item",
-          "id": "daftar kerja"
+          "id": "tugas yang bisa dikerjakan"
          },
          "layout": "compare",
          "items": [
@@ -2251,24 +2251,24 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "check",
            "en": "“I haven't drilled numerical tests yet.”",
-           "id": "“Aku belum berlatih soal tes numerik.”",
+           "id": "“Aku belum pernah berlatih soal tes numerik.”",
            "l": {
             "en": "With a method in it",
-            "id": "Dengan cara di dalamnya"
+            "id": "Ada jalan keluarnya"
            },
            "img": "../../assets/bg/stage-foundation.jpg"
           }
          ],
          "band": {
           "en": "The rewrite is not positive thinking. It is accurate thinking.",
-          "id": "Tulisan ulang ini bukan berpikir positif. Ini berpikir akurat."
+          "id": "Menulis ulang kalimat ini bukan berpikir positif. Ini berpikir akurat."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Catch the verdict, name what happened, and send it to a place where you can train",
-          "id": "Tangkap vonisnya, sebutkan apa yang terjadi, lalu kirim ke tempat kamu bisa berlatih"
+          "id": "Tangkap vonisnya, sebutkan apa yang sebenarnya terjadi, lalu bawa ke tempat kamu bisa berlatih"
          },
          "em": {
           "en": "Catch the verdict",
@@ -2282,7 +2282,7 @@ window.MT_LMS['the-map'] = {
            "id": "Tangkap",
            "d": {
             "en": "“I bombed the group discussion. I'm not a leader type.”",
-            "id": "“Aku gagal total di diskusi kelompok. Aku memang bukan tipe pemimpin.”"
+            "id": "“Aku kacau di diskusi kelompok. Aku memang bukan tipe pemimpin.”"
            }
           },
           {
@@ -2306,7 +2306,7 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "Observable behaviour, one specific adjustment, and a training ground for it.",
-          "id": "Perilaku yang bisa diamati, satu penyesuaian spesifik, dan tempat untuk melatihnya."
+          "id": "Perilaku yang bisa diamati, satu penyesuaian yang spesifik, dan tempat untuk melatihnya."
          },
          "img": "../../assets/bg/mind-palace-next-move.jpg"
         },
@@ -2314,7 +2314,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Split every career worry into what you cannot move and what you can",
-          "id": "Belah setiap kecemasan karier menjadi yang tidak bisa kamu ubah dan yang bisa"
+          "id": "Pilah setiap kekhawatiran soal karier: mana yang tidak bisa kamu ubah, dan mana yang bisa"
          },
          "em": {
           "en": "what you can",
@@ -2325,7 +2325,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "globe",
            "en": "“The job market is brutal this year.” Real, important, and outside your control.",
-           "id": "“Pasar kerja tahun ini kejam.” Nyata, penting, dan di luar kendalimu.",
+           "id": "“Pasar kerja tahun ini berat sekali.” Nyata, penting, tetapi di luar kendalimu.",
            "l": {
             "en": "Concern zone",
             "id": "Zona kekhawatiran"
@@ -2335,7 +2335,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "target",
            "en": "Application quality, test scores, portfolio, network, interview craft. Smaller, and entirely yours.",
-           "id": "Kualitas lamaran, skor tes, portofolio, jaringan, kecakapan wawancara. Lebih kecil, tetapi sepenuhnya milikmu.",
+           "id": "Kualitas lamaran, skor tes, portofolio, jaringan, kemampuan wawancara. Lebih sempit, tetapi sepenuhnya di tanganmu.",
            "l": {
             "en": "Control zone",
             "id": "Zona kendali"
@@ -2345,14 +2345,14 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "Ninety percent of your working hours go to the control zone. Concern gets ten minutes of reading.",
-          "id": "Sembilan puluh persen jam kerjamu untuk zona kendali. Kekhawatiran cukup mendapat sepuluh menit membaca."
+          "id": "Curahkan sembilan puluh persen jam kerjamu ke zona kendali. Zona kekhawatiran cukup diberi sepuluh menit membaca."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Rate yourself on evidence: neither self-punishment nor self-marketing",
-          "id": "Nilai dirimu berdasarkan bukti: bukan menghukum diri, bukan pula menjual diri"
+          "id": "Nilai dirimu berdasarkan bukti: jangan menghukum diri, jangan pula memoles diri"
          },
          "em": {
           "en": "on evidence",
@@ -2366,45 +2366,45 @@ window.MT_LMS['the-map'] = {
            "id": "Menghukum diri",
            "d": {
             "en": "Everything rated low to feel humble. The plan overcorrects and wears you out.",
-            "id": "Semua dinilai rendah supaya terasa rendah hati. Rencananya berlebihan dan menguras tenaga."
+            "id": "Semua dinilai rendah supaya terasa rendah hati. Rencanamu jadi berlebihan dan membuatmu kelelahan."
            },
            "img": "../../assets/bg/fg-reckoning.jpg"
           },
           {
            "icon": "star",
            "en": "Self-marketing",
-           "id": "Menjual diri",
+           "id": "Memoles diri",
            "d": {
             "en": "Everything rated high to feel ready. The plan fixes nothing.",
-            "id": "Semua dinilai tinggi supaya terasa siap. Rencananya tidak memperbaiki apa pun."
+            "id": "Semua dinilai tinggi supaya terasa siap. Rencanamu jadi tidak memperbaiki apa pun."
            },
            "img": "../../assets/bg/fg-sprint-offer.jpg"
           },
           {
            "icon": "scale",
            "en": "The honest setting",
-           "id": "Setelan jujur",
+           "id": "Penilaian yang jujur",
            "d": {
             "en": "“What would I show a stranger to justify this number?”",
-            "id": "“Apa yang akan kutunjukkan kepada orang asing untuk membuktikan angka ini?”"
+            "id": "“Apa yang bisa kutunjukkan kepada orang yang tidak mengenalku untuk membuktikan angka ini?”"
            },
            "img": "../../assets/bg/ch1-realization.jpg"
           }
          ],
          "band": {
           "en": "Kind to the person, ruthless about the data.",
-          "id": "Lembut pada orangnya, tegas pada datanya."
+          "id": "Lembut kepada dirimu, tegas kepada datanya."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "The Personal Audit only works at the honesty setting",
-          "id": "Audit Pribadi hanya berfungsi di setelan jujur"
+          "id": "Audit Pribadi hanya berguna kalau kamu mengisinya dengan jujur"
          },
          "em": {
           "en": "the honesty setting",
-          "id": "setelan jujur"
+          "id": "dengan jujur"
          },
          "layout": "list",
          "items": [
@@ -2420,7 +2420,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "doc",
            "en": "Name the evidence a stranger could check.",
-           "id": "Sebutkan bukti yang bisa dicek orang asing.",
+           "id": "Sebutkan bukti yang bisa diperiksa oleh orang yang tidak mengenalmu.",
            "l": {
             "en": "Justify",
             "id": "Buktikan"
@@ -2429,7 +2429,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "steps",
            "en": "No evidence? The honest number is lower, and now you know what to go and build.",
-           "id": "Tidak ada bukti? Angka jujurnya lebih rendah, dan sekarang kamu tahu apa yang perlu dibangun.",
+           "id": "Tidak ada bukti? Berarti angka jujurnya lebih rendah, dan sekarang kamu tahu apa yang perlu dibangun.",
            "l": {
             "en": "Build",
             "id": "Bangun"
@@ -2790,7 +2790,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Self-directed",
-         "id": "Mengarahkan diri"
+         "id": "Mandiri"
         },
         "sub": {
          "en": "Lessons 2.2–2.4: own your response, direction, priorities",
@@ -2800,7 +2800,7 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Trusted with others",
-         "id": "Dipercaya bersama orang lain"
+         "id": "Dipercaya dalam tim"
         },
         "sub": {
          "en": "Teamwork and leadership built on self-management",
@@ -2895,7 +2895,7 @@ window.MT_LMS['the-map'] = {
       },
       "intro": {
        "en": "Seven ideas in a few minutes. Then a short film, and the reading below has you audit one lens of your own.",
-       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu satu film singkat, lalu bacaan di bawah mengajakmu mengaudit satu cara pandangmu sendiri."
+       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu ada satu film singkat, lalu bacaan di bawahnya mengajakmu memeriksa satu cara pandangmu sendiri."
       },
       "slides": [
        {
@@ -2906,7 +2906,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Most self-improvement edits the top layer and leaves the middle one untouched.",
-          "id": "Kebanyakan upaya memperbaiki diri mengutak-atik lapisan teratas dan membiarkan lapisan tengahnya."
+          "id": "Kebanyakan upaya memperbaiki diri hanya mengubah lapisan teratas dan tidak menyentuh lapisan tengahnya."
          }
         ]
        },
@@ -2918,43 +2918,43 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "You cannot negotiate with a principle. You can only work with it or against it.",
-          "id": "Kamu tidak bisa menawar sebuah prinsip. Kamu hanya bisa bekerja bersamanya atau melawannya."
+          "id": "Prinsip tidak bisa ditawar. Kamu hanya bisa bekerja selaras dengannya atau melawannya."
          }
         ]
        },
        {
         "h": {
          "en": "Paradigms are your lens",
-         "id": "Paradigma adalah lensamu"
+         "id": "Paradigma adalah kacamatamu"
         },
         "points": [
          {
           "en": "Three common lenses, and the behaviour each one quietly produces.",
-          "id": "Tiga lensa yang umum, dan perilaku yang diam-diam dihasilkan masing-masing."
+          "id": "Tiga kacamata yang umum, beserta perilaku yang diam-diam ditimbulkannya."
          }
         ]
        },
        {
         "h": {
          "en": "Why copied habits fade",
-         "id": "Kenapa kebiasaan tiruan memudar"
+         "id": "Kenapa kebiasaan hasil meniru cepat pudar"
         },
         "points": [
          {
           "en": "Changing a practice on an old paradigm is like taping a new destination onto an old map.",
-          "id": "Mengubah praktik di atas paradigma lama ibarat menempelkan label tujuan baru di atas peta lama."
+          "id": "Mengubah kebiasaan tanpa mengubah paradigma ibarat menempelkan tujuan baru di atas peta lama."
          }
         ]
        },
        {
         "h": {
          "en": "Audit one paradigm",
-         "id": "Audit satu paradigma"
+         "id": "Periksa satu paradigma"
         },
         "points": [
          {
           "en": "Judge it over a semester, not over one night.",
-          "id": "Nilai dalam rentang satu semester, bukan satu malam."
+          "id": "Nilai hasilnya selama satu semester, bukan satu malam."
          }
         ]
        },
@@ -2973,12 +2973,12 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "What comes next",
-         "id": "Yang berikutnya"
+         "id": "Selanjutnya"
         },
         "points": [
          {
           "en": "Interview questions about ownership, planning and priorities all test this layer.",
-          "id": "Pertanyaan wawancara tentang rasa memiliki, perencanaan, dan prioritas semuanya menguji lapisan ini."
+          "id": "Pertanyaan wawancara tentang tanggung jawab, perencanaan, dan prioritas semuanya menguji lapisan ini."
          }
         ]
        }
@@ -3003,11 +3003,11 @@ window.MT_LMS['the-map'] = {
        "story": [
         {
          "en": "Effectiveness is an architecture of three layers, not a personality",
-         "id": "Efektivitas adalah arsitektur tiga lapisan, bukan kepribadian"
+         "id": "Efektivitas bukan soal kepribadian, melainkan bangunan tiga lapisan"
         },
         {
          "en": "A principle keeps working, whatever you believe about it",
-         "id": "Sebuah prinsip tetap bekerja, apa pun yang kamu yakini tentangnya"
+         "id": "Prinsip tetap bekerja, apa pun pendapatmu tentangnya"
         },
         {
          "en": "A paradigm decides what a fact means before you think about it",
@@ -3015,19 +3015,19 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "A practice copied without its paradigm decays in weeks",
-         "id": "Praktik yang ditiru tanpa paradigmanya layu dalam hitungan minggu"
+         "id": "Kebiasaan yang ditiru tanpa paradigmanya akan pudar dalam hitungan minggu"
         },
         {
          "en": "Test a paradigm the way you test any theory: by its long-run results",
-         "id": "Uji sebuah paradigma seperti menguji teori apa pun: lewat hasil jangka panjangnya"
+         "id": "Uji paradigma seperti menguji teori: lihat hasil jangka panjangnya"
         },
         {
          "en": "Directed, self-directed, trusted with others: a sequence, not a menu",
-         "id": "Diarahkan, mengarahkan diri, dipercaya bersama orang lain: urutan, bukan menu"
+         "id": "Diarahkan, mandiri, lalu dipercaya bekerja dengan orang lain: ini urutan, bukan pilihan"
         },
         {
          "en": "The next three lessons build the self-directed layer",
-         "id": "Tiga pelajaran berikutnya membangun lapisan mengarahkan diri"
+         "id": "Tiga pelajaran berikutnya membangun tahap mandiri"
         }
        ],
        "takes": [
@@ -3038,7 +3038,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "Most self-improvement edits the top layer and leaves the middle one untouched.",
-          "id": "Kebanyakan upaya memperbaiki diri mengutak-atik lapisan teratas dan membiarkan lapisan tengahnya."
+          "id": "Kebanyakan upaya memperbaiki diri hanya mengubah lapisan teratas dan tidak menyentuh lapisan tengahnya."
          }
         },
         {
@@ -3048,37 +3048,37 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "You cannot negotiate with a principle. You can only work with it or against it.",
-          "id": "Kamu tidak bisa menawar sebuah prinsip. Kamu hanya bisa bekerja bersamanya atau melawannya."
+          "id": "Prinsip tidak bisa ditawar. Kamu hanya bisa bekerja selaras dengannya atau melawannya."
          }
         },
         {
          "h": {
           "en": "Paradigms are your lens",
-          "id": "Paradigma adalah lensamu"
+          "id": "Paradigma adalah kacamatamu"
          },
          "p": {
           "en": "Three common lenses, and the behaviour each one quietly produces.",
-          "id": "Tiga lensa yang umum, dan perilaku yang diam-diam dihasilkan masing-masing."
+          "id": "Tiga kacamata yang umum, beserta perilaku yang diam-diam ditimbulkannya."
          }
         },
         {
          "h": {
           "en": "Why copied habits fade",
-          "id": "Kenapa kebiasaan tiruan memudar"
+          "id": "Kenapa kebiasaan hasil meniru cepat pudar"
          },
          "p": {
           "en": "The routine expresses the performer's lens. Copying the surface copies nothing that sustains it.",
-          "id": "Rutinitas itu lahir dari lensa pemiliknya. Meniru permukaannya tidak ikut menyalin apa yang menopangnya."
+          "id": "Rutinitas itu lahir dari cara pandang pemiliknya. Meniru kulitnya tidak ikut menyalin hal yang membuatnya bertahan."
          }
         },
         {
          "h": {
           "en": "Audit one paradigm",
-          "id": "Audit satu paradigma"
+          "id": "Periksa satu paradigma"
          },
          "p": {
           "en": "Judge it over a semester, not over one night.",
-          "id": "Nilai dalam rentang satu semester, bukan satu malam."
+          "id": "Nilai hasilnya selama satu semester, bukan satu malam."
          }
         },
         {
@@ -3088,17 +3088,17 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "A team of people who cannot manage themselves is not a team. It is a queue of emergencies.",
-          "id": "Tim yang berisi orang-orang yang tidak bisa mengelola diri sendiri bukanlah tim, melainkan antrean keadaan darurat."
+          "id": "Tim berisi orang-orang yang tidak bisa mengelola diri sendiri bukanlah tim. Itu antrean keadaan darurat."
          }
         },
         {
          "h": {
           "en": "What comes next",
-          "id": "Yang berikutnya"
+          "id": "Selanjutnya"
          },
          "p": {
           "en": "Interview questions about ownership, planning and priorities all test this layer.",
-          "id": "Pertanyaan wawancara tentang rasa memiliki, perencanaan, dan prioritas semuanya menguji lapisan ini."
+          "id": "Pertanyaan wawancara tentang tanggung jawab, perencanaan, dan prioritas semuanya menguji lapisan ini."
          }
         }
        ],
@@ -3107,7 +3107,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Effectiveness is an architecture of three layers, not a personality",
-          "id": "Efektivitas adalah arsitektur tiga lapisan, bukan kepribadian"
+          "id": "Efektivitas bukan soal kepribadian, melainkan bangunan tiga lapisan"
          },
          "em": {
           "en": "three layers",
@@ -3121,7 +3121,7 @@ window.MT_LMS['the-map'] = {
            "id": "Prinsip",
            "d": {
             "en": "Cause-and-effect laws that work whether you believe in them or not",
-            "id": "Hukum sebab-akibat yang tetap bekerja, entah kamu memercayainya atau tidak"
+            "id": "Hukum sebab-akibat yang tetap berlaku, entah kamu percaya atau tidak"
            },
            "img": "../../assets/bg/stage-foundation.jpg"
           },
@@ -3131,7 +3131,7 @@ window.MT_LMS['the-map'] = {
            "id": "Paradigma",
            "d": {
             "en": "The mental map through which you read those laws",
-            "id": "Peta mental yang kamu pakai untuk membaca hukum-hukum itu"
+            "id": "Peta di kepalamu yang kamu pakai untuk membaca hukum-hukum itu"
            },
            "img": "../../assets/bg/map.jpg"
           },
@@ -3141,7 +3141,7 @@ window.MT_LMS['the-map'] = {
            "id": "Praktik",
            "d": {
             "en": "What you actually do, day after day",
-            "id": "Apa yang benar-benar kamu lakukan, hari demi hari"
+            "id": "Hal yang benar-benar kamu kerjakan, hari demi hari"
            },
            "img": "../../assets/bg/stage-execution.jpg"
           }
@@ -3151,7 +3151,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "A principle keeps working, whatever you believe about it",
-          "id": "Sebuah prinsip tetap bekerja, apa pun yang kamu yakini tentangnya"
+          "id": "Prinsip tetap bekerja, apa pun pendapatmu tentangnya"
          },
          "em": {
           "en": "keeps working",
@@ -3162,7 +3162,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "handshake",
            "en": "It is built slowly and destroyed quickly.",
-           "id": "Dibangun perlahan dan runtuh dalam sekejap.",
+           "id": "Dibangun perlahan, runtuh dalam sekejap.",
            "l": {
             "en": "Trust",
             "id": "Kepercayaan"
@@ -3171,7 +3171,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "target",
            "en": "It follows deliberate practice, not time served.",
-           "id": "Lahir dari latihan yang disengaja, bukan dari lamanya waktu.",
+           "id": "Terbentuk lewat latihan yang terarah, bukan sekadar lamanya waktu.",
            "l": {
             "en": "Skill",
             "id": "Keterampilan"
@@ -3180,7 +3180,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "sun",
            "en": "Harvests follow planting seasons. Nothing can be crammed.",
-           "id": "Panen datang setelah musim tanam. Tidak ada yang bisa dikebut.",
+           "id": "Panen mengikuti musim tanam. Tidak ada yang bisa dikebut semalam.",
            "l": {
             "en": "Growth",
             "id": "Pertumbuhan"
@@ -3204,20 +3204,20 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "cap",
            "en": "“My grades define my worth.”",
-           "id": "“Nilai kuliahku menentukan hargaku.”",
+           "id": "“Nilaiku menentukan harga diriku.”",
            "d": {
             "en": "So every low mark feels like a verdict",
-            "id": "Maka setiap nilai rendah terasa seperti vonis"
+            "id": "Akibatnya, setiap nilai rendah terasa seperti vonis"
            },
            "img": "../../assets/bg/ch1-realization.jpg"
           },
           {
            "icon": "users",
            "en": "“Networking is manipulation.”",
-           "id": "“Networking itu manipulasi.”",
+           "id": "“Membangun jaringan itu sama saja memanfaatkan orang.”",
            "d": {
             "en": "So you never ask for the fifteen-minute call",
-            "id": "Maka kamu tak pernah meminta obrolan lima belas menit itu"
+            "id": "Akibatnya, kamu tidak pernah meminta waktu ngobrol lima belas menit itu"
            },
            "img": "../../assets/bg/alumni.jpg"
           },
@@ -3227,7 +3227,7 @@ window.MT_LMS['the-map'] = {
            "id": "“Sibuk berarti produktif.”",
            "d": {
             "en": "So a full calendar feels like progress",
-            "id": "Maka kalender yang penuh terasa seperti kemajuan"
+            "id": "Akibatnya, kalender yang penuh terasa seperti kemajuan"
            },
            "img": "../../assets/bg/fg-sprint-positioning.jpg"
           }
@@ -3237,49 +3237,49 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "A practice copied without its paradigm decays in weeks",
-          "id": "Praktik yang ditiru tanpa paradigmanya layu dalam hitungan minggu"
+          "id": "Kebiasaan yang ditiru tanpa paradigmanya akan pudar dalam hitungan minggu"
          },
          "em": {
           "en": "decays in weeks",
-          "id": "layu dalam hitungan minggu"
+          "id": "pudar dalam hitungan minggu"
          },
          "layout": "compare",
          "items": [
           {
            "icon": "refresh",
            "en": "A top performer's 5 a.m. routine, dropped after two weeks.",
-           "id": "Rutinitas pukul lima pagi milik seorang juara, ditinggalkan setelah dua minggu.",
+           "id": "Rutinitas bangun pukul lima pagi ala orang sukses, ditinggalkan setelah dua minggu.",
            "l": {
             "en": "Copy the surface",
-            "id": "Meniru permukaannya"
+            "id": "Meniru kulitnya"
            },
            "img": "../../assets/bg/ep-stage-transition.jpg"
           },
           {
            "icon": "eye",
            "en": "One shift in how you see energy and priority, and many practices change at once.",
-           "id": "Satu pergeseran dalam caramu memandang energi dan prioritas, dan banyak praktik berubah sekaligus.",
+           "id": "Satu perubahan dalam caramu memandang energi dan prioritas, lalu banyak kebiasaan ikut berubah.",
            "l": {
             "en": "Change the lens",
-            "id": "Mengganti lensanya"
+            "id": "Mengganti kacamatanya"
            },
            "img": "../../assets/bg/fg-stage-horizon.jpg"
           }
          ],
          "band": {
           "en": "The routine expresses the performer's lens. Copying the surface copies nothing that sustains it.",
-          "id": "Rutinitas itu lahir dari lensa pemiliknya. Meniru permukaannya tidak ikut menyalin apa yang menopangnya."
+          "id": "Rutinitas itu lahir dari cara pandang pemiliknya. Meniru kulitnya tidak ikut menyalin hal yang membuatnya bertahan."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Test a paradigm the way you test any theory: by its long-run results",
-          "id": "Uji sebuah paradigma seperti menguji teori apa pun: lewat hasil jangka panjangnya"
+          "id": "Uji paradigma seperti menguji teori: lihat hasil jangka panjangnya"
          },
          "em": {
           "en": "by its long-run results",
-          "id": "lewat hasil jangka panjangnya"
+          "id": "hasil jangka panjangnya"
          },
          "layout": "flow",
          "items": [
@@ -3289,7 +3289,7 @@ window.MT_LMS['the-map'] = {
            "id": "Pilih perilakunya",
            "d": {
             "en": "Your least effective habit: all-night cramming",
-            "id": "Kebiasaanmu yang paling tidak efektif: begadang semalaman"
+            "id": "Kebiasaanmu yang paling tidak efektif: sistem kebut semalam"
            }
           },
           {
@@ -3298,16 +3298,16 @@ window.MT_LMS['the-map'] = {
            "id": "Temukan keyakinannya",
            "d": {
             "en": "“Only pressure makes me work.”",
-            "id": "“Cuma tekanan yang bisa membuatku bekerja.”"
+            "id": "“Aku baru bisa bekerja kalau sudah kepepet.”"
            }
           },
           {
            "icon": "chart",
            "en": "Check a semester",
-           "id": "Cek satu semester",
+           "id": "Lihat hasil satu semester",
            "d": {
             "en": "Work done, but shallow, sleepless, no skill added",
-            "id": "Pekerjaan beres, tetapi dangkal, kurang tidur, keterampilan tak bertambah"
+            "id": "Tugas memang selesai, tetapi dangkal, kurang tidur, dan tidak ada keterampilan yang bertambah"
            }
           },
           {
@@ -3326,11 +3326,11 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Directed, self-directed, trusted with others: a sequence, not a menu",
-          "id": "Diarahkan, mengarahkan diri, dipercaya bersama orang lain: urutan, bukan menu"
+          "id": "Diarahkan, mandiri, lalu dipercaya bekerja dengan orang lain: ini urutan, bukan pilihan"
          },
          "em": {
           "en": "a sequence, not a menu",
-          "id": "urutan, bukan menu"
+          "id": "urutan, bukan pilihan"
          },
          "layout": "flow",
          "items": [
@@ -3340,31 +3340,31 @@ window.MT_LMS['the-map'] = {
            "id": "Diarahkan",
            "d": {
             "en": "Outcomes are decided by teachers, parents or luck",
-            "id": "Hasil ditentukan guru, orang tua, atau keberuntungan"
+            "id": "Hasil ditentukan oleh guru, orang tua, atau keberuntungan"
            }
           },
           {
            "icon": "compass",
            "en": "Self-directed",
-           "id": "Mengarahkan diri",
+           "id": "Mandiri",
            "d": {
             "en": "You own your response, your direction and your schedule",
-            "id": "Kamu memegang kendali atas respons, arah, dan jadwalmu"
+            "id": "Respons, arah, dan jadwalmu ada di tanganmu sendiri"
            }
           },
           {
            "icon": "users",
            "en": "Trusted with others",
-           "id": "Dipercaya bersama orang lain",
+           "id": "Dipercaya dalam tim",
            "d": {
             "en": "Teamwork, leadership and negotiation become real",
-            "id": "Kerja tim, kepemimpinan, dan negosiasi menjadi nyata"
+            "id": "Kerja tim, kepemimpinan, dan negosiasi baru benar-benar bisa dijalankan"
            }
           }
          ],
          "band": {
           "en": "A team of people who cannot manage themselves is not a team. It is a queue of emergencies.",
-          "id": "Tim yang berisi orang-orang yang tidak bisa mengelola diri sendiri bukanlah tim, melainkan antrean keadaan darurat."
+          "id": "Tim berisi orang-orang yang tidak bisa mengelola diri sendiri bukanlah tim. Itu antrean keadaan darurat."
          },
          "img": "../../assets/bg/fg-stage-ascent.jpg"
         },
@@ -3372,11 +3372,11 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "The next three lessons build the self-directed layer",
-          "id": "Tiga pelajaran berikutnya membangun lapisan mengarahkan diri"
+          "id": "Tiga pelajaran berikutnya membangun tahap mandiri"
          },
          "em": {
           "en": "the self-directed layer",
-          "id": "lapisan mengarahkan diri"
+          "id": "tahap mandiri"
          },
          "layout": "grid",
          "items": [
@@ -3386,7 +3386,7 @@ window.MT_LMS['the-map'] = {
            "id": "2.2 · Respons",
            "d": {
             "en": "Choose inside the gap between event and reaction",
-            "id": "Memilih di dalam celah antara kejadian dan reaksi"
+            "id": "Memilih respons di jeda antara kejadian dan reaksi"
            },
            "img": "../../assets/bg/fg-reckoning.jpg"
           },
@@ -3406,7 +3406,7 @@ window.MT_LMS['the-map'] = {
            "id": "2.4 · Prioritas",
            "d": {
             "en": "Defend the important against the urgent",
-            "id": "Melindungi yang penting dari yang mendesak"
+            "id": "Mendahulukan yang penting daripada yang mendesak"
            },
            "img": "../../assets/bg/stage-execution.jpg"
           }
@@ -3640,7 +3640,7 @@ window.MT_LMS['the-map'] = {
      "n": "2.2",
      "title": {
       "en": "Ownership: Acting Inside Your Control",
-      "id": "Rasa Memiliki: Bertindak di Dalam Kendalimu"
+      "id": "Tanggung Jawab Penuh: Bertindak di Dalam Kendalimu"
      },
      "dur": {
       "en": "25 min",
@@ -3721,7 +3721,7 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "The gap",
-        "id": "Celah itu"
+        "id": "Jeda"
        },
        "body": {
         "en": "A rejection email arrives. The stimulus is fixed. What is not fixed is the two seconds after: one graduate spirals for a week; another runs the recovery loop and books the next application that evening. Same stimulus, different careers. Proactivity is the practice of noticing the gap and choosing inside it. It is easiest to see under small stimuli (a sarcastic comment, a delayed reply, a boring task), so that is where you train it, long before the big stimuli arrive.",
@@ -3732,7 +3732,7 @@ window.MT_LMS['the-map'] = {
        "icon": "chat",
        "h": {
         "en": "Ownership language",
-        "id": "Bahasa rasa memiliki"
+        "id": "Bahasa tanggung jawab"
        },
        "body": {
         "en": "Reactive language outsources authorship: <i>I have to attend</i>, <i>she makes me furious</i>, <i>there's nothing I can do</i>, <i>that's just how I am</i>. Proactive language takes it back: <i>I choose to attend because the relationship matters</i>, <i>I'm choosing anger. What else is available?</i>, <i>let's look at what we can do</i>, <i>I can train a different pattern</i>. This is not wording cosmetics. Language rehearses a worldview thousands of times a day, and hiring managers hear the difference within minutes: candidates who narrate their history as a series of choices sound like owners; candidates who narrate it as weather sound like passengers.",
@@ -3868,53 +3868,53 @@ window.MT_LMS['the-map'] = {
       },
       "title": {
        "en": "The Gap",
-       "id": "Celah Itu"
+       "id": "Jeda"
       },
       "intro": {
        "en": "Eight ideas in a few minutes. Then a short film, and the reading below turns each idea into a move for this week.",
-       "id": "Delapan gagasan dalam beberapa menit. Setelah itu satu film singkat, lalu bacaan di bawah mengubah setiap gagasan menjadi langkah untuk minggu ini."
+       "id": "Delapan gagasan dalam beberapa menit. Setelah itu ada satu film singkat, lalu bacaan di bawahnya mengubah setiap gagasan menjadi langkah yang bisa kamu kerjakan minggu ini."
       },
       "slides": [
        {
         "h": {
          "en": "The gap",
-         "id": "Celah itu"
+         "id": "Jeda"
         },
         "points": [
          {
           "en": "The stimulus is fixed. The two seconds after it are not.",
-          "id": "Stimulusnya sudah tidak bisa diubah. Dua detik sesudahnya masih bisa."
+          "id": "Kejadiannya tidak bisa diubah. Dua detik sesudahnya masih bisa."
          }
         ]
        },
        {
         "h": {
          "en": "Train on small things",
-         "id": "Berlatih pada hal kecil"
+         "id": "Berlatih dari hal kecil"
         },
         "points": [
          {
           "en": "Daily practice on emails, comments and queues is what holds when a rejection arrives.",
-          "id": "Latihan harian pada email, komentar, dan antrean inilah yang menahanmu saat penolakan datang."
+          "id": "Latihan harian dengan email, komentar, dan antrean itulah yang membuatmu tetap tegak saat penolakan datang."
          }
         ]
        },
        {
         "h": {
          "en": "Ownership language",
-         "id": "Bahasa rasa memiliki"
+         "id": "Bahasa tanggung jawab"
         },
         "points": [
          {
           "en": "Listen to yourself for one day and count the “I have to” sentences.",
-          "id": "Dengarkan dirimu selama sehari dan hitung kalimat “aku terpaksa”."
+          "id": "Dengarkan ucapanmu sendiri selama sehari, lalu hitung berapa kali kamu berkata “aku terpaksa”."
          }
         ]
        },
        {
         "h": {
          "en": "Passenger or owner",
-         "id": "Penumpang atau pemilik"
+         "id": "Penumpang atau pengemudi"
         },
         "points": [
          {
@@ -3926,12 +3926,12 @@ window.MT_LMS['the-map'] = {
        {
         "h": {
          "en": "Initiative without permission",
-         "id": "Inisiatif tanpa perlu izin"
+         "id": "Inisiatif tanpa menunggu izin"
         },
         "points": [
          {
           "en": "Keep a short list of such moves, and do one whenever you feel stuck.",
-          "id": "Simpan daftar pendek langkah semacam ini, dan kerjakan satu setiap kali merasa buntu."
+          "id": "Simpan daftar pendek berisi langkah semacam ini, lalu kerjakan satu setiap kali kamu merasa buntu."
          }
         ]
        },
@@ -3943,7 +3943,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Being proactive is not being aggressive, and it is not looking busy.",
-          "id": "Proaktif bukan berarti agresif, dan bukan pula sok sibuk."
+          "id": "Proaktif tidak sama dengan agresif, dan tidak sama dengan terlihat sibuk."
          }
         ]
        },
@@ -3955,7 +3955,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Habits form the same way everywhere: something triggers them, you do them, and something pays you back.",
-          "id": "Kebiasaan terbentuk dengan cara yang sama di mana pun: ada yang memicu, kamu melakukannya, lalu ada yang membalasnya."
+          "id": "Di mana pun, kebiasaan terbentuk dengan cara yang sama: ada pemicunya, kamu melakukannya, lalu kamu mendapat imbalannya."
          }
         ]
        },
@@ -3967,7 +3967,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "The reading below walks you through each of the three.",
-          "id": "Bacaan di bawah memandumu melewati ketiganya."
+          "id": "Bacaan di bawah memandumu mengerjakan ketiganya."
          }
         ]
        }
@@ -3982,7 +3982,7 @@ window.MT_LMS['the-map'] = {
         "n": "2.2",
         "title": {
          "en": "Ownership: Acting Inside Your Control",
-         "id": "Rasa Memiliki: Bertindak di Dalam Kendalimu"
+         "id": "Tanggung Jawab Penuh: Bertindak di Dalam Kendalimu"
         }
        },
        "product": {
@@ -3992,19 +3992,19 @@ window.MT_LMS['the-map'] = {
        "story": [
         {
          "en": "Between what happens and what you do there is a gap, and you choose inside it",
-         "id": "Di antara apa yang terjadi dan apa yang kamu lakukan ada celah, dan di sanalah kamu memilih"
+         "id": "Di antara kejadian dan tindakanmu ada jeda, dan di jeda itulah kamu memilih"
         },
         {
          "en": "The gap is trained on small stimuli, long before the big ones arrive",
-         "id": "Celah itu dilatih pada stimulus kecil, jauh sebelum stimulus besar datang"
+         "id": "Jeda itu dilatih lewat kejadian-kejadian kecil, jauh sebelum kejadian besar datang"
         },
         {
          "en": "Your language shows who is writing your story: you, or the weather",
-         "id": "Bahasamu menunjukkan siapa yang menulis ceritamu: kamu, atau cuaca"
+         "id": "Bahasamu menunjukkan siapa yang menulis ceritamu: kamu, atau keadaan"
         },
         {
          "en": "In an interview, a history told as choices sounds like an owner",
-         "id": "Dalam wawancara, riwayat yang diceritakan sebagai rangkaian pilihan terdengar seperti pemilik"
+         "id": "Dalam wawancara, pengalaman yang diceritakan sebagai rangkaian pilihan terdengar seperti cerita seorang pengemudi"
         },
         {
          "en": "Inside your control zone there is always a move that needs nobody's approval",
@@ -4012,11 +4012,11 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Ownership is not saying yes to everything, and it is not self-blame",
-         "id": "Rasa memiliki bukan berarti mengiyakan semuanya, dan bukan pula menyalahkan diri"
+         "id": "Bertanggung jawab penuh bukan berarti mengiyakan semuanya, dan bukan pula menyalahkan diri"
         },
         {
          "en": "A new response sticks when it has a cue, a routine and a reward",
-         "id": "Respons baru melekat ketika punya pemicu, rutinitas, dan imbalan"
+         "id": "Respons baru akan melekat kalau punya pemicu, rutinitas, dan imbalan"
         },
         {
          "en": "This week: one event, three sentences, one move",
@@ -4027,51 +4027,51 @@ window.MT_LMS['the-map'] = {
         {
          "h": {
           "en": "The gap",
-          "id": "Celah itu"
+          "id": "Jeda"
          },
          "p": {
           "en": "The same stimulus, and two different careers.",
-          "id": "Stimulusnya sama, kariernya berbeda."
+          "id": "Kejadiannya sama, tetapi arah kariernya bisa berbeda."
          }
         },
         {
          "h": {
           "en": "Train on small things",
-          "id": "Berlatih pada hal kecil"
+          "id": "Berlatih dari hal kecil"
          },
          "p": {
           "en": "Daily practice on emails, comments and queues is what holds when a rejection arrives.",
-          "id": "Latihan harian pada email, komentar, dan antrean inilah yang menahanmu saat penolakan datang."
+          "id": "Latihan harian dengan email, komentar, dan antrean itulah yang membuatmu tetap tegak saat penolakan datang."
          }
         },
         {
          "h": {
           "en": "Ownership language",
-          "id": "Bahasa rasa memiliki"
+          "id": "Bahasa tanggung jawab"
          },
          "p": {
           "en": "Language rehearses a way of seeing thousands of times a day. It is not a matter of wording.",
-          "id": "Bahasa melatih sebuah cara pandang ribuan kali sehari. Ini bukan sekadar soal pilihan kata."
+          "id": "Lewat bahasa, kamu melatih sebuah cara pandang ribuan kali sehari. Ini bukan sekadar soal pilihan kata."
          }
         },
         {
          "h": {
           "en": "Passenger or owner",
-          "id": "Penumpang atau pemilik"
+          "id": "Penumpang atau pengemudi"
          },
          "p": {
           "en": "The stimulus is the same. The strong answer moves the story inside the control zone.",
-          "id": "Stimulusnya sama. Jawaban yang kuat memindahkan ceritanya ke dalam zona kendali."
+          "id": "Kejadiannya sama. Jawaban yang kuat membawa ceritanya masuk ke zona kendali."
          }
         },
         {
          "h": {
           "en": "Initiative without permission",
-          "id": "Inisiatif tanpa perlu izin"
+          "id": "Inisiatif tanpa menunggu izin"
          },
          "p": {
           "en": "Movement inside your control is the antidote to anxiety about what you cannot move.",
-          "id": "Bergerak di dalam kendalimu adalah penawar bagi kecemasan soal hal-hal yang tidak bisa kamu ubah."
+          "id": "Bergerak di dalam zona kendali adalah obat untuk rasa cemas terhadap hal yang tidak bisa kamu ubah."
          }
         },
         {
@@ -4081,7 +4081,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "Being proactive is not being aggressive, and it is not looking busy.",
-          "id": "Proaktif bukan berarti agresif, dan bukan pula sok sibuk."
+          "id": "Proaktif tidak sama dengan agresif, dan tidak sama dengan terlihat sibuk."
          }
         },
         {
@@ -4091,7 +4091,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "Pick one cue this week. One is enough to start the pattern.",
-          "id": "Pilih satu pemicu minggu ini. Satu sudah cukup untuk memulai polanya."
+          "id": "Pilih satu pemicu minggu ini. Satu saja cukup untuk memulai polanya."
          }
         },
         {
@@ -4101,7 +4101,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "The reading below walks you through each of the three.",
-          "id": "Bacaan di bawah memandumu melewati ketiganya."
+          "id": "Bacaan di bawah memandumu mengerjakan ketiganya."
          }
         }
        ],
@@ -4110,11 +4110,11 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Between what happens and what you do there is a gap, and you choose inside it",
-          "id": "Di antara apa yang terjadi dan apa yang kamu lakukan ada celah, dan di sanalah kamu memilih"
+          "id": "Di antara kejadian dan tindakanmu ada jeda, dan di jeda itulah kamu memilih"
          },
          "em": {
           "en": "you choose inside it",
-          "id": "di sanalah kamu memilih"
+          "id": "di jeda itulah kamu memilih"
          },
          "layout": "flow",
          "items": [
@@ -4124,16 +4124,16 @@ window.MT_LMS['the-map'] = {
            "id": "Stimulus",
            "d": {
             "en": "A rejection email arrives. That part is fixed.",
-            "id": "Email penolakan masuk. Bagian ini sudah tidak bisa diubah."
+            "id": "Email penolakan masuk. Bagian ini tidak bisa diubah."
            }
           },
           {
            "icon": "pause",
            "en": "The gap",
-           "id": "Celah",
+           "id": "Jeda",
            "d": {
             "en": "Two seconds. Notice them.",
-            "id": "Dua detik. Sadari keberadaannya."
+            "id": "Dua detik. Sadari bahwa jeda itu ada."
            }
           },
           {
@@ -4142,13 +4142,13 @@ window.MT_LMS['the-map'] = {
            "id": "Respons",
            "d": {
             "en": "A week of spiralling, or the next application sent tonight",
-            "id": "Terpuruk seminggu, atau lamaran berikutnya terkirim malam ini"
+            "id": "Seminggu terpuruk, atau lamaran berikutnya terkirim malam ini juga"
            }
           }
          ],
          "band": {
           "en": "The same stimulus, and two different careers.",
-          "id": "Stimulusnya sama, kariernya berbeda."
+          "id": "Kejadiannya sama, tetapi arah kariernya bisa berbeda."
          },
          "img": "../../assets/bg/journey-start.jpg"
         },
@@ -4156,11 +4156,11 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "The gap is trained on small stimuli, long before the big ones arrive",
-          "id": "Celah itu dilatih pada stimulus kecil, jauh sebelum stimulus besar datang"
+          "id": "Jeda itu dilatih lewat kejadian-kejadian kecil, jauh sebelum kejadian besar datang"
          },
          "em": {
           "en": "small stimuli",
-          "id": "stimulus kecil"
+          "id": "kejadian-kejadian kecil"
          },
          "layout": "grid",
          "items": [
@@ -4170,17 +4170,17 @@ window.MT_LMS['the-map'] = {
            "id": "Komentar sinis",
            "d": {
             "en": "Notice the pull to answer in kind",
-            "id": "Sadari dorongan untuk membalas dengan nada yang sama"
+            "id": "Sadari dorongan untuk membalas dengan nada serupa"
            },
            "img": "../../assets/bg/fg-sprint-interview.jpg"
           },
           {
            "icon": "clock",
            "en": "A slow reply",
-           "id": "Balasan yang lama datang",
+           "id": "Balasan yang lambat",
            "d": {
             "en": "Notice the story you start to write about it",
-            "id": "Sadari cerita yang mulai kamu karang tentangnya"
+            "id": "Sadari cerita yang mulai kamu karang soal alasannya"
            },
            "img": "../../assets/bg/ep-stage-permission.jpg"
           },
@@ -4190,7 +4190,7 @@ window.MT_LMS['the-map'] = {
            "id": "Tugas yang membosankan",
            "d": {
             "en": "Notice the urge to escape to your phone",
-            "id": "Sadari keinginan untuk kabur ke ponselmu"
+            "id": "Sadari keinginan untuk kabur ke ponsel"
            },
            "img": "../../assets/bg/stage-execution.jpg"
           }
@@ -4200,7 +4200,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Your language shows who is writing your story: you, or the weather",
-          "id": "Bahasamu menunjukkan siapa yang menulis ceritamu: kamu, atau cuaca"
+          "id": "Bahasamu menunjukkan siapa yang menulis ceritamu: kamu, atau keadaan"
          },
          "em": {
           "en": "who is writing your story",
@@ -4211,7 +4211,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "x",
            "en": "“I have to attend.” “She makes me furious.” “There's nothing I can do.”",
-           "id": "“Aku terpaksa hadir.” “Dia bikin aku murka.” “Tidak ada yang bisa kulakukan.”",
+           "id": "“Aku terpaksa datang.” “Dia bikin aku emosi.” “Aku tidak bisa berbuat apa-apa.”",
            "l": {
             "en": "Reactive",
             "id": "Reaktif"
@@ -4221,35 +4221,35 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "check",
            "en": "“I choose to attend because the relationship matters.” “Let's look at what we can do.”",
-           "id": "“Aku memilih hadir karena hubungan ini penting.” “Mari lihat apa yang bisa kita lakukan.”",
+           "id": "“Aku memilih datang karena hubungan ini penting.” “Coba kita lihat apa yang bisa kita lakukan.”",
            "l": {
             "en": "Ownership",
-            "id": "Rasa memiliki"
+            "id": "Bertanggung jawab"
            },
            "img": "../../assets/bg/mp-stage-author.jpg"
           }
          ],
          "band": {
           "en": "Language rehearses a way of seeing thousands of times a day. It is not a matter of wording.",
-          "id": "Bahasa melatih sebuah cara pandang ribuan kali sehari. Ini bukan sekadar soal pilihan kata."
+          "id": "Lewat bahasa, kamu melatih sebuah cara pandang ribuan kali sehari. Ini bukan sekadar soal pilihan kata."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "In an interview, a history told as choices sounds like an owner",
-          "id": "Dalam wawancara, riwayat yang diceritakan sebagai rangkaian pilihan terdengar seperti pemilik"
+          "id": "Dalam wawancara, pengalaman yang diceritakan sebagai rangkaian pilihan terdengar seperti cerita seorang pengemudi"
          },
          "em": {
           "en": "sounds like an owner",
-          "id": "terdengar seperti pemilik"
+          "id": "cerita seorang pengemudi"
          },
          "layout": "compare",
          "items": [
           {
            "icon": "x",
            "en": "“My supervisor was never available, so my thesis was delayed a semester. It was unfair.”",
-           "id": "“Dosen pembimbingku tidak pernah ada waktu, jadi skripsiku molor satu semester. Rasanya tidak adil.”",
+           "id": "“Dosen pembimbingku susah ditemui, jadi skripsiku molor satu semester. Rasanya tidak adil.”",
            "l": {
             "en": "Passenger",
             "id": "Penumpang"
@@ -4259,17 +4259,17 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "check",
            "en": "“After two missed meetings I sent a one-page update every Friday with three questions. Replies went from three weeks to four days.”",
-           "id": "“Setelah dua pertemuan batal, aku mengirim laporan satu halaman setiap Jumat dengan tiga pertanyaan. Balasan yang tadinya tiga minggu menjadi empat hari.”",
+           "id": "“Setelah dua kali bimbingan batal, aku mengirim laporan satu halaman setiap Jumat, lengkap dengan tiga pertanyaan. Waktu balasannya turun dari tiga minggu menjadi empat hari.”",
            "l": {
             "en": "Owner",
-            "id": "Pemilik"
+            "id": "Pengemudi"
            },
            "img": "../../assets/bg/fg-sprint-interview.jpg"
           }
          ],
          "band": {
           "en": "The stimulus is the same. The strong answer moves the story inside the control zone.",
-          "id": "Stimulusnya sama. Jawaban yang kuat memindahkan ceritanya ke dalam zona kendali."
+          "id": "Kejadiannya sama. Jawaban yang kuat membawa ceritanya masuk ke zona kendali."
          }
         },
         {
@@ -4287,17 +4287,17 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "doc",
            "en": "Rebuild your CV",
-           "id": "Susun ulang CV-mu",
+           "id": "Rombak CV-mu",
            "d": {
             "en": "Against one real job description",
-            "id": "Berdasarkan satu deskripsi lowongan yang nyata"
+            "id": "Sesuaikan dengan satu lowongan yang nyata"
            },
            "img": "../../assets/bg/fg-sprint-positioning.jpg"
           },
           {
            "icon": "mail",
            "en": "Message one alum",
-           "id": "Kirim pesan ke satu alumni",
+           "id": "Hubungi satu alumni",
            "d": {
             "en": "Ask for a fifteen-minute call",
             "id": "Minta waktu ngobrol lima belas menit"
@@ -4307,17 +4307,17 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "table",
            "en": "Build the spreadsheet",
-           "id": "Buat spreadsheet-nya",
+           "id": "Buat spreadsheet itu",
            "d": {
             "en": "The one your team keeps complaining about",
-            "id": "Yang selama ini dikeluhkan timmu"
+            "id": "Yang selama ini cuma dikeluhkan timmu"
            },
            "img": "../../assets/bg/stage-activation.jpg"
           },
           {
            "icon": "mic",
            "en": "Run a mock interview",
-           "id": "Jalankan simulasi wawancara",
+           "id": "Coba simulasi wawancara",
            "d": {
             "en": "One, this week",
             "id": "Satu kali, minggu ini"
@@ -4327,14 +4327,14 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "Movement inside your control is the antidote to anxiety about what you cannot move.",
-          "id": "Bergerak di dalam kendalimu adalah penawar bagi kecemasan soal hal-hal yang tidak bisa kamu ubah."
+          "id": "Bergerak di dalam zona kendali adalah obat untuk rasa cemas terhadap hal yang tidak bisa kamu ubah."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Ownership is not saying yes to everything, and it is not self-blame",
-          "id": "Rasa memiliki bukan berarti mengiyakan semuanya, dan bukan pula menyalahkan diri"
+          "id": "Bertanggung jawab penuh bukan berarti mengiyakan semuanya, dan bukan pula menyalahkan diri"
          },
          "em": {
           "en": "not self-blame",
@@ -4345,7 +4345,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "hand",
            "en": "Declining what pulls you away from your priorities is a chosen response too.",
-           "id": "Menolak hal yang menarikmu keluar dari prioritasmu juga respons yang kamu pilih.",
+           "id": "Menolak hal yang menjauhkanmu dari prioritas juga merupakan respons yang kamu pilih.",
            "l": {
             "en": "Not a yes to everything",
             "id": "Bukan mengiyakan semuanya"
@@ -4354,7 +4354,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "calendar",
            "en": "Train it daily on small things, so that it holds on the big days.",
-           "id": "Latih setiap hari pada hal kecil, supaya tetap kokoh di hari-hari besar.",
+           "id": "Latih setiap hari dari hal kecil, supaya tetap kuat di hari-hari yang berat.",
            "l": {
             "en": "Not only for big events",
             "id": "Bukan hanya untuk peristiwa besar"
@@ -4363,7 +4363,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "shield",
            "en": "Owning your response is not owning every cause. Your next move is always yours.",
-           "id": "Bertanggung jawab atas responsmu bukan berarti menanggung semua penyebabnya. Langkah berikutnya selalu milikmu.",
+           "id": "Bertanggung jawab atas responsmu bukan berarti menanggung semua penyebabnya. Yang selalu milikmu adalah langkah berikutnya.",
            "l": {
             "en": "Not self-blame",
             "id": "Bukan menyalahkan diri"
@@ -4376,7 +4376,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "A new response sticks when it has a cue, a routine and a reward",
-          "id": "Respons baru melekat ketika punya pemicu, rutinitas, dan imbalan"
+          "id": "Respons baru akan melekat kalau punya pemicu, rutinitas, dan imbalan"
          },
          "em": {
           "en": "a cue, a routine and a reward",
@@ -4390,7 +4390,7 @@ window.MT_LMS['the-map'] = {
            "id": "Pemicu",
            "d": {
             "en": "The ping that usually sets you off",
-            "id": "Notifikasi yang biasanya menyulutmu"
+            "id": "Notifikasi yang biasanya memancing emosimu"
            }
           },
           {
@@ -4408,13 +4408,13 @@ window.MT_LMS['the-map'] = {
            "id": "Imbalan",
            "d": {
             "en": "One line in your audit: “I chose that one.”",
-            "id": "Satu baris di auditmu: “Yang itu, aku yang memilih.”"
+            "id": "Satu baris di auditmu: “Yang ini pilihanku sendiri.”"
            }
           }
          ],
          "band": {
           "en": "Pick one cue this week. One is enough to start the pattern.",
-          "id": "Pilih satu pemicu minggu ini. Satu sudah cukup untuk memulai polanya."
+          "id": "Pilih satu pemicu minggu ini. Satu saja cukup untuk memulai polanya."
          },
          "img": "../../assets/bg/stage-foundation.jpg"
         },
@@ -4436,7 +4436,7 @@ window.MT_LMS['the-map'] = {
            "id": "Satu kejadian",
            "d": {
             "en": "Run stimulus, gap and response on a recent frustration",
-            "id": "Jalankan stimulus, celah, dan respons pada satu kejadian menjengkelkan yang baru kamu alami"
+            "id": "Terapkan stimulus, jeda, dan respons pada satu kejadian yang baru-baru ini membuatmu kesal"
            },
            "img": "../../assets/bg/ch1-realization.jpg"
           },
@@ -4446,7 +4446,7 @@ window.MT_LMS['the-map'] = {
            "id": "Tiga kalimat",
            "d": {
             "en": "Translate your own reactive lines into ownership language",
-            "id": "Terjemahkan kalimat reaktifmu sendiri menjadi bahasa rasa memiliki"
+            "id": "Ubah kalimat reaktifmu sendiri menjadi kalimat yang menunjukkan tanggung jawab"
            },
            "img": "../../assets/bg/mp-stage-author.jpg"
           },
@@ -4456,7 +4456,7 @@ window.MT_LMS['the-map'] = {
            "id": "Satu langkah",
            "d": {
             "en": "Do one thing that needs no permission, and log it in your audit",
-            "id": "Kerjakan satu hal yang tidak butuh izin, lalu catat di auditmu"
+            "id": "Kerjakan satu hal yang tidak butuh izin siapa pun, lalu catat di auditmu"
            },
            "img": "../../assets/bg/stage-activation.jpg"
           }
@@ -4902,7 +4902,7 @@ window.MT_LMS['the-map'] = {
          "n": "2.2",
          "title": {
           "en": "Ownership: Acting Inside Your Control",
-          "id": "Rasa Memiliki: Bertindak di Dalam Kendalimu"
+          "id": "Tanggung Jawab Penuh: Bertindak di Dalam Kendalimu"
          }
         },
         "product": {
@@ -6135,7 +6135,7 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "Default scripts",
-        "id": "Naskah bawaan"
+        "id": "Skenario bawaan"
        },
        "body": {
         "en": "Without a design stage, three scripts compete to run your career. The <b>inheritance script</b>: study what the family respects, join what the family recognises. The <b>feed script</b>: chase whatever role is trending this year. The <b>first-offer script</b>: accept whoever says yes first, then let that accident define the decade. None of these are malicious. They are just unauthored. The test: for each big choice you are facing, ask <i>whose script is this line from?</i> If you cannot trace it to your own mission, it deserves a rewrite before you act on it.",
@@ -6278,7 +6278,7 @@ window.MT_LMS['the-map'] = {
       },
       "intro": {
        "en": "Seven ideas in a few minutes. Then a short film, and the reading below has you draft a mission sentence and a 3-year outcome.",
-       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu satu film singkat, lalu bacaan di bawah mengajakmu menyusun kalimat misi dan hasil 3 tahun."
+       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu ada satu film singkat, lalu bacaan di bawahnya mengajakmu menyusun kalimat misi dan target 3 tahun."
       },
       "slides": [
        {
@@ -6289,7 +6289,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Careers that skip the design stage still get designed. Someone else does it.",
-          "id": "Karier yang melewatkan tahap rancangan tetap dirancang. Hanya saja, orang lain yang merancangnya."
+          "id": "Karier yang tidak dirancang tetap akan ada perancangnya. Hanya saja, orang lain yang melakukannya."
          }
         ]
        },
@@ -6301,67 +6301,67 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Write rough answers now, in pencil. The point is authorship, not accuracy.",
-          "id": "Tulis jawaban kasarnya sekarang, dengan pensil. Intinya kepengarangan, bukan ketepatan."
+          "id": "Tulis jawaban kasarnya sekarang, pakai pensil. Yang penting kamu sendiri yang menulisnya, bukan ketepatannya."
          }
         ]
        },
        {
         "h": {
          "en": "A mission names a contribution",
-         "id": "Misi menyebut kontribusi"
+         "id": "Misi berbicara tentang kontribusi"
         },
         "points": [
          {
           "en": "A mission is a compass. It tells you which way, not how far.",
-          "id": "Misi adalah kompas. Ia menunjukkan arah, bukan jarak."
+          "id": "Misi ibarat kompas. Ia menunjukkan arah, bukan jarak."
          }
         ]
        },
        {
         "h": {
          "en": "A 3-year outcome",
-         "id": "Hasil 3 tahun"
+         "id": "Target 3 tahun"
         },
         "points": [
          {
           "en": "A compass needs a first landmark.",
-          "id": "Kompas butuh penanda pertama."
+          "id": "Kompas perlu satu patokan pertama."
          }
         ]
        },
        {
         "h": {
          "en": "Plan backwards",
-         "id": "Rencanakan mundur"
+         "id": "Susun rencana dari belakang"
         },
         "points": [
          {
           "en": "Ask what must already be true at each point for the next one to be within reach.",
-          "id": "Tanyakan apa yang harus sudah terjadi di setiap titik supaya titik berikutnya terjangkau."
+          "id": "Di setiap titik, tanyakan apa yang harus sudah tercapai supaya titik berikutnya bisa dijangkau."
          }
         ]
        },
        {
         "h": {
          "en": "Default scripts",
-         "id": "Naskah bawaan"
+         "id": "Skenario bawaan"
         },
         "points": [
          {
           "en": "None of them is malicious. Each is simply not written by you.",
-          "id": "Tidak ada yang jahat dari ketiganya. Hanya saja, bukan kamu pengarangnya."
+          "id": "Tidak ada yang berniat buruk dari ketiganya. Hanya saja, bukan kamu yang menulisnya."
          }
         ]
        },
        {
         "h": {
          "en": "The test",
-         "id": "Ujiannya"
+         "id": "Cara mengujinya"
         },
         "points": [
          {
           "en": "You will revise the design every year. You will never regret having one.",
-          "id": "Kamu akan merevisi rancanganmu setiap tahun. Kamu tidak akan pernah menyesal memilikinya."
+          "id": "Rancangan ini akan kamu revisi setiap tahun. Tetapi kamu tidak akan pernah menyesal memilikinya."
          }
         ]
        }
@@ -6386,31 +6386,31 @@ window.MT_LMS['the-map'] = {
        "story": [
         {
          "en": "Every outcome exists twice: first as a design you choose, then as a result you live",
-         "id": "Setiap hasil ada dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai hasil yang kamu jalani"
+         "id": "Setiap hasil terwujud dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai kenyataan yang kamu jalani"
         },
         {
          "en": "The design stage is a working answer to three questions",
-         "id": "Tahap rancangan adalah jawaban sementara atas tiga pertanyaan"
+         "id": "Tahap merancang berarti menjawab tiga pertanyaan, dan jawabannya boleh direvisi"
         },
         {
          "en": "A mission sentence names a contribution, not a title",
-         "id": "Kalimat misi menyebut kontribusi, bukan jabatan"
+         "id": "Kalimat misi menyebutkan kontribusi, bukan jabatan"
         },
         {
          "en": "Turn the mission into one 3-year outcome with four properties",
-         "id": "Ubah misimu menjadi satu hasil 3 tahun dengan empat unsur"
+         "id": "Ubah misimu menjadi satu target 3 tahun dengan empat unsur"
         },
         {
          "en": "Plan backwards from the outcome, so each horizon inherits from the one after it",
-         "id": "Rencanakan mundur dari hasil akhir, sehingga setiap rentang mewarisi syarat dari rentang sesudahnya"
+         "id": "Susun rencana dari belakang: setiap tahap menyiapkan syarat bagi tahap sesudahnya"
         },
         {
          "en": "Without a design, three scripts compete to run your career",
-         "id": "Tanpa rancangan, ada tiga naskah yang berebut menjalankan kariermu"
+         "id": "Tanpa rancangan, ada tiga skenario yang berebut mengatur kariermu"
         },
         {
          "en": "For each big choice, ask whose script the line comes from",
-         "id": "Untuk setiap pilihan besar, tanyakan dialog ini berasal dari naskah siapa"
+         "id": "Untuk setiap keputusan besar, tanyakan: ini skenario siapa?"
         }
        ],
        "takes": [
@@ -6421,7 +6421,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "By default, the design comes from family expectations, your feed, or whoever offers first.",
-          "id": "Tanpa rancangan, kariermu dibentuk oleh harapan keluarga, linimasa, atau siapa pun yang lebih dulu menawarkan."
+          "id": "Tanpa rancangan, kariermu dibentuk oleh harapan keluarga, media sosial, atau siapa pun yang lebih dulu memberi tawaran."
          }
         },
         {
@@ -6431,57 +6431,57 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "Write rough answers now, in pencil. The point is authorship, not accuracy.",
-          "id": "Tulis jawaban kasarnya sekarang, dengan pensil. Intinya kepengarangan, bukan ketepatan."
+          "id": "Tulis jawaban kasarnya sekarang, pakai pensil. Yang penting kamu sendiri yang menulisnya, bukan ketepatannya."
          }
         },
         {
          "h": {
           "en": "A mission names a contribution",
-          "id": "Misi menyebut kontribusi"
+          "id": "Misi berbicara tentang kontribusi"
          },
          "p": {
           "en": "Titles change with every employer. A contribution travels with you.",
-          "id": "Jabatan berganti di setiap tempat kerja. Kontribusi ikut ke mana pun kamu pergi."
+          "id": "Jabatan berganti setiap kali kamu pindah kerja. Kontribusi ikut ke mana pun kamu pergi."
          }
         },
         {
          "h": {
           "en": "A 3-year outcome",
-          "id": "Hasil 3 tahun"
+          "id": "Target 3 tahun"
          },
          "p": {
           "en": "A compass needs a first landmark.",
-          "id": "Kompas butuh penanda pertama."
+          "id": "Kompas perlu satu patokan pertama."
          }
         },
         {
          "h": {
           "en": "Plan backwards",
-          "id": "Rencanakan mundur"
+          "id": "Susun rencana dari belakang"
          },
          "p": {
           "en": "Ask what must already be true at each point for the next one to be within reach.",
-          "id": "Tanyakan apa yang harus sudah terjadi di setiap titik supaya titik berikutnya terjangkau."
+          "id": "Di setiap titik, tanyakan apa yang harus sudah tercapai supaya titik berikutnya bisa dijangkau."
          }
         },
         {
          "h": {
           "en": "Default scripts",
-          "id": "Naskah bawaan"
+          "id": "Skenario bawaan"
          },
          "p": {
           "en": "None of them is malicious. Each is simply not written by you.",
-          "id": "Tidak ada yang jahat dari ketiganya. Hanya saja, bukan kamu pengarangnya."
+          "id": "Tidak ada yang berniat buruk dari ketiganya. Hanya saja, bukan kamu yang menulisnya."
          }
         },
         {
          "h": {
           "en": "The test",
-          "id": "Ujiannya"
+          "id": "Cara mengujinya"
          },
          "p": {
           "en": "You will revise the design every year. You will never regret having one.",
-          "id": "Kamu akan merevisi rancanganmu setiap tahun. Kamu tidak akan pernah menyesal memilikinya."
+          "id": "Rancangan ini akan kamu revisi setiap tahun. Tetapi kamu tidak akan pernah menyesal memilikinya."
          }
         }
        ],
@@ -6490,7 +6490,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Every outcome exists twice: first as a design you choose, then as a result you live",
-          "id": "Setiap hasil ada dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai hasil yang kamu jalani"
+          "id": "Setiap hasil terwujud dua kali: pertama sebagai rancangan yang kamu pilih, lalu sebagai kenyataan yang kamu jalani"
          },
          "em": {
           "en": "first as a design you choose",
@@ -6501,7 +6501,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "pen",
            "en": "A building exists on paper before it exists in concrete.",
-           "id": "Sebuah gedung sudah ada di atas kertas sebelum berdiri dalam beton.",
+           "id": "Sebuah gedung sudah ada di atas kertas sebelum berdiri sebagai bangunan.",
            "l": {
             "en": "The design",
             "id": "Rancangannya"
@@ -6511,7 +6511,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "building",
            "en": "A career deserves the same courtesy.",
-           "id": "Kariermu layak mendapat perlakuan yang sama.",
+           "id": "Kariermu pantas diperlakukan dengan cara yang sama.",
            "l": {
             "en": "The result",
             "id": "Hasilnya"
@@ -6521,14 +6521,14 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "By default, the design comes from family expectations, your feed, or whoever offers first.",
-          "id": "Tanpa rancangan, kariermu dibentuk oleh harapan keluarga, linimasa, atau siapa pun yang lebih dulu menawarkan."
+          "id": "Tanpa rancangan, kariermu dibentuk oleh harapan keluarga, media sosial, atau siapa pun yang lebih dulu memberi tawaran."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "The design stage is a working answer to three questions",
-          "id": "Tahap rancangan adalah jawaban sementara atas tiga pertanyaan"
+          "id": "Tahap merancang berarti menjawab tiga pertanyaan, dan jawabannya boleh direvisi"
          },
          "em": {
           "en": "three questions",
@@ -6542,17 +6542,17 @@ window.MT_LMS['the-map'] = {
            "id": "Masalah",
            "d": {
             "en": "What problems do I want to be trusted with?",
-            "id": "Masalah apa yang ingin dipercayakan orang kepadaku?"
+            "id": "Masalah seperti apa yang ingin dipercayakan orang kepadaku?"
            },
            "img": "../../assets/bg/stage-exploration.jpg"
           },
           {
            "icon": "person",
            "en": "Person",
-           "id": "Pribadi",
+           "id": "Sosok",
            "d": {
             "en": "Who do colleagues describe when I am not in the room?",
-            "id": "Orang seperti apa yang digambarkan rekan kerjaku saat aku tidak ada di ruangan?"
+            "id": "Seperti apa rekan kerja menggambarkanku saat aku tidak ada di ruangan?"
            },
            "img": "../../assets/bg/rope-team.jpg"
           },
@@ -6562,7 +6562,7 @@ window.MT_LMS['the-map'] = {
            "id": "Kontribusi",
            "d": {
             "en": "What does my work make possible for other people?",
-            "id": "Apa yang menjadi mungkin bagi orang lain berkat pekerjaanku?"
+            "id": "Apa yang bisa dilakukan orang lain berkat pekerjaanku?"
            },
            "img": "../../assets/bg/alumni.jpg"
           }
@@ -6572,7 +6572,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "A mission sentence names a contribution, not a title",
-          "id": "Kalimat misi menyebut kontribusi, bukan jabatan"
+          "id": "Kalimat misi menyebutkan kontribusi, bukan jabatan"
          },
          "em": {
           "en": "a contribution, not a title",
@@ -6583,7 +6583,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "star",
            "en": "“Become a manager at a well-known company before thirty.”",
-           "id": "“Menjadi manajer di perusahaan ternama sebelum usia tiga puluh.”",
+           "id": "“Menjadi manajer di perusahaan ternama sebelum umur tiga puluh.”",
            "l": {
             "en": "A title",
             "id": "Jabatan"
@@ -6593,7 +6593,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "compass",
            "en": "“Help small businesses make decisions from numbers they can trust.”",
-           "id": "“Membantu usaha kecil mengambil keputusan dari angka yang bisa mereka percaya.”",
+           "id": "“Membantu usaha kecil mengambil keputusan berdasarkan angka yang bisa mereka percaya.”",
            "l": {
             "en": "A contribution",
             "id": "Kontribusi"
@@ -6603,14 +6603,14 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "Titles change with every employer. A contribution travels with you.",
-          "id": "Jabatan berganti di setiap tempat kerja. Kontribusi ikut ke mana pun kamu pergi."
+          "id": "Jabatan berganti setiap kali kamu pindah kerja. Kontribusi ikut ke mana pun kamu pergi."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Turn the mission into one 3-year outcome with four properties",
-          "id": "Ubah misimu menjadi satu hasil 3 tahun dengan empat unsur"
+          "id": "Ubah misimu menjadi satu target 3 tahun dengan empat unsur"
          },
          "em": {
           "en": "four properties",
@@ -6621,10 +6621,10 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "map",
            "en": "Domain",
-           "id": "Ranah",
+           "id": "Bidang",
            "d": {
             "en": "Data analytics in financial services",
-            "id": "Analitik data di industri jasa keuangan"
+            "id": "Analisis data di industri jasa keuangan"
            },
            "img": "../../assets/bg/map-hero.jpg"
           },
@@ -6634,27 +6634,27 @@ window.MT_LMS['the-map'] = {
            "id": "Level",
            "d": {
             "en": "Trusted to own analyses from start to finish",
-            "id": "Dipercaya menangani analisis dari awal sampai akhir"
+            "id": "Dipercaya mengerjakan analisis dari awal sampai tuntas"
            },
            "img": "../../assets/bg/fg-stage-ascent.jpg"
           },
           {
            "icon": "briefcase",
            "en": "Evidence",
-           "id": "Artefak bukti",
+           "id": "Bukti",
            "d": {
             "en": "A portfolio of work that has shipped",
-            "id": "Portofolio karya yang sudah dirilis"
+            "id": "Portofolio berisi karya yang sudah benar-benar dipakai"
            },
            "img": "../../assets/bg/stage-activation.jpg"
           },
           {
            "icon": "shield",
            "en": "Constraint",
-           "id": "Batas",
+           "id": "Batasan",
            "d": {
             "en": "What you refuse to trade: health, integrity, family",
-            "id": "Yang pantang kamu tukar: kesehatan, integritas, keluarga"
+            "id": "Hal yang tidak mau kamu korbankan: kesehatan, integritas, keluarga"
            },
            "img": "../../assets/bg/resilience.jpg"
           }
@@ -6664,11 +6664,11 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Plan backwards from the outcome, so each horizon inherits from the one after it",
-          "id": "Rencanakan mundur dari hasil akhir, sehingga setiap rentang mewarisi syarat dari rentang sesudahnya"
+          "id": "Susun rencana dari belakang: setiap tahap menyiapkan syarat bagi tahap sesudahnya"
          },
          "em": {
           "en": "Plan backwards",
-          "id": "Rencanakan mundur"
+          "id": "Susun rencana dari belakang"
          },
          "layout": "flow",
          "items": [
@@ -6678,7 +6678,7 @@ window.MT_LMS['the-map'] = {
            "id": "3 tahun",
            "d": {
             "en": "Domain, level, evidence, constraint",
-            "id": "Ranah, level, artefak bukti, batas"
+            "id": "Bidang, level, bukti, batasan"
            }
           },
           {
@@ -6687,7 +6687,7 @@ window.MT_LMS['the-map'] = {
            "id": "18 bulan",
            "d": {
             "en": "A first role or major project in the domain",
-            "id": "Peran pertama atau proyek besar di ranah itu"
+            "id": "Pekerjaan pertama atau proyek besar di bidang itu"
            }
           },
           {
@@ -6696,7 +6696,7 @@ window.MT_LMS['the-map'] = {
            "id": "6 bulan",
            "d": {
             "en": "Applications live, portfolio v1, ten real contacts",
-            "id": "Lamaran berjalan, portofolio versi 1, sepuluh kontak nyata"
+            "id": "Lamaran sudah berjalan, portofolio versi pertama, sepuluh kenalan baru di bidang itu"
            }
           },
           {
@@ -6705,7 +6705,7 @@ window.MT_LMS['the-map'] = {
            "id": "Semester ini",
            "d": {
             "en": "Skills chosen, audit running, first piece started",
-            "id": "Keterampilan dipilih, audit berjalan, karya pertama dimulai"
+            "id": "Keterampilan sudah dipilih, audit berjalan, karya pertama dimulai"
            }
           }
          ],
@@ -6715,41 +6715,41 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Without a design, three scripts compete to run your career",
-          "id": "Tanpa rancangan, ada tiga naskah yang berebut menjalankan kariermu"
+          "id": "Tanpa rancangan, ada tiga skenario yang berebut mengatur kariermu"
          },
          "em": {
           "en": "three scripts",
-          "id": "tiga naskah"
+          "id": "tiga skenario"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "users",
            "en": "The inheritance script",
-           "id": "Naskah warisan",
+           "id": "Skenario warisan",
            "d": {
             "en": "Study what the family respects, join what the family recognises",
-            "id": "Kuliah di bidang yang dihormati keluarga, masuk ke tempat yang dikenal keluarga"
+            "id": "Kuliah di jurusan yang dibanggakan keluarga, bekerja di tempat yang dikenal keluarga"
            },
            "img": "../../assets/bg/for-mentor.jpg"
           },
           {
            "icon": "phone",
            "en": "The feed script",
-           "id": "Naskah linimasa",
+           "id": "Skenario media sosial",
            "d": {
             "en": "Chase whatever role is trending this year",
-            "id": "Kejar peran apa pun yang sedang tren tahun ini"
+            "id": "Mengejar profesi apa pun yang sedang ramai tahun ini"
            },
            "img": "../../assets/bg/visibility.jpg"
           },
           {
            "icon": "mail",
            "en": "The first-offer script",
-           "id": "Naskah tawaran pertama",
+           "id": "Skenario tawaran pertama",
            "d": {
             "en": "Accept whoever says yes first, and let it define the decade",
-            "id": "Terima siapa pun yang lebih dulu bilang ya, lalu biarkan itu menentukan sepuluh tahunmu"
+            "id": "Menerima siapa pun yang lebih dulu berkata ya, lalu membiarkannya menentukan sepuluh tahun ke depan"
            },
            "img": "../../assets/bg/fg-sprint-offer.jpg"
           }
@@ -6759,18 +6759,18 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "For each big choice, ask whose script the line comes from",
-          "id": "Untuk setiap pilihan besar, tanyakan dialog ini berasal dari naskah siapa"
+          "id": "Untuk setiap keputusan besar, tanyakan: ini skenario siapa?"
          },
          "em": {
           "en": "whose script",
-          "id": "naskah siapa"
+          "id": "skenario siapa"
          },
          "layout": "list",
          "items": [
           {
            "icon": "search",
            "en": "Can you connect this choice to your own mission sentence?",
-           "id": "Bisakah pilihan ini kamu telusuri sampai ke kalimat misimu sendiri?",
+           "id": "Bisakah keputusan ini kamu hubungkan dengan kalimat misimu sendiri?",
            "l": {
             "en": "Trace it",
             "id": "Telusuri"
@@ -6779,7 +6779,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "pen",
            "en": "If you cannot, rewrite the line before you act on it.",
-           "id": "Kalau tidak bisa, tulis ulang dulu sebelum kamu jalankan.",
+           "id": "Kalau tidak bisa, tulis ulang dulu sebelum kamu menjalankannya.",
            "l": {
             "en": "Rewrite it",
             "id": "Tulis ulang"
@@ -6788,7 +6788,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "refresh",
            "en": "Choose your direction by design, not by first offer.",
-           "id": "Pilih arahmu lewat rancangan, bukan oleh tawaran pertama.",
+           "id": "Tentukan arahmu berdasarkan rancangan, bukan berdasarkan tawaran pertama.",
            "l": {
             "en": "Decide it",
             "id": "Putuskan"
@@ -7054,7 +7054,7 @@ window.MT_LMS['the-map'] = {
      "n": "2.4",
      "title": {
       "en": "Defending the Important Against the Urgent",
-      "id": "Melindungi yang Penting dari yang Mendesak"
+      "id": "Mendahulukan yang Penting daripada yang Mendesak"
      },
      "dur": {
       "en": "20 min",
@@ -7307,18 +7307,18 @@ window.MT_LMS['the-map'] = {
       },
       "intro": {
        "en": "Seven ideas in a few minutes. Then a short film, and the reading below gives you the weekly ritual and the words for a graceful no.",
-       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu satu film singkat, lalu bacaan di bawah memberimu ritual mingguan dan kata-kata untuk menolak dengan santun."
+       "id": "Tujuh gagasan dalam beberapa menit. Setelah itu ada satu film singkat, lalu bacaan di bawahnya membekalimu dengan rutinitas mingguan dan kalimat untuk menolak dengan santun."
       },
       "slides": [
        {
         "h": {
          "en": "Urgency is a sensation",
-         "id": "Rasa mendesak itu sensasi"
+         "id": "Rasa mendesak hanyalah perasaan"
         },
         "points": [
          {
           "en": "Some work taps you on the shoulder. The work that builds a career never does.",
-          "id": "Ada pekerjaan yang menepuk pundakmu. Pekerjaan yang membangun karier tidak pernah melakukannya."
+          "id": "Ada pekerjaan yang terus menagih perhatianmu. Pekerjaan yang membangun karier tidak pernah menagih."
          }
         ]
        },
@@ -7330,7 +7330,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "Two questions sort every task: is it urgent, and is it important?",
-          "id": "Dua pertanyaan memilah setiap tugas: apakah mendesak, dan apakah penting?"
+          "id": "Dua pertanyaan untuk memilah setiap tugas: apakah mendesak, dan apakah penting?"
          }
         ]
        },
@@ -7342,7 +7342,7 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "People who live between crises and interruptions are always busy and never further ahead.",
-          "id": "Orang yang hidup di antara krisis dan gangguan selalu sibuk, tetapi tidak pernah maju."
+          "id": "Orang yang hari-harinya habis untuk krisis dan gangguan selalu sibuk, tetapi tidak pernah maju."
          }
         ]
        },
@@ -7354,19 +7354,19 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "The order matters, because deadlines expand to fill whatever space is left.",
-          "id": "Urutannya penting, karena tenggat selalu melebar memenuhi ruang yang tersisa."
+          "id": "Urutannya penting, karena pekerjaan bertenggat selalu melebar mengisi waktu yang tersisa."
          }
         ]
        },
        {
         "h": {
          "en": "What goes in first",
-         "id": "Yang masuk lebih dulu"
+         "id": "Yang dijadwalkan lebih dulu"
         },
         "points": [
          {
           "en": "“When there's time left” never arrives. Put these in before the week fills up.",
-          "id": "“Kalau ada sisa waktu” tidak pernah datang. Masukkan semua ini sebelum minggumu penuh."
+          "id": "“Kalau ada waktu luang” tidak pernah datang. Jadwalkan semua ini sebelum minggumu penuh."
          }
         ]
        },
@@ -7378,19 +7378,19 @@ window.MT_LMS['the-map'] = {
         "points": [
          {
           "en": "No fake maybes and no invented excuses.",
-          "id": "Tanpa “mungkin” yang palsu dan tanpa alasan karangan."
+          "id": "Tanpa “mungkin” yang tidak sungguh-sungguh dan tanpa alasan yang dibuat-buat."
          }
         ]
        },
        {
         "h": {
          "en": "Price the yes",
-         "id": "Hitung harga sebuah ya"
+         "id": "Hitung harga setiap “ya”"
         },
         "points": [
          {
           "en": "Price it before you give it.",
-          "id": "Hitung harganya sebelum kamu mengiyakan."
+          "id": "Hitung dulu harganya sebelum kamu mengiyakan."
          }
         ]
        }
@@ -7405,7 +7405,7 @@ window.MT_LMS['the-map'] = {
         "n": "2.4",
         "title": {
          "en": "Defending the Important Against the Urgent",
-         "id": "Melindungi yang Penting dari yang Mendesak"
+         "id": "Mendahulukan yang Penting daripada yang Mendesak"
         }
        },
        "product": {
@@ -7415,42 +7415,42 @@ window.MT_LMS['the-map'] = {
        "story": [
         {
          "en": "Urgency is a sensation, not a measure of value",
-         "id": "Rasa mendesak itu sensasi, bukan ukuran nilai"
+         "id": "Rasa mendesak hanyalah perasaan, bukan ukuran nilai"
         },
         {
          "en": "Sort any week into four boxes and see where your hours went",
-         "id": "Pilah minggu mana pun ke dalam empat kotak dan lihat ke mana jam-jammu pergi"
+         "id": "Pilah satu minggumu ke dalam empat kotak, lalu lihat ke mana waktumu habis"
         },
         {
          "en": "Interruptions dress up as crises and eat the hours that building needed",
-         "id": "Gangguan menyamar sebagai krisis lalu melahap jam-jam yang dibutuhkan untuk membangun"
+         "id": "Gangguan sering menyamar sebagai krisis dan menghabiskan waktu untuk pekerjaan yang membangun"
         },
         {
          "en": "Once a week, twenty minutes, three moves, in this order",
-         "id": "Sekali seminggu, dua puluh menit, tiga langkah, dengan urutan ini"
+         "id": "Seminggu sekali, dua puluh menit, tiga langkah, dengan urutan ini"
         },
         {
          "en": "Nothing defends important work except a block in the calendar",
-         "id": "Tidak ada yang melindungi pekerjaan penting selain blok di kalender"
+         "id": "Satu-satunya pelindung pekerjaan penting adalah blok di kalender"
         },
         {
          "en": "A graceful no has three parts, and no apology spiral",
-         "id": "Penolakan yang santun punya tiga bagian, tanpa maaf yang berputar-putar"
+         "id": "Penolakan yang santun punya tiga bagian, tanpa permintaan maaf yang berlarut-larut"
         },
         {
          "en": "Every yes is an unpriced no to something else",
-         "id": "Setiap “ya” adalah “tidak” untuk hal lain yang belum kamu hitung harganya"
+         "id": "Setiap “ya” berarti “tidak” untuk hal lain yang belum kamu perhitungkan"
         }
        ],
        "takes": [
         {
          "h": {
           "en": "Urgency is a sensation",
-          "id": "Rasa mendesak itu sensasi"
+          "id": "Rasa mendesak hanyalah perasaan"
          },
          "p": {
           "en": "What waits is quietly compounding, or quietly decaying.",
-          "id": "Yang menunggu itu diam-diam berlipat, atau diam-diam membusuk."
+          "id": "Hal-hal yang menunggu itu diam-diam terus bertumbuh, atau diam-diam merosot."
          }
         },
         {
@@ -7460,7 +7460,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "Two questions sort every task: is it urgent, and is it important?",
-          "id": "Dua pertanyaan memilah setiap tugas: apakah mendesak, dan apakah penting?"
+          "id": "Dua pertanyaan untuk memilah setiap tugas: apakah mendesak, dan apakah penting?"
          }
         },
         {
@@ -7470,7 +7470,7 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "Careers are built in the important, not urgent box. Nothing in it will ever chase you.",
-          "id": "Karier dibangun di kotak penting, tidak mendesak. Tak satu pun isinya akan pernah mengejarmu."
+          "id": "Karier dibangun di kotak “penting, tidak mendesak”. Tidak satu pun isinya akan menagihmu."
          }
         },
         {
@@ -7480,17 +7480,17 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "The important blocks go in first. Everything else fits around them.",
-          "id": "Blok yang penting masuk lebih dulu. Yang lain menyesuaikan di sekitarnya."
+          "id": "Blok untuk hal penting masuk lebih dulu. Yang lain menyesuaikan."
          }
         },
         {
          "h": {
           "en": "What goes in first",
-          "id": "Yang masuk lebih dulu"
+          "id": "Yang dijadwalkan lebih dulu"
          },
          "p": {
           "en": "“When there's time left” never arrives. Put these in before the week fills up.",
-          "id": "“Kalau ada sisa waktu” tidak pernah datang. Masukkan semua ini sebelum minggumu penuh."
+          "id": "“Kalau ada waktu luang” tidak pernah datang. Jadwalkan semua ini sebelum minggumu penuh."
          }
         },
         {
@@ -7500,17 +7500,17 @@ window.MT_LMS['the-map'] = {
          },
          "p": {
           "en": "“Thanks for thinking of me. I can't before June: my evenings are committed to certification prep. If it can wait until July, I'm in.”",
-          "id": "“Terima kasih sudah memikirkanku. Aku belum bisa sebelum Juni karena malam-malamku sudah terpakai untuk persiapan sertifikasi. Kalau bisa menunggu sampai Juli, aku ikut.”"
+          "id": "“Terima kasih sudah mengajakku. Sebelum Juni aku belum bisa, karena setiap malam sudah kupakai untuk persiapan sertifikasi. Kalau bisa menunggu sampai Juli, aku ikut.”"
          }
         },
         {
          "h": {
           "en": "Price the yes",
-          "id": "Hitung harga sebuah ya"
+          "id": "Hitung harga setiap “ya”"
          },
          "p": {
           "en": "People respect a no that shows them your priorities. They resent a yes that arrives late and careless.",
-          "id": "Orang menghargai penolakan yang menunjukkan prioritasmu. Mereka justru kesal pada “ya” yang dikerjakan terlambat dan asal-asalan."
+          "id": "Orang menghargai penolakan yang menunjukkan prioritasmu. Mereka justru kecewa pada “ya” yang dikerjakan terlambat dan asal-asalan."
          }
         }
        ],
@@ -7519,7 +7519,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Urgency is a sensation, not a measure of value",
-          "id": "Rasa mendesak itu sensasi, bukan ukuran nilai"
+          "id": "Rasa mendesak hanyalah perasaan, bukan ukuran nilai"
          },
          "em": {
           "en": "not a measure of value",
@@ -7530,34 +7530,34 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "bolt",
            "en": "Notifications, other people's deadlines, minor crises.",
-           "id": "Notifikasi, tenggat orang lain, krisis kecil.",
+           "id": "Notifikasi, tenggat orang lain, masalah-masalah kecil.",
            "l": {
             "en": "It taps your shoulder",
-            "id": "Menepuk pundakmu"
+            "id": "Yang menagih perhatianmu"
            },
            "img": "../../assets/bg/visibility.jpg"
           },
           {
            "icon": "sun",
            "en": "Skill practice, relationships, health, planning.",
-           "id": "Latihan keterampilan, hubungan, kesehatan, perencanaan.",
+           "id": "Latihan keterampilan, hubungan baik, kesehatan, perencanaan.",
            "l": {
             "en": "It waits quietly",
-            "id": "Menunggu diam-diam"
+            "id": "Yang diam menunggu"
            },
            "img": "../../assets/bg/resilience.jpg"
           }
          ],
          "band": {
           "en": "What waits is quietly compounding, or quietly decaying.",
-          "id": "Yang menunggu itu diam-diam berlipat, atau diam-diam membusuk."
+          "id": "Hal-hal yang menunggu itu diam-diam terus bertumbuh, atau diam-diam merosot."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Sort any week into four boxes and see where your hours went",
-          "id": "Pilah minggu mana pun ke dalam empat kotak dan lihat ke mana jam-jammu pergi"
+          "id": "Pilah satu minggumu ke dalam empat kotak, lalu lihat ke mana waktumu habis"
          },
          "em": {
           "en": "four boxes",
@@ -7571,7 +7571,7 @@ window.MT_LMS['the-map'] = {
            "id": "Mendesak dan penting",
            "d": {
             "en": "Real deadlines, real crises. Do them, and shrink them with planning.",
-            "id": "Tenggat sungguhan, krisis sungguhan. Kerjakan, lalu perkecil lewat perencanaan."
+            "id": "Tenggat dan krisis yang sungguhan. Kerjakan, lalu kurangi jumlahnya lewat perencanaan."
            },
            "img": "../../assets/bg/stage-execution.jpg"
           },
@@ -7581,7 +7581,7 @@ window.MT_LMS['the-map'] = {
            "id": "Penting, tidak mendesak",
            "d": {
             "en": "Practice, planning, people, health. Schedule these first.",
-            "id": "Latihan, perencanaan, orang-orang, kesehatan. Jadwalkan lebih dulu."
+            "id": "Latihan, perencanaan, hubungan baik, kesehatan. Jadwalkan paling awal."
            },
            "img": "../../assets/bg/fg-stage-ascent.jpg"
           },
@@ -7591,14 +7591,14 @@ window.MT_LMS['the-map'] = {
            "id": "Mendesak, tidak penting",
            "d": {
             "en": "Most notifications, many meetings. Decline, batch or delegate.",
-            "id": "Kebanyakan notifikasi, banyak rapat. Tolak, kumpulkan, atau delegasikan."
+            "id": "Sebagian besar notifikasi dan banyak rapat. Tolak, kerjakan sekaligus, atau delegasikan."
            },
            "img": "../../assets/bg/fg-sprint-interview.jpg"
           },
           {
            "icon": "phone",
            "en": "Neither",
-           "id": "Tidak keduanya",
+           "id": "Bukan keduanya",
            "d": {
             "en": "Escapes. Notice the trigger and cap the time.",
             "id": "Pelarian. Kenali pemicunya dan batasi waktunya."
@@ -7611,7 +7611,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Interruptions dress up as crises and eat the hours that building needed",
-          "id": "Gangguan menyamar sebagai krisis lalu melahap jam-jam yang dibutuhkan untuk membangun"
+          "id": "Gangguan sering menyamar sebagai krisis dan menghabiskan waktu untuk pekerjaan yang membangun"
          },
          "em": {
           "en": "dress up as crises",
@@ -7622,34 +7622,34 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "mail",
            "en": "A message marked “urgent” at four in the afternoon.",
-           "id": "Pesan bertanda “mendesak” pukul empat sore.",
+           "id": "Pesan bertanda “mendesak” yang masuk pukul empat sore.",
            "l": {
             "en": "What it looks like",
-            "id": "Tampilannya"
+            "id": "Wujudnya"
            },
            "img": "../../assets/bg/mp-stage-reckoning.jpg"
           },
           {
            "icon": "question",
            "en": "“What happens if this waits 24 hours?” Most so-called urgent things survive the question.",
-           "id": "“Apa yang terjadi kalau ini menunggu 24 jam?” Kebanyakan hal yang katanya mendesak ternyata baik-baik saja.",
+           "id": "“Apa yang terjadi kalau ini ditunda 24 jam?” Sebagian besar hal yang katanya mendesak ternyata bisa menunggu.",
            "l": {
             "en": "The test",
-            "id": "Ujinya"
+            "id": "Cara mengujinya"
            },
            "img": "../../assets/bg/fg-stage-horizon.jpg"
           }
          ],
          "band": {
           "en": "Careers are built in the important, not urgent box. Nothing in it will ever chase you.",
-          "id": "Karier dibangun di kotak penting, tidak mendesak. Tak satu pun isinya akan pernah mengejarmu."
+          "id": "Karier dibangun di kotak “penting, tidak mendesak”. Tidak satu pun isinya akan menagihmu."
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Once a week, twenty minutes, three moves, in this order",
-          "id": "Sekali seminggu, dua puluh menit, tiga langkah, dengan urutan ini"
+          "id": "Seminggu sekali, dua puluh menit, tiga langkah, dengan urutan ini"
          },
          "em": {
           "en": "in this order",
@@ -7660,34 +7660,34 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "compass",
            "en": "Load the destination",
-           "id": "Ingat tujuanmu",
+           "id": "Ingat kembali tujuanmu",
            "d": {
             "en": "Thirty seconds on your mission and 3-year outcome",
-            "id": "Tiga puluh detik untuk misi dan hasil 3 tahunmu"
+            "id": "Tiga puluh detik untuk membaca misi dan target 3 tahunmu"
            }
           },
           {
            "icon": "calendar",
            "en": "Block the building work",
-           "id": "Blok pekerjaan yang membangun",
+           "id": "Blok waktu untuk pekerjaan yang membangun",
            "d": {
             "en": "Two or three sessions go into the calendar first",
-            "id": "Dua atau tiga sesi masuk kalender lebih dulu"
+            "id": "Dua atau tiga sesi masuk kalender paling awal"
            }
           },
           {
            "icon": "eye",
            "en": "Preview the deadlines",
-           "id": "Pratinjau tenggatnya",
+           "id": "Lihat tenggat yang akan datang",
            "d": {
             "en": "Give known crunches room before they become all-nighters",
-            "id": "Beri ruang bagi tenggat yang sudah kamu tahu sebelum menjadi begadang"
+            "id": "Beri ruang untuk tenggat yang sudah kamu ketahui, sebelum berubah menjadi begadang"
            }
           }
          ],
          "band": {
           "en": "The important blocks go in first. Everything else fits around them.",
-          "id": "Blok yang penting masuk lebih dulu. Yang lain menyesuaikan di sekitarnya."
+          "id": "Blok untuk hal penting masuk lebih dulu. Yang lain menyesuaikan."
          },
          "img": "../../assets/bg/journey-start.jpg"
         },
@@ -7695,7 +7695,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Nothing defends important work except a block in the calendar",
-          "id": "Tidak ada yang melindungi pekerjaan penting selain blok di kalender"
+          "id": "Satu-satunya pelindung pekerjaan penting adalah blok di kalender"
          },
          "em": {
           "en": "a block in the calendar",
@@ -7706,20 +7706,20 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "book",
            "en": "A two-hour skill session",
-           "id": "Sesi keterampilan dua jam",
+           "id": "Sesi latihan keterampilan dua jam",
            "d": {
             "en": "One skill, one fixed evening",
-            "id": "Satu keterampilan, satu malam yang tetap"
+            "id": "Satu keterampilan, satu malam yang sama setiap minggu"
            },
            "img": "../../assets/bg/stage-foundation.jpg"
           },
           {
            "icon": "users",
            "en": "One coffee chat",
-           "id": "Satu kali ngopi",
+           "id": "Satu kali ngopi bareng",
            "d": {
             "en": "With someone a step ahead of you",
-            "id": "Dengan seseorang yang selangkah di depanmu"
+            "id": "Dengan orang yang selangkah di depanmu"
            },
            "img": "../../assets/bg/alumni.jpg"
           },
@@ -7729,7 +7729,7 @@ window.MT_LMS['the-map'] = {
            "id": "Tiga kali olahraga",
            "d": {
             "en": "Booked like meetings you cannot move",
-            "id": "Dijadwalkan seperti rapat yang tak bisa digeser"
+            "id": "Dijadwalkan seperti rapat yang tidak bisa digeser"
            },
            "img": "../../assets/bg/resilience.jpg"
           }
@@ -7739,7 +7739,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "A graceful no has three parts, and no apology spiral",
-          "id": "Penolakan yang santun punya tiga bagian, tanpa maaf yang berputar-putar"
+          "id": "Penolakan yang santun punya tiga bagian, tanpa permintaan maaf yang berlarut-larut"
          },
          "em": {
           "en": "three parts",
@@ -7753,16 +7753,16 @@ window.MT_LMS['the-map'] = {
            "id": "Apresiasi",
            "d": {
             "en": "Thank the person sincerely",
-            "id": "Berterima kasih dengan tulus"
+            "id": "Ucapkan terima kasih dengan tulus"
            }
           },
           {
            "icon": "shield",
            "en": "The protected reason",
-           "id": "Alasan yang kamu lindungi",
+           "id": "Alasan yang sedang kamu jaga",
            "d": {
             "en": "Name what a yes would damage",
-            "id": "Sebutkan apa yang akan rusak kalau kamu mengiyakan"
+            "id": "Sebutkan apa yang akan terganggu kalau kamu mengiyakan"
            }
           },
           {
@@ -7771,13 +7771,13 @@ window.MT_LMS['the-map'] = {
            "id": "Alternatif",
            "d": {
             "en": "A later date, a smaller scope, another person, or a clean decline",
-            "id": "Tanggal lain, cakupan lebih kecil, orang lain, atau penolakan yang bersih"
+            "id": "Tanggal lain, cakupan yang lebih kecil, orang lain, atau penolakan yang tegas"
            }
           }
          ],
          "band": {
           "en": "“Thanks for thinking of me. I can't before June: my evenings are committed to certification prep. If it can wait until July, I'm in.”",
-          "id": "“Terima kasih sudah memikirkanku. Aku belum bisa sebelum Juni karena malam-malamku sudah terpakai untuk persiapan sertifikasi. Kalau bisa menunggu sampai Juli, aku ikut.”"
+          "id": "“Terima kasih sudah mengajakku. Sebelum Juni aku belum bisa, karena setiap malam sudah kupakai untuk persiapan sertifikasi. Kalau bisa menunggu sampai Juli, aku ikut.”"
          },
          "img": "../../assets/bg/rope-team.jpg"
         },
@@ -7785,7 +7785,7 @@ window.MT_LMS['the-map'] = {
          "kind": "body",
          "t": {
           "en": "Every yes is an unpriced no to something else",
-          "id": "Setiap “ya” adalah “tidak” untuk hal lain yang belum kamu hitung harganya"
+          "id": "Setiap “ya” berarti “tidak” untuk hal lain yang belum kamu perhitungkan"
          },
          "em": {
           "en": "an unpriced no",
@@ -7796,7 +7796,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "x",
            "en": "“Maybe later, so sorry, I'll try.” It invites the same request next week.",
-           "id": "“Mungkin nanti ya, maaf banget, nanti kuusahakan.” Ini hanya mengundang permintaan yang sama minggu depan.",
+           "id": "“Mungkin nanti ya, maaf banget, nanti kuusahakan.” Jawaban ini hanya mengundang permintaan yang sama minggu depan.",
            "l": {
             "en": "The door-open no",
             "id": "Penolakan setengah hati"
@@ -7806,7 +7806,7 @@ window.MT_LMS['the-map'] = {
           {
            "icon": "check",
            "en": "“I can't tonight: interview practice for Thursday. I can give you two hours on Saturday.”",
-           "id": "“Malam ini aku tidak bisa: latihan wawancara untuk hari Kamis. Aku bisa bantu dua jam hari Sabtu.”",
+           "id": "“Malam ini aku tidak bisa, karena harus latihan wawancara untuk hari Kamis. Aku bisa bantu dua jam hari Sabtu.”",
            "l": {
             "en": "The graceful no",
             "id": "Penolakan yang santun"
@@ -7816,7 +7816,7 @@ window.MT_LMS['the-map'] = {
          ],
          "band": {
           "en": "People respect a no that shows them your priorities. They resent a yes that arrives late and careless.",
-          "id": "Orang menghargai penolakan yang menunjukkan prioritasmu. Mereka justru kesal pada “ya” yang dikerjakan terlambat dan asal-asalan."
+          "id": "Orang menghargai penolakan yang menunjukkan prioritasmu. Mereka justru kecewa pada “ya” yang dikerjakan terlambat dan asal-asalan."
          }
         }
        ]
