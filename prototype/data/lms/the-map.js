@@ -27229,11 +27229,11 @@ window.MT_LMS['the-map'] = {
        "icon": "eye",
        "h": {
         "en": "Why relationships are performance infrastructure",
-        "id": "Kenapa relasi adalah infrastruktur kinerja"
+        "id": "Kenapa relasi ikut menentukan kinerjamu"
        },
        "body": {
         "en": "Lesson 5.1 treated health as the machinery beneath performance. Relationships are the other half of that machinery. The people around you decide how fast you learn (who will tell you the truth about your work), how well you recover (who you can switch off with), and how much you can take (who will catch you when a setback lands). Lesson 5.1's recovery plan already named the social battery: lunch with colleagues, meeting a group of friends, specific people whose initials belong in the plan. This lesson is about making those relationships <b>strong</b> rather than merely present, because a wide network of thin connections drains energy, while a few deep ones produce it.",
-        "id": "Pelajaran 5.1 memperlakukan kesehatan sebagai mesin di balik kinerja. Relasi adalah separuh lain dari mesin itu. Orang-orang di sekitarmu menentukan seberapa cepat kamu belajar (siapa yang mau jujur soal hasil kerjamu), seberapa baik kamu pulih (dengan siapa kamu bisa benar-benar rehat), dan seberapa banyak yang sanggup kamu tanggung (siapa yang menangkapmu ketika kegagalan datang). Rencana pemulihan di Pelajaran 5.1 sudah menyebut baterai sosial: makan siang dengan rekan kerja, bertemu sekelompok teman, orang-orang tertentu yang inisialnya layak masuk rencana. Pelajaran ini tentang membuat relasi-relasi itu <b>kuat</b>, bukan sekadar ada, karena jaringan luas berisi hubungan yang tipis justru menguras energi, sedangkan beberapa hubungan yang dalam justru menghasilkannya."
+        "id": "Pelajaran 5.1 memperlakukan kesehatan sebagai mesin di balik kinerja. Relasi adalah separuh lain dari mesin itu. Orang-orang di sekitarmu menentukan seberapa cepat kamu belajar (siapa yang mau jujur soal hasil kerjamu), seberapa baik kamu pulih (dengan siapa kamu bisa benar-benar rehat), dan seberapa banyak yang sanggup kamu tanggung (siapa yang menopangmu saat kamu gagal). Rencana pemulihan di Pelajaran 5.1 sudah menyebut baterai sosial: makan siang dengan rekan kerja, bertemu sekelompok teman, orang-orang tertentu yang inisialnya layak masuk rencana. Pelajaran ini membahas cara membuat relasi-relasi itu <b>kuat</b>, bukan sekadar ada, karena jaringan luas berisi hubungan yang tipis justru menguras energi, sedangkan beberapa hubungan yang dalam justru menghasilkannya."
        },
        "img": "../../assets/bg/rope-team.jpg",
        "imgPos": "center 45%"
@@ -27264,7 +27264,7 @@ window.MT_LMS['the-map'] = {
        "icon": "users",
        "h": {
         "en": "Bids and the small turns that build trust",
-        "id": "Ajakan dan gerakan-gerakan kecil yang membangun kepercayaan"
+        "id": "Ajakan dan tindakan kecil yang membangun kepercayaan"
        },
        "body": {
         "en": "The psychologist John Gottman describes <b>bids for connection</b>: small attempts to get someone's attention, interest or support (“Mas, lihat deh grafik ini”, a meme in the group, a sigh at the next desk). Each bid gets one of three responses: <b>turning toward</b> (engaging), <b>turning away</b> (not noticing), or <b>turning against</b> (a dismissive reply). Couples and teams that turn toward bids most of the time build trust; repeated turning away erodes it quietly. In a new team, trust is built in seconds, many times a day, long before any “important” conversation. The senior who replies to your question with one helpful line, or the peer who notices you've gone quiet, is turning toward. You can do the same, from day one.",
@@ -27540,7 +27540,7 @@ window.MT_LMS['the-map'] = {
        "icon": "users",
        "h": {
         "en": "Original version · Bids and the small turns that build trust",
-        "id": "Versi awal · Ajakan dan gerakan-gerakan kecil yang membangun kepercayaan"
+        "id": "Versi awal · Ajakan dan tindakan kecil yang membangun kepercayaan"
        },
        "body": {
         "en": "The slides introduced Gottman's <b>bids for connection</b>: small attempts to get someone's attention, interest or support (“Mas, lihat deh grafik ini”, a meme in the group, a sigh at the next desk). Each bid gets one of three responses: <b>turning toward</b> (engaging), <b>turning away</b> (not noticing), or <b>turning against</b> (a dismissive reply). Couples and teams that turn toward bids most of the time build trust; repeated turning away erodes it quietly. In a new team, trust is built in seconds, many times a day, long before any “important” conversation. The senior who replies to your question with one helpful line, or the peer who notices you've gone quiet, is turning toward. You can do the same, from day one.",
@@ -31495,7 +31495,7 @@ window.MT_LMS['the-map'] = {
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.5, where the change comes from technology:",
-      "id": "Tiga hal untuk dibawa ke 5.5, tempat perubahannya datang dari teknologi:"
+      "id": "Tiga hal untuk dibawa ke Pelajaran 5.5, saat perubahannya datang dari teknologi:"
      },
      "takeaways": [
       {
@@ -33413,7 +33413,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Name where your skills are publicly evidenced and where the gaps are.",
-       "id": "Menyebutkan di mana keterampilanmu sudah terbukti secara publik dan di mana celahnya."
+       "id": "Menyebutkan di mana keterampilanmu sudah terbukti secara publik dan di mana kekurangannya."
       },
       {
        "en": "Read your own reaction to a change honestly and choose one action within your control, whether the change is chosen or imposed.",
@@ -33423,11 +33423,11 @@ window.MT_LMS['the-map'] = {
      "takeaways": [
       {
        "en": "Tools expire; the fundamentals beneath them (logic, statistics, writing, domain judgment) compound.",
-       "id": "Alat cepat usang; ilmu dasar di baliknya (logika, statistika, menulis, penilaian di bidangmu) terus berlipat nilainya."
+       "id": "Alat cepat usang; ilmu dasar di baliknya (logika, statistika, menulis, penilaian di bidangmu) makin lama makin bernilai."
       },
       {
        "en": "One hour a week of deliberate learning, logged, beats occasional panic sprints when a new tool trends.",
-       "id": "Satu jam seminggu untuk belajar dengan sengaja, lengkap dengan catatannya, mengalahkan belajar kilat sesekali karena panik setiap ada alat baru yang sedang tren."
+       "id": "Satu jam seminggu untuk belajar dengan sengaja, lengkap dengan catatannya, lebih baik daripada belajar kilat sesekali karena panik setiap ada alat baru yang sedang tren."
       },
       {
        "en": "Skill that is not evidenced publicly is invisible to everyone who could reward it.",
@@ -33645,7 +33645,7 @@ window.MT_LMS['the-map'] = {
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.6, where we look at the change that's moving fastest (AI), task by task:",
-      "id": "Tiga hal untuk dibawa ke 5.6, tempat kita membedah perubahan yang bergerak paling cepat (AI) tugas demi tugas:"
+      "id": "Tiga hal untuk dibawa ke Pelajaran 5.6, saat kita membedah perubahan yang bergerak paling cepat (AI) tugas demi tugas:"
      },
      "tool": {
       "id": "plan",
@@ -36829,7 +36829,7 @@ window.MT_LMS['the-map'] = {
      },
      "takeawaysLead": {
       "en": "Three things to carry into 5.7, where AI sits inside your daily digital system:",
-      "id": "Tiga hal untuk dibawa ke 5.7, tempat AI berada di dalam sistem digital harianmu:"
+      "id": "Tiga hal untuk dibawa ke Pelajaran 5.7, saat AI berada di dalam sistem digital harianmu:"
      },
      "takeaways": [
       {
