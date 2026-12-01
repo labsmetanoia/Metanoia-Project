@@ -20,14 +20,14 @@ Film `map-2-2-the-gap` · The Map 2.2 · collage style, with music and sound eff
 
 ## Bahasa Indonesia (73 s)
 
-- `00:00` Celah itu: bertindak di dalam kendalimu.
-- `00:03` Pukul sepuluh malam. Pesan dari rekan setim: bagianku belum kumulai. Presentasinya besok.
-- `00:09` Jempol Sinta sudah mengetik sesuatu yang tajam.
-- `00:15` Tapi di antara pesan itu dan balasannya ada sebuah celah. Lebarnya kira-kira dua detik.
-- `00:21` Rangsangannya tetap. Ia tidak memilihnya. Celah itu tempat ia memilih. Dan tanggapannya sepenuhnya miliknya. Memegang kendali berarti tidak membiarkan rangsangan menuliskan balasanmu.
-- `00:29` Draf pertamanya: kamu selalu bikin aku ngerjain semuanya. Kalimat itu menyerahkan pena kepadanya. Ia menghapusnya. Draf kedua dimulai dengan aku pilih.
-- `00:38` Bahasamu adalah alat diagnosis langsung. Aku harus, aku disuruh, aku tidak bisa apa-apa: ini tanda-tanda reaktif.
-- `00:46` Aku pilih, aku akan, ini yang bisa kulakukan: ini tanda-tanda memegang kendali. Dengarkan dirimu selama sehari, lalu hitung.
-- `00:54` Esok paginya ia mengerjakan satu hal yang tidak diminta siapa pun: daftar periksa satu halaman untuk proyek kelompok berikutnya. Itulah sebabnya pewawancara meminta contohnya.
-- `01:01` Rangsangannya tetap. Tanggapannya milikmu. Kata-katamu menunjukkan siapa yang memegang pena.
-- `01:08` Sekarang giliranmu. Pilih satu momen menjengkelkan dari minggu ini. Temukan celahnya, lalu tulis ulang balasanmu.
+- `00:00` Jeda: bertindak di dalam kendalimu.
+- `00:03` Pukul sepuluh malam. Masuk pesan dari rekan setim: bagianku belum kukerjakan. Padahal presentasinya besok.
+- `00:09` Jempol Sinta sudah mengetik balasan yang pedas.
+- `00:15` Tetapi di antara pesan itu dan balasannya ada jeda. Lamanya kira-kira dua detik.
+- `00:21` Kejadiannya tidak bisa diubah, dan bukan Sinta yang memilihnya. Di jeda itulah ia memilih. Responsnya sepenuhnya miliknya. Bertanggung jawab berarti tidak membiarkan kejadian yang menentukan balasanmu.
+- `00:29` Draf pertamanya: kamu selalu bikin aku ngerjain semuanya. Kalimat itu menyerahkan pena kepada rekannya. Sinta menghapusnya. Draf kedua dimulai dengan “aku pilih”.
+- `00:38` Bahasamu adalah alat diagnosis yang selalu menyala. Aku terpaksa, aku disuruh, aku tidak bisa berbuat apa-apa: itu tanda-tanda reaktif.
+- `00:46` Aku pilih, aku akan, ini yang bisa kulakukan: itu tanda-tanda orang yang bertanggung jawab. Dengarkan ucapanmu sendiri selama sehari, lalu hitung.
+- `00:55` Esok paginya, Sinta mengerjakan satu hal yang tidak diminta siapa pun: daftar periksa satu halaman untuk proyek kelompok berikutnya. Inisiatif seperti inilah yang contohnya diminta pewawancara.
+- `01:01` Kejadiannya tidak bisa diubah. Responsnya milikmu. Kata-katamu menunjukkan siapa yang memegang pena.
+- `01:08` Sekarang giliranmu. Pilih satu kejadian yang menjengkelkan minggu ini. Temukan jedanya, lalu tulis ulang balasanmu.

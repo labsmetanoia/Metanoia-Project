@@ -20,18 +20,18 @@ Film `map-1-3-not-a-verdict` · The Map 1.3 · collage style, with music and sou
 - `01:14` Kind to the person, ruthless about the data. “I am bad at X” is a full stop. “I have not trained X with a method yet” is a to-do.
 - `01:21` Now it is your turn. Catch one verdict in your own self-talk today, and rewrite it as a method.
 
-## Bahasa Indonesia (85 s)
+## Bahasa Indonesia (86 s)
 
 - `00:00` Bukan vonis: dua keyakinan di balik setiap keterampilan.
-- `00:03` Presentasi pertama Nadia di tempat magang berjalan buruk. Ia kehilangan alur dua kali.
-- `00:09` Malam itu, satu kalimat terus terulang: aku memang payah presentasi. Terdengar seperti fakta. Padahal itu titik. Tidak ada kelanjutannya.
-- `00:15` Vonis tentang diri sendiri tidak menyisakan apa pun untuk dikerjakan. Maka ia mencoretnya: aku belum melatih presentasi dengan metode.
-- `00:24` Sekarang ada langkah berikutnya: latihan dua kali, bersuara, pakai timer.
-- `00:32` Keyakinan kedua menyangkut tenaga. Nadia mencemaskan pasar kerja, anak magang lain, dan penilaian atasannya. Tak satu pun bergerak saat ia dorong.
-- `00:40` Latihannya bergerak. Begitu juga pertanyaan yang ia ajukan.
-- `00:48` Tenaga yang dipakai di dalam kendalimu berlipat. Tenaga yang dipakai untuk sisanya menguap.
-- `00:54` Maka ia latihan dua kali bersama rekan setim dan sebuah timer, lalu mengajukan satu pertanyaan: di bagian mana aku membuatmu bingung?
-- `01:01` Presentasi keduanya belum sempurna. Tapi jelas lebih baik. Kemampuan ternyata sebuah variabel.
-- `01:06` Berikutnya audit pribadimu. Audit itu hanya bekerja di satu setelan: jujur. Artinya tanpa menghukum diri dan tanpa memuji diri.
-- `01:13` Ramah pada orangnya, tegas pada datanya. “Aku payah di X” adalah titik. “Aku belum melatih X dengan metode” adalah daftar kerja.
-- `01:20` Sekarang giliranmu. Tangkap satu vonis dalam omongan batinmu hari ini, lalu tulis ulang menjadi metode.
+- `00:03` Presentasi pertama Nadia di tempat magang berantakan. Dua kali ia lupa mau bicara apa.
+- `00:09` Malam itu, satu kalimat terus terngiang: aku memang payah presentasi. Kalimat itu terdengar seperti fakta. Padahal itu jalan buntu: tidak ada yang bisa dilakukan setelahnya.
+- `00:15` Vonis terhadap diri sendiri tidak menyisakan apa pun untuk dikerjakan. Maka ia mencoretnya dan menulis: aku belum pernah melatih presentasi dengan cara yang benar.
+- `00:24` Sekarang ada langkah berikutnya: berlatih dua kali, dengan suara lantang, pakai timer.
+- `00:32` Keyakinan kedua menyangkut energi. Nadia mencemaskan pasar kerja, anak magang lain, dan penilaian atasannya. Tidak satu pun dari ketiganya berubah, sekeras apa pun ia berusaha.
+- `00:41` Latihannya bisa ia ubah. Begitu juga pertanyaan yang ia ajukan.
+- `00:48` Energi yang kamu pakai untuk hal dalam kendalimu membuahkan hasil. Energi untuk hal lain terbuang percuma.
+- `00:55` Maka ia berlatih dua kali bersama seorang rekan, pakai timer, lalu bertanya: di bagian mana kamu mulai bingung?
+- `01:01` Presentasi keduanya belum sempurna, tetapi jelas lebih baik. Ternyata kemampuan itu bisa berubah.
+- `01:07` Berikutnya adalah audit pribadimu. Audit itu hanya berguna kalau kamu mengisinya dengan jujur: tanpa menghukum diri dan tanpa memoles diri.
+- `01:13` Lembut kepada dirimu, tegas kepada datanya. “Aku payah di X” adalah jalan buntu. “Aku belum melatih X dengan cara yang benar” adalah tugas yang bisa dikerjakan.
+- `01:21` Sekarang giliranmu. Tangkap satu vonis yang kamu ucapkan kepada dirimu sendiri hari ini, lalu ubah menjadi tugas yang bisa dikerjakan.

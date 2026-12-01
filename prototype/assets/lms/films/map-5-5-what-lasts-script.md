@@ -21,15 +21,15 @@ Film `map-5-5-what-lasts` · The Map 5.5 · collage style, with music and sound 
 
 ## Bahasa Indonesia (85 s)
 
-- `00:00` Yang bertahan: dasar-dasar, lingkaran belajar, dan perubahan yang tidak kamu pilih.
-- `00:03` Vina menghabiskan tahun pertamanya untuk menguasai alat pelaporan tim.
-- `00:10` Senin pagi tim mendengar bahwa mulai Maret, sebuah alat AI baru akan menggantikannya.
-- `00:18` Pikiran pertamanya: setahun terbuang. Yang kedua: kita akan digantikan. Belum satu pun yang fakta.
-- `00:25` Lihat apa yang sebenarnya ia pelajari tahun itu. Di atas tanah ada alat-alatnya. Di bawah tanah ada dasar-dasarnya. Alat diganti tiap beberapa tahun. Dasar-dasarnya terbawa terus, dan berlipat.
-- `00:32` Logika, statistika, tulisan yang jernih, dan penilaian tentang bidangnya. Maka untuk apa pun yang kamu pelajari, tanyakan: bagian mana yang bertahan ketika alatnya diganti?
-- `00:41` Agar dasar-dasarnya terus tumbuh, ia menyusun lingkaran kecil. Satu sumber yang ia percaya. Satu proyek kecil. Satu catatan, sebaris tiap minggu. Dan satu jam seminggu yang dijaga.
-- `00:50` Keterampilan yang tak terlihat siapa pun tidak tampak bagi orang yang bisa menghargainya. Maka Vina mendaftar miliknya, dengan bukti publik di samping masing-masing. Presentasi: belum ada. Celah itulah proyek berikutnya.
-- `00:58` Kembali ke hari Senin. Sebelum bereaksi, Vina berhenti sejenak dan memisahkan fakta dari tafsiran. Faktanya satu kalimat: tim akan memakai alat baru mulai Maret. Lalu ia memilih satu tindakan dalam kendalinya: ia minta ikut uji coba.
-- `01:07` Seorang rekan senior berkata sistem baru yang dulu juga gagal. Vina tidak berdebat. Ia bertanya: waktu itu kendalanya di mana? Orang lebih mudah menerima perubahan ketika mereka ikut bersuara.
-- `01:13` Alat kedaluwarsa. Dasar-dasar berlipat. Satu jam tercatat seminggu mengalahkan belajar kilat karena panik.
-- `01:20` Sekarang giliranmu. Sebut satu dasar di bidangmu, dan satu tempat di mana kamu akan menunjukkannya secara terbuka.
+- `00:00` Yang tetap bertahan: ilmu dasar, siklus belajar, dan perubahan yang bukan pilihanmu.
+- `00:03` Vina menghabiskan tahun pertamanya untuk menguasai aplikasi pelaporan yang dipakai timnya.
+- `00:10` Senin pagi, tim mendapat kabar bahwa mulai Maret aplikasi itu akan diganti dengan alat AI yang baru.
+- `00:18` Pikiran pertamanya: setahun terbuang sia-sia. Pikiran keduanya: kita bakal digantikan. Belum satu pun dari keduanya yang merupakan fakta.
+- `00:25` Coba lihat apa yang sebenarnya ia pelajari tahun itu. Yang tampak di permukaan adalah alat-alatnya. Di bawahnya ada ilmu dasar. Alat diganti setiap beberapa tahun. Ilmu dasar tetap terpakai, dan makin lama makin bernilai.
+- `00:32` Logika, statistika, kemampuan menulis dengan jelas, dan pemahaman tentang bidangnya. Jadi, untuk apa pun yang kamu pelajari, tanyakan: bagian mana yang tetap berguna setelah alatnya diganti?
+- `00:41` Supaya ilmu dasarnya terus berkembang, ia menyusun siklus kecil. Satu sumber yang ia percaya. Satu proyek kecil. Satu catatan, sebaris setiap minggu. Dan satu jam per minggu yang ia jaga.
+- `00:50` Keterampilan yang tidak pernah ditunjukkan tidak akan terlihat oleh orang yang bisa menghargainya. Maka Vina menulis daftar keterampilannya, lengkap dengan bukti yang bisa dilihat orang di samping setiap keterampilan. Presentasi: belum ada. Kekosongan itulah proyek berikutnya.
+- `00:58` Kembali ke hari Senin. Sebelum bereaksi, Vina berhenti sejenak dan memisahkan fakta dari tafsiran. Faktanya hanya satu kalimat: mulai Maret, tim akan memakai alat baru. Lalu ia memilih satu tindakan yang ada dalam kendalinya: minta diikutkan dalam uji coba.
+- `01:07` Seorang rekan senior berkata bahwa sistem baru yang dulu pun gagal. Vina tidak membantah. Ia bertanya: waktu itu kendalanya di mana? Orang lebih mudah menerima perubahan kalau pendapatnya ikut didengar.
+- `01:13` Alat cepat usang. Ilmu dasar makin bernilai. Satu jam seminggu yang tercatat lebih berguna daripada belajar kilat karena panik.
+- `01:20` Sekarang giliranmu. Sebutkan satu ilmu dasar di bidangmu, dan satu tempat untuk menunjukkannya kepada orang lain.

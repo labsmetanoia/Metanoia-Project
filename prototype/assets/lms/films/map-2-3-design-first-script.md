@@ -19,13 +19,13 @@ Film `map-2-3-design-first` · The Map 2.3 · collage style, with music and soun
 
 ## Bahasa Indonesia (68 s)
 
-- `00:00` Rancang dulu: karier karena rancangan, bukan tawaran pertama.
-- `00:03` Jumat. Yoga membuka kotak masuknya dan menemukan tawaran kerja. Yang pertama. Ia hampir menerimanya. Bukan karena cocok, tapi karena itu yang datang duluan.
-- `00:10` Satu pertanyaan menghentikannya. Kalimat ini dari naskah siapa?
-- `00:15` Tanpa rancangan, tiga naskah berebut menjalankan karier. Naskah warisan: yang dihormati keluarga. Naskah linimasa: apa pun yang sedang tren. Dan naskah tawaran pertama: siapa pun yang lebih dulu bilang ya.
-- `00:24` Maka ia merancang dulu. Kalimat misi pertamanya menyebut jabatan. Jabatan bukan arah. Versi barunya menyebut kontribusi: aku membantu usaha kecil memahami angka mereka sendiri.
-- `00:32` Misi adalah kompas. Ia butuh penanda pertama: satu hasil, tiga tahun ke depan, dengan empat bagian. Bidang, tingkat, bukti yang bisa dilihat orang lain, dan batas yang tidak mau kamu langgar.
-- `00:41` Hari Senin ia menjawab tawaran itu dengan dua pertanyaan. Apakah saya menangani klien kecil? Saya akan belajar dari siapa?
-- `00:48` Ia mungkin tetap bilang ya. Tapi sekarang ya itu miliknya: arah karena rancangan, bukan karena tawaran pertama.
-- `00:55` Misi menyebut kontribusi, bukan jabatan. Hasil tiga tahun membuatnya bisa direncanakan.
-- `01:03` Sekarang giliranmu. Untuk satu pilihan besar yang kamu hadapi, tanyakan: kalimat ini dari naskah siapa?
+- `00:00` Rancang dulu: karier hasil rancangan, bukan hasil tawaran pertama.
+- `00:03` Jumat. Yoga membuka email dan menemukan tawaran kerja pertamanya. Ia hampir langsung menerima. Bukan karena cocok, melainkan karena tawaran itulah yang datang lebih dulu.
+- `00:10` Satu pertanyaan membuatnya berhenti sejenak. Keputusan ini sebenarnya mengikuti skenario siapa?
+- `00:15` Tanpa rancangan, ada tiga skenario yang berebut mengatur karier. Skenario warisan: apa yang dibanggakan keluarga. Skenario media sosial: apa pun yang sedang ramai. Dan skenario tawaran pertama: siapa pun yang lebih dulu berkata ya.
+- `00:24` Maka ia merancang dulu. Kalimat misi pertamanya menyebut jabatan, padahal jabatan bukan arah. Versi barunya menyebut kontribusi: aku membantu usaha kecil memahami angka usahanya sendiri.
+- `00:32` Misi ibarat kompas, dan kompas perlu patokan pertama: satu target untuk tiga tahun ke depan, dengan empat unsur. Bidang, level, bukti yang bisa dilihat orang lain, dan batasan yang tidak mau kamu langgar.
+- `00:41` Hari Senin, ia membalas tawaran itu dengan dua pertanyaan. Apakah saya akan menangani klien kecil? Saya akan belajar dari siapa?
+- `00:48` Mungkin ia tetap menerima. Tetapi sekarang “ya” itu keputusannya sendiri: arah yang ditentukan rancangan, bukan tawaran pertama.
+- `00:55` Misi menyebutkan kontribusi, bukan jabatan. Target tiga tahun membuatnya bisa direncanakan.
+- `01:03` Sekarang giliranmu. Untuk satu keputusan besar yang sedang kamu hadapi, tanyakan: ini skenario siapa?

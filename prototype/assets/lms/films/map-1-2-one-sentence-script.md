@@ -23,15 +23,15 @@ Film `map-1-2-one-sentence` · The Map 1.2 · collage style, with music and soun
 ## Bahasa Indonesia (84 s)
 
 - `00:00` Satu kalimat: menetapkan niat belajar.
-- `00:03` Setiap Januari, Dimas menulis kalimat yang sama dan menempelkannya di dinding: tahun ini, aku akan lebih jago analisis data.
-- `00:09` Sampai Maret, catatan itu masih di sana. Tak ada lagi yang berubah.
-- `00:15` Masalahnya bukan usahanya. Masalahnya kalimat itu. “Lebih jago” adalah kata sifat. Tak ada yang bisa ia periksa.
-- `00:22` Maka ia mencoretnya. Kalimat barunya punya hasil yang bisa dihitung, dan tanggal: paling lambat 30 Juni, tiga proyek selesai, ditunjukkan ke seorang mentor.
-- `00:31` Berikutnya, waktu. Rencana pertamanya dua jam setiap hari. Bertahan sembilan hari.
-- `00:37` Rencana keduanya lebih kecil: tiga sesi empat puluh menit, dijadwalkan di kalender seperti kelas yang tak bisa ia lewatkan.
-- `00:43` Rencana sederhana yang kamu jalani mengalahkan rencana ambisius yang hanya kamu bayangkan.
-- `00:49` Terakhir, satu sinyal. Setiap Minggu malam, Dimas mengecek satu angka: sesi yang terlaksana minggu ini.
-- `00:55` Tiga dari tiga, lanjutkan. Satu dari tiga, kecilkan rencananya, bukan besarkan rasa bersalahnya.
-- `01:02` Kalau digabung, niat yang bekerja punya empat bagian: hasil yang bisa dihitung, tanggal, jatah waktu mingguan yang bisa kamu jaga, dan satu sinyal yang kamu cek setiap Minggu.
-- `01:11` Niat yang punya angka dan tanggal akan selesai. Niat yang berisi kata sifat akan ditinggalkan.
-- `01:19` Sekarang giliranmu. Tulis satu kalimatmu untuk The Map: hasil, tanggal, jatah mingguan, dan sinyal hari Minggu.
+- `00:03` Setiap Januari, Dimas menulis kalimat yang sama dan menempelkannya di dinding kamar: tahun ini aku harus lebih jago analisis data.
+- `00:09` Sampai Maret, catatan itu masih menempel. Selain itu, tidak ada yang berubah.
+- `00:15` Masalahnya bukan pada usahanya, melainkan pada kalimatnya. “Lebih jago” adalah kata sifat. Tidak ada yang bisa ia periksa dari kalimat itu.
+- `00:22` Maka ia mencoret kalimat itu. Kalimat barunya memuat hasil yang bisa dihitung dan sebuah tanggal: paling lambat 30 Juni, tiga proyek selesai dan ditunjukkan ke seorang mentor.
+- `00:31` Berikutnya, soal waktu. Rencana pertamanya: dua jam setiap hari. Rencana itu hanya bertahan sembilan hari.
+- `00:37` Rencana keduanya lebih kecil: tiga sesi, masing-masing empat puluh menit, tercatat di kalender seperti kuliah yang tidak boleh ia lewatkan.
+- `00:43` Rencana sederhana yang benar-benar kamu jalani lebih berguna daripada rencana ambisius yang hanya ada di kepala.
+- `00:49` Terakhir, satu angka untuk dicek. Setiap Minggu malam, Dimas melihat berapa sesi yang terlaksana minggu itu.
+- `00:55` Tiga dari tiga: lanjutkan. Satu dari tiga: perkecil rencananya, jangan perbesar rasa bersalahnya.
+- `01:03` Kalau digabung, niat yang efektif punya empat bagian: hasil yang bisa dihitung, tanggal, jatah waktu per minggu yang sanggup kamu jaga, dan satu angka yang kamu cek setiap hari Minggu.
+- `01:11` Niat yang punya angka dan tanggal biasanya tuntas. Niat yang hanya berisi kata sifat biasanya terbengkalai.
+- `01:19` Sekarang giliranmu. Tulis satu kalimat niatmu untuk The Map: hasil, tanggal, jatah waktu per minggu, dan cek hari Minggu.

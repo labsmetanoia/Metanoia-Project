@@ -16,14 +16,14 @@ Film `map-4-1-the-point-first` · The Map 4.1 · collage style, with music and s
 - `00:49` What they understood is what you communicated. Put the point first, the journey second.
 - `00:56` Now it is your turn. Take the last important message you sent and score it against the five challenges.
 
-## Bahasa Indonesia (61 s)
+## Bahasa Indonesia (62 s)
 
-- `00:00` Intinya dulu: lima cara sebuah pesan gagal.
-- `00:03` Fajar mengirim kabar yang teliti kepada manajernya: tiga ratus kata, urut sesuai kejadian.
-- `00:09` Ia membaca dua baris lalu membalas: jadi, kita sesuai jadwal?
-- `00:15` Yang ia pahami, itulah yang Fajar sampaikan.
-- `00:22` Sebuah pesan bisa gagal dengan lima cara. Mengubur inti. Kutukan pengetahuan. Salah ketinggian. Monolog. Dan kaku saat genting: lancar dengan teman, kaku ketika penting.
-- `00:31` Di tempat kerja, orang ingin intinya dulu dan perjalanannya kemudian. Maka ia menulis ulang. Intinya, sebabnya, dan keputusan yang ia butuhkan.
-- `00:41` Kamu bisa memeriksa pesan apa pun dengan tiga pertanyaan. Apakah kalimat pertama memuat intinya? Bisakah orang luar yang cerdas mengikutinya tanpa konteksmu? Dan apakah kamu bertanya untuk mengecek apa yang mereka pahami?
-- `00:49` Yang mereka pahami adalah yang kamu sampaikan. Taruh intinya dulu, perjalanannya kemudian.
-- `00:56` Sekarang giliranmu. Ambil pesan penting terakhir yang kamu kirim dan nilai dengan lima tantangan tadi.
+- `00:00` Intinya dulu: lima penyebab pesan gagal sampai.
+- `00:03` Fajar mengirim laporan yang teliti kepada atasannya: tiga ratus kata, disusun menurut urutan kejadian.
+- `00:09` Atasannya hanya membaca dua baris, lalu membalas: jadi, kita sesuai jadwal atau tidak?
+- `00:15` Yang dipahami atasannya, itulah yang Fajar sampaikan.
+- `00:22` Pesan bisa gagal sampai karena lima hal. Intinya terkubur. Kutukan orang yang sudah paham. Tingkat rincian yang keliru. Monolog. Dan kaku di momen penting: lancar di depan teman, kaku saat benar-benar dibutuhkan.
+- `00:31` Di dunia kerja, orang ingin intinya dulu, baru jalan ceritanya. Maka Fajar menulis ulang laporannya: intinya, penyebabnya, dan keputusan yang ia perlukan dari atasannya.
+- `00:41` Kamu bisa memeriksa pesan apa pun dengan tiga pertanyaan. Apakah intinya sudah ada di kalimat pertama? Bisakah orang luar yang cerdas mengikutinya tanpa tahu konteksmu? Apakah kamu bertanya untuk memastikan apa yang mereka tangkap?
+- `00:49` Yang mereka pahami, itulah yang kamu sampaikan. Taruh intinya di depan, baru jalan ceritanya.
+- `00:57` Sekarang giliranmu. Ambil pesan penting terakhir yang kamu kirim, lalu nilai dengan lima tantangan tadi.
