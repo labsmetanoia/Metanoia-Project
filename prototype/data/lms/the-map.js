@@ -27687,7 +27687,7 @@ window.MT_LMS['the-map'] = {
        "icon": "flag",
        "h": {
         "en": "Original version · REACH without a title: psychological safety from the junior seat",
-        "id": "Versi awal · REACH tanpa jabatan: rasa aman psikologis dari kursi junior"
+        "id": "Versi awal · REACH tanpa jabatan: rasa aman psikologis dari posisi junior"
        },
        "body": {
         "en": "The REACH slides are written for anyone on a team, but most examples feature a leader. Here is what each action looks like when you are the intern, the trainee, or the newest member of a kelompok. Research on team learning shows that psychological safety predicts whether people speak up, admit errors and learn. It is built by everyone's behaviour, so juniors who model it change the team faster than they expect.",
@@ -27992,7 +27992,7 @@ window.MT_LMS['the-map'] = {
       {
        "h": {
         "en": "A small act from the junior seat (this week)",
-        "id": "Satu tindakan kecil dari kursi junior (minggu ini)"
+        "id": "Satu tindakan kecil dari posisi junior (minggu ini)"
        },
        "body": {
         "en": "Choose one act from the table above and do it once with your team, class or organisation. Afterwards, note how people responded.",
@@ -28062,7 +28062,7 @@ window.MT_LMS['the-map'] = {
       {
        "h": {
         "en": "Original version · REACH from the junior seat (this week)",
-        "id": "Versi awal · REACH dari kursi junior (minggu ini)"
+        "id": "Versi awal · REACH dari posisi junior (minggu ini)"
        },
        "body": {
         "en": "Choose one REACH action from the table above and do it once with your team, class or organisation. Afterwards, note how people responded.",
@@ -35464,11 +35464,11 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "outcome": {
       "en": "Explain what AI is, map a target job by task exposure, test where AI helps on your own work, verify output with CEK-5, and follow your own rules for integrity, confidentiality, privacy and disclosure.",
-      "id": "Menjelaskan apa itu AI, memetakan pekerjaan incaran berdasarkan paparan tugasnya terhadap AI, menguji di mana AI membantu pekerjaanmu sendiri, memverifikasi hasilnya dengan CEK-5, dan menjalankan aturan pribadimu soal integritas, kerahasiaan, privasi, dan keterbukaan."
+      "id": "Menjelaskan apa itu AI, memetakan pekerjaan incaran berdasarkan seberapa besar AI memengaruhi tugas-tugasnya, menguji di mana AI membantu pekerjaanmu sendiri, memverifikasi hasilnya dengan CEK-5, dan menjalankan aturan pribadimu soal integritas, kerahasiaan, privasi, dan keterbukaan."
      },
      "outcomeDetail": {
       "en": "By the end you can explain five AI basics in plain Bahasa Indonesia, break a target job into tasks and sort them by AI exposure, test where AI helps on your own work, run a five-step verification on any AI output that matters, write clear prompts, and follow personal AI use rules covering integrity, confidentiality, privacy and disclosure.",
-      "id": "Di akhir pelajaran ini, kamu bisa menjelaskan lima dasar AI dalam Bahasa Indonesia yang sederhana, memecah pekerjaan incaran menjadi tugas-tugas dan memilahnya berdasarkan paparan terhadap AI, menguji di mana AI membantu pekerjaanmu sendiri, menjalankan verifikasi lima langkah pada hasil AI apa pun yang penting, menulis prompt yang jelas, dan menjalankan aturan pribadi penggunaan AI yang mencakup integritas, kerahasiaan, privasi, dan keterbukaan."
+      "id": "Di akhir pelajaran ini, kamu bisa menjelaskan lima dasar AI dalam Bahasa Indonesia yang sederhana, memecah pekerjaan incaran menjadi tugas-tugas dan memilahnya berdasarkan seberapa besar pengaruh AI, menguji di mana AI membantu pekerjaanmu sendiri, menjalankan verifikasi lima langkah pada hasil AI apa pun yang penting, menulis prompt yang jelas, dan menjalankan aturan pribadi penggunaan AI yang mencakup integritas, kerahasiaan, privasi, dan keterbukaan."
      },
      "overview": {
       "en": "AI won't replace most jobs whole. It changes the tasks inside them, unevenly and fast. This lesson shows you how to see that clearly for the job you want: what AI actually is, where it helps and where it quietly fails, how to check its work, and the rules that keep your final-year thesis, your employer and other people safe. You'll leave with a task map for your target role and your own AI use rules. The lesson names no specific AI products: capabilities change every few months, and the skill that lasts is judgement.",
@@ -35542,7 +35542,7 @@ window.MT_LMS['the-map'] = {
         "type": "pair",
         "exhibit": {
          "en": "Exhibit 1: The Task Exposure Map",
-         "id": "Gambar 1: Peta Paparan Tugas"
+         "id": "Gambar 1: Peta Tugas dan AI"
         },
         "title": {
          "en": "Sort the tasks of a job, not the job",
@@ -35898,7 +35898,7 @@ window.MT_LMS['the-map'] = {
         "type": "pair",
         "exhibit": {
          "en": "Original version · Exhibit 1: The Task Exposure Map",
-         "id": "Versi awal · Gambar 1: Peta Paparan Tugas"
+         "id": "Versi awal · Gambar 1: Peta Tugas dan AI"
         },
         "title": {
          "en": "Original version · Sort the tasks of a job, not the job",
@@ -36099,7 +36099,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Planner text.</b> (1) Task Exposure Map, frontier test, AI Use Log with CEK-5 and your AI Use Rules. Stored on this device; no AI is called from this page. (2) Frontier test: five tasks · scores (1–5) · Inside / Edge / Outside · two surprises · re-test date",
-         "id": "<b>Teks alat bantu.</b> (1) Peta Paparan Tugas, uji batas kemampuan AI, Log Penggunaan AI dengan CEK-5, dan Aturan Penggunaan AI-mu. Tersimpan di perangkat ini; halaman ini tidak memanggil AI apa pun. (2) Uji batas kemampuan AI: lima tugas · nilai (1–5) · Di dalam / Di tepi / Di luar · dua kejutan · tanggal uji ulang"
+         "id": "<b>Teks alat bantu.</b> (1) Peta Tugas dan AI, uji batas kemampuan AI, Log Penggunaan AI dengan CEK-5, dan Aturan Penggunaan AI-mu. Tersimpan di perangkat ini; halaman ini tidak memanggil AI apa pun. (2) Uji batas kemampuan AI: lima tugas · nilai (1–5) · Di dalam / Di tepi / Di luar · dua kejutan · tanggal uji ulang"
         },
         {
          "en": "<b>Resource kit.</b> (1) Sources behind this lesson. (2) Mollick, Co-Intelligence, ch. 1–3, 5–8: how LLMs work, four principles, the jagged frontier, education and expertise (3) Russell & Norvig, Artificial Intelligence: A Modern Approach, ch. 1, 27 and 28: what AI is, ethics, privacy and fairness",
@@ -36124,11 +36124,11 @@ window.MT_LMS['the-map'] = {
        },
        "strong": {
         "en": "He checks the gates. Allowed? He asks Bu Wulan which AI tool is approved for client data; it's the company's licensed workspace tool. Safe to share? He removes personal columns anyway and works from aggregated delivery figures. Can I check it? Yes, against the spreadsheet. He writes his own three key findings first, then asks the tool for a first draft in formal Indonesian. He runs CEK-5: one percentage is wrong and one sentence assumes a holiday that isn't Indonesian. He fixes both, notes “draft assisted by [approved tool], figures verified” in the file, and logs the use.",
-        "id": "Ia mengecek ketiga pintu. Diizinkan? Ia bertanya kepada Bu Wulan aplikasi AI mana yang disetujui untuk data klien; jawabannya alat di workspace berlisensi milik perusahaan. Aman dibagikan? Ia tetap menghapus kolom-kolom data pribadi dan bekerja dari angka pengiriman yang sudah diagregasi. Bisa kucek? Ya, dengan spreadsheet-nya. Ia menulis tiga temuan utamanya sendiri lebih dulu, lalu meminta alat itu membuat draf pertama dalam bahasa Indonesia formal. Ia menjalankan CEK-5: satu persentase salah dan satu kalimat mengasumsikan hari libur yang bukan hari libur Indonesia. Ia memperbaiki keduanya, menulis \"draf dibantu [alat yang disetujui], angka sudah diverifikasi\" di berkasnya, dan mencatat pemakaiannya."
+        "id": "Ia mengecek ketiga pintu. Diizinkan? Ia bertanya kepada Bu Wulan aplikasi AI mana yang disetujui untuk data klien; jawabannya: aplikasi di workspace berlisensi milik perusahaan. Aman dibagikan? Ia tetap menghapus kolom-kolom data pribadi dan bekerja dengan angka pengiriman yang sudah dijumlahkan. Bisa kucek? Ya, dengan spreadsheet-nya. Ia menulis tiga temuan utamanya sendiri lebih dulu, lalu meminta aplikasi itu membuat draf pertama dalam bahasa Indonesia formal. Ia menjalankan CEK-5: satu persentase salah, dan satu kalimat menganggap sebuah tanggal sebagai hari libur padahal bukan hari libur di Indonesia. Ia memperbaiki keduanya, menulis \"draf dibantu [aplikasi yang disetujui], angka sudah diverifikasi\" di berkasnya, dan mencatat pemakaiannya."
        },
        "why": {
         "en": "The strong version passes all three gates, protects personal data (UU PDP), thinks first, verifies, and discloses. The weak version breaks confidentiality, skips verification, and makes Raka accountable for errors he never checked.",
-        "id": "Versi yang kuat melewati ketiga pintu, melindungi data pribadi (UU PDP), berpikir dulu, memverifikasi, dan terbuka soal pemakaiannya. Versi yang lemah melanggar kerahasiaan, melewatkan verifikasi, dan membuat Raka harus bertanggung jawab atas kesalahan yang tidak pernah ia cek."
+        "id": "Di versi yang kuat, Raka melewati ketiga pintu, melindungi data pribadi (UU PDP), berpikir dulu, memverifikasi, dan terbuka soal pemakaian AI. Di versi yang lemah, ia melanggar kerahasiaan, melewatkan verifikasi, dan harus bertanggung jawab atas kesalahan yang tidak pernah ia cek."
        }
       }
      ],
@@ -36142,15 +36142,15 @@ window.MT_LMS['the-map'] = {
       "body": [
        {
         "en": "Raka's friend Dina is finishing her final-year thesis literature review at 01:00. She asks an AI tool for “five recent local studies on bus ridership”, and gets five neatly formatted citations. She almost pastes them in.",
-        "id": "Dina, teman Raka, sedang menyelesaikan tinjauan pustaka skripsinya jam 01:00. Ia meminta aplikasi AI memberinya \"lima penelitian lokal terbaru tentang jumlah penumpang bus\", dan mendapat lima sitasi yang formatnya rapi. Ia hampir saja menempelkannya."
+        "id": "Dina, teman Raka, sedang menyelesaikan tinjauan pustaka skripsinya pada pukul 01:00. Ia meminta aplikasi AI memberinya \"lima penelitian lokal terbaru tentang jumlah penumpang bus\", dan mendapat lima sitasi dengan format yang rapi. Ia hampir saja menyalinnya."
        },
        {
         "en": "Raka, fresh from this lesson, sends her the CEK-5 card. She checks each reference in Google Scholar and the Garuda portal. Two don't exist. One exists but says the opposite of the AI's summary. Two are real and relevant.",
-        "id": "Raka, yang baru selesai mempelajari pelajaran ini, mengirimkan kartu CEK-5 kepadanya. Dina mengecek setiap referensi di Google Scholar dan portal Garuda. Dua tidak ada. Satu ada, tetapi isinya bertolak belakang dengan ringkasan AI. Dua lainnya nyata dan relevan."
+        "id": "Raka, yang baru selesai mempelajari pelajaran ini, mengirimkan kartu CEK-5 kepadanya. Dina mengecek setiap referensi di Google Scholar dan portal Garuda. Dua referensi tidak ada. Satu ada, tetapi isinya bertolak belakang dengan ringkasan AI. Dua lainnya benar-benar ada dan relevan."
        },
        {
         "en": "She uses those two, reads them properly, and writes a note in her process log. At her sidang, the examiner asks about one of them. She has read it, so she can answer.",
-        "id": "Ia memakai kedua referensi itu, membacanya dengan benar, dan menulis catatan di log prosesnya. Saat sidang, penguji bertanya tentang salah satunya. Ia sudah membacanya, jadi ia bisa menjawab."
+        "id": "Ia memakai kedua referensi itu, membacanya sampai paham, dan mencatatnya di log prosesnya. Saat sidang, penguji bertanya tentang salah satunya. Karena sudah membacanya, ia bisa menjawab."
        }
       ]
      },
@@ -36162,11 +36162,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Pick a target role and read 2–3 real Indonesian job ads. Extract at least 12 tasks and, in the plan section below, mark each task's category and importance. Choose three skill bets: one human-led skill, one verification-critical AI-assisted task to master, and one AI-literacy skill.",
-        "id": "Pilih satu peran incaran dan baca 2–3 lowongan kerja sungguhan di Indonesia. Ambil setidaknya 12 tugas, lalu di bagian rencana di bawah, tandai kategori dan tingkat kepentingan setiap tugas. Pilih tiga taruhan keterampilan: satu keterampilan yang dipimpin manusia, satu tugas berbantuan AI yang verifikasinya krusial untuk kamu kuasai, dan satu keterampilan literasi AI."
+        "id": "Pilih satu peran incaran dan baca 2–3 lowongan kerja sungguhan di Indonesia. Ambil setidaknya 12 tugas, lalu di bagian rencana di bawah, tandai kategori dan tingkat kepentingan setiap tugas. Pilih tiga taruhan keterampilan: satu keterampilan yang dipimpin manusia, satu tugas berbantuan AI yang verifikasinya harus kamu kuasai, dan satu keterampilan literasi AI."
        },
        "debrief": {
         "en": "Look at the AI-assisted column. These are the tasks where your value is judgement plus checking. Recruiters increasingly want proof of both, so put one of them in your 90-day sprint (5.5).",
-        "id": "Perhatikan kolom tugas yang dibantu AI. Di sanalah nilaimu berupa penilaian ditambah pengecekan. Perekrut makin ingin melihat bukti keduanya, jadi masukkan salah satunya ke sprint 90 harimu (5.5)."
+        "id": "Perhatikan kolom tugas yang dibantu AI. Di kolom itu, nilaimu terletak pada pertimbangan dan pengecekan. Perekrut makin ingin melihat bukti keduanya, jadi masukkan salah satunya ke sprint 90 harimu (Pelajaran 5.5)."
        }
       },
       {
@@ -36176,11 +36176,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Choose five of your mapped tasks that you can judge yourself. Run each through an AI tool twice, score each output 1–5, and mark Inside, Edge or Outside. Note two surprises.",
-        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Jalankan masing-masing dua kali lewat aplikasi AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkan."
+        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Kerjakan masing-masing dua kali dengan aplikasi AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkanmu."
        },
        "debrief": {
         "en": "Surprises are the point. Most people find AI better than expected at one thing and worse at something that looked easier. Set a reminder to re-test in three months.",
-        "id": "Justru kejutan itulah intinya. Sebagian besar orang mendapati AI lebih bagus dari dugaan di satu hal dan lebih buruk di hal yang tampak lebih mudah. Pasang pengingat untuk menguji ulang tiga bulan lagi."
+        "id": "Hal yang mengejutkan itulah intinya. Kebanyakan orang mendapati bahwa AI lebih bagus dari dugaan di satu hal, dan lebih buruk di hal lain yang tampak lebih mudah. Pasang pengingat untuk menguji ulang tiga bulan lagi."
        }
       },
       {
@@ -36194,7 +36194,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "If you found zero errors, check again more carefully, or try a more specific local topic. Errors cluster in references, numbers and local details. That's where your checking should concentrate.",
-        "id": "Kalau kamu tidak menemukan satu kesalahan pun, cek lagi dengan lebih teliti, atau coba topik lokal yang lebih spesifik. Kesalahan menumpuk di referensi, angka, dan detail lokal. Di sanalah pengecekanmu sebaiknya dipusatkan."
+        "id": "Kalau kamu tidak menemukan satu kesalahan pun, cek lagi dengan lebih teliti, atau coba topik lokal yang lebih spesifik. Kesalahan paling banyak muncul pada referensi, angka, dan detail lokal. Pusatkan pengecekanmu di sana."
        }
       },
       {
@@ -36208,7 +36208,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Rules you write yourself are rules you'll remember under deadline pressure. Review them when you start any new course, internship or job.",
-        "id": "Aturan yang kamu tulis sendiri adalah aturan yang akan kamu ingat saat dikejar tenggat. Tinjau lagi setiap kali kamu memulai mata kuliah, magang, atau pekerjaan baru."
+        "id": "Aturan yang kamu tulis sendiri adalah aturan yang kamu ingat saat dikejar tenggat. Tinjau lagi setiap kali kamu memulai mata kuliah, magang, atau pekerjaan baru."
        }
       },
       {
@@ -36218,11 +36218,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Choose five of your mapped tasks that you can judge yourself. Run each through an AI tool twice, score each output 1–5, and mark Inside, Edge or Outside. Note two surprises.",
-        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Jalankan masing-masing dua kali lewat aplikasi AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkan."
+        "id": "Pilih lima tugas dari petamu yang bisa kamu nilai sendiri. Kerjakan masing-masing dua kali dengan aplikasi AI, beri nilai 1–5 untuk setiap hasil, lalu tandai Di dalam, Di tepi, atau Di luar. Catat dua hal yang mengejutkanmu."
        },
        "debrief": {
         "en": "Surprises are the point. Most people find AI better than expected at one thing and worse at something that looked easier. Set a reminder to re-test in three months.",
-        "id": "Justru kejutan itulah intinya. Sebagian besar orang mendapati AI lebih bagus dari dugaan di satu hal dan lebih buruk di hal yang tampak lebih mudah. Pasang pengingat untuk menguji ulang tiga bulan lagi."
+        "id": "Hal yang mengejutkan itulah intinya. Kebanyakan orang mendapati bahwa AI lebih bagus dari dugaan di satu hal, dan lebih buruk di hal lain yang tampak lebih mudah. Pasang pengingat untuk menguji ulang tiga bulan lagi."
        }
       }
      ],
@@ -36302,7 +36302,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "Confident, plausible output that is false: invented facts or references.",
-        "id": "Hasil yang disampaikan dengan yakin dan terdengar masuk akal tetapi salah: fakta atau referensi karangan."
+        "id": "Hasil yang disampaikan dengan yakin dan terdengar masuk akal, tetapi salah: fakta atau referensi yang dikarang."
        }
       },
       {
@@ -36312,7 +36312,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The uneven boundary between tasks AI does well and tasks it quietly fails at.",
-        "id": "Batas tidak rata antara tugas yang dikerjakan AI dengan baik dan tugas yang diam-diam gagal dikerjakannya."
+        "id": "Batas yang tidak rata antara tugas yang dikerjakan AI dengan baik dan tugas yang gagal dikerjakannya tanpa terlihat."
        }
       },
       {
@@ -36328,11 +36328,11 @@ window.MT_LMS['the-map'] = {
       {
        "term": {
         "en": "task exposure",
-        "id": "paparan tugas"
+        "id": "pengaruh AI pada tugas"
        },
        "def": {
         "en": "How much a task is affected by AI: do, assist, or human-led.",
-        "id": "Seberapa besar sebuah tugas dipengaruhi AI: dikerjakan, dibantu, atau dipimpin manusia."
+        "id": "Seberapa besar AI memengaruhi sebuah tugas: bisa dikerjakan AI, dibantu AI, atau dipimpin manusia."
        }
       },
       {
@@ -36362,7 +36362,7 @@ window.MT_LMS['the-map'] = {
        },
        "def": {
         "en": "The uneven boundary between tasks AI does well and tasks it quietly fails at.",
-        "id": "Batas tidak rata antara tugas yang dikerjakan AI dengan baik dan tugas yang diam-diam gagal dikerjakannya."
+        "id": "Batas yang tidak rata antara tugas yang dikerjakan AI dengan baik dan tugas yang gagal dikerjakannya tanpa terlihat."
        }
       }
      ],
@@ -36370,7 +36370,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Dina asks an AI tool for five journal articles supporting her hypothesis and gets five well-formatted citations. What should she do first?",
-        "id": "Dina meminta aplikasi AI memberinya lima artikel jurnal yang mendukung hipotesisnya dan mendapat lima sitasi yang formatnya rapi. Apa yang sebaiknya ia lakukan lebih dulu?"
+        "id": "Dina meminta aplikasi AI memberinya lima artikel jurnal yang mendukung hipotesisnya, dan mendapat lima sitasi dengan format yang rapi. Apa yang sebaiknya ia lakukan lebih dulu?"
        },
        "options": [
         {
@@ -36393,7 +36393,7 @@ window.MT_LMS['the-map'] = {
        "correct": 2,
        "why": {
         "en": "Models generate plausible text and can invent references; their self-checks can rationalise errors.",
-        "id": "Model menghasilkan teks yang masuk akal dan bisa mengarang referensi; pengecekan oleh model itu sendiri bisa membenarkan kesalahan."
+        "id": "Model menghasilkan teks yang terdengar masuk akal dan bisa mengarang referensi; kalau diminta mengecek dirinya sendiri, model bisa membenarkan kesalahannya."
        }
       },
       {
@@ -36408,7 +36408,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "AI mainly changes tasks within jobs; systems such as regulation and trust slow full replacement",
-         "id": "AI terutama mengubah tugas di dalam pekerjaan; sistem seperti regulasi dan kepercayaan memperlambat penggantian penuh"
+         "id": "AI terutama mengubah tugas di dalam pekerjaan; hal-hal seperti regulasi dan kepercayaan memperlambat penggantian seluruh pekerjaan"
         },
         {
          "en": "AI affects only low-paid manual jobs",
@@ -36428,7 +36428,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "At your internship you're asked to summarise a client contract quickly. There's no stated AI policy. Best action?",
-        "id": "Di tempat magang, kamu diminta meringkas kontrak klien dengan cepat. Tidak ada kebijakan AI yang tertulis. Tindakan terbaiknya?"
+        "id": "Di tempat magang, kamu diminta meringkas kontrak klien dengan cepat. Tidak ada kebijakan AI yang tertulis. Apa tindakan terbaiknya?"
        },
        "options": [
         {
@@ -36437,7 +36437,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Ask your supervisor whether, and which, AI tool is approved for client documents first",
-         "id": "Tanyakan dulu kepada atasanmu apakah boleh memakai AI, dan alat mana yang disetujui untuk dokumen klien"
+         "id": "Tanyakan dulu kepada atasanmu apakah boleh memakai AI, dan aplikasi mana yang disetujui untuk dokumen klien"
         },
         {
          "en": "Delete the client name, then paste it anywhere",
@@ -36457,7 +36457,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "A lecturer says a detector flagged your self-written essay as “80% AI”. Best response?",
-        "id": "Seorang dosen bilang detektor menandai esai yang kamu tulis sendiri sebagai \"80% AI\". Tanggapan terbaiknya?"
+        "id": "Seorang dosen mengatakan bahwa detektor menandai esai yang kamu tulis sendiri sebagai \"80% AI\". Apa tanggapan terbaiknya?"
        },
        "options": [
         {
@@ -36515,7 +36515,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "An AI screening tool rates candidates from certain regions lower, although region isn't an input. Most likely explanation?",
-        "id": "Sebuah aplikasi AI penyaring kandidat memberi nilai lebih rendah kepada kandidat dari daerah tertentu, padahal daerah tidak dimasukkan sebagai data. Penjelasan yang paling mungkin?"
+        "id": "Sebuah aplikasi AI penyaring kandidat memberi nilai lebih rendah kepada kandidat dari daerah tertentu, padahal daerah tidak dimasukkan sebagai data. Apa penjelasan yang paling mungkin?"
        },
        "options": [
         {
@@ -36538,7 +36538,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Fairness through unawareness fails; run swap tests and keep human review.",
-        "id": "\"Adil karena tidak tahu\" tidak berhasil; jalankan uji tukar dan pertahankan tinjauan oleh manusia."
+        "id": "\"Adil karena tidak tahu\" tidak berhasil; jalankan uji tukar dan tetap libatkan manusia untuk meninjau hasilnya."
        }
       }
      ],
@@ -36551,7 +36551,7 @@ window.MT_LMS['the-map'] = {
       },
       "body": {
        "en": "Task Exposure Map, edge test, AI Use Log with CEK-5 and your AI Use Rules. Stored on this device; no AI is called from this page.",
-       "id": "Peta Paparan Tugas, uji batas kemampuan AI, Log Penggunaan AI dengan CEK-5, dan Aturan Penggunaan AI-mu. Tersimpan di perangkat ini; halaman ini tidak memanggil AI apa pun."
+       "id": "Peta Tugas dan AI, uji batas kemampuan AI, Log Penggunaan AI dengan CEK-5, dan Aturan Penggunaan AI-mu. Tersimpan di perangkat ini; halaman ini tidak memanggil AI apa pun."
       },
       "sections": [
        {
@@ -36593,7 +36593,7 @@ window.MT_LMS['the-map'] = {
           "id": "bets",
           "label": {
            "en": "Three skill bets: one human-led · one verification-critical AI-assisted · one AI-literacy",
-           "id": "Tiga taruhan keterampilan: satu dipimpin manusia · satu dibantu AI yang verifikasinya krusial · satu literasi AI"
+           "id": "Tiga taruhan keterampilan: satu dipimpin manusia · satu dibantu AI yang verifikasinya harus kukuasai · satu literasi AI"
           },
           "hint": {
            "en": "",
@@ -36621,7 +36621,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 12 Oct · meeting agenda draft · yes (approved tool) · yes · noted in file · one wrong date",
-           "id": "mis. 12 Okt · draf agenda rapat · ya (alat yang disetujui) · ya · dicatat di berkas · satu tanggal salah"
+           "id": "mis. 12 Okt · draf agenda rapat · ya (aplikasi yang disetujui) · ya · dicatat di berkas · satu tanggal salah"
           },
           "rows": 4
          },
@@ -36633,7 +36633,7 @@ window.MT_LMS['the-map'] = {
           },
           "hint": {
            "en": "e.g. 1) check the RPS before any graded use · 2) approved tool only at work · 3) never other people's personal data · 4) one disclosure line in every file · 5) 10 minutes of my own outline first",
-           "id": "mis. 1) cek RPS sebelum memakai AI untuk tugas yang dinilai · 2) di tempat kerja hanya alat yang disetujui · 3) tidak pernah data pribadi orang lain · 4) satu kalimat keterbukaan di setiap berkas · 5) 10 menit kerangka sendiri lebih dulu"
+           "id": "mis. 1) cek RPS sebelum memakai AI untuk tugas yang dinilai · 2) di tempat kerja hanya aplikasi yang disetujui · 3) tidak pernah mengunggah data pribadi orang lain · 4) satu kalimat keterbukaan di setiap berkas · 5) 10 menit menulis kerangka sendiri lebih dulu"
           },
           "rows": 5
          }
@@ -36648,7 +36648,7 @@ window.MT_LMS['the-map'] = {
       },
       "lead": {
        "en": "Cards, templates and scripts. Everything stays on your device; nothing here calls an AI.",
-       "id": "Kartu, templat, dan naskah. Semuanya tersimpan di perangkatmu; tidak ada yang memanggil AI di sini."
+       "id": "Kartu, templat, dan contoh kalimat. Semuanya tersimpan di perangkatmu; tidak ada yang memanggil AI di sini."
       },
       "items": [
        {
@@ -39006,7 +39006,7 @@ window.MT_LMS['the-map'] = {
      "placeholder": false,
      "overview": {
       "en": "A working professional's digital toolkit has five stations: capture, calendar, files, focus, and a professional inbox. This lesson sets up each one in under an hour in total, using free tools you already have, then drills the habits that keep them running.",
-      "id": "Perangkat digital seorang profesional punya lima pos: penampung, kalender, berkas, fokus, dan kotak masuk profesional. Pelajaran ini menyiapkan masing-masing dalam waktu kurang dari satu jam secara keseluruhan, dengan alat gratis yang sudah kamu punya, lalu melatih kebiasaan yang membuat semuanya terus berjalan."
+      "id": "Perangkat kerja digital seorang profesional terdiri atas lima pos: penampung, kalender, berkas, fokus, dan kotak masuk profesional. Pelajaran ini membantumu menyiapkan kelimanya dalam waktu kurang dari satu jam, dengan aplikasi gratis yang sudah kamu punya, lalu melatih kebiasaan yang membuat semuanya terus berjalan."
      },
      "objectives": [
       {
@@ -39015,7 +39015,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Make the calendar the single source of truth for time, including important-not-urgent blocks.",
-       "id": "Menjadikan kalender satu-satunya sumber kebenaran soal waktu, termasuk blok penting-tapi-tidak-mendesak."
+       "id": "Menjadikan kalender satu-satunya acuan soal waktu, termasuk blok untuk hal yang penting tetapi tidak mendesak."
       },
       {
        "en": "Set up file hygiene and a distraction-resistant focus configuration.",
@@ -39023,13 +39023,13 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Hold a weekly review and run focus blocks sized to your current capacity, with AI placed inside your stations under your own rules.",
-       "id": "Menjalankan tinjauan mingguan dan blok fokus yang disesuaikan dengan kapasitasmu saat ini, dengan AI ditempatkan di dalam pos-posmu sesuai aturanmu sendiri."
+       "id": "Menjalankan tinjauan mingguan dan blok fokus yang disesuaikan dengan kemampuanmu saat ini, dengan AI ditempatkan di dalam pos-posmu sesuai aturanmu sendiri."
       }
      ],
      "takeaways": [
       {
        "en": "The system's job is to be trusted: one capture point, processed daily, is what lets your brain stop rehearsing commitments.",
-       "id": "Tugas sistem ini adalah untuk dipercaya: satu titik penampung yang diolah setiap hari itulah yang membuat otakmu berhenti terus mengingat-ingat komitmen."
+       "id": "Sebuah sistem harus bisa dipercaya: satu tempat penampung yang diolah setiap hari membuat otakmu berhenti mengingat-ingat semua janji."
       },
       {
        "en": "If it is not in the calendar, it is not real; if it is, defend it.",
@@ -39041,11 +39041,11 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Train focus like fitness: start with the block length you can actually hold, then add five minutes a week.",
-       "id": "Latih fokus seperti melatih kebugaran: mulai dari panjang blok yang benar-benar bisa kamu jalani, lalu tambah lima menit setiap minggu."
+       "id": "Latih fokus seperti melatih kebugaran: mulai dari durasi yang sanggup kamu jalani, lalu tambah lima menit seminggu."
       },
       {
        "en": "The weekly review is where the system, your energy and your relationships meet. Twenty minutes, every week.",
-       "id": "Tinjauan mingguan adalah tempat sistem, energi, dan relasimu bertemu. Dua puluh menit, setiap minggu."
+       "id": "Tinjauan mingguan menghubungkan sistem, energi, dan relasimu. Dua puluh menit, setiap minggu."
       }
      ],
      "sections": [
@@ -39057,7 +39057,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "<b>Capture:</b> one notes app inbox where every task, promise and idea lands within ten seconds of arriving, processed into the calendar or a list every evening. <b>Calendar:</b> classes, deadlines, important-not-urgent blocks, and travel time between them; anything with a date lives here, nowhere else. <b>Files:</b> one cloud root with a shallow, predictable structure (Career/CV, Career/Applications, Uni/Semester-6, Projects/x) and filenames that sort: 2026-08-cv-dataanalyst-v3. <b>Focus:</b> notifications off by default with a small allowlist of humans, phone physically away during blocks, one site-blocker profile for deep work. <b>Professional inbox:</b> an email address that would look fine on a CV, checked twice daily at set times rather than continuously.",
-        "id": "<b>Penampung:</b> satu kotak masuk di aplikasi catatan tempat setiap tugas, janji, dan ide mendarat dalam sepuluh detik sejak muncul, lalu diolah ke kalender atau daftar setiap malam. <b>Kalender:</b> jadwal kuliah, tenggat, blok penting-tapi-tidak-mendesak, dan waktu perjalanan di antaranya; apa pun yang punya tanggal tinggal di sini, tidak di tempat lain. <b>Berkas:</b> satu folder utama di cloud dengan struktur yang dangkal dan mudah ditebak (Career/CV, Career/Applications, Uni/Semester-6, Projects/x) dan nama berkas yang bisa diurutkan: 2026-08-cv-dataanalyst-v3. <b>Fokus:</b> notifikasi mati secara bawaan dengan daftar kecil orang yang boleh menghubungi, ponsel disimpan jauh secara fisik selama blok fokus, dan satu profil pemblokir situs untuk kerja mendalam. <b>Kotak masuk profesional:</b> alamat email yang pantas dicantumkan di CV, dicek dua kali sehari di jam yang sudah ditentukan, bukan terus-menerus."
+        "id": "<b>Penampung:</b> satu tempat di aplikasi catatan untuk mencatat setiap tugas, janji, dan ide dalam sepuluh detik sejak muncul, lalu dipindahkan ke kalender atau daftar tugas setiap malam. <b>Kalender:</b> jadwal kuliah, tenggat, blok untuk hal yang penting tetapi tidak mendesak, dan waktu perjalanan; semua yang punya tanggal dicatat di sini, tidak di tempat lain. <b>Berkas:</b> satu folder utama di cloud dengan struktur yang sederhana dan mudah ditebak (Career/CV, Career/Applications, Uni/Semester-6, Projects/x) dan nama berkas yang bisa diurutkan: 2026-08-cv-dataanalyst-v3. <b>Fokus:</b> notifikasi dimatikan, kecuali dari beberapa orang yang kamu tentukan; ponsel dijauhkan selama blok fokus; dan satu profil pemblokir situs untuk kerja yang butuh konsentrasi. <b>Kotak masuk profesional:</b> alamat email yang pantas dicantumkan di CV, dicek dua kali sehari pada jam yang sudah ditentukan, bukan terus-menerus."
        }
       },
       {
@@ -39068,26 +39068,26 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The <i>Focus</i> station sets up the environment. This section is about the work done inside it. Studies of expert performers find the same pattern again and again: they work in blocks of concentrated effort, rarely hold intense concentration much beyond about two hours, and take real breaks between blocks. <b>How to run a block:</b> (1) Write one concrete objective (“draft 300 words of Section 2.3”, not “work on final-year thesis”). (2) Put the phone out of sight, in a bag, another room or a library locker. Face-down on the desk is weaker. (3) Run a timer. (4) Take a real break: water, a short walk, a stretch. Not a feed. (5) Log your output and effort (1–10).",
-        "id": "Pos <i>Fokus</i> menyiapkan lingkungannya. Bagian ini membahas pekerjaan yang dilakukan di dalamnya. Penelitian tentang para ahli berulang kali menemukan pola yang sama: mereka bekerja dalam blok-blok usaha yang terkonsentrasi, jarang mempertahankan konsentrasi tinggi lebih lama dari sekitar dua jam, dan mengambil jeda yang sungguhan di antara blok. <b>Cara menjalankan satu blok:</b> (1) Tulis satu sasaran yang konkret (\"menulis draf 300 kata untuk Subbab 2.3\", bukan \"mengerjakan skripsi\"). (2) Simpan ponsel di luar pandangan: di dalam tas, di ruangan lain, atau di loker perpustakaan. Ditelungkupkan di meja kurang ampuh. (3) Nyalakan pengatur waktu. (4) Ambil jeda yang sungguhan: minum air, jalan sebentar, peregangan. Bukan menggulir media sosial. (5) Catat hasil dan usahamu (1–10)."
+        "id": "Pos <i>Fokus</i> menyiapkan lingkungannya. Bagian ini membahas cara bekerja di dalamnya. Penelitian tentang para ahli berulang kali menemukan pola yang sama: mereka bekerja dalam blok-blok dengan konsentrasi penuh, jarang bisa mempertahankan konsentrasi tinggi lebih dari sekitar dua jam, dan benar-benar beristirahat di antara blok. <b>Cara menjalankan satu blok:</b> (1) Tulis satu sasaran yang konkret (\"menulis draf 300 kata untuk Subbab 2.3\", bukan \"mengerjakan skripsi\"). (2) Simpan ponsel di tempat yang tidak terlihat: di dalam tas, di ruangan lain, atau di loker perpustakaan. Menelungkupkannya di meja kurang ampuh. (3) Nyalakan pengatur waktu. (4) Ambil jeda sungguhan: minum air, jalan sebentar, peregangan, bukan menggulir media sosial. (5) Catat hasilnya dan seberapa berat usahanya (1–10)."
        },
        "bullets": [
         {
          "en": "<b>Size it to your real capacity.</b> If you can currently hold 15 minutes, start at 15–25 and add five minutes a week when you complete 80% of your blocks. Starting with 90-minute blocks is like starting a running plan with a marathon (5.1). Cap it at about four or five deep blocks a day.",
-         "id": "<b>Sesuaikan dengan kapasitasmu yang sebenarnya.</b> Kalau saat ini kamu bisa bertahan 15 menit, mulailah dari 15–25 menit dan tambahkan lima menit setiap minggu ketika kamu berhasil menyelesaikan 80% blokmu. Memulai dengan blok 90 menit sama seperti memulai program lari dengan maraton (5.1). Batasi sekitar empat atau lima blok kerja mendalam sehari."
+         "id": "<b>Sesuaikan dengan kemampuanmu yang sebenarnya.</b> Kalau saat ini kamu sanggup fokus 15 menit, mulailah dari 15–25 menit dan tambah lima menit setiap minggu kalau kamu berhasil menyelesaikan 80% blokmu. Memulai dengan blok 90 menit sama seperti memulai program lari dengan maraton (Pelajaran 5.1). Batasi sekitar empat atau lima blok kerja mendalam sehari."
         },
         {
          "en": "<b>Put hard work in your alert hours.</b> For three days, rate your alertness 1–5 every two hours. Then put deep blocks in your peaks and admin in your troughs. Larks and owls are both real. Don't copy a CEO's 4:30 a.m. routine if you're an owl.",
-         "id": "<b>Taruh pekerjaan berat di jam-jam paling segarmu.</b> Selama tiga hari, beri nilai kesegaranmu 1–5 setiap dua jam. Lalu taruh blok kerja mendalam di jam puncakmu dan urusan administrasi di jam-jam lesu. Tipe pagi dan tipe malam sama-sama nyata. Jangan meniru rutinitas jam 4.30 pagi seorang CEO kalau kamu tipe malam."
+         "id": "<b>Kerjakan tugas berat pada jam ketika kamu paling segar.</b> Selama tiga hari, beri nilai kesegaranmu 1–5 setiap dua jam. Lalu jadwalkan blok kerja mendalam pada jam puncakmu, dan urusan administrasi pada jam lesumu. Ada orang yang lebih segar di pagi hari, ada yang di malam hari; keduanya wajar. Jangan meniru rutinitas jam 4.30 pagi seorang CEO kalau kamu lebih segar di malam hari."
         },
         {
          "en": "<b>Single-task.</b> Switching between tasks has real costs. During a block, close everything that isn't the task.",
-         "id": "<b>Kerjakan satu hal.</b> Berpindah-pindah tugas punya biaya yang nyata. Selama satu blok, tutup semua yang bukan tugas itu."
+         "id": "<b>Kerjakan satu hal.</b> Berpindah-pindah tugas menguras waktu dan tenaga. Selama satu blok, tutup semua yang bukan tugas itu."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the principle of concentrated blocks with real breaks is well supported; the precise durations are practitioner estimates. The research on a phone's mere presence is mixed, but the habit is cheap and harmless.</i>",
-         "id": "<i>Catatan bukti: prinsip blok konsentrasi dengan jeda yang sungguhan didukung dengan baik; durasi tepatnya adalah perkiraan para praktisi. Penelitian tentang pengaruh sekadar keberadaan ponsel masih beragam, tetapi kebiasaan ini murah dan tidak merugikan.</i>"
+         "id": "<i>Catatan bukti: prinsip blok konsentrasi dengan jeda sungguhan didukung bukti yang kuat; durasi persisnya adalah perkiraan para praktisi. Hasil penelitian tentang pengaruh keberadaan ponsel di dekatmu masih beragam, tetapi kebiasaan ini murah dan tidak merugikan.</i>"
         }
        ]
       },
@@ -39099,12 +39099,12 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "The five stations need maintenance. The evening process from the Capture station handles the daily part (capture into calendar or list). The weekly review is the 20-minute version that also connects the rest of Module 5. <b>The 20-minute weekly review:</b> (1) <b>Clear (5 min):</b> empty capture, chats and screenshots into calendar or list; archive finished files. (2) <b>Look back (5 min):</b> what got done; focus blocks completed; energy score this week (5.1); cool-down days (5.2). (3) <b>Look ahead (7 min):</b> deadlines for the next two weeks. Plan the shape of the week: hard days, easy days and one off-block (the stretch-and-recover cycle). Book focus blocks in your peak hours. Book one relationship action (5.3) and one learning-loop hour (5.5). (4) <b>Adjust (3 min):</b> if something keeps slipping, shrink it, delegate it, or decide it's not a priority. Don't keep scheduling it to fail.",
-        "id": "Kelima pos itu butuh perawatan. Proses malam hari dari pos Penampung menangani bagian hariannya (memindahkan isi penampung ke kalender atau daftar). Tinjauan mingguan adalah versi 20 menit yang juga menghubungkan bagian-bagian lain dari Modul 5. <b>Tinjauan mingguan 20 menit:</b> (1) <b>Bersihkan (5 menit):</b> kosongkan penampung, chat, dan tangkapan layar ke kalender atau daftar; arsipkan berkas yang sudah selesai. (2) <b>Lihat ke belakang (5 menit):</b> apa yang sudah selesai; blok fokus yang berhasil dijalankan; skor energi minggu ini (5.1); hari-hari pendinginan (5.2). (3) <b>Lihat ke depan (7 menit):</b> tenggat dua minggu ke depan. Rencanakan bentuk minggunya: hari berat, hari ringan, dan satu blok libur (siklus dorong-pulih). Jadwalkan blok fokus di jam puncakmu. Jadwalkan satu tindakan relasi (5.3) dan satu jam siklus belajar (5.5). (4) <b>Sesuaikan (3 menit):</b> kalau ada yang terus tergelincir, kecilkan, delegasikan, atau putuskan bahwa itu bukan prioritas. Jangan terus menjadwalkannya hanya untuk gagal lagi."
+        "id": "Kelima pos itu perlu dirawat. Rutinitas malam di pos Penampung mengurus bagian hariannya (memindahkan isi penampung ke kalender atau daftar tugas). Tinjauan mingguan adalah versi 20 menit yang sekaligus menghubungkan bagian lain di Modul 5. <b>Tinjauan mingguan 20 menit:</b> (1) <b>Bersihkan (5 menit):</b> pindahkan isi penampung, chat, dan tangkapan layar ke kalender atau daftar tugas; arsipkan berkas yang sudah selesai. (2) <b>Lihat ke belakang (5 menit):</b> apa yang sudah selesai; blok fokus yang berhasil dijalankan; skor energi minggu ini (Pelajaran 5.1); berapa hari kamu melakukan pendinginan (Pelajaran 5.2). (3) <b>Lihat ke depan (7 menit):</b> tenggat dua minggu ke depan. Rencanakan pola minggumu: hari berat, hari ringan, dan satu blok libur (siklus dorong-pulih). Jadwalkan blok fokus pada jam puncakmu. Jadwalkan satu tindakan untuk menjaga relasi (Pelajaran 5.3) dan satu jam siklus belajar (Pelajaran 5.5). (4) <b>Sesuaikan (3 menit):</b> kalau ada yang terus tertunda, perkecil, serahkan kepada orang lain, atau putuskan bahwa itu bukan prioritas. Jangan terus menjadwalkannya hanya untuk gagal lagi."
        },
        "after": [
         {
          "en": "<b>When:</b> the same slot every week (for example, Sunday 19:00 or Friday 16:30), with the phone away.",
-         "id": "<b>Kapan:</b> di slot yang sama setiap minggu (misalnya Minggu 19:00 atau Jumat 16:30), dengan ponsel disimpan jauh."
+         "id": "<b>Kapan:</b> pada waktu yang sama setiap minggu (misalnya Minggu 19:00 atau Jumat 16:30), dengan ponsel dijauhkan."
         }
        ]
       },
@@ -39116,7 +39116,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "A tool is not a goal. AI is not a station. It is a helper inside each station, under the three gates and CEK-5 from Lesson 5.6.",
-        "id": "Alat bukanlah tujuan. AI bukan sebuah pos. AI adalah pembantu di dalam setiap pos, di bawah tiga pintu dan CEK-5 dari Pelajaran 5.6."
+        "id": "Aplikasi bukanlah tujuan. AI bukan sebuah pos. AI adalah pembantu di dalam setiap pos, dan tetap tunduk pada tiga pintu dan CEK-5 dari Pelajaran 5.6."
        },
        "table": {
         "cols": [
@@ -39183,7 +39183,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Quiz you at the end of a block; explain a concept you're stuck on after your timed struggle",
-           "id": "Mengujimu di akhir blok; menjelaskan konsep yang membuatmu mentok setelah waktu bergulatmu habis"
+           "id": "Mengujimu di akhir blok; menjelaskan konsep yang masih membuatmu buntu setelah kamu berusaha sendiri"
           },
           {
            "en": "Think first; use it as a tutor, not a ghostwriter",
@@ -39201,7 +39201,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Read every word before sending; no client data in consumer tools; disclose where required",
-           "id": "Baca setiap kata sebelum mengirim; tanpa data klien di alat konsumen; ungkapkan pemakaiannya bila diwajibkan"
+           "id": "Baca setiap kata sebelum mengirim; jangan masukkan data klien ke aplikasi umum; ungkapkan pemakaiannya kalau diwajibkan"
           }
          ]
         ],
@@ -39210,7 +39210,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Log it.</b> The AI Use Log (5.6) records each meaningful use: the task, whether policy was checked, whether CEK-5 was run, and whether use was disclosed. It also builds the record you may need for a final-year thesis supervisor or an internship review.",
-         "id": "<b>Catat.</b> Log Penggunaan AI (5.6) merekam setiap pemakaian yang berarti: tugasnya, apakah kebijakan sudah dicek, apakah CEK-5 sudah dijalankan, dan apakah pemakaiannya sudah diungkapkan. Log ini juga membangun catatan yang mungkin kamu perlukan untuk dosen pembimbing skripsi atau evaluasi magang."
+         "id": "<b>Catat.</b> Log Penggunaan AI (Pelajaran 5.6) mencatat setiap pemakaian yang penting: tugasnya, apakah kebijakan sudah dicek, apakah CEK-5 sudah dijalankan, dan apakah pemakaiannya sudah diungkapkan. Log ini sekaligus menjadi catatan yang mungkin kamu perlukan untuk dosen pembimbing skripsi atau evaluasi magang."
         }
        ]
       },
@@ -39222,24 +39222,24 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Many recommendation and notification systems are built to maximise the time you spend on them, not your long-term interest. Your settings can do some of the protecting today.",
-        "id": "Banyak sistem rekomendasi dan notifikasi dibangun untuk memaksimalkan waktu yang kamu habiskan di dalamnya, bukan kepentingan jangka panjangmu. Pengaturan ponselmu bisa melakukan sebagian perlindungan itu sejak hari ini."
+        "id": "Banyak sistem rekomendasi dan notifikasi dirancang supaya kamu menghabiskan waktu selama mungkin di dalamnya, bukan demi kepentingan jangka panjangmu. Pengaturan ponselmu bisa memberi sebagian perlindungan itu mulai hari ini."
        },
        "bullets": [
         {
          "en": "<b>Notifications off by default</b>, with a small allowlist of humans (already in the Focus station). Group chats muted except for named mentions.",
-         "id": "<b>Notifikasi mati secara bawaan</b>, dengan daftar kecil orang yang boleh menghubungi (sudah ada di pos Fokus). Grup chat dibisukan kecuali kalau namamu disebut."
+         "id": "<b>Notifikasi dimatikan</b>, kecuali dari beberapa orang yang kamu tentukan (sudah ada di pos Fokus). Grup chat dibisukan kecuali kalau namamu disebut."
         },
         {
          "en": "<b>A wind-down boundary.</b> No screens in bed; a physical alarm clock (5.1). Phone charging outside the room if possible.",
-         "id": "<b>Batas sebelum tidur.</b> Tanpa layar di tempat tidur; pakai jam weker (5.1). Isi daya ponsel di luar kamar kalau memungkinkan."
+         "id": "<b>Batas sebelum tidur.</b> Tidak ada layar di tempat tidur; pakai jam weker (Pelajaran 5.1). Isi daya ponsel di luar kamar kalau memungkinkan."
         },
         {
          "en": "<b>Comparison audit.</b> For one week, after each LinkedIn or Instagram session, note whether your attention went to the score: comparing yourself with others, or worrying about how things will turn out (5.2's attention map). Mute the five accounts that most reliably take you there. Replace one scroll a day with a toward action: message one person in your network, or spend 20 minutes on your portfolio.",
-         "id": "<b>Audit perbandingan.</b> Selama satu minggu, setiap selesai membuka LinkedIn atau Instagram, catat apakah perhatianmu pindah ke skor: membandingkan diri dengan orang lain, atau mengkhawatirkan hasil akhirnya (peta perhatian di 5.2). Bisukan lima akun yang paling sering membawamu ke sana. Ganti satu sesi menggulir per hari dengan satu tindakan ke arah nilaimu: kirim pesan ke satu orang di jaringanmu, atau habiskan 20 menit untuk portofoliomu."
+         "id": "<b>Audit membanding-bandingkan.</b> Selama satu minggu, setiap selesai membuka LinkedIn atau Instagram, catat apakah perhatianmu berpindah ke skor: membandingkan diri dengan orang lain, atau mengkhawatirkan hasil (peta perhatian di Pelajaran 5.2). Bisukan lima akun yang paling sering membuatmu begitu. Ganti satu sesi menggulir per hari dengan satu tindakan yang sesuai dengan nilaimu: kirim pesan ke satu orang di jaringanmu, atau luangkan 20 menit untuk portofoliomu."
         },
         {
          "en": "<b>WhatsApp group hygiene.</b> Use numbered replies for decisions (5.4), batch your group reading into your two inbox times, and leave or mute groups that no longer serve you, politely.",
-         "id": "<b>Kebersihan grup WhatsApp.</b> Pakai balasan bernomor untuk keputusan (5.4), kumpulkan waktu membaca grup ke dua jam cek kotak masuk, dan keluar atau bisukan grup yang sudah tidak berguna bagimu, dengan sopan."
+         "id": "<b>Tertib di grup WhatsApp.</b> Pakai balasan bernomor untuk keputusan (Pelajaran 5.4), baca grup hanya pada dua jam cek kotak masukmu, dan keluar dari atau bisukan grup yang sudah tidak berguna bagimu, dengan sopan."
         }
        ]
       },
@@ -39251,7 +39251,7 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "(1) <b>Turn on two-factor authentication</b> for email, cloud storage, banking and LinkedIn. (2) <b>Use a password manager</b>, or at least unique passwords for email and banking. (3) <b>Back up</b> the Career and Uni folders (3 copies, 2 places, 1 offline or another account). (4) <b>Recognise phishing and job scams.</b> Watch for urgency, requests for fees, requests for your ID (national ID card), OTP codes or bank details over chat, and offers that seem too good. Verify through a second channel. (5) <b>On shared devices</b> (warnet, campus lab, a family laptop), use a private window and log out. (6) <b>Low-data habits.</b> Download large files on Wi-Fi, set cloud sync to “Wi-Fi only”, and use offline-capable notes.",
-        "id": "(1) <b>Aktifkan autentikasi dua faktor</b> untuk email, penyimpanan cloud, perbankan, dan LinkedIn. (2) <b>Pakai pengelola kata sandi</b>, atau setidaknya kata sandi yang berbeda untuk email dan perbankan. (3) <b>Cadangkan</b> folder Career dan Uni (3 salinan, 2 tempat, 1 offline atau di akun lain). (4) <b>Kenali phishing dan penipuan lowongan kerja.</b> Waspadai desakan, permintaan biaya, permintaan KTP, kode OTP, atau data rekening lewat chat, dan tawaran yang terlalu bagus untuk jadi kenyataan. Verifikasi lewat saluran kedua. (5) <b>Di perangkat bersama</b> (warnet, lab kampus, laptop keluarga), pakai jendela pribadi dan keluar dari akun. (6) <b>Kebiasaan hemat kuota.</b> Unduh berkas besar saat terhubung Wi-Fi, atur sinkronisasi cloud ke \"hanya Wi-Fi\", dan pakai aplikasi catatan yang bisa dipakai offline."
+        "id": "(1) <b>Aktifkan autentikasi dua faktor</b> untuk email, penyimpanan cloud, perbankan, dan LinkedIn. (2) <b>Pakai pengelola kata sandi</b>, atau setidaknya kata sandi yang berbeda untuk email dan perbankan. (3) <b>Cadangkan</b> folder Career dan Uni (3 salinan, 2 tempat, 1 offline atau di akun lain). (4) <b>Kenali phishing dan penipuan lowongan kerja.</b> Waspadai desakan, permintaan biaya, permintaan KTP, kode OTP, atau data rekening lewat chat, dan tawaran yang terlalu bagus untuk dipercaya. Verifikasi lewat saluran kedua. (5) <b>Di perangkat bersama</b> (warnet, lab kampus, laptop keluarga), pakai jendela pribadi dan keluar dari akun. (6) <b>Kebiasaan hemat kuota.</b> Unduh berkas besar saat terhubung Wi-Fi, atur sinkronisasi cloud ke \"hanya Wi-Fi\", dan pakai aplikasi catatan yang bisa dipakai offline."
        }
       },
       {
@@ -39267,21 +39267,21 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Size it to your real capacity.</b> If you can currently hold 15 minutes, start at 15–25 and add five minutes a week when you complete 80% of your blocks. Starting with 90-minute blocks is like starting a running plan with a marathon (5.1). Cap it at about four or five deep blocks a day.",
-         "id": "<b>Sesuaikan dengan kapasitasmu yang sebenarnya.</b> Kalau saat ini kamu bisa bertahan 15 menit, mulailah dari 15–25 menit dan tambahkan lima menit setiap minggu ketika kamu berhasil menyelesaikan 80% blokmu. Memulai dengan blok 90 menit sama seperti memulai program lari dengan maraton (5.1). Batasi sekitar empat atau lima blok kerja mendalam sehari."
+         "id": "<b>Sesuaikan dengan kemampuanmu yang sebenarnya.</b> Kalau saat ini kamu sanggup fokus 15 menit, mulailah dari 15–25 menit dan tambah lima menit setiap minggu kalau kamu berhasil menyelesaikan 80% blokmu. Memulai dengan blok 90 menit sama seperti memulai program lari dengan maraton (Pelajaran 5.1). Batasi sekitar empat atau lima blok kerja mendalam sehari."
         },
         {
          "en": "<b>Put hard work in your alert hours.</b> For three days, rate your alertness 1–5 every two hours. Then put deep blocks in your peaks and admin in your troughs. Larks and owls are both real. Don't copy a CEO's 4:30 a.m. routine if you're an owl.",
-         "id": "<b>Taruh pekerjaan berat di jam-jam paling segarmu.</b> Selama tiga hari, beri nilai kesegaranmu 1–5 setiap dua jam. Lalu taruh blok kerja mendalam di jam puncakmu dan urusan administrasi di jam-jam lesu. Tipe pagi dan tipe malam sama-sama nyata. Jangan meniru rutinitas jam 4.30 pagi seorang CEO kalau kamu tipe malam."
+         "id": "<b>Kerjakan tugas berat pada jam ketika kamu paling segar.</b> Selama tiga hari, beri nilai kesegaranmu 1–5 setiap dua jam. Lalu jadwalkan blok kerja mendalam pada jam puncakmu, dan urusan administrasi pada jam lesumu. Ada orang yang lebih segar di pagi hari, ada yang di malam hari; keduanya wajar. Jangan meniru rutinitas jam 4.30 pagi seorang CEO kalau kamu lebih segar di malam hari."
         },
         {
          "en": "<b>Single-task.</b> Switching between tasks has real costs. During a block, close everything that isn't the task.",
-         "id": "<b>Kerjakan satu hal.</b> Berpindah-pindah tugas punya biaya yang nyata. Selama satu blok, tutup semua yang bukan tugas itu."
+         "id": "<b>Kerjakan satu hal.</b> Berpindah-pindah tugas menguras waktu dan tenaga. Selama satu blok, tutup semua yang bukan tugas itu."
         }
        ],
        "after": [
         {
          "en": "<i>Evidence note: the principle of concentrated blocks with real breaks is well supported; the precise durations are practitioner estimates. The research on a phone's mere presence is mixed, but the habit is cheap and harmless.</i>",
-         "id": "<i>Catatan bukti: prinsip blok konsentrasi dengan jeda yang sungguhan didukung dengan baik; durasi tepatnya adalah perkiraan para praktisi. Penelitian tentang pengaruh sekadar keberadaan ponsel masih beragam, tetapi kebiasaan ini murah dan tidak merugikan.</i>"
+         "id": "<i>Catatan bukti: prinsip blok konsentrasi dengan jeda sungguhan didukung bukti yang kuat; durasi persisnya adalah perkiraan para praktisi. Hasil penelitian tentang pengaruh keberadaan ponsel di dekatmu masih beragam, tetapi kebiasaan ini murah dan tidak merugikan.</i>"
         }
        ]
       },
@@ -39298,7 +39298,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>When:</b> the same slot every week (for example, Sunday 19:00 or Friday 16:30), with the phone away.",
-         "id": "<b>Kapan:</b> di slot yang sama setiap minggu (misalnya Minggu 19:00 atau Jumat 16:30), dengan ponsel disimpan jauh."
+         "id": "<b>Kapan:</b> pada waktu yang sama setiap minggu (misalnya Minggu 19:00 atau Jumat 16:30), dengan ponsel dijauhkan."
         }
        ]
       },
@@ -39377,7 +39377,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Quiz you at the end of a block; explain a concept you're stuck on after your timed struggle",
-           "id": "Mengujimu di akhir blok; menjelaskan konsep yang membuatmu mentok setelah waktu bergulatmu habis"
+           "id": "Mengujimu di akhir blok; menjelaskan konsep yang masih membuatmu buntu setelah kamu berusaha sendiri"
           },
           {
            "en": "Think first; use it as a tutor, not a ghostwriter",
@@ -39395,7 +39395,7 @@ window.MT_LMS['the-map'] = {
           },
           {
            "en": "Read every word before sending; no client data in consumer tools; disclose where required",
-           "id": "Baca setiap kata sebelum mengirim; tanpa data klien di alat konsumen; ungkapkan pemakaiannya bila diwajibkan"
+           "id": "Baca setiap kata sebelum mengirim; jangan masukkan data klien ke aplikasi umum; ungkapkan pemakaiannya kalau diwajibkan"
           }
          ]
         ],
@@ -39404,7 +39404,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Log it.</b> The AI Use Log (5.6) records each meaningful use: the task, whether policy was checked, whether CEK-5 was run, and whether use was disclosed. It also builds the record you may need for a final-year thesis supervisor or an internship review.",
-         "id": "<b>Catat.</b> Log Penggunaan AI (5.6) merekam setiap pemakaian yang berarti: tugasnya, apakah kebijakan sudah dicek, apakah CEK-5 sudah dijalankan, dan apakah pemakaiannya sudah diungkapkan. Log ini juga membangun catatan yang mungkin kamu perlukan untuk dosen pembimbing skripsi atau evaluasi magang."
+         "id": "<b>Catat.</b> Log Penggunaan AI (Pelajaran 5.6) mencatat setiap pemakaian yang penting: tugasnya, apakah kebijakan sudah dicek, apakah CEK-5 sudah dijalankan, dan apakah pemakaiannya sudah diungkapkan. Log ini sekaligus menjadi catatan yang mungkin kamu perlukan untuk dosen pembimbing skripsi atau evaluasi magang."
         }
        ]
       },
@@ -39421,11 +39421,11 @@ window.MT_LMS['the-map'] = {
        "bullets": [
         {
          "en": "<b>Notifications off by default</b>, with a small allowlist of humans (already in the Focus station). Group chats muted except for named mentions.",
-         "id": "<b>Notifikasi mati secara bawaan</b>, dengan daftar kecil orang yang boleh menghubungi (sudah ada di pos Fokus). Grup chat dibisukan kecuali kalau namamu disebut."
+         "id": "<b>Notifikasi dimatikan</b>, kecuali dari beberapa orang yang kamu tentukan (sudah ada di pos Fokus). Grup chat dibisukan kecuali kalau namamu disebut."
         },
         {
          "en": "<b>A wind-down boundary.</b> No screens in bed; a physical alarm clock (5.1). Phone charging outside the room if possible.",
-         "id": "<b>Batas sebelum tidur.</b> Tanpa layar di tempat tidur; pakai jam weker (5.1). Isi daya ponsel di luar kamar kalau memungkinkan."
+         "id": "<b>Batas sebelum tidur.</b> Tidak ada layar di tempat tidur; pakai jam weker (Pelajaran 5.1). Isi daya ponsel di luar kamar kalau memungkinkan."
         },
         {
          "en": "<b>Comparison audit.</b> For one week, after each LinkedIn or Instagram session, note whether your attention went orange (comparing yourself to others) or red (worrying about outcomes) (5.2's Focus Circle). Mute the five accounts that most reliably take you there. Replace one scroll a day with a toward action: message one person in your network, or spend 20 minutes on your portfolio.",
@@ -39433,7 +39433,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "<b>WhatsApp group hygiene.</b> Use numbered replies for decisions (5.4), batch your group reading into your two inbox times, and leave or mute groups that no longer serve you, politely.",
-         "id": "<b>Kebersihan grup WhatsApp.</b> Pakai balasan bernomor untuk keputusan (5.4), kumpulkan waktu membaca grup ke dua jam cek kotak masuk, dan keluar atau bisukan grup yang sudah tidak berguna bagimu, dengan sopan."
+         "id": "<b>Tertib di grup WhatsApp.</b> Pakai balasan bernomor untuk keputusan (Pelajaran 5.4), baca grup hanya pada dua jam cek kotak masukmu, dan keluar dari atau bisukan grup yang sudah tidak berguna bagimu, dengan sopan."
         }
        ]
       },
@@ -39450,7 +39450,7 @@ window.MT_LMS['the-map'] = {
        "after": [
         {
          "en": "<b>Scenario.</b> On Monday he messages Bu Wulan: “Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.” That is Reframe from REACH (5.3), from the junior seat.",
-         "id": "<b>Skenario.</b> Hari Senin ia mengirim pesan kepada Bu Wulan: \"Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.\" Itulah mengubah cara pandang terhadap kesalahan dari REACH (5.3), dari kursi junior."
+         "id": "<b>Skenario.</b> Hari Senin ia mengirim pesan kepada Bu Wulan: \"Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.\" Itulah mengubah cara pandang terhadap kesalahan dari REACH (5.3), dari posisi junior."
         },
         {
          "en": "<b>Planner text.</b> This week's review: cleared? · done / blocks / battery / cycle days · next two weeks' shape · relationship action · learning hour · what I'll shrink",
@@ -39471,11 +39471,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Create the capture inbox; move every floating commitment from your head, chats and screenshots into it; then transfer everything dated into the calendar, including next week's two important-not-urgent blocks. Reveal the debrief when done.",
-        "id": "Buat kotak masuk penampung; pindahkan setiap komitmen yang masih mengambang di kepala, chat, dan tangkapan layarmu ke sana; lalu pindahkan semua yang bertanggal ke kalender, termasuk dua blok penting-tapi-tidak-mendesak untuk minggu depan. Buka pembahasannya setelah selesai."
+        "id": "Buat penampung; pindahkan ke sana setiap janji dan tugas yang masih tersimpan di kepala, chat, dan tangkapan layarmu; lalu pindahkan semua yang punya tanggal ke kalender, termasuk dua blok untuk hal yang penting tetapi tidak mendesak minggu depan. Buka pembahasannya setelah selesai."
        },
        "debrief": {
         "en": "The uncomfortable part is the first sweep: most people find 20–40 floating commitments and feel the exact moment their background anxiety drops. That relief is the system working. The brain stops using working memory as a to-do list. The maintenance cost is one five-minute evening process; the failure mode is capturing into three places, which recreates the distrust the system exists to remove.",
-        "id": "Bagian yang tidak nyaman adalah sapuan pertamanya: kebanyakan orang menemukan 20–40 komitmen yang mengambang dan merasakan saat yang tepat ketika kecemasan di latar belakang pikirannya turun. Rasa lega itu tanda sistemnya bekerja. Otak berhenti memakai daya ingat jangka pendek sebagai daftar tugas. Biaya perawatannya hanya satu proses malam lima menit; kegagalannya terjadi ketika kamu menampung di tiga tempat, yang menghidupkan lagi rasa tidak percaya yang ingin dihapus sistem ini."
+        "id": "Bagian yang tidak nyaman adalah pengumpulan pertama: kebanyakan orang menemukan 20–40 janji dan tugas yang belum tercatat, dan merasakan kecemasan di latar belakang pikirannya mereda saat itu juga. Rasa lega itu tanda sistemnya bekerja: otak berhenti memakai daya ingat jangka pendek sebagai daftar tugas. Perawatannya hanya rutinitas malam lima menit. Sistem ini gagal kalau kamu menampung di tiga tempat, karena rasa tidak percaya yang ingin dihilangkan sistem ini muncul lagi."
        }
       },
       {
@@ -39485,11 +39485,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Build the folder skeleton, rename your five most-used files to the dated convention, then configure focus: notifications off, human allowlist, one blocker profile. Reveal when done.",
-        "id": "Buat kerangka foldernya, ganti nama lima berkas yang paling sering kamu pakai dengan format bertanggal, lalu atur fokusnya: notifikasi mati, daftar orang yang boleh menghubungi, satu profil pemblokir. Buka pembahasannya setelah selesai."
+        "id": "Buat kerangka foldernya, ganti nama lima berkas yang paling sering kamu pakai dengan format bertanggal, lalu atur fokusnya: notifikasi dimatikan, daftar orang yang tetap boleh menghubungi, satu profil pemblokir. Buka pembahasannya setelah selesai."
        },
        "debrief": {
         "en": "File hygiene pays at exactly two moments: the interview where you need last year's project in ten seconds, and the application deadline where you need cv-v3, not cv-final-final-REAL. The focus configuration does more of the heavy lifting than it appears to: environment design removes hundreds of daily micro-decisions, and each removed decision is willpower saved for actual work.",
-        "id": "Kerapian berkas terbayar tepat di dua momen: wawancara ketika kamu harus menemukan proyek tahun lalu dalam sepuluh detik, dan tenggat lamaran ketika kamu butuh cv-v3, bukan cv-final-final-BENERAN. Pengaturan fokus justru memikul beban yang lebih berat dari kelihatannya: merancang lingkungan menghapus ratusan keputusan kecil setiap hari, dan setiap keputusan yang terhapus berarti tekad yang tersimpan untuk pekerjaan yang sebenarnya."
+        "id": "Kerapian berkas terasa manfaatnya di dua momen: saat wawancara, ketika kamu harus menemukan proyek tahun lalu dalam sepuluh detik, dan saat tenggat lamaran, ketika kamu butuh cv-v3, bukan cv-final-final-BENERAN. Pengaturan fokus lebih besar pengaruhnya daripada kelihatannya: lingkungan yang sudah diatur menghapus ratusan keputusan kecil setiap hari, dan setiap keputusan yang terhapus berarti tenaga yang tersimpan untuk pekerjaan yang sebenarnya."
        }
       },
       {
@@ -39503,7 +39503,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "Recruiters meet your digital surface before they meet you. The bar is modest (name-based address, clear photo, signature with name, degree and phone), but missing it is disproportionately expensive because it is read as a preview of your work habits. Batched inbox times are the deeper win: continuous checking fragments attention all day for a message volume that two sessions handle in twenty minutes.",
-        "id": "Perekrut melihat wajah digitalmu sebelum bertemu denganmu. Standarnya sederhana (alamat email berbasis nama, foto yang jelas, tanda tangan berisi nama, gelar, dan nomor telepon), tetapi tidak memenuhinya bisa sangat merugikan karena dianggap gambaran awal kebiasaan kerjamu. Jam cek kotak masuk yang dikumpulkan adalah keuntungan yang lebih dalam: mengecek terus-menerus memecah perhatian sepanjang hari untuk jumlah pesan yang bisa diselesaikan dalam dua sesi selama dua puluh menit."
+        "id": "Perekrut melihat jejak digitalmu sebelum bertemu denganmu. Standarnya sederhana (alamat email berbasis nama, foto yang jelas, tanda tangan berisi nama, gelar, dan nomor telepon), tetapi kalau tidak terpenuhi kerugiannya besar, karena itu dianggap gambaran awal kebiasaan kerjamu. Manfaat yang lebih besar datang dari jam cek kotak masuk yang tetap: mengecek terus-menerus memecah perhatian sepanjang hari, padahal semua pesannya bisa diselesaikan dalam dua sesi dua puluh menit."
        }
       },
       {
@@ -39513,11 +39513,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Rate your alertness every two hours for three days, set your starting block length honestly, and book this week's blocks in your peaks in the plan section below. Add five minutes when you complete 80% of your blocks.",
-        "id": "Beri nilai kesegaranmu setiap dua jam selama tiga hari, tetapkan panjang blok awalmu dengan jujur, lalu jadwalkan blok-blok minggu ini di jam puncakmu di bagian rencana di bawah. Tambahkan lima menit ketika kamu berhasil menyelesaikan 80% blokmu."
+        "id": "Beri nilai kesegaranmu setiap dua jam selama tiga hari, tentukan durasi blok awalmu dengan jujur, lalu jadwalkan blok-blok minggu ini pada jam puncakmu di bagian rencana di bawah. Tambah lima menit kalau kamu berhasil menyelesaikan 80% blokmu."
        },
        "debrief": {
         "en": "Most people overestimate their starting block length by about double. Starting where you are is what makes the next five minutes possible.",
-        "id": "Kebanyakan orang menaksir panjang blok awalnya sekitar dua kali lipat dari kenyataan. Mulai dari posisimu yang sebenarnya itulah yang membuat tambahan lima menit berikutnya mungkin dicapai."
+        "id": "Kebanyakan orang memperkirakan durasi blok awalnya dua kali lebih panjang dari kenyataan. Dengan memulai dari kemampuanmu yang sebenarnya, tambahan lima menit berikutnya menjadi mungkin."
        }
       },
       {
@@ -39527,11 +39527,11 @@ window.MT_LMS['the-map'] = {
        },
        "body": {
         "en": "Run the four-part review using the card in the resource kit. Pull in your energy reading (5.1), cool-down days (5.2), your chosen relationship action (5.3) and learning-loop hour (5.5), and write the result in the plan section below.",
-        "id": "Jalankan tinjauan empat bagian dengan kartu di perlengkapan. Masukkan catatan energi (5.1), hari-hari pendinginan (5.2), tindakan relasi yang kamu pilih (5.3), dan jam siklus belajar (5.5), lalu tulis hasilnya di bagian rencana di bawah."
+        "id": "Jalankan tinjauan empat bagian dengan kartu di perlengkapan. Masukkan catatan energi (Pelajaran 5.1), jumlah hari pendinginan (5.2), tindakan untuk relasi yang kamu pilih (5.3), dan jam siklus belajar (5.5), lalu tulis hasilnya di bagian rencana di bawah."
        },
        "debrief": {
         "en": "The review often shows that the week was planned for a version of you with a full battery. Plan for the real one. Shrink, but never to zero.",
-        "id": "Tinjauan ini sering menunjukkan bahwa minggumu direncanakan untuk versi dirimu yang baterainya penuh. Rencanakan untuk versi yang sebenarnya. Kecilkan, tetapi jangan pernah sampai nol."
+        "id": "Tinjauan ini sering menunjukkan bahwa minggumu direncanakan untuk dirimu yang sedang penuh tenaga. Rencanakan untuk dirimu yang sebenarnya. Perkecil, tetapi jangan pernah sampai nol."
        }
       },
       {
@@ -39545,7 +39545,7 @@ window.MT_LMS['the-map'] = {
        },
        "debrief": {
         "en": "The review often shows that the week was planned for a version of you with a full battery. Plan for the real one. Shrink, but never to zero.",
-        "id": "Tinjauan ini sering menunjukkan bahwa minggumu direncanakan untuk versi dirimu yang baterainya penuh. Rencanakan untuk versi yang sebenarnya. Kecilkan, tetapi jangan pernah sampai nol."
+        "id": "Tinjauan ini sering menunjukkan bahwa minggumu direncanakan untuk dirimu yang sedang penuh tenaga. Rencanakan untuk dirimu yang sebenarnya. Perkecil, tetapi jangan pernah sampai nol."
        }
       }
      ],
@@ -39558,7 +39558,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Any notes app plus any calendar wins if processed daily. Switching tools is procrastination wearing a productivity costume.",
-         "id": "Aplikasi catatan apa pun ditambah kalender apa pun akan berhasil kalau diolah setiap hari. Gonta-ganti alat adalah menunda pekerjaan yang menyamar sebagai produktivitas."
+         "id": "Aplikasi catatan apa pun ditambah kalender apa pun akan berhasil kalau diolah setiap hari. Gonta-ganti aplikasi adalah menunda pekerjaan yang terlihat seperti produktif."
         }
        },
        {
@@ -39578,7 +39578,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Busy weeks are what the system is for. Shrink the evening process to two minutes, never to zero.",
-         "id": "Minggu yang sibuk justru menjadi alasan sistem ini ada. Kecilkan proses malamnya menjadi dua menit, jangan pernah sampai nol."
+         "id": "Justru untuk minggu yang sibuk sistem ini dibuat. Perkecil rutinitas malamnya menjadi dua menit, jangan pernah sampai nol."
         }
        },
        {
@@ -39608,7 +39608,7 @@ window.MT_LMS['the-map'] = {
         },
         "fix": {
          "en": "Busy weeks are what it's for; do the 5-minute “clear” step at minimum.",
-         "id": "Minggu yang sibuk justru menjadi alasan tinjauan ini ada; setidaknya jalankan langkah \"bersihkan\" 5 menit."
+         "id": "Justru untuk minggu yang sibuk tinjauan ini dibuat; setidaknya jalankan langkah \"bersihkan\" 5 menit."
         }
        },
        {
@@ -39627,7 +39627,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "Why does the lesson insist on a single capture point rather than notes scattered across apps?",
-        "id": "Kenapa pelajaran ini menekankan satu titik penampung, bukan catatan yang tersebar di berbagai aplikasi?"
+        "id": "Kenapa pelajaran ini menekankan satu tempat penampung, bukan catatan yang tersebar di berbagai aplikasi?"
        },
        "options": [
         {
@@ -39636,7 +39636,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Because the brain only releases a commitment when it trusts the place it was written will be seen again",
-         "id": "Karena otak baru melepaskan sebuah komitmen ketika ia percaya tempat komitmen itu ditulis akan dilihat lagi"
+         "id": "Karena otak baru mau melepaskan sebuah janji kalau ia percaya catatannya akan dilihat lagi"
         },
         {
          "en": "Because backups are easier from one app",
@@ -39646,7 +39646,7 @@ window.MT_LMS['the-map'] = {
        "correct": 1,
        "why": {
         "en": "Scattered capture recreates distrust, so the brain keeps rehearsing tasks: the exact load the system exists to remove.",
-        "id": "Penampung yang tersebar menghidupkan lagi rasa tidak percaya, sehingga otak terus mengingat-ingat tugas: tepat beban yang ingin dihapus oleh sistem ini."
+        "id": "Penampung yang tersebar memunculkan lagi rasa tidak percaya, sehingga otak terus mengingat-ingat tugas: justru beban itulah yang ingin dihilangkan sistem ini."
        }
       },
       {
@@ -39661,7 +39661,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Start at 20–25 minutes and add five minutes a week when you complete most blocks",
-         "id": "Mulai dari 20–25 menit dan tambah lima menit setiap minggu ketika kamu berhasil menyelesaikan sebagian besar blok"
+         "id": "Mulai dari 20–25 menit dan tambah lima menit setiap minggu kalau kamu berhasil menyelesaikan sebagian besar blok"
         },
         {
          "en": "Avoid blocks; work whenever you feel focused",
@@ -39710,7 +39710,7 @@ window.MT_LMS['the-map'] = {
       {
        "q": {
         "en": "A WhatsApp message offers you a “paid internship” if you send a registration fee and a photo of your national ID card today. Best action?",
-        "id": "Sebuah pesan WhatsApp menawarkan \"magang berbayar\" kalau kamu mengirim biaya pendaftaran dan foto KTP hari ini. Tindakan terbaiknya?"
+        "id": "Sebuah pesan WhatsApp menawarkan \"magang berbayar\" kalau kamu mengirim biaya pendaftaran dan foto KTP hari ini. Apa tindakan terbaiknya?"
        },
        "options": [
         {
@@ -39719,7 +39719,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Treat it as a likely scam: don't pay or send ID; verify through the company's official channel",
-         "id": "Anggap kemungkinan besar penipuan: jangan bayar atau mengirim KTP; verifikasi lewat saluran resmi perusahaan"
+         "id": "Anggap kemungkinan besar penipuan: jangan membayar atau mengirim KTP; verifikasi lewat saluran resmi perusahaan"
         },
         {
          "en": "Send the national ID card but not the fee",
@@ -39739,11 +39739,11 @@ window.MT_LMS['the-map'] = {
      ],
      "outcomeDetail": {
       "en": "By the end you have all five stations working, run focus blocks sized to your real capacity, hold a 20-minute weekly review that connects energy, people and learning, have placed AI responsibly inside each station, and have a basic digital-safety setup.",
-      "id": "Di akhir pelajaran ini, kelima posmu sudah berjalan, kamu menjalankan blok fokus sesuai kapasitasmu yang sebenarnya, melakukan tinjauan mingguan 20 menit yang menghubungkan energi, orang, dan belajar, sudah menempatkan AI secara bertanggung jawab di dalam setiap pos, dan punya pengaturan keamanan digital dasar."
+      "id": "Di akhir pelajaran ini, kelima posmu sudah berjalan, kamu menjalankan blok fokus sesuai kemampuanmu yang sebenarnya, melakukan tinjauan mingguan 20 menit yang menghubungkan energi, relasi, dan belajar, sudah menempatkan AI secara bertanggung jawab di dalam setiap pos, dan punya pengaturan keamanan digital dasar."
      },
      "takeawaysLead": {
       "en": "Three things to carry into the case assignment, where all of Module 5 meets one realistic situation:",
-      "id": "Tiga hal untuk dibawa ke tugas kasus, tempat seluruh Modul 5 bertemu dalam satu situasi yang realistis:"
+      "id": "Tiga hal untuk dibawa ke tugas kasus, saat seluruh Modul 5 dipakai dalam satu situasi yang realistis:"
      },
      "tool": {
       "id": "plan",
@@ -39808,7 +39808,7 @@ window.MT_LMS['the-map'] = {
           "id": "review",
           "label": {
            "en": "This week's review: cleared? · done / blocks / energy / cool-down days · next two weeks' shape · relationship action · learning hour · what I'll shrink",
-           "id": "Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / energi / hari pendinginan · bentuk dua minggu ke depan · tindakan relasi · jam belajar · apa yang akan kukecilkan"
+           "id": "Tinjauan minggu ini: sudah dibersihkan? · selesai / blok / energi / hari pendinginan · pola dua minggu ke depan · tindakan untuk relasi · jam belajar · apa yang akan kuperkecil"
           },
           "hint": {
            "en": "",
@@ -39984,11 +39984,11 @@ window.MT_LMS['the-map'] = {
        },
        "strong": {
         "en": "Sunday 19:00 weekly review: everything captured, deadlines in the calendar, three 50-minute focus blocks booked in her morning peak, Bab 3 saved as 2026-10-bab3-v4. Two inbox times a day; groups muted except mentions. AI drafts her meeting agenda for the supervisor, and she checks and edits it. On Wednesday she notices her battery is low, so she shrinks to two blocks and walks with a friend. On Thursday she opens the right file in ten seconds.",
-        "id": "Tinjauan mingguan Minggu 19:00: semua sudah ditampung, tenggat sudah di kalender, tiga blok fokus 50 menit dijadwalkan di jam puncak paginya, Bab 3 disimpan sebagai 2026-10-bab3-v4. Dua kali cek kotak masuk sehari; grup dibisukan kecuali kalau namanya disebut. AI membuat draf agenda bimbingannya, lalu ia mengecek dan menyuntingnya. Hari Rabu ia sadar baterainya rendah, jadi ia mengecilkan rencananya menjadi dua blok dan berjalan kaki bersama teman. Hari Kamis ia membuka berkas yang benar dalam sepuluh detik."
+        "id": "Tinjauan mingguan Minggu 19:00: semua sudah ditampung, tenggat sudah di kalender, tiga blok fokus 50 menit dijadwalkan pada jam puncaknya di pagi hari, Bab 3 disimpan sebagai 2026-10-bab3-v4. Dua kali cek kotak masuk sehari; grup dibisukan kecuali kalau namanya disebut. AI membuat draf agenda bimbingannya, lalu ia mengecek dan menyuntingnya. Hari Rabu ia sadar tenaganya tinggal sedikit, jadi ia memperkecil rencananya menjadi dua blok dan berjalan kaki bersama teman. Hari Kamis ia membuka berkas yang benar dalam sepuluh detik."
        },
        "why": {
         "en": "The strong week uses all five stations, sizes focus to real capacity, schedules recovery, and keeps AI inside a station with a human check. The weak week runs on urgency and willpower, which fails exactly when it's needed.",
-        "id": "Minggu yang kuat memakai kelima pos, menyesuaikan fokus dengan kapasitas yang sebenarnya, menjadwalkan pemulihan, dan menjaga AI tetap di dalam pos dengan pengecekan oleh manusia. Minggu yang lemah berjalan dengan rasa mendesak dan tekad, yang justru gagal tepat saat paling dibutuhkan."
+        "id": "Minggu yang kuat memakai kelima pos, menyesuaikan fokus dengan kemampuan yang sebenarnya, menjadwalkan pemulihan, dan menempatkan AI di dalam pos dengan pengecekan oleh manusia. Minggu yang lemah mengandalkan rasa mendesak dan tekad, yang justru gagal saat paling dibutuhkan."
        }
       }
      ],
@@ -40006,11 +40006,11 @@ window.MT_LMS['the-map'] = {
        },
        {
         "en": "He doesn't beat himself up (5.2). He does the setup sprints from this lesson that evening: one capture inbox, a calendar he actually trusts, files renamed to the dated convention, and group chats muted except mentions. He adds a Friday 16:30 weekly review.",
-        "id": "Ia tidak menyalahkan dirinya habis-habisan (5.2). Malam itu juga ia menjalankan sprint penyiapan dari pelajaran ini: satu kotak masuk penampung, kalender yang benar-benar ia percayai, berkas yang diganti nama dengan format bertanggal, dan grup chat yang dibisukan kecuali kalau namanya disebut. Ia menambahkan tinjauan mingguan setiap Jumat 16:30."
+        "id": "Ia tidak menyalahkan dirinya habis-habisan (Pelajaran 5.2). Malam itu juga ia menyiapkan sistem dari pelajaran ini: satu penampung, kalender yang benar-benar ia percayai, berkas yang diganti nama dengan format bertanggal, dan grup chat yang dibisukan kecuali kalau namanya disebut. Ia menambahkan tinjauan mingguan setiap Jumat 16:30."
        },
        {
         "en": "On Monday he messages Bu Wulan: “Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.” That is owning a mistake early (5.3), from the junior seat.",
-        "id": "Hari Senin ia mengirim pesan kepada Bu Wulan: \"Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.\" Itulah mengakui kesalahan lebih awal (5.3), dari kursi junior."
+        "id": "Hari Senin ia mengirim pesan kepada Bu Wulan: \"Bu, mohon maaf saya melewatkan tenggat Jumat. Penyebabnya, saya tidak mencatat instruksi dari voice note. Sekarang semua instruksi saya catat dalam satu inbox dan saya konfirmasi balik. Laporannya sudah saya kirim pagi ini.\" Itulah mengakui kesalahan lebih awal (Pelajaran 5.3), dari posisi junior."
        }
       ]
      },
@@ -40662,7 +40662,7 @@ window.MT_LMS['the-map'] = {
      },
      "outcomeDetail": {
       "en": "By the end you have diagnosed energy and stress signals from evidence, planned a repair conversation and a disagreement in a hierarchy, sorted a job's tasks by AI exposure with responsible-use rules, written a keepable 30-day plan for Raka, and saved three measurable commitments of your own.",
-      "id": "Di akhir pelajaran ini, kamu sudah mendiagnosis tanda-tanda energi dan stres berdasarkan bukti, merencanakan percakapan perbaikan dan sebuah perbedaan pendapat di tengah hierarki, memilah tugas-tugas sebuah pekerjaan berdasarkan paparan terhadap AI lengkap dengan aturan penggunaan yang bertanggung jawab, menulis rencana 30 hari yang bisa dijalankan Raka, dan menyimpan tiga komitmen terukur milikmu sendiri."
+      "id": "Di akhir pelajaran ini, kamu sudah mendiagnosis tanda-tanda energi dan stres berdasarkan bukti, merencanakan percakapan perbaikan dan sebuah perbedaan pendapat di tengah hierarki, memilah tugas-tugas sebuah pekerjaan berdasarkan seberapa besar pengaruh AI lengkap dengan aturan penggunaan yang bertanggung jawab, menulis rencana 30 hari yang bisa dijalankan Raka, dan menyimpan tiga komitmen terukur milikmu sendiri."
      },
      "overview": {
       "en": "You'll advise Raka, a data and operations trainee in his first 100 days, then turn the same analysis on yourself. Everything you learned in Module 5 meets one realistic situation: a falling battery, a clash with a senior, a supervisor you've never really talked to, and an AI tool with no written policy yet. Your answers stay on this device. The model notes open after you submit.",
@@ -40679,7 +40679,7 @@ window.MT_LMS['the-map'] = {
       },
       {
        "en": "Map tasks for AI exposure and write responsible-use rules.",
-       "id": "Memetakan tugas berdasarkan paparan terhadap AI dan menulis aturan penggunaan yang bertanggung jawab."
+       "id": "Memetakan tugas berdasarkan seberapa besar pengaruh AI dan menulis aturan penggunaan yang bertanggung jawab."
       },
       {
        "en": "Build a 30-day plan with measurable commitments.",
@@ -41242,7 +41242,7 @@ window.MT_LMS['the-map'] = {
         },
         "guide": {
          "en": "Use 5.3 and 5.4: the four elements across hierarchy, small acts from the junior seat, the Purpose Picker, the Disagreement Ladder and the senior script. Remember the screenshot that reached Mbak Sari.",
-         "id": "Pakai 5.3 dan 5.4: empat unsur di tengah hierarki, tindakan kecil dari kursi junior, Pemilih Tujuan, Tangga Berbeda Pendapat, dan naskah untuk senior. Ingat tangkapan layar yang sampai ke Mbak Sari."
+         "id": "Pakai 5.3 dan 5.4: empat unsur di tengah hierarki, tindakan kecil dari posisi junior, Pemilih Tujuan, Tangga Berbeda Pendapat, dan naskah untuk senior. Ingat tangkapan layar yang sampai ke Mbak Sari."
         },
         "questions": [
          {
@@ -41878,7 +41878,7 @@ window.MT_LMS['the-map'] = {
         },
         {
          "en": "Floor protocol: sleep 23:00–05:45 on weeknights, phone charging outside the room; a 15-minute walk from the KRL station on three days; one proper lunch away from the desk, with a colleague; one Saturday futsal session. Commitments: battery ≥ 6/9 for two consecutive weeks (measured weekly); repair conversation with Sari done this week, 1:1 with Bu Wulan booked, one turn-toward per day logged; ten AI uses logged with CEK-5 and zero data incidents, Task Exposure Map shared with Bu Wulan. Review: Friday 16:30 weekly review. If he falls behind, shrink the plan but never to zero, and talk to his mentor.",
-         "id": "Protokol batas minimum: tidur 23:00–05:45 di malam hari kerja, ponsel diisi daya di luar kamar; jalan kaki 15 menit dari stasiun KRL tiga hari seminggu; satu kali makan siang yang layak jauh dari meja kerja, bersama rekan; satu sesi futsal hari Sabtu. Komitmen: baterai ≥ 6/9 selama dua minggu berturut-turut (diukur setiap minggu); percakapan perbaikan dengan Mbak Sari selesai minggu ini, obrolan empat mata dengan Bu Wulan sudah dijadwalkan, satu kali menanggapi ajakan per hari dicatat; sepuluh pemakaian AI dicatat dengan CEK-5 dan nol insiden data, Peta Paparan Tugas dibagikan kepada Bu Wulan. Peninjauan: tinjauan mingguan setiap Jumat 16:30. Kalau tertinggal, kecilkan rencananya tetapi jangan pernah sampai nol, dan bicaralah dengan mentornya."
+         "id": "Protokol batas minimum: tidur 23:00–05:45 di malam hari kerja, ponsel diisi daya di luar kamar; jalan kaki 15 menit dari stasiun KRL tiga hari seminggu; satu kali makan siang yang layak jauh dari meja kerja, bersama rekan; satu sesi futsal hari Sabtu. Komitmen: baterai ≥ 6/9 selama dua minggu berturut-turut (diukur setiap minggu); percakapan perbaikan dengan Mbak Sari selesai minggu ini, obrolan empat mata dengan Bu Wulan sudah dijadwalkan, satu kali menanggapi ajakan per hari dicatat; sepuluh pemakaian AI dicatat dengan CEK-5 dan nol insiden data, Peta Tugas dan AI dibagikan kepada Bu Wulan. Peninjauan: tinjauan mingguan setiap Jumat 16:30. Kalau tertinggal, kecilkan rencananya tetapi jangan pernah sampai nol, dan bicaralah dengan mentornya."
         }
        ],
        "after": {

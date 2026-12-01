@@ -3568,7 +3568,7 @@ window.MT_ASSESS['the-map'] = {
     },
     "sub": {
      "en": "The four elements, bids, hierarchy, small acts from the junior seat, boundaries",
-     "id": "Empat unsur, ajakan untuk terhubung, hierarki, tindakan kecil dari kursi junior, batasan"
+     "id": "Empat unsur, ajakan untuk terhubung, hierarki, tindakan kecil dari posisi junior, batasan"
     }
    },
    {
