@@ -2652,9 +2652,13 @@
       }).catch(function () {});
     }
     function hasOwn(code) { return !!(y.captions && y.captions[code]); }
-    function ytNative(code) { return !!(tracks && tracks.some(function (t) { return (t.languageCode || '').split('-')[0] === code; })); }
+    /* y.lang: the language the film is spoken in. A film with only automatic captions reports an empty
+       track list until it plays, so the registry names the language and the player asks YouTube for that
+       track, or for its translation, without waiting for the list. */
+    function ytNative(code) { return code === y.lang || !!(tracks && tracks.some(function (t) { return (t.languageCode || '').split('-')[0] === code; })); }
     function ytTranslatable(code) {
-      return !!(tracks && tracks.length && translations && translations.some(function (t) { return (t.languageCode || '').split('-')[0] === code; }));
+      if (y.lang && !(translations && translations.length)) return true;   /* the list of translation languages arrives with playback */
+      return !!((y.lang || (tracks && tracks.length)) && translations && translations.some(function (t) { return (t.languageCode || '').split('-')[0] === code; }));
     }
     function setPlaying(on) {
       playing = on;
@@ -2693,10 +2697,10 @@
         if (!ccOn || ownLang) P.unloadModule('captions');           /* off, or drawn by the player */
         else {
           P.loadModule('captions');
-          if (!tracks || ytNative(ccLang) || !ytTranslatable(ccLang)) P.setOption('captions', 'track', { languageCode: ccLang });
+          var base = (tracks && tracks[0] && tracks[0].languageCode) || y.lang;
+          if (ytNative(ccLang) || !base || (!y.lang && (!tracks || !ytTranslatable(ccLang)))) P.setOption('captions', 'track', { languageCode: ccLang });
           else {
             /* no track in this language: translate the video's own track */
-            var base = tracks[0].languageCode;
             P.setOption('captions', 'track', { languageCode: base, translationLanguage: { languageCode: ccLang } });
             P.setOption('captions', 'translationLanguage', { languageCode: ccLang });
           }
@@ -2749,7 +2753,8 @@
           events: {
             onReady: function () {
               ready = true; stage.classList.add('loaded');
-              try { var vd = P.getVideoData && P.getVideoData(); if (vd && vd.title) { tl.textContent = vd.title; tl.removeAttribute('data-en'); tl.removeAttribute('data-id'); } } catch (e) {}
+              /* the lesson's own name for the film stays; YouTube's title is used only when the registry gives none */
+              if (!y.title) { try { var vd = P.getVideoData && P.getVideoData(); if (vd && vd.title) { tl.textContent = vd.title; tl.removeAttribute('data-en'); tl.removeAttribute('data-id'); } } catch (e) {} }
               applyCC(); tick();
               var q = pending; pending = []; q.forEach(function (fn) { fn(); });
             },
