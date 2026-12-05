@@ -179,11 +179,12 @@
   background:var(--x-dot);box-shadow:0 0 0 3px var(--x-glow)}
 
 /* the closing line of a section, and the takeaway that follows it */
-.lmsp .lms-acc .lms-prose p.lms-callout{display:flex;align-items:flex-start;gap:12px;margin:18px 0 0;padding:13px 16px;border:1px solid var(--x-line2);border-radius:14px;
+.lmsp .lms-acc .lms-prose p.lms-callout{position:relative;margin:18px 0 0;padding:13px 16px 13px 48px;border:1px solid var(--x-line2);border-radius:14px;
   background:var(--x-wash);color:var(--x-ink)}
-.lmsp .lms-acc .lms-prose p.lms-callout::before{content:'';flex:none;width:20px;height:20px;margin-top:3px;background:var(--x-gold);
+.lmsp .lms-acc .lms-prose p.lms-callout::before{content:'';position:absolute;left:16px;top:16px;width:20px;height:20px;background:var(--x-gold);
   -webkit-mask:var(--x-ic) center/contain no-repeat;mask:var(--x-ic) center/contain no-repeat;
-  --x-ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20h4L18.5 9.5a2.1 2.1 0 0 0-3-3L5 17v3Z'/%3E%3Cpath d='m13 8 3 3'/%3E%3C/svg%3E")}
+  --x-ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5.5'/%3E%3Ccircle cx='12' cy='7.8' r='.7' fill='%23000'/%3E%3C/svg%3E")}
+.lmsp .lms-acc .lms-prose p.lms-callout.do::before{--x-ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20h4L18.5 9.5a2.1 2.1 0 0 0-3-3L5 17v3Z'/%3E%3Cpath d='m13 8 3 3'/%3E%3C/svg%3E")}
 .lmsp .lms-acc .lms-after{margin:18px 0 0;padding:14px 18px 15px;border:1px solid var(--x-line2);border-left:3px solid var(--x-dot);border-radius:4px 14px 14px 4px;background:var(--x-wash)}
 .lmsp .lms-acc .lms-after::before{margin-bottom:6px;font-size:10.5px;letter-spacing:.2em;color:var(--x-gold)}
 .lmsp .lms-acc .lms-after .lms-prose p{color:var(--x-ink)}
@@ -264,6 +265,8 @@
   .lmsp .lms-acc>button{padding:14px 14px;gap:10px}
   .lmsp .lms-acc .acc-h{gap:10px}
   .lmsp .lms-acc .acc-ico{width:36px;height:36px}
+  .lmsp .lms-acc .acc-t{font-size:16.5px}
+  .lmsp .lms-acc .acc-n{padding:5px 6px;font-size:10.5px}
   .lmsp .lms-acc .acc-body{padding:0 14px 16px;font-size:14.5px}
   .lmsp .lms-acc .lms-sec-list li,.lmsp .lms-acc .lms-prose ul.lms-series li{padding-left:36px;padding-right:14px}
   .lmsp .lms-acc .lms-sec-list li::before,.lmsp .lms-acc .lms-prose ul.lms-series li::before{left:14px}
@@ -352,3 +355,6 @@
 /* funnel rows deepen in tint towards the narrow end: the tint stays light enough for the text in both themes */
 .lmsp .lms-acc .lms-funnel .lf-row{background:rgba(201,168,76,calc(var(--lf-a,.12)*.55))}
 :root:not([data-theme="light"]) .lmsp .lms-acc .lms-funnel .lf-n{color:var(--x-ink)}
+
+/* evidence chips ("verify", "dated") wrap on a narrow screen instead of running past the card */
+.lmsp .lmsp-content .ev{white-space:normal;max-width:100%;overflow-wrap:anywhere}

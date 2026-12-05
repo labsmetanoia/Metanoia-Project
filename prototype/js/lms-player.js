@@ -1640,7 +1640,9 @@
     if (!pair) return pair;
     var re = /^([\s\S]+<\/(?:p|ul)>)<p>((?:(?!<\/p>)[\s\S])+)<\/p>$/, a = String(pair.en).match(re), b = String(pair.id).match(re);
     if (!a || !b || a[2].replace(/<[^>]*>/g, '').length > 150) return pair;
-    return { en: a[1] + '<p class="lms-callout">' + a[2] + '</p>', id: b[1] + '<p class="lms-callout">' + b[2] + '</p>' };
+    /* an instruction gets the pen, anything else the note mark */
+    var cls = /^(?:<[^>]+>)*(Write|Note|List|Draft|Record|Fill|Complete|Log|Save|Put|Add|Try|Open|Use|Take|Pick|Choose|Run|Book|Rate|Check|Keep|Bring|Start|Set|Do|Name|Mark|Copy|Send|Ask|Practise|Rehearse|Review|Bookmark)\b/.test(a[2]) ? 'lms-callout do' : 'lms-callout';
+    return { en: a[1] + '<p class="' + cls + '">' + a[2] + '</p>', id: b[1] + '<p class="' + cls + '">' + b[2] + '</p>' };
   }
   function renderSections(l, host) {
     var num = 0, count = (l.sections || []).filter(function (s) { return s && !s.diagram && !s.safety; }).length;
