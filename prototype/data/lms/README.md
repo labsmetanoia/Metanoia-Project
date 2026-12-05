@@ -1,7 +1,7 @@
 # Metanoia LMS — Content Layer
 
 This directory is the **single source of truth for all learning content**.
-The player (`js/lms-player.js` + `css/lms.css`) renders whatever these
+The player (`js/lms-player.js` + `css/lms.css` + `css/lms-exhibit.css`) renders whatever these
 registries declare, so replacing placeholder material never requires
 touching the UI.
 
@@ -230,3 +230,19 @@ completion. The player derives module completion, course percentage, the
 sidebar/hero progress bars, and sequential unlocking from this map.
 `?demo=true` unlocks everything without recording progress server-side
 (there is no server yet).
+
+## Exhibits, reading sections and the two themes
+
+`css/lms-exhibit.css` holds the design of every exhibit (`diagram`, types `flow`, `ladder`,
+`timeline`, `ring`, `quad`, `pair`, `bars`) and of the numbered reading sections that follow it.
+Colours are tokens (`--x-*`) set once for the dark theme and once for the light theme on `.lmsp`,
+so a new component should use the tokens instead of writing its own theme rule. The same file
+ends with the light-theme and dark-theme readability rules.
+
+A lesson opens in the light theme unless the visitor has chosen a theme with a theme button
+(the saved `mt-theme` key). The page behind the lesson gets its own theme back when the lesson
+closes. `css/product-light.css` carries the light-theme corrections for the product pages.
+
+An exhibit headline is split automatically: "Exhibit 1: The recovery loop: fifteen minutes…"
+becomes the kicker "Exhibit 1", the headline, and the second clause in gold italics. Items that
+carry their own numbering ("0 · Arguable?", "II · Building") are not numbered again.

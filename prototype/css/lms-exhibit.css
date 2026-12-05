@@ -1,0 +1,360 @@
+/* Exhibits and the reading sections that follow them: one design language for every product.
+   Loaded after css/lms.css by each product page. The markup comes from renderDiagram() and
+   renderSections() in js/lms-player.js. Every colour is a token set once for the dark theme and
+   once for the light theme, so a component never carries its own theme rule. */
+
+.lmsp{
+  --x-ink:#F5EFE6;--x-ink2:rgba(245,239,230,.8);--x-ink3:rgba(245,239,230,.62);
+  --x-gold:#E3C16A;--x-gold2:#F0D878;--x-dot:#F0D878;
+  --x-line:rgba(227,193,106,.24);--x-line2:rgba(227,193,106,.5);--x-hair:rgba(245,239,230,.09);
+  --x-frame:linear-gradient(155deg,#111C30 0%,#0A1322 55%,#070D18 100%);
+  --x-sec:linear-gradient(165deg,#0F192B 0%,#0A1220 100%);
+  --x-card:rgba(255,255,255,.035);--x-wash:rgba(227,193,106,.07);
+  --x-tier:linear-gradient(100deg,#262117 0%,#111B2D 40%,#0C1524 100%);
+  --x-med:radial-gradient(circle at 50% 32%,rgba(227,193,106,.3),#0B1423 78%);
+  --x-solid:#0D1727;--x-edge:rgba(240,216,120,.26);--x-glow:rgba(240,216,120,.2);
+  --x-shadow:0 20px 46px rgba(0,0,0,.36);--x-shadow2:0 10px 26px rgba(0,0,0,.24);
+  --x-serif:var(--serif,"Playfair Display","Playfair Display Fallback",Georgia,serif)}
+:root[data-theme="light"] .lmsp{
+  --x-ink:#1B2434;--x-ink2:rgba(27,36,52,.82);--x-ink3:rgba(27,36,52,.68);
+  --x-gold:#7A5A10;--x-gold2:#7A5A10;--x-dot:#B4891F;
+  --x-line:rgba(122,90,16,.22);--x-line2:rgba(122,90,16,.46);--x-hair:rgba(27,36,52,.09);
+  --x-frame:linear-gradient(155deg,#FFFEFB 0%,#FBF7EC 58%,#F6EFDD 100%);
+  --x-sec:#FFFFFF;
+  --x-card:rgba(255,255,255,.78);--x-wash:rgba(154,123,36,.07);
+  --x-tier:linear-gradient(100deg,#FAF0D4 0%,#FFFFFF 42%,#FFFFFF 100%);
+  --x-med:radial-gradient(circle at 50% 32%,#FFFFFF,#F5E7BE 82%);
+  --x-solid:#FFFFFF;--x-edge:rgba(255,255,255,.9);--x-glow:rgba(201,168,76,.26);
+  --x-shadow:0 16px 38px rgba(27,36,52,.1);--x-shadow2:0 8px 22px rgba(27,36,52,.07)}
+
+/* ═══ the exhibit frame ═══ */
+.lmsp .lms-diagram{position:relative;isolation:isolate;overflow:hidden;margin:8px 0 26px;padding:30px 32px 26px;
+  border:1px solid var(--x-line);border-radius:22px;background:var(--x-frame);color:var(--x-ink);
+  box-shadow:var(--x-shadow),inset 0 1px 0 var(--x-edge)}
+.lmsp .lms-diagram::before{content:'';position:absolute;z-index:-1;inset:0;pointer-events:none;background:
+  radial-gradient(540px 300px at 94% -10%,var(--x-glow),transparent 70%),
+  radial-gradient(420px 260px at -8% 110%,var(--x-wash),transparent 70%)}
+/* a ridge line in the corner: the climb every product is named after */
+.lmsp .lms-diagram::after{content:'';position:absolute;z-index:-1;right:0;bottom:0;width:min(64%,580px);height:170px;pointer-events:none;opacity:.55;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 580 170' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23C9A84C' stop-opacity='.2'/%3E%3Cstop offset='1' stop-color='%23C9A84C' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 170 90 118l44 20 78-66 52 40 70-84 62 58 48-30 136 114z' fill='url(%23a)'/%3E%3Cpath d='M0 170 90 118l44 20 78-66 52 40 70-84 62 58 48-30 136 114' fill='none' stroke='%23C9A84C' stroke-opacity='.3'/%3E%3Cpath d='M150 170l110-58 60 26 96-70 164 102' fill='none' stroke='%23C9A84C' stroke-opacity='.16'/%3E%3C/svg%3E") right bottom/100% 100% no-repeat}
+
+.lmsp .ld-head{margin:0 0 24px}
+.lmsp .ld-kicker{display:flex;align-items:center;gap:14px;margin:0 0 11px;font-size:11px;font-weight:800;line-height:1.2;letter-spacing:.24em;text-transform:uppercase;color:var(--x-gold)}
+.lmsp .ld-kicker i{flex:none;width:68px;height:1px;background:linear-gradient(90deg,var(--x-line2),transparent)}
+.lmsp .ld-exhibit{margin:0;max-width:30em;font-family:var(--x-serif);font-weight:600;font-size:clamp(20px,2.2vw,26px);line-height:1.24;letter-spacing:-.005em;color:var(--x-ink);text-wrap:balance}
+.lmsp .ld-exhibit em{font-style:italic;font-weight:500;color:var(--x-gold2)}
+.lmsp .ld-title{margin:13px 0 0;font-size:11.5px;font-weight:800;line-height:1.6;letter-spacing:.2em;text-transform:uppercase;color:var(--x-gold)}
+
+/* shared node parts */
+.lmsp .ld-node{position:relative;min-width:0;overflow-wrap:anywhere}
+.lmsp .ld-tx{display:block;min-width:0}
+.lmsp .ld-num{display:inline-block;margin:0 0 9px;padding:4px 9px;border:1px solid var(--x-line2);border-radius:999px;
+  font-size:10.5px;font-weight:800;line-height:1;letter-spacing:.14em;color:var(--x-gold);font-variant-numeric:tabular-nums}
+.lmsp .ld-node b,.lmsp .ld-col-h{display:block;font-family:var(--x-serif);font-weight:600;font-size:16.5px;line-height:1.28;color:var(--x-ink)}
+.lmsp .ld-sub{display:block;margin-top:5px;font-size:13px;line-height:1.52;color:var(--x-ink2)}
+.lmsp .ld-med{flex:none;display:grid;place-items:center;color:var(--x-gold2);border:1px solid var(--x-line2);background:var(--x-med);
+  box-shadow:0 6px 18px rgba(0,0,0,.14),inset 0 0 0 4px var(--x-wash)}
+.lmsp .ld-row{display:grid;grid-template-columns:repeat(var(--c,4),minmax(0,1fr));gap:16px}
+.lmsp .ld-stage.ld-rows{display:grid;gap:24px}
+
+.lmsp .ld-own.t-ladder .ld-num,.lmsp .ld-own.t-quad .ld-num,.lmsp .ld-own.t-timeline .ld-num{display:none}
+
+/* ─── ladder: an ascent of tiers, each meeting the path at a node ─── */
+.lmsp .t-ladder .ld-stage{--rail:60px;--g:14px;position:relative;display:grid;grid-template-columns:minmax(0,1fr) var(--rail);grid-auto-rows:1fr;gap:var(--g) 0}
+.lmsp .t-ladder .ld-node{grid-column:1;z-index:1;display:flex;align-items:center;gap:18px;
+  margin-left:calc(var(--i)*var(--s));margin-right:calc((var(--n) - 1 - var(--i))*var(--s));
+  padding:15px 22px 15px 16px;border:1px solid var(--x-line);border-radius:18px;background:var(--x-tier);
+  box-shadow:inset 0 1px 0 var(--x-edge),var(--x-shadow2)}
+.lmsp .t-ladder .ld-med{width:54px;height:54px;border-radius:16px}
+.lmsp .t-ladder .ld-node::before{content:'';position:absolute;left:100%;top:50%;width:calc(var(--rail)/2);height:1px;background:linear-gradient(90deg,var(--x-line),var(--x-dot))}
+.lmsp .t-ladder .ld-node::after{content:'';position:absolute;left:calc(100% + var(--rail)/2 - 7px);top:calc(50% - 7px);width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 40% 35%,#FFF7DA,var(--x-dot) 62%);box-shadow:0 0 0 4px var(--x-glow),0 0 16px 2px var(--x-glow)}
+.lmsp .t-ladder .ld-node.top::after{left:calc(100% + var(--rail)/2 - 10px);top:calc(50% - 10px);width:20px;height:20px;box-shadow:0 0 0 6px var(--x-glow),0 0 26px 6px var(--x-glow)}
+.lmsp .t-ladder .ld-path{position:absolute;z-index:0;left:calc(var(--rail)/2);top:calc(var(--g)/-2);bottom:calc(var(--g)/-2);width:calc(100% - var(--rail));pointer-events:none}
+.lmsp .t-ladder .ld-path svg{display:block;width:100%;height:100%;overflow:visible}
+.lmsp .t-ladder .ld-path path{fill:none;stroke:var(--x-dot);stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 0 5px var(--x-glow))}
+.lmsp .t-ladder .ld-path stop{stop-color:var(--x-dot)}
+
+/* ─── flow: numbered steps on a rail ─── */
+.lmsp .t-flow .ld-node{display:flex;flex-direction:column}
+.lmsp .t-flow .ld-tx{position:relative;flex:1;margin-top:20px;padding:32px 16px 17px;border:1px solid var(--x-line);border-top-color:var(--x-line2);border-radius:16px;background:var(--x-card);
+  box-shadow:inset 0 1px 0 var(--x-edge)}
+.lmsp .t-flow .ld-num,.lmsp .t-ring .ld-num{display:grid;place-items:center;width:40px;height:40px;padding:0;border:1.5px solid var(--x-gold);border-radius:50%;
+  background:var(--x-solid);color:var(--x-gold2);font-family:var(--x-serif);font-size:15px;font-weight:600;letter-spacing:0;box-shadow:0 0 0 4px var(--x-wash),0 6px 16px rgba(0,0,0,.16)}
+.lmsp .t-flow .ld-num{position:absolute;top:-21px;left:14px;margin:0}
+/* the rail continues across the gap, with an arrowhead */
+.lmsp .t-flow .ld-node:not(:last-child)::before{content:'';position:absolute;top:20px;left:100%;width:16px;height:1px;background:var(--x-line2)}
+.lmsp .t-flow .ld-node:not(:last-child)::after{content:'';position:absolute;top:16.5px;left:calc(100% + 4px);width:7px;height:7px;border-top:1.5px solid var(--x-gold);border-right:1.5px solid var(--x-gold);transform:rotate(45deg)}
+
+/* ─── timeline: icon medallions on a line ─── */
+.lmsp .t-timeline .ld-row{position:relative;gap:0}
+.lmsp .t-timeline .ld-row::before{content:'';position:absolute;top:29px;left:calc(50%/var(--c));right:calc(50%/var(--c));height:2px;border-radius:2px;
+  background:linear-gradient(90deg,var(--x-line2),var(--x-dot) 50%,var(--x-line2));box-shadow:0 0 12px var(--x-glow)}
+.lmsp .t-timeline .ld-node{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 9px}
+.lmsp .t-timeline .ld-med{position:relative;z-index:1;width:60px;height:60px;border-radius:50%;background:var(--x-med),var(--x-solid);border-width:1.5px;border-color:var(--x-gold)}
+.lmsp .t-timeline .ld-tx{margin-top:13px}
+.lmsp .t-timeline .ld-node b{font-size:15px}
+.lmsp .t-timeline .ld-sub{font-size:12.5px}
+
+/* ─── ring: a closed loop ─── */
+.lmsp .t-ring .ld-stage{position:relative;margin-top:32px;padding:0 20px 34px;border:1.5px solid var(--x-line2);border-radius:28px;background:var(--x-wash)}
+.lmsp .t-ring .ld-num{margin:-21px 0 13px}
+.lmsp .t-ring .ld-node:not(:last-child)::after{content:'';position:absolute;top:-5px;right:-12px;width:8px;height:8px;border-top:1.5px solid var(--x-gold);border-right:1.5px solid var(--x-gold);transform:rotate(45deg)}
+.lmsp .t-ring .ld-loop{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;
+  border:1.5px solid var(--x-gold);background:var(--x-solid);color:var(--x-gold2);box-shadow:0 0 0 4px var(--x-wash)}
+.lmsp .t-ring{padding-bottom:36px}
+.lmsp .t-ring .ld-note,.lmsp .t-ring .ld-long{position:relative;top:10px}
+.lmsp .t-ring .ld-stage+.ld-note{margin-top:28px}
+
+/* ─── quad: a two-by-two ─── */
+.lmsp .t-quad .ld-stage{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.lmsp .t-quad .ld-node{padding:18px 20px 20px;border:1px solid var(--x-line);border-radius:16px;background:var(--x-card);box-shadow:inset 0 1px 0 var(--x-edge)}
+.lmsp .t-quad .ld-hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;
+  border:1.5px solid var(--x-gold);background:var(--x-solid);color:var(--x-gold2);box-shadow:0 0 0 5px var(--x-wash)}
+
+/* ─── pair: panels side by side ─── */
+.lmsp .t-pair .ld-stage{display:grid;grid-template-columns:repeat(var(--c,2),minmax(0,1fr));gap:16px}
+.lmsp .ld-col{display:flex;flex-direction:column;min-width:0;border:1px solid var(--x-line);border-radius:18px;background:var(--x-card);overflow:hidden;overflow-wrap:anywhere;box-shadow:inset 0 1px 0 var(--x-edge)}
+.lmsp .ld-col-top{padding:18px 20px 15px;background:var(--x-tier);border-bottom:1px solid var(--x-line)}
+.lmsp .ld-col ol{list-style:none;counter-reset:ldc;margin:0;padding:6px 20px 12px}
+.lmsp .ld-col li{counter-increment:ldc;position:relative;padding:10px 0 10px 32px;border-bottom:1px solid var(--x-hair);font-size:13.5px;line-height:1.5;color:var(--x-ink2)}
+.lmsp .ld-col li:last-child{border-bottom:0}
+.lmsp .ld-col li::before{content:counter(ldc);position:absolute;left:0;top:10px;width:21px;height:21px;border:1px solid var(--x-line2);border-radius:50%;
+  font-size:10.5px;font-weight:800;line-height:19px;text-align:center;color:var(--x-gold)}
+
+/* ─── bars (stat bars) ─── */
+.lmsp .t-bars .ld-stage{display:grid;gap:14px}
+.lmsp .t-bars .ld-node b{display:flex;justify-content:space-between;gap:12px;margin-bottom:6px;font-family:inherit;font-size:13.5px}
+.lmsp .t-bars .ld-node b em{font-style:normal;color:var(--x-gold2);font-variant-numeric:tabular-nums}
+.lmsp .t-bars .ld-bar{height:10px;border-radius:999px;background:var(--x-wash);overflow:hidden}
+.lmsp .t-bars .ld-bar i{display:block;width:0;height:100%;border-radius:999px;background:linear-gradient(90deg,#8B6914,#C9A84C,#F0D878);transition:width .9s cubic-bezier(.22,1,.36,1)}
+
+/* ─── note and long description ─── */
+.lmsp .ld-note{display:flex;align-items:flex-start;gap:12px;margin:22px 0 0;padding:13px 16px;border:1px solid var(--x-line);border-radius:14px;background:var(--x-wash);
+  font-size:13.5px;line-height:1.6;color:var(--x-ink2)}
+.lmsp .ld-note svg{flex:none;margin-top:2px;color:var(--x-gold)}
+.lmsp .ld-note p{margin:0}
+.lmsp .ld-long{margin-top:14px;border:1px solid var(--x-line);border-radius:14px;background:var(--x-card);overflow:hidden}
+.lmsp .ld-stage+.ld-long{margin-top:22px}
+.lmsp .ld-long-btn{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:12px 16px;border:0;background:none;color:var(--x-ink);
+  font-family:inherit;font-size:13.5px;font-weight:700;text-align:left;cursor:pointer}
+.lmsp .ld-long-btn>svg{flex:none;color:var(--x-gold)}
+.lmsp .ld-long-btn .ld-chev{display:grid;margin-left:auto;color:var(--x-gold);transition:transform .25s}
+.lmsp .ld-long.open .ld-chev{transform:rotate(180deg)}
+.lmsp .ld-long-btn:hover{background:var(--x-wash)}
+.lmsp .ld-long-btn:focus-visible,.lmsp .lms-acc>button:focus-visible{outline:2px solid var(--x-gold);outline-offset:-3px}
+.lmsp .ld-long-body{display:none;padding:2px 16px 15px 46px;font-size:13.5px;line-height:1.7;color:var(--x-ink2)}
+.lmsp .ld-long-body p{margin:0}
+.lmsp .ld-long.open .ld-long-body{display:block}
+
+/* ═══ the reading sections after the exhibit ═══ */
+.lmsp .lms-secs-h{display:flex;align-items:center;gap:14px;margin:30px 0 16px;font-size:11px;font-weight:800;line-height:1.2;letter-spacing:.24em;text-transform:uppercase;color:var(--x-gold)}
+.lmsp .lms-secs-h::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--x-line2),transparent)}
+.lmsp .lms-diagram+.lms-secs-h{margin-top:4px}
+
+.lmsp .lms-acc{position:relative;margin:0 0 14px;border:1px solid var(--x-line);border-radius:20px;background:var(--x-sec);color:var(--x-ink);
+  box-shadow:var(--x-shadow2),inset 0 1px 0 var(--x-edge);overflow:hidden}
+.lmsp .lms-acc>button{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:0;padding:18px 22px;border:0;background:none;
+  color:var(--x-ink);font-family:inherit;text-align:left;cursor:pointer}
+.lmsp .lms-acc .acc-h{display:flex;align-items:center;gap:14px;min-width:0}
+.lmsp .lms-acc .acc-n{flex:none;min-width:0;padding:6px 8px;border:1px solid var(--x-line2);border-radius:9px;font-size:11.5px;font-weight:800;line-height:1;letter-spacing:.1em;
+  color:var(--x-gold);opacity:1;font-variant-numeric:tabular-nums}
+.lmsp .lms-acc .acc-ico{flex:none;display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--x-line2);border-radius:50%;background:var(--x-med);color:var(--x-gold2);
+  box-shadow:inset 0 0 0 3px var(--x-wash)}
+.lmsp .lms-acc .acc-t{min-width:0;font-family:var(--x-serif);font-weight:600;font-size:clamp(17px,1.8vw,20.5px);line-height:1.26;color:var(--x-ink);overflow-wrap:anywhere}
+.lmsp .lms-acc>button .pm{flex:none;display:grid;place-items:center;width:32px;height:32px;border:1px solid var(--x-line2);border-radius:50%;background:none;
+  color:var(--x-gold);font-size:0;line-height:0;transform:none;transition:transform .25s,background .2s}
+.lmsp .lms-acc.open>button .pm{transform:rotate(180deg)}
+.lmsp .lms-acc>button:hover .pm{background:var(--x-wash)}
+.lmsp .lms-acc .acc-body{padding:0 22px 22px;font-size:15px;line-height:1.75;color:var(--x-ink2)}
+.lmsp .lms-acc.open .acc-body::before{content:'';display:block;height:1px;margin:0 0 18px;background:linear-gradient(90deg,var(--x-line2),var(--x-hair) 40%,transparent)}
+.lmsp .lms-acc .acc-body>.lms-prose b,.lmsp .lms-acc .lms-after .lms-prose b,.lmsp .lms-acc .lms-sec-list b{color:var(--x-gold2);font-weight:700}
+.lmsp .lms-acc .acc-body .acc-img{border-color:var(--x-line);border-radius:14px}
+
+/* lists inside a section: a quiet panel, one row per point */
+.lmsp .lms-acc .lms-sec-list,.lmsp .lms-acc .lms-prose ul.lms-series{list-style:none;display:block;margin:14px 0;padding:2px 0;border:1px solid var(--x-line);border-radius:14px;background:var(--x-wash)}
+.lmsp .lms-acc .lms-sec-list li,.lmsp .lms-acc .lms-prose ul.lms-series li{position:relative;margin:0;padding:11px 18px 11px 42px;border:0;border-bottom:1px solid var(--x-hair);background:none;color:var(--x-ink)}
+.lmsp .lms-acc .lms-sec-list li:last-child,.lmsp .lms-acc .lms-prose ul.lms-series li:last-child{border-bottom:0}
+.lmsp .lms-acc .lms-sec-list li::before,.lmsp .lms-acc .lms-prose ul.lms-series li::before{content:'';position:absolute;left:18px;top:1.25em;width:8px;height:8px;border-radius:50%;
+  background:var(--x-dot);box-shadow:0 0 0 3px var(--x-glow)}
+
+/* the closing line of a section, and the takeaway that follows it */
+.lmsp .lms-acc .lms-prose p.lms-callout{position:relative;margin:18px 0 0;padding:13px 16px 13px 48px;border:1px solid var(--x-line2);border-radius:14px;
+  background:var(--x-wash);color:var(--x-ink)}
+.lmsp .lms-acc .lms-prose p.lms-callout::before{content:'';position:absolute;left:16px;top:16px;width:20px;height:20px;background:var(--x-gold);
+  -webkit-mask:var(--x-ic) center/contain no-repeat;mask:var(--x-ic) center/contain no-repeat;
+  --x-ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5.5'/%3E%3Ccircle cx='12' cy='7.8' r='.7' fill='%23000'/%3E%3C/svg%3E")}
+.lmsp .lms-acc .lms-prose p.lms-callout.do::before{--x-ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20h4L18.5 9.5a2.1 2.1 0 0 0-3-3L5 17v3Z'/%3E%3Cpath d='m13 8 3 3'/%3E%3C/svg%3E")}
+.lmsp .lms-acc .lms-after{margin:18px 0 0;padding:14px 18px 15px;border:1px solid var(--x-line2);border-left:3px solid var(--x-dot);border-radius:4px 14px 14px 4px;background:var(--x-wash)}
+.lmsp .lms-acc .lms-after::before{margin-bottom:6px;font-size:10.5px;letter-spacing:.2em;color:var(--x-gold)}
+.lmsp .lms-acc .lms-after .lms-prose p{color:var(--x-ink)}
+
+/* the blocks inside a section share the exhibit's tokens: cards, stats, steps, funnels, tables, quotes */
+.lmsp .lms-acc .lms-vcard,.lmsp .lms-acc .lms-stat{padding:16px 16px 15px;border-color:var(--x-line);border-radius:16px;background:var(--x-card);box-shadow:inset 0 1px 0 var(--x-edge)}
+.lmsp .lms-acc .lms-vcard:hover,.lmsp .lms-acc .lms-stat:hover{border-color:var(--x-line2)}
+.lmsp .lms-acc .lms-vcard .vc-n{margin-bottom:9px;padding:4px 9px;border:1px solid var(--x-line2);border-radius:999px;font-size:10.5px;line-height:1;color:var(--x-gold)}
+.lmsp .lms-acc .lms-vcard b{margin-bottom:6px;font-family:var(--x-serif);font-weight:600;font-size:15.5px;line-height:1.3;color:var(--x-ink)}
+.lmsp .lms-acc .lms-vcard p{font-size:13.5px;line-height:1.6;color:var(--x-ink2)}
+.lmsp .lms-acc .lms-stat .st-v{color:var(--x-gold2)}
+.lmsp .lms-acc .lms-stat .st-l{font-size:13px;color:var(--x-ink2)}
+.lmsp .lms-acc .lms-stat .st-s{font-size:11.5px;color:var(--x-ink3)}
+.lmsp .lms-acc .lms-lead{border-color:var(--x-line);border-radius:16px}
+.lmsp .lms-acc .lms-lead .ll-k{color:var(--x-gold)}
+.lmsp .lms-acc .lms-lead p{color:var(--x-ink)}
+.lmsp .lms-acc .lms-flow,.lmsp .lms-acc .lms-funnel{border-color:var(--x-line);border-radius:16px;background:var(--x-wash)}
+.lmsp .lms-acc .lms-flow .lv-title,.lmsp .lms-acc .lms-funnel .lv-title{color:var(--x-gold)}
+.lmsp .lms-acc .lms-flow .lfl-n{border-color:var(--x-gold);background:var(--x-solid);color:var(--x-gold2);font-family:var(--x-serif)}
+.lmsp .lms-acc .lms-flow .lfl-step>b,.lmsp .lms-acc .lms-funnel .lf-tx b{font-family:var(--x-serif);font-weight:600;font-size:15px;color:var(--x-ink)}
+.lmsp .lms-acc .lms-flow .lfl-step>span,.lmsp .lms-acc .lms-funnel .lf-tx span{font-size:13px;color:var(--x-ink2)}
+.lmsp .lms-acc .lms-funnel .lf-n{color:var(--x-gold)}
+.lmsp .lms-acc .lms-flow .lv-note,.lmsp .lms-acc .lms-funnel .lv-note{color:var(--x-ink3)}
+.lmsp .lms-acc .lms-tblw{border-color:var(--x-line);border-radius:14px;background:var(--x-card)}
+.lmsp .lms-acc .lms-tbl{font-size:13.5px}
+.lmsp .lms-acc .lms-tbl th,.lmsp .lms-acc .lms-tbl td{border-bottom-color:var(--x-hair);color:var(--x-ink2)}
+.lmsp .lms-acc .lms-tbl thead th{background:var(--x-wash);color:var(--x-gold)}
+.lmsp .lms-acc .lms-tbl tbody th{color:var(--x-ink)}
+.lmsp .lmsp-content .lms-tbl-cap{color:var(--x-ink3)}
+.lmsp .lms-acc .lms-sec-quote{border-left-color:var(--x-dot);background:var(--x-wash);color:var(--x-ink);font-size:15.5px}
+.lmsp .lms-acc .lms-sec-quote cite{color:var(--x-gold)}
+.lmsp .lms-acc .lms-vpan-col li{color:var(--x-ink2)}
+.lmsp .lmsp-content .lms-prose cite.lms-src{color:var(--x-ink3)}
+
+/* ═══ phones and narrow tablets ═══ */
+@media(max-width:720px){
+  .lmsp .lms-diagram{padding:22px 16px 18px;border-radius:18px;margin-bottom:20px}
+  .lmsp .lms-diagram::after{width:86%;height:110px}
+  .lmsp .ld-head{margin-bottom:20px}
+  .lmsp .ld-kicker i{width:40px}
+  .lmsp .ld-title{font-size:10.5px;letter-spacing:.16em}
+  .lmsp .ld-row{grid-template-columns:minmax(0,1fr);gap:12px}
+  .lmsp .ld-stage.ld-rows{gap:12px}
+
+  .lmsp .t-ladder .ld-stage{--rail:0px;--g:12px;grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;padding-left:22px}
+  .lmsp .t-ladder .ld-stage::before{content:'';position:absolute;left:5px;top:26px;bottom:26px;width:2px;border-radius:2px;background:linear-gradient(0deg,var(--x-line),var(--x-dot))}
+  .lmsp .t-ladder .ld-node{margin:0;padding:13px 14px;gap:13px}
+  .lmsp .t-ladder .ld-med{width:44px;height:44px;border-radius:13px}
+  .lmsp .t-ladder .ld-node::before{left:-16px;width:16px}
+  .lmsp .t-ladder .ld-node::after,.lmsp .t-ladder .ld-node.top::after{left:-22px;top:calc(50% - 6px);width:12px;height:12px;box-shadow:0 0 0 3px var(--x-glow)}
+  .lmsp .t-ladder .ld-path{display:none}
+
+  .lmsp .t-flow .ld-tx{margin:0 0 0 20px;padding:14px 14px 15px 32px}
+  .lmsp .t-flow .ld-num{top:50%;left:-21px;transform:translateY(-50%)}
+  .lmsp .t-flow .ld-node:not(:last-child)::before{top:100%;left:20px;width:1px;height:12px}
+  .lmsp .t-flow .ld-node:not(:last-child)::after{display:none}
+  .lmsp .t-flow .ld-rows .ld-row:not(:last-child) .ld-node:last-child::before{content:'';position:absolute;top:100%;left:20px;width:1px;height:12px;background:var(--x-line2)}
+
+  .lmsp .t-timeline .ld-row{gap:16px}
+  .lmsp .t-timeline .ld-row::before{top:24px;bottom:24px;left:23px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,var(--x-line2),var(--x-dot),var(--x-line2))}
+  .lmsp .t-timeline .ld-node{flex-direction:row;align-items:flex-start;gap:14px;padding:0;text-align:left}
+  .lmsp .t-timeline .ld-med{width:48px;height:48px}
+  .lmsp .t-timeline .ld-tx{margin-top:2px}
+
+  .lmsp .t-ring .ld-stage{margin-top:0;padding:18px 14px 30px;border-radius:22px}
+  .lmsp .t-ring .ld-node{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:13px;align-items:start}
+  .lmsp .t-ring .ld-num{margin:0}
+  .lmsp .t-ring .ld-node:not(:last-child)::after{display:none}
+  .lmsp .t-ring .ld-tx{display:contents}
+  .lmsp .t-ring .ld-tx b,.lmsp .t-ring .ld-tx .ld-sub{grid-column:2}
+  .lmsp .t-ring .ld-tx .ld-num{grid-row:1/3}
+
+  .lmsp .t-quad .ld-stage,.lmsp .t-pair .ld-stage{grid-template-columns:minmax(0,1fr)}
+  .lmsp .t-quad .ld-hub{display:none}
+  .lmsp .ld-long-body{padding-left:16px}
+
+  .lmsp .lms-acc{border-radius:16px}
+  .lmsp .lms-acc>button{padding:14px 14px;gap:10px}
+  .lmsp .lms-acc .acc-h{gap:10px}
+  .lmsp .lms-acc .acc-ico{width:36px;height:36px}
+  .lmsp .lms-acc .acc-t{font-size:16.5px}
+  .lmsp .lms-acc .acc-n{padding:5px 6px;font-size:10.5px}
+  .lmsp .lms-acc .acc-body{padding:0 14px 16px;font-size:14.5px}
+  .lmsp .lms-acc .lms-sec-list li,.lmsp .lms-acc .lms-prose ul.lms-series li{padding-left:36px;padding-right:14px}
+  .lmsp .lms-acc .lms-sec-list li::before,.lmsp .lms-acc .lms-prose ul.lms-series li::before{left:14px}
+}
+/* a tablet shows four or five timeline points comfortably, but seven or eight flow cards need two per row */
+@media(min-width:721px) and (max-width:980px){
+  .lmsp .t-flow .ld-row{grid-template-columns:repeat(min(var(--c,4),3),minmax(0,1fr));row-gap:22px}
+  .lmsp .t-flow .ld-node:nth-child(3n)::before,.lmsp .t-flow .ld-node:nth-child(3n)::after{display:none}
+  .lmsp .t-flow .ld-stage.ld-rows{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 16px}
+  .lmsp .t-flow .ld-rows .ld-row{display:contents}
+  .lmsp .t-flow .ld-rows .ld-node::before,.lmsp .t-flow .ld-rows .ld-node::after{display:none}
+}
+@media(prefers-reduced-motion:reduce){.lmsp .ld-long-btn .ld-chev,.lmsp .lms-acc>button .pm{transition:none}}
+
+/* ═══ light theme: readable everywhere ═══
+   Checked with a pixel-sampled contrast audit over every block a lesson can contain. Gold is set
+   once for the whole lesson view, dark enough to read on white and on tinted paper; a gold
+   surface carries white text; the players and the objectives card stay dark in both themes, so
+   they keep the bright gold. */
+:root[data-theme="light"] .lmsp{--gold:#7A5A10;--gold-bright:#80600F;--gold-deep:#644C0C;--text:#1B2434}
+:root[data-theme="light"] .lmsp .lms-vs,:root[data-theme="light"] .lmsp .lms-hero,:root[data-theme="light"] .lmsp .lms-yt{--gold:#C9A84C;--gold-bright:#F0D878;--gold-deep:#8B6914;--text:#F0EDE8}
+
+/* gold surfaces: white text */
+:root[data-theme="light"] .lmsp .lms-complete,
+:root[data-theme="light"] .lmsp .lms-kit .lk-btn.primary,
+:root[data-theme="light"] .lmsp .lmsp-ctl .lct-lang button.on,
+:root[data-theme="light"] .lmsp .lms-listen .ll-btn.on,
+:root[data-theme="light"] .lmsp .lms-simlog .sl-dot.on,
+:root[data-theme="light"] .lmsp .lms-case .cs-pr b,
+:root[data-theme="light"] .lmsp .lms-case .cs-ask-n,
+:root[data-theme="light"] .lmsp .lms-case .cs-task li b,
+:root[data-theme="light"] .lmsp .lms-case .cs-guide-ic,
+:root[data-theme="light"] .lmsp .lms-case .cs-smart-k,
+:root[data-theme="light"] .lmsp .lms-case .cs-node-l,
+:root[data-theme="light"] .lmsp .lms-hs,
+:root[data-theme="light"] .lmsp .lms-step::before,
+:root[data-theme="light"] .lmsp .lr-item.done .lr-dot{color:#FFFFFF}
+:root[data-theme="light"] .lmsp .lms-complete.done{color:#1F6B42}
+:root[data-theme="light"] .lmsp .lms-vitem .vi-num{background:#7A5A10;color:#FFFFFF}
+
+/* the lesson list: a finished module keeps its title, a locked lesson stays legible */
+:root[data-theme="light"] .lmsp .lr-mod-t,:root[data-theme="light"] .lmsp .lr-mod.done .lr-mod-t{color:rgba(27,36,52,.76)}
+:root[data-theme="light"] .lmsp .lr-item{color:rgba(27,36,52,.84)}
+:root[data-theme="light"] .lmsp .lr-item.locked{opacity:1;color:rgba(27,36,52,.66)}
+:root[data-theme="light"] .lmsp .lr-item.locked .lr-num{color:rgba(27,36,52,.66)}
+:root[data-theme="light"] .lmsp .lr-item.locked .lr-dot{opacity:.55}
+:root[data-theme="light"] .lmsp .lr-num{color:#7A5A10}
+:root[data-theme="light"] .lmsp .lmsp-count,:root[data-theme="light"] .lmsp .lmsp-ctl .lct-lang button{color:rgba(27,36,52,.74)}
+:root[data-theme="light"] .lmsp .lms-nav-btn:disabled{opacity:.6}
+:root[data-theme="light"] .lmsp .lms-complete.gated{opacity:.72}
+
+/* colours written for the dark theme only */
+:root[data-theme="light"] .lmsp .lms-compare .lc-weak .lc-lbl,:root[data-theme="light"] .lmsp .lms-mistakes h3{color:#B42318}
+:root[data-theme="light"] .lmsp .lms-compare .lc-strong .lc-lbl{color:#15803D}
+:root[data-theme="light"] .lmsp .lms-pointer .lp-kicker,:root[data-theme="light"] .lmsp .lms-pointer .lp-list b,
+:root[data-theme="light"] .lmsp .lms-case .cs-step-k,:root[data-theme="light"] .lmsp .lms-tk-tile .tk-n,
+:root[data-theme="light"] .lmsp .lms-journey .lj-kicker,:root[data-theme="light"] .lmsp .yt-ext a{color:#7A5A10}
+:root[data-theme="light"] .lmsp .lms-journey .lj-before{opacity:1}
+:root[data-theme="light"] .lmsp .lms-case .cs-step button:disabled{opacity:.8}
+:root[data-theme="light"] .lmsp .lms-case .cs-nav .lms-complete:not(.ready){opacity:1;background:#E3E0D6;color:rgba(27,36,52,.72);box-shadow:none}
+:root[data-theme="light"] .lmsp .yt-ext{background:rgba(27,36,52,.05)}
+:root[data-theme="light"] .lmsp .lms-case{--cs-sub:rgba(27,36,52,.78);--cs-mute:rgba(27,36,52,.7);--cs-okt:#166534;--cs-warnt:#7A4A0A}
+:root[data-theme="light"] .lmsp .lms-compare .lc-strong .lc-lbl,:root[data-theme="light"] .lmsp .lms-vpan-col.a .vs-h{color:#166534}
+:root[data-theme="light"] .lmsp .lms-vpan-col.b .vs-h{color:#A11D12}
+:root[data-theme="light"] .lmsp .lms-funnel .lf-n,:root[data-theme="light"] .lmsp .lms-funnel .lf-tx span{color:rgba(27,36,52,.86)}
+:root[data-theme="light"] .lmsp .lms-nav-btn:disabled{opacity:.72}
+:root[data-theme="light"] .lmsp .lms-complete.gated,:root[data-theme="light"] .lmsp .lms-complete:disabled{opacity:1;background:#E3E0D6;color:rgba(27,36,52,.72);box-shadow:none}
+:root[data-theme="light"] .lmsp .yt-ext{background:#F1EFE8}
+:root[data-theme="light"] .lmsp .yt-ext .yt-src{color:rgba(27,36,52,.8)}
+:root[data-theme="light"] .lmsp .yt-ext{position:relative;z-index:2;border-color:rgba(122,90,16,.2)}
+.lmsp .lms-vctl .lms-vtime{color:#FFFFFF}
+/* the objectives card and the players cast a short shadow on paper, so it never falls across the text below */
+:root[data-theme="light"] .lmsp .lms-hero{box-shadow:0 12px 26px rgba(27,36,52,.16)}
+/* the lesson list is off-canvas on a phone: its shadow belongs to the open drawer only */
+@media(max-width:900px){
+  .lmsp .lmsp-rail:not(.open){box-shadow:none}
+  :root[data-theme="light"] .lmsp .lmsp-rail.open{box-shadow:10px 0 34px rgba(27,36,52,.18)}
+}
+@media(max-width:860px){.lmsp .lms-hero .lms-obj{margin-top:36px}}
+:root[data-theme="light"] .lmsp .lms-checks .lms-check.answered .lms-opt:disabled:not(.correct):not(.wrong){opacity:.78}
+
+/* ═══ dark theme: the same audit, the few places that fell short ═══ */
+:root:not([data-theme="light"]) .lmsp .lms-case{--cs-mute:rgba(240,237,232,.64)}
+:root:not([data-theme="light"]) .lmsp .lms-case .cs-avatar{color:#06121C}
+:root:not([data-theme="light"]) .lmsp .lr-num{color:rgba(227,193,106,.92)}
+/* funnel rows deepen in tint towards the narrow end: the tint stays light enough for the text in both themes */
+.lmsp .lms-acc .lms-funnel .lf-row{background:rgba(201,168,76,calc(var(--lf-a,.12)*.55))}
+:root:not([data-theme="light"]) .lmsp .lms-acc .lms-funnel .lf-n{color:var(--x-ink)}
+
+/* evidence chips ("verify", "dated") wrap on a narrow screen instead of running past the card */
+.lmsp .lmsp-content .ev{white-space:normal;max-width:100%;overflow-wrap:anywhere}

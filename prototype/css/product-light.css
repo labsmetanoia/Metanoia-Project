@@ -1,0 +1,20 @@
+/* The light theme on the five product pages, checked with a pixel-sampled contrast audit.
+   Linked last in <head>, after each page's own styles. Gold and the muted greys are dark enough
+   to read on white and on tinted panels; a gold surface carries white text. */
+:root[data-theme="light"]{--gold:#7A5A10;--gold-bright:#80600F;--gold-deep:#644C0C;--text-muted:rgba(27,36,52,.72);--text-faint:rgba(27,36,52,.7)}
+:root[data-theme="light"] :is(.btn-gold,.btn-start:hover,.prem-badge){background:linear-gradient(135deg,#8A6A14,#6F5410);color:#FFFFFF}
+:root[data-theme="light"] :is(.asg-how-n,.syl-card:has(.module-status.available) .syl-num,.isx-steps i,.dr-pipe .dp-node.cur,.fab-add,.nav-item.active .nav-icon,.nv-next-ic,.nv-mini-ic,.mv-sit.on){color:#FFFFFF}
+:root[data-theme="light"] .state-chip--neutral{color:rgba(27,36,52,.76);border-color:rgba(27,36,52,.28)}
+:root[data-theme="light"] :is(.breadcrumb-current,.tb-logo .wm i){color:#7A5A10}
+:root[data-theme="light"] :is(.breadcrumb-back,.ctl button:not([aria-pressed="true"])){color:rgba(27,36,52,.74)}
+/* on the dark course banner the accent stays bright */
+:root[data-theme="light"] .course-head .side-cta{color:#F0D878}
+/* the tools and The Compass tabs (css/tool-shell.css): the same token correction */
+:root[data-theme="light"] :is(.ts,.ts-page){--ts-ink-3:rgba(27,36,52,.72);--ts-ink-4:rgba(27,36,52,.64);--ts-gold:#7A5A10;--ts-gold-b:#80600F}
+:root[data-theme="light"] .tl-lrow.pick i{color:#FFFFFF}
+/* The Compass: status colours written for the dark theme, and locked items that still say what unlocks them */
+:root[data-theme="light"] .app-card .ac-next.overdue{color:#B45309}
+:root[data-theme="light"] .week-card .wk-hi{color:#166534}
+:root[data-theme="light"] :is(.badge-card.locked,.skill-chip.locked){opacity:.74}
+:root[data-theme="light"] .cx-row.cx-head small{color:rgba(27,36,52,.7)}
+:root[data-theme="light"] :is(.gold-pill,.filter-pill.act,.sec-label,.nv-kick){color:#644C0C}
