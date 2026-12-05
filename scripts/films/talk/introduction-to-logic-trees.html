@@ -1,0 +1,137 @@
+<!doctype html>
+<!-- The Map 3.3 · "Introduction to logic trees": the picture for the recorded talk.
+     Told with one issue tree that grows as it is described: the problem on the left, three
+     branches, their drivers, and endpoints small enough for one analysis each. The camera
+     follows it level by level, then visits the drafting table: draft, test, redraw.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Introduction to logic trees · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 196.557, w: 9200, h: 2700, brand: 'THE MAP · LESSON 3.3', seed: 181 });
+field('dot', 54);
+var X0 = 2100, Y0 = 800, n, k, a, b, c, p, q, ids, R;
+stops([[900, 800], [X0 + 300, Y0 + 40], [X0 + 880, Y0 - 110], [X0 + 1475, Y0 - 150], [5300, 800], [6800, 800], [8300, 800], [8300, 2000], [6800, 2000], [5300, 2000], [3800, 2000], [2300, 2000]]);
+/* the marker beside each stop: one node joined to three */
+for (n = 1; n <= 12; n++) if (n < 2 || n > 4) beacon(n, S[n][0] - 520, S[n][1] + 320, function (f) { return '<path d="M-90 0 L90 -120 M-90 0 L110 0 M-90 0 L90 120" fill="none" stroke="' + INK + '" stroke-width="5"/><circle cx="-110" r="78" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><circle cx="110" cy="-130" r="44" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><circle cx="130" r="44" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><circle cx="110" cy="130" r="44" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4"/>'; }, [-6, 0, 0, 0, 5, -4, 6, -5, 4, -6, 5, -4][n - 1]);
+trail('<g transform="rotate(-20) scale(.62)">' + IC.pencil() + '</g>', function (n) { return n > 1 && n < 5 ? [S[n][0] - 330, Y0 + 430] : [S[n][0] - 330, S[n][1] + 240]; });
+[['DRAFT,  AND  DRAFT  AGAIN', 5], ['THE  RIGHT  LEVEL', 6], ['IN  THE  MOMENT', 7], ['ANOTHER  WAY?', 8], ['A  MULTITUDE', 9], ['DOWN  ON  PAPER', 10], ['GO  BACK', 11], ['INDEPENDENT?', 12]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function mt(sc, rot) { return '<g transform="scale(' + sc + ') rotate(' + (rot || 0) + ')">' + IC.minitree() + '</g>'; }
+
+/* 1 · tools that help us structure and prioritise: logic trees, of which this course covers issue trees and hypothesis trees (0:00 – 0:16) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 14.5);
+card('01', 0.3, 16.2, [[0.5, 'Tools to structure'], [2.4, 'and prioritise:'], [5.6, '*logic trees.*'], [11.9, '~issue trees, hypothesis trees']]);
+PR(-430, 40, 'b', 1.0, 0.4, -3); T(-430, 158, 'MARC · PARTNER', 0.8, -2, 18);
+C(-210, -30, 88, 92, '<g transform="scale(.66)">' + IC.wrench() + '</g>', 1.2, -4); C(-110, -30, 88, 92, '<g transform="scale(.66)">' + IC.ruler() + '</g>', 1.5, 4); T(-160, 46, 'DIFFERENT TOOLS', 1.8, -2, 18);
+N(270, -160, 'LOGIC TREES', 48, 5.6);
+C(130, 0, 170, 130, mt(1.2), 12.0, -3); T(130, -88, 'ISSUE TREE: HOW?', 12.2, -1, 18); H(130, 92, 'starts from the problem', 12.8, 26, -2);
+C(430, 0, 170, 130, mt(1.2), 13.2, 3); T(430, -88, 'HYPOTHESIS TREE: WHY?', 13.4, 1, 18); H(430, 92, 'starts from a hypothesis', 14.0, 26, -2);
+RG(130, 6, 112, 82, 14.6);
+
+/* 2 – 4 · the issue tree, grown level by level (0:16 – 0:58) */
+var L1 = [['ISSUE A', -224], ['ISSUE B', 0], ['ISSUE C', 224]], L2 = [], L3 = [], x1 = X0 + 550, x2 = X0 + 1150, x3 = X0 + 1770;
+['A', 'B', 'C'].forEach(function (s, i) { [1, 2].forEach(function (j) { L2.push(['DRIVER ' + s + '.' + j, -280 + (i * 2 + j - 1) * 112]); [1, 2].forEach(function (m) { L3.push(['DRIVER ' + s + '.' + j + '.' + m, (((i * 2 + j - 1) * 2 + m - 1) - 5.5) * 56]); }); }); });
+function elbow(xa, ya, xb, yb, t) { var xm = (xa + xb) / 2; return draw(line('M' + xa + ' ' + ya + ' H' + xm + ' V' + yb + ' H' + xb, 3.5), t, 0.4); }
+/* the problem you have defined is where the tree begins; break it into questions, more granular at each level */
+arrive(2, 16.2, 21);
+card('02', 16.4, 32.6, [[16.6, 'An *issue tree* starts'], [18.2, 'from your problem.'], [22.6, 'Then break it down:'], [28.9, '~each level more granular']]);
+thump(G(X0, Y0, '<rect x="-125" y="-46" width="250" height="92" fill="url(#dots)" stroke="' + INK + '" stroke-width="4"/>' + tx(0, -8, 'ISSUE TREE: HOW?', 15, 'mono', { ls: '.08em' }) + tx(0, 20, 'PROBLEM STATEMENT', 18, 'mono', { ls: '.06em' })), 17.0);
+a = H(-30, -128, 'the problem you have defined', 17.4, 28, -2); out(a, 22.3, 0.3);
+var notes = [T(-300, 46, 'THE BEGINNING OF YOUR TREE', 20.4, -1, 18)];
+L1.forEach(function (r, k) { var tq = 23.0 + k * 0.6, tr = 25.3 + k * 0.8; elbow(X0 + 125, Y0, x1 - 75, Y0 + r[1], tq - 0.3); a = thump(box(x1, Y0 + r[1], 150, 46, CARD, 0, '?', 22), tq); out(a, tr, 0.2); thump(box(x1, Y0 + r[1], 150, 46, 'url(#dots)', 0, r[0], 17), tr); });
+notes.push(H(30, -296, 'what are the questions?', 25.2, 30, -2));
+notes.push(T(10, -190, 'INCREASINGLY GRANULAR →', 29.0, -1, 18));
+/* on the left the problem statement; three or four branches at the first level */
+card('03', 32.8, 44.2, [[33.0, 'Left: the problem.'], [36.4, 'Three or four branches,'], [40.2, 'then their *drivers.*']]);
+notes.push(RG(-300, -40, 150, 70, 33.4)); notes.push(H(-300, 110, 'the left-hand side', 33.2, 30, -3));
+notes.push(L('M' + (x1 + 100) + ' ' + (Y0 - 250) + ' h26 v500 h-26', 36.6, 0.6)); notes.push(H(480, -40, 'the first level', 37.0, 30, -3)); outs(notes, 38.1, 0.3);
+/* for each question or issue: its drivers */
+arrive(3, 38.4, 5);
+notes = [H(-20, -236, 'for each question or issue:', 38.8, 28, -2), T(300, -232, 'THE DRIVERS', 40.4, -1, 18)]; outs(notes, 43.9, 0.3);
+L2.forEach(function (r, k) { var t = [39.4, 40.0, 41.4, 41.8, 42.4, 42.8][k]; elbow(x1 + 75, Y0 + L1[Math.floor(k / 2)][1], x2 - 85, Y0 + r[1], t - 0.3); thump(box(x2, Y0 + r[1], 170, 44, 'url(#hatch2)', 0, r[0], 16), t); });
+/* repeat until, on the right, each issue is discrete enough for a single analysis */
+arrive(4, 44.1, 10);
+card('04', 44.3, 58.5, [[44.5, 'Repeat, to the right,'], [49.8, 'until each is *discrete:*'], [53.1, 'one analysis each.'], [55.5, 'Then *prioritise.*']]);
+L3.forEach(function (r, k) { var t = [45.0, 45.6, 46.4, 46.9, 47.6, 47.85, 48.1, 48.35, 48.7, 48.9, 49.1, 49.3][k]; elbow(x2 + 85, Y0 + L2[Math.floor(k / 2)][1], x3 - 75, Y0 + r[1], t - 0.3); thump(box(x3, Y0 + r[1], 150, 38, CARD, 0, r[0], 14), t); });
+RG(295, -158, 96, 36, 50.2); T(300, -216, 'DISCRETE ENOUGH', 50.6, -1, 18);
+L3.forEach(function (r, k) { draw(line('M' + (x3 + 75) + ' ' + (Y0 + r[1]) + ' h34', 3), 53.0 + k * 0.12, 0.2); thump(tape(x3 + 168, Y0 + r[1], 'ANALYSIS', 0, 18), 53.1 + k * 0.12); });
+H(500, -212, 'one each', 53.6, 30, -3);
+/* the whole tree: now prioritise which endpoints to analyse */
+wide(55.1, X0 + 960, Y0, 2720, 1.5);
+[[0, '1'], [5, '2'], [3, '3']].forEach(function (r, j) { thump(box(x3 + 300, Y0 + L3[r[0]][1], 64, 64, j % 2 ? INK : GOLD, [-5, 4, -4][j], r[1], 42, 'tile'), 56.3 + j * 0.5); });
+thump(tape(X0 + 1400, Y0 - 440, 'PRIORITISE THE ISSUES TO ANALYSE', -1, 38), 55.8);
+
+/* 5 · a very iterative process: unlikely to be right first time; think of two or three ways to frame the problem, draft, iterate, refine (0:59 – 1:19) */
+arrive(5, 58.8, 19);
+card('05', 59.0, 78.9, [[59.2, 'An *iterative* process.'], [64.3, '~rarely right first time'], [71.2, 'Two or three ways'], [73.0, 'to frame the problem.']]);
+T(120, -190, 'A VERY ITERATIVE PROCESS', 62.2, -1, 18);
+C(-140, -40, 170, 150, mt(1.2), 59.6, -4); T(-140, 62, 'THE FIRST TAKE', 64.3, -2, 18); X(-140, -40, 65.2, 40);
+C(130, -40, 170, 150, mt(1.1, 90), 71.4, 3); C(400, -40, 170, 150, mt(1.2, 180), 72.6, -3);
+T(265, 62, 'TWO OR THREE WAYS TO FRAME IT', 71.8, 1, 18);
+C(-170, 150, 80, 80, '<g transform="scale(.6)">' + IC.pencil() + '</g>', 75.2, -4); T(40, 150, 'DRAFT IT OUT', 75.4, -1, 18); T(300, 150, 'ITERATE AND REFINE', 77.0, 1, 18); C(490, 150, 80, 80, '<g transform="scale(.58)">' + IC.loop() + '</g>', 77.4, 4);
+
+/* 6 · exactly right means the whole scope of the solution set, at a level where level one reads clearly and flows logically down to the endpoints (1:19 – 1:37) */
+arrive(6, 78.8, 18);
+card('06', 79.0, 97.2, [[79.2, 'The whole solution set,'], [84.0, 'at the right level:'], [88.0, 'level one reads clearly,'], [92.9, 'down to the *endpoints.*']]);
+C(-110, -170, 92, 84, '<g transform="scale(.66)">' + IC.frame() + '</g>', 79.4, -3); T(200, -170, 'THE ENTIRE SCOPE OF THE SOLUTION SET', 81.2, 1, 18);
+T(250, -90, 'AT THE RIGHT LEVEL', 84.0, -1, 19);
+[['LEVEL 1', 'url(#dots)', 86.0], ['LEVEL 2', 'url(#hatch2)', 92.9], ['LEVEL 3', CARD, 93.6], ['LEVEL 4', CARD, 94.3]].forEach(function (r, k) { var x = -300 + k * 170, y = -40 + k * 58; if (k) L(pth('M', x - 95, y - 58, 'L', x, y - 58, 'L', x, y - 26), r[2] - 0.3, 0.3); B(x, y, 150, 48, r[1], r[2], r[0], 0, 18); });
+C(-460, -30, 92, 84, '<g transform="scale(.66)">' + IC.eye() + '</g>', 87.9, -4); H(-360, 40, 'easy to read at a glance', 85.8, 28, -3);
+H(360, -20, 'flows logically, all the way down', 90.4, 27, -2);
+A(290, 134, 372, 150, 95.4, 0.3); T(470, 154, 'THE ENDPOINTS', 95.6, 2, 18);
+
+/* 7 · in the moment there is little time for iterations, so lean a little more on experience: how has the problem been structured before? (1:37 – 1:50) */
+arrive(7, 97.2, 12.5);
+card('07', 97.4, 110.2, [[97.6, 'In the moment:'], [100.8, 'little time to iterate,'], [104.0, 'so lean on *experience.*']]);
+C(-150, -40, 140, 150, '<g transform="scale(1.05)">' + IC.stopwatch(97.8, 200) + '</g>', 97.8, -3); T(-150, 66, 'IN THE MOMENT', 98.2, -2, 19);
+C(110, -120, 90, 90, '<g transform="scale(.64)">' + IC.loop() + '</g>', 100.8, 3); X(110, -120, 101.8, 34); T(320, -120, 'NO TIME FOR MANY ITERATIONS', 101.0, 1, 18);
+C(110, 30, 110, 110, '<g transform="scale(.8)">' + IC.book() + '</g>', 104.0, -3); T(320, 10, 'RELY ON EXPERIENCE', 104.4, -1, 19); H(340, 76, 'how was it structured before?', 107.3, 28, -2);
+
+/* 8 · but you may over-rely on experience and stop testing yourself and the team: is there an alternative that is simpler, clearer, or leads to a better answer? (1:50 – 2:07) */
+arrive(8, 110.2, 16.5);
+card('08', 110.4, 127.5, [[110.6, 'But not too much:'], [118.1, 'is there *another way?*'], [123.2, '~simpler, clearer, better']]);
+C(-150, -50, 110, 110, '<g transform="scale(.8)">' + IC.warn() + '</g>', 110.6, -3); T(-150, 40, 'OVER-RELYING ON EXPERIENCE', 111.0, -2, 18); H(-150, 98, 'or on what you think is right', 114.8, 27, -3);
+C(180, -140, 150, 100, IC.people(3), 118.0, 2); H(430, -160, 'push yourself and your team', 118.4, 26, -3);
+T(330, -50, 'AN ALTERNATIVE APPROACH?', 119.4, 1, 18); H(420, -100, 'different from before', 121.4, 26, -2);
+[[123.2, 'SIMPLER'], [124.6, 'EASIER TO UNDERSTAND'], [126.2, 'A BETTER ANSWER']].forEach(function (r, k) { B(190, 20 + k * 56, 38, 38, CARD, r[0], null, [3, -2, 2][k]); TK(188, 22 + k * 56, r[0] + 0.3, 12); T(226 + tapeW(r[1], 18) / 2, 20 + k * 56, r[1], r[0] + 0.15, [-1, 1, -1][k], 18); });
+
+/* 9 · on a large, complex project there is a multitude of issues, and structuring them can be incredibly complex (2:07 – 2:21) */
+arrive(9, 127.5, 13.5);
+card('09', 127.7, 141.2, [[127.9, 'A larger project:'], [131.3, 'a *multitude* of issues.'], [138.6, '~incredibly complex']]);
+T(80, -196, 'A LARGE, COMPLEX PROJECT', 131.0, -1, 18);
+for (k = 0; k < 40; k++) B(-150 + (k % 8) * 58 + (rnd() * 30 - 15), -120 + Math.floor(k / 8) * 50 + (rnd() * 24 - 12), 50, 26, ['url(#dots)', CARD, 'url(#hatch2)', CARD, 'url(#hatch)'][k % 5], 131.6 + k * 0.09, null, rnd() * 24 - 12);
+T(60, 160, 'A MULTITUDE OF ISSUES', 135.3, -1, 19);
+ST(440, -20, 'INCREDIBLY COMPLEX', 138.6, -5, 20);
+
+/* 10 · rather than the perfect structure out of the gate, get something down on paper, perhaps a couple of approaches, then test: iteration gets you to a better solution (2:21 – 2:38) */
+arrive(10, 141.2, 16.5);
+card('10', 141.4, 158.5, [[141.6, 'Not perfect at once:'], [148.3, 'get it *down on paper,*'], [153.4, 'test, and *iterate.*']]);
+C(-150, -60, 110, 110, '<g transform="scale(.8)">' + IC.star() + '</g>', 143.6, -3); T(-150, 30, 'THE PERFECT STRUCTURE', 144.0, -2, 18); X(-150, -60, 146.6, 38); H(-150, 86, 'out of the gate', 146.8, 30, -3);
+T(280, -186, 'SOMETHING DOWN ON PAPER', 148.6, -1, 18);
+SH(170, -50, 180, 190, kick(-74, -62, 'APPROACH 1') + '<g transform="translate(0,22)">' + mt(1.05) + '</g>', 148.3, -3);
+SH(390, -50, 180, 190, kick(-74, -62, 'APPROACH 2') + '<g transform="translate(0,22)">' + mt(0.95, 90) + '</g>', 151.6, 3);
+ST(170, 96, 'TEST IT', 153.4, -5, 22); C(300, 130, 80, 80, '<g transform="scale(.58)">' + IC.loop() + '</g>', 154.8, 4); T(450, 130, 'A BETTER SOLUTION', 156.6, 1, 18);
+
+/* 11 · the ideal structure on day one is unlikely; as the project evolves, go back: is this the best structure, or can it be restructured to be easier to understand? (2:38 – 2:55) */
+arrive(11, 158.4, 16.5);
+card('11', 158.6, 175.5, [[158.8, 'Ideal on day one?'], [161.5, 'Unlikely. *Go back:*'], [166.4, 'the best structure?'], [168.6, '~or one easier to understand']]);
+C(-140, -40, 110, 116, '<g transform="scale(.9)">' + IC.calendar() + '</g>', 158.8, -3); T(-140, 50, 'DAY ONE', 159.0, -2, 18); GG(-70, -100, '<g transform="scale(.4)">' + IC.star() + '</g>', 159.8); ST(-140, 116, 'UNLIKELY', 161.5, -5, 24);
+A(-60, -40, 50, -40, 162.2, 0.5); C(120, -40, 110, 116, '<g transform="scale(.9)">' + IC.calendar() + '</g>', 162.8, 3); H(120, 44, 'the project evolves', 162.6, 26, -2);
+A(120, -112, -120, -112, 164.4, 0.7, 70); H(0, -196, 'go back and ask', 164.6, 28, -2);
+T(400, -150, 'THE BEST WAY TO STRUCTURE IT?', 166.4, 1, 18);
+C(310, -30, 110, 104, '<g transform="scale(.9)">' + IC.tangle() + '</g>', 168.8, -4); A(372, -30, 420, -30, 170.2, 0.4); C(490, -30, 120, 110, mt(0.9), 170.8, 3); H(400, -92, 'restructure', 169.6, 28, -3);
+T(400, 60, 'EASIER TO UNDERSTAND', 173.0, -1, 18);
+
+/* 12 · on very large projects it is hard to keep the issues independent: at the right-hand side, the endpoints should be discrete and not overlap (2:55 – 3:16) */
+arrive(12, 175.5, 17);
+card('12', 175.7, 193.2, [[175.9, 'Very large projects:'], [180.3, 'are the issues'], [182.4, 'truly *independent?*'], [187.4, '~discrete, no overlaps']]);
+T(90, -196, 'VERY LARGE PROJECTS', 176.0, -1, 18);
+a = B(320, -90, 160, 64, 'url(#dots)', 180.4, null, -3); b = B(400, -58, 160, 64, 'url(#hatch2)', 180.9, null, 4); T(380, 24, 'ARE THEY INDEPENDENT?', 181.6, 2, 18);
+tw(a, 'x', 190.2, 0.8, null, -50, 'inout'); tw(b, 'x', 190.2, 0.8, null, 60, 'inout'); tw(a, 'r', 190.2, 0.8, null, 0, 'inout'); tw(b, 'r', 190.2, 0.8, null, 0, 'inout'); tw(b, 'y', 190.2, 0.8, null, -32, 'inout');
+L(pth('M', -250, -20, 'L', -170, -20) + '', 184.2, 0.3); L(pth('M', -170, -100, 'L', -170, 60), 184.4, 0.4);
+[-100, -60, -20, 20, 60].forEach(function (y, k) { L(pth('M', -170, y, 'L', -130, y), 184.7 + k * 0.15, 0.2); B(-64, y, 132, 32, CARD, 184.8 + k * 0.15); TK(26, y + 2, 187.5 + k * 0.2, 10); });
+H(-90, 128, 'the right-hand side of your tree', 184.6, 27, -2);
+ST(390, 104, 'DISCRETE', 187.6, -4, 24); T(390, 160, 'NO OVERLAPS', 190.4, 1, 18);
+wide(193.0, 4600, 1400, 9600, 1.2);
+endcard(194.0, 'Introduction to', 'LOGIC TREES');
+done();
+</script></body></html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<!-- The Map 3.3 · "Structuring and prioritisation": the picture for the recorded talk.
+     Told as a problem taken apart: a block that splits into pieces, a tree everyone knows, a
+     question with no ready-made tree, pieces that close into one shape; then a hundred issues
+     against the clock, and a branch cut too soon.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Structuring and prioritisation · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 178.979, w: 9300, h: 2500, brand: 'THE MAP · LESSON 3.3', seed: 173 });
+ruled(46);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [6900, 700], [8400, 700], [8400, 1800], [6900, 1800], [5400, 1800], [3900, 1800], [2400, 1800]]);
+var n, k, a, b, c, p, q, ids, R;
+/* the marker beside each stop: one box that opens into three */
+for (n = 1; n <= 11; n++) beacon(n, S[n][0] - 520, S[n][1] + 320, function (f) { return '<path d="M-60 0H0M0 -110V110M0 -110H50M0 0H50M0 110H50" fill="none" stroke="' + INK + '" stroke-width="5"/><rect x="-190" y="-50" width="130" height="100" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><rect x="50" y="-150" width="130" height="80" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><rect x="50" y="-40" width="130" height="80" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><rect x="50" y="70" width="130" height="80" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4"/>'; }, [-6, 4, -3, 6, -5, 3, -6, 5, -4, 6, -3][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['SMALLER  PIECES', 2], ['A  SIMPLE  PROBLEM', 3], ['A  NEBULOUS  ONE', 4], ['MECE', 5], ['NOW  PRIORITISE', 6], ['ONE  HUNDRED  ISSUES', 7], ['THREE  QUESTIONS', 8], ['NOT  THE  BEST  ANSWER', 9], ['TOO  SOON', 10], ['ART  AND  SCIENCE', 11]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function off(id, ox, oy, t, d, r) { tw(id, 'x', 0, 0.01, ox, ox); tw(id, 'y', 0, 0.01, oy, oy); tw(id, 'x', t, d, null, 0, 'inout'); tw(id, 'y', t, d, null, 0, 'inout'); if (r) { tw(id, 'r', 0, 0.01, r, r); tw(id, 'r', t, d, null, 0, 'inout'); } }
+
+/* 1 · the next two steps of the hypothesis-led approach: structuring and prioritisation (0:00 – 0:08) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 6.5);
+card('01', 0.3, 8.1, [[0.5, 'The next two steps:'], [4.9, '*structuring* and'], [5.9, '*prioritisation.*']]);
+PR(-430, 40, 'a', 1.0, 0.4, -3); T(-430, 158, 'EMILY · PARTNER', 0.8, -2, 18);
+[1, 2, 3, 4, 5, 6, 7].forEach(function (i, k) { a = B(-70 + k * 74, -130, 56, 60, k === 1 || k === 2 ? GOLD : INK, 1.0 + k * 0.16, String(i), [-4, 3, -2, 4, -3, 2, -4][k], 34, 'tile'); if (k !== 1 && k !== 2) tw(a, 'o', 3.2, 0.5, null, 0.3); });
+H(150, -195, 'the hypothesis-led approach', 1.6, 30, -2); RG(41, -130, 92, 52, 2.8);
+N(150, -10, 'STRUCTURING', 44, 4.9); N(150, 80, '& PRIORITISATION', 40, 5.9);
+
+/* 2 · what is structuring? Simply breaking the problem down into its smaller pieces (0:08 – 0:18) */
+arrive(2, 8.0, 9.5);
+card('02', 8.3, 18.6, [[8.5, 'What is *structuring?*'], [13.3, 'Breaking the problem'], [15.8, 'into *smaller pieces.*']]);
+PR(-440, 60, 'a', 0.8, 8.4, -3); SP(-250, -70, 'what does that mean?', 11.9, 22, -2);
+a = B(170, -20, 300, 200, 'url(#hatch)', 9.2, 'THE PROBLEM', 0, 26); out(a, 13.6, 0.25);
+[0, 1, 2, 3].forEach(function (k) { var id = B(170 + (k % 2 ? 75 : -75), -20 + (k < 2 ? -50 : 50), 150, 100, ['url(#dots)', 'url(#hatch2)', CARD, 'url(#hatch)'][k], 13.6); tw(id, 'x', 14.3, 0.8, null, k % 2 ? 46 : -46, 'out'); tw(id, 'y', 14.3, 0.8, null, k < 2 ? -30 : 30, 'out'); tw(id, 'r', 14.3, 0.8, null, [-5, 4, 3, -4][k], 'out'); });
+T(170, 160, 'ITS SMALLER PIECES', 16.0, -1, 20);
+
+/* 3 · a simple problem, such as the profits of a company, has a well-travelled structure: revenues minus costs equals profit (0:18 – 0:44) */
+arrive(3, 18.5, 24);
+card('03', 18.9, 44.2, [[19.1, 'Not always so easy.'], [23.8, 'A simple problem:'], [27.0, '*profit.*'], [41.6, '~a well-travelled structure']]);
+C(-440, 10, 150, 150, '<g transform="scale(1.15)">' + IC.building() + '</g>', 24.0, -3); T(-440, 112, 'THE PROFITS OF A COMPANY', 27.2, -2, 17);
+a = H(160, -70, 'not as easy as it always seems…', 19.6, 36, -2); out(a, 31.2);
+C(-290, -70, 84, 80, '<g transform="scale(.62)">' + IC.coin() + '</g>', 27.6, 5);
+B(-50, -160, 170, 54, 'url(#dots)', 32.0, 'REVENUES', -1, 19); TX(62, -148, '−', 32.8, 44); B(160, -160, 130, 54, 'url(#hatch2)', 33.2, 'COSTS', 1, 19); TX(252, -148, '=', 33.9, 44); B(350, -160, 140, 54, GOLD, 34.3, 'PROFIT', -1, 19);
+R = tree(-60, 40, 'PROFIT', ['REVENUE', 'COST'], 35.3, { gap: 140, bw: 150, ts: [35.6, 38.8], fill: ['url(#dots)', 'url(#hatch2)'] });
+[[-30, 36.2], [110, 39.3]].forEach(function (r) { [-36, 0, 36].forEach(function (o2, j) { L(pth('M', 220, r[0], 'L', 244, r[0], 'L', 244, r[0] + o2, 'L', 268, r[0] + o2), r[1] + j * 0.25, 0.3); B(322, r[0] + o2, 108, 26, CARD, r[1] + 0.2 + j * 0.25); }); });
+H(470, -30, 'every component', 36.9, 28, -3); H(470, 110, 'every component', 40.0, 28, -3);
+ST(-40, 176, 'A WELL-TRAVELLED STRUCTURE', 41.8, -3, 19);
+
+/* 4 · other problems are far more nebulous: eradicating a disease, reversing the decline in classical-music listening; no single correct structure (0:44 – 1:04) */
+arrive(4, 44.1, 19.5);
+card('04', 44.5, 64.3, [[44.7, 'Other problems are'], [46.0, 'far more *nebulous.*'], [59.5, '~no single correct structure']]);
+C(-20, -150, 110, 104, '<g transform="scale(.9)">' + IC.tangle() + '</g>', 45.2, 4);
+SH(-330, 60, 300, 130, txs(0, -10, ['How do you', 'eradicate a disease?'], 26, 'serif', 36), 47.8, -3); C(-330, -66, 88, 92, '<g transform="scale(.66)">' + IC.shield() + '</g>', 48.6, -4);
+SH(190, 30, 400, 170, txs(0, -34, ['Or how do you think about reversing', 'the trends of declining classical', 'music listenership?'], 22, 'serif', 32), 51.0, 2); C(450, -110, 96, 96, '<g transform="scale(.7)">' + IC.headphones() + '</g>', 52.6, 5);
+T(230, -180, 'BROAD AND NEBULOUS', 56.2, -2, 19);
+ST(160, 165, 'NO SINGLE CORRECT STRUCTURE', 59.6, -3, 19);
+
+/* 5 · but the process is the same: break the problem into its relevant components, mutually exclusive and collectively exhaustive (1:04 – 1:18) */
+arrive(5, 64.2, 13);
+card('05', 64.5, 77.9, [[64.7, 'The process is the same:'], [68.0, 'relevant components,'], [76.2, 'in other words, *MECE.*']]);
+[[-90, -55, 180, 110, 'url(#dots)', -70, -44, -6], [90, -40, 180, 140, 'url(#hatch2)', 84, -54, 5], [-90, 55, 180, 110, 'url(#hatch)', -64, 50, 4], [90, 70, 180, 80, CARD, 92, 58, -5]].forEach(function (r, k) { var id = B(40 + r[0], -20 + r[1], r[2], r[3], r[4], 65.0 + k * 0.3); off(id, r[5], r[6], 68.2, 1.2, r[7]); });
+T(40, 132, 'ITS RELEVANT COMPONENTS', 69.6, -1, 18);
+T(400, -20, 'MUTUALLY EXCLUSIVE', 72.0, -2, 18); T(400, 44, '& COLLECTIVELY EXHAUSTIVE', 73.8, 1, 16);
+N(400, -130, 'MECE', 78, 76.2);
+
+/* 6 · the issues are structured; next, prioritise: one of the hardest parts, because there is almost never enough time (1:18 – 1:38) */
+arrive(6, 77.8, 20);
+card('06', 78.1, 98.6, [[78.3, 'Structured. Next:'], [80.4, '*prioritise.*'], [87.8, 'Never enough time.'], [96.6, '~what is realistic?']]);
+PR(-440, 50, 'b', 1.0, 78.2, -3); T(-440, 168, 'MARC · PARTNER', 78.6, -2, 18);
+C(-170, -30, 180, 150, '<g transform="scale(1.3)">' + IC.minitree() + '</g>', 78.4, -3); TK(-100, -100, 79.0, 16); T(-170, 72, 'ALL THE ISSUES, STRUCTURED', 79.3, -2, 16);
+A(-60, -100, 40, -120, 80.2, 0.4); N(250, -130, 'PRIORITISE', 44, 80.6);
+ST(250, -50, 'ONE OF THE MOST CHALLENGING PARTS', 84.2, -2, 16);
+C(90, 62, 100, 116, '<g transform="scale(.8)">' + IC.hourglass() + '</g>', 87.8, -3); T(330, 40, 'NEVER ENOUGH TIME', 88.4, 2, 19); H(360, 96, 'for all the analysis, all the issues', 90.6, 27, -2);
+T(250, 162, 'WHAT IS REALISTIC TO ACHIEVE?', 96.6, -1, 18);
+
+/* 7 · a hundred issues taken from the top: time runs out at number 37; all at once: analysis paralysis (1:38 – 1:52) */
+arrive(7, 98.5, 13.5);
+card('07', 98.9, 112.4, [[99.1, '100 issues, top down:'], [102.6, 'time is up at *37.*'], [105.4, 'All at once?'], [108.8, '*Analysis paralysis.*']]);
+(function () { var o = '', i, x, y; for (i = 0; i < 100; i++) { x = -144 + (i % 10) * 32; y = -144 + Math.floor(i / 10) * 32; o += '<rect x="' + x + '" y="' + y + '" width="26" height="26" fill="' + CARD + '" stroke="' + INK + '" stroke-width="2"/>'; } GG(-40, 0, o, 99.2); })();
+T(-40, -196, '100 ISSUES', 99.4, -1, 19);
+ids = grab(function () {
+  for (var i = 0; i < 37; i++) { var id = B(-40 - 144 + 13 + (i % 10) * 32, -144 + 13 + Math.floor(i / 10) * 32, 26, 26, GOLD, 99.6 + i * 0.075); }
+  N(330, -110, '37', 84, 102.6); C(330, 20, 100, 116, '<g transform="scale(.8)">' + IC.hourglass() + '</g>', 103.0, 3); ST(330, 124, 'OUT OF TIME', 103.6, -4, 22);
+}); outs(ids, 105.2);
+(function () { var o = '', i, x, y; for (i = 0; i < 100; i++) { x = -144 + (i % 10) * 32; y = -144 + Math.floor(i / 10) * 32; o += '<rect x="' + x + '" y="' + y + '" width="26" height="26" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="2"/>'; } p = at(7, -40, 0); fadeIn(G(p[0], p[1], o), 105.8, 0.8); })();
+T(330, -150, 'EVERYTHING AT THE SAME TIME', 106.0, 2, 16);
+C(330, -30, 150, 140, '<g transform="scale(1.25)">' + IC.tangle() + '</g>', 108.6, -3); ST(330, 86, 'ANALYSIS PARALYSIS', 109.0, -4, 21); H(330, 150, 'and no right answer', 110.6, 30, -2);
+
+/* 8 · prioritising asks: what will have the most impact, what can we achieve in the time we have, and which issues can we eliminate? (1:52 – 2:02) */
+arrive(8, 112.3, 9.5);
+card('08', 112.6, 122.3, [[112.8, 'To prioritise, ask:'], [115.0, '*most impact?*'], [117.4, 'In the time we have?'], [119.2, 'What can we drop?']]);
+T(110, -190, 'PRIORITISATION =', 113.0, -1, 22);
+[[114.9, 'WHAT IS GOING TO HAVE THE MOST IMPACT?', IC.target()], [117.3, 'WHAT CAN WE ACHIEVE IN THE TIME WE HAVE?', IC.hourglass()], [119.1, 'WHICH ISSUES CAN WE ELIMINATE?', IC.scissors()]].forEach(function (r, k) {
+  C(-130, -100 + k * 104, 92, 96, '<g transform="scale(.66)">' + r[2] + '</g>', r[0], [-4, 3, -3][k]);
+  T(-66 + tapeW(r[1], 18) / 2, -100 + k * 104, r[1], r[0] + 0.3, [1, -1, 1][k], 18);
+});
+
+/* 9 · fail to prioritise: at worst no answer at all; more often an answer, but not the best one (2:02 – 2:18) */
+arrive(9, 122.2, 15.5);
+card('09', 122.6, 138.3, [[122.8, 'Fail to prioritise:'], [126.9, 'at worst, *no answer.*'], [131.6, 'More often: an answer,'], [135.0, 'but not the *best* one.']]);
+T(40, -190, 'A COUPLE OF CHALLENGES', 124.8, -1, 18);
+C(-110, -30, 120, 136, IC.hourglass(), 127.0, -3); X(-110, -30, 129.4, 42); T(-110, 76, 'NO ANSWER AT ALL', 127.8, -2, 18); H(-110, 128, 'out of time', 129.8, 32, -3);
+C(300, -30, 200, 200, '<g transform="scale(.95)">' + IC.target() + '</g>', 131.6, 3); q = at(9, 352, -78); a = G(q[0], q[1], IC.dart()); tw(a, 'o', 132.6, 0.1, 0, 1); tw(a, 'x', 132.6, 0.34, 300, 0, 'out'); tw(a, 'y', 132.6, 0.34, -190, 0, 'out');
+T(300, 100, 'AN ANSWER', 133.0, 2, 18);
+GG(300, -30, '<g transform="scale(.36)">' + IC.star() + '</g>', 135.4); T(300, 156, 'BUT NOT THE BEST ANSWER', 136.2, -1, 18);
+
+/* 10 · the interplay of structuring and prioritising: prioritise too soon and you cut branches that, unlikely as they look, may be critical (2:18 – 2:41) */
+arrive(10, 138.2, 22.5);
+card('10', 138.6, 161.6, [[138.8, 'Another trap:'], [143.6, 'prioritising *too soon.*'], [152.6, '~unlikely, yet maybe critical']]);
+R = tree(-150, 0, 'THE PROBLEM', ['ISSUE A', 'ISSUE B', 'ISSUE C', 'ISSUE D'], 139.0, { gap: 74, bw: 150 });
+H(340, -190, 'where structuring meets prioritising', 141.4, 27, -2);
+ST(360, -110, 'TOO SOON', 146.6, -5, 26);
+C(250, 28, 84, 84, '<g transform="scale(.6)">' + IC.scissors() + '</g>', 147.6, -8);
+X(80, 37, 148.2, 22); X(80, 111, 149.2, 22); tw(R.br[2], 'o', 148.4, 0.4, null, 0.4); tw(R.br[3], 'o', 149.4, 0.4, null, 0.4);
+T(420, 28, 'CUT TOO QUICKLY', 150.0, 2, 17);
+H(330, 92, 'unlikely…', 153.4, 32, -3);
+GG(196, 111, '<g transform="scale(.42)">' + IC.star() + '</g>', 157.0); T(390, 150, 'CRITICAL TO THE BEST ANSWER?', 158.8, -1, 16);
+
+/* 11 · structuring rarely has one right answer: a balance of art and science; stay iterative, as in defining the problem (2:41 – 2:59) */
+arrive(11, 161.5, 13);
+card('11', 161.9, 175.4, [[162.1, 'Rarely one right answer.'], [166.2, '*Art* and *science.*'], [169.7, 'Stay *iterative.*']]);
+PR(-440, 50, 'a', 1.0, 161.8, -3); T(-440, 168, 'EMILY · PARTNER', 162.2, -2, 18);
+[-150, -30, 90].forEach(function (x, k) { C(x, -80, 108, 100, '<g transform="scale(' + [0.8, 0.8, 0.8][k] + ') rotate(' + [0, 90, 180][k] + ')">' + IC.minitree() + '</g>', 162.4 + k * 0.4, [-4, 3, -3][k]); TK(x + 36, -128, 164.2 + k * 0.3, 12); });
+T(-30, 2, 'RARELY ONE RIGHT ANSWER', 164.6, -1, 18);
+H(410, -180, 'a balance between', 166.0, 28, -2);
+C(340, -100, 92, 96, '<g transform="scale(.68)">' + IC.palette() + '</g>', 166.3, -4); T(340, -32, 'ART', 166.5, -2, 18); C(480, -100, 92, 96, '<g transform="scale(.68)">' + IC.flask() + '</g>', 167.0, 4); T(480, -32, 'SCIENCE', 167.2, 2, 18);
+C(70, 104, 96, 96, '<g transform="scale(.7)">' + IC.loop() + '</g>', 169.8, -3); T(250, 84, 'BE ITERATIVE', 170.0, -2, 20);
+T(340, 148, 'JUST AS IN PROBLEM DEFINITION', 173.1, 1, 17);
+wide(175.2, 4650, 1250, 9700, 1.5);
+endcard(175.9, 'Structuring &', 'PRIORITISATION');
+done();
+</script></body></html>

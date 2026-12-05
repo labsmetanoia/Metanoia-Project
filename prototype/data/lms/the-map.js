@@ -13055,6 +13055,60 @@ window.MT_LMS['the-map'] = {
        ]
       },
       {
+       "key": "structuring-talk",
+       "placement": "after-material:2",
+       "kicker": {
+        "en": "Original version · Lesson film",
+        "id": "Versi awal · Film pelajaran"
+       },
+       "intro": {
+        "en": "After the case film, a second film takes the next two steps of the hypothesis-led approach in the presenters' own words. Structuring is simply breaking the problem into smaller pieces, easy when the problem is profit (revenue minus cost), much harder when it is not, and a good breakdown is mutually exclusive and collectively exhaustive, so nothing overlaps and nothing is missed. Prioritisation then asks which of those pieces will have the most impact, so limited time goes where it matters. Subtitles are available in English and Bahasa Indonesia; switch them with the CC button. When it ends, continue to the slides that follow.",
+        "id": "Setelah film kasus, film kedua membahas dua langkah berikutnya dari pendekatan berbasis hipotesis dengan kata-kata para presenter sendiri. Menyusun struktur pada dasarnya adalah memecah masalah menjadi bagian-bagian yang lebih kecil. Mudah kalau masalahnya soal laba (pendapatan dikurangi biaya), jauh lebih sulit kalau bukan. Pemecahan yang baik itu saling lepas dan lengkap menyeluruh, sehingga tidak ada yang tumpang tindih dan tidak ada yang terlewat. Memprioritaskan lalu bertanya bagian mana yang paling berdampak, supaya waktu yang terbatas dipakai di tempat yang penting. Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia; ganti lewat tombol CC. Setelah selesai, lanjutkan ke slide berikutnya."
+       },
+       "videos": [
+        {
+         "src": "../../assets/lms/the-map/structuring-and-prioritisation-animated.mp4",
+         "poster": "../../assets/lms/the-map/structuring-and-prioritisation-animated-poster.jpg",
+         "dur": "2:59",
+         "title": {
+          "en": "Structuring and prioritisation",
+          "id": "Menyusun struktur dan memprioritaskan"
+         },
+         "captions": {
+          "en": "../../assets/lms/the-map/structuring-and-prioritisation-en.vtt",
+          "id": "../../assets/lms/the-map/structuring-and-prioritisation-id.vtt"
+         }
+        }
+       ]
+      },
+      {
+       "key": "logic-trees",
+       "placement": "after-material:3",
+       "kicker": {
+        "en": "Original version · Lesson film",
+        "id": "Versi awal · Film pelajaran"
+       },
+       "intro": {
+        "en": "After the slides, a three-minute film puts the logic tree into practice. An issue tree starts from the problem you have defined and breaks it into three or four branches, then the drivers of each, level by level, until every endpoint is discrete enough for a single analysis, and then you prioritise which endpoints to analyse. It is an iterative process: draft two or three ways of framing the problem, refine, and make sure level one reads logically all the way down. In the moment you may lean on experience; on a large project the sheer number of issues is the challenge. Subtitles are available in English and Bahasa Indonesia; switch them with the CC button. When it ends, continue to the slides that follow.",
+        "id": "Setelah slide, film tiga menit mempraktikkan pohon logika. Pohon isu dimulai dari masalah yang sudah kamu rumuskan, lalu dipecah menjadi tiga atau empat cabang, kemudian pendorong masing-masing cabang, tingkat demi tingkat, sampai setiap ujungnya cukup terpisah untuk satu analisis. Setelah itu kamu memprioritaskan ujung mana yang dianalisis. Prosesnya berulang: buat dua atau tiga draf cara membingkai masalahnya, perhalus, dan pastikan tingkat pertama terbaca logis sampai ke bawah. Saat harus memutuskan seketika, kamu mungkin bersandar pada pengalaman. Dalam proyek besar, banyaknya isu itulah tantangannya. Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia; ganti lewat tombol CC. Setelah selesai, lanjutkan ke slide berikutnya."
+       },
+       "videos": [
+        {
+         "src": "../../assets/lms/the-map/introduction-to-logic-trees-animated.mp4",
+         "poster": "../../assets/lms/the-map/introduction-to-logic-trees-animated-poster.jpg",
+         "dur": "3:16",
+         "title": {
+          "en": "Introduction to logic trees",
+          "id": "Pengantar pohon logika"
+         },
+         "captions": {
+          "en": "../../assets/lms/the-map/introduction-to-logic-trees-en.vtt",
+          "id": "../../assets/lms/the-map/introduction-to-logic-trees-id.vtt"
+         }
+        }
+       ]
+      },
+      {
        "key": "closing",
        "placement": "after-material:4",
        "kicker": {
@@ -13362,42 +13416,6 @@ window.MT_LMS['the-map'] = {
           "id": "Setelah rekomendasi, jaga jawabannya tetap sederhana, praktis, dan bisa dijalankan. Di situlah dampaknya terwujud."
          }
         ]
-       }
-      }
-     ],
-     "youtube": [
-      {
-       "id": "veIWron7hGs",
-       "placement": "after-material:2",
-       "dur": "2:57",
-       "kicker": {
-        "en": "Original version · Lesson film",
-        "id": "Versi awal · Film pelajaran"
-       },
-       "title": {
-        "en": "Structuring and prioritisation",
-        "id": "Menyusun struktur dan memprioritaskan"
-       },
-       "intro": {
-        "en": "After the case film, a second film takes the next two steps of the hypothesis-led approach in the presenters' own words. Structuring is simply breaking the problem into smaller pieces, easy when the problem is profit (revenue minus cost), much harder when it is not, and a good breakdown is mutually exclusive and collectively exhaustive, so nothing overlaps and nothing is missed. Prioritisation then asks which of those pieces will have the most impact, so limited time goes where it matters. Subtitles: use the CC button to choose English or Bahasa Indonesia. When it ends, continue to the slides that follow.",
-        "id": "Setelah film kasus, film kedua membahas dua langkah berikutnya dari pendekatan berbasis hipotesis dengan kata-kata para presenter sendiri. Menyusun struktur pada dasarnya adalah memecah masalah menjadi bagian-bagian yang lebih kecil. Mudah kalau masalahnya soal laba (pendapatan dikurangi biaya), jauh lebih sulit kalau bukan. Pemecahan yang baik itu saling lepas dan lengkap menyeluruh, sehingga tidak ada yang tumpang tindih dan tidak ada yang terlewat. Memprioritaskan lalu bertanya bagian mana yang paling berdampak, supaya waktu yang terbatas dipakai di tempat yang penting. Teks terjemahan: pakai tombol CC untuk memilih bahasa Inggris atau Bahasa Indonesia. Setelah selesai, lanjutkan ke slide berikutnya."
-       }
-      },
-      {
-       "id": "ziM0NXVfb5k",
-       "placement": "after-material:3",
-       "dur": "3:15",
-       "kicker": {
-        "en": "Original version · Lesson film",
-        "id": "Versi awal · Film pelajaran"
-       },
-       "title": {
-        "en": "Introduction to logic trees",
-        "id": "Pengantar pohon logika"
-       },
-       "intro": {
-        "en": "After the slides, a three-minute film puts the logic tree into practice. An issue tree starts from the problem you have defined and breaks it into three or four branches, then the drivers of each, level by level, until every endpoint is discrete enough for a single analysis, and then you prioritise which endpoints to analyse. It is an iterative process: draft two or three ways of framing the problem, refine, and make sure level one reads logically all the way down. In the moment you may lean on experience; on a large project the sheer number of issues is the challenge. Subtitles: use the CC button to choose English or Bahasa Indonesia. When it ends, continue to the slides that follow.",
-        "id": "Setelah slide, film tiga menit mempraktikkan pohon logika. Pohon isu dimulai dari masalah yang sudah kamu rumuskan, lalu dipecah menjadi tiga atau empat cabang, kemudian pendorong masing-masing cabang, tingkat demi tingkat, sampai setiap ujungnya cukup terpisah untuk satu analisis. Setelah itu kamu memprioritaskan ujung mana yang dianalisis. Prosesnya berulang: buat dua atau tiga draf cara membingkai masalahnya, perhalus, dan pastikan tingkat pertama terbaca logis sampai ke bawah. Saat harus memutuskan seketika, kamu mungkin bersandar pada pengalaman. Dalam proyek besar, banyaknya isu itulah tantangannya. Teks terjemahan: pakai tombol CC untuk memilih bahasa Inggris atau Bahasa Indonesia. Setelah selesai, lanjutkan ke slide berikutnya."
        }
       }
      ]
