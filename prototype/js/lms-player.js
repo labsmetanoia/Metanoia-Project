@@ -1635,19 +1635,28 @@
     return g;
   }
 
+  /* a short closing line after the main paragraphs (an instruction, a pointer to the next step) is set as a callout */
+  function calloutPair(pair) {
+    if (!pair) return pair;
+    var re = /^([\s\S]+<\/(?:p|ul)>)<p>((?:(?!<\/p>)[\s\S])+)<\/p>$/, a = String(pair.en).match(re), b = String(pair.id).match(re);
+    if (!a || !b || a[2].replace(/<[^>]*>/g, '').length > 150) return pair;
+    return { en: a[1] + '<p class="lms-callout">' + a[2] + '</p>', id: b[1] + '<p class="lms-callout">' + b[2] + '</p>' };
+  }
   function renderSections(l, host) {
-    var num = 0;
+    var num = 0, count = (l.sections || []).filter(function (s) { return s && !s.diagram && !s.safety; }).length;
+    if (count) host.appendChild(bi('p', 'lms-secs-h', { en: 'The reading · ' + count + (count === 1 ? ' part' : ' parts'), id: 'Bacaan · ' + count + ' bagian' }));
     (l.sections || []).forEach(function (s, i) {
       if (s && s.diagram) { renderDiagram({ diagram: s.diagram }, host); return; }   /* an exhibit placed between sections */
       if (s && s.safety) { renderSafety({ safety: s.safety }, host); return; }       /* a safety card placed between sections */
-      var acc = el('div', 'lms-acc' + (i === 0 ? ' open' : ''));
-      var btn = el('button');
+      /* every section opens expanded: the reading runs straight on from the exhibit, and a learner can still fold a part away */
+      var acc = el('div', 'lms-acc open');
+      var btn = el('button'); btn.type = 'button'; btn.setAttribute('aria-expanded', 'true');
       var head = el('span', 'acc-h');
       num++; head.appendChild(el('span', 'acc-n', (num < 10 ? '0' : '') + num));   /* section number: a visible hierarchy for the reading sections */
-      if (s.icon) head.appendChild(el('span', 'acc-ico', iconSvg(s.icon, 15)));
-      head.appendChild(bi('span', null, s.h));
+      head.appendChild(el('span', 'acc-ico', iconSvg(s.icon || 'layers', 19)));
+      head.appendChild(bi('span', 'acc-t', s.h));
       btn.appendChild(head);
-      btn.appendChild(el('span', 'pm', '+'));
+      btn.appendChild(el('span', 'pm', iconSvg('chev', 16)));
       var body = el('div', 'acc-body');
       if (s.img) {
         var sim = document.createElement('img');
@@ -1658,7 +1667,7 @@
       }
       var lead = leadBand(s); if (lead) body.appendChild(lead);
       var stats = statTiles(s.stats); if (stats) body.appendChild(stats);
-      body.appendChild(bi('div', 'lms-prose', prosePair(glossify(s.body, l.glossary))));
+      body.appendChild(bi('div', 'lms-prose', calloutPair(prosePair(glossify(s.body, l.glossary)))));
       var fun = funnelBlock(s.funnel); if (fun) body.appendChild(fun);
       var flo = flowBlock(s.flow); if (flo) body.appendChild(flo);
       /* optional structured extras after the paragraph: a table
@@ -1677,7 +1686,7 @@
       if (s.bullets && s.bullets.length) { var cards = frameworkCards(s.bullets, l.glossary); if (cards) body.appendChild(cards); else { var bl = el('ul', 'lms-sec-list'); s.bullets.forEach(function (b) { bl.appendChild(bi('li', null, glossify(b, l.glossary))); }); body.appendChild(bl); } }
       if (s.quote) { var bq = el('blockquote', 'lms-sec-quote'); bq.appendChild(bi('p', null, s.quote.text)); if (s.quote.who) bq.appendChild(bi('cite', null, s.quote.who)); body.appendChild(bq); }
       if (s.after && s.after.length) { var aft = el('div', 'lms-after'); s.after.forEach(function (p) { aft.appendChild(bi('div', 'lms-prose', prosePair(glossify(p, l.glossary)))); }); body.appendChild(aft); }   /* the takeaway: a practical close, set apart */
-      btn.addEventListener('click', function () { acc.classList.toggle('open'); });
+      btn.addEventListener('click', function () { btn.setAttribute('aria-expanded', acc.classList.toggle('open') ? 'true' : 'false'); });
       acc.appendChild(btn); acc.appendChild(body);
       host.appendChild(acc);
     });
@@ -1819,6 +1828,11 @@
 
   /* small icon set for scenario cards and section headers */
   var ICONS = {
+    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".7" fill="currentColor"/>',
+    doc: '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h5M9.5 16h5"/>',
+    chev: '<path d="m6 9 6 6 6-6"/>',
+    loop: '<path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/>',
+    layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/>',
     question: '<circle cx="12" cy="12" r="9"/><path d="M9.3 9.6a2.7 2.7 0 1 1 3.9 2.4c-.8.4-1.2 1-1.2 1.9"/><circle cx="12" cy="17.2" r=".7" fill="currentColor"/>',
     pen: '<path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-3-3L5 17v3Z"/><path d="m13 8 3 3"/>',
     check: '<path d="M5 12.5 10 17.5 19.5 7"/>',
@@ -1940,79 +1954,118 @@
   }
 
   /* diagram: {type:'flow'|'quad'|'ring'|'timeline'|'ladder', title, items:[{h,sub}], note} */
+  /* ─── exhibits ───
+     One design language for every diagram type. The head is a kicker ("Exhibit 1"), a serif headline
+     whose second clause is set in gold italics, and the diagram's own title as a spaced caption.
+     The stage depends on the type: a ladder is an ascent of tiers joined by a path, a flow is
+     numbered steps on a rail, a timeline is icon medallions on a line, a ring is a closed loop,
+     a quad is a two-by-two and a pair is a set of panels. Nothing is invented: every word comes
+     from the registry. The styles are in css/lms-exhibit.css. */
+  var LX_ICONS = ['flag', 'compass', 'users', 'target', 'chart', 'book', 'eye', 'gear'];
+  function exhibitHead(box, d) {
+    var hd = el('header', 'ld-head');
+    if (d.exhibit) {
+      var cut = function (s) {
+        s = String(s);
+        var m = s.match(/^([^:<]{3,40}?\d+)\s*:\s*([\s\S]+)$/), k = m ? m[1] : '', t = m ? m[2] : s;   /* "Exhibit 1: …", "Original version · Exhibit 1: …" */
+        var e = /</.test(t) ? null : t.match(/^([\s\S]{8,}?[:.])\s+([\s\S]{8,})$/) || t.match(/^([\s\S]{8,}[,;])\s+([\s\S]{8,})$/);   /* the second clause carries the emphasis */
+        return { k: k, t: e ? e[1] + ' <em>' + e[2] + '</em>' : t };
+      };
+      var en = cut(d.exhibit.en), id = cut(d.exhibit.id);
+      if (en.k || id.k) { var kk = el('p', 'ld-kicker'); kk.appendChild(bi('span', null, { en: en.k, id: id.k })); kk.appendChild(el('i')); hd.appendChild(kk); }
+      hd.appendChild(bi('h3', 'ld-exhibit', { en: en.t, id: id.t }));
+    }
+    if (d.title) hd.appendChild(bi('p', 'ld-title', d.title));
+    box.appendChild(hd);
+  }
+  function exhibitFoot(box, d) {
+    if (d.note) { var nt = el('div', 'ld-note', iconSvg('info', 18)); nt.appendChild(bi('p', null, d.note)); box.appendChild(nt); }
+    if (d.longdesc) longDesc(box, d);
+  }
   function renderDiagram(l, host) {
     var d = l.diagram;
     if (!d || !((d.items && d.items.length) || (d.type === 'pair' && d.cols))) return;
-    var box = el('div', 'lms-diagram t-' + (d.type || 'flow'));
-    if (d.exhibit) box.appendChild(bi('p', 'ld-exhibit', d.exhibit));
-    if (d.title) box.appendChild(bi('h3', 'ld-title', d.title));
-    var stage = el('div', 'ld-stage');
-    if (d.type === 'pair' && d.cols) {
+    var type = d.type || 'flow', box = el('figure', 'lms-diagram t-' + type);
+    exhibitHead(box, d);
+    var stage = el('div', 'ld-stage'), two = function (i) { return String(i + 1).padStart(2, '0'); };
+    if (type === 'pair' && d.cols) {
       /* side-by-side ordered lists: {cols:[{h, sub, items:[{en,id}]}]} */
-      d.cols.forEach(function (c) {
-        var col = el('div', 'ld-col');
-        col.appendChild(bi('b', 'ld-col-h', c.h));
-        if (c.sub) col.appendChild(bi('span', 'ld-sub', c.sub));
+      stage.style.setProperty('--c', d.cols.length);
+      d.cols.forEach(function (c, i) {
+        var col = el('div', 'ld-col'), ch = el('div', 'ld-col-top');
+        ch.appendChild(el('span', 'ld-num', two(i)));
+        ch.appendChild(bi('b', 'ld-col-h', c.h));
+        if (c.sub) ch.appendChild(bi('span', 'ld-sub', c.sub));
+        col.appendChild(ch);
         var ol = el('ol');
         (c.items || []).forEach(function (it) { ol.appendChild(bi('li', null, it)); });
         col.appendChild(ol); stage.appendChild(col);
       });
-      box.appendChild(stage);
-      if (d.note) box.appendChild(bi('p', 'ld-note', d.note));
-      if (d.longdesc) longDesc(box, d);
-      host.appendChild(box);
+      box.appendChild(stage); exhibitFoot(box, d); host.appendChild(box);
       return;
     }
-    /* a flow of six or more nodes is laid out in balanced rows (4 + 3, 4 + 4, 3 + 3 + 3) that each
-       fill the width, instead of wrapping into one long row and a ragged remainder */
-    var isFlow = d.type === 'flow' || !d.type, n = d.items.length;
-    var rows = isFlow && n >= 6 ? (n <= 8 ? 2 : Math.ceil(n / 4)) : 1, per = Math.ceil(n / rows), row = null;
+    var n = d.items.length;
+    /* items that carry their own numbering ("0 · Arguable?", "II · Building") are not numbered a second time */
+    if (d.items.every(function (it) { return /^\s*(\d+(?:[–-]\d+)?|[IVX]+|[A-Z])\s*[·.:)]/.test((it.h && it.h.en) || ''); })) box.classList.add('ld-own');
+    if (type === 'ladder') {
+      /* the ascent: the first item is the lowest tier; each tier steps to the right and meets the path at a node */
+      var s = n > 1 ? Math.min(9, 30 / (n - 1)) : 0, pts = [], dd = '';
+      for (var k = 0; k < n; k++) pts.push([100 - (n - 1 - k) * s, (n - 1 - k + 0.5) / n * 100]);
+      dd = 'M' + (pts[0][0] - s * 1.6).toFixed(2) + ' 100 Q' + pts[0][0].toFixed(2) + ' 100 ' + pts[0][0].toFixed(2) + ' ' + pts[0][1].toFixed(2);
+      for (k = 1; k < n; k++) { var a = pts[k - 1], b = pts[k], my = ((a[1] + b[1]) / 2).toFixed(2); dd += ' C' + a[0].toFixed(2) + ' ' + my + ' ' + b[0].toFixed(2) + ' ' + my + ' ' + b[0].toFixed(2) + ' ' + b[1].toFixed(2); }
+      stage.style.setProperty('--n', n); stage.style.setProperty('--s', s.toFixed(2) + '%');
+      var gid = 'ldg' + (++exhibitHead.n || (exhibitHead.n = 1));   /* the path fades in from the foot of the climb */
+      stage.appendChild(el('span', 'ld-path', '<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="' + gid + '" gradientUnits="userSpaceOnUse" x1="0" y1="100" x2="0" y2="0"><stop offset="0" stop-opacity="0"/><stop offset=".' + (n > 4 ? '08' : '14') + '" stop-opacity="1"/></linearGradient></defs><path d="' + dd + '" vector-effect="non-scaling-stroke" style="stroke:url(#' + gid + ')"/></svg>'));
+    }
+    /* six or more steps are laid out in balanced rows (4 + 3, 4 + 4, 3 + 3 + 3) that each fill the width */
+    var rowed = type === 'flow' || type === 'timeline' || type === 'ring';
+    var rows = rowed && type !== 'ring' && n >= 6 ? (n <= 8 ? 2 : Math.ceil(n / 4)) : 1, per = Math.ceil(n / rows), row = null;
     if (rows > 1) stage.classList.add('ld-rows');
     d.items.forEach(function (it, i) {
-      if (rows > 1) {
-        if (i % per === 0) { if (row) stage.appendChild(el('span', 'ld-wrap', '↓')); row = el('div', 'ld-row'); stage.appendChild(row); }
-        else row.appendChild(el('span', 'ld-arrow', '→'));
-      } else if (isFlow && i > 0) stage.appendChild(el('span', 'ld-arrow', '→'));
+      if (rowed && i % per === 0) { row = el('div', 'ld-row'); row.style.setProperty('--c', Math.min(per, n - i)); stage.appendChild(row); }
       var node = el('div', 'ld-node');
-      if (d.type === 'bars') {
+      if (type === 'bars') {
         /* stat bar: {h, v: 0–100, label: shown value, sub} */
         var lbl = el('b');
         lbl.appendChild(bi('span', null, it.h));
         lbl.appendChild(el('em', null, it.label || (it.v + '%')));
         node.appendChild(lbl);
-        var bar = el('div', 'ld-bar');
-        var fill = el('i');
-        bar.appendChild(fill);
-        node.appendChild(bar);
+        var bar = el('div', 'ld-bar'), fill = el('i');
+        bar.appendChild(fill); node.appendChild(bar);
         setTimeout(function () { fill.style.width = Math.max(0, Math.min(100, it.v || 0)) + '%'; }, 60);
+        if (it.sub) node.appendChild(bi('span', 'ld-sub', it.sub));
       } else {
-        if (d.type === 'timeline') node.appendChild(el('span', 'ld-med', iconSvg(it.icon || ['flag', 'target', 'gear', 'book', 'eye'][i % 5], 20)));
-        node.appendChild(el('span', 'ld-num', String(i + 1).padStart(2, '0')));
-        node.appendChild(bi('b', null, it.h));
+        if (type === 'ladder') { node.style.setProperty('--i', i); node.style.gridRow = String(n - i); if (i === n - 1) node.classList.add('top'); }
+        if (type === 'timeline' || type === 'ladder') node.appendChild(el('span', 'ld-med', iconSvg(it.icon || (type === 'ladder' ? LX_ICONS : ['flag', 'target', 'gear', 'book', 'eye'])[i % (type === 'ladder' ? 8 : 5)], 22)));
+        var tx = el('div', 'ld-tx');
+        tx.appendChild(el('span', 'ld-num', two(i)));
+        tx.appendChild(bi('b', null, it.h));
+        if (it.sub) tx.appendChild(bi('span', 'ld-sub', it.sub));
+        node.appendChild(tx);
       }
-      if (it.sub) node.appendChild(bi('span', 'ld-sub', it.sub));
       (row || stage).appendChild(node);
     });
+    if (type === 'ring') stage.appendChild(el('span', 'ld-loop', iconSvg('loop', 16)));
+    if (type === 'quad') stage.appendChild(el('span', 'ld-hub', iconSvg('compass', 18)));
     box.appendChild(stage);
-    if (d.note) box.appendChild(bi('p', 'ld-note', d.note));
-    if (d.longdesc) longDesc(box, d);
+    exhibitFoot(box, d);
     host.appendChild(box);
   }
   function longDesc(box, d) {
-    {
-      var acc = el('div', 'ld-long');
-      var btn = bi('button', 'ld-long-btn', { en: 'Long description', id: 'Deskripsi panjang' });
-      btn.innerHTML += ' <span aria-hidden="true">▾</span>';
-      var bodyEl = el('div', 'ld-long-body');
-      bodyEl.appendChild(bi('p', null, d.longdesc));
-      btn.setAttribute('aria-expanded', 'false');
-      btn.addEventListener('click', function () {
-        var open = acc.classList.toggle('open');
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-      acc.appendChild(btn); acc.appendChild(bodyEl);
-      box.appendChild(acc);
-    }
+    var acc = el('div', 'ld-long');
+    var btn = el('button', 'ld-long-btn', iconSvg('doc', 18));
+    btn.type = 'button';
+    btn.appendChild(bi('span', null, { en: 'Long description', id: 'Deskripsi panjang' }));
+    btn.appendChild(el('i', 'ld-chev', iconSvg('chev', 16)));
+    var bodyEl = el('div', 'ld-long-body');
+    bodyEl.appendChild(bi('p', null, d.longdesc));
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', function () {
+      var open = acc.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    acc.appendChild(btn); acc.appendChild(bodyEl);
+    box.appendChild(acc);
   }
 
   /* compare: [{tag,q,weak,strong,why}] — weak vs strong sample answers */
@@ -4300,7 +4353,13 @@
   }
 
   /* ─── open/close ─── */
+  /* A lesson opens in the light theme unless the visitor has chosen a theme themselves: the saved
+     mt-theme key is only ever written by a theme button, so it is that choice. The page behind the
+     lesson gets its own theme back when the lesson closes. */
+  var hostTheme = null;
+  function savedTheme() { try { var t = localStorage.getItem('mt-theme'); return t === 'light' || t === 'dark' ? t : null; } catch (e) { return null; } }
   function open(i) {
+    if (!root.classList.contains('open') && !savedTheme()) { hostTheme = document.documentElement.dataset.theme || 'dark'; document.documentElement.dataset.theme = 'light'; }
     root.classList.add('open');
     document.body.classList.add('lms-lock');
     applyPageLang();   /* chrome strings (Back, Previous, Next) follow the page language on open, not only on switch */
@@ -4309,6 +4368,8 @@
   function close() {
     root.classList.remove('open');
     document.body.classList.remove('lms-lock');
+    if (hostTheme && !savedTheme()) document.documentElement.dataset.theme = hostTheme;
+    hostTheme = null;
     var v = root.querySelector('video');
     if (v) v.pause();
     syncHostPage();
@@ -4372,6 +4433,7 @@
   root.querySelector('.lct-theme').addEventListener('click', function () {
     var next = (document.documentElement.dataset.theme === 'light') ? 'dark' : 'light';
     document.documentElement.dataset.theme = next;
+    hostTheme = null;
     try { localStorage.setItem('mt-theme', next); } catch (e) {}
   });
   root.querySelectorAll('[data-lms-lang]').forEach(function (b) {
