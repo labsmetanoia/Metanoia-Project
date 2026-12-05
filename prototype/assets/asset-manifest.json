@@ -32331,6 +32331,30 @@
       "notes": "The Map · Module 3 · 3.1 lesson film (after the Reflection slides). Licence and model release follow the supplied file; an identifiable presenter appears. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/hallmarks-of-great-problem-solving-animated.mp4",
+      "bytes": 14776565,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/hallmarks-of-great-problem-solving.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from hallmarks-of-great-problem-solving-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/hallmarks-of-great-problem-solving-animated-poster.jpg",
+      "bytes": 130930,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 1:05 of hallmarks-of-great-problem-solving-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/hypothesis-led-approach-brand.mp4",
       "bytes": 8546994,
       "category": "video",
@@ -32341,6 +32365,30 @@
       "model_release": "",
       "status": "undocumented",
       "notes": "The Map · Module 3 · 3.1 lesson film (after the Multiple Approaches slides). Licence and model release follow the supplied file; an identifiable presenter appears. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
+    },
+    {
+      "file": "assets/lms/the-map/hypothesis-led-approach-animated.mp4",
+      "bytes": 11187601,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/hypothesis-led-approach.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from hypothesis-led-approach-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/hypothesis-led-approach-animated-poster.jpg",
+      "bytes": 124072,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 1:14 of hypothesis-led-approach-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film poster (illustrated version). No identifiable person."
     },
     {
       "file": "assets/lms/the-map/introduction-to-mece-brand.mp4",
@@ -32391,6 +32439,30 @@
       "notes": "The Map · Module 3 · 3.1 lesson film (after the Reflection slides). Licence and model release follow the supplied file; an identifiable presenter appears. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/making-sense-of-problems-animated.mp4",
+      "bytes": 8271835,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/making-sense-of-problems.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from making-sense-of-problems-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/making-sense-of-problems-animated-poster.jpg",
+      "bytes": 123740,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:19 of making-sense-of-problems-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/multiple-approaches-to-problem-solving-brand.mp4",
       "bytes": 6950566,
       "category": "video",
@@ -32403,6 +32475,30 @@
       "notes": "The Map · Module 3 · 3.1 lesson film (after the Multiple Approaches slides). Licence and model release follow the supplied file; two identifiable presenters appear. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/multiple-approaches-to-problem-solving-animated.mp4",
+      "bytes": 9139148,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/multiple-approaches-to-problem-solving.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from multiple-approaches-to-problem-solving-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/multiple-approaches-to-problem-solving-animated-poster.jpg",
+      "bytes": 163528,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:54 of multiple-approaches-to-problem-solving-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/power-of-problem-definition-brand.mp4",
       "bytes": 16245714,
       "category": "video",
@@ -32413,6 +32509,30 @@
       "model_release": "",
       "status": "undocumented",
       "notes": "The Map · Module 3 · 3.1 lesson film (after the Defining the Problem slides). Licence and model release follow the supplied file; two identifiable presenters appear. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
+    },
+    {
+      "file": "assets/lms/the-map/power-of-problem-definition-animated.mp4",
+      "bytes": 20112050,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/power-of-problem-definition.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from power-of-problem-definition-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/power-of-problem-definition-animated-poster.jpg",
+      "bytes": 117619,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:16 of power-of-problem-definition-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.1 lesson film poster (illustrated version). No identifiable person."
     },
     {
       "file": "assets/lms/the-map/prioritizing-issues-brand.mp4",

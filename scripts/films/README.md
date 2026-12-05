@@ -91,15 +91,25 @@ node scripts/films/talk/render.js scripts/films/talk/<name>.html <recorded-film.
 node scripts/films/talk/render.js scripts/films/talk/<name>.html x <prefix> --stills 12,86,184
 ```
 
-- The page (`talk/<name>.html`) draws the whole film as a function of time, `render(t)`. It
-  uses the paper-map look of the collage films: the talk is laid out as stops along a dashed
-  route on an invented map, the camera travels from stop to stop, a caption card writes itself
-  in the corner, and each stop shows one idea with tape labels, number tiles, cut-out pictures
-  and handwriting. Each stop is placed at the time of the subtitle cue it illustrates. Keep the
-  top-left corner free for the card and the bottom strip free for the subtitles.
-- The renderer steps through the page at 24 frames a
-  second and copies the sound from the recorded film without re-encoding, so the words, the
-  voices and the timing are exactly the recording's. The subtitle files are reused unchanged.
+- The page (`talk/<name>.html`) draws the whole film as a function of time, `render(t)`, in
+  the paper-collage look of the lesson films: the talk is laid out as stops in a drawn world,
+  the camera travels from stop to stop, a caption card writes itself in the corner, and each
+  stop shows one idea with tape labels, number tiles, cut-out pictures and handwriting. Each
+  stop is placed at the time of the subtitle cue it illustrates.
+- `talk/kit.js` holds what the films share: the stage, the pieces (tape, tiles, cut-outs,
+  sheets, arrows, figures, about seventy small drawings), the timeline, the camera, the caption
+  card and several backgrounds. A film page is a short script on top of it; the comment at the
+  top of the kit shows the shape. Each film picks the world that suits its subject (a trail
+  map, a tape measure of time, a lab notebook, a worksheet that fills in), so the films differ
+  in idea and match in finish. `talk/structured-problem-solving.html` predates the kit and is
+  self-contained.
+- Keep the top-left corner free for the caption card and everything below about four fifths of
+  the height free for the subtitles; words that appear on screen in the recording (titles,
+  lists, labels) are kept, as short labels.
+- The renderer steps through the page at 24 frames a second, encodes the picture once at the
+  weight of the other lesson films, and copies the sound from the recorded film without
+  re-encoding, so the words, the voices and the timing are exactly the recording's. The
+  subtitle files are reused unchanged.
 - Draw what is being said, not who is saying it: speakers are plain paper figures with no
   likeness, and no publisher's mark is drawn. On-screen words are short labels; the full wording
   stays in the sound and the subtitles.

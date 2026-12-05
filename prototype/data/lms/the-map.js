@@ -9629,8 +9629,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/hallmarks-of-great-problem-solving-brand.mp4",
-         "poster": "../../assets/lms/the-map/hallmarks-of-great-problem-solving-poster.jpg",
+         "src": "../../assets/lms/the-map/hallmarks-of-great-problem-solving-animated.mp4",
+         "poster": "../../assets/lms/the-map/hallmarks-of-great-problem-solving-animated-poster.jpg",
          "dur": "2:21",
          "title": {
           "en": "Hallmarks of great problem solving",
@@ -9642,8 +9642,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/making-sense-of-problems-brand.mp4",
-         "poster": "../../assets/lms/the-map/making-sense-of-problems-poster.jpg",
+         "src": "../../assets/lms/the-map/making-sense-of-problems-animated.mp4",
+         "poster": "../../assets/lms/the-map/making-sense-of-problems-animated-poster.jpg",
          "dur": "1:33",
          "title": {
           "en": "Making sense of problems: the time horizon",
@@ -9669,8 +9669,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/multiple-approaches-to-problem-solving-brand.mp4",
-         "poster": "../../assets/lms/the-map/multiple-approaches-to-problem-solving-poster.jpg",
+         "src": "../../assets/lms/the-map/multiple-approaches-to-problem-solving-animated.mp4",
+         "poster": "../../assets/lms/the-map/multiple-approaches-to-problem-solving-animated-poster.jpg",
          "dur": "1:38",
          "title": {
           "en": "Multiple approaches to problem solving",
@@ -9682,8 +9682,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/hypothesis-led-approach-brand.mp4",
-         "poster": "../../assets/lms/the-map/hypothesis-led-approach-poster.jpg",
+         "src": "../../assets/lms/the-map/hypothesis-led-approach-animated.mp4",
+         "poster": "../../assets/lms/the-map/hypothesis-led-approach-animated-poster.jpg",
          "dur": "2:06",
          "title": {
           "en": "The hypothesis-led approach",
@@ -9722,8 +9722,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/power-of-problem-definition-brand.mp4",
-         "poster": "../../assets/lms/the-map/power-of-problem-definition-poster.jpg",
+         "src": "../../assets/lms/the-map/power-of-problem-definition-animated.mp4",
+         "poster": "../../assets/lms/the-map/power-of-problem-definition-animated-poster.jpg",
          "dur": "4:05",
          "title": {
           "en": "The power of problem definition",
