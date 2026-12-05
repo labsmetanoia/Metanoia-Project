@@ -79,3 +79,24 @@ allows it. Never take a voice from another publisher's video.
 5. Compute every sound here. No sampled music, no effects libraries, no voices from other films.
 6. Use only fonts under open licences (Playfair Display, Caveat, Roboto Condensed, JetBrains Mono).
 7. Fill in `sources` in the spec: how the film was written. It is printed in the script file.
+
+## A recorded talk, redrawn (`talk/`)
+
+`talk/` is a different kind of film from the ones above: the picture is drawn here, but the
+sound is a recorded talk that Metanoia Labs holds the right to adapt. The rules for an original
+film do not apply to the sound; they still apply to the picture.
+
+```
+node scripts/films/talk/render.js scripts/films/talk/<name>.html <recorded-film.mp4> <out.mp4>
+node scripts/films/talk/render.js scripts/films/talk/<name>.html x <prefix> --stills 12,86,184
+```
+
+- The page (`talk/<name>.html`) draws the whole film as a function of time, `render(t)`, in
+  scenes placed at the times of the subtitle cues. The renderer steps through it at 24 frames a
+  second and copies the sound from the recorded film without re-encoding, so the words, the
+  voices and the timing are exactly the recording's. The subtitle files are reused unchanged.
+- Draw what is being said, not who is saying it: speakers are plain paper figures with no
+  likeness, and no publisher's mark is drawn. On-screen words are short labels; the full wording
+  stays in the sound and the subtitles.
+- Use it only for a recording whose owner has given Metanoia Labs the right to adapt it, and
+  record that in `prototype/assets/asset-manifest.json` on the film's row.
