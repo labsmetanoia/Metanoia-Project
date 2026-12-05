@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- The Map 3.3 · "Prioritising issues: the 80/20 rule": the picture for the recorded talk.
+     Told on graph paper with counted squares: a fifth of the work for four fifths of the
+     insight, shown as pies, as a pruned tree and, in the valuation example, as 200 squares of
+     which about 30 turn gold.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Prioritising issues: the 80/20 rule · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 178.219, w: 6500, h: 2500, brand: 'THE MAP · LESSON 3.3', seed: 113 });
+grid(40, 5);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1800], [3900, 1800], [2400, 1800], [900, 1800]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 8; n++) beacon(n, S[n][0] - 520, S[n][1] + 320, function (f) { return '<circle r="158" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><path d="M0 0 L0 -158 A158 158 0 0 1 150.3 -48.8Z" fill="' + f + '" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/>'; }, [-10, 20, -30, 40, -15, 25, -35, 10][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['ONE  WEEK', 2], ['THE  LONG  RUN', 3], ['A  SURPRISE', 4], ['TWO  HUNDRED', 5], ['A  GUIDE', 6], ['GOOD  ENOUGH', 7], ['HOW  PRECISE?', 8]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+
+/* 1 · the 80/20 approach, or Pareto principle: 80% of the benefits or insights from 20% of the work (0:00 – 0:15) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 14);
+card('01', 0.4, 15.4, [[0.6, 'Where to focus?'], [3.0, 'The *80/20* approach.'], [5.4, '~the Pareto principle']]);
+PR(-430, 40, 'b', 1.0, 0.5, -3); T(-430, 158, 'MARC · PARTNER', 0.9, -2, 18);
+N(190, -190, '80/20', 70, 3.0, 0.1);
+C(40, 10, 200, 200, '<g transform="scale(1.6)">' + IC.pie(0.2) + '</g>', 9.6, -2); T(40, 130, '20% OF THE WORK', 10.2, -2, 18); H(-70, -96, 'effort', 9.9, 34, -3);
+A(150, 10, 240, 10, 12.0, 0.5);
+C(360, 10, 200, 200, '<g transform="scale(1.6)">' + IC.pie(0.8) + '</g>', 12.4, 2); T(360, 130, '80% OF THE INSIGHTS', 13.0, 2, 18); H(480, -96, 'result', 12.7, 34, -3);
+
+/* 2 · it applies short term and long term. Short term: time is finite, so which 20% of the analyses fit in one week? (0:15 – 0:38) */
+arrive(2, 15.1, 23);
+card('02', 15.4, 38.8, [[15.6, 'Short term or long.'], [24.6, 'Short: time is *finite.*'], [30.0, '~which 20%, in one week?']]);
+ids = grab(function () { C(60, -30, 120, 124, IC.clock(17.0, 240), 17.0, -3); T(60, 60, 'SHORT TERM', 17.6, -2, 20); C(330, -30, 120, 124, IC.calendar(), 20.0, 3); T(330, 60, 'LONG TERM', 20.6, 2, 20); }); outs(ids, 24.2);
+C(-90, -30, 120, 130, IC.calendar('7'), 24.8, -3); T(-90, 66, 'ONE WEEK', 25.4, -2, 20);
+var docs = []; [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].forEach(function (k) { docs.push(C(110 + (k % 5) * 100, -90 + Math.floor(k / 5) * 116, 84, 100, '<g transform="scale(.68)">' + IC.doc(4) + '</g>', 29.6 + k * 0.18, [-4, 3, -2, 5, -3, 2, -5, 4, -2, 3][k])); });
+RG(210, -90, 54, 60, 32.6, 0.5); RG(410, 26, 54, 60, 33.4, 0.5);
+[0, 2, 3, 4, 5, 6, 7, 9].forEach(function (k) { tw(docs[k], 'o', 34.4, 0.5, null, 0.3); });
+T(310, 130, 'THE BEST ANSWER IN THAT TIME', 35.6, -1, 18);
+
+/* 3 · long term it still applies: do not boil the ocean, and iterate the prioritisation as new insights arrive (0:38 – 1:00) */
+arrive(3, 38.6, 21.5);
+card('03', 38.9, 60.4, [[39.1, 'Long term: still 80/20.'], [45.6, "~don't boil the ocean"], [48.0, 'And *iterate* the priorities.']]);
+C(-50, -20, 190, 180, '<g transform="scale(1.5)">' + IC.pot() + '</g>', 45.4, -3); X(-50, -20, 46.6, 60); T(-50, 100, 'NOT BOILING THE OCEAN', 47.0, -2, 18);
+C(190, -150, 90, 96, '<g transform="scale(.64)">' + IC.lamp(54.8) + '</g>', 54.8, 3); T(360, -150, 'NEW INSIGHTS', 55.2, 2, 19);
+[['url(#dots)', 250], [CARD, 190], ['url(#hatch)', 220]].forEach(function (r, k) { var id = B(360, -70 + k * 62, r[1], 44, r[0], 49.0 + k * 0.4, ['PRIORITY 1', 'PRIORITY 2', 'PRIORITY 3'][k], [1, -1, 1][k], 15); if (k === 0) { tw(id, 'y', 57.0, 0.9, null, 124, 'inout'); } if (k === 2) { tw(id, 'y', 57.0, 0.9, null, -124, 'inout'); } });
+C(540, -8, 80, 80, '<g transform="scale(.56)">' + IC.loop() + '</g>', 50.4, 4); H(370, 150, 'how should I prioritise my time now?', 58.4, 28, -2);
+
+/* 4 · for example, a surprising analysis disproves a hypothesis and removes a branch, with all the analyses that followed it (1:00 – 1:17) */
+arrive(4, 60.1, 16.5);
+card('04', 60.4, 77.4, [[60.6, 'A surprise:'], [64.0, 'one branch *disproved.*'], [69.0, '~its analyses can go']]);
+q = tree(-70, -20, 'THE PROBLEM', ['HYPOTHESIS A', 'HYPOTHESIS B', 'HYPOTHESIS C'], 60.6, { gap: 100, bw: 200 });
+var lf = []; [0, 1, 2].forEach(function (k) { [-22, 22].forEach(function (o2, j) { var id = B(430, -120 + k * 100 + o2, 110, 30, 'url(#hatch2)', 62.2 + k * 0.2 + j * 0.1); if (k === 1) lf.push(id); }); });
+X(210, -20, 65.0, 30); ST(330, -200, 'DISPROVED', 65.6, -6, 24);
+tw(q.br[1], 'o', 67.0, 0.5, null, 0.28); tw(q.ln[1], 'o', 67.0, 0.5, null, 0.28); lf.forEach(function (id, j) { X(430, -42 + j * 44, 70.0 + j * 0.5, 14); tw(id, 'o', 71.4, 0.5, null, 0.2); });
+C(-60, 120, 84, 84, '<g transform="scale(.56)">' + IC.stopwatch(74.6, 260) + '</g>', 74.6, -4); T(170, 150, 'TIME, RE-PRIORITISED', 75.0, 1, 18);
+
+/* 5 · in practice: valuing a business with over 200 lines of business; about 30 of them drove the valuation (1:17 – 1:55) */
+arrive(5, 77.1, 37.5);
+card('05', 77.4, 115.4, [[77.6, 'In practice:'], [81.0, 'valuing *200* businesses.'], [97.6, '~one by one? never'], [104.0, 'About *30* mattered most.']]);
+(function () { var o = '', g1 = '', g2 = '', g3 = '', pick = {}, i, r, c2, cnt = 0; while (cnt < 30) { i = Math.floor(rnd() * 200); if (!pick[i]) { pick[i] = 1 + (cnt % 3); cnt++; } }
+  for (i = 0; i < 200; i++) { r = Math.floor(i / 20); c2 = i % 20; var x = (c2 - 9.5) * 27, y = (r - 4.5) * 27, sq = '<rect x="' + (x - 10) + '" y="' + (y - 10) + '" width="20" height="20" fill="'; o += sq + CARD + '" stroke="' + INK + '" stroke-width="1.6"/>'; if (pick[i] === 1) g1 += sq + GOLD + '" stroke="' + INK + '" stroke-width="2.4"/>'; if (pick[i] === 2) g2 += sq + GOLD + '" stroke="' + INK + '" stroke-width="2.4"/>'; if (pick[i] === 3) g3 += sq + GOLD + '" stroke="' + INK + '" stroke-width="2.4"/>'; }
+  p = at(5, 220, -20); a = G(p[0], p[1], o); tw(a, 'o', 82.0, 0.6, 0, 1); tw(a, 's', 82.0, 0.8, 0.86, 1, 'out');
+  [g1, g2, g3].forEach(function (g, k) { fadeIn(G(p[0], p[1], g), 104.2 + k * 0.7, 0.35); }); })();
+N(-190, -80, '200+', 56, 82.6, 0.1); T(-190, -14, 'LINES OF BUSINESS', 84.0, -2, 17);
+C(-190, 70, 90, 100, '<g transform="scale(.78)">' + IC.hourglass() + '</g>', 91.0, -3); a = H(-190, 152, 'never enough time', 98.0, 30, -3); out(a, 109.2);
+T(220, 150, 'A DISPROPORTIONATE IMPACT ON THE VALUATION', 107.0, -1, 17);
+ST(-190, 152, 'FOCUS ON 30', 109.6, -5, 20);
+
+/* 6 · 80/20 is guidance: it does not literally mean 20% of the analysis; it asks what gets you to the answer most quickly (1:55 – 2:07) */
+arrive(6, 115.1, 11.5);
+card('06', 115.4, 127.4, [[115.6, '80/20 is *guidance,*'], [118.4, 'not a literal rule.'], [122.0, '~what gets you there fastest?']]);
+C(-30, -20, 170, 170, '<g transform="scale(1.4)">' + IC.compass() + '</g>', 115.8, -3); T(-30, 96, 'A GUIDANCE', 116.4, -2, 20);
+N(250, -110, '20%', 64, 118.6); H(420, -100, 'not literally', 119.4, 34, -4);
+A(120, 30, 400, 30, 122.4, 0.9); GG(450, 30, '<g transform="scale(.9)">' + IC.flag() + '</g>', 123.2); T(330, 120, 'THE ANSWER, MOST QUICKLY', 124.0, 1, 18);
+
+/* 7 · be comfortable with ambiguity: you get 80% of the way, not 100%. Is it enough, directionally, to move forward? (2:07 – 2:29) */
+arrive(7, 127.1, 21.5);
+card('07', 127.4, 149.2, [[127.6, 'Be comfortable'], [133.4, 'with *uncertainty.*'], [137.0, '80% there, not 100.'], [143.0, '~enough to move forward?']]);
+T(60, -150, 'AMBIGUITY', 134.0, -3, 21); T(300, -150, 'UNCERTAINTY', 135.0, 2, 21);
+p = at(7, -80, -30); fadeIn(G(p[0] + 260, p[1], '<rect x="-260" y="-26" width="520" height="52" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3.5"/><rect x="156" y="-26" width="104" height="52" fill="none" stroke="' + INK + '" stroke-width="2" stroke-dasharray="7 6"/>'), 136.6, 0.3);
+a = G(p[0], p[1], '<rect x="0" y="-26" width="416" height="52" fill="url(#dots)" stroke="' + INK + '" stroke-width="3.5"/>'); tw(a, 'o', 137.0, 0.1, 0, 1); tw(a, 'sx', 137.0, 2.0, 0.02, 1, 'out');
+N(240, 50, '80%', 50, 138.6); H(410, 60, 'not 100%', 140.0, 34, -3);
+C(-60, 110, 110, 130, '<g transform="scale(.8)">' + IC.signpost() + '</g>', 143.2, -3); T(190, 130, 'DIRECTIONALLY ENOUGH TO MOVE FORWARD?', 144.4, -1, 17);
+
+/* 8 · it varies by context: a market of 10 or 100 million needs little precision; chip error rates need decimal places (2:29 – 2:58) */
+arrive(8, 148.9, 25);
+card('08', 149.2, 175.0, [[149.4, 'It depends on context.'], [153.0, 'A market: 10M or 100M?'], [162.6, 'A chip plant: decimals.'], [171.2, '~when is it enough to move on?']]);
+C(-40, -50, 120, 100, '<g transform="scale(.8)">' + IC.coin() + '</g>', 153.2, -3); T(-40, 30, '$10 MILLION?', 156.6, -2, 19);
+C(150, -60, 170, 130, '<g transform="translate(-34,10) scale(.8)">' + IC.coin() + '</g><g transform="translate(34,10) scale(.8)">' + IC.coin() + '</g><g transform="translate(0,-22) scale(.8)">' + IC.coin() + '</g>', 154.4, 3); T(160, 30, '$100 MILLION?', 157.8, 2, 19);
+T(60, 96, 'A LOWER LEVEL OF PRECISION', 159.8, -1, 18);
+C(430, -60, 150, 150, '<g transform="scale(1.2)">' + IC.chip() + '</g>', 162.8, 3); N(430, 60, '0.001', 40, 165.4, 0.1); T(430, 124, 'DECIMAL PLACES', 167.6, 1, 19);
+wide(175.0, 3250, 1250, 6800, 1.8);
+endcard(175.8, 'Most of the answer:', '80/20');
+done();
+</script></body></html>

@@ -7743,6 +7743,30 @@
       "notes": "Brand-graded re-encode of recommendation-2.mp4 (scripts/brand-grade-videos.py --set recommendation 2). Picture only; audio is a bit-exact copy. Licence and model release follow the source video. This is the file the lesson plays. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/recommendation-2-animated.mp4",
+      "bytes": 14615494,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/recommendation-2.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from recommendation-2-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/recommendation-2-animated-poster.jpg",
+      "bytes": 129380,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:26 of recommendation-2-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/recommendation-2-en.vtt",
       "bytes": 4448,
       "category": "own-artwork",
@@ -7801,6 +7825,30 @@
       "model_release": "",
       "status": "undocumented",
       "notes": "Brand-graded re-encode of recommendation-3.mp4 (scripts/brand-grade-videos.py --set recommendation 3). Picture only; audio is a bit-exact copy. Licence and model release follow the source video. This is the file the lesson plays. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
+    },
+    {
+      "file": "assets/lms/the-map/recommendation-3-animated.mp4",
+      "bytes": 11384373,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/recommendation-3.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from recommendation-3-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/recommendation-3-animated-poster.jpg",
+      "bytes": 127355,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 1:57 of recommendation-3-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film poster (illustrated version). No identifiable person."
     },
     {
       "file": "assets/lms/the-map/recommendation-3-en.vtt",
@@ -7863,6 +7911,30 @@
       "notes": "Brand-graded re-encode of recommendation-4.mp4 (scripts/brand-grade-videos.py --set recommendation 4). Picture only; audio is a bit-exact copy. Licence and model release follow the source video. This is the file the lesson plays. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/recommendation-4-animated.mp4",
+      "bytes": 15368453,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/recommendation-4.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from recommendation-4-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/recommendation-4-animated-poster.jpg",
+      "bytes": 106866,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:50 of recommendation-4-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/recommendation-4-en.vtt",
       "bytes": 1974,
       "category": "own-artwork",
@@ -7921,6 +7993,30 @@
       "model_release": "",
       "status": "undocumented",
       "notes": "Brand-graded re-encode of recommendation-5.mp4 (scripts/brand-grade-videos.py --set recommendation 5). Picture only; audio is a bit-exact copy. Licence and model release follow the source video. This is the file the lesson plays. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
+    },
+    {
+      "file": "assets/lms/the-map/recommendation-5-animated.mp4",
+      "bytes": 10931078,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/recommendation-5.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from recommendation-5-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/recommendation-5-animated-poster.jpg",
+      "bytes": 127775,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 1:19 of recommendation-5-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film poster (illustrated version). No identifiable person."
     },
     {
       "file": "assets/lms/the-map/recommendation-5-en.vtt",
@@ -7983,6 +8079,30 @@
       "notes": "Brand-graded re-encode of recommendation-6.mp4 (scripts/brand-grade-videos.py --set recommendation 6). Picture only; audio is a bit-exact copy. Licence and model release follow the source video. This is the file the lesson plays. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/recommendation-6-animated.mp4",
+      "bytes": 9936721,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/recommendation-6.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from recommendation-6-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/recommendation-6-animated-poster.jpg",
+      "bytes": 139166,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:21 of recommendation-6-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/recommendation-6-en.vtt",
       "bytes": 1713,
       "category": "own-artwork",
@@ -8041,6 +8161,30 @@
       "model_release": "",
       "status": "undocumented",
       "notes": "Brand-graded re-encode of recommendation-7.mp4 (scripts/brand-grade-videos.py --set recommendation 7). Picture only; audio is a bit-exact copy. Licence and model release follow the source video. This is the file the lesson plays. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
+    },
+    {
+      "file": "assets/lms/the-map/recommendation-7-animated.mp4",
+      "bytes": 10174491,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/recommendation-7.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from recommendation-7-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/recommendation-7-animated-poster.jpg",
+      "bytes": 148694,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:25 of recommendation-7-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film poster (illustrated version). No identifiable person."
     },
     {
       "file": "assets/lms/the-map/recommendation-7-en.vtt",
@@ -32307,6 +32451,30 @@
       "notes": "The Map · Module 3 · 3.2 lesson film (after the Debiasing Techniques slides). Licence and model release follow the supplied file; two identifiable presenters appear. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/debiasing-techniques-animated.mp4",
+      "bytes": 10019266,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/debiasing-techniques.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from debiasing-techniques-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.2 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/debiasing-techniques-animated-poster.jpg",
+      "bytes": 116564,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 1:37 of debiasing-techniques-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.2 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/defining-the-problem-brand.mp4",
       "bytes": 16207752,
       "category": "video",
@@ -32403,6 +32571,30 @@
       "notes": "The Map · Module 3 · 3.3 lesson film (after the Introduction to MECE slides). Licence and model release follow the supplied file; one identifiable presenter appears. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/introduction-to-mece-animated.mp4",
+      "bytes": 16739634,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/introduction-to-mece.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from introduction-to-mece-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/introduction-to-mece-animated-poster.jpg",
+      "bytes": 128294,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 1:00 of introduction-to-mece-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/is-it-smart-brand.mp4",
       "bytes": 9400094,
       "category": "video",
@@ -32413,6 +32605,30 @@
       "model_release": "",
       "status": "undocumented",
       "notes": "The Map · Module 3 · 3.2 lesson film (after the Is it SMART? slides). Licence and model release follow the supplied file; one identifiable presenter appears. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
+    },
+    {
+      "file": "assets/lms/the-map/is-it-smart-animated.mp4",
+      "bytes": 18228115,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/is-it-smart.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from is-it-smart-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.2 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/is-it-smart-animated-poster.jpg",
+      "bytes": 124085,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:20 of is-it-smart-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.2 lesson film poster (illustrated version). No identifiable person."
     },
     {
       "file": "assets/lms/the-map/learning-habits-brand.mp4",
@@ -32547,6 +32763,30 @@
       "notes": "The Map · Module 3 · 3.3 lesson film (after the Introduction to MECE slides). Licence and model release follow the supplied file; one identifiable presenter appears. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/prioritizing-issues-animated.mp4",
+      "bytes": 20992437,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/prioritizing-issues.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from prioritizing-issues-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/prioritizing-issues-animated-poster.jpg",
+      "bytes": 166555,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 1:52 of prioritizing-issues-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/problem-statement-worksheet-brand.mp4",
       "bytes": 8681945,
       "category": "video",
@@ -32557,6 +32797,30 @@
       "model_release": "",
       "status": "undocumented",
       "notes": "The Map · Module 3 · 3.2 lesson film (after the Getting Crystal Clear slides). Licence and model release follow the supplied file; one identifiable presenter appears. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
+    },
+    {
+      "file": "assets/lms/the-map/problem-statement-worksheet-animated.mp4",
+      "bytes": 9531229,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/problem-statement-worksheet.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from problem-statement-worksheet-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.2 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/problem-statement-worksheet-animated-poster.jpg",
+      "bytes": 121693,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:16 of problem-statement-worksheet-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.2 lesson film poster (illustrated version). No identifiable person."
     },
     {
       "file": "assets/lms/the-map/structured-problem-solving-brand.mp4",
@@ -32619,6 +32883,30 @@
       "notes": "The Map · Module 3 · 3.3 lesson film (after the Introduction to MECE slides). Licence and model release follow the supplied file; one identifiable presenter appears. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
+      "file": "assets/lms/the-map/the-prioritization-matrix-animated.mp4",
+      "bytes": 11459913,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/the-prioritization-matrix.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from the-prioritization-matrix-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/the-prioritization-matrix-animated-poster.jpg",
+      "bytes": 128276,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 1:48 of the-prioritization-matrix-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.3 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
       "file": "assets/lms/the-map/using-psw-on-the-job-brand.mp4",
       "bytes": 11856276,
       "category": "video",
@@ -32629,6 +32917,30 @@
       "model_release": "",
       "status": "undocumented",
       "notes": "The Map · Module 3 · 3.2 lesson film (after the Getting Crystal Clear slides). Licence and model release follow the supplied file; two identifiable presenters appear. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
+    },
+    {
+      "file": "assets/lms/the-map/using-psw-on-the-job-animated.mp4",
+      "bytes": 16653358,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/using-psw-on-the-job.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from using-psw-on-the-job-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.2 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. Speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
+    },
+    {
+      "file": "assets/lms/the-map/using-psw-on-the-job-animated-poster.jpg",
+      "bytes": 147368,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 0:56 of using-psw-on-the-job-animated.mp4, drawn in this repository on 2026-12-05.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 3 · 3.2 lesson film poster (illustrated version). No identifiable person."
     }
   ]
 }

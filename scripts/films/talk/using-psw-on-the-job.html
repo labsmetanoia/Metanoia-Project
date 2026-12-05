@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- The Map 3.2 · "Using the Problem Statement Worksheet on the job": the picture for the recorded talk.
+     Told down a flooded street, because the talk's example is a water main that broke that
+     morning: a paper boat carries the worksheet from stop to stop while the boxes are used as
+     questions asked on the spot, not as a form to fill in.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Using the worksheet on the job · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 151.458, w: 6500, h: 2500, brand: 'THE MAP · LESSON 3.2', seed: 83 });
+sea(30);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1750], [3900, 1750], [2400, 1750]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 7; n++) beacon(n, S[n][0] - 530, S[n][1] + 340, function (f) { var o = '<rect x="-170" y="-140" width="340" height="280" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><rect x="-146" y="-116" width="292" height="80" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/>', i; for (i = 0; i < 5; i++) o += '<rect x="' + (-146 + i * 59.6) + '" y="-18" width="53.6" height="134" fill="' + (i % 2 ? f : CARD) + '" stroke="' + INK + '" stroke-width="3"/>'; return o; }, [-7, 5, -4, 8, -6, 4, -8][n - 1]);
+trail(IC.boat(), function (n) { return [S[n][0] - 320, S[n][1] + 236]; });
+[['THIS  MORNING', 2], ['WHO  IS  AFFECTED?', 3], ['COMMON  MISTAKES', 4], ['BE  HONEST', 5], ['ON  THE  FLY', 6], ['KEEP  IT  CURRENT', 7]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function txt(dx, dy, s, t, size, anchor) { var p = at(NOW, dx, dy); return fadeIn(G(p[0], p[1], tx(0, 0, s, size || 28, 'serif', { anchor: anchor || 'middle' })), t, 0.3); }
+
+/* 1 · in the moment you will not fill the worksheet out, but you can think of its parts and the questions to ask (0:00 – 0:19) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 17);
+card('01', 0.4, 18.8, [[0.6, 'The worksheet,'], [2.2, '*in the moment.*'], [10.4, '~keep the boxes in your head']]);
+PR(-430, 40, 'b', 1.0, 0.5, -3); T(-430, 158, 'MARC · PARTNER', 0.9, -2, 18);
+ids = grab(function () { C(180, -20, 260, 230, '<g transform="scale(1.9)">' + IC.wsheet() + '</g>', 4.4, -2); X(180, -20, 6.6, 80); T(180, 130, 'NO SHEET OF PAPER TO FILL OUT', 7.2, -2, 18); }); outs(ids, 10.0);
+['THE PROBLEM', 'CONTEXT', 'SCOPE', 'CONSTRAINTS', 'STAKEHOLDERS', 'SUCCESS'].forEach(function (l, k) { B(k === 0 ? 190 : (k < 4 ? -70 + (k - 1) * 260 : 60 + (k - 4) * 260), k === 0 ? -130 : (k < 4 ? -50 : 30), k === 0 ? 300 : 230, 56, k === 0 ? 'url(#dots)' : CARD, 10.6 + k * 0.5, l, [-2, 2, -1, 2, -2, 1][k], 17); });
+H(190, 130, 'what questions could you ask?', 15.8, 36, -2);
+
+/* 2 · a real example from this morning: a water main break, a flooded street. What is the problem I need to solve? (0:19 – 0:34) */
+arrive(2, 19.0, 14.5);
+card('02', 19.4, 34.3, [[19.6, 'This morning:'], [21.4, 'a *water main* broke.'], [24.4, 'The street flooded.'], [30.0, '~what must I solve?']]);
+C(-80, -20, 200, 250, '<g transform="translate(0,30) scale(1.55)">' + IC.building() + '</g>', 19.8, -2); GG(-170, -160, pinD(), 21.0); T(-40, -196, 'UPPER WEST SIDE', 21.2, 2, 18);
+C(240, 50, 190, 190, '<g transform="translate(0,26) scale(1.3)">' + IC.pipe() + '</g>', 22.0, 3); T(250, 160, 'A WATER MAIN BREAK', 22.6, -2, 19);
+T(400, -50, 'THE STREET IS FLOODED', 24.6, 2, 18);
+SP(340, -136, 'What is the problem I need to solve?', 30.2, 22, -1, GOLD);
+
+/* 3 · who are all the stakeholders affected? Me getting to the office, the children getting to school, the deliveries (0:34 – 0:57) */
+arrive(3, 34.1, 22.5);
+card('03', 34.5, 57.4, [[34.7, 'Who is *affected?*'], [38.6, 'Me. The children.'], [44.8, 'The deliveries.'], [51.2, '~structure, at speed']]);
+T(190, -170, 'ALL THE STAKEHOLDERS IMPACTED', 35.8, -1, 18);
+C(-70, -30, 170, 170, '<g transform="scale(1.1)">' + IC.building() + '</g>', 38.6, -3); T(-70, 76, 'TO THE OFFICE', 39.2, -2, 19);
+C(190, -30, 170, 170, '<g transform="scale(1.15)">' + IC.school() + '</g>', 42.0, 2); T(190, 76, 'TO SCHOOL', 42.6, 1, 19);
+C(450, -30, 170, 170, '<g transform="scale(1.2)">' + IC.parcels() + '</g>', 45.0, 3); T(450, 76, 'DELIVERIES', 45.6, -1, 19);
+C(-60, 140, 84, 84, '<g transform="scale(.56)">' + IC.stopwatch(51.2, 300) + '</g>', 51.2, -4); T(190, 142, 'VERY RAPIDLY, IN THAT MOMENT', 52.6, 1, 18);
+
+/* 4 · common mistakes: leaving out stakeholders, and being unclear about what is in and out of scope (0:57 – 1:21) */
+arrive(4, 57.0, 23.5);
+card('04', 57.5, 81.2, [[57.7, 'Common *mistakes:*'], [63.6, 'one, stakeholders;'], [73.6, 'two, the scope.']]);
+N(-170, -150, '1', 70, 63.6);
+SH(60, -60, 380, 130, tx(0, -10, 'Have you thought of all the', 26, 'serif') + tx(0, 26, 'relevant stakeholders?', 26, 'serif'), 64.2, -2);
+C(60, 90, 250, 110, IC.people(4), 67.4, 2); H(60, 176, 'so the recommendation is actionable', 70.2, 28, -2);
+N(290, -160, '2', 70, 73.6);
+SH(410, -40, 280, 130, tx(0, -10, 'Is the scope of the', 26, 'serif') + tx(0, 26, 'solution set clear?', 26, 'serif'), 74.2, 2);
+B(340, 90, 130, 50, 'url(#dots)', 77.6, 'IN SCOPE', -2, 15); B(486, 100, 150, 50, CARD, 78.8, 'OUT OF SCOPE', 2, 15);
+
+/* 5 · and the constraints: be really honest about them; they shape the time, the resources and the priorities (1:21 – 1:37) */
+arrive(5, 81.1, 15);
+card('05', 81.5, 97.2, [[81.7, 'Three, the *constraints.*'], [84.8, '~be really honest'], [91.2, 'They set the priorities.']]);
+N(-120, -150, '3', 70, 81.7);
+SH(150, -90, 440, 110, tx(0, 12, 'What are the constraints?', 32, 'serif'), 82.4, -2);
+C(-40, 60, 130, 130, IC.anchor(), 86.6, -3); H(150, 10, 'the ones we really have to solve for', 87.6, 28, -2);
+C(180, 80, 100, 100, '<g transform="scale(.7)">' + IC.hourglass() + '</g>', 91.6, 3); T(180, 160, 'TIME', 92.0, -2, 19);
+C(340, 80, 110, 100, '<g transform="scale(.7)">' + IC.coin() + '</g>', 93.0, -3); T(340, 160, 'RESOURCES', 93.4, 2, 19);
+C(500, 80, 100, 100, '<g transform="scale(.66)">' + IC.clipboard() + '</g>', 94.6, 3); T(500, 160, 'PRIORITIES', 95.0, -1, 19);
+
+/* 6 · one of the most effective tools; not an answer for every box, but used in a dynamic, ad hoc way with the right questions (1:37 – 2:09) */
+arrive(6, 96.9, 31);
+card('06', 97.3, 129.3, [[97.5, 'One of our *best* tools.'], [105.0, 'Every box filled in?'], [114.0, 'No: use it *on the fly.*'], [121.8, '~ask the right questions']]);
+PR(-430, 40, 'a', 1.0, 97.4, -3); T(-430, 158, 'EMILY · PARTNER', 97.8, -2, 18);
+ST(180, -160, 'MOST EFFECTIVE', 100.6, -4, 22);
+ids = grab(function () { C(150, 10, 330, 290, '<g transform="scale(2.5)">' + IC.wsheet([0, 1, 2, 3, 4, 5]) + '</g>', 105.2, -2); [[150, -60], [56, 50], [103, 60], [150, 50], [197, 60], [244, 50]].forEach(function (q, k) { TK(q[0], q[1], 107.0 + k * 0.7, 14); }); SP(430, -90, 'every single box!', 109.6, 24, 3); }); outs(ids, 113.4);
+C(150, 10, 330, 290, '<g transform="scale(2.5)">' + IC.wsheet([0, 4]) + '</g>', 113.8, 2);
+T(440, -60, 'DYNAMIC, AD HOC', 116.6, 2, 20);
+C(400, 60, 84, 84, '<g transform="scale(.6)">' + IC.question() + '</g>', 121.8, -4); C(490, 100, 84, 84, '<g transform="scale(.6)">' + IC.question() + '</g>', 122.6, 4);
+H(150, 182, 'even with no time to fill it out', 126.4, 28, -2);
+
+/* 7 · not written on day one and never refreshed: keep reiterating it as you learn more (2:09 – 2:31) */
+arrive(7, 129.1, 18);
+card('07', 129.5, 148.1, [[129.7, 'Not written once'], [132.4, 'and never refreshed.'], [137.0, '~keep updating it']]);
+C(-80, -30, 120, 130, IC.calendar('1'), 130.2, -3); T(-80, 60, 'DAY ONE', 130.8, -2, 20);
+[[60, [0]], [250, [0, 2, 4]], [440, [0, 1, 2, 3, 4, 5]]].forEach(function (v, k) { C(v[0] + 40, -40 + k * -6, 160, 150, '<g transform="scale(1.25)">' + IC.wsheet(v[1]) + '</g>', 133.0 + k * 3.6, [-3, 2, -2][k]); if (k) A(v[0] - 76, -40, v[0] - 44, -40, 136.2 + (k - 1) * 3.6, 0.3); });
+T(110, 80, 'AS YOU LEARN MORE', 137.2, -2, 18); T(310, 126, 'MORE STAKEHOLDERS UNDERSTOOD', 140.8, 1, 17);
+T(390, -156, 'THE LATEST AND GREATEST', 145.0, 2, 19);
+wide(148.0, 3250, 1230, 6700, 1.8);
+endcard(148.9, 'The worksheet,', 'ON THE JOB');
+done();
+</script></body></html>

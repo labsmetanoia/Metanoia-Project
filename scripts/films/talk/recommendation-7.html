@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- The Map 3.3 · "Wrap-up and reflection: take it into Monday morning": the picture for the
+     recorded talk. The module's first film was a journey across a paper map; this one sails
+     the last stretch of the same sea: a look back at the route, and then the harbour, which
+     is Monday morning.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Wrap-up and reflection · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 80.213, w: 4900, h: 2350, brand: 'THE MAP · LESSON 3.3', seed: 163 });
+sea();
+stops([[900, 650], [2400, 650], [3900, 650], [3900, 1700], [2400, 1700]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 5; n++) { isle(S[n][0] + 620, S[n][1] - 356, 126 + 10 * Math.sin(n * 1.7), n * 0.7 + 2); beacon(n, S[n][0] - 500, S[n][1] + 372, function (f) { return '<path d="M-190 -20 C-170 -120,-40 -150,40 -120 C150 -150,230 -60,190 30 C230 120,90 170,0 130 C-110 170,-230 90,-190 -20Z" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/><path d="M-110 -10 C-100 -70,-20 -86,24 -70 C90 -84,130 -34,110 16 C130 70,50 96,0 74 C-64 96,-130 50,-110 -10Z" fill="none" stroke="' + INK + '" stroke-width="1.5" stroke-dasharray="7 7" opacity=".55"/>'; }, [0, 40, -30, 80, 140][n - 1]); }
+trail(IC.boat(), function (n) { return [S[n][0] - 470, S[n][1] + 205]; });
+[['THE  ROUTE  SO  FAR', 2], ['DAY  TO  DAY', 3], ['MONDAY  HARBOUR', 4], ['BEYOND  THE  PAPER', 5]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+rose(S[1][0] + 500, S[1][1] + 270); rose(S[4][0] + 500, S[4][1] + 275);
+
+/* 1 · congratulations: the end of the problem-solving course, a journey both presenters enjoyed (0:00 – 0:07) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 5.5);
+card('01', 0.3, 7.2, [[0.5, '*Congratulations.*'], [4.0, '~what a journey']]);
+PR(-60, 40, 'b', 1.0, 0.4, -3); T(-60, 158, 'MARC', 0.8, -2, 20); PR(160, 40, 'a', 1.0, 0.6, 3); T(160, 158, 'EMILY', 1.0, 2, 20);
+C(400, -60, 150, 150, '<g transform="scale(1.2)">' + IC.flag() + '</g>', 1.6, 4); T(400, 40, 'THE END OF THE COURSE', 2.2, 2, 17);
+[[-170, -150], [290, -170], [570, -150]].forEach(function (q, k) { C(q[0], q[1], 70, 70, '<g transform="scale(.46)">' + IC.star() + '</g>', 0.9 + k * 0.5, [-8, 6, 10][k]); });
+
+/* 2 · we began with what problem solving is, then the different approaches, then the hypothesis-led approach from defining the problem to recommendations (0:07 – 0:25) */
+arrive(2, 6.9, 17.5);
+card('02', 7.1, 25.4, [[7.3, 'We began with what'], [9.0, 'problem solving *is.*'], [12.2, 'Then the approaches,'], [15.6, 'and *hypothesis-led.*']]);
+p = S[2]; draw(route('M' + (p[0] - 130) + ' ' + (p[1] - 120) + ' C' + (p[0] + 60) + ' ' + (p[1] - 190) + ',' + (p[0] + 160) + ' ' + (p[1] - 40) + ',' + (p[0] + 320) + ' ' + (p[1] - 110) + ' S' + (p[0] + 500) + ' ' + (p[1] - 40) + ',' + (p[0] + 540) + ' ' + (p[1] + 20), 5, INK, '14 10'), 7.4, 9.0);
+C(-130, -100, 100, 100, '<g transform="scale(.7)">' + IC.question() + '</g>', 7.6, -4); T(-60, -20, 'WHAT PROBLEM SOLVING IS', 8.2, -2, 17);
+C(180, -110, 100, 110, '<g transform="scale(.7)">' + IC.signpost() + '</g>', 12.2, 3); T(200, -180, 'THE DIFFERENT APPROACHES', 12.8, 1, 17);
+C(480, -60, 100, 110, '<g transform="scale(.66)">' + IC.flask() + '</g>', 15.6, -3); T(400, 20, 'THE HYPOTHESIS-LED APPROACH', 16.2, -1, 17);
+[1, 2, 3, 4, 5, 6, 7].forEach(function (i, k) { B(-80 + k * 74, 100, 56, 60, k % 2 ? GOLD : INK, 20.0 + k * 0.55, String(i), [-4, 3, -2, 4, -3, 2, -4][k], 34, 'tile'); });
+H(-80, 172, 'define', 20.2, 30, -3); H(364, 172, 'recommend', 24.0, 30, -3);
+
+/* 3 · the takeaway: there is a structured approach, but it is less about the steps one by one than about applying it for yourself and your team (0:25 – 0:43) */
+arrive(3, 25.1, 18);
+card('03', 25.3, 43.6, [[25.5, 'A structured approach,'], [29.7, 'but not step by step:'], [35.0, '*apply* it, day to day.']]);
+a = []; [1, 2, 3, 4, 5, 6, 7].forEach(function (i, k) { a.push(B(-70 + k * 70, -150, 52, 56, k % 2 ? GOLD : INK, 26.0 + k * 0.2, String(i), 0, 30, 'tile')); });
+a.forEach(function (id, k) { tw(id, 'y', 30.4 + k * 0.08, 0.9, null, [40, -30, 70, 10, 90, -20, 50][k], 'inout'); tw(id, 'x', 30.4 + k * 0.08, 0.9, null, [-30, 20, -10, 40, 10, -40, 30][k], 'inout'); tw(id, 'r', 30.4 + k * 0.08, 0.9, null, [-14, 10, -8, 16, -12, 8, -16][k], 'inout'); tw(id, 'o', 34.6, 0.5, null, 0.3); });
+PR(0, 70, false, 0.9, 35.0, -3); T(0, 166, 'FOR YOURSELF', 35.6, -2, 19);
+C(340, 60, 300, 200, IC.table(3), 36.6, 2); T(340, 170, "FOR YOUR TEAM'S DAY-TO-DAY", 37.6, 2, 17);
+
+/* 4 · going forward: how do you apply this on Monday morning? (0:43 – 0:51) */
+arrive(4, 43.4, 7.5);
+card('04', 43.6, 51.6, [[43.8, 'Going forward:'], [46.4, '*Monday morning.*']]);
+C(40, 10, 250, 260, '<g transform="scale(2.4)">' + IC.calendar('MON') + '</g>', 44.0, -3);
+C(300, -110, 130, 130, IC.sun(), 46.4, 4); C(320, 60, 120, 130, IC.clock(46.8, 120), 46.8, -3);
+N(380, -210, 'MONDAY', 44, 46.6, 0.07);
+H(-290, 40, 'how will you apply this?', 44.8, 36, -3);
+PR(520, 80, 'a', 0.7, 48.9, 3); T(520, 160, 'EMILY', 49.2, 2, 18);
+
+/* 5 · one of the foundational pillars of an exceptional leader, and one piece of many; keep it simple, practical and executable, and go and practise (0:51 – 1:19) */
+arrive(5, 51.3, 25);
+card('05', 51.5, 77.0, [[51.7, 'A foundational *pillar.*'], [57.6, 'One piece of many.'], [62.0, '~simple, practical, executable'], [76.2, 'Now go and *practise.*']]);
+C(-30, -20, 170, 210, '<g transform="scale(1.5)">' + IC.pillar() + '</g>', 51.8, -2); T(-30, 110, 'AN EXCEPTIONAL LEADER', 54.0, -2, 17);
+C(180, -120, 110, 110, IC.puzzle(), 57.6, 4); T(300, -180, 'JUST ONE OF THE PIECES', 58.2, 2, 17);
+C(210, 20, 100, 110, '<g transform="scale(.74)">' + IC.doc(4) + '</g>', 60.4, -3); A(270, 20, 330, 20, 61.6, 0.4); H(210, 104, 'beyond the paper', 60.8, 30, -3);
+ST(440, -60, 'SIMPLE', 64.6, -5, 24); ST(450, 20, 'PRACTICAL', 67.2, 3, 24); ST(440, 100, 'EXECUTABLE', 69.0, -4, 24);
+T(280, 170, 'THE TRUE IMPACT', 73.4, -1, 19);
+wide(76.9, 2400, 1175, 5200, 1.6);
+endcard(77.3, 'Have fun, and', 'PRACTISE');
+done();
+</script></body></html>

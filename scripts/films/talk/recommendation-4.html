@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- The Map 3.3 · "Conduct analysis: the forest, the trees and the sanity check": the picture for
+     the recorded talk. Told inside a forest. Up close there are only trees; when the talk says
+     to step back, the camera pulls away and the whole forest turns out to be planted in the
+     shape of a question mark: the question the analysis is meant to answer.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Conduct analysis · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 107.968, w: 6000, h: 3500, brand: 'THE MAP · LESSON 3.3', seed: 149 });
+field('dot', 70);
+stops([[2700, 1100], [3000, 650], [3320, 1100], [3420, 2120], [3420, 2880]]);
+var n, k, a, b, c, p, q, ids;
+/* the forest: pines planted along a question mark, and a few strays */
+(function () {
+  var o = '', pts = [], i, j, t;
+  function pine(x, y, s, gold, op) { return '<g transform="translate(' + x.toFixed(0) + ',' + y.toFixed(0) + ') scale(' + s.toFixed(2) + ')"' + (op ? ' opacity="' + op + '"' : '') + '><rect x="-4" y="30" width="8" height="18" fill="' + INK + '"/><path d="M0 -44 L20 -12 H10 L26 12 H13 L30 34 H-30 L-13 12 H-26 L-10 -12 H-20Z" fill="url(#' + (gold ? 'dots' : 'hatch') + ')" stroke="' + INK + '" stroke-width="2.5" stroke-linejoin="round"/></g>'; }
+  for (i = 0; i <= 52; i++) { t = (180 + i * (250 / 52)) * Math.PI / 180; pts.push([3000 + 800 * Math.cos(t), 1100 + 800 * Math.sin(t)]); }
+  for (i = 1; i <= 9; i++) pts.push([3000 + 800 * Math.cos(70 * Math.PI / 180) * (1 - i / 9) * 1.0 + 0, 1100 + 800 * Math.sin(70 * Math.PI / 180) + i * 12]);
+  for (i = 0; i <= 8; i++) pts.push([3000, 1960 + i * 52]);
+  pts.forEach(function (pt, i) { for (j = -1; j <= 1; j++) { var x = pt[0] + j * 62 * (i < 53 ? Math.cos((180 + i * (250 / 52)) * Math.PI / 180) : 1) + (rnd() - 0.5) * 34, y = pt[1] + j * 62 * (i < 53 ? Math.sin((180 + i * (250 / 52)) * Math.PI / 180) : 0) + (rnd() - 0.5) * 34; o += pine(x, y, 0.82 + rnd() * 0.4, rnd() < 0.12); } });
+  for (i = 0; i < 16; i++) { t = i / 16 * Math.PI * 2; o += pine(3000 + Math.cos(t) * (40 + rnd() * 80), 2880 + Math.sin(t) * (40 + rnd() * 70), 0.82 + rnd() * 0.4, rnd() < 0.15); }
+  for (i = 0; i < 90; i++) { var x2 = rnd() * 6400 - 200, y2 = rnd() * 3900 - 200, ok2 = true; S.slice(1).forEach(function (s) { if (x2 > s[0] - 640 && x2 < s[0] + 640 && y2 > s[1] - 360 && y2 < s[1] + 260) ok2 = false; }); if (Math.abs(x2 - 3000) < 1100 && y2 > 150 && y2 < 3100) ok2 = false; if (ok2) o += pine(x2, y2, 0.6 + rnd() * 0.3, false, 0.35); }
+  bg(o);
+})();
+function tgt(dx, dy, hits, t, label) { C(dx, dy, 200, 200, IC.target(), t, dx < 200 ? -2 : 2); hits.forEach(function (h, k) { GG(dx + h[0], dy + h[1], '<circle r="8" fill="' + INK + '" stroke="' + CARD + '" stroke-width="2"/>', t + 0.6 + k * 0.25); }); T(dx, dy + 118, label, t + 0.4, dx < 200 ? -2 : 2, 20); }
+
+/* 1 · conducting the analysis is doing the work: the problem is defined, structured, prioritised, and the inputs are qualitative and quantitative (0:00 – 0:18) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 16);
+card('01', 2.6, 18.5, [[2.8, '*Conducting* the analysis:'], [5.9, 'doing the work.'], [12.5, '~words and numbers alike']]);
+ids = grab(function () {
+PR(-330, 50, 'c', 1.0, 2.7, -3); T(-330, 168, 'INGRID · PARTNER', 3.1, -2, 18);
+[['DEFINED', 8.8], ['STRUCTURED', 10.0], ['PRIORITISED', 12.3]].forEach(function (r, k) { T(110, -120 + k * 62, r[0], r[1], [-2, 1, -1][k], 20); TK(240, -116 + k * 62, r[1] + 0.5, 11); });
+C(400, -60, 130, 120, IC.bubble(), 14.6, 3); T(400, 20, 'QUALITATIVE', 15.0, 2, 18); C(400, 110, 130, 110, '<g transform="scale(.8)">' + IC.bars() + '</g>', 16.0, -3); T(240, 150, 'QUANTITATIVE', 16.4, -2, 18);
+}); outs(ids, 19.0);
+
+/* 2 · the issue: missing the forest for the trees, by worrying about the analysis or the precision of the numbers (0:19 – 0:43) */
+arrive(2, 19.1, 23);
+card('02', 19.4, 42.9, [[19.6, 'Missing the *forest*'], [21.6, 'for the trees.'], [24.5, '~step back: so what?'], [33.2, 'Precision is not the point.']]);
+ids = grab(function () {
+C(20, 10, 230, 230, '<g transform="translate(-10,6) scale(1.5)">' + IC.pine() + '</g><g transform="translate(20,-6) scale(1.9)">' + IC.magnifier() + '</g>', 20.0, -3);
+T(20, 160, 'SO WORRIED ABOUT THE ANALYSIS', 25.0, -1, 18);
+N(390, -90, '0.001', 44, 33.4, 0.08); T(390, -14, 'THE PRECISION OF THE NUMBERS', 34.6, 2, 17);
+T(390, 70, 'DOES IT LEAD TO THE SOLUTION?', 40.0, -1, 17);
+}); outs(ids, 43.3);
+
+/* the tip: force yourself to step back and sanity-check the results (0:43 – 0:54) */
+wide(43.6, 2900, 1910, 6400, 3.0);
+card('03', 43.5, 59.8, [[43.7, 'The tip: *step back.*'], [49.0, 'Sanity-check the results.'], [54.9, '~precision versus accuracy']]);
+a = thump(tape(4750, 900, 'STEP BACK', -3, 170), 46.6); b = thump(tape(4800, 1400, 'SANITY-CHECK', 2, 130), 49.2); outs([a, b], 54.2);
+
+/* 3 · the trade-off is precision versus accuracy: three decimal places, but are you directionally right, and answering the question? (0:54 – 1:15) */
+arrive(3, 54.4, 20);
+card('04', 59.9, 75.0, [[60.5, 'Three decimal places...'], [66.8, 'but *accurate?*'], [71.0, '~does it answer the question?']]);
+ids = grab(function () {
+tgt(-60, -10, [[-58, -46], [-50, -56], [-62, -58], [-54, -40]], 55.6, 'PRECISE');
+N(170, -150, 'VS', 44, 56.6);
+tgt(250, -10, [[6, -8], [-14, 10], [12, 12], [-4, -16]], 57.6, 'ACCURATE');
+N(-60, -170, '0.001', 34, 60.6, 0.07);
+RG(250, -10, 122, 122, 67.0);
+}); outs(ids, 75.0);
+
+/* 4 · do you know enough to stop, given the work plan, or has a surprise made you go further and test the hypotheses? (1:15 – 1:27) */
+arrive(4, 75.2, 11.5);
+card('05', 75.5, 87.3, [[75.7, 'Know enough to *stop?*'], [82.0, 'Or a surprise:'], [84.0, 'go further.']]);
+ids = grab(function () {
+C(-20, -20, 150, 170, IC.clipboard(), 76.2, -3); T(-20, 96, 'THE WORK PLAN', 76.8, -2, 19); ST(170, -130, 'ENOUGH', 78.6, -6, 26);
+C(330, -20, 130, 150, IC.bolt(), 82.0, 3); T(330, 96, 'A SURPRISE', 82.4, 2, 19); A(410, -20, 510, -20, 84.0, 0.5); T(400, 160, 'TEST THE HYPOTHESES', 85.0, -1, 18);
+}); outs(ids, 87.2);
+
+/* 5 · pause often, weekly or monthly: what do we know now, what do we still need to know, and how should the plan change? (1:27 – 1:47) */
+arrive(5, 87.4, 17);
+card('06', 87.7, 105.0, [[87.9, '*Pause,* often.'], [92.8, '~weekly, monthly'], [95.6, 'What do we know now?'], [101.4, 'Change the plan.']]);
+ids = grab(function () {
+C(-20, -40, 150, 150, IC.calendar() + '<rect x="-16" y="-60" width="10" height="26" fill="' + INK + '"/><rect x="6" y="-60" width="10" height="26" fill="' + INK + '"/>', 88.2, -3); T(-20, 60, 'ONCE A WEEK', 92.8, -2, 18); T(-20, 108, 'ONCE A MONTH', 93.8, 1, 18);
+T(300, -110, 'WHAT WE KNOW', 96.0, -2, 19); T(330, -50, 'WHAT WE NEED TO KNOW', 98.4, 1, 19);
+C(210, 70, 110, 110, '<g transform="scale(.8)">' + IC.loop() + '</g>', 101.4, 3); T(420, 70, 'CHANGE THE PLAN', 101.9, -2, 19); T(350, 150, 'A BETTER SOLUTION', 103.6, 2, 19);
+}); outs(ids, 104.6);
+
+/* the whole forest again */
+wide(104.8, 2900, 1910, 6400, 1.8);
+endcard(105.4, 'See the forest,', 'AND THE TREES');
+done();
+</script></body></html>

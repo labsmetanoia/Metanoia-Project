@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- The Map 3.3 · "Getting to synthesis: the 'so what', not the summary": the picture for the
+     recorded talk. Told as a distillation: everything that was done goes into a funnel and one
+     drop comes out. The talk's own example, a long text message about being late for dinner,
+     is shown as two phones: one with the summary, one with the single line that matters.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Getting to synthesis · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 125.44, w: 4900, h: 2350, brand: 'THE MAP · LESSON 3.3', seed: 151 });
+ruled(52);
+stops([[900, 650], [2400, 650], [3900, 650], [3900, 1700], [2400, 1700], [900, 1700]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 6; n++) beacon(n, S[n][0] - 530, S[n][1] + 290, function (f) { return '<path d="M-170 -150h340l-116 150v120l-108 40v-160z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/><path d="M-170 -150h340l-40 52h-260z" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3"/><path d="M0 190 C-26 226,-26 262,0 262 C26 262,26 226,0 190Z" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/>'; }, [-5, 4, -3, 5, -4, 3][n - 1]);
+trail('<path d="M0 -44 C-20 -16,-20 6,0 6 C20 6,20 -16,0 -44Z" fill="' + GOLD + '"' + SK + '/>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['SHARE  IT  ALL?', 2], ['STOP  AND  THINK', 3], ['TWO  SHEETS', 4], ['LATE  FOR  DINNER', 5], ['WHAT  SUPPORTS  WHAT', 6]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function phone(dx, dy, t) { var p = at(NOW, dx, dy); return pop(G(p[0], p[1], '<rect x="-132" y="-190" width="264" height="380" rx="26" fill="' + INK + '" filter="url(#sh)"/><rect x="-118" y="-166" width="236" height="332" rx="8" fill="' + CARD + '"/><rect x="-30" y="-182" width="60" height="8" rx="4" fill="#3A362F"/>'), t); }
+function msg(dx, dy, lines, t, fill, w) { var p = at(NOW, dx, dy), h = lines.length * 24 + 20; w = w || 200; return slide(G(p[0], p[1], '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="12" fill="' + (fill || 'url(#hatch2)') + '" stroke="' + INK + '" stroke-width="2.5"/>' + txs(-w / 2 + 12, -h / 2 + 30, lines, 19, 'sans', 24, { anchor: 'start' })), t, 0, 30, 0.35); }
+function facts(dx, dy, t, n) { for (var k = 0; k < n; k++) C(dx + [0, 110, -100, 60, -50, 150, -140][k], dy + [0, 30, 40, -70, -90, -60, -40][k], 100, 100, '<g transform="scale(.66)">' + [IC.doc(4), IC.bars(), IC.pie(0.3), IC.doc(3), IC.clipboard(), IC.bars(), IC.doc(5)][k] + '</g>', t + k * 0.5, [-5, 4, -3, 6, -4, 3, -6][k]); }
+
+/* 1 · synthesis takes everything you have done and gets to the "so what": why does this matter, to me or the organisation? (0:00 – 0:22) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 19.5);
+card('01', 2.7, 22.0, [[2.9, 'What is *synthesis?*'], [10.0, 'Everything you did,'], [14.6, 'down to: *so what?*']]);
+PR(-330, 40, 'c', 1.0, 2.8, -3); T(-330, 158, 'INGRID · PARTNER', 3.2, -2, 18);
+C(60, -10, 210, 240, '<g transform="scale(1.7)">' + IC.funnel() + '</g>', 9.9, -2);
+[0, 1, 2, 3].forEach(function (k) { p = at(1, 0 + k * 40, -120); a = G(p[0], p[1], '<g transform="scale(.36) rotate(' + [-14, 8, -6, 12][k] + ')">' + IC.doc(4) + '</g>'); tw(a, 'o', 10.6 + k * 0.6, 0.15, 0, 1); tw(a, 'y', 10.6 + k * 0.6, 0.9, -110, 0, 'inout'); out(a, 11.6 + k * 0.6, 0.25); });
+p = at(1, 60, 150); a = G(p[0], p[1], '<path d="M0 -26 C-13 -8,-13 8,0 8 C13 8,13 -8,0 -26Z" fill="' + GOLD + '"' + SK + '/>'); tw(a, 'o', 13.6, 0.15, 0, 1); tw(a, 'y', 13.6, 0.8, -60, 0, 'out');
+SH(350, -40, 360, 150, tx(0, -10, 'What is the', 34, 'serif') + mark(0, 26, 170, 18) + tx(0, 40, '“so what”?', 42, 'serif'), 14.6, 2);
+H(350, 84, 'why does this matter to me,', 19.0, 28, -2); H(360, 122, 'or to the organisation?', 20.2, 28, -2);
+
+/* 2 · at the end of a long project there is so much analysis that the bias is to share all of it, to show the work (0:23 – 0:40) */
+arrive(2, 22.7, 17);
+card('02', 23.0, 40.6, [[23.2, 'After a long project,'], [29.6, 'the urge to share *it all.*'], [36.4, '~look how much we did']]);
+T(180, -180, 'LARGE, COMPLEX, LONG PROJECTS', 24.4, -1, 18);
+facts(170, 20, 26.0, 7);
+T(190, 150, 'ALL THE DATA AND INFORMATION', 31.0, -2, 18); C(470, -70, 100, 100, '<g transform="scale(.66)">' + IC.megaphone() + '</g>', 34.0, 4);
+
+/* 3 · what you really want is to stop and think: what is the so-what from all of this, and why does it matter? (0:41 – 0:56) */
+arrive(3, 41.1, 15);
+card('03', 41.4, 56.9, [[41.6, '*Stop* and think:'], [46.4, 'what is the so-what?'], [50.8, '~and why does it matter?']]);
+C(-80, -120, 100, 96, IC.warn(), 41.8, -4); T(70, -150, 'STOP AND THINK', 42.4, 2, 21);
+facts(-20, 60, 43.0, 4); A(140, 40, 250, 40, 46.2, 0.5);
+N(410, 30, 'SO WHAT?', 50, 46.6, 0.08);
+ST(410, 130, 'ABSOLUTELY CRITICAL', 50.8, -4, 18); H(410, -50, 'focus on that synthesis', 54.0, 30, -2);
+
+/* 4 · a summary is a more concise version of the facts; the synthesis sits a level higher: the takeaway and what to do with it (0:57 – 1:20) */
+arrive(4, 57.1, 23);
+card('04', 57.4, 80.9, [[57.6, 'Summary or synthesis?'], [63.5, 'Summary: concise facts.'], [69.2, 'Synthesis: the *takeaway.*']]);
+SH(40, 30, 320, 270, kick(-138, -96, 'SUMMARY') + txs(-138, -46, ['More concise version', 'of the facts'], 24, 'serif', 34, { anchor: 'start' }) + [0, 1, 2].map(function (k) { return '<rect x="-138" y="' + (34 + k * 26) + '" width="12" height="12" fill="' + INK + '"/><rect x="-114" y="' + (37 + k * 26) + '" width="' + [200, 170, 190][k] + '" height="6" fill="' + INK + '" opacity=".3"/>'; }).join(''), 63.4, -2);
+SH(400, -30, 320, 250, kick(-138, -86, 'SYNTHESIS') + tx(-138, -30, 'What is the', 26, 'serif', { anchor: 'start' }) + tx(-138, 8, '“so what”?', 32, 'serif', { anchor: 'start' }) + '<rect x="-138" y="44" width="230" height="14" fill="' + GOLD + '"/>', 69.0, 2);
+H(410, -190, 'a higher level', 70.6, 34, -3); T(400, 122, 'THE TAKEAWAY', 73.2, -2, 19); T(400, 166, 'WHAT TO DO WITH IT', 76.4, 2, 18);
+
+/* 5 · an example: waiting for my brother at dinner, a very long text arrives. The summary is the facts; the synthesis is "I'm going to be late" (1:21 – 1:47) */
+arrive(5, 81.0, 26);
+card('05', 81.3, 107.4, [[81.5, 'An example: dinner.'], [87.6, 'A very long text...'], [100.7, '~that was the summary'], [104.2, 'The synthesis? *One line.*']]);
+PR(-330, 30, false, 0.9, 82.0, -3); T(-330, 132, 'WAITING AT THE RESTAURANT', 87.6, -2, 17);
+phone(70, -10, 88.4); msg(70, -110, ['My meeting ran late'], 91.4); msg(70, -24, ['Forgot my phone at the', 'office, went back for it'], 94.4, null, 216); msg(70, 60, ['Just missed the train'], 98.2);
+T(70, 150, 'THE SUMMARY', 100.8, -2, 19);
+phone(400, -10, 103.6); msg(400, -90, ["I'm going to be", 'late for dinner.'], 104.4, GOLD, 190);
+T(400, 150, 'THE SYNTHESIS', 105.0, 2, 19);
+
+/* 6 · the synthesis is the insight; the summary is the concise re-articulation of the facts that support it (1:48 – 2:04) */
+arrive(6, 107.8, 14);
+card('06', 108.1, 122.4, [[108.3, 'Synthesis: the *insight.*'], [117.0, 'Summary: the facts'], [119.6, 'that support it.']]);
+B(190, -120, 330, 76, 'url(#dots)', 108.8, 'THE INSIGHT', -1, 24); T(450, -160, 'SYNTHESIS', 110.0, 3, 19);
+[0, 1, 2].forEach(function (k) { B(40 + k * 150, 60, 136, 60, [CARD, 'url(#hatch2)', CARD][k], 117.0 + k * 0.4, 'FACT', [2, -2, 1][k], 18); A(40 + k * 150, 24, 100 + k * 90, -74, 118.6 + k * 0.3, 0.4); });
+T(190, 140, 'THE SUMMARY SUPPORTS IT', 120.0, -1, 18);
+wide(122.3, 2400, 1175, 5200, 1.6);
+endcard(122.9, 'Not the summary:', 'THE SO WHAT');
+done();
+</script></body></html>

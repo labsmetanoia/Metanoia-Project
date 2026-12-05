@@ -11311,8 +11311,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/is-it-smart-brand.mp4",
-         "poster": "../../assets/lms/the-map/is-it-smart-poster.jpg",
+         "src": "../../assets/lms/the-map/is-it-smart-animated.mp4",
+         "poster": "../../assets/lms/the-map/is-it-smart-animated-poster.jpg",
          "dur": "3:35",
          "title": {
           "en": "Is it SMART? Five tests for a problem question",
@@ -11338,8 +11338,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/problem-statement-worksheet-brand.mp4",
-         "poster": "../../assets/lms/the-map/problem-statement-worksheet-poster.jpg",
+         "src": "../../assets/lms/the-map/problem-statement-worksheet-animated.mp4",
+         "poster": "../../assets/lms/the-map/problem-statement-worksheet-animated-poster.jpg",
          "dur": "1:58",
          "title": {
           "en": "The Problem Statement Worksheet",
@@ -11351,8 +11351,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/using-psw-on-the-job-brand.mp4",
-         "poster": "../../assets/lms/the-map/using-psw-on-the-job-poster.jpg",
+         "src": "../../assets/lms/the-map/using-psw-on-the-job-animated.mp4",
+         "poster": "../../assets/lms/the-map/using-psw-on-the-job-animated-poster.jpg",
          "dur": "2:31",
          "title": {
           "en": "Using the Problem Statement Worksheet on the job",
@@ -11391,8 +11391,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/debiasing-techniques-brand.mp4",
-         "poster": "../../assets/lms/the-map/debiasing-techniques-poster.jpg",
+         "src": "../../assets/lms/the-map/debiasing-techniques-animated.mp4",
+         "poster": "../../assets/lms/the-map/debiasing-techniques-animated-poster.jpg",
          "dur": "2:05",
          "title": {
           "en": "Debiasing techniques: checking your blind spots",
@@ -13067,8 +13067,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/introduction-to-mece-brand.mp4",
-         "poster": "../../assets/lms/the-map/introduction-to-mece-poster.jpg",
+         "src": "../../assets/lms/the-map/introduction-to-mece-animated.mp4",
+         "poster": "../../assets/lms/the-map/introduction-to-mece-animated-poster.jpg",
          "dur": "3:01",
          "title": {
           "en": "Introduction to MECE: no overlaps, no gaps",
@@ -13080,8 +13080,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/prioritizing-issues-brand.mp4",
-         "poster": "../../assets/lms/the-map/prioritizing-issues-poster.jpg",
+         "src": "../../assets/lms/the-map/prioritizing-issues-animated.mp4",
+         "poster": "../../assets/lms/the-map/prioritizing-issues-animated-poster.jpg",
          "dur": "2:58",
          "title": {
           "en": "Prioritising issues: the 80/20 rule",
@@ -13093,8 +13093,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/the-prioritization-matrix-brand.mp4",
-         "poster": "../../assets/lms/the-map/the-prioritization-matrix-poster.jpg",
+         "src": "../../assets/lms/the-map/the-prioritization-matrix-animated.mp4",
+         "poster": "../../assets/lms/the-map/the-prioritization-matrix-animated-poster.jpg",
          "dur": "2:30",
          "title": {
           "en": "The prioritisation matrix",
@@ -13163,8 +13163,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/recommendation-2-brand.mp4",
-         "poster": "../../assets/lms/the-map/recommendation-2-poster.jpg",
+         "src": "../../assets/lms/the-map/recommendation-2-animated.mp4",
+         "poster": "../../assets/lms/the-map/recommendation-2-animated-poster.jpg",
          "dur": "3:08",
          "title": {
           "en": "How do you arrive at a recommendation? Plan, analyse, synthesise, recommend",
@@ -13176,8 +13176,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/recommendation-3-brand.mp4",
-         "poster": "../../assets/lms/the-map/recommendation-3-poster.jpg",
+         "src": "../../assets/lms/the-map/recommendation-3-animated.mp4",
+         "poster": "../../assets/lms/the-map/recommendation-3-animated-poster.jpg",
          "dur": "2:26",
          "title": {
           "en": "Developing work plans: from issue tree to burden of proof",
@@ -13223,8 +13223,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/recommendation-4-brand.mp4",
-         "poster": "../../assets/lms/the-map/recommendation-4-poster.jpg",
+         "src": "../../assets/lms/the-map/recommendation-4-animated.mp4",
+         "poster": "../../assets/lms/the-map/recommendation-4-animated-poster.jpg",
          "dur": "1:48",
          "title": {
           "en": "Conduct analysis: the forest, the trees and the sanity check",
@@ -13270,8 +13270,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/recommendation-5-brand.mp4",
-         "poster": "../../assets/lms/the-map/recommendation-5-poster.jpg",
+         "src": "../../assets/lms/the-map/recommendation-5-animated.mp4",
+         "poster": "../../assets/lms/the-map/recommendation-5-animated-poster.jpg",
          "dur": "2:05",
          "title": {
           "en": "Getting to synthesis: the “so what”, not the summary",
@@ -13283,8 +13283,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/recommendation-6-brand.mp4",
-         "poster": "../../assets/lms/the-map/recommendation-6-poster.jpg",
+         "src": "../../assets/lms/the-map/recommendation-6-animated.mp4",
+         "poster": "../../assets/lms/the-map/recommendation-6-animated-poster.jpg",
          "dur": "1:39",
          "title": {
           "en": "Making a strong recommendation: appropriate and actionable",
@@ -13330,8 +13330,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/recommendation-7-brand.mp4",
-         "poster": "../../assets/lms/the-map/recommendation-7-poster.jpg",
+         "src": "../../assets/lms/the-map/recommendation-7-animated.mp4",
+         "poster": "../../assets/lms/the-map/recommendation-7-animated-poster.jpg",
          "dur": "1:20",
          "title": {
           "en": "Wrap-up and reflection: take it into Monday morning",
