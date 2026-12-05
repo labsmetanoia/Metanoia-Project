@@ -1,352 +1,408 @@
 <!doctype html>
 <!-- The Map 3.1 · "Structured Problem Solving": the picture for the recorded talk, drawn here.
-     The sound and the subtitles are the recorded film's own and are not changed; this page only
-     draws what is being said, scene by scene, at the times of the subtitle cues. Every frame is a
-     pure function of the time passed to render(t), so scripts/films/talk/render.js can step through
-     it. No likeness of the presenters and no publisher's mark is drawn: the two speakers are plain
-     paper figures. On-screen words are short labels; the full wording stays in the sound. -->
+     The talk is told as a journey across a paper map, in the manner of the other lesson films:
+     the camera travels along a dashed route from stop to stop, a caption card writes itself in
+     the corner, and each stop shows one idea with typed tape labels, cut-out number tiles,
+     engraved cut-out pictures and handwriting.
+     The sound and the subtitles are the recorded film's own and are not changed; every stop is
+     placed at the time of the subtitle cue it illustrates. Every frame is a pure function of the
+     time passed to render(t), so scripts/films/talk/render.js can step through it.
+     Everything on screen is drawn here: the map is an invented one, the speakers are plain
+     cut-out busts with no likeness, and no publisher's mark is drawn. On-screen words are short
+     labels; the full wording stays in the sound. -->
 <html lang="en"><head><meta charset="utf-8"><title>Structured Problem Solving · animated picture</title>
 <style>
 @font-face{font-family:Playfair;font-weight:600;src:url(../../../prototype/assets/fonts/playfair-display-600-normal-latin.woff2)}
 @font-face{font-family:Playfair;font-weight:500;font-style:italic;src:url(../../../prototype/assets/fonts/playfair-display-500-italic-latin.woff2)}
 @font-face{font-family:RC;font-weight:100 900;src:url(../../../prototype/assets/fonts/roboto-condensed-100-900-normal-latin.woff2)}
 @font-face{font-family:Caveat;font-weight:600;src:url(../../../prototype/assets/fonts/caveat-600-normal-latin.woff2)}
-html,body{margin:0;background:#F3ECDB;overflow:hidden}
-#wrap{position:relative;width:1280px;height:720px;overflow:hidden;background:#F3ECDB}
+html,body{margin:0;background:#ECE7DC;overflow:hidden}
+#wrap{position:relative;width:1280px;height:720px;overflow:hidden;background:#ECE7DC}
 svg{position:absolute;inset:0;display:block}
-#grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.55}
-text{font-family:RC,sans-serif}
+#grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.6}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(60,45,20,.17) 100%)}
+.mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;font-weight:700}
 .serif{font-family:Playfair,serif;font-weight:600}
 .hand{font-family:Caveat,cursive;font-weight:600}
-.k{font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.tile{font-family:RC,sans-serif;font-weight:800}
 .dr{fill:none;stroke-linecap:round;stroke-linejoin:round}
 </style></head><body><div id="wrap">
 <svg id="st" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg">
 <defs>
-  <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#16243C" flood-opacity=".16"/></filter>
-  <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke="#16243C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
-  <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke="#B4861C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#D6A21E"/><circle cx="1.5" cy="1.5" r=".9" fill="#1D1B18" opacity=".3"/><circle cx="4.5" cy="4.5" r=".9" fill="#1D1B18" opacity=".3"/></pattern>
+  <pattern id="land" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#E3DDCE"/><circle cx="1.5" cy="1.5" r=".8" fill="#1D1B18" opacity=".17"/><circle cx="4.5" cy="4.5" r=".8" fill="#1D1B18" opacity=".17"/></pattern>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="5" height="5" fill="#CFC9BC"/><line x1="0" y1="0" x2="0" y2="5" stroke="#1D1B18" stroke-width="1.5" opacity=".75"/></pattern>
+  <pattern id="hatch2" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="4" height="4" fill="#E9E4D8"/><line x1="0" y1="0" x2="0" y2="4" stroke="#1D1B18" stroke-width="1" opacity=".55"/></pattern>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#3C2D14" flood-opacity=".26"/></filter>
+  <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke="#1D1B18" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<g id="root"></g>
-</svg><canvas id="grain" width="1280" height="720"></canvas></div>
+<g id="cam"><g id="map"></g><g id="world"></g></g>
+<g id="hud"></g>
+</svg><canvas id="grain" width="1280" height="720"></canvas><div id="vig"></div></div>
 <script>
 'use strict';
-var C = { ink: '#16243C', gold: '#D7A534', goldD: '#B4861C', coral: '#DE6B4D', teal: '#2E8C82', blue: '#7BA3C7', sand: '#E6D9BC', paper: '#FFFDF6', bg: '#F3ECDB', skin: '#FBEBD3', grey: '#9AA3AE' };
-var DUR = 185.708, scenes = [], els = {}, live = [];
-/* who is speaking, from the pitch of the recorded voices: A the first presenter, B the second */
-var TALK = { A: [[0.36, 24.3], [58.6, 89.1], [134.3, 185.2]], B: [[24.39, 58.5], [89.19, 134.2]] };
+var INK = '#1D1B18', GOLD = '#D6A21E', PAPER = '#ECE7DC', CARD = '#F6F2E9', GREY = '#8D8779';
+var DUR = 185.708, WW = 8000, WH = 3100, els = {}, Q = [], buf = [], uid = 0, CAM = [], CARDS = [];
+var seed = 11; function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+function nid() { return 'e' + (++uid); }
+function add(h) { buf.push(h); }
 
-/* ── drawing helpers ── */
-function G(id, x, y, inner, extra) { return '<g id="' + id + '" data-x="' + x + '" data-y="' + y + '"' + (extra || '') + '>' + inner + '</g>'; }
-function T(x, y, s, o) { o = o || {}; return '<text x="' + x + '" y="' + y + '" font-size="' + (o.size || 24) + '" text-anchor="' + (o.anchor || 'middle') + '"' + (o.cls ? ' class="' + o.cls + '"' : '') + ' fill="' + (o.fill || C.ink) + '"' + (o.weight ? ' font-weight="' + o.weight + '"' : '') + (o.ls ? ' letter-spacing="' + o.ls + '"' : '') + '>' + s + '</text>'; }
-function card(w, h, fill, r) { return '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="' + (r === undefined ? 18 : r) + '" fill="' + (fill || C.paper) + '" filter="url(#sh)"/>'; }
-function chip(id, x, y, label, o) { o = o || {}; var w = o.w || (label.length * 13 + 44); return G(id, x, y, '<rect x="' + (-w / 2) + '" y="-24" width="' + w + '" height="48" rx="24" fill="' + (o.fill || C.paper) + '" stroke="' + (o.stroke || C.ink) + '" stroke-width="2.5"/>' + T(0, 8, label, { size: o.size || 23, weight: 700, fill: o.color || C.ink })); }
-function person(id, x, y, col, sc, hair) {
-  return G(id, x, y, '<g transform="scale(' + (sc || 1) + ')"><g class="bob">' +
-    '<path d="M-78 190 C-78 70,-52 28,0 28 C52 28,78 70,78 190 Z" fill="' + col + '"/>' +
-    '<path d="M-22 30 L0 62 L22 30" fill="none" stroke="' + C.paper + '" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>' +
-    '<circle cx="0" cy="-22" r="46" fill="' + C.skin + '" stroke="' + C.ink + '" stroke-width="4.5"/>' +
-    (hair === 2 ? '<path d="M-44 -34 A46 46 0 0 1 44 -34 C22 -50,-22 -50,-44 -34Z" fill="' + C.ink + '"/>' : '<path d="M-46 -18 A46 46 0 0 1 46 -18 C40 -44,14 -52,-8 -48 C-26 -45,-40 -36,-46 -18Z" fill="' + C.ink + '"/>') +
-    '<g class="eyes"><circle cx="-15" cy="-28" r="4.6" fill="' + C.ink + '"/><circle cx="15" cy="-28" r="4.6" fill="' + C.ink + '"/></g>' +
-    '<ellipse class="mouth" cx="0" cy="-4" rx="10" ry="2.6" fill="' + C.ink + '"/></g></g>');
+/* ── pieces (all in map coordinates; a piece is drawn around its own origin) ── */
+function G(x, y, inner, rot) { var id = nid(); add('<g id="' + id + '" data-x="' + x + '" data-y="' + y + '" data-r="' + (rot || 0) + '">' + inner + '</g>'); return id; }
+function tx(x, y, s, size, cls, o) { o = o || {}; return '<text x="' + x + '" y="' + y + '" font-size="' + size + '" class="' + cls + '" text-anchor="' + (o.anchor || 'middle') + '" fill="' + (o.fill || INK) + '"' + (o.ls ? ' letter-spacing="' + o.ls + '"' : '') + '>' + s + '</text>'; }
+/* a typed label on a strip of gold tape */
+function tape(x, y, label, rot, size) { size = Math.max(size || 20, 18); var w = label.length * size * 0.66 + 22, h = size + 15; return G(x, y, '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" fill="' + GOLD + '"/>' + tx(0, size * 0.36, label, size, 'mono', { ls: '.1em' }), rot === undefined ? (rnd() * 4 - 2) : rot); }
+/* cut-out number tiles, thumped down one by one */
+function tiles(x, y, str, size, t0, gap) {
+  var w = size * 0.74, n = str.length, ids = [];
+  str.split('').forEach(function (ch, i) {
+    var k = i % 3, bg = [INK, GOLD, CARD][k], fg = [CARD, INK, INK][k], r = (rnd() * 9 - 4.5).toFixed(1), dy = (rnd() * 8 - 4).toFixed(1);
+    var id = G(x + (i - (n - 1) / 2) * (w + 5), y + +dy, '<rect x="' + (-w / 2) + '" y="' + (-size * 0.6) + '" width="' + w + '" height="' + (size * 1.2) + '" fill="' + bg + '" filter="url(#sh)"/>' + tx(0, size * 0.36, ch === '&' ? '&amp;' : ch, size, 'tile', { fill: fg }), +r);
+    thump(id, t0 + i * (gap === undefined ? 0.14 : gap)); ids.push(id);
+  });
+  return ids;
 }
-function mini(x, y, col, s) { s = s || 1; return '<g transform="translate(' + x + ',' + y + ') scale(' + s + ')"><path d="M-17 40 C-17 12,-11 4,0 4 C11 4,17 12,17 40 Z" fill="' + col + '"/><circle cx="0" cy="-8" r="11" fill="' + C.skin + '" stroke="' + C.ink + '" stroke-width="2.5"/></g>'; }
-function badge(id, x, y, n) { return G(id, x, y, '<circle r="34" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="4"/>' + T(0, 14, n, { size: 42, cls: 'serif' })); }
-function kicker(s) { return T(64, 62, s, { size: 15, anchor: 'start', cls: 'k', fill: C.goldD }); }
-function blob(x, y, rx, ry, fill, rot) { return '<ellipse cx="' + x + '" cy="' + y + '" rx="' + rx + '" ry="' + ry + '" fill="' + fill + '" opacity=".5" transform="rotate(' + (rot || 0) + ' ' + x + ' ' + y + ')"/>'; }
-function P(id, d, stroke, w, extra) { return '<path id="' + id + '" class="an dr" pathLength="1" stroke-dasharray="1" d="' + d + '" stroke="' + (stroke || C.ink) + '" stroke-width="' + (w || 4) + '"' + (extra || '') + '/>'; }
+function hand(x, y, s, size, rot) { return G(x, y, tx(0, 0, s, size || 38, 'hand'), rot === undefined ? -3 : rot); }
+/* a picture cut out of paper: an uneven white backing, the drawing on top */
+function cut(x, y, w, h, inner, rot) {
+  var p = [], n = 14, i; for (i = 0; i < n; i++) { var a = i / n * Math.PI * 2, rx = w / 2 * (1 + (rnd() - 0.5) * 0.07), ry = h / 2 * (1 + (rnd() - 0.5) * 0.07), c = Math.cos(a), s = Math.sin(a), k = 1 / Math.max(Math.abs(c), Math.abs(s)); p.push((c * k * rx).toFixed(1) + ' ' + (s * k * ry).toFixed(1)); }
+  return G(x, y, '<path d="M' + p.join('L') + 'Z" fill="' + CARD + '" filter="url(#sh)"/>' + inner, rot === undefined ? (rnd() * 6 - 3) : rot);
+}
+/* a dashed route that draws itself: the dashes are revealed through a mask */
+function route(d, w, col, dash) { var m = nid(), id = nid(); add('<mask id="' + m + '" maskUnits="userSpaceOnUse" x="0" y="0" width="' + WW + '" height="' + WH + '"><path id="' + id + '" class="an dr" pathLength="1" stroke-dasharray="1" d="' + d + '" stroke="#fff" stroke-width="' + ((w || 4) + 10) + '"/></mask><path d="' + d + '" fill="none" stroke="' + (col || INK) + '" stroke-width="' + (w || 4) + '" stroke-dasharray="' + (dash || '13 11') + '" stroke-linecap="round" mask="url(#' + m + ')"/>'); return id; }
+function line(d, w, col, mk) { var id = nid(); add('<path id="' + id + '" class="an dr" pathLength="1" stroke-dasharray="1" d="' + d + '" stroke="' + (col || INK) + '" stroke-width="' + (w || 4) + '"' + (mk ? ' marker-end="url(#ah)"' : '') + '/>'); return id; }
+/* a loose circle scribbled round something */
+function scrib(x, y, rx, ry, w) { return line('M' + (x - rx) + ' ' + (y + 6) + ' C' + (x - rx) + ' ' + (y - ry * 1.25) + ',' + (x + rx * 1.1) + ' ' + (y - ry * 1.2) + ',' + (x + rx) + ' ' + y + ' C' + (x + rx * 0.95) + ' ' + (y + ry * 1.25) + ',' + (x - rx * 1.15) + ' ' + (y + ry * 1.15) + ',' + (x - rx * 0.86) + ' ' + (y - ry * 0.5), w || 4); }
+function xmark(x, y, s) { s = s || 14; return G(x, y, '<path d="M' + -s + ' ' + -s + 'L' + s + ' ' + s + 'M' + s + ' ' + -s + 'L' + -s + ' ' + s + '" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/>', rnd() * 14 - 7); }
+function stamp(x, y, label, rot, size) { size = size || 30; var w = label.length * size * 0.66 + 36; return G(x, y, '<g opacity=".88"><rect x="' + (-w / 2) + '" y="' + (-size) + '" width="' + w + '" height="' + (size * 2) + '" fill="none" stroke="' + INK + '" stroke-width="5"/><rect x="' + (-w / 2 + 7) + '" y="' + (-size + 7) + '" width="' + (w - 14) + '" height="' + (size * 2 - 14) + '" fill="none" stroke="' + INK + '" stroke-width="1.5"/>' + tx(0, size * 0.36, label, size, 'mono', { ls: '.12em' }) + '</g>', rot === undefined ? -7 : rot); }
+/* engraved drawings for the cut-outs: a bust is a hatched shape with no face */
+function bust(s, v) {
+  s = s || 1; var o = '<g transform="scale(' + s + ')">';
+  if (v !== 'a' && v !== 'b') return o + '<path d="M-62 78 C-62 20,-40 -4,0 -4 C40 -4,62 20,62 78 Z" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3"/><path d="M-18 -2 0 24 18 -2" fill="none" stroke="' + (v ? GOLD : CARD) + '" stroke-width="' + (v ? 6 : 4) + '" stroke-linejoin="round"/><circle cx="0" cy="-42" r="33" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="3"/></g>';
+  o += '<path d="M-68 80 C-68 30,-48 10,-17 1 L0 28 L17 1 C48 10,68 30,68 80Z" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/>';
+  o += '<path d="M-10 -20h20v18l-10 8l-10 -8z" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="2.5" stroke-linejoin="round"/>';
+  if (v === 'a') o += '<path d="M-17 1 L0 34 L17 1 L10 -3 H-10Z" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/><path d="M-9 0 Q0 24 9 0" fill="none" stroke="' + INK + '" stroke-width="1.5"/><circle cx="0" cy="13" r="4.5" fill="' + GOLD + '" stroke="' + INK + '" stroke-width="1.8"/>';
+  else o += '<path d="M-17 1 L0 30 L-10 58 L-36 10Z M17 1 L0 30 L10 58 L36 10Z" fill="' + INK + '"/><path d="M-13 -1 L0 30 L13 -1 L9 -5 H-9Z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="2.5" stroke-linejoin="round"/><rect x="22" y="40" width="20" height="5" fill="' + GOLD + '" stroke="' + INK + '" stroke-width="1.5"/>';
+  o += '<ellipse cx="0" cy="-45" rx="27" ry="31" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="3"/>';
+  if (v === 'a') o += '<path d="M-34 -24 C-42 -94,42 -94,34 -24 C35 -8,32 2,26 8 C29 -22,25 -50,7 -63 C-5 -50,-21 -46,-27 -32 C-29 -16,-28 -2,-26 8 C-32 2,-35 -8,-34 -24Z" fill="' + INK + '"/>';
+  else o += '<path d="M-29 -50 C-34 -92,34 -92,29 -50 C26 -62,14 -70,0 -69 C-14 -70,-26 -62,-29 -50Z" fill="' + INK + '"/>';
+  return o + '</g>';
+}
+function person(n, dx, dy, w, h, sc, collar, rot, t) { var p = at(n, dx, dy); return pop(cut(p[0], p[1], w, h, '<g transform="translate(0,' + (h * 0.09).toFixed(0) + ')">' + bust(sc, collar ? 'a' : 'b') + '</g>', rot), t); }
+function pinD() { return '<path d="M0 0 C-22 -30,-22 -58,0 -58 C22 -58,22 -30,0 0Z" fill="' + INK + '"/><circle cy="-38" r="8" fill="' + CARD + '"/>'; }
+function hole(x, y, t, rot) { pop(G(x, y, '<ellipse rx="58" ry="20" fill="' + INK + '"/><ellipse rx="40" ry="11" cy="-3" fill="#3A362F"/>'), t); thump(G(x, y - 62, '<path d="M0 -46 40 22H-40Z" fill="' + GOLD + '" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/>' + tx(0, 12, '!', 38, 'tile'), rot), t + 0.2); }
+function qcard(n, num, l1, l2, rot, t) { var p = at(n, 40, -30); return thump(G(p[0], p[1], '<path d="M-336 -114 L330 -118 L334 110 L-328 114Z" fill="' + CARD + '" filter="url(#sh)"/><rect x="-308" y="-98" width="128" height="26" fill="' + GOLD + '"/>' + tx(-244, -79, 'QUESTION ' + num, 14, 'mono', { ls: '.16em' }) + tx(0, -8, l1, 46, 'serif') + '<rect x="-200" y="46" width="400" height="22" fill="' + GOLD + '" opacity=".8"/>' + tx(0, 62, l2, 56, 'serif'), rot), t); }
 
-/* ── timeline helpers ── */
-function tw(id, prop, t0, d, from, to, ez) { if (!els[id]) throw new Error('no element ' + id); (els[id].tw[prop] = els[id].tw[prop] || []).push({ t0: t0, d: d, from: from, to: to, ez: ez || 'out' }); }
-function pop(id, t, d) { tw(id, 'o', t, 0.18, 0, 1); tw(id, 's', t, d || 0.5, 0.55, 1, 'back'); }
-function fadeIn(id, t, d) { tw(id, 'o', t, d || 0.4, 0, 1); }
-function out(id, t, d) { tw(id, 'o', t, d || 0.35, null, 0, 'inout'); }
-function draw(id, t, d) { tw(id, 'dash', t, d, 1, 0, 'inout'); }
-function move(id, t, d, dx, dy, ez) { if (dx !== null) tw(id, 'x', t, d, null, dx, ez || 'inout'); if (dy !== null) tw(id, 'y', t, d, null, dy, ez || 'inout'); }
-function hop(id, t) { tw(id, 'y', t, 0.16, null, -22, 'out'); tw(id, 'y', t + 0.16, 0.28, null, 0, 'bounce'); }
-function scene(id, a, b, html, back) { scenes.push({ id: id, a: a, b: b }); return '<g class="scene" id="' + id + '">' + (back ? '<ellipse cx="770" cy="350" rx="480" ry="300" fill="' + C.sand + '" opacity=".34" transform="rotate(' + back + ' 770 350)"/>' : '') + '<g class="drift">' + html + '</g></g>'; }
+/* ── timeline ── */
+function tw(id, prop, t0, d, from, to, ez) { Q.push([id, prop, t0, d, from, to, ez || 'out']); }
+function pop(id, t, d) { tw(id, 'o', t, 0.14, 0, 1); tw(id, 's', t, d || 0.42, 0.5, 1, 'back'); return id; }
+function thump(id, t) { tw(id, 'o', t, 0.08, 0, 1); tw(id, 's', t, 0.26, 1.7, 1, 'out'); return id; }
+function fadeIn(id, t, d) { tw(id, 'o', t, d || 0.35, 0, 1); return id; }
+function out(id, t, d) { tw(id, 'o', t, d || 0.3, null, 0, 'inout'); return id; }
+function draw(id, t, d) { tw(id, 'dash', t, d, 1, 0, 'inout'); return id; }
+function cam(t, x, y, z, d) { CAM.push({ t: t, x: x, y: y, z: z, d: d === undefined ? 1.15 : d }); }
+/* a caption card: lines of [time, text]; *stars* take the gold marker; a line beginning ~ is handwriting */
+function card(fig, t0, t1, lines) { CARDS.push({ fig: fig, t0: t0, t1: t1, lines: lines }); }
 var EZ = {
   lin: function (p) { return p; }, out: function (p) { return 1 - Math.pow(1 - p, 3); },
   inout: function (p) { return p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; },
-  back: function (p) { var c = 1.9; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); },
-  bounce: function (p) { var n = 7.5625, d = 2.75; if (p < 1 / d) return n * p * p; if (p < 2 / d) return n * (p -= 1.5 / d) * p + 0.75; if (p < 2.5 / d) return n * (p -= 2.25 / d) * p + 0.9375; return n * (p -= 2.625 / d) * p + 0.984375; }
+  back: function (p) { var c = 1.9; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); }
 };
 
-/* ══ the scenes ══ */
-var H = '';
+/* ══ the stops ══ (S[n] is the middle of stop n on the map; each has a port, and the route runs from port to port) */
+var S = [null, [900, 2550], [2400, 2550], [3900, 2550], [5400, 2550], [6900, 2550], [7100, 1550], [5600, 1550], [4100, 1550], [2600, 1550], [1100, 1550], [1100, 560], [2600, 560], [4100, 560], [5600, 560]], FLAG = [7150, 420];
+function at(n, dx, dy) { return [S[n][0] + dx, S[n][1] + dy]; }
+function port(n) { return [S[n][0] - 470, S[n][1] + 205]; }
 
-/* 1 · the first presenter introduces herself (0:00 – 0:24) */
-H += scene('s1', 0, 24.4, kicker('Structured problem solving') + blob(330, 420, 300, 250, C.sand, -8) +
-  person('a1', 330, 380, C.coral, 1.5) +
-  G('a1n', 330, 150, card(330, 86) + T(0, -4, 'Emily Yueh', { size: 34, cls: 'serif' }) + T(0, 26, 'PARTNER · NEW YORK', { size: 15, cls: 'k', fill: C.goldD })) +
-  G('a1h', 800, 250, card(230, 190) + '<path d="M-14 -62h28v30h30v28h-30v30h-28v-30h-30v-28h30z" fill="' + C.coral + '" transform="translate(0,-8)"/>' + T(0, 70, 'Healthcare', { size: 25, weight: 700 })) +
-  G('a1i', 1060, 250, card(230, 190) + '<g transform="translate(0,-26)"><circle r="40" fill="none" stroke="' + C.teal + '" stroke-width="13" stroke-dasharray="15.7 15.7"/><circle r="27" fill="' + C.teal + '"/><circle r="10" fill="' + C.paper + '"/></g>' + T(0, 70, 'Advanced industries', { size: 23, weight: 700 })) +
-  G('a1y', 930, 250, card(360, 210, C.ink) + T(0, 26, '10+', { size: 110, cls: 'serif', fill: C.gold }) + T(0, 74, 'YEARS', { size: 22, cls: 'k', fill: C.paper })) +
-  chip('a1s1', 770, 470, 'Strategy', { fill: C.gold, w: 190 }) + chip('a1s2', 990, 470, 'Organization', { fill: C.paper, w: 220 }) + chip('a1s3', 880, 545, 'Transformations', { fill: C.blue, w: 260 }) +
-  G('a1f', 930, 330, '<g><path d="M-46 40 L-70 150 L-30 126 L0 160 Z M46 40 L70 150 L30 126 L0 160 Z" fill="' + C.coral + '"/><circle r="96" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="5"/><circle r="76" fill="none" stroke="' + C.ink + '" stroke-width="2.5" stroke-dasharray="4 7"/><path d="M0 -44 12 -14 44 -14 18 6 28 38 0 18 -28 38 -18 6 -44 -14 -12 -14Z" fill="' + C.paper + '" stroke="' + C.ink + '" stroke-width="3" stroke-linejoin="round"/></g>' + T(0, 215, 'Core faculty', { size: 38, cls: 'serif' })));
+/* ══ the map: an invented sea, drawn from fixed numbers; a port island turns gold when the route reaches it ══ */
+var MAP = '';
+(function () {
+  var y, x, d, i, n;
+  for (y = -700; y < WH + 700; y += 27) { d = ''; for (x = -280; x <= WW + 280; x += 70) { var yy = y + 9 * Math.sin(x * 0.0041 + y * 0.013) + 6 * Math.sin(x * 0.0113 + y * 0.004 + 1.3) + 3 * Math.sin(x * 0.027 + y * 0.02); d += (x === -280 ? 'M' : 'L') + x + ' ' + yy.toFixed(1); } MAP += '<path d="' + d + '" fill="none" stroke="' + INK + '" stroke-width="1" opacity=".13"/>'; }
+  for (x = 150; x < WW; x += 750) MAP += '<line x1="' + x + '" y1="-700" x2="' + x + '" y2="' + (WH + 700) + '" stroke="' + INK + '" stroke-width="1" opacity=".1" stroke-dasharray="3 9"/>';
+  for (y = 50; y < WH + 700; y += 500) MAP += '<line x1="-280" y1="' + y + '" x2="' + (WW + 280) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="1" opacity=".1" stroke-dasharray="3 9"/>';
+  function isle(cx, cy, r, s, sq, id) {
+    var pts = [], m = 56; for (i = 0; i < m; i++) { var a = i / m * Math.PI * 2, rr = r * (1 + 0.2 * Math.sin(3 * a + s) + 0.11 * Math.sin(5 * a + 2 * s) + 0.06 * Math.sin(9 * a + 3 * s) + 0.03 * Math.sin(17 * a + s)); pts.push([cx + Math.cos(a) * rr * (sq || 1.25), cy + Math.sin(a) * rr]); }
+    function path(k) { var o = pts.map(function (p) { return [cx + (p[0] - cx) * k, cy + (p[1] - cy) * k]; }), dd = 'M' + ((o[0][0] + o[m - 1][0]) / 2).toFixed(1) + ' ' + ((o[0][1] + o[m - 1][1]) / 2).toFixed(1); for (var j = 0; j < m; j++) { var q = o[j], nx = o[(j + 1) % m]; dd += 'Q' + q[0].toFixed(1) + ' ' + q[1].toFixed(1) + ' ' + ((q[0] + nx[0]) / 2).toFixed(1) + ' ' + ((q[1] + nx[1]) / 2).toFixed(1); } return dd + 'Z'; }
+    return '<path d="' + path(1.3) + '" fill="none" stroke="' + INK + '" stroke-width="1" opacity=".22"/><path d="' + path(1.2) + '" fill="none" stroke="' + INK + '" stroke-width="1" opacity=".3"/><path d="' + path(1.1) + '" fill="none" stroke="' + INK + '" stroke-width="1.3" opacity=".42"/><path d="' + path(1) + '" fill="url(#land)" stroke="' + INK + '" stroke-width="3"/>' + (id ? '<path id="' + id + '" class="an" d="' + path(1) + '" fill="url(#dots)" stroke="' + INK + '" stroke-width="3"/>' : '') + '<path d="' + path(0.62) + '" fill="none" stroke="' + INK + '" stroke-width="1.5" stroke-dasharray="7 7" opacity=".55"/>';
+  }
+  for (n = 1; n <= 14; n++) { MAP += isle(S[n][0] - 500, S[n][1] + 372, 158 + 14 * Math.sin(n * 2.1), n * 1.3, 1.25, 'isl' + n); MAP += isle(S[n][0] + 610, S[n][1] - 352, 126 + 12 * Math.sin(n * 1.7), n * 0.7 + 2); }
+  MAP += isle(FLAG[0] + 30, FLAG[1] + 110, 230, 2.6, 1.1, 'isl15');
+  [['SEA  OF  AMBIGUITY', 2], ['THE  EVERYDAY', 4], ['DECISION  STRAIT', 7], ['THE  LONG  HAUL', 8], ['STRUCTURE  SOUND', 9], ['EIGHTY-TWENTY  REEF', 12], ['PORT  IMPLEMENTATION', 13]].forEach(function (l) { MAP += '<text x="' + (S[l[1]][0] + 160) + '" y="' + (S[l[1]][1] - 316) + '" font-size="27" font-family="Playfair,serif" font-style="italic" font-weight="500" letter-spacing=".22em" text-anchor="middle" fill="' + INK + '" opacity=".5">' + l[0] + '</text>'; });
+  [[S[1][0] + 500, S[1][1] + 270], [S[5][0] + 500, S[5][1] + 270], [S[10][0] + 500, S[10][1] + 275], [S[14][0] + 500, S[14][1] + 270], [4750, 2010], [1150, 1060]].forEach(function (c) { var r = 62, s = '<g transform="translate(' + c[0] + ',' + c[1] + ')" opacity=".6"><circle r="' + r + '" fill="none" stroke="' + INK + '" stroke-width="1.5"/><circle r="' + (r * 0.72) + '" fill="none" stroke="' + INK + '" stroke-width="1" stroke-dasharray="2 5"/>'; for (i = 0; i < 8; i++) s += '<path d="M0 ' + (-r * (i % 2 ? 0.7 : 1.25)) + ' L7 0 L0 9 L-7 0Z" fill="' + (i % 2 ? PAPER : INK) + '" stroke="' + INK + '" stroke-width="1" transform="rotate(' + (i * 45) + ')"/>'; MAP += s + '</g>'; });
+})();
 
-/* 2 · the second presenter introduces himself (0:24 – 0:48) */
-H += scene('s2', 24.4, 48.2, kicker('Structured problem solving') + blob(950, 420, 300, 250, C.sand, 8) +
-  person('b2', 950, 380, C.teal, 1.5, 2) +
-  G('b2n', 950, 150, card(330, 86) + T(0, -4, 'Mark Matakis', { size: 34, cls: 'serif' }) + T(0, 26, 'PROBLEM SOLVING', { size: 15, cls: 'k', fill: C.goldD })) +
-  G('b2y', 350, 240, card(340, 200, C.ink) + T(0, 24, '10+', { size: 104, cls: 'serif', fill: C.gold }) + T(0, 70, 'YEARS', { size: 22, cls: 'k', fill: C.paper })) +
-  G('b2c', 350, 290, card(440, 290) + '<g transform="translate(-146,42)">' + [0, 1, 2, 3].map(function (i) { return '<rect x="' + (i * 78) + '" y="' + (-30 - i * 34) + '" width="58" height="' + (60 + i * 34) + '" rx="8" fill="' + [C.sand, C.blue, C.teal, C.gold][i] + '"/>'; }).join('') + '</g>' + T(0, 118, 'Capability building', { size: 28, weight: 800 })) +
-  chip('b2c1', 250, 480, 'Leadership', { fill: C.paper, w: 200 }) + chip('b2c2', 470, 480, 'Management', { fill: C.paper, w: 210 }) +
-  G('b2p', 350, 300, '<path d="M0 70 C-150 -30,-80 -140,0 -70 C80 -140,150 -30,0 70Z" fill="' + C.coral + '" stroke="' + C.ink + '" stroke-width="5" stroke-linejoin="round"/>' + T(0, 150, 'Problem solving', { size: 40, cls: 'serif' })) +
-  '<g id="b2k" class="an">' +
-  P('b2t', 'M130 330 C210 190,300 470,220 400 C140 330,330 230,300 360 C270 490,150 420,250 300 C330 210,360 420,280 430 C200 440,180 280,300 280', C.coral, 7) + '</g>' +
-  G('b2tl', 250, 510, T(0, 0, 'ambiguous, complex', { size: 34, cls: 'hand', fill: C.coral })) +
-  P('b2l', 'M330 360 H430 V300 H530 V360 H630', C.ink, 6, ' marker-end="url(#ah)"') +
-  G('b2q1', 430, 330, '<rect x="-17" y="-17" width="34" height="34" rx="6" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="3"/>') + G('b2q2', 530, 330, '<rect x="-17" y="-17" width="34" height="34" rx="6" fill="' + C.blue + '" stroke="' + C.ink + '" stroke-width="3"/>') +
-  G('b2s', 480, 250, T(0, 0, 'a structured approach', { size: 34, cls: 'hand', fill: C.ink })) +
-  G('b2b', 700, 350, '<g><g class="rays">' + [0, 45, 90, 135, 180, 225, 270, 315].map(function (a) { return '<line x1="0" y1="-78" x2="0" y2="-100" stroke="' + C.gold + '" stroke-width="6" stroke-linecap="round" transform="rotate(' + a + ')"/>'; }).join('') + '</g><path d="M-36 0 A36 36 0 1 1 36 0 C36 20,18 28,18 46 H-18 C-18 28,-36 20,-36 0Z" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="4.5" transform="translate(0,-16)"/><rect x="-16" y="34" width="32" height="20" rx="5" fill="' + C.ink + '"/></g>' + T(0, 150, 'Actionable insight', { size: 34, cls: 'serif' })));
+/* the camera arrives at a stop: its port turns gold and gets its mark, then the camera drifts in slowly */
+function go(n, t, z, d, hold) {
+  z = z || 1; cam(t, S[n][0] + 20, S[n][1] + 10, z, d); if (hold) cam(t + 1.5, S[n][0] + 34, S[n][1] + 4, z * 1.045, hold);
+  if (n > 1) tw('isl' + n, 'o', t + 0.5, 0.6, 0, 1);
+  var pp = port(n); pop(G(pp[0], pp[1], '<circle r="17" fill="none" stroke="' + INK + '" stroke-width="2"/><circle r="8" fill="' + INK + '"/>'), n > 1 ? t + 0.9 : 0.3);
+}
+/* the route between ports, drawn a leg at a time while a paper boat sails it */
+var LEG = [], LEGP = [], BOAT = nid();
+(function () { for (var n = 1; n < 14; n++) { var a = port(n), b = port(n + 1), turn = Math.abs(b[1] - a[1]) > 500, c = turn ? [(a[0] + b[0]) / 2 - 520, (a[1] + b[1]) / 2] : [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + (n % 2 ? 150 : 90)]; LEGP[n] = [a, c, b]; LEG[n] = route('M' + a[0] + ' ' + a[1] + ' Q' + c[0] + ' ' + c[1] + ' ' + b[0] + ' ' + b[1], 4, INK, '3 13'); } })();
+function sailAlong(P, t, d) { var k, N = 12; for (k = 1; k <= N; k++) { var u = k / N, e = EZ.inout(u), x = (1 - e) * (1 - e) * P[0][0] + 2 * (1 - e) * e * P[1][0] + e * e * P[2][0], y = (1 - e) * (1 - e) * P[0][1] + 2 * (1 - e) * e * P[1][1] + e * e * P[2][1]; tw(BOAT, 'x', t + (k - 1) / N * d, d / N, null, x, 'lin'); tw(BOAT, 'y', t + (k - 1) / N * d, d / N, null, y - 20, 'lin'); } }
+function sail(n, t) { draw(LEG[n], t, 1.3); sailAlong(LEGP[n], t + 0.1, 1.3); }
+tw(BOAT, 'x', -1, 0.01, port(1)[0], port(1)[0]); tw(BOAT, 'y', -1, 0.01, port(1)[1] - 20, port(1)[1] - 20);
+var a, b, c, i, p, q, grp;
 
-/* 3 · what the course is about and who teaches it (0:48 – 0:59) */
-H += scene('s3', 48.2, 58.6, kicker('In this course') +
-  person('a3', 190, 430, C.coral, 1.05) + person('b3', 1090, 430, C.teal, 1.05, 2) +
-  G('q3', 640, 250, card(470, 190) + T(0, -22, 'What is', { size: 38, cls: 'serif' }) + T(0, 30, 'problem solving?', { size: 46, cls: 'serif', fill: C.goldD })) +
-  G('g31', 430, 470, card(210, 150) + mini(-44, -22, C.blue, 1.1) + mini(0, -22, C.gold, 1.1) + mini(44, -22, C.blue, 1.1) + T(0, 56, 'Colleagues', { size: 23, weight: 700 })) +
-  G('g32', 640, 470, card(210, 150) + mini(-24, -22, C.sand, 1.1) + mini(24, -22, C.coral, 1.1) + T(0, 56, 'Alumni', { size: 23, weight: 700 })) +
-  G('g33', 850, 470, card(210, 150) + mini(-44, -22, C.ink, 1.1) + mini(0, -22, C.teal, 1.1) + mini(44, -22, C.ink, 1.1) + T(0, 56, 'Business leaders', { size: 23, weight: 700 })));
+/* 1 · the first presenter (0:00 – 0:24) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); go(1, 0.2, 1, 3, 19);
+card('01', 0.3, 24.2, [[0.6, '*Emily Yueh,*'], [2.2, 'partner, New York.'], [9.0, '~ten-plus years']]);
+person(1, -210, 30, 200, 230, 1.25, true, -3, 0.4);
+p = at(1, -210, 175); thump(tape(p[0], p[1], 'EMILY YUEH', -2, 19), 1.1);
+p = at(1, 60, -150); pop(G(p[0], p[1], pinD()), 3.1); p = at(1, 150, -180); thump(tape(p[0], p[1], 'NEW YORK', 3), 3.4);
+p = at(1, 130, -20); a = cut(p[0], p[1], 120, 120, '<path d="M-13 -42h26v29h29v26h-29v29h-26v-29h-29v-26h29z" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3"/>'); pop(a, 5.3); p = at(1, 130, 62); b = tape(p[0], p[1], 'HEALTHCARE'); thump(b, 5.6);
+p = at(1, 370, -20); c = cut(p[0], p[1], 120, 120, '<circle r="34" fill="none" stroke="' + INK + '" stroke-width="12" stroke-dasharray="13.4 13.4"/><circle r="23" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3"/><circle r="8" fill="' + CARD + '" stroke="' + INK + '" stroke-width="2.5"/>'); pop(c, 6.7); p = at(1, 370, 62); q = tape(p[0], p[1], 'ADVANCED INDUSTRIES', 2, 15); thump(q, 7.0);
+[a, b, c, q].forEach(function (id) { out(id, 8.6); });
+p = at(1, 250, -20); tiles(p[0], p[1], '10+', 96, 9.3).forEach(function (id) { tw(id, 's', 13.9, 0.5, null, 0.62, 'inout'); tw(id, 'y', 13.9, 0.5, null, -80, 'inout'); out(id, 20.0); });
+p = at(1, 250, 70); a = tape(p[0], p[1], 'YEARS', -2, 20); thump(a, 10.0); out(a, 13.8);
+p = at(1, 120, 40); a = tape(p[0], p[1], 'STRATEGY', -3, 19); thump(a, 14.6); p = at(1, 330, 78); b = tape(p[0], p[1], 'ORGANIZATION', 2, 19); thump(b, 15.9); p = at(1, 215, 140); c = tape(p[0], p[1], 'TRANSFORMATIONS', -1, 19); thump(c, 17.1);
+[a, b, c].forEach(function (id) { out(id, 20.1); });
+p = at(1, 240, 20); thump(stamp(p[0], p[1], 'CORE FACULTY', -8, 34), 20.8);
 
-/* 4 · something we all do, every working day; tools for deliberate choices (0:59 – 1:14) */
-var DAYS = ['MON', 'TUE', 'WED', 'THU', 'FRI'];
-H += scene('s4', 58.6, 73.6, kicker('Every working day') + person('a4', 170, 470, C.coral, 0.85) +
-  '<g id="w4" class="an">' + DAYS.map(function (d, i) { return '<g transform="translate(' + (420 + i * 150) + ',230)">' + card(130, 150) + T(0, -44, d, { size: 17, cls: 'k', fill: C.goldD }) + '</g>'; }).join('') + '</g>' +
-  DAYS.map(function (d, i) { return G('w4p' + i, 420 + i * 150, 246, '<path d="M-26 -22h18a9 9 0 1 1 16 0h18v18a9 9 0 1 0 0 16v18h-52z" fill="' + [C.coral, C.teal, C.gold, C.blue, C.coral][i] + '" stroke="' + C.ink + '" stroke-width="3" stroke-linejoin="round"/>'); }).join('') +
-  G('h4', 440, 300, card(250, 230, C.ink) + '<circle r="62" cy="-16" fill="' + C.paper + '"/><line id="h4m" x1="0" y1="-16" x2="0" y2="-62" stroke="' + C.coral + '" stroke-width="6" stroke-linecap="round"/><line x1="0" y1="-16" x2="26" y2="-16" stroke="' + C.ink + '" stroke-width="6" stroke-linecap="round"/><circle cy="-16" r="6" fill="' + C.ink + '"/>' + T(0, 88, 'A FEW HOURS', { size: 18, cls: 'k', fill: C.paper })) +
-  G('t4', 800, 320, '<rect x="-150" y="-30" width="300" height="140" rx="14" fill="' + C.coral + '" stroke="' + C.ink + '" stroke-width="5"/><path d="M-50 -30v-34h100v34" fill="none" stroke="' + C.ink + '" stroke-width="7" stroke-linejoin="round"/><rect x="-24" y="26" width="48" height="26" rx="5" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="4"/>') +
-  G('t41', 700, 210, '<g transform="rotate(-28)"><rect x="-9" y="-10" width="18" height="78" rx="6" fill="' + C.blue + '" stroke="' + C.ink + '" stroke-width="3.5"/><path d="M-22 -40a24 24 0 0 0 44 0l-10 -4v18h-24v-18z" fill="' + C.blue + '" stroke="' + C.ink + '" stroke-width="3.5" stroke-linejoin="round"/></g>') +
-  G('t42', 800, 190, '<rect x="-13" y="-56" width="26" height="112" rx="4" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="3.5"/>' + [-40, -20, 0, 20, 40].map(function (y) { return '<line x1="-13" x2="0" y1="' + y + '" y2="' + y + '" stroke="' + C.ink + '" stroke-width="2.5"/>'; }).join('')) +
-  G('t43', 900, 210, '<g transform="rotate(24)"><rect x="-9" y="-50" width="18" height="84" fill="' + C.teal + '" stroke="' + C.ink + '" stroke-width="3.5"/><path d="M-9 34 0 58 9 34Z" fill="' + C.skin + '" stroke="' + C.ink + '" stroke-width="3.5" stroke-linejoin="round"/></g>') +
-  G('t4l', 800, 500, T(0, 0, 'Techniques and tools', { size: 36, cls: 'serif' })) +
-  G('sg4', 760, 380, '<rect x="-8" y="-150" width="16" height="320" rx="6" fill="' + C.ink + '"/><path d="M8 -140h170l34 30-34 30H8z" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="4" stroke-linejoin="round"/><path d="M-8 -50h-170l-34 30 34 30H-8z" fill="' + C.sand + '" stroke="' + C.ink + '" stroke-width="4" stroke-linejoin="round"/>') +
-  P('pt4', 'M420 560 C560 560,640 520,700 430 C740 370,800 300,1010 270', C.goldD, 6, ' stroke-dasharray="1" marker-end="url(#ahg)"') +
-  G('sg4l', 760, 600, T(0, 0, 'Deliberate choices', { size: 36, cls: 'serif' })), -6);
+/* 2 · the second presenter (0:24 – 0:48) */
+sail(1, 24.0); go(2, 24.1, 1, undefined, 21);
+card('02', 24.5, 48.0, [[24.8, '*Mark Matakis,*'], [29.2, 'ten-plus years.'], [39.0, 'From a tangle'], [45.2, 'to an *insight.*']]);
+person(2, 380, 20, 200, 230, 1.25, false, 3, 24.7);
+p = at(2, 380, 165); thump(tape(p[0], p[1], 'MARK MATAKIS', 2, 19), 25.3);
+p = at(2, 40, -40); tiles(p[0], p[1], '10+', 86, 29.6).forEach(function (id) { out(id, 30.9); });
+p = at(2, 40, -90); a = tape(p[0], p[1], 'CAPABILITY BUILDING', -2, 18); thump(a, 31.2); p = at(2, -50, -20); b = tape(p[0], p[1], 'LEADERSHIP', 3); thump(b, 32.7); p = at(2, 130, 10); c = tape(p[0], p[1], 'MANAGEMENT', -3); thump(c, 33.5);
+[a, b, c].forEach(function (id) { out(id, 34.6); });
+p = at(2, 30, -40); a = tape(p[0], p[1], 'PROBLEM SOLVING', -2, 22); thump(a, 35.6); b = scrib(p[0], p[1], 175, 44, 4); draw(b, 36.1, 0.7); out(a, 38.8); tw(b, 'o', 38.8, 0.3, 1, 0);
+p = at(2, -190, 0); a = line('M' + (p[0] - 90) + ' ' + (p[1] + 10) + ' c80 -150 170 140 90 60 c-80 -80 110 -170 80 -40 c-30 130 -150 60 -50 -60 c80 -90 110 120 30 130 c-80 10 -100 -150 20 -150', 6, INK); draw(a, 39.2, 2.5); tw(a, 'o', 42.2, 0.6, 1, 0.3);
+p = at(2, -180, 130); b = hand(p[0], p[1], 'ambiguous, complex', 34, -4); fadeIn(b, 40.5); out(b, 42.2);
+p = at(2, -50, 20); draw(route('M' + p[0] + ' ' + p[1] + ' h70 v-60 h70 v60 h80', 5, INK, '2 0'), 42.4, 2.4);
+p = at(2, 20, -40); pop(G(p[0], p[1], '<rect x="-15" y="-15" width="30" height="30" fill="' + GOLD + '" stroke="' + INK + '" stroke-width="3"/>', 6), 43.1); p = at(2, 90, 20); pop(G(p[0], p[1], '<rect x="-15" y="-15" width="30" height="30" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3"/>', -5), 43.9);
+p = at(2, 40, -120); thump(tape(p[0], p[1], 'A STRUCTURED APPROACH', -2, 16), 42.0);
+p = at(2, 230, 20); pop(cut(p[0], p[1], 104, 126, '<g class="rays">' + [0, 45, 90, 135, 180, 225, 270, 315].map(function (g) { return '<line x1="0" y1="-52" x2="0" y2="-66" stroke="' + INK + '" stroke-width="4" stroke-linecap="round" transform="rotate(' + g + ')" opacity="0"/>'; }).join('') + '</g><path d="M-26 -8 A26 26 0 1 1 26 -8 C26 8,13 14,13 28 H-13 C-13 14,-26 8,-26 -8Z" fill="url(#dots)" stroke="' + INK + '" stroke-width="3"/><rect x="-12" y="32" width="24" height="15" fill="' + INK + '"/>', 4), 45.3);
+p = at(2, 150, 120); thump(tape(p[0], p[1], 'ACTIONABLE INSIGHT', 2, 17), 46.0);
 
-/* 5 · done well: more efficient, more practical, a better answer and outcome (1:14 – 1:23) */
-H += scene('s5', 73.6, 82.6, kicker('Done well') + person('a5', 170, 470, C.coral, 0.85) +
-  G('st5', 400, 300, '<circle r="20" fill="' + C.ink + '"/>') + G('fl5', 1080, 300, '<line x1="0" y1="30" x2="0" y2="-70" stroke="' + C.ink + '" stroke-width="6" stroke-linecap="round"/><path d="M0 -70h70l-18 22 18 22H0z" fill="' + C.coral + '" stroke="' + C.ink + '" stroke-width="4" stroke-linejoin="round"/>') +
-  P('r5a', 'M420 300 C480 120,560 480,640 300 C700 160,760 470,830 330 C880 230,960 420,1060 310', C.grey, 5, ' stroke-dasharray="1"') +
-  P('r5b', 'M424 300 H1056', C.gold, 9, ' marker-end="url(#ahg)"') +
-  chip('c51', 620, 480, 'More efficient', { fill: C.gold, w: 250 }) + chip('c52', 900, 480, 'More practical', { fill: C.paper, w: 250 }) +
-  G('tg5', 640, 300, '<circle r="150" fill="' + C.paper + '" stroke="' + C.ink + '" stroke-width="5"/><circle r="105" fill="' + C.coral + '"/><circle r="62" fill="' + C.paper + '"/><circle r="24" fill="' + C.coral + '"/>') +
-  G('ar5', 640, 300, '<g transform="rotate(-32)"><line x1="0" y1="0" x2="210" y2="0" stroke="' + C.ink + '" stroke-width="7" stroke-linecap="round"/><path d="M0 0 26 -12 26 12Z" fill="' + C.ink + '"/><path d="M210 0 236 -16 224 0 236 16Z" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="3" stroke-linejoin="round"/></g>') +
-  G('l51', 640, 510, T(0, 0, 'A better answer', { size: 40, cls: 'serif' })) +
-  G('sr5', 1010, 300, '<path d="M0 -92 26 -30 92 -30 40 12 60 78 0 38 -60 78 -40 12 -92 -30 -26 -30Z" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="5" stroke-linejoin="round"/>') +
-  G('l52', 1010, 430, T(0, 0, 'A better outcome', { size: 34, cls: 'serif' })), 5);
+/* 3 · the course and who teaches it (0:48 – 0:59) */
+sail(2, 47.8); go(3, 47.9, 1, undefined, 8);
+card('03', 48.3, 58.4, [[48.6, 'What is'], [49.6, '*problem solving?*'], [54.4, '~and who you will hear from']]);
+person(3, -40, -60, 130, 150, 0.82, true, -4, 48.6); person(3, 110, -50, 130, 150, 0.82, false, 4, 48.8);
+p = at(3, 35, 50); thump(tape(p[0], p[1], 'THE TWO OF US', -2, 17), 54.9);
+[['COLLEAGUES', -180, 100, 55.6, 3], ['ALUMNI', 250, 92, 56.5, 2], ['BUSINESS LEADERS', 440, -20, 57.3, 3]].forEach(function (g) {
+  var pp = at(3, g[1], g[2]), inner = ''; for (var j = 0; j < g[4]; j++) inner += '<g transform="translate(' + ((j - (g[4] - 1) / 2) * 44) + ',8)">' + bust(0.42) + '</g>';
+  pop(cut(pp[0], pp[1], g[4] * 44 + 46, 96, inner), g[3]); thump(tape(pp[0], pp[1] + 66, g[0], undefined, 15), g[3] + 0.3);
+});
+
+/* 4 · every working day; a few hours, a few tools; deliberate choices (0:59 – 1:14) */
+sail(3, 58.2); go(4, 58.3, 1, undefined, 12.5);
+card('04', 58.7, 73.4, [[59.0, '*Every* working day.'], [63.2, 'A few hours,'], [65.6, 'a few tools.'], [70.0, '~choose on purpose']]);
+['MON', 'TUE', 'WED', 'THU', 'FRI'].forEach(function (d, k) { var pp = at(4, -150 + k * 118, -40), id = cut(pp[0], pp[1], 100, 110, tx(0, -30, d, 14, 'mono', { ls: '.14em' }) + '<path d="M-22 -4h15a8 8 0 1 1 14 0h15v15a8 8 0 1 0 0 14v15h-44z" fill="' + (k % 2 ? 'url(#hatch)' : 'url(#dots)') + '" stroke="' + INK + '" stroke-width="2.5" stroke-linejoin="round" transform="translate(0,6)"/>'); pop(id, 59.5 + k * 0.5); out(id, 62.9); });
+grp = [];
+p = at(4, -90, -30); grp.push(pop(cut(p[0], p[1], 150, 150, '<circle r="56" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4"/><line id="hm" x1="0" y1="0" x2="0" y2="-44" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/><line x1="0" y1="0" x2="24" y2="0" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/><circle r="6" fill="' + GOLD + '" stroke="' + INK + '" stroke-width="2"/>', -4), 63.4)); p = at(4, -90, 68); grp.push(thump(tape(p[0], p[1], 'A FEW HOURS', 2), 63.8));
+p = at(4, 110, -70); grp.push(pop(cut(p[0], p[1], 84, 130, '<g transform="rotate(-24)"><rect x="-8" y="-12" width="16" height="62" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3"/><path d="M-20 -40a22 22 0 0 0 40 0l-9 -4v17h-22v-17z" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/></g>', -5), 66.0));
+p = at(4, 215, -80); grp.push(pop(cut(p[0], p[1], 70, 140, '<rect x="-11" y="-52" width="22" height="104" fill="url(#dots)" stroke="' + INK + '" stroke-width="3"/>' + [-36, -18, 0, 18, 36].map(function (yy) { return '<line x1="-11" x2="0" y1="' + yy + '" y2="' + yy + '" stroke="' + INK + '" stroke-width="2"/>'; }).join(''), 6), 66.6));
+p = at(4, 320, -70); grp.push(pop(cut(p[0], p[1], 76, 130, '<g transform="rotate(20)"><rect x="-8" y="-46" width="16" height="72" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="3"/><path d="M-8 26 0 48 8 26Z" fill="' + INK + '"/></g>', 4), 67.2));
+p = at(4, 150, 30); grp.push(thump(tape(p[0], p[1], 'TECHNIQUES', -2), 66.3)); p = at(4, 300, 34); grp.push(thump(tape(p[0], p[1], 'TOOLS', 3), 67.5));
+grp.forEach(function (id) { out(id, 69.6); });
+p = at(4, 60, -10); pop(cut(p[0], p[1], 250, 250, '<rect x="-7" y="-100" width="14" height="210" fill="' + INK + '"/><path d="M7 -92h82l22 22-22 22H7z" fill="url(#dots)" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/><path d="M-7 -34h-82l-22 22 22 22H-7z" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/>', -2), 70.1);
+p = at(4, -260, 150); draw(route('M' + p[0] + ' ' + p[1] + ' C' + (p[0] + 200) + ' ' + (p[1] + 10) + ',' + (p[0] + 280) + ' ' + (p[1] - 120) + ',' + (p[0] + 360) + ' ' + (p[1] - 180) + ' S' + (p[0] + 560) + ' ' + (p[1] - 260) + ',' + (p[0] + 700) + ' ' + (p[1] - 250), 5, INK, '14 10'), 70.6, 2.0);
+p = at(4, 330, 80); thump(tape(p[0], p[1], 'DELIBERATE CHOICES', -2, 17), 71.4);
+
+/* 5 · done well: more efficient, more practical; a better answer, a better outcome (1:14 – 1:23) */
+sail(4, 73.2); go(5, 73.3, 1, undefined, 7);
+card('05', 73.7, 82.4, [[74.0, 'Done *well:*'], [79.4, 'a better answer,'], [80.9, 'a better outcome.']]);
+p = at(5, -200, -40); q = at(5, 400, -40); grp = [];
+grp.push(pop(xmark(p[0], p[1], 15), 74.0));
+grp.push(pop(G(q[0], q[1], '<line x1="0" y1="26" x2="0" y2="-70" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/><path d="M0 -70h60l-15 19 15 19H0z" fill="url(#dots)" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/>'), 74.2));
+a = route('M' + (p[0] + 14) + ' ' + p[1] + ' c70 -170 130 170 200 0 s130 150 200 20 s110 -110 180 -20', 4, GREY, '10 9'); draw(a, 74.3, 1.6); tw(a, 'dash', 78.6, 0.3, 0, 1, 'inout');
+b = line('M' + (p[0] + 16) + ' ' + (p[1] + 2) + ' H' + (q[0] - 16), 6, INK, true); draw(b, 75.2, 1.0); tw(b, 'o', 78.6, 0.3, 1, 0);
+p = at(5, 0, 70); grp.push(thump(tape(p[0], p[1], 'MORE EFFICIENT', -2, 19), 76.0)); p = at(5, 250, 100); grp.push(thump(tape(p[0], p[1], 'MORE PRACTICAL', 2, 19), 77.6));
+grp.forEach(function (id) { out(id, 78.6); });
+p = at(5, 40, -10); pop(cut(p[0], p[1], 280, 280, '<circle r="120" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><circle r="86" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3"/><circle r="52" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3"/><circle r="20" fill="url(#dots)" stroke="' + INK + '" stroke-width="3"/>', 2), 79.0);
+a = G(p[0], p[1], '<g transform="rotate(-34)"><line x1="0" y1="0" x2="190" y2="0" stroke="' + INK + '" stroke-width="6" stroke-linecap="round"/><path d="M0 0 24 -11 24 11Z" fill="' + INK + '"/><path d="M190 0 214 -14 203 0 214 14Z" fill="' + GOLD + '" stroke="' + INK + '" stroke-width="2.5" stroke-linejoin="round"/></g>'); tw(a, 'o', 79.7, 0.1, 0, 1); tw(a, 'x', 79.7, 0.34, 300, 0, 'out'); tw(a, 'y', 79.7, 0.34, -190, 0, 'out');
+p = at(5, 40, 165); thump(tape(p[0], p[1], 'A BETTER ANSWER', -2, 19), 80.0);
+p = at(5, 340, -40); thump(cut(p[0], p[1], 170, 170, '<path d="M0 -64 18 -21 64 -21 28 8 42 54 0 27 -42 54 -28 8 -64 -21 -18 -21Z" fill="url(#dots)" stroke="' + INK + '" stroke-width="3.5" stroke-linejoin="round"/>', -6), 81.0);
+p = at(5, 345, 80); thump(tape(p[0], p[1], 'A BETTER OUTCOME', 3, 17), 81.4);
 
 /* 6 · the first question (1:23 – 1:29) */
-H += scene('s6', 82.6, 89.2, kicker('Question one') + person('a6', 230, 440, C.coral, 1.05) + person('b6', 1050, 440, C.teal, 1.05, 2) +
-  G('q6', 640, 290, card(540, 250, C.ink) + T(0, -60, 'QUESTION 1', { size: 17, cls: 'k', fill: C.gold }) + T(0, 4, 'What actually is', { size: 44, cls: 'serif', fill: C.paper }) + T(0, 62, 'problem solving?', { size: 52, cls: 'serif', fill: C.gold })) +
-  P('ar6', 'M700 470 C800 540,900 540,960 470', C.ink, 6, ' marker-end="url(#ah)"'));
+sail(5, 82.2); go(6, 82.3, 0.94, undefined, 4.5);
+card('06', 82.7, 89.0, [[83.0, 'Question *one.*']]);
+person(6, -360, 60, 150, 175, 0.95, true, -4, 83.0); person(6, 440, 60, 150, 175, 0.95, false, 4, 83.1);
+qcard(6, '1', 'What actually is', 'problem solving?', -1.5, 83.9);
+p = at(6, -280, 112); draw(route('M' + p[0] + ' ' + p[1] + ' C' + (p[0] + 160) + ' ' + (p[1] + 84) + ',' + (p[0] + 480) + ' ' + (p[1] + 84) + ',' + (p[0] + 650) + ' ' + p[1], 5, INK, '14 10'), 87.7, 0.9);
+p = at(6, 40, 150); fadeIn(hand(p[0], p[1], 'over to you', 40, -3), 88.3);
 
-/* 7 · problem solving is how we make decisions, alone or in teams, every day (1:29 – 1:43) */
-H += scene('s7', 89.2, 103.2, kicker('What problem solving is') + person('b7', 170, 470, C.teal, 0.85, 2) +
-  G('d70', 440, 230, '<circle r="54" fill="' + C.coral + '" stroke="' + C.ink + '" stroke-width="5"/>' + T(0, 24, '?', { size: 70, cls: 'serif', fill: C.paper })) +
-  P('d7a', 'M498 230 H590', C.ink, 6, ' marker-end="url(#ah)"') +
-  G('d71', 700, 230, card(180, 150) + '<circle cx="-48" r="18" fill="' + C.blue + '"/><circle r="18" fill="' + C.gold + '"/><circle cx="48" r="18" fill="' + C.sand + '" stroke="' + C.ink + '" stroke-width="2"/>' + T(0, 58, 'OPTIONS', { size: 15, cls: 'k', fill: C.goldD })) +
-  P('d7b', 'M796 230 H888', C.ink, 6, ' marker-end="url(#ah)"') +
-  G('d72', 1010, 230, '<rect x="-64" y="-64" width="128" height="128" rx="16" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="5" transform="rotate(45)"/><path d="M-28 2 -8 24 32 -22" fill="none" stroke="' + C.ink + '" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>') +
-  G('d7l', 725, 395, T(0, 0, 'The process by which we make decisions', { size: 38, cls: 'serif' })) +
-  G('d7s', 560, 490, card(240, 120) + mini(-70, -8, C.teal, 1.2) + T(28, 10, 'Ourselves', { size: 25, weight: 700 })) +
-  G('d7t', 880, 490, card(280, 120) + mini(-96, -8, C.coral, 1.1) + mini(-62, -8, C.blue, 1.1) + mini(-28, -8, C.gold, 1.1) + T(62, 10, 'Our teams', { size: 25, weight: 700 })) +
-  '<g id="c7" class="an">' + (function () { var s = ''; for (var r = 0; r < 3; r++) for (var c = 0; c < 7; c++) s += '<rect x="' + (455 + c * 78) + '" y="' + (150 + r * 78) + '" width="66" height="66" rx="10" fill="' + C.paper + '" stroke="' + C.ink + '" stroke-width="2.5"/>'; return s; })() + '</g>' +
-  (function () { var s = ''; for (var i = 0; i < 21; i++) s += G('c7k' + i, 488 + (i % 7) * 78, 183 + Math.floor(i / 7) * 78, '<path d="M-14 0 -4 11 16 -12" fill="none" stroke="' + C.teal + '" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'); return s; })() +
-  G('c7l', 725, 440, T(0, 0, 'Every day', { size: 46, cls: 'serif', fill: C.goldD })), -4);
+/* 7 · the process by which we make decisions; for ourselves or with our teams; every day (1:29 – 1:43) */
+sail(6, 88.8); go(7, 88.9, 1, undefined, 12);
+card('07', 89.3, 103.0, [[89.6, 'A question we hear *a lot.*'], [93.5, 'The process by which'], [95.2, 'we make *decisions.*'], [99.0, '*Every* day.']]);
+person(7, 400, 60, 130, 150, 0.82, false, 4, 89.5); grp = [];
+p = at(7, -160, -60); grp.push(pop(cut(p[0], p[1], 120, 120, '<circle r="44" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3.5"/>' + tx(0, 20, '?', 60, 'serif', { fill: CARD }), -5), 90.3));
+a = line('M' + (p[0] + 66) + ' ' + p[1] + ' h74', 5, INK, true); draw(a, 94.0, 0.5); tw(a, 'o', 98.7, 0.3, 1, 0);
+q = at(7, 40, -60); grp.push(pop(cut(q[0], q[1], 180, 110, '<circle cx="-50" r="17" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="3"/><circle r="17" fill="url(#dots)" stroke="' + INK + '" stroke-width="3"/><circle cx="50" r="17" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3"/>' + tx(0, 44, 'OPTIONS', 12, 'mono', { ls: '.16em' }), 3), 94.6));
+b = line('M' + (q[0] + 96) + ' ' + q[1] + ' h62', 5, INK, true); draw(b, 95.3, 0.5); tw(b, 'o', 98.7, 0.3, 1, 0);
+p = at(7, 250, -60); grp.push(thump(stamp(p[0], p[1], 'DECIDED', -9, 26), 95.9));
+p = at(7, -110, 80); grp.push(thump(tape(p[0], p[1], 'OURSELVES', -3), 96.9)); p = at(7, 80, 110); grp.push(thump(tape(p[0], p[1], 'OUR TEAMS', 2), 97.7));
+grp.forEach(function (id) { out(id, 98.7); });
+(function () { var base = at(7, -150, -130); for (var k = 0; k < 21; k++) { var bx = base[0] + (k % 7) * 66, by = base[1] + Math.floor(k / 7) * 66; fadeIn(G(bx, by, '<rect x="-27" y="-27" width="54" height="54" fill="' + CARD + '" stroke="' + INK + '" stroke-width="2.5"/>', rnd() * 4 - 2), 99.1 + k * 0.02, 0.2); pop(xmark(bx, by, 11), 99.6 + k * 0.13, 0.25); } })();
+p = at(7, 48, 100); thump(tape(p[0], p[1], 'EVERY SINGLE DAY', -2, 18), 100.5);
 
 /* 8 · a long project, or a decision in the moment (1:43 – 1:58) */
-H += scene('s8', 103.2, 117.6, kicker('Long term, or in the moment') + person('b8', 150, 500, C.teal, 0.72, 2) +
-  G('l8', 500, 330, card(420, 400) + T(0, -150, 'A LONG-TERM PROJECT', { size: 17, cls: 'k', fill: C.goldD }) +
-    [0, 1, 2, 3].map(function (i) { return '<rect x="-170" y="' + (-110 + i * 50) + '" width="340" height="30" rx="8" fill="' + C.bg + '"/>'; }).join('')) +
-  [0, 1, 2, 3].map(function (i) { return '<rect id="l8b' + i + '" class="an bar" x="' + (330 + i * 46) + '" y="' + (220 + i * 50) + '" width="' + [150, 190, 170, 200][i] + '" height="30" rx="8" fill="' + [C.teal, C.gold, C.blue, C.coral][i] + '" data-w="' + [150, 190, 170, 200][i] + '"/>'; }).join('') +
-  chip('l8w', 420, 470, 'Weeks', { fill: C.paper, w: 150 }) + chip('l8m', 590, 470, 'Months', { fill: C.gold, w: 160 }) +
-  G('r8', 980, 330, card(420, 400, C.ink) + T(-180, -150, 'IN THE MOMENT', { size: 17, cls: 'k', fill: C.gold, anchor: 'start' }) + '<ellipse cx="0" cy="40" rx="150" ry="44" fill="' + C.sand + '"/>' + mini(-110, -34, C.blue, 1.5) + mini(0, -52, C.coral, 1.5) + mini(110, -34, C.gold, 1.5)) +
-  G('r8q', 1110, 205, '<path d="M-44 -40h88a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-40l-22 22v-22h-26a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14z" fill="' + C.paper + '" stroke="' + C.ink + '" stroke-width="4" stroke-linejoin="round"/>' + T(0, 12, '?', { size: 54, cls: 'serif', fill: C.coral })) +
-  G('r8a', 980, 478, T(0, 0, 'How will I figure this out?', { size: 32, cls: 'hand', fill: C.paper })) +
-  G('r8b', 980, 512, T(0, 0, 'What am I going to do?', { size: 32, cls: 'hand', fill: C.gold })), 6);
+sail(7, 102.8); go(8, 102.9, 1); cam(108.3, S[8][0] + 70, S[8][1] + 10, 1.03, 1.2);
+card('08', 103.3, 117.4, [[103.8, 'Weeks. *Months.*'], [108.7, 'Or right *now.*']]);
+person(8, -270, 108, 110, 128, 0.7, false, -4, 103.5);
+p = at(8, -120, -120); draw(route('M' + p[0] + ' ' + p[1] + ' c40 90 150 -20 190 70 s120 60 60 130 s-170 0 -210 80', 5, INK, '14 10'), 104.2, 3.4);
+[[20, -78, 105.0], [118, 8, 105.9], [88, 90, 106.8], [-70, 120, 107.6]].forEach(function (m) { pop(G(p[0] + m[0], p[1] + m[1], pinD()), m[2]); });
+q = at(8, 140, -192); thump(tape(q[0], q[1], 'A LONG-TERM PROJECT', -2, 15), 104.0); q = at(8, -150, 40); thump(tape(q[0], q[1], 'WEEKS', 3), 105.6); q = at(8, -40, 172); thump(tape(q[0], q[1], 'MONTHS', -3), 106.9);
+p = at(8, 360, -42); pop(cut(p[0], p[1], 300, 230, '<ellipse cx="0" cy="34" rx="118" ry="34" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="3"/><g transform="translate(-84,-20)">' + bust(0.5) + '</g><g transform="translate(0,-36)">' + bust(0.5, true) + '</g><g transform="translate(84,-20)">' + bust(0.5) + '</g>', 2), 108.7);
+q = at(8, 360, 98); thump(tape(q[0], q[1], 'IN THE MOMENT', 2, 17), 109.2);
+q = at(8, 500, -152); thump(G(q[0], q[1], '<path d="M-40 -36h80a12 12 0 0 1 12 12v36a12 12 0 0 1 -12 12h-36l-20 20v-20h-24a12 12 0 0 1 -12 -12v-36a12 12 0 0 1 12 -12z" fill="' + GOLD + '" stroke="' + INK + '" stroke-width="3.5" stroke-linejoin="round"/>' + tx(0, 12, '?', 50, 'serif'), 5), 111.0);
+q = at(8, 360, 146); fadeIn(hand(q[0], q[1], 'how will I figure this out?', 34, -2), 114.5); q = at(8, 370, 182); fadeIn(hand(q[0], q[1], 'what am I going to do?', 34, -2), 116.0);
 
-/* 9 · an art and a science; structure, applied day to day (1:58 – 2:08) */
-H += scene('s9', 117.6, 128.4, kicker('An art and a science') + person('b9', 170, 470, C.teal, 0.85, 2) +
-  G('ar9', 560, 280, '<path d="M0 -130 A130 130 0 0 0 0 130 Z" fill="' + C.coral + '" stroke="' + C.ink + '" stroke-width="5" stroke-linejoin="round"/><g transform="translate(-62,0) rotate(-35)"><rect x="-7" y="-58" width="14" height="78" rx="5" fill="' + C.paper + '" stroke="' + C.ink + '" stroke-width="3"/><path d="M-11 20h22l-4 34a7 7 0 0 1 -14 0z" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="3" stroke-linejoin="round"/></g>' + T(-70, 178, 'Art', { size: 42, cls: 'serif' })) +
-  G('sc9', 760, 280, '<path d="M0 -130 A130 130 0 0 1 0 130 Z" fill="' + C.teal + '" stroke="' + C.ink + '" stroke-width="5" stroke-linejoin="round"/><g transform="translate(60,4)"><path d="M-12 -52h24v34l30 56a10 10 0 0 1 -9 15h-66a10 10 0 0 1 -9 -15l30 -56z" fill="' + C.paper + '" stroke="' + C.ink + '" stroke-width="3.5" stroke-linejoin="round"/><path d="M-24 20h48l12 22a6 6 0 0 1 -5 9h-62a6 6 0 0 1 -5 -9z" fill="' + C.gold + '"/></g>' + T(74, 178, 'Science', { size: 42, cls: 'serif' })) +
-  G('bk1', 1010, 400, '<rect x="-70" y="-28" width="140" height="56" rx="8" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="4"/>') +
-  G('bk2', 1010, 340, '<rect x="-70" y="-28" width="140" height="56" rx="8" fill="' + C.blue + '" stroke="' + C.ink + '" stroke-width="4"/>') +
-  G('bk3', 1010, 280, '<rect x="-70" y="-28" width="140" height="56" rx="8" fill="' + C.coral + '" stroke="' + C.ink + '" stroke-width="4"/>') +
-  G('bkl', 1010, 480, T(0, 0, 'A structured approach', { size: 28, weight: 800 })) +
-  G('ap9', 660, 560, card(560, 84) + T(0, 10, 'Applied, day to day', { size: 34, cls: 'serif' })), -5);
+/* 9 · an art and a science; a structured approach, applied day to day (1:58 – 2:08) */
+sail(8, 117.2); go(9, 117.3, 1, undefined, 8.5);
+card('09', 117.7, 128.2, [[118.0, 'An *art*'], [119.6, 'and a *science.*'], [125.4, '~applied, day to day']]);
+person(9, 400, 60, 130, 150, 0.82, false, 4, 117.9);
+p = at(9, -170, -50); pop(cut(p[0], p[1], 150, 170, '<g transform="rotate(-32)"><rect x="-8" y="-62" width="16" height="78" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="3"/><path d="M-13 16h26l-5 36a8 8 0 0 1 -16 0z" fill="url(#dots)" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/></g>', -5), 118.3); q = at(9, -170, 60); thump(tape(q[0], q[1], 'ART', -3, 22), 118.7);
+p = at(9, -40, -50); tiles(p[0], p[1], '&', 70, 119.4);
+p = at(9, 90, -50); pop(cut(p[0], p[1], 150, 170, '<path d="M-13 -58h26v36l32 60a11 11 0 0 1 -10 16h-70a11 11 0 0 1 -10 -16l32 -60z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3.5" stroke-linejoin="round"/><path d="M-27 18h54l13 24a7 7 0 0 1 -6 10h-68a7 7 0 0 1 -6 -10z" fill="url(#dots)" stroke="' + INK + '" stroke-width="2"/>', 5), 119.8); q = at(9, 90, 60); thump(tape(q[0], q[1], 'SCIENCE', 3, 22), 120.2);
+p = at(9, -40, 150); a = tape(p[0], p[1], 'TECHNIQUES', -2, 17); thump(a, 121.5); out(a, 122.9);
+[0, 1, 2].forEach(function (k) { var pp = at(9, 240, 150 - k * 46); thump(G(pp[0] + (k === 1 ? 8 : 0), pp[1], '<rect x="-62" y="-21" width="124" height="42" fill="' + ['url(#dots)', 'url(#hatch2)', 'url(#hatch)'][k] + '" stroke="' + INK + '" stroke-width="3.5"/>', [2, -3, 2][k]), 123.0 + k * 0.45); });
+p = at(9, -40, 150); thump(tape(p[0], p[1], 'A STRUCTURED APPROACH', -2, 16), 124.3);
 
 /* 10 · the second question (2:08 – 2:14) */
-H += scene('s10', 128.4, 134.3, kicker('Question two') + person('a10', 230, 440, C.coral, 1.05) + person('b10', 1050, 440, C.teal, 1.05, 2) +
-  G('q10', 640, 290, card(560, 250, C.ink) + T(0, -60, 'QUESTION 2', { size: 17, cls: 'k', fill: C.gold }) + T(0, 4, 'What makes a good', { size: 44, cls: 'serif', fill: C.paper }) + T(0, 62, 'problem solver?', { size: 52, cls: 'serif', fill: C.gold })) +
-  P('ar10', 'M580 470 C480 540,380 540,320 470', C.ink, 6, ' marker-end="url(#ah)"'));
+sail(9, 128.0); go(10, 128.1, 0.94, undefined, 4);
+card('10', 128.5, 134.1, [[128.8, 'Question *two.*']]);
+person(10, -360, 60, 150, 175, 0.95, true, -4, 128.8); person(10, 440, 60, 150, 175, 0.95, false, 4, 128.7);
+qcard(10, '2', 'What makes a good', 'problem solver?', 1.5, 130.4);
+p = at(10, 370, 112); draw(route('M' + p[0] + ' ' + p[1] + ' C' + (p[0] - 160) + ' ' + (p[1] + 84) + ',' + (p[0] - 480) + ' ' + (p[1] + 84) + ',' + (p[0] - 650) + ' ' + p[1], 5, INK, '14 10'), 132.5, 0.9);
+p = at(10, 40, 150); fadeIn(hand(p[0], p[1], 'your perspective?', 40, -3), 133.0);
 
-/* 11 · structured; first mark: a deliberate way of breaking the problem apart (2:14 – 2:27) */
-var SCAT = [[-250, -90, 20], [210, -120, -30], [-120, 110, 45], [260, 90, 12], [0, -150, -18], [-280, 40, 60], [130, 140, -40], [290, -20, 25], [-40, 60, -55]];
-H += scene('s11', 134.3, 147.3, kicker('What makes a good problem solver') + person('a11', 170, 470, C.coral, 0.85) +
-  SCAT.map(function (p, i) { return G('g11' + i, 720 + (i % 3 - 1) * 84, 280 + (Math.floor(i / 3) - 1) * 84, '<rect x="-34" y="-34" width="68" height="68" rx="10" fill="' + [C.gold, C.blue, C.coral, C.teal, C.sand, C.gold, C.blue, C.coral, C.teal][i] + '" stroke="' + C.ink + '" stroke-width="4"/>'); }).join('') +
-  G('w11', 720, 500, T(0, 0, 'Incredibly structured', { size: 54, cls: 'serif' })) +
-  badge('n11', 420, 130, '1') + G('h11', 470, 130, T(0, 14, 'Break the problem apart, deliberately', { size: 36, cls: 'serif', anchor: 'start' })) +
-  G('t110', 470, 370, card(190, 80, C.ink) + T(0, 9, 'Problem', { size: 27, weight: 800, fill: C.paper })) +
-  P('t11a', 'M565 370 H640 V250 H720', C.ink, 5) + P('t11b', 'M565 370 H720', C.ink, 5) + P('t11c', 'M565 370 H640 V490 H720', C.ink, 5) +
-  [250, 370, 490].map(function (y, i) { return G('t11n' + i, 800, y, card(160, 66, [C.gold, C.blue, C.coral][i]) + T(0, 8, 'Part ' + (i + 1), { size: 24, weight: 800 })); }).join('') +
-  [250, 370, 490].map(function (y, i) { return P('t11d' + i, 'M880 ' + y + ' H940 V' + (y - 28) + ' H990 M940 ' + y + ' V' + (y + 28) + ' H990', C.ink, 4) + G('t11m' + i, 1060, y - 28, '<rect x="-64" y="-20" width="128" height="40" rx="9" fill="' + C.paper + '" stroke="' + C.ink + '" stroke-width="3"/>') + G('t11o' + i, 1060, y + 28, '<rect x="-64" y="-20" width="128" height="40" rx="9" fill="' + C.paper + '" stroke="' + C.ink + '" stroke-width="3"/>'); }).join(''), 4);
+/* 11 · incredibly structured; first: a deliberate way to break the problem apart (2:14 – 2:27) */
+sail(10, 133.9); go(11, 134.0, 1, undefined, 11);
+card('11', 134.4, 147.1, [[134.8, 'Incredibly *structured.*'], [139.4, 'One: break it apart,'], [141.4, '~deliberately']]);
+person(11, 430, 110, 120, 138, 0.76, true, 4, 134.6);
+(function () { var sc = [[-250, -70, 22], [190, -130, -30], [-110, 120, 44], [250, 80, 12], [10, -160, -18], [-270, 60, 58], [120, 140, -40], [280, -20, 25], [-40, 70, -52]], base = at(11, 20, -20); sc.forEach(function (sp, k) { var id = G(base[0] + (k % 3 - 1) * 70, base[1] + (Math.floor(k / 3) - 1) * 70, '<rect x="-29" y="-29" width="58" height="58" fill="' + ['url(#dots)', CARD, 'url(#hatch)', 'url(#hatch2)', INK, 'url(#dots)', CARD, 'url(#hatch)', 'url(#hatch2)'][k] + '" stroke="' + INK + '" stroke-width="3"/>'); tw(id, 'o', 134.9 + k * 0.05, 0.15, 0, 1); tw(id, 'x', 134.9, 0.01, sp[0], sp[0]); tw(id, 'y', 134.9, 0.01, sp[1], sp[1]); tw(id, 'r', 134.9, 0.01, sp[2], sp[2]); tw(id, 'x', 136.0 + k * 0.07, 0.8, null, 0, 'inout'); tw(id, 'y', 136.0 + k * 0.07, 0.8, null, 0, 'inout'); tw(id, 'r', 136.0 + k * 0.07, 0.8, null, 0, 'inout'); out(id, 139.0); }); })();
+p = at(11, -150, -200); tiles(p[0], p[1], '1', 84, 139.4);
+p = at(11, -200, 10); thump(tape(p[0], p[1], 'THE PROBLEM', 0, 18), 140.6);
+[-90, 10, 110].forEach(function (dy, k) { var s0 = at(11, -118, 10), e0 = at(11, 40, dy); draw(line('M' + s0[0] + ' ' + s0[1] + ' H' + (s0[0] + 60) + ' V' + e0[1] + ' H' + (e0[0] - 62), 4), 141.5 + k * 0.2, 0.6); thump(tape(e0[0], e0[1], 'PART ' + (k + 1), 0, 16), 142.3 + k * 0.3); draw(line('M' + (e0[0] + 62) + ' ' + e0[1] + ' h40 v-24 h36 M' + (e0[0] + 102) + ' ' + e0[1] + ' v24 h36', 3), 143.6 + k * 0.4, 0.5); [-24, 24].forEach(function (o2, j) { pop(G(e0[0] + 190, e0[1] + o2, '<rect x="-50" y="-16" width="100" height="32" fill="' + CARD + '" stroke="' + INK + '" stroke-width="2.5"/>', rnd() * 3 - 1.5), 144.1 + k * 0.4 + j * 0.15, 0.3); }); });
 
-/* 12 · second mark: choose what to tackle and what not to: 80/20 (2:27 – 2:41) */
-H += scene('s12', 147.3, 161.0, kicker('What makes a good problem solver') + person('a12', 170, 470, C.coral, 0.85) +
-  badge('n12', 420, 130, '2') + G('h12', 470, 130, T(0, 14, 'Choose what to tackle, and what not to', { size: 36, cls: 'serif', anchor: 'start' })) +
-  G('ls12', 620, 370, card(400, 330) + [0, 1, 2, 3, 4].map(function (i) { return '<rect x="-110" y="' + (-128 + i * 58) + '" width="' + [240, 200, 260, 180, 220][i] + '" height="22" rx="11" fill="' + C.sand + '"/><rect x="-170" y="' + (-134 + i * 58) + '" width="34" height="34" rx="8" fill="' + C.paper + '" stroke="' + C.ink + '" stroke-width="3"/>'; }).join('')) +
-  [0, 1, 2, 3, 4].map(function (i) { var ok = i === 0 || i === 2; return G('k12' + i, 467, 253 + i * 58, ok ? '<path d="M-10 0 -3 8 12 -9" fill="none" stroke="' + C.teal + '" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>' : '<path d="M-9 -9 9 9M9 -9 -9 9" stroke="' + C.coral + '" stroke-width="6" stroke-linecap="round"/>'); }).join('') +
-  G('e12', 1040, 330, T(0, 0, '80/20', { size: 120, cls: 'serif', fill: C.goldD })) +
-  '<g id="b12" class="an"><line x1="520" y1="560" x2="1180" y2="560" stroke="' + C.ink + '" stroke-width="5" stroke-linecap="round"/></g>' +
-  '<rect id="b12a" class="an bar v" x="600" y="560" width="150" height="0" rx="10" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="4" data-h="70" data-base="560"/>' +
-  '<rect id="b12b" class="an bar v" x="950" y="560" width="150" height="0" rx="10" fill="' + C.teal + '" stroke="' + C.ink + '" stroke-width="4" data-h="280" data-base="560"/>' +
-  P('a12r', 'M760 520 C820 470,880 420,940 380', C.ink, 6, ' marker-end="url(#ah)"') +
-  G('b12la', 675, 598, T(0, 0, '20% of the work', { size: 26, weight: 800 })) + G('b12lb', 1025, 598, T(0, 0, '80% of the value', { size: 26, weight: 800 })), -6);
+/* 12 · second: choose what to tackle and what not to; 80/20 (2:27 – 2:41) */
+sail(11, 146.9); go(12, 147.0, 1, undefined, 11.5);
+card('12', 147.4, 160.8, [[147.8, 'Two: tackle *this,*'], [150.4, 'not that.'], [153.4, '~the 20 that drives the 80']]);
+person(12, 430, 110, 120, 138, 0.76, true, 4, 147.5);
+p = at(12, -150, -200); tiles(p[0], p[1], '2', 84, 147.7);
+(function () { var base = at(12, 70, 10), ids = []; ids.push(pop(cut(base[0], base[1], 330, 290, [0, 1, 2, 3, 4].map(function (k2) { return '<rect x="-96" y="' + (-112 + k2 * 50) + '" width="' + [200, 160, 220, 150, 190][k2] + '" height="13" fill="' + INK + '" opacity=".28"/><rect x="-140" y="' + (-120 + k2 * 50) + '" width="28" height="28" fill="none" stroke="' + INK + '" stroke-width="2.5"/>'; }).join(''), -2), 148.4));
+  [0, 2].forEach(function (k2, j) { ids.push(draw(scrib(base[0] - 20, base[1] - 106 + k2 * 50, 150, 22, 4), 149.3 + j * 0.7, 0.5)); });
+  [1, 3, 4].forEach(function (k2, j) { ids.push(draw(line('M' + (base[0] - 150) + ' ' + (base[1] - 104 + k2 * 50) + ' h' + [0, 250, 0, 240, 280][k2], 5), 150.6 + j * 0.55, 0.35)); });
+  ids.forEach(function (id) { tw(id, 'o', 153.1, 0.3, null, 0); }); })();
+p = at(12, 70, -66); tiles(p[0], p[1], '80/20', 104, 153.7, 0.12);
+p = at(12, -200, 140); thump(G(p[0], p[1], '<rect x="-60" y="-56" width="120" height="56" fill="url(#dots)" stroke="' + INK + '" stroke-width="3.5"/>'), 155.2); thump(tape(p[0], p[1] + 30, '20% OF THE WORK', -2, 15), 155.9);
+draw(route('M' + (p[0] + 80) + ' ' + (p[1] - 30) + ' c90 -10 150 -40 230 -90', 5, INK, '14 10'), 156.6, 0.8);
+q = at(12, 210, 140); a = G(q[0], q[1], '<rect x="-70" y="-132" width="140" height="132" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3.5"/>'); tw(a, 'o', 157.2, 0.1, 0, 1); tw(a, 'sy', 157.2, 1.2, 0.05, 1, 'out'); thump(tape(q[0], q[1] + 30, '80% OF THE VALUE', 2, 15), 158.3);
 
-/* 13 · third mark: think through how it will be implemented (2:41 – 2:57) */
-H += scene('s13', 161.0, 176.6, kicker('What makes a good problem solver') + person('a13', 170, 470, C.coral, 0.85) +
-  badge('n13', 420, 130, '3') + G('h13', 470, 130, T(0, 14, 'Think through how you will implement it', { size: 36, cls: 'serif', anchor: 'start' })) +
-  [0, 1, 2, 3].map(function (i) { return G('st13' + i, 520 + i * 150, 470 - i * 70, i === 2 ? '<rect x="-75" y="-35" width="150" height="70" rx="8" fill="none" stroke="' + C.coral + '" stroke-width="4" stroke-dasharray="10 9"/>' : '<rect x="-75" y="-35" width="150" height="' + (70 + i * 70) + '" rx="8" fill="' + [C.sand, C.blue, C.sand, C.gold][i] + '" stroke="' + C.ink + '" stroke-width="4"/>'); }).join('') +
-  G('ms13', 700, 200, T(0, 0, 'the step that gets missed', { size: 36, cls: 'hand', fill: C.coral })) +
-  G('i131', 520, 380, card(250, 260) + mini(-50, -52, C.coral, 1.5) + mini(0, -66, C.teal, 1.5) + mini(50, -52, C.gold, 1.5) + T(0, 62, 'Stakeholders', { size: 27, weight: 800 }) + T(0, 98, 'Who?', { size: 30, cls: 'hand', fill: C.goldD })) +
-  G('i132', 800, 380, card(250, 260) + '<g transform="translate(0,-50)"><circle r="16" fill="' + C.ink + '"/>' + [0, 60, 120, 180, 240, 300].map(function (a) { return '<g transform="rotate(' + a + ')"><line x1="24" y1="0" x2="62" y2="0" stroke="' + C.teal + '" stroke-width="6" stroke-linecap="round"/><circle cx="74" r="9" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="2.5"/></g>'; }).join('') + '</g>' + T(0, 62, 'Roll-out', { size: 27, weight: 800 }) + T(0, 98, 'How?', { size: 30, cls: 'hand', fill: C.goldD })) +
-  G('i133', 1080, 380, card(250, 260) + '<g transform="translate(0,-48)"><line x1="0" y1="-52" x2="0" y2="40" stroke="' + C.ink + '" stroke-width="6" stroke-linecap="round"/><line x1="-70" y1="-36" x2="70" y2="-36" stroke="' + C.ink + '" stroke-width="6" stroke-linecap="round"/><path d="M-96 6a26 26 0 0 0 52 0zM44 6a26 26 0 0 0 52 0z" fill="' + C.blue + '" stroke="' + C.ink + '" stroke-width="3.5" stroke-linejoin="round"/><line x1="-70" y1="-36" x2="-70" y2="6" stroke="' + C.ink + '" stroke-width="3"/><line x1="70" y1="-36" x2="70" y2="6" stroke="' + C.ink + '" stroke-width="3"/><rect x="-30" y="40" width="60" height="12" rx="5" fill="' + C.ink + '"/></g>' + T(0, 62, 'Realistic', { size: 27, weight: 800 }) + T(0, 98, 'What is?', { size: 30, cls: 'hand', fill: C.goldD })), 5);
+/* 13 · third: think through how it will be implemented (2:41 – 2:57) */
+sail(12, 160.6); go(13, 160.7, 1, undefined, 13.5);
+card('13', 161.1, 176.4, [[161.5, 'Three: how will it'], [163.2, 'actually *happen?*'], [168.2, '~the step people skip']]);
+person(13, 450, 100, 120, 138, 0.76, true, 4, 161.2);
+p = at(13, -150, -200); tiles(p[0], p[1], '3', 84, 161.4);
+(function () { var base = at(13, -150, 120), ids = []; [0, 1, 3].forEach(function (k2, j) { ids.push(thump(G(base[0] + k2 * 120, base[1], '<rect x="-60" y="' + (-(50 + k2 * 56)) + '" width="120" height="' + (50 + k2 * 56) + '" fill="' + ['url(#hatch2)', 'url(#hatch)', '', 'url(#dots)'][k2] + '" stroke="' + INK + '" stroke-width="3.5"/>'), 165.7 + j * 0.45)); });
+  ids.push(fadeIn(G(base[0] + 240, base[1], '<rect x="-60" y="-162" width="120" height="162" fill="none" stroke="' + INK + '" stroke-width="3" stroke-dasharray="9 8"/>'), 167.5)); ids.push(draw(scrib(base[0] + 240, base[1] - 82, 92, 104, 4), 168.0, 0.7));
+  ids.push(thump(tape(base[0] + 240, base[1] - 260, 'OFTEN OVERLOOKED', -3, 15), 168.6));
+  ids.forEach(function (id) { tw(id, 'o', 170.2, 0.3, null, 0); }); })();
+[['STAKEHOLDERS', 'who?', -170, 171.2, '<g transform="translate(-36,2)">' + bust(0.4) + '</g><g transform="translate(0,-8)">' + bust(0.4, true) + '</g><g transform="translate(36,2)">' + bust(0.4) + '</g>'],
+ ['ROLL-OUT', 'how?', 50, 173.0, '<circle r="11" fill="' + INK + '"/>' + [0, 60, 120, 180, 240, 300].map(function (g) { return '<g transform="rotate(' + g + ')"><line x1="16" y1="0" x2="40" y2="0" stroke="' + INK + '" stroke-width="4" stroke-linecap="round"/><circle cx="48" r="7" fill="' + GOLD + '" stroke="' + INK + '" stroke-width="2"/></g>'; }).join('')],
+ ['REALISTIC', 'what is?', 270, 174.8, '<line x1="0" y1="-40" x2="0" y2="30" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/><line x1="-52" y1="-28" x2="52" y2="-28" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/><path d="M-72 4a20 20 0 0 0 40 0zM32 4a20 20 0 0 0 40 0z" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/><line x1="-52" y1="-28" x2="-52" y2="4" stroke="' + INK + '" stroke-width="2.5"/><line x1="52" y1="-28" x2="52" y2="4" stroke="' + INK + '" stroke-width="2.5"/><rect x="-22" y="30" width="44" height="9" fill="' + INK + '"/>']].forEach(function (g) {
+  var pp = at(13, g[2], -20); pop(cut(pp[0], pp[1], 180, 150, g[4]), g[3]); thump(tape(pp[0], pp[1] + 92, g[0], undefined, 16), g[3] + 0.3); fadeIn(hand(pp[0] + 30, pp[1] + 150, g[1], 40, -4), g[3] + 0.7);
+});
 
 /* 14 · the pitfalls; structured from end to end (2:57 – 3:06) */
-H += scene('s14', 176.6, 185.75, kicker('Structured, end to end') + person('a14', 170, 470, C.coral, 0.85) +
-  '<g id="rd14" class="an"><rect x="380" y="330" width="800" height="26" rx="13" fill="' + C.sand + '"/></g>' +
-  G('pf1', 600, 343, '<ellipse rx="52" ry="18" fill="' + C.ink + '"/><path d="M0 -92 34 -34H-34Z" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="4" stroke-linejoin="round"/>' + T(0, -42, '!', { size: 34, weight: 900 })) +
-  G('pf2', 960, 343, '<ellipse rx="52" ry="18" fill="' + C.ink + '"/><path d="M0 -92 34 -34H-34Z" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="4" stroke-linejoin="round"/>' + T(0, -42, '!', { size: 34, weight: 900 })) +
-  G('pfl', 780, 200, T(0, 0, 'Common pitfalls', { size: 42, cls: 'serif' })) +
-  P('ln14', 'M400 320 H1150', C.goldD, 9) +
-  G('s14a', 400, 320, '<circle r="18" fill="' + C.ink + '"/>' + T(0, 62, 'START', { size: 16, cls: 'k' })) +
-  G('s14z', 1160, 320, '<line x1="0" y1="18" x2="0" y2="-70" stroke="' + C.ink + '" stroke-width="6" stroke-linecap="round"/><path d="M0 -70h64l-16 20 16 20H0z" fill="' + C.coral + '" stroke="' + C.ink + '" stroke-width="4" stroke-linejoin="round"/>' + T(0, 62, 'END', { size: 16, cls: 'k' })) +
-  [['1', 'Break it apart', 570], ['2', '80/20', 780], ['3', 'Implement', 990]].map(function (m, i) { return G('m14' + i, m[2], 320, '<circle r="40" fill="' + C.gold + '" stroke="' + C.ink + '" stroke-width="4.5"/>' + T(0, 16, m[0], { size: 46, cls: 'serif' }) + T(0, 92, m[1], { size: 28, weight: 800 })); }).join('') +
-  G('bn14', 780, 540, card(640, 96, C.ink) + T(0, 13, 'Structured, end to end', { size: 44, cls: 'serif', fill: C.gold })), -4);
+sail(13, 176.2); go(14, 176.3, 1);
+card('14', 176.7, 182.0, [[177.0, 'Mind the *pitfalls.*']]);
+p = at(14, -130, 30); hole(p[0], p[1], 177.1, -4); p = at(14, 150, 60); hole(p[0], p[1], 177.6, 5);
+p = S[14]; draw(route('M' + (p[0] - 360) + ' ' + (p[1] + 120) + ' C' + (p[0] - 280) + ' ' + (p[1] + 150) + ',' + (p[0] - 160) + ' ' + (p[1] + 150) + ',' + (p[0] - 60) + ' ' + (p[1] + 90) + ' S' + (p[0] + 60) + ' ' + (p[1] - 110) + ',' + (p[0] + 170) + ' ' + (p[1] - 110) + ' S' + (p[0] + 340) + ' ' + (p[1] - 10) + ',' + (p[0] + 430) + ' ' + (p[1] - 50), 5, INK, '14 10'), 177.3, 1.4);
+p = at(14, 40, 168); thump(tape(p[0], p[1], 'COMMON PITFALLS', -2, 18), 178.0);
+/* the camera pulls back over the whole route; the three marks are circled where they were made, and the boat sails on to the flag */
+cam(178.9, 4380, 1676, 0.158, 2.4);
+(function () { var P = [port(14), [6250, 1180], [FLAG[0] - 150, FLAG[1] + 190]]; draw(route('M' + P[0][0] + ' ' + P[0][1] + ' Q' + P[1][0] + ' ' + P[1][1] + ' ' + P[2][0] + ' ' + P[2][1], 18, INK, '12 58'), 180.0, 1.8); tw(BOAT, 's', 178.9, 1.6, 1, 4.6, 'inout'); sailAlong(P, 180.0, 1.9); })();
+[[11, '1'], [12, '2'], [13, '3']].forEach(function (m, k) { var cx = S[m[0]][0] + 40, cy = S[m[0]][1] + 20; draw(scrib(cx, cy, 580, 370, 26), 180.2 + k * 0.5, 0.6); tiles(cx - 40, cy - 10, m[1], 520, 180.5 + k * 0.5); });
+thump(G(FLAG[0], FLAG[1], '<line x1="0" y1="120" x2="0" y2="-330" stroke="' + INK + '" stroke-width="22" stroke-linecap="round"/><path d="M0 -330h290l-70 90 70 90H0z" fill="url(#dots)" stroke="' + INK + '" stroke-width="14" stroke-linejoin="round"/>'), 181.6); tw('isl15', 'o', 181.7, 0.5, 0, 1);
+add('<g id="' + BOAT + '" data-x="0" data-y="0" data-r="0"><g id="boatin"><path d="M-38 0 H38 L24 18 H-24Z" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/><path d="M3 -54 V-5 H31Z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/><path d="M-4 -40 V-5 H-26Z" fill="url(#dots)" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/><path d="M-52 25 q7 -6 14 0 t14 0 t14 0 t14 0 t14 0 t14 0 t14 0" fill="none" stroke="' + INK + '" stroke-width="2" stroke-linecap="round"/></g></g>');
 
-document.getElementById('root').innerHTML = H;
+/* ── build the page ── */
+document.getElementById('map').innerHTML = MAP;
+document.getElementById('world').innerHTML = buf.join('');
+document.querySelectorAll('#cam [id]').forEach(function (e) { var isG = e.dataset.x !== undefined; if (!isG && !e.classList.contains('an')) return; els[e.id] = { e: e, bx: +e.dataset.x || 0, by: +e.dataset.y || 0, br: +e.dataset.r || 0, g: isG, dr: e.classList.contains('dr'), tw: {} }; });
+Q.forEach(function (w) { if (!els[w[0]]) throw new Error('no element ' + w[0]); (els[w[0]].tw[w[1]] = els[w[0]].tw[w[1]] || []).push({ t0: w[2], d: w[3], from: w[4], to: w[5], ez: w[6] }); });
+Object.keys(els).forEach(function (id) { Object.keys(els[id].tw).forEach(function (pp) { els[id].tw[pp].sort(function (x, y) { return x.t0 - y.t0; }); }); });
+CAM.sort(function (x, y) { return x.t - y.t; });
 
-/* ── register every animated element ── */
-document.querySelectorAll('#root [id]').forEach(function (e) {
-  if (e.classList.contains('scene')) return;
-  var isG = e.dataset.x !== undefined;
-  if (!isG && !e.classList.contains('an')) return;
-  els[e.id] = { e: e, bx: +e.dataset.x || 0, by: +e.dataset.y || 0, g: isG, dr: e.classList.contains('dr'), bar: e.classList.contains('bar'), tw: {}, person: !!e.querySelector('.bob') };
-});
-
-/* ══ the timeline ══ (times in seconds, from the subtitle cues) */
-/* 1 */
-pop('a1', 0.25, 0.6); pop('a1n', 0.9); pop('a1h', 5.3); pop('a1i', 6.7); out('a1h', 8.5); out('a1i', 8.6);
-pop('a1y', 9.2, 0.6); move('a1y', 13.9, 0.6, 0, -40); tw('a1y', 's', 13.9, 0.6, null, 0.72, 'inout');
-pop('a1s1', 14.6); pop('a1s2', 15.9); pop('a1s3', 17.1);
-out('a1y', 20.0); out('a1s1', 20.0); out('a1s2', 20.1); out('a1s3', 20.2); pop('a1f', 20.7, 0.7); tw('a1f', 'r', 20.7, 0.9, -14, 0, 'back');
-/* 2 */
-pop('b2', 24.5, 0.6); pop('b2n', 25.1); pop('b2y', 29.5, 0.6); out('b2y', 30.9);
-pop('b2c', 31.2); pop('b2c1', 32.7); pop('b2c2', 33.5); out('b2c', 34.5); out('b2c1', 34.5); out('b2c2', 34.6);
-pop('b2p', 35.4, 0.7); out('b2p', 38.9);
-tw('b2k', 'o', 39.0, 0.1, 0, 1); draw('b2t', 39.2, 2.6); pop('b2tl', 40.6); tw('b2k', 'o', 42.1, 0.7, null, 0.28, 'inout'); out('b2tl', 42.1);
-pop('b2s', 41.9); draw('b2l', 42.4, 2.6); pop('b2q1', 43.2); pop('b2q2', 44.0); pop('b2b', 45.3, 0.7); tw('b2b', 'r', 45.3, 0.8, -12, 0, 'back');
-/* 3 */
-pop('a3', 48.4); pop('b3', 48.5); pop('q3', 49.6, 0.6); move('q3', 54.2, 0.6, 0, -40); tw('q3', 's', 54.2, 0.6, null, 0.86, 'inout');
-hop('a3', 54.9); hop('b3', 55.05); pop('g31', 55.6); pop('g32', 56.5); pop('g33', 57.3);
-/* 4 */
-pop('a4', 58.8); tw('w4', 'o', 58.9, 0.4, 0, 1); [0, 1, 2, 3, 4].forEach(function (i) { pop('w4p' + i, 59.6 + i * 0.55); });
-tw('w4', 'o', 62.8, 0.35, null, 0); [0, 1, 2, 3, 4].forEach(function (i) { out('w4p' + i, 62.8); });
-pop('h4', 63.4, 0.6); pop('t4', 65.4, 0.6); pop('t41', 66.2); pop('t42', 66.8); pop('t43', 67.4); pop('t4l', 67.9);
-out('h4', 69.5); out('t4', 69.5); out('t41', 69.5); out('t42', 69.5); out('t43', 69.5); out('t4l', 69.5);
-pop('sg4', 70.0, 0.6); draw('pt4', 70.6, 2.0); pop('sg4l', 71.4);
-/* 5 */
-pop('a5', 73.8); pop('st5', 74.0); pop('fl5', 74.2); draw('r5a', 74.3, 1.5); draw('r5b', 75.1, 1.1); pop('c51', 76.0); pop('c52', 77.6);
-out('st5', 78.6); out('fl5', 78.6); tw('r5a', 'o', 78.6, 0.35, 1, 0); tw('r5b', 'o', 78.6, 0.35, 1, 0); out('c51', 78.6); out('c52', 78.6);
-pop('tg5', 79.0, 0.6); tw('ar5', 'o', 79.7, 0.1, 0, 1); tw('ar5', 'x', 79.7, 0.38, 330, 0, 'out'); tw('ar5', 'y', 79.7, 0.38, -206, 0, 'out'); pop('l51', 80.0);
-pop('sr5', 81.0, 0.6); tw('sr5', 'r', 81.0, 0.8, -40, 0, 'back'); pop('l52', 81.4);
-/* 6 */
-pop('a6', 82.8); pop('b6', 82.9); pop('q6', 83.9, 0.7); draw('ar6', 87.8, 0.7); hop('b6', 88.5);
-/* 7 */
-pop('b7', 89.4); pop('d70', 90.2, 0.6); draw('d7a', 94.0, 0.6); pop('d71', 94.6); draw('d7b', 95.3, 0.6); pop('d72', 95.9, 0.6); pop('d7l', 94.2);
-pop('d7s', 96.9); pop('d7t', 97.7);
-['d70', 'd71', 'd72', 'd7l', 'd7s', 'd7t'].forEach(function (i) { out(i, 98.7); }); tw('d7a', 'o', 98.7, 0.3, 1, 0); tw('d7b', 'o', 98.7, 0.3, 1, 0);
-tw('c7', 'o', 99.1, 0.4, 0, 1); for (var k7 = 0; k7 < 21; k7++) pop('c7k' + k7, 99.6 + k7 * 0.14, 0.3); pop('c7l', 100.4);
-/* 8 */
-pop('b8', 103.4); pop('l8', 103.7, 0.6); [0, 1, 2, 3].forEach(function (i) { tw('l8b' + i, 'w', 104.4 + i * 0.7, 1.1, 0, 1, 'inout'); }); pop('l8w', 105.6); pop('l8m', 106.9);
-pop('r8', 108.6, 0.6); pop('r8q', 111.0, 0.6); pop('r8a', 114.5); pop('r8b', 116.0);
-/* 9 */
-pop('b9', 117.8); fadeIn('ar9', 118.3, 0.3); fadeIn('sc9', 118.3, 0.3); tw('sc9', 'x', 118.3, 1.3, 90, -100, 'inout'); tw('ar9', 'x', 118.3, 1.3, -90, 100, 'inout');
-pop('bk1', 123.0); pop('bk2', 123.5); pop('bk3', 124.0); pop('bkl', 124.3); pop('ap9', 125.4, 0.6);
-/* 10 */
-pop('a10', 128.6); pop('b10', 128.7); pop('q10', 130.4, 0.7); draw('ar10', 132.6, 0.7); hop('a10', 133.4);
-/* 11 */
-pop('a11', 134.5); SCAT.forEach(function (p, i) { var id = 'g11' + i; tw(id, 'o', 134.8 + i * 0.05, 0.2, 0, 1); tw(id, 'x', 134.8, 0.01, p[0], p[0]); tw(id, 'y', 134.8, 0.01, p[1], p[1]); tw(id, 'r', 134.8, 0.01, p[2], p[2]); tw(id, 'x', 136.0 + i * 0.07, 0.9, null, 0, 'inout'); tw(id, 'y', 136.0 + i * 0.07, 0.9, null, 0, 'inout'); tw(id, 'r', 136.0 + i * 0.07, 0.9, null, 0, 'inout'); out(id, 139.0); });
-pop('w11', 136.8); out('w11', 139.0); pop('n11', 139.4); fadeIn('h11', 139.7); pop('t110', 140.6);
-draw('t11a', 141.5, 0.7); draw('t11b', 141.7, 0.6); draw('t11c', 141.9, 0.7); [0, 1, 2].forEach(function (i) { pop('t11n' + i, 142.3 + i * 0.3); draw('t11d' + i, 143.6 + i * 0.4, 0.6); pop('t11m' + i, 144.1 + i * 0.4, 0.35); pop('t11o' + i, 144.25 + i * 0.4, 0.35); });
-/* 12 */
-pop('a12', 147.4); pop('n12', 147.6); fadeIn('h12', 147.9); pop('ls12', 148.4, 0.6); [0, 2, 1, 3, 4].forEach(function (i, j) { pop('k12' + i, 149.4 + j * 0.65, 0.35); });
-move('ls12', 153.0, 0.6, -40, -20); tw('ls12', 's', 153.0, 0.6, null, 0.8, 'inout'); out('ls12', 153.2, 0.5); [0, 1, 2, 3, 4].forEach(function (i) { out('k12' + i, 153.0, 0.3); });
-pop('e12', 153.7, 0.7); tw('b12', 'o', 154.6, 0.4, 0, 1); tw('b12a', 'h', 155.2, 0.9, 0, 1, 'back'); pop('b12la', 155.9); draw('a12r', 156.6, 0.8); tw('b12b', 'h', 157.2, 1.3, 0, 1, 'out'); pop('b12lb', 158.3);
-move('e12', 154.4, 0.6, -350, -30); tw('e12', 's', 154.4, 0.6, null, 0.62, 'inout');
-/* 13 */
-pop('a13', 161.2); pop('n13', 161.4); fadeIn('h13', 161.7); [0, 1, 3].forEach(function (i, j) { pop('st13' + i, 165.7 + j * 0.45); }); pop('st132', 167.6, 0.4); pop('ms13', 168.2);
-[0, 1, 2, 3].forEach(function (i) { out('st13' + i, 170.1); }); out('ms13', 170.1);
-pop('i131', 170.8, 0.6); pop('i132', 172.4, 0.6); pop('i133', 174.2, 0.6);
-/* 14 */
-pop('a14', 176.8); tw('rd14', 'o', 176.8, 0.3, 0, 1); pop('pf1', 177.1); pop('pf2', 177.6); pop('pfl', 177.3);
-out('pf1', 178.7); out('pf2', 178.7); out('pfl', 178.7); tw('rd14', 'o', 178.7, 0.3, null, 0);
-pop('s14a', 179.0); draw('ln14', 179.2, 2.2); pop('m140', 179.8); pop('m141', 180.5); pop('m142', 181.2); pop('s14z', 181.5); pop('bn14', 182.3, 0.7);
-
-/* ── things that keep moving ── */
-live.push(function (t) {
-  /* the clock hand in scene 4 and the rays of the lamp in scene 2 */
-  var h = document.getElementById('h4m'); if (h) h.setAttribute('transform', 'rotate(' + ((t - 63) * 70) + ' 0 -16)');
-  document.querySelectorAll('.rays').forEach(function (r) { r.setAttribute('transform', 'rotate(' + (t * 14 % 360) + ') scale(' + (1 + 0.06 * Math.sin(t * 5)) + ')'); });
-});
-function talking(who, t) { return TALK[who].some(function (iv) { return t >= iv[0] && t <= iv[1]; }); }
+/* the corner card and the closing card sit above the camera */
+function buildHud() {
+  var h = '<text x="1254" y="34" font-size="10" class="mono" text-anchor="end" letter-spacing=".2em" fill="' + INK + '" opacity=".6">THE MAP · LESSON 3.1</text>';
+  CARDS.forEach(function (c, ci) {
+    var y = 0, body = ''; c.rows = [];
+    c.lines.forEach(function (ln) {
+      var isHand = ln[1].charAt(0) === '~', raw = isHand ? ln[1].slice(1) : ln[1], size = isHand ? 40 : 31, lh = isHand ? 44 : 39; y += lh;
+      var words = raw.split(' '), sp = '', hi = false;
+      words.forEach(function (w, wi) { var st = w.charAt(0) === '*', en = /\*[.,?!:]?$/.test(w); if (st) hi = true; var clean = w.replace(/\*/g, ''); sp += '<tspan class="w" data-hi="' + (hi ? 1 : 0) + '" data-t="' + (ln[0] + wi * (isHand ? 0.1 : 0.2)).toFixed(2) + '" fill-opacity="0">' + clean + (wi < words.length - 1 ? ' ' : '') + '</tspan>'; if (en) hi = false; });
+      body += '<g class="row"><g class="hl"></g><text x="24" y="' + (26 + y) + '" font-size="' + size + '" class="' + (isHand ? 'hand' : 'serif') + '" fill="' + INK + '"' + (isHand ? ' transform="rotate(-2 24 ' + (26 + y) + ')"' : '') + ' xml:space="preserve">' + sp + '</text></g>';
+      c.rows.push({ t: ln[0], bottom: 26 + y + 22 });
+    });
+    h += '<g class="ccard" id="cc' + ci + '"><clipPath id="ccp' + ci + '"><rect x="-20" y="-20" width="520" height="0"/></clipPath><g clip-path="url(#ccp' + ci + ')"><path d="M0 0 L436 3 L441 60 L437 130 L442 220 L438 320 L0 320Z" fill="' + CARD + '" filter="url(#sh)"/></g><rect x="14" y="10" width="54" height="17" fill="' + GOLD + '"/><text x="19" y="23" font-size="10" class="mono" letter-spacing=".12em" fill="' + INK + '">FIG. ' + c.fig + '</text>' + body + '</g>';
+  });
+  h += '<g id="endc"><path d="M-330 -100 L326 -106 L334 98 L-324 104Z" fill="' + CARD + '" filter="url(#sh)"/>' + tx(0, -22, 'Structured,', 58, 'serif') + '<g id="endt"></g></g>';
+  document.getElementById('hud').innerHTML = h;
+  /* the gold marker under the starred words, measured now that the type is set */
+  document.querySelectorAll('.ccard .row').forEach(function (row) {
+    var t = row.querySelector('text'), hl = row.querySelector('.hl'), idx = 0, runs = [], cur = null;
+    t.querySelectorAll('tspan').forEach(function (s) { var len = s.textContent.length; if (s.dataset.hi === '1') { var trimmed = s.textContent.replace(/\s+$/, '').length; if (!cur) cur = { a: idx, t: +s.dataset.t }; cur.b = idx + trimmed; } else if (cur) { runs.push(cur); cur = null; } idx += len; });
+    if (cur) runs.push(cur);
+    runs.forEach(function (r) { var x0 = t.getStartPositionOfChar(r.a).x, w = t.getSubStringLength(r.a, r.b - r.a), y0 = +t.getAttribute('y'); hl.innerHTML += '<rect class="hlr" data-t="' + (r.t + 0.25) + '" data-w="' + (w + 6).toFixed(1) + '" x="' + (x0 - 3).toFixed(1) + '" y="' + (y0 - 9) + '" width="0" height="13" fill="' + GOLD + '" opacity=".8"/>'; });
+  });
+  /* the closing tiles */
+  var et = '', str = 'END TO END', size = 62, w = size * 0.74; str.split('').forEach(function (ch, k) { if (ch === ' ') return; var kk = k % 3; et += '<g class="et" data-k="' + k + '" data-x="' + ((k - (str.length - 1) / 2) * (w + 5)).toFixed(1) + '" data-r="' + (((k * 37) % 9) - 4) + '"><rect x="' + (-w / 2) + '" y="' + (-size * 0.6) + '" width="' + w + '" height="' + (size * 1.2) + '" fill="' + [INK, GOLD, CARD][kk] + '" stroke="' + INK + '" stroke-width="' + (kk === 2 ? 2 : 0) + '"/>' + tx(0, size * 0.36, ch, size, 'tile', { fill: [CARD, INK, INK][kk] }) + '</g>'; });
+  document.getElementById('endt').innerHTML = et;
+}
 
 /* ── paper grain, drawn once from a fixed seed ── */
-(function () { var c = document.getElementById('grain'), g = c.getContext('2d'), im = g.createImageData(1280, 720), s = 20261205; for (var i = 0; i < im.data.length; i += 4) { s = (s * 1664525 + 1013904223) >>> 0; var v = 232 + (s >>> 24) % 24; im.data[i] = v; im.data[i + 1] = v; im.data[i + 2] = v - 4; im.data[i + 3] = 255; } g.putImageData(im, 0, 0); })();
+(function () { var cv = document.getElementById('grain'), g = cv.getContext('2d'), im = g.createImageData(1280, 720), s = 20261205; for (var k = 0; k < im.data.length; k += 4) { s = (s * 1664525 + 1013904223) >>> 0; var v = 226 + (s >>> 24) % 30; im.data[k] = v; im.data[k + 1] = v; im.data[k + 2] = v - 5; im.data[k + 3] = 255; } g.putImageData(im, 0, 0); })();
 
 /* ── one frame ── */
 function val(tws, t, dflt) {
   if (!tws) return dflt;
   var v = tws[0].from === null ? dflt : tws[0].from;
-  for (var i = 0; i < tws.length; i++) { var w = tws[i]; if (t < w.t0) break; var from = w.from === null ? v : w.from; if (t >= w.t0 + w.d) v = w.to; else v = from + (w.to - from) * EZ[w.ez](Math.max(0, Math.min(1, (t - w.t0) / w.d))); }
+  for (var k = 0; k < tws.length; k++) { var w = tws[k]; if (t < w.t0) break; var from = w.from === null ? v : w.from; if (t >= w.t0 + w.d) v = w.to; else v = from + (w.to - from) * EZ[w.ez](Math.max(0, Math.min(1, (t - w.t0) / w.d))); }
   return v;
 }
-Object.keys(els).forEach(function (id) { Object.keys(els[id].tw).forEach(function (p) { els[id].tw[p].sort(function (a, b) { return a.t0 - b.t0; }); }); });
+function camAt(t) { var x = CAM[0].x, y = CAM[0].y, z = CAM[0].z; for (var k = 0; k < CAM.length; k++) { var cc = CAM[k]; if (t < cc.t) break; var pp = cc.d ? EZ.inout(Math.max(0, Math.min(1, (t - cc.t) / cc.d))) : 1; x = x + (cc.x - x) * pp; y = y + (cc.y - y) * pp; z = z + (cc.z - z) * pp; } return [x, y, z]; }
+function clamp(v) { return Math.max(0, Math.min(1, v)); }
 function render(t) {
   t = Math.max(0, Math.min(DUR, t));
-  scenes.forEach(function (s) {
-    var e = document.getElementById(s.id), on = t >= s.a - 0.001 && t < s.b + 0.3;
-    e.style.display = on ? '' : 'none'; if (!on) return;
-    var o = Math.min(1, (t - s.a) / 0.3 + (s.a === 0 ? 1 : 0)) * Math.min(1, Math.max(0, (s.b + 0.3 - t) / 0.3));
-    if (s.b >= DUR) o = Math.min(1, (t - s.a) / 0.3) * Math.min(1, Math.max(0, (DUR - 0.08 - t) / 0.5));
-    e.setAttribute('opacity', o.toFixed(3));
-    e.querySelector('.drift').setAttribute('transform', 'translate(' + (Math.sin(t * 0.5 + s.a) * 3).toFixed(2) + ',' + (Math.cos(t * 0.43 + s.a) * 2.4).toFixed(2) + ')');
-  });
+  var cm = camAt(t), z = cm[2] * (1 + 0.012 * Math.sin(t * 0.31)), cx = cm[0] + Math.sin(t * 0.47) * 5, cy = cm[1] + Math.cos(t * 0.39) * 4;
+  document.getElementById('cam').setAttribute('transform', 'translate(' + (700 - cx * z).toFixed(2) + ',' + (372 - cy * z).toFixed(2) + ') scale(' + z.toFixed(5) + ')');
   Object.keys(els).forEach(function (id) {
     var E = els[id], w = E.tw;
-    if (E.dr) { E.e.setAttribute('stroke-dashoffset', val(w.dash, t, w.dash ? 1 : 0).toFixed(4));
-      /* an arrowhead waits for its line to arrive */
-      if (E.mk === undefined) E.mk = E.e.getAttribute('marker-end') || '';
-      if (E.mk) { if (w.dash && val(w.dash, t, 1) > 0.03) E.e.removeAttribute('marker-end'); else E.e.setAttribute('marker-end', E.mk); } if (w.dash && val(w.dash, t, 1) > 0.999) E.e.setAttribute('visibility', 'hidden'); else E.e.removeAttribute('visibility'); if (w.o) E.e.setAttribute('opacity', val(w.o, t, 1).toFixed(3)); return; }
-    if (E.bar) { var p = E.e.classList.contains('v') ? val(w.h, t, 0) : val(w.w, t, 0);
-      if (E.e.classList.contains('v')) { var hh = +E.e.dataset.h * p; E.e.setAttribute('height', Math.max(0, hh).toFixed(1)); E.e.setAttribute('y', (+E.e.dataset.base - hh).toFixed(1)); E.e.setAttribute('opacity', p > 0.01 ? 1 : 0); }
-      else { E.e.setAttribute('width', Math.max(0, +E.e.dataset.w * p).toFixed(1)); E.e.setAttribute('opacity', p > 0.01 ? 1 : 0); } return; }
-    var o = val(w.o, t, w.o ? 0 : (E.g ? 0 : 1));
-    E.e.setAttribute('opacity', o.toFixed(3));
-    if (!E.g) return;
-    var x = E.bx + val(w.x, t, 0), y = E.by + val(w.y, t, 0), s = val(w.s, t, 1), r = val(w.r, t, 0);
-    E.e.setAttribute('transform', 'translate(' + x.toFixed(2) + ',' + y.toFixed(2) + ') rotate(' + r.toFixed(2) + ') scale(' + s.toFixed(4) + ')');
-    if (E.person) {
-      var who = id.charAt(0).toUpperCase(), on = talking(who, t), m = E.e.querySelector('.mouth'), b = E.e.querySelector('.bob'), ey = E.e.querySelector('.eyes');
-      var sy = on ? Math.abs(Math.sin(t * 9.3) * Math.sin(t * 3.1 + 1)) : 0;
-      m.setAttribute('ry', (2.6 + sy * 8).toFixed(2)); m.setAttribute('rx', (10 - sy * 2).toFixed(2));
-      b.setAttribute('transform', 'translate(0,' + (on ? -Math.abs(Math.sin(t * 4.6)) * 3 : 0).toFixed(2) + ') rotate(' + (on ? Math.sin(t * 1.7) * 1.6 : 0).toFixed(2) + ' 0 190)');
-      var bl = (t + (who === 'A' ? 0 : 1.3)) % 3.9; ey.setAttribute('transform', 'translate(0,-28) scale(1,' + (bl < 0.12 ? 0.15 : 1) + ') translate(0,28)');
-    }
+    if (E.dr) { var dv = val(w.dash, t, w.dash ? 1 : 0); E.e.setAttribute('stroke-dashoffset', dv.toFixed(4)); if (w.dash && dv > 0.999) E.e.setAttribute('visibility', 'hidden'); else E.e.removeAttribute('visibility'); if (E.mk === undefined) E.mk = E.e.getAttribute('marker-end') || ''; if (E.mk) { if (dv > 0.03) E.e.removeAttribute('marker-end'); else E.e.setAttribute('marker-end', E.mk); } if (w.o) E.e.setAttribute('opacity', val(w.o, t, 1).toFixed(3)); return; }
+    var o = val(w.o, t, w.o ? 0 : 1); E.e.setAttribute('opacity', o.toFixed(3)); if (o < 0.002) { E.e.setAttribute('visibility', 'hidden'); return; } E.e.removeAttribute('visibility');
+    var x = E.bx + val(w.x, t, 0), y = E.by + val(w.y, t, 0), s = val(w.s, t, 1), sy = val(w.sy, t, 1), r = E.br + val(w.r, t, 0);
+    E.e.setAttribute('transform', 'translate(' + x.toFixed(2) + ',' + y.toFixed(2) + ') rotate(' + r.toFixed(2) + ') scale(' + s.toFixed(4) + ',' + (s * sy).toFixed(4) + ')');
   });
-  live.forEach(function (f) { f(t); });
+  /* the clock hand at stop 4 and the lamp's rays at stop 2 */
+  document.getElementById('boatin').setAttribute('transform', 'translate(0,' + (Math.sin(t * 1.9) * 2).toFixed(2) + ') rotate(' + (Math.sin(t * 1.3) * 4).toFixed(2) + ')');
+  var hm = document.getElementById('hm'); if (hm) hm.setAttribute('transform', 'rotate(' + ((t - 63) * 80).toFixed(1) + ')');
+  document.querySelectorAll('.rays line').forEach(function (l, k) { l.setAttribute('opacity', t > 45.6 ? (0.55 + 0.45 * Math.sin(t * 6 + k)).toFixed(2) : 0); });
+  /* the corner card */
+  CARDS.forEach(function (cd, ci) {
+    var g = document.getElementById('cc' + ci), on = t >= cd.t0 - 0.02 && t < cd.t1 + 0.3; g.style.display = on ? '' : 'none'; if (!on) return;
+    var pin = clamp((t - cd.t0) / 0.3), pout = clamp((t - cd.t1) / 0.28), e = EZ.out(pin);
+    g.setAttribute('opacity', (pin * (1 - pout)).toFixed(3)); g.setAttribute('transform', 'translate(34,' + (30 - (1 - e) * 26 - pout * 22).toFixed(2) + ') rotate(' + (-1.6 * (1 - e) - 0.5).toFixed(2) + ')');
+    var hgt = 56; cd.rows.forEach(function (r) { if (t >= r.t - 0.15) hgt += (r.bottom - hgt) * EZ.out(clamp((t - r.t + 0.15) / 0.3)); });
+    g.querySelector('clipPath rect').setAttribute('height', (hgt + 20).toFixed(1));
+    g.querySelectorAll('tspan.w').forEach(function (s) { s.setAttribute('fill-opacity', clamp((t - +s.dataset.t) / 0.16).toFixed(2)); });
+    g.querySelectorAll('.hlr').forEach(function (r) { r.setAttribute('width', (+r.dataset.w * EZ.out(clamp((t - +r.dataset.t) / 0.35))).toFixed(1)); });
+  });
+  /* the closing card */
+  var ec = document.getElementById('endc'), pe = clamp((t - 182.3) / 0.3); ec.style.display = t >= 182.25 ? '' : 'none';
+  ec.setAttribute('opacity', pe.toFixed(3)); ec.setAttribute('transform', 'translate(640,372) rotate(-1.5) scale(' + (1.5 - 0.5 * EZ.out(pe)).toFixed(4) + ')');
+  ec.querySelectorAll('.et').forEach(function (e2) { var k = +e2.dataset.k, pk = clamp((t - (183.0 + k * 0.09)) / 0.22); e2.setAttribute('opacity', pk > 0 ? 1 : 0); e2.setAttribute('transform', 'translate(' + e2.dataset.x + ',52) rotate(' + e2.dataset.r + ') scale(' + (1.7 - 0.7 * EZ.out(pk)).toFixed(3) + ')'); });
+  /* a soft fade from paper at the start and to paper at the end */
+  document.getElementById('st').style.opacity = Math.min(clamp(t / 0.35), clamp((DUR - 0.05 - t) / 0.45)).toFixed(3);
 }
 window.render = render; window.DUR = DUR;
-document.fonts.ready.then(function () { render(+(new URLSearchParams(location.search).get('t')) || 0); window.READY = true; });
+Promise.all([document.fonts.load('600 31px Playfair'), document.fonts.load('600 40px Caveat'), document.fonts.load('800 60px RC'), document.fonts.load('italic 500 30px Playfair')]).then(function () { return document.fonts.ready; }).then(function () { buildHud(); render(+(new URLSearchParams(location.search).get('t')) || 0); window.READY = true; });
 </script></body></html>

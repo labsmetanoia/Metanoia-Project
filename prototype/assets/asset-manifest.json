@@ -32451,8 +32451,8 @@
       "notes": "The Map · Module 3 · 3.1 lesson film (after the Problem-Solving Kid slides). Licence and model release follow the supplied file; two identifiable presenters appear. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission. Picture regraded in an ivory, gold and navy palette on 2026-11-29 (scripts/brand-grade-videos.py): drawn shots recoloured, filmed shots toned; frames, timing and sound unchanged."
     },
     {
-      "file": "assets/lms/the-map/structured-problem-solving-animated.mp4",
-      "bytes": 12305540,
+      "file": "assets/lms/the-map/structured-problem-solving-animated-v2.mp4",
+      "bytes": 26602418,
       "category": "video",
       "people": "no",
       "source": "Picture drawn in this repository on 2026-12-05 (scripts/films/talk/structured-problem-solving.html, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from structured-problem-solving-brand.mp4, the recorded film supplied by Metanoia Labs on 2026-09-20.",
@@ -32463,11 +32463,11 @@
       "notes": "The Map · Module 3 · 3.1 lesson film, illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voices and timing are the recording's; the subtitle files are reused unchanged. The two speakers are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Licence follows the recorded film, on the owner's statement that the permission covers adaptation."
     },
     {
-      "file": "assets/lms/the-map/structured-problem-solving-animated-poster.jpg",
-      "bytes": 103734,
+      "file": "assets/lms/the-map/structured-problem-solving-animated-v2-poster.jpg",
+      "bytes": 136878,
       "category": "graphic",
       "people": "no",
-      "source": "Frame at 1:26 of structured-problem-solving-animated.mp4, drawn in this repository on 2026-12-05.",
+      "source": "Frame at 1:28 of structured-problem-solving-animated-v2.mp4, drawn in this repository on 2026-12-05.",
       "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
       "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
       "model_release": "n/a",

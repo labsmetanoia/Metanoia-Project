@@ -9593,8 +9593,8 @@ window.MT_LMS['the-map'] = {
        "key": "original",
        "videos": [
         {
-         "src": "../../assets/lms/the-map/structured-problem-solving-animated.mp4",
-         "poster": "../../assets/lms/the-map/structured-problem-solving-animated-poster.jpg",
+         "src": "../../assets/lms/the-map/structured-problem-solving-animated-v2.mp4",
+         "poster": "../../assets/lms/the-map/structured-problem-solving-animated-v2-poster.jpg",
          "dur": "3:06",
          "title": {
           "en": "Structured Problem Solving: what it is, and what makes a good problem solver",

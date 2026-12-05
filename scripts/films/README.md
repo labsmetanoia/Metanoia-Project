@@ -91,8 +91,13 @@ node scripts/films/talk/render.js scripts/films/talk/<name>.html <recorded-film.
 node scripts/films/talk/render.js scripts/films/talk/<name>.html x <prefix> --stills 12,86,184
 ```
 
-- The page (`talk/<name>.html`) draws the whole film as a function of time, `render(t)`, in
-  scenes placed at the times of the subtitle cues. The renderer steps through it at 24 frames a
+- The page (`talk/<name>.html`) draws the whole film as a function of time, `render(t)`. It
+  uses the paper-map look of the collage films: the talk is laid out as stops along a dashed
+  route on an invented map, the camera travels from stop to stop, a caption card writes itself
+  in the corner, and each stop shows one idea with tape labels, number tiles, cut-out pictures
+  and handwriting. Each stop is placed at the time of the subtitle cue it illustrates. Keep the
+  top-left corner free for the card and the bottom strip free for the subtitles.
+- The renderer steps through the page at 24 frames a
   second and copies the sound from the recorded film without re-encoding, so the words, the
   voices and the timing are exactly the recording's. The subtitle files are reused unchanged.
 - Draw what is being said, not who is saying it: speakers are plain paper figures with no
