@@ -97,7 +97,7 @@
 .lmsp .t-timeline .ld-sub{font-size:12.5px}
 
 /* ─── ring: a closed loop ─── */
-.lmsp .t-ring .ld-stage{position:relative;margin-top:22px;padding:0 20px 34px;border:1.5px solid var(--x-line2);border-radius:28px;background:var(--x-wash)}
+.lmsp .t-ring .ld-stage{position:relative;margin-top:32px;padding:0 20px 34px;border:1.5px solid var(--x-line2);border-radius:28px;background:var(--x-wash)}
 .lmsp .t-ring .ld-num{margin:-21px 0 13px}
 .lmsp .t-ring .ld-node:not(:last-child)::after{content:'';position:absolute;top:-5px;right:-12px;width:8px;height:8px;border-top:1.5px solid var(--x-gold);border-right:1.5px solid var(--x-gold);transform:rotate(45deg)}
 .lmsp .t-ring .ld-loop{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;

@@ -1639,7 +1639,7 @@
   function calloutPair(pair) {
     if (!pair) return pair;
     var re = /^([\s\S]+<\/(?:p|ul)>)<p>((?:(?!<\/p>)[\s\S])+)<\/p>$/, a = String(pair.en).match(re), b = String(pair.id).match(re);
-    if (!a || !b || a[2].replace(/<[^>]*>/g, '').length > 150) return pair;
+    if (!a || !b || a[2].replace(/<[^>]*>/g, '').length > 150 || b[2].replace(/<[^>]*>/g, '').length > 180) return pair;   /* both languages must end on a short line */
     /* an instruction gets the pen, anything else the note mark */
     var cls = /^(?:<[^>]+>)*(Write|Note|List|Draft|Record|Fill|Complete|Log|Save|Put|Add|Try|Open|Use|Take|Pick|Choose|Run|Book|Rate|Check|Keep|Bring|Start|Set|Do|Name|Mark|Copy|Send|Ask|Practise|Rehearse|Review|Bookmark)\b/.test(a[2]) ? 'lms-callout do' : 'lms-callout';
     return { en: a[1] + '<p class="' + cls + '">' + a[2] + '</p>', id: b[1] + '<p class="' + cls + '">' + b[2] + '</p>' };
