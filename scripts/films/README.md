@@ -111,6 +111,10 @@ node scripts/films/talk/render.js scripts/films/talk/<name>.html x <prefix> --st
   weight of the other lesson films, and copies the sound from the recorded film without
   re-encoding, so the words, the voices and the timing are exactly the recording's. The
   subtitle files are reused unchanged.
+- A recording that arrives without subtitle files gets them first, because the stops are placed on
+  the cues: the speech is recognised locally in two passes, the passes are compared word by word,
+  the doubtful words are settled against the recording's on-screen text, and the English cues are
+  then translated. The film is drawn only after that.
 - Draw what is being said, not who is saying it: speakers are plain paper figures with no
   likeness, and no publisher's mark is drawn. On-screen words are short labels; the full wording
   stays in the sound and the subtitles.
