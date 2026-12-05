@@ -1,0 +1,82 @@
+<!doctype html>
+<!-- The Map 3.3 · "The prioritisation matrix": the picture for the recorded talk.
+     The whole film is one large two-by-two. The endpoints of an issue tree fly onto it, the
+     camera visits each quadrant as the talk names it, and the closing frame is the finished
+     matrix with the items ranked.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>The prioritisation matrix · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 150.144, w: 4900, h: 2300, brand: 'THE MAP · LESSON 3.3', seed: 127 });
+field('dot', 56);
+stops([[800, 1100], [3800, 700], [2400, 1500], [2400, 700], [3800, 1500]]);
+var n, k, a, b, c, p, q, ids, WX = 2794, WY = 1287, WW2 = 4000;
+/* the matrix: four quadrants and two axes */
+bg('<rect x="1716" y="318" width="2800" height="1600" fill="#3C2D14" opacity=".18"/><rect x="1700" y="300" width="2800" height="1600" fill="' + CARD + '" stroke="' + INK + '" stroke-width="5"/><rect x="3100" y="300" width="1400" height="800" fill="url(#dots)" opacity=".16"/><path d="M3100 300V1900M1700 1100H4500" stroke="' + INK + '" stroke-width="4" stroke-dasharray="14 12"/>');
+var ITEMS = [['A', 4080, 520], ['B', 3500, 860], ['C', 2600, 520], ['D', 4020, 1620], ['E', 2100, 1660], ['F', 2760, 1380]], IT = [];
+function big(x, y, s, rot, size, t) { return thump(tape(x, y, s, rot, size), t); }
+
+/* 1 · beyond 80/20: the prioritisation matrix. Take every endpoint of the tree (0:00 – 0:15) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 13);
+card('01', 0.5, 9.7, [[0.7, 'Beyond 80/20:'], [6.4, 'the prioritisation'], [7.8, '*matrix.*']]);
+PR(-430, 40, 'b', 1.0, 0.6, -3); T(-430, 158, 'MARC · PARTNER', 1.0, -2, 18);
+a = N(120, -150, '80/20', 56, 1.4, 0.08); a.forEach(function (id) { tw(id, 'o', 5.6, 0.5, null, 0.25); out(id, 9.8); });
+ids = grab(function () { C(360, -30, 190, 190, '<path d="M-60 -60h120v120h-120z M0 -60v120 M-60 0h120" fill="' + CARD + '"' + SK + '/><rect x="0" y="-60" width="60" height="60" fill="url(#dots)"' + SK + '/>', 6.6, 3); T(360, 96, 'ANOTHER TOOL', 7.2, 2, 19); }); outs(ids, 9.8);
+card('02', 10.0, 27.6, [[10.2, 'Every endpoint of the tree'], [16.0, 'on a *two-by-two.*'], [22.2, 'Impact, up.'], [24.6, 'Feasibility, across.']]);
+q = tree(-90, 0, 'THE PROBLEM', ['', '', ''], 10.4, { gap: 110, bw: 90, ts: [11.0, 11.4, 11.8] });
+ITEMS.forEach(function (it, k) {
+  var sx = S[1][0] + 330, sy = S[1][1] - 138 + k * 55, id = G(it[1], it[2], '<rect x="-52" y="-58" width="104" height="116" fill="' + [INK, GOLD, CARD, INK, GOLD, CARD][k] + '" stroke="' + INK + '" stroke-width="4" filter="url(#sh)"/>' + tx(0, 36, it[0], 96, 'tile', { fill: k % 3 === 0 ? CARD : INK }), [-4, 3, -2, 4, -3, 2][k]);
+  IT.push(id); tw(id, 'o', 12.2 + k * 0.3, 0.12, 0, 1); tw(id, 'x', 12.2, 0.01, sx - it[1], sx - it[1]); tw(id, 'y', 12.2, 0.01, sy - it[2], sy - it[2]); tw(id, 's', 12.2, 0.01, 0.4, 0.4);
+  tw(id, 'x', 17.0 + k * 0.45, 1.5, null, 0, 'inout'); tw(id, 'y', 17.0 + k * 0.45, 1.5, null, 0, 'inout'); tw(id, 's', 17.0 + k * 0.45, 1.5, null, 1, 'inout');
+});
+H(360, -190, 'issues and analyses', 14.2, 30, -2);
+
+/* the matrix, and its two axes: impact up, feasibility across; relative sizes rather than exact numbers (0:15 – 0:48) */
+wide(15.6, WX, WY, WW2, 1.7);
+draw(line('M1640 1900 V330', 10, INK, true), 22.2, 1.0); big(1560, 1380, 'POTENTIAL IMPACT', -90, 62, 22.8);
+draw(line('M1700 1960 H4470', 10, INK, true), 24.6, 1.0); big(3920, 2030, 'FEASIBILITY', 0, 62, 25.2);
+card('03', 27.9, 48.4, [[28.1, 'Not exact numbers:'], [34.0, '*relative* size.'], [36.6, '~small, medium, large'], [44.4, 'Time and resources.']]);
+var SML = []; [['S', 1740], ['M', 1100], ['L', 470]].forEach(function (m, k) { SML.push(thump(G(3100, m[1], '<rect x="-56" y="-62" width="112" height="124" fill="' + CARD + '" stroke="' + INK + '" stroke-width="5"/>' + tx(0, 38, m[0], 100, 'tile'), [3, -2, 3][k]), 36.6 + k * 0.8)); });
+pop(cut(4270, 2050, 180, 190, '<g transform="scale(1.5)">' + IC.hourglass() + '</g>', -4), 44.4); pop(cut(4450, 2055, 190, 160, '<g transform="scale(1.4)">' + IC.coin() + '</g>', 3), 46.2);
+
+/* 2 · high impact and very feasible: the top of the list, do it now (0:48 – 0:57) */
+arrive(2, 48.6, 7.5);
+card('04', 48.8, 57.4, [[49.0, 'High impact, feasible:'], [53.6, 'top of the list.']]);
+ST(60, -10, 'DO IT NOW!', 53.6, -5, 60); N(-330, -180, '1', 90, 54.6); H(60, 110, 'right at the top of our list', 55.4, 36, -2);
+
+/* 3 · low impact and very hard to do: the bottom of the list (0:57 – 1:02) */
+arrive(3, 57.4, 3.4);
+card('05', 57.6, 62.2, [[57.8, 'Low impact, hard:'], [59.6, '*bottom* of the list.']]);
+ST(60, -40, 'REVIEW ONLY IF YOU HAVE TIME', 59.4, -4, 30);
+
+/* 4 · high impact but not very feasible: the challenge. Can it be made easier, a constraint relaxed? How sure are we it is needed? (1:02 – 1:22) */
+arrive(4, 62.1, 19);
+card('06', 62.3, 82.5, [[62.5, 'High impact, but hard:'], [66.0, 'the *challenge.*'], [68.4, '~can it be made easier?']]);
+ST(-60, -10, 'START PLANNING NOW', 64.6, -4, 40);
+T(-170, 110, 'EASIER WAYS TO DO IT?', 68.6, -2, 19); T(210, 150, 'RELAX A CONSTRAINT?', 73.4, 2, 19); T(-200, 176, 'HOW CONFIDENT ARE WE?', 78.2, -1, 19);
+
+/* 5 · low impact but very easy: quick wins that show progress early (1:22 – 1:34) */
+arrive(5, 82.7, 10.5);
+card('07', 82.9, 94.2, [[83.1, 'Low impact, easy:'], [88.6, '*quick wins.*'], [90.6, '~early progress']]);
+ST(-120, -10, 'QUICK WINS', 88.6, -5, 60); C(-420, -10, 150, 160, '<g transform="scale(1.2)">' + IC.rocket() + '</g>', 89.2, -4); T(-120, 110, 'SHOW PROGRESS EARLY', 90.8, -2, 20);
+
+/* how precise? In the moment: T-shirt sizes, high or medium or low, a quick relative placement (1:34 – 2:07) */
+wide(94.0, WX, WY, WW2, 1.6);
+card('08', 94.2, 127.2, [[94.4, 'How *precise?*'], [103.8, 'In the moment:'], [116.6, 'T-shirt sizes.'], [122.6, '~a quick, relative placement']]);
+ids = grab(function () {
+  pop(cut(1480, 1900, 240, 250, '<g transform="scale(2)">' + IC.clock(104.0, 200) + '</g>', -4), 104.0); big(3560, 365, 'IN THE MOMENT', 2, 58, 104.8);
+  SML.forEach(function (id, k) { draw(scrib(3100, [1740, 1100, 470][k], 110, 110, 12), 116.8 + k * 0.5, 0.5); });
+  big(3820, 1100, 'SMALL, MEDIUM, LARGE', -2, 54, 117.6); fadeIn(hand(2380, 1120, 'high, medium, low', 96, -3), 120.4);
+  big(2520, 1822, 'A QUICK RELATIVE PLACEMENT', 1, 52, 122.8);
+}); outs(ids, 127.2);
+
+/* a longer project: agree what drives feasibility, quantify the impact, and get a ranked order (2:07 – 2:29) */
+card('09', 127.5, 147.0, [[127.7, 'A longer project:'], [130.6, 'define the two axes,'], [138.4, 'quantify the impact,'], [143.5, 'and *rank.*']]);
+pop(cut(1480, 1900, 240, 250, '<g transform="scale(2)">' + IC.calendar() + '</g>', 4), 127.8); big(3560, 365, 'A LONGER-TERM PROJECT', -2, 50, 128.6);
+(function () { var d = '', x, y; for (x = 1840; x < 4480; x += 140) d += 'M' + x + ' 1940v40'; draw(line(d, 8), 133.6, 1.4); d = ''; for (y = 1760; y > 340; y -= 140) d += 'M1620 ' + y + 'h40'; draw(line(d, 8), 138.4, 1.4); })();
+fadeIn(hand(3850, 1800, 'what drives it?', 84, -2), 134.6);
+[0, 1, 5, 2, 3, 4].forEach(function (i, r) { var it = ITEMS[i]; thump(G(it[1] + 96, it[2] - 64, '<circle r="46" fill="' + CARD + '" stroke="' + INK + '" stroke-width="6"/>' + tx(0, 24, String(r + 1), 66, 'tile')), 143.3 + r * 0.42); });
+big(2520, 1822, 'A RANKED ORDER', -1, 70, 145.8);
+endcard(147.2, 'The prioritisation', 'MATRIX');
+done();
+</script></body></html>

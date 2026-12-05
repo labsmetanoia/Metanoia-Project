@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- The Map 3.3 · "How do you arrive at a recommendation? Plan, analyse, synthesise, recommend":
+     the picture for the recorded talk. Told as a climb: the seven steps of the hypothesis-led
+     approach are a staircase, three steps are already behind us, and the camera climbs the
+     last four, one landing for each.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>How do you arrive at a recommendation? · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 187.925, w: 10300, h: 3300, brand: 'THE MAP · LESSON 3.3', seed: 131 });
+field('plus', 76);
+var n, k, a, b, c, p, q, ids, ST7 = [];
+for (k = 0; k < 7; k++) ST7.push([900 + 1400 * k, 2700 - 360 * k]);
+stops(ST7);
+/* the staircase under the stops */
+(function () { var d = 'M-700 ' + (S[1][1] + 225), o = ''; for (n = 1; n <= 7; n++) { d += ' H' + (S[n][0] + 700) + (n < 7 ? ' V' + (S[n + 1][1] + 225) : ' H' + (S[7][0] + 1500)); } for (n = 1; n <= 7; n++) for (k = -660; k < 700; k += 44) o += '<path d="M' + (S[n][0] + k) + ' ' + (S[n][1] + 232) + 'l-18 26" stroke="' + INK + '" stroke-width="1.5" opacity=".3"/>'; bg('<path d="' + d + '" fill="none" stroke="' + INK + '" stroke-width="7" stroke-linejoin="round"/>' + o); })();
+[[2, '4'], [3, '5'], [4, '6'], [5, '7']].forEach(function (m) { beacon(m[0], S[m[0]][0] - 540, S[m[0]][1] + 126, function (f) { return '<rect x="-80" y="-98" width="160" height="196" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/>' + tx(0, 52, m[1], 150, 'tile'); }, [-4, 3, -3, 4][m[0] - 2]); });
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 222]; }, -200);
+[['PLAN', 2], ['CONDUCT', 3], ['SYNTHESISE', 4], ['RECOMMEND', 5], ['HALF  THE  BATTLE', 6], ['STAY  OPEN', 7]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function txt(dx, dy, s, t, size, anchor) { var p = at(NOW, dx, dy); return fadeIn(G(p[0], p[1], tx(0, 0, s, size || 28, 'serif', { anchor: anchor || 'middle' })), t, 0.3); }
+
+/* 1 · three steps done (define, structure, prioritise); four to go: plan, conduct, synthesise, recommend (0:00 – 0:26) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 24.5);
+card('01', 0.2, 26.6, [[0.4, 'How do we arrive at'], [1.2, 'a *recommendation?*'], [7.0, 'Three steps done.'], [12.4, '~four to go']]);
+PR(-430, 40, 'b', 1.0, 0.5, -3); T(-430, 158, 'MARC · PARTNER', 0.9, -2, 18);
+T(250, -196, 'HYPOTHESIS-LED APPROACH:', 2.4, -1, 18);
+[['Define', 7.0], ['Structure', 8.6], ['Prioritise', 10.2], ['Plan analysis', 15.4], ['Conduct the analysis', 17.6], ['Synthesis', 19.8], ['Recommendation', 22.6]].forEach(function (r, k) {
+  B(60, -150 + k * 48, 40, 42, k < 3 ? CARD : GOLD, r[1], String(k + 1), [-3, 2, -2, 3, -2, 2, -3][k], 24, 'tile'); txt(100, -140 + k * 48, r[0], r[1] + 0.15, 32, 'start'); if (k < 3) TK(360, -148 + k * 48, 11.0 + k * 0.3, 10);
+});
+
+/* 2 · plan the analysis: from the prioritised issues, the hypothesis, the analysis, who does it and by when; mind interdependencies (0:26 – 0:57) */
+arrive(2, 26.4, 30);
+card('02', 26.7, 57.3, [[26.9, '*Plan* the analysis.'], [33.6, 'Hypothesis? Analysis?'], [41.9, 'Who, and by when?'], [49.7, '~mind the interdependencies']]);
+SH(190, -20, 760, 330, '', 28.2, 0.5);
+['ISSUE', 'HYPOTHESIS', 'ANALYSIS', 'WHO', 'BY WHEN'].forEach(function (h, k) { var x = [-110, 40, 200, 345, 470][k], w = [130, 150, 150, 110, 120][k]; B(x, -150, w, 36, INK, [30.6, 33.6, 38.6, 43.4, 45.6][k], h, 0, 14); [0, 1, 2].forEach(function (r) { var t = [31.2, 34.2, 39.2, 44.0, 46.2][k] + r * 0.3, y = -90 + r * 76; if (k === 3) C(x, y, 70, 62, '<g transform="translate(0,6)">' + bust(0.36, r === 1) + '</g>', t, [3, -3, 2][r]); else if (k === 4) C(x, y, 70, 62, '<g transform="scale(.42)">' + IC.calendar() + '</g>', t, [-3, 3, -2][r]); else B(x, y, w - 14, 50, ['url(#dots)', CARD, 'url(#hatch2)'][k], t, null, [1, -1, 1][r]); }); });
+A(280, -74, 280, -32, 50.2, 0.3); A(280, 2, 280, 44, 50.8, 0.3);
+C(-240, 110, 90, 96, '<g transform="scale(.6)">' + IC.stopwatch(53.0, 220) + '</g>', 53.0, -4); T(-240, 176, 'TIMING', 53.4, -2, 18);
+H(260, 176, 'each analysis discrete enough to tackle', 55.2, 28, -2);
+
+/* 3 · conduct the analysis: what are we busy about, how can we be efficient, is it helping us get to the so-what? (0:57 – 1:34) */
+arrive(3, 57.0, 37);
+card('03', 57.3, 94.9, [[57.5, '*Conduct* the analysis.'], [62.6, '~qualitative, quantitative'], [70.0, 'Busy about *what?*'], [92.2, 'Towards the *so what?*']]);
+ids = grab(function () { C(60, -20, 150, 140, IC.bubble(), 62.6, -3); T(60, 80, 'QUALITATIVE', 63.0, -2, 19); C(330, -20, 150, 140, IC.bars(), 64.0, 3); T(330, 80, 'QUANTITATIVE', 64.4, 2, 19); }); outs(ids, 69.5);
+SH(240, -30, 620, 300, '', 69.8, -0.5);
+[[70.2, 'What are you busy about?'], [76.2, 'How can you be as efficient as possible?'], [88.0, 'Is this analysis helping us get to the “so what”?']].forEach(function (r, k) { p = at(3, -40, -100 + k * 80); fadeIn(G(p[0], p[1], '<rect x="-14" y="-18" width="14" height="14" fill="' + GOLD + '" stroke="' + INK + '" stroke-width="2"/>' + tx(14, -4, r[1], 24, 'serif', { anchor: 'start' })), r[0], 0.3); });
+N(-250, -70, '80/20', 34, 81.6, 0.08); H(-250, -10, 'or the exact answer?', 84.6, 26, -3); C(-250, 80, 70, 110, '<g transform="scale(.8)">' + IC.ruler() + '</g>', 85.0, 4);
+H(240, 160, 'how does this drive to the answer?', 72.6, 28, -2);
+
+/* 4 · synthesis, not summary: a summary is a chronological recount, a synthesis an integrated so-what; almost done, not quite (1:34 – 2:02) */
+arrive(4, 94.6, 27.5);
+card('04', 94.9, 122.6, [[95.1, '*Synthesis,*'], [100.7, 'not a summary.'], [110.6, '~the integrated so-what'], [116.4, 'Almost done. Not quite.']]);
+PR(-330, 40, 'a', 1.0, 95.0, -3); T(-330, 158, 'EMILY · PARTNER', 95.4, -2, 18);
+SH(20, -30, 320, 250, kick(-140, -86, 'SUMMARY:') + txs(-140, -36, ['A chronological', 'recount of everything', "that you've done"], 24, 'serif', 34, { anchor: 'start' }), 105.9, -2);
+[0, 1, 2, 3, 4].forEach(function (k) { GG(-100 + k * 60, 124, '<circle r="9" fill="' + INK + '"/>', 107.0 + k * 0.25); }); L(pth('M', -110, 124, 'L', 150, 124), 107.0, 1.2, 3);
+SH(380, -30, 320, 250, kick(-140, -86, 'SYNTHESIS:') + txs(-140, -36, ['An integrated', '“so what” of everything', "you've done"], 24, 'serif', 34, { anchor: 'start' }), 110.5, 2);
+C(380, 124, 90, 90, '<g transform="scale(.62)">' + IC.funnel() + '</g>', 112.4, 3); RG(380, -30, 176, 146, 113.6, 0.9);
+N(200, -30, 'VS', 36, 104.0);
+H(380, -200, 'the outcome of the so-what', 119.8, 30, -2);
+
+/* 5 · the recommendation is what you actually do to create the value: mobilise and implement; the influence model shows what it docks into (2:03 – 2:34) */
+arrive(5, 122.9, 30);
+card('05', 123.2, 154.0, [[123.4, 'The *recommendation:*'], [126.0, 'what to actually do.'], [130.6, '~mobilise and implement'], [142.0, 'The influence model.']]);
+a = SH(190, -40, 600, 200, kick(-270, -64, 'RECOMMENDATION:') + tx(0, -4, 'Mobilise and implement', 38, 'serif') + mark(0, 34, 260, 20) + tx(0, 48, 'your strategy', 42, 'serif'), 130.4, -1); out(a, 141.2);
+b = C(-110, 120, 100, 110, '<g transform="scale(.7)">' + IC.star() + '</g>', 126.4, -4); c = T(110, 130, 'VALUE CREATION, IMPACT', 127.0, -2, 18); outs([b, c], 141.2);
+B(190, -30, 220, 70, 'url(#dots)', 141.8, 'RECOMMENDATION', 0, 17);
+[[-1, 0], [1, 0], [0, -1], [0, 1]].forEach(function (d, k) { var id = B(190 + d[0] * 250, -30 + d[1] * 90, d[0] ? 170 : 220, d[0] ? 70 : 60, ['url(#hatch)', 'url(#hatch2)', CARD, 'url(#hatch)'][k], 143.6 + k * 0.5); tw(id, 'x', 143.6 + k * 0.5, 0.7, d[0] * 160, 0, 'out'); tw(id, 'y', 143.6 + k * 0.5, 0.7, d[1] * 110, 0, 'out'); });
+T(190, -180, 'THE PIECES IT NEEDS TO DOCK INTO', 146.4, -1, 18); H(200, 150, 'so you can realise the impact', 150.0, 30, -2);
+
+/* 6 · getting the organisation to align and mobilise is half the battle: without buy-in an elegant solution falls short (2:34 – 2:48) */
+arrive(6, 154.5, 13);
+card('06', 154.8, 168.4, [[155.0, 'Alignment is *half*'], [157.0, 'the battle.'], [159.5, '~elegant, but no buy-in?']]);
+C(-30, -30, 190, 190, '<g transform="scale(1.5)">' + IC.pie(0.5) + '</g>', 155.2, -3); T(-30, 90, 'ALIGN AND MOBILISE', 156.2, -2, 18);
+C(240, -60, 120, 140, IC.doc(4) + '<g transform="translate(22,-34) scale(.3)">' + IC.star() + '</g>', 159.4, 3); T(240, 40, 'THE MOST ELEGANT SOLUTION', 160.0, 2, 17);
+C(480, -60, 180, 120, IC.people(3), 162.2, -2); X(480, -60, 163.0, 48); T(480, 40, 'NO BUY-IN', 163.4, -2, 19);
+p = at(6, 150, 130); fadeIn(G(p[0] + 180, p[1], '<rect x="-180" y="-18" width="360" height="36" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3"/>'), 165.0, 0.3); a = G(p[0], p[1], '<rect x="0" y="-18" width="200" height="36" fill="url(#dots)" stroke="' + INK + '" stroke-width="3"/>'); tw(a, 'o', 165.2, 0.1, 0, 1); tw(a, 'sx', 165.2, 1.4, 0.03, 1, 'out'); H(330, 180, 'not the full impact', 166.2, 30, -2);
+
+/* 7 · and de-bias: a so-what from week one must stay open to challenge, to reach the right solution overall (2:48 – 3:07) */
+arrive(7, 168.4, 16);
+card('07', 168.7, 185.0, [[168.9, 'And *de-bias.*'], [173.7, 'Confirmation bias:'], [177.3, '~week one is not the answer']]);
+C(-40, -30, 130, 140, IC.calendar('1'), 177.2, -3); T(-40, 70, 'WEEK ONE', 177.6, -2, 19); C(-40, -150, 80, 86, '<g transform="scale(.58)">' + IC.lamp(178.0) + '</g>', 178.0, 3);
+A(50, -30, 150, -30, 179.6, 0.4); C(220, -30, 110, 110, '<g transform="scale(.74)">' + IC.question() + '</g>', 180.0, 3); A(290, -30, 380, -30, 181.6, 0.4);
+C(470, -30, 150, 150, '<g transform="scale(.72)">' + IC.target() + '</g>', 182.2, -2); p = at(7, 470, -30); a = G(p[0], p[1], '<g transform="scale(.8)">' + IC.dart() + '</g>'); tw(a, 'o', 183.0, 0.1, 0, 1); tw(a, 'x', 183.0, 0.34, 300, 0, 'out'); tw(a, 'y', 183.0, 0.34, -190, 0, 'out');
+T(200, 56, 'STAY OPEN-MINDED', 180.4, 2, 18); T(370, 116, 'THE RIGHT SOLUTION OVERALL', 183.4, -1, 17);
+wide(185.0, 5100, 1980, 6400, 1.6);
+endcard(185.6, 'Plan, analyse, synthesise,', 'RECOMMEND');
+done();
+</script></body></html>

@@ -97,10 +97,11 @@ node scripts/films/talk/render.js scripts/films/talk/<name>.html x <prefix> --st
   stop shows one idea with tape labels, number tiles, cut-out pictures and handwriting. Each
   stop is placed at the time of the subtitle cue it illustrates.
 - `talk/kit.js` holds what the films share: the stage, the pieces (tape, tiles, cut-outs,
-  sheets, arrows, figures, about seventy small drawings), the timeline, the camera, the caption
+  sheets, arrows, figures, about ninety small drawings), the timeline, the camera, the caption
   card and several backgrounds. A film page is a short script on top of it; the comment at the
   top of the kit shows the shape. Each film picks the world that suits its subject (a trail
-  map, a tape measure of time, a lab notebook, a worksheet that fills in), so the films differ
+  map, a tape measure of time, a lab notebook, a worksheet that fills in, a two-by-two that
+  sorts itself, a forest planted as a question mark), so the films differ
   in idea and match in finish. `talk/structured-problem-solving.html` predates the kit and is
   self-contained.
 - Keep the top-left corner free for the caption card and everything below about four fifths of

@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- The Map 3.2 · "The Problem Statement Worksheet": the picture for the recorded talk.
+     The whole film is one large worksheet. The camera starts on the empty sheet, visits the
+     problem box and then the five boxes beneath it as they are filled in, and comes back to
+     them when the talk explains what each is for. The last frame is the finished worksheet.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Problem Statement Worksheet · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 117.717, w: 5600, h: 2250, brand: 'THE MAP · LESSON 3.2', seed: 71 });
+field('dot', 60);
+var BX = [850, 1825, 2800, 3775, 4750], BN = ['CONTEXT', 'SCOPE', 'CONSTRAINTS', 'STAKEHOLDERS', 'SUCCESS'], n, k, a, b, c, p, q, ids;
+stops([[1000, 830], [2900, 830]].concat(BX.map(function (x) { return [x, 1600]; })));
+/* the worksheet itself: a header, the problem box, and five boxes under it */
+(function () {
+  var o = '<rect x="314" y="216" width="5000" height="1800" fill="#3C2D14" opacity=".2"/><rect x="300" y="200" width="5000" height="1800" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3"/>';
+  o += '<rect x="2480" y="270" width="150" height="150" fill="url(#dots)" stroke="' + INK + '" stroke-width="4"/>' + '<text x="2670" y="392" font-size="118" class="tile" fill="' + INK + '" letter-spacing=".04em">THE PROBLEM STATEMENT WORKSHEET</text>';
+  o += '<rect x="380" y="480" width="4840" height="700" fill="none" stroke="' + INK + '" stroke-width="4"/><rect x="380" y="480" width="330" height="60" fill="' + INK + '"/><text x="545" y="522" font-size="28" class="mono" text-anchor="middle" fill="' + CARD + '" letter-spacing=".14em">1 · THE PROBLEM</text>';
+  BX.forEach(function (x, i) { o += '<rect x="' + (x - 470) + '" y="1280" width="940" height="640" fill="none" stroke="' + INK + '" stroke-width="4"/><rect x="' + (x - 190) + '" y="1280" width="380" height="60" fill="' + INK + '"/><text x="' + x + '" y="1322" font-size="28" class="mono" text-anchor="middle" fill="' + CARD + '" letter-spacing=".14em">' + (i + 2) + ' · ' + BN[i] + '</text>'; });
+  bg(o);
+})();
+function txt(dx, dy, s, t, size, anchor) { var p = at(NOW, dx, dy); return fadeIn(G(p[0], p[1], tx(0, 0, s, size || 28, 'serif', { anchor: anchor || 'middle' })), t, 0.3); }
+function hop(n, t, hold) { go(n, t, 1, 0.8, hold); use(n); }
+
+/* 1 · an approach to make the definition of the problem as good as it can be (0:00 – 0:08) */
+wide(-1, 2800, 1100, 5500, 0); go(1, 0.9, 1, 1.9, 5); use(1);
+card('01', 0.3, 8.2, [[0.5, 'The Problem Statement'], [2.2, '*Worksheet.*'], [4.6, '~the best definition we can get']]);
+PR(-380, 40, 'b', 1.0, 2.6, -3); T(-380, 158, 'MARC · PARTNER', 3.0, -2, 18);
+H(190, -40, 'to make the definition of the problem', 4.6, 40, -2); H(200, 20, 'as good as it can be', 6.0, 46, -2); U(200, 46, 330, 6.8);
+
+/* 2 · it starts with: what is the problem we are trying to solve? Made SMART, clear, concise, and agreed (0:08 – 0:21) */
+go(2, 8.1, 1, 1.1, 11); use(2);
+card('02', 8.3, 21.2, [[8.5, 'It starts with:'], [9.6, '*what is the problem?*'], [12.6, '~made SMART'], [17.8, 'Everybody aligned.']]);
+txt(120, -130, 'What is the problem', 9.4, 58); a = at(2, 120, -90); fadeIn(G(a[0], a[1], mark(0, 0, 520, 24)), 10.2, 0.4); txt(120, -62, 'we are trying to solve?', 10.2, 58);
+['S', 'M', 'A', 'R', 'T'].forEach(function (l, k) { B(-60 + k * 76, 40, 60, 70, [INK, GOLD, CARD, INK, GOLD][k], 12.5 + k * 0.2, l, [-4, 3, -2, 4, -3][k], 44, 'tile'); });
+T(110, 130, 'CLEAR AND CONCISE', 15.2, -2, 20);
+C(480, 50, 190, 130, IC.people(3), 17.8, 3); [0, 1, 2].forEach(function (k) { TK(443 + k * 37, -20, 18.4 + k * 0.25, 9); }); T(480, 140, 'ALIGNED ON IT', 19.0, 2, 19);
+
+/* 3–7 · then: context, scope, constraints, stakeholders, and how success is measured (0:21 – 0:39) */
+card('03', 21.3, 39.2, [[21.5, 'Then five more boxes:'], [24.5, 'context, scope,'], [30.3, 'constraints, stakeholders,'], [35.8, 'and *success.*']]);
+[[3, 22.6, 24.4, ['What is the context', 'of the problem?'], IC.compass()], [4, 27.6, 28.5, ['What is the scope', 'of the solution set?'], IC.frame()], [5, 29.7, 30.4, ['What are the constraints', 'we need to solve for?'], IC.anchor()], [6, 31.6, 32.3, ['Who are all the', 'stakeholders?'], IC.people(3)], [7, 34.6, 35.7, ['How will we measure', 'success?'], IC.gauge()]].forEach(function (r) {
+  hop(r[0], r[1]); txt(40, -110, r[3][0], r[2], 40); txt(40, -60, r[3][1], r[2] + 0.5, 40); C(40, 60, 150, 130, r[4], r[2] + 0.9, r[0] % 2 ? -3 : 3);
+});
+
+/* the benefit: it drives alignment on a definition that is really nailed (0:39 – 0:50) */
+wide(39.2, 2800, 1100, 5500, 1.5);
+card('04', 39.3, 50.4, [[39.5, 'The benefit:'], [42.9, 'everyone *aligned*'], [47.9, '~on a definition that is nailed']]);
+thump(stamp(4380, 850, 'ALIGNED', -9, 150), 43.6);
+
+/* why these boxes? To align the people directly involved and the wider stakeholders (0:50 – 1:05) */
+hop(6, 51.4, 12);
+card('05', 50.5, 65.4, [[50.7, 'Why these boxes?'], [56.4, 'To *align* everyone:'], [58.6, 'the team, and beyond.']]);
+RG(40, 60, 110, 84, 58.2); T(-250, 150, 'DIRECTLY INVOLVED', 58.8, -2, 18);
+RG(40, 50, 330, 150, 61.6, 0.9); T(300, 160, 'THE WIDER STAKEHOLDERS', 62.2, 2, 18);
+
+/* to be creative: all the options, what is in scope, every source of insight (1:05 – 1:19) */
+hop(4, 65.2, 12);
+card('06', 65.5, 78.8, [[65.7, 'To be *creative:*'], [68.5, 'every option,'], [73.6, 'every source of insight.']]);
+C(-250, 40, 110, 124, '<g transform="scale(.82)">' + IC.lamp(66.4) + '</g>', 66.4, -4);
+T(-250, 140, 'ALL THE OPTIONS', 69.0, -2, 18); T(330, 20, 'WHAT IS IN SCOPE', 71.6, 2, 18); T(300, 150, 'ALL THE SOURCES OF INSIGHT', 74.6, -1, 18);
+
+/* and to be practical: success and constraints make structuring and prioritising more precise (1:19 – 1:37) */
+wide(79.0, 3775, 1560, 3100, 1.4);
+card('07', 79.3, 97.4, [[79.5, 'And to be *practical:*'], [82.8, 'success, constraints,'], [88.4, '~so the next steps are precise']]);
+a = thump(tape(3775, 1170, 'PRACTICAL', -2, 76), 80.4);
+var s1 = scrib(4750, 1600, 500, 350, 12), s2 = scrib(2800, 1600, 500, 350, 12); draw(s1, 83.0, 0.8); draw(s2, 85.8, 0.8);
+b = thump(tape(3250, 2075, 'MORE PRECISE STRUCTURING AND PRIORITISATION', -1, 40), 89.4);
+c = fadeIn(hand(4560, 2080, 'and so, more efficient', 70, -3), 94.4); outs([a, b, c, s1, s2], 97.0);
+
+/* so it broadens the solution set and, at the same time, keeps it practical (1:37 – 1:57) */
+wide(97.3, 2800, 1100, 5500, 1.6);
+card('08', 97.5, 114.6, [[97.7, 'It *broadens* the options'], [108.7, 'and keeps them *practical.*']]);
+draw(scrib(1825, 1600, 510, 360, 16), 99.4, 0.8); draw(scrib(3775, 1600, 510, 360, 16), 104.6, 0.8);
+thump(tape(2800, 1225, 'BROADEN', -3, 150), 100.0);
+thump(tape(3775, 1965, 'KEEP IT PRACTICAL', 2, 130), 109.2);
+draw(scrib(2800, 1600, 510, 360, 16), 112.7, 0.7); draw(scrib(4750, 1600, 510, 360, 16), 113.5, 0.7);
+endcard(114.5, 'The Problem Statement', 'WORKSHEET');
+done();
+</script></body></html>

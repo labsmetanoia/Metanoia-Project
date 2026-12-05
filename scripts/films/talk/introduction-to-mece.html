@@ -1,0 +1,105 @@
+<!doctype html>
+<!-- The Map 3.3 · "Introduction to MECE: no overlaps, no gaps": the picture for the recorded talk.
+     Told on a paved floor: a good issue tree is laid like paving, with no slab overlapping
+     another and no slab missing. Meals that overlap and a traffic light with a lamp missing
+     are the two counter-examples; a branch cut off too early is the last warning.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Introduction to MECE · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 181.12, w: 7900, h: 2500, brand: 'THE MAP · LESSON 3.3', seed: 101 });
+bricks(190, 95);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [6900, 700], [6900, 1800], [5400, 1800], [3900, 1800], [2400, 1800]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 9; n++) beacon(n, S[n][0] - 520, S[n][1] + 320, function (f) { return '<rect x="-150" y="-150" width="300" height="300" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><rect x="-136" y="-136" width="130" height="130" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/><rect x="6" y="-136" width="130" height="130" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="3"/><rect x="-136" y="6" width="130" height="130" fill="url(#hatch)" stroke="' + INK + '" stroke-width="3"/><rect x="6" y="6" width="130" height="130" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/>'; }, [-8, 5, -4, 8, -6, 4, -8, 6, -5][n - 1]);
+trail('<rect x="-20" y="-40" width="40" height="40" fill="url(#dots)"' + SK + ' transform="rotate(8)"/>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['NO  OVERLAPS', 2], ['NO  GAPS', 3], ['MECE', 4], ['NOT  MECE', 5], ['NOT  MECE', 6], ['TWO  TIPS', 7], ['NOT  TOO  EARLY', 8], ['KEEP  THE  BRANCH', 9]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function ring(dx, dy, r, fill, label, t, size) { var p = at(NOW, dx, dy); return pop(G(p[0], p[1], '<circle r="' + r + '" fill="' + (fill || 'none') + '" fill-opacity=".55" stroke="' + INK + '" stroke-width="4"/>' + (label ? tx(0, 7, label, size || 18, 'mono', { ls: '.1em' }) : '')), t, 0.5); }
+
+/* 1 · test and improve the issue tree with MECE: mutually exclusive, collectively exhaustive (0:00 – 0:12) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 10);
+card('01', 0.2, 12.4, [[0.4, 'Test your issue tree'], [4.4, 'with *MECE.*'], [9.2, '~mutually exclusive,'], [10.6, '~collectively exhaustive']]);
+PR(-430, 40, 'b', 1.0, 0.4, -3); T(-430, 158, 'MARC · PARTNER', 0.8, -2, 18);
+C(-60, -10, 190, 150, '<g transform="scale(1.3)">' + IC.minitree() + '</g>', 1.0, -3);
+N(300, -120, 'MECE', 96, 4.6);
+T(300, -10, 'MUTUALLY EXCLUSIVE', 9.4, -2, 20); T(300, 50, 'COLLECTIVELY EXHAUSTIVE', 10.8, 1, 20);
+H(300, 120, 'no overlaps, no gaps', 12.0, 38, -2);
+
+/* 2 · mutually exclusive: no overlap, an issue appears in only one branch of the tree (0:12 – 0:22) */
+arrive(2, 12.2, 9.5);
+card('02', 12.5, 22.7, [[12.7, 'No *overlaps,* no gaps.'], [16.9, '~each issue in one branch only']]);
+a = ring(-60, -30, 84, 'url(#hatch2)', '', 13.0); b = ring(50, -30, 84, 'url(#dots)', '', 13.3);
+move(a, 17.2, 1.0, -50, 0); move(b, 17.2, 1.0, 50, 0);
+c = T(-5, -150, 'AN OVERLAP', 13.8, -2, 19); out(c, 17.0); T(-5, 100, 'NO OVERLAPS', 18.4, -2, 22);
+q = tree(300, -40, 'ISSUE', ['', '', ''], 17.4, { bw: 110, gap: 62, rw: 100 });
+p = at(2, 495, -102); thump(G(p[0], p[1], '<rect x="-16" y="-16" width="32" height="32" fill="url(#dots)"' + SK + '/>', 6), 19.6);
+p = at(2, 495, 22); a = thump(G(p[0], p[1], '<rect x="-16" y="-16" width="32" height="32" fill="url(#dots)"' + SK + '/>', -5), 20.2); X(495, 22, 20.9, 22); out(a, 21.6);
+T(450, 110, 'ONE BRANCH ONLY', 20.6, 2, 18);
+
+/* 3 · collectively exhaustive: no gaps, every issue captured on the right-hand side of the tree (0:23 – 0:35) */
+arrive(3, 22.7, 11.5);
+card('03', 23.0, 35.2, [[23.2, 'No *gaps.*'], [27.0, '~everything on the tree'], [31.0, 'The whole scope, covered.']]);
+[0, 1, 2, 3, 4].forEach(function (k) { if (k === 3) { p = at(3, -60 + k * 96, -110); fadeIn(G(p[0], p[1], '<rect x="-44" y="-44" width="88" height="88" fill="none" stroke="' + INK + '" stroke-width="3" stroke-dasharray="8 7"/>'), 23.8, 0.3); a = G(p[0], p[1], '<rect x="-44" y="-44" width="88" height="88" fill="url(#dots)"' + SK + '/>'); tw(a, 'o', 26.6, 0.1, 0, 1); tw(a, 'y', 26.6, 0.5, -220, 0, 'out'); } else B(-60 + k * 96, -110, 88, 88, ['url(#hatch)', CARD, 'url(#hatch2)', '', 'url(#hatch)'][k], 23.4 + k * 0.15); });
+T(130, -20, 'NO GAPS', 27.4, -2, 22);
+q = tree(-40, 110, 'ISSUE', ['', '', '', ''], 28.0, { bw: 120, gap: 38, rw: 100, ts: [28.6, 29.0, 29.4, 29.8] });
+[0, 1, 2, 3].forEach(function (k) { TK(230, 56 + k * 38, 30.4 + k * 0.3, 9); });
+T(420, 110, 'FULLY CAPTURED', 31.6, 2, 18);
+
+/* 4 · an example of MECE: break profitability into revenue drivers and cost drivers (0:35 – 0:50) */
+arrive(4, 34.9, 15);
+card('04', 35.3, 50.4, [[35.5, 'What is MECE?'], [44.5, 'Profitability:'], [46.6, '*revenue* and *cost.*']]);
+T(40, -190, 'WHAT IS MECE', 36.2, -2, 19); TK(150, -190, 36.7, 13); T(370, -190, 'WHAT IS NOT MECE', 37.6, 2, 19); X(506, -190, 38.1, 15);
+H(-70, -90, 'say my problem is:', 40.6, 32, -3);
+tree(-40, -20, 'PROFITABILITY', ['REVENUE DRIVERS', 'COST DRIVERS'], 44.4, { gap: 120, bw: 230, ts: [46.6, 48.4], fill: ['url(#dots)', 'url(#hatch2)'], size: 17 });
+C(480, -80, 100, 90, '<g transform="scale(.7)">' + IC.coin() + '</g>', 47.2, 3); C(480, 40, 100, 90, '<g transform="scale(.66)">' + IC.scales() + '</g>', 49.0, -3);
+ST(250, 140, 'MECE', 49.4, -6, 30); TK(350, 140, 49.9, 16);
+
+/* 5 · not MECE: breakfast, lunch and meals overlap, so the list is not mutually exclusive (0:50 – 1:05) */
+arrive(5, 50.1, 14.5);
+card('05', 50.5, 65.3, [[50.7, 'Not MECE:'], [54.6, 'breakfast, lunch, *meals.*'], [59.0, '~an overlap: not exclusive']]);
+ring(250, -10, 190, 'url(#dots)', '', 57.6); T(250, -160, 'MEALS', 57.9, 2, 20);
+ring(160, 0, 84, CARD, 'BREAKFAST', 54.8, 15); ring(340, 0, 84, CARD, 'LUNCH', 55.8, 16);
+T(-90, -90, 'BREAKFAST', 54.6, -2, 19); T(-90, -30, 'LUNCH', 55.6, 2, 19); T(-90, 30, 'MEALS', 56.8, -1, 19);
+ST(-80, 130, 'NOT MECE', 60.2, -7, 26); H(260, -210, 'part of meals already', 61.4, 30, -2);
+
+/* 6 · a traffic light with only green and red is not collectively exhaustive: the yellow is missing (1:05 – 1:16) */
+arrive(6, 65.6, 10);
+card('06', 65.9, 76.4, [[66.1, 'A traffic light:'], [69.4, 'green and red...'], [71.6, '~and yellow? a gap']]);
+a = C(120, -10, 150, 260, '<g transform="translate(0,-10) scale(1.2)">' + IC.light([0, 2], 1) + '</g>', 66.4, -2); out(a, 74.0, 0.4);
+C(120, -10, 150, 260, '<g transform="translate(0,-10) scale(1.2)">' + IC.light([0, 1, 2]) + '</g>', 74.0, -2);
+T(310, -64, 'RED', 69.8, 2, 20); T(320, 42, 'GREEN', 69.4, -2, 20); p = at(6, 300, -10); a = fadeIn(hand(p[0], p[1], 'yellow?', 40, -3), 72.4);
+C(-90, 60, 110, 120, '<g transform="translate(0,6)">' + bust(0.5, false) + '</g>', 67.0, -4); H(-90, 150, 'my son', 67.4, 30, -3);
+T(390, 150, 'NOT COLLECTIVELY EXHAUSTIVE', 74.4, -1, 18);
+
+/* 7 · two tips: get as much input as possible, especially from experts; and iterate from an 80% answer (1:16 – 1:49) */
+arrive(7, 76.1, 32);
+card('07', 76.5, 109.4, [[76.7, 'Two tips.'], [80.8, 'One: ask the *experts.*'], [90.8, 'Two: *iterate.*'], [100.2, '~80% now, not perfect later']]);
+N(-150, -180, '1', 70, 80.8);
+C(40, -40, 280, 170, '<g transform="translate(0,12)">' + crowd(4, 0.5, 1) + '</g>', 81.6, -2); T(40, 70, 'AS MUCH INPUT AS POSSIBLE', 82.4, -2, 18);
+C(40, -150, 80, 86, '<g transform="scale(.58)">' + IC.lamp(85.2) + '</g>', 85.2, 3); H(40, 124, 'collective wisdom beats one person', 86.0, 28, -2);
+N(280, -180, '2', 70, 90.8);
+C(430, -40, 170, 170, '<g transform="scale(1.3)">' + IC.loop() + '</g>' + tx(0, 12, '80%', 34, 'tile'), 91.6, 3); T(430, 70, 'AN ITERATIVE PROCESS', 92.6, 2, 18);
+H(430, 124, 'test and iterate as you go', 101.4, 28, -2); T(250, 170, 'DO NOT OVER-INVEST UP FRONT', 104.0, -1, 18);
+
+/* 8 · then prioritise, in the right sequence: the trap is cutting branches too early, before everything is laid out (1:49 – 2:18) */
+arrive(8, 109.1, 28.5);
+card('08', 109.4, 138.6, [[109.6, 'Then: *prioritise.*'], [118.4, 'The trap: cutting too early.'], [124.6, '~lay it all out first']]);
+q = tree(-60, -10, 'THE PROBLEM', ['ISSUE A', 'ISSUE B', 'ISSUE C', 'ISSUE D'], 110.0, { gap: 76, bw: 170 });
+a = C(350, 104, 110, 100, '<g transform="scale(.8) rotate(180)">' + IC.scissors() + '</g>', 118.6, 4); b = ST(480, 40, 'TOO EARLY', 120.2, -8, 24); outs([a, b], 124.2);
+T(60, -180, 'ALL THE ISSUES, LAID OUT', 125.0, -1, 18);
+B(330, -124, 40, 44, INK, 129.2, '1', 0, 26, 'tile'); B(330, -48, 40, 44, GOLD, 130.0, '2', 0, 26, 'tile'); T(470, -86, 'TACKLE FIRST', 130.8, 2, 18);
+tw(q.br[3], 'o', 134.0, 0.5, null, 0.3); T(430, 104, 'MAY NOT APPLY', 134.6, -2, 18);
+
+/* 9 · prioritising too early narrows the scope: growing revenue is price, volume, and also acquisition, even if it ends up off the table (2:18 – 3:01) */
+arrive(9, 138.3, 38);
+card('09', 138.7, 177.5, [[138.9, 'An example: *grow revenue.*'], [152.0, 'Price. Volume.'], [158.4, 'And *acquisition?*'], [170.4, '~leave it on the tree']]);
+T(190, -180, 'THE SCOPE OF THE SOLUTION SET', 142.0, -1, 18);
+q = tree(-60, -20, 'GROW REVENUE', ['PRICE', 'VOLUME', 'ACQUISITION'], 149.9, { gap: 90, bw: 190, ts: [152.0, 154.0, 158.4], fill: [CARD, CARD, 'url(#dots)'], size: 17 });
+H(450, -20, 'selling more widgets', 155.4, 28, -3);
+C(420, 100, 150, 90, '<g transform="translate(-30,0) scale(.6)">' + IC.building() + '</g><g transform="translate(30,0) scale(.6)">' + IC.building() + '</g>' + tx(0, 12, '+', 30, 'tile'), 160.0, 3);
+a = ST(240, 150, 'OFF THE TABLE?', 165.0, -6, 22); H(480, 172, 'budget constraints', 166.6, 28, -2); out(a, 170.0);
+RG(250, 70, 130, 40, 170.4); T(60, 150, 'DO NOT DEFINE THE SCOPE TOO NARROWLY', 172.6, -1, 18);
+wide(177.4, 3900, 1250, 8300, 1.8);
+endcard(178.3, 'No overlaps,', 'NO GAPS');
+done();
+</script></body></html>

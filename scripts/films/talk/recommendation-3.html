@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- The Map 3.3 · "Developing work plans: from issue tree to burden of proof": the picture for the
+     recorded talk. The first half is one long work-plan table, filled in a column at a time
+     from the ends of an issue tree. The second half is a high-jump bar: the burden of proof,
+     which you need to know the height of before you start jumping.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Developing work plans · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 145.963, w: 8200, h: 2800, brand: 'THE MAP · LESSON 3.3', seed: 139 });
+grid(50, 4);
+var COL = ['ISSUE', 'HYPOTHESIS', 'RATIONALE', 'ANALYSIS', 'SOURCE OF INSIGHT', 'TIMING', 'OWNER'], CX = COL.map(function (c, k) { return 2300 + 800 * k; }), n, k, a, b, c, p, q, ids;
+stops([[900, 770]].concat(CX.map(function (x) { return [x, 770]; })).concat([[6300, 2100], [4900, 2100], [3500, 2100]]));
+/* the work-plan table */
+(function () { var o = '<rect x="1914" y="416" width="5600" height="880" fill="#3C2D14" opacity=".18"/><rect x="1900" y="400" width="5600" height="880" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/>'; COL.forEach(function (c, k) { o += '<rect x="' + (CX[k] - 400) + '" y="400" width="800" height="100" fill="' + (k % 2 ? '#2B2823' : INK) + '"/><text x="' + CX[k] + '" y="464" font-size="34" class="mono" text-anchor="middle" fill="' + CARD + '" letter-spacing=".14em">' + c + '</text>'; if (k) o += '<line x1="' + (CX[k] - 400) + '" y1="500" x2="' + (CX[k] - 400) + '" y2="1280" stroke="' + INK + '" stroke-width="3"/>'; }); o += '<path d="M1900 760H7500M1900 1020H7500" stroke="' + INK + '" stroke-width="3"/>'; bg(o); })();
+function col(k, t, hold) { go(k + 2, t, 1, 0.8, hold); use(k + 2); }
+function cell(row, inner, label, t, w) { C(0, row ? 120 : -140, w || 150, 130, inner, t, row ? 3 : -3); if (label) T(0, row ? 216 : -44, label, t + 0.4, row ? 1 : -1, 18); }
+function jump(dx, dy, h, t, label) { var p = at(NOW, dx, dy); pop(G(p[0], p[1], '<rect x="-150" y="' + (-h - 60) + '" width="12" height="' + (h + 60) + '" fill="' + INK + '"/><rect x="138" y="' + (-h - 60) + '" width="12" height="' + (h + 60) + '" fill="' + INK + '"/><rect x="-190" y="-6" width="90" height="12" fill="' + INK + '"/><rect x="100" y="-6" width="90" height="12" fill="' + INK + '"/>'), t); var id = G(p[0], p[1] - h, '<rect x="-160" y="-7" width="320" height="14" fill="url(#dots)" stroke="' + INK + '" stroke-width="3"/>'); thump(id, t + 0.4); if (label) T(dx, dy - h - 50, label, t + 0.8, -2, 19); return id; }
+function pile(dx, dy, n, t, dt) { var ids = []; for (var k = 0; k < n; k++) ids.push(B(dx + [0, 6, -5, 4, -6, 3, -4, 5][k % 8], dy - k * 22, 120, 18, k % 3 ? CARD : 'url(#hatch2)', t + k * (dt || 0.5), null, [2, -3, 3, -2][k % 4])); return ids; }
+
+/* 1 · work planning: how you will actually conduct the analysis; which analyses, in what order, and who does them (0:00 – 0:17) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 15);
+card('01', 2.6, 17.3, [[2.9, '*Work planning:*'], [7.9, 'which analyses,'], [13.8, 'in what order, by whom.']]);
+PR(-430, 40, 'c', 1.0, 2.7, -3); T(-430, 158, 'INGRID · PARTNER', 3.1, -2, 18);
+[0, 1, 2].forEach(function (k) { C(0 + k * 200, -40, 120, 140, IC.doc(4), 8.0 + k * 0.6, [-3, 2, -2][k]); B(-44 + k * 200, -96, 36, 40, k % 2 ? GOLD : INK, 13.8 + k * 0.4, String(k + 1), 0, 24, 'tile'); if (k) A(-130 + k * 200, -40, -72 + k * 200, -40, 14.2 + k * 0.4, 0.3); C(0 + k * 200, 110, 80, 76, '<g transform="translate(0,6)">' + bust(0.4, k === 1) + '</g>', 15.6 + k * 0.3, [3, -3, 2][k]); });
+T(200, -170, 'THE SPECIFIC ANALYSES', 9.6, -1, 19);
+
+/* link the issue tree to the work plan: each end node gets a hypothesis, a rationale, an analysis and a source of insight (0:17 – 1:00) */
+col(0, 17.6, 10);
+card('02', 17.8, 60.2, [[18.0, 'Link the *issue tree*'], [20.4, 'to the work plan.'], [29.8, '~hypothesis, rationale,'], [41.6, '~analysis, source of insight']]);
+q = tree(-560, 0, 'TREE', ['', ''], 18.4, { gap: 260, bw: 70, rw: 90, ts: [19.4, 19.8] });
+A(-330, -130, -150, -138, 24.0, 0.5); A(-330, 130, -150, 122, 24.4, 0.5);
+B(0, -140, 300, 90, 'url(#dots)', 24.6, 'END NODE A', -2, 22); B(0, 120, 300, 90, 'url(#dots)', 25.0, 'END NODE B', 2, 22);
+col(1, 29.5); cell(0, '<g transform="scale(.8)">' + IC.lamp(30.4) + '</g>', 'WHAT IS THE HYPOTHESIS?', 30.2); cell(1, '<g transform="scale(.8)">' + IC.lamp() + '</g>', null, 31.0);
+col(2, 34.3); cell(0, '<g transform="scale(.74)">' + IC.scales() + '</g>', 'WHY TRUE, OR NOT TRUE?', 35.0, 190); cell(1, '<g transform="scale(.74)">' + IC.scales() + '</g>', null, 35.8, 190);
+col(3, 41.2); cell(0, '<g transform="scale(.8)">' + IC.bars() + '</g>', 'THE ANALYSIS TO CONFIRM IT', 41.8); cell(1, '<g transform="scale(.8)">' + IC.bars() + '</g>', null, 42.5);
+col(4, 44.6); cell(0, '<g transform="translate(-34,0) scale(.6)">' + IC.pie(0.3) + '</g><g transform="translate(38,0) scale(.6)">' + IC.bubble() + '</g>', 'QUANTITATIVE OR QUALITATIVE DATA', 45.4, 200); cell(1, '<g transform="translate(-34,0) scale(.6)">' + IC.pie(0.6) + '</g><g transform="translate(38,0) scale(.6)">' + IC.bubble() + '</g>', null, 46.2, 200);
+/* the chain read backwards: the source feeds the analysis, which supports the rationale, which proves or refutes the hypothesis and resolves the issue */
+wide(50.6, 3900, 800, 4500, 1.4);
+[4, 3, 2, 1].forEach(function (k, j) { draw(arrow(CX[k] - 150, 630, CX[k - 1] + 170, 630, -70, 12), 52.0 + j * 1.4, 0.7); });
+thump(tape(4700, 320, 'PROVES OR REFUTES THE HYPOTHESIS', -1, 52), 56.0); draw(tick(2060, 600, 60, 20), 58.4, 0.5);
+
+/* then the timing, who does each analysis, and the interdependencies between them (1:00 – 1:17) */
+[61.4, 62.8, 64.6, 66.0].forEach(function (t, j) { draw(tick(CX[j + 1] - 20, 1150, 56, 18), t, 0.5); });
+col(5, 67.7, 3.2);
+card('03', 60.8, 77.2, [[61.0, 'All of that listed?'], [68.8, 'Then: *timing,*'], [71.9, 'owners,'], [73.8, 'interdependencies.']]);
+cell(0, '<g transform="scale(.84)">' + IC.calendar() + '</g>', null, 68.8); cell(1, '<g transform="scale(.84)">' + IC.calendar() + '</g>', null, 69.4); H(0, -30, 'when?', 69.8, 40, -3);
+col(6, 71.4, 5);
+cell(0, '<g transform="translate(0,8)">' + bust(0.6, 'a') + '</g>', null, 72.0); cell(1, '<g transform="translate(0,8)">' + bust(0.6, 'b') + '</g>', null, 72.5); H(0, -30, 'who?', 72.8, 40, -3);
+draw(arrow(CX[5] + 110, 670, CX[5] + 110, 850, 60, 6), 74.0, 0.6); draw(arrow(CX[6] - 130, 850, CX[6] - 130, 680, 60, 6), 74.8, 0.6); T(-400, 216, 'THE INTERDEPENDENCIES', 75.2, -1, 19);
+
+/* the key: the burden of proof for the hypothesis; one way to go wrong is not being clear what it is (1:17 – 1:34) */
+go(9, 77.3, 1, 1.5, 15); use(9);
+card('04', 77.7, 94.4, [[77.9, 'The key: the'], [79.4, '*burden of proof.*'], [89.8, '~be clear what it is']]);
+jump(200, 170, 190, 79.4, 'THE BURDEN OF PROOF');
+T(200, -170, 'HOW THE PROCESS GOES AWRY', 84.6, -1, 18);
+C(-120, 40, 110, 110, '<g transform="scale(.74)">' + IC.question() + '</g>', 89.8, -4); H(-140, 130, 'how high is the bar?', 90.6, 32, -3);
+
+/* people spend time and energy on analysis, and the decision-maker says "that's not good enough": know what the bar is (1:34 – 1:57) */
+go(10, 94.1, 1, 1.2, 22); use(10);
+card('05', 94.4, 117.7, [[94.6, 'A lot of analysis,'], [104.6, 'then: *“not good enough.”*'], [110.7, '~know where the bar is']]);
+pile(40, 160, 7, 96.0, 0.9); T(40, -30, 'TIME AND ENERGY', 100.0, -2, 18);
+jump(40, 170, 250, 108.0);
+PR(410, 70, true, 0.95, 103.4, 3); T(410, 170, 'THE KEY DECISION-MAKER', 103.8, 2, 17); SP(400, -70, "That's not good enough.", 104.8, 22, -2, GOLD);
+T(-170, -130, 'KNOW WHAT THE BAR IS', 111.4, -2, 19);
+
+/* some people will not change their mind whatever the data, better known on day one; or the bar is lower than you think and you over-prove (1:58 – 2:25) */
+go(11, 117.7, 1, 1.2, 24); use(11);
+card('06', 118.0, 142.9, [[118.2, "Some minds won't change."], [127.9, '~know it on day one'], [132.3, 'Or the bar is *lower:*'], [137.0, '~no need to over-prove']]);
+ids = grab(function () { PR(120, 30, true, 0.9, 118.6, -3); pile(-80, 120, 8, 119.2, 0.5); C(260, -60, 100, 100, '<g transform="scale(.7)">' + IC.shield() + '</g>', 123.0, 4); T(150, 150, 'NO MATTER HOW MUCH DATA', 124.0, -1, 18);
+  C(420, -40, 110, 120, '<g transform="scale(.82)">' + IC.calendar('1') + '</g>', 128.0, 3); T(420, 50, 'DAY ONE', 128.4, 2, 19); H(430, 110, 'not two months in', 129.6, 30, -3); }); outs(ids, 131.8);
+jump(60, 170, 70, 132.4, null); T(60, 20, 'A LOWER BAR', 133.2, -2, 19); pile(360, 160, 9, 136.8, 0.45); T(360, -80, 'MORE PRECISE THAN YOU NEED', 140.6, 2, 18);
+wide(142.8, 4700, 840, 5900, 1.4);
+endcard(143.5, 'From issue tree to', 'WORK PLAN');
+done();
+</script></body></html>
