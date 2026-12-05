@@ -1,0 +1,114 @@
+<!doctype html>
+<!-- The Map 3.1 · "Hallmarks of great problem solving": the picture for the recorded talk.
+     Told on a workshop board of squared paper: each stop adds a piece to a jigsaw, because the
+     talk is about getting the most out of everybody rather than one person carrying the load.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Hallmarks of great problem solving · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 140.78, w: 6500, h: 2500, brand: 'THE MAP · LESSON 3.1', seed: 7 });
+grid();
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1750], [3900, 1750], [2400, 1750]]);
+var n, k, a, b, c, g, p, ids;
+for (n = 1; n <= 7; n++) beacon(n, S[n][0] - 520, S[n][1] + 345, function (f) { return '<path d="M-166 -101h101a55 55 0 1 1 101 0h101v101a55 55 0 1 0 0 101v101h-303z" fill="' + f + '" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/>'; }, [-8, 5, -4, 9, -6, 4, -9][n - 1]);
+trail(IC.plane());
+[['THE  OKAY  AND  THE  GREAT', 2], ['ONE  PAIR  OF  HANDS', 3], ['EVERY  PAIR  OF  HANDS', 4], ['ON  ONE  SHEET', 5], ['THE  ECHO', 6]].forEach(function (l) { place(l[0], S[l[1]][0] + 170, S[l[1]][1] - 316); });
+rose(S[1][0] + 500, S[1][1] + 270); rose(S[4][0] + 500, S[4][1] + 275); rose(1150, 1750, 90);
+
+/* 1 · title; the speaker; problem solving is a core element of leadership; what does great look like? (0:00 – 0:16) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 13);
+a = SH(120, -30, 660, 230, kick(-302, -80, 'LESSON FILM') + tx(0, -8, 'Hallmarks of great', 50, 'serif') + mark(0, 46, 400, 22) + tx(0, 62, 'problem solving', 56, 'serif'), 0.3, -1.5); out(a, 2.6);
+card('01', 2.7, 16.4, [[2.9, '*Ingrid,*'], [3.9, 'partner, DC office.'], [13.6, 'What does *great*'], [14.9, 'look like?']]);
+PR(-190, 20, 'c', 1.25, 2.9, -3); T(-190, 160, 'INGRID', 3.3, -2, 20);
+GG(40, -150, pinD(), 4.3); T(140, -180, 'DC OFFICE', 4.6, 3);
+ids = grab(function () {
+  T(250, -70, 'PROBLEM SOLVING', 6.2, -2, 22);
+  H(250, -10, 'the process by which we make decisions', 7.6, 32, -2);
+  A(250, 14, 250, 62, 10.2, 0.4);
+  ST(250, 110, 'A CORE ELEMENT OF LEADERSHIP', 10.8, -3, 20);
+}); outs(ids, 13.2);
+N(250, -30, 'GREAT?', 92, 14.2);
+
+/* 2 · okay gets an answer, not the best one; the difference is the collective power of the group (0:17 – 0:35) */
+arrive(2, 16.7, 16.5);
+card('02', 17.0, 35.6, [[17.2, 'Okay gets *an* answer.'], [24.6, 'Not the *best* answer.'], [28.2, 'The difference:'], [31.0, '~the whole group']]);
+ids = grab(function () {
+  T(-40, -150, 'OKAY', 17.6, -3, 24, INK);
+  C(-40, -5, 210, 210, IC.target(), 18.2, -2);
+  p = at(2, -40, -5); a = G(p[0] + 30, p[1] - 22, IC.dart()); tw(a, 'o', 19.4, 0.1, 0, 1); tw(a, 'x', 19.4, 0.34, 300, 0, 'out'); tw(a, 'y', 19.4, 0.34, -190, 0, 'out');
+  T(-40, 122, 'AN ANSWER', 19.9, -2);
+  H(-40, 168, 'reasonably good, even', 22.6, 32, -2);
+}); outs(ids, 27.5);
+T(350, -150, 'GREAT', 24.6, 3, 24);
+C(350, -5, 210, 210, IC.target(), 25.0, 3);
+p = at(2, 350, -5); a = G(p[0], p[1], IC.dart()); tw(a, 'o', 25.7, 0.1, 0, 1); tw(a, 'x', 25.7, 0.34, 300, 0, 'out'); tw(a, 'y', 25.7, 0.34, -190, 0, 'out');
+T(350, 122, 'THE BEST ANSWER', 26.3, 2);
+C(-60, -20, 330, 190, '<g transform="translate(0,14)">' + crowd(4, 0.6) + '</g>', 28.4, -2);
+T(-40, 105, 'THE COLLECTIVE POWER OF THE GROUP', 31.0, -2, 18);
+A(112, -20, 236, -12, 32.8, 0.6);
+
+/* 3 · one person, often the leader, takes a disproportionate share and imposes their own view (0:36 – 0:54) */
+arrive(3, 35.8, 17);
+card('03', 36.2, 54.6, [[36.5, 'One person,'], [38.6, 'often the *leader,*'], [43.8, 'carries *too much.*'], [48.2, '~their view, their way']]);
+PR(-60, 50, true, 1.05, 36.6, -3); T(-60, 162, 'THE LEADER', 39.0, -2);
+[0, 1, 2, 3, 4, 5].forEach(function (k) { B(120 + [0, 8, -6, 10, -4, 6][k], 118 - k * 50, 110, 46, ['url(#hatch)', 'url(#dots)', CARD, 'url(#hatch2)', 'url(#dots)', 'url(#hatch)'][k], 40.2 + k * 0.62, null, [2, -3, 4, -5, 3, -6][k]); });
+ids = grab(function () { C(410, 60, 250, 130, IC.people(3), 37.4, 3); H(410, 150, 'the rest of the group', 41.0, 32, -2); }); outs(ids, 47.4);
+a = T(370, -110, 'A DISPROPORTIONATE SHARE', 44.2, -2, 18); out(a, 47.4);
+C(410, 40, 190, 150, '<g transform="scale(1.3)">' + IC.minitree() + '</g>', 48.3, 3);
+T(300, 150, 'THE STRUCTURE', 49.6, -2, 18); T(480, 150, 'THE ANALYSIS', 51.6, 2, 18);
+ST(400, -110, 'THEIR OWN VIEW', 50.4, -6, 24);
+
+/* 4 · the great examples get the most out of everybody; the trick is knowing how (0:54 – 1:06) */
+arrive(4, 54.4, 9.5);
+card('04', 54.8, 66.3, [[55.0, 'Great: the most'], [57.2, 'out of *everybody.*'], [61.0, '~the trick: knowing how']]);
+['a', 'b', 'c', false].forEach(function (v, k) {
+  PR(-150 + k * 200, 105, v, 0.66, 55.3 + k * 0.25, [-3, 2, -2, 3][k]);
+  var q = at(4, 150 + (k % 2 ? 31 : -31), -160 + (k > 1 ? 31 : -31)), id = G(q[0], q[1], '<rect x="-29" y="-29" width="58" height="58" fill="' + ['url(#dots)', 'url(#hatch)', CARD, 'url(#dark)'][k] + '" stroke="' + INK + '" stroke-width="3"/>'), ox = (-150 + k * 200) - (150 + (k % 2 ? 31 : -31)), oy = 150 - (k > 1 ? 31 : -31);
+  tw(id, 'o', 56.2 + k * 0.25, 0.15, 0, 1); tw(id, 'x', 56.2, 0.01, ox, ox); tw(id, 'y', 56.2, 0.01, oy, oy); tw(id, 'r', 56.2, 0.01, [14, -10, 8, -16][k], [14, -10, 8, -16][k]);
+  tw(id, 'x', 58.0 + k * 0.18, 0.8, null, 0, 'inout'); tw(id, 'y', 58.0 + k * 0.18, 0.8, null, 0, 'inout'); tw(id, 'r', 58.0 + k * 0.18, 0.8, null, 0, 'inout');
+});
+RG(150, -160, 96, 84, 59.4);
+T(180, -40, 'THE MOST OUT OF EVERYBODY', 59.9, -2, 18);
+H(430, -150, 'as a leader:', 61.2, 36, -3); H(440, -110, 'understand how', 62.4, 36, -3);
+
+/* 5 · with a number of people, formalise it on a sheet of paper so everybody can agree and align (1:06 – 1:33) */
+arrive(5, 66.1, 25);
+card('05', 66.5, 93.1, [[66.8, 'Many people?'], [72.2, 'Put it on *paper.*'], [85.0, '~so everybody can agree']]);
+C(-390, 40, 300, 210, IC.table(3), 67.0, -2); T(-390, 160, 'A NUMBER OF PEOPLE', 68.4, -2, 18);
+SH(200, -20, 590, 372, kick(-266, -146, 'ONE SHEET OF PAPER'), 72.0, 1);
+[[77.3, 'What is our problem?'], [79.2, 'What are the constraints?'], [80.9, 'Who are the stakeholders to align?'], [84.6, 'How are we structuring the problem?']].forEach(function (r, k) {
+  var q = at(5, -50, -100 + k * 56); fadeIn(G(q[0], q[1], '<rect x="-30" y="-17" width="18" height="18" fill="none" stroke="' + INK + '" stroke-width="2.5"/>' + tx(4, 0, r[1], 28, 'serif', { anchor: 'start' })), r[0], 0.3);
+  TK(-70, -110 + k * 56, 88.6 + k * 0.4, 9);
+});
+ST(390, 126, 'ALIGNED', 90.6, -8, 26);
+
+/* 6 · everybody saying the same things? push the thinking: red team and blue team, a devil's advocate (1:33 – 2:02) */
+arrive(6, 92.9, 28);
+card('06', 93.3, 122.3, [[93.6, 'Everybody says'], [95.6, 'the *same* thing?'], [102.0, '*Push* the thinking.'], [114.4, "~a devil's advocate"]]);
+var fig = [], bub = [];
+[false, false, false, false].forEach(function (v, k) { fig.push(PR(-150 + k * 200, 75, v, 0.66, 93.6 + k * 0.2, [-3, 2, -2, 3][k])); bub.push(C(-150 + k * 200, -45, 110, 96, '<g transform="scale(.8)">' + IC.bubble() + '</g>', 94.4 + k * 0.35, [3, -2, 2, -3][k])); });
+a = T(150, -150, 'SAYING THE SAME THINGS', 96.2, -2, 19); b = H(150, 168, 'it may even be the right answer', 98.8, 32, -2);
+outs([a, b], 101.2); outs(bub, 107.6);
+c = T(150, -150, 'PUSH THAT THINKING', 102.4, 2, 22); out(c, 107.8);
+fig.forEach(function (id, k) { move(id, 108.2, 0.7, k < 2 ? -40 : 40, 0); });
+ids = grab(function () { T(-90, -70, 'RED TEAM', 109.4, -3, 22, INK); T(390, -70, 'BLUE TEAM', 110.6, 3, 22); N(150, 60, 'VS', 60, 111.4); }); outs(ids, 113.9);
+SP(330, -70, 'I have to disagree', 116.2, 26, -2, GOLD);
+T(290, 160, "A DEVIL'S ADVOCATE", 115.0, -2, 19); H(-140, -60, 'even yourself', 116.9, 34, -4);
+H(100, -160, 'is it the right, the best answer?', 119.2, 32, -2);
+
+/* 7 · a collaborative leader gets the best answer quickly, and everybody bought into it (2:02 – 2:20) */
+arrive(7, 122.0, 13);
+card('07', 122.4, 137.0, [[122.8, '*Collaborative* leaders'], [126.0, 'get the best answer,'], [132.6, 'and *everyone* behind it.']]);
+N(-150, -180, '1', 80, 124.6);
+C(-60, -10, 190, 190, '<g transform="scale(.9)">' + IC.target() + '</g>', 125.2, -2); p = at(7, -60, -10); a = G(p[0], p[1], IC.dart()); tw(a, 'o', 125.9, 0.1, 0, 1); tw(a, 'x', 125.9, 0.34, 300, 0, 'out'); tw(a, 'y', 125.9, 0.34, -190, 0, 'out');
+T(-60, 112, 'THE BEST ANSWER', 126.5, -2, 19);
+C(110, -140, 110, 120, '<g transform="scale(.8)">' + IC.stopwatch(129.6, 220) + '</g>', 129.6, 4); H(120, 160, 'as quickly as possible', 130.4, 32, -2);
+N(250, -180, '2', 80, 132.5);
+C(410, -10, 300, 180, '<g transform="translate(0,14)">' + crowd(4, 0.56) + '</g>', 133.2, 2);
+[0, 1, 2, 3].forEach(function (k) { TK(410 + (k - 1.5) * 49, -84 + (k % 2 ? -4 : 2), 134.6 + k * 0.25, 9); });
+T(410, 112, 'EVERYBODY BOUGHT IN', 135.6, 2, 19);
+/* the whole board, every piece in place */
+wide(137.0, 3250, 1230, 6700, 2.0);
+endcard(138.5, 'The power of the', 'GROUP');
+done();
+</script></body></html>

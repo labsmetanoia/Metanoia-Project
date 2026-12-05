@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- The Map 3.1 · "Multiple approaches to problem solving": the picture for the recorded talk.
+     Told as a trail map: one mountain, five ways up. The five approaches are five trails to the
+     same summit, two trails can join, and the ground they share is the five common
+     characteristics. Sound and subtitles are the recording's own; every stop sits at its cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Multiple approaches to problem solving · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 98.432, w: 7900, h: 2300, brand: 'THE MAP · LESSON 3.1', seed: 31 });
+field('dot', 58);
+stops([[900, 1150], [2400, 1150], [3900, 1150], [5400, 1150], [6900, 1150]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 5; n++) { isle(S[n][0] + 620, S[n][1] - 356, 128 + 10 * Math.sin(n * 1.7), n * 0.7 + 2); beacon(n, S[n][0] - 520, S[n][1] + 300, function (f) { return '<path d="M-170 120 L0 -110 L170 120Z" fill="' + f + '" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/><path d="M0 -110 L-34 120 H34Z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3" stroke-linejoin="round"/><path d="M0 -110 V-150" stroke="' + INK + '" stroke-width="4"/>'; }); }
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['IT  DEPENDS', 2], ['FIVE  WAYS  UP', 3], ['TWO  TRAILS,  ONE  SUMMIT', 4], ['COMMON  GROUND', 5]].forEach(function (l) { place(l[0], S[l[1]][0] + 150, S[l[1]][1] - 316); });
+rose(S[1][0] + 500, S[1][1] + 275); rose(S[4][0] + 500, S[4][1] + 275);
+
+/* 1 · the benefits of a structured approach (0:00 – 0:14) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 11.5);
+card('01', 0.3, 14.6, [[0.5, 'A *structured* approach'], [3.0, 'pays off.'], [13.0, '~and many other benefits']]);
+PR(-440, 40, 'a', 1.0, 0.4, -3); T(-440, 158, 'EMILY · PARTNER', 0.8, -2, 18);
+[[6.8, 'YOU SAVE MORE TIME', IC.hourglass()], [9.0, 'MORE DELIBERATE ABOUT YOUR APPROACH', IC.signpost()], [11.4, 'YOU KNOW WHERE YOU ARE IN THE PROCESS', '<g transform="translate(0,30)">' + pinD() + '</g>']].forEach(function (r, k) {
+  C(-170, -80 + k * 104, 92, 96, '<g transform="scale(.7)">' + r[2] + '</g>', r[0], [-4, 3, -3][k]);
+  T(-104 + tapeW(r[1], 18) / 2, -80 + k * 104, r[1], r[0] + 0.35, [1, -1, 1][k], 18);
+});
+
+/* 2 · always the same approach? No: it varies with the context (0:14 – 0:32) */
+arrive(2, 14.6, 15.5);
+card('02', 15.0, 32.0, [[15.1, 'Always the *same*'], [16.8, 'approach?'], [19.8, '~no: it depends on context']]);
+PR(-480, 70, 'a', 0.8, 14.9, -3); PR(-300, 70, 'b', 0.8, 15.0, 3); T(-300, 162, 'MARC · PARTNER', 19.6, 2, 18);
+SP(-400, -66, 'always the same?', 15.5, 24, -2);
+ST(180, -150, 'IT VARIES WITH THE CONTEXT', 20.0, -3, 22);
+T(0, -30, 'A NEW PRODUCT', 23.5, -2, 20); A(108, -30, 190, -30, 25.4, 0.4); C(250, -30, 100, 104, '<g transform="scale(.74)">' + IC.lamp(25.8) + '</g>', 25.8, 3); T(424, -30, 'DESIGN THINKING', 26.4, 2, 18);
+T(0, 92, 'A LOT OF DATA', 28.2, 2, 20); A(108, 92, 190, 92, 29.4, 0.4); C(250, 92, 100, 104, '<g transform="scale(.74)">' + IC.bars() + '</g>', 29.8, -3); T(424, 92, 'ADVANCED ANALYTICS', 30.3, -2, 18);
+
+/* 3 · five approaches, five trails to one summit; hypothesis-led is the one this course details (0:32 – 0:55) */
+arrive(3, 31.7, 22);
+card('03', 32.1, 55.3, [[32.3, '*Five* approaches.'], [38.0, '~this course: hypothesis-led'], [49.8, 'One may fit *better.*']]);
+GG(-40, 20, '<path d="M-270 150 L-70 -180 L10 -70 L70 -140 L250 150Z" fill="url(#hatch)" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/><path d="M-70 -180 L-114 -108 L-84 -124 L-60 -96 L-36 -118 L-24 -117Z" fill="' + CARD + '"' + SK + '/><path d="M70 -140 L44 -104 L66 -112 L84 -96 L98 -95Z" fill="' + CARD + '"' + SK + '/><line x1="-70" y1="-180" x2="-70" y2="-240" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/><path d="M-70 -240h48l-11 14 11 14h-48z" fill="url(#dots)"' + SK + '/>', 32.4);
+p = S[3];
+[[37.0, 'HYPOTHESIS-LED', -280, -250, -40], [42.8, 'DOMAIN-IP-LED', -170, -190, 10], [45.0, 'ADVANCED ANALYTICS', -60, -80, 0], [47.5, 'DESIGN THINKING', 50, 0, -20], [49.0, 'ENGINEERING', 160, 90, -30]].forEach(function (r, k) {
+  draw(route('M' + (p[0] + r[2]) + ' ' + (p[1] + 150) + ' Q' + (p[0] + r[3]) + ' ' + (p[1] + r[4]) + ' ' + (p[0] - 110) + ' ' + (p[1] - 150), 6, CARD, '12 9'), r[0], 1.2);
+  B(r[2], 150, 36, 40, k % 2 ? GOLD : INK, r[0] - 0.2, String(k + 1), 0, 24, 'tile');
+  B(292, -146 + k * 66, 36, 40, k % 2 ? GOLD : INK, r[0] + 0.3, String(k + 1), 0, 24, 'tile');
+  T(322 + tapeW(r[1], 18) / 2, -146 + k * 66, r[1], r[0] + 0.5, [1, -1, 1, -1, 1][k], 18);
+});
+RG(400, -146, 150, 36, 39.2, 0.6); H(420, -200, 'the one this course details', 39.8, 30, -2);
+H(410, 172, 'depending on the problem', 51.6, 30, -2);
+
+/* 4 · not always one approach: sometimes a combination gets to the right answer, or gets there faster (0:55 – 1:06) */
+arrive(4, 55.1, 9.6);
+card('04', 55.5, 66.2, [[55.7, 'Not always *one.*'], [58.8, 'Sometimes a *mix*'], [62.4, '~right answer, or faster']]);
+B(-150, -90, 50, 56, INK, 56.2, '1', -4, 34, 'tile'); B(-150, 70, 50, 56, GOLD, 56.8, '3', 4, 34, 'tile');
+p = S[4];
+draw(route('M' + (p[0] - 110) + ' ' + (p[1] - 90) + ' C' + (p[0] - 20) + ' ' + (p[1] - 90) + ',' + (p[0] - 20) + ' ' + (p[1] - 10) + ',' + (p[0] + 70) + ' ' + (p[1] - 10), 6, INK, '14 10'), 59.0, 0.9);
+draw(route('M' + (p[0] - 110) + ' ' + (p[1] + 70) + ' C' + (p[0] - 20) + ' ' + (p[1] + 70) + ',' + (p[0] - 20) + ' ' + (p[1] - 10) + ',' + (p[0] + 70) + ' ' + (p[1] - 10), 6, INK, '14 10'), 59.3, 0.9);
+T(60, -150, 'A COMBINATION OF APPROACHES', 59.7, -2, 18);
+A(80, -10, 236, -10, 60.4, 0.6);
+C(350, -10, 190, 190, '<g transform="scale(.9)">' + IC.target() + '</g>', 60.9, 3); q = at(4, 350, -10); a = G(q[0], q[1], IC.dart()); tw(a, 'o', 61.5, 0.1, 0, 1); tw(a, 'x', 61.5, 0.34, 300, 0, 'out'); tw(a, 'y', 61.5, 0.34, -190, 0, 'out');
+T(350, 112, 'THE RIGHT ANSWER', 61.8, 2, 19);
+C(110, 96, 100, 110, '<g transform="scale(.72)">' + IC.stopwatch(62.8, 220) + '</g>', 62.8, -4); H(40, 176, 'or the answer, more quickly', 63.4, 30, -2);
+
+/* 5 · five approaches, common characteristics: the five that underpin every one (1:06 – 1:38) */
+arrive(5, 65.9, 27);
+card('05', 66.3, 94.5, [[66.5, 'Five approaches,'], [74.6, '*common* characteristics.'], [92.9, '~under every one of them']]);
+PR(-460, 60, 'a', 0.9, 66.4, -3);
+p = S[5]; a = line('M' + (p[0] - 110) + ' ' + (p[1] - 120) + ' H' + (p[0] + 520), 3); draw(a, 77.8, 0.8);
+['<rect x="-34" y="-34" width="68" height="68"', '<path d="M0 -44 C6 -12,12 -6,44 0 C12 6,6 12,0 44 C-6 12,-12 6,-44 0 C-12 -6,-6 -12,0 -44Z"', '<path d="M-40 0 L-20 -35 H20 L40 0 L20 35 H-20Z"', '<path d="M0 -40 L42 34 H-42Z"', '<path d="M0 -44 12 -14 44 -14 19 6 29 38 0 19 -29 38 -19 6 -44 -14 -12 -14Z"'].forEach(function (s, k) { GG(-60 + k * 130, -120, s + ' fill="url(#dots)"' + SK + '/>', 70.2 + k * 0.7, [-4, 3, 0, -3, 4][k]); });
+[[80.9, 'A FOCUSED PROBLEM STATEMENT'], [83.5, 'IMPACT-ORIENTED'], [86.3, 'A STAKEHOLDER PERSPECTIVE'], [88.5, 'FACT-BASED'], [90.2, 'A FOCUS ON SYNTHESIS']].forEach(function (r, k) {
+  B(-30, -34 + k * 47, 32, 36, k % 2 ? GOLD : INK, r[0], String(k + 1), 0, 22, 'tile');
+  T(0 + tapeW(r[1], 18) / 2, -34 + k * 47, r[1], r[0] + 0.25, [1, -1, 1, -1, 1][k], 18);
+});
+L('M' + (p[0] + 430) + ' ' + (p[1] - 50) + ' h28 v220 h-28', 93.0, 0.7); H(540, 60, 'all five', 93.6, 32, -4);
+/* the whole trail map, and the title the recording closes on */
+wide(94.6, 5400, 1150, 4100, 1.6);
+endcard(95.7, 'Multiple approaches to', 'PROBLEM SOLVING');
+done();
+</script></body></html>

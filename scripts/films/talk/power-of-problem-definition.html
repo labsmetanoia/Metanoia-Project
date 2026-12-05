@@ -1,0 +1,127 @@
+<!doctype html>
+<!-- The Map 3.1 · "The power of problem definition": the picture for the recorded talk.
+     Told through a viewfinder: defining a problem is choosing what goes in the frame. Each stop
+     sits on focus rings, and corner marks close around the thing being defined: a price, a
+     short deadline, a cruise line at three in the morning.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>The power of problem definition · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 245.461, w: 7900, h: 2500, brand: 'THE MAP · LESSON 3.1', seed: 53 });
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [6900, 700], [6900, 1800], [5400, 1800], [3900, 1800], [2400, 1800], [900, 1800]]);
+var n, k, a, b, c, p, q, ids;
+/* focus rings and a cross-hair behind every stop */
+(function () { var o = '', r; for (n = 1; n <= 10; n++) { for (r = 140; r <= 760; r += 124) o += '<circle cx="' + (S[n][0] + 150) + '" cy="' + (S[n][1] - 10) + '" r="' + r + '" fill="none" stroke="' + INK + '" stroke-width="1.2" opacity="' + (r % 248 ? 0.1 : 0.16) + '"' + (r % 248 ? ' stroke-dasharray="4 8"' : '') + '/>'; o += '<path d="M' + (S[n][0] - 640) + ' ' + (S[n][1] - 10) + 'h1500M' + (S[n][0] + 150) + ' ' + (S[n][1] - 400) + 'v800" stroke="' + INK + '" stroke-width="1" opacity=".1"/>'; } bg(o); })();
+for (n = 1; n <= 10; n++) beacon(n, S[n][0] - 520, S[n][1] + 330, function (f) { return '<circle r="150" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><circle r="118" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/><circle r="52" fill="' + INK + '"/><circle cx="-18" cy="-18" r="12" fill="' + CARD + '"/>'; });
+trail('<g transform="translate(0,-14) scale(.62)">' + IC.magnifier() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['SAME  PROBLEM?', 2], ['SAME  FINISH  LINE?', 3], ['THE  PRICE  OF  WHAT?', 4], ['SHORT  ON  TIME', 5], ['IN  THE  MOMENT', 6], ['THREE  A.M.', 7], ['WHICH  ONE?', 8], ['THE  WHAT', 9], ['STOP  AND  THINK', 10]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function txt(dx, dy, s, t, size, anchor) { var p = at(NOW, dx, dy); return fadeIn(G(p[0], p[1], tx(0, 0, s, size || 28, 'serif', { anchor: anchor || 'middle' })), t, 0.3); }
+/* viewfinder corner marks closing round a box */
+function focus(dx, dy, w, h, t) { var p = at(NOW, dx, dy), x = p[0], y = p[1], l = 34, ids = []; [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(function (c, i) { ids.push(draw(line('M' + (x + c[0] * w / 2) + ' ' + (y + c[1] * (h / 2 - l)) + ' V' + (y + c[1] * h / 2) + ' H' + (x + c[0] * (w / 2 - l)), 6), t + i * 0.08, 0.35)); }); return ids; }
+function duo(t, name) { PR(-490, 70, 'a', 0.8, t, -3); PR(-310, 70, 'b', 0.8, t + 0.1, 3); if (name) T(name[0] === 'M' ? -310 : -490, 162, name, name === 'MARC · PARTNER' ? t + 5 : t + 0.4, name[0] === 'M' ? 2 : -2, 18); }
+
+/* 1 · step one sounds simple: define the problem, say what you are trying to solve (0:00 – 0:17) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 14.5);
+card('01', 0.3, 17.6, [[0.5, 'Step one sounds simple:'], [3.6, '*define* the problem.']]);
+duo(0.4);
+N(-60, -150, '1', 80, 1.2); T(170, -150, 'DEFINING THE PROBLEM', 3.8, -2, 20);
+SH(190, 10, 560, 190, tx(0, -18, 'What is it that you', 40, 'serif') + mark(0, 30, 330, 20) + tx(0, 44, 'are trying to solve?', 44, 'serif'), 10.8, -1.5);
+focus(190, 10, 620, 250, 13.4);
+
+/* 2 · one of the hardest steps: people may see the problem differently, so clarity is paramount (0:18 – 0:38) */
+arrive(2, 17.9, 19.5);
+card('02', 18.3, 38.6, [[18.5, 'One of the *hardest* steps.'], [26.6, 'People see the problem'], [29.4, '*differently.*'], [33.2, '~so: get clarity']]);
+PR(-430, 40, 'a', 1.0, 18.4, -3); T(-430, 158, 'EMILY · PARTNER', 20.0, -2, 18);
+C(170, -40, 170, 160, '<g transform="scale(1.2)">' + IC.tangle() + '</g>', 22.0, -2);
+['<rect x="-17" y="-17" width="34" height="34"', '<circle r="19"', '<path d="M0 -21 L22 17 H-22Z"'].forEach(function (s, k) { PR(-70 + k * 240, 115, false, 0.55, 26.8 + k * 0.5, [-3, 2, -2][k]); C(-10 + k * 240, 50, 74, 70, s + ' fill="url(#dots)"' + SK + '/>', 27.6 + k * 0.5, [4, -3, 3][k]); });
+T(170, -170, 'PEOPLE MAY SEE THE PROBLEM DIFFERENTLY', 28.2, -1, 18);
+focus(170, -40, 230, 200, 33.2); T(400, -60, 'CLARITY', 34.2, 3, 24);
+
+/* 3 · people may define success differently: articulate and align on the core problem and on what success looks like (0:39 – 1:02) */
+arrive(3, 38.9, 23);
+card('03', 39.3, 62.6, [[39.5, 'People define *success*'], [42.4, 'differently, too.'], [48.2, '~what does solved look like?'], [53.0, 'Articulate. *Align.*']]);
+ids = grab(function () {
+  [IC.star(), IC.coin(), IC.heart()].forEach(function (ic, k) { PR(-70 + k * 240, 110, false, 0.55, 39.8 + k * 0.4, [-3, 2, -2][k]); C(-70 + k * 240, -30, 110, 110, '<g transform="scale(.72)">' + ic + '</g>', 41.0 + k * 0.5, [3, -3, 4][k]); GG(-20 + k * 240, -90, '<g transform="scale(.5)">' + IC.flag() + '</g>', 41.6 + k * 0.5); });
+  T(170, -170, 'PEOPLE MAY DEFINE SUCCESS DIFFERENTLY', 43.0, -1, 18);
+}); outs(ids, 52.4);
+B(40, -40, 300, 86, 'url(#dots)', 53.0, 'THE CORE PROBLEM', -2, 20); B(360, -40, 300, 86, CARD, 55.2, 'WHAT SUCCESS LOOKS LIKE', 2, 17);
+N(200, -40, '+', 50, 54.4);
+p = S[3]; L('M' + (p[0] - 110) + ' ' + (p[1] + 26) + ' v24 h620 v-24', 56.6, 0.7); T(200, 86, 'ARTICULATE AND ALIGN', 57.2, -1, 20);
+H(200, 150, 'trickier than it first appears', 59.4, 34, -2);
+
+/* 4 · day to day: a new product's price sounds defined, but is it priced for adoption or for profit? (1:03 – 1:37) */
+arrive(4, 62.9, 34);
+card('04', 63.3, 97.6, [[63.5, 'Day to day?'], [72.6, 'A new product:'], [78.4, '*what is the price?*'], [90.6, '~be clear, get aligned']]);
+duo(63.3, 'MARC · PARTNER');
+C(80, -20, 260, 190, '<g transform="scale(1.25)">' + IC.bottles() + '</g>', 72.8, -2); T(80, 110, 'A NEW PRODUCT', 73.6, -2, 19);
+C(150, -120, 120, 90, IC.tag(tx(-12, 12, '?', 34, 'tile')), 78.6, 4);
+T(390, -150, 'PRICED TO GAIN ADOPTION?', 85.4, -2, 18); C(330, -60, 150, 100, IC.people(3), 85.9, 3);
+T(390, 60, 'PRICED TO MAXIMISE PROFITS?', 88.0, 2, 18); C(450, 140, 110, 86, '<g transform="scale(.8)">' + IC.coin() + '</g>', 88.6, -3);
+focus(80, -20, 320, 250, 91.0); ST(100, 160, 'CLEAR AND ALIGNED', 93.0, -5, 20);
+
+/* 5 · a larger project defines it up front; when time is short, stop and ask whether we are aligned (1:38 – 2:05) */
+arrive(5, 97.7, 27);
+card('05', 98.1, 125.4, [[98.3, 'A long project:'], [101.6, 'define it *up front.*'], [106.6, 'Short on time?'], [118.6, '*Stop and ask.*']]);
+ids = grab(function () {
+  p = S[5]; L('M' + (p[0] - 150) + ' ' + (p[1] - 60) + ' H' + (p[0] + 520), 99.0, 1.2, 6);
+  GG(-150, -60, '<g transform="translate(14,-40) scale(.7)">' + IC.flag() + '</g>', 99.2); T(150, -150, 'A LARGER PROJECT', 99.6, -2, 19);
+  B(-60, -60, 180, 50, 'url(#dots)', 101.8, 'DEFINED UP FRONT', -2, 15); TK(70, -56, 103.0, 13); H(330, -100, 'with alignment', 103.6, 32, -2);
+  [['A COUPLE OF WEEKS', IC.calendar()], ['A COUPLE OF DAYS', IC.hourglass()], ['IN THE MOMENT', IC.clock(110.8, 240)]].forEach(function (r, k) { C(-70 + k * 250, 60, 86, 86, '<g transform="scale(.66)">' + r[1] + '</g>', 107.6 + k * 1.7, [-3, 3, -2][k]); T(-70 + k * 250, 128, r[0], 108.0 + k * 1.7, [1, -1, 1][k], 18); });
+  H(190, 176, 'surely everyone knows the problem?', 113.0, 30, -2);
+}); outs(ids, 118.2);
+C(-60, -110, 110, 100, IC.warn(), 118.6, -4); T(120, -150, 'STOP AND ASK', 119.2, 2, 22);
+SH(200, 30, 600, 180, tx(0, -20, 'Are we aligned on the problem', 34, 'serif') + mark(0, 24, 380, 18) + tx(0, 38, 'we are trying to solve together?', 34, 'serif'), 120.6, -1);
+
+/* 6 · in-the-moment decisions: an urgent crisis, or ad hoc ones of high frequency and lower consequence (2:05 – 2:31) */
+arrive(6, 125.1, 25);
+card('06', 125.5, 151.2, [[125.7, 'In-the-moment decisions:'], [132.8, 'an *urgent crisis,*'], [138.6, 'or ad hoc.'], [144.0, '~the first kind: all intensity']]);
+PR(-430, 40, 'a', 1.0, 125.6, -3);
+T(170, -170, 'IN-THE-MOMENT DECISIONS:', 128.4, -1, 19);
+C(20, -40, 150, 150, IC.bolt(), 133.0, -3); T(20, 60, 'URGENT CRISIS', 133.6, -2, 21);
+C(360, -40, 150, 150, IC.dice(), 138.8, 3); a = T(360, 60, 'AD HOC DECISIONS', 139.4, 2, 21);
+ids = grab(function () { T(360, 112, 'HIGH FREQUENCY', 140.8, -1, 18); T(360, 158, 'LOWER CONSEQUENCES', 142.2, 1, 18); }); outs(ids, 144.0);
+RG(20, -20, 130, 120, 144.2);
+T(190, 112, 'HIGH INTENSITY', 146.4, -2, 18); T(40, 160, 'HIGH STRESS', 147.6, 2, 18); T(330, 160, 'HIGH URGENCY', 148.8, -1, 18);
+
+/* 7 · the CEO of a cruise line calls at 3 a.m. after a series of catastrophes; nobody is clear what the problem is (2:31 – 2:56) */
+arrive(7, 151.3, 24);
+card('07', 151.7, 176.6, [[151.9, 'A cruise line. *3 a.m.*'], [160.0, 'A series of catastrophes.'], [172.0, '~but what was the problem?']]);
+C(190, 40, 420, 230, '<g transform="scale(1.7)">' + IC.ship() + '</g>', 152.2, -1);
+C(-90, -150, 100, 100, '<g transform="scale(.7)">' + IC.moon() + '</g>', 155.0, -6); N(60, -150, '3AM', 56, 155.8);
+C(-420, 30, 120, 140, IC.phone(), 156.4, -5); T(-420, 132, 'THE CEO CALLS', 157.0, -2, 19);
+[[90, -40], [210, -70], [330, -30]].forEach(function (q, k) { C(q[0], q[1], 74, 72, '<g transform="scale(.6)">' + IC.warn() + '</g>', 160.2 + k * 1.3, [-6, 4, 7][k]); });
+T(370, 166, 'AN URGENT, PRESSING PROBLEM', 167.0, -1, 18);
+N(440, -130, '?', 110, 172.2);
+
+/* 8 · was it saving lives, getting back in operation, or restoring the reputation? (2:57 – 3:21) */
+arrive(8, 176.7, 24);
+card('08', 177.1, 201.4, [[177.3, 'Saving *lives?*'], [185.6, 'Back in *operation?*'], [194.9, 'Restoring *reputation?*']]);
+C(190, 124, 250, 110, '<g transform="scale(.9)">' + IC.ship() + '</g>', 177.2, -1);
+C(-70, -70, 170, 170, '<g transform="scale(.56) translate(0,10)">' + crowd(3, 1, 1) + '</g>', 177.8, -3); T(-70, 36, 'SAVING LIVES?', 178.6, -2, 19);
+C(190, -90, 170, 170, '<g transform="scale(1.2)">' + IC.cog2() + '</g>', 185.8, 2); T(190, 16, 'BACK IN OPERATION?', 186.6, 1, 19);
+C(450, -70, 170, 170, '<g transform="scale(.62)">' + IC.star() + '</g><g transform="translate(-46,26) scale(.34)">' + IC.star() + '</g><g transform="translate(46,26) scale(.34)">' + IC.star() + '</g>', 195.0, 3); T(450, 36, 'REPUTATION?', 195.8, -1, 19);
+H(-110, 132, 'as quickly as possible', 189.6, 30, -3); H(450, 86, 'built over generations', 198.2, 30, -2);
+
+/* 9 · honing in on the "what" comes first, because each question has a fundamentally different solution (3:22 – 3:34) */
+arrive(9, 201.9, 11.5);
+card('09', 202.3, 214.6, [[202.5, 'Hone in on the *what.*'], [208.4, '~different question, different fix']]);
+N(190, -150, 'WHAT?', 84, 202.8);
+['<rect x="-30" y="-30" width="60" height="60"', '<circle r="34"', '<path d="M0 -38 L40 30 H-40Z"'].forEach(function (s, k) { C(-40 + k * 230, -10, 100, 100, '<g transform="scale(.72)">' + IC.question() + '</g>', 204.4 + k * 0.4, [-3, 2, -2][k]); A(-40 + k * 230, 46, -40 + k * 230, 84, 208.6 + k * 0.5, 0.3); GG(-40 + k * 230, 128, s + ' fill="url(#dots)"' + SK + '/>', 209.0 + k * 0.5, [4, 0, -4][k]); });
+T(190, 60, 'A CRITICAL FIRST STEP', 206.4, -1, 18);
+
+/* 10 · in the moment: imperfect information and a bias to action; force yourself and the group to stop and think (3:34 – 4:05) */
+arrive(10, 214.3, 26);
+card('10', 214.7, 241.2, [[214.9, 'In the moment, *two* traps:'], [221.6, 'imperfect information,'], [228.1, 'a bias to *action.*'], [236.0, '~so: stop and think']]);
+duo(214.7);
+ids = grab(function () {
+  N(-110, -40, '1', 70, 221.6); C(50, -40, 150, 150, IC.puzzle() + '<path d="M22 -40 h30 v30" fill="none" stroke="' + INK + '" stroke-width="3" stroke-dasharray="6 6"/>', 222.0, -3); T(40, 60, 'IMPERFECT INFORMATION', 222.6, -2, 18); H(40, 112, 'no time for analysis', 225.0, 30, -2);
+  N(250, -40, '2', 70, 228.2); C(410, -40, 150, 150, IC.rocket(), 228.8, 3); T(400, 60, 'A STRONG BIAS TO ACTION', 230.4, 2, 18);
+}); outs(ids, 235.6);
+C(-80, -120, 110, 100, IC.warn(), 235.9, -4); T(110, -160, 'STOP AND THINK', 236.4, 2, 22);
+SH(200, 30, 600, 180, tx(0, -20, 'Have we actually defined', 36, 'serif') + mark(0, 24, 400, 18) + tx(0, 38, 'this problem as best we can?', 36, 'serif'), 237.6, -1);
+focus(200, 30, 660, 240, 239.6);
+/* the ten frames together */
+wide(241.2, 3900, 1250, 8300, 2.0);
+endcard(242.3, 'First, define', 'THE PROBLEM');
+done();
+</script></body></html>

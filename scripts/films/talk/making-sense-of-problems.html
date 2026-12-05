@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- The Map 3.1 · "Making sense of problems: the time horizon": the picture for the recorded talk.
+     Told along a measuring tape of time: the camera slides from "in the moment" to "a week or
+     two" to "a longer-term project", and each stretch shows what to focus on there.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Making sense of problems · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 92.565, w: 6400, h: 2300, brand: 'THE MAP · LESSON 3.1', seed: 23 });
+field('plus', 72);
+stops([[900, 1150], [2400, 1150], [3900, 1150], [5400, 1150]]);
+var n, k, a, b, c, p, q, ids, RY = 1150 + 232;
+/* the tape measure that runs under the whole film */
+(function () { var o = '<rect x="-700" y="' + RY + '" width="' + (6400 + 1400) + '" height="74" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3"/>', x, i = 0; for (x = -690; x < 7090; x += 30, i++) o += '<line x1="' + x + '" x2="' + x + '" y1="' + RY + '" y2="' + (RY + (i % 5 ? 14 : 28)) + '" stroke="' + INK + '" stroke-width="' + (i % 5 ? 1.5 : 2.5) + '"/>'; bg(o); })();
+/* a marker over each stretch of the tape, pale until the film reaches it */
+[['NOW', 2], ['1 – 2  WEEKS', 3], ['MONTHS', 4]].forEach(function (m) { beacon(m[1], S[m[1]][0] - 520, RY + 46, function (f) { return '<rect x="-150" y="-23" width="300" height="46" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/>' + tx(0, 9, m[0], 24, 'mono', { ls: '.2em' }); }); });
+trail('<path d="M-17 -34h34v24l-17 16l-17 -16z" fill="' + GOLD + '"' + SK + '/><circle cy="-20" r="5" fill="' + INK + '"/>', function (n) { return [S[n][0] - 300, RY + 14]; }, 0);
+[['IN  THE  MOMENT', 2], ['A  WEEK  OR  TWO', 3], ['THE  LONG  RUN', 4]].forEach(function (l) { place(l[0], S[l[1]][0] + 170, S[l[1]][1] - 316); });
+
+/* 1 · the time horizon, in three ways (0:00 – 0:25) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 21);
+card('01', 0.3, 25.0, [[0.6, 'Make sense of problems'], [3.4, 'by their *time horizon.*'], [6.4, '~three of them']]);
+PR(-400, 40, 'b', 1.0, 0.5, -3); T(-400, 158, 'MARC · PARTNER', 0.9, -2, 18);
+N(170, -165, '3', 84, 6.6);
+[[9.4, 'IN THE MOMENT', IC.clock(9.4, 200)], [11.6, 'WITHIN A WEEK OR TWO', IC.calendar()], [15.8, 'A LONGER-TERM PROJECT', IC.flag()]].forEach(function (r, k) {
+  C(-90, -75 + k * 100, 92, 92, '<g transform="scale(.72)">' + r[2] + '</g>', r[0], [-4, 3, -3][k]);
+  T(-20 + tapeW(r[1], 20) / 2, -75 + k * 100, r[1], r[0] + 0.35, [1, -1, 1.5][k], 20);
+});
+H(300, 172, 'each one asks for a different focus', 21.2, 32, -2);
+
+/* 2 · in the moment: have you defined the problem, aligned the stakeholders, scoped the solution space? (0:25 – 0:49) */
+arrive(2, 24.9, 23);
+card('02', 25.3, 49.6, [[25.5, 'In the *moment:*'], [27.8, 'is the problem defined?'], [41.4, 'Aligned? *Scoped?*']]);
+C(-360, 20, 220, 220, '<g transform="scale(1.7)">' + IC.clock(25.5, 260) + '</g>', 25.6, -3); T(-360, 160, 'IN THE MOMENT', 26.2, -2, 20);
+ids = grab(function () {
+  T(230, -130, 'DEFINED THE PROBLEM?', 27.9, -2, 20); T(250, -70, 'ALL THE CONSTRAINTS?', 29.8, 2, 20);
+  C(60, 70, 120, 140, IC.doc(5), 31.6, -4); C(190, 80, 120, 130, IC.clipboard(), 32.2, 4); C(320, 70, 110, 130, IC.ruler(), 32.8, -3);
+  X(60, 70, 34.0, 44); X(190, 80, 34.3, 44); X(320, 70, 34.6, 44);
+  H(200, 172, 'no time for the full toolkit', 34.9, 32, -2);
+}); outs(ids, 36.8);
+H(190, -170, 'so, in that moment, test:', 37.3, 34, -2);
+[[38.6, 'REALLY DEFINED THE PROBLEM?'], [41.6, 'ALIGNED THE STAKEHOLDERS?'], [44.8, 'SOLUTION SPACE WELL SCOPED?']].forEach(function (r, k) {
+  B(-110, -90 + k * 86, 44, 44, CARD, r[0], null, [3, -2, 2][k]);
+  T(-60 + tapeW(r[1], 19) / 2, -90 + k * 86, r[1], r[0] + 0.25, [-1, 1, -1][k], 19);
+  TK(-112, -86 + k * 86, r[0] + 1.5, 13);
+});
+
+/* 3 · one to two weeks: more to look at than time to do it, so prioritise the issues and analyses (0:49 – 1:08) */
+arrive(3, 49.5, 17.5);
+card('03', 49.9, 68.3, [[50.1, 'One to two *weeks:*'], [55.6, 'more to look at'], [57.8, 'than time to do it.'], [62.4, '~so: prioritise']]);
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].forEach(function (k) { B(-390 + (k % 5) * 60, 10 + Math.floor(k / 5) * 60, 50, 50, k === 3 || k === 8 ? 'url(#dots)' : CARD, 50.4 + k * 0.22, String(k + 1), [2, -2, 1, -1, 2][k % 5], 20, 'tile'); });
+T(-270, 122, 'A WEEK OR TWO', 51.4, -2, 20); H(-270, 170, 'a little more time, not a lot', 53.2, 30, -2);
+var docs = []; [0, 1, 2, 3, 4, 5, 6].forEach(function (k) { docs.push(C(60 + (k % 4) * 138 + (k > 3 ? 69 : 0), -110 + (k > 3 ? 128 : 0), 104, 112, '<g transform="scale(.82)">' + IC.doc(4) + '</g>', 55.6 + k * 0.3, [-4, 3, -2, 5, -3, 2, -5][k])); });
+b = T(270, 100, 'THINGS TO LOOK AT', 58.4, 2, 19); out(b, 64.7);
+[0, 2, 5].forEach(function (k, j) { RG(60 + (k % 4) * 138 + (k > 3 ? 69 : 0), -110 + (k > 3 ? 128 : 0), 62, 64, 62.8 + j * 0.6, 0.5); });
+[1, 3, 4, 6].forEach(function (k) { tw(docs[k], 'o', 64.6, 0.5, null, 0.28); });
+a = T(270, 100, 'PRIORITISE THE ISSUES AND ANALYSES', 65.0, -1, 18);
+
+/* 4 · a longer-term project: more time, more complexity and value at stake; work-plan it (1:08 – 1:31) */
+arrive(4, 68.1, 19);
+card('04', 68.5, 88.4, [[68.7, 'A longer *project:*'], [71.4, 'more time,'], [72.8, 'more *complexity.*'], [78.8, '~so: plan the work']]);
+p = S[4];
+draw(route('M' + (p[0] - 420) + ' ' + (p[1] + 150) + ' C' + (p[0] - 200) + ' ' + (p[1] + 150) + ',' + (p[0] - 260) + ' ' + (p[1] + 20) + ',' + (p[0] - 60) + ' ' + (p[1] + 20) + ' S' + (p[0] + 190) + ' ' + (p[1] + 110) + ',' + (p[0] + 280) + ' ' + (p[1] - 10) + ' S' + (p[0] + 330) + ' ' + (p[1] - 190) + ',' + (p[0] + 520) + ' ' + (p[1] - 170), 6, INK, '16 12'), 68.8, 3.6);
+C(-330, 90, 100, 104, '<g transform="scale(.8)">' + IC.calendar('JAN') + '</g>', 69.2, -4); C(-70, -40, 100, 104, '<g transform="scale(.8)">' + IC.calendar('FEB') + '</g>', 70.4, 3); C(270, -70, 100, 104, '<g transform="scale(.8)">' + IC.calendar('MAR') + '</g>', 71.6, -3);
+GG(520, -170, '<g transform="scale(.9)">' + IC.flag() + '</g>', 72.6);
+ids = grab(function () { C(60, 110, 120, 96, '<g transform="scale(.85)">' + IC.coin() + '</g>', 76.6, 4); T(250, 150, 'A LOT OF VALUE AT STAKE', 77.0, 2, 18); }); outs(ids, 80.4);
+T(120, -160, 'THE RIGHT WAY TO WORK-PLAN', 79.0, -2, 19);
+T(-250, -40, 'THE DEPENDENCIES?', 81.0, -2, 19);
+T(100, 80, 'THE STAKEHOLDERS TO ALIGN?', 83.2, 2, 19);
+A(-70, 20, 250, 20, 85.8, 0.8, -70); T(110, 160, 'EARLY DECISIONS, LATER EFFECTS?', 86.4, -1, 18);
+/* the whole tape: three horizons side by side */
+wide(88.2, 3900, 1150, 4800, 2.2);
+[[2, '1'], [3, '2'], [4, '3']].forEach(function (m, k) { var cx = S[m[0]][0] + 20, cy = S[m[0]][1] - 20; draw(scrib(cx, cy, 620, 330, 18), 89.3 + k * 0.35, 0.6); tiles(cx - 470, cy - 230, m[1], 230, 89.6 + k * 0.35); });
+done();
+</script></body></html>

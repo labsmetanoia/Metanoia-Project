@@ -1,0 +1,103 @@
+<!doctype html>
+<!-- The Map 3.1 · "The hypothesis-led approach": the picture for the recorded talk.
+     Told as pages of a lab notebook: state the hypothesis, test it, and the structure leaves
+     room for the creative part. The science fills five pages, the art the sixth.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>The hypothesis-led approach · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 126.549, w: 4900, h: 2350, brand: 'THE MAP · LESSON 3.1', seed: 41 });
+ruled(46);
+stops([[900, 650], [2400, 650], [3900, 650], [3900, 1700], [2400, 1700], [900, 1700]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 6; n++) beacon(n, S[n][0] - 540, S[n][1] + 300, function (f) { return '<path d="M-40 -170h80v110l100 180a34 34 0 0 1 -30 50h-220a34 34 0 0 1 -30 -50l100 -180z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/><path d="M-78 30h156l62 110a22 22 0 0 1 -20 32h-240a22 22 0 0 1 -20 -32z" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/>'; }, [-6, 4, -3, 6, -5, 3][n - 1]);
+trail('<g transform="translate(0,-26) scale(.8)">' + IC.pencil() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['TEST  IT', 2], ['A  BROAD  QUESTION', 3], ['BREAK  IT  DOWN', 4], ['THE  SCIENCE', 5], ['THE  ART', 6]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function txt(dx, dy, s, t, size) { var p = at(NOW, dx, dy); return fadeIn(G(p[0], p[1], tx(0, 0, s, size || 28, 'serif', { anchor: 'start' })), t, 0.3); }
+
+/* 1 · by definition it asks you to have a hypothesis: what are you trying to prove or disprove? (0:00 – 0:18) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 15);
+card('01', 0.3, 18.0, [[0.5, 'The *hypothesis-led*'], [1.8, 'approach.'], [8.6, 'Define the problem,'], [11.6, '~then: what will you test?']]);
+PR(-430, 40, 'b', 1.0, 0.5, -3); T(-430, 158, 'MARC · PARTNER', 0.9, -2, 18);
+SH(200, -20, 590, 360, kick(-266, -140, 'HYPOTHESIS-LED APPROACH:'), 3.3, 1);
+txt(-66, -60, 'Define the problem upfront', 8.6, 30);
+txt(-66, 0, "What is the hypothesis you're trying", 11.8, 26); txt(-66, 36, 'to prove or disprove?', 13.2, 26);
+B(-40, 98, 40, 40, CARD, 14.4, null, -3); TK(-42, 100, 14.8, 12); T(60, 98, 'PROVE', 14.5, 1, 20);
+B(190, 98, 40, 40, CARD, 15.3, null, 3); X(190, 98, 15.7, 12); T(310, 98, 'DISPROVE', 15.4, -1, 20);
+H(360, -150, 'make some assertions', 16.6, 32, -3);
+
+/* 2 · structure the work to test the hypotheses; it scales, and needs no great expertise (0:18 – 0:38) */
+arrive(2, 17.9, 19.5);
+card('02', 18.3, 38.3, [[18.5, 'Structure the work'], [21.4, 'to *test* the hypotheses.'], [26.6, 'It *scales.*'], [33.4, '~no deep expertise needed']]);
+ids = grab(function () {
+  [0, 1, 2].forEach(function (k) {
+    B(-90, -100 + k * 96, 150, 60, CARD, 19.2 + k * 0.5, 'HYPOTHESIS ' + (k + 1), [-2, 2, -1][k], 15);
+    A(-4, -100 + k * 96, 86, -100 + k * 96, 20.6 + k * 0.5, 0.4);
+    C(150, -100 + k * 96, 86, 86, '<g transform="scale(.6)">' + IC.flask() + '</g>', 21.4 + k * 0.5, [3, -3, 2][k]);
+    A(204, -100 + k * 96, 286, -100 + k * 96, 22.4 + k * 0.5, 0.4);
+    B(330, -100 + k * 96, 56, 56, k === 1 ? CARD : 'url(#dots)', 23.0 + k * 0.5, null, [2, -2, 3][k]);
+    if (k === 1) X(330, -100 + k * 96, 23.4 + k * 0.5, 14); else TK(328, -96 + k * 96, 23.4 + k * 0.5, 13);
+  });
+  T(330, 160, 'A BETTER ANSWER, MORE QUICKLY', 24.8, -1, 18);
+}); outs(ids, 26.2);
+[0, 1, 2, 3].forEach(function (k) { var s = [0.55, 0.8, 1.1, 1.45][k]; C([-110, 0, 140, 320][k], 0 - s * 22, 100 * s, 100 * s, '<g transform="scale(' + (s * 0.72) + ')">' + IC.question() + '</g>', 27.0 + k * 0.45, [-4, 3, -2, 4][k]); });
+T(110, 120, 'A RANGE OF PROBLEMS', 29.0, -2, 19); T(330, -150, 'IT SCALES', 30.8, 3, 22);
+C(-420, 30, 250, 150, IC.people(3), 33.4, -3); T(-420, 132, 'A LOT OF FOLKS CAN USE IT', 34.6, -2, 18);
+
+/* 3 · an example: a big investment, even an acquisition. A broad question with a clear answer: you will or you won't (0:38 – 1:02) */
+arrive(3, 38.1, 23.5);
+card('03', 38.5, 62.6, [[38.7, 'An example:'], [41.6, 'a big *investment.*'], [51.4, 'A broad question,'], [52.8, 'a *clear* answer.']]);
+PR(-420, 50, false, 0.95, 38.8, -3);
+C(360, -40, 190, 230, '<g transform="translate(0,26) scale(1.45)">' + IC.building('COMPANY') + '</g>', 40.0, 2);
+C(-40, -30, 130, 110, IC.coin(), 41.8, -4);
+T(120, -150, 'ACQUIRE ANOTHER COMPANY?', 43.6, -2, 19);
+a = T(130, 80, 'A PRETTY BROAD QUESTION', 45.8, 2, 18);
+b = grab(function () { T(-40, 150, 'NOT MUCH EXPERTISE', 48.0, -2, 18); T(220, 150, 'NOT MUCH DATA', 49.6, 2, 18); });
+outs([a].concat(b), 53.8);
+T(40, 80, 'YOU WILL INVEST', 54.4, -2, 20); H(250, 88, "or you won't", 55.8, 36, -3);
+T(40, 150, 'YOU WILL ACQUIRE', 58.0, 2, 20); H(260, 158, "or you won't", 60.0, 36, -3);
+
+/* 4 · start from the fundamental question, then break it into its component parts; structure makes you more creative (1:02 – 1:25) */
+arrive(4, 62.5, 22);
+card('04', 62.9, 85.3, [[63.0, 'Start from the question:'], [66.0, '*should you do this?*'], [69.0, 'Break it into parts.'], [79.4, '~structure frees creativity']]);
+SH(-360, 20, 330, 130, tx(0, -8, 'Should you', 34, 'serif') + mark(0, 20, 150, 16) + tx(0, 34, 'do this?', 38, 'serif'), 66.2, -2);
+p = S[4];
+[-100, 10, 120].forEach(function (dy, k) {
+  L('M' + (p[0] - 190) + ' ' + (p[1] + 20) + ' H' + (p[0] - 130) + ' V' + (p[1] + dy) + ' H' + (p[0] - 70), 69.2 + k * 0.3, 0.6);
+  B(0, dy, 136, 46, 'url(#dots)', 70.0 + k * 0.4, 'PART ' + (k + 1), 0, 17);
+  L('M' + (p[0] + 70) + ' ' + (p[1] + dy) + ' h40 v-26 h40 M' + (p[0] + 110) + ' ' + (p[1] + dy) + ' v26 h40', 71.6 + k * 0.4, 0.5, 3);
+  [-26, 26].forEach(function (o2, j) { B(206, dy + o2, 110, 34, CARD, 72.2 + k * 0.4 + j * 0.15, null, rnd() * 3 - 1.5); });
+});
+T(60, -170, 'THE COMPONENT PARTS', 71.0, -2, 18);
+ST(440, 60, 'POWERFUL', 75.8, -8, 24);
+C(440, -70, 110, 124, '<g transform="scale(.82)">' + IC.lamp(79.6) + '</g>', 79.6, 4); T(450, 150, 'MORE CREATIVE', 81.6, -2, 19);
+
+/* 5 · the science: take a large, complex, ambiguous, hard-to-define problem, break it down, reach an actionable recommendation (1:25 – 1:46) */
+arrive(5, 85.1, 20);
+card('05', 85.5, 106.1, [[85.7, 'Art and *science.*'], [93.4, 'The science: a tangle,'], [100.8, 'its parts,'], [103.4, 'a *recommendation.*']]);
+C(-430, 10, 130, 130, IC.atom(), 86.6, -3); T(-430, 104, 'THE SCIENCE', 90.6, -2, 20);
+a = C(-270, 10, 120, 120, '<g transform="scale(.9)">' + IC.palette() + '</g>', 87.2, 4); tw(a, 'o', 90.4, 0.5, null, 0.3);
+C(-60, 0, 200, 190, '<g transform="scale(1.4)">' + IC.tangle() + '</g>', 93.6, -2);
+T(-110, -130, 'VERY LARGE', 95.0, -3, 18); T(40, -90, 'COMPLEX', 96.2, 3, 18); T(-90, 110, 'AMBIGUOUS', 97.2, 2, 18); T(10, 160, 'HARD TO DEFINE', 98.4, -2, 18);
+A(60, 0, 130, 0, 100.5, 0.4);
+[0, 1, 2, 3].forEach(function (k) { B(180 + (k % 2) * 66, -32 + Math.floor(k / 2) * 66, 58, 58, ['url(#dots)', CARD, 'url(#hatch)', 'url(#hatch2)'][k], 100.9 + k * 0.2, null, [2, -2, -1, 3][k]); });
+A(290, 0, 360, 0, 103.0, 0.4);
+C(450, -10, 130, 150, IC.doc(4), 103.5, 3); TK(450, 10, 104.4, 22);
+T(390, 110, 'AN ACTIONABLE RECOMMENDATION', 104.2, -1, 18);
+
+/* 6 · the art: the creative tension of debating how to define the problem; structure enables creative collaboration (1:46 – 2:06) */
+arrive(6, 105.9, 17);
+card('06', 106.3, 122.9, [[106.5, 'The *art:* creativity.'], [110.6, '~which tree is better?'], [117.0, 'Structure makes room'], [119.4, 'for *collaboration.*']]);
+C(-430, 10, 130, 130, IC.palette(), 106.6, -3); T(-430, 104, 'THE ART', 107.2, -2, 20);
+C(40, -30, 170, 140, '<g transform="scale(1.15)">' + IC.minitree() + '</g>', 111.0, -3); C(330, -30, 170, 140, '<g transform="scale(1.15) scale(-1,1)">' + IC.minitree() + '</g>', 111.6, 3);
+N(186, -30, 'VS', 52, 112.4);
+T(40, -130, 'ONE VERSION', 112.0, -2, 18); T(330, -130, 'ANOTHER', 112.8, 2, 18);
+['a', false, 'c', 'b'].forEach(function (v, k) { PR(-80 + k * 180, 122, v, 0.5, 108.6 + k * 0.3, [-3, 2, -2, 3][k]); });
+C(186, 60, 70, 80, '<g transform="scale(.6)">' + IC.bolt() + '</g>', 113.6, 5); H(186, -182, 'the creative tension', 114.4, 34, -2);
+p = S[6]; L('M' + (p[0] - 150) + ' ' + (p[1] - 215) + ' H' + (p[0] + 550) + ' V' + (p[1] + 180) + ' H' + (p[0] - 150) + ' Z', 117.0, 1.6, 5);
+ST(-430, 152, 'THE POWER OF THE APPROACH', 120.8, -4, 18);
+/* all six pages of the notebook */
+wide(122.8, 2400, 1175, 5200, 1.8);
+endcard(123.8, 'Art and science:', 'HYPOTHESIS-LED');
+done();
+</script></body></html>
