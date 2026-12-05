@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- The Map 4.3 · "Great communicators synthesize": the picture for the recorded talk. Told with two
+     sheets side by side: the summary, a list of facts in short form, and the synthesis, the one
+     line that says what the facts add up to and sets up “and therefore”.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Great communicators synthesize · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 258.41, w: 7800, h: 2500, brand: 'THE MAP · LESSON 4.3', seed: 263 });
+ruled(46);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [6900, 700], [6900, 1800], [5400, 1800], [3900, 1800], [2400, 1800]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 9; n++) beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return '<rect x="-170" y="-130" width="340" height="260" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><rect x="-140" y="-100" width="280" height="56" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/><path d="M-140 -10h280M-140 30h280M-140 70h190" stroke="' + INK + '" stroke-width="5" opacity=".45"/>'; }, [-6, 4, -3, 6, -5, 3, -6, 5, -4][n - 1]);
+trail('<g transform="scale(.5)">' + IC.lamp() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['NOT  THE  SAME  THING', 2], ['TWO  SHEETS', 3], ['THE  SUMMARY', 4], ['THE  SYNTHESIS', 5], ['WHAT  YOU  MISS', 6], ['“WHAT’S  YOUR  POINT?”', 7], ['THREE  THINGS', 8], ['LEAD  WITH  IT', 9]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function lines(x, y, n, w) { var o = '', k; for (k = 0; k < n; k++) o += '<rect x="' + x + '" y="' + (y + k * 30) + '" width="10" height="10" fill="' + INK + '"/><rect x="' + (x + 20) + '" y="' + (y + 2 + k * 30) + '" width="' + (w - 20 - (k * 37) % 60) + '" height="7" fill="' + INK + '" opacity=".32"/>'; return o; }
+function three(rows) { rows.forEach(function (r, k) { var y = -110 + k * 100; B(-130, y, 46, 50, k % 2 ? GOLD : INK, r[1], String(k + 1), [-4, 3, -3][k], 30, 'tile'); T(-90 + tapeW(r[0], 20) / 2, y, r[0], r[1] + 0.3, k % 2 ? 1 : -1, 20); H(90, y + 44, r[2], r[3], 26, -1); }); }
+
+/* 1 · the facts are grouped; now give them headlines: not a summary of them but a synthesis, the “so what?”, the deeper insight (0:00 – 0:25) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 23.5);
+card('01', 0.5, 24.7, [[0.7, 'Facts grouped. Now:'], [5.6, '*headlines.*'], [10.8, 'Not a summary:'], [13.0, 'a *synthesis.*']]);
+WHO(-430, 30, 'a', 'ELIZABETH', 'former partner', 0.6);
+[-70, 130, 330].forEach(function (x, c) { for (k = 0; k < 4; k++) B(x - 36 + (k % 2) * 72, -60 + Math.floor(k / 2) * 52, 62, 42, k % 3 ? CARD : 'url(#hatch2)', 1.2 + c * 0.4 + k * 0.1); B(x, -130, 150, 38, 'url(#dots)', 5.8 + c * 0.7, null, [-2, 1, -1][c]); });
+N(120, 80, 'SO WHAT?', 40, 14.6); H(430, 76, 'the deeper insight', 16.0, 26, -3); H(120, 150, 'why do they belong together?', 20.6, 27, -2);
+
+/* 2 · the more senior you are, the less a summary will do: people expect synthesis; and many confuse the two (0:25 – 0:38) */
+arrive(2, 25.3, 13);
+card('02', 25.5, 38.6, [[25.7, 'The more senior you are,'], [28.4, 'a summary is not enough.'], [35.8, '~many confuse the two']]);
+WHO(-430, 30, 'c', 'CHARLOTTE', 'senior partner', 25.6);
+C(-120, -20, 150, 180, '<g transform="scale(1.4)">' + IC.ladder() + '</g>', 25.8, -3); T(-110, 100, 'AS YOU GET MORE SENIOR', 26.2, -2, 18);
+T(230, -120, 'A SUMMARY', 28.6, -2, 22); X(350, -120, 30.0, 18); T(250, -30, 'PEOPLE EXPECT SYNTHESIS', 30.8, 1, 18); TK(416, -28, 31.6, 12);
+ST(260, 80, 'NOT THE SAME THING', 35.8, -4, 20);
+
+/* 3 · a summary is a condensed version of the facts; a synthesis draws the “so what” out of them, and sets up the implication: and therefore we should X (0:39 – 1:07) */
+arrive(3, 39.3, 27);
+card('03', 39.6, 67.1, [[39.8, 'Summary: the facts, short.'], [46.3, 'Synthesis: the *“so what”.*'], [60.7, '~and so: we should…']]);
+SH(-250, 10, 300, 270, kick(-126, -100, 'SUMMARY') + lines(-126, -60, 6, 250), 39.9, -2); T(-250, 172, 'THE FACTS, IN SHORT FORM', 42.6, -1, 18);
+SH(130, 0, 320, 250, kick(-134, -90, 'SYNTHESIS') + '<g transform="translate(0,-10) scale(.8)">' + IC.lamp(46.8) + '</g>' + tx(0, 80, 'the “so what”', 28, 'serif'), 46.3, 2); T(130, 160, 'THE INSIGHT THE FACTS CREATE', 50.6, 1, 18);
+T(170, -180, 'IT HITS YOU WITH A KEY MESSAGE', 55.5, -1, 18);
+A(300, 0, 370, 0, 60.7, 0.4); T(470, -30, 'AND THEREFORE', 60.9, -1, 18); T(470, 30, 'WE SHOULD X', 63.6, 1, 20);
+
+/* 4 · an example: you ask the CFO for more sales resources; a summary statement lists what is happening in the market (1:07 – 1:44) */
+arrive(4, 67.2, 36.5);
+card('04', 67.4, 104.3, [[67.6, 'Say you ask the CFO'], [71.4, 'for more sales people.'], [77.9, 'A *summary* would say:']]);
+PR(-430, 60, false, 0.8, 67.6, -3); T(-430, 148, 'YOU', 68.0, -2, 18); PR(-280, 60, true, 0.8, 68.6, 3); T(-280, 148, 'THE CFO', 69.0, 2, 18);
+H(-350, -60, 'additional sales resources', 71.6, 25, -3);
+SH(240, 0, 580, 350, kick(-262, -140, 'SUMMARY'), 78.0, 1);
+[[83.7, ['The market is stagnating'], -92], [86.4, ['Our competitors are investing in sales', 'and marketing resources'], -48], [91.6, ['Competitors are taking market share'], 22], [94.0, ['We haven’t invested in two years'], 66], [96.9, ['Consumers are looking for more', 'specialized expertise'], 110]].forEach(function (r) { p = at(4, 0, r[2]); fadeIn(G(p[0], p[1], '<rect x="-12" y="-14" width="11" height="11" fill="' + INK + '"/>' + txs(12, 0, r[1], 23, 'serif', 27, { anchor: 'start' })), r[0], 0.4); });
+
+/* 5 · but what is the “so what”? The synthesis: a struggling quarter because we have not invested to keep up; which sets up: and therefore we need… (1:44 – 2:08) */
+arrive(5, 104.2, 23);
+card('05', 104.4, 127.7, [[104.6, 'But what is the *“so what”?*'], [113.5, '~the synthesis says it'], [119.7, 'And therefore: we need…']]);
+C(-340, 0, 150, 170, '<g transform="scale(1.4)">' + IC.doc(5) + '</g>', 104.6, -3); T(-340, 106, 'THE SUMMARY', 105.0, -2, 18); A(-250, 0, -160, 0, 108.6, 0.5); N(-180, -100, 'SO WHAT?', 26, 109.0);
+SH(170, -10, 580, 220, kick(-262, -76, 'SYNTHESIS') + txs(-262, -24, ['We’ve had a struggling quarter because', 'we have not invested to keep up with or', 'surpass our competition in the market.'], 24, 'serif', 36, { anchor: 'start' }), 113.3, 1);
+T(170, 150, 'AND THEREFORE WE NEED… TO DO X', 119.8, -1, 18);
+
+/* 6 · without synthesis you miss three things: the “so what” the audience should take away, the chance to be the expert in command of the conclusion, and the lead-in to the implication (2:09 – 2:59) */
+arrive(6, 129.2, 49.5);
+card('06', 129.5, 179.3, [[129.7, 'Without synthesis,'], [131.6, 'you *miss* three things.']]);
+three([['THE “SO WHAT”', 132.0, 'the nugget the audience walks away with', 136.0], ['BEING THE EXPERT', 141.8, 'the one in command of the conclusion', 157.3], ['TEEING UP THE IMPLICATION', 162.8, '“and therefore we should X”', 169.0]]);
+C(440, -110, 96, 96, '<g transform="scale(.7)">' + IC.star() + '</g>', 136.4, 4); C(440, -10, 96, 104, '<g transform="scale(.5)">' + bust(1, true) + '</g>', 148.2, -3); C(440, 90, 96, 100, '<g transform="scale(.66)">' + IC.signpost() + '</g>', 169.4, 3);
+T(330, 176, 'A COMPELLING ARGUMENT', 175.6, -1, 18);
+
+/* 7 · a meeting: a colleague presents clear, compelling facts to a senior executive, who stops him halfway: “so sorry, what's your point?” (3:00 – 3:29) */
+arrive(7, 179.9, 29);
+card('07', 180.1, 209.5, [[180.3, 'A meeting, recently:'], [188.1, 'clear, compelling facts.'], [197.4, 'Then, halfway through:'], [202.4, '*“what’s your point?”*']]);
+PR(-390, 50, false, 0.9, 180.4, -3); T(-390, 150, 'MY COLLEAGUE', 180.8, -2, 18); PR(360, 50, true, 0.9, 181.6, 3); T(360, 150, 'A SENIOR EXECUTIVE', 182.0, 2, 18);
+C(-120, -20, 220, 170, '<g transform="scale(1.5)">' + IC.bars() + '</g>', 184.0, -2); T(-120, 84, 'A WHOLE LOT OF ANALYSIS', 184.6, -1, 18); H(-120, 132, 'really, really good work', 193.4, 26, -2);
+SP(190, -110, '“OK, so sorry, what’s your point?”', 202.2, 20, 2); H(140, 176, 'he started backpedalling…', 207.4, 26, -2);
+
+/* 8 · three things were happening: the opportunity to give his view was lost, he was losing credibility, and the executive felt his time was being wasted (3:29 – 4:03) */
+arrive(8, 209.5, 33.5);
+card('08', 209.7, 243.2, [[209.9, 'Three things happened.'], [237.4, '~“where is this going?”']]);
+three([['OPPORTUNITY LOST', 212.4, 'to give his perspective, the “so what”', 216.0], ['LOST CREDIBILITY', 226.5, 'with the senior executive', 229.6], ['WASTE OF TIME', 233.0, 'or so the executive felt', 234.6]]);
+
+/* 9 · the facts mattered as support, but without the synthesis first they sounded like random points (4:03 – 4:18) */
+arrive(9, 243.2, 12.5);
+card('09', 243.4, 256.0, [[243.6, 'The facts mattered,'], [249.7, 'but without the lead'], [252.4, 'they sounded *random.*']]);
+for (k = 0; k < 8; k++) B(-330 + (k % 4) * 80 + (rnd() * 30 - 15), -50 + Math.floor(k / 4) * 70 + (rnd() * 30 - 15), 62, 40, k % 3 ? CARD : 'url(#hatch2)', 243.8 + k * 0.15, null, rnd() * 40 - 20);
+T(-210, 110, 'JUST RANDOM POINTS', 252.4, -2, 18); A(-40, -20, 60, -20, 249.6, 0.5);
+B(310, -120, 330, 46, 'url(#dots)', 249.8, 'THE SYNTHESIS', 0, 18); for (k = 0; k < 8; k++) B(190 + (k % 4) * 80, -50 + Math.floor(k / 4) * 60, 62, 40, k % 3 ? CARD : 'url(#hatch2)', 250.4 + k * 0.1);
+T(310, 110, 'LEAD WITH THE SYNTHESIS', 250.0, 1, 18);
+wide(255.9, 3900, 1250, 8100, 1.2);
+endcard(256.2, 'Great communicators', 'SYNTHESIZE');
+done();
+</script></body></html>

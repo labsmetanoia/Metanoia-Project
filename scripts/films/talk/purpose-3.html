@@ -1,0 +1,90 @@
+<!doctype html>
+<!-- The Map 4.2 · "How structure enables insight": the picture for the recorded talk. Told as a
+     climb in three steps: data, the raw material; information, prepared; insight, the “so what?”
+     that takes time and reflection, set against the noise it has to be heard through.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>How structure enables insight · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 168.303, w: 6300, h: 2500, brand: 'THE MAP · LESSON 4.2', seed: 239 });
+field('dot', 58);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1800], [3900, 1800], [2400, 1800], [900, 1800]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 8; n++) beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return '<rect x="-180" y="40" width="120" height="70" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4"/><rect x="-60" y="-30" width="120" height="140" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><rect x="60" y="-100" width="120" height="210" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/>'; }, [-6, 4, -3, 6, -5, 3, -6, 5][n - 1]);
+trail('<g transform="scale(.5)">' + IC.lamp() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['WITHOUT  INSIGHT', 2], ['THE  NOISE', 3], ['SO  WHAT?', 4], ['THE  KEY  INSIGHTS', 5], ['THE  STORYLINE', 6], ['WHAT  THEY  SEE', 7], ['TODAY', 8]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+
+/* 1 · after purpose comes Insight, the third part of EPIC (0:00 – 0:15) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 14);
+card('01', 0.5, 14.9, [[0.7, 'Purpose: yours and theirs.'], [8.8, 'Today: *Insight.*'], [12.6, '~important for many reasons']]);
+WHO(-430, 30, 'c', 'KATE', 'client communications expert', 0.6);
+['E', 'P', 'I', 'C'].forEach(function (l, k) { a = B(120 + k * 96, -120, 76, 84, k === 2 ? GOLD : INK, 8.8 + k * 0.2, l, [-4, 3, -3, 4][k], 54, 'tile'); if (k !== 2) tw(a, 'o', 10.6, 0.5, null, 0.3); });
+T(264, -30, 'INSIGHT', 10.8, -1, 20); C(264, 80, 130, 130, '<g transform="scale(1.1)">' + IC.lamp(11.4) + '</g>', 11.4, 3); H(40, 80, 'the third part of EPIC', 11.0, 28, -3);
+
+/* 2 · communicating without insight: boring, and a waste of time; everyone is busy, so make each interaction count (0:15 – 0:34) */
+arrive(2, 14.8, 18.5);
+card('02', 15.0, 33.8, [[15.2, 'Without insight?'], [19.4, '*Boring.* A waste of time.'], [27.3, 'Make the time *count.*']]);
+C(-150, -40, 150, 140, '<g transform="scale(1.2)">' + IC.bubble() + '</g>', 15.4, -3); ST(-150, 60, 'HOW TERRIBLY BORING', 19.4, -4, 20);
+C(90, -40, 110, 130, '<g transform="scale(.9)">' + IC.hourglass() + '</g>', 21.6, 3); T(90, 52, 'A WASTE OF TIME', 21.9, 1, 18);
+C(330, -40, 120, 124, '<g transform="scale(.95)">' + IC.calendar() + '</g>', 23.6, -3); T(330, 52, 'EVERYONE IS BUSY', 24.0, -1, 18);
+T(100, 150, 'MAKE EACH INTERACTION REALLY MATTER', 29.4, -1, 18); T(100, -180, 'MAKE THE TIME COUNT', 27.3, 1, 19);
+
+/* 3 · insight is not data or information: there is a lot of noise, facts, figures, news; how do we sort the wheat from the chaff? (0:34 – 0:50) */
+arrive(3, 34.0, 15.5);
+card('03', 34.3, 50.0, [[34.5, 'Insight is not data,'], [37.0, 'nor information.'], [39.8, 'So much *noise.*'], [46.6, '~wheat from chaff?']]);
+for (k = 0; k < 26; k++) B(-150 + (k % 7) * 74 + (rnd() * 30 - 15), -120 + Math.floor(k / 7) * 58 + (rnd() * 22 - 11), 56, 26, ['url(#hatch2)', CARD, 'url(#hatch)', CARD][k % 4], 39.8 + k * 0.14, null, rnd() * 28 - 14);
+T(-120, -60, 'FACTS', 44.7, -6, 20); T(110, 0, 'FIGURES', 45.3, 5, 20); T(300, -100, 'NEWS', 46.4, -4, 20); T(260, 70, 'EVERYTHING', 47.0, 4, 18);
+C(-350, 60, 110, 120, '<g transform="scale(.85)">' + IC.funnel() + '</g>', 47.4, -3); T(-350, 150, 'WHEAT FROM CHAFF?', 47.8, -2, 18);
+
+/* 4 · data is raw material; information is slightly prepared; insight takes time and reflection and draws out the “so what?”; keep the bar high (0:51 – 1:29) */
+arrive(4, 50.8, 37.5);
+card('04', 51.1, 66.2, [[51.3, 'What makes an insight?'], [54.0, 'Data: the *raw material.*'], [60.7, 'Information: prepared.']]);
+B(-240, 110, 220, 70, 'url(#hatch2)', 54.0, 'DATA', 0, 22); T(-240, 44, 'THE RAW MATERIAL', 54.6, -2, 18); H(-350, -4, 'numbers, anecdotes', 57.6, 28, -3);
+B(-20, 75, 220, 140, CARD, 60.7, 'INFORMATION', 0, 20); T(-60, -30, 'SLIGHTLY MORE PREPARED', 62.4, 1, 18);
+card('05', 66.4, 88.8, [[66.6, 'An *insight* takes'], [69.6, 'time and reflection:'], [73.1, 'the *“so what?”*'], [83.4, '~keep a very high bar']]);
+B(200, 40, 220, 210, 'url(#dots)', 66.6, 'INSIGHT', 0, 22); C(200, -120, 100, 100, '<g transform="scale(.8)">' + IC.lamp(67.2) + '</g>', 67.2, 3);
+C(420, -130, 90, 100, '<g transform="scale(.7)">' + IC.hourglass() + '</g>', 69.8, -3); T(440, -60, 'TIME AND REFLECTION', 70.2, 1, 18);
+N(450, 10, 'SO WHAT?', 30, 73.1);
+H(460, 70, 'why is it relevant?', 76.6, 26, -2); H(460, 110, 'what is compelling?', 78.4, 26, -2); H(460, 150, 'what difference to them?', 80.2, 26, -2);
+p = S[4]; draw(line('M' + (p[0] + 10) + ' ' + (p[1] - 192) + ' H' + (p[0] + 370), 7), 83.4, 0.6); T(190, -192, 'A VERY HIGH BAR', 84.0, -1, 18);
+
+/* 5 · first: which key insights to bring? Not all the work and analysis: boiling the ocean does not help; structure and synthesize into a compelling insight (1:29 – 1:58) */
+arrive(5, 88.8, 29);
+card('06', 88.9, 117.8, [[89.1, 'With EPIC, ask *first:*'], [94.8, 'which *key* insights?'], [106.2, 'Not the whole ocean:'], [109.0, 'structure, synthesize.']]);
+B(-140, -150, 48, 52, INK, 94.6, '1', -4, 32, 'tile'); T(100, -150, 'THE KEY INSIGHTS TO BRING', 95.0, 1, 18);
+var dd = []; for (k = 0; k < 8; k++) dd.push(C(-330 + (k % 4) * 74, -30 + Math.floor(k / 4) * 80, 62, 66, '<g transform="scale(.5)">' + [IC.doc(3), IC.bars(), IC.pie(0.3), IC.doc(4)][k % 4] + '</g>', 101.9 + k * 0.2, [-5, 4, -3, 6][k % 4]));
+T(-220, 136, 'A TON OF WORK AND ANALYSIS', 102.6, -2, 18);
+C(60, 20, 120, 110, IC.pot(), 106.0, 3); X(60, 20, 107.0, 44); T(60, 100, 'BOILING THE OCEAN', 106.4, 1, 18);
+A(140, 0, 220, 0, 110.4, 0.4); C(300, 0, 120, 110, '<g transform="scale(.95)">' + IC.minitree() + '</g>', 110.8, -3); A(370, 0, 430, 0, 113.6, 0.4); C(490, 0, 100, 110, '<g transform="scale(.8)">' + IC.lamp(114.0) + '</g>', 114.0, 3);
+T(300, 84, 'STRUCTURE', 111.2, -1, 18); T(410, 130, 'A COMPELLING INSIGHT', 114.6, 1, 18);
+
+/* 6 · second: which storyline conveys the insights most persuasively? Storytelling is a learned skill: storytellers are made, not born (1:58 – 2:19) */
+arrive(6, 118.0, 20);
+card('07', 118.3, 138.4, [[118.5, '*Second:* which storyline'], [122.4, 'carries them best?'], [134.5, 'It is a learned skill.'], [136.4, '~storytellers are made']]);
+B(-140, -150, 48, 52, GOLD, 118.5, '2', 4, 32, 'tile'); T(120, -150, 'THE STORYLINE FOR YOUR INSIGHTS', 120.7, -1, 18);
+p = S[6]; draw(route('M' + (p[0] - 160) + ' ' + (p[1] + 20) + ' C' + (p[0] - 40) + ' ' + (p[1] - 80) + ',' + (p[0] + 100) + ' ' + (p[1] + 90) + ',' + (p[0] + 220) + ' ' + p[1] + ' S' + (p[0] + 400) + ' ' + (p[1] - 60) + ',' + (p[0] + 470) + ' ' + (p[1] - 30), 6, INK, '14 10'), 121.0, 2.4);
+[[-160, 20], [220, 0], [470, -30]].forEach(function (q, k) { GG(q[0], q[1], '<circle r="15" fill="url(#dots)"' + SK + '/>', 121.2 + k * 1.0); });
+H(150, 76, 'compelling and persuasive', 124.0, 28, -2);
+C(-350, 40, 120, 110, '<g transform="scale(.9)">' + IC.book() + '</g>', 127.8, -3); T(-350, 124, 'STORYTELLING', 128.2, -2, 18);
+ST(40, 140, 'A LEARNED SKILL', 134.4, -4, 22); T(350, 140, 'STORYTELLERS ARE MADE', 136.4, 1, 18);
+
+/* 7 · lastly: the visual aids and media you choose are also a source of insight: they shape how the audience receives the information and acts on it (2:19 – 2:30) */
+arrive(7, 138.3, 10.5);
+card('08', 138.5, 149.6, [[138.7, '*Lastly:* visuals and media,'], [143.0, 'a source of insight too.']]);
+B(-140, -150, 48, 52, INK, 138.7, '3', -4, 32, 'tile'); T(100, -150, 'VISUAL AIDS AND MEDIA', 139.4, 1, 18);
+C(-150, 0, 130, 120, IC.screen(), 140.0, -3); C(20, 0, 120, 120, '<g transform="scale(.95)">' + IC.bars() + '</g>', 140.6, 3); C(180, 0, 120, 120, '<g transform="scale(.95)">' + IC.frame() + '</g>', 141.2, -3);
+T(-60, 100, 'HOW THEY RECEIVE IT', 145.4, -1, 18); T(260, 100, 'AND HOW THEY ACT ON IT', 148.0, 1, 18);
+
+/* 8 · today: structuring a message clearly and compellingly, and the difference between summary and synthesis (2:30 – 2:48) */
+arrive(8, 149.6, 14);
+card('09', 149.8, 164.7, [[150.0, 'Today: *structuring*'], [154.4, 'a clear message,'], [159.0, 'and summary *vs* synthesis.']]);
+PR(-430, 40, 'c', 0.9, 149.8, -3); T(-430, 146, 'KATE', 150.2, -2, 18);
+C(-130, -30, 170, 160, '<g transform="scale(1.4)">' + IC.pyramid() + '</g>', 152.0, -3); T(-130, 76, 'CLEAR AND COMPELLING', 154.6, -2, 18);
+SH(170, -30, 180, 170, kick(-74, -52, 'SUMMARY') + [0, 1, 2].map(function (k) { return '<rect x="-74" y="' + (-14 + k * 24) + '" width="' + [140, 110, 126][k] + '" height="7" fill="' + INK + '" opacity=".3"/>'; }).join(''), 159.0, -3);
+N(294, -30, 'VS', 30, 160.2);
+SH(420, -30, 180, 170, kick(-74, -52, 'SYNTHESIS') + '<g transform="translate(0,24) scale(.6)">' + IC.lamp(161.0) + '</g>', 160.8, 3);
+T(300, 100, 'DRIVING TOWARDS INSIGHT', 162.6, -1, 18);
+wide(164.8, 3150, 1250, 6600, 1.2);
+endcard(165.4, 'How structure enables', 'INSIGHT');
+done();
+</script></body></html>

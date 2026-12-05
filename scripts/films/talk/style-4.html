@@ -1,0 +1,82 @@
+<!doctype html>
+<!-- The Map 4.4 · "Delivering remotely": the picture for the recorded talk. Told inside the frame
+     of a video call: what the camera shows (a face and half a body), what it exaggerates (hands),
+     where it should sit (eye level) and where to look (into it, when it matters).
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Delivering remotely · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 145.695, w: 6300, h: 2500, brand: 'THE MAP · LESSON 4.4', seed: 307 });
+grid(52, 4);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1800], [3900, 1800], [2400, 1800]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 7; n++) beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return '<rect x="-190" y="-130" width="380" height="240" rx="18" fill="' + CARD + '" stroke="' + INK + '" stroke-width="5"/><rect x="-166" y="-106" width="332" height="192" fill="' + f + '" stroke="' + INK + '" stroke-width="3"/><circle cy="-118" r="6" fill="' + INK + '"/>'; }, [-6, 4, -3, 6, -5, 3, -6][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['STILL  EPIC', 2], ['HALF  A  BODY', 3], ['GIANT  HANDS', 4], ['EYE  LEVEL', 5], ['INTO  THE  CAMERA', 6], ['SWITCH  YOURSELF  OFF', 7]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+/* a video-call window at (dx,dy): w by h, with markup inside, and a camera dot on the top edge */
+var WN = 0;
+function win(dx, dy, w, h, inner, t, rot) { var p = at(NOW, dx, dy), cid = 'wc' + (++WN); inner = '<clipPath id="' + cid + '"><rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '"/></clipPath><g clip-path="url(#' + cid + ')">' + (inner || '') + '</g>'; return pop(G(p[0], p[1], '<rect x="' + (-w / 2 - 14) + '" y="' + (-h / 2 - 14) + '" width="' + (w + 28) + '" height="' + (h + 28) + '" rx="14" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4" filter="url(#sh)"/><rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" fill="url(#land)" stroke="' + INK + '" stroke-width="3"/><circle cy="' + (-h / 2 - 7) + '" r="4.5" fill="' + INK + '"/>' + (inner || ''), rot || 0), t, 0.5); }
+function half(sc, v, dy) { return '<g transform="translate(0,' + (dy || 0) + ')">' + bust(sc, v) + '</g>'; }
+
+/* 1 · presenting remotely brings variations on the classic techniques: nothing good becomes bad, but different things become more important (0:00 – 0:14) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 13.5);
+card('01', 0.2, 14.5, [[0.4, 'Presenting *remotely:*'], [3.6, 'the same techniques,'], [10.0, 'a different weight.']]);
+WHO(-430, 30, 'b', 'MARK', 'client communications expert', 0.4);
+win(40, -20, 300, 200, half(0.9, false, 26), 1.0, -2); T(40, 116, 'THE CLASSIC TECHNIQUES', 4.0, -1, 18);
+PR(420, -40, 'c', 0.8, 7.7, 3); T(420, 50, 'HILARY', 8.0, 2, 18);
+T(380, 120, 'GOOD STAYS GOOD', 8.4, -1, 18); H(390, 170, 'different things matter more', 11.0, 26, -2);
+
+/* 2 · you still ask where the audience is and where you want them, how to connect emotionally, and what you want them to think, feel or do: empathy and purpose still hold (0:14 – 0:44) */
+arrive(2, 14.5, 29);
+card('02', 14.7, 43.9, [[14.9, 'Where is my audience?'], [18.0, 'Where do I want them?'], [22.6, '*Empathy* still holds.'], [32.8, 'So does *purpose.*']]);
+PR(-430, 40, 'b', 0.9, 14.8, -3);
+['E', 'P', 'I', 'C'].forEach(function (l, k) { a = B(-150 + k * 90, -130, 70, 78, k < 2 ? GOLD : INK, 22.4 + k * 0.15, l, [-4, 3, -3, 4][k], 50, 'tile'); if (k > 1) tw(a, 'o', 23.6, 0.5, null, 0.3); });
+T(-130, -40, 'WHERE IS MY AUDIENCE?', 15.0, -2, 18); T(-110, 16, 'WHERE DO I WANT THEM TO BE?', 17.8, 1, 18); T(-110, 72, 'HOW DO I CONNECT EMOTIONALLY?', 20.6, -1, 18);
+T(400, -60, 'THINK, FEEL OR DO?', 28.2, 2, 18); T(400, -4, 'THE PURPOSE OF MEETING', 33.0, -1, 18);
+ST(250, 140, 'SOMETIMES EVEN BETTER', 40.6, -3, 20); H(330, 82, 'what works in the room works on screen', 36.6, 25, -1);
+
+/* 3 · the camera brings new challenges and opportunities: we see only the face and the top half of the body, so body language needs to be more restrained (0:44 – 1:06) */
+arrive(3, 43.8, 22.5);
+card('03', 44.0, 66.6, [[44.2, 'The *camera* changes things:'], [47.0, 'a face, half a body.'], [59.0, 'So: more *restrained.*']]);
+win(-140, 10, 380, 250, half(1.3, false, 40), 44.4, -1);
+T(-140, 172, 'THE FACE, AND THE TOP HALF', 47.2, -1, 18);
+PR(430, -70, 'c', 0.7, 54.8, 3);
+C(280, -20, 130, 110, '<g transform="scale(.9)">' + IC.runner() + '</g>', 55.4, 3); X(280, -20, 62.0, 40); T(340, 70, 'NOT A STAGE TO WALK AROUND', 55.8, 1, 18);
+ST(330, 140, 'A BIT MORE RESTRAINED', 59.2, -3, 20);
+
+/* 4 · gestures that look fine in person can give you giant hands on camera: keep your hands level, on the same plane as you (1:07 – 1:22) */
+arrive(4, 66.9, 15);
+card('04', 67.1, 82.0, [[67.3, 'Fine in person;'], [70.6, 'on camera: *giant hands.*'], [75.9, '~keep them level with you']]);
+win(-220, 0, 340, 230, half(1.0, false, 36) + '<path d="M40 110 C20 20,60 -60,110 -70 C150 -74,170 -40,160 0 L150 110Z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/>', 67.6, -2); T(-220, 152, 'GIANT HANDS', 71.0, -2, 19);
+A(-20, 0, 80, 0, 75.6, 0.4);
+win(300, 0, 340, 230, half(1.0, false, 36) + '<rect x="-150" y="70" width="44" height="34" rx="8" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3"/><rect x="106" y="70" width="44" height="34" rx="8" fill="' + CARD + '" stroke="' + INK + '" stroke-width="3"/>', 76.0, 2); T(300, 152, 'LEVEL, ON THE SAME PLANE', 76.6, 1, 18);
+
+/* 5 · the camera should sit at roughly eye level: too high and you look small, too low and people look up your nose (1:22 – 1:42) */
+arrive(5, 81.9, 20.5);
+card('05', 82.1, 102.6, [[82.3, 'The camera: at *eye level.*'], [88.5, 'Too high: you look small.'], [92.8, 'Too low: up your nose.'], [99.6, '~a nice balance']]);
+win(-300, 0, 240, 180, half(0.5, false, 54), 88.4, -2); T(-300, 126, 'TOO HIGH', 88.8, -2, 18); X(-300, 0, 90.4, 34);
+win(0, 0, 240, 180, half(1.5, false, 96), 92.8, 1); T(0, 126, 'TOO LOW', 93.2, 1, 18); X(0, 0, 95.0, 34);
+win(300, 0, 240, 180, half(0.85, false, 30), 82.6, 2); T(300, 126, 'ROUGHLY EYE LEVEL', 83.0, -1, 18); TK(396, -86, 99.8, 16);
+H(0, -150, 'think about the level of your camera', 85.0, 28, -2);
+
+/* 6 · eye contact works strangely on camera: looking at the faces reads as looking away; for a key message, look straight into the camera and imagine the people behind it (1:43 – 2:10) */
+arrive(6, 102.8, 27);
+card('06', 103.0, 130.4, [[103.2, 'Eye contact is *strange* here.'], [108.7, 'Look at the faces:'], [111.0, 'it reads as looking away.'], [117.9, 'Key message? *The camera.*']]);
+win(-150, 20, 420, 270, [0, 1, 2, 3, 4, 5].map(function (k) { return '<g transform="translate(' + (-130 + (k % 3) * 130) + ',' + (-56 + Math.floor(k / 3) * 118) + ')"><rect x="-56" y="-50" width="112" height="100" fill="' + CARD + '" stroke="' + INK + '" stroke-width="2.5"/><g transform="translate(0,14)">' + bust(0.4, k === 4) + '</g></g>'; }).join(''), 103.4, -1);
+PR(380, 60, false, 0.9, 104.0, 3);
+ids = grab(function () { A(310, 40, 30, 60, 108.6, 0.7, 30); T(330, -80, 'LOOKING AT THE FACES', 109.0, 1, 18); H(340, -30, 'it looks like no eye contact', 111.2, 25, -2); }); outs(ids, 117.4);
+p = at(6, -150, -122); pop(G(p[0], p[1], '<circle r="16" fill="none" stroke="' + GOLD + '" stroke-width="6"/>'), 118.2, 0.4);
+A(310, 20, -124, -116, 118.6, 0.8, -40); T(330, -90, 'LOOK DIRECT AT THE CAMERA', 119.0, 1, 18); H(340, -40, 'imagine the people behind it', 123.0, 25, -2);
+T(330, 170, 'FOR A KEY MESSAGE', 117.8, -1, 18);
+
+/* 7 · a typical pitfall is looking at yourself: switch your own picture off and concentrate on the people on the call, the third point of style (2:10 – 2:25) */
+arrive(7, 130.5, 13);
+card('07', 130.7, 143.4, [[130.9, 'A pitfall: looking at *yourself.*'], [133.6, 'Switch yourself off.'], [139.5, '~connect with the others']]);
+PR(-430, 40, 'b', 0.9, 130.8, -3); T(-430, 146, 'MARK', 131.2, -2, 18);
+win(-80, 10, 380, 250, [0, 1, 2, 3].map(function (k) { return '<g transform="translate(' + (-90 + (k % 2) * 180) + ',' + (-58 + Math.floor(k / 2) * 118) + ')"><rect x="-80" y="-52" width="160" height="104" fill="' + (k === 3 ? 'url(#dots)' : CARD) + '" stroke="' + INK + '" stroke-width="2.5"/><g transform="translate(0,14)">' + bust(0.42, false) + '</g></g>'; }).join(''), 131.0, -1);
+X(10, 70, 134.0, 46); T(10, 176, 'YOUR OWN PICTURE: OFF', 134.4, -1, 18);
+C(380, -30, 140, 140, '<g transform="scale(1.1)">' + IC.heart() + '</g>', 139.4, 3); T(380, 66, 'THE EMOTIONAL CONNECTION', 139.8, 1, 18);
+wide(143.2, 3150, 1250, 6600, 1.0);
+endcard(143.6, 'Delivering', 'REMOTELY');
+done();
+</script></body></html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- The Map 4.1 · "Expert commentary: a realistic purpose for the time you have": the picture for
+     the recorded talk. Told with one meeting as a box: what happens when everything is stuffed
+     into it, and what a short agenda does instead. Sound and subtitles are the recording's own. -->
+<html lang="en"><head><meta charset="utf-8"><title>Expert commentary: a realistic purpose · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 49.877, w: 4800, h: 1500, brand: 'THE MAP · LESSON 4.1', seed: 229 });
+ruled(46);
+stops([[900, 750], [2400, 750], [3900, 750]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 3; n++) beacon(n, S[n][0] - 540, S[n][1] + 370, function (f) { return '<circle r="120" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><circle r="12" fill="' + INK + '"/><path d="M0 0V-80M0 0L56 32" stroke="' + INK + '" stroke-width="8" stroke-linecap="round"/>'; }, [-6, 4, -3][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['A  SHORT  AGENDA', 2], ['ANOTHER  MEETING', 3]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+
+/* 1 · Aaliyah learned to define a realistic purpose for the time given: not everything fits in 30 minutes or an hour (0:00 – 0:19) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 18);
+card('01', 0.2, 19.0, [[0.4, 'A *realistic* purpose'], [6.3, 'for the time you have.'], [8.8, 'Not everything fits.'], [12.1, '~no kitchen sink']]);
+WHO(-430, 30, 'c', 'KATE', 'client communications expert', 0.3);
+PR(-190, -40, true, 0.8, 0.8, 3); T(-190, 52, 'AALIYAH', 1.2, 2, 18);
+C(60, -130, 110, 110, '<g transform="scale(.85)">' + IC.clock(8.8, 200) + '</g>', 8.8, 3); T(290, -130, '30 MINUTES, OR AN HOUR', 9.2, 1, 18);
+B(250, 60, 240, 120, 'url(#hatch)', 12.2, 'ONE MEETING', 0, 20);
+[[150, IC.doc(4)], [215, IC.bars()], [285, IC.clipboard()], [355, IC.pot()], [180, IC.gauge()], [320, IC.book()]].forEach(function (r, k) { C(r[0], k < 4 ? -30 : -74, 64, 66, '<g transform="scale(.46)">' + r[1] + '</g>', 13.0 + k * 0.45, [-8, 5, -4, 9, 6, -7][k]); });
+T(250, 152, 'EVERYTHING AND THE KITCHEN SINK', 14.8, -1, 18); X(250, -30, 17.0, 60);
+
+/* 2 · define the purpose clearly and realistically: people come in understanding what is happening and leave with clear actions and commitments (0:19 – 0:39) */
+arrive(2, 18.9, 20);
+card('02', 19.1, 39.0, [[19.3, 'A *clear* purpose,'], [23.0, 'realistic for the time.'], [31.4, 'Come in understanding,'], [34.2, 'leave with *actions.*']]);
+SH(-190, 30, 400, 270, kick(-170, -96, 'AGENDA') + txs(-170, -36, ['1) Introductions', '2) Working model', '3) Major deliverables'], 27, 'serif', 46, { anchor: 'start' }), 19.6, -2);
+ST(90, -170, 'REALISTIC FOR THE TIME', 23.2, -4, 20);
+T(250, -100, 'CLEAR AND WELL-DIRECTED', 27.5, 1, 18);
+C(140, -10, 84, 104, '<g transform="scale(.74)">' + IC.door() + '</g>', 31.4, -3); T(200 + tapeW('COME IN UNDERSTANDING', 18) / 2, -10, 'COME IN UNDERSTANDING', 31.8, -1, 18);
+C(140, 110, 84, 96, '<g transform="scale(.66)">' + IC.clipboard() + '</g>', 34.2, 3); T(200 + tapeW('LEAVE WITH CLEAR ACTIONS', 18) / 2, 92, 'LEAVE WITH CLEAR ACTIONS', 34.6, 1, 18); T(200 + tapeW('AND COMMITMENTS', 18) / 2, 136, 'AND COMMITMENTS', 36.8, -1, 18);
+
+/* 3 · you can always set up another meeting; too much in one is a recipe for disaster (0:39 – 0:50) */
+arrive(3, 38.8, 7);
+card('03', 39.0, 47.3, [[39.2, 'There is always'], [40.6, '*another meeting.*'], [45.1, '~too much: a recipe for disaster']]);
+C(-150, -30, 120, 124, '<g transform="scale(.95)">' + IC.calendar() + '</g>', 39.2, -3); T(-150, 62, 'THIS MEETING', 39.5, -2, 18);
+A(-70, -30, 60, -30, 40.6, 0.4);
+C(150, -30, 120, 124, '<g transform="scale(.95)">' + IC.calendar() + '</g>', 41.0, 3); T(150, 62, 'A LATER ONE', 41.4, 2, 18); H(150, 112, 'for the other topics', 42.6, 28, -2);
+C(420, -50, 130, 120, IC.pot(), 45.0, 3); ST(400, 50, 'RECIPE FOR DISASTER', 46.4, -5, 20);
+wide(47.1, 2400, 750, 4300, 0.7);
+endcard(47.7, 'Expert', 'COMMENTARY');
+done();
+</script></body></html>

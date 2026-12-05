@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- The Map 4.3 · "The Pyramid Principle": the picture for the recorded talk. Told on one large
+     pyramid: the camera starts at the top, the governing thought, comes down through the key
+     line statements to the foundational facts, then steps back for an example.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pyramid Principle · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 149.269, w: 4600, h: 1800, brand: 'THE MAP · LESSON 4.3', seed: 251 });
+field('dot', 58);
+var PX = 3000, PY = 900, n, k, a, b, c, p, q, ids;
+stops([[900, 800], [PX + 260, PY - 270], [PX + 330, PY - 10], [PX + 330, PY + 230]]);
+beacon(1, S[1][0] - 530, S[1][1] + 350, function (f) { return '<path d="M0 -150 L170 130 H-170Z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><path d="M0 -150 L56 -58 H-56Z" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><path d="M-112 36h224" stroke="' + INK + '" stroke-width="4"/>'; }, -5);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return n > 1 ? [S[n][0] - 330, PY + 480] : [S[n][0] - 330, S[n][1] + 240]; });
+function tier(k, t) { var y0 = [-360, -120, 120][k], y1 = y0 + 240, w0 = (y0 + 360) / 720 * 520, w1 = (y1 + 360) / 720 * 520; return pop(G(PX, PY, '<path d="M' + (-w0) + ' ' + y0 + ' L' + w0 + ' ' + y0 + ' L' + w1 + ' ' + y1 + ' L' + (-w1) + ' ' + y1 + 'Z" fill="' + ['url(#dots)', CARD, 'url(#hatch2)'][k] + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>'), t, 0.6); }
+function big(x, y, s, t, rot) { return thump(tape(PX + x, PY + y, s, rot || 0, 34), t); }
+
+/* 1 · you have about two minutes to leave an impact: start with your main point, then layer in the supporting arguments and the evidence (0:00 – 0:23) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 22);
+card('01', 0.2, 23.4, [[0.4, '*Two minutes* for impact.'], [6.7, 'The key messages first,'], [12.6, 'not the evidence first.'], [17.9, '~start with the main point']]);
+WHO(-430, 30, 'a', 'ELIZABETH', 'former partner', 0.4);
+C(-150, -60, 130, 140, '<g transform="scale(1.0)">' + IC.stopwatch(0.8, 120) + '</g>', 0.8, -3); T(-110, 40, 'TWO MINUTES TO LEAVE AN IMPACT', 1.4, -2, 18);
+ids = grab(function () { T(180, -150, 'EVIDENCE', 12.6, -2, 18); A(250, -150, 290, -150, 13.4, 0.3); T(380, -150, 'ARGUMENTS', 13.6, 1, 18); A(460, -150, 500, -150, 14.4, 0.3); T(540, -150, 'POINT', 14.6, -1, 18); X(360, -150, 15.8, 40); }); outs(ids, 17.5);
+B(260, -150, 40, 44, GOLD, 17.9, '1', -4, 28, 'tile'); T(390, -150, 'YOUR MAIN POINT', 18.2, 1, 19);
+B(260, -80, 40, 44, INK, 19.6, '2', 3, 28, 'tile'); T(420, -80, 'SUPPORTING ARGUMENTS', 19.9, -1, 18);
+B(260, -10, 40, 44, INK, 21.2, '3', -3, 28, 'tile'); T(372, -10, 'THE EVIDENCE', 21.5, 1, 18);
+
+/* 2 · the pyramid principle: the most important point is at the top, and that is where you start; supporting arguments and the myriad of facts lie below (0:23 – 0:37) */
+hop(1, 23.4); wide(23.6, PX + 173, PY, 2700, 1.6);
+card('02', 23.9, 36.7, [[24.1, 'The *pyramid* principle:'], [27.8, 'the key point up top.'], [29.8, 'Start there.']]);
+ids = grab(function () { tiles(PX + 760, PY - 330, 'PYRAMID PRINCIPLE', 58, 24.3); }); outs(ids, 36.3);
+tier(0, 27.6); tier(1, 30.8); tier(2, 33.6);
+ids = [big(690, -200, 'YOUR MOST IMPORTANT POINT', 27.9, -1), big(730, 0, 'THE SUPPORTING ARGUMENTS', 31.2, 1), big(900, 240, 'THE MYRIAD OF FACTS', 34.2, -1)]; outs(ids, 36.4);
+
+/* 3 · at the top: the governing thought, the key takeaway for the first two minutes, the answer to the question you were asked (0:37 – 1:11) */
+go(2, 36.6, 1, 1.2, 33); use(2);
+card('03', 36.8, 70.9, [[37.0, 'At the top:'], [39.0, 'the *governing thought.*'], [48.4, '~the answer to the question']]);
+T(-260, 96, 'YOUR KEY POINT', 39.6, 0, 18);
+ids = grab(function () {
+N(240, -180, 'GOVERNING THOUGHT', 30, 39.0);
+T(190, -100, 'THE KEY TAKEAWAY', 41.9, -1, 18); C(60, -30, 80, 84, '<g transform="scale(.56)">' + IC.stopwatch(44.6, 120) + '</g>', 44.6, -3); T(270, -30, 'IN THE FIRST TWO MINUTES', 44.9, 1, 18);
+PR(500, 70, 'c', 0.8, 48.2, 3); T(500, 164, 'CHARLOTTE', 48.6, 2, 18); H(480, 200, 'senior partner', 49.0, 23, -2);
+T(150, 40, 'THE ANSWER TO THE QUESTION', 49.2, -1, 18);
+a = SP(150, 116, 'should we invest in this technology?', 58.4, 18, -1); out(a, 62.2); a = SP(150, 116, 'should we expand into these regions?', 62.5, 18, 1);
+}); outs(ids, 70.6);
+
+/* 4 · beneath it: the key line statements, no more than three to five, which answer why or how (1:11 – 1:49) */
+go(3, 70.8, 1, 1.0, 37.5); use(3);
+card('04', 71.0, 109.0, [[71.2, 'Beneath it:'], [72.6, '*key line statements.*'], [75.3, 'Three to five, no more.'], [88.2, '~they answer why, or how']]);
+[-430, -330, -230, -130].forEach(function (x, k) { B(x, 10, 84, 60, k % 2 ? 'url(#hatch)' : 'url(#dots)', 73.4 + k * 0.4, String(k + 1), 0, 26, 'tile'); });
+T(-280, 86, 'NO MORE THAN THREE TO FIVE', 75.3, 0, 18);
+ids = grab(function () {
+N(300, -200, 'KEY LINE STATEMENTS', 28, 72.6);
+H(290, -130, 'all that people can handle or remember', 80.4, 25, -2);
+PR(500, -40, 'c', 0.7, 88.0, 3); T(210, -60, 'THEY ANSWER: WHY? OR HOW?', 88.4, 1, 18);
+a = SH(250, 80, 470, 130, txs(0, -14, ['“Yes, invest: it will improve', 'our productivity by 20%.”'], 25, 'serif', 36), 94.2, -1); out(a, 101.9);
+SH(250, 80, 470, 130, txs(0, -14, ['“Expand: it is a growing market', 'and fits within our portfolio.”'], 25, 'serif', 36), 102.2, 1);
+}); outs(ids, 108.8);
+
+/* 5 · the bottom layer: the foundational facts, all the pieces of information that synthesize up into the key lines and the governing thought (1:49 – 2:02) */
+go(4, 109.0, 1, 1.0, 12); use(4);
+card('05', 109.2, 122.2, [[109.4, 'The bottom layer:'], [110.6, '*foundational facts.*'], [117.0, '~they synthesize upwards']]);
+for (k = 0; k < 21; k++) B(-610 + (k % 7) * 92, -50 + Math.floor(k / 7) * 54, 78, 36, k % 3 ? CARD : 'url(#hatch)', 110.6 + k * 0.1);
+ids = grab(function () {
+N(310, -170, 'FOUNDATIONAL FACTS', 28, 110.4);
+T(380, -80, 'ALL THE FACTS AND PIECES', 112.4, 1, 18); T(390, -20, 'THAT SUPPORT YOUR INFORMATION', 114.2, -1, 18);
+A(300, 120, 300, 30, 117.4, 0.6); H(430, 90, 'up into the key lines', 117.8, 26, -2);
+}); outs(ids, 122.0);
+
+/* 6 · an example, a large-scale organizational change: what you are trying to build, the themes of how you get there, the initiatives and specific actions (2:02 – 2:29) */
+wide(122.2, PX + 173, PY, 2700, 1.5);
+card('06', 122.3, 147.0, [[122.5, 'An example: a big *change.*'], [127.5, 'Top: what you will build.'], [136.2, 'Then the themes,'], [141.2, 'then the actions.']]);
+big(700, -420, 'A LARGE-SCALE ORGANIZATIONAL CHANGE', 123.0, -1);
+big(640, -220, 'WHAT YOU ARE TRYING TO BUILD', 129.0, 1); big(760, 0, 'THE THEMES OF HOW YOU GET THERE', 136.4, -1); big(930, 240, 'INITIATIVES AND SPECIFIC ACTIONS', 141.4, 1);
+endcard(147.2, 'The Pyramid', 'PRINCIPLE');
+done();
+</script></body></html>

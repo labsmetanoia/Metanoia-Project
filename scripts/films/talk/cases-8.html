@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- The Map 4.3 · "Delivering for impact": the picture for the recorded talk. Told on a small
+     stage: what is said and how it is said kept apart, so that voice, presence and connection
+     can each be seen on their own. Sound and subtitles are the recording's own. -->
+<html lang="en"><head><meta charset="utf-8"><title>Delivering for impact · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 129.28, w: 6300, h: 2500, brand: 'THE MAP · LESSON 4.3', seed: 277 });
+ruled(46);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1800], [3900, 1800]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 6; n++) beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return '<path d="M-190 110h380l-40 -70h-300z" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4"/><circle cy="-80" r="56" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><path d="M-70 40 C-70 -30,70 -30,70 40Z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/>'; }, [-6, 4, -3, 6, -5, 3][n - 1]);
+trail('<g transform="scale(.5)">' + IC.megaphone() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['AS  IMPACTFUL  AS  THE  CONTENT', 2], ['A  TALK  ABOUT  NOTHING', 3], ['THE  VOICE', 4], ['PHYSICAL  PRESENCE', 5], ['CONNECTION', 6]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+
+/* 1 · it is not only what you say but how you say it: after the hard work on structure and storyline, do not let it fall down at the moment of delivery (0:00 – 0:20) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 19.5);
+card('01', 0.2, 20.2, [[0.4, 'Not only *what* you say:'], [1.8, '*how* you say it.'], [10.0, 'After all that hard work,'], [17.0, '~do not let it fall down']]);
+WHO(-430, 30, 'c', 'KATE', 'client communications expert', 0.4);
+T(-60, -150, 'WHAT YOU SAY', 0.6, -2, 20); T(230, -150, 'HOW YOU SAY IT', 1.8, 2, 20); H(90, -90, 'the art of delivery', 4.2, 30, -2);
+var st = []; [[-90, 60], [0, 60], [90, 60], [-45, 6], [45, 6], [0, -48]].forEach(function (q, k) { st.push(B(60 + q[0], 30 + q[1], 88, 52, ['url(#hatch2)', CARD, 'url(#hatch2)', CARD, 'url(#hatch)', 'url(#dots)'][k], 10.0 + k * 0.3)); });
+T(60, 150, 'STRUCTURE AND STORYLINE', 12.6, -1, 18);
+st.forEach(function (id, k) { if (k > 2) { tw(id, 'x', 17.2, 0.7, null, [0, 0, 0, 120, 190, 150][k], 'inout'); tw(id, 'y', 17.2, 0.7, null, [0, 0, 0, 50, 60, 110][k], 'inout'); tw(id, 'r', 17.2, 0.7, null, [0, 0, 0, 50, -40, 70][k], 'inout'); } });
+T(400, 30, 'THE MOMENT OF DELIVERY', 18.0, 2, 18);
+
+/* 2 · inject energy, keep the audience engaged, send them away with the most important things: the way you deliver should be as impactful as the content (0:20 – 0:42) */
+arrive(2, 20.1, 21);
+card('02', 20.3, 41.6, [[20.5, 'Inject *energy.*'], [24.6, 'Keep them engaged.'], [31.3, 'Voice, presence,'], [37.6, '~as impactful as the content']]);
+C(-340, 20, 130, 150, '<g transform="scale(1.2)">' + IC.bolt() + '</g>', 20.6, -3); T(-340, 120, 'ENERGY', 21.0, -2, 20);
+C(-110, -70, 200, 110, crowd(4, 0.5), 24.6, 2); T(-110, 6, 'AN ENGAGED AUDIENCE', 25.0, 1, 18); H(-110, 60, 'who leave knowing what matters most', 28.0, 25, -2);
+T(310, -150, 'VOCAL DELIVERY', 32.0, -2, 18); T(330, -90, 'PHYSICAL PRESENCE', 34.0, 1, 18);
+C(330, 40, 190, 170, '<g transform="scale(1.5)">' + IC.scales() + '</g>', 37.6, -2); T(230, 150, 'DELIVERY', 38.2, -2, 18); T(440, 150, 'CONTENT', 39.0, 2, 18);
+
+/* 3 · a TEDx address about absolutely nothing: the voice and presence are so engaging that an emotional connection forms, though the words are gibberish; content and delivery can be divorced (0:42 – 1:23) */
+arrive(3, 41.5, 41.5);
+card('03', 41.7, 83.4, [[41.9, 'A talk I love watching:'], [52.3, 'about *absolutely nothing.*'], [58.1, 'Yet so engaging.'], [69.6, '~content and delivery, apart']]);
+PR(-330, 40, false, 1.0, 46.0, -3); T(-330, 156, 'A TEDX ADDRESS', 47.4, -2, 18);
+C(-150, -110, 130, 110, '<g transform="scale(.95)">' + IC.tangle() + '</g>', 52.4, 3); T(-10, -120, 'ABSOLUTE GIBBERISH', 64.6, 2, 18);
+C(220, 40, 260, 120, crowd(5, 0.5), 58.0, 1); [0, 1, 2].forEach(function (k) { GG(140 + k * 80, -50, '<g transform="scale(.3)">' + IC.heart() + '</g>', 61.0 + k * 0.4); });
+T(230, 126, 'AN EMOTIONAL CONNECTION', 61.6, -1, 18);
+B(-60, 60, 150, 54, CARD, 69.6, 'CONTENT', -2, 19); B(-60, 126, 150, 54, 'url(#dots)', 70.0, 'DELIVERY', 2, 19);
+p = S[3]; draw(line('M' + (p[0] - 150) + ' ' + (p[1] + 93) + ' H' + (p[0] + 30), 4, INK), 71.4, 0.5);
+H(430, -130, 'see the techniques come to life', 78.4, 26, -2);
+
+/* 4 · the voice: intonation, emphasis, speaking more softly to draw the audience in (1:23 – 1:36) */
+arrive(4, 83.6, 12.5);
+card('04', 83.8, 96.3, [[84.0, 'The *voice:*'], [87.4, 'intonation, emphasis,'], [90.0, 'softness.']]);
+C(-320, 20, 150, 150, '<g transform="scale(1.2)">' + IC.megaphone() + '</g>', 84.0, -3);
+p = S[4]; draw(line('M' + (p[0] - 200) + ' ' + (p[1] - 100) + ' q40 -60 80 0 t80 0 t80 0 t80 0 t80 0', 5), 87.4, 1.0); T(310, -100, 'INTONATION', 87.6, 1, 19);
+p = at(4, 0, 0); [14, 22, 46, 22, 14, 22, 14].forEach(function (h, k) { pop(G(p[0] - 180 + k * 54, p[1] + 10, '<rect x="-12" y="' + (-h) + '" width="24" height="' + (2 * h) + '" fill="' + (k === 2 ? 'url(#dots)' : CARD) + '"' + SK + '/>'), 88.6 + k * 0.1); }); T(310, 10, 'EMPHASIS', 88.8, -1, 19);
+draw(line('M' + (p[0] - 200) + ' ' + (p[1] + 110) + ' q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0', 2.5), 90.0, 1.0); T(330, 110, 'SPEAKING MORE SOFTLY', 90.2, 1, 18); H(330, 160, 'drawing your audience in', 91.6, 26, -2);
+
+/* 5 · physical presence: beyond the power pose, used differently in a small group or a large one (1:36 – 1:51) */
+arrive(5, 96.6, 14.5);
+card('05', 96.8, 111.7, [[97.0, 'Physical *presence:*'], [99.6, 'the power pose, and more.'], [104.6, '~small group or large']]);
+PR(-320, 30, false, 1.1, 97.0, -3); T(-320, 156, 'PHYSICAL PRESENCE', 97.4, -2, 18); ST(-90, -90, 'THE POWER POSE?', 99.8, -4, 20);
+C(120, 20, 170, 120, IC.table(3), 104.6, 2); T(120, 106, 'A SMALL GROUP', 105.0, -1, 18);
+C(400, 20, 230, 120, crowd(5, 0.44), 106.6, -2); T(400, 106, 'A LARGE GROUP', 107.0, 1, 18);
+H(260, -130, 'deployed in a different way', 108.6, 28, -2);
+
+/* 6 · an emotional connection is the conversation element: with one person or a room full of people (1:51 – 2:06) */
+arrive(6, 111.6, 13.5);
+card('06', 111.8, 125.6, [[112.0, 'An emotional *connection:*'], [114.6, 'this is conversation.'], [118.5, '~one person, or a room']]);
+C(-60, -20, 170, 170, '<g transform="scale(1.4)">' + IC.heart() + '</g>', 112.0, -3); T(-60, 90, 'AN EMOTIONAL CONNECTION', 112.4, -2, 18);
+PR(-330, 30, false, 0.9, 118.4, -3); T(-330, 132, 'ONE PERSON', 119.0, -2, 18);
+C(340, -20, 260, 130, crowd(5, 0.5), 120.4, 2); T(340, 66, 'A ROOM FULL OF PEOPLE', 120.8, 1, 18);
+T(250, -150, 'THE “C” OF EPIC: CONVERSATION', 115.0, 1, 18);
+wide(125.6, 3150, 1250, 6600, 1.0);
+endcard(126.2, 'Delivering for', 'IMPACT');
+done();
+</script></body></html>

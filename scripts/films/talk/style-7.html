@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- The Map 4.4 · "Open Narrow Close": the picture for the recorded talk. Told on one long shape
+     that widens, tapers and comes to a point: the camera walks it twice, first for what each
+     phase is, then for how much time each deserves.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Open Narrow Close · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 225.92, w: 6800, h: 2800, brand: 'THE MAP · LESSON 4.4', seed: 317 });
+grid(52, 4);
+var X0 = 2200, Y0 = 800, n, k, a, b, c, p, q, ids;
+stops([[900, 800], [X0 + 700, Y0], [X0 + 1950, Y0], [X0 + 3200, Y0], [X0 + 3200, Y0 + 1500]]);
+[1, 5].forEach(function (n) { beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return '<path d="M-200 0 L-40 -100 V100Z" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><path d="M-40 -100 L100 -40 V40 L-40 100Z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><path d="M100 -40 L200 0 L100 40Z" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4"/>'; }, n === 1 ? -6 : 5); });
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return n > 1 && n < 5 ? [S[n][0] - 330, Y0 + 430] : [S[n][0] - 330, S[n][1] + 240]; });
+/* the shape: open widens, narrow tapers, close comes to a point */
+function seg(k, t) { var d = ['M0 0 L1300 -260 V260Z', 'M1300 -260 L2600 -90 V90 L1300 260Z', 'M2600 -90 L3900 0 L2600 90Z'][k]; return pop(G(X0, Y0, '<path d="' + d + '" fill="' + ['url(#land)', CARD, 'url(#hatch)'][k] + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>'), t, 0.7); }
+function row(dx, dy, label, t, k, size) { return T(dx + tapeW(label, size || 18) / 2, dy, label, t, k % 2 ? 1 : -1, size || 18); }
+
+/* 1 · a helpful framework for facilitating a meeting or a conversation: open, narrow, close, the three main phases of an interaction (0:00 – 0:15) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 9.5);
+card('01', 0.2, 10.4, [[0.4, 'Facilitating a meeting,'], [3.0, 'or a conversation:'], [5.8, '*open, narrow, close.*']]);
+WHO(-430, 30, 'b', 'DAVID', 'client communications expert', 0.4);
+N(140, -120, 'OPEN', 56, 5.8); N(170, -30, 'NARROW', 56, 6.6); N(150, 60, 'CLOSE', 56, 7.4); H(150, 140, 'so what is that?', 8.6, 30, -2);
+hop(1, 10.6); wide(10.8, X0 + 1750, Y0, 4500, 1.6);
+card('02', 11.1, 16.3, [[11.3, 'The *three* main phases'], [13.2, 'of an interaction.']]);
+seg(0, 11.6); seg(1, 12.4); seg(2, 13.2);
+tiles(X0 + 820, Y0 - 292, 'OPEN', 88, 11.8); tiles(X0 + 2020, Y0 - 292, 'NARROW', 88, 12.6); tiles(X0 + 3240, Y0 - 292, 'CLOSE', 88, 13.4);
+
+/* 2 · opening: opening up the issues or ideas, kicking the meeting off, broadening the perspective (0:16 – 0:31) */
+go(2, 16.3, 1, 1.2, 14); use(2);
+card('03', 16.5, 31.2, [[16.7, '*Opening* is what it sounds:'], [20.2, 'open up the ideas,'], [23.2, 'kick off, broaden.']]);
+var P1 = grab(function () {
+  PR(-440, 60, 'c', 0.8, 16.6, -3); T(-440, 152, 'HILARY', 17.0, -2, 18);
+  C(-110, 0, 100, 120, '<g transform="scale(.8)">' + IC.door() + '</g>', 16.8, -3);
+  row(0, -70, 'OPENING UP THE ISSUES OR IDEAS', 20.2, 0); row(30, -10, 'KICKING THE MEETING OFF', 23.2, 1); row(60, 50, 'BROADENING THE PERSPECTIVE', 27.2, 0);
+});
+
+/* 3 · narrowing: once everything is open you need to focus, perhaps prioritise, and work out what to solve for in that meeting (0:31 – 0:41) */
+go(3, 31.2, 1, 1.0, 10); use(3);
+card('04', 31.4, 42.6, [[31.6, '*Narrowing:* now focus,'], [36.2, 'prioritise,'], [38.0, 'decide what to solve.']]);
+P1 = P1.concat(grab(function () {
+  C(-150, 0, 110, 120, '<g transform="scale(.85)">' + IC.funnel() + '</g>', 31.8, -3);
+  row(-40, -70, 'YOU NEED TO FOCUS', 32.6, 0); row(-10, -10, 'MAYBE PRIORITISE', 36.2, 1); row(20, 50, 'WHAT TO SOLVE FOR IN THAT MEETING', 38.0, 0);
+}));
+
+/* 4 · closing: bringing it to a successful conclusion, with next steps, commitments, agreement on what was agreed, and takeaways (0:42 – 1:03) */
+go(4, 42.7, 1, 1.0, 20); use(4);
+card('05', 42.9, 63.4, [[43.1, '*Closing:* a successful end.'], [49.8, 'Next steps, commitments,'], [56.6, 'takeaways.']]);
+P1 = P1.concat(grab(function () {
+  C(-360, 30, 110, 120, '<g transform="scale(.85)">' + IC.flag() + '</g>', 43.2, -3);
+  T(60, -160, 'A SUCCESSFUL CONCLUSION', 44.6, -1, 19);
+  row(-240, -30, 'NEXT STEPS', 49.8, 0); row(-60, -30, 'COMMITMENTS', 51.0, 1); row(-240, 30, 'EVERYBODY AGREES WHAT WAS AGREED', 52.8, 1); row(-240, 150, 'TAKEAWAYS, GATHERED', 56.6, 0);
+  H(250, 150, 'so people move on effectively', 59.4, 26, -2);
+})); outs(P1, 63.6, 0.4);
+
+/* 5 · when do you move from open to narrow to close? It depends: a last meeting or a first, how good the ideas must be; plan the time for each stage (1:04 – 1:40) */
+arrive(5, 63.9, 36);
+card('06', 64.3, 99.9, [[64.5, '*When* do you move on?'], [74.0, 'It depends:'], [86.2, 'plan time for each stage.'], [95.3, '~some general guidelines']]);
+WHO(-430, 30, 'b', 'DAVID', 'client communications expert', 64.4);
+['OPEN', 'NARROW', 'CLOSE'].forEach(function (l, k) { T(-120 + k * 190, -150, l, 64.6 + k * 0.5, [-2, 1, -1][k], 20); if (k) A(-205 + k * 190, -150, -175 + k * 190, -150, 68.0 + k * 0.4, 0.3); });
+row(-190, -60, 'THE LAST MEETING ON IT, OR THE FIRST?', 76.6, 0); row(-170, 0, 'HOW GOOD DO THE IDEAS NEED TO BE?', 81.9, 1);
+C(-140, 100, 96, 100, '<g transform="scale(.7)">' + IC.hourglass() + '</g>', 86.2, -3); row(-70, 100, 'HOW MUCH TIME FOR EACH STAGE?', 86.6, 0);
+PR(480, 20, 'c', 0.7, 90.2, 3); H(360, 170, 'it takes experience', 95.3, 26, -2);
+
+/* 6 · open: move quickly through the introduction and agenda; give more time to opening up ideas, but keep it dynamic: as many ideas as you can in three minutes (1:41 – 2:30) */
+hop(1, 99.9); go(2, 100.2, 1, 1.3, 49); use(2);
+card('07', 101.2, 125.6, [[101.4, '*Open:* intro and agenda,'], [105.0, 'fairly quickly.'], [113.4, 'Opening up ideas:'], [119.2, 'a little more time.']]);
+ids = grab(function () {
+  B(-150, -70, 40, 44, INK, 101.4, 'A', -4, 28, 'tile'); row(-120, -70, 'INTRODUCTION, SHARING THE AGENDA', 101.6, 0); ST(140, -10, 'FAIRLY QUICKLY', 105.0, -3, 20); H(160, 46, 'or people get frustrated', 108.6, 26, -2);
+  B(-150, 110, 40, 44, GOLD, 113.4, 'B', 3, 28, 'tile'); row(-120, 110, 'OPENING UP THE IDEAS: MORE TIME', 113.6, 1);
+}); outs(ids, 125.4);
+card('08', 125.8, 150.0, [[126.0, 'Not a 20-minute brainstorm:'], [129.1, '*three minutes,* on the clock.'], [144.7, '~energy and momentum']]);
+T(100, -80, 'A TWENTY-MINUTE BRAINSTORM', 126.0, -1, 18); X(100, -80, 127.6, 28);
+C(-150, 40, 120, 130, '<g transform="scale(.95)">' + IC.stopwatch(129.0, 30) + '</g>', 129.0, -3); N(0, 40, '3', 70, 129.4); T(190, 20, 'MINUTES', 129.8, 1, 19); H(180, 76, 'as many ideas as we can', 131.6, 27, -2);
+T(120, 150, 'CREATIVITY AND DYNAMISM', 121.0, -1, 18); ST(380, -150, 'ENERGY AND MOMENTUM', 144.7, -3, 20);
+
+/* 7 · narrow: it takes more time and more skill, because these are hard decisions: thirty initiatives, favourites, egos; allow good time, people must believe the process was fair (2:30 – 3:01) */
+go(3, 150.0, 1, 1.0, 31); use(3);
+card('09', 150.2, 181.4, [[150.4, '*Narrow:* more time,'], [153.0, 'more skill.'], [155.8, 'Hard decisions.'], [170.9, '~allow good time for it']]);
+N(-190, -60, '30', 60, 158.5); T(40, -80, 'INITIATIVES ON THE TABLE', 159.0, 1, 18); H(40, -30, 'and everyone has their favourites', 161.4, 25, -2);
+row(-240, 40, 'MUCH MORE JEOPARDY', 163.6, 0); row(40, 40, 'EGOS ON THE LINE', 166.4, 1);
+ST(-100, 130, 'ALLOW GOOD TIME', 170.9, -3, 22); T(260, 130, 'A FAIR PROCESS', 177.0, 1, 19); T(-20, -170, 'HARD DECISIONS', 155.8, -1, 20);
+
+/* 8 · close: back into momentum mode, because you are looking for commitments; restate what was agreed; allow twenty minutes to half an hour, even in a day-long meeting (3:02 – 3:37) */
+go(4, 181.6, 1, 1.0, 34); use(4);
+card('10', 182.2, 216.8, [[182.4, '*Close:* momentum again.'], [185.6, 'You want commitments.'], [194.0, 'Restate what was agreed.'], [203.1, '~20 to 30 minutes']]);
+row(-360, -60, 'MOMENTUM MODE', 182.6, 0); row(-360, 0, 'LOOKING FOR COMMITMENTS', 185.6, 1); H(-180, 56, 'do not get stuck down', 188.6, 26, -2);
+T(90, -160, 'RESTATE, EXPLICITLY, WHAT WAS AGREED', 194.0, -1, 18);
+C(-330, 130, 96, 100, '<g transform="scale(.7)">' + IC.clock(203.0, 60) + '</g>', 203.0, -3); N(-180, 130, '20–30', 44, 203.2); T(40, 130, 'MINUTES', 203.8, 1, 19); H(330, 130, 'even in a day-long meeting', 207.0, 26, -2);
+
+/* 9 · those are general guidelines: it still depends on context, and on what matters most to achieve (3:37 – 3:46) */
+wide(216.9, X0 + 1750, Y0, 4500, 1.5);
+card('11', 217.4, 223.6, [[217.6, 'Guidelines only:'], [219.8, 'it depends on *context.*']]);
+thump(tape(X0 + 1950, Y0 + 400, 'WHAT MATTERS MOST TO ACHIEVE?', -1, 60), 220.4);
+endcard(224.0, 'Open, narrow,', 'CLOSE');
+done();
+</script></body></html>

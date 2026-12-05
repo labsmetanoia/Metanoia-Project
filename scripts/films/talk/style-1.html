@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- The Map 4.4 · "Physical presence": the picture for the recorded talk. Told with one paper
+     figure on a small stage: what its stance, expression and gesture say before any word does,
+     and how two feet on the floor and a few breaths steady it.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Physical presence · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 146.965, w: 6300, h: 2500, brand: 'THE MAP · LESSON 4.4', seed: 281 });
+field('plus', 70);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1800], [3900, 1800], [2400, 1800]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 7; n++) beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return '<path d="M-190 110h380l-40 -70h-300z" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4"/><circle cy="-80" r="56" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><path d="M-70 40 C-70 -30,70 -30,70 40Z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/>'; }, [-6, 4, -3, 6, -5, 3, -6][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['WE  READ  BODIES', 2], ['WARM  UP', 3], ['UNSPOKEN  SIGNALS', 4], ['THE  WORRY', 5], ['GROUNDED', 6], ['YOUR  OWN  STYLE', 7]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function row(dx, dy, label, t, k) { return T(dx + tapeW(label, 18) / 2, dy, label, t, k % 2 ? 1 : -1, 18); }
+
+/* 1 · physical presence is fundamental: if the way you stand, look and move does not support your message, it distracts and detracts from it (0:00 – 0:16) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 16);
+card('01', 0.1, 17.2, [[0.3, 'Your physical *presence*'], [2.6, 'connects you to them.'], [6.5, 'Stand, look, move:'], [11.6, '~support the message']]);
+WHO(-430, 30, 'b', 'MARK', 'client communications expert', 0.4);
+PR(60, 10, false, 1.2, 1.2, 2);
+row(220, -110, 'THE WAY YOU STAND', 6.6, 0); row(220, -40, 'THE WAY YOU LOOK', 8.0, 1); row(220, 30, 'THE WAY YOU MOVE', 9.2, 0);
+T(310, 110, 'SUPPORT THE MESSAGE', 11.6, -1, 18); H(310, 160, 'or distract and detract from it', 12.8, 27, -2);
+
+/* 2 · a speaker says “I'm very excited about the new plan” and you do not believe them: we are expert at reading body language (0:17 – 0:28) */
+arrive(2, 17.2, 11);
+card('02', 17.4, 28.9, [[17.6, 'How do you feel when'], [20.0, 'the words and body differ?'], [26.4, 'We read *body language.*']]);
+PR(-200, 50, false, 1.1, 17.8, 8); SP(40, -80, '“I’m very excited about the new plan.”', 19.6, 20, -1);
+ST(130, 10, 'YOU DON’T BELIEVE THEM', 23.4, -4, 22);
+C(380, 60, 130, 120, IC.eye(), 26.2, 3); T(330, 150, 'EXPERT AT READING BODY LANGUAGE', 26.6, 1, 18);
+
+/* 3 · take the time to prepare physically: you would not run onto a sports field without warming up, nor should you step onto a podium or into a meeting (0:29 – 0:44) */
+arrive(3, 28.9, 15);
+card('03', 29.1, 44.0, [[29.3, 'Prepare *physically.*'], [32.5, 'No sport without a warm-up;'], [37.6, 'no podium without one.']]);
+C(-250, 0, 170, 170, '<g transform="scale(1.4)">' + IC.runner() + '</g>', 32.4, -3); T(-250, 110, 'WARMING UP', 33.0, -2, 19);
+N(120, -150, 'PREPARE', 44, 29.4);
+B(160, 80, 150, 110, 'url(#hatch2)', 37.4, null, 0); PR(160, -40, false, 0.8, 37.8, 2); T(160, 162, 'A PODIUM', 38.2, -1, 18);
+C(410, 20, 190, 130, IC.table(3), 40.4, 3); T(410, 110, 'A MEETING', 40.8, 1, 18);
+
+/* 4 · physical presence is the combination of body language, stance, expression and gesture that signals whether a speaker is confident, relaxed, credible (0:44 – 1:11) */
+arrive(4, 44.1, 26.5);
+card('04', 44.3, 70.8, [[44.5, 'What is physical presence?'], [54.4, 'It signals: *confident?*'], [58.6, 'Relaxed? Credible?'], [63.0, '~enormous unspoken power']]);
+PR(-330, 50, false, 1.1, 44.6, -3);
+[['BODY LANGUAGE', 47.6], ['STANCE', 49.6], ['EXPRESSION', 50.8], ['GESTURE', 52.2]].forEach(function (r, k) { row(-170, -90 + k * 56, r[0], r[1], k); });
+A(80, 0, 190, 0, 54.4, 0.5);
+[['CONFIDENT?', 57.0], ['RELAXED?', 58.6], ['CREDIBLE?', 60.0]].forEach(function (r, k) { ST(360, -80 + k * 76, r[0], r[1], [-4, 3, -3][k], 22); });
+T(120, 160, 'UNSPOKEN PHYSICAL MESSAGES', 63.2, -1, 18);
+
+/* 5 · they can undercut the best-crafted words; without energy and confidence we lose the audience; yet worrying about your fingers while you present makes it hard (1:11 – 1:36) */
+arrive(5, 71.0, 25);
+card('05', 71.2, 96.3, [[71.4, 'They can *undercut* you,'], [75.3, 'and lose the audience.'], [83.6, 'But it is hard:'], [87.4, '~“am I fiddling?”']]);
+SH(-280, -10, 250, 200, kick(-100, -66, 'WELL-CRAFTED WORDS') + [0, 1, 2, 3].map(function (k) { return '<rect x="-100" y="' + (-30 + k * 26) + '" width="' + [190, 160, 180, 130][k] + '" height="8" fill="' + INK + '" opacity=".32"/>'; }).join(''), 71.6, -3); X(-280, -10, 73.2, 60);
+T(-250, 124, 'DYNAMIC, ENERGISED, CONFIDENT', 75.6, -2, 18);
+WHO(330, 10, 'c', 'HILARY', 'client communications expert', 83.6);
+a = SP(60, -110, '“oh dear, am I fiddling with my fingers?”', 87.2, 19, 1);
+T(40, 0, 'WORRYING WHILE YOU PRESENT', 91.8, -1, 18);
+
+/* 6 · the best remedy is grounding yourself well in advance: feet firmly on the floor, deep breaths, calming thoughts, just before you go in (1:36 – 2:09) */
+arrive(6, 96.6, 32);
+card('06', 96.8, 128.9, [[97.0, 'The remedy: *grounding,*'], [101.8, 'well in advance.'], [106.0, 'Feet on the floor. Breathe.'], [112.0, '~calm, centred']]);
+PR(-300, 20, false, 1.2, 97.2, 0); p = S[6]; draw(line('M' + (p[0] - 420) + ' ' + (p[1] + 140) + ' H' + (p[0] - 180), 7), 105.8, 0.6); T(-300, 172, 'FEET FIRMLY ON THE FLOOR', 106.2, -1, 18);
+[0, 1, 2].forEach(function (k) { draw(line('M' + (p[0] - 60) + ' ' + (p[1] - 110 + k * 40) + ' q40 -30 80 0 t80 0 t80 0', 4), 108.6 + k * 0.5, 1.0); }); T(330, -70, 'DEEP BREATHS IN', 109.0, 1, 18);
+C(60, 70, 96, 96, '<g transform="scale(.7)">' + IC.anchor() + '</g>', 112.0, -3); T(260, 60, 'GROUND AND CENTRE YOU', 112.6, -1, 18); H(260, 108, 'think of calming things', 113.4, 27, -2);
+T(270, 162, 'JUST BEFORE YOU GO IN', 118.0, 1, 18); ST(330, -160, 'FEWER DISTRACTIONS', 126.0, -3, 20);
+
+/* 7 · not everyone has to look like a Hollywood actor: find your own natural style and be confident within it (2:09 – 2:27) */
+arrive(7, 128.9, 14.5);
+card('07', 129.1, 144.4, [[132.6, 'Not a Hollywood actor.'], [136.8, 'Your *own* way'], [138.6, 'of being present.']]);
+PR(-430, 40, 'b', 0.9, 132.6, -3); T(-430, 146, 'MARK', 133.0, -2, 18);
+C(-150, -30, 130, 130, '<g transform="scale(1.0)">' + IC.star() + '</g>', 133.4, -3); X(-150, -30, 135.4, 44); T(-150, 60, 'A HOLLYWOOD ACTOR', 133.8, -2, 18);
+PR(80, 0, 'a', 0.8, 137.0, -3); PR(230, 0, false, 0.8, 137.5, 2); PR(380, 0, 'c', 0.8, 138.0, 3);
+T(230, 100, 'YOUR NATURAL STYLE', 142.0, -1, 19); H(230, 152, 'be confident within it', 143.6, 28, -2);
+wide(144.4, 3150, 1250, 6600, 1.0);
+endcard(144.9, 'Physical', 'PRESENCE');
+done();
+</script></body></html>

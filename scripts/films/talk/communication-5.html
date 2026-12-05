@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- The Map 4.1 · "What is empathy? The “over there” mindset and great listening": the picture for
+     the recorded talk. Told across a fence: “over here”, wrapped up in my own agenda, and “over
+     there”, open and curious about theirs; then what great listening looks like, and what its
+     absence looks like. Sound and subtitles are the recording's own; every stop sits at its cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>What is empathy? · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 172.086, w: 7400, h: 2500, brand: 'THE MAP · LESSON 4.1', seed: 227 });
+field('plus', 70);
+stops([[900, 700], [2400, 700], [3900, 700], [5000, 700], [6500, 700], [6500, 1800], [5000, 1800], [3500, 1800]]);
+var n, k, a, b, c, p, q, ids;
+/* the fence between “over here” and “over there” */
+(function () { var o = '<path d="M4436 300V1090M4464 300V1090" stroke="' + INK + '" stroke-width="4"/>', y; for (y = 320; y < 1080; y += 46) o += '<rect x="4412" y="' + y + '" width="76" height="18" fill="' + CARD + '" stroke="' + INK + '" stroke-width="2.5"/>'; bg(o); })();
+for (n = 1; n <= 8; n++) beacon(n, S[n][0] - 520, S[n][1] + 330, function (f) { return '<path d="M-60 0H80" stroke="' + INK + '" stroke-width="6" stroke-dasharray="14 10"/><circle cx="-110" r="96" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><circle cx="130" cy="10" r="64" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/>'; }, [-6, 4, -3, 6, -5, 3, -6, 5][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['UNDERSTAND,  OR  ASK', 2], ['PRESENT  AND  CURIOUS', 5], ['NOT  LISTENING', 6], ['A  MINUTE  BEFORE', 7], ['THROUGH  EVERY  STEP', 8]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function row(dx, dy, label, t, inner, k) { if (inner) C(dx - 50, dy, 70, 70, '<g transform="scale(.5)">' + inner + '</g>', t, k % 2 ? 3 : -3); return T(dx + tapeW(label, 18) / 2, dy, label, t + 0.25, k % 2 ? 1 : -1, 18); }
+
+/* 1 · all effective communication begins with empathy: know where you are coming from, and where the other person is (0:00 – 0:13) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 12);
+card('01', 0.4, 13.6, [[0.6, 'It begins with *empathy.*'], [4.1, 'Know where you come from,'], [8.2, 'and where *they* do.']]);
+WHO(-430, 30, 'c', 'KATE', 'client communications expert', 0.5);
+N(250, -150, 'EMPATHY', 64, 1.2);
+GG(60, 10, '<g transform="scale(1.5)">' + pinD() + '</g>', 4.1); T(60, 60, 'WHERE YOU COME FROM', 4.4, -2, 18);
+GG(420, 10, '<g transform="scale(1.5)">' + pinD() + '</g>', 8.2); T(420, 60, 'WHERE THEY COME FROM', 8.5, 2, 18);
+H(250, 140, 'that is why empathy matters', 12.0, 30, -2);
+
+/* 2 · empathy is the ability to understand, or at least ask: what are they thinking or feeling, what matters to them, what does that make possible? (0:14 – 0:30) */
+arrive(2, 13.8, 16);
+card('02', 14.2, 30.1, [[14.4, 'Empathy: to understand,'], [17.2, 'or at least *ask.*']]);
+PR(-380, 50, false, 0.9, 14.4, -3); T(-380, 150, 'THE OTHER PERSON', 14.8, -2, 18);
+C(-240, -70, 84, 84, '<g transform="scale(.6)">' + IC.lamp() + '</g>', 19.0, 4); C(-150, -20, 84, 84, '<g transform="scale(.6)">' + IC.heart() + '</g>', 20.2, -4);
+[['WHAT ARE THEY THINKING OR FEELING?', 18.7], ['WHAT IS IMPORTANT TO THEM?', 22.6], ['HOW MIGHT THAT SHAPE WHAT IS POSSIBLE?', 24.9]].forEach(function (r, k) { B(-20, -90 + k * 84, 40, 44, k % 2 ? GOLD : INK, r[1], '?', [-4, 3, -3][k], 28, 'tile'); row(20, -90 + k * 84, r[0], r[1], null, k); });
+
+/* 3 · the mindset of an effective communicator is “over there”, not “over here”, wrapped up in my own agenda, timelines, goals and needs (0:30 – 0:54) */
+hop(2, 30.0); wide(30.1, 4333, 700, 2500, 1.2); lit(3, 30.6);
+card('03', 30.3, 53.7, [[30.5, 'The mindset: *“over there”.*'], [35.5, 'Not “over here”:'], [40.6, 'my agenda, my timelines,'], [45.2, 'my goals, my needs.']]);
+tiles(5110, 520, 'OVER THERE', 60, 31.4); tiles(3960, 520, 'OVER HERE', 60, 36.4);
+go(3, 38.3, 1, 1.0, 14.5); use(3);
+PR(-300, 70, false, 1.0, 38.6, -3); T(-190, 150, 'ME', 39.0, -2, 18);
+GG(-190, -20, '<circle r="9" fill="' + CARD + '"' + SK + '/><circle cx="34" cy="-22" r="14" fill="' + CARD + '"' + SK + '/>', 40.2);
+T(40, -70, 'MY OWN AGENDA', 40.6, -2, 18); T(130, -14, 'MY OWN TIMELINES', 43.9, 1, 18); T(30, 42, 'MY OWN GOALS', 45.2, -1, 18); T(140, 98, 'MY OWN NEEDS', 46.2, 2, 18);
+C(350, 20, 110, 104, '<g transform="scale(.9)">' + IC.tangle() + '</g>', 47.6, 4); T(260, 164, 'MY OWN INNER DIALOGUE', 48.2, -1, 18);
+
+/* 4 · “over there” I am open, curious and interested in what they think and feel, so the conversation is more nuanced, inclusive, engaging, and leads to action (0:54 – 1:11) */
+arrive(4, 54.0, 16.5);
+card('04', 54.2, 71.0, [[54.4, '“Over there”:'], [56.6, '*open, curious,* interested.'], [62.2, 'A better conversation.']]);
+PR(-330, 90, false, 0.8, 54.4, -3); PR(400, 60, true, 1.0, 54.8, 3); T(400, 176, 'THEM', 55.2, 2, 18);
+A(-250, 60, 290, 40, 57.0, 0.9, -70);
+T(-90, -30, 'OPEN', 56.8, -2, 20); T(60, -70, 'CURIOUS', 57.8, 2, 20); T(230, -110, 'INTERESTED', 58.8, -1, 20);
+T(30, 96, 'A MORE NUANCED CONVERSATION', 62.2, -1, 18);
+T(-150, 156, 'INCLUSIVE', 66.8, -2, 18); T(10, 156, 'ENGAGING', 67.8, 1, 18); T(180, 156, 'REAL ACTION', 69.4, -1, 18);
+
+/* 5 · great listening: being present, genuinely interested and curious, asking questions, listening for what is said and not said (1:11 – 1:30) */
+arrive(5, 71.2, 18.5);
+card('05', 71.4, 90.2, [[71.6, '*Great listening:*'], [75.7, 'be present, be curious,'], [83.1, 'ask, and hear the unsaid.']]);
+C(-350, 40, 150, 150, '<g transform="scale(1.2)">' + IC.headphones() + '</g>', 71.6, -3); T(-350, 140, 'GREAT LISTENING', 72.0, -2, 19);
+[['BEING PRESENT', 75.9, pinD()], ['GENUINELY INTERESTED AND CURIOUS', 77.6, IC.magnifier()], ['ASKING QUESTIONS', 83.1, IC.question()], ['WHAT IS SAID, AND NOT SAID', 86.0, IC.bubble()]].forEach(function (r, k) { row(-90, -110 + k * 74, r[0], r[1], r[2], k); });
+
+/* 6 · when you are not doing it: rushing between meetings, calls and deadlines, answering a text, planning what to say next; people can tell (1:30 – 2:03) */
+arrive(6, 90.6, 32.5);
+card('06', 90.8, 106.4, [[91.0, 'Not listening looks like:'], [93.9, 'rushing between meetings,'], [98.6, 'still in the last one.']]);
+PR(-380, 60, false, 0.9, 91.0, -3);
+ids = grab(function () {
+  [['MEETINGS', IC.calendar(), 93.9], ['CALLS', IC.phone(), 94.8], ['DEADLINES', IC.stopwatch(95.6, 240), 95.6]].forEach(function (r, k) { C(-190 + k * 140, -110, 92, 96, '<g transform="scale(.66)">' + r[1] + '</g>', r[2], [-4, 3, -3][k]); T(-190 + k * 140, -40, r[0], r[2] + 0.3, [1, -1, 1][k], 18); });
+  SH(360, -30, 400, 210, kick(-176, -70, 'TEXT MESSAGE') + txs(-176, -22, ['“Where’s the report', 'for Janine? She needs', 'it in two hours.”'], 24, 'serif', 34, { anchor: 'start' }), 100.4, 2);
+  SP(-60, 100, '“In a meeting.”', 104.6, 24, -2);
+}); outs(ids, 106.4);
+card('07', 106.6, 123.5, [[106.8, 'Planning your next line,'], [109.9, 'not *listening.*'], [115.8, 'People can tell.'], [121.1, '~so what is the point of talking?']]);
+SP(-160, -70, 'what do I say next…', 107.0, 22, -2); PR(400, 60, true, 0.9, 106.8, 3); C(280, -70, 100, 90, '<g transform="scale(.8)">' + IC.bubble() + '</g>', 107.6, 3);
+T(60, 30, 'NOT REALLY LISTENING', 107.4, -1, 18);
+ST(60, 100, 'PEOPLE CAN TELL', 115.8, -4, 24); H(60, 160, 'you are not really present', 117.8, 28, -2);
+SP(330, -170, 'what’s the point of talking?', 121.0, 20, 2);
+
+/* 7 · with even a minute before a meeting: stop, think, pause, breathe, think about the other person, keep an open mind (2:03 – 2:26) */
+arrive(7, 123.5, 22.5);
+card('08', 123.7, 146.2, [[123.9, 'Just a minute before:'], [126.6, '*stop, think, pause.*'], [129.9, 'Breathe.'], [134.6, '~keep an open mind']]);
+C(-350, 30, 140, 150, '<g transform="scale(1.05)">' + IC.stopwatch(123.9, 200) + '</g>', 123.9, -3); T(-350, 132, 'A MINUTE BEFORE', 124.3, -2, 18);
+ST(-70, -130, 'STOP', 126.8, -4, 30); ST(120, -130, 'THINK', 127.5, 3, 30); ST(320, -130, 'PAUSE', 128.2, -3, 30);
+p = S[7]; draw(line('M' + (p[0] - 170) + ' ' + (p[1] - 30) + ' q40 -34 80 0 t80 0 t80 0 t80 0', 4), 130.0, 1.4); T(330, -34, 'A FEW DEEP BREATHS', 129.9, 1, 18);
+T(90, 50, 'THINK ABOUT THE OTHER PERSON', 132.0, -1, 18); PR(430, 90, true, 0.7, 131.9, 3);
+T(60, 120, 'KEEP AN OPEN MIND', 134.6, 1, 18); H(120, 172, 'and “over there” comes more naturally', 141.2, 27, -1);
+
+/* 8 · what empathy is and is not; next, why it matters; it weaves through every step of the process (2:26 – 2:52) */
+arrive(8, 146.1, 22);
+card('09', 146.3, 169.0, [[146.5, 'Empathy: what it is.'], [149.8, 'Next: why it *matters.*'], [155.8, 'It runs through it all:'], [160.9, '~revisit how they think and feel']]);
+PR(-430, 40, 'c', 0.9, 146.3, -3); T(-430, 146, 'KATE', 146.7, -2, 18);
+T(-40, -120, 'WHAT EMPATHY IS', 146.6, -1, 18); TK(86, -118, 147.2, 12); T(250, -120, 'AND WHAT IT IS NOT', 147.8, 1, 18); X(392, -120, 148.4, 14);
+T(110, -56, 'NEXT: WHY EMPATHY MATTERS', 149.8, -1, 18);
+for (k = 0; k < 6; k++) B(-190 + k * 118, 40, 76, 50, k % 2 ? CARD : 'url(#hatch2)', 152.6 + k * 0.2, String(k + 1), 0, 22, 'tile');
+p = S[8]; draw(route('M' + (p[0] - 250) + ' ' + (p[1] + 40) + ' q59 -80 118 0 t118 0 t118 0 t118 0 t118 0 t118 0', 7, GOLD), 156.0, 3.6);
+T(110, 122, 'IN EVERY STEP OF THE PROCESS', 158.0, 1, 18); H(110, 170, 'how is the audience thinking and feeling?', 161.0, 26, -1);
+wide(169.2, 3700, 1250, 7700, 1.4);
+endcard(169.9, 'What is', 'EMPATHY?');
+done();
+</script></body></html>
