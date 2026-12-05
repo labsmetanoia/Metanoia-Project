@@ -276,6 +276,8 @@ function arrive(n, t, hold, z) { if (n > 1 && LEG[n - 1]) hop(n - 1, t - 0.1); g
 /* shorthands placed from the middle of the current stop (set by arrive() or use()) */
 var NOW = 1;
 function use(n) { NOW = n; }
+/* a speaker: the paper figure, a name tape and, in handwriting, the role the recording captions */
+function WHO(dx, dy, v, name, role, t, sc) { sc = sc || 1; PR(dx, dy, v, sc, t, -3); T(dx, dy + 118 * sc, name, t + 0.4, -2, 18); if (role) H(dx - 40, dy + 118 * sc + 38, role, t + 0.8, 23, -2); }
 function T(dx, dy, label, t, rot, size, fill) { var p = at(NOW, dx, dy); return thump(tape(p[0], p[1], label, rot, size, fill), t); }
 function H(dx, dy, s, t, size, rot) { var p = at(NOW, dx, dy); return fadeIn(hand(p[0], p[1], s, size || 34, rot), t); }
 function C(dx, dy, w, h, inner, t, rot) { var p = at(NOW, dx, dy); return pop(cut(p[0], p[1], w, h, inner, rot), t); }
@@ -381,7 +383,7 @@ function buildHud() {
 function val(tws, t, dflt) {
   if (!tws) return dflt;
   var v = tws[0].from === null ? dflt : tws[0].from;
-  for (var k = 0; k < tws.length; k++) { var w = tws[k]; if (t < w.t0) break; var from = w.from === null ? v : w.from; if (t >= w.t0 + w.d) v = w.to; else v = from + (w.to - from) * EZ[w.ez](Math.max(0, Math.min(1, (t - w.t0) / w.d))); }
+  for (var k = 0; k < tws.length; k++) { var w = tws[k]; if (t < w.t0) break; var from = w.from === null ? v : w.from; if (t >= w.t0 + w.d) v = w.to; else v = from + (w.to - from) * (EZ[w.ez] || EZ.inout)(Math.max(0, Math.min(1, (t - w.t0) / w.d))); }
   return v;
 }
 function camAt(t) { var x = CAM[0].x, y = CAM[0].y, z = CAM[0].z; for (var k = 0; k < CAM.length; k++) { var cc = CAM[k]; if (t < cc.t) break; var pp = cc.d ? EZ.inout(Math.max(0, Math.min(1, (t - cc.t) / cc.d))) : 1; x = x + (cc.x - x) * pp; y = y + (cc.y - y) * pp; z = z + (cc.z - z) * pp; } return [x, y, z]; }

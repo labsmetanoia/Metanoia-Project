@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- The Map 4.1 · "Expert commentary: what Noah and Aaliyah did, and could have done": the picture
+     for the recorded talk. Told with two paper figures and the bridge that starts between them
+     when one asks and listens. Sound and subtitles are the recording's own; every stop sits at its cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Expert commentary: Noah and Aaliyah · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 74.695, w: 6300, h: 1500, brand: 'THE MAP · LESSON 4.1', seed: 223 });
+grid(52, 4);
+stops([[900, 750], [2400, 750], [3900, 750], [5400, 750]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 4; n++) beacon(n, S[n][0] - 520, S[n][1] + 330, function (f) { return '<path d="M-150 60 C-80 -90,80 -90,150 60" fill="none" stroke="' + INK + '" stroke-width="8"/><path d="M-200 60h400" stroke="' + INK + '" stroke-width="8"/><circle cx="-170" cy="-20" r="46" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><circle cx="170" cy="-20" r="46" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/>'; }, [-5, 4, -3, 5][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['NOAH  ASKED', 2], ['AALIYAH  MADE  SPACE', 3], ['LITTLE  STEPS', 4]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function two(l, r, t) { PR(-330, 50, l[1], 0.9, t, -3); T(-330, 150, l[0], t + 0.3, -2, 18); PR(330, 50, r[1], 0.9, t + 0.3, 3); T(330, 150, r[0], t + 0.6, 2, 18); }
+
+/* 1 · Noah and Aaliyah met for the first time to discuss the transformation: what could Noah have done differently? (0:00 – 0:11) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 10);
+card('01', 0.4, 11.8, [[0.6, 'Noah and Aaliyah:'], [4.9, 'their first meeting.'], [9.8, '~what could Noah have done?']]);
+WHO(-430, 30, 'c', 'KATE', 'client communications expert', 0.6);
+PR(70, -20, false, 0.9, 1.4, -3); T(70, 82, 'NOAH', 1.8, -2, 18); PR(310, -20, true, 0.9, 2.2, 3); T(310, 82, 'AALIYAH', 2.6, 2, 18);
+H(190, -160, 'meeting for the first time', 4.9, 30, -2); SP(-190, -96, 'what could Noah have done differently?', 9.6, 18, -2); T(190, 150, 'TO DISCUSS THE TRANSFORMATION', 6.6, -1, 18);
+
+/* 2 · Noah pivoted and asked how she was handling everything: empathy is asking, not assuming, and giving time and space; he listened, and a bridge began (0:12 – 0:45) */
+arrive(2, 11.8, 33);
+card('02', 12.0, 31.8, [[12.2, 'Noah did *pivot:*'], [14.0, 'he asked how she was.'], [16.9, 'Empathy is *asking,*'], [21.9, 'not assuming.']]);
+two(['NOAH', false], ['AALIYAH', true], 12.0);
+ids = grab(function () { SP(-130, -70, 'how are you handling everything?', 13.0, 20, -2); T(60, -190, 'ASK ABOUT OTHER PEOPLE', 17.0, -1, 18); ST(40, 30, 'NO ASSUMPTIONS', 21.9, -4, 22); T(0, 150, 'TIME AND SPACE TO EXPLAIN', 25.9, 1, 18); C(210, -70, 100, 90, '<g transform="scale(.8)">' + IC.bubble() + '</g>', 28.6, 3); }); outs(ids, 34.8);
+card('03', 32.0, 45.3, [[32.2, 'And Noah *listened.*'], [35.5, 'The start of a *bridge.*']]);
+ST(-330, -100, 'LISTENED', 32.4, -5, 22);
+p = S[2]; draw(line('M' + (p[0] - 240) + ' ' + (p[1] + 104) + ' C' + (p[0] - 120) + ' ' + (p[1] - 30) + ',' + (p[0] + 120) + ' ' + (p[1] - 30) + ',' + (p[0] + 240) + ' ' + (p[1] + 104), 7), 35.5, 1.4); draw(line('M' + (p[0] - 250) + ' ' + (p[1] + 104) + ' H' + (p[0] + 250), 7), 36.6, 0.8);
+[-150, -75, 0, 75, 150].forEach(function (x, k) { var y = 104 - (1 - Math.pow(x / 240, 2)) * 100; draw(line('M' + (p[0] + x) + ' ' + (p[1] + y + 4) + ' V' + (p[1] + 104), 3), 37.2 + k * 0.12, 0.3); });
+T(0, -50, 'BUILDING A BRIDGE', 36.0, -1, 19); T(0, 152, 'A CONSTRUCTIVE RELATIONSHIP', 39.5, 1, 18); H(0, -110, 'for the rest of the project', 43.2, 28, -2);
+
+/* 3 · Aaliyah came with her own agenda, yet asked early: is there anything else you would like to talk about? She made space for Noah (0:45 – 1:08) */
+arrive(3, 45.2, 23);
+card('04', 45.4, 68.3, [[45.6, 'And Aaliyah?'], [49.9, 'Her own agenda, yet:'], [57.3, '*“anything else?”*'], [60.1, '~she made space for Noah']]);
+two(['AALIYAH', true], ['NOAH', false], 45.4);
+C(-150, -110, 84, 96, '<g transform="scale(.66)">' + IC.clipboard() + '</g>', 49.9, -3); T(20, -150, 'HER OWN AGENDA', 50.2, -1, 18); H(40, -100, 'she had set the meeting', 52.8, 26, -2);
+SP(0, -36, 'Is there anything else you’d like to talk about?', 57.2, 20, 1);
+RG(0, 60, 150, 56, 60.2, 0.9); T(0, 60, 'A BIT OF SPACE', 60.6, -1, 19);
+H(0, 136, 'room for what is on his mind', 62.6, 26, -2); T(0, 176, 'AND SHE COULD ADDRESS IT', 66.1, 1, 18);
+
+/* 4 · little steps like that go a long way to show empathy in a business context (1:09 – 1:15) */
+arrive(4, 69.0, 2.4);
+card('05', 69.4, 71.6, [[69.6, 'Little steps'], [70.8, 'go a *long way.*']]);
+for (k = 0; k < 6; k++) B(-190 + k * 84, 70 - k * 38, 84, 26, k % 2 ? 'url(#dots)' : CARD, 69.5 + k * 0.16);
+T(60, 150, 'EMPATHY IN A BUSINESS CONTEXT', 70.6, -1, 18);
+wide(71.5, 3150, 750, 5600, 0.9);
+endcard(72.2, 'Expert', 'COMMENTARY');
+done();
+</script></body></html>

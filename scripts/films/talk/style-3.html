@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- The Map 4.4 · "Emotional connection": the picture for the recorded talk. Told as lines of
+     sight: a gaze that rests on one face and moves on, a sentence that says “I know how you
+     feel”, and an arrow that finally runs both ways.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Emotional connection · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 160.277, w: 6300, h: 2500, brand: 'THE MAP · LESSON 4.4', seed: 293 });
+field('dot', 58);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1800], [3900, 1800], [2400, 1800]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 7; n++) beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return '<path d="M0 130 C-200 0,-150 -150,-60 -140 C-20 -134,0 -100,0 -80 C0 -100,20 -134,60 -140 C150 -150,200 0,0 130Z" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/>'; }, [-8, 6, -5, 8, -6, 5, -8][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['LOOK  AT  THEM', 2], ['SAY  YOU  KNOW', 3], ['HOW  THEY  FEEL', 4], ['THEM  AT  THE  CENTRE', 5], ['A  DIALOGUE', 6], ['EMPATHY  FIRST', 7]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+
+/* 1 · effective presenters also pay attention to their audience and respond to the room: emotional connection is the third crucial element of style (0:01 – 0:33) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 34);
+card('01', 0.9, 35.4, [[1.2, 'Words, presence, voice,'], [10.8, 'and the *audience.*'], [20.7, 'The third element:'], [23.0, '*emotional connection.*']]);
+WHO(-430, 30, 'b', 'MARK', 'client communications expert', 1.0);
+[['PHYSICAL PRESENCE', 4.6], ['VOCAL EMPHASIS', 7.0], ['EMOTIONAL CONNECTION', 20.6]].forEach(function (r, k) { B(-150, -120 + k * 70, 46, 50, k === 2 ? GOLD : INK, r[1], String(k + 1), [-4, 3, -3][k], 30, 'tile'); T(-110 + tapeW(r[0], 18) / 2, -120 + k * 70, r[0], r[1] + 0.3, k % 2 ? 1 : -1, 18); });
+C(360, -40, 170, 170, '<g transform="scale(1.4)">' + IC.heart() + '</g>', 22.6, 3);
+H(120, 110, 'respond to what is happening in the room', 14.6, 27, -2); T(150, 164, 'IT BRINGS YOUR MESSAGE ALIVE', 26.6, -1, 18);
+H(380, 86, 'so, how?', 30.4, 30, -3);
+
+/* 2 · first, look at them: make eye contact; with a thousand people, hold the gaze of a few at the front, let it linger, then move on (0:35 – 0:58) */
+arrive(2, 35.3, 22);
+card('02', 35.5, 58.0, [[35.7, 'First: *look at them.*'], [41.3, 'Big audience or small.'], [52.1, 'A few at the front:'], [54.8, '~linger, then move on']]);
+C(-340, 10, 150, 130, '<g transform="scale(1.2)">' + IC.eye() + '</g>', 35.8, -3); T(-340, 100, 'IN THE EYE', 37.6, -2, 19);
+N(420, -160, '1,000', 40, 46.0);
+var AU = []; for (k = 0; k < 15; k++) { var r = Math.floor(k / 5), x = -120 + (k % 5) * 110 + r * 20, y = -100 + r * 86; AU.push([x, y]); C(x, y, 78, 78, '<g transform="scale(' + (0.34 + r * 0.05) + ')">' + bust(1, k === 11) + '</g>', 41.2 + k * 0.1, [-3, 2, -2, 3][k % 4]); }
+[10, 12, 14].forEach(function (k, j) { a = RG(AU[k][0], AU[k][1], 52, 50, 52.0 + j * 1.8, 0.5); out(a, 53.6 + j * 1.8, 0.3); });
+T(110, 170, 'LET YOUR GAZE LINGER, THEN MOVE ON', 54.8, -1, 18);
+
+/* 3 · say anything that expresses empathy: “I know we're all looking forward to lunch, but I need you to concentrate for another 20 minutes”; it gets people on your side (0:58 – 1:16) */
+arrive(3, 58.0, 18.5);
+card('03', 58.2, 76.9, [[58.4, 'And *say* it:'], [60.4, 'express empathy.'], [73.1, '~it gets people on your side']]);
+WHO(-430, 30, 'c', 'HILARY', 'client communications expert', 58.3);
+SH(140, -40, 560, 220, txs(0, -50, ['“OK, I know we’re all looking', 'forward to lunch, but I just need you', 'to concentrate for another 20 minutes.”'], 25, 'serif', 38), 63.0, 1);
+C(-150, 110, 90, 84, '<g transform="scale(.6)">' + IC.cloche() + '</g>', 65.0, -4); C(430, 120, 90, 90, '<g transform="scale(.6)">' + IC.clock(69.4, 60) + '</g>', 69.4, 4);
+ST(140, 130, 'ON YOUR SIDE', 73.2, -4, 26);
+
+/* 4 · whenever you open a topic, tell people what you understand about how they feel about it now, and ask for their thoughts and concerns (1:17 – 1:44) */
+arrive(4, 76.9, 27.5);
+card('04', 77.1, 104.4, [[77.3, 'Opening a topic?'], [79.6, 'Say how they *feel* about it.'], [97.8, '~and ask for their concerns']]);
+C(-360, 20, 130, 120, '<g transform="scale(1.1)">' + IC.coin() + '</g>', 85.4, -3); T(-360, 110, 'THE TOPIC: COST', 85.8, -2, 18);
+SH(150, 0, 600, 330, '', 85.0, 1);
+[[85.3, ['“We’re going to talk about cost now.', 'I know this is a painful topic.'], -110], [91.7, ['But I really appreciate that you’ve given', 'me some focused ideas to move forward with.'], -20], [97.6, ['And before we start, are there any', 'thoughts or concerns you have?”'], 70]].forEach(function (r) { p = at(4, 150, r[2]); fadeIn(G(p[0], p[1], txs(0, 0, r[1], 24, 'serif', 34)), r[0], 0.5); });
+
+/* 5 · kicking off by putting them at the centre builds the connection; the deeper point is your own state: open, confident, authentic (1:45 – 2:07) */
+arrive(5, 105.0, 22);
+card('05', 105.2, 127.6, [[105.4, 'Put *them* at the centre.'], [114.6, 'And your own state:'], [120.1, 'open, confident, authentic.']]);
+p = at(5, -260, 10); pop(G(p[0], p[1], '<circle r="120" fill="none" stroke="' + INK + '" stroke-width="3" stroke-dasharray="8 8"/>'), 105.6, 0.5);
+C(-260, 10, 150, 100, crowd(3, 0.5), 106.0, 0); T(-260, 96, 'THEM, AT THE CENTRE', 107.0, -2, 18);
+PR(160, 20, false, 1.1, 114.6, 2); T(160, 148, 'YOUR ULTIMATE STATE', 115.0, 1, 18);
+T(400, -90, 'OPEN', 120.2, -3, 20); T(420, -20, 'CONFIDENT', 122.6, 2, 20); T(420, 50, 'AUTHENTIC', 124.4, -2, 20);
+
+/* 6 · any presentation at its best is a dialogue: that is why the C of EPIC is conversation, two-way and not one-way (2:07 – 2:24) */
+arrive(6, 127.7, 16.5);
+card('06', 127.9, 144.4, [[128.1, 'People connect with that.'], [131.6, 'At its best: a *dialogue.*'], [136.7, 'The C of EPIC:'], [140.6, 'two-way.']]);
+PR(-430, 40, 'b', 0.9, 128.0, -3); T(-430, 146, 'MARK', 128.4, -2, 18);
+['E', 'P', 'I', 'C'].forEach(function (l, k) { a = B(-150 + k * 90, -130, 70, 78, k === 3 ? GOLD : INK, 136.5 + k * 0.15, l, [-4, 3, -3, 4][k], 50, 'tile'); if (k !== 3) tw(a, 'o', 137.6, 0.5, null, 0.3); }); T(330, -130, 'CONVERSATION', 137.8, 1, 20);
+PR(-120, 70, false, 0.8, 131.6, -3); PR(380, 70, true, 0.8, 132.0, 3);
+A(-40, 50, 300, 50, 140.4, 0.6, -40); A(300, 100, -40, 100, 141.2, 0.6, -40); T(130, 76, 'TWO-WAY', 141.8, -1, 20);
+
+/* 7 · the starting point is the emotional connection you forge: build your empathy with the audience, or they will not connect with you (2:24 – 2:37) */
+arrive(7, 144.4, 12);
+card('07', 144.6, 157.0, [[144.8, 'It starts with the'], [146.4, '*connection* you forge.'], [149.8, 'Build your empathy.']]);
+PR(-300, 40, false, 1.0, 144.8, -3); C(40, 30, 150, 150, '<g transform="scale(1.2)">' + IC.heart() + '</g>', 146.4, 3); C(380, 40, 240, 130, crowd(4, 0.5), 145.4, 2);
+p = S[7]; draw(route('M' + (p[0] - 210) + ' ' + (p[1] + 30) + ' H' + (p[0] + 250), 6, GOLD), 147.0, 1.2);
+T(40, -110, 'BUILD YOUR EMPATHY WITH THE AUDIENCE', 149.8, -1, 18); H(60, 150, 'without it, they will not connect with you', 152.2, 27, -2);
+wide(157.0, 3150, 1250, 6600, 1.0);
+endcard(157.4, 'Emotional', 'CONNECTION');
+done();
+</script></body></html>

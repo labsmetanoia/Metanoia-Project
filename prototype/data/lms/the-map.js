@@ -17093,8 +17093,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/communication-2-brand.mp4",
-         "poster": "../../assets/lms/the-map/communication-2-poster.jpg",
+         "src": "../../assets/lms/the-map/communication-2-animated.mp4",
+         "poster": "../../assets/lms/the-map/communication-2-animated-poster.jpg",
          "dur": "3:15",
          "title": {
           "en": "What is EPIC? Empathy, Purpose, Insight, Conversation",
@@ -17187,8 +17187,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/communication-4-brand.mp4",
-         "poster": "../../assets/lms/the-map/communication-4-poster.jpg",
+         "src": "../../assets/lms/the-map/communication-4-animated.mp4",
+         "poster": "../../assets/lms/the-map/communication-4-animated-poster.jpg",
          "dur": "1:15",
          "title": {
           "en": "Expert commentary: what Noah and Aaliyah did, and could have done",
@@ -17234,8 +17234,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/communication-5-brand.mp4",
-         "poster": "../../assets/lms/the-map/communication-5-poster.jpg",
+         "src": "../../assets/lms/the-map/communication-5-animated.mp4",
+         "poster": "../../assets/lms/the-map/communication-5-animated-poster.jpg",
          "dur": "2:52",
          "title": {
           "en": "What is empathy? The “over there” mindset and great listening",
@@ -17294,8 +17294,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/communication-7-brand.mp4",
-         "poster": "../../assets/lms/the-map/communication-7-poster.jpg",
+         "src": "../../assets/lms/the-map/communication-7-animated.mp4",
+         "poster": "../../assets/lms/the-map/communication-7-animated-poster.jpg",
          "dur": "0:50",
          "title": {
           "en": "Expert commentary: a realistic purpose for the time you have",
@@ -18274,8 +18274,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/purpose-1-brand.mp4",
-         "poster": "../../assets/lms/the-map/purpose-1-poster.jpg",
+         "src": "../../assets/lms/the-map/purpose-1-animated.mp4",
+         "poster": "../../assets/lms/the-map/purpose-1-animated-poster.jpg",
          "dur": "1:11",
          "title": {
           "en": "Communicating with purpose: yours, theirs, and what is achievable",
@@ -18368,8 +18368,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/purpose-3-brand.mp4",
-         "poster": "../../assets/lms/the-map/purpose-3-poster.jpg",
+         "src": "../../assets/lms/the-map/purpose-3-animated.mp4",
+         "poster": "../../assets/lms/the-map/purpose-3-animated-poster.jpg",
          "dur": "2:48",
          "title": {
           "en": "How structure enables insight",
@@ -19427,8 +19427,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/cases-1-brand.mp4",
-         "poster": "../../assets/lms/the-map/cases-1-poster.jpg",
+         "src": "../../assets/lms/the-map/cases-1-animated.mp4",
+         "poster": "../../assets/lms/the-map/cases-1-animated-poster.jpg",
          "dur": "5:15",
          "title": {
           "en": "Why structure communications",
@@ -19475,8 +19475,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/cases-2-brand.mp4",
-         "poster": "../../assets/lms/the-map/cases-2-poster.jpg",
+         "src": "../../assets/lms/the-map/cases-2-animated.mp4",
+         "poster": "../../assets/lms/the-map/cases-2-animated-poster.jpg",
          "dur": "2:29",
          "title": {
           "en": "The Pyramid Principle",
@@ -19488,8 +19488,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/cases-3-brand.mp4",
-         "poster": "../../assets/lms/the-map/cases-3-poster.jpg",
+         "src": "../../assets/lms/the-map/cases-3-animated.mp4",
+         "poster": "../../assets/lms/the-map/cases-3-animated-poster.jpg",
          "dur": "3:36",
          "title": {
           "en": "Building a pyramid",
@@ -19535,8 +19535,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/cases-4-brand.mp4",
-         "poster": "../../assets/lms/the-map/cases-4-poster.jpg",
+         "src": "../../assets/lms/the-map/cases-4-animated.mp4",
+         "poster": "../../assets/lms/the-map/cases-4-animated-poster.jpg",
          "dur": "4:18",
          "title": {
           "en": "Great communicators synthesize",
@@ -19582,8 +19582,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/cases-5-brand.mp4",
-         "poster": "../../assets/lms/the-map/cases-5-poster.jpg",
+         "src": "../../assets/lms/the-map/cases-5-animated.mp4",
+         "poster": "../../assets/lms/the-map/cases-5-animated-poster.jpg",
          "dur": "1:30",
          "title": {
           "en": "What is a storyline",
@@ -19642,8 +19642,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/cases-7-brand.mp4",
-         "poster": "../../assets/lms/the-map/cases-7-poster.jpg",
+         "src": "../../assets/lms/the-map/cases-7-animated.mp4",
+         "poster": "../../assets/lms/the-map/cases-7-animated-poster.jpg",
          "dur": "1:08",
          "title": {
           "en": "Expert commentary: ring a friend",
@@ -19689,8 +19689,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/cases-8-brand.mp4",
-         "poster": "../../assets/lms/the-map/cases-8-poster.jpg",
+         "src": "../../assets/lms/the-map/cases-8-animated.mp4",
+         "poster": "../../assets/lms/the-map/cases-8-animated-poster.jpg",
          "dur": "2:09",
          "title": {
           "en": "Delivering for impact",
@@ -20712,8 +20712,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/style-1-brand.mp4",
-         "poster": "../../assets/lms/the-map/style-1-poster.jpg",
+         "src": "../../assets/lms/the-map/style-1-animated.mp4",
+         "poster": "../../assets/lms/the-map/style-1-animated-poster.jpg",
          "dur": "2:27",
          "title": {
           "en": "Physical presence",
@@ -20759,8 +20759,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/style-2-brand.mp4",
-         "poster": "../../assets/lms/the-map/style-2-poster.jpg",
+         "src": "../../assets/lms/the-map/style-2-animated.mp4",
+         "poster": "../../assets/lms/the-map/style-2-animated-poster.jpg",
          "dur": "2:40",
          "title": {
           "en": "Vocal emphasis",
@@ -20772,8 +20772,8 @@ window.MT_LMS['the-map'] = {
          }
         },
         {
-         "src": "../../assets/lms/the-map/style-3-brand.mp4",
-         "poster": "../../assets/lms/the-map/style-3-poster.jpg",
+         "src": "../../assets/lms/the-map/style-3-animated.mp4",
+         "poster": "../../assets/lms/the-map/style-3-animated-poster.jpg",
          "dur": "2:40",
          "title": {
           "en": "Emotional connection",
@@ -20819,8 +20819,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/style-4-brand.mp4",
-         "poster": "../../assets/lms/the-map/style-4-poster.jpg",
+         "src": "../../assets/lms/the-map/style-4-animated.mp4",
+         "poster": "../../assets/lms/the-map/style-4-animated-poster.jpg",
          "dur": "2:26",
          "title": {
           "en": "Delivering remotely",
@@ -20866,8 +20866,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/style-5-brand.mp4",
-         "poster": "../../assets/lms/the-map/style-5-poster.jpg",
+         "src": "../../assets/lms/the-map/style-5-animated.mp4",
+         "poster": "../../assets/lms/the-map/style-5-animated-poster.jpg",
          "dur": "2:17",
          "title": {
           "en": "Deconstructing story",
@@ -20913,8 +20913,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/style-6-brand.mp4",
-         "poster": "../../assets/lms/the-map/style-6-poster.jpg",
+         "src": "../../assets/lms/the-map/style-6-animated.mp4",
+         "poster": "../../assets/lms/the-map/style-6-animated-poster.jpg",
          "dur": "1:52",
          "title": {
           "en": "Facilitating for impact",
@@ -20960,8 +20960,8 @@ window.MT_LMS['the-map'] = {
        },
        "videos": [
         {
-         "src": "../../assets/lms/the-map/style-7-brand.mp4",
-         "poster": "../../assets/lms/the-map/style-7-poster.jpg",
+         "src": "../../assets/lms/the-map/style-7-animated.mp4",
+         "poster": "../../assets/lms/the-map/style-7-animated-poster.jpg",
          "dur": "3:46",
          "title": {
           "en": "Open Narrow Close",

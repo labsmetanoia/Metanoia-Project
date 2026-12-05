@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- The Map 4.2 · "Communicating with purpose: yours, theirs, and what is achievable": the picture
+     for the recorded talk. Told with three circles that overlap (what is achievable, our goals,
+     their goals) and two arrows: one way, then both ways. Sound and subtitles are the recording's own. -->
+<html lang="en"><head><meta charset="utf-8"><title>Communicating with purpose · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 71.216, w: 4800, h: 1500, brand: 'THE MAP · LESSON 4.2', seed: 233 });
+grid(52, 4);
+stops([[900, 750], [2400, 750], [3900, 750]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 3; n++) beacon(n, S[n][0] - 540, S[n][1] + 360, function (f) { return '<circle cx="0" cy="-50" r="86" fill="' + f + '" fill-opacity=".8" stroke="' + INK + '" stroke-width="4"/><circle cx="-60" cy="50" r="86" fill="' + CARD + '" fill-opacity=".7" stroke="' + INK + '" stroke-width="4"/><circle cx="60" cy="50" r="86" fill="url(#hatch2)" fill-opacity=".7" stroke="' + INK + '" stroke-width="4"/>'; }, [-6, 4, -3][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['THREE  WAYS', 2], ['A  TWO-WAY  CONVERSATION', 3]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function ring(dx, dy, r, fill, t) { var p = at(NOW, dx, dy); return pop(G(p[0], p[1], '<circle r="' + r + '" fill="' + fill + '" fill-opacity=".6" stroke="' + INK + '" stroke-width="4"/>'), t, 0.5); }
+
+/* 1 · Purpose, the second part of EPIC: what you want from an interaction, and also the other person's needs and wants (0:00 – 0:20) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 19);
+card('01', 0.3, 20.0, [[0.5, 'After empathy: *Purpose.*'], [6.6, 'What do you want from it?'], [11.5, 'And what do *they* want?']]);
+WHO(-430, 30, 'c', 'KATE', 'client communications expert', 0.5);
+['E', 'P', 'I', 'C'].forEach(function (l, k) { a = B(120 + k * 96, -150, 76, 84, k === 1 ? GOLD : INK, 2.6 + k * 0.2, l, [-4, 3, -3, 4][k], 54, 'tile'); if (k !== 1) tw(a, 'o', 4.4, 0.5, null, 0.3); });
+T(264, -70, 'PURPOSE', 4.6, -1, 20);
+PR(110, 60, false, 0.8, 6.6, -3); T(110, 150, 'YOUR NEEDS AND WANTS', 9.0, -2, 18);
+PR(420, 60, true, 0.8, 13.0, 3); T(420, 150, 'THEIR NEEDS AND WANTS', 17.5, 2, 18);
+
+/* 2 · define purpose in three ways: what is realistically achievable, our goals, and the other person's goals (0:20 – 0:46) */
+arrive(2, 19.9, 25.5);
+card('02', 20.1, 45.6, [[20.3, 'Define it *three* ways:'], [31.8, 'what is *achievable,*'], [36.2, 'our goals, their goals.']]);
+ring(-270, -30, 100, 'url(#dots)', 24.8); ring(-340, 84, 100, CARD, 36.2); ring(-200, 84, 100, 'url(#hatch2)', 40.7);
+[['WHAT IS REALISTICALLY ACHIEVABLE?', 31.6], ['WHAT ARE OUR GOALS?', 36.0], ['WHAT ARE THE OTHER PERSON’S GOALS?', 40.5]].forEach(function (r, k) { B(10, -70 + k * 88, 44, 48, k % 2 ? GOLD : INK, k ? r[1] : 24.6, String(k + 1), [-4, 3, -3][k], 30, 'tile'); T(48 + tapeW(r[0], 18) / 2, -70 + k * 88, r[0], r[1] + 0.3, [1, -1, 1][k], 18); });
+H(270, -130, 'given how they feel and think about it', 25.4, 26, -2);
+GG(-270, 44, '<g transform="scale(.34)">' + IC.star() + '</g>', 43.6); T(-270, 180, 'THE PURPOSE', 44.0, -1, 18);
+
+/* 3 · a purpose defined this way makes the interaction inclusive and two-way: not transmitting one way, but a dialogue and a relationship over the longer term (0:46 – 1:11) */
+arrive(3, 45.5, 23);
+card('03', 45.7, 68.3, [[45.9, 'A many-sided purpose:'], [54.9, '*inclusive,* two-way.'], [60.1, 'Not one-way transmitting.'], [66.0, '~a dialogue, a relationship']]);
+PR(-300, 50, false, 0.9, 46.0, -3); PR(330, 50, true, 0.9, 46.4, 3);
+T(20, -180, 'GENUINELY INCLUSIVE', 55.0, -1, 18);
+ids = grab(function () { C(-130, -70, 90, 90, '<g transform="scale(.66)">' + IC.megaphone() + '</g>', 60.2, -3); A(-70, -70, 230, -70, 60.8, 0.6); T(60, -110, 'YOUR NEEDS, YOUR IDEAS ONLY', 61.4, 1, 18); X(80, -70, 63.0, 30); }); outs(ids, 64.4);
+A(-200, 20, 230, 20, 56.4, 0.7, -50); A(230, 70, -200, 70, 57.4, 0.7, -50); T(20, 46, 'A TWO-WAY CONVERSATION', 57.0, -1, 18);
+T(20, -90, 'CREATING A DIALOGUE', 64.8, 1, 19); T(20, 150, 'THE RELATIONSHIP, OVER THE LONGER TERM', 67.0, -1, 18);
+wide(68.4, 2400, 750, 4300, 0.7);
+endcard(68.9, 'Communicating with', 'PURPOSE');
+done();
+</script></body></html>

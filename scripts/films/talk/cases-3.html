@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- The Map 4.3 · "Building a pyramid": the picture for the recorded talk. Told with sticky notes:
+     twenty-five initiatives that sort themselves, with some hesitation, into three themes, and a
+     wall of messages that turn out to sit at three levels. You speak top-down; you build bottom-up.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Building a pyramid · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 215.808, w: 6300, h: 2500, brand: 'THE MAP · LESSON 4.3', seed: 257 });
+field('plus', 70);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1800], [3900, 1800], [2400, 1800]]);
+var n, k, a, b, c, p, q, ids, FILL = ['url(#dots)', CARD, 'url(#hatch2)', CARD, 'url(#hatch)'];
+for (n = 1; n <= 7; n++) beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return '<rect x="-150" y="-110" width="130" height="130" fill="' + f + '" stroke="' + INK + '" stroke-width="4" transform="rotate(-6)"/><rect x="10" y="-80" width="130" height="130" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4" transform="rotate(5)"/><rect x="-80" y="10" width="130" height="130" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4" transform="rotate(3)"/>'; }, [-6, 4, -3, 6, -5, 3, -6][n - 1]);
+trail('<rect x="-16" y="-34" width="32" height="32" fill="url(#dots)"' + SK + ' transform="rotate(-8)"/>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['TWENTY-FIVE  INITIATIVES', 2], ['WHERE  DOES  IT  BELONG?', 3], ['THREE  PROGRAMS', 4], ['A  WALL  OF  NOTES', 5], ['THREE  LEVELS', 6], ['FROM  LIST  TO  ARGUMENT', 7]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function off(id, ox, oy, t, d, r) { tw(id, 'x', 0, 0.01, ox, ox); tw(id, 'y', 0, 0.01, oy, oy); tw(id, 'x', t, d, null, 0, 'inout'); tw(id, 'y', t, d, null, 0, 'inout'); if (r) { tw(id, 'r', 0, 0.01, r, r); tw(id, 'r', t, d, null, 0, 'inout'); } }
+function note(dx, dy, t, k, rot, s) { return B(dx, dy, s || 44, s || 44, FILL[k % 5], t, null, rot || 0); }
+
+/* 1 · you communicate top-down but build bottom-up: start with the myriad of facts, lay them out, group them logically (0:00 – 0:15) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 14.5);
+card('01', 0.2, 15.6, [[0.4, 'Speak *top-down,*'], [3.0, 'build *bottom-up.*'], [5.9, 'Start from the facts,'], [11.6, 'and group them.']]);
+WHO(-430, 30, 'a', 'ELIZABETH', 'former partner', 0.4);
+C(-60, -20, 230, 220, '<g transform="scale(1.9)">' + IC.pyramid() + '</g>', 0.6, -2);
+A(-210, -120, -210, 60, 1.4, 0.6); T(-20, -170, 'COMMUNICATE TOP-DOWN', 1.0, -2, 18) ; A(90, 60, 90, -120, 3.2, 0.6); T(170, 110, 'BUILD FROM THE BOTTOM', 3.4, 1, 18);
+for (k = 0; k < 10; k++) note(260 + (k % 5) * 64 + (rnd() * 20 - 10), -110 + Math.floor(k / 5) * 64 + (rnd() * 16 - 8), 5.9 + k * 0.2, k, rnd() * 24 - 12);
+T(390, 30, 'THE MYRIAD OF FACTS', 8.0, -1, 18); H(390, 84, 'lay them out, group them', 11.6, 28, -2);
+
+/* 2 · it is not always obvious: a commercial bank in a large transformation has about 25 independent initiatives, and laid out, it is not clear how they roll up (0:16 – 0:53) */
+arrive(2, 15.8, 36.5);
+card('02', 16.0, 52.8, [[16.2, 'Not always obvious.'], [18.6, 'A bank, transforming:'], [30.9, '*25* initiatives.'], [40.0, '~how do they roll up?']]);
+C(-410, 20, 150, 150, '<g transform="scale(1.15)">' + IC.building() + '</g>', 18.6, -3); T(-410, 118, 'A COMMERCIAL BANK', 19.2, -2, 18);
+H(-410, 162, 'more value to its customers', 22.0, 24, -2);
+PR(-150, -60, true, 0.7, 24.9, 3); T(-130, 20, 'THE HEAD OF THE BANK', 25.4, 1, 18); H(-120, 62, 'how to tell the organization?', 27.4, 24, -2);
+for (k = 0; k < 25; k++) note(130 + (k % 5) * 86 + (rnd() * 30 - 15), -130 + Math.floor(k / 5) * 60 + (rnd() * 20 - 10), 30.8 + k * 0.2, k, rnd() * 30 - 15, 48);
+N(40, -176, '25', 60, 31.0); T(300, 176, 'INDEPENDENT INITIATIVES', 32.4, -1, 18);
+ST(340, -206, 'NOT EXACTLY OBVIOUS', 40.2, -3, 20);
+H(-110, 108, 'clear and easy to understand', 48.2, 24, -2);
+
+/* 3 · some are about customer interactions, some about internal processes, a third group about unlocking human potential; several could sit in two places: it takes time (0:53 – 1:38) */
+arrive(3, 52.7, 45);
+card('03', 52.9, 98.4, [[53.1, 'Some: the *customer.*'], [59.7, 'Some: *internal.*'], [79.0, 'And a third: *people.*']]);
+var COLX = [-240, 70, 380], COLT = [54.2, 60.6, 79.6], hdr = ['CUSTOMER INTERACTIONS', 'INTERNAL PROCESSES', 'UNLOCKING HUMAN POTENTIAL'], NT = [];
+hdr.forEach(function (h, c) { T(COLX[c], -122, h, [53.2, 59.7, 79.0][c], [-1, 1, -1][c], 18); });
+for (k = 0; k < 24; k++) { c = k % 3; var j = Math.floor(k / 3), txx = COLX[c] + (j % 2 ? 34 : -34), tyy = -56 + Math.floor(j / 2) * 56, sx = -330 + rnd() * 800, sy = -60 + rnd() * 220; var id = note(txx, tyy, 52.9 + k * 0.02, k, 0); off(id, sx - txx, sy - tyy, COLT[c] + j * 0.55, 0.9, rnd() * 30 - 15); NT.push(id); }
+[18, 21].forEach(function (k, i) { tw(NT[k], 'x', 67.0 + i * 0.6, 0.9, null, 310, 'inout'); tw(NT[k], 'x', 71.4 + i * 0.6, 0.9, null, 0, 'inout'); tw(NT[k], 'x', 75.2 + i * 0.5, 0.9, null, 310, 'inout'); });
+a = H(-80, 172, 'internal, or customer-facing?', 67.2, 26, -2); out(a, 78.4);
+[19, 22].forEach(function (k, i) { tw(NT[k], 'x', 86.2 + i * 0.6, 0.9, null, 310, 'inout'); tw(NT[k], 'x', 90.6 + i * 0.6, 0.9, null, 0, 'inout'); });
+H(230, 172, 'ways of working, or human capital?', 86.0, 26, -2);
+ST(310, -200, 'IT TAKES TIME', 94.4, -4, 22);
+
+/* 4 · arguments must be comprehensive and mutually exclusive: no gaps or overlaps; instead of 25 activities the organization now sees three programs driving one outcome (1:38 – 2:07) */
+arrive(4, 98.5, 28.5);
+card('04', 98.7, 127.2, [[98.9, 'Leave nothing out,'], [103.0, 'and *no* overlaps.'], [109.6, 'Not 25 activities:'], [115.0, '*three* programs.']]);
+T(-330, -40, 'COMPREHENSIVE', 99.2, -2, 18); T(-330, 20, 'MUTUALLY EXCLUSIVE', 102.8, 1, 18); ST(-330, 100, 'NO GAPS OR OVERLAPS', 105.6, -4, 19);
+B(200, -150, 300, 56, 'url(#dots)', 121.6, 'THE GREATER OUTCOME', 0, 18);
+[-20, 200, 420].forEach(function (x, c) { L(pth('M', 200, -122, 'L', 200, -96, 'L', x, -96, 'L', x, -70), 121.0 + c * 0.2, 0.3); B(x, -44, 190, 50, CARD, 115.0 + c * 0.5, 'PROGRAM ' + (c + 1), 0, 17); for (k = 0; k < 6; k++) note(x - 60 + (k % 3) * 60, 30 + Math.floor(k / 3) * 54, 117.4 + c * 0.4 + k * 0.1, k + c, 0, 40); });
+H(200, 160, 'how it all comes together', 124.0, 28, -2);
+
+/* 5 · an executive preparing for the most important client: all sorts of messages, written on post-it notes, and they turned out to be at different levels (2:08 – 2:33) */
+arrive(5, 127.9, 24.5);
+card('05', 128.1, 153.2, [[128.3, 'Once, an executive,'], [133.6, 'the most important client,'], [143.8, 'every message on a *note.*'], [148.9, '~at different levels']]);
+PR(-400, 50, false, 0.9, 128.2, -3); PR(-230, 70, true, 0.7, 130.0, 3); T(-230, 150, 'AN EXECUTIVE', 130.4, 2, 18);
+T(170, -190, 'ALL SORTS OF MESSAGES', 139.3, -1, 18);
+for (k = 0; k < 13; k++) note(-40 + (k % 5) * 100 + (rnd() * 30 - 15), -110 + Math.floor(k / 5) * 84 + (rnd() * 20 - 10), 143.6 + k * 0.25, [0, 1, 1, 3, 1, 1, 0, 1, 3, 1, 1, 0, 1][k], rnd() * 20 - 10, 60);
+T(170, 170, 'POST-IT NOTES', 146.0, 1, 18);
+
+/* 6 · some were summary messages, the governing thought; others tactical points; together they grouped into three themes that hung together as one message (2:33 – 3:04) */
+arrive(6, 153.2, 31);
+card('06', 153.4, 184.5, [[153.6, 'Some: the *governing thought.*'], [161.5, 'Others: tactical points.'], [165.5, 'And *three themes*'], [171.4, 'that hang together.']]);
+note(120, -150, 153.8, 0, -3, 70); T(330, -150, 'GOVERNING THOUGHT', 156.0, 1, 18);
+[-80, 120, 320].forEach(function (x, c) { note(x, -30, 165.6 + c * 0.5, 2, [3, -2, 2][c], 60); L(pth('M', 120, -112, 'L', 120, -86, 'L', x, -86, 'L', x, -62), 171.4 + c * 0.3, 0.3); for (k = 0; k < 3; k++) note(x - 50 + k * 50, 80, 161.6 + c * 0.3 + k * 0.1, 1, 0, 40); L(pth('M', x, 2, 'L', x, 58), 172.6 + c * 0.2, 0.2); });
+T(-330, -30, 'THREE THEMES', 167.0, -2, 18); T(-330, 80, 'TACTICAL POINTS', 162.0, 2, 18);
+T(120, 160, 'ONE OVERALL MESSAGE', 176.0, -1, 19);
+
+/* 7 · what began as a laundry list became a structured argument: a governing thought, the three things that lift into it, the points that support them; and it had the desired impact (3:05 – 3:35) */
+arrive(7, 184.9, 28);
+card('07', 185.1, 213.0, [[185.3, 'A laundry list'], [191.6, 'became an *argument:*'], [195.0, 'one thought, three things,'], [200.6, 'and their support.']]);
+SH(-260, 10, 280, 300, kick(-112, -116, 'A LAUNDRY LIST') + [0, 1, 2, 3, 4, 5, 6].map(function (k) { return '<rect x="-112" y="' + (-76 + k * 30) + '" width="10" height="10" fill="' + INK + '"/><rect x="-92" y="' + (-74 + k * 30) + '" width="' + [180, 150, 190, 130, 170, 160, 140][k] + '" height="7" fill="' + INK + '" opacity=".32"/>'; }).join(''), 185.4, -3);
+A(-90, 10, 20, 10, 191.4, 0.6);
+B(280, -130, 240, 54, 'url(#dots)', 194.9, 'GOVERNING THOUGHT', 0, 17);
+[100, 280, 460].forEach(function (x, c) { L(pth('M', 280, -103, 'L', 280, -80, 'L', x, -80, 'L', x, -56), 196.6 + c * 0.2, 0.3); B(x, -30, 150, 50, CARD, 197.0 + c * 0.4, 'KEY ' + (c + 1), 0, 17); for (k = 0; k < 3; k++) { B(x - 50 + k * 50, 50, 42, 34, 'url(#hatch2)', 200.6 + c * 0.3 + k * 0.1); } });
+T(280, 116, 'A STRUCTURED ARGUMENT', 192.4, -1, 18); H(280, 164, 'all nested, and well crafted', 204.0, 26, -2);
+ST(330, -204, 'THE DESIRED IMPACT', 210.6, -4, 20);
+wide(213.0, 3150, 1250, 6600, 1.2);
+endcard(213.6, 'Building a', 'PYRAMID');
+done();
+</script></body></html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- The Map 4.4 · "Facilitating for impact": the picture for the recorded talk. Told as easing a
+     way through: facilitation means making something easier, for one person or a room, with an
+     open mind and a plan for the conversation. Sound and subtitles are the recording's own. -->
+<html lang="en"><head><meta charset="utf-8"><title>Facilitating for impact · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 112.477, w: 7800, h: 1500, brand: 'THE MAP · LESSON 4.4', seed: 313 });
+ruled(46);
+stops([[900, 750], [2400, 750], [3900, 750], [5400, 750], [6900, 750]]);
+var n, k, a, b, c, p, q, ids;
+for (n = 1; n <= 5; n++) beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return '<path d="M-190 -70h160l60 70l-60 70h-160z" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><path d="M40 -70h90l60 70l-60 70h-90l60 -70z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/>'; }, [-6, 4, -3, 6, -5][n - 1]);
+trail('<g transform="scale(.8)">' + pinD() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['ANYONE  CAN', 2], ['“OVER  THERE”', 3], ['OPEN,  NARROW,  CLOSE', 4], ['WELL  ORCHESTRATED', 5]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function row(dx, dy, label, t, k) { return T(dx + tapeW(label, 18) / 2, dy, label, t, k % 2 ? 1 : -1, 18); }
+
+/* 1 · still on the EPIC journey: after style and delivery, last but not least, facilitation, which means making something easier (0:00 – 0:16) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 16);
+card('01', 0.1, 17.0, [[0.3, 'Still on the *EPIC* journey.'], [7.4, 'Last, not least:'], [8.4, '*facilitation.*'], [13.4, '~to make something easier']]);
+WHO(-430, 30, 'c', 'KATE', 'client communications lead', 0.4);
+['E', 'P', 'I', 'C'].forEach(function (l, k) { B(-140 + k * 86, -150, 68, 76, k === 3 ? GOLD : INK, 0.8 + k * 0.15, l, [-4, 3, -3, 4][k], 48, 'tile'); }); T(330, -150, 'STYLE AND DELIVERY', 3.6, 1, 18);
+N(170, -30, 'FACILITATION', 44, 8.4); ST(170, 60, 'ABSOLUTELY CRITICAL', 10.7, -3, 20);
+T(170, 140, 'TO MAKE SOMETHING EASIER', 13.4, -1, 19);
+
+/* 2 · effective communicators are effective facilitators: they make the message easier to understand; you need not lead the discussion or be the content expert: anyone can facilitate (0:17 – 0:39) */
+arrive(2, 16.9, 21.5);
+card('02', 17.1, 38.7, [[17.3, 'Good communicators'], [19.6, '*facilitate.*'], [26.4, 'Lead it? Be the expert?'], [36.0, 'No. *Anyone* can.']]);
+PR(-380, 40, false, 1.0, 17.4, -3); A(-290, 40, -60, 40, 20.4, 0.7); C(40, 40, 230, 120, crowd(4, 0.48), 20.0, 2); T(-170, -20, 'EASIER TO UNDERSTAND', 22.0, -1, 18);
+ids = grab(function () { T(330, -150, 'LEAD THE DISCUSSION?', 26.4, 1, 18); T(350, -90, 'BE THE CONTENT EXPERT?', 32.0, -1, 18); X(330, -120, 35.8, 50); }); 
+ST(380, 20, 'NOT THE CASE', 35.9, -4, 22); T(380, 120, 'ANYONE CAN BE A FACILITATOR', 37.0, 1, 18);
+
+/* 3 · the facilitator's mindset is open, curious and “over there”, with the audience: thinking about them, ready to release your agenda, asking questions, uncovering what else is going on (0:39 – 1:10) */
+arrive(3, 38.6, 31);
+card('03', 38.8, 69.8, [[39.0, 'The mindset: *open,*'], [41.6, 'curious, “over there”.'], [51.1, 'With the audience.'], [57.6, '~release your agenda']]);
+N(120, -160, 'OVER THERE', 44, 43.0);
+PR(-380, 50, false, 0.9, 39.0, -3); C(380, 40, 230, 120, crowd(4, 0.48, 1), 50.9, 2); A(-290, 40, 250, 40, 51.2, 0.9, -60);
+[['THINKING ABOUT THEM', 54.9], ['WHERE THEY MAY BE', 56.6], ['RELEASING YOUR AGENDA', 59.0], ['ASKING QUESTIONS', 63.0], ['WHAT ELSE IS GOING ON IN THE ROOM', 66.4]].forEach(function (r, k) { row(-200 + k * 26, -60 + k * 48, r[0], r[1], k); });
+
+/* 4 · it matters with one person or a large group; one technique is open, narrow, close: a way to structure a conversation, an architecture for most of them (1:10 – 1:31) */
+arrive(4, 69.8, 21);
+card('04', 70.0, 90.9, [[70.2, 'One person, or a group.'], [75.0, 'A technique to come:'], [80.2, '*open, narrow, close.*'], [87.0, '~an overall architecture']]);
+PR(-400, 50, false, 0.8, 70.4, -3); T(-400, 140, 'ONE PERSON', 70.8, -2, 18); C(-200, 50, 230, 110, crowd(5, 0.42), 75.0, 2); T(-200, 140, 'A LARGE GROUP', 75.4, 2, 18);
+p = at(4, 300, -20); pop(G(p[0], p[1], '<path d="M-250 0 L-70 -90 V90Z" fill="url(#dots)" stroke="' + INK + '" stroke-width="4"/><path d="M-70 -90 L110 -40 V40 L-70 90Z" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><path d="M110 -40 L250 0 L110 40Z" fill="url(#hatch2)" stroke="' + INK + '" stroke-width="4"/>'), 80.0, 0.6);
+T(160, -140, 'OPEN', 80.4, -2, 19); T(320, -120, 'NARROW', 80.9, 1, 19); T(480, -80, 'CLOSE', 81.4, -1, 19);
+T(300, 110, 'STRUCTURING A CONVERSATION', 82.6, -1, 18);
+
+/* 5 · and it uses every earlier step: the empathy, the purpose, the insights you bring and others add, all together in a well-orchestrated conversation (1:31 – 1:52) */
+arrive(5, 90.9, 19);
+card('05', 91.1, 110.2, [[91.3, 'All the steps before:'], [96.9, 'empathy, purpose,'], [101.4, 'insights, and then'], [108.6, 'the *conversation.*']]);
+[['EMPATHY', 96.8], ['PURPOSE', 98.8], ['INSIGHT', 101.2], ['CONVERSATION', 108.4]].forEach(function (r, k) { B(-200, -120 + k * 76, 56, 62, k === 3 ? GOLD : INK, r[1], r[0][0], [-4, 3, -3, 4][k], 40, 'tile'); T(-150 + tapeW(r[0], 19) / 2, -120 + k * 76, r[0], r[1] + 0.25, k % 2 ? 1 : -1, 19); });
+H(330, 32, 'yours, and what others contribute', 103.6, 26, -2);
+C(400, -90, 150, 130, IC.table(3), 108.8, 3); T(380, 160, 'A WELL-ORCHESTRATED CONVERSATION', 109.0, -1, 18);
+wide(110.2, 3900, 750, 7900, 0.5);
+endcard(110.5, 'Facilitating for', 'IMPACT');
+done();
+</script></body></html>

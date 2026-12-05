@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- The Map 4.4 · "Vocal emphasis": the picture for the recorded talk. Told as written music: the
+     voice as a line that can be loud or soft, high or low, or pause; and one sentence of six words
+     that answers four different questions depending on where the stress falls.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Vocal emphasis · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 160.13, w: 6300, h: 2500, brand: 'THE MAP · LESSON 4.4', seed: 283 });
+ruled(46);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1800], [3900, 1800], [2400, 1800]]);
+var n, k, a, b, c, p, q, ids, W6 = ['I', 'GAVE', 'HIM', 'A', 'HUNDRED', 'DOLLARS'];
+for (n = 1; n <= 7; n++) beacon(n, S[n][0] - 530, S[n][1] + 350, function (f) { return [-140, -70, 0, 70, 140].map(function (x, k) { var h = [50, 110, 150, 90, 40][k]; return '<rect x="' + (x - 22) + '" y="' + (-h) + '" width="44" height="' + (2 * h) + '" fill="' + (k === 2 ? f : CARD) + '" stroke="' + INK + '" stroke-width="4"/>'; }).join(''); }, [-6, 4, -3, 6, -5, 3, -6][n - 1]);
+trail('<g transform="scale(.5)">' + IC.megaphone() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['THE  MUSIC  OF  THE  VOICE', 2], ['A  BEDTIME  STORY', 3], ['TRY  THIS', 4], ['SAME  WORDS', 5], ['FOUR  QUESTIONS', 6], ['LAND  THE  MESSAGE', 7]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+function wave(dx, dy, amp, len, n, t, w) { var p = at(NOW, dx, dy), d = 'M' + p[0] + ' ' + p[1] + ' q' + (len / 2) + ' ' + (-amp) + ' ' + len + ' 0', i; for (i = 1; i < n; i++) d += ' t' + len + ' 0'; return draw(line(d, w || 4), t, 0.9); }
+/* the six-word sentence as tiles, with one word (hi) in gold */
+function sentence(dx, dy, t, hi, size) { var x = dx, ids = []; W6.forEach(function (w, k) { var ww = w.length * size * 0.62 + 22; ids.push(B(x + ww / 2, dy, ww, size + 20, k === hi ? GOLD : CARD, t + k * 0.08, w, 0, size)); x += ww + 8; }); return ids; }
+
+/* 1 · how you use your voice: it can support the message, bring it to life and engage, or let you down; warm up vocally (0:00 – 0:20) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 19.5);
+card('01', 0.2, 20.2, [[0.4, 'How you use your *voice.*'], [8.2, 'It can lift the message,'], [15.0, 'or undercut it.'], [18.2, '~so warm up vocally']]);
+WHO(-430, 30, 'b', 'MARK', 'client communications expert', 0.4);
+N(250, -150, 'VOCAL EMPHASIS', 40, 4.6);
+row3([['SUPPORT YOUR MESSAGE', 8.2], ['BRING IT TO LIFE', 10.4], ['ENGAGE YOUR AUDIENCE', 12.2]]);
+function row3(r) { r.forEach(function (q, k) { T(-40 + tapeW(q[0], 18) / 2, -60 + k * 56, q[0], q[1], k % 2 ? 1 : -1, 18); TK(-70, -58 + k * 56, q[1] + 0.3, 12); }); }
+T(430, -30, 'OR LET YOU DOWN', 15.0, 2, 18); X(430, 30, 16.0, 26);
+ST(250, 150, 'WARM UP VOCALLY', 18.2, -3, 22);
+
+/* 2 · vocal emphasis is the music of your voice, the actual sound: loud or soft, high or low, pausing; the tone you bring (0:20 – 0:45) */
+arrive(2, 20.1, 24.5);
+card('02', 20.3, 45.0, [[20.5, 'The *music* of your voice:'], [24.4, 'not just the words.'], [30.3, 'Loud, soft. High, low.'], [36.0, 'A pause.']]);
+p = S[2]; [0, 1, 2, 3, 4].forEach(function (k) { draw(line('M' + (p[0] - 180) + ' ' + (p[1] - 150 + k * 18) + ' H' + (p[0] + 520), 2), 20.6 + k * 0.1, 0.8); });
+[[-120, 54], [-40, 18], [40, 36], [120, 0], [200, 54], [280, 18], [360, 72], [440, 36]].forEach(function (q, k) { GG(q[0], -150 + q[1], '<ellipse rx="13" ry="10" fill="' + INK + '" transform="rotate(-20)"/><path d="M12 -2V-56" stroke="' + INK + '" stroke-width="3.5"/>', 21.4 + k * 0.3); });
+T(-330, -40, 'THE SOUND, NOT JUST THE WORDS', 24.6, -2, 18);
+wave(-420, 80, 60, 50, 4, 30.2, 6); T(-320, 150, 'LOUD', 30.3, -2, 20); wave(-180, 80, 14, 50, 4, 31.4, 2.5); T(-80, 150, 'SOFT', 31.6, 2, 20);
+A(80, 110, 80, 30, 33.2, 0.4); T(80, 150, 'HIGH', 33.3, -2, 20); A(220, 30, 220, 110, 34.4, 0.4); T(220, 150, 'LOW', 34.6, 2, 20);
+wave(330, 70, 30, 40, 2, 35.8); wave(480, 70, 30, 40, 2, 37.2); T(430, 150, 'A PAUSE', 36.0, -1, 20);
+H(360, -10, 'the tone you bring', 39.2, 28, -2);
+
+/* 3 · think how you would read a children's story at bedtime: “and then the evil wizard leaned forward and said, go down into the cellar!” You would bring it to life (0:45 – 1:09) */
+arrive(3, 45.0, 24);
+card('03', 45.2, 69.4, [[45.4, 'A story at *bedtime:*'], [50.0, 'you would bring it to life.'], [63.9, '~over the top for business?']]);
+C(-340, 20, 160, 150, '<g transform="scale(1.2)">' + IC.book() + '</g>', 45.4, -3); C(-200, -110, 90, 90, '<g transform="scale(.66)">' + IC.moon() + '</g>', 46.0, 4); T(-340, 124, 'A CHILDREN’S STORY', 47.0, -2, 18);
+SH(190, -20, 560, 250, tx(0, -66, '“And then the evil wizard', 26, 'serif') + tx(0, -28, 'leaned forward and said,', 26, 'serif') + mark(0, 20, 400, 22) + tx(0, 40, '‘Go down into the cellar!’”', 38, 'serif'), 52.6, 1);
+T(190, 150, 'BRING IT TO LIFE', 64.0, -1, 19);
+
+/* 4 · try it: read your last business presentation as if to a child, record it on your phone, play it back; turn up the dial and expand your range (1:10 – 1:28) */
+arrive(4, 69.8, 18.5);
+card('04', 70.0, 88.6, [[70.2, 'Try this at home:'], [72.4, 'read it *as if to a child.*'], [76.5, 'Record. Play back.'], [82.2, '~turn up the dial']]);
+C(-300, -40, 130, 150, '<g transform="scale(1.2)">' + IC.doc(5) + '</g>', 70.4, -3); T(-300, 60, 'YOUR LAST PRESENTATION', 72.6, -2, 18);
+A(-210, -40, -130, -40, 76.2, 0.4); C(-40, -40, 120, 150, '<g transform="scale(1.2)">' + IC.phone() + '</g>', 76.4, 3); T(-40, 60, 'RECORD YOURSELF', 76.8, 1, 18);
+A(40, -40, 120, -40, 78.2, 0.4); C(210, -40, 130, 120, IC.screen(), 78.4, -3); T(210, 60, 'PLAY IT BACK', 78.8, -1, 18); H(210, 110, 'more compelling, I bet', 79.6, 27, -2);
+C(440, -30, 140, 130, '<g transform="scale(1.1)">' + IC.gauge() + '</g>', 82.2, 3); T(440, 60, 'TURN UP THE DIAL', 82.6, 1, 18); T(120, 160, 'EXPAND YOUR VOCAL RANGE', 85.0, -1, 18);
+
+/* 5 · does it matter? One sentence, “I gave him a hundred dollars”, said four ways: the same words, a different meaning (1:28 – 1:57) */
+arrive(5, 88.5, 28);
+card('05', 88.7, 116.9, [[88.9, 'Does it really matter?'], [91.2, 'Words mean what they say?'], [95.0, 'One sentence, *four* ways.'], [112.6, '~same words, new meaning']]);
+[94.8, 101.8, 105.0, 110.4].forEach(function (t, k) { B(-150, -120 + k * 70, 44, 48, k % 2 ? GOLD : INK, t, String(k + 1), [-4, 3, -3, 4][k], 30, 'tile'); sentence(-110, -120 + k * 70, t + 0.2, -1, 22); });
+ST(120, 166, 'SAME WORDS. DIFFERENT MEANING.', 112.8, -2, 20);
+
+/* 6 · the same words answer four different questions, depending on the stress: where the emphasis falls is crucial to the meaning (1:57 – 2:25) */
+arrive(6, 116.9, 28.5);
+card('06', 117.1, 145.4, [[117.3, 'Four different questions,'], [129.7, 'the same words,'], [132.0, 'a different *stress.*'], [136.0, '~stress carries the meaning']]);
+[['Did you lend him a hundred dollars?', 120.6, 1], ['Did you give her a hundred dollars?', 124.2, 2], ['Did you give him a thousand dollars?', 126.0, 4], ['Did you give him a thousand pounds?', 127.6, 5]].forEach(function (r, k) { var y = -104 + k * 74; p = at(6, -150, y - 18); fadeIn(G(p[0], p[1], tx(0, 0, r[0], 22, 'ital', { anchor: 'start' })), r[1], 0.4); sentence(-150, y + 14, 129.8 + k * 1.2, r[2], 19); });
+
+/* 7 · play around: what is the message you want to land, and where do you put the vocal weight to land it? (2:26 – 2:40) */
+arrive(7, 146.1, 11.5);
+card('07', 146.3, 157.6, [[146.5, 'Play around a bit.'], [149.8, 'Which message must *land?*'], [154.1, '~where does the weight go?']]);
+C(-250, -10, 170, 170, '<g transform="scale(1.3)">' + IC.target() + '</g>', 149.8, -3); T(-250, 100, 'THE MESSAGE YOU WANT TO LAND', 150.4, -2, 18);
+p = at(7, 0, 0); [20, 30, 70, 30, 20, 30, 20].forEach(function (h, k) { pop(G(p[0] + 60 + k * 62, p[1] - 10, '<rect x="-16" y="' + (-h) + '" width="32" height="' + (2 * h) + '" fill="' + (k === 2 ? 'url(#dots)' : CARD) + '"' + SK + '/>'), 154.0 + k * 0.1); });
+T(250, 100, 'WHERE THE VOCAL WEIGHT GOES', 154.4, 1, 18);
+wide(157.5, 3150, 1250, 6600, 1.0);
+endcard(158.0, 'Vocal', 'EMPHASIS');
+done();
+</script></body></html>
