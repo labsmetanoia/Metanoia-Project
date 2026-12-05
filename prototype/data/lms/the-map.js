@@ -9593,8 +9593,8 @@ window.MT_LMS['the-map'] = {
        "key": "original",
        "videos": [
         {
-         "src": "../../assets/lms/the-map/structured-problem-solving-brand.mp4",
-         "poster": "../../assets/lms/the-map/structured-problem-solving-poster.jpg",
+         "src": "../../assets/lms/the-map/structured-problem-solving-animated.mp4",
+         "poster": "../../assets/lms/the-map/structured-problem-solving-animated-poster.jpg",
          "dur": "3:06",
          "title": {
           "en": "Structured Problem Solving: what it is, and what makes a good problem solver",
@@ -9611,8 +9611,8 @@ window.MT_LMS['the-map'] = {
         "id": "Versi awal · Film pelajaran"
        },
        "intro": {
-        "en": "After the slides, a three-minute film: two consultants who teach problem solving for a living answer the two questions this lesson turns on. What problem solving actually is (the process by which we make decisions, every day, sometimes over months and sometimes in the middle of a meeting) and what makes a good problem solver. Listen for their three marks of structure: a deliberate way of breaking the problem apart, an 80/20 choice of what to tackle, and thinking through implementation (stakeholders, roll-out, pitfalls). Subtitles are available in English and Bahasa Indonesia. When it ends, continue to the Reflection slides that follow, and then to Exhibit 1, where the same three marks sit inside the four-step method.",
-        "id": "Setelah slide, ada film tiga menit: dua konsultan yang pekerjaannya mengajarkan pemecahan masalah menjawab dua pertanyaan inti pelajaran ini. Apa sebenarnya pemecahan masalah itu (proses yang kita pakai untuk mengambil keputusan setiap hari, kadang selama berbulan-bulan, kadang di tengah rapat) dan apa yang membuat seseorang menjadi pemecah masalah yang baik. Dengarkan tiga ciri struktur yang mereka sebut: cara yang disengaja untuk memecah masalah, pilihan 80/20 tentang apa yang digarap, dan memikirkan pelaksanaannya (pemangku kepentingan, peluncuran, jebakan). Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia. Setelah selesai, lanjutkan ke slide Refleksi berikutnya, lalu ke Gambar 1, tempat tiga ciri yang sama berada di dalam metode empat langkah."
+        "en": "After the slides, a three-minute illustrated film: two consultants who teach problem solving for a living answer the two questions this lesson turns on. What problem solving actually is (the process by which we make decisions, every day, sometimes over months and sometimes in the middle of a meeting) and what makes a good problem solver. Listen for their three marks of structure: a deliberate way of breaking the problem apart, an 80/20 choice of what to tackle, and thinking through implementation (stakeholders, roll-out, pitfalls). Subtitles are available in English and Bahasa Indonesia. When it ends, continue to the Reflection slides that follow, and then to Exhibit 1, where the same three marks sit inside the four-step method.",
+        "id": "Setelah slide, ada film ilustrasi tiga menit: dua konsultan yang pekerjaannya mengajarkan pemecahan masalah menjawab dua pertanyaan inti pelajaran ini. Apa sebenarnya pemecahan masalah itu (proses yang kita pakai untuk mengambil keputusan setiap hari, kadang selama berbulan-bulan, kadang di tengah rapat) dan apa yang membuat seseorang menjadi pemecah masalah yang baik. Dengarkan tiga ciri struktur yang mereka sebut: cara yang disengaja untuk memecah masalah, pilihan 80/20 tentang apa yang digarap, dan memikirkan pelaksanaannya (pemangku kepentingan, peluncuran, jebakan). Teks terjemahan tersedia dalam bahasa Inggris dan Bahasa Indonesia. Setelah selesai, lanjutkan ke slide Refleksi berikutnya, lalu ke Gambar 1, tempat tiga ciri yang sama berada di dalam metode empat langkah."
        },
        "placement": "after-material:2"
       },
