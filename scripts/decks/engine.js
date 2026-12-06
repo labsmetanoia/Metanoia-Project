@@ -11,9 +11,9 @@
      key        registry key in window.MT_LMS, e.g. 'the-rope'
      registry   path of the registry file
      dir        folder with story/*.json, enrich/*.txt|json, decks/*.txt
-     pool       path of images.json (the photo pool with themes)
-     bg         module photo per module number
-     mood       per-module photo rotation when nothing in a slide's words matches a theme
+     pool       path of images.json (the photograph catalogue: what each photograph shows)
+     bg         per module: a photograph of the module's subject, or a list of slide icons for a drawn cover
+     look       pack · rope · route (default: from key), the paper and ink of the drawings
      product    { en, id } name for the footer
      extend     true: add a worked example, the mistakes and fixes, and the drills from the lesson's own fields
 
@@ -93,11 +93,10 @@ module.exports = function run(cfg) {
     return o;
   };
   const ENRICH = Object.assign(loadDir('enrich'), loadTxt('enrich'), loadTxt('decks'));
-  const POOL = JSON.parse(fs.readFileSync(path.resolve(ROOT, cfg.pool), 'utf8')).pool;
+  const CAT = JSON.parse(fs.readFileSync(path.resolve(ROOT, cfg.pool), 'utf8')), POOL = CAT.pool, MOODSET = new Set(CAT.mood || []);
   POOL.forEach(x => { if (!fs.existsSync(path.join(ROOT, 'prototype', 'assets', x.f))) throw new Error('missing image ' + x.f); });
-  const BG = cfg.bg, MOOD = cfg.mood;
-  Object.keys(BG).forEach(k => { if (!fs.existsSync(path.join(ROOT, 'prototype', 'assets', BG[k]))) throw new Error('missing bg ' + BG[k]); });
-  Object.keys(MOOD).forEach(k => MOOD[k].forEach(f => { if (!fs.existsSync(path.join(ROOT, 'prototype', 'assets', f))) throw new Error('missing mood ' + f); }));
+  const BG = cfg.bg, LOOK = cfg.look || cfg.key.replace(/^the-/, ''), SPOTS = require('../spots/build.js');
+  Object.keys(BG).forEach(k => { if (typeof BG[k] === 'string') { if (!fs.existsSync(path.join(ROOT, 'prototype', 'assets', BG[k]))) throw new Error('missing bg ' + BG[k]); if (MOODSET.has(BG[k])) throw new Error('module ' + k + ': ' + BG[k] + ' is brand imagery, not a picture of the module'); } });
 
   /* icons: first matching rule wins; a slide never shows the same icon twice */
   const ICON_RULES = [
@@ -151,24 +150,24 @@ module.exports = function run(cfg) {
     return out;
   }
 
-  /* photos: score an item's words against the pool, never twice in a slide, spread across the deck */
-  const tok = s => ' ' + String(s || '').toLowerCase().replace(/[^a-z0-9+\- ]/g, ' ').replace(/\s+/g, ' ') + ' ';
-  function pickImage(text, ctx, used, deckUsed, mod) {
-    const words = tok(text), cwords = tok(ctx);
-    let best = null, bestS = 0;
-    POOL.forEach(p => {
-      if (used.has(p.f)) return;
-      let s = 0;
-      p.t.forEach(t => { const k = ' ' + t + ' '; if (words.indexOf(k) >= 0) s += t.indexOf(' ') > 0 ? 3 : 2; else if (cwords.indexOf(k) >= 0) s += .5; });
-      s -= .7 * (deckUsed[p.f] || 0);
-      if (s > bestS) { bestS = s; best = p.f; }
-    });
-    if (!best || bestS < 1.5) {
-      const mood = MOOD[mod] || MOOD[1];
-      best = mood.find(f => !used.has(f) && !(deckUsed[f] > 0)) || mood.find(f => !used.has(f)) || mood[0];
-    }
-    used.add(best); deckUsed[best] = (deckUsed[best] || 0) + 1;
-    return '../../assets/' + best;
+  /* pictures. A photograph illustrates a card or a slide only when that card's or slide's own words
+     name what the photograph shows (scripts/decks/images.json: label 3 points, text 2, at least 3);
+     each scene appears once per deck. Everything else is drawn: the card's own concept on a cut-out
+     (spot), or the slide's concepts joined by the product's route (scene), by scripts/spots/build.js. */
+  const tok = s => ' ' + String(s || '').toLowerCase().replace(/[^a-z0-9+\-:/ ]/g, ' ').replace(/\s+/g, ' ') + ' ';
+  const GROUPS = {}; POOL.forEach(p => { (GROUPS[p.group] = GROUPS[p.group] || []).push(p.f); });
+  function scorePhoto(p, head, text) { let s = 0; p.t.forEach(t => { const k = ' ' + t + ' '; if (head.indexOf(k) >= 0) s += 3; else if (text.indexOf(k) >= 0) s += 2; }); return s; }
+  function pickPhoto(head, text, ctx, min) {
+    const h = tok(head), t = tok(text); let best = null, bs = 0;
+    POOL.forEach(p => { if (ctx.groups.has(p.group)) return; const s = scorePhoto(p, h, t); if (s > bs) { bs = s; best = p; } });
+    if (!best || bs < (min || 3)) return null;
+    ctx.groups.add(best.group); const fs2 = GROUPS[best.group];
+    return '../../assets/' + fs2[ctx.mod % fs2.length];
+  }
+  /* an authored photograph stays only if it is a scene photograph and the slide is about what it shows */
+  function keepAuthored(f, head, text, ctx) {
+    const p = POOL.find(x => x.f === f); if (!p || ctx.groups.has(p.group) || scorePhoto(p, tok(head), tok(text)) < 3) return null;
+    ctx.groups.add(p.group); return '../../assets/' + f;
   }
 
   const SRC_RE = /^(Adapted from|A synthesis of|The current Rope|Diadaptasi dari|Sintesis dari|Gagasan)/;
@@ -294,11 +293,18 @@ module.exports = function run(cfg) {
     /* photos */
     const title = (out.t || sl.h || { en: '' }).en;
     if (layout === 'grid' || layout === 'pillars' || layout === 'compare') {
-      const usedP = new Set();
-      /* imgs: none → icon cards without photos; an 'x' entry leaves that one card without a photo */
-      items = items.map((x, i) => { if (en.imgs === 'none' || (en.imgs && en.imgs[i] === 'x')) return Object.assign({}, x); return Object.assign({}, x, { img: en.imgs && en.imgs[i] ? '../../assets/' + en.imgs[i] : pickImage((x.l ? x.l.en + ' ' : '') + x.en + ' ' + (x.d ? x.d.en : ''), title + ' ' + head, usedP, ctx.deckUsed, ctx.mod) }); });
-    } else if (en.img !== 'none') {
-      out.img = en.img ? '../../assets/' + en.img : pickImage(title + ' ' + head + ' ' + items.map(x => x.en).join(' '), '', new Set(), ctx.deckUsed, ctx.mod);
+      /* imgs: none → icon cards without pictures; an 'x' entry leaves that one card without a picture */
+      const drawn = new Set();
+      items = items.map((x, i) => {
+        if (en.imgs === 'none' || (en.imgs && en.imgs[i] === 'x')) return Object.assign({}, x);
+        const hd = x.l ? x.l.en : x.en, tx = x.en + ' ' + (x.d ? x.d.en : '');
+        const ph = (en.imgs && en.imgs[i] && keepAuthored(en.imgs[i], hd, tx, ctx)) || pickPhoto(hd, tx, ctx);
+        return Object.assign({}, x, { img: ph || SPOTS.spot(LOOK, x.icon, drawn) });
+      });
+    } else if (en.img !== 'none' && ['list', 'statement', 'columns', 'bars', 'journey'].indexOf(layout) >= 0) {
+      const words = items.map(x => x.en + ' ' + (x.d ? x.d.en : '')).concat((out.cols || []).map(c => c.l.en + ' ' + c.items.map(y => y.en).join(' '))).join(' ');
+      const icons = items.map(x => x.icon).concat((out.cols || []).map(c => c.icon)).filter(Boolean);
+      out.img = (en.img && keepAuthored(en.img, title, words, ctx)) || pickPhoto(title, '', ctx, 3) || SPOTS.scene(LOOK, icons.length ? icons : ['bulb']);   /* a slide photograph must be named in the title */
     }
     layouts[layout] = (layouts[layout] || 0) + 1;
     out.layout = layout; out.items = items;
@@ -381,13 +387,13 @@ module.exports = function run(cfg) {
     m.lessons.forEach((l) => {
       const rf = l.readFirst; if (!rf || !rf.slides) return;
       const st = STORY[l.n] || { s: [] };
-      const ctx = { deckUsed: {}, mod: mi + 1 };
+      const ctx = { groups: new Set(), mod: mi + 1 };
       const specs = rf.slides.map((sl, k) => { slides++; return spec(sl, st.s[k], ENRICH[l.n + '#' + k], ctx); });
       const extra = cfg.extend ? extras(l) : [];
       const story = rf.slides.map((sl, k) => specs[k].t || sl.h).concat(extra.length ? [storyLine(extra)] : []);
       const takes = rf.slides.map((sl, k) => ({ h: sl.h, p: specs[k].band || specs[k].take || specs[k].t || pair(sl.points[0]) }));
       const compose = {
-        bg: '../../assets/' + BG[mi + 1],
+        bg: typeof BG[mi + 1] === 'string' ? '../../assets/' + BG[mi + 1] : SPOTS.banner(LOOK, BG[mi + 1]),
         module: { en: 'Module ' + (mi + 1) + ' · ' + m.title.en, id: 'Modul ' + (mi + 1) + ' · ' + (m.title.id || m.title.en) },
         lesson: { n: l.n, title: { en: l.title.en, id: l.title.id || l.title.en } },
         story, takes, slides: specs.concat(extra)

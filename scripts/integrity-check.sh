@@ -132,6 +132,9 @@ if node scripts/rope/recording-kit.js --check > /tmp/rope-kit.txt 2>&1; then ech
 echo "── 19. Test Lab tracks content: every option explained, sums recomputed (scripts/testlab/check-plus.js)"
 if node scripts/testlab/check-plus.js > /tmp/tl-plus.txt 2>&1; then tail -1 /tmp/tl-plus.txt | sed 's/^/   /'; else cat /tmp/tl-plus.txt | tail -8; FAIL=1; fi
 
+echo "── 20. lesson pictures: photographs show their subject, no brand imagery in lessons (scripts/spots/check.js)"
+if node scripts/spots/check.js > /tmp/spots.txt 2>&1; then tail -1 /tmp/spots.txt | sed 's/^/   /'; else cat /tmp/spots.txt | tail -12; FAIL=1; fi
+
 echo "── 14. size budgets: pages and scripts under their limits (scripts/budgets.json)"
 if python3 scripts/check-budgets.py; then :; else echo "   ✗ a budget was exceeded"; FAIL=1; fi
 

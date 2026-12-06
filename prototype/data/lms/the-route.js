@@ -111,7 +111,7 @@ window.MT_LMS['the-route'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/02-prep.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-stairs-flag-compass-gate.svg",
        "module": {
         "en": "Module 1 · Career Architecture",
         "id": "Modul 1 · Arsitektur Karier"
@@ -267,7 +267,7 @@ window.MT_LMS['the-route'] = {
            "icon": "mountain"
           }
          ],
-         "img": "../../assets/m/02-prep.jpg",
+         "img": "../../assets/lms/spots/route/scene-building-flag-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -303,7 +303,7 @@ window.MT_LMS['the-route'] = {
             "en": "An artefact others use, a task you are asked to do again, a demo.",
             "id": "Artefak yang dipakai orang lain, tugas yang diminta lagi darimu, sebuah demo."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/route/gear.svg"
           },
           {
            "icon": "chart",
@@ -313,7 +313,7 @@ window.MT_LMS['the-route'] = {
             "en": "A before-and-after number and someone who can confirm it.",
             "id": "Angka sebelum dan sesudah, plus seseorang yang bisa mengonfirmasinya."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/bars.svg"
           },
           {
            "icon": "users",
@@ -323,7 +323,7 @@ window.MT_LMS['the-route'] = {
             "en": "People who would vouch for you, and why.",
             "id": "Orang yang mau menjaminmu, dan alasannya."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "star",
@@ -333,7 +333,7 @@ window.MT_LMS['the-route'] = {
             "en": "What people say about your work when you are not in the room.",
             "id": "Apa kata orang tentang pekerjaanmu saat kamu tidak ada di ruangan."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/route/star.svg"
           }
          ],
          "sub": {
@@ -365,7 +365,7 @@ window.MT_LMS['the-route'] = {
             "en": "Something unfamiliar most weeks, not the same loop for three months.",
             "id": "Ada hal yang asing hampir setiap minggu, bukan putaran yang sama selama tiga bulan."
            },
-           "img": "../../assets/m/02-prep.jpg"
+           "img": "../../assets/lms/spots/route/puzzle.svg"
           },
           {
            "icon": "chat",
@@ -375,7 +375,7 @@ window.MT_LMS['the-route'] = {
             "en": "Specific comments at least monthly, not silence until the review.",
             "id": "Komentar spesifik setidaknya sebulan sekali, bukan diam sampai evaluasi."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/bubble.svg"
           },
           {
            "icon": "eye",
@@ -385,7 +385,7 @@ window.MT_LMS['the-route'] = {
             "en": "You see decisions made above you, not only the result.",
             "id": "Kamu melihat bagaimana keputusan dibuat di atasmu, bukan hanya hasilnya."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/route/eye.svg"
           },
           {
            "icon": "doc",
@@ -395,7 +395,7 @@ window.MT_LMS['the-route'] = {
             "en": "Work leaves something you can show, instead of vanishing daily.",
             "id": "Pekerjaanmu meninggalkan sesuatu yang bisa ditunjukkan, bukan lenyap setiap hari."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           },
           {
            "icon": "route",
@@ -405,7 +405,7 @@ window.MT_LMS['the-route'] = {
             "en": "A job ad elsewhere would name the skill you are building.",
             "id": "Iklan lowongan di tempat lain akan menyebut keterampilan yang sedang kamu bangun."
            },
-           "img": "../../assets/bg/ep-stage-permission.jpg"
+           "img": "../../assets/lms/spots/route/signpost.svg"
           }
          ],
          "sub": {
@@ -427,7 +427,6 @@ window.MT_LMS['the-route'] = {
           "en": "Builders are not people with better plans; they are people with three better habits",
           "id": "Pembangun karier bukan orang dengan rencana yang lebih bagus, tetapi orang dengan tiga kebiasaan yang lebih baik"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
          "layout": "flow",
          "items": [
           {
@@ -720,8 +719,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/m/02-prep.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/route/fork-desk2-stairs-doc-handshake-clock-calendar.svg",
+       "imgPos": "center 50%",
        "h": {
         "en": "Two people, same desk",
         "id": "Dua orang, meja yang sama"
@@ -1552,7 +1551,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/02-prep.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-stairs-flag-compass-gate.svg",
        "module": {
         "en": "Module 1 · Career Architecture",
         "id": "Modul 1 · Arsitektur Karier"
@@ -1703,7 +1702,7 @@ window.MT_LMS['the-route'] = {
            "icon": "compass"
           }
          ],
-         "img": "../../assets/m/06-horizon.jpg",
+         "img": "../../assets/lms/spots/route/scene-tag-compass-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -1735,7 +1734,7 @@ window.MT_LMS['the-route'] = {
             "en": "Where your present role and organisation lead if you steer them well.",
             "id": "Ke mana peran dan organisasimu sekarang membawamu kalau kamu mengarahkannya dengan baik."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/route/signpost.svg"
           },
           {
            "icon": "refresh",
@@ -1745,7 +1744,7 @@ window.MT_LMS['the-route'] = {
             "en": "Your unit closes or the industry shifts; what would you do with the capital you have?",
             "id": "Unitmu ditutup atau industrinya bergeser. Apa yang akan kamu lakukan dengan modal yang kamu punya?"
            },
-           "img": "../../assets/m/02-prep.jpg"
+           "img": "../../assets/lms/spots/route/loop.svg"
           },
           {
            "icon": "compass",
@@ -1755,7 +1754,7 @@ window.MT_LMS['the-route'] = {
             "en": "A real direction you have been quietly curious about, not a fantasy.",
             "id": "Arah nyata yang diam-diam membuatmu penasaran, bukan khayalan."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/compass.svg"
           },
           {
            "icon": "shield",
@@ -1765,7 +1764,7 @@ window.MT_LMS['the-route'] = {
             "en": "A role you could always return to; the floor that makes the other three safe to try.",
             "id": "Peran yang selalu bisa kamu jadikan tempat kembali, pegangan yang membuat ketiga versi lain aman untuk dicoba."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           }
          ],
          "sub": {
@@ -1787,7 +1786,6 @@ window.MT_LMS['the-route'] = {
           "en": "Read the destination backwards: way-stations, then the asset gate each one guards",
           "id": "Baca tujuannya dari belakang: persinggahan, lalu gerbang aset yang dijaga masing-masing"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
          "layout": "flow",
          "items": [
           {
@@ -1895,7 +1893,7 @@ window.MT_LMS['the-route'] = {
            "icon": "refresh"
           }
          ],
-         "img": "../../assets/bg/compass.jpg",
+         "img": "../../assets/lms/spots/route/scene-target-loop-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -2160,8 +2158,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/m/06-horizon.jpg",
-       "imgPos": "50% 50%",
+       "img": "../../assets/lms/spots/route/cover-compass-bars-lamp-people-building.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "A destination written as a role family",
         "id": "Tujuan yang ditulis sebagai rumpun peran"
@@ -2949,7 +2947,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/02-prep.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-stairs-flag-compass-gate.svg",
        "module": {
         "en": "Module 1 · Career Architecture",
         "id": "Modul 1 · Arsitektur Karier"
@@ -3090,7 +3088,7 @@ window.MT_LMS['the-route'] = {
            "icon": "target"
           }
          ],
-         "img": "../../assets/m/03-climb.jpg",
+         "img": "../../assets/lms/spots/route/scene-question-target-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -3122,7 +3120,7 @@ window.MT_LMS['the-route'] = {
             "en": "Yield is healthy and the next gate is reachable: write three new milestones.",
             "id": "Imbal hasilnya sehat dan gerbang berikutnya bisa dicapai: tulis tiga tonggak baru."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/route/rocket.svg"
           },
           {
            "icon": "shield",
@@ -3132,7 +3130,7 @@ window.MT_LMS['the-route'] = {
             "en": "Yield is falling or the gate needs something this role cannot give: build it on the side, set a tripwire.",
             "id": "Imbal hasilnya turun, atau gerbangnya butuh sesuatu yang tidak bisa diberikan peran ini: bangun di sampingnya, pasang pemicu."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           },
           {
            "icon": "refresh",
@@ -3142,7 +3140,7 @@ window.MT_LMS['the-route'] = {
             "en": "The organisation still fits; the role no longer does: a rotation or transfer conversation.",
             "id": "Organisasinya masih cocok, perannya sudah tidak: ajak bicara soal rotasi atau mutasi."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/route/loop.svg"
           },
           {
            "icon": "arrow",
@@ -3152,7 +3150,7 @@ window.MT_LMS['the-route'] = {
             "en": "Two low-yield periods, no internal path, evidence worth more outside: start the search.",
             "id": "Dua periode berimbal hasil rendah, tidak ada jalur internal, buktimu lebih berharga di luar: mulai mencari."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/signpost.svg"
           }
          ],
          "sub": {
@@ -3174,7 +3172,7 @@ window.MT_LMS['the-route'] = {
           "en": "A tripwire decides now when you will decide again: “if X happens, I re-decide within two weeks”",
           "id": "Pemicu memutuskan sekarang kapan kamu akan memutuskan lagi: “kalau X terjadi, aku memutuskan ulang dalam dua minggu”"
          },
-         "img": "../../assets/bg/journey-start.jpg",
+         "img": "../../assets/lms/spots/route/scene-calendar-bubble-stairs.svg",
          "layout": "list",
          "items": [
           {
@@ -3252,7 +3250,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Mohon maaf, saya tidak bisa mengubahnya tanpa dokumen pendukung.”",
             "id": "“Mohon maaf, saya tidak bisa mengubahnya tanpa dokumen pendukung.”"
            },
-           "img": "../../assets/m/02-prep.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           },
           {
            "icon": "bell",
@@ -3262,7 +3260,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Bu, ada yang perlu saya sampaikan soal berkas ini sebelum diproses lebih lanjut.”",
             "id": "“Bu, ada yang perlu saya sampaikan soal berkas ini sebelum diproses lebih lanjut.”"
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/route/megaphone.svg"
           },
           {
            "icon": "heart",
@@ -3272,7 +3270,7 @@ window.MT_LMS['the-route'] = {
             "en": "No more than one week a month past 21.00; name which deadline matters most.",
             "id": "Tidak lebih dari satu minggu sebulan bekerja lewat pukul 21.00; sebutkan tenggat mana yang paling penting."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           },
           {
            "icon": "users",
@@ -3282,7 +3280,7 @@ window.MT_LMS['the-route'] = {
             "en": "The events and duties that matter more than any deadline, named in advance.",
             "id": "Acara dan kewajiban yang lebih penting daripada tenggat apa pun, disebutkan sejak awal."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           }
          ],
          "sub": {
@@ -3539,8 +3537,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "flag",
-       "img": "../../assets/m/03-climb.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/route/cover-flag-bars-lamp-people-stopwatch.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Milestones that verify",
         "id": "Tonggak yang bisa diverifikasi"
@@ -4324,7 +4322,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/02-prep.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-stairs-flag-compass-gate.svg",
        "module": {
         "en": "Module 1 · Career Architecture",
         "id": "Modul 1 · Arsitektur Karier"
@@ -4407,7 +4405,6 @@ window.MT_LMS['the-route'] = {
           "en": "One standard of evidence for every entry: could someone else confirm it?",
           "id": "Satu standar bukti untuk setiap entri: bisakah orang lain mengonfirmasinya?"
          },
-         "img": "../../assets/bg/stage-graduation.jpg",
          "layout": "flow",
          "items": [
           {
@@ -4533,7 +4530,7 @@ window.MT_LMS['the-route'] = {
            "icon": "star"
           }
          ],
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/route/scene-coin-star-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -4565,7 +4562,7 @@ window.MT_LMS['the-route'] = {
             "en": "“I can’t do this yet.” Supervised practice on real files, a focused course: months.",
             "id": "“Aku belum bisa melakukannya.” Latihan dengan pengawasan pada berkas sungguhan, kursus yang terarah: berbulan-bulan."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/school.svg"
           },
           {
            "icon": "doc",
@@ -4575,7 +4572,7 @@ window.MT_LMS['the-route'] = {
             "en": "“I can, but nothing shows it.” Own a visible piece, write the guide, sign the report: weeks.",
             "id": "“Aku bisa, tapi tidak ada yang menunjukkannya.” Pegang satu bagian yang terlihat, tulis panduannya, tanda tangani laporannya: berminggu-minggu."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           },
           {
            "icon": "eye",
@@ -4585,7 +4582,7 @@ window.MT_LMS['the-route'] = {
             "en": "“It exists, but they haven’t seen it.” Present it, a two-line summary upward: days.",
             "id": "“Buktinya ada, tapi mereka belum melihatnya.” Presentasikan, kirim ringkasan dua baris ke atas: beberapa hari."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/route/eye.svg"
           },
           {
            "icon": "users",
@@ -4595,7 +4592,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Nobody senior knows my work.” Steady contact plus one useful piece of work for them: a few months.",
             "id": "“Tidak ada senior yang kenal pekerjaanku.” Kontak yang rutin plus satu pekerjaan yang berguna untuk mereka: beberapa bulan."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           }
          ],
          "sub": {
@@ -4685,7 +4682,7 @@ window.MT_LMS['the-route'] = {
            "icon": "handshake"
           }
          ],
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/route/scene-handshake-lamp-clipboard.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -4938,8 +4935,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/m/04-basecamp.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/route/cover-book-lamp-people-calendar-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The inventory: four columns, one standard of evidence",
         "id": "Inventaris: empat kolom, satu standar bukti"
@@ -5789,7 +5786,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/02-prep.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-stairs-flag-compass-gate.svg",
        "module": {
         "en": "Module 1 · Career Architecture",
         "id": "Modul 1 · Arsitektur Karier"
@@ -5854,7 +5851,7 @@ window.MT_LMS['the-route'] = {
             "en": "What the market prices: the skills and results that recur across employers.",
             "id": "Apa yang dihargai pasar: keterampilan dan hasil yang berulang di banyak pemberi kerja."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/route/magnifier.svg"
           },
           {
            "icon": "chat",
@@ -5864,7 +5861,7 @@ window.MT_LMS['the-route'] = {
             "en": "What the gates really are, from people a few years ahead.",
             "id": "Seperti apa gerbang yang sebenarnya, dari orang yang beberapa tahun lebih dulu."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/bubble.svg"
           },
           {
            "icon": "doc",
@@ -5874,7 +5871,7 @@ window.MT_LMS['the-route'] = {
             "en": "What is reversible, and what is not.",
             "id": "Apa yang bisa dibatalkan, dan apa yang tidak."
            },
-           "img": "../../assets/m/02-prep.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           },
           {
            "icon": "heart",
@@ -5884,7 +5881,7 @@ window.MT_LMS['the-route'] = {
             "en": "A constraint, not a weakness; a good map is built around it.",
             "id": "Batasan, bukan kelemahan. Peta yang baik justru disusun dengan memperhitungkannya."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           }
          ],
          "sub": {
@@ -5906,7 +5903,7 @@ window.MT_LMS['the-route'] = {
           "en": "Then map yourself: your own Career Trajectory Blueprint, compared with Nadia’s, never copied",
           "id": "Lalu petakan dirimu: Cetak Biru Lintasan Karier milikmu sendiri, dibandingkan dengan milik Nadia, bukan disalin"
          },
-         "img": "../../assets/m/04-basecamp.jpg",
+         "img": "../../assets/lms/spots/route/scene-compass-stairs-wsheet.svg",
          "layout": "list",
          "items": [
           {
@@ -7262,7 +7259,7 @@ window.MT_LMS['the-route'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/journey-start.jpg",
+   "hero": "../../assets/lms/spots/route/cover-signpost-stairs-flag-compass-gate.svg",
    "heroPos": "center 45%",
    "kit": {
     "en": "Career Trajectory Blueprint: capital inventory, 3–5 year architecture, milestones, a decision gate and a red line",
@@ -7353,7 +7350,7 @@ window.MT_LMS['the-route'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/stage-execution.jpg",
+       "bg": "../../assets/lms/spots/route/cover-bars-target-clipboard-eye-star.svg",
        "module": {
         "en": "Module 2 · The Performance Game",
         "id": "Modul 2 · Permainan Kinerja"
@@ -7456,7 +7453,7 @@ window.MT_LMS['the-route'] = {
             "en": "The exact words for your level and the next one, from the HR dictionary.",
             "id": "Kata-kata persis untuk levelmu dan level berikutnya, dari kamus kompetensi HR."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           },
           {
            "icon": "chart",
@@ -7466,7 +7463,7 @@ window.MT_LMS['the-route'] = {
             "en": "The number of points, the words attached, and what “meets” actually requires.",
             "id": "Jumlah poin, kata untuk tiap poin, dan apa yang sebenarnya dituntut untuk “memenuhi”."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/route/bars.svg"
           },
           {
            "icon": "users",
@@ -7476,7 +7473,7 @@ window.MT_LMS['the-route'] = {
             "en": "Whether managers compare ratings across teams, and whether a distribution guideline exists.",
             "id": "Apakah para atasan membandingkan peringkat lintas tim, dan apakah ada pedoman distribusi."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "calendar",
@@ -7486,7 +7483,7 @@ window.MT_LMS['the-route'] = {
             "en": "Goal-setting, mid-year, year-end: the dates that decide when evidence must exist.",
             "id": "Penetapan sasaran, tengah tahun, akhir tahun: tanggal-tanggal yang menentukan kapan buktinya harus sudah ada."
            },
-           "img": "../../assets/bg/journey-start.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           }
          ],
          "sub": {
@@ -7566,7 +7563,7 @@ window.MT_LMS['the-route'] = {
            "icon": "eye"
           }
          ],
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/bg/visibility.jpg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -7598,7 +7595,7 @@ window.MT_LMS['the-route'] = {
             "en": "Problems spotted and handled before being asked; a dated note of each in the win log.",
             "id": "Masalah yang ditemukan dan ditangani sebelum diminta; catatan bertanggal untuk tiap kasus di catatan capaian."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/route/bolt.svg"
           },
           {
            "icon": "users",
@@ -7608,7 +7605,7 @@ window.MT_LMS['the-route'] = {
             "en": "Understanding the client’s business beyond the numbers; site-visit write-ups the unit reuses.",
             "id": "Memahami usaha nasabah di luar angka-angkanya; laporan kunjungan lapangan yang dipakai ulang unit."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "handshake",
@@ -7618,7 +7615,7 @@ window.MT_LMS['the-route'] = {
             "en": "Others’ work made easier by yours; a named colleague who would say so.",
             "id": "Pekerjaan orang lain jadi lebih mudah karena pekerjaanmu; ada rekan yang bisa disebut namanya dan mau mengatakannya."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/route/handshake.svg"
           },
           {
            "icon": "clock",
@@ -7628,7 +7625,7 @@ window.MT_LMS['the-route'] = {
             "en": "Deadlines met or warned about early; a record of warnings, not only of delivery.",
             "id": "Tenggat dipenuhi, atau ada kabar lebih awal; catatan peringatan dini, bukan hanya catatan penyelesaian."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/route/clock.svg"
           },
           {
            "icon": "bell",
@@ -7638,7 +7635,7 @@ window.MT_LMS['the-route'] = {
             "en": "Bad news brought early, with a plan; never learned from someone else.",
             "id": "Kabar buruk disampaikan lebih awal, lengkap dengan rencananya; tidak pernah diketahui dari orang lain."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/megaphone.svg"
           }
          ],
          "sub": {
@@ -7718,7 +7715,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -7972,8 +7969,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/stage-execution.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-book-coin-lamp-people-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Two measurement systems",
         "id": "Dua sistem pengukuran"
@@ -8789,7 +8786,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/stage-execution.jpg",
+       "bg": "../../assets/lms/spots/route/cover-bars-target-clipboard-eye-star.svg",
        "module": {
         "en": "Module 2 · The Performance Game",
         "id": "Modul 2 · Permainan Kinerja"
@@ -8882,7 +8879,7 @@ window.MT_LMS['the-route'] = {
             "en": "Nothing: the work arrives finished, without a word. “Reliable, I think. Not sure what she does all day.”",
             "id": "Tidak ada: pekerjaannya datang sudah selesai, tanpa sepatah kata. “Bisa diandalkan, sepertinya. Tapi saya tidak yakin seharian dia mengerjakan apa.”"
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/eye.svg"
           },
           {
            "icon": "mic",
@@ -8892,7 +8889,7 @@ window.MT_LMS['the-route'] = {
             "en": "“I basically saved that deal.” The manager subtracts thirty per cent.",
             "id": "“Pokoknya deal itu saya yang menyelamatkan.” Atasannya memotong tiga puluh persen."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/route/mic.svg"
           },
           {
            "icon": "x",
@@ -8902,7 +8899,7 @@ window.MT_LMS['the-route'] = {
             "en": "“I built the model”, with two others. “Can I trust his reports?”",
             "id": "“Saya yang membangun modelnya”, padahal bertiga. “Laporannya bisa saya percaya tidak, ya?”"
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           },
           {
            "icon": "check",
@@ -8912,7 +8909,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Memo 14 approved first time; Yosef’s template saved a day.” “I know what she does, and I can check it.”",
             "id": "“Memo 14 disetujui tanpa revisi; templat Yosef menghemat satu hari.” “Saya tahu apa yang dia kerjakan, dan saya bisa mengeceknya.”"
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           }
          ],
          "sub": {
@@ -8944,7 +8941,7 @@ window.MT_LMS['the-route'] = {
             "en": "Done (with a number), next (by when), blocked (what, from whom) or “none”.",
             "id": "Selesai (dengan angka), berikutnya (kapan), terhambat (apa, dari siapa) atau “tidak ada”."
            },
-           "img": "../../assets/bg/mp-stage-impact.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           },
           {
            "icon": "list",
@@ -8954,7 +8951,7 @@ window.MT_LMS['the-route'] = {
             "en": "The day before, three lines: one result, one decision or help needed, one development question.",
             "id": "Sehari sebelumnya, tiga baris: satu hasil, satu keputusan atau bantuan yang diperlukan, satu pertanyaan pengembangan diri."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/bg/visibility.jpg"
           },
           {
            "icon": "doc",
@@ -8964,7 +8961,7 @@ window.MT_LMS['the-route'] = {
             "en": "After any work longer than a week, half a page: asked, delivered, what changed, who contributed, where the files are.",
             "id": "Setelah pekerjaan yang lebih dari seminggu, setengah halaman: diminta, diserahkan, apa yang berubah, siapa yang berkontribusi, di mana berkasnya."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           }
          ],
          "sub": {
@@ -8986,7 +8983,6 @@ window.MT_LMS['the-route'] = {
           "en": "Work that becomes a named document others reuse speaks without you",
           "id": "Pekerjaan yang menjadi dokumen bernama dan dipakai ulang orang lain bisa bicara tanpa kehadiranmu"
          },
-         "img": "../../assets/bg/stage-graduation.jpg",
          "layout": "flow",
          "items": [
           {
@@ -9113,7 +9109,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/visibility.jpg",
+         "img": "../../assets/bg/negotiation.jpg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -9363,8 +9359,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/bg/visibility.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/route/cover-eye-lamp-people-bubble-stairs.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Legibility, not promotion",
         "id": "Keterbacaan, bukan promosi diri"
@@ -10138,7 +10134,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/stage-execution.jpg",
+       "bg": "../../assets/lms/spots/route/cover-bars-target-clipboard-eye-star.svg",
        "module": {
         "en": "Module 2 · The Performance Game",
         "id": "Modul 2 · Permainan Kinerja"
@@ -10289,7 +10285,7 @@ window.MT_LMS['the-route'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/two-different-muscles.jpg",
+         "img": "../../assets/lms/spots/route/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -10321,7 +10317,7 @@ window.MT_LMS['the-route'] = {
             "en": "“That’s not what happened.” Ask for the example; look for the part that is true.",
             "id": "“Bukan begitu kejadiannya.” Minta contohnya; cari bagian yang benar."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/scales.svg"
           },
           {
            "icon": "users",
@@ -10331,7 +10327,7 @@ window.MT_LMS['the-route'] = {
             "en": "“She has no right to say that.” Separate the message from the messenger; deal with each later.",
             "id": "“Dia tidak berhak bilang begitu.” Pisahkan pesannya dari pembawa pesannya; urus masing-masing nanti."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "person",
@@ -10341,7 +10337,7 @@ window.MT_LMS['the-route'] = {
             "en": "“So I’m bad at my job.” Name one behaviour, not a verdict on you.",
             "id": "“Jadi saya memang tidak becus bekerja.” Sebut satu perilaku, bukan vonis tentang dirimu."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/route/bust.svg"
           }
          ],
          "sub": {
@@ -10363,7 +10359,7 @@ window.MT_LMS['the-route'] = {
           "en": "Sort every piece of feedback with three questions before you act on any of it",
           "id": "Pilah setiap masukan dengan tiga pertanyaan sebelum menindaklanjuti salah satunya"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/route/scene-loop-bolt-hourglass.svg",
          "layout": "list",
          "items": [
           {
@@ -10413,7 +10409,6 @@ window.MT_LMS['the-route'] = {
           "en": "Feedback dies when givers never learn what happened to it; close the loop within two weeks",
           "id": "Masukan mati ketika pemberinya tidak pernah tahu nasibnya; tutup lingkarannya dalam dua minggu"
          },
-         "img": "../../assets/pe/ed-conversations.jpg",
          "layout": "flow",
          "items": [
           {
@@ -10695,8 +10690,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "chat",
-       "img": "../../assets/bg/two-different-muscles.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-bubble-cv-lamp-people-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Extracting the specific",
         "id": "Menggali yang spesifik"
@@ -11456,7 +11451,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/stage-execution.jpg",
+       "bg": "../../assets/lms/spots/route/cover-bars-target-clipboard-eye-star.svg",
        "module": {
         "en": "Module 2 · The Performance Game",
         "id": "Modul 2 · Permainan Kinerja"
@@ -11549,7 +11544,7 @@ window.MT_LMS['the-route'] = {
             "en": "Work you have promised, with dates: memos, reports, site visits. Above 90% on Monday, the week will break.",
             "id": "Pekerjaan yang sudah kamu janjikan, lengkap dengan tanggalnya: memo, laporan, kunjungan lapangan. Di atas 90% pada hari Senin, minggu itu akan jebol."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           },
           {
            "icon": "rocket",
@@ -11559,7 +11554,7 @@ window.MT_LMS['the-route'] = {
             "en": "Work that builds the next gate: the SQL report, the checklist improvement. Zero for three weeks means your gate has stopped moving.",
             "id": "Pekerjaan yang membangun gerbang berikutnya: laporan SQL, perbaikan checklist. Nol selama tiga minggu berarti gerbangmu berhenti bergerak."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/route/rocket.svg"
           },
           {
            "icon": "shield",
@@ -11569,7 +11564,7 @@ window.MT_LMS['the-route'] = {
             "en": "Unallocated time for the surprises that will certainly come. Without it, every surprise goes to your evenings.",
             "id": "Waktu kosong untuk kejutan yang pasti datang. Tanpa cadangan, setiap kejutan jatuh ke malammu."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           }
          ],
          "sub": {
@@ -11601,7 +11596,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Siap, Pak.” and a late night. Something slips unannounced; trust drops.",
             "id": "“Siap, Pak.” lalu begadang. Ada yang meleset tanpa kabar; kepercayaan turun."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/hourglass.svg"
           },
           {
            "icon": "x",
@@ -11611,7 +11606,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Maaf, saya sedang penuh.” The manager solves it blind; you look unhelpful.",
             "id": "“Maaf, saya sedang penuh.” Atasan menyelesaikannya tanpa informasi; kamu terkesan tidak mau membantu."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           },
           {
            "icon": "scale",
@@ -11621,7 +11616,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Bisa: supaya selesai Kamis, X bergeser ke Senin. Bapak pilih yang mana?” The owner of the priorities decides with full information.",
             "id": "“Bisa: supaya selesai Kamis, X bergeser ke Senin. Bapak pilih yang mana?” Pemegang prioritas memutuskan dengan informasi lengkap."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/route/scales.svg"
           }
          ],
          "sub": {
@@ -11643,7 +11638,7 @@ window.MT_LMS['the-route'] = {
           "en": "Recovery is part of what makes the work good, not a reward after it",
           "id": "Pemulihan adalah bagian dari apa yang membuat pekerjaanmu bagus, bukan hadiah setelahnya"
          },
-         "img": "../../assets/bg/resilience.jpg",
+         "img": "../../assets/lms/spots/route/scene-moon-clock-phone.svg",
          "layout": "list",
          "items": [
           {
@@ -11693,7 +11688,6 @@ window.MT_LMS['the-route'] = {
           "en": "Burnout has three dimensions in order; respond to the first, not the third",
           "id": "Burnout punya tiga dimensi yang berurutan; tanggapi yang pertama, jangan tunggu yang ketiga"
          },
-         "img": "../../assets/bg/map.jpg",
          "layout": "flow",
          "items": [
           {
@@ -11975,8 +11969,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "chart",
-       "img": "../../assets/bg/resilience.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-bars-lamp-people-calendar-screen.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Load is shaped, not endured",
         "id": "Beban itu ditata, bukan ditanggung"
@@ -12722,7 +12716,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/stage-execution.jpg",
+       "bg": "../../assets/lms/spots/route/cover-bars-target-clipboard-eye-star.svg",
        "module": {
         "en": "Module 2 · The Performance Game",
         "id": "Modul 2 · Permainan Kinerja"
@@ -12835,7 +12829,7 @@ window.MT_LMS['the-route'] = {
            "icon": "doc"
           }
          ],
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/route/scene-scales-doc-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -12857,7 +12851,7 @@ window.MT_LMS['the-route'] = {
           "en": "Then plan the half-year: visibility, feedback and load together, because they fail together too",
           "id": "Lalu rencanakan setengah tahun ke depan: visibilitas, masukan, dan beban sekaligus, karena ketiganya juga gagal bersama-sama"
          },
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/lms/spots/route/scene-eye-bubble-scales.svg",
          "layout": "list",
          "items": [
           {
@@ -14182,7 +14176,7 @@ window.MT_LMS['the-route'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/stage-execution.jpg",
+   "hero": "../../assets/lms/spots/route/cover-bars-target-clipboard-eye-star.svg",
    "heroPos": "center 40%",
    "kit": {
     "en": "Performance Audit and Visibility Plan: your system decoded and rated with evidence, weekly line, artefacts, feedback sources and a sustainability rule",
@@ -14366,7 +14360,7 @@ window.MT_LMS['the-route'] = {
             "en": "Measured on? What is red? What does their boss keep asking about? Turnaround, portfolio quality, audit; the Monday regional call.",
             "id": "Diukur dari apa? Apa yang sedang merah? Apa yang terus ditanyakan atasannya? Waktu proses, kualitas portofolio, audit; rapat regional setiap Senin."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           },
           {
            "icon": "target",
@@ -14376,7 +14370,7 @@ window.MT_LMS['the-route'] = {
             "en": "The two or three things they most need this quarter, which are not always on the official plan.",
             "id": "Dua atau tiga hal yang paling ia perlukan kuartal ini, yang tidak selalu ada di rencana resmi."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/route/target.svg"
           },
           {
            "icon": "sliders",
@@ -14386,7 +14380,7 @@ window.MT_LMS['the-route'] = {
             "en": "Reader or listener? Best time? What irritates? What is checked first? Reads on his phone; hates surprises.",
             "id": "Pembaca atau pendengar? Jam terbaiknya? Apa yang membuatnya kesal? Apa yang pertama dicek? Membaca di ponsel; tidak suka kejutan."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/route/gauge.svg"
           }
          ],
          "sub": {
@@ -14486,7 +14480,7 @@ window.MT_LMS['the-route'] = {
            "icon": "arrow"
           }
          ],
-         "img": "../../assets/bg/for-mentor.jpg",
+         "img": "../../assets/lms/spots/route/scene-bust-signpost-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -14508,7 +14502,6 @@ window.MT_LMS['the-route'] = {
           "en": "Bad news travels the same day, in four parts: what happened, impact, plan, what you need",
           "id": "Kabar buruk disampaikan di hari yang sama, dalam empat bagian: apa yang terjadi, dampak, rencana, apa yang kamu perlukan"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
          "layout": "flow",
          "items": [
           {
@@ -14577,7 +14570,7 @@ window.MT_LMS['the-route'] = {
             "en": "Overloaded, many reports: the weekly line plus a 15-minute monthly slot you book yourself.",
             "id": "Kewalahan, banyak anak buah: laporan mingguan ditambah slot 15 menit setiap bulan yang kamu pesan sendiri."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/clock.svg"
           },
           {
            "icon": "eye",
@@ -14587,7 +14580,7 @@ window.MT_LMS['the-route'] = {
             "en": "Low trust or high pressure from above: more frequent short updates until the checking falls away.",
             "id": "Kepercayaan rendah atau tekanan tinggi dari atas: kabar singkat yang lebih sering sampai pengecekannya berkurang."
            },
-           "img": "../../assets/bg/two-different-muscles.jpg"
+           "img": "../../assets/lms/spots/route/eye.svg"
           },
           {
            "icon": "doc",
@@ -14597,7 +14590,7 @@ window.MT_LMS['the-route'] = {
             "en": "Their own visibility pressure: a written record; artefacts that reach their manager legitimately.",
             "id": "Tekanan visibilitasnya sendiri: catatan tertulis; artefak yang sampai ke atasannya lewat jalur yang sah."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           },
           {
            "icon": "shield",
@@ -14607,7 +14600,7 @@ window.MT_LMS['the-route'] = {
             "en": "Not a style issue: document; HR or the formal reporting channel.",
             "id": "Bukan soal gaya: dokumentasikan; HR atau saluran pelaporan resmi."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           }
          ],
          "sub": {
@@ -14861,8 +14854,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/bg/for-mentor.jpg",
-       "imgPos": "50% 35%",
+       "img": "../../assets/lms/spots/route/cover-compass-lamp-calendar-bubble-signpost.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Their world, mapped",
         "id": "Dunianya, dalam satu peta"
@@ -15805,7 +15798,7 @@ window.MT_LMS['the-route'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/rope-team.jpg",
+         "img": "../../assets/bg/for-mentor.jpg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -15837,7 +15830,7 @@ window.MT_LMS['the-route'] = {
             "en": "Targets and the client relationship. “Will this slow my clients down or cost me a deal?”",
             "id": "Target dan hubungan dengan nasabah. “Apakah ini akan memperlambat nasabah saya atau membuat saya kehilangan deal?”"
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/handshake.svg"
           },
           {
            "icon": "gear",
@@ -15847,7 +15840,7 @@ window.MT_LMS['the-route'] = {
             "en": "Processing without errors or backlogs. “Who does the extra step, and when?”",
             "id": "Pemrosesan tanpa kesalahan atau tumpukan pekerjaan. “Siapa yang mengerjakan langkah tambahannya, dan kapan?”"
            },
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/route/gear.svg"
           },
           {
            "icon": "shield",
@@ -15857,7 +15850,7 @@ window.MT_LMS['the-route'] = {
             "en": "Regulatory and internal rules. “Does this change any required document or check?”",
             "id": "Aturan regulator dan aturan internal. “Apakah ini mengubah dokumen atau pengecekan yang diwajibkan?”"
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           },
           {
            "icon": "laptop",
@@ -15867,7 +15860,7 @@ window.MT_LMS['the-route'] = {
             "en": "Stable systems for everyone. “What exactly changes, for which users, tested how?”",
             "id": "Sistem yang stabil untuk semua orang. “Apa persisnya yang berubah, untuk pengguna yang mana, diuji dengan cara apa?”"
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/screen.svg"
           },
           {
            "icon": "warn",
@@ -15877,7 +15870,7 @@ window.MT_LMS['the-route'] = {
             "en": "Controls, and losses a year later. “What could go wrong, and how would we know?”",
             "id": "Pengendalian, dan kerugian setahun kemudian. “Apa yang bisa salah, dan bagaimana kita akan tahu?”"
            },
-           "img": "../../assets/bg/rope.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           }
          ],
          "sub": {
@@ -15909,7 +15902,7 @@ window.MT_LMS['the-route'] = {
             "en": "One line on what it is for: “untuk rekomendasi kredit CV Laris yang naik ke komite Selasa”.",
             "id": "Satu baris tentang untuk apa: “untuk rekomendasi kredit CV Laris yang naik ke komite Selasa”."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/route/flag.svg"
           },
           {
            "icon": "target",
@@ -15919,7 +15912,7 @@ window.MT_LMS['the-route'] = {
             "en": "The precise data, the format, the period; vague requests get vague answers after three rounds.",
             "id": "Data yang tepat, formatnya, periodenya; permintaan yang samar dijawab samar setelah tiga putaran."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/route/target.svg"
           },
           {
            "icon": "calendar",
@@ -15929,7 +15922,7 @@ window.MT_LMS['the-route'] = {
             "en": "A real deadline with its reason, not “ASAP”.",
             "id": "Tenggat yang nyata beserta alasannya, bukan “ASAP”."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           },
           {
            "icon": "heart",
@@ -15939,7 +15932,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Ini juga akan mengurangi pertanyaan balik dari tim Bapak di komite.”",
             "id": "“Ini juga akan mengurangi pertanyaan balik dari tim Bapak di komite.”"
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           },
           {
            "icon": "hand",
@@ -15949,7 +15942,7 @@ window.MT_LMS['the-route'] = {
             "en": "Attach what they need; name the file the way their team names files.",
             "id": "Lampirkan yang mereka butuhkan; beri nama berkas sesuai kebiasaan tim mereka."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/route/handshake.svg"
           },
           {
            "icon": "refresh",
@@ -15959,7 +15952,7 @@ window.MT_LMS['the-route'] = {
             "en": "Tell them what their work made possible.",
             "id": "Beri tahu mereka apa yang berhasil berkat pekerjaan mereka."
            },
-           "img": "../../assets/bg/rope-team.jpg"
+           "img": "../../assets/lms/spots/route/loop.svg"
           }
          ],
          "sub": {
@@ -16049,7 +16042,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -16303,8 +16296,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/rope-team.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-people-lamp-handshake-signpost-clock.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The reliability ledger",
         "id": "Buku catatan keandalan"
@@ -17200,7 +17193,7 @@ window.MT_LMS['the-route'] = {
             "en": "Whose desk do leaders stop at before decisions land? Bu Lestari calls Mbak Rara before big credit decisions.",
             "id": "Di meja siapa para pemimpin mampir sebelum keputusan jatuh? Bu Lestari menelepon Mbak Rara sebelum keputusan kredit yang besar."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/route/bubble.svg"
           },
           {
            "icon": "flag",
@@ -17210,7 +17203,7 @@ window.MT_LMS['the-route'] = {
             "en": "Whose sentence ends a discussion? In the credit centre, Pak Bambang, after Mbak Rara nods.",
             "id": "Kalimat siapa yang mengakhiri diskusi? Di pusat kredit, Pak Bambang, setelah Mbak Rara mengangguk."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/flag.svg"
           },
           {
            "icon": "x",
@@ -17220,7 +17213,7 @@ window.MT_LMS['the-route'] = {
             "en": "Which ideas disappear without anyone saying no? A form change died because the RM leaders heard it first in the meeting.",
             "id": "Gagasan mana yang menghilang tanpa ada yang berkata tidak? Perubahan formulir mati karena para pemimpin RM baru mendengarnya di rapat."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           },
           {
            "icon": "users",
@@ -17230,7 +17223,7 @@ window.MT_LMS['the-route'] = {
             "en": "Informal weight and fast channels: who went through the same intake, who sits together at lunch.",
             "id": "Bobot informal dan jalur cepat: siapa yang satu angkatan, siapa yang makan siang bersama."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           }
          ],
          "sub": {
@@ -17262,7 +17255,7 @@ window.MT_LMS['the-route'] = {
             "en": "Manage closely: consult early and individually, let them shape it. Pak Bambang, Mas Dimas, Mbak Rara.",
             "id": "Kelola dengan dekat: mintai pendapat sejak awal dan secara pribadi, biarkan ikut membentuk. Pak Bambang, Mas Dimas, Mbak Rara."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/route/star.svg"
           },
           {
            "icon": "shield",
@@ -17272,7 +17265,7 @@ window.MT_LMS['the-route'] = {
             "en": "Keep satisfied: a concise brief at the right moment, no surprises. Bu Lestari, Pak Hadi in compliance.",
             "id": "Jaga kepuasannya: penjelasan ringkas di saat yang tepat, tanpa kejutan. Bu Lestari, Pak Hadi di kepatuhan."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           },
           {
            "icon": "users",
@@ -17282,7 +17275,7 @@ window.MT_LMS['the-route'] = {
             "en": "Keep informed: explain what changes for them. Branch officers like Tika; the RMs themselves.",
             "id": "Beri informasi: jelaskan apa yang berubah bagi mereka. Petugas cabang seperti Tika; para RM sendiri."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "eye",
@@ -17292,7 +17285,7 @@ window.MT_LMS['the-route'] = {
             "en": "Monitor: a short update at the end. Other units in the regional office.",
             "id": "Pantau: kabar singkat di akhir. Unit lain di kantor wilayah."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/route/eye.svg"
           }
          ],
          "sub": {
@@ -17314,7 +17307,6 @@ window.MT_LMS['the-route'] = {
           "en": "Nobody whose support matters should hear the proposal for the first time in the meeting",
           "id": "Tidak boleh ada orang yang dukungannya penting yang pertama kali mendengar usulan itu di rapat"
          },
-         "img": "../../assets/bg/visibility.jpg",
          "layout": "flow",
          "items": [
           {
@@ -17383,7 +17375,7 @@ window.MT_LMS['the-route'] = {
             "en": "Help, resources, information, speed: a checklist that saves the RMs a round-trip.",
             "id": "Bantuan, sumber daya, informasi, kecepatan: checklist yang menghemat satu kali bolak-balik bagi para RM."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/route/gear.svg"
           },
           {
            "icon": "star",
@@ -17393,7 +17385,7 @@ window.MT_LMS['the-route'] = {
             "en": "Visibility, recognition, association with success: naming Mas Dimas’s team in the note to Bu Lestari.",
             "id": "Terlihat, diakui, dikaitkan dengan keberhasilan: menyebut tim Mas Dimas dalam catatan untuk Bu Lestari."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/route/star.svg"
           },
           {
            "icon": "users",
@@ -17403,7 +17395,7 @@ window.MT_LMS['the-route'] = {
             "en": "Being understood, listened to, included: asking the branch officers how the Friday really works.",
             "id": "Dipahami, didengarkan, dilibatkan: bertanya ke petugas cabang bagaimana urusan hari Jumat sebenarnya berjalan."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "heart",
@@ -17413,7 +17405,7 @@ window.MT_LMS['the-route'] = {
             "en": "Gratitude, meaning, being asked for advice: “Mbak, boleh minta pendapat sebelum saya bawa ke atas?”",
             "id": "Rasa terima kasih, makna, dimintai saran: “Mbak, boleh minta pendapat sebelum saya bawa ke atas?”"
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           }
          ],
          "sub": {
@@ -17659,8 +17651,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/bg/ch1-realization.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-eye-lamp-people-calendar-handshake.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Reading the terrain",
         "id": "Membaca medannya"
@@ -18531,7 +18523,6 @@ window.MT_LMS['the-route'] = {
           "en": "The first week you give someone teaches them what is safe; plan it around three things",
           "id": "Minggu pertama yang kamu berikan mengajari orang baru apa yang aman; rencanakan di sekitar tiga hal"
          },
-         "img": "../../assets/bg/map.jpg",
          "layout": "flow",
          "items": [
           {
@@ -18590,7 +18581,6 @@ window.MT_LMS['the-route'] = {
           "en": "Most delegation failures are an unspoken level; make the level explicit on a five-rung ladder",
           "id": "Kebanyakan kegagalan delegasi berasal dari level yang tidak diucapkan; nyatakan levelnya di tangga lima anak tangga"
          },
-         "img": "../../assets/bg/ep-stage-acceleration.jpg",
          "layout": "flow",
          "items": [
           {
@@ -18668,7 +18658,7 @@ window.MT_LMS['the-route'] = {
             "en": "Never in front of others, and never in front of their university supervisor or a client.",
             "id": "Jangan pernah di depan orang lain, apalagi di depan dosen pembimbingnya atau nasabah."
            },
-           "img": "../../assets/bg/fg-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           },
           {
            "icon": "target",
@@ -18678,7 +18668,7 @@ window.MT_LMS['the-route'] = {
             "en": "Situation, behaviour, impact: “Di lima berkas kemarin, tiga ditandai lengkap padahal fotokopi KTP-nya kedaluwarsa.”",
             "id": "Situasi, perilaku, dampak: “Di lima berkas kemarin, tiga ditandai lengkap padahal fotokopi KTP-nya kedaluwarsa.”"
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/route/target.svg"
           },
           {
            "icon": "bolt",
@@ -18688,7 +18678,7 @@ window.MT_LMS['the-route'] = {
             "en": "The one behaviour that matters most this week, not a list.",
             "id": "Satu perilaku yang paling penting minggu ini, bukan daftar."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/route/bolt.svg"
           },
           {
            "icon": "gear",
@@ -18698,7 +18688,7 @@ window.MT_LMS['the-route'] = {
             "en": "How to check it next time, shown once, together.",
             "id": "Cara mengeceknya lain kali, ditunjukkan sekali, bersama-sama."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/gear.svg"
           }
          ],
          "sub": {
@@ -18778,7 +18768,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/early-professional.jpg",
+         "img": "../../assets/lms/spots/route/scene-star-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -19028,8 +19018,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/early-professional.jpg",
-       "imgPos": "50% 35%",
+       "img": "../../assets/lms/spots/route/cover-people-calendar-bubble-doc-signpost.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The first week you give someone",
         "id": "Minggu pertama yang kamu berikan"
@@ -19872,7 +19862,7 @@ window.MT_LMS['the-route'] = {
           "en": "Read like a navigator: the Pati result is not a paperwork problem, and the sceptic is not an enemy",
           "id": "Membaca seperti navigator: hasil di Pati bukan masalah berkas, dan orang yang skeptis bukan musuh"
          },
-         "img": "../../assets/bg/ch1-realization.jpg",
+         "img": "../../assets/lms/spots/route/scene-magnifier-question-compass.svg",
          "layout": "list",
          "items": [
           {
@@ -19922,7 +19912,7 @@ window.MT_LMS['the-route'] = {
           "en": "Then map your own terrain: a manager profile, five relationships and one proposal to move",
           "id": "Lalu petakan medanmu sendiri: profil atasan, lima hubungan kerja, dan satu usulan yang ingin digerakkan"
          },
-         "img": "../../assets/pe/th-stakeholders.jpg",
+         "img": "../../assets/pe/ed-people.jpg",
          "layout": "list",
          "items": [
           {
@@ -21197,7 +21187,7 @@ window.MT_LMS['the-route'] = {
      }
     }
    ],
-   "hero": "../../assets/mentoring-session.jpg",
+   "hero": "../../assets/pe/th-stakeholders.jpg",
    "heroPos": "80% 40%",
    "kit": {
     "en": "Organisational Navigation Map: manager profile, five working relationships, one proposal with its stakeholder grid, sequence and currencies, and one person you will support",
@@ -21288,7 +21278,7 @@ window.MT_LMS['the-route'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/pe/ed-room.jpg",
        "module": {
         "en": "Module 4 · Building Professional Visibility",
         "id": "Modul 4 · Membangun Visibilitas Profesional"
@@ -21381,7 +21371,7 @@ window.MT_LMS['the-route'] = {
             "en": "Prepare for the moments that are sampled: presentations, crises, first meetings.",
             "id": "Persiapkan momen-momen yang terekam: presentasi, krisis, pertemuan pertama."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/eye.svg"
           },
           {
            "icon": "chat",
@@ -21391,7 +21381,7 @@ window.MT_LMS['the-route'] = {
             "en": "Most opinions come from retellings; be known well by the people who retell most.",
             "id": "Kebanyakan pendapat berasal dari cerita yang diulang; jadilah dikenal baik oleh orang-orang yang paling sering bercerita."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/bubble.svg"
           },
           {
            "icon": "lock",
@@ -21401,7 +21391,7 @@ window.MT_LMS['the-route'] = {
             "en": "New moments are read through old labels; repeat the new pattern long enough to overwrite them.",
             "id": "Momen baru dibaca lewat label lama; ulangi pola barunya cukup lama sampai menimpanya."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           },
           {
            "icon": "tag",
@@ -21411,7 +21401,7 @@ window.MT_LMS['the-route'] = {
             "en": "People are known for one or two things; choose the two or three words deliberately.",
             "id": "Orang dikenal karena satu atau dua hal; pilih dua atau tiga kata itu dengan sengaja."
            },
-           "img": "../../assets/pe/ed-ladder.jpg"
+           "img": "../../assets/lms/spots/route/tag.svg"
           }
          ],
          "sub": {
@@ -21491,7 +21481,7 @@ window.MT_LMS['the-route'] = {
            "icon": "star"
           }
          ],
-         "img": "../../assets/bg/visibility.jpg",
+         "img": "../../assets/lms/spots/route/scene-warn-star-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -21523,7 +21513,7 @@ window.MT_LMS['the-route'] = {
             "en": "What the person who rates you actually says.",
             "id": "Apa yang sebenarnya dikatakan orang yang menilaimu."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/bg/visibility.jpg"
           },
           {
            "icon": "handshake",
@@ -21533,7 +21523,7 @@ window.MT_LMS['the-route'] = {
             "en": "The ledger of promises, in three words.",
             "id": "Buku catatan janji, dalam tiga kata."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/handshake.svg"
           },
           {
            "icon": "building",
@@ -21543,7 +21533,7 @@ window.MT_LMS['the-route'] = {
             "en": "How your requests land in someone else’s queue.",
             "id": "Bagaimana permintaanmu diterima di antrean orang lain."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/route/building.svg"
           },
           {
            "icon": "person",
@@ -21553,7 +21543,7 @@ window.MT_LMS['the-route'] = {
             "en": "Whether asking felt safe.",
             "id": "Apakah bertanya kepadamu terasa aman."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/route/bust.svg"
           },
           {
            "icon": "warn",
@@ -21563,7 +21553,7 @@ window.MT_LMS['the-route'] = {
             "en": "Someone who has seen you under pressure, if possible.",
             "id": "Seseorang yang pernah melihatmu di bawah tekanan, kalau bisa."
            },
-           "img": "../../assets/bg/two-different-muscles.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           }
          ],
          "sub": {
@@ -21585,7 +21575,6 @@ window.MT_LMS['the-route'] = {
           "en": "Earn the words through the work, then make the sampled moments carry them; repair a label once, then over months",
           "id": "Raih kata-katanya lewat pekerjaan, lalu biarkan momen yang terekam membawanya; pulihkan label dengan pengakuan sekali, lalu berbulan-bulan"
          },
-         "img": "../../assets/bg/rope-team.jpg",
          "layout": "flow",
          "items": [
           {
@@ -21867,8 +21856,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/bg/visibility.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-eye-people-calendar-book-bars.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "How the system actually works",
         "id": "Cara sistem ini sebenarnya bekerja"
@@ -22628,7 +22617,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/pe/ed-room.jpg",
        "module": {
         "en": "Module 4 · Building Professional Visibility",
         "id": "Modul 4 · Membangun Visibilitas Profesional"
@@ -22779,7 +22768,7 @@ window.MT_LMS['the-route'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/early-professional.jpg",
+         "img": "../../assets/lms/spots/route/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -22859,7 +22848,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/pe/ps-positioning.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -22891,7 +22880,7 @@ window.MT_LMS['the-route'] = {
             "en": "Without written permission, ever.",
             "id": "Tanpa izin tertulis, jangan pernah."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           },
           {
            "icon": "calc",
@@ -22901,7 +22890,7 @@ window.MT_LMS['the-route'] = {
             "en": "Share results in a form your employer has already made public or approved.",
             "id": "Bagikan hasil dalam bentuk yang sudah dipublikasikan atau disetujui pemberi kerjamu."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/route/wsheet.svg"
           },
           {
            "icon": "eye",
@@ -22911,7 +22900,7 @@ window.MT_LMS['the-route'] = {
             "en": "Of any internal system, document or chat; even blurred, even “just the layout”.",
             "id": "Dari sistem, dokumen, atau percakapan internal apa pun; walaupun diburamkan, walaupun “cuma tata letaknya”."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/eye.svg"
           },
           {
            "icon": "clipboard",
@@ -22921,7 +22910,7 @@ window.MT_LMS['the-route'] = {
             "en": "Social-media and confidentiality policies; when unsure, ask before posting.",
             "id": "Kebijakan media sosial dan kerahasiaan; kalau ragu, tanyakan sebelum mengunggah."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           }
          ],
          "sub": {
@@ -23011,7 +23000,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -23261,8 +23250,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "briefcase",
-       "img": "../../assets/bg/early-professional.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-contract-cv-lamp-people-network.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The professional-record profile",
         "id": "Profil sebagai catatan profesional"
@@ -24050,7 +24039,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/pe/ed-room.jpg",
        "module": {
         "en": "Module 4 · Building Professional Visibility",
         "id": "Modul 4 · Membangun Visibilitas Profesional"
@@ -24133,7 +24122,6 @@ window.MT_LMS['the-route'] = {
           "en": "Forget keynotes; the first years offer real rungs, and each builds on the one below",
           "id": "Lupakan dulu panggung utama; tahun-tahun pertama menawarkan anak tangga yang nyata, masing-masing dibangun di atas yang di bawahnya"
          },
-         "img": "../../assets/bg/alumni.jpg",
          "layout": "flow",
          "items": [
           {
@@ -24201,7 +24189,6 @@ window.MT_LMS['the-route'] = {
           "en": "Almost every form of external credibility grows from writing: one piece a quarter, about work you did",
           "id": "Hampir semua bentuk kredibilitas eksternal tumbuh dari tulisan: satu tulisan setiap kuartal, tentang pekerjaan yang kamu kerjakan"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
          "layout": "flow",
          "items": [
           {
@@ -24260,7 +24247,6 @@ window.MT_LMS['the-route'] = {
           "en": "Speaking climbs from inside out; say yes at the low rungs, leave a trace at every one",
           "id": "Berbicara di depan umum didaki dari dalam ke luar; katakan ya di anak tangga yang rendah, tinggalkan jejak di setiap anak tangga"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
          "layout": "flow",
          "items": [
           {
@@ -24386,7 +24372,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/alumni.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -24640,8 +24626,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/m/06-horizon.jpg",
-       "imgPos": "50% 50%",
+       "img": "../../assets/lms/spots/route/cover-compass-people-calendar-doc-contract.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The rungs that are actually available",
         "id": "Anak-anak tangga yang benar-benar tersedia"
@@ -25443,7 +25429,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/pe/ed-room.jpg",
        "module": {
         "en": "Module 4 · Building Professional Visibility",
         "id": "Modul 4 · Membangun Visibilitas Profesional"
@@ -25594,7 +25580,7 @@ window.MT_LMS['the-route'] = {
            "icon": "globe"
           }
          ],
-         "img": "../../assets/bg/stage-activation.jpg",
+         "img": "../../assets/lms/spots/route/scene-building-network-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -25674,7 +25660,7 @@ window.MT_LMS['the-route'] = {
            "icon": "shield"
           }
          ],
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/route/scene-clock-shield-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -25706,7 +25692,7 @@ window.MT_LMS['the-route'] = {
             "en": "Asked for by name: “Tanya Nadia soal cek dokumen.” Not: being copied on a group email.",
             "id": "Diminta dengan menyebut nama: “Tanya Nadia soal cek dokumen.” Bukan: ikut ditembuskan di email grup."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/route/handshake.svg"
           },
           {
            "icon": "chat",
@@ -25716,7 +25702,7 @@ window.MT_LMS['the-route'] = {
             "en": "Your artefact or words in someone else’s document or meeting. Not: a like on a post.",
             "id": "Artefak atau kata-katamu muncul di dokumen atau rapat orang lain. Bukan: satu suka di sebuah unggahan."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/bubble.svg"
           },
           {
            "icon": "mail",
@@ -25726,7 +25712,7 @@ window.MT_LMS['the-route'] = {
             "en": "To present, write, join or advise: a lecturer’s class, a student panel. Not: a mass webinar invite.",
             "id": "Untuk presentasi, menulis, bergabung, atau memberi saran: kelas seorang dosen, panel mahasiswa. Bukan: undangan webinar massal."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/route/mail.svg"
           },
           {
            "icon": "heart",
@@ -25736,7 +25722,7 @@ window.MT_LMS['the-route'] = {
             "en": "A message from someone you respect, or a junior who found your work useful.",
             "id": "Pesan dari orang yang kamu hormati, atau dari junior yang merasa pekerjaanmu berguna."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           },
           {
            "icon": "target",
@@ -25746,7 +25732,7 @@ window.MT_LMS['the-route'] = {
             "en": "Audit words move toward your chosen words. Not: follower count.",
             "id": "Kata-kata di audit bergerak mendekati kata pilihanmu. Bukan: jumlah pengikut."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/target.svg"
           }
          ],
          "sub": {
@@ -25836,7 +25822,7 @@ window.MT_LMS['the-route'] = {
            "icon": "sun"
           }
          ],
-         "img": "../../assets/bg/resilience.jpg",
+         "img": "../../assets/lms/spots/route/scene-moon-sun-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -26090,8 +26076,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "gear",
-       "img": "../../assets/bg/stage-activation.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-gear-lamp-people-network-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Two tracks, one rhythm",
         "id": "Dua jalur, satu ritme"
@@ -26852,7 +26838,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/pe/ed-room.jpg",
        "module": {
         "en": "Module 4 · Building Professional Visibility",
         "id": "Modul 4 · Membangun Visibilitas Profesional"
@@ -26907,7 +26893,7 @@ window.MT_LMS['the-route'] = {
           "en": "Read like a strategist: the audit says what is retold, the invitations what is available, the calendar what is possible",
           "id": "Membaca seperti ahli strategi: audit menunjukkan apa yang diceritakan ulang, undangan menunjukkan apa yang tersedia, kalender menunjukkan apa yang mungkin"
          },
-         "img": "../../assets/bg/visibility.jpg",
+         "img": "../../assets/lms/spots/route/scene-tag-mail-calendar.svg",
          "layout": "list",
          "items": [
           {
@@ -26957,7 +26943,7 @@ window.MT_LMS['the-route'] = {
           "en": "Then design your own Personal Visibility System, budgeted, with a minimum version",
           "id": "Lalu rancang Sistem Visibilitas Pribadi milikmu sendiri, dengan anggaran dan versi minimum"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
+         "img": "../../assets/lms/spots/route/scene-tag-signpost-bars.svg",
          "layout": "list",
          "items": [
           {
@@ -28245,7 +28231,7 @@ window.MT_LMS['the-route'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/fg-stage-ascent.jpg",
+   "hero": "../../assets/pe/ed-room.jpg",
    "heroPos": "center 40%",
    "kit": {
     "en": "Personal Visibility System: reputation words with evidence, audit, headline, internal and external tracks, a ninety-day plan, a minimum version and the signals you measure",
@@ -28336,7 +28322,7 @@ window.MT_LMS['the-route'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/03-climb.jpg",
+       "bg": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
        "module": {
         "en": "Module 5 · The Promotion Game",
         "id": "Modul 5 · Permainan Promosi"
@@ -28419,7 +28405,6 @@ window.MT_LMS['the-route'] = {
           "en": "Your file will be in the room where your promotion is decided; you will not",
           "id": "Berkasmu akan hadir di ruangan tempat promosimu diputuskan, tetapi kamu tidak"
          },
-         "img": "../../assets/pe/ed-board.jpg",
          "layout": "flow",
          "items": [
           {
@@ -28497,7 +28482,7 @@ window.MT_LMS['the-route'] = {
             "en": "Depends on knowing your work in detail, having seen next-level behaviour, and being told plainly that you want it. The weekly line; say it.",
             "id": "Bergantung pada seberapa rinci ia mengenal pekerjaanmu, apakah ia pernah melihat perilaku level berikutnya, dan apakah kamu bilang terus terang bahwa kamu menginginkannya. Laporan mingguan; ucapkan keinginanmu."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/pe/ed-people.jpg"
           },
           {
            "icon": "building",
@@ -28507,7 +28492,7 @@ window.MT_LMS['the-route'] = {
             "en": "Depends on a comparable, concrete file and people who know your name. The evidence file; visibility with the people who sit there.",
             "id": "Bergantung pada berkas yang konkret dan bisa dibandingkan, serta orang-orang yang mengenal namamu. Berkas bukti; visibilitas di depan orang yang duduk di sana."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/route/building.svg"
           },
           {
            "icon": "key",
@@ -28517,7 +28502,7 @@ window.MT_LMS['the-route'] = {
             "en": "Depends on budget, sometimes a vacancy, and the organisation’s situation. Ask how it works; plan for this cycle or the next.",
             "id": "Bergantung pada anggaran, kadang lowongan, dan situasi organisasi. Tanyakan cara kerjanya; rencanakan untuk putaran ini atau berikutnya."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           }
          ],
          "sub": {
@@ -28549,7 +28534,7 @@ window.MT_LMS['the-route'] = {
             "en": "Your grade, the next one, and whether title and grade move together. HR policy; your appointment letter.",
             "id": "Golonganmu, golongan berikutnya, dan apakah jabatan dan golongan naik bersamaan. Kebijakan HR; surat pengangkatanmu."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/pyramid.svg"
           },
           {
            "icon": "clock",
@@ -28559,7 +28544,7 @@ window.MT_LMS['the-route'] = {
             "en": "The minimum period, and whether an accelerated route exists and who approves it (verify).",
             "id": "Masa minimumnya, apakah ada jalur percepatan, dan siapa yang menyetujuinya (periksa)."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/route/clock.svg"
           },
           {
            "icon": "calendar",
@@ -28569,7 +28554,7 @@ window.MT_LMS['the-route'] = {
             "en": "Nomination and file-close dates; the announcement date. The HR calendar; last year’s emails.",
             "id": "Tanggal nominasi dan penutupan berkas; tanggal pengumuman. Kalender HR; email tahun lalu."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           },
           {
            "icon": "clipboard",
@@ -28579,7 +28564,7 @@ window.MT_LMS['the-route'] = {
             "en": "Minimum ratings; tests, panels, assessment centres, certifications. People promoted last year.",
             "id": "Nilai minimum; tes, panel, assessment center, sertifikasi. Orang yang dipromosikan tahun lalu."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           },
           {
            "icon": "pin",
@@ -28589,7 +28574,7 @@ window.MT_LMS['the-route'] = {
             "en": "Whether the next level requires a move of unit or city.",
             "id": "Apakah level berikutnya mensyaratkan pindah unit atau kota."
            },
-           "img": "../../assets/bg/ep-stage-transition.jpg"
+           "img": "../../assets/lms/spots/route/flag.svg"
           }
          ],
          "sub": {
@@ -28679,7 +28664,7 @@ window.MT_LMS['the-route'] = {
            "icon": "doc"
           }
          ],
-         "img": "../../assets/m/05-summit.jpg",
+         "img": "../../assets/lms/spots/route/scene-star-doc-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -28929,8 +28914,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "gear",
-       "img": "../../assets/m/05-summit.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-gear-chair-wallet-lamp-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The pipeline",
         "id": "Alurnya"
@@ -29732,7 +29717,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/03-climb.jpg",
+       "bg": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
        "module": {
         "en": "Module 5 · The Promotion Game",
         "id": "Modul 5 · Permainan Promosi"
@@ -29868,7 +29853,7 @@ window.MT_LMS['the-route'] = {
            "icon": "warn"
           }
          ],
-         "img": "../../assets/m/03-climb.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -29968,7 +29953,7 @@ window.MT_LMS['the-route'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/route/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -29990,7 +29975,6 @@ window.MT_LMS['the-route'] = {
           "en": "Name your gaps yourself, with a plan and a date, before someone else names them in the room",
           "id": "Sebut sendiri celahmu, lengkap dengan rencana dan tanggal, sebelum orang lain menyebutnya di ruangan"
          },
-         "img": "../../assets/pe/ed-board.jpg",
          "layout": "flow",
          "items": [
           {
@@ -30059,7 +30043,7 @@ window.MT_LMS['the-route'] = {
             "en": "Two lines: target level and a one-sentence summary. “Siap untuk analis senior: tiga dari lima harapan sudah dijalankan, dua sedang ditutup.”",
             "id": "Dua baris: level sasaran dan ringkasan satu kalimat. “Siap untuk analis senior: tiga dari lima harapan sudah dijalankan, dua sedang ditutup.”"
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/route/flag.svg"
           },
           {
            "icon": "doc",
@@ -30069,7 +30053,7 @@ window.MT_LMS['the-route'] = {
             "en": "Five lines: the three to five strongest entries, each with its level link and witness.",
             "id": "Lima baris: tiga sampai lima entri terkuat, masing-masing dengan kaitan level dan saksinya."
            },
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           },
           {
            "icon": "route",
@@ -30079,7 +30063,7 @@ window.MT_LMS['the-route'] = {
             "en": "Three or four lines: each gap, the smallest credible evidence, the date, who helps. This is what makes the page believable.",
             "id": "Tiga atau empat baris: tiap celah, bukti terkecil yang meyakinkan, tanggalnya, siapa yang membantu. Bagian inilah yang membuat halamannya dipercaya."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/route/signpost.svg"
           },
           {
            "icon": "hand",
@@ -30089,7 +30073,7 @@ window.MT_LMS['the-route'] = {
             "en": "One or two lines: nomination this round, or agreement on what the next round requires.",
             "id": "Satu atau dua baris: nominasi di putaran ini, atau kesepakatan tentang syarat untuk putaran berikutnya."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/handshake.svg"
           }
          ],
          "sub": {
@@ -30343,8 +30327,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/m/03-climb.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/route/cover-target-bars-lamp-people-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The claim: already doing the job",
         "id": "Klaimnya: sudah menjalankan pekerjaannya"
@@ -31160,7 +31144,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/03-climb.jpg",
+       "bg": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
        "module": {
         "en": "Module 5 · The Promotion Game",
         "id": "Modul 5 · Permainan Promosi"
@@ -31311,7 +31295,7 @@ window.MT_LMS['the-route'] = {
            "icon": "moon"
           }
          ],
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/route/scene-sun-moon-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -31333,7 +31317,6 @@ window.MT_LMS['the-route'] = {
           "en": "Run the ask in four moves: state the aim, walk the page, ask the recruiting question, agree the next step",
           "id": "Jalankan permintaannya dalam empat langkah: sampaikan tujuan, bahas halamannya, ajukan pertanyaan yang mengajak bekerja sama, sepakati langkah berikutnya"
          },
-         "img": "../../assets/bg/fg-sprint-direction.jpg",
          "layout": "flow",
          "items": [
           {
@@ -31402,7 +31385,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Apa yang Ibu perlukan untuk berkasnya, dan kapan?” Keep delivering visibly until the announcement.",
             "id": "“Apa yang Ibu perlukan untuk berkasnya, dan kapan?” Tetap berkinerja secara terlihat sampai pengumuman."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           },
           {
            "icon": "target",
@@ -31412,7 +31395,7 @@ window.MT_LMS['the-route'] = {
             "en": "Make X concrete and dated; confirm it in writing; X becomes a milestone.",
             "id": "Jadikan X konkret dan bertanggal; konfirmasi secara tertulis; X menjadi tonggak."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/route/target.svg"
           },
           {
            "icon": "question",
@@ -31422,7 +31405,7 @@ window.MT_LMS['the-route'] = {
             "en": "Ask once for specifics and a check-in date; two vague cycles become an input to your decision gate.",
             "id": "Minta rinciannya sekali, dan tanggal untuk sesi cek; dua putaran yang samar menjadi bahan untuk gerbang keputusanmu."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/question.svg"
           },
           {
            "icon": "x",
@@ -31432,7 +31415,7 @@ window.MT_LMS['the-route'] = {
             "en": "About me or the slot? What is a realistic path? Thank them. Then Lesson 5.4 and your next gate.",
             "id": "Soal saya atau soal kursinya? Jalur apa yang realistis? Ucapkan terima kasih. Lalu Pelajaran 5.4 dan gerbangmu berikutnya."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           }
          ],
          "sub": {
@@ -31512,7 +31495,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/fg-sprint-offer.jpg",
+         "img": "../../assets/bg/negotiation.jpg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -31766,8 +31749,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/bg/negotiation.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-compass-bars-lamp-people-stopwatch.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Reading the calendar and the weather",
         "id": "Membaca kalender dan cuaca"
@@ -32555,7 +32538,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/03-climb.jpg",
+       "bg": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
        "module": {
         "en": "Module 5 · The Promotion Game",
         "id": "Modul 5 · Permainan Promosi"
@@ -32706,7 +32689,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/resilience.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -32728,7 +32711,6 @@ window.MT_LMS['the-route'] = {
           "en": "One calm conversation to understand, not to reopen: what was said, what was missing, what would change it",
           "id": "Satu percakapan tenang untuk memahami, bukan membuka kembali: apa yang dibahas, apa yang kurang, apa yang akan mengubahnya"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
          "layout": "flow",
          "items": [
           {
@@ -32788,7 +32770,7 @@ window.MT_LMS['the-route'] = {
             "en": "“We didn’t have enough examples”; your manager argued from adjectives. Rebuild the file, strengthen their knowledge and your visibility; go again.",
             "id": "“Contohnya kurang”; atasanmu berargumen dengan kata sifat. Susun ulang berkasnya, perkuat pengetahuan atasan dan visibilitasmu; ajukan lagi."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/pe/ed-people.jpg"
           },
           {
            "icon": "steps",
@@ -32798,7 +32780,7 @@ window.MT_LMS['the-route'] = {
             "en": "One or two named next-level expectations missing. A dated gap plan agreed with your manager; a mid-cycle check-in.",
             "id": "Satu atau dua harapan level berikutnya yang disebut belum terlihat. Rencana menutup celah bertanggal yang disepakati dengan atasan; sesi cek di tengah putaran."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/route/stairs.svg"
           },
           {
            "icon": "lock",
@@ -32808,7 +32790,7 @@ window.MT_LMS['the-route'] = {
             "en": "No slot, a budget freeze, restructuring, a vacancy rule. Ask how long; keep the file current; take it to your decision gate.",
             "id": "Kursi tidak ada, anggaran dibekukan, restrukturisasi, aturan lowongan. Tanyakan berapa lama; jaga berkas tetap mutakhir; bawa ke gerbang keputusanmu."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           },
           {
            "icon": "warn",
@@ -32818,7 +32800,7 @@ window.MT_LMS['the-route'] = {
             "en": "Vague not-yets, moving bars, no advocacy, twice. Not a file problem: an input to Lesson 1.3’s gate.",
             "id": "“Belum” yang kabur, standar yang bergeser, tidak diperjuangkan, dua kali. Bukan masalah berkas: bahan untuk gerbang dari Pelajaran 1.3."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           }
          ],
          "sub": {
@@ -32903,7 +32885,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/ep-stage-acceleration.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -33157,8 +33139,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "flag",
-       "img": "../../assets/bg/resilience.jpg",
-       "imgPos": "50% 50%",
+       "img": "../../assets/lms/spots/route/cover-flag-lamp-mail-calendar-stairs.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The 48-hour rule",
         "id": "Aturan 48 jam"
@@ -33922,7 +33904,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/03-climb.jpg",
+       "bg": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
        "module": {
         "en": "Module 5 · The Promotion Game",
         "id": "Modul 5 · Permainan Promosi"
@@ -33977,7 +33959,7 @@ window.MT_LMS['the-route'] = {
           "en": "Read like a committee member: what would you ask about this file? Answer it in the file",
           "id": "Baca seperti anggota komite: apa yang akan kamu tanyakan tentang berkas ini? Jawab di dalam berkasnya"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/route/scene-scales-warn-calendar.svg",
          "layout": "list",
          "items": [
           {
@@ -34027,7 +34009,7 @@ window.MT_LMS['the-route'] = {
           "en": "Then build your own Promotion Case File: claim, evidence, gaps, the one-page brief",
           "id": "Lalu susun Berkas Kasus Promosimu sendiri: klaim, bukti, celah, ringkasan satu halaman"
          },
-         "img": "../../assets/pe/ed-board.jpg",
+         "img": "../../assets/lms/spots/route/scene-flag-doc-warn.svg",
          "layout": "list",
          "items": [
           {
@@ -35302,7 +35284,7 @@ window.MT_LMS['the-route'] = {
      }
     }
    ],
-   "hero": "../../assets/m/05-summit.jpg",
+   "hero": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
    "heroPos": "center 35%",
    "kit": {
     "en": "Promotion Case File: target level and rules, three yeses, claim map and evidence, gap plan, conversation plan and verdict plans",
@@ -35393,7 +35375,7 @@ window.MT_LMS['the-route'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/for-mentor.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 6 · Mentors, Sponsors, and Your Inner Circle",
         "id": "Modul 6 · Mentor, Sponsor, dan Lingkaran Dalammu"
@@ -35496,7 +35478,7 @@ window.MT_LMS['the-route'] = {
             "en": "Gives opportunity, advocacy, introductions. Costs credibility. Ask: rarely; it is extended when earned.",
             "id": "Memberi kesempatan, pembelaan, perkenalan. Mempertaruhkan kredibilitas. Boleh diminta: jarang; diberikan kalau sudah layak."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/route/star.svg"
           },
           {
            "icon": "gear",
@@ -35506,7 +35488,7 @@ window.MT_LMS['the-route'] = {
             "en": "Gives skill practice with feedback. Costs time and attention. Ask: yes, often through formal programmes.",
             "id": "Memberi latihan keterampilan dengan masukan. Mengorbankan waktu dan perhatian. Boleh diminta: ya, sering lewat program resmi."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/gear.svg"
           },
           {
            "icon": "users",
@@ -35516,7 +35498,7 @@ window.MT_LMS['the-route'] = {
             "en": "Gives information, honesty, company. Mutual: you give as much. Ask: yes, by being one.",
             "id": "Memberi informasi, kejujuran, teman seperjalanan. Timbal balik: kamu memberi sama banyaknya. Boleh diminta: ya, dengan menjadi rekan yang baik."
            },
-           "img": "../../assets/bg/for-mentor.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           }
          ],
          "sub": {
@@ -35606,7 +35588,7 @@ window.MT_LMS['the-route'] = {
            "icon": "target"
           }
          ],
-         "img": "../../assets/bg/for-mentor.jpg",
+         "img": "../../assets/lms/spots/route/scene-question-target-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -35628,7 +35610,6 @@ window.MT_LMS['the-route'] = {
           "en": "You cannot ask someone to spend their credibility on you; three conditions make the bet possible",
           "id": "Kamu tidak bisa meminta orang mempertaruhkan kredibilitasnya untukmu; ada tiga syarat yang membuat taruhan itu mungkin"
          },
-         "img": "../../assets/bg/alumni.jpg",
          "layout": "flow",
          "items": [
           {
@@ -35746,7 +35727,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/pe/th-stakeholders.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -35992,8 +35973,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/for-mentor.jpg",
-       "imgPos": "50% 30%",
+       "img": "../../assets/lms/spots/route/cover-people-stopwatch-calendar-bubble-handshake.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Two different transactions",
         "id": "Dua transaksi yang berbeda"
@@ -36776,7 +36757,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/for-mentor.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 6 · Mentors, Sponsors, and Your Inner Circle",
         "id": "Modul 6 · Mentor, Sponsor, dan Lingkaran Dalammu"
@@ -36869,7 +36850,7 @@ window.MT_LMS['the-route'] = {
             "en": "Someone who works there now, one or two levels above you: trainings, cross-unit projects, internal alumni.",
             "id": "Orang yang sekarang bekerja di sana, satu atau dua level di atasmu: pelatihan, proyek lintas unit, alumni internal."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/lms/spots/route/building.svg"
           },
           {
            "icon": "users",
@@ -36879,7 +36860,7 @@ window.MT_LMS['the-route'] = {
             "en": "Someone who led a small team for the first time in the last few years: your own or a peer organisation.",
             "id": "Orang yang pertama kali memimpin tim kecil dalam beberapa tahun terakhir: di organisasimu sendiri atau organisasi sejenis."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "gear",
@@ -36889,7 +36870,7 @@ window.MT_LMS['the-route'] = {
             "en": "Someone visibly good at it who explains well: associations, communities of practice.",
             "id": "Orang yang jelas jago di bidang itu dan pandai menjelaskan: asosiasi profesi, komunitas praktisi."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/route/gear.svg"
           },
           {
            "icon": "compass",
@@ -36899,7 +36880,7 @@ window.MT_LMS['the-route'] = {
             "en": "Someone with no stake in your choice who has made similar ones: outside mentors, alumni.",
             "id": "Orang yang tidak punya kepentingan atas pilihanmu dan pernah membuat pilihan serupa: mentor dari luar, alumni."
            },
-           "img": "../../assets/pe/ed-ladder.jpg"
+           "img": "../../assets/pe/ed-conversations.jpg"
           }
          ],
          "sub": {
@@ -36999,7 +36980,7 @@ window.MT_LMS['the-route'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/alumni.jpg",
+         "img": "../../assets/lms/spots/route/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -37021,7 +37002,6 @@ window.MT_LMS['the-route'] = {
           "en": "The mentee owns the relationship: agenda ahead, a real decision in the room, the loop closed after",
           "id": "Orang yang dimentori memegang kendali: agenda sebelumnya, keputusan nyata saat bertemu, kabar hasilnya sesudahnya"
          },
-         "img": "../../assets/bg/fg-sprint-offer.jpg",
          "layout": "flow",
          "items": [
           {
@@ -37148,7 +37128,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -37390,8 +37370,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/bg/alumni.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-target-people-network-stairs-handshake.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Choose for the gap, not the title",
         "id": "Pilih berdasarkan celahnya, bukan jabatannya"
@@ -38198,7 +38178,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/for-mentor.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 6 · Mentors, Sponsors, and Your Inner Circle",
         "id": "Modul 6 · Mentor, Sponsor, dan Lingkaran Dalammu"
@@ -38291,7 +38271,7 @@ window.MT_LMS['the-route'] = {
             "en": "Ratings and promotions: your manager’s manager; peer managers in the room.",
             "id": "Nilai kinerja dan promosi: atasan dari atasanmu; atasan lain di ruangan itu."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/bg/visibility.jpg"
           },
           {
            "icon": "grid",
@@ -38301,7 +38281,7 @@ window.MT_LMS['the-route'] = {
             "en": "Projects, taskforces, stretch roles: project sponsors and leads; heads of units that need your skill.",
             "id": "Proyek, gugus tugas, peran yang menantang: sponsor dan pemimpin proyek; kepala unit yang butuh keahlianmu."
            },
-           "img": "../../assets/bg/for-mentor.jpg"
+           "img": "../../assets/lms/spots/route/wsheet.svg"
           },
           {
            "icon": "star",
@@ -38311,7 +38291,7 @@ window.MT_LMS['the-route'] = {
             "en": "Who could step up: senior leaders who have seen you present or deliver.",
             "id": "Siapa yang siap naik: pemimpin senior yang pernah melihatmu presentasi atau menuntaskan pekerjaan."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/route/star.svg"
           },
           {
            "icon": "building",
@@ -38321,7 +38301,7 @@ window.MT_LMS['the-route'] = {
             "en": "Moves to other units: the hiring manager and the people they trust.",
             "id": "Pindah ke unit lain: manajer perekrut dan orang-orang yang ia percaya."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/building.svg"
           }
          ],
          "sub": {
@@ -38411,7 +38391,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/stage-activation.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -38433,7 +38413,7 @@ window.MT_LMS['the-route'] = {
           "en": "Sponsorship arrives in a window; be already in the account, with one target, one capability, one sentence",
           "id": "Sponsorship datang pada sebuah momen; pastikan kamu sudah ada di rekeningnya, dengan satu sasaran, satu kapabilitas, satu kalimat"
          },
-         "img": "../../assets/m/04-basecamp.jpg",
+         "img": "../../assets/lms/spots/route/scene-target-gear-mic.svg",
          "layout": "list",
          "items": [
           {
@@ -38493,7 +38473,7 @@ window.MT_LMS['the-route'] = {
             "en": "Known as someone’s person; rivals discount you. Work well with everyone; build two or three sponsors.",
             "id": "Dikenal sebagai orangnya seseorang; saingannya meremehkanmu. Bekerja baik dengan semua orang; bangun dua atau tiga sponsor."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "warn",
@@ -38503,7 +38483,7 @@ window.MT_LMS['the-route'] = {
             "en": "Favours that edge toward rule-bending. Help their priorities; never cross your red lines.",
             "id": "Balas budi yang mulai mengarah ke pelanggaran aturan. Bantu prioritas mereka; jangan pernah melewati garis merahmu."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           },
           {
            "icon": "link",
@@ -38513,7 +38493,7 @@ window.MT_LMS['the-route'] = {
             "en": "Every opportunity comes through one person. Make results visible to others; widen the circle.",
             "id": "Setiap kesempatan datang lewat satu orang. Tunjukkan hasilmu kepada orang lain; perluas lingkaranmu."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/route/bridge.svg"
           }
          ],
          "sub": {
@@ -38755,8 +38735,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/stage-activation.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-people-lamp-stairs-handshake-doc.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Where sponsors come from",
         "id": "Dari mana sponsor berasal"
@@ -39504,7 +39484,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/for-mentor.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 6 · Mentors, Sponsors, and Your Inner Circle",
         "id": "Modul 6 · Mentor, Sponsor, dan Lingkaran Dalammu"
@@ -39597,7 +39577,7 @@ window.MT_LMS['the-route'] = {
             "en": "Judgement on your current gap: one or two.",
             "id": "Cara menimbang untuk celahmu saat ini: satu atau dua orang."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/pe/ed-conversations.jpg"
           },
           {
            "icon": "star",
@@ -39607,7 +39587,7 @@ window.MT_LMS['the-route'] = {
             "en": "Advocacy where decisions are made: one or two, or candidates.",
             "id": "Pembelaan di tempat keputusan dibuat: satu atau dua orang, atau calonnya."
            },
-           "img": "../../assets/bg/for-mentor.jpg"
+           "img": "../../assets/lms/spots/route/star.svg"
           },
           {
            "icon": "gear",
@@ -39617,7 +39597,7 @@ window.MT_LMS['the-route'] = {
             "en": "Practice and feedback on one skill: one, often a colleague who is simply excellent at it.",
             "id": "Latihan dan masukan untuk satu keterampilan: satu orang, sering kali rekan kerja yang memang sangat jago di bidang itu."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/route/gear.svg"
           },
           {
            "icon": "users",
@@ -39627,7 +39607,7 @@ window.MT_LMS['the-route'] = {
             "en": "Information, honesty, company: two or three, inside and outside your organisation.",
             "id": "Informasi, kejujuran, teman seperjalanan: dua atau tiga orang, di dalam dan di luar organisasimu."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/pe/th-stakeholders.jpg"
           },
           {
            "icon": "scale",
@@ -39637,7 +39617,7 @@ window.MT_LMS['the-route'] = {
             "en": "A different view, reliably: one.",
             "id": "Sudut pandang yang berbeda, secara konsisten: satu orang."
            },
-           "img": "../../assets/bg/journey-start.jpg"
+           "img": "../../assets/lms/spots/route/scales.svg"
           },
           {
            "icon": "link",
@@ -39647,7 +39627,7 @@ window.MT_LMS['the-route'] = {
             "en": "Weak ties with new information and early news of openings: a few, lightly kept.",
             "id": "Ikatan longgar yang membawa informasi baru dan kabar awal soal lowongan: beberapa orang, dijaga ringan."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/bridge.svg"
           }
          ],
          "sub": {
@@ -39679,7 +39659,7 @@ window.MT_LMS['the-route'] = {
             "en": "Warning sign: everyone works where you work; a restructuring could remove the whole board.",
             "id": "Tanda bahaya: semuanya bekerja di tempat kamu bekerja; satu restrukturisasi bisa menghapus seluruh dewanmu."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/building.svg"
           },
           {
            "icon": "steps",
@@ -39689,7 +39669,7 @@ window.MT_LMS['the-route'] = {
             "en": "Warning sign: no one junior to you; no reverse mentor closer to new tools and customer habits.",
             "id": "Tanda bahaya: tidak ada yang lebih junior; tidak ada mentor terbalik yang lebih dekat dengan alat dan kebiasaan nasabah yang baru."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/route/stairs.svg"
           },
           {
            "icon": "globe",
@@ -39699,7 +39679,7 @@ window.MT_LMS['the-route'] = {
             "en": "Warning sign: nobody can say how you look from outside.",
             "id": "Tanda bahaya: tidak ada yang bisa bilang bagaimana kamu terlihat dari luar."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/network.svg"
           },
           {
            "icon": "users",
@@ -39709,7 +39689,7 @@ window.MT_LMS['the-route'] = {
             "en": "Warning sign: the same age, school and region throughout.",
             "id": "Tanda bahaya: usia, sekolah, dan daerahnya sama semua."
            },
-           "img": "../../assets/bg/rope-team.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "scale",
@@ -39719,7 +39699,7 @@ window.MT_LMS['the-route'] = {
             "en": "Warning sign: no unwelcome truth in six months.",
             "id": "Tanda bahaya: tidak ada kebenaran pahit dalam enam bulan."
            },
-           "img": "../../assets/m/04-basecamp.jpg"
+           "img": "../../assets/lms/spots/route/scales.svg"
           },
           {
            "icon": "warn",
@@ -39729,7 +39709,7 @@ window.MT_LMS['the-route'] = {
             "en": "Warning sign: one person fills three seats.",
             "id": "Tanda bahaya: satu orang mengisi tiga kursi."
            },
-           "img": "../../assets/bg/for-mentor.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           }
          ],
          "sub": {
@@ -39751,7 +39731,7 @@ window.MT_LMS['the-route'] = {
           "en": "A board you contact only in a crisis is a list of people you once knew; keep it alive on a rhythm, and give before you ask",
           "id": "Dewan yang hanya kamu hubungi saat krisis adalah daftar orang yang dulu pernah kamu kenal; jaga tetap hidup dengan ritme, dan memberi sebelum meminta"
          },
-         "img": "../../assets/bg/rope-team.jpg",
+         "img": "../../assets/lms/spots/route/scene-bubble-calendar-people.svg",
          "layout": "list",
          "items": [
           {
@@ -39820,7 +39800,7 @@ window.MT_LMS['the-route'] = {
             "en": "“What am I not seeing about how this works?”",
             "id": "“Apa yang belum saya lihat tentang cara kerjanya?”"
            },
-           "img": "../../assets/bg/for-mentor.jpg"
+           "img": "../../assets/lms/spots/route/compass.svg"
           },
           {
            "icon": "users",
@@ -39830,7 +39810,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Which option sounds like me, and which like what I think I should want?”",
             "id": "“Opsi mana yang terdengar seperti aku, dan mana yang seperti yang menurutku seharusnya aku inginkan?”"
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "scale",
@@ -39840,7 +39820,7 @@ window.MT_LMS['the-route'] = {
             "en": "“What is the strongest case against what I am leaning toward?”",
             "id": "“Apa argumen terkuat melawan yang sedang aku condongi?”"
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/route/scales.svg"
           },
           {
            "icon": "star",
@@ -39850,7 +39830,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Is this a move you could support?”",
             "id": "“Apakah ini langkah yang bisa Bapak dukung?”"
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/star.svg"
           }
          ],
          "sub": {
@@ -40092,8 +40072,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/rope-team.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-people-handshake-doc-building-gear.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Compose the board",
         "id": "Menyusun dewannya"
@@ -40887,7 +40867,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/for-mentor.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 6 · Mentors, Sponsors, and Your Inner Circle",
         "id": "Modul 6 · Mentor, Sponsor, dan Lingkaran Dalammu"
@@ -40942,7 +40922,7 @@ window.MT_LMS['the-route'] = {
           "en": "Read like her mentor: what is changing in her circle, what her next gate needs, and which message is a shortcut",
           "id": "Baca seperti mentornya: apa yang berubah di lingkarannya, apa yang dibutuhkan gerbang berikutnya, dan pesan mana yang berupa jalan pintas"
          },
-         "img": "../../assets/bg/for-mentor.jpg",
+         "img": "../../assets/lms/spots/route/scene-loop-compass-shield.svg",
          "layout": "list",
          "items": [
           {
@@ -40992,7 +40972,7 @@ window.MT_LMS['the-route'] = {
           "en": "Then build your own Inner Circle Blueprint: seats, audit, rhythm, and the first ask",
           "id": "Lalu susun Cetak Biru Lingkaran Dalam milikmu sendiri: kursi, audit, ritme, dan permintaan pertama"
          },
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/pe/th-stakeholders.jpg",
          "layout": "list",
          "items": [
           {
@@ -42273,7 +42253,7 @@ window.MT_LMS['the-route'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/rope-team.jpg",
+   "hero": "../../assets/pe/ed-conversations.jpg",
    "heroPos": "center 35%",
    "kit": {
     "en": "Inner Circle Blueprint: diagnosis, board by seat and audit, mentoring asks, sponsorship plan, rhythm and integrity lines",
@@ -42364,7 +42344,7 @@ window.MT_LMS['the-route'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/06-horizon.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
        "module": {
         "en": "Module 7 · The Second Move",
         "id": "Modul 7 · Langkah Kedua"
@@ -42457,7 +42437,7 @@ window.MT_LMS['the-route'] = {
             "en": "Could you demonstrate it in a new setting in your first month? SME credit judgement; SQL reporting; explaining models to branches.",
             "id": "Bisakah kamu menunjukkannya di tempat baru pada bulan pertama? Penilaian kredit UMKM; laporan dengan SQL; menjelaskan model kepada cabang."
            },
-           "img": "../../assets/bg/journey-start.jpg"
+           "img": "../../assets/lms/spots/route/gear.svg"
           },
           {
            "icon": "doc",
@@ -42467,7 +42447,7 @@ window.MT_LMS['the-route'] = {
             "en": "Numbers, witnesses and dates a stranger could check: the document check in 12 branches; taskforce findings adopted.",
             "id": "Angka, saksi, dan tanggal yang bisa diperiksa orang asing: pemeriksaan dokumen di 12 cabang; temuan gugus tugas dipakai."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           },
           {
            "icon": "tag",
@@ -42477,7 +42457,7 @@ window.MT_LMS['the-route'] = {
             "en": "Would people outside your unit use the same words? “Paham data dan paham aturan”: known in two regions.",
             "id": "Apakah orang di luar unitmu akan memakai kata-kata yang sama? “Paham data dan paham aturan”: dikenal di dua wilayah."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/route/tag.svg"
           },
           {
            "icon": "users",
@@ -42487,7 +42467,7 @@ window.MT_LMS['the-route'] = {
             "en": "Who outside your current chain would vouch for you?",
             "id": "Siapa di luar jalur atasanmu sekarang yang mau menjaminmu?"
            },
-           "img": "../../assets/m/06-horizon.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "key",
@@ -42497,7 +42477,7 @@ window.MT_LMS['the-route'] = {
             "en": "The doors your capital opens now, inside and outside, including staying.",
             "id": "Pintu-pintu yang dibuka modalmu sekarang, di dalam dan di luar, termasuk bertahan."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           }
          ],
          "sub": {
@@ -42519,7 +42499,6 @@ window.MT_LMS['the-route'] = {
           "en": "Every role has an S-curve; where you are on it sets the default for staying or moving",
           "id": "Setiap peran punya kurva S; posisimu di kurva itu menentukan pilihan bawaan untuk bertahan atau pindah"
          },
-         "img": "../../assets/bg/fg-stage-ascent.jpg",
          "layout": "flow",
          "items": [
           {
@@ -42637,7 +42616,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/m/06-horizon.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -42737,7 +42716,7 @@ window.MT_LMS['the-route'] = {
            "icon": "calendar"
           }
          ],
-         "img": "../../assets/bg/compass.jpg",
+         "img": "../../assets/lms/spots/route/scene-bolt-calendar-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -42983,8 +42962,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "briefcase",
-       "img": "../../assets/m/04-basecamp.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/route/cover-contract-coin-wallet-people-doc.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "What you have built: the capital inventory",
         "id": "Apa yang sudah kamu bangun: inventaris modal"
@@ -43816,7 +43795,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/06-horizon.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
        "module": {
         "en": "Module 7 · The Second Move",
         "id": "Modul 7 · Langkah Kedua"
@@ -43967,7 +43946,7 @@ window.MT_LMS['the-route'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/m/02-prep.jpg",
+         "img": "../../assets/lms/spots/route/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -43989,7 +43968,7 @@ window.MT_LMS['the-route'] = {
           "en": "The manager is much of the job; ask where their last three reports went",
           "id": "Atasan menentukan sebagian besar pekerjaannya; tanyakan ke mana tiga anak buah terakhirnya pergi"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/pe/ed-people.jpg",
          "layout": "list",
          "items": [
           {
@@ -44067,7 +44046,7 @@ window.MT_LMS['the-route'] = {
             "en": "Annual report or funding stage; news of layoffs; licences; where it invests, and whether your unit is part of that or a cost to be cut.",
             "id": "Laporan tahunan atau tahap pendanaan; berita PHK; izin; tempat ia berinvestasi, dan apakah unitmu termasuk di dalamnya atau justru biaya yang akan dipangkas."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/route/building.svg"
           },
           {
            "icon": "users",
@@ -44077,7 +44056,7 @@ window.MT_LMS['the-route'] = {
             "en": "Growth or replacement? How many have left? Meet your future peers before you sign.",
             "id": "Pertumbuhan atau penggantian? Berapa orang yang sudah keluar? Temui calon rekan setimmu sebelum tanda tangan."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/bg/for-mentor.jpg"
           },
           {
            "icon": "heart",
@@ -44087,7 +44066,7 @@ window.MT_LMS['the-route'] = {
             "en": "How decisions and mistakes are handled: consistent stories from different people; how the hiring process treats you.",
             "id": "Bagaimana keputusan dan kesalahan ditangani: cerita yang konsisten dari orang yang berbeda; cara proses rekrutmen memperlakukanmu."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           }
          ],
          "sub": {
@@ -44109,7 +44088,7 @@ window.MT_LMS['the-route'] = {
           "en": "Set the weights before you see the number, separate gates from weights, then test with three conversations",
           "id": "Tetapkan bobot sebelum kamu melihat angkanya, pisahkan syarat mutlak dari bobot, lalu uji dengan tiga percakapan"
          },
-         "img": "../../assets/bg/journey-start.jpg",
+         "img": "../../assets/lms/spots/route/scene-school-signpost-people.svg",
          "layout": "list",
          "items": [
           {
@@ -44401,8 +44380,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/m/02-prep.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/route/cover-target-lamp-people-stopwatch-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Lens 1, the role: capital and the next door",
         "id": "Lensa 1, perannya: modal dan pintu berikutnya"
@@ -45208,7 +45187,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/06-horizon.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
        "module": {
         "en": "Module 7 · The Second Move",
         "id": "Modul 7 · Langkah Kedua"
@@ -45301,7 +45280,7 @@ window.MT_LMS['the-route'] = {
             "en": "Low commitment (keep your job): testing a new area; visibility to another unit.",
             "id": "Komitmen rendah (pekerjaanmu tetap): mencoba bidang baru; terlihat oleh unit lain."
            },
-           "img": "../../assets/m/06-horizon.jpg"
+           "img": "../../assets/lms/spots/route/wsheet.svg"
           },
           {
            "icon": "refresh",
@@ -45311,7 +45290,7 @@ window.MT_LMS['the-route'] = {
             "en": "Medium (months, with a return): both sides testing the fit.",
             "id": "Sedang (beberapa bulan, lalu kembali): kedua pihak menguji kecocokan."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/route/loop.svg"
           },
           {
            "icon": "arrow",
@@ -45321,7 +45300,7 @@ window.MT_LMS['the-route'] = {
             "en": "Medium to high: breadth that later promotions need.",
             "id": "Sedang sampai tinggi: keluasan yang kelak dibutuhkan untuk promosi."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/signpost.svg"
           },
           {
            "icon": "steps",
@@ -45331,7 +45310,7 @@ window.MT_LMS['the-route'] = {
             "en": "High: a new level when your unit has no slot.",
             "id": "Tinggi: level baru saat unitmu tidak punya kursi."
            },
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/route/stairs.svg"
           },
           {
            "icon": "pin",
@@ -45341,7 +45320,7 @@ window.MT_LMS['the-route'] = {
             "en": "Highest (work and life): head-office or regional exposure; bigger curves.",
             "id": "Paling tinggi (pekerjaan dan hidup): pengalaman di kantor pusat atau wilayah; kurva yang lebih besar."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/route/flag.svg"
           }
          ],
          "sub": {
@@ -45373,7 +45352,7 @@ window.MT_LMS['the-route'] = {
             "en": "Often twelve to twenty-four months; find out whether exceptions exist.",
             "id": "Sering dua belas sampai dua puluh empat bulan; cari tahu apakah ada pengecualian."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/route/clock.svg"
           },
           {
            "icon": "chart",
@@ -45383,7 +45362,7 @@ window.MT_LMS['the-route'] = {
             "en": "Which rating, from which review.",
             "id": "Nilai yang mana, dari evaluasi yang mana."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/bars.svg"
           },
           {
            "icon": "bell",
@@ -45393,7 +45372,7 @@ window.MT_LMS['the-route'] = {
             "en": "Before applying, or before an offer? Approval or information?",
             "id": "Sebelum melamar, atau sebelum tawaran keluar? Persetujuan atau sekadar pemberitahuan?"
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/pe/ed-people.jpg"
           },
           {
            "icon": "calendar",
@@ -45403,7 +45382,7 @@ window.MT_LMS['the-route'] = {
             "en": "The maximum weeks your unit can hold you for handover.",
             "id": "Paling lama berapa minggu unitmu boleh menahanmu untuk serah terima."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           },
           {
            "icon": "coin",
@@ -45413,7 +45392,7 @@ window.MT_LMS['the-route'] = {
             "en": "Lateral versus promotion rules; relocation allowances.",
             "id": "Aturan pindah setara dan promosi; tunjangan untuk pindah kota."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/coin.svg"
           }
          ],
          "sub": {
@@ -45435,7 +45414,6 @@ window.MT_LMS['the-route'] = {
           "en": "Your manager should hear it from you, early, framed as growth within the organisation, with a handover plan",
           "id": "Atasanmu harus mendengarnya darimu, sejak awal, dibingkai sebagai bertumbuh di dalam organisasi, lengkap dengan rencana serah terima"
          },
-         "img": "../../assets/bg/compass.jpg",
          "layout": "flow",
          "items": [
           {
@@ -45504,7 +45482,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Golongan saya di posisi baru ditetapkan bagaimana?”",
             "id": "“Golongan saya di posisi baru ditetapkan bagaimana?”"
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/route/pyramid.svg"
           },
           {
            "icon": "coin",
@@ -45514,7 +45492,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Apakah ada perubahan gaji, dan tunjangan relokasinya apa saja?”",
             "id": "“Apakah ada perubahan gaji, dan tunjangan relokasinya apa saja?”"
            },
-           "img": "../../assets/bg/portal.jpg"
+           "img": "../../assets/lms/spots/route/coin.svg"
           },
           {
            "icon": "calendar",
@@ -45524,7 +45502,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Kapan tanggal yang disepakati kedua atasan?”",
             "id": "“Kapan tanggal yang disepakati kedua atasan?”"
            },
-           "img": "../../assets/bg/mp-stage-relaunch.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           },
           {
            "icon": "refresh",
@@ -45534,7 +45512,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Siapa menerima apa, dan berapa lama tumpang tindihnya?”",
             "id": "“Siapa menerima apa, dan berapa lama tumpang tindihnya?”"
            },
-           "img": "../../assets/m/06-horizon.jpg"
+           "img": "../../assets/lms/spots/route/loop.svg"
           }
          ],
          "sub": {
@@ -45776,8 +45754,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/m/03-climb.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/route/cover-compass-people-stopwatch-bubble-stairs.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Why inside first, and the forms it takes",
         "id": "Kenapa di dalam dulu, dan bentuk-bentuknya"
@@ -46543,7 +46521,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/06-horizon.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
        "module": {
         "en": "Module 7 · The Second Move",
         "id": "Modul 7 · Langkah Kedua"
@@ -46694,7 +46672,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -46726,7 +46704,7 @@ window.MT_LMS['the-route'] = {
             "en": "Fixed-term or permanent, and whether probation applies: your security and the rules that apply to you (verify).",
             "id": "PKWT atau PKWTT, dan apakah ada masa percobaan: keamanan kerjamu dan aturan yang berlaku untukmu (periksa)."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/pe/ed-handshake.jpg"
           },
           {
            "icon": "calendar",
@@ -46736,7 +46714,7 @@ window.MT_LMS['the-route'] = {
             "en": "Must fit your current notice period.",
             "id": "Harus cocok dengan masa pemberitahuanmu sekarang."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           },
           {
            "icon": "lock",
@@ -46746,7 +46724,7 @@ window.MT_LMS['the-route'] = {
             "en": "What you may and may not do during and after.",
             "id": "Apa yang boleh dan tidak boleh kamu lakukan selama dan sesudah bekerja."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           },
           {
            "icon": "coin",
@@ -46756,7 +46734,7 @@ window.MT_LMS['the-route'] = {
             "en": "What leaving early would cost.",
             "id": "Berapa biayanya kalau keluar lebih awal."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/coin.svg"
           },
           {
            "icon": "calc",
@@ -46766,7 +46744,7 @@ window.MT_LMS['the-route'] = {
             "en": "What was promised, in writing.",
             "id": "Apa yang dijanjikan, secara tertulis."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/route/wsheet.svg"
           }
          ],
          "sub": {
@@ -46788,7 +46766,6 @@ window.MT_LMS['the-route'] = {
           "en": "Your manager hears first, in person, from you, with a handover plan; decline counter-offers gracefully",
           "id": "Atasanmu mendengarnya lebih dulu, langsung, darimu, dengan rencana serah terima; tolak tawaran balik dengan santun"
          },
-         "img": "../../assets/bg/map.jpg",
          "layout": "flow",
          "items": [
           {
@@ -46857,7 +46834,7 @@ window.MT_LMS['the-route'] = {
             "en": "Each file, its status and next step.",
             "id": "Tiap berkas, statusnya, dan langkah berikutnya."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           },
           {
            "icon": "calendar",
@@ -46867,7 +46844,7 @@ window.MT_LMS['the-route'] = {
             "en": "Recurring tasks, deadlines, reports.",
             "id": "Tugas rutin, tenggat, laporan."
            },
-           "img": "../../assets/m/06-horizon.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           },
           {
            "icon": "users",
@@ -46877,7 +46854,7 @@ window.MT_LMS['the-route'] = {
             "en": "Key contacts and what each needs.",
             "id": "Kontak utama dan kebutuhan masing-masing."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "grid",
@@ -46887,7 +46864,7 @@ window.MT_LMS['the-route'] = {
             "en": "Folders, systems, access to transfer.",
             "id": "Folder, sistem, akses yang perlu dialihkan."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/route/wsheet.svg"
           },
           {
            "icon": "warn",
@@ -46897,7 +46874,7 @@ window.MT_LMS['the-route'] = {
             "en": "The three things most likely to go wrong.",
             "id": "Tiga hal yang paling mungkin salah."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           }
          ],
          "sub": {
@@ -47143,8 +47120,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/bg/negotiation.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-eye-chair-bars-lamp-people.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Searching while employed",
         "id": "Mencari kerja selagi masih bekerja"
@@ -47897,7 +47874,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/06-horizon.jpg",
+       "bg": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
        "module": {
         "en": "Module 7 · The Second Move",
         "id": "Modul 7 · Langkah Kedua"
@@ -47952,7 +47929,7 @@ window.MT_LMS['the-route'] = {
           "en": "Read like her board: separate the number from the capital, the title from the week, the offer from the contract",
           "id": "Baca seperti dewannya: pisahkan angka dari modal, jabatan dari minggu kerjanya, tawaran dari kontraknya"
          },
-         "img": "../../assets/m/06-horizon.jpg",
+         "img": "../../assets/pe/ed-handshake.jpg",
          "layout": "list",
          "items": [
           {
@@ -48002,7 +47979,7 @@ window.MT_LMS['the-route'] = {
           "en": "Then build your own Career Move Evaluation Framework: capital, curve, lenses, weights, gates",
           "id": "Lalu susun Kerangka Penilaian Langkah Karier milikmu sendiri: modal, kurva, lensa, bobot, syarat mutlak"
          },
-         "img": "../../assets/bg/portal.jpg",
+         "img": "../../assets/lms/spots/route/scene-bars-eye-scales.svg",
          "layout": "list",
          "items": [
           {
@@ -49368,7 +49345,7 @@ window.MT_LMS['the-route'] = {
      }
     }
    ],
-   "hero": "../../assets/m/06-horizon.jpg",
+   "hero": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
    "heroPos": "center 40%",
    "kit": {
     "en": "Career Move Evaluation Framework: readiness, four-lens opportunity evaluation against staying, and a transition plan",
@@ -49459,7 +49436,7 @@ window.MT_LMS['the-route'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/negotiation.jpg",
+       "bg": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
        "module": {
         "en": "Module 8 · Early Career Financial Intelligence",
         "id": "Modul 8 · Kecerdasan Finansial di Awal Karier"
@@ -49552,7 +49529,7 @@ window.MT_LMS['the-route'] = {
             "en": "Core monthly pay; often the basis for raises and some benefits.",
             "id": "Bayaran inti bulanan; sering menjadi dasar kenaikan gaji dan sebagian manfaat."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/coin.svg"
           },
           {
            "icon": "lock",
@@ -49562,7 +49539,7 @@ window.MT_LMS['the-route'] = {
             "en": "Regular, not tied to attendance; usually counted in the wage for the THR (verify).",
             "id": "Rutin, tidak terkait kehadiran; biasanya dihitung dalam upah untuk THR (periksa)."
            },
-           "img": "../../assets/bg/mature-professional.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           },
           {
            "icon": "refresh",
@@ -49572,7 +49549,7 @@ window.MT_LMS['the-route'] = {
             "en": "Per day worked: transport, meals; falls when you are on leave or remote.",
             "id": "Per hari kerja: transpor, makan; berkurang saat kamu cuti atau bekerja jarak jauh."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/route/loop.svg"
           },
           {
            "icon": "calendar",
@@ -49582,7 +49559,7 @@ window.MT_LMS['the-route'] = {
             "en": "A religious-holiday allowance, at least one month’s wage after twelve months (verify).",
             "id": "Tunjangan hari raya keagamaan, paling sedikit satu bulan upah setelah dua belas bulan (periksa)."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           },
           {
            "icon": "star",
@@ -49592,7 +49569,7 @@ window.MT_LMS['the-route'] = {
             "en": "Performance or company-result pay; contractual or discretionary? Paid on which date?",
             "id": "Bayaran atas kinerja atau hasil perusahaan; tercantum di kontrak atau diskresioner? Dibayar tanggal berapa?"
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/route/star.svg"
           },
           {
            "icon": "shield",
@@ -49602,7 +49579,7 @@ window.MT_LMS['the-route'] = {
             "en": "Health and employment programmes; the employer’s share is real money paid because you work there.",
             "id": "Program kesehatan dan ketenagakerjaan; bagian pemberi kerja adalah uang sungguhan yang dibayarkan karena kamu bekerja di sana."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           },
           {
            "icon": "heart",
@@ -49612,7 +49589,7 @@ window.MT_LMS['the-route'] = {
             "en": "Insurance, devices, training, loans at staff rates: count what you would otherwise buy.",
             "id": "Asuransi, perangkat, pelatihan, pinjaman dengan bunga karyawan: hitung apa yang kalau tidak ada harus kamu beli sendiri."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           },
           {
            "icon": "calc",
@@ -49622,7 +49599,7 @@ window.MT_LMS['the-route'] = {
             "en": "PPh 21 withheld by the employer; the rules change, so verify the current ones.",
             "id": "PPh 21 dipotong pemberi kerja; aturannya berubah, jadi periksa aturan terbarunya."
            },
-           "img": "../../assets/bg/ep-stage-transition.jpg"
+           "img": "../../assets/lms/spots/route/wsheet.svg"
           }
          ],
          "sub": {
@@ -49712,7 +49689,7 @@ window.MT_LMS['the-route'] = {
            "icon": "search"
           }
          ],
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/route/scene-calendar-magnifier-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -49744,7 +49721,7 @@ window.MT_LMS['the-route'] = {
             "en": "Ranges by role and sector; skewed to larger employers, often base only.",
             "id": "Rentang menurut peran dan sektor; condong ke pemberi kerja besar, sering hanya gaji pokok."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           },
           {
            "icon": "search",
@@ -49754,7 +49731,7 @@ window.MT_LMS['the-route'] = {
             "en": "Current and specific; few postings show them.",
             "id": "Terkini dan spesifik; sedikit lowongan yang mencantumkannya."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/route/magnifier.svg"
           },
           {
            "icon": "phone",
@@ -49764,7 +49741,7 @@ window.MT_LMS['the-route'] = {
             "en": "A live market view, and they will often share a range; interested in moving you.",
             "id": "Gambaran pasar terkini, dan sering mau berbagi rentang; berkepentingan membuatmu pindah."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/route/phone.svg"
           },
           {
            "icon": "users",
@@ -49774,7 +49751,7 @@ window.MT_LMS['the-route'] = {
             "en": "Real totals, including benefits; a small sample that requires trust both ways.",
             "id": "Total yang nyata, termasuk manfaat; sampelnya kecil dan butuh saling percaya."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/pe/ed-conversations.jpg"
           }
          ],
          "sub": {
@@ -49806,7 +49783,7 @@ window.MT_LMS['the-route'] = {
             "en": "Keep pace with inflation; let the capital compound.",
             "id": "Jaga agar tidak tertinggal inflasi; biarkan modalmu bertumbuh."
            },
-           "img": "../../assets/bg/hero.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           },
           {
            "icon": "chart",
@@ -49816,7 +49793,7 @@ window.MT_LMS['the-route'] = {
             "en": "A documented market-adjustment or promotion case, with Module 5’s evidence.",
             "id": "Argumen tertulis untuk penyesuaian gaji sesuai pasar atau promosi, dengan bukti dari Modul 5."
            },
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/route/bars.svg"
           },
           {
            "icon": "arrow",
@@ -49826,7 +49803,7 @@ window.MT_LMS['the-route'] = {
             "en": "An internal or external move, evaluated with Module 7.",
             "id": "Pindah di dalam atau keluar, dievaluasi dengan Modul 7."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/route/signpost.svg"
           }
          ],
          "sub": {
@@ -50072,8 +50049,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "briefcase",
-       "img": "../../assets/bg/early-professional.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-contract-coin-people-calendar-shield.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The parts of your pay",
         "id": "Bagian-bagian gajimu"
@@ -50867,7 +50844,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/negotiation.jpg",
+       "bg": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
        "module": {
         "en": "Module 8 · Early Career Financial Intelligence",
         "id": "Modul 8 · Kecerdasan Finansial di Awal Karier"
@@ -50950,7 +50927,6 @@ window.MT_LMS['the-route'] = {
           "en": "People save far more when saving is the default rather than a decision; set the transfer once",
           "id": "Orang menabung jauh lebih banyak saat menabung menjadi pilihan bawaan, bukan keputusan; atur transfernya sekali saja"
          },
-         "img": "../../assets/bg/map.jpg",
          "layout": "flow",
          "items": [
           {
@@ -51019,7 +50995,7 @@ window.MT_LMS['the-route'] = {
             "en": "Three to six months of essentials for job loss, illness or a family emergency; savings, short deposits or money-market funds (verify).",
             "id": "Tiga sampai enam bulan kebutuhan pokok untuk kehilangan pekerjaan, sakit, atau keadaan darurat keluarga; tabungan, deposito berjangka pendek, atau reksa dana pasar uang (periksa)."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           },
           {
            "icon": "target",
@@ -51029,7 +51005,7 @@ window.MT_LMS['the-route'] = {
             "en": "Things one to five years away, in low-risk instruments matched to the date.",
             "id": "Hal-hal satu sampai lima tahun lagi, di instrumen berisiko rendah yang cocok dengan tanggalnya."
            },
-           "img": "../../assets/bg/mature-professional.jpg"
+           "img": "../../assets/lms/spots/route/target.svg"
           },
           {
            "icon": "chart",
@@ -51039,7 +51015,7 @@ window.MT_LMS['the-route'] = {
             "en": "Five years and more, for growth; diversified investments (Lesson 8.3).",
             "id": "Lima tahun lebih, untuk bertumbuh; investasi yang terdiversifikasi (Pelajaran 8.3)."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/route/bars.svg"
           },
           {
            "icon": "heart",
@@ -51049,7 +51025,7 @@ window.MT_LMS['the-route'] = {
             "en": "Regular support and a known emergency capacity, as a planned monthly transfer.",
             "id": "Dukungan rutin dan kemampuan bantuan darurat yang sudah diketahui, dalam bentuk transfer bulanan yang terencana."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           }
          ],
          "sub": {
@@ -51081,7 +51057,7 @@ window.MT_LMS['the-route'] = {
             "en": "Rent in big cities can take a third of a first salary alone.",
             "id": "Di kota besar, sewa saja bisa memakan sepertiga gaji pertama."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/route/building.svg"
           },
           {
            "icon": "smile",
@@ -51091,7 +51067,7 @@ window.MT_LMS['the-route'] = {
             "en": "Include the social costs: kondangan, arisan, office collections.",
             "id": "Masukkan biaya sosial: kondangan, arisan, iuran kantor."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           },
           {
            "icon": "wallet",
@@ -51101,7 +51077,7 @@ window.MT_LMS['the-route'] = {
             "en": "Automate it; raise it with every raise, committing part of the increase before it arrives.",
             "id": "Otomatiskan; naikkan di setiap kenaikan gaji, dengan mengalokasikan sebagian kenaikannya sebelum uangnya datang."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/wallet.svg"
           },
           {
            "icon": "heart",
@@ -51111,7 +51087,7 @@ window.MT_LMS['the-route'] = {
             "en": "An explicit line: planned, not improvised.",
             "id": "Baris tersendiri: direncanakan, bukan dadakan."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/route/target.svg"
           }
          ],
          "sub": {
@@ -51143,7 +51119,7 @@ window.MT_LMS['the-route'] = {
             "en": "Convert it to an annual cost; check the lender is licensed against the regulator’s lists (verify).",
             "id": "Ubah ke biaya tahunan; cek apakah pemberi pinjamannya berizin di daftar regulator (periksa)."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/route/wsheet.svg"
           },
           {
            "icon": "warn",
@@ -51153,7 +51129,7 @@ window.MT_LMS['the-route'] = {
             "en": "Stop adding; minimums on all; extra to the most expensive, or the smallest, first.",
             "id": "Berhenti menambah; bayar minimum di semuanya; tambahan untuk yang termahal, atau yang terkecil, lebih dulu."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           },
           {
            "icon": "heart",
@@ -51163,7 +51139,7 @@ window.MT_LMS['the-route'] = {
             "en": "From the family line; only what you could afford to lose; never via costly loans.",
             "id": "Dari pos keluarga; hanya yang sanggup kamu relakan; jangan pernah lewat pinjaman mahal."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           },
           {
            "icon": "clock",
@@ -51173,7 +51149,7 @@ window.MT_LMS['the-route'] = {
             "en": "Wait a week; if still wanted, save for it.",
             "id": "Tunggu seminggu; kalau masih ingin, menabunglah untuk itu."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/clock.svg"
           }
          ],
          "sub": {
@@ -51419,8 +51395,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "gear",
-       "img": "../../assets/bg/stage-execution.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-gear-coin-wallet-people-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Pay yourself first: automatically",
         "id": "Bayar dirimu lebih dulu, secara otomatis"
@@ -52186,7 +52162,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/negotiation.jpg",
+       "bg": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
        "module": {
         "en": "Module 8 · Early Career Financial Intelligence",
         "id": "Modul 8 · Kecerdasan Finansial di Awal Karier"
@@ -52279,7 +52255,7 @@ window.MT_LMS['the-route'] = {
             "en": "Three to six months of essentials, so a job loss never forces you to sell at a bad time.",
             "id": "Tiga sampai enam bulan kebutuhan pokok, supaya kehilangan pekerjaan tidak pernah memaksamu menjual di waktu yang buruk."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           },
           {
            "icon": "check",
@@ -52289,7 +52265,7 @@ window.MT_LMS['the-route'] = {
             "en": "Cleared before growth money goes anywhere.",
             "id": "Dilunasi sebelum uang untuk bertumbuh ditaruh di mana pun."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           },
           {
            "icon": "heart",
@@ -52299,7 +52275,7 @@ window.MT_LMS['the-route'] = {
             "en": "Health cover as a baseline; term life once someone depends on your income; caution with products that bundle insurance and investment.",
             "id": "Jaminan kesehatan sebagai dasar; asuransi jiwa berjangka begitu ada yang bergantung pada penghasilanmu; hati-hati dengan produk yang menggabungkan asuransi dan investasi."
            },
-           "img": "../../assets/bg/mature-professional.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           },
           {
            "icon": "calendar",
@@ -52309,7 +52285,7 @@ window.MT_LMS['the-route'] = {
             "en": "Money for next year is not money for the next decade; know which pot this is.",
             "id": "Uang untuk tahun depan bukan uang untuk sepuluh tahun ke depan; ketahui pos mana yang sedang kamu isi."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           }
          ],
          "sub": {
@@ -52331,7 +52307,6 @@ window.MT_LMS['the-route'] = {
           "en": "The instruments, from lower to higher risk, each with a horizon and one thing to check",
           "id": "Instrumen-instrumennya, dari risiko rendah ke tinggi, masing-masing dengan jangka waktu dan satu hal yang perlu dicek"
          },
-         "img": "../../assets/bg/journey-start.jpg",
          "layout": "flow",
          "items": [
           {
@@ -52418,7 +52393,7 @@ window.MT_LMS['the-route'] = {
             "en": "Growth money is money you will not need for five years; it prevents forced selling in a downturn.",
             "id": "Uang untuk bertumbuh adalah uang yang tidak akan kamu butuhkan selama lima tahun; ini mencegah terpaksa menjual saat pasar turun."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           },
           {
            "icon": "grid",
@@ -52428,7 +52403,7 @@ window.MT_LMS['the-route'] = {
             "en": "Broad funds over single bets; one failure cannot sink everything.",
             "id": "Reksa dana yang luas, bukan taruhan tunggal; satu kegagalan tidak bisa menenggelamkan semuanya."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/route/wsheet.svg"
           },
           {
            "icon": "calc",
@@ -52438,7 +52413,7 @@ window.MT_LMS['the-route'] = {
             "en": "Check fees before past returns; J. C. Bogle’s case for low-cost index funds rests on this.",
             "id": "Cek biaya sebelum imbal hasil masa lalu; argumen J. C. Bogle untuk reksa dana indeks berbiaya rendah bertumpu di sini."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/route/target.svg"
           },
           {
            "icon": "refresh",
@@ -52448,7 +52423,7 @@ window.MT_LMS['the-route'] = {
             "en": "A fixed monthly amount, automated; it prevents chasing and panic-selling.",
             "id": "Jumlah bulanan tetap, otomatis; ini mencegah mengejar tren dan menjual karena panik."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/route/loop.svg"
           }
          ],
          "sub": {
@@ -52480,7 +52455,7 @@ window.MT_LMS['the-route'] = {
             "en": "Legitimate markets cannot promise this.",
             "id": "Pasar yang sah tidak bisa menjanjikan ini."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/route/warn.svg"
           },
           {
            "icon": "users",
@@ -52490,7 +52465,7 @@ window.MT_LMS['the-route'] = {
             "en": "The classic structure of a Ponzi-type scheme.",
             "id": "Struktur klasik skema Ponzi."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "timer",
@@ -52510,7 +52485,7 @@ window.MT_LMS['the-route'] = {
             "en": "No supervision, no protection; a business permit is not a licence to manage investments.",
             "id": "Tanpa pengawasan, tanpa perlindungan; izin usaha bukan izin untuk mengelola investasi."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/route/magnifier.svg"
           },
           {
            "icon": "lock",
@@ -52520,7 +52495,7 @@ window.MT_LMS['the-route'] = {
             "en": "A direct route to losing everything.",
             "id": "Jalan langsung menuju kehilangan segalanya."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           }
          ],
          "sub": {
@@ -52762,8 +52737,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/m/05-summit.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-compass-coin-wallet-bars-people.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Before you invest",
         "id": "Sebelum berinvestasi"
@@ -53618,7 +53593,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/negotiation.jpg",
+       "bg": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
        "module": {
         "en": "Module 8 · Early Career Financial Intelligence",
         "id": "Modul 8 · Kecerdasan Finansial di Awal Karier"
@@ -53701,7 +53676,6 @@ window.MT_LMS['the-route'] = {
           "en": "Map the horizon on one page: what one, five, ten and twenty-plus years will ask for, and which bucket pays",
           "id": "Petakan cakrawalanya di satu halaman: apa yang akan diminta satu, lima, sepuluh, dan dua puluh tahun lebih, dan pos mana yang membayarnya"
          },
-         "img": "../../assets/pe/ed-conversations.jpg",
          "layout": "flow",
          "items": [
           {
@@ -53818,7 +53792,7 @@ window.MT_LMS['the-route'] = {
            "icon": "chat"
           }
          ],
-         "img": "../../assets/bg/mature-professional.jpg",
+         "img": "../../assets/lms/spots/route/scene-wsheet-bubble-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -53850,7 +53824,7 @@ window.MT_LMS['the-route'] = {
             "en": "BPJS Kesehatan as the baseline; check what your parents have too, since their medical costs often become yours.",
             "id": "BPJS Kesehatan sebagai dasarnya; cek juga apa yang dimiliki orang tuamu, karena biaya pengobatan mereka sering kali menjadi tanggunganmu."
            },
-           "img": "../../assets/bg/pack.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           },
           {
            "icon": "shield",
@@ -53860,7 +53834,7 @@ window.MT_LMS['the-route'] = {
             "en": "The emergency fund first; BPJS Ketenagakerjaan’s job-loss programme (JKP) may provide limited support under its conditions (verify); career capital second.",
             "id": "Dana darurat dulu; program JKP dari BPJS Ketenagakerjaan mungkin memberi dukungan terbatas sesuai syaratnya (periksa); modal karier kedua."
            },
-           "img": "../../assets/pe/ed-ladder.jpg"
+           "img": "../../assets/lms/spots/route/shield.svg"
           },
           {
            "icon": "users",
@@ -53870,7 +53844,7 @@ window.MT_LMS['the-route'] = {
             "en": "Term life sized to their needs once someone depends on your income.",
             "id": "Asuransi jiwa berjangka yang besarnya sesuai kebutuhan mereka, begitu ada yang bergantung pada penghasilanmu."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "doc",
@@ -53880,7 +53854,7 @@ window.MT_LMS['the-route'] = {
             "en": "Beneficiaries named; account list and documents where a trusted person can find them.",
             "id": "Ahli waris sudah dicantumkan; daftar rekening dan dokumen ada di tempat yang bisa ditemukan orang yang kamu percaya."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           }
          ],
          "sub": {
@@ -53902,7 +53876,7 @@ window.MT_LMS['the-route'] = {
           "en": "One afternoon, one page, every year: five questions keep the whole system connected",
           "id": "Satu sore, satu halaman, setiap tahun: lima pertanyaan menjaga seluruh sistem tetap terhubung"
          },
-         "img": "../../assets/m/06-horizon.jpg",
+         "img": "../../assets/lms/spots/route/scene-scales-bars-target.svg",
          "layout": "list",
          "items": [
           {
@@ -54194,8 +54168,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/m/06-horizon.jpg",
-       "imgPos": "50% 50%",
+       "img": "../../assets/lms/spots/route/cover-compass-coin-wallet-people-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Map your horizon",
         "id": "Petakan cakrawalamu"
@@ -54953,7 +54927,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/negotiation.jpg",
+       "bg": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
        "module": {
         "en": "Module 8 · Early Career Financial Intelligence",
         "id": "Modul 8 · Kecerdasan Finansial di Awal Karier"
@@ -55008,7 +54982,7 @@ window.MT_LMS['the-route'] = {
           "en": "Read like a planner: income is not the problem; find the fixed costs, the leaks and the risks",
           "id": "Membaca seperti perencana keuangan: penghasilan bukan masalahnya; temukan biaya tetap, kebocoran, dan risikonya"
          },
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/route/scene-building-loop-warn.svg",
          "layout": "list",
          "items": [
           {
@@ -55058,7 +55032,7 @@ window.MT_LMS['the-route'] = {
           "en": "Then build your own Financial Foundation Plan: the transfer, the buckets, the shape, the protections",
           "id": "Lalu susun Rencana Fondasi Keuangan milikmu sendiri: transfernya, pos-posnya, bentuk anggarannya, perlindungannya"
          },
-         "img": "../../assets/bg/early-professional.jpg",
+         "img": "../../assets/lms/spots/route/scene-wsheet-loop-shield.svg",
          "layout": "list",
          "items": [
           {
@@ -56339,7 +56313,7 @@ window.MT_LMS['the-route'] = {
      }
     }
    ],
-   "hero": "../../assets/mature-professional-feature.jpg",
+   "hero": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
    "heroPos": "center 30%",
    "kit": {
     "en": "Financial Foundation Plan: compensation audit, savings architecture, investment orientation and horizon (educational exercise)",
@@ -56430,7 +56404,7 @@ window.MT_LMS['the-route'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/05-summit.jpg",
+       "bg": "../../assets/pe/ed-lead.jpg",
        "module": {
         "en": "Module 9 · Leadership Foundations",
         "id": "Modul 9 · Fondasi Kepemimpinan"
@@ -56571,7 +56545,7 @@ window.MT_LMS['the-route'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/visibility.jpg",
+         "img": "../../assets/lms/spots/route/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -56593,7 +56567,6 @@ window.MT_LMS['the-route'] = {
           "en": "The same project can be described at three altitudes; presence is choosing the right one for the room",
           "id": "Proyek yang sama bisa diceritakan di tiga ketinggian; kehadiran berarti memilih yang tepat untuk ruangannya"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
          "layout": "flow",
          "items": [
           {
@@ -56643,7 +56616,6 @@ window.MT_LMS['the-route'] = {
           "en": "Composure is a skill, not a temperament: pause, acknowledge, answer, bridge back",
           "id": "Ketenangan adalah keterampilan, bukan watak: jeda, akui, jawab, lalu kembalikan"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "flow",
          "items": [
           {
@@ -56770,7 +56742,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/pe/ed-lead.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -57016,8 +56988,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "chat",
-       "img": "../../assets/bg/visibility.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-bubble-mail-handshake-scales-screen.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "What presence is: and is not",
         "id": "Apa itu kehadiran, dan apa yang bukan"
@@ -57724,7 +57696,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/05-summit.jpg",
+       "bg": "../../assets/pe/ed-lead.jpg",
        "module": {
         "en": "Module 9 · Leadership Foundations",
         "id": "Modul 9 · Fondasi Kepemimpinan"
@@ -57875,7 +57847,7 @@ window.MT_LMS['the-route'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/for-mentor.jpg",
+         "img": "../../assets/lms/spots/route/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -57897,7 +57869,6 @@ window.MT_LMS['the-route'] = {
           "en": "Teach so it sticks: explain the principle, show one thinking aloud, try together, then alone, debrief",
           "id": "Mengajar supaya melekat: jelaskan prinsipnya, tunjukkan satu contoh sambil berpikir keras, coba bersama lalu sendiri, lalu tinjau"
          },
-         "img": "../../assets/bg/alumni.jpg",
          "layout": "flow",
          "items": [
           {
@@ -57956,7 +57927,6 @@ window.MT_LMS['the-route'] = {
           "en": "Delegate without taking the monkey back: agree who holds the next move and the level of initiative",
           "id": "Mendelegasikan tanpa mengambil kembali monyetnya: sepakati siapa yang memegang langkah berikutnya dan tingkat inisiatifnya"
          },
-         "img": "../../assets/bg/fg-sprint-direction.jpg",
          "layout": "flow",
          "items": [
           {
@@ -58034,7 +58004,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Apa hasil yang kamu inginkan dari situasi ini?”",
             "id": "“Apa hasil yang kamu inginkan dari situasi ini?”"
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/route/target.svg"
           },
           {
            "icon": "eye",
@@ -58044,7 +58014,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Apa yang sudah terjadi, dan apa yang sudah kamu coba?”",
             "id": "“Apa yang sudah terjadi, dan apa yang sudah kamu coba?”"
            },
-           "img": "../../assets/m/05-summit.jpg"
+           "img": "../../assets/lms/spots/route/eye.svg"
           },
           {
            "icon": "list",
@@ -58054,7 +58024,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Apa saja pilihannya? Apa lagi?”",
             "id": "“Apa saja pilihannya? Apa lagi?”"
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           },
           {
            "icon": "flag",
@@ -58064,7 +58034,7 @@ window.MT_LMS['the-route'] = {
             "en": "“Apa yang akan kamu lakukan, kapan, dan bagaimana saya tahu?”",
             "id": "“Apa yang akan kamu lakukan, kapan, dan bagaimana saya tahu?”"
            },
-           "img": "../../assets/bg/rope-team.jpg"
+           "img": "../../assets/lms/spots/route/flag.svg"
           }
          ],
          "sub": {
@@ -58310,8 +58280,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/for-mentor.jpg",
-       "imgPos": "50% 35%",
+       "img": "../../assets/lms/spots/route/cover-people-bubble-stairs-doc-screen.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The multiplier mindset",
         "id": "Pola pikir pengganda"
@@ -59067,7 +59037,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/05-summit.jpg",
+       "bg": "../../assets/pe/ed-lead.jpg",
        "module": {
         "en": "Module 9 · Leadership Foundations",
         "id": "Modul 9 · Fondasi Kepemimpinan"
@@ -59160,7 +59130,7 @@ window.MT_LMS['the-route'] = {
             "en": "Built by expertise plus honesty about its limits; broken by bluffing and overclaiming.",
             "id": "Dibangun lewat keahlian dan kejujuran tentang batasnya; dirusak oleh gertakan dan klaim berlebihan."
            },
-           "img": "../../assets/bg/mature-professional.jpg"
+           "img": "../../assets/lms/spots/route/trophy.svg"
           },
           {
            "icon": "check",
@@ -59170,7 +59140,7 @@ window.MT_LMS['the-route'] = {
             "en": "Built by small promises kept, visibly; broken by “nanti saya kabari” and nothing.",
             "id": "Dibangun lewat janji kecil yang ditepati secara terlihat; dirusak oleh “nanti saya kabari” yang tidak pernah ada kabarnya."
            },
-           "img": "../../assets/m/05-summit.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           },
           {
            "icon": "heart",
@@ -59180,7 +59150,7 @@ window.MT_LMS['the-route'] = {
             "en": "Built by confidences kept and listening without judgement; broken by repeating private conversations.",
             "id": "Dibangun lewat rahasia yang dijaga dan mendengarkan tanpa menghakimi; dirusak oleh mengulang percakapan pribadi ke orang lain."
            },
-           "img": "../../assets/bg/journey-start.jpg"
+           "img": "../../assets/lms/spots/route/heart.svg"
           },
           {
            "icon": "person",
@@ -59190,7 +59160,7 @@ window.MT_LMS['the-route'] = {
             "en": "Lowered by focus on the work and the people; raised by steering every conversation to yourself.",
             "id": "Turun kalau kamu fokus pada pekerjaan dan orang-orangnya; naik kalau setiap obrolan kamu belokkan ke dirimu sendiri."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/route/bust.svg"
           }
          ],
          "sub": {
@@ -59212,7 +59182,6 @@ window.MT_LMS['the-route'] = {
           "en": "Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani: leadership as positions, not a rank",
           "id": "Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani: kepemimpinan sebagai posisi, bukan pangkat"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
          "layout": "flow",
          "items": [
           {
@@ -59330,7 +59299,7 @@ window.MT_LMS['the-route'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/resilience.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -59362,7 +59331,7 @@ window.MT_LMS['the-route'] = {
             "en": "The rule, plus a way to meet the deadline properly: “Saya tidak bisa menyetujui tanpa laporan keuangan, tapi saya bantu hubungi nasabahnya pagi ini.”",
             "id": "Aturannya, ditambah cara yang benar untuk tetap mengejar tenggat: “Saya tidak bisa menyetujui tanpa laporan keuangan, tapi saya bantu hubungi nasabahnya pagi ini.”"
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           },
           {
            "icon": "calc",
@@ -59372,7 +59341,7 @@ window.MT_LMS['the-route'] = {
             "en": "The true number, explained, with context.",
             "id": "Angka yang sebenarnya, dijelaskan beserta konteksnya."
            },
-           "img": "../../assets/bg/rope-team.jpg"
+           "img": "../../assets/lms/spots/route/wsheet.svg"
           },
           {
            "icon": "users",
@@ -59382,7 +59351,7 @@ window.MT_LMS['the-route'] = {
             "en": "Not joining; changing the subject; a private word later.",
             "id": "Tidak ikut; mengganti topik; bicara empat mata belakangan."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "bell",
@@ -59392,7 +59361,7 @@ window.MT_LMS['the-route'] = {
             "en": "What, why, proposal: to the person who can act, early.",
             "id": "Apa, kenapa, usulan, kepada orang yang bisa bertindak, sejak dini."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/route/megaphone.svg"
           }
          ],
          "sub": {
@@ -59638,8 +59607,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/resilience.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/route/cover-people-bars-handshake-gear-lamp.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Trust, taken apart",
         "id": "Kepercayaan, diurai satu per satu"
@@ -60375,7 +60344,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/05-summit.jpg",
+       "bg": "../../assets/pe/ed-lead.jpg",
        "module": {
         "en": "Module 9 · Leadership Foundations",
         "id": "Modul 9 · Fondasi Kepemimpinan"
@@ -60526,7 +60495,7 @@ window.MT_LMS['the-route'] = {
            "icon": "target"
           }
          ],
-         "img": "../../assets/m/05-summit.jpg",
+         "img": "../../assets/lms/spots/route/scene-clipboard-target-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -60548,7 +60517,6 @@ window.MT_LMS['the-route'] = {
           "en": "From symptom to system: the first time fix it, the second time note it, the third time fix the cause",
           "id": "Dari gejala ke sistem: pertama kali, perbaiki; kedua kali, catat; ketiga kali, perbaiki penyebabnya"
          },
-         "img": "../../assets/bg/map.jpg",
          "layout": "flow",
          "items": [
           {
@@ -60608,7 +60576,7 @@ window.MT_LMS['the-route'] = {
             "en": "Reversible: quickly, close to the work. A report format, a meeting cadence, a pilot sequence.",
             "id": "Bisa dibalik: cepat, oleh orang yang dekat dengan pekerjaannya. Format laporan, jadwal rapat, urutan pilot."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/route/loop.svg"
           },
           {
            "icon": "lock",
@@ -60618,7 +60586,7 @@ window.MT_LMS['the-route'] = {
             "en": "Hard to reverse: consult, run a pre-mortem, write the reasoning. A hire, a policy exception, a career move.",
             "id": "Sulit dibalik: konsultasi, jalankan pre-mortem, tulis alasannya. Merekrut orang, pengecualian kebijakan, langkah karier."
            },
-           "img": "../../assets/pe/ed-ladder.jpg"
+           "img": "../../assets/lms/spots/route/key.svg"
           },
           {
            "icon": "clipboard",
@@ -60628,7 +60596,7 @@ window.MT_LMS['the-route'] = {
             "en": "The required information is not optional. Credit approval, compliance sign-off.",
             "id": "Informasi yang diwajibkan tidak bisa ditawar. Persetujuan kredit, tanda tangan kepatuhan."
            },
-           "img": "../../assets/m/05-summit.jpg"
+           "img": "../../assets/lms/spots/route/clipboard.svg"
           }
          ],
          "sub": {
@@ -60660,7 +60628,7 @@ window.MT_LMS['the-route'] = {
             "en": "Still the right map and lines? The trajectory blueprint (1) and the career-move framework (7).",
             "id": "Peta dan garisnya masih tepat? Cetak biru lintasan (1) dan kerangka langkah karier (7)."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/route/compass.svg"
           },
           {
            "icon": "doc",
@@ -60670,7 +60638,7 @@ window.MT_LMS['the-route'] = {
             "en": "What can someone verify? The performance audit (2) and the promotion case file (5).",
             "id": "Apa yang bisa dicek orang lain? Audit kinerja (2) dan berkas kasus promosi (5)."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/route/doc.svg"
           },
           {
            "icon": "users",
@@ -60680,7 +60648,7 @@ window.MT_LMS['the-route'] = {
             "en": "Who is better because I was there? The navigation map (3), the inner circle (6), the leadership portfolio (9).",
             "id": "Siapa yang jadi lebih baik karena aku ada di sana? Peta navigasi (3), lingkaran dalam (6), portofolio kepemimpinan (9)."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/route/people.svg"
           },
           {
            "icon": "gear",
@@ -60690,7 +60658,7 @@ window.MT_LMS['the-route'] = {
             "en": "What keeps working without me? The visibility system (4) and the financial plan (8).",
             "id": "Apa yang tetap berjalan tanpa aku? Sistem visibilitas (4) dan rencana keuangan (8)."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/route/gear.svg"
           },
           {
            "icon": "calendar",
@@ -60700,7 +60668,7 @@ window.MT_LMS['the-route'] = {
             "en": "One capability, one relationship, one decision: all nine.",
             "id": "Satu kemampuan, satu hubungan, satu keputusan: kesembilannya."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/route/calendar.svg"
           }
          ],
          "sub": {
@@ -60942,8 +60910,8 @@ window.MT_LMS['the-route'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/m/05-summit.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/route/cover-target-lamp-people-stairs-scales.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "From task to outcome",
         "id": "Dari tugas ke hasil"
@@ -61681,7 +61649,7 @@ window.MT_LMS['the-route'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/m/05-summit.jpg",
+       "bg": "../../assets/pe/ed-lead.jpg",
        "module": {
         "en": "Module 9 · Leadership Foundations",
         "id": "Modul 9 · Fondasi Kepemimpinan"
@@ -61736,7 +61704,7 @@ window.MT_LMS['the-route'] = {
           "en": "Read like her sponsor: what would make Pak Arya and Bu Indah trust her with more?",
           "id": "Baca seperti sponsornya: apa yang akan membuat Pak Arya dan Bu Indah percaya memberinya tanggung jawab lebih besar?"
          },
-         "img": "../../assets/pe/ed-board.jpg",
+         "img": "../../assets/lms/spots/route/scene-eye-flag-pyramid.svg",
          "layout": "list",
          "items": [
           {
@@ -61786,7 +61754,7 @@ window.MT_LMS['the-route'] = {
           "en": "Then build your own Leadership Presence Portfolio, the ninth and final Career Kit item",
           "id": "Lalu susun Portofolio Kehadiran Kepemimpinanmu sendiri, isi kesembilan sekaligus terakhir Perangkat Karier"
          },
-         "img": "../../assets/m/05-summit.jpg",
+         "img": "../../assets/lms/spots/route/scene-mic-people-trophy.svg",
          "layout": "list",
          "items": [
           {
@@ -63037,7 +63005,7 @@ window.MT_LMS['the-route'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/fg-stage-horizon.jpg",
+   "hero": "../../assets/pe/ed-lead.jpg",
    "heroPos": "center 40%",
    "kit": {
     "en": "Leadership Presence Portfolio: communication audit, development contribution and leadership-mindset reflection",

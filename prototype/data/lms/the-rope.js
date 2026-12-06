@@ -49,7 +49,7 @@ window.MT_LMS['the-rope'] = {
     "en": "Round 1 · Diagnostic session (baseline), a mixed six-question session at standard difficulty; Module 9 compares every later session to it.",
     "id": "Putaran 1 · Sesi diagnostik (titik awalmu): enam pertanyaan campuran dengan tingkat kesulitan standar. Modul 9 akan membandingkan setiap sesi berikutnya dengan sesi ini."
    },
-   "hero": "../../assets/bg/rope.jpg",
+   "hero": "../../assets/bg/fg-sprint-interview.jpg",
    "heroPos": "center 34%",
    "lessons": [
     {
@@ -214,7 +214,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Capability",
             "id": "Kemampuan"
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "flame",
@@ -224,7 +224,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Motivation",
             "id": "Motivasi"
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "users",
@@ -234,7 +234,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Fit",
             "id": "Kecocokan"
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           }
          ],
          "take": {
@@ -291,7 +291,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "“I’m a hard worker.” Identical across candidates.",
            "id": "“Saya pekerja keras.” Semua kandidat bisa mengatakannya.",
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           },
           {
            "icon": "doc",
@@ -301,7 +301,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "What you did last March, with a result. Not identical.",
            "id": "Apa yang kamu lakukan Maret lalu, lengkap dengan hasilnya. Tidak ada yang sama.",
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           }
          ],
          "lead": {
@@ -319,7 +319,7 @@ window.MT_LMS['the-rope'] = {
           "en": "You are deciding too, and sharp, informed questions make you look more serious",
           "id": "Kamu juga sedang memutuskan, dan pertanyaan tajam yang didukung riset membuatmu terlihat lebih serius"
          },
-         "img": "../../assets/bg/fg-sprint-offer.jpg",
+         "img": "../../assets/lms/spots/rope/scene-question-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -576,8 +576,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 38%",
+       "img": "../../assets/bg/fg-sprint-interview.jpg",
+       "imgPos": "center 40%",
        "h": {
         "en": "The one decision behind every question",
         "id": "Satu keputusan di balik setiap pertanyaan"
@@ -1491,7 +1491,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The scoresheet lists four to seven competencies, each scored on written behavioural anchors",
           "id": "Lembar penilaian berisi empat sampai tujuh kompetensi, masing-masing dinilai dengan jangkar perilaku tertulis"
          },
-         "img": "../../assets/bg/stage-graduation.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clipboard-lamp-target.svg",
          "layout": "statement",
          "items": [
           {
@@ -1526,7 +1526,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A named place, time and task, not a general habit.",
             "id": "Tempat, waktu, dan tugas yang jelas, bukan kebiasaan umum."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "person",
@@ -1536,7 +1536,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Your own actions, said in the first person.",
             "id": "Tindakanmu sendiri, diceritakan dengan “saya”."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/rope/bust.svg"
           },
           {
            "icon": "brain",
@@ -1546,7 +1546,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Why you chose that action over the alternatives.",
             "id": "Kenapa kamu memilih tindakan itu, bukan yang lain."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/lamp.svg"
           },
           {
            "icon": "chart",
@@ -1556,7 +1556,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A result someone could check.",
             "id": "Hasil yang bisa diperiksa orang lain."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/rope/bars.svg"
           },
           {
            "icon": "eye",
@@ -1566,7 +1566,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What you would keep or change next time.",
             "id": "Apa yang akan kamu pertahankan atau ubah lain kali."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/rope/eye.svg"
           }
          ],
          "take": {
@@ -1594,7 +1594,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A number or fact that changes between interviewers.",
             "id": "Angka atau fakta yang berubah dari satu pewawancara ke yang lain."
            },
-           "img": "../../assets/bg/ep-stage-transition.jpg"
+           "img": "../../assets/lms/spots/rope/loop.svg"
           },
           {
            "icon": "hand",
@@ -1604,7 +1604,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Failures explained entirely by other people.",
             "id": "Kegagalan yang seluruhnya ditimpakan ke orang lain."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           },
           {
            "icon": "users",
@@ -1614,7 +1614,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Courtesy that switches off for the receptionist.",
             "id": "Sopan ke pewawancara, tetapi ketus ke resepsionis."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           },
           {
            "icon": "question",
@@ -1624,7 +1624,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Nothing to ask when the floor is yours.",
             "id": "Tidak bertanya apa pun saat diberi kesempatan."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/question.svg"
           },
           {
            "icon": "coin",
@@ -1634,7 +1634,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A figure with no market reference behind it.",
             "id": "Angka yang tidak didukung data gaji pasar."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/coin.svg"
           }
          ],
          "take": {
@@ -1652,7 +1652,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Interviewers compare notes after you leave; one source of truth keeps your numbers identical in every room",
           "id": "Para pewawancara mencocokkan catatan setelah kamu pulang; satu catatan fakta menjaga angkamu tetap sama di setiap ruangan"
          },
-         "img": "../../assets/pe/ed-board.jpg",
+         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "list",
          "items": [
           {
@@ -1921,8 +1921,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-book-chair-heart-signpost-lamp.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The scoresheet",
         "id": "Lembar penilaian"
@@ -2745,7 +2745,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Past experiences, read as a forecast of future behaviour.",
             "id": "Pengalaman masa lalu, dibaca sebagai petunjuk perilaku ke depan."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/clock.svg"
           },
           {
            "icon": "compass",
@@ -2755,7 +2755,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A hypothetical: what would you do if.",
             "id": "Pengandaian: apa yang akan kamu lakukan jika…"
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/compass.svg"
           },
           {
            "icon": "flame",
@@ -2765,7 +2765,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Why this role, this company, this path.",
             "id": "Kenapa posisi ini, perusahaan ini, jalur karier ini."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "person",
@@ -2775,7 +2775,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Strengths, weaknesses and how you see yourself.",
             "id": "Kekuatan, kelemahan, dan caramu memandang diri sendiri."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/bust.svg"
           },
           {
            "icon": "gear",
@@ -2785,7 +2785,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Knowledge and method, tested directly.",
             "id": "Pengetahuan dan cara kerja, diuji secara langsung."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "puzzle",
@@ -2795,7 +2795,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A problem to structure and solve aloud.",
             "id": "Masalah yang disusun dan dipecahkan sambil berpikir keras."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/puzzle.svg"
           },
           {
            "icon": "bolt",
@@ -2829,7 +2829,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "STAR+L",
            "id": "STAR+L",
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/clock.svg"
           },
           {
            "icon": "compass",
@@ -2839,7 +2839,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Principle → steps → real example",
            "id": "Prinsip → langkah → contoh nyata",
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/rope/compass.svg"
           },
           {
            "icon": "flame",
@@ -2849,7 +2849,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "REC",
            "id": "REC (Riset, Pengalaman, Kontribusi)",
-           "img": "../../assets/bg/ep-stage-permission.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "person",
@@ -2859,7 +2859,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Claim + evidence",
            "id": "Klaim + bukti",
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/bust.svg"
           },
           {
            "icon": "gear",
@@ -2869,7 +2869,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Direct answer → reasoning → example",
            "id": "Jawaban langsung → alasan → contoh",
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "puzzle",
@@ -2879,7 +2879,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Clarify → structure → analyse → answer",
            "id": "Perjelas → susun kerangka → analisis → jawab",
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/puzzle.svg"
           }
          ],
          "take": {
@@ -2901,7 +2901,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Ryan",
           "id": "Ryan"
          },
-         "img": "../../assets/bg/ch1-realization.jpg",
+         "img": "../../assets/lms/spots/rope/scene-eye-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -2926,7 +2926,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Under pressure: pause, acknowledge, give evidence, move forward; then let the silence sit",
           "id": "Saat ditekan: jeda, akui, beri bukti, lalu lanjutkan, dan biarkan hening sejenak bekerja untukmu"
          },
-         "img": "../../assets/bg/two-different-muscles.jpg",
          "layout": "flow",
          "items": [
           {
@@ -2981,7 +2980,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Personal questions are common in Indonesia: address the concern behind them without over-sharing",
           "id": "Pertanyaan pribadi lazim di Indonesia; jawab kekhawatiran di baliknya tanpa bercerita berlebihan"
          },
-         "img": "../../assets/pe/th-network.jpg",
+         "img": "../../assets/lms/spots/rope/scene-key-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -3254,8 +3253,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-book-chair-lamp-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The seven types",
         "id": "Tujuh jenis pertanyaan"
@@ -4276,7 +4275,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Psychometrics early, panels late, long and formal.",
             "id": "Psikotes di awal, panel di akhir; panjang dan formal."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/building.svg"
           },
           {
            "icon": "flag",
@@ -4286,7 +4285,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Online tests, English, values and a final panel.",
             "id": "Tes daring, bahasa Inggris, nilai-nilai AKHLAK, dan panel akhir."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "globe",
@@ -4296,7 +4295,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Case rounds and assessment centres in English.",
             "id": "Studi kasus dan assessment center dalam bahasa Inggris."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/network.svg"
           },
           {
            "icon": "rocket",
@@ -4306,7 +4305,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Fast, informal, a take-home task and a founder chat.",
             "id": "Cepat, santai, tugas yang dikerjakan di rumah, dan obrolan dengan pendiri."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/rocket.svg"
           },
           {
            "icon": "briefcase",
@@ -4316,7 +4315,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Often one or two conversations with the owner.",
             "id": "Sering hanya satu atau dua kali ngobrol dengan pemilik."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/contract.svg"
           }
          ],
          "take": {
@@ -4348,7 +4347,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Screens eligibility.",
            "id": "Menyaring kelayakan.",
-           "img": "../../assets/bg/pack.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "brain",
@@ -4358,7 +4357,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Checks consistency.",
            "id": "Memeriksa konsistensi.",
-           "img": "../../assets/bg/ep-stage-permission.jpg"
+           "img": "../../assets/lms/spots/rope/lamp.svg"
           },
           {
            "icon": "gear",
@@ -4368,7 +4367,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Tests capability.",
            "id": "Menguji kemampuan.",
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "users",
@@ -4378,7 +4377,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Tests values and commitment.",
            "id": "Menguji nilai-nilai dan komitmen.",
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/pe/ed-room.jpg"
           }
          ],
          "take": {
@@ -4406,7 +4405,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Eye contact, posture and the handshake at the door.",
             "id": "Kontak mata, postur, dan jabat tangan sejak di pintu."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           },
           {
            "icon": "video",
@@ -4416,7 +4415,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Camera at eye level, light in front, notes beside the lens.",
             "id": "Kamera sejajar mata, cahaya dari depan, catatan di dekat lensa."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/screen.svg"
           },
           {
            "icon": "laptop",
@@ -4426,7 +4425,7 @@ window.MT_LMS['the-rope'] = {
             "en": "No interviewer to read; timing and energy carry it.",
             "id": "Tidak ada pewawancara yang bisa dibaca; waktu dan energimu yang menentukan."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/rope/target.svg"
           },
           {
            "icon": "phone",
@@ -4436,7 +4435,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Voice only; stand up, smile, keep the Story Bank open.",
             "id": "Hanya suara; berdiri, tersenyum, dan buka Bank Cerita."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/phone.svg"
           },
           {
            "icon": "users",
@@ -4446,7 +4445,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Several scorers at once, each with a different question.",
             "id": "Beberapa penilai sekaligus, masing-masing dengan pertanyaannya sendiri."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           },
           {
            "icon": "chat",
@@ -4456,7 +4455,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Scored on behaviour with others, not on being loudest.",
             "id": "Dinilai dari caramu bekerja dengan orang lain, bukan dari siapa yang paling lantang."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/bg/negotiation.jpg"
           },
           {
            "icon": "smile",
@@ -4466,7 +4465,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Manners and conversation are the test, not the food.",
             "id": "Yang diuji adalah sikap dan cara mengobrol, bukan makanannya."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/heart.svg"
           },
           {
            "icon": "calendar",
@@ -4476,7 +4475,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A full day of exercises; stamina and consistency count.",
             "id": "Sehari penuh berbagai latihan; stamina dan konsistensi ikut dinilai."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           }
          ],
          "take": {
@@ -4701,8 +4700,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-compass-target-heart-building-lamp.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Typical process patterns",
         "id": "Pola proses yang lazim"
@@ -5619,7 +5618,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Each invitation names a stage, the stage names a test, and the test names the module to prepare with",
           "id": "Setiap undangan menyebut tahapnya, setiap tahap menguji sesuatu, dan setiap ujian punya modul untuk menyiapkannya"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-mail-stairs-clipboard.svg",
          "layout": "list",
          "items": [
           {
@@ -5665,7 +5664,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Step 5 is your own format map; compare it with Nadia’s plan, never copy it",
           "id": "Langkah 5 adalah peta formatmu sendiri; bandingkan dengan rencana Nadia, jangan menyalinnya"
          },
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
+         "img": "../../assets/lms/spots/rope/scene-compass-doc-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -7132,7 +7131,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Interviewers listen for behaviours that transfer; a kitchen shift holds the same situations as an internship",
           "id": "Pewawancara mencari perilaku yang bisa dibawa ke pekerjaan; satu sif di dapur menyimpan situasi yang sama dengan magang"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "statement",
          "items": [
           {
@@ -7167,7 +7166,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The first time you were trusted with something real.",
             "id": "Pertama kali kamu dipercaya memegang sesuatu yang nyata."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "bolt",
@@ -7177,7 +7176,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A disagreement, a difficult person, a clash of priorities.",
             "id": "Beda pendapat, orang yang sulit, prioritas yang bertabrakan."
            },
-           "img": "../../assets/bg/two-different-muscles.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "gear",
@@ -7187,7 +7186,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Something broken that you repaired or improved.",
             "id": "Sesuatu yang bermasalah lalu kamu perbaiki atau tingkatkan."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "key",
@@ -7197,7 +7196,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Money, keys, data or a decision handed to you.",
             "id": "Uang, kunci, data, atau keputusan yang dititipkan padamu."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/key.svg"
           },
           {
            "icon": "mountain",
@@ -7207,7 +7206,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Work beyond your level, done anyway.",
             "id": "Pekerjaan di atas levelmu yang tetap kamu selesaikan."
            },
-           "img": "../../assets/bg/mp-stage-impact.jpg"
+           "img": "../../assets/lms/spots/rope/target.svg"
           }
          ],
          "take": {
@@ -7235,7 +7234,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "“I put the sponsor tracking in one sheet.”",
            "id": "“Saya menyatukan data sponsor dalam satu lembar kerja.”",
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "x",
@@ -7245,7 +7244,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "“I was chairperson.”",
            "id": "“Saya ketua.”",
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           }
          ],
          "take": {
@@ -7273,7 +7272,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A result you can put a number on.",
             "id": "Hasil yang bisa kamu sebutkan angkanya."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/rope/trophy.svg"
           },
           {
            "icon": "users",
@@ -7283,7 +7282,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Your part in something several people built.",
             "id": "Peranmu dalam sesuatu yang dibangun bersama beberapa orang."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           },
           {
            "icon": "bolt",
@@ -7293,7 +7292,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A disagreement you worked through, not around.",
             "id": "Beda pendapat yang kamu hadapi dan selesaikan, bukan kamu hindari."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "x",
@@ -7303,7 +7302,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Something that went wrong, and what you did next.",
             "id": "Sesuatu yang gagal, dan apa yang kamu lakukan sesudahnya."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           },
           {
            "icon": "timer",
@@ -7313,7 +7312,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A deadline or a crisis, and how you held.",
             "id": "Tenggat atau krisis, dan bagaimana kamu tetap bertahan."
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/bg/two-different-muscles.jpg"
           },
           {
            "icon": "rocket",
@@ -7323,7 +7322,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Something started without being asked.",
             "id": "Sesuatu yang kamu mulai tanpa disuruh."
            },
-           "img": "../../assets/m/04-basecamp.jpg"
+           "img": "../../assets/lms/spots/rope/rocket.svg"
           },
           {
            "icon": "flag",
@@ -7333,7 +7332,7 @@ window.MT_LMS['the-rope'] = {
             "en": "People who moved because you moved them.",
             "id": "Orang-orang yang bergerak karena kamu menggerakkan mereka."
            },
-           "img": "../../assets/pe/ed-ladder.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "cap",
@@ -7343,7 +7342,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A skill picked up fast, under real conditions.",
             "id": "Keterampilan yang cepat kamu kuasai dalam situasi nyata."
            },
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/rope/school.svg"
           },
           {
            "icon": "heart",
@@ -7353,7 +7352,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A customer, member or classmate you looked after.",
             "id": "Pelanggan, anggota, atau teman yang kamu layani."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/rope/heart.svg"
           },
           {
            "icon": "shield",
@@ -7363,7 +7362,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A moment the easy option was the wrong one.",
             "id": "Saat pilihan yang mudah justru pilihan yang salah."
            },
-           "img": "../../assets/bg/portal.jpg"
+           "img": "../../assets/lms/spots/rope/shield.svg"
           }
          ],
          "take": {
@@ -7621,8 +7620,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-eye-cv-chair-lamp-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Evidence you already have",
         "id": "Bukti yang sebenarnya sudah kamu punya"
@@ -8643,7 +8642,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Two sentences of context: where, when, who.",
             "id": "Dua kalimat latar: di mana, kapan, siapa saja."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "clipboard",
@@ -8653,7 +8652,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What you were responsible for, specifically.",
             "id": "Apa yang secara khusus menjadi tanggung jawabmu."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "mountain",
@@ -8663,7 +8662,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Why it was not easy; the part that proves something.",
             "id": "Kenapa ini tidak mudah; bagian yang membuktikan sesuatu."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/rope/target.svg"
           },
           {
            "icon": "bolt",
@@ -8673,7 +8672,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What you did, and why that rather than the alternatives.",
             "id": "Apa yang kamu lakukan, dan kenapa itu yang kamu pilih."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "chart",
@@ -8683,7 +8682,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What changed, with a figure where one exists.",
             "id": "Apa yang berubah, dengan angka jika memang ada."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/rope/bars.svg"
           },
           {
            "icon": "cap",
@@ -8693,7 +8692,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A behaviour you have changed since, and where.",
             "id": "Perilaku yang kamu ubah sejak itu, dan di mana kamu menerapkannya."
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/rope/school.svg"
           }
          ],
          "em": {
@@ -8707,7 +8706,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Nearly half of every story should be what you did and why; most weak stories are 60% situation",
           "id": "Hampir separuh cerita berisi apa yang kamu lakukan dan alasannya, sedangkan cerita yang lemah biasanya 60% situasi"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-lamp-contract-doc.svg",
          "layout": "bars",
          "items": [
           {
@@ -8792,7 +8791,7 @@ window.MT_LMS['the-rope'] = {
           "en": "A task without difficulty proves nothing; answer “why wasn’t this easy?” in one sentence",
           "id": "Tugas tanpa kesulitan tidak membuktikan apa-apa; jawab “kenapa ini tidak mudah?” dalam satu kalimat"
          },
-         "img": "../../assets/m/04-basecamp.jpg",
+         "img": "../../assets/lms/spots/rope/scene-flag-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -8817,7 +8816,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Reasoning tells the interviewer whether your result was skill or luck",
           "id": "Alasan memberi tahu pewawancara apakah hasilmu berkat kemampuan atau kebetulan"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "statement",
          "items": [
           {
@@ -8852,7 +8851,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "A specific behaviour change, and where you applied it since.",
            "id": "Perubahan perilaku yang spesifik, dan di mana kamu sudah menerapkannya.",
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "x",
@@ -8862,7 +8861,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "“Saya belajar pentingnya komunikasi.”",
            "id": "“Saya belajar pentingnya komunikasi.”",
-           "img": "../../assets/bg/portal.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           }
          ],
          "take": {
@@ -9128,8 +9127,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
-       "imgPos": "50% 36%",
+       "img": "../../assets/lms/spots/rope/cover-book-chair-gear-magnifier-lamp.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The structure",
         "id": "Strukturnya"
@@ -10102,7 +10101,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Which part was yours alone?”",
             "id": "“Bagian mana yang benar-benar kamu kerjakan sendiri?”"
            },
-           "img": "../../assets/bg/two-different-muscles.jpg"
+           "img": "../../assets/lms/spots/rope/bust.svg"
           },
           {
            "icon": "brain",
@@ -10112,7 +10111,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Why that approach and not another?”",
             "id": "“Kenapa memilih cara itu, bukan cara lain?”"
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/lamp.svg"
           },
           {
            "icon": "search",
@@ -10122,7 +10121,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“What exactly did you say, send or build?”",
             "id": "“Apa persisnya yang kamu katakan, kirim, atau buat?”"
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/rope/magnifier.svg"
           },
           {
            "icon": "mountain",
@@ -10132,7 +10131,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“What made this hard for you?”",
             "id": "“Apa yang membuatnya sulit bagimu?”"
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "refresh",
@@ -10142,7 +10141,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“What would have happened without you?”",
             "id": "“Apa yang akan terjadi seandainya kamu tidak ada?”"
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/rope/loop.svg"
           },
           {
            "icon": "arrow",
@@ -10152,7 +10151,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Where have you used this since?”",
             "id": "“Di mana kamu menerapkannya sejak itu?”"
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/rope/signpost.svg"
           }
          ],
          "em": {
@@ -10166,7 +10165,7 @@ window.MT_LMS['the-rope'] = {
           "en": "A depth card is a memory check, not a script: three likely follow-ups, the facts, one line of transfer",
           "id": "Kartu kedalaman adalah cara menyegarkan ingatan, bukan naskah: tiga galian yang mungkin, faktanya, dan satu kalimat penerapan"
          },
-         "img": "../../assets/bg/pack.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clipboard-lamp-target.svg",
          "layout": "statement",
          "items": [
           {
@@ -10191,7 +10190,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Failure and integrity stories work at fresh-graduate scale: real, moderate, owned and fixed",
           "id": "Cerita kegagalan dan integritas cukup dalam skala lulusan baru: nyata, berskala sedang, diakui, dan diperbaiki"
          },
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/rope/scene-warn-bolt-loop.svg",
          "layout": "list",
          "items": [
           {
@@ -10246,7 +10245,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The same facts in every round and every company, interviewers compare notes",
           "id": "Fakta yang sama di setiap tahap dan setiap perusahaan, karena pewawancara saling mencocokkan catatan"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "list",
          "items": [
           {
@@ -10515,8 +10514,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "chat",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 42%",
+       "img": "../../assets/bg/stage-execution.jpg",
+       "imgPos": "center 40%",
        "h": {
         "en": "The probe families",
         "id": "Enam jenis galian"
@@ -11321,7 +11320,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The result and your role, for a list question or a follow-up.",
             "id": "Hasil dan peranmu, untuk pertanyaan daftar atau pertanyaan lanjutan."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "clock",
@@ -11331,7 +11330,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Full STAR+L; the version most questions get.",
             "id": "STAR+L lengkap; versi yang dipakai untuk kebanyakan pertanyaan."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/clock.svg"
           },
           {
            "icon": "layers",
@@ -11341,7 +11340,7 @@ window.MT_LMS['the-rope'] = {
             "en": "With the reasoning and the detail, for the probing interviewer.",
             "id": "Lengkap dengan alasan dan detail, untuk pewawancara yang suka menggali."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/pyramid.svg"
           }
          ],
          "em": {
@@ -11355,7 +11354,7 @@ window.MT_LMS['the-rope'] = {
           "en": "One story answers five questions; open with the part the question asks about",
           "id": "Satu cerita bisa menjawab lima pertanyaan: buka dengan bagian yang ditanyakan"
          },
-         "img": "../../assets/bg/two-different-muscles.jpg",
+         "img": "../../assets/lms/spots/rope/scene-key-mic-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -11384,7 +11383,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Prepare each story in both languages, and log who has heard which one",
           "id": "Siapkan setiap cerita dalam dua bahasa, dan catat siapa saja yang sudah mendengarnya"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-book-warn-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -11637,8 +11636,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "clock",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-clock-chair-bubble-book-bars.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Three lengths",
         "id": "Tiga versi panjang"
@@ -12441,7 +12440,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Filter each candidate first, specific, owned, a result, then read the grid for empty slots",
           "id": "Saring setiap calon cerita dulu, apakah spesifik, milikmu, dan ada hasilnya, lalu periksa kisi untuk slot yang kosong"
          },
-         "img": "../../assets/bg/map.jpg",
+         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "statement",
          "items": [
           {
@@ -12466,7 +12465,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The job description and the four values tell you which three stories will be probed hardest",
           "id": "Deskripsi pekerjaan dan empat nilai bank menunjukkan tiga cerita mana yang akan digali paling dalam"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-wsheet-eye-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -13897,7 +13896,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/ch1-realization.jpg",
+   "hero": "../../assets/pe/ed-writing.jpg",
    "heroPos": "center 30%",
    "round": {
     "en": "Round 2 · Behavioural probe session, four behavioural questions from the slots most often left weak, each with up to three probes; the debrief compares against the Round 1 baseline.",
@@ -13993,7 +13992,7 @@ window.MT_LMS['the-rope'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-board.jpg",
+       "bg": "../../assets/bg/stage-exploration.jpg",
        "module": {
         "en": "Module 3 · Decode the Role",
         "id": "Modul 3 · Membedah Posisi"
@@ -14090,7 +14089,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Can-do competencies: the capability questions.",
             "id": "Kompetensi kerja: pertanyaan soal kemampuan."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "filter",
@@ -14104,7 +14103,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Eligibility screens: HR’s first filter.",
             "id": "Syarat kelayakan: saringan pertama HR."
            },
-           "img": "../../assets/bg/pack.jpg"
+           "img": "../../assets/lms/spots/rope/funnel.svg"
           },
           {
            "icon": "users",
@@ -14118,7 +14117,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Behavioural competencies: the STAR+L questions.",
             "id": "Kompetensi perilaku: pertanyaan STAR+L."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           },
           {
            "icon": "flag",
@@ -14132,7 +14131,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Fit and values questions: the panel’s territory.",
             "id": "Pertanyaan soal kecocokan dan nilai: wilayah panel."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           }
          ],
          "take": {
@@ -14164,7 +14163,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Membantu”, “mendukung”: you assist someone who owns it.",
             "id": "“Membantu”, “mendukung”: kamu membantu orang yang memegang tanggung jawabnya."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           },
           {
            "icon": "key",
@@ -14178,7 +14177,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Mengelola”, “bertanggung jawab”: the outcome is yours.",
             "id": "“Mengelola”, “bertanggung jawab”: hasilnya ada di tanganmu."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/rope/key.svg"
           },
           {
            "icon": "rocket",
@@ -14192,7 +14191,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Memimpin”, “mengembangkan”: you move others and the number.",
             "id": "“Memimpin”, “mengembangkan”: kamu menggerakkan orang lain dan angkanya."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/rope/rocket.svg"
           }
          ],
          "lead": {
@@ -14210,7 +14209,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Listed first, repeated or marked “wajib” means weighted highest; you are estimating a scorecard of four to six",
           "id": "Disebut pertama, diulang, atau ditandai “wajib” berarti bobotnya paling besar; kamu sedang memperkirakan empat sampai enam kompetensi"
          },
-         "img": "../../assets/bg/map.jpg",
+         "img": "../../assets/lms/spots/rope/scene-scales-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -14235,7 +14234,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Your Pack keyword table is the first pass; The Pack read the posting for the CV, The Rope reads it for the questions",
           "id": "Tabel kata kunci dari The Pack adalah bahan awalnya; The Pack membaca lowongan untuk CV, The Rope membacanya untuk menebak pertanyaan"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-doc-mic-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -14500,8 +14499,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "50% 38%",
+       "img": "../../assets/lms/spots/rope/cover-eye-chair-bubble-heart-book.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Four layers of a job description",
         "id": "Empat lapis dalam sebuah lowongan"
@@ -15504,7 +15503,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-board.jpg",
+       "bg": "../../assets/bg/stage-exploration.jpg",
        "module": {
         "en": "Module 3 · Decode the Role",
         "id": "Modul 3 · Membedah Posisi"
@@ -15597,7 +15596,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Fifteen minutes: what they say they are and what they hire for.",
             "id": "Lima belas menit: bagaimana mereka menggambarkan diri, dan siapa yang mereka cari."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/network.svg"
           },
           {
            "icon": "doc",
@@ -15607,7 +15606,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Twenty minutes: priorities, numbers, the chairman’s letter.",
             "id": "Dua puluh menit: prioritas, angka, surat direksi."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           },
           {
            "icon": "bell",
@@ -15617,7 +15616,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Fifteen minutes: one recent change you can name.",
             "id": "Lima belas menit: satu perubahan terbaru yang bisa kamu sebutkan."
            },
-           "img": "../../assets/bg/ep-stage-transition.jpg"
+           "img": "../../assets/lms/spots/rope/megaphone.svg"
           },
           {
            "icon": "users",
@@ -15631,7 +15630,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Fifteen minutes: who will sit across from you, and their path.",
             "id": "Lima belas menit: siapa yang akan duduk di depanmu, dan perjalanan kariernya."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg"
           },
           {
            "icon": "phone",
@@ -15641,7 +15640,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Fifteen minutes: open the app, visit the branch, buy the thing.",
             "id": "Lima belas menit: buka aplikasinya, datangi cabangnya, coba produknya."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/rope/phone.svg"
           },
           {
            "icon": "eye",
@@ -15651,7 +15650,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Ten minutes: patterns, not single complaints.",
             "id": "Sepuluh menit: cari pola, bukan satu-dua keluhan."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/eye.svg"
           }
          ],
          "take": {
@@ -15679,7 +15678,7 @@ window.MT_LMS['the-rope'] = {
             "en": "In their words, from the report or the chairman’s letter.",
             "id": "Dengan kata-kata mereka sendiri, dari laporan atau surat direksi."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/target.svg"
           },
           {
            "icon": "bell",
@@ -15689,7 +15688,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A launch, a merger, a new leader, a regulation.",
             "id": "Peluncuran, merger, pimpinan baru, aturan baru."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/rope/megaphone.svg"
           },
           {
            "icon": "coin",
@@ -15699,7 +15698,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Who pays them, for what, and why they keep paying.",
             "id": "Siapa yang membayar mereka, untuk apa, dan kenapa terus membayar."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/rope/coin.svg"
           },
           {
            "icon": "pin",
@@ -15709,7 +15708,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Where your desk sits in that sentence.",
             "id": "Di mana posisimu berada dalam kalimat itu."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/bg/for-mentor.jpg"
           },
           {
            "icon": "heart",
@@ -15723,7 +15722,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Specific enough to be checked, true enough to be yours.",
             "id": "Cukup spesifik untuk dicek, cukup jujur untuk menjadi milikmu."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/heart.svg"
           },
           {
            "icon": "question",
@@ -15737,7 +15736,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The one that proves you read, and chose.",
             "id": "Pertanyaan yang membuktikan kamu membaca, dan memilih."
            },
-           "img": "../../assets/pe/th-mapread.jpg"
+           "img": "../../assets/lms/spots/rope/question.svg"
           }
          ],
          "take": {
@@ -15765,7 +15764,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "“Perusahaan ini adalah perusahaan terbesar…”",
            "id": "“Perusahaan ini adalah perusahaan terbesar…”",
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           },
           {
            "icon": "check",
@@ -15775,7 +15774,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "A fact from the annual report.",
            "id": "Satu fakta dari laporan tahunan.",
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           }
          ],
          "take": {
@@ -15793,7 +15792,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Indonesian sources differ by company type; check what exists before planning the blocks",
           "id": "Sumber lokal berbeda menurut jenis perusahaan; cek dulu apa yang tersedia sebelum membagi sesi"
          },
-         "img": "../../assets/bg/pack.jpg",
+         "img": "../../assets/lms/spots/rope/scene-building-flag-shield.svg",
          "layout": "list",
          "items": [
           {
@@ -16076,8 +16075,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "clock",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-clock-chair-people-building-signpost.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The ninety-minute plan",
         "id": "Rencana sembilan puluh menit"
@@ -16929,7 +16928,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-board.jpg",
+       "bg": "../../assets/bg/stage-exploration.jpg",
        "module": {
         "en": "Module 3 · Decode the Role",
         "id": "Modul 3 · Membedah Posisi"
@@ -17026,7 +17025,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Tell me about yourself.” (Lesson 4.2)",
             "id": "“Ceritakan tentang diri Anda.” (Pelajaran 4.2)"
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/mic.svg"
           },
           {
            "icon": "flame",
@@ -17040,7 +17039,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Why us, why this role, why you. (Lesson 4.3)",
             "id": "Kenapa kami, kenapa posisi ini, kenapa Anda. (Pelajaran 4.3)"
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "star",
@@ -17054,7 +17053,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One per top competency, straight off the scorecard.",
             "id": "Satu untuk setiap kompetensi teratas, langsung dari lembar penilaian."
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/rope/star.svg"
           },
           {
            "icon": "gear",
@@ -17068,7 +17067,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Knowledge the posting names as required.",
             "id": "Pengetahuan yang disebut wajib di lowongan."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "warn",
@@ -17082,7 +17081,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Your own gap from Lesson 1.1, asked out loud.",
             "id": "Keraguan tentang dirimu dari Pelajaran 1.1, ditanyakan terang-terangan."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           },
           {
            "icon": "flag",
@@ -17096,7 +17095,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Your question, and the point you still owe them.",
             "id": "Pertanyaanmu, dan poin yang belum sempat kamu sampaikan."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           }
          ],
          "take": {
@@ -17114,7 +17113,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Every competency question needs a primary story and a backup; a question with no story is a gap to mine",
           "id": "Setiap pertanyaan kompetensi butuh cerita utama dan cadangan; pertanyaan tanpa cerita adalah kekurangan yang perlu digali"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-pyramid-question-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -17143,7 +17142,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The story–competency matrix shows your workhorses, tomorrow’s ambush and the stories to leave at home",
           "id": "Matriks cerita × kompetensi memperlihatkan cerita andalanmu, jebakan besok, dan cerita yang perlu disimpan dulu"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-trophy-warn-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -17189,7 +17188,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The top five predicted questions go into the simulator once; the day-before checklist takes ten minutes",
           "id": "Lima pertanyaan prediksi teratas dilatih sekali di simulator; daftar periksa sehari sebelumnya cukup sepuluh menit"
          },
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
+         "img": "../../assets/lms/spots/rope/scene-stopwatch-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -17442,8 +17441,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
-       "imgPos": "50% 36%",
+       "img": "../../assets/lms/spots/rope/cover-target-cv-chair-bubble-book.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Predict ten to fifteen questions",
         "id": "Tebak sepuluh sampai lima belas pertanyaan"
@@ -18569,7 +18568,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-board.jpg",
+       "bg": "../../assets/bg/stage-exploration.jpg",
        "module": {
         "en": "Module 3 · Decode the Role",
         "id": "Modul 3 · Membedah Posisi"
@@ -18624,7 +18623,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Four pens on the posting; the founder’s post and the news are the company-language layer",
           "id": "Empat spidol untuk lowongannya; unggahan pendiri dan berita adalah lapis bahasa perusahaan"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-pencil-megaphone-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -18661,7 +18660,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Twelve questions in proportion, ten stories, two gaps; one to mine, one to own",
           "id": "Dua belas pertanyaan dengan proporsi yang tepat, sepuluh cerita, dua kekurangan: satu digali, satu diakui"
          },
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
+         "img": "../../assets/lms/spots/rope/scene-question-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -19946,7 +19945,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
+   "hero": "../../assets/bg/stage-exploration.jpg",
    "heroPos": "56% 22%",
    "round": {
     "en": "Round 3 · Role-specific session, six questions shaped by a decoded scorecard (the KilatPay role in the case); when the predicted-set mode accepts the learner’s own decode, it runs from that page.",
@@ -20038,7 +20037,7 @@ window.MT_LMS['the-rope'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/bg/stage-execution.jpg",
        "module": {
         "en": "Module 4 · Your Opening and Core Message",
         "id": "Modul 4 · Pembuka dan Pesan Utamamu"
@@ -20131,7 +20130,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "“Terbiasa akurat dengan volume tinggi, rekonsiliasi harian tiga cabang saat internship.”",
            "id": "“Terbiasa akurat dengan volume tinggi, rekonsiliasi harian tiga cabang saat magang.”",
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "x",
@@ -20141,7 +20140,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "“Teliti.”",
            "id": "“Teliti.”",
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           }
          ],
          "take": {
@@ -20173,7 +20172,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One or two points that answer “can you do the job?”",
             "id": "Satu atau dua poin yang menjawab “bisakah kamu mengerjakannya?”"
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "flame",
@@ -20187,7 +20186,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One point that answers “will you do it?”",
             "id": "Satu poin yang menjawab “maukah kamu mengerjakannya?”"
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "users",
@@ -20201,7 +20200,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One point that answers “will you work well here?”",
             "id": "Satu poin yang menjawab “cocokkah kamu di sini?”"
            },
-           "img": "../../assets/pe/ps-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           },
           {
            "icon": "star",
@@ -20215,7 +20214,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One thing no other candidate in the room can say.",
             "id": "Satu hal yang tidak bisa diucapkan kandidat lain di ruangan itu."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/rope/star.svg"
           }
          ],
          "take": {
@@ -20233,7 +20232,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Bridge to a key point once or twice per interview, only when it is true",
           "id": "Jembatani ke poin penting satu atau dua kali per wawancara, hanya kalau memang nyambung"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "statement",
          "items": [
           {
@@ -20258,7 +20257,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Before “ada pertanyaan?”, tick the five; a missing point goes into the close",
           "id": "Sebelum “ada pertanyaan?”, centang kelima poinnya; poin yang terlewat dibawa ke penutup"
          },
-         "img": "../../assets/bg/fg-sprint-offer.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clipboard-lamp-target.svg",
          "layout": "statement",
          "items": [
           {
@@ -20515,8 +20514,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-target-chair-book-building-gear.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Choosing your five",
         "id": "Memilih lima poinmu"
@@ -21236,7 +21235,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/bg/stage-execution.jpg",
        "module": {
         "en": "Module 4 · Your Opening and Core Message",
         "id": "Modul 4 · Pembuka dan Pesan Utamamu"
@@ -21323,7 +21322,6 @@ window.MT_LMS['the-rope'] = {
           "en": "A synthesis of Ryan’s 60 Second Sell, Van Nas’s hybrid introduction and Dalton’s framing",
           "id": "Rangkuman dari 60 Second Sell karya Ryan, perkenalan hibrida dari Van Nas, dan cara Dalton membingkai kecocokan"
          },
-         "img": "../../assets/bg/portal.jpg",
          "layout": "flow",
          "items": [
           {
@@ -21375,7 +21373,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Where you were born says nothing about the role.",
             "id": "Tempat lahirmu tidak mengatakan apa pun tentang posisinya."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "heart",
@@ -21385,7 +21383,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Warm, but not evidence; keep it for the meal.",
             "id": "Hangat, tetapi bukan bukti; simpan untuk obrolan santai."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/heart.svg"
           },
           {
            "icon": "smile",
@@ -21395,7 +21393,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Unless one is the proof point, leave it out.",
             "id": "Buang, kecuali salah satunya memang menjadi bukti."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/rope/target.svg"
           },
           {
            "icon": "calendar",
@@ -21405,7 +21403,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The CV already lists it; sixty seconds cannot.",
             "id": "CV sudah mencantumkannya; enam puluh detik tidak cukup untuk itu."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "cap",
@@ -21415,7 +21413,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Already on the form; say it only if asked.",
             "id": "Sudah ada di formulir; sebut hanya kalau ditanya."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/school.svg"
           },
           {
            "icon": "chat",
@@ -21425,7 +21423,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Adjectives claim; the opening should prove.",
             "id": "Kata sifat hanya mengklaim; pembuka seharusnya membuktikan."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           }
          ],
          "take": {
@@ -21461,7 +21459,7 @@ window.MT_LMS['the-rope'] = {
             "en": "More motivation, more stability, the same facts.",
             "id": "Lebih banyak motivasi dan kesungguhan, dengan fakta yang sama."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "gear",
@@ -21475,7 +21473,7 @@ window.MT_LMS['the-rope'] = {
             "en": "More capability; use the technical words of the work.",
             "id": "Lebih banyak kemampuan; pakai istilah kerja yang sebenarnya."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "users",
@@ -21503,7 +21501,7 @@ window.MT_LMS['the-rope'] = {
             "en": "No handover; finish cleanly inside the timer.",
             "id": "Tanpa umpan balik; selesai dengan rapi sebelum waktunya habis."
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/rope/screen.svg"
           }
          ],
          "em": {
@@ -21517,7 +21515,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Memorise the structure and the facts, not the sentences, and keep the register polite",
           "id": "Hafalkan susunan dan faktanya, bukan kalimatnya, dan jaga gaya bahasa tetap sopan"
          },
-         "img": "../../assets/pe/ed-startup.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clipboard-warn-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -21786,8 +21784,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "clock",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-clock-chair-doc-scales-book.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The structure: Present → Proof → Future",
         "id": "Susunannya: Sekarang → Bukti → Ke Depan"
@@ -22549,7 +22547,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/bg/stage-execution.jpg",
        "module": {
         "en": "Module 4 · Your Opening and Core Message",
         "id": "Modul 4 · Pembuka dan Pesan Utamamu"
@@ -22642,7 +22640,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "One or two specific, verifiable things about the company or role (Lesson 3.2).",
            "id": "Satu atau dua hal spesifik yang bisa dicek tentang perusahaan atau posisinya (Pelajaran 3.2).",
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/magnifier.svg"
           },
           {
            "icon": "link",
@@ -22652,7 +22650,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "How your background connects.",
            "id": "Bagaimana latar belakangmu terhubung.",
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/bridge.svg"
           },
           {
            "icon": "rocket",
@@ -22662,7 +22660,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "What you bring and what you want to learn there.",
            "id": "Apa yang kamu bawa dan apa yang ingin kamu pelajari di sana.",
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/rocket.svg"
           }
          ],
          "take": {
@@ -22694,7 +22692,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Lean on R: the research, said in their words.",
             "id": "Bertumpu pada R: hasil riset, disampaikan dengan kata-kata mereka."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/building.svg"
           },
           {
            "icon": "briefcase",
@@ -22708,7 +22706,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The work itself; tasks you have done and liked.",
             "id": "Pekerjaannya sendiri; tugas yang pernah kamu kerjakan dan kamu sukai."
            },
-           "img": "../../assets/bg/mp-stage-impact.jpg"
+           "img": "../../assets/lms/spots/rope/contract.svg"
           },
           {
            "icon": "person",
@@ -22722,7 +22720,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Your top three points, compact.",
             "id": "Tiga poin teratasmu, disampaikan ringkas."
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/rope/bust.svg"
           }
          ],
          "em": {
@@ -22736,7 +22734,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Practical motives are legitimate; lead with the work, mention the practical briefly if asked",
           "id": "Alasan praktis itu sah; dahulukan pekerjaannya, sebut yang praktis secara singkat kalau ditanya"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
+         "img": "../../assets/lms/spots/rope/scene-contract-coin-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -22773,7 +22771,7 @@ window.MT_LMS['the-rope'] = {
           "en": "One real differentiator, prepared, and if you applied to the competitor too, say so",
           "id": "Satu pembeda nyata yang disiapkan, dan kalau kamu juga melamar ke kompetitornya, akui saja"
          },
-         "img": "../../assets/bg/fg-sprint-arrival.jpg",
+         "img": "../../assets/lms/spots/rope/scene-star-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -23022,8 +23020,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-compass-cv-chair-bubble-scales.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The REC structure",
         "id": "Susunan REC"
@@ -23784,7 +23782,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/bg/stage-execution.jpg",
        "module": {
         "en": "Module 4 · Your Opening and Core Message",
         "id": "Modul 4 · Pembuka dan Pesan Utamamu"
@@ -23867,7 +23865,7 @@ window.MT_LMS['the-rope'] = {
           "en": "One strength, proven by a twenty-second story and linked to the heaviest scorecard line",
           "id": "Satu kekuatan, dibuktikan dengan cerita dua puluh detik dan dikaitkan dengan baris berbobot terbesar di lembar penilaian"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-trophy-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -23892,7 +23890,6 @@ window.MT_LMS['the-rope'] = {
           "en": "A weakness answer scores on the system, and survives only if the name is real",
           "id": "Jawaban kelemahan dinilai dari Sistem-nya, dan hanya bertahan kalau Nama-nya nyata"
          },
-         "img": "../../assets/bg/ep-stage-acceleration.jpg",
          "layout": "flow",
          "items": [
           {
@@ -23956,7 +23953,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Pick a weakness that is real, credible and not a core requirement; never fake, disqualifying or personal",
           "id": "Pilih kelemahan yang nyata, masuk akal, dan bukan syarat utama; jangan yang palsu, menggugurkan, atau terlalu pribadi"
          },
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/rope/scene-funnel-clipboard-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -24262,8 +24259,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-target-chair-bubble-doc-scales.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Strengths: claim, evidence, relevance",
         "id": "Kekuatan: klaim, bukti, relevansi"
@@ -25106,7 +25103,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/visibility.jpg",
+       "bg": "../../assets/bg/stage-execution.jpg",
        "module": {
         "en": "Module 4 · Your Opening and Core Message",
         "id": "Modul 4 · Pembuka dan Pesan Utamamu"
@@ -25198,7 +25195,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Record your own five in one take each, compare timings, not wordings",
           "id": "Rekam lima jawabanmu sendiri, masing-masing sekali; bandingkan waktunya, bukan kata-katanya"
          },
-         "img": "../../assets/bg/ep-stage-acceleration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-screen-key-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -26500,7 +26497,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
+   "hero": "../../assets/bg/stage-execution.jpg",
    "heroPos": "56% 22%",
    "round": {
     "en": "Round 4 · One-way video set, the five Arunika questions in order, no handover, a ninety-second cap on each, one take; the timing table is the debrief.",
@@ -26596,7 +26593,7 @@ window.MT_LMS['the-rope'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-people.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
        "module": {
         "en": "Module 5 · The HR Interview",
         "id": "Modul 5 · Wawancara HR"
@@ -26689,7 +26686,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Degree, year, licence, location: the hard requirements.",
             "id": "Gelar, tahun lulus, sertifikasi, lokasi: syarat mutlak."
            },
-           "img": "../../assets/bg/pack.jpg"
+           "img": "../../assets/lms/spots/rope/funnel.svg"
           },
           {
            "icon": "calendar",
@@ -26699,7 +26696,7 @@ window.MT_LMS['the-rope'] = {
             "en": "When you can start and where you can be placed.",
             "id": "Kapan kamu bisa mulai dan di mana kamu bisa ditempatkan."
            },
-           "img": "../../assets/bg/mp-stage-relaunch.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "flame",
@@ -26709,7 +26706,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Why here, and whether you will still be here in two years.",
             "id": "Kenapa di sini, dan apakah kamu masih di sini dua tahun lagi."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "chat",
@@ -26719,7 +26716,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Clear, polite, the right length, in both languages.",
             "id": "Jelas, sopan, panjangnya pas, dalam dua bahasa."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           },
           {
            "icon": "doc",
@@ -26729,7 +26726,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Dates, titles and numbers that match the paper.",
             "id": "Tanggal, jabatan, dan angka yang cocok dengan berkasnya."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           },
           {
            "icon": "coin",
@@ -26739,7 +26736,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A range inside the band, with a reason behind it.",
             "id": "Rentang di dalam kisaran mereka, dengan alasan di baliknya."
            },
-           "img": "../../assets/bg/hero.jpg"
+           "img": "../../assets/lms/spots/rope/coin.svg"
           },
           {
            "icon": "warn",
@@ -26749,7 +26746,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Anything that would embarrass the recruiter later.",
             "id": "Apa pun yang nantinya akan mempermalukan rekruternya."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           }
          ],
          "take": {
@@ -26777,7 +26774,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The sixty-second opening. (4.2)",
             "id": "Pembukaan enam puluh detik. (4.2)"
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/bust.svg"
           },
           {
            "icon": "flame",
@@ -26787,7 +26784,7 @@ window.MT_LMS['the-rope'] = {
             "en": "REC: research, experience, contribution. (4.3)",
             "id": "REC: riset, pengalaman, kontribusi. (4.3)"
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/bolt.svg"
           },
           {
            "icon": "search",
@@ -26797,7 +26794,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Two facts from the ninety minutes. (3.2)",
             "id": "Dua fakta dari riset sembilan puluh menit. (3.2)"
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/magnifier.svg"
           },
           {
            "icon": "scale",
@@ -26807,7 +26804,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One strength with proof; one real weakness. (4.4)",
             "id": "Satu kelebihan dengan bukti; satu kelemahan sungguhan. (4.4)"
            },
-           "img": "../../assets/bg/portal.jpg"
+           "img": "../../assets/lms/spots/rope/scales.svg"
           },
           {
            "icon": "cap",
@@ -26817,7 +26814,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A choice with a reason, linked to the role.",
             "id": "Pilihan beserta alasannya, dikaitkan dengan posisinya."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/rope/school.svg"
           },
           {
            "icon": "star",
@@ -26827,7 +26824,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A Core 10 story at headline length. (2.4)",
             "id": "Satu cerita Core 10 sepanjang judulnya saja. (2.4)"
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/rope/star.svg"
           },
           {
            "icon": "pin",
@@ -26837,7 +26834,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A decision made before the call. (5.1)",
             "id": "Keputusan yang dibuat sebelum panggilan. (5.1)"
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "link",
@@ -26847,7 +26844,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Read the terms; answer truthfully. (5.1)",
             "id": "Baca ketentuannya; jawab dengan jujur. (5.1)"
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/rope/bridge.svg"
           },
           {
            "icon": "coin",
@@ -26857,7 +26854,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A researched range, gross monthly. (5.3)",
             "id": "Rentang hasil riset, gaji kotor per bulan. (5.3)"
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/coin.svg"
           },
           {
            "icon": "calendar",
@@ -26867,7 +26864,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A date, not a story.",
             "id": "Sebuah tanggal, bukan cerita."
            },
-           "img": "../../assets/bg/journey-start.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           }
          ],
          "take": {
@@ -26885,7 +26882,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Placement and bonds are real commitments; decide before the call, then answer truthfully",
           "id": "Penempatan dan ikatan dinas adalah komitmen sungguhan; putuskan sebelum panggilan, lalu jawab dengan jujur"
          },
-         "img": "../../assets/bg/fg-sprint-offer.jpg",
+         "img": "../../assets/lms/spots/rope/scene-handshake-warn-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -26922,7 +26919,7 @@ window.MT_LMS['the-rope'] = {
           "en": "HR answers take twenty to forty-five seconds and must match your CV and your form",
           "id": "Jawaban HR cukup dua puluh sampai empat puluh lima detik dan harus cocok dengan CV dan formulirmu"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-stopwatch-eye-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -27186,8 +27183,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "check",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-clipboard-cv-coin-calendar-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "HR’s checklist",
         "id": "Daftar periksa HR"
@@ -28124,7 +28121,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-people.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
        "module": {
         "en": "Module 5 · The HR Interview",
         "id": "Modul 5 · Wawancara HR"
@@ -28207,7 +28204,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Acknowledge in one sentence, account in two, then advance; the advance is at least half the answer",
           "id": "Akui dalam satu kalimat, jelaskan dalam dua, lalu maju: bagian Maju setidaknya separuh jawaban"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "flow",
          "items": [
           {
@@ -28263,7 +28259,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Name it, show the trend, point to work that proves more.",
             "id": "Sebut angkanya, tunjukkan trennya, tunjuk pekerjaan yang membuktikan lebih."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/rope/bars.svg"
           },
           {
            "icon": "calendar",
@@ -28283,7 +28279,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What filled it, and what you can now do because of it.",
             "id": "Apa yang mengisinya, dan apa yang sekarang bisa kamu lakukan karenanya."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/rope/hourglass.svg"
           },
           {
            "icon": "briefcase",
@@ -28293,7 +28289,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The work you did instead, with the same behaviours.",
             "id": "Pekerjaan lain yang kamu lakukan, dengan perilaku yang sama."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/contract.svg"
           },
           {
            "icon": "route",
@@ -28303,7 +28299,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The decision, owned; what carried over.",
             "id": "Keputusannya, diakui sebagai milikmu; apa yang terbawa."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/rope/signpost.svg"
           },
           {
            "icon": "x",
@@ -28313,7 +28309,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The honest reason, without blame; the lesson applied.",
             "id": "Alasan yang jujur, tanpa menyalahkan; pelajaran yang diterapkan."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           },
           {
            "icon": "refresh",
@@ -28323,7 +28319,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What changed between the early applications and now.",
             "id": "Apa yang berubah antara lamaran-lamaran awal dan sekarang."
            },
-           "img": "../../assets/bg/ep-stage-transition.jpg"
+           "img": "../../assets/lms/spots/rope/loop.svg"
           }
          ],
          "take": {
@@ -28355,7 +28351,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One check against the record ends the application.",
             "id": "Satu pengecekan terhadap catatan sudah cukup untuk mengakhiri lamaranmu."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           },
           {
            "icon": "chat",
@@ -28369,7 +28365,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The more you talk, the bigger it seems.",
             "id": "Makin banyak kamu bicara, makin besar kelihatannya."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           },
           {
            "icon": "hand",
@@ -28383,7 +28379,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A lecturer, a boss, the economy: the interviewer hears a pattern.",
             "id": "Dosen, atasan, keadaan ekonomi: pewawancara mendengar sebuah pola."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           },
           {
            "icon": "warn",
@@ -28397,7 +28393,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Wait for the question; answer it when it comes.",
             "id": "Tunggu pertanyaannya; jawab saat pertanyaan itu datang."
            },
-           "img": "../../assets/bg/mp-stage-relaunch.jpg"
+           "img": "../../assets/lms/spots/rope/target.svg"
           }
          ],
          "em": {
@@ -28411,7 +28407,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Frame, never falsify: The Rope does not teach concealment",
           "id": "Bingkai faktanya, jangan pernah memalsukannya; The Rope tidak mengajarkan cara menyembunyikan fakta"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
+         "img": "../../assets/lms/spots/rope/scene-warn-shield-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -28675,8 +28671,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "shield",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-shield-chair-stopwatch-bubble-handshake.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The three-part answer",
         "id": "Jawaban tiga bagian"
@@ -29440,7 +29436,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-people.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
        "module": {
         "en": "Module 5 · The HR Interview",
         "id": "Modul 5 · Wawancara HR"
@@ -29533,7 +29529,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Published annually; the bands by role and sector.",
             "id": "Terbit setiap tahun; kisaran gaji per posisi dan sektor."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           },
           {
            "icon": "search",
@@ -29543,7 +29539,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The most direct evidence; collect ten.",
             "id": "Bukti yang paling langsung; kumpulkan sepuluh."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/magnifier.svg"
           },
           {
            "icon": "users",
@@ -29553,7 +29549,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One or two years ahead of you, asked discreetly.",
             "id": "Satu atau dua angkatan di atasmu, ditanya dengan sopan."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/pe/ed-conversations.jpg"
           },
           {
            "icon": "globe",
@@ -29563,7 +29559,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Forums and shared sheets; treat as a range, not a fact.",
             "id": "Forum dan lembar data bersama; anggap sebagai kisaran, bukan fakta."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/network.svg"
           },
           {
            "icon": "scale",
@@ -29577,7 +29573,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Nothing legitimate pays below it.",
             "id": "Tidak ada perusahaan sah yang membayar di bawahnya."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/rope/scales.svg"
           }
          ],
          "take": {
@@ -29595,7 +29591,7 @@ window.MT_LMS['the-rope'] = {
           "en": "State the range as gross monthly, and know roughly which deductions apply",
           "id": "Sebut rentangnya sebagai gaji kotor per bulan, dan ketahui kira-kira potongan apa saja yang berlaku"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/rope/scene-coin-wsheet-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -29642,7 +29638,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Berdasarkan riset saya, kisaran X sampai Y.”",
             "id": "“Berdasarkan riset saya, kisaran X sampai Y.”"
            },
-           "img": "../../assets/bg/hero.jpg"
+           "img": "../../assets/lms/spots/rope/bars.svg"
           },
           {
            "icon": "lock",
@@ -29652,7 +29648,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Saya memahami paketnya tetap; yang penting bagi saya adalah…”",
             "id": "“Saya memahami paketnya tetap; yang penting bagi saya adalah…”"
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/key.svg"
           },
           {
            "icon": "question",
@@ -29662,7 +29658,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Only once, politely, when the posting gave nothing.",
             "id": "Hanya sekali, dengan sopan, kalau lowongannya tidak memberi petunjuk apa pun."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/question.svg"
           },
           {
            "icon": "doc",
@@ -29672,7 +29668,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The real figure; the lie is found at the reference check.",
             "id": "Angka sebenarnya; kebohongan akan ketahuan saat pengecekan referensi."
            },
-           "img": "../../assets/bg/journey-start.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           }
          ],
          "take": {
@@ -29700,7 +29696,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Ask the expected date; say yours truthfully.",
             "id": "Tanyakan tanggal yang mereka harapkan; sebut tanggalmu dengan jujur."
            },
-           "img": "../../assets/bg/mp-stage-relaunch.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "map",
@@ -29710,7 +29706,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Which cities, and whether it is decided before signing.",
             "id": "Kota mana saja, dan apakah sudah diputuskan sebelum tanda tangan."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/compass.svg"
           },
           {
            "icon": "doc",
@@ -29720,7 +29716,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Permanent, fixed-term or outsourced; it changes everything later.",
             "id": "Tetap, kontrak, atau alih daya; semuanya mengubah banyak hal nanti."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/pe/ed-handshake.jpg"
           },
           {
            "icon": "clock",
@@ -29730,7 +29726,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Shifts, weekends, overtime, and how it is paid.",
             "id": "Sif, akhir pekan, lembur, dan cara pembayarannya."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/rope/clock.svg"
           },
           {
            "icon": "link",
@@ -29744,7 +29740,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Length, penalty, trigger; clarify now, negotiate after the offer.",
             "id": "Lamanya, dendanya, pemicunya; klarifikasi sekarang, negosiasikan setelah tawaran kerja."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/bridge.svg"
           }
          ],
          "em": {
@@ -29993,8 +29989,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-book-coin-calendar-target-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Research first",
         "id": "Riset dulu"
@@ -30893,7 +30889,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-people.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
        "module": {
         "en": "Module 5 · The HR Interview",
         "id": "Modul 5 · Wawancara HR"
@@ -30976,7 +30972,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The law prohibits discrimination; the questions still happen; The Rope gives practice, not legal advice",
           "id": "Hukum melarang diskriminasi, tetapi pertanyaannya tetap muncul; The Rope memberi latihan, bukan nasihat hukum"
          },
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/lms/spots/rope/scene-scales-warn-mic.svg",
          "layout": "list",
          "items": [
           {
@@ -31032,7 +31028,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Tier 1",
             "id": "Tingkat 1"
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           },
           {
            "icon": "shield",
@@ -31042,7 +31038,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Tier 2",
             "id": "Tingkat 2"
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/shield.svg"
           },
           {
            "icon": "hand",
@@ -31052,7 +31048,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Tier 3",
             "id": "Tingkat 3"
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           }
          ],
          "take": {
@@ -31080,7 +31076,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A legitimate employer never holds your documents.",
             "id": "Perusahaan yang sah tidak pernah menahan dokumenmu."
            },
-           "img": "../../assets/bg/fg-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           },
           {
            "icon": "coin",
@@ -31090,7 +31086,7 @@ window.MT_LMS['the-rope'] = {
             "en": "You are paid to work; you do not pay to start.",
             "id": "Kamu dibayar untuk bekerja, bukan membayar supaya bisa mulai."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/coin.svg"
           },
           {
            "icon": "timer",
@@ -31100,7 +31096,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A real offer survives a night’s thought.",
             "id": "Tawaran sungguhan tetap ada setelah kamu memikirkannya semalam."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/bg/two-different-muscles.jpg"
           },
           {
            "icon": "search",
@@ -31110,7 +31106,7 @@ window.MT_LMS['the-rope'] = {
             "en": "No registered name, no office, no named manager.",
             "id": "Tanpa nama badan usaha terdaftar, tanpa kantor, tanpa nama atasan."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/magnifier.svg"
           },
           {
            "icon": "pin",
@@ -31124,7 +31120,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A café or a house, with no explanation offered.",
             "id": "Kafe atau rumah, tanpa penjelasan apa pun."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           }
          ],
          "take": {
@@ -31142,7 +31138,7 @@ window.MT_LMS['the-rope'] = {
           "en": "A meal is still an interview; order simply, follow the host, phone away",
           "id": "Makan bersama tetap sebuah wawancara; pesan yang sederhana, ikuti tuan rumah, simpan ponselmu"
          },
-         "img": "../../assets/bg/two-different-muscles.jpg",
+         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "statement",
          "items": [
           {
@@ -31398,8 +31394,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "shield",
-       "img": "../../assets/bg/gauntlet/gate-07-medical.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-shield-chair-bubble-doc-building.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The legal context, briefly",
         "id": "Konteks hukumnya, singkat saja"
@@ -32145,7 +32141,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-people.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
        "module": {
         "en": "Module 5 · The HR Interview",
         "id": "Modul 5 · Wawancara HR"
@@ -32200,7 +32196,7 @@ window.MT_LMS['the-rope'] = {
           "en": "For each answer, name the check it served and whether it passed; count the sentences on the record",
           "id": "Untuk setiap jawaban, sebut pemeriksaan yang dilayaninya dan apakah lolos; hitung kalimat mana saja yang ikut tercatat"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-funnel-clipboard-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -32237,7 +32233,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Each rewrite has a target length and a Kit item behind it; the salary range has sources and a floor",
           "id": "Setiap penulisan ulang punya target durasi dan isi Perangkat Wawancara di belakangnya; rentang gajinya punya sumber dan batas bawah"
          },
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/rope/scene-pencil-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -33497,7 +33493,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
+   "hero": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
    "heroPos": "56% 22%",
    "round": {
     "en": "Round 5 · Full HR interview, twelve questions with the HR persona at phone-screen pace, including the learner’s difficult case and a salary probe; the debrief is each answer’s length against its target.",
@@ -33593,7 +33589,7 @@ window.MT_LMS['the-rope'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-room.jpg",
+       "bg": "../../assets/bg/visibility.jpg",
        "module": {
         "en": "Module 6 · The User, Technical and Case Interview",
         "id": "Modul 6 · Wawancara User, Teknis, dan Kasus"
@@ -33690,7 +33686,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A hire who needs checking on every task, every day.",
             "id": "Karyawan baru yang harus dicek di setiap tugas, setiap hari."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/eye.svg"
           },
           {
            "icon": "cap",
@@ -33704,7 +33700,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A hire who cannot pick up the work at the team’s pace.",
             "id": "Karyawan baru yang tidak bisa mengikuti pekerjaan secepat timnya."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/school.svg"
           },
           {
            "icon": "users",
@@ -33718,7 +33714,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A hire who costs the team more than they add.",
             "id": "Karyawan baru yang lebih membebani tim daripada membantunya."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/pe/th-stakeholders.jpg"
           }
          ],
          "take": {
@@ -33750,7 +33746,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Three to four on one story is normal; the third decides.",
             "id": "Tiga sampai empat galian untuk satu cerita itu biasa; galian ketiga yang menentukan."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/pyramid.svg"
           },
           {
            "icon": "chat",
@@ -33764,7 +33760,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Asked in the work’s own words; answer in them.",
             "id": "Ditanyakan dengan istilah pekerjaan itu; jawab dengan istilah yang sama."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           },
           {
            "icon": "calendar",
@@ -33778,7 +33774,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“What would you do first?” wants a plan, not a mood.",
             "id": "“Apa yang pertama kamu lakukan?” meminta rencana, bukan suasana hati."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "doc",
@@ -33792,7 +33788,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One line on the CV, opened and tested in detail.",
             "id": "Satu baris di CV, dibuka dan diuji sampai rinci."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           }
          ],
          "take": {
@@ -33820,7 +33816,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Walk me through how you would handle a typical Monday.”",
             "id": "“Coba ceritakan bagaimana kamu menjalani hari Senin yang biasa.”"
            },
-           "img": "../../assets/bg/ep-stage-permission.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "gear",
@@ -33830,7 +33826,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Do a piece of the job, here, now.",
             "id": "Kerjakan sepotong pekerjaannya, di sini, sekarang."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "cap",
@@ -33840,7 +33836,7 @@ window.MT_LMS['the-rope'] = {
             "en": "How you pick up a tool or process you have never used.",
             "id": "Caramu menguasai alat atau proses yang belum pernah kamu pakai."
            },
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/rope/school.svg"
           },
           {
            "icon": "users",
@@ -33850,7 +33846,7 @@ window.MT_LMS['the-rope'] = {
             "en": "How you work with the people you will actually sit beside.",
             "id": "Caramu bekerja dengan orang-orang yang nanti duduk di sebelahmu."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           }
          ],
          "take": {
@@ -33882,7 +33878,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“What would a good first ninety days look like?”",
             "id": "“Seperti apa sembilan puluh hari pertama yang baik?”"
            },
-           "img": "../../assets/bg/hero.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "mountain",
@@ -33896,7 +33892,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“What is the team’s biggest challenge this year?”",
             "id": "“Apa tantangan terbesar tim tahun ini?”"
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "chat",
@@ -33910,7 +33906,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“How do you give feedback, and how often?”",
             "id": "“Bagaimana Bapak/Ibu memberi masukan, dan seberapa sering?”"
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           }
          ],
          "take": {
@@ -34155,8 +34151,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
-       "imgPos": "50% 38%",
+       "img": "../../assets/lms/spots/rope/cover-people-chair-lamp-calendar-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Who the user is and what they fear",
         "id": "Siapa user itu dan apa yang ia takutkan"
@@ -34924,7 +34920,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-room.jpg",
+       "bg": "../../assets/bg/visibility.jpg",
        "module": {
         "en": "Module 6 · The User, Technical and Case Interview",
         "id": "Modul 6 · Wawancara User, Teknis, dan Kasus"
@@ -35021,7 +35017,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Reconciliation, accruals, one ratio you can defend.",
             "id": "Rekonsiliasi, akrual, satu rasio yang bisa kamu pertahankan."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/wsheet.svg"
           },
           {
            "icon": "gear",
@@ -35035,7 +35031,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One process you improved, with the before and after.",
             "id": "Satu proses yang kamu perbaiki, dengan kondisi sebelum dan sesudahnya."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "laptop",
@@ -35049,7 +35045,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A stack you actually used, and where it broke.",
             "id": "Teknologi yang benar-benar kamu pakai, dan di mana ia gagal."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/rope/screen.svg"
           },
           {
            "icon": "chart",
@@ -35063,7 +35059,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One campaign metric, and what moved it.",
             "id": "Satu metrik kampanye, dan apa yang menggerakkannya."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/bars.svg"
           }
          ],
          "lead": {
@@ -35081,7 +35077,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Four sentences: definition, why it matters, an example, a limitation; the fourth separates understanding from recitation",
           "id": "Empat kalimat: definisi, kenapa penting, contoh, keterbatasan; kalimat keempat yang membedakan paham dari hafal"
          },
-         "img": "../../assets/bg/visibility.jpg",
          "layout": "flow",
          "items": [
           {
@@ -35136,7 +35131,6 @@ window.MT_LMS['the-rope'] = {
           "en": "“I don’t know” done well takes fifteen seconds and shows how you will handle the unknown on the job",
           "id": "“Saya tidak tahu” yang disampaikan dengan baik cukup lima belas detik dan menunjukkan caramu menghadapi hal yang belum kamu tahu di tempat kerja"
          },
-         "img": "../../assets/bg/mp-stage-impact.jpg",
          "layout": "flow",
          "items": [
           {
@@ -35205,7 +35199,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Your thesis, explained to someone outside the field.",
             "id": "Skripsimu, dijelaskan kepada orang di luar bidangmu."
            },
-           "img": "../../assets/bg/fresh-graduate.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           },
           {
            "icon": "gear",
@@ -35219,7 +35213,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One choice you made, and why that one.",
             "id": "Satu pilihan yang kamu buat, dan kenapa yang itu."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "warn",
@@ -35233,7 +35227,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What the study cannot claim.",
             "id": "Apa yang tidak bisa diklaim penelitian itu."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           },
           {
            "icon": "rocket",
@@ -35247,7 +35241,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One thing a practitioner could do with it.",
             "id": "Satu hal yang bisa dilakukan praktisi dengan temuannya."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/rope/rocket.svg"
           }
          ],
          "take": {
@@ -35500,8 +35494,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-book-chair-stopwatch-scales-bars.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The technical deep-dive five",
         "id": "Lima topik pendalaman teknis"
@@ -36256,7 +36250,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-room.jpg",
+       "bg": "../../assets/bg/visibility.jpg",
        "module": {
         "en": "Module 6 · The User, Technical and Case Interview",
         "id": "Modul 6 · Wawancara User, Teknis, dan Kasus"
@@ -36353,7 +36347,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A tree the interviewer can follow before you fill it.",
             "id": "Pohon yang bisa diikuti pewawancara sebelum kamu mengisinya."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/pyramid.svg"
           },
           {
            "icon": "calc",
@@ -36367,7 +36361,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Round, auditable arithmetic without panic.",
             "id": "Hitungan bulat yang bisa diperiksa, tanpa panik."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/wsheet.svg"
           },
           {
            "icon": "bulb",
@@ -36381,7 +36375,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Knowing which branch matters and saying why.",
             "id": "Tahu cabang mana yang penting dan menyebutkan alasannya."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/rope/lamp.svg"
           },
           {
            "icon": "chat",
@@ -36395,7 +36389,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Scored continuously, from the first sentence.",
             "id": "Dinilai sepanjang waktu, sejak kalimat pertama."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           }
          ],
          "take": {
@@ -36413,7 +36407,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Five steps, said aloud: clarify, structure, analyse, answer, sanity-check; recommendation before reasons",
           "id": "Lima langkah, diucapkan: klarifikasi, struktur, analisis, jawab, uji kewajaran; rekomendasi sebelum alasan"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "flow",
          "items": [
           {
@@ -36477,7 +36470,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Scaffolds come from the case’s own words; a 4Ps on a cost problem fails",
           "id": "Rangkanya berasal dari kata-kata kasus itu sendiri; 4P untuk masalah biaya pasti gagal"
          },
-         "img": "../../assets/pe/th-network.jpg",
+         "img": "../../assets/lms/spots/rope/scene-coin-bars-compass.svg",
          "layout": "list",
          "items": [
           {
@@ -36542,7 +36535,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Logistics cost and time change by island.",
             "id": "Biaya dan waktu logistik berbeda di tiap pulau."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/rope/compass.svg"
           },
           {
            "icon": "users",
@@ -36552,7 +36545,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Small, cash-based, price-sensitive, relationship-led.",
             "id": "Kecil, mengandalkan uang tunai, peka harga, mengandalkan hubungan."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           },
           {
            "icon": "wallet",
@@ -36562,7 +36555,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Cash on delivery shapes returns and working capital.",
             "id": "Bayar di tempat memengaruhi barang kembali dan modal kerja."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/rope/wallet.svg"
           },
           {
            "icon": "calendar",
@@ -36572,7 +36565,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Demand, staffing and logistics all spike together.",
             "id": "Permintaan, kebutuhan staf, dan logistik melonjak bersamaan."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "tag",
@@ -36582,7 +36575,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The same product, priced differently across regions.",
             "id": "Produk yang sama, harganya berbeda di tiap wilayah."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/tag.svg"
           }
          ],
          "take": {
@@ -36843,8 +36836,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-target-chair-mail-bubble-shield.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "What a case tests",
         "id": "Apa yang diuji kasus"
@@ -37846,7 +37839,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-room.jpg",
+       "bg": "../../assets/bg/visibility.jpg",
        "module": {
         "en": "Module 6 · The User, Technical and Case Interview",
         "id": "Modul 6 · Wawancara User, Teknis, dan Kasus"
@@ -37939,7 +37932,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Population → segment → users → frequency → value.",
            "id": "Penduduk → segmen → pengguna → frekuensi → nilai.",
-           "img": "../../assets/bg/fg-sprint-arrival.jpg"
+           "img": "../../assets/lms/spots/rope/pyramid.svg"
           },
           {
            "icon": "steps",
@@ -37949,7 +37942,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Outlets × sales per outlet × days.",
            "id": "Gerai × penjualan per gerai × jumlah hari.",
-           "img": "../../assets/bg/hero.jpg"
+           "img": "../../assets/lms/spots/rope/stairs.svg"
           }
          ],
          "take": {
@@ -37971,7 +37964,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Break-even is fixed cost over unit margin, and say whether a percentage is of revenue or of profit",
           "id": "Titik impas adalah biaya tetap dibagi margin per unit, dan sebutkan apakah persentasenya dari pendapatan atau dari laba"
          },
-         "img": "../../assets/bg/ep-stage-transition.jpg",
+         "img": "../../assets/lms/spots/rope/scene-wsheet-mic-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -38000,7 +37993,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Read the frame, find the one message, connect it to the question; never narrate the chart",
           "id": "Baca kerangka peraganya, temukan satu pesannya, kaitkan dengan pertanyaannya; jangan pernah menceritakan isi grafiknya"
          },
-         "img": "../../assets/bg/map.jpg",
          "layout": "flow",
          "items": [
           {
@@ -38058,7 +38050,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Work in thousands and millions with one significant figure, and keep three dated anchors",
           "id": "Hitung dalam ribuan dan jutaan dengan satu angka penting, dan simpan tiga angka acuan yang bertanggal"
          },
-         "img": "../../assets/bg/journey-start.jpg",
+         "img": "../../assets/lms/spots/rope/scene-wsheet-target-bars.svg",
          "layout": "list",
          "items": [
           {
@@ -38343,8 +38335,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "chart",
-       "img": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
-       "imgPos": "50% 44%",
+       "img": "../../assets/lms/spots/rope/cover-bars-chair-people-bubble-stairs.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Market sizing: top-down and bottom-up",
         "id": "Menghitung ukuran pasar: dari atas ke bawah dan dari bawah ke atas"
@@ -39189,7 +39181,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-room.jpg",
+       "bg": "../../assets/bg/visibility.jpg",
        "module": {
         "en": "Module 6 · The User, Technical and Case Interview",
         "id": "Modul 6 · Wawancara User, Teknis, dan Kasus"
@@ -39272,7 +39264,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Find the decision first (who will do what differently), then note the format, length, deadline and data",
           "id": "Temukan keputusannya dulu (siapa yang akan bertindak berbeda), lalu catat format, panjang, tenggat, dan datanya"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-target-question-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -39309,7 +39301,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Plan the box: an hour to structure, most on analysis, the last quarter on summary and rehearsal",
           "id": "Rencanakan batas waktunya: satu jam untuk menyusun kerangka, sebagian besar untuk analisis, seperempat terakhir untuk ringkasan dan latihan"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clock-calendar-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -39346,7 +39338,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Page one carries the question, the recommendation, three reasons and the main risk; support sits behind it",
           "id": "Halaman satu memuat pertanyaan, rekomendasi, tiga alasan, dan risiko utama; pendukungnya ada di belakang"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
+         "img": "../../assets/lms/spots/rope/scene-doc-bars-flag.svg",
          "layout": "list",
          "items": [
           {
@@ -39392,7 +39384,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Ten rehearsed minutes with the recommendation first, and every line your own and explainable",
           "id": "Sepuluh menit yang sudah dilatih dengan rekomendasi di awal, dan setiap baris milikmu sendiri dan bisa dijelaskan"
          },
-         "img": "../../assets/bg/map.jpg",
+         "img": "../../assets/lms/spots/rope/scene-mic-question-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -39680,8 +39672,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-eye-calendar-bubble-scales-screen.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Reading the brief: what decision does this inform?",
         "id": "Membaca brief: keputusan apa yang dibantu pekerjaan ini?"
@@ -40575,7 +40567,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-room.jpg",
+       "bg": "../../assets/bg/visibility.jpg",
        "module": {
         "en": "Module 6 · The User, Technical and Case Interview",
         "id": "Modul 6 · Wawancara User, Teknis, dan Kasus"
@@ -40630,7 +40622,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Steps 1 and 2 come from the opening sentence alone; the exhibits stay closed until Step 3",
           "id": "Langkah 1 dan 2 dikerjakan hanya dari kalimat pembuka; peraganya tetap tertutup sampai Langkah 3"
          },
-         "img": "../../assets/bg/ep-stage-acceleration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-key-mic-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -40659,7 +40651,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Step 5 ends with your case-protocol card; Round 6 is the user interview",
           "id": "Langkah 5 ditutup dengan kartu protokol kasusmu; Putaran 6 adalah wawancara user"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/bg/stage-execution.jpg",
          "layout": "list",
          "items": [
           {
@@ -42055,7 +42047,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
+   "hero": "../../assets/bg/visibility.jpg",
    "heroPos": "56% 22%",
    "round": {
     "en": "Round 6 · User interview: four competency questions probed to three levels, two technical questions and a short case with the Hiring Manager; the debrief is the probe level at which each story ran out of detail and whether the case answer began with the recommendation.",
@@ -42151,7 +42143,7 @@ window.MT_LMS['the-rope'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope-team.jpg",
+       "bg": "../../assets/bg/negotiation.jpg",
        "module": {
         "en": "Module 7 · Group Assessments and Assessment Centres",
         "id": "Modul 7 · Diskusi Kelompok dan Assessment Center"
@@ -42248,7 +42240,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "No roles: the absence of a leader is the test.",
            "id": "Tanpa peran: ketiadaan pemimpin itulah ujiannya.",
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/bg/negotiation.jpg"
           },
           {
            "icon": "chat",
@@ -42258,7 +42250,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "A topic or a case.",
            "id": "Satu topik atau kasus.",
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           },
           {
            "icon": "clipboard",
@@ -42268,7 +42260,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Each has a brief and interests.",
            "id": "Setiap orang punya arahan dan kepentingan.",
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "scale",
@@ -42278,7 +42270,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Ranking, budget allocation.",
            "id": "Menyusun peringkat, membagi anggaran.",
-           "img": "../../assets/bg/rope-team.jpg"
+           "img": "../../assets/lms/spots/rope/scales.svg"
           }
          ],
          "take": {
@@ -42306,7 +42298,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Points that move the discussion, not just fill it.",
             "id": "Poin yang menggerakkan diskusi, bukan sekadar mengisinya."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/star.svg"
           },
           {
            "icon": "link",
@@ -42316,7 +42308,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Building on Rani’s point…”, said with the name.",
             "id": "“Melanjutkan poin Rani…”, diucapkan sambil menyebut namanya."
            },
-           "img": "../../assets/bg/ep-stage-permission.jpg"
+           "img": "../../assets/pe/ps-positioning.jpg"
           },
           {
            "icon": "scale",
@@ -42326,7 +42318,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Changing minds with a reason, not with volume.",
             "id": "Mengubah pendapat orang dengan alasan, bukan dengan suara keras."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/scales.svg"
           },
           {
            "icon": "layers",
@@ -42336,7 +42328,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Offering a frame the group can work inside.",
             "id": "Menawarkan kerangka yang bisa dipakai kelompok."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/lms/spots/rope/pyramid.svg"
           },
           {
            "icon": "timer",
@@ -42346,7 +42338,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Naming the clock and what must be done before it ends.",
             "id": "Mengingatkan waktu dan apa yang harus selesai sebelum habis."
            },
-           "img": "../../assets/bg/mp-stage-impact.jpg"
+           "img": "../../assets/lms/spots/rope/stopwatch.svg"
           },
           {
            "icon": "hand",
@@ -42356,7 +42348,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Inviting the person who has not spoken, by name.",
             "id": "Mengajak orang yang belum bicara, dengan menyebut namanya."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           },
           {
            "icon": "flag",
@@ -42366,7 +42358,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Moving the group from options to a choice.",
             "id": "Membawa kelompok dari pilihan-pilihan ke satu keputusan."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "shield",
@@ -42376,7 +42368,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Staying even when someone pushes back hard.",
             "id": "Tetap tenang saat seseorang membantah dengan keras."
            },
-           "img": "../../assets/bg/resilience.jpg"
+           "img": "../../assets/lms/spots/rope/shield.svg"
           }
          ],
          "take": {
@@ -42394,7 +42386,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Each dimension scores one to four on behavioural anchors; no evidence means a low score, not a neutral one",
           "id": "Setiap dimensi dinilai satu sampai empat dengan jangkar perilaku; tanpa bukti berarti nilai rendah, bukan netral"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/rope/scene-scales-star-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -42431,7 +42423,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Three myths lose points: talking most, needing the leader title, staying silent",
           "id": "Tiga mitos yang membuat nilaimu turun: bicara paling banyak, harus jadi pemimpin, diam saja"
          },
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/rope/scene-mic-trophy-hourglass.svg",
          "layout": "list",
          "items": [
           {
@@ -42717,8 +42709,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/bg/negotiation.jpg",
+       "imgPos": "center 40%",
        "h": {
         "en": "Formats: LGD, FGD, assigned roles, cooperative and competitive tasks",
         "id": "Format: LGD, FGD, peran yang ditentukan, tugas kerja sama dan bersaing"
@@ -43515,7 +43507,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope-team.jpg",
+       "bg": "../../assets/bg/negotiation.jpg",
        "module": {
         "en": "Module 7 · Group Assessments and Assessment Centres",
         "id": "Modul 7 · Diskusi Kelompok dan Assessment Center"
@@ -43608,7 +43600,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Opens with a structure the group can use.",
             "id": "Membuka dengan susunan yang bisa dipakai kelompok."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "search",
@@ -43618,7 +43610,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Checks the brief and the terms before the group runs.",
             "id": "Memeriksa arahan dan istilahnya sebelum kelompok melaju."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/magnifier.svg"
           },
           {
            "icon": "timer",
@@ -43628,7 +43620,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Names the clock and protects the decision.",
             "id": "Mengingatkan waktu dan menjaga agar keputusan tercapai."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/rope/stopwatch.svg"
           },
           {
            "icon": "calc",
@@ -43638,7 +43630,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Brings the number or the fact the group is missing.",
             "id": "Membawa angka atau fakta yang terlewat oleh kelompok."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/rope/wsheet.svg"
           },
           {
            "icon": "link",
@@ -43648,7 +43640,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Connects two positions into one that both can hold.",
             "id": "Menyatukan dua posisi menjadi satu yang bisa diterima keduanya."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/bridge.svg"
           },
           {
            "icon": "list",
@@ -43658,7 +43650,7 @@ window.MT_LMS['the-rope'] = {
             "en": "States what has been agreed and what is still open.",
             "id": "Menyampaikan apa yang sudah disepakati dan apa yang masih terbuka."
            },
-           "img": "../../assets/bg/rope-team.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           }
          ],
          "take": {
@@ -43690,7 +43682,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Bagaimana kalau kita bagi tiga: biaya, waktu, risiko?”",
             "id": "“Bagaimana kalau kita bagi tiga: biaya, waktu, risiko?”"
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/rope/pyramid.svg"
           },
           {
            "icon": "link",
@@ -43700,7 +43692,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Melanjutkan poin Dito tadi, kalau angkanya…”",
             "id": "“Melanjutkan poin Dito tadi, kalau angkanya…”"
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/bridge.svg"
           },
           {
            "icon": "scale",
@@ -43710,7 +43702,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Saya melihatnya sedikit berbeda, karena…”",
             "id": "“Saya melihatnya sedikit berbeda, karena…”"
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/rope/scales.svg"
           },
           {
            "icon": "hand",
@@ -43720,7 +43712,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Sari, menurut pengalaman Sari bagaimana?”",
             "id": "“Sari, menurut pengalaman Sari bagaimana?”"
            },
-           "img": "../../assets/m/04-basecamp.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           },
           {
            "icon": "timer",
@@ -43730,7 +43722,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Sisa sepuluh menit; kita perlu memutuskan dua hal.”",
             "id": "“Sisa sepuluh menit; kita perlu memutuskan dua hal.”"
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/lms/spots/rope/stopwatch.svg"
           },
           {
            "icon": "list",
@@ -43744,7 +43736,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Sejauh ini kita sepakat A dan B; yang belum, C.”",
             "id": "“Sejauh ini kita sepakat A dan B; yang belum, C.”"
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           }
          ],
          "take": {
@@ -43762,7 +43754,7 @@ window.MT_LMS['the-rope'] = {
           "en": "A split sheet feeds your summaries; quieter candidates plan three interventions",
           "id": "Catatan tiga kolom menjadi bahan rangkumanmu; kandidat yang pendiam merencanakan tiga kontribusi"
          },
-         "img": "../../assets/bg/map.jpg",
+         "img": "../../assets/lms/spots/rope/scene-table-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -43787,7 +43779,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Online, raise your hand and build by name; locally, disagree with a reason and still reach a decision",
           "id": "Saat daring, angkat tangan dan sambung poin dengan menyebut nama; dalam budaya setempat, berbeda pendapatlah dengan alasan dan pastikan keputusan tetap tercapai"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/rope/scene-people-flag-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -44064,8 +44056,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "50% 46%",
+       "img": "../../assets/lms/spots/rope/cover-people-bubble-scales-bars-building.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Six useful roles: choose one or two",
         "id": "Enam peran yang berguna: pilih satu atau dua"
@@ -44931,7 +44923,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope-team.jpg",
+       "bg": "../../assets/bg/negotiation.jpg",
        "module": {
         "en": "Module 7 · Group Assessments and Assessment Centres",
         "id": "Modul 7 · Diskusi Kelompok dan Assessment Center"
@@ -45014,7 +45006,6 @@ window.MT_LMS['the-rope'] = {
           "en": "The in-tray tests the linked items: two meetings at once, a complaint tied to a supplier email",
           "id": "Latihan in-tray menguji butir yang saling terkait: dua rapat di jam yang sama, keluhan yang terhubung dengan email pemasok"
          },
-         "img": "../../assets/bg/stage-graduation.jpg",
          "layout": "flow",
          "items": [
           {
@@ -45082,7 +45073,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Listen first, questions before proposals, a workable agreement, the same protocol for every role-play",
           "id": "Dengarkan dulu, bertanya sebelum mengusulkan, capai kesepakatan yang bisa dijalankan; protokolnya sama untuk setiap role-play"
          },
-         "img": "../../assets/bg/map.jpg",
+         "img": "../../assets/pe/ps-positioning.jpg",
          "layout": "list",
          "items": [
           {
@@ -45137,7 +45128,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Prep in thirds (structure, content, rehearsal), then answer first, one page per point",
           "id": "Persiapan dibagi tiga, yaitu susunan, isi, dan latihan, lalu jawaban di depan, satu halaman untuk satu poin"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clock-doc-question.svg",
          "layout": "list",
          "items": [
           {
@@ -45183,7 +45174,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Six to eight hours, four to six exercises, the same assessors; consistency beats one brilliant hour",
           "id": "Enam sampai delapan jam, empat sampai enam latihan, penilai yang sama; konsistensi mengalahkan satu jam yang cemerlang"
          },
-         "img": "../../assets/bg/ep-stage-transition.jpg",
+         "img": "../../assets/lms/spots/rope/scene-sun-wsheet-people.svg",
          "layout": "list",
          "items": [
           {
@@ -45473,8 +45464,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "50% 52%",
+       "img": "../../assets/lms/spots/rope/cover-book-lamp-people-mail-stopwatch.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The in-tray (e-tray) method",
         "id": "Metode in-tray (e-tray)"
@@ -46384,7 +46375,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope-team.jpg",
+       "bg": "../../assets/bg/negotiation.jpg",
        "module": {
         "en": "Module 7 · Group Assessments and Assessment Centres",
         "id": "Modul 7 · Diskusi Kelompok dan Assessment Center"
@@ -46439,7 +46430,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Tally quality events and anti-behaviours per participant; ignore who was right",
           "id": "Hitung kontribusi bermutu dan perilaku negatif tiap peserta; abaikan siapa yang benar"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-people-table-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -46476,7 +46467,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Nadia’s next three turns must fit minute twelve, and each must name a person or a number",
           "id": "Tiga giliran Nadia berikutnya harus sesuai dengan menit kedua belas, dan masing-masing menyebut nama orang atau angka"
          },
-         "img": "../../assets/bg/fg-sprint-direction.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clipboard-rocket-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -47718,7 +47709,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
+   "hero": "../../assets/bg/negotiation.jpg",
    "heroPos": "56% 22%",
    "round": {
     "en": "Round 7 · Group behaviours as evidence, six questions with the Hiring Manager on inclusion, influence, disagreement and decisions, two probes each; the debrief scores each answer on the GD scorecard as if it were a turn. The full Group Assessment Room is not yet built; practice discussions with friends use the self-score sheet.",
@@ -47814,7 +47805,7 @@ window.MT_LMS['the-rope'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/mp-stage-impact.jpg",
+       "bg": "../../assets/pe/ed-board.jpg",
        "module": {
         "en": "Module 8 · The Final and Panel Interview",
         "id": "Modul 8 · Wawancara Final dan Panel"
@@ -47911,7 +47902,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Runs the room; scores fit and judgement.",
             "id": "Memimpin ruangan; menilai kecocokan dan pertimbangan."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "gear",
@@ -47925,7 +47916,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Scores depth; asks the second and third follow-up.",
             "id": "Menilai kedalaman; mengajukan galian kedua dan ketiga."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "clipboard",
@@ -47939,7 +47930,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Scores consistency, values and eligibility against the file.",
             "id": "Menilai konsistensi, nilai, dan kelayakan dibandingkan dengan berkas."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "eye",
@@ -47953,7 +47944,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Scores behaviour; says little, misses nothing.",
             "id": "Menilai perilaku; jarang bicara, tidak ada yang terlewat."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/rope/eye.svg"
           }
          ],
          "take": {
@@ -47971,7 +47962,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Start with the asker, include the others, return to the asker, one glance for the observer",
           "id": "Mulai dari penanya, libatkan yang lain, kembali ke penanya, dan sisakan satu tatapan untuk pengamat"
          },
-         "img": "../../assets/bg/mp-stage-relaunch.jpg",
          "layout": "flow",
          "items": [
           {
@@ -48017,7 +48007,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Seniors think in years; answer in forty to sixty seconds with a headline and a trajectory",
           "id": "Pewawancara senior berpikir dalam hitungan tahun; jawab dalam empat puluh sampai enam puluh detik, dengan inti dan arah perjalananmu"
          },
-         "img": "../../assets/bg/journey-start.jpg",
+         "img": "../../assets/lms/spots/rope/scene-calendar-flag-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -48054,7 +48044,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Answer the question, not the faces; never side with one panellist against another",
           "id": "Jawab pertanyaannya, bukan raut wajahnya; jangan pernah memihak satu anggota panel melawan yang lain"
          },
-         "img": "../../assets/bg/visibility.jpg",
+         "img": "../../assets/lms/spots/rope/scene-eye-question-warn.svg",
          "layout": "list",
          "items": [
           {
@@ -48340,8 +48330,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
-       "imgPos": "50% 38%",
+       "img": "../../assets/lms/spots/rope/cover-people-cv-lamp-bubble-heart.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Panel roles: chair, technical, HR, observer",
         "id": "Peran di panel: ketua, teknis, HR, pengamat"
@@ -49073,7 +49063,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/mp-stage-impact.jpg",
+       "bg": "../../assets/pe/ed-board.jpg",
        "module": {
         "en": "Module 8 · The Final and Panel Interview",
         "id": "Modul 8 · Wawancara Final dan Panel"
@@ -49156,7 +49146,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Each stated value needs one story where you paid something for it; name the value last",
           "id": "Setiap nilai perusahaan butuh satu cerita saat kamu membayar harga untuknya; sebut nama nilainya di akhir"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-heart-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -49181,7 +49171,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Potential questions want a capability arc and humble, researched suggestions, not a title",
           "id": "Pertanyaan potensi butuh alur kemampuan dan usulan yang rendah hati serta berbekal riset, bukan jabatan"
          },
-         "img": "../../assets/bg/journey-start.jpg",
+         "img": "../../assets/lms/spots/rope/scene-signpost-lamp-clipboard.svg",
          "layout": "list",
          "items": [
           {
@@ -49218,7 +49208,6 @@ window.MT_LMS['the-rope'] = {
           "en": "One trend, its implication for them, your view, and leadership shown without a title",
           "id": "Satu tren, dampaknya bagi mereka, pandanganmu, dan kepemimpinan yang ditunjukkan tanpa jabatan"
          },
-         "img": "../../assets/bg/portal.jpg",
          "layout": "flow",
          "items": [
           {
@@ -49268,7 +49257,6 @@ window.MT_LMS['the-rope'] = {
           "en": "When challenged, ask which part was unconvincing; defence escalates, collapse disqualifies, curiosity converts",
           "id": "Saat dibantah, tanyakan bagian mana yang kurang meyakinkan; membela diri memperkeruh suasana, menyerah menggugurkanmu, rasa ingin tahu mengubah keadaan"
          },
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
          "layout": "flow",
          "items": [
           {
@@ -49582,8 +49570,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/rope/cover-compass-bubble-stairs-heart-book.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Values questions: one story per stated value",
         "id": "Pertanyaan nilai: satu cerita untuk setiap nilai"
@@ -50368,7 +50356,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/mp-stage-impact.jpg",
+       "bg": "../../assets/pe/ed-board.jpg",
        "module": {
         "en": "Module 8 · The Final and Panel Interview",
         "id": "Modul 8 · Wawancara Final dan Panel"
@@ -50451,7 +50439,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Your questions are the last scored answer: one sentence, then silence",
           "id": "Pertanyaanmu adalah jawaban terakhir yang dinilai: satu kalimat, lalu diam"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-mic-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -50486,7 +50474,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Process, what successful candidates share, training.",
            "id": "Proses, kesamaan kandidat yang berhasil, pelatihan.",
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "gear",
@@ -50496,7 +50484,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "First ninety days, the team’s challenge, how performance is measured, how feedback is given.",
            "id": "Sembilan puluh hari pertama, tantangan tim, cara kinerja diukur, cara umpan balik diberikan.",
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "users",
@@ -50506,7 +50494,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "A typical week, what surprised them.",
            "id": "Minggu kerja yang biasa, hal yang mengejutkan mereka.",
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           },
           {
            "icon": "flag",
@@ -50516,7 +50504,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "The priority for two to three years and how this role serves it; what distinguishes people who grow fast.",
            "id": "Prioritas dua sampai tiga tahun dan peran posisi ini di dalamnya; hal yang membedakan orang yang cepat berkembang.",
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           }
          ],
          "take": {
@@ -50534,7 +50522,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Ask the objection question near the end; it surfaces the concern before the debrief does",
           "id": "Ajukan pertanyaan keberatan menjelang akhir, supaya kekhawatirannya muncul sebelum rapat evaluasi"
          },
-         "img": "../../assets/bg/mp-stage-reckoning.jpg",
+         "img": "../../assets/lms/spots/rope/scene-question-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -50559,7 +50547,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Prepare three to five, ask two, and never ask what the website answers",
           "id": "Siapkan tiga sampai lima, ajukan dua, dan jangan pernah menanyakan hal yang sudah dijawab situs web"
          },
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/rope/scene-network-coin-question.svg",
          "layout": "list",
          "items": [
           {
@@ -50853,8 +50841,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "chat",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/bg/fg-sprint-interview.jpg",
+       "imgPos": "center 40%",
        "h": {
         "en": "Why your questions are scored",
         "id": "Mengapa pertanyaanmu ikut dinilai"
@@ -51609,7 +51597,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/mp-stage-impact.jpg",
+       "bg": "../../assets/pe/ed-board.jpg",
        "module": {
         "en": "Module 8 · The Final and Panel Interview",
         "id": "Modul 8 · Wawancara Final dan Panel"
@@ -51692,7 +51680,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Close in under ninety seconds: thanks, one sentence of fit, clear interest, the next step",
           "id": "Tutup dalam waktu kurang dari sembilan puluh detik: terima kasih, satu kalimat kecocokan, minat yang jelas, langkah berikutnya"
          },
-         "img": "../../assets/bg/fg-sprint-direction.jpg",
          "layout": "flow",
          "items": [
           {
@@ -51792,7 +51779,7 @@ window.MT_LMS['the-rope'] = {
           "en": "A short thank-you within a day, with one specific point: signal, not flattery",
           "id": "Pesan terima kasih singkat dalam sehari, dengan satu poin spesifik: sinyal, bukan sanjungan"
          },
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/rope/scene-mail-clipboard-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -51829,7 +51816,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Timeline plus three working days earns one polite follow-up: one, not three",
           "id": "Tenggat ditambah tiga hari kerja memberimu hak satu tindak lanjut yang sopan: satu, bukan tiga"
          },
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/lms/spots/rope/scene-calendar-loop-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -52117,8 +52104,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "chat",
-       "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
-       "imgPos": "50% 42%",
+       "img": "../../assets/lms/spots/rope/cover-bubble-chair-clock-lamp-doc.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The respectful close, in the local register",
         "id": "Penutup yang sopan, dalam gaya bahasa setempat"
@@ -52862,7 +52849,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/mp-stage-impact.jpg",
+       "bg": "../../assets/pe/ed-board.jpg",
        "module": {
         "en": "Module 8 · The Final and Panel Interview",
         "id": "Modul 8 · Wawancara Final dan Panel"
@@ -52917,7 +52904,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Each panellist’s role, background and public statement predict their concern",
           "id": "Jabatan, latar belakang, dan pernyataan publik tiap anggota panel menunjukkan kekhawatiran mereka"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-eye-target-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -52954,7 +52941,7 @@ window.MT_LMS['the-rope'] = {
           "en": "One sixty-second story per concern, one question per seat, the close and thank-you as text",
           "id": "Satu cerita enam puluh detik untuk tiap kekhawatiran, satu pertanyaan untuk tiap kursi, penutup dan pesan terima kasih ditulis lengkap"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/rope/scene-book-question-handshake.svg",
          "layout": "list",
          "items": [
           {
@@ -54195,7 +54182,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
+   "hero": "../../assets/pe/ed-board.jpg",
    "heroPos": "center 30%",
    "round": {
     "en": "Round 8 · The senior seat, eight prompts with the Executive persona from the short introduction to “ada pertanyaan?” and the close, one probe each; the debrief is each answer’s length against the sixty-second target, the curious counter on the challenge, and the four beats of the close. The blueprint’s three-persona panel mode is not yet built.",
@@ -54291,7 +54278,7 @@ window.MT_LMS['the-rope'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope.jpg",
+       "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
        "module": {
         "en": "Module 9 · The Simulation Lab",
         "id": "Modul 9 · Laboratorium Simulasi"
@@ -54374,7 +54361,6 @@ window.MT_LMS['the-rope'] = {
           "en": "One target, one question set, timed answers, feedback, one change, repeat; then stop at three to five",
           "id": "Satu target, satu set pertanyaan, jawaban berwaktu, umpan balik, satu perubahan, ulangi; lalu berhenti di tiga sampai lima"
          },
-         "img": "../../assets/bg/ep-stage-transition.jpg",
          "layout": "flow",
          "items": [
           {
@@ -54456,7 +54442,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Spacing beats cramming: one, three and seven days, then again before the interview",
           "id": "Latihan berjarak mengalahkan kebut semalam: satu, tiga, dan tujuh hari, lalu sekali lagi sebelum wawancara"
          },
-         "img": "../../assets/m/04-basecamp.jpg",
+         "img": "../../assets/bg/fg-sprint-interview.jpg",
          "layout": "list",
          "items": [
           {
@@ -54493,7 +54479,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Climb five realism levels; move up when your scores stabilise, not when you feel ready",
           "id": "Naiki lima tingkat realisme: naik saat nilaimu stabil, bukan saat kamu merasa siap"
          },
-         "img": "../../assets/bg/ep-stage-acceleration.jpg",
          "layout": "flow",
          "items": [
           {
@@ -54587,7 +54572,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Your five points, story facts and numbers, company facts, your salary range, your questions.",
            "id": "Lima poinmu, fakta dan angka cerita, fakta perusahaan, rentang gajimu, pertanyaanmu.",
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "x",
@@ -54597,7 +54582,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Sentences. Structure and facts survive probing; scripts do not.",
            "id": "Kalimat. Struktur dan fakta bertahan saat digali; naskah tidak.",
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           }
          ],
          "lead": {
@@ -54854,8 +54839,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "target",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/rope/cover-target-people-bubble-bars-building.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The practice loop",
         "id": "Putaran latihan"
@@ -55727,7 +55712,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope.jpg",
+       "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
        "module": {
         "en": "Module 9 · The Simulation Lab",
         "id": "Modul 9 · Laboratorium Simulasi"
@@ -55810,7 +55795,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The simulator measures structure, language, numbers and pace from the transcript, not your face or your ideas",
           "id": "Simulator mengukur struktur, bahasa, angka, dan tempo dari transkrip, bukan wajahmu atau gagasanmu"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-warn-bars-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -55847,7 +55832,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Read the debrief evidence first, number last",
           "id": "Baca evaluasi mulai dari buktinya, angkanya paling akhir"
          },
-         "img": "../../assets/bg/map.jpg",
          "layout": "flow",
          "items": [
           {
@@ -55915,7 +55899,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Fix the lowest dimension with the biggest gap; one fix, then redo the same question immediately",
           "id": "Perbaiki dimensi terendah dengan celah terbesar; satu perbaikan, lalu langsung ulangi pertanyaan yang sama"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/rope/scene-target-loop-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -55952,7 +55936,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Trends over three or more sessions beat single scores, and note where the rules misread you",
           "id": "Tren dari tiga sesi atau lebih lebih bisa dipercaya daripada satu nilai, dan catat saat aturannya salah membaca"
          },
-         "img": "../../assets/pe/ps-positioning.jpg",
+         "img": "../../assets/lms/spots/rope/scene-bars-warn-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -56224,8 +56208,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "gear",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/rope/cover-gear-chair-people-bubble-scales.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "What the simulator measures, and what it does not",
         "id": "Apa yang diukur simulator, dan apa yang tidak"
@@ -57022,7 +57006,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope.jpg",
+       "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
        "module": {
         "en": "Module 9 · The Simulation Lab",
         "id": "Modul 9 · Laboratorium Simulasi"
@@ -57105,7 +57089,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Three roles, twenty-minute rounds, rotate; two people works too",
           "id": "Tiga peran, babak dua puluh menit, bergiliran; berdua pun bisa"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/rope/scene-people-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -57130,7 +57114,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The peer scorecard uses the same anchors, filled during the round with quotes and timestamps",
           "id": "Lembar penilaian teman memakai jangkar yang sama, diisi selama babak dengan kutipan dan menit"
          },
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clock-pencil-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -57167,7 +57151,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Feedback is one strength and one fix in their words, then a five-minute retry",
           "id": "Masukan berisi satu kekuatan dan satu perbaikan dari kata-katanya sendiri, lalu ulangi lima menit"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/rope/scene-bust-contract-magnifier.svg",
          "layout": "list",
          "items": [
           {
@@ -57213,7 +57197,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Group discussions need a group: four or five friends, a brief, the scorecard, one observer",
           "id": "Diskusi kelompok butuh kelompok: empat atau lima teman, satu kasus, lembar penilaian, satu pengamat"
          },
-         "img": "../../assets/bg/alumni.jpg",
+         "img": "../../assets/lms/spots/rope/scene-key-doc-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -57493,8 +57477,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
-       "imgPos": "50% 50%",
+       "img": "../../assets/lms/spots/rope/cover-people-chair-target-bubble-stairs.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Partner practice: three roles, twenty minutes, rotate",
         "id": "Latihan berpasangan: tiga peran, dua puluh menit, bergiliran"
@@ -58302,7 +58286,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope.jpg",
+       "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
        "module": {
         "en": "Module 9 · The Simulation Lab",
         "id": "Modul 9 · Laboratorium Simulasi"
@@ -58385,7 +58369,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Aim for 120–160 words a minute, pause before key points, reduce fillers without eliminating them",
           "id": "Bidik 120–160 kata per menit, beri jeda sebelum poin penting, kurangi kata pengisi tanpa menghapusnya"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-stopwatch-hourglass-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -58436,7 +58420,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Upright and relaxed; the chair is not a sofa.",
             "id": "Tegak dan santai; kursi bukan sofa."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/bust.svg"
           },
           {
            "icon": "eye",
@@ -58450,7 +58434,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Natural; on video, the lens for the key points.",
             "id": "Wajar; saat video, ke lensa untuk poin penting."
            },
-           "img": "../../assets/pe/ps-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/eye.svg"
           },
           {
            "icon": "hand",
@@ -58464,7 +58448,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Visible and mostly still.",
             "id": "Terlihat dan lebih banyak diam."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           },
           {
            "icon": "smile",
@@ -58478,7 +58462,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Genuine, by name where you can.",
             "id": "Tulus, sebut namanya kalau bisa."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/heart.svg"
           },
           {
            "icon": "briefcase",
@@ -58492,7 +58476,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One level above the daily norm; formal for banks and state enterprises.",
             "id": "Satu tingkat di atas kebiasaan sehari-hari; formal untuk bank dan BUMN."
            },
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/rope/contract.svg"
           }
          ],
          "take": {
@@ -58524,7 +58508,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Stack the laptop; look across, not down.",
             "id": "Ganjal laptopnya; pandangan lurus, bukan menunduk."
            },
-           "img": "../../assets/pe/ps-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/screen.svg"
           },
           {
            "icon": "sun",
@@ -58534,7 +58518,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A window or lamp in front of you, never behind.",
             "id": "Jendela atau lampu di depanmu, jangan di belakang."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/rope/sun.svg"
           },
           {
            "icon": "grid",
@@ -58544,7 +58528,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A wall or a tidy shelf; no bed, no traffic.",
             "id": "Dinding atau rak yang rapi; tanpa kasur, tanpa orang lalu-lalang."
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/rope/wsheet.svg"
           },
           {
            "icon": "link",
@@ -58558,7 +58542,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A test call, and a phone hotspot as the backup.",
             "id": "Panggilan uji coba, dan hotspot ponsel sebagai cadangan."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/bridge.svg"
           },
           {
            "icon": "mic",
@@ -58568,7 +58552,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Clearer sound both ways; no echo.",
             "id": "Suara lebih jernih di kedua arah; tanpa gema."
            },
-           "img": "../../assets/bg/two-different-muscles.jpg"
+           "img": "../../assets/lms/spots/rope/mic.svg"
           },
           {
            "icon": "pin",
@@ -58578,7 +58562,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Five words per story, taped beside the camera.",
             "id": "Lima kata per cerita, ditempel di samping kamera."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "x",
@@ -58588,7 +58572,7 @@ window.MT_LMS['the-rope'] = {
             "en": "No notifications, no fan noise from a busy browser.",
             "id": "Tanpa notifikasi, tanpa bunyi kipas dari peramban yang berat."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           },
           {
            "icon": "phone",
@@ -58598,7 +58582,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Silent, face down, out of reach.",
             "id": "Senyap, ditelungkupkan, di luar jangkauan."
            },
-           "img": "../../assets/bg/portal.jpg"
+           "img": "../../assets/lms/spots/rope/phone.svg"
           }
          ],
          "take": {
@@ -58620,7 +58604,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Nerves are normal and less visible than you think; realistic practice is the most reliable remedy",
           "id": "Rasa gugup itu wajar dan tidak setampak yang kamu kira; latihan yang realistis adalah obat paling andal"
          },
-         "img": "../../assets/bg/map.jpg",
+         "img": "../../assets/lms/spots/rope/scene-heart-clipboard-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -58900,8 +58884,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "chat",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 38%",
+       "img": "../../assets/lms/spots/rope/cover-bubble-chair-calendar-target-scales.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Voice: pace, pauses, fillers, volume",
         "id": "Suara: tempo, jeda, kata pengisi, volume"
@@ -59725,7 +59709,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope.jpg",
+       "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
        "module": {
         "en": "Module 9 · The Simulation Lab",
         "id": "Modul 9 · Laboratorium Simulasi"
@@ -59808,7 +59792,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Days 10–8: decode the posting, run the research sprint, predict twelve questions, take a baseline",
           "id": "Hari 10–8: bedah lowongan, jalankan sprint riset, prediksi dua belas pertanyaan, ambil titik awal"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/rope/scene-calendar-bars-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -59837,7 +59821,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Days 7–3: refresh stories and opening, then rehearse the exact format at realism level 3–4",
           "id": "Hari 7–3: segarkan cerita dan pembuka, lalu latih format yang persis sama di tingkat realisme 3–4"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/rope/scene-book-screen-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -59874,7 +59858,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Day 2 is human; day 1 is light; sleep is preparation, anxiety rehearsal is not",
           "id": "Hari 2 bersama manusia; hari 1 ringan; tidur itu persiapan, mengulang-ulang kecemasan bukan"
          },
-         "img": "../../assets/bg/fg-sprint-offer.jpg",
+         "img": "../../assets/bg/two-different-muscles.jpg",
          "layout": "list",
          "items": [
           {
@@ -59911,7 +59895,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Arrive early, be courteous from the security desk on, and debrief within an hour",
           "id": "Datang lebih awal, sopan sejak meja satpam, dan evaluasi dalam satu jam"
          },
-         "img": "../../assets/bg/mp-stage-reckoning.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clock-heart-phone.svg",
          "layout": "list",
          "items": [
           {
@@ -60209,8 +60193,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "clock",
-       "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/rope/cover-clock-chair-coin-calendar-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The sprint plan, day by day",
         "id": "Rencana sprint, hari demi hari"
@@ -61004,7 +60988,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/rope.jpg",
+       "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
        "module": {
         "en": "Module 9 · The Simulation Lab",
         "id": "Modul 9 · Laboratorium Simulasi"
@@ -61059,7 +61043,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Run the capstone in process order over several days, guidance off, camera on",
           "id": "Jalankan proyek akhir sesuai urutan proses dalam beberapa hari, panduan mati, kamera menyala"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/rope/scene-screen-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -61084,7 +61068,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The simulation record and the improvement log are the Kit item; you check the criteria yourself",
           "id": "Catatan simulasi dan catatan perbaikan adalah isi Perangkat Wawancara; kriterianya kamu periksa sendiri"
          },
-         "img": "../../assets/bg/pack.jpg",
+         "img": "../../assets/lms/spots/rope/scene-table-pencil-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -62386,7 +62370,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/m/02-prep.jpg",
+   "hero": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
    "heroPos": "center 40%",
    "round": {
     "en": "Round 9 · The capstone’s final mixed session: eight questions across types with the Executive persona, two probes each, camera on, Live Guidance off, once with no redo; the debrief is every dimension against the “meets” band and the record from baseline to final. The blueprint’s stress persona and random order are not yet built.",
@@ -62482,7 +62466,7 @@ window.MT_LMS['the-rope'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-handshake.jpg",
+       "bg": "../../assets/bg/stage-graduation.jpg",
        "module": {
         "en": "Module 10 · Offer Evaluation and Negotiation",
         "id": "Modul 10 · Menilai Tawaran dan Bernegosiasi"
@@ -62575,7 +62559,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The base; the figure most other lines are computed from.",
             "id": "Gaji pokok; angka dasar untuk menghitung sebagian besar baris lain."
            },
-           "img": "../../assets/bg/journey-start.jpg"
+           "img": "../../assets/lms/spots/rope/coin.svg"
           },
           {
            "icon": "lock",
@@ -62585,7 +62569,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Fixed allowances paid every month regardless of attendance.",
             "id": "Tunjangan tetap yang dibayar tiap bulan tanpa melihat kehadiran."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/key.svg"
           },
           {
            "icon": "refresh",
@@ -62595,7 +62579,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Variable allowances: transport, meals, attendance.",
             "id": "Tunjangan tidak tetap: transport, makan, kehadiran."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/rope/loop.svg"
           },
           {
            "icon": "calendar",
@@ -62605,7 +62589,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Paid once a year before the holiday; prorated in year one.",
             "id": "Dibayar setahun sekali sebelum hari raya; proporsional di tahun pertama."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "star",
@@ -62615,7 +62599,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Performance or company bonus; treat as uncertain.",
             "id": "Bonus kinerja atau bonus perusahaan; anggap belum pasti."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/rope/star.svg"
           },
           {
            "icon": "shield",
@@ -62629,7 +62613,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Statutory contributions, split between you and the employer.",
             "id": "Iuran wajib, dibagi antara kamu dan perusahaan."
            },
-           "img": "../../assets/bg/ep-stage-transition.jpg"
+           "img": "../../assets/lms/spots/rope/shield.svg"
           },
           {
            "icon": "heart",
@@ -62639,7 +62623,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Extra cover, if offered; note who it covers.",
             "id": "Perlindungan tambahan, kalau ada; catat siapa saja yang ditanggung."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/rope/heart.svg"
           },
           {
            "icon": "calc",
@@ -62649,7 +62633,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Income tax withheld by the employer; verify the current rules.",
             "id": "Pajak penghasilan yang dipotong perusahaan; periksa aturan terkini."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/rope/wsheet.svg"
           },
           {
            "icon": "list",
@@ -62659,7 +62643,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Housing, loans, a device, a bond: read each line.",
             "id": "Tempat tinggal, pinjaman, perangkat, ikatan dinas: baca setiap barisnya."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           }
          ],
          "take": {
@@ -62677,7 +62661,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Take-home is gross minus statutory contributions, tax and deductions, and always an estimate",
           "id": "Take-home adalah gaji kotor dikurangi iuran wajib, pajak, dan potongan, dan selalu berupa perkiraan"
          },
-         "img": "../../assets/bg/compass.jpg",
+         "img": "../../assets/lms/spots/rope/scene-wsheet-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -62702,7 +62686,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Compare offers on annual value, not the headline",
           "id": "Bandingkan tawaran dengan nilai tahunan, bukan angka utamanya"
          },
-         "img": "../../assets/bg/pack.jpg",
+         "img": "../../assets/lms/spots/rope/scene-scales-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -62737,7 +62721,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What you will be able to do in a year that you cannot now.",
             "id": "Apa yang bisa kamu lakukan setahun lagi tapi belum bisa sekarang."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/rope/school.svg"
           },
           {
            "icon": "map",
@@ -62747,7 +62731,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The same salary buys different lives in different cities.",
             "id": "Gaji yang sama berarti hidup yang berbeda di kota yang berbeda."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/compass.svg"
           },
           {
            "icon": "clock",
@@ -62757,7 +62741,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Shifts, weekends, overtime, and whether it is paid.",
             "id": "Sif, akhir pekan, lembur, dan apakah lemburnya dibayar."
            },
-           "img": "../../assets/bg/mp-stage-relaunch.jpg"
+           "img": "../../assets/lms/spots/rope/clock.svg"
           },
           {
            "icon": "shield",
@@ -62767,7 +62751,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Permanent, fixed-term or outsourced; and what ends it.",
             "id": "Tetap, kontrak, atau alih daya; dan apa yang bisa mengakhirinya."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/bg/fg-sprint-offer.jpg"
           },
           {
            "icon": "route",
@@ -62777,7 +62761,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Where people in this role are two years later.",
             "id": "Di mana orang di posisi ini dua tahun kemudian."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/rope/signpost.svg"
           },
           {
            "icon": "users",
@@ -62787,7 +62771,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The manager and peers you actually met; trust the data.",
             "id": "Atasan dan rekan yang benar-benar kamu temui; percayai yang kamu lihat."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/pe/th-stakeholders.jpg"
           }
          ],
          "take": {
@@ -63044,8 +63028,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/rope/cover-book-coin-wallet-mail-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Components of a typical package",
         "id": "Komponen paket yang umum"
@@ -63878,7 +63862,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-handshake.jpg",
+       "bg": "../../assets/bg/stage-graduation.jpg",
        "module": {
         "en": "Module 10 · Offer Evaluation and Negotiation",
         "id": "Modul 10 · Menilai Tawaran dan Bernegosiasi"
@@ -63971,7 +63955,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "For temporary or time-bound work, with a maximum total duration and compensation money at its end.",
            "id": "Untuk pekerjaan yang sementara atau terikat waktu, dengan durasi total maksimum dan uang kompensasi di akhirnya.",
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "lock",
@@ -63981,7 +63965,7 @@ window.MT_LMS['the-rope'] = {
            },
            "en": "Open-ended.",
            "id": "Tidak berbatas waktu.",
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/rope/key.svg"
           }
          ],
          "take": {
@@ -63999,7 +63983,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Probation exists only in a PKWTT, three months at most; in a PKWT it is a red flag",
           "id": "Masa percobaan hanya ada di PKWTT, paling lama tiga bulan; di PKWT, itu tanda bahaya"
          },
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/bg/early-professional.jpg",
          "layout": "list",
          "items": [
           {
@@ -64046,7 +64030,7 @@ window.MT_LMS['the-rope'] = {
             "en": "How many years you are bound for.",
             "id": "Berapa tahun kamu terikat."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/rope/calendar.svg"
           },
           {
            "icon": "coin",
@@ -64056,7 +64040,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The rupiah figure, and how it was calculated.",
             "id": "Angka rupiahnya, dan cara menghitungnya."
            },
-           "img": "../../assets/bg/journey-start.jpg"
+           "img": "../../assets/lms/spots/rope/coin.svg"
           },
           {
            "icon": "chart",
@@ -64066,7 +64050,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Whether the debt shrinks each year you stay.",
             "id": "Apakah jumlahnya berkurang selama kamu bertahan."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/rope/bars.svg"
           },
           {
            "icon": "warn",
@@ -64076,7 +64060,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Resignation only, or dismissal too.",
             "id": "Hanya pengunduran diri, atau juga pemutusan hubungan kerja."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           },
           {
            "icon": "doc",
@@ -64086,7 +64070,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A clause in the contract, or a document of its own.",
             "id": "Klausul di dalam kontrak, atau dokumen tersendiri."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/bg/fg-sprint-offer.jpg"
           }
          ],
          "take": {
@@ -64114,7 +64098,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A legitimate employer never holds your original documents.",
             "id": "Perusahaan yang sah tidak pernah menahan dokumen aslimu."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           },
           {
            "icon": "coin",
@@ -64124,7 +64108,7 @@ window.MT_LMS['the-rope'] = {
             "en": "You are paid to work; you do not pay to start.",
             "id": "Kamu dibayar untuk bekerja; bukan membayar supaya bisa mulai."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/coin.svg"
           },
           {
            "icon": "pen",
@@ -64134,7 +64118,7 @@ window.MT_LMS['the-rope'] = {
             "en": "If it is not written, it does not exist.",
             "id": "Kalau tidak tertulis, berarti belum ada."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/rope/pencil.svg"
           },
           {
            "icon": "globe",
@@ -64144,7 +64128,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Ask for a version you can read before you sign.",
             "id": "Minta versi yang bisa kamu baca sebelum tanda tangan."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/network.svg"
           },
           {
            "icon": "timer",
@@ -64154,7 +64138,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A real offer survives two to five working days.",
             "id": "Tawaran yang sungguhan tetap ada setelah dua sampai lima hari kerja."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/bg/two-different-muscles.jpg"
           },
           {
            "icon": "scale",
@@ -64164,7 +64148,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Every line against the offer letter; ask about each difference.",
             "id": "Cocokkan setiap baris dengan surat penawaran; tanyakan setiap perbedaannya."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/scales.svg"
           }
          ],
          "take": {
@@ -64425,8 +64409,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-07-medical.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/rope/cover-book-chair-coin-shield-heart.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "PKWT (fixed-term) and PKWTT (permanent)",
         "id": "PKWT (berjangka waktu) dan PKWTT (tetap)"
@@ -65242,7 +65226,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-handshake.jpg",
+       "bg": "../../assets/bg/stage-graduation.jpg",
        "module": {
         "en": "Module 10 · Offer Evaluation and Negotiation",
         "id": "Modul 10 · Menilai Tawaran dan Bernegosiasi"
@@ -65339,7 +65323,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Officer programmes, MT schemes, state enterprises: ask, do not push.",
             "id": "Program officer, program MT, BUMN: tanyakan, jangan mendesak."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/key.svg"
           },
           {
            "icon": "layers",
@@ -65349,7 +65333,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A range per grade; ask where you sit in it, and why.",
             "id": "Ada rentang per golongan; tanyakan posisimu di dalamnya, dan alasannya."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/pyramid.svg"
           },
           {
            "icon": "handshake",
@@ -65359,7 +65343,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Startups, SMEs, some multinationals: one reasoned request.",
             "id": "Start-up, UKM, sebagian perusahaan multinasional: satu permintaan beralasan."
            },
-           "img": "../../assets/bg/stage-graduation.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           }
          ],
          "take": {
@@ -65387,7 +65371,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The researched band from Lesson 5.3, updated.",
             "id": "Rentang hasil riset dari Pelajaran 5.3, diperbarui."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/bars.svg"
           },
           {
            "icon": "flag",
@@ -65397,7 +65381,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The figure below which you decline; set by your alternatives.",
             "id": "Angka yang kalau di bawahnya kamu menolak; ditentukan oleh pilihan nyatamu."
            },
-           "img": "../../assets/bg/portal.jpg"
+           "img": "../../assets/lms/spots/rope/flag.svg"
           },
           {
            "icon": "list",
@@ -65407,7 +65391,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Pay, start date, placement, a device, training.",
             "id": "Gaji, tanggal mulai, penempatan, perangkat, pelatihan."
            },
-           "img": "../../assets/bg/mp-stage-relaunch.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "star",
@@ -65417,7 +65401,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The two that matter most; trade the rest.",
             "id": "Dua yang paling penting; sisanya bisa ditukar."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/lms/spots/rope/star.svg"
           },
           {
            "icon": "doc",
@@ -65427,7 +65411,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Surveys, postings, a competing offer if real.",
             "id": "Survei, lowongan, tawaran lain kalau memang ada."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           }
          ],
          "take": {
@@ -65445,7 +65429,6 @@ window.MT_LMS['the-rope'] = {
           "en": "Six steps, one or two rounds: thank, understand, one reasoned request, pause, alternatives, confirm in writing",
           "id": "Enam langkah, satu atau dua putaran: terima kasih, pahami, satu permintaan beralasan, jeda, pilihan pengganti, konfirmasi tertulis"
          },
-         "img": "../../assets/bg/ep-stage-acceleration.jpg",
          "layout": "flow",
          "items": [
           {
@@ -65528,7 +65511,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A competing offer that does not exist is found out.",
             "id": "Tawaran lain yang tidak pernah ada akan ketahuan."
            },
-           "img": "../../assets/bg/fg-sprint-arrival.jpg"
+           "img": "../../assets/lms/spots/rope/warn.svg"
           },
           {
            "icon": "doc",
@@ -65538,7 +65521,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Payslips are checked; the lie costs the offer.",
             "id": "Slip gaji bisa dicek; kebohongannya bisa menghanguskan tawaran."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/rope/doc.svg"
           },
           {
            "icon": "warn",
@@ -65548,7 +65531,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Kalau tidak, saya mundur” closes the door for good.",
             "id": "“Kalau tidak, saya mundur” menutup pintu untuk selamanya."
            },
-           "img": "../../assets/bg/ch1-realization.jpg"
+           "img": "../../assets/lms/spots/rope/target.svg"
           },
           {
            "icon": "refresh",
@@ -65558,7 +65541,7 @@ window.MT_LMS['the-rope'] = {
             "en": "A yes is a yes; reopening it reads as bad faith.",
             "id": "“Ya” berarti ya; membukanya lagi terkesan beriktikad buruk."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/rope/loop.svg"
           },
           {
            "icon": "pen",
@@ -65568,7 +65551,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The signature ends the negotiation.",
             "id": "Tanda tangan mengakhiri negosiasi."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/bg/negotiation.jpg"
           }
          ],
          "em": {
@@ -65821,8 +65804,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "chart",
-       "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-bars-coin-calendar-bubble-stairs.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Three pay styles, and what each allows",
         "id": "Tiga gaya penggajian, dan ruang yang diberikan masing-masing"
@@ -66665,7 +66648,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-handshake.jpg",
+       "bg": "../../assets/bg/stage-graduation.jpg",
        "module": {
         "en": "Module 10 · Offer Evaluation and Negotiation",
         "id": "Modul 10 · Menilai Tawaran dan Bernegosiasi"
@@ -66748,7 +66731,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Weight your criteria before you score the options; then test whether Rp 500 ribu would change your choice",
           "id": "Beri bobot pada kriteriamu sebelum menilai pilihannya; lalu uji apakah Rp 500 ribu akan mengubah pilihanmu"
          },
-         "img": "../../assets/bg/fg-sprint-direction.jpg",
+         "img": "../../assets/lms/spots/rope/scene-scales-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -66773,7 +66756,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Accept in writing with every agreed term, and keep copies of everything",
           "id": "Terima secara tertulis dengan setiap ketentuan yang disepakati, dan simpan salinan semuanya"
          },
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/rope/scene-doc-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -66798,7 +66781,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Decline promptly, gratefully and briefly; you will meet these people again",
           "id": "Tolak dengan cepat, penuh terima kasih, dan singkat; kamu akan bertemu orang-orang ini lagi"
          },
-         "img": "../../assets/pe/th-stakeholders.jpg",
+         "img": "../../assets/lms/spots/rope/scene-handshake-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -66819,7 +66802,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Ask for an extension honestly; never accept while planning to leave",
           "id": "Minta perpanjangan waktu dengan jujur; jangan pernah menerima sambil berencana pergi"
          },
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/lms/spots/rope/scene-clock-warn-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -67091,8 +67074,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "chart",
-       "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
-       "imgPos": "50% 55%",
+       "img": "../../assets/lms/spots/rope/cover-bars-coin-people-calendar-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The decision matrix, and the sensitivity check",
         "id": "Matriks keputusan, dan uji kepekaannya"
@@ -67820,7 +67803,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-handshake.jpg",
+       "bg": "../../assets/bg/stage-graduation.jpg",
        "module": {
         "en": "Module 10 · Offer Evaluation and Negotiation",
         "id": "Modul 10 · Menilai Tawaran dan Bernegosiasi"
@@ -67875,7 +67858,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Put both offers on the same annual basis with Nadia’s costs, then list the clauses that need a question",
           "id": "Taruh kedua tawaran di dasar tahunan yang sama beserta biaya Nadia, lalu daftar klausul yang perlu ditanyakan"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/rope/scene-wsheet-doc-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -67912,7 +67895,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Fixed pay is clarified, a band is negotiated once, and the matrix uses Nadia’s weights, not yours",
           "id": "Gaji tetap cukup diklarifikasi, rentang dinegosiasikan sekali, dan matriksnya memakai bobot Nadia, bukan bobotmu"
          },
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/rope/scene-key-handshake-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -69209,7 +69192,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-08-offer.jpg",
+   "hero": "../../assets/bg/stage-graduation.jpg",
    "heroPos": "center 30%",
    "round": {
     "en": "Round 10 · The offer conversation, seven prompts with the HR persona, two probes each: salary expectation, gross or take-home, other processes, the bond, the start date, leaving in the first year, and your closing questions; the debrief adds the six negotiation checks: a clear request, a reason, the pause, an alternative, a grateful tone, written confirmation. The blueprint’s Negotiation Practice tool and Offer Decoder are not yet built.",
@@ -69305,7 +69288,7 @@ window.MT_LMS['the-rope'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/fg-sprint-arrival.jpg",
+       "bg": "../../assets/bg/early-professional.jpg",
        "module": {
         "en": "Module 11 · The First 90 Days",
         "id": "Modul 11 · 90 Hari Pertama"
@@ -69388,7 +69371,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Probation: PKWTT only, three months at most, criteria in writing from week one",
           "id": "Masa percobaan: hanya di PKWTT, paling lama tiga bulan, kriteria tertulis sejak minggu pertama"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/rope/scene-doc-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -69423,7 +69406,7 @@ window.MT_LMS['the-rope'] = {
             "en": "On time, every time, with what was promised.",
             "id": "Tepat waktu, setiap kali, sesuai yang dijanjikan."
            },
-           "img": "../../assets/bg/mp-stage-relaunch.jpg"
+           "img": "../../assets/lms/spots/rope/clock.svg"
           },
           {
            "icon": "cap",
@@ -69433,7 +69416,7 @@ window.MT_LMS['the-rope'] = {
             "en": "How fast the second attempt beats the first.",
             "id": "Seberapa cepat percobaan kedua lebih baik dari yang pertama."
            },
-           "img": "../../assets/bg/map.jpg"
+           "img": "../../assets/lms/spots/rope/school.svg"
           },
           {
            "icon": "smile",
@@ -69443,7 +69426,7 @@ window.MT_LMS['the-rope'] = {
             "en": "How you take correction and boring work.",
             "id": "Caramu menerima koreksi dan pekerjaan yang membosankan."
            },
-           "img": "../../assets/bg/ep-stage-permission.jpg"
+           "img": "../../assets/lms/spots/rope/heart.svg"
           },
           {
            "icon": "users",
@@ -69453,7 +69436,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Whether people want you in the room.",
             "id": "Apakah orang senang kamu ada di ruangan."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           },
           {
            "icon": "check",
@@ -69463,7 +69446,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Whether your work needs checking twice.",
             "id": "Apakah pekerjaanmu perlu diperiksa dua kali."
            },
-           "img": "../../assets/bg/fg-sprint-arrival.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           }
          ],
          "em": {
@@ -69487,7 +69470,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Asked once, after you have looked yourself.",
             "id": "Ditanyakan sekali, setelah kamu mencari sendiri."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/rope/question.svg"
           },
           {
            "icon": "refresh",
@@ -69497,7 +69480,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The same error twice is the signal managers remember.",
             "id": "Kesalahan yang sama dua kali adalah tanda yang diingat atasan."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/loop.svg"
           },
           {
            "icon": "hand",
@@ -69507,7 +69490,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Reported before it is found, with the fix proposed.",
             "id": "Dilaporkan sebelum ditemukan, dengan usulan perbaikannya."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           }
          ],
          "em": {
@@ -69521,7 +69504,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Officer and MT programmes score probation on forms; ask to see yours in week one",
           "id": "Program ODP dan MT menilai masa percobaan dengan formulir; minta untuk melihat formulirmu di minggu pertama"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/bg/mature-professional.jpg",
          "layout": "statement",
          "items": [
           {
@@ -69773,8 +69756,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/rope/cover-book-lamp-mail-calendar-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The rules, recapped, and what to have in writing",
         "id": "Aturannya, diulang singkat, dan apa yang perlu tertulis"
@@ -70520,7 +70503,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/fg-sprint-arrival.jpg",
+       "bg": "../../assets/bg/early-professional.jpg",
        "module": {
         "en": "Module 11 · The First 90 Days",
         "id": "Modul 11 · 90 Hari Pertama"
@@ -70603,7 +70586,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Days 1–30, learn: hold the success-criteria conversation in week one",
           "id": "Hari 1–30, belajar: lakukan percakapan soal kriteria keberhasilan di minggu pertama"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/rope/scene-book-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -70628,7 +70611,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Days 31–60, contribute: own small tasks fully, raise one careful improvement",
           "id": "Hari 31–60, berkontribusi: pegang tugas kecil sampai tuntas, ajukan satu perbaikan dengan hati-hati"
          },
-         "img": "../../assets/bg/hero.jpg",
+         "img": "../../assets/lms/spots/rope/scene-handshake-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -70653,7 +70636,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Days 61–90, deliver: consistent output, a lane you own, the review prepared",
           "id": "Hari 61–90, membuktikan: kinerja konsisten, satu bidang yang kamu pegang, evaluasi yang sudah disiapkan"
          },
-         "img": "../../assets/pe/ed-lead.jpg",
+         "img": "../../assets/lms/spots/rope/scene-bars-key-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -70690,7 +70673,7 @@ window.MT_LMS['the-rope'] = {
           "en": "One page your manager could tick, with checkpoints at days 14, 45 and 75",
           "id": "Satu halaman yang bisa dicentang atasanmu, dengan titik pemeriksaan di hari 14, 45, dan 75"
          },
-         "img": "../../assets/bg/visibility.jpg",
+         "img": "../../assets/pe/ed-people.jpg",
          "layout": "statement",
          "items": [
           {
@@ -70950,8 +70933,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/rope/cover-book-lamp-people-mail-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Days 1–30 · Learn: starting with the success-criteria conversation",
         "id": "Hari 1–30 · Belajar: dimulai dengan percakapan soal kriteria keberhasilan"
@@ -71651,7 +71634,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/fg-sprint-arrival.jpg",
+       "bg": "../../assets/bg/early-professional.jpg",
        "module": {
         "en": "Module 11 · The First 90 Days",
         "id": "Modul 11 · 90 Hari Pertama"
@@ -71744,7 +71727,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Sets the criteria and writes the probation form.",
             "id": "Menetapkan kriteria dan mengisi formulir masa percobaan."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/pe/ed-people.jpg"
           },
           {
            "icon": "users",
@@ -71754,7 +71737,7 @@ window.MT_LMS['the-rope'] = {
             "en": "One of them is the person whose opinion others borrow.",
             "id": "Salah satunya orang yang pendapatnya diikuti orang lain."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/bg/for-mentor.jpg"
           },
           {
            "icon": "gear",
@@ -71764,7 +71747,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Admin, IT, security: they decide how smooth your days are.",
             "id": "Admin, IT, satpam: merekalah yang menentukan semulus apa harimu."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "star",
@@ -71774,7 +71757,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Someone senior who notices you; earned, not requested.",
             "id": "Senior yang memperhatikanmu; didapat, bukan diminta."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/rope/star.svg"
           }
          ],
          "take": {
@@ -71802,7 +71785,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Bapak, Ibu, Mas, Mbak: get the address right on day one.",
             "id": "Bapak, Ibu, Mas, Mbak: pakai sapaan yang tepat sejak hari pertama."
            },
-           "img": "../../assets/bg/mp-stage-relaunch.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           },
           {
            "icon": "heart",
@@ -71812,7 +71795,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The reluctance to impose; read it, and do not hide behind it.",
             "id": "Rasa enggan merepotkan; pahami, dan jangan bersembunyi di baliknya."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/rope/heart.svg"
           },
           {
            "icon": "clock",
@@ -71822,7 +71805,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Years count; respect them without going silent.",
             "id": "Lama bekerja itu dihitung; hormati tanpa menjadi diam."
            },
-           "img": "../../assets/bg/ep-stage-permission.jpg"
+           "img": "../../assets/lms/spots/rope/clock.svg"
           },
           {
            "icon": "phone",
@@ -71832,7 +71815,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Where the real announcements and the real tone live.",
             "id": "Tempat pengumuman dan nada yang sebenarnya muncul."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/phone.svg"
           },
           {
            "icon": "users",
@@ -71842,7 +71825,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Lunches, arisan, farewells: attendance is noticed.",
             "id": "Makan siang, arisan, perpisahan: kehadiranmu diperhatikan."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/rope/people.svg"
           }
          ],
          "em": {
@@ -71866,7 +71849,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Before it is found, to the person who needs to know.",
             "id": "Sebelum ditemukan, kepada orang yang perlu tahu."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/rope/megaphone.svg"
           },
           {
            "icon": "hand",
@@ -71876,7 +71859,7 @@ window.MT_LMS['the-rope'] = {
             "en": "“Saya yang salah”, without a second clause.",
             "id": "“Saya yang salah”, tanpa anak kalimat kedua."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/handshake.svg"
           },
           {
            "icon": "gear",
@@ -71886,7 +71869,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The repair, proposed and started the same day.",
             "id": "Perbaikannya, diusulkan dan dimulai di hari yang sama."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/rope/gear.svg"
           },
           {
            "icon": "shield",
@@ -71896,7 +71879,7 @@ window.MT_LMS['the-rope'] = {
             "en": "The change that makes it hard to repeat.",
             "id": "Perubahan yang membuatnya sulit terulang."
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/rope/shield.svg"
           }
          ],
          "lead": {
@@ -71914,7 +71897,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Know the gratifikasi rules for your sector; decline politely or report",
           "id": "Ketahui aturan gratifikasi di sektormu; tolak dengan sopan atau laporkan"
          },
-         "img": "../../assets/pe/ed-board.jpg",
+         "img": "../../assets/lms/spots/rope/scene-scales-magnifier-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -72170,8 +72153,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/bg/visibility.jpg",
+       "imgPos": "center 40%",
        "h": {
         "en": "The stakeholder map, and the two relationships that decide",
         "id": "Peta pemangku kepentingan, dan dua hubungan yang menentukan"
@@ -72924,7 +72907,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/fg-sprint-arrival.jpg",
+       "bg": "../../assets/bg/early-professional.jpg",
        "module": {
         "en": "Module 11 · The First 90 Days",
         "id": "Modul 11 · 90 Hari Pertama"
@@ -73017,7 +73000,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What you were asked to do, in one line.",
             "id": "Apa yang diminta darimu, dalam satu baris."
            },
-           "img": "../../assets/bg/mp-stage-relaunch.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "chart",
@@ -73027,7 +73010,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What happened, with a number where one exists.",
             "id": "Apa yang terjadi, dengan angka kalau ada."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/rope/bars.svg"
           },
           {
            "icon": "chat",
@@ -73037,7 +73020,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What someone said about it, quoted.",
             "id": "Apa kata orang tentangnya, dikutip."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/rope/bubble.svg"
           },
           {
            "icon": "bulb",
@@ -73047,7 +73030,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What you would do differently next time.",
             "id": "Apa yang akan kamu lakukan berbeda lain kali."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/rope/lamp.svg"
           }
          ],
          "cap": {
@@ -73075,7 +73058,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What shipped, with the evidence log behind it.",
             "id": "Apa yang sudah selesai, dengan catatan bukti di belakangnya."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/rope/clipboard.svg"
           },
           {
            "icon": "cap",
@@ -73085,7 +73068,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Skills and context gained, named specifically.",
             "id": "Keterampilan dan pemahaman yang didapat, disebut secara spesifik."
            },
-           "img": "../../assets/bg/ep-stage-permission.jpg"
+           "img": "../../assets/lms/spots/rope/school.svg"
           },
           {
            "icon": "refresh",
@@ -73095,7 +73078,7 @@ window.MT_LMS['the-rope'] = {
             "en": "Where you missed, and what you changed because of it.",
             "id": "Di mana kamu meleset, dan apa yang kamu ubah karenanya."
            },
-           "img": "../../assets/bg/visibility.jpg"
+           "img": "../../assets/lms/spots/rope/loop.svg"
           },
           {
            "icon": "arrow",
@@ -73105,7 +73088,7 @@ window.MT_LMS['the-rope'] = {
             "en": "What you propose to own in the next ninety days.",
             "id": "Apa yang kamu usulkan untuk dipegang di sembilan puluh hari berikutnya."
            },
-           "img": "../../assets/bg/fg-stage-horizon.jpg"
+           "img": "../../assets/lms/spots/rope/signpost.svg"
           }
          ],
          "cap": {
@@ -73123,7 +73106,6 @@ window.MT_LMS['the-rope'] = {
           "en": "In the review: notes visibly, one clarifying question, a plan not a defence, close forward",
           "id": "Di evaluasi: mencatat dengan terlihat, satu pertanyaan klarifikasi, rencana bukan pembelaan, tutup dengan melihat ke depan"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
          "layout": "flow",
          "items": [
           {
@@ -73174,7 +73156,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Say so early if it is not going well; every entry is a future Story Bank story",
           "id": "Bicarakan lebih awal kalau tidak berjalan baik; setiap entri adalah cerita untuk Bank Ceritamu kelak"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/rope/scene-megaphone-lamp-clipboard.svg",
          "layout": "statement",
          "items": [
           {
@@ -73422,8 +73404,8 @@ window.MT_LMS['the-rope'] = {
      "sections": [
       {
        "icon": "book",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/rope/cover-book-calendar-bubble-doc-bars.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The weekly evidence log: four fields, ten minutes",
         "id": "Catatan bukti mingguan: empat kolom, sepuluh menit"
@@ -74108,7 +74090,7 @@ window.MT_LMS['the-rope'] = {
      ],
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/fg-sprint-arrival.jpg",
+       "bg": "../../assets/bg/early-professional.jpg",
        "module": {
         "en": "Module 11 · The First 90 Days",
         "id": "Modul 11 · 90 Hari Pertama"
@@ -74163,7 +74145,7 @@ window.MT_LMS['the-rope'] = {
           "en": "The supervisor’s two sentences at the top, the five criteria beneath, dates on every line",
           "id": "Dua kalimat supervisor di bagian atas, lima kriteria di bawahnya, tanggal di setiap baris"
          },
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
+         "img": "../../assets/pe/ed-people.jpg",
          "layout": "list",
          "items": [
           {
@@ -74209,7 +74191,7 @@ window.MT_LMS['the-rope'] = {
           "en": "Pak Joko is the influential peer; plan eight weeks, and log results rather than effort",
           "id": "Pak Joko adalah rekan yang berpengaruh; rencanakan delapan minggu, dan catat hasil, bukan usaha"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/rope/scene-people-calendar-lamp.svg",
          "layout": "list",
          "items": [
           {
@@ -75366,7 +75348,7 @@ window.MT_LMS['the-rope'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/stage-execution.jpg",
+   "hero": "../../assets/bg/early-professional.jpg",
    "heroPos": "center 40%",
    "round": {
     "en": "Round 11 · The first-month conversations: seven prompts with the Hiring Manager persona, two probes each: a mistake you noticed someone else make, a senior who hands you their work, a cash difference, a gift after an approval, unfair criticism, what you need to improve, and your questions; the debrief checks report-own-fix-prevent and the gift policy. The blueprint’s “report a mistake to your manager” role-play and Probation Planner are not yet built.",
