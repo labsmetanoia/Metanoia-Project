@@ -772,6 +772,7 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
 .nav-item{padding:8px 16px;gap:11px;border-left-width:3px}
 .nav-item .nav-icon{width:32px;height:32px;border-radius:9px;border:1px solid var(--gold-border);background:rgba(255,255,255,.03);align-items:center;justify-content:center;transition:background .2s,border-color .2s,color .2s}
 :root[data-theme="light"] .nav-item .nav-icon{background:#fff}
+:root[data-theme="light"] .nav-item.active .nav-icon{background:linear-gradient(135deg,var(--gold-deep),var(--gold),var(--gold-bright))}   /* the white box above would hide the active icon, which is white in light mode */
 .nav-item .nav-icon svg{width:17px;height:17px}
 .nav-item:hover .nav-icon{border-color:var(--gold-border-hover)}
 .nav-item.active .nav-icon{background:linear-gradient(135deg,var(--gold-deep),var(--gold),var(--gold-bright));border-color:transparent;color:#160d03;box-shadow:0 6px 14px rgba(201,168,76,.32)}
