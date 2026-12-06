@@ -1,9 +1,9 @@
 # The Route · Module 8 · Early Career Financial Intelligence
 
 @8.1#0
-t: Your work is paid in several currencies; open the payslip and the contract side by side || Pekerjaanmu dibayar dalam beberapa mata uang; buka slip gaji dan kontrakmu berdampingan
-em: several currencies || beberapa mata uang
-sub: Each layer is treated differently for the THR, BPJS, overtime and tax (verify). || Setiap lapisan diperlakukan berbeda untuk THR, BPJS, lembur, dan pajak (periksa).
+t: Your work is paid in several currencies; open the payslip and the contract side by side || Kamu dibayar dalam beberapa bentuk; buka slip gaji dan kontrakmu, lalu baca berdampingan
+em: several currencies || beberapa bentuk
+sub: Each layer is treated differently for the THR, BPJS, overtime and tax (check the current rules). || Setiap komponen diperlakukan berbeda untuk THR, BPJS, lembur, dan pajak (cek aturan yang berlaku).
 lay: grid
 n0: Base || Gaji pokok
 n1: Fixed allowances || Tunjangan tetap
@@ -11,156 +11,156 @@ n2: Non-fixed allowances || Tunjangan tidak tetap
 n3: THR || THR
 n4: Bonus or incentive || Bonus atau insentif
 n5: BPJS || BPJS
-n6: Benefits || Manfaat
+n6: Benefits || Fasilitas
 n7: Tax || Pajak
-d0: Core monthly pay; often the basis for raises and some benefits. || Bayaran inti bulanan; sering menjadi dasar kenaikan gaji dan sebagian manfaat.
-d1: Regular, not tied to attendance; usually counted in the wage for the THR (verify). || Rutin, tidak terkait kehadiran; biasanya dihitung dalam upah untuk THR (periksa).
-d2: Per day worked: transport, meals; falls when you are on leave or remote. || Per hari kerja: transpor, makan; berkurang saat kamu cuti atau bekerja jarak jauh.
-d3: A religious-holiday allowance, at least one month’s wage after twelve months (verify). || Tunjangan hari raya keagamaan, paling sedikit satu bulan upah setelah dua belas bulan (periksa).
-d4: Performance or company-result pay; contractual or discretionary? Paid on which date? || Bayaran atas kinerja atau hasil perusahaan; tercantum di kontrak atau diskresioner? Dibayar tanggal berapa?
-d5: Health and employment programmes; the employer’s share is real money paid because you work there. || Program kesehatan dan ketenagakerjaan; bagian pemberi kerja adalah uang sungguhan yang dibayarkan karena kamu bekerja di sana.
-d6: Insurance, devices, training, loans at staff rates: count what you would otherwise buy. || Asuransi, perangkat, pelatihan, pinjaman dengan bunga karyawan: hitung apa yang kalau tidak ada harus kamu beli sendiri.
-d7: PPh 21 withheld by the employer; the rules change, so verify the current ones. || PPh 21 dipotong pemberi kerja; aturannya berubah, jadi periksa aturan terbarunya.
+d0: Core monthly pay; often the basis for raises and some benefits. || Bayaran inti setiap bulan; sering menjadi dasar kenaikan gaji dan sebagian fasilitas.
+d1: Regular, not tied to attendance; usually counted in the wage for the THR (check the current rules). || Dibayar rutin, tidak tergantung kehadiran; biasanya ikut dihitung sebagai upah untuk THR (cek aturan yang berlaku).
+d2: Per day worked: transport, meals; falls when you are on leave or remote. || Dihitung per hari kerja, misalnya transpor dan uang makan; berkurang saat kamu cuti atau bekerja dari rumah.
+d3: A religious-holiday allowance, at least one month’s wage after twelve months (check the current rules). || Tunjangan hari raya keagamaan, paling sedikit satu bulan upah setelah bekerja dua belas bulan (cek aturan yang berlaku).
+d4: Performance or company-result pay; contractual or discretionary? Paid on which date? || Bayaran atas kinerja atau hasil perusahaan. Apakah tercantum di kontrak atau tergantung kebijakan perusahaan? Dibayar tanggal berapa?
+d5: Health and employment programmes; the employer’s share is real money paid because you work there. || Program jaminan kesehatan dan ketenagakerjaan. Bagian yang dibayar pemberi kerja adalah uang sungguhan yang kamu dapat karena bekerja di sana.
+d6: Insurance, devices, training, loans at staff rates: count what you would otherwise buy. || Asuransi, perangkat, pelatihan, pinjaman dengan bunga khusus karyawan: hitung barang atau layanan yang kalau tidak ada harus kamu beli sendiri.
+d7: PPh 21 withheld by the employer; the rules change, so verify the current ones. || PPh 21 dipotong oleh pemberi kerja. Aturannya bisa berubah, jadi cek aturan terbaru.
 i: coin,lock,refresh,calendar,star,shield,heart,calc
-band: Take-home is not what you are paid; count all of it before you compare, negotiate or plan. || Gaji bersih bukanlah seluruh bayaranmu; hitung semuanya sebelum membandingkan, bernegosiasi, atau merencanakan.
+band: Take-home is not what you are paid; count all of it before you compare, negotiate or plan. || Gaji yang kamu terima di rekening bukan seluruh bayaranmu. Hitung semuanya sebelum membandingkan, bernegosiasi, atau membuat rencana.
 
 @8.1#1
 t: Compare yearly totals, not monthly base; the employer’s contributions count too || Bandingkan total setahun, bukan gaji pokok sebulan; iuran dari pemberi kerja juga dihitung
 em: yearly totals, not monthly base || total setahun, bukan gaji pokok sebulan
-sub: Two sets of payslip lines reduce take-home but buy you something; it is worth knowing what (verify). || Dua kelompok baris di slip gaji mengurangi gaji bersih tetapi membelikanmu sesuatu; layak diketahui apa saja (periksa).
+sub: Two sets of payslip lines reduce take-home but buy you something; it is worth knowing what (check the current rules). || Dua kelompok potongan di slip gaji mengurangi gaji bersihmu, tetapi kamu mendapat sesuatu sebagai gantinya. Pahami apa saja (cek aturan yang berlaku).
 lay: columns
-cA: Annualise || Hitung setahun
+cA: Annualise || Hitung untuk setahun
 cAd: One number for the year || Satu angka untuk setahun
 a0: Twelve months of base and fixed allowances || Dua belas bulan gaji pokok dan tunjangan tetap
-a1: Non-fixed allowances at the days you actually work || Tunjangan tidak tetap sesuai hari kerja yang sebenarnya
-a2: The THR and a conservative bonus || THR dan perkiraan bonus yang konservatif
-a3: The employer’s statutory contributions and benefits you would otherwise buy || Iuran wajib dari pemberi kerja dan manfaat yang kalau tidak ada harus kamu beli sendiri
-cB: Audit the payslip || Audit slip gaji
-cBd: What the deductions buy || Apa yang dibeli oleh potongannya
-b0: BPJS Kesehatan: national cover, shared contribution up to a cap || BPJS Kesehatan: jaminan nasional, iuran ditanggung bersama sampai batas tertentu
+a1: Non-fixed allowances at the days you actually work || Tunjangan tidak tetap sesuai jumlah hari kerja yang sebenarnya
+a2: The THR and a conservative bonus || THR dan perkiraan bonus yang tidak berlebihan
+a3: The employer’s statutory contributions and benefits you would otherwise buy || Iuran wajib dari pemberi kerja dan fasilitas yang kalau tidak ada harus kamu beli sendiri
+cB: Audit the payslip || Periksa slip gaji
+cBd: What the deductions buy || Yang kamu dapat dari potongannya
+b0: BPJS Kesehatan: national cover, shared contribution up to a cap || BPJS Kesehatan: jaminan kesehatan nasional, iurannya ditanggung bersama sampai batas tertentu
 b1: Old-age savings (JHT) and pension (JP): claimable under conditions || Jaminan hari tua (JHT) dan pensiun (JP): bisa dicairkan dengan syarat tertentu
 b2: Work-accident, death and job-loss programmes (JKK, JKM, JKP) || Program kecelakaan kerja, kematian, dan kehilangan pekerjaan (JKK, JKM, JKP)
 b3: Income tax withheld; check the status and the number used || PPh yang dipotong; cek status dan angka yang dipakai
 ic: calendar,search
 ia: coin,sun,star,shield
 ib: heart,wallet,shield,calc
-band: Once a year, read every line of a payslip and ask what it is; an error found in month two is cheap. || Setahun sekali, baca setiap baris slip gaji dan tanyakan artinya; kesalahan yang ketahuan di bulan kedua murah biayanya.
+band: Once a year, read every line of a payslip and ask what it is; an error found in month two is cheap. || Setahun sekali, baca setiap baris slip gajimu dan tanyakan artinya. Kesalahan yang ketahuan di bulan kedua masih mudah diperbaiki.
 img: pe/ed-writing.jpg
 
 @8.1#2
-t: Benchmark like for like, from three sources, and look for agreement || Bandingkan secara setara, dari tiga sumber, dan cari titik temunya
-em: like for like || secara setara
-sub: The same level of responsibility, not the same title; the same sector; the same city; total compensation against total compensation. || Tingkat tanggung jawab yang sama, bukan jabatan yang sama; sektor yang sama; kota yang sama; total kompensasi dibanding total kompensasi.
+t: Benchmark like for like, from three sources, and look for agreement || Bandingkan gajimu dengan posisi yang setara, dari tiga sumber, lalu lihat di mana angkanya bertemu
+em: like for like || dengan posisi yang setara
+sub: The same level of responsibility, not the same title; the same sector; the same city; total compensation against total compensation. || Tingkat tanggung jawab yang sama, bukan sekadar jabatan yang sama; sektor yang sama; kota yang sama; total kompensasi dibandingkan dengan total kompensasi.
 lay: grid
 n0: Recruitment-firm salary guides || Panduan gaji dari firma rekrutmen
 n1: Job-posting ranges || Rentang gaji di lowongan
 n2: Recruiters || Rekruter
-n3: Peers and alumni || Rekan sebaya dan alumni
-d0: Ranges by role and sector; skewed to larger employers, often base only. || Rentang menurut peran dan sektor; condong ke pemberi kerja besar, sering hanya gaji pokok.
-d1: Current and specific; few postings show them. || Terkini dan spesifik; sedikit lowongan yang mencantumkannya.
-d2: A live market view, and they will often share a range; interested in moving you. || Gambaran pasar terkini, dan sering mau berbagi rentang; berkepentingan membuatmu pindah.
-d3: Real totals, including benefits; a small sample that requires trust both ways. || Total yang nyata, termasuk manfaat; sampelnya kecil dan butuh saling percaya.
+n3: Peers and alumni || Teman seangkatan dan alumni
+d0: Ranges by role and sector; skewed to larger employers, often base only. || Rentang gaji menurut peran dan sektor; lebih mewakili perusahaan besar, dan sering hanya gaji pokok.
+d1: Current and specific; few postings show them. || Terbaru dan spesifik, tetapi hanya sedikit lowongan yang mencantumkannya.
+d2: A live market view, and they will often share a range; interested in moving you. || Gambaran pasar terbaru, dan sering mau menyebut rentang. Ingat, mereka punya kepentingan agar kamu pindah.
+d3: Real totals, including benefits; a small sample that requires trust both ways. || Total yang nyata, termasuk fasilitas; tetapi jumlah orangnya sedikit dan butuh saling percaya.
 i: doc,search,phone,users
-band: Benchmarking replaces a friend’s salary, a recruiter’s teaser and a viral post with a range. || Membandingkan dengan benar mengganti gaji teman, iming-iming rekruter, dan unggahan viral dengan sebuah rentang.
+band: Benchmarking replaces a friend’s salary, a recruiter’s teaser and a viral post with a range. || Perbandingan yang benar mengganti patokan dari gaji teman, iming-iming rekruter, dan unggahan viral dengan sebuah rentang yang masuk akal.
 
 @8.1#3
-t: Know your number without being preoccupied by it; where you sit decides the usual next step || Ketahui angkamu tanpa terobsesi; posisimu menentukan langkah berikutnya yang lazim
+t: Know your number without being preoccupied by it; where you sit decides the usual next step || Ketahui angka gajimu di pasar tanpa terus memikirkannya; posisimu menentukan langkah berikutnya yang wajar
 em: where you sit || posisimu
-sub: A raise below inflation is a pay cut you did not notice; the number protects you in a negotiation, a decision and a plan. || Kenaikan gaji di bawah inflasi adalah pemotongan gaji yang tidak kamu sadari; angkanya melindungimu saat bernegosiasi, memutuskan, dan merencanakan.
+sub: A raise below inflation is a pay cut you did not notice; the number protects you in a negotiation, a decision and a plan. || Kenaikan gaji di bawah inflasi sebenarnya penurunan gaji yang tidak kamu sadari. Angka pasar melindungimu saat bernegosiasi, mengambil keputusan, dan membuat rencana.
 lay: grid
-n0: Within range, rare capital || Di dalam rentang, modal langka
+n0: Within range, rare capital || Masih dalam rentang, keahlianmu langka
 n1: Below range || Di bawah rentang
-n2: Below range, no path inside || Di bawah rentang, tanpa jalan di dalam
-d0: Keep pace with inflation; let the capital compound. || Jaga agar tidak tertinggal inflasi; biarkan modalmu bertumbuh.
-d1: A documented market-adjustment or promotion case, with Module 5’s evidence. || Argumen tertulis untuk penyesuaian gaji sesuai pasar atau promosi, dengan bukti dari Modul 5.
-d2: An internal or external move, evaluated with Module 7. || Pindah di dalam atau keluar, dievaluasi dengan Modul 7.
+n2: Below range, no path inside || Di bawah rentang, dan tidak ada jalur di dalam perusahaan
+d0: Keep pace with inflation; let the capital compound. || Pastikan kenaikan gajimu tidak tertinggal inflasi, dan terus bangun modal kariermu.
+d1: A documented market-adjustment or promotion case, with Module 5’s evidence. || Ajukan penyesuaian gaji sesuai pasar atau promosi secara tertulis, dengan bukti seperti di Modul 5.
+d2: An internal or external move, evaluated with Module 7. || Pindah di dalam perusahaan atau ke luar, dinilai dengan cara di Modul 7.
 i: check,chart,arrow
-band: Three ethical lines: respect confidentiality rules, never misstate your current package, and use what peers share only as they intended. || Tiga garis etika: hormati aturan kerahasiaan, jangan pernah melebih-lebihkan paketmu sekarang, dan pakai apa yang dibagikan rekan hanya sesuai maksud mereka.
+band: Three ethical lines: respect confidentiality rules, never misstate your current package, and use what peers share only as they intended. || Tiga batas etika: patuhi aturan kerahasiaan, jangan pernah melebih-lebihkan gajimu sekarang, dan gunakan informasi dari teman hanya sesuai maksud mereka.
 
 @8.2#0
-t: People save far more when saving is the default rather than a decision; set the transfer once || Orang menabung jauh lebih banyak saat menabung menjadi pilihan bawaan, bukan keputusan; atur transfernya sekali saja
-em: the default rather than a decision || pilihan bawaan, bukan keputusan
-sub: R. Thaler and S. Benartzi’s “Save More Tomorrow”: a decision made once, before the money arrived, kept savings rates up. || “Save More Tomorrow” dari R. Thaler dan S. Benartzi: keputusan yang dibuat sekali, sebelum uangnya datang, membuat tingkat tabungan tetap tinggi.
+t: People save far more when saving is the default rather than a decision; set the transfer once || Orang menabung jauh lebih banyak kalau menabung terjadi otomatis, tanpa harus diputuskan tiap bulan; atur transfernya sekali saja
+em: the default rather than a decision || terjadi otomatis, tanpa harus diputuskan tiap bulan
+sub: R. Thaler and S. Benartzi’s “Save More Tomorrow”: a decision made once, before the money arrived, kept savings rates up. || Program “Save More Tomorrow” dari R. Thaler dan S. Benartzi menunjukkan bahwa keputusan yang dibuat sekali, sebelum uangnya datang, membuat orang menabung lebih banyak.
 lay: flow
 n0: Payday || Hari gajian
 n1: Automatic transfer || Transfer otomatis
 n2: A separate account || Rekening terpisah
 n3: Live on the rest || Hidup dari sisanya
-d0: Or the day after, to be safe. || Atau sehari sesudahnya, supaya aman.
-d1: A fixed amount, before you can spend it. || Jumlah tetap, sebelum kamu sempat membelanjakannya.
+d0: Or the day after, to be safe. || Atau sehari setelahnya, supaya aman.
+d1: A fixed amount, before you can spend it. || Jumlah tetap, dipindahkan sebelum sempat kamu belanjakan.
 d2: Ideally at a different bank or a pocket not linked to your card. || Idealnya di bank lain atau di kantong yang tidak terhubung dengan kartumu.
-d3: The budget is whatever remains, not whatever is left at month-end. || Anggaranmu adalah apa yang tersisa sesudah transfer, bukan apa yang tersisa di akhir bulan.
+d3: The budget is whatever remains, not whatever is left at month-end. || Anggaranmu adalah sisa setelah transfer tabungan, bukan sisa uang di akhir bulan.
 i: calendar,refresh,lock,wallet
-band: A system you set once beats willpower you need every day. || Sistem yang diatur sekali mengalahkan tekad yang harus dipaksakan setiap hari.
+band: A system you set once beats willpower you need every day. || Sistem yang diatur sekali lebih kuat daripada tekad yang harus dipaksakan setiap hari.
 
 @8.2#1
-t: Savings work better with names: emergency fund first, then goals, then long-term capital || Tabungan lebih awet kalau diberi nama: dana darurat dulu, lalu tujuan, lalu modal jangka panjang
+t: Savings work better with names: emergency fund first, then goals, then long-term capital || Tabungan lebih terjaga kalau diberi nama: dana darurat dulu, lalu dana tujuan, lalu modal jangka panjang
 em: emergency fund first || dana darurat dulu
-sub: A pot called “savings” gets raided for a holiday; a pot called “emergency fund, six months of essentials” does not. || Pos bernama “tabungan” gampang terpakai untuk liburan; pos bernama “dana darurat, enam bulan kebutuhan pokok” tidak.
+sub: A pot called “savings” gets raided for a holiday; a pot called “emergency fund, six months of essentials” does not. || Pos bernama “tabungan” mudah terpakai untuk liburan. Pos bernama “dana darurat, enam bulan kebutuhan pokok” tidak.
 lay: grid
 n0: Emergency fund || Dana darurat
 n1: Goals fund || Dana tujuan
 n2: Long-term capital || Modal jangka panjang
 n3: Family line || Pos keluarga
-d0: Three to six months of essentials for job loss, illness or a family emergency; savings, short deposits or money-market funds (verify). || Tiga sampai enam bulan kebutuhan pokok untuk kehilangan pekerjaan, sakit, atau keadaan darurat keluarga; tabungan, deposito berjangka pendek, atau reksa dana pasar uang (periksa).
-d1: Things one to five years away, in low-risk instruments matched to the date. || Hal-hal satu sampai lima tahun lagi, di instrumen berisiko rendah yang cocok dengan tanggalnya.
-d2: Five years and more, for growth; diversified investments (Lesson 8.3). || Lima tahun lebih, untuk bertumbuh; investasi yang terdiversifikasi (Pelajaran 8.3).
-d3: Regular support and a known emergency capacity, as a planned monthly transfer. || Dukungan rutin dan kemampuan bantuan darurat yang sudah diketahui, dalam bentuk transfer bulanan yang terencana.
+d0: Three to six months of essentials for job loss, illness or a family emergency; savings, short deposits or money-market funds (check the current rules). || Tiga sampai enam bulan kebutuhan pokok, untuk berjaga kalau kehilangan pekerjaan, sakit, atau ada keadaan darurat keluarga. Simpan di tabungan, deposito jangka pendek, atau reksa dana pasar uang (cek aturan yang berlaku).
+d1: Things one to five years away, in low-risk instruments matched to the date. || Untuk kebutuhan satu sampai lima tahun lagi, disimpan di instrumen berisiko rendah yang jangka waktunya sesuai.
+d2: Five years and more, for growth; diversified investments (Lesson 8.3). || Untuk lima tahun atau lebih, supaya bertumbuh: investasi yang tersebar di banyak aset (Pelajaran 8.3).
+d3: Regular support and a known emergency capacity, as a planned monthly transfer. || Bantuan rutin untuk keluarga dan batas bantuan darurat yang sudah kamu tentukan, dalam bentuk transfer bulanan yang terencana.
 i: shield,target,chart,heart
-band: The emergency fund is the fund that buys career courage: it means a bad manager or a bad offer never becomes a trap. || Dana darurat adalah dana yang membeli keberanian berkarier: dengan dana itu, atasan yang buruk atau tawaran yang buruk tidak pernah menjadi jebakan.
+band: The emergency fund is the fund that buys career courage: it means a bad manager or a bad offer never becomes a trap. || Dana darurat memberimu keberanian dalam berkarier: dengan dana itu, atasan yang buruk atau tawaran kerja yang buruk tidak akan menjebakmu.
 
 @8.2#2
-t: A budget you can keep is a shape, not a spreadsheet; firewall every raise before you see it || Anggaran yang bisa dijalani adalah sebuah bentuk, bukan lembar kerja; amankan setiap kenaikan gaji sebelum kamu melihatnya
-em: firewall every raise || amankan setiap kenaikan gaji
-sub: The 50/30/20 guideline of E. Warren and A. Warren Tyagi is a starting shape, not a rule; Indonesian budgets need explicit family and social lines. || Patokan 50/30/20 dari E. Warren dan A. Warren Tyagi adalah bentuk awal, bukan aturan; anggaran di Indonesia butuh baris tersendiri untuk keluarga dan biaya sosial.
+t: A budget you can keep is a shape, not a spreadsheet; firewall every raise before you see it || Anggaran yang bisa dijalankan cukup berupa pembagian kasar, bukan tabel yang rumit; sisihkan sebagian setiap kenaikan gaji sebelum uangnya kamu terima
+em: firewall every raise || sisihkan sebagian setiap kenaikan gaji
+sub: The 50/30/20 guideline of E. Warren and A. Warren Tyagi is a starting shape, not a rule; Indonesian budgets need explicit family and social lines. || Patokan 50/30/20 dari E. Warren dan A. Warren Tyagi adalah titik awal, bukan aturan. Anggaran di Indonesia butuh pos tersendiri untuk keluarga dan kegiatan sosial.
 lay: grid
 n0: Needs, about 50% || Kebutuhan, sekitar 50%
 n1: Wants, about 30% || Keinginan, sekitar 30%
 n2: Savings and debt, about 20% || Tabungan dan utang, sekitar 20%
-n3: Family and giving || Keluarga dan berbagi
+n3: Family and giving || Keluarga dan sedekah
 d0: Rent in big cities can take a third of a first salary alone. || Di kota besar, sewa saja bisa memakan sepertiga gaji pertama.
-d1: Include the social costs: kondangan, arisan, office collections. || Masukkan biaya sosial: kondangan, arisan, iuran kantor.
-d2: Automate it; raise it with every raise, committing part of the increase before it arrives. || Otomatiskan; naikkan di setiap kenaikan gaji, dengan mengalokasikan sebagian kenaikannya sebelum uangnya datang.
-d3: An explicit line: planned, not improvised. || Baris tersendiri: direncanakan, bukan dadakan.
+d1: Include the social costs: kondangan, arisan, office collections. || Masukkan biaya sosial: kondangan, arisan, iuran di kantor.
+d2: Automate it; raise it with every raise, committing part of the increase before it arrives. || Buat otomatis, dan naikkan setiap kali gajimu naik dengan menyisihkan sebagian kenaikannya sebelum uangnya datang.
+d3: An explicit line: planned, not improvised. || Pos tersendiri: direncanakan, bukan dadakan.
 i: building,smile,wallet,heart
-band: Track one month honestly from bank statements and e-wallet histories, then set the shape and stop tracking. || Catat pengeluaranmu sebulan dengan jujur dari mutasi rekening dan riwayat dompet digital, lalu tetapkan bentuknya dan berhenti mencatat.
+band: Track one month honestly from bank statements and e-wallet histories, then set the shape and stop tracking. || Catat pengeluaranmu selama sebulan dengan jujur dari mutasi rekening dan riwayat dompet digital, lalu tetapkan pembagiannya dan berhenti mencatat.
 
 @8.2#3
-t: Never borrow at high cost for things that do not last; convert every offer into an annual figure first || Jangan pernah berutang dengan biaya tinggi untuk hal yang tidak bertahan lama; ubah setiap tawaran kredit ke angka tahunan dulu
-em: things that do not last || hal yang tidak bertahan lama
-sub: A home you will live in for years or an education that raises earning power can be sensible debt; gadgets, holidays and dinners are not. || Rumah yang akan kamu tinggali bertahun-tahun atau pendidikan yang menaikkan penghasilan bisa menjadi utang yang masuk akal; gawai, liburan, dan makan malam tidak.
+t: Never borrow at high cost for things that do not last; convert every offer into an annual figure first || Jangan berutang dengan bunga tinggi untuk barang yang cepat habis; hitung dulu biaya tahunan setiap tawaran kredit
+em: things that do not last || barang yang cepat habis
+sub: A home you will live in for years or an education that raises earning power can be sensible debt; gadgets, holidays and dinners are not. || Rumah yang akan kamu tinggali bertahun-tahun, atau pendidikan yang menaikkan penghasilan, bisa menjadi utang yang masuk akal. Gawai, liburan, dan makan malam tidak.
 lay: grid
 n0: Any credit offer || Tawaran kredit apa pun
 n1: Existing costly debt || Utang mahal yang sudah ada
 n2: A family request || Permintaan dari keluarga
 n3: Paylater for wants || Paylater untuk keinginan
-d0: Convert it to an annual cost; check the lender is licensed against the regulator’s lists (verify). || Ubah ke biaya tahunan; cek apakah pemberi pinjamannya berizin di daftar regulator (periksa).
-d1: Stop adding; minimums on all; extra to the most expensive, or the smallest, first. || Berhenti menambah; bayar minimum di semuanya; tambahan untuk yang termahal, atau yang terkecil, lebih dulu.
-d2: From the family line; only what you could afford to lose; never via costly loans. || Dari pos keluarga; hanya yang sanggup kamu relakan; jangan pernah lewat pinjaman mahal.
-d3: Wait a week; if still wanted, save for it. || Tunggu seminggu; kalau masih ingin, menabunglah untuk itu.
+d0: Convert it to an annual cost; check the lender is licensed against the regulator’s lists (check the current rules). || Hitung biaya tahunannya, lalu cek apakah pemberi pinjamannya terdaftar dan berizin di situs regulator (cek aturan yang berlaku).
+d1: Stop adding; minimums on all; extra to the most expensive, or the smallest, first. || Berhenti menambah utang; bayar cicilan minimum di semua utang; sisa uang dipakai untuk melunasi yang bunganya paling mahal, atau yang jumlahnya paling kecil, lebih dulu.
+d2: From the family line; only what you could afford to lose; never via costly loans. || Ambil dari pos keluarga, hanya sebesar yang sanggup kamu relakan, dan jangan pernah dari pinjaman berbunga tinggi.
+d3: Wait a week; if still wanted, save for it. || Tunggu seminggu. Kalau masih ingin, menabunglah dulu untuk membelinya.
 i: calc,warn,heart,clock
-band: Credit cards, paylater and online loans can carry high effective annual costs once interest, fees and penalties are counted. || Kartu kredit, paylater, dan pinjaman online bisa menanggung biaya tahunan efektif yang tinggi setelah bunga, biaya, dan denda dihitung.
+band: Credit cards, paylater and online loans can carry high effective annual costs once interest, fees and penalties are counted. || Kartu kredit, paylater, dan pinjaman online bisa sangat mahal kalau dihitung per tahun, setelah bunga, biaya, dan dendanya dijumlahkan.
 
 @8.3#0
-t: Investing is the third bucket, not the first; four foundations come before any instrument whose value can fall || Investasi adalah pos ketiga, bukan yang pertama; empat fondasi harus beres sebelum instrumen apa pun yang nilainya bisa turun
-em: four foundations || empat fondasi
-sub: Paying off a loan that costs twenty or thirty per cent a year is a guaranteed return no investment can match. || Melunasi pinjaman yang biayanya dua puluh atau tiga puluh persen setahun adalah imbal hasil pasti yang tidak bisa disaingi investasi apa pun.
+t: Investing is the third bucket, not the first; four foundations come before any instrument whose value can fall || Investasi adalah pos ketiga, bukan yang pertama; empat dasar harus beres sebelum membeli produk apa pun yang nilainya bisa turun
+em: four foundations || empat dasar
+sub: Paying off a loan that costs twenty or thirty per cent a year is a guaranteed return no investment can match. || Melunasi pinjaman berbunga dua puluh atau tiga puluh persen setahun sama dengan mendapat keuntungan pasti yang tidak bisa disaingi investasi apa pun.
 lay: grid
 n0: Emergency fund || Dana darurat
 n1: No costly debt || Tanpa utang mahal
 n2: Basic protection || Perlindungan dasar
 n3: A horizon || Jangka waktu
-d0: Three to six months of essentials, so a job loss never forces you to sell at a bad time. || Tiga sampai enam bulan kebutuhan pokok, supaya kehilangan pekerjaan tidak pernah memaksamu menjual di waktu yang buruk.
-d1: Cleared before growth money goes anywhere. || Dilunasi sebelum uang untuk bertumbuh ditaruh di mana pun.
+d0: Three to six months of essentials, so a job loss never forces you to sell at a bad time. || Tiga sampai enam bulan kebutuhan pokok, supaya kehilangan pekerjaan tidak memaksamu menjual investasi di waktu yang buruk.
+d1: Cleared before growth money goes anywhere. || Lunasi dulu sebelum menaruh uang di investasi apa pun.
 d2: Health cover as a baseline; term life once someone depends on your income; caution with products that bundle insurance and investment. || Jaminan kesehatan sebagai dasar; asuransi jiwa berjangka begitu ada yang bergantung pada penghasilanmu; hati-hati dengan produk yang menggabungkan asuransi dan investasi.
-d3: Money for next year is not money for the next decade; know which pot this is. || Uang untuk tahun depan bukan uang untuk sepuluh tahun ke depan; ketahui pos mana yang sedang kamu isi.
+d3: Money for next year is not money for the next decade; know which pot this is. || Uang untuk tahun depan berbeda dengan uang untuk sepuluh tahun lagi. Ketahui pos mana yang sedang kamu isi.
 i: shield,check,heart,calendar
-band: Most wealth for salaried professionals comes from saving consistently and investing boringly for a long time. || Kekayaan sebagian besar profesional bergaji datang dari menabung secara konsisten dan berinvestasi dengan cara yang membosankan dalam waktu lama.
+band: Most wealth for salaried professionals comes from saving consistently and investing boringly for a long time. || Kekayaan kebanyakan karyawan bergaji berasal dari menabung secara konsisten dan berinvestasi dengan cara sederhana dalam waktu yang lama.
 
 @8.3#1
-t: The instruments, from lower to higher risk, each with a horizon and one thing to check || Instrumen-instrumennya, dari risiko rendah ke tinggi, masing-masing dengan jangka waktu dan satu hal yang perlu dicek
-em: from lower to higher risk || dari risiko rendah ke tinggi
-sub: Many are available from a phone with small minimums; the licence behind each matters more than the app in front of it (verify). || Banyak yang bisa dibeli dari ponsel dengan modal kecil; izin di balik setiap produk lebih penting daripada aplikasi di depannya (periksa).
+t: The instruments, from lower to higher risk, each with a horizon and one thing to check || Pilihan investasi, dari yang berisiko rendah sampai tinggi, masing-masing dengan jangka waktu dan satu hal yang perlu dicek
+em: from lower to higher risk || dari yang berisiko rendah sampai tinggi
+sub: Many are available from a phone with small minimums; the licence behind each matters more than the app in front of it (check the current rules). || Banyak yang bisa dibeli dari ponsel dengan modal kecil. Izin di balik produknya lebih penting daripada aplikasinya (cek aturan yang berlaku).
 lay: flow
 n0: Savings and deposits || Tabungan dan deposito
 n1: Retail government securities || SBN ritel
@@ -168,76 +168,76 @@ n2: Money-market funds || Reksa dana pasar uang
 n3: Fixed-income and balanced funds || Reksa dana pendapatan tetap dan campuran
 n4: Equity and index funds || Reksa dana saham dan indeks
 n5: Individual stocks || Saham perorangan
-d0: Low risk; any horizon, the emergency fund. Check the LPS limit and rate condition. || Risiko rendah; jangka waktu berapa pun, termasuk dana darurat. Cek batas penjaminan LPS dan syarat bunganya.
-d1: Low risk; two to six years. Check whether it is tradable and the coupon type. || Risiko rendah; dua sampai enam tahun. Cek apakah bisa diperdagangkan dan jenis kuponnya.
+d0: Low risk; any horizon, the emergency fund. Check the LPS limit and rate condition. || Risiko rendah; cocok untuk jangka waktu berapa pun, termasuk dana darurat. Cek batas penjaminan LPS dan syarat bunganya.
+d1: Low risk; two to six years. Check whether it is tradable and the coupon type. || Risiko rendah; dua sampai enam tahun. Cek apakah bisa dijual sebelum jatuh tempo dan jenis kuponnya.
 d2: Low risk; under a year. Check the manager is licensed by OJK. || Risiko rendah; di bawah setahun. Cek apakah manajer investasinya berizin OJK.
-d3: Medium; one to five years. Check the fees and what it holds. || Sedang; satu sampai lima tahun. Cek biaya dan isi portofolionya.
-d4: Higher; five years and more. Check costs and diversification. || Lebih tinggi; lima tahun lebih. Cek biaya dan diversifikasinya.
-d5: High; five years and more. A licensed broker, and your own knowledge and time. || Tinggi; lima tahun lebih. Sekuritas berizin, serta pengetahuan dan waktumu sendiri.
+d3: Medium; one to five years. Check the fees and what it holds. || Risiko sedang; satu sampai lima tahun. Cek biaya dan isi portofolionya.
+d4: Higher; five years and more. Check costs and diversification. || Risiko lebih tinggi; lima tahun atau lebih. Cek biaya dan seberapa tersebar isinya.
+d5: High; five years and more. A licensed broker, and your own knowledge and time. || Risiko tinggi; lima tahun atau lebih. Butuh perusahaan sekuritas berizin, serta pengetahuan dan waktumu sendiri.
 i: wallet,flag,clock,scale,chart,bolt
-band: Crypto and anything promising fixed high returns sit outside this ladder; treat them as speculation or as warnings. || Kripto dan apa pun yang menjanjikan imbal hasil tinggi yang pasti berada di luar tangga ini; anggap sebagai spekulasi atau sebagai tanda bahaya.
+band: Crypto and anything promising fixed high returns sit outside this ladder; treat them as speculation or as warnings. || Kripto dan apa pun yang menjanjikan keuntungan tinggi yang pasti tidak termasuk dalam daftar ini. Anggap sebagai spekulasi atau tanda bahaya.
 
 @8.3#2
-t: Four principles survive every market: horizon, diversification, cost, consistency || Empat prinsip bertahan di pasar mana pun: jangka waktu, diversifikasi, biaya, konsistensi
-em: survive every market || bertahan di pasar mana pun
-sub: Fees are one of the few things you control, and they compound against you as surely as returns compound for you. || Biaya adalah salah satu dari sedikit hal yang bisa kamu kendalikan, dan biaya berbunga melawanmu sama pastinya dengan imbal hasil berbunga untukmu.
+t: Four principles survive every market: horizon, diversification, cost, consistency || Empat prinsip yang berlaku di kondisi pasar apa pun: jangka waktu, diversifikasi, biaya, dan konsistensi
+em: survive every market || berlaku di kondisi pasar apa pun
+sub: Fees are one of the few things you control, and they compound against you as surely as returns compound for you. || Biaya adalah salah satu dari sedikit hal yang bisa kamu kendalikan. Biaya terus menggerus hasil investasimu, sama pastinya dengan keuntungan yang terus bertambah.
 lay: grid
 n0: Horizon || Jangka waktu
 n1: Diversification || Diversifikasi
 n2: Cost || Biaya
 n3: Consistency || Konsistensi
-d0: Growth money is money you will not need for five years; it prevents forced selling in a downturn. || Uang untuk bertumbuh adalah uang yang tidak akan kamu butuhkan selama lima tahun; ini mencegah terpaksa menjual saat pasar turun.
-d1: Broad funds over single bets; one failure cannot sink everything. || Reksa dana yang luas, bukan taruhan tunggal; satu kegagalan tidak bisa menenggelamkan semuanya.
-d2: Check fees before past returns; J. C. Bogle’s case for low-cost index funds rests on this. || Cek biaya sebelum imbal hasil masa lalu; argumen J. C. Bogle untuk reksa dana indeks berbiaya rendah bertumpu di sini.
-d3: A fixed monthly amount, automated; it prevents chasing and panic-selling. || Jumlah bulanan tetap, otomatis; ini mencegah mengejar tren dan menjual karena panik.
+d0: Growth money is money you will not need for five years; it prevents forced selling in a downturn. || Uang untuk investasi adalah uang yang tidak akan kamu pakai selama lima tahun, supaya kamu tidak terpaksa menjual saat pasar turun.
+d1: Broad funds over single bets; one failure cannot sink everything. || Pilih reksa dana yang isinya tersebar, bukan bertaruh pada satu saham; satu kegagalan tidak akan menenggelamkan semuanya.
+d2: Check fees before past returns; J. C. Bogle’s case for low-cost index funds rests on this. || Cek biaya sebelum melihat hasil masa lalu. Inilah alasan J. C. Bogle menganjurkan reksa dana indeks berbiaya rendah.
+d3: A fixed monthly amount, automated; it prevents chasing and panic-selling. || Jumlah tetap setiap bulan, otomatis, supaya kamu tidak ikut-ikutan membeli saat harga naik atau menjual karena panik.
 i: calendar,grid,calc,refresh
-band: Over long periods diversified markets have historically recovered and grown, but history is not a promise. || Dalam jangka panjang, pasar yang terdiversifikasi secara historis pulih dan bertumbuh, tetapi sejarah bukanlah janji.
+band: Over long periods diversified markets have historically recovered and grown, but history is not a promise. || Dalam jangka panjang, pasar yang luas biasanya pulih dan tumbuh, tetapi sejarah bukan jaminan.
 
 @8.3#3
-t: Is it legal, and is it logical? Five warning signs that end the conversation || Legal dan logis? Lima tanda bahaya yang mengakhiri pembicaraan
+t: Is it legal, and is it logical? Five warning signs that end the conversation || Legal dan logis? Lima tanda bahaya yang membuatmu harus berhenti
 em: legal, and is it logical? || Legal dan logis?
-sub: People with a new salary, limited experience and a wish to catch up are exactly who schemes target, often through friends, family groups and influencers. || Orang yang baru punya gaji, pengalamannya terbatas, dan ingin cepat mengejar ketertinggalan adalah sasaran utama skema semacam ini, sering lewat teman, grup keluarga, dan influencer.
+sub: People with a new salary, limited experience and a wish to catch up are exactly who schemes target, often through friends, family groups and influencers. || Orang yang baru punya gaji, belum berpengalaman, dan ingin cepat mengejar ketertinggalan adalah sasaran utama skema penipuan, sering lewat teman, grup keluarga, dan influencer.
 lay: grid
-n0: “Guaranteed” high monthly returns || Imbal hasil bulanan tinggi yang “dijamin”
-n1: Returns for recruiting others || Imbalan karena merekrut orang lain
-n2: Pressure to decide now; keep it secret || Didesak memutuskan sekarang; diminta merahasiakan
-n3: Not on the regulator’s licensed lists || Tidak ada di daftar berizin regulator
+n0: “Guaranteed” high monthly returns || Keuntungan bulanan tinggi yang “dijamin”
+n1: Returns for recruiting others || Bonus karena merekrut orang lain
+n2: Pressure to decide now; keep it secret || Didesak memutuskan sekarang, dan diminta merahasiakannya
+n3: Not on the regulator’s licensed lists || Tidak ada di daftar perusahaan berizin dari regulator
 n4: Requests for OTP, PIN or account access || Meminta OTP, PIN, atau akses rekening
-d0: Legitimate markets cannot promise this. || Pasar yang sah tidak bisa menjanjikan ini.
-d1: The classic structure of a Ponzi-type scheme. || Struktur klasik skema Ponzi.
-d2: Designed to prevent you from checking. || Dirancang supaya kamu tidak sempat mengecek.
-d3: No supervision, no protection; a business permit is not a licence to manage investments. || Tanpa pengawasan, tanpa perlindungan; izin usaha bukan izin untuk mengelola investasi.
-d4: A direct route to losing everything. || Jalan langsung menuju kehilangan segalanya.
+d0: Legitimate markets cannot promise this. || Investasi yang sah tidak bisa menjanjikan hal ini.
+d1: The classic structure of a Ponzi-type scheme. || Pola khas skema Ponzi.
+d2: Designed to prevent you from checking. || Sengaja dibuat supaya kamu tidak sempat mengecek.
+d3: No supervision, no protection; a business permit is not a licence to manage investments. || Tidak diawasi dan tidak ada perlindungan. Izin usaha bukan izin untuk mengelola investasi.
+d4: A direct route to losing everything. || Cara tercepat untuk kehilangan semua uangmu.
 i: warn,users,timer,search,lock
-band: Check the regulator’s public lists and warnings before transferring anything; the friend who introduced it is usually a victim too. || Cek daftar publik dan peringatan dari regulator sebelum mentransfer apa pun; teman yang mengajakmu biasanya juga korban.
+band: Check the regulator’s public lists and warnings before transferring anything; the friend who introduced it is usually a victim too. || Cek daftar dan peringatan dari regulator sebelum mentransfer apa pun. Teman yang mengajakmu biasanya juga korban.
 
 @8.4#0
-t: Map the horizon on one page: what one, five, ten and twenty-plus years will ask for, and which bucket pays || Petakan cakrawalanya di satu halaman: apa yang akan diminta satu, lima, sepuluh, dan dua puluh tahun lebih, dan pos mana yang membayarnya
-em: which bucket pays || pos mana yang membayarnya
-sub: Most financial stress comes from large, predictable costs that arrive as surprises: a wedding everyone knew was coming, a parent’s surgery, school fees. || Kebanyakan stres keuangan datang dari biaya besar yang sebenarnya bisa diperkirakan tetapi datang sebagai kejutan: pernikahan yang sudah diketahui semua orang, operasi orang tua, biaya sekolah.
+t: Map the horizon on one page: what one, five, ten and twenty-plus years will ask for, and which bucket pays || Petakan kebutuhan masa depan dalam satu halaman: apa yang dibutuhkan dalam satu, lima, sepuluh, dan dua puluh tahun lebih, dan dari pos mana uangnya
+em: which bucket pays || dari pos mana uangnya
+sub: Most financial stress comes from large, predictable costs that arrive as surprises: a wedding everyone knew was coming, a parent’s surgery, school fees. || Kebanyakan stres keuangan datang dari biaya besar yang sebenarnya bisa diperkirakan, tetapi datang sebagai kejutan: pernikahan yang sudah lama direncanakan, operasi orang tua, biaya sekolah.
 lay: flow
 n0: 1 year || 1 tahun
 n1: 5 years || 5 tahun
 n2: 10 years || 10 tahun
 n3: 20+ years || 20+ tahun
-d0: Emergency fund complete; a move; a course. From the monthly system, the THR and the bonus. || Dana darurat lengkap; pindah kota; kursus. Dari sistem bulanan, THR, dan bonus.
-d1: A wedding; a home deposit; a master’s degree; a career-option fund. From goals funds in low-risk instruments. || Pernikahan; uang muka rumah; kuliah S2; dana pilihan karier. Dari dana tujuan di instrumen berisiko rendah.
-d2: Children’s early education; parents’ care; a bigger home. From goals funds and long-term capital. || Pendidikan awal anak; perawatan orang tua; rumah yang lebih besar. Dari dana tujuan dan modal jangka panjang.
-d3: University fees; retirement; financial independence. From long-term capital and pension programmes. || Biaya kuliah anak; pensiun; kebebasan finansial. Dari modal jangka panjang dan program pensiun.
+d0: Emergency fund complete; a move; a course. From the monthly system, the THR and the bonus. || Dana darurat terkumpul; pindah kota; kursus. Dibayar dari sistem bulanan, THR, dan bonus.
+d1: A wedding; a home deposit; a master’s degree; a career-option fund. From goals funds in low-risk instruments. || Pernikahan; uang muka rumah; kuliah S2; dana untuk pindah karier. Dibayar dari dana tujuan di instrumen berisiko rendah.
+d2: Children’s early education; parents’ care; a bigger home. From goals funds and long-term capital. || Pendidikan awal anak; perawatan orang tua; rumah yang lebih besar. Dibayar dari dana tujuan dan modal jangka panjang.
+d3: University fees; retirement; financial independence. From long-term capital and pension programmes. || Biaya kuliah anak; pensiun; kebebasan finansial. Dibayar dari modal jangka panjang dan program pensiun.
 i: calendar,heart,building,mountain
-band: For each milestone: when, how much in today’s cost, and from where; rough is enough; the aim is to see the shape. || Untuk setiap tonggak: kapan, berapa biayanya dengan harga hari ini, dan dari mana; perkiraan kasar sudah cukup, karena tujuannya melihat bentuknya.
+band: For each milestone: when, how much in today’s cost, and from where; rough is enough; the aim is to see the shape. || Untuk setiap kebutuhan: kapan, berapa biayanya dengan harga hari ini, dan dari mana uangnya. Perkiraan kasar sudah cukup, karena tujuannya adalah melihat gambaran besarnya.
 
 @8.4#1
-t: Housing, marriage, family support: numbers first, then conversations || Tempat tinggal, pernikahan, membantu keluarga: angka dulu, baru percakapan
-em: numbers first, then conversations || angka dulu, baru percakapan
-sub: Three decisions in the first decade shape finances for much longer, and each goes better in that order. || Tiga keputusan di sepuluh tahun pertama membentuk keuanganmu jauh lebih lama, dan masing-masing berjalan lebih baik dengan urutan itu.
+t: Housing, marriage, family support: numbers first, then conversations || Rumah, pernikahan, membantu keluarga: hitung angkanya dulu, baru bicarakan
+em: numbers first, then conversations || hitung angkanya dulu, baru bicarakan
+sub: Three decisions in the first decade shape finances for much longer, and each goes better in that order. || Tiga keputusan di sepuluh tahun pertama memengaruhi keuanganmu jauh lebih lama, dan ketiganya berjalan lebih baik kalau dihitung dulu baru dibicarakan.
 lay: columns
 cA: Numbers first || Angka dulu
-cAd: What to compute before anyone talks || Yang perlu dihitung sebelum ada yang bicara
-a0: Buy or rent: the full monthly cost of each, years you will stay, deposit and affordability (verify) || Beli atau sewa: biaya bulanan penuh masing-masing, berapa tahun kamu akan menetap, uang muka dan kemampuan bayar (periksa)
+cAd: What to compute before anyone talks || Yang perlu dihitung sebelum dibicarakan
+a0: Buy or rent: the full monthly cost of each, years you will stay, deposit and affordability (check the current rules) || Beli atau sewa: total biaya bulanan masing-masing, berapa lama kamu akan tinggal, uang muka, dan kemampuan bayar (cek aturan yang berlaku)
 a1: Marriage: incomes, debts, obligations, the wedding budget || Pernikahan: penghasilan, utang, kewajiban, anggaran resepsi
-a2: Family support: the current line, its likely growth, parents’ health cover || Membantu keluarga: pos yang sekarang, kemungkinan pertambahannya, jaminan kesehatan orang tua
-cB: Then the conversation || Lalu percakapannya
+a2: Family support: the current line, its likely growth, parents’ health cover || Membantu keluarga: jumlah bantuan sekarang, kemungkinan bertambahnya, dan jaminan kesehatan orang tua
+cB: Then the conversation || Lalu bicarakan
 cBd: With the people who share the decision || Dengan orang-orang yang ikut menanggung keputusannya
 b0: With your partner or family; with the bank early || Dengan pasangan atau keluarga; dengan bank sejak awal
 b1: How you will manage money together || Bagaimana kalian akan mengelola uang bersama
@@ -245,72 +245,72 @@ b2: With siblings: how responsibility is shared || Dengan saudara kandung: bagai
 ic: calc,chat
 ia: building,heart,users
 ib: handshake,wallet,users
-band: Buying suits people likely to stay put for years; renting keeps options open during the mobile years of a career. || Membeli rumah cocok untuk orang yang kemungkinan menetap bertahun-tahun; menyewa membuat pilihan tetap terbuka di tahun-tahun karier yang masih sering berpindah.
+band: Buying suits people likely to stay put for years; renting keeps options open during the mobile years of a career. || Membeli rumah cocok untuk orang yang akan menetap bertahun-tahun. Menyewa membuat pilihanmu tetap terbuka di masa awal karier, saat kamu masih sering berpindah.
 img: bg/mature-professional.jpg
 
 @8.4#2
-t: Long plans fail less from poor returns than from shocks; check four protections before the shock, not after || Rencana jangka panjang lebih sering gagal karena guncangan daripada karena imbal hasil yang buruk; cek empat perlindungan sebelum guncangan datang, bukan sesudahnya
-em: before the shock, not after || sebelum guncangan datang, bukan sesudahnya
-sub: Protection is the unglamorous layer that keeps one bad year from undoing ten good ones. || Perlindungan adalah lapisan yang tidak menarik, tetapi menjaga satu tahun yang buruk supaya tidak menghapus sepuluh tahun yang baik.
+t: Long plans fail less from poor returns than from shocks; check four protections before the shock, not after || Rencana jangka panjang lebih sering gagal karena musibah daripada karena hasil investasi yang buruk; cek empat perlindungan sebelum musibah datang
+em: before the shock, not after || sebelum musibah datang
+sub: Protection is the unglamorous layer that keeps one bad year from undoing ten good ones. || Perlindungan memang tidak menarik, tetapi bagian inilah yang menjaga agar satu tahun yang buruk tidak menghapus sepuluh tahun yang baik.
 lay: grid
 n0: Health || Kesehatan
 n1: Income || Penghasilan
 n2: Dependants || Tanggungan
-n3: Records || Catatan
-d0: BPJS Kesehatan as the baseline; check what your parents have too, since their medical costs often become yours. || BPJS Kesehatan sebagai dasarnya; cek juga apa yang dimiliki orang tuamu, karena biaya pengobatan mereka sering kali menjadi tanggunganmu.
-d1: The emergency fund first; BPJS Ketenagakerjaan’s job-loss programme (JKP) may provide limited support under its conditions (verify); career capital second. || Dana darurat dulu; program JKP dari BPJS Ketenagakerjaan mungkin memberi dukungan terbatas sesuai syaratnya (periksa); modal karier kedua.
-d2: Term life sized to their needs once someone depends on your income. || Asuransi jiwa berjangka yang besarnya sesuai kebutuhan mereka, begitu ada yang bergantung pada penghasilanmu.
-d3: Beneficiaries named; account list and documents where a trusted person can find them. || Ahli waris sudah dicantumkan; daftar rekening dan dokumen ada di tempat yang bisa ditemukan orang yang kamu percaya.
+n3: Records || Dokumen
+d0: BPJS Kesehatan as the baseline; check what your parents have too, since their medical costs often become yours. || BPJS Kesehatan sebagai dasarnya. Cek juga jaminan kesehatan orang tuamu, karena biaya pengobatan mereka sering menjadi tanggunganmu.
+d1: The emergency fund first; BPJS Ketenagakerjaan’s job-loss programme (JKP) may provide limited support under its conditions (check the current rules); career capital second. || Dana darurat lebih dulu. Program JKP dari BPJS Ketenagakerjaan mungkin memberi bantuan terbatas sesuai syaratnya (cek aturan yang berlaku). Modal karier menjadi lapisan kedua.
+d2: Term life sized to their needs once someone depends on your income. || Asuransi jiwa berjangka dengan nilai sesuai kebutuhan mereka, begitu ada yang bergantung pada penghasilanmu.
+d3: Beneficiaries named; account list and documents where a trusted person can find them. || Ahli waris sudah dicantumkan; daftar rekening dan dokumen disimpan di tempat yang bisa ditemukan orang yang kamu percaya.
 i: heart,shield,users,doc
-band: An illness, a job loss, a death in the family: the plan survives these only if the layer was built in a calm year. || Sakit, kehilangan pekerjaan, kematian di keluarga: rencananya hanya selamat kalau lapisan perlindungannya dibangun di tahun yang tenang.
+band: An illness, a job loss, a death in the family: the plan survives these only if the layer was built in a calm year. || Sakit, kehilangan pekerjaan, ada anggota keluarga yang meninggal: rencanamu hanya bertahan kalau perlindungannya sudah disiapkan di tahun yang tenang.
 
 @8.4#3
-t: One afternoon, one page, every year: five questions keep the whole system connected || Satu sore, satu halaman, setiap tahun: lima pertanyaan menjaga seluruh sistem tetap terhubung
+t: One afternoon, one page, every year: five questions keep the whole system connected || Satu sore, satu halaman, setiap tahun: lima pertanyaan untuk mengecek seluruh sistem keuanganmu
 em: one afternoon, one page, every year || Satu sore, satu halaman, setiap tahun
-sub: Many people choose the week after the THR or the start of the year. || Banyak orang memilih minggu setelah THR atau awal tahun.
+sub: Many people choose the week after the THR or the start of the year. || Banyak orang memilih minggu setelah menerima THR, atau awal tahun.
 lay: list
-n0: Owned minus owed: up or down since last year? The direction matters more than the number. || Yang dimiliki dikurangi yang diutang: naik atau turun dibanding tahun lalu? Arahnya lebih penting daripada angkanya.
-n1: What share of income did I actually save and invest? The single most powerful driver for salaried professionals. || Berapa porsi penghasilan yang benar-benar saya tabung dan investasikan? Inilah pendorong paling kuat bagi profesional bergaji.
-n2: On track, behind, or no longer wanted? || Sesuai jalur, tertinggal, atau tidak diinginkan lagi?
-n3: Health, life, beneficiaries, records current? || Kesehatan, jiwa, ahli waris, catatan sudah terkini?
-n4: The new transfer rate after this year’s raise; the THR and bonus split; one habit. || Tarif transfer baru setelah kenaikan gaji tahun ini; pembagian THR dan bonus; satu kebiasaan.
+n0: Owned minus owed: up or down since last year? The direction matters more than the number. || Harta dikurangi utang: naik atau turun dibanding tahun lalu? Arahnya lebih penting daripada angkanya.
+n1: What share of income did I actually save and invest? The single most powerful driver for salaried professionals. || Berapa persen penghasilan yang benar-benar saya tabung dan investasikan? Bagi karyawan bergaji, ini faktor yang paling berpengaruh.
+n2: On track, behind, or no longer wanted? || Sesuai rencana, tertinggal, atau sudah tidak diinginkan lagi?
+n3: Health, life, beneficiaries, records current? || Jaminan kesehatan, asuransi jiwa, ahli waris, dan dokumen sudah diperbarui?
+n4: The new transfer rate after this year’s raise; the THR and bonus split; one habit. || Jumlah transfer tabungan yang baru setelah kenaikan gaji tahun ini; pembagian THR dan bonus; satu kebiasaan baru.
 l0: Net worth || Kekayaan bersih
-l1: Savings rate || Tingkat tabungan
-l2: Goals || Tujuan
+l1: Savings rate || Persentase tabungan
+l2: Goals || Tujuan keuangan
 l3: Protection || Perlindungan
 l4: Next year || Tahun depan
 i: scale,chart,target,shield,calendar
-band: The monthly system pays for the decades, if you know what the decades will ask for. || Sistem bulanan membiayai puluhan tahun ke depan, asalkan kamu tahu apa yang akan diminta puluhan tahun itu.
+band: The monthly system pays for the decades, if you know what the decades will ask for. || Sistem bulanan bisa membiayai kebutuhan puluhan tahun ke depan, asalkan kamu tahu apa saja kebutuhannya.
 img: m/06-horizon.jpg
 
 @8.5#0
-t: Read like a planner: income is not the problem; find the fixed costs, the leaks and the risks || Membaca seperti perencana keuangan: penghasilan bukan masalahnya; temukan biaya tetap, kebocoran, dan risikonya
-em: income is not the problem || penghasilan bukan masalahnya
-sub: Four tabs: the payslip and package, one month of spending, balances and goals, and messages. All figures are fictional; the method is what transfers. || Empat tab: slip gaji dan paketnya, pengeluaran sebulan, saldo dan tujuan, serta pesan-pesan. Semua angkanya fiktif; yang bisa dibawa pulang adalah metodenya.
+t: Read like a planner: income is not the problem; find the fixed costs, the leaks and the risks || Baca seperti perencana keuangan: masalahnya bukan penghasilan; temukan biaya tetap, kebocoran, dan risikonya
+em: income is not the problem || masalahnya bukan penghasilan
+sub: Four tabs: the payslip and package, one month of spending, balances and goals, and messages. All figures are fictional; the method is what transfers. || Empat tab: slip gaji dan paket kompensasi, pengeluaran sebulan, saldo dan tujuan, serta pesan-pesan. Semua angkanya fiktif; yang bisa kamu pakai adalah metodenya.
 lay: list
-n0: Rent, instalments, the family line: what is committed before the month starts || Sewa, cicilan, pos keluarga: yang sudah terikat sebelum bulan dimulai
-n1: Paylater, subscriptions, the social calendar: what leaves without a decision || Paylater, langganan, jadwal sosial: yang keluar tanpa keputusan
-n2: No emergency fund, a costly loan, an offer in the messages that fails the legal-and-logical test || Tanpa dana darurat, pinjaman mahal, dan tawaran di pesan masuk yang gagal di tes legal dan logis
+n0: Rent, instalments, the family line: what is committed before the month starts || Sewa, cicilan, pos keluarga: uang yang sudah terpakai sebelum bulan dimulai
+n1: Paylater, subscriptions, the social calendar: what leaves without a decision || Paylater, langganan, acara sosial: uang yang keluar tanpa disadari
+n2: No emergency fund, a costly loan, an offer in the messages that fails the legal-and-logical test || Tidak ada dana darurat, ada pinjaman berbunga tinggi, dan ada tawaran di pesan masuk yang gagal di uji legal dan logis
 l0: Fixed costs || Biaya tetap
 l1: Leaks || Kebocoran
 l2: Risks || Risiko
 i: building,refresh,warn
-band: Education, not financial advice: the case teaches a method, and every rate in it is illustrative. || Edukasi, bukan nasihat keuangan: kasus ini mengajarkan metode, dan setiap angka di dalamnya hanya ilustrasi.
+band: Education, not financial advice: the case teaches a method, and every rate in it is illustrative. || Ini materi edukasi, bukan nasihat keuangan. Kasus ini mengajarkan metode, dan semua angka di dalamnya hanya contoh.
 img: bg/negotiation.jpg
 
 @8.5#1
-t: Then build your own Financial Foundation Plan: the transfer, the buckets, the shape, the protections || Lalu susun Rencana Fondasi Keuangan milikmu sendiri: transfernya, pos-posnya, bentuk anggarannya, perlindungannya
+t: Then build your own Financial Foundation Plan: the transfer, the buckets, the shape, the protections || Lalu susun Rencana Fondasi Keuangan milikmu sendiri: transfer, pos-pos tabungan, pembagian anggaran, dan perlindungan
 em: your own Financial Foundation Plan || Rencana Fondasi Keuangan milikmu sendiri
 sub: Step 5 is your own plan. Model notes open after you submit. || Langkah 5 adalah rencanamu sendiri. Catatan model terbuka setelah kamu mengirim jawaban.
 lay: list
-n0: Your total compensation annualised, and where it sits against a benchmark || Total kompensasimu dalam setahun, dan posisinya dibanding pembanding
-n1: The payday transfer, the named buckets, the family line || Transfer di hari gajian, pos-pos bernama, pos keluarga
-n2: Needs, wants, savings and giving, with the raise firewall set || Kebutuhan, keinginan, tabungan, dan berbagi, dengan tembok kenaikan gaji yang sudah dipasang
-n3: Health, income, dependants, records, and the horizon map || Kesehatan, penghasilan, tanggungan, catatan, dan peta cakrawalanya
+n0: Your total compensation annualised, and where it sits against a benchmark || Total kompensasimu dalam setahun, dan posisinya dibanding gaji pasar
+n1: The payday transfer, the named buckets, the family line || Transfer di hari gajian, pos-pos tabungan yang diberi nama, dan pos keluarga
+n2: Needs, wants, savings and giving, with the raise firewall set || Kebutuhan, keinginan, tabungan, dan sedekah, dengan aturan menyisihkan kenaikan gaji
+n3: Health, income, dependants, records, and the horizon map || Kesehatan, penghasilan, tanggungan, dokumen, dan peta kebutuhan masa depan
 l0: The number || Angkanya
 l1: The system || Sistemnya
-l2: The shape || Bentuk anggarannya
+l2: The shape || Pembagian anggarannya
 l3: The protection || Perlindungannya
 i: calc,refresh,grid,shield
-band: Compare, do not copy: Nadia’s figures are fictional; yours are real, and the method is the same. || Bandingkan, jangan menyalin: angka Nadia fiktif, angkamu nyata, dan metodenya sama.
+band: Compare, do not copy: Nadia’s figures are fictional; yours are real, and the method is the same. || Bandingkan, jangan menyalin. Angka Nadia fiktif, angkamu nyata, tetapi metodenya sama.
 img: bg/early-professional.jpg

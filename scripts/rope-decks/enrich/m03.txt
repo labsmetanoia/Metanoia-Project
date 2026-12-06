@@ -45,7 +45,7 @@ i: globe,doc,bell,users,phone,eye
 
 @3.2#1
 l4: Genuine interest || Ketertarikan yang tulus
-l5: The open question || Pertanyaan yang tak terjawab
+l5: The open question || Pertanyaan yang belum terjawab
 em: the question you ask at the end || pertanyaan yang kamu ajukan di akhir wawancara
 d0: In their words, from the report or the chairman’s letter. || Dengan kata-kata mereka sendiri, dari laporan atau surat direksi.
 d1: A launch, a merger, a new leader, a regulation. || Peluncuran, merger, pimpinan baru, aturan baru.

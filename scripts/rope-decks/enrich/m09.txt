@@ -26,7 +26,7 @@ l3: Level 4 || Tingkat 4
 l4: Level 5 || Tingkat 5
 d0: Typed answers, no clock; structure only. || Jawaban diketik, tanpa batas waktu; hanya struktur.
 d1: Spoken, timed; pace and fillers appear. || Diucapkan, dengan waktu; tempo dan kata pengisi mulai terlihat.
-d2: Camera on, follow-ups on; the third probe arrives. || Kamera menyala, pertanyaan lanjutan aktif; galian ketiga datang.
+d2: Camera on, follow-ups on; the third probe arrives. || Kamera menyala, pertanyaan lanjutan aktif; pertanyaan lanjutan ketiga datang.
 d3: Harder persona, random order, guidance off. || Persona lebih keras, urutan acak, panduan mati.
 d4: A person across the table, with the scorecard. || Orang sungguhan di seberang meja, dengan lembar penilaian.
 i: pen,mic,video,flame,users

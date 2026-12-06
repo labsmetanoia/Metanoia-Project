@@ -14,7 +14,7 @@ cB: Personality and values || Kepribadian dan nilai
 cBd: Typical behaviour and preferences || Perilaku dan kecenderungan sehari-hari
 b0: No right answers and usually no strict time limit || Tidak ada jawaban benar, dan biasanya tidak ada batas waktu yang ketat
 b1: Checks for inconsistency: a profile that contradicts itself can be flagged as invalid || Ada pemeriksaan konsistensi: profil yang bertentangan dengan dirinya sendiri bisa dinyatakan tidak valid
-b2: Rewards a consistent work-self and knowledge of the values framework: Lesson 7.5 || Bisa dihadapi dengan diri-kerja yang konsisten dan pemahaman kerangka nilai: Pelajaran 7.5
+b2: Rewards a consistent work-self and knowledge of the values framework: Lesson 7.5 || Bisa dihadapi dengan menjawab sebagai dirimu yang konsisten saat bekerja, dan dengan memahami kerangka nilai perusahaannya: Pelajaran 7.5
 ic: timer,person
 ia: clock,grid,steps
 ib: question,check,heart
@@ -31,7 +31,7 @@ n1: Candidate B: 58th · 62nd · 55th || Kandidat B: ke-58 · ke-62 · ke-55
 n2: Candidate C: 45th · 41st · 44th || Kandidat C: ke-45 · ke-41 · ke-44
 d0: Eliminated under a per-sub-test cut-off at the 40th percentile: one sub-test below the bar. Brilliance elsewhere does not rescue it. || Gugur jika ambang lolos per subtes ada di persentil ke-40: satu subtes di bawah ambang. Nilai cemerlang di subtes lain tidak bisa menolongnya.
 d1: Proceeds: solid everywhere. This is the profile to build. || Lolos: kokoh di semua subtes. Profil seperti inilah yang perlu dibangun.
-d2: Proceeds this cycle; at risk if applicant numbers rise, because cut-offs in high-volume funnels are usually relative (verify per programme). || Lolos di periode ini, tetapi berisiko kalau jumlah pelamar naik, karena ambang lolos di seleksi bervolume besar biasanya relatif (cek di tiap program).
+d2: Proceeds this cycle; at risk if applicant numbers rise, because cut-offs in high-volume funnels are usually relative (check each programme). || Lolos di periode ini, tetapi berisiko kalau jumlah pelamar naik, karena ambang lolos di seleksi bervolume besar biasanya relatif (cek di tiap program).
 i: x,check,warn
 band: Tests are often built so the typical candidate gets about half right, and many are designed not to be finished: running out of time is the design, not a personal failure. || Tes sering dirancang supaya kandidat pada umumnya menjawab benar sekitar separuh soal, dan banyak yang memang dirancang tidak untuk diselesaikan: kehabisan waktu adalah bagian dari desainnya, bukan kegagalan pribadimu.
 imgs: none
@@ -71,7 +71,7 @@ d3: Adaptive tests usually forbid going back and weight early items more heavily
 d4: On-screen calculator or not, scrap paper or not, English or Indonesian with its number format. || Ada kalkulator di layar atau tidak, boleh kertas coretan atau tidak, bahasa Inggris atau Indonesia dengan cara penulisan angkanya.
 d5: At home with a webcam, or in a hall on paper: each has its own test-day logistics. || Di rumah dengan webcam, atau di aula dengan kertas: masing-masing punya urusan teknis hari tes sendiri.
 i: grid,timer,calc,sliders,laptop,pin
-band: In mass online funnels you rarely learn the pass mark, but you can usually learn all six. || Di seleksi daring massal, kamu jarang tahu nilai batas lulusnya, tetapi keenam hal ini biasanya bisa kamu ketahui.
+band: In mass online funnels you rarely learn the pass mark, but you can usually learn all six. || Di seleksi online massal, kamu jarang tahu nilai batas lulusnya, tetapi keenam hal ini biasanya bisa kamu ketahui.
 imgs: none
 
 @7.1#4
@@ -89,7 +89,7 @@ n6: 7.8 Nadia || 7.8 Nadia
 d0: Find, set up, compute, check; four traps by name; P versus Q; EJOTY. || Temukan, susun, hitung, periksa; empat jebakan yang punya nama; P lawan Q; EJOTY.
 d1: The force test, the syllogism table, analytic sets every arrangement. || Uji kepastian, tabel silogisme, soal analitis dengan semua susunan.
 d2: Five families, the attribute method, rotation versus mirror, nets. || Lima jenis soal, metode atribut, rotasi lawan pencerminan, jaring-jaring.
-d3: The work-self, AKHLAK and BerAKHLAK, the consistency mirror. || Diri-kerja, AKHLAK dan BerAKHLAK, cermin konsistensi.
+d3: The work-self, AKHLAK and BerAKHLAK, the consistency mirror. || Dirimu saat bekerja, nilai AKHLAK dan BerAKHLAK, dan cara mengecek konsistensi jawaban.
 d4: Kraepelin rhythm, IST-type families, matrices, honest drawing. || Ritme Kraepelin, jenis soal tipe IST, matriks, menggambar dengan jujur.
 d5: Guessing by scoring rule, pacing a 110-item CAT, the plan, the log. || Menebak sesuai cara penilaian, tempo 110 soal CAT, rencana, catatan.
 d6: Her baseline, her test, her calendar, her Module 12 track. || Tes awalnya, tesnya, kalendernya, jalur Modul 12-nya.
@@ -100,7 +100,7 @@ img: bg/ep-stage-architecture.jpg
 @7.2#0
 t: Find, set up, compute, check: most errors happen before any key is pressed || Temukan, susun, hitung, periksa: kebanyakan kesalahan terjadi sebelum satu tombol pun ditekan
 em: before any key is pressed || sebelum satu tombol pun ditekan
-sub: Online tests usually allow a calculator, so the bottleneck is not arithmetic but locating the right data and setting up the calculation (Carter; Barrett, Test 15; Shavick, ch. 5). || Tes daring biasanya membolehkan kalkulator, jadi hambatannya bukan berhitung, melainkan menemukan data yang tepat dan menyusun hitungannya (Carter; Barrett, Tes 15; Shavick, bab 5).
+sub: Online tests usually allow a calculator, so the bottleneck is not arithmetic but locating the right data and setting up the calculation (Carter; Barrett, Test 15; Shavick, ch. 5). || Tes online biasanya membolehkan kalkulator, jadi hambatannya bukan berhitung, melainkan menemukan data yang tepat dan menyusun hitungannya (Carter; Barrett, Tes 15; Shavick, bab 5).
 lay: flow
 n0: Find || Temukan
 n1: Set up || Susun
@@ -221,7 +221,7 @@ cB: Forced choice || Pilihan paksa
 cBd: Most and least like me from a block; or A versus B || Paling dan paling tidak menggambarkan saya dari satu blok; atau A lawan B
 b0: Relative priorities: every option is desirable, so you cannot endorse everything good || Urutan prioritas: semua pilihan terdengar baik, jadi kamu tidak bisa mengiyakan semuanya
 b1: Faking is very hard: to fake consistently you would need the scoring model (Shavick, ch. 12) || Sangat sulit dimanipulasi: untuk berbohong secara konsisten kamu harus tahu model penilaiannya (Shavick, bab 12)
-b2: PAPI Kostick, widely used by Indonesian HR consultancies, is this format (verify per programme) || PAPI Kostick, yang banyak dipakai konsultan SDM di Indonesia, memakai format ini (cek di tiap program)
+b2: PAPI Kostick, widely used by Indonesian HR consultancies, is this format (check each programme) || PAPI Kostick, yang banyak dipakai konsultan SDM di Indonesia, memakai format ini (cek di tiap program)
 ic: sliders,scale
 ia: person,eye,check
 ib: layers,lock,clipboard
@@ -231,7 +231,7 @@ img: pe/the-inflection.jpg
 @7.5#1
 t: Values tests do have keyed answers: reading the framework in advance is legitimate preparation || Tes nilai memang punya kunci jawaban: membaca kerangka nilainya lebih dulu adalah persiapan yang sah
 em: legitimate preparation || persiapan yang sah
-sub: Values-fit tests, such as the AKHLAK-based test in state-owned enterprise recruitment, are aligned with the organisation’s stated values (verify per programme). It is public, it is what they are testing, and it helps you recognise what “good” looks like in their terms. || Tes kecocokan nilai, seperti tes berbasis AKHLAK dalam rekrutmen BUMN, mengacu pada nilai resmi organisasi (cek di tiap program). Kerangka itu terbuka untuk publik, itulah yang diuji, dan dengan membacanya kamu bisa mengenali seperti apa “baik” menurut ukuran mereka.
+sub: Values-fit tests, such as the AKHLAK-based test in state-owned enterprise recruitment, are aligned with the organisation’s stated values (check each programme). It is public, it is what they are testing, and it helps you recognise what “good” looks like in their terms. || Tes kecocokan nilai, seperti tes berbasis AKHLAK dalam rekrutmen BUMN, mengacu pada nilai resmi organisasi (cek di tiap program). Kerangka itu terbuka untuk publik, itulah yang diuji, dan dengan membacanya kamu bisa mengenali seperti apa “baik” menurut ukuran mereka.
 lay: grid
 n0: Read the framework || Baca kerangka nilainya
 n1: Recognise the emphasis || Kenali penekanannya
@@ -246,7 +246,7 @@ imgs: none
 @7.5#2
 t: Situational judgement: the most effective response is proactive, transparent, within your authority, and solves the real problem || Penilaian situasional: respons paling efektif itu proaktif, transparan, dalam wewenangmu, dan menyelesaikan masalah yang sebenarnya
 em: solves the real problem || menyelesaikan masalah yang sebenarnya
-sub: SJTs present a realistic work dilemma and ask for the most and least effective responses, or a rating of each. The civil service TKP scores every option, so a rule for ranking matters more than spotting one right answer (verify). || SJT menyajikan dilema kerja yang realistis dan meminta respons paling efektif dan paling tidak efektif, atau nilai untuk setiap respons. TKP dalam seleksi CPNS memberi nilai untuk setiap pilihan, jadi cara mengurutkan lebih penting daripada menemukan satu jawaban benar (perlu dicek).
+sub: SJTs present a realistic work dilemma and ask for the most and least effective responses, or a rating of each. The civil service TKP scores every option, so a rule for ranking matters more than spotting one right answer (check the current rules). || SJT menyajikan dilema kerja yang realistis dan meminta respons paling efektif dan paling tidak efektif, atau nilai untuk setiap respons. TKP dalam seleksi CPNS memberi nilai untuk setiap pilihan, jadi cara mengurutkan lebih penting daripada menemukan satu jawaban benar (cek aturan terbarunya).
 lay: flow
 n0: Proactive || Proaktif
 n1: Transparent || Transparan
@@ -270,18 +270,18 @@ n1: Negative marking || Pengurangan nilai
 n2: Accuracy-scored speed test || Tes kecepatan yang menilai ketelitian
 n3: Every option scored || Setiap pilihan bernilai
 n4: Unknown || Tidak diketahui
-d0: Most online graduate batteries and most Indonesian ability tests (verify). Never leave a blank: eliminate, then guess. || Kebanyakan rangkaian tes daring untuk lulusan baru dan kebanyakan tes kemampuan di Indonesia (perlu dicek). Jangan pernah ada yang kosong: coret yang salah, lalu tebak.
+d0: Most online graduate batteries and most Indonesian ability tests (check the current rules). Never leave a blank: eliminate, then guess. || Kebanyakan rangkaian tes online untuk lulusan baru dan kebanyakan tes kemampuan di Indonesia (cek di tiap program). Jangan biarkan ada soal yang kosong: coret pilihan yang salah, lalu tebak.
 d1: Some paper tests and some workbook scoring. Guess only after eliminating to two options. || Sebagian tes kertas dan sebagian buku latihan. Tebak hanya setelah tersisa dua pilihan.
 d2: Clerical checking; Kraepelin or Pauli columns. Accuracy first: errors count against you and consistency is measured. || Tes ketelitian administrasi; kolom Kraepelin atau Pauli. Ketelitian dulu: kesalahan mengurangi nilaimu dan konsistensi ikut diukur.
-d3: Civil service TKP style (verify). Always answer; second best still scores. || Ala TKP dalam seleksi CPNS (perlu dicek). Selalu jawab; jawaban terbaik kedua tetap bernilai.
+d3: Civil service TKP style (check the current rules). Always answer; second best still scores. || Model TKP dalam seleksi CPNS (cek aturan terbarunya). Selalu jawab; jawaban terbaik kedua tetap mendapat nilai.
 d4: You could not find out. Eliminate, then guess; a blank scores nothing under any rule. || Kamu tidak berhasil mencari tahu. Coret yang salah, lalu tebak; soal kosong tidak bernilai apa-apa dalam aturan mana pun.
 i: check,scale,timer,list,question
-band: Strategy is three numbers, seconds per item, the guessing rule, the weekly session count, and one log. || Strategi itu cuma tiga angka (detik per soal, aturan menebak, jumlah sesi per minggu) ditambah satu catatan.
+band: Strategy is three numbers, seconds per item, the guessing rule, the weekly session count, and one log. || Strategi cukup tiga angka (detik per soal, aturan menebak, jumlah sesi per minggu) ditambah satu catatan kesalahan.
 img: bg/gauntlet/gate-03-assessment.jpg
 
 @7.7#1
-t: Pacing: divide time by items, set checkpoints at a quarter, half and three-quarters, and never let a timer expire unanswered || Tempo: bagi waktu dengan jumlah soal, pasang titik periksa di seperempat, separuh, dan tiga perempat, dan jangan pernah biarkan waktu soal habis tanpa jawaban
-em: never let a timer expire unanswered || jangan pernah biarkan waktu soal habis tanpa jawaban
+t: Pacing: divide time by items, set checkpoints at a quarter, half and three-quarters, and never let a timer expire unanswered || Mengatur tempo: bagi waktu dengan jumlah soal, pasang titik cek di seperempat, separuh, dan tiga perempat waktu, dan jangan biarkan waktu satu soal habis tanpa jawaban
+em: never let a timer expire unanswered || jangan biarkan waktu satu soal habis tanpa jawaban
 sub: 24 items in 18 minutes is 45 seconds each; at 4½ minutes you should be finishing item 6 (Shavick, ch. 3). Stuck at about twice your budget: mark, guess, move on. || 24 soal dalam 18 menit berarti 45 detik per soal; di menit ke-4½ kamu semestinya sedang menuntaskan soal ke-6 (Shavick, bab 3). Buntu sampai kira-kira dua kali jatah waktu: tandai, tebak, lanjut.
 lay: grid
 n0: Section clock, can go back || Waktu per bagian, bisa kembali
@@ -289,7 +289,7 @@ n1: Per-item timer, no back || Waktu per soal, tidak bisa kembali
 n2: Adaptive, no back || Adaptif, tidak bisa kembali
 d0: 24 items · 18 min: 45 s each; checkpoints 4½ min → item 6, 9 → 12, 13½ → 18. At 90 s: mark, guess, move on; return only if the rule allows and time remains. || 24 soal · 18 menit: 45 detik per soal; titik periksa 4½ menit → soal 6, 9 → 12, 13½ → 18. Di detik ke-90: tandai, tebak, lanjut; kembali hanya kalau aturannya membolehkan dan waktunya masih ada.
 d1: 14 items · 60 s each: no checkpoints needed. At 50 s: choose the best remaining option; never let it expire. || 14 soal · 60 detik per soal: tidak perlu titik periksa. Di detik ke-50: pilih jawaban terbaik yang tersisa; jangan sampai waktunya habis.
-d2: About 12 items · 15 min: 75 s average, about 100 s on items 1 to 4, because early items set the difficulty band (verify for the provider). Careful early; eliminate and answer late. || Sekitar 12 soal · 15 menit: rata-rata 75 detik, sekitar 100 detik untuk soal 1 sampai 4, karena soal-soal awal menentukan tingkat kesulitanmu (cek ke penyelenggaranya). Teliti di awal; di akhir, coret lalu jawab.
+d2: About 12 items · 15 min: 75 s average, about 100 s on items 1 to 4, because early items set the difficulty band (check with the provider). Careful early; eliminate and answer late. || Sekitar 12 soal · 15 menit: rata-rata 75 detik, sekitar 100 detik untuk soal 1 sampai 4, karena soal-soal awal menentukan tingkat kesulitanmu (cek ke penyelenggaranya). Teliti di awal; di akhir, coret lalu jawab.
 i: clock,timer,sliders
 band: Do not skip ahead looking for easy items; it costs the time it is meant to save (Shavick; Carter). || Jangan melompat-lompat mencari soal yang gampang; itu justru menghabiskan waktu yang ingin kamu hemat (Shavick; Carter).
 imgs: none
@@ -344,10 +344,10 @@ n4: 7.7 || 7.7
 d0: Know the game: the six facts about her test, and what they change. || Kenali medannya: enam fakta tentang tesnya, dan apa yang berubah karenanya.
 d1: The traps: which of the four her numerical misses fall into. || Jebakan: ke mana saja jawaban numeriknya yang salah jatuh di antara empat jebakan.
 d2: The procedures: the force test, differences first, the scan order, applied to her log. || Prosedur: uji kepastian, selisih dulu, urutan pindai, diterapkan pada catatannya.
-d3: SJT and values: the PTA-S filter and the framework her target publishes. || SJT dan tes nilai: saringan PTWS dan kerangka nilai yang dipublikasikan perusahaan sasarannya.
+d3: SJT and values: the PTA-S filter and the framework her target publishes. || SJT dan tes nilai: saringan respons yang proaktif, transparan, sesuai wewenang, dan menyelesaikan masalah, serta kerangka nilai yang dipublikasikan perusahaan sasarannya.
 d4: Guessing, pacing, plan, log, checklist: her three weeks on the calendar, holiday included. || Menebak, tempo, rencana, catatan, daftar periksa: tiga minggunya di kalender, termasuk tanggal merah.
 i: compass,calc,book,person,calendar
-band: Model notes open after you submit. Write yours first. || Catatan model terbuka setelah kamu mengumpulkan jawaban. Tulis jawabanmu dulu.
+band: Model notes open after you submit. Write yours first. || Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu.
 img: bg/gauntlet/gate-08-offer.jpg
 
 @7.4#0

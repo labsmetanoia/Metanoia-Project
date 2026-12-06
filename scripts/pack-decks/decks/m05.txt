@@ -3,145 +3,145 @@
 @5.1#0
 t: LinkedIn is a search engine: you cannot be found for a word your profile does not contain || LinkedIn adalah mesin pencari: kamu tidak akan ditemukan lewat kata yang tidak ada di profilmu
 em: a search engine || mesin pencari
-sub: Recruiters search by title and skills, filtered by location and dates; search reads some fields more heavily than others. || Perekrut mencari lewat jabatan dan keterampilan, lalu menyaring berdasarkan lokasi dan tanggal; mesin pencari memberi bobot lebih besar pada kolom tertentu.
+sub: Recruiters search by title and skills, filtered by location and dates; search reads some fields more heavily than others. || Perekrut mencari berdasarkan jabatan dan keterampilan, lalu memfilter berdasarkan lokasi dan tanggal. Mesin pencarinya memberi bobot lebih besar pada kolom tertentu.
 lay: flow
 n0: Headline and titles || Headline dan jabatan
 n1: Skills || Keterampilan
 n2: About and experience text || Teks About dan pengalaman
-n3: Filters || Saringan
-d0: Carry the most search weight. The target phrase belongs here first (Serdula, ch. 2 and 11). || Paling berbobot dalam pencarian. Frasa sasaran ditaruh di sini lebih dulu (Serdula, bab 2 dan 11).
-d1: Match skill searches; a growing share of recruiter searches start from skills (Dumas, ch. 5, verify). || Dicocokkan dengan pencarian keterampilan; makin banyak pencarian perekrut yang dimulai dari keterampilan (Dumas, bab 5, perlu dicek).
-d2: Searched, but rank lower. Once in each place is enough; stuffing reads as spam to a person. || Ikut dicari, tetapi bobotnya lebih rendah. Sekali di setiap tempat sudah cukup; kata kunci yang dijejalkan terbaca seperti spam oleh manusia.
-d3: Boolean strings: quotes for exact phrases, OR for alternatives, AND to combine, then location, dates and school. || Rangkaian Boolean: tanda kutip untuk frasa yang persis, OR untuk alternatif, AND untuk menggabungkan, lalu lokasi, tanggal, dan kampus.
+n3: Filters || Filter
+d0: Carry the most search weight. The target phrase belongs here first (Serdula, ch. 2 and 11). || Paling berpengaruh dalam pencarian. Tulis frasa sasaranmu di sini lebih dulu (Serdula, bab 2 dan 11).
+d1: Match skill searches; a growing share of recruiter searches start from skills (Dumas, ch. 5). || Dicocokkan dengan pencarian berdasarkan keterampilan; makin banyak perekrut yang mulai mencari dari keterampilan (Dumas, bab 5).
+d2: Searched, but rank lower. Once in each place is enough; stuffing reads as spam to a person. || Ikut dicari, tetapi bobotnya lebih kecil. Cukup sekali di setiap bagian; kata kunci yang dijejalkan terkesan seperti spam.
+d3: Boolean strings: quotes for exact phrases, OR for alternatives, AND to combine, then location, dates and school. || Pencarian Boolean: tanda kutip untuk frasa yang persis, OR untuk pilihan lain, AND untuk menggabungkan, lalu filter lokasi, tanggal, dan kampus.
 i: tag,star,doc,filter
-band: A keyword that matters should sit in the headline, in one title or skill, and in the About, in that order of priority. || Kata kunci yang penting ditaruh di headline, di satu jabatan atau keterampilan, dan di About, dengan urutan prioritas seperti itu.
+band: A keyword that matters should sit in the headline, in one title or skill, and in the About, in that order of priority. || Kata kunci yang penting sebaiknya ada di headline, di satu jabatan atau keterampilan, dan di About, dengan urutan prioritas seperti itu.
 img: pe/ps-positioning.jpg
 
 @5.1#1
-t: Silent filters: recruiter tools compute years, degree and location from your fields, and a blank means absence || Saringan senyap: perangkat perekrut menghitung lama pengalaman, gelar, dan lokasi dari kolom-kolommu, dan kolom kosong berarti kamu tidak muncul
-em: a blank means absence || kolom kosong berarti kamu tidak muncul
-sub: There is no email and no “unfortunately”, just absence from a results page (Dumas, ch. 3 and 8). Four fields do most of the filtering. || Tidak ada email dan tidak ada “mohon maaf”, kamu hanya tidak muncul di halaman hasil (Dumas, bab 3 dan 8). Empat kolom menjalankan sebagian besar penyaringan.
+t: Silent filters: recruiter tools compute years, degree and location from your fields, and a blank means absence || Filter yang tidak terlihat: aplikasi perekrut menghitung lama pengalaman, gelar, dan lokasi dari isian profilmu, dan isian yang kosong membuatmu tidak muncul
+em: a blank means absence || isian yang kosong membuatmu tidak muncul
+sub: There is no email and no “unfortunately”, just absence from a results page (Dumas, ch. 3 and 8). Four fields do most of the filtering. || Tidak ada email dan tidak ada “mohon maaf”; kamu hanya tidak muncul di hasil pencarian (Dumas, bab 3 dan 8). Empat isian ini paling menentukan.
 lay: grid
 n0: Experience dates || Tanggal pengalaman
 n1: Education || Pendidikan
 n2: Location || Lokasi
 n3: Industry || Industri
-d0: Computes years of experience. Blank means zero years, excluded by every “1+ year” filter. Fix: month and year on every entry, matching the CV. || Menghitung lama pengalaman. Kosong berarti nol tahun, tersingkir oleh setiap saringan “minimal 1 tahun”. Perbaikan: bulan dan tahun di setiap entri, sama dengan CV.
-d1: Filters by degree, field and graduation year. Blank makes you invisible to “Management, 2025 to 2026 graduates”. || Menyaring berdasarkan gelar, bidang studi, dan tahun lulus. Kalau kosong, kamu tidak terlihat dalam pencarian “Manajemen, lulusan 2025 sampai 2026”.
-d2: Filters by city or region. “Semarang” never appears for Jakarta searches. Fix: Greater Semarang plus open to relocate to Jakarta. || Menyaring berdasarkan kota atau wilayah. “Semarang” tidak pernah muncul dalam pencarian untuk Jakarta. Perbaikan: Semarang dan sekitarnya, ditambah bersedia pindah ke Jakarta.
-d3: Filters by sector. “Food and Beverages” from the café hides Nadia from FMCG and banking. Choose the industry a recruiter would pick for you (Serdula, ch. 5). || Menyaring berdasarkan sektor. “Food and Beverages” dari kafe menyembunyikan Nadia dari pencarian FMCG dan perbankan. Pilih industri yang akan dipilih perekrut untukmu (Serdula, bab 5).
+d0: Computes years of experience. Blank means zero years, excluded by every “1+ year” filter. Fix: month and year on every entry, matching the CV. || Dipakai untuk menghitung lama pengalaman. Kalau kosong, kamu dianggap belum berpengalaman dan tersingkir dari filter “minimal 1 tahun”. Perbaikan: isi bulan dan tahun di setiap pengalaman, sama dengan CV.
+d1: Filters by degree, field and graduation year. Blank makes you invisible to “Management, 2025 to 2026 graduates”. || Dipakai untuk memfilter gelar, bidang studi, dan tahun lulus. Kalau kosong, kamu tidak muncul di pencarian “Manajemen, lulusan 2025 sampai 2026”.
+d2: Filters by city or region. “Semarang” never appears for Jakarta searches. Fix: Greater Semarang plus open to relocate to Jakarta. || Dipakai untuk memfilter kota atau wilayah. “Semarang” tidak akan muncul di pencarian untuk Jakarta. Perbaikan: Semarang dan sekitarnya, ditambah keterangan bersedia pindah ke Jakarta.
+d3: Filters by sector. “Food and Beverages” from the café hides Nadia from FMCG and banking. Choose the industry a recruiter would pick for you (Serdula, ch. 5). || Dipakai untuk memfilter sektor. “Food and Beverages” dari pengalaman di kafe membuat Nadia tidak muncul di pencarian FMCG dan perbankan. Pilih industri yang kira-kira akan dipilih perekrut untukmu (Serdula, bab 5).
 i: calendar,cap,pin,building
-band: Set your location to where you want to work, not where you happen to live. || Isi lokasimu dengan tempat kamu ingin bekerja, bukan tempat kamu kebetulan tinggal.
+band: Set your location to where you want to work, not where you happen to live. || Isi lokasi dengan kota tempat kamu ingin bekerja, bukan tempat kamu tinggal sekarang.
 imgs: none
 
 @5.1#2
-t: Two passes: a seconds-long scan decides whether you get a longer look || Dua tahap baca: pindaian beberapa detik menentukan apakah profilmu dibaca lebih lama
+t: Two passes: a seconds-long scan decides whether you get a longer look || Dua kali dibaca: lirikan beberapa detik menentukan apakah profilmu dibaca lebih lama
 em: a longer look || dibaca lebih lama
-sub: Dumas describes a first scan of a few seconds, then, for profiles that pass, a longer review (ch. 3). Module 3’s seven-second CV read is the same behaviour on a different document. || Dumas menggambarkan pindaian pertama yang hanya beberapa detik, lalu tinjauan yang lebih lama bagi profil yang lolos (bab 3). Cara membaca CV dalam tujuh detik di Modul 3 adalah kebiasaan yang sama pada dokumen yang berbeda.
+sub: Dumas describes a first scan of a few seconds, then, for profiles that pass, a longer review (ch. 3). Module 3’s seven-second CV read is the same behaviour on a different document. || Menurut Dumas, perekrut melirik profil selama beberapa detik, lalu membaca lebih lama profil yang lolos lirikan pertama (bab 3). Ini sama seperti cara CV dibaca dalam tujuh detik di Modul 3.
 lay: columns
-cA: First pass || Tahap baca pertama
+cA: First pass || Lirikan pertama
 cAd: “Is this the kind of person I am looking for?” || “Apakah ini orang yang saya cari?”
-a0: Headline that says the target and the proof in the first seventy characters || Headline yang menyebut sasaran dan bukti dalam tujuh puluh karakter pertama
+a0: Headline that says the target and the proof in the first seventy characters || Headline yang menyebut sasaran dan buktinya dalam tujuh puluh karakter pertama
 a1: A photo || Foto
-a2: Current and previous titles in the recognised form || Jabatan sekarang dan sebelumnya dalam nama yang lazim
-a3: Education and skills, scannable || Pendidikan dan keterampilan, mudah dipindai
-cB: Second pass || Tahap baca kedua
+a2: Current and previous titles in the recognised form || Jabatan sekarang dan sebelumnya dengan nama yang umum dipakai
+a3: Education and skills, scannable || Pendidikan dan keterampilan yang mudah dibaca sekilas
+cB: Second pass || Bacaan kedua
 cBd: “Is this person good?” || “Apakah orang ini bagus?”
-b0: About that earns the click past “see more” || About yang membuat orang mengeklik “lihat selengkapnya”
-b1: Experience entries with achievement bullets || Entri pengalaman dengan butir pencapaian
-b2: Projects and Featured, where a student’s evidence lives || Projects dan Featured, tempat bukti seorang mahasiswa berada
+b0: About that earns the click past “see more” || Bagian About yang membuat orang mengeklik “lihat selengkapnya”
+b1: Experience entries with achievement bullets || Pengalaman dengan poin-poin pencapaian
+b2: Projects and Featured, where a student’s evidence lives || Projects dan Featured, tempat bukti seorang mahasiswa ditampilkan
 b3: Skills and recommendations that agree with the CV || Keterampilan dan rekomendasi yang sejalan dengan CV
 ic: eye,search
 ia: tag,person,briefcase,cap
 ib: doc,list,layers,handshake
-band: Scannable at the top, substantial underneath. || Mudah dipindai di bagian atas, berisi di bagian bawah.
+band: Scannable at the top, substantial underneath. || Mudah dibaca sekilas di bagian atas, dan berisi di bagian bawah.
 img: bg/stage-exploration.jpg
 
 @5.1#3
-t: Before you edit: the profile brief, the same facts as the CV, and visibility as a habit || Sebelum mengedit: lembar arahan profil, fakta yang sama dengan CV, dan keterlihatan sebagai kebiasaan
-em: visibility as a habit || keterlihatan sebagai kebiasaan
-sub: Every lesson after this applies one of these frames. || Setiap pelajaran setelah ini menerapkan salah satu kerangka ini.
+t: Before you edit: the profile brief, the same facts as the CV, and visibility as a habit || Sebelum mengedit: lembar arahan profil, fakta yang sama dengan CV, dan tampil secara rutin
+em: visibility as a habit || tampil secara rutin
+sub: Every lesson after this applies one of these frames. || Setiap pelajaran setelah ini memakai salah satu dari tiga prinsip ini.
 lay: pillars
 n0: Write the brief first || Tulis lembar arahan dulu
-n1: Same facts, warmer voice || Fakta yang sama, suara yang lebih hangat
+n1: Same facts, warmer voice || Fakta yang sama, nada yang lebih hangat
 n2: Fifteen minutes a day || Lima belas menit sehari
-d0: Four questions on one page before editing (Serdula, ch. 1). Write for the recruiter, not for lecturers, parents or batchmates, the audience most graduate profiles are accidentally written for. || Empat pertanyaan dalam satu halaman sebelum mengedit (Serdula, bab 1). Tulis untuk perekrut, bukan untuk dosen, orang tua, atau teman seangkatan, yang tanpa sadar menjadi sasaran kebanyakan profil lulusan baru.
-d1: The profile must match the CV exactly on titles, dates and numbers. It can speak more personally; it cannot say something different. || Profil harus sama persis dengan CV soal jabatan, tanggal, dan angka. Nadanya boleh lebih personal; isinya tidak boleh berbeda.
-d2: A small daily routine beats a burst every three months. Lesson 5.4 builds the routine; the profile comes first. || Rutinitas kecil setiap hari lebih ampuh daripada aktif habis-habisan tiga bulan sekali. Pelajaran 5.4 menyusun rutinitasnya; profilnya dibereskan dulu.
+d0: Four questions on one page before editing (Serdula, ch. 1). Write for the recruiter, not for lecturers, parents or batchmates, the audience most graduate profiles are accidentally written for. || Jawab empat pertanyaan dalam satu halaman sebelum mengedit (Serdula, bab 1). Tulis untuk perekrut, bukan untuk dosen, orang tua, atau teman seangkatan, karena tanpa sadar kebanyakan profil lulusan baru ditulis untuk mereka.
+d1: The profile must match the CV exactly on titles, dates and numbers. It can speak more personally; it cannot say something different. || Profil harus sama persis dengan CV soal jabatan, tanggal, dan angka. Nadanya boleh lebih personal, tetapi isinya tidak boleh berbeda.
+d2: A small daily routine beats a burst every three months. Lesson 5.4 builds the routine; the profile comes first. || Kebiasaan kecil setiap hari lebih berguna daripada aktif besar-besaran tiga bulan sekali. Pelajaran 5.4 membahas kebiasaannya; profilnya dibereskan dulu.
 i: clipboard,link,clock
-band: Lessons 5.2 and 5.3 build the profile; 5.4 builds the habit; 5.5 is Nadia’s makeover. || Pelajaran 5.2 dan 5.3 membangun profilnya; 5.4 membangun kebiasaannya; 5.5 adalah perombakan profil Nadia.
+band: Lessons 5.2 and 5.3 build the profile; 5.4 builds the habit; 5.5 is Nadia’s makeover. || Pelajaran 5.2 dan 5.3 membenahi profilnya, 5.4 membangun kebiasaannya, dan 5.5 adalah studi kasus perombakan profil Nadia.
 imgs: bg/gauntlet/gate-01-submission.jpg,pe/the-inflection.jpg,pe/ps-positioning.jpg
 
 @5.2#0
-t: The headline is the most searchable line you have; the default wastes it || Headline adalah baris yang paling mudah dicari di profilmu; headline bawaan menyia-nyiakannya
-em: the most searchable line || baris yang paling mudah dicari
+t: The headline is the most searchable line you have; the default wastes it || Headline adalah baris yang paling mudah ditemukan di profilmu; headline bawaan menyia-nyiakannya
+em: the most searchable line || baris yang paling mudah ditemukan
 sub: “Student at Universitas X” or “Barista at Kopi Tepian” says nothing a recruiter searches for (Serdula, ch. 7). Put the most important words in the first ~70 characters, where results truncate. || “Student at Universitas X” atau “Barista at Kopi Tepian” tidak memuat satu kata pun yang dicari perekrut (Serdula, bab 7). Taruh kata-kata terpenting di sekitar 70 karakter pertama, karena sisanya terpotong di hasil pencarian.
 lay: list
 n0: Aspiring professional (Dumas, ch. 4) || Aspiring professional (Dumas, bab 4)
 n1: Keyword headline (Serdula, ch. 7) || Headline kata kunci (Serdula, bab 7)
 n2: Say “candidate” || Tulis “candidate”
-d0: Target title · current status and key skill · credential · two or three skills. Nadia: Management Trainee candidate: FMCG and Banking | Management graduate, bank operations internship | Excel · Negotiation · Sponsorship. || Jabatan sasaran · status dan keterampilan utama · kredensial · dua atau tiga keterampilan. Nadia: Management Trainee candidate: FMCG and Banking | Management graduate, bank operations internship | Excel · Negotiation · Sponsorship.
-d1: Target title · specialty keywords · a benefit or “open to” line. Nadia: Operations and Supply Chain Trainee candidate | Financial reconciliation · Inventory · Excel | Open to MT and officer programmes, Central Java and Jakarta. || Jabatan sasaran · kata kunci spesialisasi · satu baris manfaat atau “open to”. Nadia: Operations and Supply Chain Trainee candidate | Financial reconciliation · Inventory · Excel | Open to MT and officer programmes, Central Java and Jakarta.
-d2: Not a title you have not held. The limit is currently around 220 characters (Dumas, 2025, verify); the first seventy do the work on mobile and in results. || Bukan jabatan yang belum pernah kamu sandang. Batasnya saat ini sekitar 220 karakter (Dumas, 2025, perlu dicek); tujuh puluh karakter pertamalah yang bekerja di ponsel dan di hasil pencarian.
+d0: Target title · current status and key skill · credential · two or three skills. Nadia: Management Trainee candidate: FMCG and Banking | Management graduate, bank operations internship | Excel · Negotiation · Sponsorship. || Jabatan yang dituju · status dan keterampilan utama · bukti pendidikan atau pengalaman · dua atau tiga keterampilan. Contoh Nadia: Management Trainee candidate: FMCG and Banking | Management graduate, bank operations internship | Excel · Negotiation · Sponsorship.
+d1: Target title · specialty keywords · a benefit or “open to” line. Nadia: Operations and Supply Chain Trainee candidate | Financial reconciliation · Inventory · Excel | Open to MT and officer programmes, Central Java and Jakarta. || Jabatan yang dituju · kata kunci keahlian · satu baris manfaat atau “open to”. Contoh Nadia: Operations and Supply Chain Trainee candidate | Financial reconciliation · Inventory · Excel | Open to MT and officer programmes, Central Java and Jakarta.
+d2: Not a title you have not held. The limit is currently around 220 characters (Dumas, 2025; check the current limit); the first seventy do the work on mobile and in results. || Jangan menulis jabatan yang belum pernah kamu pegang. Batasnya saat ini sekitar 220 karakter (Dumas, 2025; cek ketentuan terbaru). Tujuh puluh karakter pertama yang paling terlihat di ponsel dan hasil pencarian.
 i: rocket,tag,check
-band: Target title first, then proof, then skills, and nothing you cannot defend in an interview. || Jabatan sasaran dulu, lalu bukti, lalu keterampilan, dan tidak ada yang tidak bisa kamu pertanggungjawabkan saat wawancara.
+band: Target title first, then proof, then skills, and nothing you cannot defend in an interview. || Jabatan yang dituju dulu, lalu bukti, lalu keterampilan, dan jangan tulis apa pun yang tidak bisa kamu pertanggungjawabkan saat wawancara.
 img: bg/fg-sprint-positioning.jpg
 
 @5.2#1
-t: Photo and banner: approachable, well lit, intentional; hijab and batik are professional || Foto dan banner: ramah, terang, disengaja; hijab dan batik termasuk busana profesional
+t: Photo and banner: approachable, well lit, intentional; hijab and batik are professional || Foto dan banner: ramah, terang, dan terlihat disiapkan; hijab dan batik termasuk busana profesional
 em: hijab and batik are professional || hijab dan batik termasuk busana profesional
-sub: Profiles with photos are viewed far more often, and recruiters skip profiles without one (Serdula, ch. 6 and 22). A friend with a phone, a window and a plain wall is enough. || Profil berfoto jauh lebih sering dilihat, dan perekrut melewati profil tanpa foto (Serdula, bab 6 dan 22). Cukup seorang teman dengan ponsel, sebuah jendela, dan dinding polos.
+sub: Profiles with photos are viewed far more often, and recruiters skip profiles without one (Serdula, ch. 6 and 22). A friend with a phone, a window and a plain wall is enough. || Profil dengan foto jauh lebih sering dilihat, dan perekrut cenderung melewati profil tanpa foto (Serdula, bab 6 dan 22). Cukup minta tolong teman dengan ponsel, di dekat jendela, dengan latar dinding polos.
 lay: columns
 cA: The photo audit || Cek foto
 cAd: Serdula, ch. 6 || Serdula, bab 6
-a0: Recent, under three years; face and shoulders filling most of the frame || Baru, kurang dari tiga tahun; wajah dan bahu memenuhi sebagian besar bingkai
+a0: Recent, under three years; face and shoulders filling most of the frame || Diambil kurang dari tiga tahun lalu; wajah dan bahu memenuhi sebagian besar foto
 a1: Plain background, natural light from a window || Latar polos, cahaya alami dari jendela
-a2: Eye contact and a genuine smile || Menatap kamera dan senyum yang tulus
-a3: Clothes one step smarter than everyday work clothes; not a Western suit, not a heavily retouched studio portrait || Pakaian setingkat lebih rapi dari baju kerja sehari-hari; bukan jas ala Barat, bukan foto studio yang terlalu banyak disunting
+a2: Eye contact and a genuine smile || Menatap kamera dan tersenyum dengan tulus
+a3: Clothes one step smarter than everyday work clothes; not a Western suit, not a heavily retouched studio portrait || Pakaian sedikit lebih rapi dari baju kerja sehari-hari; tidak harus jas, dan bukan foto studio yang terlalu banyak diedit
 cB: The banner || Banner
 cBd: Dumas, ch. 10; Serdula, ch. 8 || Dumas, bab 10; Serdula, bab 8
 b0: Replace the default with a simple image connected to your field, or a plain colour || Ganti gambar bawaan dengan gambar sederhana yang berkaitan dengan bidangmu, atau warna polos
 b1: Optional short line naming your target: “Management Trainee candidate · Operations and Supply Chain” || Boleh ditambah satu baris pendek yang menyebut sasaranmu: “Management Trainee candidate · Operations and Supply Chain”
-b2: Never your CV crammed into an image, never a quote in a decorative font || Jangan pernah menjejalkan CV ke dalam gambar, jangan pakai kutipan dengan huruf hias
-b3: Keep text clear of the lower-left area hidden by your photo on mobile; the banner is not searched || Jauhkan teks dari area kiri bawah yang tertutup fotomu di ponsel; banner tidak ikut dicari
+b2: Never your CV crammed into an image, never a quote in a decorative font || Jangan menjejalkan isi CV ke dalam gambar, dan jangan pakai kutipan dengan huruf hias
+b3: Keep text clear of the lower-left area hidden by your photo on mobile; the banner is not searched || Jangan taruh teks di area kiri bawah yang tertutup foto profil di ponsel; teks di banner tidak ikut dicari
 ic: person,layers
 ia: clock,sun,smile,briefcase
 ib: refresh,tag,x,phone
-band: The banner’s only job is to look intentional in the first pass. || Tugas banner hanya satu: terlihat disengaja di tahap baca pertama.
+band: The banner’s only job is to look intentional in the first pass. || Tugas banner hanya satu: membuat profilmu terlihat disiapkan dengan serius saat dilirik pertama kali.
 img: pe/the-inflection.jpg
 
 @5.2#2
-t: About: five parts in order, first person, and the first three lines must earn the click || About: lima bagian berurutan, sudut pandang orang pertama, dan tiga baris pertamanya harus membuat orang mengeklik
-em: earn the click || membuat orang mengeklik
+t: About: five parts in order, first person, and the first three lines must earn the click || About: lima bagian berurutan, ditulis sebagai “saya”, dan tiga baris pertamanya harus membuat orang ingin membaca lebih lanjut
+em: earn the click || membuat orang ingin membaca lebih lanjut
 sub: Only the first two or three lines show before “see more” (Serdula, ch. 12; Dumas, ch. 7). 150 to 300 words. || Hanya dua atau tiga baris pertama yang tampil sebelum “lihat selengkapnya” (Serdula, bab 12; Dumas, bab 7). 150 sampai 300 kata.
 lay: flow
-n0: Hook || Kail
-n1: Value line || Baris nilai
+n0: Hook || Pembuka yang menarik
+n1: Value line || Kalimat nilai
 n2: Proof with numbers || Bukti beserta angka
 n3: Direction || Arah
 n4: Call to action || Ajakan untuk menghubungi
-d0: One line about what you like doing, in your own voice; it is the line that shows in the first pass. || Satu baris tentang apa yang kamu senang kerjakan, dengan suaramu sendiri; inilah baris yang tampil di tahap baca pertama.
-d1: What you do for whom, in the target’s terms. || Apa yang kamu kerjakan dan untuk siapa, dengan istilah dari sasaranmu.
+d0: One line about what you like doing, in your own voice; it is the line that shows in the first pass. || Satu baris tentang apa yang kamu senang kerjakan, dengan gayamu sendiri. Baris inilah yang terlihat saat profil dilirik.
+d1: What you do for whom, in the target’s terms. || Apa yang kamu kerjakan dan untuk siapa, dengan istilah yang dipakai di bidang yang kamu tuju.
 d2: Two or three achievements with figures, identical to the CV. || Dua atau tiga pencapaian beserta angka, sama persis dengan CV.
-d3: The role and sector you are moving toward, using the searched phrase once. || Posisi dan sektor yang kamu tuju, dengan frasa yang dicari perekrut, sekali saja.
-d4: An email address and an invitation; without it, views do not become messages. || Alamat email dan ajakan; tanpa itu, kunjungan tidak akan berubah menjadi pesan.
+d3: The role and sector you are moving toward, using the searched phrase once. || Posisi dan sektor yang kamu tuju, dengan menyebut frasa yang dicari perekrut, sekali saja.
+d4: An email address and an invitation; without it, views do not become messages. || Alamat email dan ajakan untuk menghubungi. Tanpa itu, orang yang melihat profilmu tidak akan mengirim pesan.
 i: bulb,star,chart,compass,mail
-band: The four top elements are read as one block: headline, photo, banner and About should agree with each other and with the brief, and that whole first pass takes about four seconds. || Keempat unsur teratas dibaca sebagai satu kesatuan: headline, foto, banner, dan About harus sejalan satu sama lain dan dengan lembar arahan, dan seluruh tahap baca pertama itu hanya sekitar empat detik.
+band: The four top elements are read as one block: headline, photo, banner and About should agree with each other and with the brief, and that whole first pass takes about four seconds. || Empat bagian teratas dibaca sebagai satu kesatuan: headline, foto, banner, dan About harus sejalan satu sama lain dan dengan lembar arahan. Semua itu dilirik hanya dalam sekitar empat detik.
 img: pe/ed-writing.jpg
 
 @5.3#0
-t: Searchable: translate titles to the recognised English equivalent, and never inflate them || Mudah dicari: ubah jabatan ke padanan bahasa Inggris yang lazim, dan jangan pernah menggelembungkannya
-em: never inflate them || jangan pernah menggelembungkannya
-sub: Titles are heavily weighted in search (Serdula, ch. 11), and Indonesian campus titles do not match what a recruiter types. The test: would your supervisor recognise it, and would a recruiter search for it? || Jabatan sangat berbobot dalam pencarian (Serdula, bab 11), sedangkan nama jabatan di kampus kita tidak cocok dengan yang diketik perekrut. Ujiannya: apakah pembimbingmu akan mengenalinya, dan apakah perekrut akan mencarinya?
+t: Searchable: translate titles to the recognised English equivalent, and never inflate them || Mudah dicari: ubah nama jabatan ke padanan bahasa Inggris yang umum, dan jangan pernah melebih-lebihkannya
+em: never inflate them || jangan pernah melebih-lebihkannya
+sub: Titles are heavily weighted in search (Serdula, ch. 11), and Indonesian campus titles do not match what a recruiter types. The test: would your supervisor recognise it, and would a recruiter search for it? || Nama jabatan sangat berpengaruh dalam pencarian (Serdula, bab 11), sedangkan nama jabatan di kampus tidak sesuai dengan kata yang diketik perekrut. Ujiannya: apakah pembimbingmu akan mengenalinya, dan apakah perekrut akan mencarinya?
 lay: columns
-cA: Searchable English || Padanan Inggris yang mudah dicari
-cAd: What a person doing that work at a company would hold || Jabatan yang disandang orang yang mengerjakan hal serupa di perusahaan
+cA: Searchable English || Padanan bahasa Inggris yang mudah dicari
+cAd: What a person doing that work at a company would hold || Nama jabatan orang yang mengerjakan pekerjaan serupa di perusahaan
 a0: Magang, bagian operasional: Operations Intern || Magang, bagian operasional: Operations Intern
 a1: Asisten Praktikum Statistika: Teaching Assistant, Statistics Lab || Asisten Praktikum Statistika: Teaching Assistant, Statistics Lab
 a2: Bendahara HIMA: Treasurer, Management Students’ Association || Bendahara HIMA: Treasurer, Management Students’ Association
 a3: Kepala Divisi Sponsorship: Head of Sponsorship, [competition name] || Kepala Divisi Sponsorship: Head of Sponsorship, [nama kompetisi]
 cB: Don’t write || Jangan ditulis
-cBd: Seniority you did not hold || Senioritas yang tidak pernah kamu sandang
+cBd: Seniority you did not hold || Jabatan yang lebih tinggi dari yang sebenarnya
 b0: Operations Analyst || Operations Analyst
 b1: Lecturer || Lecturer
 b2: Finance Manager || Finance Manager
@@ -149,123 +149,123 @@ b3: Business Development Manager || Business Development Manager
 ic: check,x
 ia: briefcase,cap,wallet,handshake
 ib: warn,warn,warn,warn
-band: Skills: 25 to 40 chosen from LinkedIn’s own names, with the top three pinned to your target. || Keterampilan: 25 sampai 40, dipilih dari nama yang disarankan LinkedIn, dengan tiga teratas disematkan sesuai sasaranmu.
+band: Skills: 25 to 40 chosen from LinkedIn’s own names, with the top three pinned to your target. || Keterampilan: 25 sampai 40, dipilih dari nama keterampilan yang disarankan LinkedIn, dengan tiga teratas dipilih sesuai sasaranmu.
 img: pe/th-network.jpg
 
 @5.3#1
-t: Credible: a thin history is presented, not padded, and four sections carry a student’s evidence || Meyakinkan: riwayat yang tipis cukup ditampilkan dengan baik, bukan ditambal, dan empat bagian menampung bukti seorang mahasiswa
-em: presented, not padded || ditampilkan dengan baik, bukan ditambal
-sub: Serdula’s entry anatomy (ch. 11): title, linked company page, month and year dates, a short first-person paragraph, three to five achievement bullets, around 200 words. Organisational roles go in Experience when paid work is thin. || Anatomi entri menurut Serdula (bab 11): jabatan, laman perusahaan yang ditautkan, tanggal berupa bulan dan tahun, satu paragraf pendek dengan sudut pandang orang pertama, tiga sampai lima butir pencapaian, sekitar 200 kata. Kalau pengalaman kerja berbayar masih sedikit, peran organisasi masuk ke Experience.
+t: Credible: a thin history is presented, not padded, and four sections carry a student’s evidence || Meyakinkan: pengalaman yang masih sedikit cukup ditampilkan dengan baik, bukan ditambah-tambahi, dan empat bagian bisa memuat bukti seorang mahasiswa
+em: presented, not padded || ditampilkan dengan baik, bukan ditambah-tambahi
+sub: Serdula’s entry anatomy (ch. 11): title, linked company page, month and year dates, a short first-person paragraph, three to five achievement bullets, around 200 words. Organisational roles go in Experience when paid work is thin. || Susunan setiap pengalaman menurut Serdula (bab 11): jabatan, halaman perusahaan yang ditautkan, bulan dan tahun, satu paragraf pendek sebagai “saya”, tiga sampai lima poin pencapaian, sekitar 200 kata. Kalau pengalaman kerja berbayar masih sedikit, peran organisasi dimasukkan ke Experience.
 lay: grid
 n0: Projects || Projects
 n1: Featured || Featured
 n2: Education || Education
 n3: Recommendations || Rekomendasi
-d0: Thesis, capstones, competition entries, community service, with links (Dumas, ch. 9). Nadia: the thesis, the sponsorship plan, the workshop. || Skripsi, proyek akhir, karya lomba, KKN, lengkap dengan tautan (Dumas, bab 9). Nadia: skripsinya, rencana sponsor, dan lokakaryanya.
+d0: Thesis, capstones, competition entries, community service, with links (Dumas, ch. 9). Nadia: the thesis, the sponsorship plan, the workshop. || Skripsi, proyek akhir, karya lomba, KKN, lengkap dengan tautan (Dumas, bab 9). Contoh Nadia: skripsinya, rencana sponsor, dan lokakaryanya.
 d1: A deck, an article, a portfolio piece, with permission for employer material. Nadia: the sponsorship deck and the thesis abstract. || Materi presentasi, artikel, karya portofolio; untuk materi milik tempat kerja, minta izin dulu. Nadia: materi penawaran sponsor dan abstrak skripsinya.
-d2: Degree in full, GPA if strong, relevant coursework (Dumas, ch. 8); it counts toward the graduation-year filter. || Nama gelar lengkap, IPK jika bagus, mata kuliah yang relevan (Dumas, bab 8); dipakai juga untuk saringan tahun lulus.
-d3: Who writes it matters most (Serdula, ch. 3): supervisors, advisers, the dosen pembimbing. Send three facts and one story as a memory aid. || Yang paling penting adalah siapa penulisnya (Serdula, bab 3): pembimbing magang, pembina organisasi, dosen pembimbing. Kirim tiga fakta dan satu cerita sebagai pengingat.
+d2: Degree in full, GPA if strong, relevant coursework (Dumas, ch. 8); it counts toward the graduation-year filter. || Nama gelar lengkap, IPK kalau bagus, dan mata kuliah yang relevan (Dumas, bab 8). Bagian ini juga dipakai untuk filter tahun lulus.
+d3: Who writes it matters most (Serdula, ch. 3): supervisors, advisers, the dosen pembimbing. Send three facts and one story as a memory aid. || Yang paling penting adalah siapa yang menulisnya (Serdula, bab 3): atasan saat magang, pembina organisasi, dosen pembimbing. Kirimkan tiga fakta dan satu cerita untuk membantu mereka mengingat.
 i: puzzle,star,cap,handshake
-band: Drafting the recommendation yourself can feel presumptuous with a lecturer or a senior manager; the memory aid respects the hierarchy and still gets the specifics in. || Menulis sendiri draf rekomendasi bisa terasa lancang terhadap dosen atau manajer senior; pengingat itu menghormati budaya hierarki kita, dan hal-hal spesifiknya tetap masuk.
+band: Drafting the recommendation yourself can feel presumptuous with a lecturer or a senior manager; the memory aid respects the hierarchy and still gets the specifics in. || Menulis sendiri draf rekomendasi bisa terasa kurang sopan kepada dosen atau manajer senior. Mengirim bahan pengingat tetap menghormati hierarki, dan hal-hal yang spesifik tetap masuk.
 imgs: pe/th-stakeholders.jpg,pe/ed-board.jpg,bg/fresh-graduate.jpg,bg/gauntlet/gate-05-hr-interview.jpg
 
 @5.3#2
-t: Consistent: facts match the CV exactly, and English stays primary in a bilingual profile || Konsisten: fakta sama persis dengan CV, dan bahasa Inggris tetap menjadi profil utama di profil dua bahasa
-em: match the CV exactly || persis sama dengan CV
-sub: Recruiters read the CV and the profile side by side; a mismatch reads as carelessness at best (Serdula, ch. 11; Dumas, ch. 6). Six settings do more than most edits. || Perekrut membaca CV dan profil berdampingan; ketidakcocokan paling baik terkesan ceroboh (Serdula, bab 11; Dumas, bab 6). Enam pengaturan lebih berpengaruh daripada kebanyakan suntingan.
+t: Consistent: facts match the CV exactly, and English stays primary in a bilingual profile || Konsisten: faktanya sama persis dengan CV, dan bahasa Inggris tetap menjadi bahasa utama di profil dua bahasa
+em: match the CV exactly || sama persis dengan CV
+sub: Recruiters read the CV and the profile side by side; a mismatch reads as carelessness at best (Serdula, ch. 11; Dumas, ch. 6). Six settings do more than most edits. || Perekrut membaca CV dan profil secara berdampingan. Data yang berbeda paling tidak terkesan ceroboh (Serdula, bab 11; Dumas, bab 6). Enam pengaturan berikut lebih berpengaruh daripada kebanyakan editan.
 lay: list
 n0: One record, two documents || Satu sumber data, dua dokumen
 n1: English primary, Bahasa Indonesia secondary || Bahasa Inggris utama, bahasa Indonesia kedua
-n2: Settings before posting || Pengaturan sebelum mengunggah
-d0: Titles, dates and numbers identical to the CV. Relevant organisational and volunteer roles go in Experience, not only in the Volunteer section. || Jabatan, tanggal, dan angka sama persis dengan CV. Peran organisasi dan kerelawanan yang relevan masuk ke Experience, bukan hanya ke bagian Volunteer.
-d1: Viewers see the version matching their interface language; nothing is auto-translated (Serdula, ch. 13, verify current feature). Keep searchable English titles in both: “Operations Intern” in the Indonesian profile, with internship operasional in the paragraph. Write the About in each language rather than translating. || Pengunjung melihat versi yang sesuai dengan bahasa tampilan mereka; tidak ada yang diterjemahkan otomatis (Serdula, bab 13, cek fitur terbarunya). Pertahankan jabatan bahasa Inggris yang mudah dicari di kedua versi: “Operations Intern” di profil bahasa Indonesia, dengan magang operasional di paragrafnya. Tulis About untuk masing-masing bahasa, jangan diterjemahkan.
-d2: Custom URL, open-to-work set, location and industry set to the target, contact email in About, activity broadcasts off while you edit, and profile visible to everyone. || URL khusus, open to work, lokasi dan industri sesuai sasaran, email kontak di About, notifikasi pembaruan dimatikan selama mengedit, dan profil bisa dilihat semua orang.
+n2: Settings before posting || Pengaturan sebelum mulai aktif
+d0: Titles, dates and numbers identical to the CV. Relevant organisational and volunteer roles go in Experience, not only in the Volunteer section. || Jabatan, tanggal, dan angka sama persis dengan CV. Peran organisasi dan relawan yang relevan dimasukkan ke Experience, bukan hanya ke bagian Volunteer.
+d1: Viewers see the version matching their interface language; nothing is auto-translated (Serdula, ch. 13; check the current feature). Keep searchable English titles in both: “Operations Intern” in the Indonesian profile, with internship operasional in the paragraph. Write the About in each language rather than translating. || Pengunjung melihat versi yang sesuai dengan bahasa tampilan mereka; tidak ada terjemahan otomatis (Serdula, bab 13; cek fitur terbarunya). Tetap pakai jabatan bahasa Inggris yang mudah dicari di kedua versi: “Operations Intern” di profil bahasa Indonesia, dan jelaskan sebagai magang operasional di paragrafnya. Tulis About untuk masing-masing bahasa, jangan hanya diterjemahkan.
+d2: Custom URL, open-to-work set, location and industry set to the target, contact email in About, activity broadcasts off while you edit, and profile visible to everyone. || URL khusus, status open to work, lokasi dan industri sesuai sasaran, email kontak di About, notifikasi perubahan profil dimatikan selama mengedit, dan profil bisa dilihat semua orang.
 i: link,globe,sliders
-band: Most recruiter searches in Indonesia use English titles, and international programme recruiters search only in English. || Kebanyakan perekrut di Indonesia mencari dengan jabatan berbahasa Inggris, dan perekrut program internasional hanya mencari dalam bahasa Inggris.
+band: Most recruiter searches in Indonesia use English titles, and international programme recruiters search only in English. || Kebanyakan perekrut di Indonesia mencari dengan nama jabatan berbahasa Inggris, dan perekrut program internasional hanya mencari dalam bahasa Inggris.
 img: bg/gauntlet/gate-03-assessment.jpg
 
 @5.4#0
-t: The engagement ladder: start at comment, and a graduate has no business starting at the top || Tangga keterlibatan: mulai dari berkomentar, karena lulusan baru tidak perlu mulai dari puncak
+t: The engagement ladder: start at comment, and a graduate has no business starting at the top || Tangga keaktifan: mulai dari berkomentar, karena lulusan baru tidak perlu langsung mulai dari puncak
 em: start at comment || mulai dari berkomentar
-sub: Serdula’s progression (ch. 15). A like is invisible; a comment is a small conversation with someone you may later message. || Tahapan dari Serdula (bab 15). Menyukai tidak terlihat; berkomentar adalah obrolan kecil dengan orang yang mungkin nanti kamu kirimi pesan.
+sub: Serdula’s progression (ch. 15). A like is invisible; a comment is a small conversation with someone you may later message. || Tahapan menurut Serdula (bab 15). Menekan suka tidak terlihat; berkomentar adalah obrolan kecil dengan orang yang mungkin nanti kamu kirimi pesan.
 lay: flow
-n0: Like || Menyukai
+n0: Like || Menekan suka
 n1: Comment || Berkomentar
-n2: Share with a take || Membagikan dengan pendapat
+n2: Share with a take || Membagikan ulang dengan pendapatmu
 n3: Post || Mengunggah tulisan
 n4: Article || Artikel
-d0: Observer. Any time; counts for nothing. || Pengamat. Kapan saja; tidak berarti apa-apa.
-d1: Participant. A specific reaction, a question or a two-sentence experience. Week 1, three a day. || Peserta. Tanggapan spesifik, pertanyaan, atau pengalaman dalam dua kalimat. Minggu 1, tiga kali sehari.
-d2: Curator. A post you found plus three lines on why it matters. Weeks 2 to 3, once a week. || Kurator. Unggahan yang kamu temukan, ditambah tiga baris tentang mengapa itu penting. Minggu 2 sampai 3, seminggu sekali.
+d0: Observer. Any time; counts for nothing. || Pengamat. Kapan saja; tidak terlalu berarti.
+d1: Participant. A specific reaction, a question or a two-sentence experience. Week 1, three a day. || Peserta. Tanggapan yang spesifik, pertanyaan, atau pengalaman dalam dua kalimat. Minggu ke-1, tiga kali sehari.
+d2: Curator. A post you found plus three lines on why it matters. Weeks 2 to 3, once a week. || Kurator. Unggahan yang kamu temukan, ditambah tiga baris tentang kenapa itu penting. Minggu ke-2 sampai ke-3, seminggu sekali.
 d3: Thinker. Things you actually did, told plainly: a project, a lesson from the internship, a thank-you. || Pemikir. Hal yang benar-benar kamu kerjakan, diceritakan apa adanya: sebuah proyek, pelajaran dari magang, ucapan terima kasih.
-d4: Expert. Nobody has to climb the whole ladder. || Pakar. Tidak ada yang wajib menaiki seluruh tangga.
+d4: Expert. Nobody has to climb the whole ladder. || Pakar. Tidak ada yang wajib naik sampai puncak.
 i: heart,chat,refresh,pen,book
 band: Nadia on Kak Rina’s post: “The rotation starting in supply chain makes sense; during my bank internship the reconciliation queue taught me more than the front desk did. Did the first cohort find the warehouse weeks hardest?” || Komentar Nadia di unggahan Kak Rina: “Rotasi yang dimulai dari rantai pasok masuk akal, Kak. Waktu magang di bank, antrean rekonsiliasi mengajari saya lebih banyak daripada meja depan. Apakah angkatan pertama merasa minggu-minggu di gudang paling berat?”
 img: bg/ep-stage-acceleration.jpg
 
 @5.4#1
-t: The fifteen-minute routine: three comments, one connection request, one optional post || Rutinitas lima belas menit: tiga komentar, satu permintaan koneksi, satu unggahan kalau sempat
-em: fifteen-minute routine || Rutinitas lima belas menit
-sub: Dumas’s daily habit (ch. 2), ideally at the same time each day and not last thing at night. Two or three posts a week is plenty. || Kebiasaan harian dari Dumas (bab 2), sebaiknya di jam yang sama setiap hari dan bukan menjelang tidur. Dua atau tiga unggahan seminggu sudah cukup.
+t: The fifteen-minute routine: three comments, one connection request, one optional post || Kebiasaan lima belas menit: tiga komentar, satu permintaan koneksi, dan satu unggahan kalau sempat
+em: fifteen-minute routine || Kebiasaan lima belas menit
+sub: Dumas’s daily habit (ch. 2), ideally at the same time each day and not last thing at night. Two or three posts a week is plenty. || Kebiasaan harian dari Dumas (bab 2), sebaiknya di jam yang sama setiap hari, dan bukan menjelang tidur. Dua atau tiga unggahan seminggu sudah cukup.
 lay: columns
 cA: Every day || Setiap hari
 cAd: Fifteen minutes || Lima belas menit
-a0: Three thoughtful comments on posts by people you want to be visible to || Tiga komentar yang bermutu di unggahan orang-orang yang ingin kamu dekati
-a1: One personalised connection request, up to 300 characters, no job request || Satu permintaan koneksi dengan catatan pribadi, paling banyak 300 karakter, tanpa permintaan pekerjaan
-a2: One short post or share with commentary, or skip it || Satu unggahan pendek atau membagikan unggahan orang dengan komentar, atau lewati saja
+a0: Three thoughtful comments on posts by people you want to be visible to || Tiga komentar yang berbobot di unggahan orang-orang yang ingin mengenalmu
+a1: One personalised connection request, up to 300 characters, no job request || Satu permintaan koneksi dengan catatan pribadi, paling banyak 300 karakter, tanpa meminta pekerjaan
+a2: One short post or share with commentary, or skip it || Satu unggahan pendek, atau membagikan unggahan orang lain dengan komentar; boleh juga dilewati
 cB: Every week || Setiap minggu
 cBd: Two minutes || Dua menit
-b0: Log profile views, search appearances and the keywords LinkedIn shows for them || Catat jumlah kunjungan profil, kemunculan di pencarian, dan kata kunci yang ditampilkan LinkedIn untuknya
-b1: Log connection acceptance rate; a trend over four weeks means something, one week does not || Catat persentase permintaan koneksi yang diterima; tren empat minggu punya arti, satu minggu saja belum
-b2: Ask the real question: are you being contacted about the right roles? || Ajukan pertanyaan yang sebenarnya: apakah kamu dihubungi untuk posisi yang tepat?
+b0: Log profile views, search appearances and the keywords LinkedIn shows for them || Catat jumlah kunjungan profil, berapa kali muncul di pencarian, dan kata kunci yang ditampilkan LinkedIn
+b1: Log connection acceptance rate; a trend over four weeks means something, one week does not || Catat persentase permintaan koneksi yang diterima. Tren empat minggu punya arti; satu minggu saja belum
+b2: Ask the real question: are you being contacted about the right roles? || Ajukan pertanyaan yang paling penting: apakah kamu dihubungi untuk posisi yang tepat?
 ic: sun,calendar
 ia: chat,handshake,pen
 ib: eye,chart,question
-band: Three posts a day is not endorsed: it would exhaust you and your network in a fortnight. The value is in the comments and the request, which build the relationships Module 2’s outreach needs. || Tiga unggahan sehari tidak dianjurkan: kamu dan jaringanmu akan kelelahan dalam dua minggu. Nilainya ada di komentar dan permintaan koneksi, yang membangun hubungan yang dibutuhkan penjajakan di Modul 2.
+band: Three posts a day is not endorsed: it would exhaust you and your network in a fortnight. The value is in the comments and the request, which build the relationships Module 2’s outreach needs. || Tiga unggahan sehari tidak dianjurkan: kamu dan jaringanmu akan kelelahan dalam dua minggu. Nilainya ada di komentar dan permintaan koneksi, yang membangun hubungan untuk pesan perkenalan di Modul 2.
 img: pe/ps-positioning.jpg
 
 @5.4#2
-t: The sequence: follow, engage, connect with a note, add value, and only then ask || Urutannya: ikuti, terlibat, minta terhubung dengan catatan, beri manfaat, baru kemudian meminta
+t: The sequence: follow, engage, connect with a note, add value, and only then ask || Urutannya: ikuti, ikut berinteraksi, minta terhubung dengan catatan, beri manfaat, baru kemudian meminta
 em: only then ask || baru kemudian meminta
-sub: Dumas, ch. 12. Register: Kak for near-peers, Bapak or Ibu for seniors; slightly more formal than the US templates. Recruiters also look you up, so the footprint is part of the presence. || Dumas, bab 12. Sapaan: Kak untuk yang hampir sebaya, Bapak atau Ibu untuk yang senior; sedikit lebih formal daripada templat Amerika. Perekrut juga mencari tahu tentang dirimu, jadi jejak digital ikut menentukan.
+sub: Dumas, ch. 12. Register: Kak for near-peers, Bapak or Ibu for seniors; slightly more formal than the US templates. Recruiters also look you up, so the footprint is part of the presence. || Dumas, bab 12. Sapaan: Kak untuk yang hampir sebaya, Bapak atau Ibu untuk yang senior; sedikit lebih formal daripada contoh dari Amerika. Perekrut juga akan mencari tahu tentangmu, jadi jejak digitalmu ikut menentukan.
 lay: list
-n0: Follow, then engage for a couple of weeks || Ikuti, lalu terlibat selama beberapa minggu
+n0: Follow, then engage for a couple of weeks || Ikuti, lalu ikut berinteraksi selama beberapa minggu
 n1: Connect with a note, then add value || Minta terhubung dengan catatan, lalu beri manfaat
 n2: Then ask for the fifteen-minute conversation || Baru minta obrolan lima belas menit
 n3: Check what a stranger sees || Cek apa yang dilihat orang asing
-d0: The company and its key people; comments on their posts before any request. || Perusahaannya dan orang-orang kuncinya; berkomentar di unggahan mereka sebelum meminta apa pun.
-d1: Why this person, your shared context, a light reason. Then a useful comment or a relevant article. || Mengapa orang ini, kesamaan kalian, alasan ringan. Lalu komentar yang berguna atau artikel yang relevan.
+d0: The company and its key people; comments on their posts before any request. || Ikuti perusahaannya dan orang-orang kuncinya; beri komentar di unggahan mereka sebelum meminta apa pun.
+d1: Why this person, your shared context, a light reason. Then a useful comment or a relevant article. || Sebut kenapa memilih orang ini, kesamaan kalian, dan alasan yang ringan. Lalu beri komentar yang berguna atau bagikan artikel yang relevan.
 d2: The Module 2 conversation, asked in the register the relationship has. || Obrolan seperti di Modul 2, diminta dengan sapaan yang sesuai hubungan kalian.
-d3: Search your own name in a private window (Bright and Earl, ch. 18). Lock or clean personal accounts, check tagged photos and old handles. Your likes and comments are public (Serdula, ch. 15). || Cari namamu sendiri di jendela penyamaran (Bright dan Earl, bab 18). Kunci atau rapikan akun pribadi, cek foto yang menandaimu dan akun lama. Suka dan komentarmu terlihat publik (Serdula, bab 15).
+d3: Search your own name in a private window (Bright and Earl, ch. 18). Lock or clean personal accounts, check tagged photos and old handles. Your likes and comments are public (Serdula, ch. 15). || Cari namamu sendiri di jendela penyamaran (Bright dan Earl, bab 18). Kunci atau rapikan akun pribadi, cek foto yang menandaimu dan akun lama. Suka dan komentarmu bisa dilihat orang lain (Serdula, bab 15).
 i: eye,chat,mic,search
-band: Requests ignored usually means no note, the wrong register, or no prior engagement. Views with no messages usually means no call to action, or the profile and CV disagree. || Permintaan koneksi yang diabaikan biasanya karena tanpa catatan, sapaan yang keliru, atau belum pernah berinteraksi. Kunjungan tanpa pesan biasanya karena tidak ada ajakan untuk menghubungi, atau profil dan CV tidak sejalan.
+band: Requests ignored usually means no note, the wrong register, or no prior engagement. Views with no messages usually means no call to action, or the profile and CV disagree. || Permintaan koneksi yang diabaikan biasanya karena tidak ada catatan, sapaannya kurang tepat, atau belum pernah berinteraksi. Profil yang dikunjungi tapi tidak ada pesan biasanya karena tidak ada ajakan untuk menghubungi, atau profil dan CV tidak sejalan.
 img: bg/visibility.jpg
 
 @5.5#0
 t: Nadia’s makeover: read the three tabs, and take every fact from the CV || Perombakan profil Nadia: baca ketiga tab, dan ambil setiap fakta dari CV
 em: every fact from the CV || setiap fakta dari CV
-sub: Seven steps, eight written answers. Nothing is added to her experience; everything is named. || Tujuh langkah, delapan jawaban tertulis. Tidak ada yang ditambahkan ke pengalamannya; semuanya hanya disebut dengan namanya.
+sub: Seven steps, eight written answers. Nothing is added to her experience; everything is named. || Tujuh langkah, delapan jawaban tertulis. Tidak ada pengalaman yang ditambahkan; semuanya hanya diberi nama yang tepat.
 lay: grid
 n0: Tab 1: the current profile || Tab 1: profil yang sekarang
 n1: Tab 2: the rebuilt CV || Tab 2: CV hasil bangun ulang
-n2: Tab 3: the recruiter’s search || Tab 3: pencarian si perekrut
-d0: “Student at Universitas X”, as rendered, with the default banner and no About. Where the silent filters are failing her. || “Student at Universitas X”, seperti yang tampil, dengan banner bawaan dan tanpa About. Di sinilah saringan senyap menjegalnya.
-d1: The Module 3 CV. The only source of titles, dates and numbers for every answer. || CV dari Modul 3. Satu-satunya sumber jabatan, tanggal, dan angka untuk setiap jawaban.
-d2: The Boolean string the Arunika recruiter uses, and the officer programme screener’s checklist. Your profile must appear on page one for both. || Rangkaian Boolean yang dipakai perekrut Arunika, dan daftar periksa petugas seleksi ODP. Profilmu harus muncul di halaman pertama untuk keduanya.
+n2: Tab 3: the recruiter’s search || Tab 3: cara perekrut mencari
+d0: “Student at Universitas X”, as rendered, with the default banner and no About. Where the silent filters are failing her. || “Student at Universitas X”, seperti yang tampil sekarang, dengan banner bawaan dan tanpa About. Di sinilah filter yang tidak terlihat menyingkirkannya.
+d1: The Module 3 CV. The only source of titles, dates and numbers for every answer. || CV dari Modul 3: satu-satunya sumber jabatan, tanggal, dan angka untuk semua jawaban.
+d2: The Boolean string the Arunika recruiter uses, and the officer programme screener’s checklist. Your profile must appear on page one for both. || Kata kunci Boolean yang dipakai perekrut Arunika, dan daftar cek petugas seleksi ODP. Profilmu harus muncul di halaman pertama untuk keduanya.
 i: person,doc,search
 band: From “Student at Universitas X” to page one, without inventing a single line. || Dari “Student at Universitas X” ke halaman pertama, tanpa mengarang satu baris pun.
 imgs: pe/ps-positioning.jpg,bg/fg-sprint-interview.jpg,bg/fg-sprint-positioning.jpg
 
 @5.5#1
-t: The rubric rewards searchability and credibility first; write yours before the model notes open || Rubriknya mengutamakan mudah dicari dan meyakinkan; tulis versimu sebelum catatan model terbuka
+t: The rubric rewards searchability and credibility first; write yours before the model notes open || Penilaiannya mengutamakan mudah dicari dan meyakinkan; tulis jawabanmu sebelum catatan model terbuka
 em: searchability and credibility first || mudah dicari dan meyakinkan
 lay: bars
 n0: Searchability || Mudah dicari
-n1: Credibility: facts match, no inflation || Meyakinkan: fakta sama, tanpa penggelembungan
-n2: About quality || Mutu About
-n3: Outreach register || Sapaan dalam penjajakan
+n1: Credibility: facts match, no inflation || Meyakinkan: faktanya sama, tidak dilebih-lebihkan
+n2: About quality || Kualitas About
+n3: Outreach register || Sapaan dalam pesan perkenalan
 n4: Settings || Pengaturan
 v: 30,25,20,15,10
 sub: Five criteria, weighted; every answer is checked against the CV. || Lima kriteria, masing-masing berbobot; setiap jawaban dicocokkan dengan CV.
-band: Model notes open after you submit. Write yours first. || Catatan model terbuka setelah kamu mengumpulkan jawaban. Tulis versimu dulu.
+band: Model notes open after you submit. Write yours first. || Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu.
 img: bg/early-professional.jpg

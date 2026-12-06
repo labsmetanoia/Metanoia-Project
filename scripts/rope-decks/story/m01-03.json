@@ -73,7 +73,7 @@
   ] },
   "2.3": { "s": [
     { "t": { "en": "Interviewers probe along six families; a real story gets richer, an exaggerated one gets vaguer", "id": "Pewawancara menggali lewat enam jenis pertanyaan: cerita yang nyata makin kaya, cerita yang dilebih-lebihkan makin kabur" } },
-    { "t": { "en": "A depth card is a memory check, not a script: three likely follow-ups, the facts, one line of transfer", "id": "Kartu kedalaman adalah cara menyegarkan ingatan, bukan naskah: tiga galian yang mungkin, faktanya, dan satu kalimat penerapan" } },
+    { "t": { "en": "A depth card is a memory check, not a script: three likely follow-ups, the facts, one line of transfer", "id": "Kartu kedalaman adalah cara menyegarkan ingatan, bukan naskah: tiga pertanyaan lanjutan yang mungkin, faktanya, dan satu kalimat penerapan" } },
     { "t": { "en": "Failure and integrity stories work at fresh-graduate scale: real, moderate, owned and fixed", "id": "Cerita kegagalan dan integritas cukup dalam skala lulusan baru: nyata, berskala sedang, diakui, dan diperbaiki" } },
     { "t": { "en": "The same facts in every round and every company, interviewers compare notes", "id": "Fakta yang sama di setiap tahap dan setiap perusahaan, karena pewawancara saling mencocokkan catatan" } }
   ] },
@@ -99,7 +99,7 @@
       "lay": "compare", "items": [
         { "l": { "en": "Proves you can read", "id": "Membuktikan kamu bisa membaca" }, "en": "“Perusahaan ini adalah perusahaan terbesar…”", "id": "“Perusahaan ini adalah perusahaan terbesar…”" },
         { "l": { "en": "Proves you chose", "id": "Membuktikan kamu memilih dengan sengaja" }, "en": "A fact from the annual report.", "id": "Satu fakta dari laporan tahunan." } ],
-      "take": { "en": "One fact anchors “why us”; one fact powers a question. The rest stays in your notes.", "id": "Satu fakta menjangkar “kenapa kami”; satu fakta menggerakkan pertanyaan. Sisanya tinggal di catatan." } },
+      "take": { "en": "One fact anchors “why us”; one fact powers a question. The rest stays in your notes.", "id": "Satu fakta menguatkan jawaban “kenapa kami”; satu fakta menjadi bahan pertanyaan. Sisanya cukup di catatanmu." } },
     { "t": { "en": "Indonesian sources differ by company type; check what exists before planning the blocks", "id": "Sumber lokal berbeda menurut jenis perusahaan; cek dulu apa yang tersedia sebelum membagi sesi" } }
   ] },
   "3.3": { "s": [

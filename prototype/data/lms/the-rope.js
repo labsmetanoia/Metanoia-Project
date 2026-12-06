@@ -665,7 +665,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Trained interviewers know candidates arrive with rehearsed answers. So they ask the first question, listen, then dig: “What exactly did <i>you</i> do?” “Why did you choose that?” “What happened next?” “What would you do differently?” This is called probing. A story you actually lived survives three probes. The details get richer. A story that is exaggerated or borrowed collapses by the second probe. Details get vaguer, “we” replaces “I”, the numbers change. The lesson is not “prepare answers to follow-ups” but <b>prepare real stories in depth</b>. Module 2 teaches exactly this, and the simulator’s probe ladder (Module 9) tests it.",
-        "id": "Pewawancara yang terlatih tahu kandidat datang membawa jawaban hafalan. Jadi mereka mengajukan pertanyaan pertama, mendengarkan, lalu menggali: “Apa persisnya yang <i>Anda</i> lakukan?” “Kenapa memilih cara itu?” “Lalu apa yang terjadi?” “Apa yang akan Anda lakukan berbeda?” Inilah yang disebut menggali, atau probing. Cerita yang benar-benar kamu alami akan bertahan sampai tiga kali digali, dan detailnya justru makin kaya. Cerita yang dilebih-lebihkan atau dipinjam dari orang lain akan runtuh di galian kedua: detailnya makin kabur, “kami” menggantikan “saya”, angkanya berubah. Pelajarannya bukan “siapkan jawaban untuk setiap pertanyaan lanjutan”, melainkan <b>siapkan cerita nyata secara mendalam</b>. Itulah yang diajarkan Modul 2, dan tangga galian di simulator (Modul 9) akan mengujinya."
+        "id": "Pewawancara yang terlatih tahu kandidat datang membawa jawaban hafalan. Jadi mereka mengajukan pertanyaan pertama, mendengarkan, lalu menggali: “Apa persisnya yang <i>Anda</i> lakukan?” “Kenapa memilih cara itu?” “Lalu apa yang terjadi?” “Apa yang akan Anda lakukan berbeda?” Inilah yang disebut menggali, atau probing. Cerita yang benar-benar kamu alami akan bertahan sampai tiga kali digali, dan detailnya justru makin kaya. Cerita yang dilebih-lebihkan atau dipinjam dari orang lain akan runtuh di pertanyaan lanjutan kedua: detailnya makin kabur, “kami” menggantikan “saya”, angkanya berubah. Pelajarannya bukan “siapkan jawaban untuk setiap pertanyaan lanjutan”, melainkan <b>siapkan cerita nyata secara mendalam</b>. Itulah yang diajarkan Modul 2, dan tangga pertanyaan lanjutan di simulator (Modul 9) akan mengujinya."
        },
        "table": {
         "cols": [
@@ -675,7 +675,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "The probe",
-          "id": "Pertanyaan galiannya"
+          "id": "Pertanyaan lanjutannya"
          },
          {
           "en": "Example",
@@ -784,7 +784,7 @@ window.MT_LMS['the-rope'] = {
         ],
         "caption": {
          "en": "The probe ladder: used throughout The Rope and in the simulator.",
-         "id": "Tangga galian: dipakai di seluruh The Rope dan di simulator."
+         "id": "Tangga pertanyaan lanjutan: dipakai di seluruh The Rope dan di simulator."
         }
        }
       },
@@ -1066,7 +1066,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Pick one achievement from your CV. Answer the probe ladder out loud, rung by rung: claim → example → your action → why → result → what you’d change → transfer to this job. Time yourself. Where did you run out of detail?",
-        "id": "Pilih satu pencapaian di CV-mu. Jawab tangga galiannya dengan suara keras, satu anak tangga demi satu: klaim → contoh → tindakanmu → alasan → hasil → yang akan kamu ubah → penerapannya di pekerjaan ini. Catat waktunya. Di anak tangga mana detailmu habis?"
+        "id": "Pilih satu pencapaian di CV-mu. Jawab tangga pertanyaan lanjutannya dengan suara keras, satu anak tangga demi satu: klaim → contoh → tindakanmu → alasan → hasil → yang akan kamu ubah → penerapannya di pekerjaan ini. Catat waktunya. Di anak tangga mana detailmu habis?"
        },
        "debrief": {
         "en": "The rung where you stall is the rung Module 2 will fix. Most graduates stall at <i>why</i> (they did it the way they were told) or <i>result</i> (they never checked what happened afterwards). If you stalled at <i>your action</i>, everything was “kami”, the story may be real but not yet yours; Lesson 1.2 shows the we → I → we shape that fixes it. If you reached <i>transfer</i> with detail to spare, that achievement is a Core 10 candidate.",
@@ -1207,7 +1207,7 @@ window.MT_LMS['the-rope'] = {
        "correct": 1,
        "why": {
         "en": "Repeated “your part” questions are a probe for ownership; answer with specific actions using “saya”.",
-        "id": "Pertanyaan berulang tentang “bagian Anda” adalah galian untuk melihat tanggung jawabmu; jawab dengan tindakan spesifik memakai kata “saya”."
+        "id": "Pertanyaan berulang tentang “bagian Anda” adalah pertanyaan lanjutan untuk melihat tanggung jawabmu; jawab dengan tindakan spesifik memakai kata “saya”."
        }
       },
       {
@@ -1763,7 +1763,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Berhenti di tindakan tanpa menyebut hasil"
            },
            "en": "“Apa hasilnya?” is the next probe; answer it before it is asked.",
-           "id": "“Apa hasilnya?” adalah galian berikutnya; jawab sebelum ditanya."
+           "id": "“Apa hasilnya?” adalah pertanyaan lanjutan berikutnya; jawab sebelum ditanya."
           },
           {
            "l": {
@@ -1771,7 +1771,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Memaksakan angka padahal tidak ada, atau mengarangnya"
            },
            "en": "An observable outcome is honest and scores; an invented figure fails the second probe and the debrief.",
-           "id": "Hasil yang bisa diamati itu jujur dan tetap dinilai; angka karangan akan tumbang di galian kedua dan di rapat evaluasi."
+           "id": "Hasil yang bisa diamati itu jujur dan tetap dinilai; angka karangan akan tumbang di pertanyaan lanjutan kedua dan di rapat evaluasi."
           },
           {
            "l": {
@@ -2025,7 +2025,7 @@ window.MT_LMS['the-rope'] = {
        "after": [
         {
          "en": "<b>Numbers are not the point.</b> A number is valuable because it proves a result happened and gives it scale. A number without a result (“I was one of five members”) adds nothing, and inventing one is the fastest way to fail the second probe. The simulator’s scoring credits numbers only when they sit inside a result sentence; digits elsewhere do not count.",
-         "id": "<b>Angka bukan tujuannya.</b> Angka berharga karena membuktikan sebuah hasil benar-benar terjadi dan menunjukkan seberapa besar hasil itu. Angka tanpa hasil (“saya salah satu dari lima anggota”) tidak menambah apa pun, dan angka karangan adalah cara tercepat untuk tumbang di galian kedua. Simulator hanya menghitung angka yang berada di dalam kalimat hasil; angka di bagian lain tidak dihitung."
+         "id": "<b>Angka bukan tujuannya.</b> Angka berharga karena membuktikan sebuah hasil benar-benar terjadi dan menunjukkan seberapa besar hasil itu. Angka tanpa hasil (“saya salah satu dari lima anggota”) tidak menambah apa pun, dan angka karangan adalah cara tercepat untuk tumbang di pertanyaan lanjutan kedua. Simulator hanya menghitung angka yang berada di dalam kalimat hasil; angka di bagian lain tidak dihitung."
         }
        ]
       },
@@ -2329,7 +2329,7 @@ window.MT_LMS['the-rope'] = {
         },
         "fix": {
          "en": "“Apa hasilnya?” is the next probe; answer it before it is asked.",
-         "id": "“Apa hasilnya?” adalah galian berikutnya; jawab sebelum ditanya."
+         "id": "“Apa hasilnya?” adalah pertanyaan lanjutan berikutnya; jawab sebelum ditanya."
         }
        },
        {
@@ -2339,7 +2339,7 @@ window.MT_LMS['the-rope'] = {
         },
         "fix": {
          "en": "An observable outcome is honest and scores; an invented figure fails the second probe and the debrief.",
-         "id": "Hasil yang bisa diamati itu jujur dan tetap dinilai; angka karangan akan tumbang di galian kedua dan di rapat evaluasi."
+         "id": "Hasil yang bisa diamati itu jujur dan tetap dinilai; angka karangan akan tumbang di pertanyaan lanjutan kedua dan di rapat evaluasi."
         }
        },
        {
@@ -2612,7 +2612,7 @@ window.MT_LMS['the-rope'] = {
      },
      "overview": {
       "en": "Interview questions come in a limited number of types, and each type has a right shape of answer. Just as important, many questions carry a hidden concern; “Where do you see yourself in five years?” is usually asking “Will you leave us in a year?” Once you can identify the type and the concern, you can answer the real question. This lesson also gives you the protocol for pressure, silence, scepticism, curveballs, and for the moment you do not know.",
-      "id": "Pertanyaan wawancara hanya ada beberapa jenis, dan setiap jenis punya bentuk jawaban yang tepat. Yang sama pentingnya, banyak pertanyaan menyimpan kekhawatiran tersembunyi. “Di mana Anda lima tahun lagi?” biasanya sebenarnya bertanya, “Apakah setahun lagi Anda akan keluar?” Begitu kamu bisa mengenali jenis pertanyaan dan kekhawatiran di baliknya, kamu bisa menjawab pertanyaan yang sesungguhnya. Pelajaran ini juga memberimu langkah-langkah menghadapi tekanan, keheningan, keraguan pewawancara, pertanyaan tak terduga, dan saat kamu memang tidak tahu jawabannya."
+      "id": "Pertanyaan wawancara hanya ada beberapa jenis, dan setiap jenis punya bentuk jawaban yang tepat. Yang sama pentingnya, banyak pertanyaan menyimpan kekhawatiran tersembunyi. “Di mana Anda lima tahun lagi?” biasanya sebenarnya bertanya, “Apakah setahun lagi Anda akan keluar?” Begitu kamu bisa mengenali jenis pertanyaan dan kekhawatiran di baliknya, kamu bisa menjawab pertanyaan yang sesungguhnya. Pelajaran ini juga memberimu langkah-langkah menghadapi tekanan, keheningan, keraguan pewawancara, pertanyaan tidak terduga, dan saat kamu memang tidak tahu jawabannya."
      },
      "objectives": [
       {
@@ -3394,7 +3394,7 @@ window.MT_LMS['the-rope'] = {
          [
           {
            "en": "<b>Stress / curveball</b>",
-           "id": "<b>Penekanan / tak terduga</b>"
+           "id": "<b>Penekanan / tidak terduga</b>"
           },
           {
            "en": "“Why is your GPA only 3.1?”, silence, “Convince me.”",
@@ -3678,7 +3678,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "For technical questions, bluffing is the worst option, interviewers who know the subject spot it instantly, and a confident wrong answer is remembered longer than an honest gap. The protocol: say what you do know; reason aloud toward an answer; name how you would find out. “Saya belum pernah menghitung NIM secara langsung, tapi setahu saya itu selisih pendapatan bunga dan beban bunga dibagi aset produktif. Kalau salah, saya ingin tahu bagaimana tim di sini menghitungnya.” That answer scores on <i>limits handled</i> even if the formula is imperfect, because it shows the two things a manager needs from a junior: honesty at the edge of knowledge, and the habit of reasoning rather than freezing. Lesson 6.2 turns this into a full “I don’t know” protocol for your field.",
-        "id": "Untuk pertanyaan teknis, menggertak adalah pilihan terburuk. Pewawancara yang menguasai topiknya langsung tahu, dan jawaban salah yang disampaikan dengan yakin diingat jauh lebih lama daripada ketidaktahuan yang diakui dengan jujur. Langkahnya: sampaikan apa yang kamu tahu; bernalarlah dengan suara keras menuju jawaban; sebutkan bagaimana kamu akan mencari tahu. “Saya belum pernah menghitung NIM secara langsung, tapi setahu saya itu selisih pendapatan bunga dan beban bunga dibagi aset produktif. Kalau keliru, saya ingin tahu bagaimana tim di sini menghitungnya.” Jawaban seperti itu tetap dinilai baik dalam hal <i>menyikapi batas pengetahuan</i>, meski rumusnya belum sempurna. Jawaban itu memperlihatkan dua hal yang dibutuhkan atasan dari seorang junior: jujur saat sampai di batas pengetahuannya, dan terbiasa bernalar alih-alih terpaku diam. Pelajaran 6.2 mengembangkannya menjadi langkah lengkap menghadapi “saya tidak tahu” untuk bidangmu."
+        "id": "Untuk pertanyaan teknis, menggertak adalah pilihan terburuk. Pewawancara yang menguasai topiknya langsung tahu, dan jawaban salah yang disampaikan dengan yakin diingat jauh lebih lama daripada ketidaktahuan yang diakui dengan jujur. Langkahnya: sampaikan apa yang kamu tahu; bernalarlah dengan suara keras menuju jawaban; sebutkan bagaimana kamu akan mencari tahu. “Saya belum pernah menghitung NIM secara langsung, tapi setahu saya itu selisih pendapatan bunga dan beban bunga dibagi aset produktif. Kalau keliru, saya ingin tahu bagaimana tim di sini menghitungnya.” Jawaban seperti itu tetap dinilai baik dalam hal <i>menyikapi batas pengetahuan</i>, meski rumusnya belum sempurna. Jawaban itu memperlihatkan dua hal yang dibutuhkan atasan dari seorang junior: jujur saat sampai di batas pengetahuannya, dan terbiasa bernalar, bukan terpaku diam. Pelajaran 6.2 mengembangkannya menjadi langkah lengkap menghadapi “saya tidak tahu” untuk bidangmu."
        }
       }
      ],
@@ -5103,7 +5103,7 @@ window.MT_LMS['the-rope'] = {
         },
         "sub": {
          "en": "Capability. Every track; usually decisive; deepest probing.",
-         "id": "Kemampuan. Ada di semua jalur; biasanya menentukan; galiannya paling dalam."
+         "id": "Kemampuan. Ada di semua jalur; biasanya menentukan; pertanyaan lanjutannya paling dalam."
         }
        },
        {
@@ -5342,7 +5342,7 @@ window.MT_LMS['the-rope'] = {
        "correct": 1,
        "why": {
         "en": "The user tests capability for the actual work and “can I work with this person?”, and it probes deepest.",
-        "id": "User menguji kemampuan untuk pekerjaan yang sebenarnya dan “bisakah saya bekerja bersama orang ini?”, dan galiannya paling dalam."
+        "id": "User menguji kemampuan untuk pekerjaan yang sebenarnya dan “bisakah saya bekerja bersama orang ini?”, dan pertanyaan lanjutannya paling dalam."
        }
       },
       {
@@ -6972,7 +6972,7 @@ window.MT_LMS['the-rope'] = {
    },
    "overview": {
     "en": "Interviewers get past rehearsed answers with follow-up questions, and a story that was exaggerated or borrowed collapses on the second probe. This module builds a bank of ten real stories in STAR+L form, each tagged to competencies and prepared to survive three levels of follow-up, and teaches you to retell any of them at three lengths and from different angles. Ten, not thirty: the research consensus and a fresh graduate’s history both point to a small bank prepared deeply.",
-    "id": "Pewawancara bisa menembus jawaban hafalan lewat pertanyaan lanjutan, dan cerita yang dilebih-lebihkan atau dipinjam biasanya runtuh di galian kedua. Di modul ini, kamu akan membangun bank berisi sepuluh cerita nyata dalam format STAR+L. Setiap cerita ditandai sesuai kompetensinya dan disiapkan agar tetap kuat saat digali sampai tiga lapis pertanyaan lanjutan. Kamu juga akan belajar menceritakan ulang cerita mana pun dalam tiga versi panjang dan dari sudut yang berbeda. Kenapa sepuluh, bukan tiga puluh? Para peneliti sepakat, dan pengalaman seorang lulusan baru juga menunjukkan, bahwa bank cerita yang kecil tetapi disiapkan matang jauh lebih berguna."
+    "id": "Pewawancara bisa menembus jawaban hafalan lewat pertanyaan lanjutan, dan cerita yang dilebih-lebihkan atau dipinjam biasanya runtuh di pertanyaan lanjutan kedua. Di modul ini, kamu akan membangun bank berisi sepuluh cerita nyata dalam format STAR+L. Setiap cerita ditandai sesuai kompetensinya dan disiapkan agar tetap kuat saat digali sampai tiga lapis pertanyaan lanjutan. Kamu juga akan belajar menceritakan ulang cerita mana pun dalam tiga versi panjang dan dari sudut yang berbeda. Kenapa sepuluh, bukan tiga puluh? Para peneliti sepakat, dan pengalaman seorang lulusan baru juga menunjukkan, bahwa bank cerita yang kecil tetapi disiapkan matang jauh lebih berguna."
    },
    "outcome": {
     "en": "By the end of this module you have a bank of ten real, tagged stories in STAR+L format, each prepared to survive three levels of follow-up questioning, and can retell any of them at three lengths (20 seconds, 60–90 seconds, 3 minutes) and adapt it to different competency questions.",
@@ -8371,7 +8371,7 @@ window.MT_LMS['the-rope'] = {
        "correct": 2,
        "why": {
         "en": "Interviewers want ownership, response and learning at a moderate scale; a borrowed story collapses at the second probe.",
-        "id": "Pewawancara ingin melihat tanggung jawab, cara merespons, dan pelajaran yang diambil dari kegagalan berskala sedang. Cerita pinjaman akan runtuh di pertanyaan galian kedua."
+        "id": "Pewawancara ingin melihat tanggung jawab, cara merespons, dan pelajaran yang diambil dari kegagalan berskala sedang. Cerita pinjaman akan runtuh di pertanyaan lanjutan kedua."
        }
       }
      ],
@@ -9464,7 +9464,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "A full STAR+L story should take <b>60–90 seconds</b>: about 150–220 words spoken. Longer answers lose the interviewer; shorter ones usually skip the reasoning. Ryan’s “60-second rule” makes the same point about keeping answers focused and inviting the interviewer to ask for more <i>(Ryan, 60 Seconds & You’re Hired!)</i>: a story that ends cleanly at ninety seconds hands the turn back, and the interviewer’s next probe tells you exactly which part they want expanded. A story that runs to three minutes has answered probes nobody asked and left no room for the ones they will. The simulator times every answer against a 60–90 second target band and shows where the time went by part.",
-        "id": "Satu cerita STAR+L yang lengkap sebaiknya berlangsung <b>60–90 detik</b>, atau sekitar 150–220 kata saat diucapkan. Kalau lebih panjang, perhatian pewawancara mulai hilang. Kalau lebih pendek, biasanya alasannya terlewat. “Aturan 60 detik” dari Ryan menyampaikan hal serupa: jaga jawaban tetap fokus, lalu biarkan pewawancara meminta detail tambahan <i>(Ryan, 60 Seconds & You’re Hired!)</i>. Cerita yang selesai dengan rapi di detik kesembilan puluh memberi giliran kembali kepada pewawancara, dan pertanyaan galian berikutnya akan memberitahumu bagian mana yang ingin mereka dengar lebih jauh. Cerita yang berlangsung tiga menit sudah menjawab hal yang tidak ditanyakan dan tidak menyisakan ruang untuk pertanyaan yang sebenarnya akan datang. Simulator mencatat durasi setiap jawaban terhadap target 60–90 detik dan menunjukkan berapa lama waktu yang terpakai di setiap bagian."
+        "id": "Satu cerita STAR+L yang lengkap sebaiknya berlangsung <b>60–90 detik</b>, atau sekitar 150–220 kata saat diucapkan. Kalau lebih panjang, perhatian pewawancara mulai hilang. Kalau lebih pendek, biasanya alasannya terlewat. “Aturan 60 detik” dari Ryan menyampaikan hal serupa: jaga jawaban tetap fokus, lalu biarkan pewawancara meminta detail tambahan <i>(Ryan, 60 Seconds & You’re Hired!)</i>. Cerita yang selesai dengan rapi di detik kesembilan puluh memberi giliran kembali kepada pewawancara, dan pertanyaan lanjutan berikutnya akan memberitahumu bagian mana yang ingin mereka dengar lebih jauh. Cerita yang berlangsung tiga menit sudah menjawab hal yang tidak ditanyakan dan tidak menyisakan ruang untuk pertanyaan yang sebenarnya akan datang. Simulator mencatat durasi setiap jawaban terhadap target 60–90 detik dan menunjukkan berapa lama waktu yang terpakai di setiap bagian."
        }
       },
       {
@@ -9832,7 +9832,7 @@ window.MT_LMS['the-rope'] = {
        "correct": 1,
        "why": {
         "en": "An observable outcome is honest and specific; an unmeasured percentage fails the first probe.",
-        "id": "Hasil yang terlihat itu jujur dan spesifik. Persentase yang tidak pernah diukur akan gugur di pertanyaan galian pertama."
+        "id": "Hasil yang terlihat itu jujur dan spesifik. Persentase yang tidak pernah diukur akan gugur di pertanyaan lanjutan pertama."
        }
       }
      ],
@@ -9982,7 +9982,7 @@ window.MT_LMS['the-rope'] = {
      },
      "overview": {
       "en": "The first answer gets you a 2 or a 3. The follow-ups decide whether you reach a 4, or fall to a 1. This lesson prepares each Core 10 story for the probes interviewers actually use: six probe families, a depth card per story with the facts each family will ask for, the safe way to tell failure and integrity stories, and the consistency rule that keeps your facts the same in every round.",
-      "id": "Jawaban pertamamu biasanya hanya mengantar ke nilai 2 atau 3. Pertanyaan lanjutanlah yang menentukan apakah kamu naik ke 4 atau justru jatuh ke 1. Pelajaran ini menyiapkan setiap cerita Core 10 untuk menghadapi pertanyaan galian yang benar-benar dipakai pewawancara: enam jenis galian, satu kartu kedalaman untuk setiap cerita berisi fakta yang akan ditanyakan, cara aman menceritakan kegagalan dan integritas, serta aturan konsistensi agar faktamu tetap sama di setiap tahap."
+      "id": "Jawaban pertamamu biasanya hanya mengantar ke nilai 2 atau 3. Pertanyaan lanjutanlah yang menentukan apakah kamu naik ke 4 atau justru jatuh ke 1. Pelajaran ini menyiapkan setiap cerita Core 10 untuk menghadapi pertanyaan lanjutan yang benar-benar dipakai pewawancara: enam jenis pertanyaan lanjutan, satu kartu kedalaman untuk setiap cerita berisi fakta yang akan ditanyakan, cara aman menceritakan kegagalan dan integritas, serta aturan konsistensi agar faktamu tetap sama di setiap tahap."
      },
      "objectives": [
       {
@@ -9991,7 +9991,7 @@ window.MT_LMS['the-rope'] = {
       },
       {
        "en": "Prepare the details, tools, numbers, sequence, alternatives considered, that make probes easy.",
-       "id": "Menyiapkan detail yang membuat galian terasa mudah: alat, angka, urutan kejadian, dan pilihan lain yang sempat dipertimbangkan."
+       "id": "Menyiapkan detail yang membuat pertanyaan lanjutan terasa mudah: alat, angka, urutan kejadian, dan pilihan lain yang sempat dipertimbangkan."
       },
       {
        "en": "Handle failure and integrity stories safely and honestly.",
@@ -10023,7 +10023,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "A depth card is a memory check, not a script: three likely follow-ups, the facts, one line of transfer",
-         "id": "Kartu kedalaman adalah cara menyegarkan ingatan, bukan naskah: tiga galian yang mungkin, faktanya, dan satu kalimat penerapan"
+         "id": "Kartu kedalaman adalah cara menyegarkan ingatan, bukan naskah: tiga pertanyaan lanjutan yang mungkin, faktanya, dan satu kalimat penerapan"
         },
         {
          "en": "Failure and integrity stories work at fresh-graduate scale: real, moderate, owned and fixed",
@@ -10042,7 +10042,7 @@ window.MT_LMS['the-rope'] = {
         {
          "h": {
           "en": "Six probe families",
-          "id": "Enam jenis galian"
+          "id": "Enam jenis pertanyaan lanjutan"
          },
          "p": {
           "en": "Interviewers probe along six families; a real story gets richer, an exaggerated one gets vaguer",
@@ -10163,7 +10163,7 @@ window.MT_LMS['the-rope'] = {
          "kind": "body",
          "t": {
           "en": "A depth card is a memory check, not a script: three likely follow-ups, the facts, one line of transfer",
-          "id": "Kartu kedalaman adalah cara menyegarkan ingatan, bukan naskah: tiga galian yang mungkin, faktanya, dan satu kalimat penerapan"
+          "id": "Kartu kedalaman adalah cara menyegarkan ingatan, bukan naskah: tiga pertanyaan lanjutan yang mungkin, faktanya, dan satu kalimat penerapan"
          },
          "img": "../../assets/lms/spots/rope/scene-clipboard-lamp-target.svg",
          "layout": "statement",
@@ -10285,7 +10285,7 @@ window.MT_LMS['the-rope'] = {
          },
          "t": {
           "en": "Probe: “Kenapa Anda memecah sponsor jadi paket kecil?”",
-          "id": "Galian: “Kenapa Anda memecah sponsor jadi paket kecil?”"
+          "id": "Pertanyaan lanjutan: “Kenapa Anda memecah sponsor jadi paket kecil?”"
          },
          "layout": "example",
          "items": [
@@ -10308,11 +10308,11 @@ window.MT_LMS['the-rope'] = {
          ],
          "sub": {
           "en": "The Reasoning probe on Nadia’s sponsorship story, in the KilatPay user interview.",
-          "id": "Galian jenis Alasan untuk cerita sponsorship Nadia, di wawancara user KilatPay."
+          "id": "Pertanyaan lanjutan jenis Alasan untuk cerita sponsorship Nadia, di wawancara user KilatPay."
          },
          "band": {
           "en": "The weak reply answers the words and not the probe; it tells the interviewer there was no reasoning, which drops a 3 to a 2.",
-          "id": "Jawaban yang lemah hanya menanggapi kata-katanya, bukan maksud galiannya. Pewawancara jadi menangkap bahwa tidak ada pertimbangan di balik keputusan itu, dan nilai 3 turun menjadi 2."
+          "id": "Jawaban yang lemah hanya menanggapi kata-katanya, bukan maksud pertanyaan lanjutannya. Pewawancara jadi menangkap bahwa tidak ada pertimbangan di balik keputusan itu, dan nilai 3 turun menjadi 2."
          }
         },
         {
@@ -10348,7 +10348,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Mengulang jawaban awal saat digali"
            },
            "en": "Each family has its own card row; answer the family, not the words.",
-           "id": "Setiap jenis galian punya baris sendiri di kartu. Jawab maksud galiannya, bukan sekadar kata-katanya."
+           "id": "Setiap jenis pertanyaan lanjutan punya baris sendiri di kartu. Jawab maksud pertanyaan lanjutannya, bukan sekadar kata-katanya."
           },
           {
            "l": {
@@ -10356,7 +10356,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Menjadi defensif"
            },
            "en": "A probe is interest, not doubt; add detail calmly.",
-           "id": "Galian adalah tanda pewawancara tertarik, bukan curiga. Tambahkan detail dengan tenang."
+           "id": "Pertanyaan lanjutan adalah tanda pewawancara tertarik, bukan curiga. Tambahkan detail dengan tenang."
           },
           {
            "l": {
@@ -10409,7 +10409,7 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "steps",
            "en": "Probe ladder drill",
-           "id": "Latihan tangga galian",
+           "id": "Latihan tangga pertanyaan lanjutan",
            "d": {
             "en": "In the simulator, answer one behavioural question, then three follow-ups from different families.",
             "id": "Di simulator, jawab satu pertanyaan perilaku, lalu tiga pertanyaan lanjutan dari jenis yang berbeda."
@@ -10448,7 +10448,7 @@ window.MT_LMS['the-rope'] = {
        {
         "h": {
          "en": "Six probe families",
-         "id": "Enam jenis galian"
+         "id": "Enam jenis pertanyaan lanjutan"
         },
         "points": [
          {
@@ -10518,7 +10518,7 @@ window.MT_LMS['the-rope'] = {
        "imgPos": "center 40%",
        "h": {
         "en": "The probe families",
-        "id": "Enam jenis galian"
+        "id": "Enam jenis pertanyaan lanjutan"
        },
        "body": {
         "en": "Interviewers’ follow-ups fall into six families <i>(adapted from Kador’s probing technique and Fry’s follow-up chains)</i>. Knowing the families means you can prepare for a probe before you know its wording. The interviewer may ask “tools apa yang dipakai?” or “berapa lama?” or “siapa yang mengerjakan bagian datanya?”, and all three are the Detail family asking for the same card.",
@@ -10528,7 +10528,7 @@ window.MT_LMS['the-rope'] = {
         "cols": [
          {
           "en": "Probe family",
-          "id": "Jenis galian"
+          "id": "Jenis pertanyaan lanjutan"
          },
          {
           "en": "Example",
@@ -10627,7 +10627,7 @@ window.MT_LMS['the-rope'] = {
         ],
         "caption": {
          "en": "Six families, six prepared facts. The simulator’s probe ladder (Module 9) draws from the same families.",
-         "id": "Enam jenis galian, enam fakta yang disiapkan. Tangga galian di simulator (Modul 9) juga memakai enam jenis ini."
+         "id": "Enam jenis pertanyaan lanjutan, enam fakta yang disiapkan. Tangga pertanyaan lanjutan di simulator (Modul 9) juga memakai enam jenis ini."
         }
        }
       },
@@ -10656,7 +10656,7 @@ window.MT_LMS['the-rope'] = {
          [
           {
            "en": "Likely probe 1 · Reasoning: “Kenapa paket kecil?”",
-           "id": "Galian 1 yang mungkin muncul · Alasan: “Kenapa paket kecil?”"
+           "id": "Pertanyaan lanjutan 1 yang mungkin muncul · Alasan: “Kenapa paket kecil?”"
           },
           {
            "en": "Two options considered; large sponsors decide in 3–4 weeks (last year’s experience); we had three; enough people for many contacts",
@@ -10666,7 +10666,7 @@ window.MT_LMS['the-rope'] = {
          [
           {
            "en": "Likely probe 2 · Detail: “Berapa harga paketnya? Berapa kontak?”",
-           "id": "Galian 2 yang mungkin muncul · Detail: “Berapa harga paketnya? Berapa kontak?”"
+           "id": "Pertanyaan lanjutan 2 yang mungkin muncul · Detail: “Berapa harga paketnya? Berapa kontak?”"
           },
           {
            "en": "Rp 5–10 juta, benchmarked on last year’s package prices; six people in three pairs, ten contacts a day each, one shared tracker (Google Sheets)",
@@ -10676,7 +10676,7 @@ window.MT_LMS['the-rope'] = {
          [
           {
            "en": "Likely probe 3 · Counterfactual: “Kalau gagal?”",
-           "id": "Galian 3 yang mungkin muncul · Seandainya: “Kalau gagal?”"
+           "id": "Pertanyaan lanjutan 3 yang mungkin muncul · Seandainya: “Kalau gagal?”"
           },
           {
            "en": "Prizes would have been cut by about a third; the fallback was a smaller venue, decided with the chair in week one",
@@ -10734,7 +10734,7 @@ window.MT_LMS['the-rope'] = {
       "type": "flow",
       "exhibit": {
        "en": "Exhibit 1: One story, three probes",
-       "id": "Peraga 1: Satu cerita, tiga pertanyaan galian"
+       "id": "Peraga 1: Satu cerita, tiga pertanyaan lanjutan"
       },
       "title": {
        "en": "What happens to a true story and an exaggerated one under the same three follow-ups",
@@ -10756,7 +10756,7 @@ window.MT_LMS['the-rope'] = {
         "icon": "users",
         "h": {
          "en": "Probe 1 · Ownership",
-         "id": "Galian 1 · Peran pribadi"
+         "id": "Pertanyaan lanjutan 1 · Peran pribadi"
         },
         "sub": {
          "en": "True: three actions in order, in “saya”. Exaggerated: “kami…” and the actions blur.",
@@ -10767,7 +10767,7 @@ window.MT_LMS['the-rope'] = {
         "icon": "gear",
         "h": {
          "en": "Probe 2 · Detail",
-         "id": "Galian 2 · Detail"
+         "id": "Pertanyaan lanjutan 2 · Detail"
         },
         "sub": {
          "en": "True: tools, dates, the price of a package. Exaggerated: a new number that contradicts the first answer.",
@@ -10778,7 +10778,7 @@ window.MT_LMS['the-rope'] = {
         "icon": "compass",
         "h": {
          "en": "Probe 3 · Counterfactual",
-         "id": "Galian 3 · Seandainya"
+         "id": "Pertanyaan lanjutan 3 · Seandainya"
         },
         "sub": {
          "en": "True: an honest improvement with a reason. Exaggerated: “nothing, it went perfectly.”",
@@ -10793,28 +10793,28 @@ window.MT_LMS['the-rope'] = {
         },
         "sub": {
          "en": "True story: 4: each probe added consistent new detail. Exaggerated: 1, contradiction or collapse.",
-         "id": "Cerita nyata: 4, setiap galian menambah detail baru yang konsisten. Dilebih-lebihkan: 1, bertentangan atau runtuh."
+         "id": "Cerita nyata: 4, setiap pertanyaan lanjutan menambah detail baru yang konsisten. Dilebih-lebihkan: 1, bertentangan atau runtuh."
         }
        }
       ],
       "note": {
        "en": "The first answer cannot tell them apart. The third probe always can.",
-       "id": "Jawaban pertama belum bisa membedakan keduanya. Galian ketiga selalu bisa."
+       "id": "Jawaban pertama belum bisa membedakan keduanya. Pertanyaan lanjutan ketiga selalu bisa."
       },
       "longdesc": {
        "en": "A five-stage flow comparing a true and an exaggerated story: similar main answers; an ownership probe where the true story gives three first-person actions and the exaggerated one blurs into “kami”; a detail probe where the true story gives tools and dates and the exaggerated one contradicts itself; a counterfactual probe where the true story offers an honest improvement and the exaggerated one claims perfection; and a probe-resilience score of 4 versus 1.",
-       "id": "Alur lima tahap yang membandingkan cerita nyata dan cerita yang dilebih-lebihkan: jawaban utama yang mirip; galian peran pribadi, saat cerita nyata menyebut tiga tindakan dengan “saya” sementara cerita yang dilebih-lebihkan kabur menjadi “kami”; galian detail, saat cerita nyata menyebut alat dan tanggal sementara cerita lainnya bertentangan sendiri; galian seandainya, saat cerita nyata menawarkan perbaikan yang jujur sementara cerita lainnya mengaku sempurna; dan nilai ketahanan saat digali, 4 dibanding 1."
+       "id": "Alur lima tahap yang membandingkan cerita nyata dan cerita yang dilebih-lebihkan: jawaban utama yang mirip; pertanyaan lanjutan peran pribadi, saat cerita nyata menyebut tiga tindakan dengan “saya” sementara cerita yang dilebih-lebihkan kabur menjadi “kami”; pertanyaan lanjutan detail, saat cerita nyata menyebut alat dan tanggal sementara cerita lainnya bertentangan sendiri; pertanyaan lanjutan seandainya, saat cerita nyata menawarkan perbaikan yang jujur sementara cerita lainnya mengaku sempurna; dan nilai ketahanan saat digali, 4 dibanding 1."
       }
      },
      "compare": [
       {
        "tag": {
         "en": "Probe: “Kenapa Anda memecah sponsor jadi paket kecil?”",
-        "id": "Galian: “Kenapa Anda memecah sponsor jadi paket kecil?”"
+        "id": "Pertanyaan lanjutan: “Kenapa Anda memecah sponsor jadi paket kecil?”"
        },
        "q": {
         "en": "The Reasoning probe on Nadia’s sponsorship story, in the KilatPay user interview.",
-        "id": "Galian jenis Alasan untuk cerita sponsorship Nadia, di wawancara user KilatPay."
+        "id": "Pertanyaan lanjutan jenis Alasan untuk cerita sponsorship Nadia, di wawancara user KilatPay."
        },
        "weak": {
         "en": "“Ya, karena itu ide terbaik saat itu.”",
@@ -10826,7 +10826,7 @@ window.MT_LMS['the-rope'] = {
        },
        "why": {
         "en": "The weak reply answers the words and not the probe; it tells the interviewer there was no reasoning, which drops a 3 to a 2. The strong reply names the alternative, the evidence for rejecting it (last year’s timing), the constraint that decided it, and the resource that made it possible, the Reasoning family’s full card, delivered in four sentences without a script.",
-        "id": "Jawaban yang lemah hanya menanggapi kata-katanya, bukan maksud galiannya. Pewawancara jadi menangkap bahwa tidak ada pertimbangan di balik keputusan itu, dan nilai 3 turun menjadi 2. Jawaban yang kuat menyebut pilihan lainnya, alasan menolaknya (pengalaman tahun sebelumnya), kendala yang menentukan keputusan, dan sumber daya yang memungkinkannya. Seluruh isi baris Alasan di kartu tersampaikan dalam empat kalimat, tanpa naskah."
+        "id": "Jawaban yang lemah hanya menanggapi kata-katanya, bukan maksud pertanyaan lanjutannya. Pewawancara jadi menangkap bahwa tidak ada pertimbangan di balik keputusan itu, dan nilai 3 turun menjadi 2. Jawaban yang kuat menyebut pilihan lainnya, alasan menolaknya (pengalaman tahun sebelumnya), kendala yang menentukan keputusan, dan sumber daya yang memungkinkannya. Seluruh isi baris Alasan di kartu tersampaikan dalam empat kalimat, tanpa naskah."
        }
       }
      ],
@@ -10834,12 +10834,12 @@ window.MT_LMS['the-rope'] = {
       "icon": "chat",
       "title": {
        "en": "In focus: four probes in the founder interview",
-       "id": "Kisah Nadia: empat galian di wawancara dengan pendiri"
+       "id": "Kisah Nadia: empat pertanyaan lanjutan di wawancara dengan pendiri"
       },
       "body": [
        {
         "en": "In the KilatPay founder interview, Nadia’s sponsor story is probed four times: “Who in the alumni list said no?”, “How did you price the packages?”, “What if you had failed?”, and “What does this tell me about how you would handle a merchant churn problem?” Because her depth card covers pricing, she benchmarked last year’s package prices, and transfer, segmenting, and speed over size, she gets stronger with each probe rather than vaguer. The one she had not prepared, “who said no”, she answers honestly with what she remembers and what she does not: “dua dari sebelas alumni; saya ingat alasannya soal waktu, bukan soal acaranya.”",
-        "id": "Di wawancara dengan pendiri KilatPay, cerita sponsor Nadia digali empat kali: “Siapa di daftar alumni yang menolak?”, “Bagaimana Anda menentukan harga paketnya?”, “Bagaimana kalau gagal?”, dan “Apa yang bisa saya simpulkan dari sini tentang cara Anda menangani merchant yang berhenti memakai layanan kami?” Kartu kedalamannya sudah mencakup soal harga (ia mengacu pada harga paket tahun lalu) dan soal penerapan (memecah masalah, dan mendahulukan kecepatan ketimbang ukuran). Karena itu, jawabannya makin kuat di setiap galian, bukan makin kabur. Untuk satu pertanyaan yang tidak ia siapkan, “siapa yang menolak”, ia menjawab jujur apa yang ia ingat dan apa yang tidak: “dua dari sebelas alumni; saya ingat alasannya soal waktu, bukan soal acaranya.”"
+        "id": "Di wawancara dengan pendiri KilatPay, cerita sponsor Nadia digali empat kali: “Siapa di daftar alumni yang menolak?”, “Bagaimana Anda menentukan harga paketnya?”, “Bagaimana kalau gagal?”, dan “Apa yang bisa saya simpulkan dari sini tentang cara Anda menangani merchant yang berhenti memakai layanan kami?” Kartu kedalamannya sudah mencakup soal harga (ia mengacu pada harga paket tahun lalu) dan soal penerapan (memecah masalah, dan mendahulukan kecepatan ketimbang ukuran). Karena itu, jawabannya makin kuat di setiap pertanyaan lanjutan, bukan makin kabur. Untuk satu pertanyaan yang tidak ia siapkan, “siapa yang menolak”, ia menjawab jujur apa yang ia ingat dan apa yang tidak: “dua dari sebelas alumni; saya ingat alasannya soal waktu, bukan soal acaranya.”"
        },
        {
         "en": "The founder’s note afterwards, which she never sees, says “consistent under questioning; reasons for choices; honest about gaps”. That is a probe-resilience 4, and it came from a card she wrote in twenty minutes.",
@@ -10855,25 +10855,25 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Choose the three Core 10 stories most likely to be probed by your top target (usually the ones closest to the role). For each, write the depth card: three likely probes from different families, the prepared facts for each, and one sentence of transfer.",
-        "id": "Pilih tiga cerita Core 10 yang paling mungkin digali oleh perusahaan sasaran utamamu (biasanya yang paling dekat dengan posisinya). Untuk masing-masing, tulis kartu kedalamannya: tiga galian yang mungkin muncul dari jenis yang berbeda, fakta yang sudah disiapkan untuk masing-masing, dan satu kalimat penerapan."
+        "id": "Pilih tiga cerita Core 10 yang paling mungkin digali oleh perusahaan sasaran utamamu (biasanya yang paling dekat dengan posisinya). Untuk masing-masing, tulis kartu kedalamannya: tiga pertanyaan lanjutan yang mungkin muncul dari jenis yang berbeda, fakta yang sudah disiapkan untuk masing-masing, dan satu kalimat penerapan."
        },
        "debrief": {
         "en": "Two checks. First, are the three probes from three different families? A card with three Detail probes prepares you for one kind of interviewer. Second, is every prepared fact something you could say without looking at the card? If not, it is a fact you need to recover, call someone who was there, or check a document, not a fact you should improvise. Cards with an honest “approx.” are stronger than cards with a confident number you cannot source.",
-        "id": "Ada dua hal yang perlu dicek. Pertama, apakah tiga galian itu berasal dari tiga jenis yang berbeda? Kartu yang isinya tiga galian Detail hanya menyiapkanmu untuk satu tipe pewawancara. Kedua, apakah setiap fakta di kartu bisa kamu ucapkan tanpa melihat kartunya? Kalau belum, itu fakta yang perlu kamu pastikan dulu, misalnya dengan menghubungi orang yang terlibat atau mengecek dokumen, bukan fakta yang kamu karang di tempat. Kartu yang jujur menulis “perkiraan” lebih kuat daripada kartu berisi angka meyakinkan yang tidak jelas sumbernya."
+        "id": "Ada dua hal yang perlu dicek. Pertama, apakah tiga pertanyaan lanjutan itu berasal dari tiga jenis yang berbeda? Kartu yang isinya tiga pertanyaan lanjutan Detail hanya menyiapkanmu untuk satu tipe pewawancara. Kedua, apakah setiap fakta di kartu bisa kamu ucapkan tanpa melihat kartunya? Kalau belum, itu fakta yang perlu kamu pastikan dulu, misalnya dengan menghubungi orang yang terlibat atau mengecek dokumen, bukan fakta yang kamu karang di tempat. Kartu yang jujur menulis “perkiraan” lebih kuat daripada kartu berisi angka meyakinkan yang tidak jelas sumbernya."
        }
       },
       {
        "h": {
         "en": "Drill 2 · Probe ladder drill",
-        "id": "Latihan 2 · Latihan tangga galian"
+        "id": "Latihan 2 · Latihan tangga pertanyaan lanjutan"
        },
        "body": {
         "en": "In the simulator, answer one behavioural question, then three follow-ups from different families. Read the debrief for each probe: did you add new, specific detail, or repeat the main answer? Did your pronouns stay first person for actions? Did any number change?",
-        "id": "Di simulator, jawab satu pertanyaan perilaku, lalu tiga pertanyaan lanjutan dari jenis yang berbeda. Baca ulasan untuk setiap galian. Apakah kamu menambahkan detail baru yang spesifik, atau hanya mengulang jawaban utama? Apakah kamu tetap memakai “saya” saat menceritakan tindakanmu? Apakah ada angka yang berubah?"
+        "id": "Di simulator, jawab satu pertanyaan perilaku, lalu tiga pertanyaan lanjutan dari jenis yang berbeda. Baca ulasan untuk setiap pertanyaan lanjutan. Apakah kamu menambahkan detail baru yang spesifik, atau hanya mengulang jawaban utama? Apakah kamu tetap memakai “saya” saat menceritakan tindakanmu? Apakah ada angka yang berubah?"
        },
        "debrief": {
         "en": "The simulator reports per-probe specificity (new details introduced versus repetition), pronoun ownership, and consistency with the story’s stored facts. The commonest weakness is repetition: the probe asks “why”, and the answer retells “what”. The fix is on the card. The Reasoning row exists so that “why” has a prepared answer that is not the main story again. A number that changed between the main answer and probe 2 is the most serious flag; correct the card, not the memory.",
-        "id": "Simulator melaporkan tingkat kekhususan setiap jawaban galian (detail baru atau sekadar pengulangan), pemakaian “saya” untuk tindakan, dan kesesuaian dengan fakta yang tersimpan di kartu. Kelemahan yang paling sering muncul adalah pengulangan: galiannya bertanya “kenapa”, tetapi jawabannya kembali menceritakan “apa”. Solusinya ada di kartu. Baris Alasan dibuat supaya pertanyaan “kenapa” punya jawaban yang sudah disiapkan, bukan cerita utama yang diulang. Angka yang berubah antara jawaban utama dan galian kedua adalah tanda bahaya paling serius. Perbaiki kartunya, bukan ingatanmu."
+        "id": "Simulator melaporkan tingkat kekhususan setiap jawaban pertanyaan lanjutan (detail baru atau sekadar pengulangan), pemakaian “saya” untuk tindakan, dan kesesuaian dengan fakta yang tersimpan di kartu. Kelemahan yang paling sering muncul adalah pengulangan: pertanyaan lanjutannya bertanya “kenapa”, tetapi jawabannya kembali menceritakan “apa”. Solusinya ada di kartu. Baris Alasan dibuat supaya pertanyaan “kenapa” punya jawaban yang sudah disiapkan, bukan cerita utama yang diulang. Angka yang berubah antara jawaban utama dan pertanyaan lanjutan kedua adalah tanda bahaya paling serius. Perbaiki kartunya, bukan ingatanmu."
        }
       },
       {
@@ -10900,7 +10900,7 @@ window.MT_LMS['the-rope'] = {
         },
         "fix": {
          "en": "Each family has its own card row; answer the family, not the words.",
-         "id": "Setiap jenis galian punya baris sendiri di kartu. Jawab maksud galiannya, bukan sekadar kata-katanya."
+         "id": "Setiap jenis pertanyaan lanjutan punya baris sendiri di kartu. Jawab maksud pertanyaan lanjutannya, bukan sekadar kata-katanya."
         }
        },
        {
@@ -10910,7 +10910,7 @@ window.MT_LMS['the-rope'] = {
         },
         "fix": {
          "en": "A probe is interest, not doubt; add detail calmly.",
-         "id": "Galian adalah tanda pewawancara tertarik, bukan curiga. Tambahkan detail dengan tenang."
+         "id": "Pertanyaan lanjutan adalah tanda pewawancara tertarik, bukan curiga. Tambahkan detail dengan tenang."
         }
        },
        {
@@ -10939,7 +10939,7 @@ window.MT_LMS['the-rope'] = {
       {
        "term": {
         "en": "Probe family",
-        "id": "Jenis galian"
+        "id": "Jenis pertanyaan lanjutan"
        },
        "def": {
         "en": "One of six kinds of follow-up, ownership, reasoning, detail, difficulty, counterfactual, transfer, each with a prepared card row.",
@@ -10953,7 +10953,7 @@ window.MT_LMS['the-rope'] = {
        },
        "def": {
         "en": "Per story: three likely probes, the facts for each, one sentence of transfer.",
-        "id": "Untuk setiap cerita: tiga galian yang mungkin muncul, fakta untuk masing-masing, dan satu kalimat penerapan."
+        "id": "Untuk setiap cerita: tiga pertanyaan lanjutan yang mungkin muncul, fakta untuk masing-masing, dan satu kalimat penerapan."
        }
       },
       {
@@ -11014,7 +11014,7 @@ window.MT_LMS['the-rope'] = {
        "correct": 1,
        "why": {
         "en": "The counterfactual probe tests reflection; “nothing” scores as no learning.",
-        "id": "Galian seandainya menguji kemampuanmu merenung. Jawaban “tidak ada” dianggap tidak ada pelajaran yang dipetik."
+        "id": "Pertanyaan lanjutan seandainya menguji kemampuanmu merenung. Jawaban “tidak ada” dianggap tidak ada pelajaran yang dipetik."
        }
       },
       {
@@ -11049,7 +11049,7 @@ window.MT_LMS['the-rope'] = {
       {
        "q": {
         "en": "A good probe response…",
-        "id": "Respons yang baik terhadap pertanyaan galian…"
+        "id": "Respons yang baik terhadap pertanyaan lanjutan…"
        },
        "options": [
         {
@@ -11088,7 +11088,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "“Tell me about a goal you set for yourself and missed” with the Hiring Manager persona. Then follow-ups from three families. The debrief scores probe resilience and flags blame language.",
-       "id": "“Ceritakan target yang Anda tetapkan untuk diri sendiri dan tidak tercapai”, dari persona Hiring Manager. Lalu tiga pertanyaan lanjutan dari tiga jenis galian. Ulasannya menilai ketahanan ceritamu saat digali dan menandai kalimat yang menyalahkan orang lain."
+       "id": "“Ceritakan target yang Anda tetapkan untuk diri sendiri dan tidak tercapai”, dari persona Hiring Manager. Lalu tiga pertanyaan lanjutan dari tiga jenis pertanyaan lanjutan. Ulasannya menilai ketahanan ceritamu saat digali dan menandai kalimat yang menyalahkan orang lain."
       }
      },
      "takeaways": [
@@ -11123,7 +11123,7 @@ window.MT_LMS['the-rope'] = {
         },
         "desc": {
          "en": "The six families are adapted from two interviewer-side sources.",
-         "id": "Enam jenis galian diadaptasi dari dua sumber yang ditulis dari sudut pandang pewawancara."
+         "id": "Enam jenis pertanyaan lanjutan diadaptasi dari dua sumber yang ditulis dari sudut pandang pewawancara."
         },
         "body": [
          {
@@ -11148,7 +11148,7 @@ window.MT_LMS['the-rope'] = {
         },
         "desc": {
          "en": "One per Core 10 story; three probes from three families.",
-         "id": "Satu kartu untuk setiap cerita Core 10, berisi tiga galian dari tiga jenis yang berbeda."
+         "id": "Satu kartu untuk setiap cerita Core 10, berisi tiga pertanyaan lanjutan dari tiga jenis yang berbeda."
         },
         "body": [
          {
@@ -11157,15 +11157,15 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "Probe 1 (family: …) · prepared facts · “approx.” where uncertain",
-          "id": "Galian 1 (jenis: …) · fakta yang disiapkan · tulis “perkiraan” jika tidak yakin"
+          "id": "Pertanyaan lanjutan 1 (jenis: …) · fakta yang disiapkan · tulis “perkiraan” jika tidak yakin"
          },
          {
           "en": "Probe 2 (family: …) · prepared facts",
-          "id": "Galian 2 (jenis: …) · fakta yang disiapkan"
+          "id": "Pertanyaan lanjutan 2 (jenis: …) · fakta yang disiapkan"
          },
          {
           "en": "Probe 3 (family: …) · prepared facts",
-          "id": "Galian 3 (jenis: …) · fakta yang disiapkan"
+          "id": "Pertanyaan lanjutan 3 (jenis: …) · fakta yang disiapkan"
          },
          {
           "en": "Transfer: one sentence linking the story to this role",
@@ -12211,7 +12211,7 @@ window.MT_LMS['the-rope'] = {
        "correct": 1,
        "why": {
         "en": "It is the depth card spoken aloud; unasked, it answers probes nobody made.",
-        "id": "Versi ini adalah kartu kedalaman yang diucapkan. Kalau tidak diminta, kamu menjawab galian yang tidak pernah ditanyakan."
+        "id": "Versi ini adalah kartu kedalaman yang diucapkan. Kalau tidak diminta, kamu menjawab pertanyaan lanjutan yang tidak pernah ditanyakan."
        }
       },
       {
@@ -12376,7 +12376,7 @@ window.MT_LMS['the-rope'] = {
       },
       {
        "en": "Build depth cards that anticipate three probe families for the stories an employer’s values will pull on.",
-       "id": "Membuat kartu kedalaman yang mengantisipasi tiga jenis galian untuk cerita yang paling disorot oleh nilai-nilai perusahaan."
+       "id": "Membuat kartu kedalaman yang mengantisipasi tiga jenis pertanyaan lanjutan untuk cerita yang paling disorot oleh nilai-nilai perusahaan."
       },
       {
        "en": "Recognise a story that is true but unsafe to tell, confidential, blaming or reputationally risky.",
@@ -12569,7 +12569,7 @@ window.MT_LMS['the-rope'] = {
       },
       "intro": {
        "en": "Five steps, five written answers. The case file has three tabs: Nadia’s 27 candidates as she captured them, the Bank Sinar Nusantara officer programme job description, and the bank’s four stated values. Every answer is checked for the ideas Module 2 taught, coverage, ownership, obstacle, reasoning, probe families, the confidentiality rule, not for matching a model.",
-       "id": "Ada lima langkah, dan setiap langkah meminta satu jawaban tertulis. Berkas kasusnya punya tiga tab: 27 calon cerita Nadia persis seperti yang ia catat, deskripsi pekerjaan ODP Bank Sinar Nusantara, dan empat nilai yang dipegang bank itu. Jawabanmu dinilai dari seberapa baik kamu memakai gagasan Modul 2, yaitu cakupan, peran pribadi, hambatan, alasan, jenis galian, dan aturan kerahasiaan, bukan dari seberapa mirip dengan contoh jawaban."
+       "id": "Ada lima langkah, dan setiap langkah meminta satu jawaban tertulis. Berkas kasusnya punya tiga tab: 27 calon cerita Nadia persis seperti yang ia catat, deskripsi pekerjaan ODP Bank Sinar Nusantara, dan empat nilai yang dipegang bank itu. Jawabanmu dinilai dari seberapa baik kamu memakai gagasan Modul 2, yaitu cakupan, peran pribadi, hambatan, alasan, jenis pertanyaan lanjutan, dan aturan kerahasiaan, bukan dari seberapa mirip dengan contoh jawaban."
       },
       "slides": [
        {
@@ -12873,7 +12873,7 @@ window.MT_LMS['the-rope'] = {
             },
             {
              "en": "14 · [NBC] One of the six stopped replying for two weeks in exam season; I redistributed her sponsors, then called her rather than messaging, and she came back for the final stretch.",
-             "id": "14 · [KBN] Satu dari enam anggota tim berhenti membalas pesan selama dua minggu di musim ujian; saya membagi ulang sponsor yang ia pegang, lalu meneleponnya alih-alih mengirim pesan, dan ia kembali bergabung untuk tahap akhir."
+             "id": "14 · [KBN] Satu dari enam anggota tim berhenti membalas pesan selama dua minggu di musim ujian; saya membagi ulang sponsor yang ia pegang, lalu meneleponnya, bukan mengirim pesan, dan ia kembali bergabung untuk tahap akhir."
             },
             {
              "en": "15 · [NBC] Persuaded the competition chair to approve a cheaper package for small businesses by showing last year’s conversion by package size.",
@@ -12895,7 +12895,7 @@ window.MT_LMS['the-rope'] = {
            "items": [
             {
              "en": "17 · [Kopi] At closing the till was Rp 150.000 over; I reported it to the supervisor instead of leaving it, we re-counted and found a customer charged twice, and she was refunded the next morning.",
-             "id": "17 · [Kopi] Saat tutup, uang di kasir lebih Rp 150.000; saya melaporkannya ke supervisor alih-alih mendiamkannya, kami menghitung ulang dan menemukan pelanggan yang tertagih dua kali, dan uangnya dikembalikan keesokan paginya."
+             "id": "17 · [Kopi] Saat tutup, uang di kasir lebih Rp 150.000; saya melaporkannya ke supervisor, bukan mendiamkannya, kami menghitung ulang dan menemukan pelanggan yang tertagih dua kali, dan uangnya dikembalikan keesokan paginya."
             },
             {
              "en": "18 · [Kopi] Set up a pre-order board for the 07.00–09.00 rush after regulars kept leaving the queue; the morning queue visibly shortened and the owner kept the board.",
@@ -13271,7 +13271,7 @@ window.MT_LMS['the-rope'] = {
         },
         "guide": {
          "en": "Lesson 2.3. Read the four values and pick the three Core 10 stories the Kepala Cabang is most likely to probe. For each, write a depth card: the three most likely follow-ups from three different probe families (ownership · reasoning · detail · difficulty · counterfactual · transfer), the prepared fact for each, and one transfer sentence to branch operations. Mark any fact as “approx.” where Nadia’s profile does not give it.",
-         "id": "Pelajaran 2.3. Baca keempat nilai bank, lalu pilih tiga cerita Core 10 yang paling mungkin digali oleh Kepala Cabang. Untuk masing-masing, tulis kartu kedalaman: tiga pertanyaan lanjutan yang paling mungkin dari tiga jenis galian yang berbeda (peran pribadi · alasan · detail · kesulitan · seandainya · penerapan), fakta yang sudah disiapkan untuk masing-masing, dan satu kalimat penerapan ke pekerjaan operasional cabang. Tulis “perkiraan” untuk fakta yang tidak ada di profil Nadia."
+         "id": "Pelajaran 2.3. Baca keempat nilai bank, lalu pilih tiga cerita Core 10 yang paling mungkin digali oleh Kepala Cabang. Untuk masing-masing, tulis kartu kedalaman: tiga pertanyaan lanjutan yang paling mungkin dari tiga jenis pertanyaan lanjutan yang berbeda (peran pribadi · alasan · detail · kesulitan · seandainya · penerapan), fakta yang sudah disiapkan untuk masing-masing, dan satu kalimat penerapan ke pekerjaan operasional cabang. Tulis “perkiraan” untuk fakta yang tidak ada di profil Nadia."
         },
         "questions": [
          {
@@ -13280,11 +13280,11 @@ window.MT_LMS['the-rope'] = {
           "rows": 16,
           "title": {
            "en": "Three cards, three families each, one transfer sentence each",
-           "id": "Tiga kartu, masing-masing tiga jenis galian dan satu kalimat penerapan"
+           "id": "Tiga kartu, masing-masing tiga jenis pertanyaan lanjutan dan satu kalimat penerapan"
           },
           "help": {
            "en": "Integritas will pull on the till story; Kehati-hatian on the reconciliation fix or the audit; Pelayanan on the regular with the wrong order. Name the family before each probe. The transfer sentence should mention cash, customers or a branch process.",
-           "id": "Nilai Integritas akan menyorot cerita kasir; Kehati-hatian menyorot perbaikan rekonsiliasi atau audit; Pelayanan menyorot pelanggan tetap yang salah menerima pesanan. Tulis jenis galiannya sebelum setiap pertanyaan. Kalimat penerapannya sebaiknya menyebut uang tunai, nasabah, atau proses di cabang."
+           "id": "Nilai Integritas akan menyorot cerita kasir; Kehati-hatian menyorot perbaikan rekonsiliasi atau audit; Pelayanan menyorot pelanggan tetap yang salah menerima pesanan. Tulis jenis pertanyaan lanjutannya sebelum setiap pertanyaan. Kalimat penerapannya sebaiknya menyebut uang tunai, nasabah, atau proses di cabang."
           },
           "placeholder": {
            "en": "Card 1 · #17 till overage (Integritas)\n· Detail: “Berapa selisihnya, dan jam berapa?” → Rp 150.000, at closing, approx. 21.30\n· Reasoning: “Kenapa tidak dibiarkan saja? Kan lebih, bukan kurang?” → because an overage is still a wrong record; someone was charged twice\n· Transfer: “Apa hubungannya dengan kerja di cabang?” → …\nTransfer sentence: …\nCard 2 · #1 terminal mismatch (Kehati-hatian) …\nCard 3 · #20 wrong order (Pelayanan) …",
@@ -13453,7 +13453,7 @@ window.MT_LMS['the-rope'] = {
           },
           "placeholder": {
            "en": "1. [title] · [setting] · slots 1, 6 · STAR+L\n2. …\n10. …\nSlots empty: none / 4, candidate: …\nSettings: [a] 3 · [b] 3 · [c] 2 · [d] 2\nMistake story STAR+L: S … T … O … A … R … L …\nDepth card: story: … · family/probe → fact · family/probe → fact · family/probe → fact · transfer: …",
-           "id": "1. [judul] · [latar] · slot 1, 6 · STAR+L\n2. …\n10. …\nSlot kosong: tidak ada / 4, calon: …\nLatar: [a] 3 · [b] 3 · [c] 2 · [d] 2\nSTAR+L cerita kesalahan: S … T … H … A … R … L …\nKartu kedalaman, cerita: … · jenis/galian → fakta · jenis/galian → fakta · jenis/galian → fakta · penerapan: …"
+           "id": "1. [judul] · [latar] · slot 1, 6 · STAR+L\n2. …\n10. …\nSlot kosong: tidak ada / 4, calon: …\nLatar: [a] 3 · [b] 3 · [c] 2 · [d] 2\nSTAR+L cerita kesalahan: S … T … H … A … R … L …\nKartu kedalaman, cerita: … · jenis/pertanyaan lanjutan → fakta · jenis/pertanyaan lanjutan → fakta · jenis/pertanyaan lanjutan → fakta · penerapan: …"
           },
           "keywords": [
            [
@@ -13527,7 +13527,7 @@ window.MT_LMS['the-rope'] = {
        {
         "h": {
          "en": "Depth cards: three stories matched to the values, three families each, prepared facts with “approx.” where needed, transfer to branch work",
-         "id": "Kartu kedalaman: tiga cerita yang sesuai dengan nilai bank, masing-masing tiga jenis galian, fakta yang disiapkan dengan “perkiraan” jika perlu, dan penerapan ke pekerjaan cabang"
+         "id": "Kartu kedalaman: tiga cerita yang sesuai dengan nilai bank, masing-masing tiga jenis pertanyaan lanjutan, fakta yang disiapkan dengan “perkiraan” jika perlu, dan penerapan ke pekerjaan cabang"
         },
         "w": "25%"
        },
@@ -13600,7 +13600,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "#5. It is true, specific and owned, and it shows exactly the instinct a bank wants. Which is why it is tempting. But it cannot be told without describing a specific customer’s account activity, and even with the name removed a Kepala Cabang hears an intern who takes customer transaction patterns out of the building and into interviews. The bank’s own JD names “integritas tinggi dalam pengelolaan uang dan data nasabah”; the story is evidence against it, in whichever direction the payroll batch turned out. At the debrief it becomes “she talks about customer data”, which overrides everything else she said (Lesson 1.2). For “a time you caught an error” she uses #1, a process, not a customer. The second risk is #26: its only telling is “he did nothing, so I did his part”, which blames a classmate and shows no influence; if teamwork is asked, #14 (the sponsorship teammate she called rather than messaged) or #19 covers it with an action of her own.",
-         "id": "#5. Ceritanya benar, spesifik, dan milik Nadia sendiri, bahkan menunjukkan naluri yang dicari bank. Justru karena itu cerita ini menggoda. Masalahnya, cerita ini tidak bisa diceritakan tanpa menggambarkan aktivitas rekening nasabah tertentu. Meskipun namanya disembunyikan, seorang Kepala Cabang akan menangkap sosok peserta magang yang membawa pola transaksi nasabah keluar dari kantor, sampai ke ruang wawancara. Deskripsi pekerjaan bank itu sendiri menyebut “integritas tinggi dalam pengelolaan uang dan data nasabah”, dan cerita ini menjadi bukti yang berlawanan, apa pun kenyataan soal pembayaran gaji massal itu. Di rapat evaluasi, cerita ini berubah menjadi “dia membicarakan data nasabah”, dan kesan itu menutupi semua hal baik yang ia sampaikan (Pelajaran 1.2). Untuk pertanyaan “saat Anda menemukan kesalahan”, ia memakai #1, yang tentang proses, bukan nasabah. Risiko kedua adalah #26. Satu-satunya cara menceritakannya adalah “dia tidak mengerjakan apa-apa, jadi saya kerjakan bagiannya”, yang menyalahkan teman sekelas dan tidak menunjukkan kemampuan memengaruhi orang lain. Kalau ditanya soal kerja tim, #14 (rekan tim sponsorship yang ia telepon alih-alih ia kirimi pesan) atau #19 sudah cukup, dengan tindakan yang benar-benar miliknya."
+         "id": "#5. Ceritanya benar, spesifik, dan milik Nadia sendiri, bahkan menunjukkan naluri yang dicari bank. Justru karena itu cerita ini menggoda. Masalahnya, cerita ini tidak bisa diceritakan tanpa menggambarkan aktivitas rekening nasabah tertentu. Meskipun namanya disembunyikan, seorang Kepala Cabang akan menangkap sosok peserta magang yang membawa pola transaksi nasabah keluar dari kantor, sampai ke ruang wawancara. Deskripsi pekerjaan bank itu sendiri menyebut “integritas tinggi dalam pengelolaan uang dan data nasabah”, dan cerita ini menjadi bukti yang berlawanan, apa pun kenyataan soal pembayaran gaji massal itu. Di rapat evaluasi, cerita ini berubah menjadi “dia membicarakan data nasabah”, dan kesan itu menutupi semua hal baik yang ia sampaikan (Pelajaran 1.2). Untuk pertanyaan “saat Anda menemukan kesalahan”, ia memakai #1, yang tentang proses, bukan nasabah. Risiko kedua adalah #26. Satu-satunya cara menceritakannya adalah “dia tidak mengerjakan apa-apa, jadi saya kerjakan bagiannya”, yang menyalahkan teman sekelas dan tidak menunjukkan kemampuan memengaruhi orang lain. Kalau ditanya soal kerja tim, #14 (rekan tim sponsorship yang ia telepon, bukan ia kirimi pesan) atau #19 sudah cukup, dengan tindakan yang benar-benar miliknya."
         }
        ],
        "after": {
@@ -13631,7 +13631,7 @@ window.MT_LMS['the-rope'] = {
        },
        "doneBody": {
         "en": "Your answers are locked on this device. Compare with the model notes, then run Round 2, four behavioural questions with probes, and compare the debrief with your Round 1 baseline before Module 3.",
-        "id": "Jawabanmu sudah terkunci di perangkat ini. Bandingkan dengan contoh jawaban, lalu jalankan Putaran 2, yaitu empat pertanyaan perilaku dengan galian, dan bandingkan ulasannya dengan titik awalmu di Putaran 1 sebelum mulai Modul 3."
+        "id": "Jawabanmu sudah terkunci di perangkat ini. Bandingkan dengan contoh jawaban, lalu jalankan Putaran 2, yaitu empat pertanyaan perilaku dengan pertanyaan lanjutan, dan bandingkan ulasannya dengan titik awalmu di Putaran 1 sebelum mulai Modul 3."
        }
       }
      },
@@ -13796,7 +13796,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "Leave the probe unprepared",
-         "id": "Tidak menyiapkan jawaban untuk galian itu"
+         "id": "Tidak menyiapkan jawaban untuk pertanyaan lanjutan itu"
         },
         {
          "en": "Drop the story",
@@ -13824,11 +13824,11 @@ window.MT_LMS['the-rope'] = {
       "returnTo": 2,
       "label": {
        "en": "Round 2 · Behavioural probe session",
-       "id": "Putaran 2 · Sesi galian perilaku"
+       "id": "Putaran 2 · Sesi pertanyaan lanjutan perilaku"
       },
       "desc": {
        "en": "Four behavioural questions from the slots most often left weak, failure, integrity, customer, teamwork, each followed by up to three probes. Answer from your Core 10 only. The debrief compares your scores with the Round 1 baseline.",
-       "id": "Empat pertanyaan perilaku dari slot yang paling sering lemah, yaitu kegagalan, integritas, pelanggan, dan kerja tim, masing-masing diikuti sampai tiga pertanyaan galian. Jawab hanya dengan cerita dari Core 10-mu. Ulasannya membandingkan skormu dengan titik awal di Putaran 1."
+       "id": "Empat pertanyaan perilaku dari slot yang paling sering lemah, yaitu kegagalan, integritas, pelanggan, dan kerja tim, masing-masing diikuti sampai tiga pertanyaan lanjutan. Jawab hanya dengan cerita dari Core 10-mu. Ulasannya membandingkan skormu dengan titik awal di Putaran 1."
       }
      },
      "tool": {
@@ -13840,7 +13840,7 @@ window.MT_LMS['the-rope'] = {
       },
       "body": {
        "en": "After Round 2, open the session history and put the two sessions side by side. The content score should have moved most. That is what a prepared story bank changes first. Note which probe family cost you points; that is the depth card to rewrite before Module 3.",
-       "id": "Setelah Putaran 2, buka riwayat sesi dan sandingkan kedua sesi. Skor isi seharusnya paling banyak berubah, karena itulah yang pertama kali diperbaiki oleh Bank Cerita yang disiapkan dengan baik. Catat jenis galian mana yang membuat nilaimu turun. Itulah kartu kedalaman yang perlu kamu tulis ulang sebelum Modul 3."
+       "id": "Setelah Putaran 2, buka riwayat sesi dan sandingkan kedua sesi. Skor isi seharusnya paling banyak berubah, karena itulah yang pertama kali diperbaiki oleh Bank Cerita yang disiapkan dengan baik. Catat jenis pertanyaan lanjutan mana yang membuat nilaimu turun. Itulah kartu kedalaman yang perlu kamu tulis ulang sebelum Modul 3."
       },
       "cta": {
        "en": "Open session history →",
@@ -13869,7 +13869,7 @@ window.MT_LMS['the-rope'] = {
        },
        "desc": {
         "en": "Mining, the coverage grid, STAR+L, the six probe families and depth cards, flexing one story across lengths and languages.",
-        "id": "Menggali cerita, kisi cakupan, STAR+L, enam jenis galian dan kartu kedalaman, serta mengolah satu cerita dalam berbagai panjang dan bahasa."
+        "id": "Menggali cerita, kisi cakupan, STAR+L, enam jenis pertanyaan lanjutan dan kartu kedalaman, serta mengolah satu cerita dalam berbagai panjang dan bahasa."
        }
       },
       "now": {
@@ -13900,7 +13900,7 @@ window.MT_LMS['the-rope'] = {
    "heroPos": "center 30%",
    "round": {
     "en": "Round 2 · Behavioural probe session, four behavioural questions from the slots most often left weak, each with up to three probes; the debrief compares against the Round 1 baseline.",
-    "id": "Putaran 2 · Sesi galian perilaku: empat pertanyaan perilaku dari slot yang paling sering lemah, masing-masing diikuti sampai tiga pertanyaan galian. Ulasannya membandingkan hasilmu dengan titik awal di Putaran 1."
+    "id": "Putaran 2 · Sesi pertanyaan lanjutan perilaku: empat pertanyaan perilaku dari slot yang paling sering lemah, masing-masing diikuti sampai tiga pertanyaan lanjutan. Ulasannya membandingkan hasilmu dengan titik awal di Putaran 1."
    }
   },
   {
@@ -14814,7 +14814,7 @@ window.MT_LMS['the-rope'] = {
        "icon": "shield",
        "h": {
         "en": "The company-language layer, values into probes",
-        "id": "Lapis bahasa perusahaan: dari nilai menjadi pertanyaan galian"
+        "id": "Lapis bahasa perusahaan: dari nilai menjadi pertanyaan lanjutan"
        },
        "body": {
         "en": "Careers pages, annual reports, founder letters and published principles carry the language the interview guide uses, because the people who wrote the guide read the same pages. A value-word is not a question yet; the translation makes it one. “Customer obsession” becomes <i>tell me about a time you sacrificed convenience for a user</i>; “integritas” becomes <i>describe a moment honesty cost you something</i>; “gesit” or “bias for action” becomes <i>when did you move before you had all the information, and what happened?</i> Run the translation for every listed value, writing the probe in the interviewer’s voice, and you have predicted roughly a third of the panel round before it starts. Then map: for each value, the one Core 10 story that evidences it best. Most values map onto stories you already own under a different slot (“rigour” is usually a diligence or learning story; “service” is often the customer story). Use their word once in the telling, in the place where it is true, and never as flattery: interviewers hear their own principles parroted back weekly and score it as noise. Where nothing is published, the rubric still leaks. Read several of the company’s postings and note the requirements that repeat across roles; those are de facto values.",
@@ -14828,7 +14828,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "Probe in the interviewer’s voice",
-          "id": "Pertanyaan galian dengan suara pewawancara"
+          "id": "Pertanyaan lanjutan dengan suara pewawancara"
          },
          {
           "en": "Nadia’s story",
@@ -14895,7 +14895,7 @@ window.MT_LMS['the-rope'] = {
         ],
         "caption": {
          "en": "Bank Sinar Nusantara’s four values (fictional) translated into probes and mapped to Core 10 stories.",
-         "id": "Empat nilai Bank Sinar Nusantara (fiktif) yang diterjemahkan menjadi pertanyaan galian dan dipasangkan dengan cerita Core 10."
+         "id": "Empat nilai Bank Sinar Nusantara (fiktif) yang diterjemahkan menjadi pertanyaan lanjutan dan dipasangkan dengan cerita Core 10."
         }
        }
       },
@@ -15033,7 +15033,7 @@ window.MT_LMS['the-rope'] = {
         },
         "sub": {
          "en": "Verbs → competencies; requirements → eligibility facts; values → probes.",
-         "id": "Kata kerja → kompetensi; persyaratan → fakta kelayakan; nilai → pertanyaan galian."
+         "id": "Kata kerja → kompetensi; persyaratan → fakta kelayakan; nilai → pertanyaan lanjutan."
         }
        },
        {
@@ -15065,7 +15065,7 @@ window.MT_LMS['the-rope'] = {
       },
       "longdesc": {
        "en": "Four stages: layer the posting into responsibilities, requirements, soft-skill lines and company language; translate verbs into competencies, requirements into eligibility facts and values into probes; weight by position, repetition and marking into four to six competencies summing to 100; fill an evidence table for the top five requirements, where empty cells become prepared difficult-case answers.",
-       "id": "Empat tahap: pilah lowongan menjadi tanggung jawab, persyaratan, kalimat soft skill, dan bahasa perusahaan; terjemahkan kata kerja menjadi kompetensi, persyaratan menjadi fakta kelayakan, dan nilai menjadi pertanyaan galian; beri bobot berdasarkan urutan, pengulangan, dan penanda menjadi empat sampai enam kompetensi dengan total 100; isi tabel bukti untuk lima persyaratan teratas, dengan sel kosong menjadi jawaban pertanyaan sulit yang disiapkan."
+       "id": "Empat tahap: pilah lowongan menjadi tanggung jawab, persyaratan, kalimat soft skill, dan bahasa perusahaan; terjemahkan kata kerja menjadi kompetensi, persyaratan menjadi fakta kelayakan, dan nilai menjadi pertanyaan lanjutan; beri bobot berdasarkan urutan, pengulangan, dan penanda menjadi empat sampai enam kompetensi dengan total 100; isi tabel bukti untuk lima persyaratan teratas, dengan sel kosong menjadi jawaban pertanyaan sulit yang disiapkan."
       }
      },
      "compare": [
@@ -15105,7 +15105,7 @@ window.MT_LMS['the-rope'] = {
        },
        {
         "en": "“Measure” three times moves analytical thinking to the top of her scorecard at 35, above coordination, even though coordination has more bullets. “Own” on the first bullet tells her the altitude is mid, not support: the user will ask about a decision, not about reliability. “SQL or willing to learn fast” is a requirement with an escape clause, which means the honest close, module 2 of 6, and here is how I learn, is the answer, not a bluff. She writes the values line as one probe: “when did you decide with numbers when others used opinion?” And maps it to the sponsorship pricing story before she has read a single question.",
-        "id": "Kata “measure” yang muncul tiga kali membuat berpikir analitis naik ke puncak lembar penilaiannya dengan bobot 35, di atas koordinasi, walaupun koordinasi disebut di lebih banyak poin. Kata “own” di poin pertama menunjukkan level menengah, bukan sekadar membantu: user akan bertanya soal keputusan, bukan soal keandalan. “SQL or willing to learn fast” adalah persyaratan dengan jalan keluar, artinya jawaban jujur seperti “baru modul 2 dari 6, dan begini cara saya belajar” adalah jawaban yang tepat, bukan gertakan. Ia menulis nilai perusahaan itu sebagai satu pertanyaan galian: “kapan Anda memutuskan berdasarkan angka saat orang lain memakai opini?” Lalu ia memasangkannya dengan cerita soal harga paket sponsorship, bahkan sebelum membaca satu pun pertanyaan wawancara."
+        "id": "Kata “measure” yang muncul tiga kali membuat berpikir analitis naik ke puncak lembar penilaiannya dengan bobot 35, di atas koordinasi, walaupun koordinasi disebut di lebih banyak poin. Kata “own” di poin pertama menunjukkan level menengah, bukan sekadar membantu: user akan bertanya soal keputusan, bukan soal keandalan. “SQL or willing to learn fast” adalah persyaratan dengan jalan keluar, artinya jawaban jujur seperti “baru modul 2 dari 6, dan begini cara saya belajar” adalah jawaban yang tepat, bukan gertakan. Ia menulis nilai perusahaan itu sebagai satu pertanyaan lanjutan: “kapan Anda memutuskan berdasarkan angka saat orang lain memakai opini?” Lalu ia memasangkannya dengan cerita soal harga paket sponsorship, bahkan sebelum membaca satu pun pertanyaan wawancara."
        }
       ]
      },
@@ -15131,11 +15131,11 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "For your top target, find the published values or principles (careers page, annual report, founder letter; if none, the requirements that repeat across three of the company’s postings). Write each as a probe in the interviewer’s voice, then map the one Core 10 story that evidences it. Mark any value with no story.",
-        "id": "Untuk sasaran utamamu, cari nilai atau prinsip yang dipublikasikan perusahaan (halaman karier, laporan tahunan, surat pendiri; kalau tidak ada, pakai persyaratan yang berulang di tiga lowongan mereka). Tulis setiap nilai sebagai pertanyaan galian dengan suara pewawancara, lalu pasangkan dengan satu cerita Core 10 yang membuktikannya. Tandai nilai yang belum punya cerita."
+        "id": "Untuk sasaran utamamu, cari nilai atau prinsip yang dipublikasikan perusahaan (halaman karier, laporan tahunan, surat pendiri; kalau tidak ada, pakai persyaratan yang berulang di tiga lowongan mereka). Tulis setiap nilai sebagai pertanyaan lanjutan dengan suara pewawancara, lalu pasangkan dengan satu cerita Core 10 yang membuktikannya. Tandai nilai yang belum punya cerita."
        },
        "debrief": {
         "en": "A probe is a question a person could ask, not a value restated; “describe a moment honesty cost you something”, not “tell me about integrity”. A value with no story is where the panel round will hurt: mine for it now with the Lesson 2.1 prompts, or prepare the honest partial answer. And check the mapping for parroting, if your story’s first sentence contains their value-word, move the word to where the evidence is.",
-        "id": "Pertanyaan galian adalah pertanyaan yang benar-benar bisa diucapkan seseorang, bukan nilai yang ditulis ulang. “Ceritakan saat kejujuran membuat Anda rugi”, bukan “ceritakan soal integritas”. Nilai yang belum punya cerita adalah titik lemahmu di tahap panel. Gali sekarang dengan pertanyaan pemancing dari Pelajaran 2.1, atau siapkan jawaban jujur yang sebagian. Periksa juga apakah kamu sekadar membeo: kalau kalimat pertama ceritamu memuat kata nilai mereka, pindahkan kata itu ke bagian yang ada buktinya."
+        "id": "Pertanyaan lanjutan adalah pertanyaan yang benar-benar bisa diucapkan seseorang, bukan nilai yang ditulis ulang. “Ceritakan saat kejujuran membuat Anda rugi”, bukan “ceritakan soal integritas”. Nilai yang belum punya cerita adalah titik lemahmu di tahap panel. Gali sekarang dengan pertanyaan pemancing dari Pelajaran 2.1, atau siapkan jawaban jujur yang sebagian. Periksa juga apakah kamu sekadar membeo: kalau kalimat pertama ceritamu memuat kata nilai mereka, pindahkan kata itu ke bagian yang ada buktinya."
        }
       },
       {
@@ -15310,7 +15310,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "Translate it into a probe, “a moment honesty cost you something”, and map the Core 10 story that answers it",
-         "id": "Menerjemahkannya menjadi pertanyaan galian, “saat kejujuran membuatmu rugi”, lalu memasangkannya dengan cerita Core 10 yang menjawabnya"
+         "id": "Menerjemahkannya menjadi pertanyaan lanjutan, “saat kejujuran membuatmu rugi”, lalu memasangkannya dengan cerita Core 10 yang menjawabnya"
         },
         {
          "en": "Memorise the values page",
@@ -15456,7 +15456,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "Values line · each value → probe → story",
-          "id": "Baris nilai · setiap nilai → pertanyaan galian → cerita"
+          "id": "Baris nilai · setiap nilai → pertanyaan lanjutan → cerita"
          },
          {
           "en": "Gaps · “mine: …” or “gap: … + plan”",
@@ -15565,7 +15565,7 @@ window.MT_LMS['the-rope'] = {
          },
          "p": {
           "en": "One fact anchors “why us”; one fact powers a question. The rest stays in your notes.",
-          "id": "Satu fakta menjangkar “kenapa kami”; satu fakta menggerakkan pertanyaan. Sisanya tinggal di catatan."
+          "id": "Satu fakta menguatkan jawaban “kenapa kami”; satu fakta menjadi bahan pertanyaan. Sisanya cukup di catatanmu."
          }
         },
         {
@@ -15730,7 +15730,7 @@ window.MT_LMS['the-rope'] = {
            "id": "satu pertanyaan yang tidak bisa dijawab dari informasi publik",
            "l": {
             "en": "The open question",
-            "id": "Pertanyaan yang tak terjawab"
+            "id": "Pertanyaan yang belum terjawab"
            },
            "d": {
             "en": "The one that proves you read, and chose.",
@@ -15779,7 +15779,7 @@ window.MT_LMS['the-rope'] = {
          ],
          "take": {
           "en": "One fact anchors “why us”; one fact powers a question. The rest stays in your notes.",
-          "id": "Satu fakta menjangkar “kenapa kami”; satu fakta menggerakkan pertanyaan. Sisanya tinggal di catatan."
+          "id": "Satu fakta menguatkan jawaban “kenapa kami”; satu fakta menjadi bahan pertanyaan. Sisanya cukup di catatanmu."
          },
          "em": {
           "en": "the rest stays in your notes",
@@ -16253,7 +16253,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "<b>The unanswerable question</b>: what only the person in the room can tell you.",
-         "id": "<b>Pertanyaan yang tak terjawab</b>: hal yang hanya bisa dijelaskan oleh orang di ruangan itu."
+         "id": "<b>Pertanyaan yang tidak terjawab</b>: hal yang hanya bisa dijelaskan oleh orang di ruangan itu."
         }
        ]
       },
@@ -16520,7 +16520,7 @@ window.MT_LMS['the-rope'] = {
         },
         "sub": {
          "en": "Read critically; leave with the unanswerable question.",
-         "id": "Baca dengan kritis; pulang dengan satu pertanyaan yang tak terjawab."
+         "id": "Baca dengan kritis; pulang dengan satu pertanyaan yang tidak terjawab."
         }
        }
       ],
@@ -16696,7 +16696,7 @@ window.MT_LMS['the-rope'] = {
       {
        "term": {
         "en": "Unanswerable question",
-        "id": "Pertanyaan yang tak terjawab"
+        "id": "Pertanyaan yang tidak terjawab"
        },
        "def": {
         "en": "The one thing you could not learn from public sources; your question for the end of the interview.",
@@ -16877,7 +16877,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "Genuine interest · the unanswerable question (and who can answer it)",
-          "id": "Ketertarikan yang tulus · pertanyaan yang tak terjawab (dan siapa yang bisa menjawabnya)"
+          "id": "Ketertarikan yang tulus · pertanyaan yang tidak terjawab (dan siapa yang bisa menjawabnya)"
          },
          {
           "en": "Anchor for “why us” (40 s, EN and ID) · question for the end",
@@ -17247,7 +17247,7 @@ window.MT_LMS['the-rope'] = {
          },
          "band": {
           "en": "The bluff dies at the first probe (“contohnya?”) and costs trust in every other answer. The owned gap names the limit in one sentence, supplies adjacent evidence with a specific action (#14), and turns the gap into motive for the programme.",
-          "id": "Gertakan runtuh di galian pertama (“contohnya?”) dan membuat pewawancara meragukan semua jawaban lainnya."
+          "id": "Gertakan runtuh di pertanyaan lanjutan pertama (“contohnya?”) dan membuat pewawancara meragukan semua jawaban lainnya."
          }
         },
         {
@@ -17594,7 +17594,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "For each competency question, write the primary story from your Core 10 and the backup, the second-best story for the same slot. The backup matters because the same interviewer may ask for the competency twice from different angles (“and another example?”), and because a panel of three will not have compared notes on which story you told the first one. Then read the mapping for gaps: a predicted question with no story at all. There are two kinds. A <b>minable gap</b> is a competency you have evidence for but never framed. Go back to the Lesson 2.1 prompts with that competency named and dig once more. A <b>real gap</b> is a competency you genuinely do not yet have (people management, a tool, an industry). The answer is the honest acknowledgment with adjacent evidence and a ramp-up plan, prepared in advance rather than improvised (Lesson 5.3 gives the shape). Interviewers respect a named gap with a plan far more than a bluffed strength, and the bluff dies at the first probe. The mapping is also where the Core 10 earns its number: ten stories, each covering two or three slots, will cover a six-line scorecard with backups and leave two or three stories unused, retire those for this interview without guilt.",
-        "id": "Untuk setiap pertanyaan kompetensi, tulis cerita utama dari Core 10-mu dan cerita cadangannya, yaitu cerita terbaik kedua untuk slot yang sama. Cerita cadangan penting karena pewawancara yang sama bisa menanyakan kompetensi itu dua kali dari sudut yang berbeda (“ada contoh lain?”), dan karena tiga orang di panel tidak saling mencocokkan cerita mana yang sudah kamu sampaikan ke orang pertama. Setelah itu, periksa apakah ada kekurangan: pertanyaan yang diprediksi tetapi sama sekali belum punya cerita. Ada dua jenis. <b>Kekurangan yang bisa digali</b> adalah kompetensi yang sebenarnya ada buktinya, tetapi belum pernah kamu bingkai sebagai cerita. Kembali ke pertanyaan pemancing di Pelajaran 2.1, kali ini dengan kompetensi itu di kepala, dan gali sekali lagi. <b>Kekurangan nyata</b> adalah kompetensi yang memang belum kamu punya (memimpin bawahan, sebuah alat, pengalaman di industri tertentu). Jawabannya adalah pengakuan jujur disertai bukti terdekat dan rencana belajar, yang disiapkan sejak awal, bukan dikarang di tempat (bentuknya ada di Pelajaran 5.3). Pewawancara jauh lebih menghargai kekurangan yang diakui lengkap dengan rencananya daripada kelebihan yang dibuat-buat, dan gertakan selalu runtuh di galian pertama. Di pemetaan inilah angka sepuluh di Core 10 terbukti. Sepuluh cerita, masing-masing mengisi dua atau tiga slot, sudah cukup untuk lembar penilaian enam baris lengkap dengan cadangannya, dan masih menyisakan dua atau tiga cerita yang tidak terpakai. Simpan saja cerita-cerita itu untuk wawancara lain, tanpa rasa bersalah."
+        "id": "Untuk setiap pertanyaan kompetensi, tulis cerita utama dari Core 10-mu dan cerita cadangannya, yaitu cerita terbaik kedua untuk slot yang sama. Cerita cadangan penting karena pewawancara yang sama bisa menanyakan kompetensi itu dua kali dari sudut yang berbeda (“ada contoh lain?”), dan karena tiga orang di panel tidak saling mencocokkan cerita mana yang sudah kamu sampaikan ke orang pertama. Setelah itu, periksa apakah ada kekurangan: pertanyaan yang diprediksi tetapi sama sekali belum punya cerita. Ada dua jenis. <b>Kekurangan yang bisa digali</b> adalah kompetensi yang sebenarnya ada buktinya, tetapi belum pernah kamu bingkai sebagai cerita. Kembali ke pertanyaan pemancing di Pelajaran 2.1, kali ini dengan kompetensi itu di kepala, dan gali sekali lagi. <b>Kekurangan nyata</b> adalah kompetensi yang memang belum kamu punya (memimpin bawahan, sebuah alat, pengalaman di industri tertentu). Jawabannya adalah pengakuan jujur disertai bukti terdekat dan rencana belajar, yang disiapkan sejak awal, bukan dikarang di tempat (bentuknya ada di Pelajaran 5.3). Pewawancara jauh lebih menghargai kekurangan yang diakui lengkap dengan rencananya daripada kelebihan yang dibuat-buat, dan gertakan selalu runtuh di pertanyaan lanjutan pertama. Di pemetaan inilah angka sepuluh di Core 10 terbukti. Sepuluh cerita, masing-masing mengisi dua atau tiga slot, sudah cukup untuk lembar penilaian enam baris lengkap dengan cadangannya, dan masih menyisakan dua atau tiga cerita yang tidak terpakai. Simpan saja cerita-cerita itu untuk wawancara lain, tanpa rasa bersalah."
        },
        "table": {
         "cols": [
@@ -18154,7 +18154,7 @@ window.MT_LMS['the-rope'] = {
        },
        "why": {
         "en": "The bluff dies at the first probe (“contohnya?”) and costs trust in every other answer. The owned gap names the limit in one sentence, supplies adjacent evidence with a specific action (#14), and turns the gap into motive for the programme. This answer was written the night before, in the mapping, in the row marked “real gap”; which is why it sounds calm.",
-        "id": "Gertakan runtuh di galian pertama (“contohnya?”) dan membuat pewawancara meragukan semua jawaban lainnya. Mengakui kekurangan berarti menyebut batasnya dalam satu kalimat, memberi bukti terdekat dengan tindakan yang spesifik (#14), lalu mengubah kekurangan itu menjadi alasan memilih program ini. Jawaban ini ditulis malam sebelumnya, di tabel pemetaan, di baris yang ditandai “kekurangan nyata”. Karena itulah jawabannya terdengar tenang."
+        "id": "Gertakan runtuh di pertanyaan lanjutan pertama (“contohnya?”) dan membuat pewawancara meragukan semua jawaban lainnya. Mengakui kekurangan berarti menyebut batasnya dalam satu kalimat, memberi bukti terdekat dengan tindakan yang spesifik (#14), lalu mengubah kekurangan itu menjadi alasan memilih program ini. Jawaban ini ditulis malam sebelumnya, di tabel pemetaan, di baris yang ditandai “kekurangan nyata”. Karena itulah jawabannya terdengar tenang."
        }
       }
      ],
@@ -19118,7 +19118,7 @@ window.MT_LMS['the-rope'] = {
         },
         "guide": {
          "en": "Lesson 3.1. Read the posting in four layers, then read the founder’s post and the news item as company language. Write the scorecard: four to six competencies with percentages summing to 100, using position, repetition and marking across all three sources; the eligibility list as pass/fail; the values line as probes in the interviewer’s voice. Say what the founder’s ordered list changes about the weights.",
-         "id": "Pelajaran 3.1. Baca lowongannya dalam empat lapis, lalu baca unggahan pendiri dan berita sebagai bahasa perusahaan. Tulis lembar penilaiannya: empat sampai enam kompetensi dengan persentase yang totalnya 100, berdasarkan urutan, pengulangan, dan penanda di ketiga sumber; daftar syarat kelayakan sebagai lolos/tidak; dan nilai perusahaan sebagai pertanyaan galian dengan suara pewawancara. Jelaskan apa yang berubah pada bobotnya karena daftar berurutan dari sang pendiri."
+         "id": "Pelajaran 3.1. Baca lowongannya dalam empat lapis, lalu baca unggahan pendiri dan berita sebagai bahasa perusahaan. Tulis lembar penilaiannya: empat sampai enam kompetensi dengan persentase yang totalnya 100, berdasarkan urutan, pengulangan, dan penanda di ketiga sumber; daftar syarat kelayakan sebagai lolos/tidak; dan nilai perusahaan sebagai pertanyaan lanjutan dengan suara pewawancara. Jelaskan apa yang berubah pada bobotnya karena daftar berurutan dari sang pendiri."
         },
         "questions": [
          {
@@ -19571,7 +19571,7 @@ window.MT_LMS['the-rope'] = {
        {
         "h": {
          "en": "Scorecard: four to six weighted competencies from all three sources, eligibility as pass/fail, values as probes; the founder’s order used",
-         "id": "Lembar penilaian: empat sampai enam kompetensi berbobot dari ketiga sumber, syarat kelayakan sebagai lolos/tidak, nilai perusahaan sebagai pertanyaan galian; urutan dari pendiri dipakai"
+         "id": "Lembar penilaian: empat sampai enam kompetensi berbobot dari ketiga sumber, syarat kelayakan sebagai lolos/tidak, nilai perusahaan sebagai pertanyaan lanjutan; urutan dari pendiri dipakai"
         },
         "w": "25%"
        },
@@ -19618,7 +19618,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "Analytical thinking and measurement 35; “measure” three times across two sources, “own the numbers” on the first bullet, and the founder’s #1; this is the largest weight by every cue. Ownership and judgement 25; “own” sets a mid altitude, and the founder’s #2 (“ship a fix in a week”) is a decision-making value, not a speed value. Coordination and influence 20. The third bullet names three teams she will not manage, and “chair the weekly review” is influence without authority. Learning fast and honesty at the edge 20, the SQL escape clause plus the founder’s #3 (“I don’t know yet, here’s how I’ll find out”) make this a scored competency, not a screen. Eligibility, pass/fail: bachelor’s degree; Excel advanced (must, she passes, pivots and lookups); travel up to a week (a true sentence needed. She is open to Jakarta and has not thought about Sulawesi); SQL is a requirement with an escape clause and therefore scored under learning, not screened. Values line as probes: “measure before you argue” → when did you bring a number to a disagreement?; “I don’t know yet” → what did you not know in the case, and how did you find out?; “phone before deck” → when did you go to the customer instead of the spreadsheet? The news item adds a number, the target doubled, and a hidden concern: merchants who sign up and never transact is the drop-off she analysed, so the technical questions will be about her own case.",
-         "id": "Berpikir analitis dan mengukur 35. Kata “measure” muncul tiga kali di dua sumber, “own the numbers” ada di poin pertama, dan ini juga nomor 1 dalam daftar sang pendiri. Menurut semua petunjuk, inilah bobot terbesar. Rasa memiliki dan pertimbangan 25. Kata “own” menunjukkan level menengah, dan nomor 2 dari pendiri (“ship a fix in a week”) adalah nilai tentang cara mengambil keputusan, bukan sekadar kecepatan. Koordinasi dan pengaruh 20. Poin ketiga menyebut tiga tim yang tidak akan ia pimpin, dan “chair the weekly review” berarti memengaruhi tanpa jabatan. Belajar cepat dan jujur di batas kemampuan 20. Jalan keluar untuk syarat SQL ditambah nomor 3 dari pendiri (“I don’t know yet, here’s how I’ll find out”) menjadikannya kompetensi yang dinilai, bukan saringan. Syarat kelayakan, lolos/tidak: S1; Excel tingkat lanjut (wajib, dan Nadia lolos dengan pivot dan lookup); bersedia bepergian sampai seminggu (perlu satu kalimat jujur, karena ia bersedia ke Jakarta tetapi belum memikirkan Sulawesi). SQL adalah persyaratan dengan jalan keluar, sehingga dinilai di bawah kompetensi belajar, bukan disaring. Nilai perusahaan sebagai pertanyaan galian: “measure before you argue” → kapan Anda membawa angka ke dalam perdebatan?; “I don’t know yet” → apa yang tidak Anda ketahui saat mengerjakan studi kasus, dan bagaimana Anda mencari tahu?; “phone before deck” → kapan Anda langsung mendatangi pelanggan alih-alih menatap spreadsheet? Berita menambahkan satu angka, yaitu target yang naik dua kali lipat, dan satu kekhawatiran tersembunyi: merchant yang mendaftar tetapi tidak pernah bertransaksi adalah drop-off yang ia analisis, sehingga pertanyaan teknisnya akan seputar studi kasusnya sendiri."
+         "id": "Berpikir analitis dan mengukur 35. Kata “measure” muncul tiga kali di dua sumber, “own the numbers” ada di poin pertama, dan ini juga nomor 1 dalam daftar sang pendiri. Menurut semua petunjuk, inilah bobot terbesar. Rasa memiliki dan pertimbangan 25. Kata “own” menunjukkan level menengah, dan nomor 2 dari pendiri (“ship a fix in a week”) adalah nilai tentang cara mengambil keputusan, bukan sekadar kecepatan. Koordinasi dan pengaruh 20. Poin ketiga menyebut tiga tim yang tidak akan ia pimpin, dan “chair the weekly review” berarti memengaruhi tanpa jabatan. Belajar cepat dan jujur di batas kemampuan 20. Jalan keluar untuk syarat SQL ditambah nomor 3 dari pendiri (“I don’t know yet, here’s how I’ll find out”) menjadikannya kompetensi yang dinilai, bukan saringan. Syarat kelayakan, lolos/tidak: S1; Excel tingkat lanjut (wajib, dan Nadia lolos dengan pivot dan lookup); bersedia bepergian sampai seminggu (perlu satu kalimat jujur, karena ia bersedia ke Jakarta tetapi belum memikirkan Sulawesi). SQL adalah persyaratan dengan jalan keluar, sehingga dinilai di bawah kompetensi belajar, bukan disaring. Nilai perusahaan sebagai pertanyaan lanjutan: “measure before you argue” → kapan Anda membawa angka ke dalam perdebatan?; “I don’t know yet” → apa yang tidak Anda ketahui saat mengerjakan studi kasus, dan bagaimana Anda mencari tahu?; “phone before deck” → kapan Anda langsung mendatangi pelanggan, bukan menatap spreadsheet? Berita menambahkan satu angka, yaitu target yang naik dua kali lipat, dan satu kekhawatiran tersembunyi: merchant yang mendaftar tetapi tidak pernah bertransaksi adalah drop-off yang ia analisis, sehingga pertanyaan teknisnya akan seputar studi kasusnya sendiri."
         },
         {
          "h": {
@@ -21287,7 +21287,7 @@ window.MT_LMS['the-rope'] = {
          },
          "p": {
           "en": "The CV already says it; the opening argues it.",
-          "id": "CV sudah mengatakannya; pembuka memperdebatkannya."
+          "id": "CV sudah menyebutkannya; pembuka bertugas meyakinkan."
          }
         },
         {
@@ -21428,7 +21428,7 @@ window.MT_LMS['the-rope'] = {
          ],
          "take": {
           "en": "The CV already says it; the opening argues it.",
-          "id": "CV sudah mengatakannya; pembuka memperdebatkannya."
+          "id": "CV sudah menyebutkannya; pembuka bertugas meyakinkan."
          },
          "lead": {
           "en": "Birthplace, family, hobbies, a full chronology, the GPA, “Saya orangnya…” plus adjectives.",
@@ -24061,7 +24061,7 @@ window.MT_LMS['the-rope'] = {
          },
          "band": {
           "en": "The weak answer is the cliché the interviewer has heard a thousand times, with the pivot that turns it into a boast; the sceptic’s probe follows and there is nothing behind it.",
-          "id": "Jawaban yang lemah adalah klise yang sudah ribuan kali didengar pewawancara, ditambah belokan yang mengubahnya menjadi pamer. Pertanyaan galian yang skeptis akan menyusul, dan tidak ada apa pun di baliknya."
+          "id": "Jawaban yang lemah adalah klise yang sudah ribuan kali didengar pewawancara, ditambah belokan yang mengubahnya menjadi pamer. Pertanyaan lanjutan yang skeptis akan menyusul, dan tidak ada apa pun di baliknya."
          }
         },
         {
@@ -24105,7 +24105,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Kelemahan palsu"
            },
            "en": "Real, credible, not core; the sceptic’s probe follows a cliché immediately.",
-           "id": "Nyata, masuk akal, bukan syarat utama. Klise selalu langsung disusul pertanyaan galian yang skeptis."
+           "id": "Nyata, masuk akal, bukan syarat utama. Klise selalu langsung disusul pertanyaan lanjutan yang skeptis."
           },
           {
            "l": {
@@ -24158,7 +24158,7 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "chat",
            "en": "The sceptic’s probe",
-           "id": "Pertanyaan galian yang skeptis"
+           "id": "Pertanyaan lanjutan yang skeptis"
           },
           {
            "icon": "question",
@@ -24358,7 +24358,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "The weakness question is a self-awareness question with a management question inside it: does this person know their limits, and do they do anything about them? A fake weakness answers neither. The formula has five parts. <b>Name</b> a real, specific weakness that is not a core requirement of the role, in one plain sentence, without softening (“sedikit”, “kadang-kadang”) and without the cliché pivot (“tapi justru itu kekuatan saya”). <b>Evidence:</b> a brief example of how it showed up, with a cost. A late report, a missed deadline, a task you did alone that two people could have shared. <b>System:</b> what you do now to manage it. A rule, a habit, a check. Stated as a practice you actually follow, not an intention. <b>Progress:</b> evidence the system is working, a second, more recent example where the rule held. <b>Edge</b> (optional): what you are still working on, in one clause, because a weakness that is fully solved was not a weakness. The System is the part the interviewer scores, because it is the part that predicts behaviour in the job; the Name is the part that must be real, because a probe (“contohnya?”) will test it. Ninety seconds is enough for all five; sixty is enough for the first four.",
-        "id": "Pertanyaan soal kelemahan adalah pertanyaan tentang kesadaran diri yang di dalamnya terselip pertanyaan tentang manajemen diri: apakah orang ini tahu batas kemampuannya, dan apakah ia berbuat sesuatu tentang itu? Kelemahan palsu tidak menjawab keduanya. Rumusnya punya lima bagian. <b>Nama:</b> sebut satu kelemahan yang nyata, spesifik, dan bukan syarat utama posisinya, dalam satu kalimat lugas, tanpa diperhalus (“sedikit”, “kadang-kadang”) dan tanpa belokan klise (“tapi justru itu kekuatan saya”). <b>Bukti:</b> satu contoh singkat bagaimana kelemahan itu muncul, lengkap dengan akibatnya. Misalnya laporan yang terlambat, tenggat yang terlewat, atau tugas yang kamu kerjakan sendiri padahal bisa dibagi berdua. <b>Sistem:</b> apa yang sekarang kamu lakukan untuk mengendalikannya. Bisa berupa aturan, kebiasaan, atau pengecekan, yang disampaikan sebagai praktik yang benar-benar kamu jalankan, bukan niat. <b>Kemajuan:</b> bukti bahwa sistemnya berhasil, berupa contoh kedua yang lebih baru saat aturan itu kamu pegang. <b>Yang masih dilatih</b> (opsional): apa yang masih kamu perbaiki, dalam satu anak kalimat, karena kelemahan yang sudah tuntas sepenuhnya berarti memang bukan kelemahan. Sistem adalah bagian yang dinilai pewawancara, karena bagian itulah yang menunjukkan perilakumu nanti saat bekerja. Nama adalah bagian yang harus nyata, karena pertanyaan galian (“contohnya?”) akan mengujinya. Sembilan puluh detik cukup untuk kelima bagian; enam puluh detik cukup untuk empat bagian pertama."
+        "id": "Pertanyaan soal kelemahan adalah pertanyaan tentang kesadaran diri yang di dalamnya terselip pertanyaan tentang manajemen diri: apakah orang ini tahu batas kemampuannya, dan apakah ia berbuat sesuatu tentang itu? Kelemahan palsu tidak menjawab keduanya. Rumusnya punya lima bagian. <b>Nama:</b> sebut satu kelemahan yang nyata, spesifik, dan bukan syarat utama posisinya, dalam satu kalimat lugas, tanpa diperhalus (“sedikit”, “kadang-kadang”) dan tanpa belokan klise (“tapi justru itu kekuatan saya”). <b>Bukti:</b> satu contoh singkat bagaimana kelemahan itu muncul, lengkap dengan akibatnya. Misalnya laporan yang terlambat, tenggat yang terlewat, atau tugas yang kamu kerjakan sendiri padahal bisa dibagi berdua. <b>Sistem:</b> apa yang sekarang kamu lakukan untuk mengendalikannya. Bisa berupa aturan, kebiasaan, atau pengecekan, yang disampaikan sebagai praktik yang benar-benar kamu jalankan, bukan niat. <b>Kemajuan:</b> bukti bahwa sistemnya berhasil, berupa contoh kedua yang lebih baru saat aturan itu kamu pegang. <b>Yang masih dilatih</b> (opsional): apa yang masih kamu perbaiki, dalam satu anak kalimat, karena kelemahan yang sudah tuntas sepenuhnya berarti memang bukan kelemahan. Sistem adalah bagian yang dinilai pewawancara, karena bagian itulah yang menunjukkan perilakumu nanti saat bekerja. Nama adalah bagian yang harus nyata, karena pertanyaan lanjutan (“contohnya?”) akan mengujinya. Sembilan puluh detik cukup untuk kelima bagian; enam puluh detik cukup untuk empat bagian pertama."
        },
        "table": {
         "cols": [
@@ -24461,7 +24461,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "The weakness must pass three tests at once: <b>real</b> (a probe will ask for the example, and an invented one collapses); <b>relevant enough to be credible</b> (a weakness with no bearing on any work, “saya tidak bisa masak”, is a dodge, and interviewers score it as one); and <b>not disqualifying</b> (a weakness that is a core requirement of the role ends the process, attention to detail for an accounting role, honesty for a bank, punctuality for anything). Fresh-graduate weaknesses that pass all three, with the System each usually needs: public speaking to large groups (a rehearsal rule and the small-group evidence); delegating, doing things yourself (a handover checklist); saying yes to too many commitments (a written capacity limit); asking for help late (the two-times rule above); limited experience with a specific tool that is not core, SQL for a role that says “willing to learn” (a course with a module number and a date). Avoid three kinds. Fake weaknesses, perfeksionis, terlalu pekerja keras, workaholic, terlalu jujur. Are scored as evasion, and the sceptic’s probe (“itu kedengarannya bukan kelemahan”) follows immediately. Disqualifying weaknesses for this role. Check the scorecard’s top three lines; none of them may appear in the Name. Personal-life weaknesses, health, family, temperament, are not the interviewer’s business and not an answer. Choose per target: “asking for help late” works at the bank; at KilatPay, where the founder wrote “say I don’t know yet”, it is also right, but the Progress example should be the case, not the internship.",
-        "id": "Kelemahan yang kamu pilih harus lolos tiga ujian sekaligus. <b>Nyata</b>: pertanyaan galian akan meminta contohnya, dan contoh karangan pasti runtuh. <b>Cukup relevan sehingga masuk akal</b>: kelemahan yang tidak ada hubungannya dengan pekerjaan apa pun, seperti “saya tidak bisa masak”, hanyalah mengelak, dan pewawancara menilainya begitu. <b>Tidak menggugurkan</b>: kelemahan yang merupakan syarat utama posisinya akan mengakhiri prosesmu, misalnya ketelitian untuk posisi akuntansi, kejujuran untuk bank, atau ketepatan waktu untuk posisi apa pun. Kelemahan lulusan baru yang lolos ketiga ujian itu, beserta sistem yang biasanya dibutuhkan: bicara di depan kelompok besar (aturan latihan, ditambah bukti dari kelompok kecil); sulit mendelegasikan dan cenderung mengerjakan sendiri (daftar periksa serah terima); terlalu banyak mengiyakan komitmen (batas kapasitas yang ditulis); terlambat minta bantuan (aturan dua kali lipat di atas); pengalaman terbatas dengan satu alat yang bukan inti pekerjaan, seperti SQL untuk posisi yang menulis “willing to learn” (kursus lengkap dengan nomor modul dan tanggal). Hindari tiga jenis kelemahan. Kelemahan palsu, seperti perfeksionis, terlalu pekerja keras, workaholic, terlalu jujur, dinilai sebagai mengelak, dan pertanyaan galian yang skeptis (“itu kedengarannya bukan kelemahan”) akan langsung menyusul. Kelemahan yang menggugurkan untuk posisi ini: cek tiga baris teratas lembar penilaian, dan pastikan tidak ada satu pun yang muncul di Nama. Kelemahan soal kehidupan pribadi, seperti kesehatan, keluarga, atau watak, bukan urusan pewawancara dan bukan jawaban. Pilih per sasaran. “Terlambat minta bantuan” cocok untuk bank. Di KilatPay, tempat sang pendiri menulis “say I don’t know yet”, kelemahan itu juga tepat, tetapi contoh Kemajuannya sebaiknya dari studi kasus, bukan dari magang."
+        "id": "Kelemahan yang kamu pilih harus lolos tiga ujian sekaligus. <b>Nyata</b>: pertanyaan lanjutan akan meminta contohnya, dan contoh karangan pasti runtuh. <b>Cukup relevan sehingga masuk akal</b>: kelemahan yang tidak ada hubungannya dengan pekerjaan apa pun, seperti “saya tidak bisa masak”, hanyalah mengelak, dan pewawancara menilainya begitu. <b>Tidak menggugurkan</b>: kelemahan yang merupakan syarat utama posisinya akan mengakhiri prosesmu, misalnya ketelitian untuk posisi akuntansi, kejujuran untuk bank, atau ketepatan waktu untuk posisi apa pun. Kelemahan lulusan baru yang lolos ketiga ujian itu, beserta sistem yang biasanya dibutuhkan: bicara di depan kelompok besar (aturan latihan, ditambah bukti dari kelompok kecil); sulit mendelegasikan dan cenderung mengerjakan sendiri (daftar periksa serah terima); terlalu banyak mengiyakan komitmen (batas kapasitas yang ditulis); terlambat minta bantuan (aturan dua kali lipat di atas); pengalaman terbatas dengan satu alat yang bukan inti pekerjaan, seperti SQL untuk posisi yang menulis “willing to learn” (kursus lengkap dengan nomor modul dan tanggal). Hindari tiga jenis kelemahan. Kelemahan palsu, seperti perfeksionis, terlalu pekerja keras, workaholic, terlalu jujur, dinilai sebagai mengelak, dan pertanyaan lanjutan yang skeptis (“itu kedengarannya bukan kelemahan”) akan langsung menyusul. Kelemahan yang menggugurkan untuk posisi ini: cek tiga baris teratas lembar penilaian, dan pastikan tidak ada satu pun yang muncul di Nama. Kelemahan soal kehidupan pribadi, seperti kesehatan, keluarga, atau watak, bukan urusan pewawancara dan bukan jawaban. Pilih per sasaran. “Terlambat minta bantuan” cocok untuk bank. Di KilatPay, tempat sang pendiri menulis “say I don’t know yet”, kelemahan itu juga tepat, tetapi contoh Kemajuannya sebaiknya dari studi kasus, bukan dari magang."
        },
        "table": {
         "cols": [
@@ -24506,7 +24506,7 @@ window.MT_LMS['the-rope'] = {
           },
           {
            "en": "Never; the sceptic’s probe follows",
-           "id": "Jangan pernah; pertanyaan galian yang skeptis pasti menyusul"
+           "id": "Jangan pernah; pertanyaan lanjutan yang skeptis pasti menyusul"
           }
          ],
          [
@@ -24699,7 +24699,7 @@ window.MT_LMS['the-rope'] = {
       ],
       "note": {
        "en": "Sixty seconds reaches Progress; ninety reaches Edge. The sceptic’s probe attacks the Name.",
-       "id": "Enam puluh detik cukup sampai Kemajuan; sembilan puluh detik sampai Yang masih dilatih. Pertanyaan galian yang skeptis menyerang bagian Nama."
+       "id": "Enam puluh detik cukup sampai Kemajuan; sembilan puluh detik sampai Yang masih dilatih. Pertanyaan lanjutan yang skeptis menyerang bagian Nama."
       },
       "longdesc": {
        "en": "A five-rung ladder for the weakness answer: Name a real, specific, non-core weakness; Evidence of how it showed up with a cost; the System you follow now; Progress as a more recent example where the rule held; the Edge still being worked on.",
@@ -24726,7 +24726,7 @@ window.MT_LMS['the-rope'] = {
        },
        "why": {
         "en": "The weak answer is the cliché the interviewer has heard a thousand times, with the pivot that turns it into a boast; the sceptic’s probe follows and there is nothing behind it. The strong answer names a real weakness without softening, gives an example with a cost (two days late), states a rule she actually follows, proves it with a more recent example, and leaves an honest edge. The interviewer writes down the rule; that is the part that predicts her behaviour in the branch.",
-        "id": "Jawaban yang lemah adalah klise yang sudah ribuan kali didengar pewawancara, ditambah belokan yang mengubahnya menjadi pamer. Pertanyaan galian yang skeptis akan menyusul, dan tidak ada apa pun di baliknya. Jawaban yang kuat menyebut kelemahan nyata tanpa diperhalus, memberi contoh lengkap dengan akibatnya (terlambat dua hari), menyebut aturan yang benar-benar ia jalankan, membuktikannya dengan contoh yang lebih baru, dan menyisakan hal yang masih jujur ia latih. Pewawancara mencatat aturannya, karena bagian itulah yang menunjukkan perilakunya nanti di cabang."
+        "id": "Jawaban yang lemah adalah klise yang sudah ribuan kali didengar pewawancara, ditambah belokan yang mengubahnya menjadi pamer. Pertanyaan lanjutan yang skeptis akan menyusul, dan tidak ada apa pun di baliknya. Jawaban yang kuat menyebut kelemahan nyata tanpa diperhalus, memberi contoh lengkap dengan akibatnya (terlambat dua hari), menyebut aturan yang benar-benar ia jalankan, membuktikannya dengan contoh yang lebih baru, dan menyisakan hal yang masih jujur ia latih. Pewawancara mencatat aturannya, karena bagian itulah yang menunjukkan perilakunya nanti di cabang."
        }
       }
      ],
@@ -24743,7 +24743,7 @@ window.MT_LMS['the-rope'] = {
        },
        {
         "en": "The probe is not a request for a different weakness; it is a test of whether the first one was real. Holding the answer, adding a consequence the interviewer can picture in their own workplace, and restating the System is the whole response. The debrief scored it on three things: held, added evidence, did not retreat to a cliché; which is the rubric Drill 2 uses.",
-        "id": "Pertanyaan galian itu bukan permintaan untuk kelemahan yang lain. Itu ujian apakah kelemahan pertama tadi nyata. Yang perlu dilakukan hanyalah mempertahankan jawabannya, menambahkan akibat yang bisa dibayangkan pewawancara di tempat kerjanya sendiri, lalu menyebut ulang Sistemnya. Ulasan sesi menilainya dari tiga hal: bertahan, menambah bukti, tidak mundur ke klise. Itulah kriteria yang dipakai di Latihan 2."
+        "id": "Pertanyaan lanjutan itu bukan permintaan untuk kelemahan yang lain. Itu ujian apakah kelemahan pertama tadi nyata. Yang perlu dilakukan hanyalah mempertahankan jawabannya, menambahkan akibat yang bisa dibayangkan pewawancara di tempat kerjanya sendiri, lalu menyebut ulang Sistemnya. Ulasan sesi menilainya dari tiga hal: bertahan, menambah bukti, tidak mundur ke klise. Itulah kriteria yang dipakai di Latihan 2."
        }
       ]
      },
@@ -24765,15 +24765,15 @@ window.MT_LMS['the-rope'] = {
       {
        "h": {
         "en": "Drill 2 · The sceptic’s probe",
-        "id": "Latihan 2 · Pertanyaan galian yang skeptis"
+        "id": "Latihan 2 · Pertanyaan lanjutan yang skeptis"
        },
        "body": {
         "en": "Use the tryit below: strength, then weakness, then “how would your last manager describe you?”, with follow-ups. When the probe comes, “that does not sound like a serious weakness”, hold the answer: add a consequence the interviewer can picture in their workplace and restate the System. Score yourself afterwards: held · added evidence · retreated to a cliché.",
-        "id": "Pakai fitur coba di bawah: kekuatan, lalu kelemahan, lalu “bagaimana atasan terakhir Anda menggambarkan Anda?”, lengkap dengan pertanyaan lanjutan. Saat galian datang, “itu kedengarannya bukan kelemahan yang serius”, pertahankan jawabanmu: tambahkan akibat yang bisa dibayangkan pewawancara di tempat kerjanya, lalu sebut ulang Sistem-mu. Nilai dirimu sesudahnya: bertahan · menambah bukti · mundur ke klise."
+        "id": "Pakai fitur coba di bawah: kekuatan, lalu kelemahan, lalu “bagaimana atasan terakhir Anda menggambarkan Anda?”, lengkap dengan pertanyaan lanjutan. Saat pertanyaan lanjutan datang, “itu kedengarannya bukan kelemahan yang serius”, pertahankan jawabanmu: tambahkan akibat yang bisa dibayangkan pewawancara di tempat kerjanya, lalu sebut ulang Sistem-mu. Nilai dirimu sesudahnya: bertahan · menambah bukti · mundur ke klise."
        },
        "debrief": {
         "en": "“Held” means the Name did not change. “Added evidence” means the second answer contained a consequence or a second example, not a repetition. “Retreated” means a new weakness appeared, and it was usually a cliché. That is the failure the probe is designed to produce. If you retreated, the first weakness was chosen for safety rather than truth; go back to Drill 1 and choose the one you would actually admit to a friend.",
-        "id": "“Bertahan” berarti Nama-nya tidak berubah. “Menambah bukti” berarti jawaban keduamu memuat akibat atau contoh kedua, bukan pengulangan. “Mundur” berarti muncul kelemahan baru, dan biasanya berupa klise. Itulah kegagalan yang memang ingin dipancing oleh galian ini. Kalau kamu mundur, berarti kelemahan pertama dipilih karena aman, bukan karena benar. Kembali ke Latihan 1 dan pilih kelemahan yang benar-benar akan kamu akui di depan teman."
+        "id": "“Bertahan” berarti Nama-nya tidak berubah. “Menambah bukti” berarti jawaban keduamu memuat akibat atau contoh kedua, bukan pengulangan. “Mundur” berarti muncul kelemahan baru, dan biasanya berupa klise. Itulah kegagalan yang memang ingin dipancing oleh pertanyaan lanjutan ini. Kalau kamu mundur, berarti kelemahan pertama dipilih karena aman, bukan karena benar. Kembali ke Latihan 1 dan pilih kelemahan yang benar-benar akan kamu akui di depan teman."
        }
       },
       {
@@ -24810,7 +24810,7 @@ window.MT_LMS['the-rope'] = {
         },
         "fix": {
          "en": "Real, credible, not core; the sceptic’s probe follows a cliché immediately.",
-         "id": "Nyata, masuk akal, bukan syarat utama. Klise selalu langsung disusul pertanyaan galian yang skeptis."
+         "id": "Nyata, masuk akal, bukan syarat utama. Klise selalu langsung disusul pertanyaan lanjutan yang skeptis."
         }
        },
        {
@@ -24869,7 +24869,7 @@ window.MT_LMS['the-rope'] = {
       {
        "term": {
         "en": "Sceptic’s probe",
-        "id": "Pertanyaan galian yang skeptis"
+        "id": "Pertanyaan lanjutan yang skeptis"
        },
        "def": {
         "en": "“Itu kedengarannya bukan kelemahan yang serius”; a test of whether the Name was real; answered by holding, not replacing.",
@@ -24881,7 +24881,7 @@ window.MT_LMS['the-rope'] = {
       {
        "q": {
         "en": "Which weakness answer will draw the sceptic’s probe immediately?",
-        "id": "Jawaban kelemahan mana yang akan langsung disusul pertanyaan galian yang skeptis?"
+        "id": "Jawaban kelemahan mana yang akan langsung disusul pertanyaan lanjutan yang skeptis?"
        },
        "options": [
         {
@@ -24979,11 +24979,11 @@ window.MT_LMS['the-rope'] = {
       "returnTo": 2,
       "label": {
        "en": "Strength, weakness, and what your manager would say: with the sceptic’s probe",
-       "id": "Kekuatan, kelemahan, dan apa kata atasanmu: dengan pertanyaan galian yang skeptis"
+       "id": "Kekuatan, kelemahan, dan apa kata atasanmu: dengan pertanyaan lanjutan yang skeptis"
       },
       "desc": {
        "en": "Three self-assessment questions with the Hiring Manager, each followed by up to two probes. When “that does not sound like a serious weakness” arrives, hold the answer: add a consequence and restate the System. The debrief checks the five parts, flags clichés, and scores whether you held, added evidence, or retreated.",
-       "id": "Tiga pertanyaan penilaian diri bersama persona Hiring Manager, masing-masing diikuti sampai dua pertanyaan galian. Saat “that does not sound like a serious weakness” muncul, pertahankan jawabanmu: tambahkan akibatnya dan sebut ulang Sistem-mu. Ulasannya mengecek kelima bagian, menandai klise, dan menilai apakah kamu bertahan, menambah bukti, atau mundur."
+       "id": "Tiga pertanyaan penilaian diri bersama persona Hiring Manager, masing-masing diikuti sampai dua pertanyaan lanjutan. Saat “that does not sound like a serious weakness” muncul, pertahankan jawabanmu: tambahkan akibatnya dan sebut ulang Sistem-mu. Ulasannya mengecek kelima bagian, menandai klise, dan menilai apakah kamu bertahan, menambah bukti, atau mundur."
       }
      },
      "takeaways": [
@@ -25118,7 +25118,7 @@ window.MT_LMS['the-rope'] = {
        "story": [
         {
          "en": "The format sets the structure: no handover, no probe, a hard stop at ninety seconds",
-         "id": "Format menentukan susunannya: tanpa umpan balik, tanpa galian, dan berhenti tepat di detik sembilan puluh"
+         "id": "Format menentukan susunannya: tanpa umpan balik, tanpa pertanyaan lanjutan, dan berhenti tepat di detik sembilan puluh"
         },
         {
          "en": "Record your own five in one take each, compare timings, not wordings",
@@ -25156,7 +25156,7 @@ window.MT_LMS['the-rope'] = {
          "kind": "body",
          "t": {
           "en": "The format sets the structure: no handover, no probe, a hard stop at ninety seconds",
-          "id": "Format menentukan susunannya: tanpa umpan balik, tanpa galian, dan berhenti tepat di detik sembilan puluh"
+          "id": "Format menentukan susunannya: tanpa umpan balik, tanpa pertanyaan lanjutan, dan berhenti tepat di detik sembilan puluh"
          },
          "img": "../../assets/bg/stage-execution.jpg",
          "layout": "list",
@@ -25173,7 +25173,7 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "video",
            "en": "the format sets the structure: no handover, no probe, a hard stop.",
-           "id": "format menentukan susunannya: tanpa umpan balik, tanpa pertanyaan galian, dengan batas yang tegas.",
+           "id": "format menentukan susunannya: tanpa umpan balik, tanpa pertanyaan lanjutan, dengan batas yang tegas.",
            "l": {
             "en": "The format",
             "id": "Formatnya"
@@ -25310,7 +25310,7 @@ window.MT_LMS['the-rope'] = {
         "points": [
          {
           "en": "The invitation names the format; the format sets the structure: no handover, no probe, a hard stop.",
-          "id": "Undangan menyebut formatnya; format menentukan susunannya: tanpa umpan balik, tanpa pertanyaan galian, dengan batas yang tegas."
+          "id": "Undangan menyebut formatnya; format menentukan susunannya: tanpa umpan balik, tanpa pertanyaan lanjutan, dengan batas yang tegas."
          },
          {
           "en": "The Kit has every fact she needs; the case is about fitting them into ninety seconds.",
@@ -29075,7 +29075,7 @@ window.MT_LMS['the-rope'] = {
        },
        {
         "en": "HR probes once: “tapi kenapa tidak cari internship lain setelahnya?”, which tests the Account. She does not expand it: “Semester berikutnya saya pegang bendahara HIMA dan final-year thesis; saya pilih menyelesaikan keduanya dengan baik daripada menambah satu baris di CV.” Twelve seconds, owned, and back to the next question. The probe is answered by refusing to let Account grow.",
-        "id": "HR menggali sekali lagi: “tapi kenapa tidak cari magang lain setelahnya?” Yang sedang diuji di sini adalah bagian Jelaskan. Nadia tidak memperpanjangnya: “Semester berikutnya saya pegang bendahara HIMA dan skripsi; saya pilih menyelesaikan keduanya dengan baik daripada menambah satu baris di CV.” Dua belas detik, diakui sebagai pilihannya sendiri, lalu kembali ke pertanyaan berikutnya. Galian itu terjawab justru karena Nadia tidak membiarkan bagian Jelaskan membesar."
+        "id": "HR menggali sekali lagi: “tapi kenapa tidak cari magang lain setelahnya?” Yang sedang diuji di sini adalah bagian Jelaskan. Nadia tidak memperpanjangnya: “Semester berikutnya saya pegang bendahara HIMA dan skripsi; saya pilih menyelesaikan keduanya dengan baik daripada menambah satu baris di CV.” Dua belas detik, diakui sebagai pilihannya sendiri, lalu kembali ke pertanyaan berikutnya. Pertanyaan lanjutan itu terjawab justru karena Nadia tidak membiarkan bagian Jelaskan membesar."
        }
       ]
      },
@@ -29101,11 +29101,11 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Write the A-A-A answer for your top difficult question in both languages, with the seconds per part marked, then run the tryit below: the difficult-case path with probes (“tapi kenapa tidak…?”). Hold Account at its length under the probe; answer the probe with one owned sentence and return to Advance.",
-        "id": "Tulis jawaban Akui-Jelaskan-Maju untuk pertanyaan tersulitmu dalam dua bahasa, dengan detik untuk tiap bagian, lalu jalankan latihan di bawah: jalur kasus sulit lengkap dengan galian (“tapi kenapa tidak…?”). Tahan bagian Jelaskan tetap pendek saat digali; jawab galiannya dengan satu kalimat yang kamu akui sebagai milikmu, lalu kembali ke Maju."
+        "id": "Tulis jawaban Akui-Jelaskan-Maju untuk pertanyaan tersulitmu dalam dua bahasa, dengan detik untuk tiap bagian, lalu jalankan latihan di bawah: jalur kasus sulit lengkap dengan pertanyaan lanjutan (“tapi kenapa tidak…?”). Tahan bagian Jelaskan tetap pendek saat digali; jawab pertanyaan lanjutannya dengan satu kalimat yang kamu akui sebagai milikmu, lalu kembali ke Maju."
        },
        "debrief": {
         "en": "The debrief is specified to check three things, and you can check them by hand: Acknowledge present (the exact fact, stated first); blame words detected (“dosen”, “sistem”, “manajer”, “tidak dijelaskan”, “tidak adil”); Advance share at or above fifty percent. The commonest failure under the probe is Account expanding into a second paragraph. If your answer to “tapi kenapa tidak…?” was longer than fifteen seconds, the probe won. The second commonest is Advance without a number; find the one from your Story Bank that proves “now”.",
-        "id": "Evaluasi dirancang untuk memeriksa tiga hal, dan kamu bisa memeriksanya sendiri: ada bagian Akui (fakta yang tepat, disebut lebih dulu); ada kata-kata menyalahkan (“dosen”, “sistem”, “manajer”, “tidak dijelaskan”, “tidak adil”); porsi Maju lima puluh persen atau lebih. Kegagalan yang paling sering saat digali adalah bagian Jelaskan yang melebar menjadi paragraf kedua. Kalau jawabanmu untuk “tapi kenapa tidak…?” lebih dari lima belas detik, galian itu yang menang. Kegagalan kedua yang paling sering adalah Maju tanpa angka; cari angka dari Bank Ceritamu yang membuktikan keadaanmu sekarang."
+        "id": "Evaluasi dirancang untuk memeriksa tiga hal, dan kamu bisa memeriksanya sendiri: ada bagian Akui (fakta yang tepat, disebut lebih dulu); ada kata-kata menyalahkan (“dosen”, “sistem”, “manajer”, “tidak dijelaskan”, “tidak adil”); porsi Maju lima puluh persen atau lebih. Kegagalan yang paling sering saat digali adalah bagian Jelaskan yang melebar menjadi paragraf kedua. Kalau jawabanmu untuk “tapi kenapa tidak…?” lebih dari lima belas detik, pertanyaan lanjutan itu yang menang. Kegagalan kedua yang paling sering adalah Maju tanpa angka; cari angka dari Bank Ceritamu yang membuktikan keadaanmu sekarang."
        }
       },
       {
@@ -29312,11 +29312,11 @@ window.MT_LMS['the-rope'] = {
       "returnTo": 2,
       "label": {
        "en": "Difficult-case path with probes",
-       "id": "Jalur kasus sulit, lengkap dengan galian"
+       "id": "Jalur kasus sulit, lengkap dengan pertanyaan lanjutan"
       },
       "desc": {
        "en": "Four difficult questions with the HR persona (the GPA threshold, ten months since graduating, no formal experience, an internship left early), each followed by up to two probes (“tapi kenapa tidak…?”). Answer the ones that match your CV in three parts; treat the others as rehearsal for holding Account short. The simulator is specified to match the path to your CV facts; until it does, choose yours from the set.",
-       "id": "Empat pertanyaan sulit bersama persona HR (IPK di bawah syarat, sepuluh bulan sejak lulus, tanpa pengalaman formal, magang yang berhenti lebih cepat), masing-masing disusul paling banyak dua galian (“tapi kenapa tidak…?”). Jawab yang sesuai dengan CV-mu dalam tiga bagian; anggap sisanya latihan menjaga bagian Jelaskan tetap pendek. Simulator dirancang untuk mencocokkan jalurnya dengan fakta CV-mu; sampai fitur itu tersedia, pilih sendiri dari set ini."
+       "id": "Empat pertanyaan sulit bersama persona HR (IPK di bawah syarat, sepuluh bulan sejak lulus, tanpa pengalaman formal, magang yang berhenti lebih cepat), masing-masing disusul paling banyak dua pertanyaan lanjutan (“tapi kenapa tidak…?”). Jawab yang sesuai dengan CV-mu dalam tiga bagian; anggap sisanya latihan menjaga bagian Jelaskan tetap pendek. Simulator dirancang untuk mencocokkan jalurnya dengan fakta CV-mu; sampai fitur itu tersedia, pilih sendiri dari set ini."
       }
      },
      "takeaways": [
@@ -29326,7 +29326,7 @@ window.MT_LMS['the-rope'] = {
       },
       {
        "en": "Length is read as the size of the problem in your head; the probe is answered by staying short.",
-       "id": "Panjang jawaban dibaca sebagai besarnya masalah di kepalamu; galian dijawab dengan tetap singkat."
+       "id": "Panjang jawaban dibaca sebagai besarnya masalah di kepalamu; pertanyaan lanjutan dijawab dengan tetap singkat."
       },
       {
        "en": "Frame, never falsify: everything is checkable, and the loss is every other answer.",
@@ -29389,7 +29389,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "The probe I expect (“tapi kenapa tidak…?”) and my one owned sentence",
-          "id": "Galian yang saya perkirakan (“tapi kenapa tidak…?”) dan satu kalimat jawaban yang saya akui"
+          "id": "Pertanyaan lanjutan yang saya perkirakan (“tapi kenapa tidak…?”) dan satu kalimat jawaban yang saya akui"
          },
          {
           "en": "The twenty-second version · raise it in the opening? (only if obvious from the CV)",
@@ -29892,7 +29892,7 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "chat",
            "en": "The salary probe",
-           "id": "Galian soal gaji"
+           "id": "Pertanyaan lanjutan soal gaji"
           },
           {
            "icon": "list",
@@ -30522,7 +30522,7 @@ window.MT_LMS['the-rope'] = {
       {
        "h": {
         "en": "Drill 2 · The salary probe",
-        "id": "Latihan 2 · Galian soal gaji"
+        "id": "Latihan 2 · Pertanyaan lanjutan soal gaji"
        },
        "body": {
         "en": "Use the tryit below: the salary expectation question, the salary question in the HR persona’s own words, the start date and the other-processes question. Deliver your range sentence with “kotor per bulan”; when the persona probes, ask about the total package and do not accept or reject. Then say the sentence aloud five more times until the number stops feeling like a confession.",
@@ -30757,11 +30757,11 @@ window.MT_LMS['the-rope'] = {
       "returnTo": 2,
       "label": {
        "en": "The salary probe and the practical questions",
-       "id": "Galian soal gaji dan pertanyaan praktis"
+       "id": "Pertanyaan lanjutan soal gaji dan pertanyaan praktis"
       },
       "desc": {
        "en": "Four HR questions (salary range and whether it is gross, salary expectations in the recruiter’s words, start date, other processes), each with one probe. Deliver your researched range with “kotor per bulan”; when the low counter comes, ask about the total package and decide nothing. The session history shows whether you held the number.",
-       "id": "Empat pertanyaan HR (rentang gaji dan apakah itu gaji kotor, ekspektasi gaji dengan kata-kata rekruter, tanggal mulai, proses lain yang sedang dijalani), masing-masing dengan satu galian. Sampaikan rentang hasil risetmu dengan “kotor per bulan”; saat tawaran balik yang rendah datang, tanyakan total paketnya dan jangan memutuskan apa pun. Riwayat sesi menunjukkan apakah kamu berhasil memegang angkamu."
+       "id": "Empat pertanyaan HR (rentang gaji dan apakah itu gaji kotor, ekspektasi gaji dengan kata-kata rekruter, tanggal mulai, proses lain yang sedang dijalani), masing-masing dengan satu pertanyaan lanjutan. Sampaikan rentang hasil risetmu dengan “kotor per bulan”; saat tawaran balik yang rendah datang, tanyakan total paketnya dan jangan memutuskan apa pun. Riwayat sesi menunjukkan apakah kamu berhasil memegang angkamu."
       }
      },
      "takeaways": [
@@ -32089,7 +32089,7 @@ window.MT_LMS['the-rope'] = {
           "id": "Pertanyaan pribadi yang paling mungkin untuk saya (2–3) · kekhawatiran tersembunyinya · Tingkat 1 / 2 / 3 dalam EN dan ID · tingkat yang kira-kira saya pakai"
          },
          {
-          "en": "Employer red flags: ijazah retention (verify) · fees before starting · pressure to accept · unclear identity · odd location; the question I ask · the check before signing",
+          "en": "Employer red flags: ijazah retention (check the current rules) · fees before starting · pressure to accept · unclear identity · odd location; the question I ask · the check before signing",
           "id": "Tanda bahaya dari perusahaan: penahanan ijazah (pastikan) · biaya sebelum mulai bekerja · desakan untuk menerima · identitas yang tidak jelas · lokasi yang janggal; pertanyaan yang saya ajukan · pengecekan sebelum menandatangani"
          },
          {
@@ -33045,8 +33045,8 @@ window.MT_LMS['the-rope'] = {
            "id": "Kalau kamu belum membicarakan penempatan di rumah, tulis “diputuskan paling lambat …” dengan tanggalnya, bukan kalimat yang nanti akan kamu tarik. Kalau rentangmu hanya punya satu sumber, tandai “tipis” dan sebut sumber kedua yang akan kamu cari. Putaran 5 berangkat dari halaman ini."
           },
           "placeholder": {
-           "en": "Target: …\nQ1 opening (4.2, 60 s) · Q2 REC (4.3, 45 s) · Q3 anchor (3.2, 30 s) · Q4 strength + weakness (4.4) · Q5 major (30 s) · Q6 headline (2.4, 30 s)\nQ7 placement: … (unconditional / conditional: … / no) · Q8 bond: … + question: … · Q9 salary: range … kotor · Q10 start: …\nDifficult case: Acknowledge … (10 s) · Account … (20 s) · Advance … (60 s) · probe I expect: …\nSalary: sources … · floor (verify) … · range … · sentence: “…”\nConsistency fixes: …",
-           "id": "Sasaran: …\nP1 pembukaan (4.2, 60 dtk) · P2 REC (4.3, 45 dtk) · P3 jangkar riset (3.2, 30 dtk) · P4 kelebihan + kelemahan (4.4) · P5 jurusan (30 dtk) · P6 judul cerita (2.4, 30 dtk)\nP7 penempatan: … (tanpa syarat / bersyarat: … / tidak) · P8 ikatan dinas: … + pertanyaan: … · P9 gaji: rentang … kotor · P10 mulai: …\nKasus sulit: Akui … (10 dtk) · Jelaskan … (20 dtk) · Maju … (60 dtk) · galian yang saya perkirakan: …\nGaji: sumber … · batas bawah (pastikan) … · rentang … · kalimat: “…”\nPerbaikan konsistensi: …"
+           "en": "Target: …\nQ1 opening (4.2, 60 s) · Q2 REC (4.3, 45 s) · Q3 anchor (3.2, 30 s) · Q4 strength + weakness (4.4) · Q5 major (30 s) · Q6 headline (2.4, 30 s)\nQ7 placement: … (unconditional / conditional: … / no) · Q8 bond: … + question: … · Q9 salary: range … kotor · Q10 start: …\nDifficult case: Acknowledge … (10 s) · Account … (20 s) · Advance … (60 s) · probe I expect: …\nSalary: sources … · floor (check the current rules) … · range … · sentence: “…”\nConsistency fixes: …",
+           "id": "Sasaran: …\nP1 pembukaan (4.2, 60 dtk) · P2 REC (4.3, 45 dtk) · P3 jangkar riset (3.2, 30 dtk) · P4 kelebihan + kelemahan (4.4) · P5 jurusan (30 dtk) · P6 judul cerita (2.4, 30 dtk)\nP7 penempatan: … (tanpa syarat / bersyarat: … / tidak) · P8 ikatan dinas: … + pertanyaan: … · P9 gaji: rentang … kotor · P10 mulai: …\nKasus sulit: Akui … (10 dtk) · Jelaskan … (20 dtk) · Maju … (60 dtk) · pertanyaan lanjutan yang saya perkirakan: …\nGaji: sumber … · batas bawah (pastikan) … · rentang … · kalimat: “…”\nPerbaikan konsistensi: …"
           },
           "keywords": [
            [
@@ -33158,7 +33158,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "A1 failed communication (1 min 50 s for a sixty-second opening, birthplace and family included, three adjectives) and consistency (“sekitar 3,4” against a CV that says 3,38). A2 failed motivation: praise true of any bank, no fact, no link. A3 failed two checks: red flags (“HR-nya tidak memproses” blames a third party for an internship of normal length) and consistency (“sampai sekitar September” against Jun–Aug on the CV), and at 1 min 40 s it also told HR the internship was the biggest thing in her head. A4 is a cliché weakness; the sceptic’s probe did not come only because the recruiter was short of time. A5 passed: a headline with numbers, forty seconds. A6 failed eligibility: “tergantung” with no condition, and a decision deferred to her parents in the interviewer’s hearing, on the answer that most needed to be decided at home. A7 passed but missed the one clarifying question. A8 failed salary fit: “terserah” handed the anchor to HR. A9 failed availability and communication: over a minute, three possible months, no date. A10 passed: honest, and “yang ini yang paling saya inginkan” is fine once. The eleven minutes of talking cost her Q11 and Q12: the research question she had an anchor for, and her own question about the stage ahead; the two answers that would have shown she chose this programme.",
-         "id": "J1 gagal di komunikasi (1 menit 50 detik untuk pembukaan enam puluh detik, lengkap dengan tempat lahir dan keluarga, plus tiga kata sifat) dan di konsistensi (“sekitar 3,4”, padahal CV-nya 3,38). J2 gagal di motivasi: pujian yang berlaku untuk bank mana pun, tanpa fakta, tanpa kaitan. J3 gagal di dua pemeriksaan: tanda bahaya (“HR-nya tidak memproses” menyalahkan pihak lain atas magang yang durasinya normal) dan konsistensi (“sampai sekitar September”, padahal CV menulis Jun–Agu). Dengan durasi 1 menit 40 detik, jawaban itu juga memberi tahu HR bahwa magang tersebut masih menjadi hal terbesar di kepalanya. J4 adalah kelemahan klise; galian dari pewawancara yang skeptis tidak datang hanya karena waktu rekruternya sudah mepet. J5 lolos: judul cerita dengan angka, empat puluh detik. J6 gagal di kelayakan: “tergantung” tanpa syarat yang jelas, dan keputusannya diserahkan kepada orang tua di depan pewawancara, justru untuk jawaban yang paling perlu diputuskan di rumah. J7 lolos, tetapi melewatkan satu pertanyaan klarifikasi. J8 gagal di kecocokan gaji: “terserah” menyerahkan jangkarnya kepada HR. J9 gagal di kesiapan mulai dan komunikasi: lebih dari semenit, tiga kemungkinan bulan, tanpa tanggal. J10 lolos: jujur, dan “yang ini yang paling saya inginkan” masih wajar kalau diucapkan sekali. Sebelas menit bicara itu membuatnya kehilangan P11 dan P12: pertanyaan riset yang sebenarnya sudah ia siapkan jangkarnya, dan pertanyaannya sendiri tentang tahap berikutnya. Dua jawaban yang justru akan menunjukkan bahwa ia memang memilih program ini."
+         "id": "J1 gagal di komunikasi (1 menit 50 detik untuk pembukaan enam puluh detik, lengkap dengan tempat lahir dan keluarga, plus tiga kata sifat) dan di konsistensi (“sekitar 3,4”, padahal CV-nya 3,38). J2 gagal di motivasi: pujian yang berlaku untuk bank mana pun, tanpa fakta, tanpa kaitan. J3 gagal di dua pemeriksaan: tanda bahaya (“HR-nya tidak memproses” menyalahkan pihak lain atas magang yang durasinya normal) dan konsistensi (“sampai sekitar September”, padahal CV menulis Jun–Agu). Dengan durasi 1 menit 40 detik, jawaban itu juga memberi tahu HR bahwa magang tersebut masih menjadi hal terbesar di kepalanya. J4 adalah kelemahan klise; pertanyaan lanjutan dari pewawancara yang skeptis tidak datang hanya karena waktu rekruternya sudah mepet. J5 lolos: judul cerita dengan angka, empat puluh detik. J6 gagal di kelayakan: “tergantung” tanpa syarat yang jelas, dan keputusannya diserahkan kepada orang tua di depan pewawancara, justru untuk jawaban yang paling perlu diputuskan di rumah. J7 lolos, tetapi melewatkan satu pertanyaan klarifikasi. J8 gagal di kecocokan gaji: “terserah” menyerahkan jangkarnya kepada HR. J9 gagal di kesiapan mulai dan komunikasi: lebih dari semenit, tiga kemungkinan bulan, tanpa tanggal. J10 lolos: jujur, dan “yang ini yang paling saya inginkan” masih wajar kalau diucapkan sekali. Sebelas menit bicara itu membuatnya kehilangan P11 dan P12: pertanyaan riset yang sebenarnya sudah ia siapkan jangkarnya, dan pertanyaannya sendiri tentang tahap berikutnya. Dua jawaban yang justru akan menunjukkan bahwa ia memang memilih program ini."
         },
         {
          "h": {
@@ -33193,7 +33193,7 @@ window.MT_LMS['the-rope'] = {
        ],
        "after": {
         "en": "Compare, do not copy. If your diagnosis found A5 or A10 failing, re-read the checks: honest and short passes. If your A6 rewrite still contains “tergantung” without a specific condition, it is not decided. If your range started at the floor, you priced yourself at the legal minimum. If your email contains “mohon maaf atas jawaban saya kemarin”, it is an apology, not a correction. Your HR set is now the fifth Kit item; Round 5 runs the full HR interview from it, including your difficult case and a salary probe.",
-        "id": "Bandingkan, jangan menyalin. Kalau diagnosismu menyatakan J5 atau J10 gagal, baca ulang pemeriksaannya: jawaban yang jujur dan singkat itu lolos. Kalau penulisan ulang J6-mu masih memuat “tergantung” tanpa syarat yang spesifik, berarti belum diputuskan. Kalau rentangmu dimulai dari upah minimum, kamu menghargai dirimu di batas minimum menurut hukum. Kalau emailmu memuat “mohon maaf atas jawaban saya kemarin”, itu permintaan maaf, bukan koreksi. Set HR-mu sekarang menjadi isi kelima Perangkat Wawancara; Putaran 5 menjalankan wawancara HR lengkap dari situ, termasuk kasus sulitmu dan galian soal gaji."
+        "id": "Bandingkan, jangan menyalin. Kalau diagnosismu menyatakan J5 atau J10 gagal, baca ulang pemeriksaannya: jawaban yang jujur dan singkat itu lolos. Kalau penulisan ulang J6-mu masih memuat “tergantung” tanpa syarat yang spesifik, berarti belum diputuskan. Kalau rentangmu dimulai dari upah minimum, kamu menghargai dirimu di batas minimum menurut hukum. Kalau emailmu memuat “mohon maaf atas jawaban saya kemarin”, itu permintaan maaf, bukan koreksi. Set HR-mu sekarang menjadi isi kelima Perangkat Wawancara; Putaran 5 menjalankan wawancara HR lengkap dari situ, termasuk kasus sulitmu dan pertanyaan lanjutan soal gaji."
        }
       },
       "submit": {
@@ -33219,7 +33219,7 @@ window.MT_LMS['the-rope'] = {
        },
        "doneBody": {
         "en": "Your answers are locked on this device. Compare with the model notes, then run Round 5, the full HR interview with your difficult case and a salary probe, and check every answer’s length against its target before Module 6.",
-        "id": "Jawabanmu terkunci di perangkat ini. Bandingkan dengan catatan model, lalu jalankan Putaran 5, wawancara HR lengkap dengan kasus sulitmu dan galian soal gaji, dan cek durasi tiap jawaban dibandingkan targetnya sebelum masuk Modul 6."
+        "id": "Jawabanmu terkunci di perangkat ini. Bandingkan dengan catatan model, lalu jalankan Putaran 5, wawancara HR lengkap dengan kasus sulitmu dan pertanyaan lanjutan soal gaji, dan cek durasi tiap jawaban dibandingkan targetnya sebelum masuk Modul 6."
        }
       }
      },
@@ -33425,7 +33425,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "The full screen with the HR persona: the ten questions plus a difficult-case question and the closing “ada pertanyaan?”, with one probe each, including a salary probe. Answer from your HR set; keep the total near eight minutes so nothing gets cut. The session history shows each answer’s length against its target.",
-       "id": "Seleksi lengkap bersama persona HR: sepuluh pertanyaan, ditambah satu pertanyaan kasus sulit dan “ada pertanyaan?” di akhir, masing-masing dengan satu galian, termasuk galian soal gaji. Jawab dari set HR-mu; jaga total waktunya sekitar delapan menit supaya tidak ada yang terpotong. Riwayat sesi menampilkan durasi tiap jawaban dibandingkan targetnya."
+       "id": "Seleksi lengkap bersama persona HR: sepuluh pertanyaan, ditambah satu pertanyaan kasus sulit dan “ada pertanyaan?” di akhir, masing-masing dengan satu pertanyaan lanjutan, termasuk pertanyaan lanjutan soal gaji. Jawab dari set HR-mu; jaga total waktunya sekitar delapan menit supaya tidak ada yang terpotong. Riwayat sesi menampilkan durasi tiap jawaban dibandingkan targetnya."
       }
      },
      "tool": {
@@ -33437,7 +33437,7 @@ window.MT_LMS['the-rope'] = {
       },
       "body": {
        "en": "After Round 5, read the twelve answer lengths in the session history against the targets from Lesson 5.1. Anything over its target by half is the answer to cut; anything under ten seconds that is not an eligibility question probably lost its evidence. Note whether the salary probe was answered with a question, and whether the difficult case kept Account short.",
-       "id": "Setelah Putaran 5, baca durasi kedua belas jawaban di riwayat sesi dan bandingkan dengan target dari Pelajaran 5.1. Jawaban yang melewati targetnya sampai separuh lebih adalah yang perlu dipangkas; jawaban di bawah sepuluh detik yang bukan pertanyaan kelayakan kemungkinan kehilangan buktinya. Catat apakah galian soal gaji dijawab dengan pertanyaan, dan apakah kasus sulitnya menjaga bagian Jelaskan tetap pendek."
+       "id": "Setelah Putaran 5, baca durasi kedua belas jawaban di riwayat sesi dan bandingkan dengan target dari Pelajaran 5.1. Jawaban yang melewati targetnya sampai separuh lebih adalah yang perlu dipangkas; jawaban di bawah sepuluh detik yang bukan pertanyaan kelayakan kemungkinan kehilangan buktinya. Catat apakah pertanyaan lanjutan soal gaji dijawab dengan pertanyaan, dan apakah kasus sulitnya menjaga bagian Jelaskan tetap pendek."
       },
       "cta": {
        "en": "Open session history →",
@@ -33497,7 +33497,7 @@ window.MT_LMS['the-rope'] = {
    "heroPos": "56% 22%",
    "round": {
     "en": "Round 5 · Full HR interview, twelve questions with the HR persona at phone-screen pace, including the learner’s difficult case and a salary probe; the debrief is each answer’s length against its target.",
-    "id": "Putaran 5 · Wawancara HR lengkap: dua belas pertanyaan bersama persona HR dengan tempo seleksi telepon, termasuk kasus sulitmu sendiri dan galian soal gaji. Saat evaluasi, yang dilihat adalah durasi tiap jawaban dibandingkan targetnya."
+    "id": "Putaran 5 · Wawancara HR lengkap: dua belas pertanyaan bersama persona HR dengan tempo seleksi telepon, termasuk kasus sulitmu sendiri dan pertanyaan lanjutan soal gaji. Saat evaluasi, yang dilihat adalah durasi tiap jawaban dibandingkan targetnya."
    }
   },
   {
@@ -33509,7 +33509,7 @@ window.MT_LMS['the-rope'] = {
    },
    "overview": {
     "en": "The user interview, with your future manager, is usually the decisive round, and it is where probing goes deepest: competency stories followed up three levels down, technical questions in your field, “I don’t know” moments, take-home tasks and live case questions. This module absorbs The Pack’s case-interview material and gives you a technical deep-dive five, the “I don’t know” protocol, and a case protocol for estimation, numbers and business cases.",
-    "id": "Wawancara user bersama calon atasanmu biasanya menjadi babak penentu, dan di sinilah galiannya paling dalam: cerita kompetensi yang digali sampai tiga tingkat, pertanyaan teknis di bidangmu, saat-saat kamu harus bilang “saya tidak tahu”, tugas take-home, dan pertanyaan kasus yang dikerjakan langsung. Modul ini memuat materi wawancara kasus yang dipindahkan dari The Pack, dan memberimu lima topik pendalaman teknis, protokol “saya tidak tahu”, serta protokol kasus untuk estimasi, angka, dan kasus bisnis."
+    "id": "Wawancara user bersama calon atasanmu biasanya menjadi babak penentu, dan di sinilah pertanyaan lanjutannya paling dalam: cerita kompetensi yang digali sampai tiga tingkat, pertanyaan teknis di bidangmu, saat-saat kamu harus bilang “saya tidak tahu”, tugas take-home, dan pertanyaan kasus yang dikerjakan langsung. Modul ini memuat materi wawancara kasus yang dipindahkan dari The Pack, dan memberimu lima topik pendalaman teknis, protokol “saya tidak tahu”, serta protokol kasus untuk estimasi, angka, dan kasus bisnis."
    },
    "outcome": {
     "en": "By the end of this module you can handle the decisive user round: competency questions probed in depth, technical questions in your field (including “I don’t know” moments), take-home tasks, and live case questions using a structured protocol.",
@@ -33534,7 +33534,7 @@ window.MT_LMS['the-rope'] = {
      },
      "overview": {
       "en": "The user interview is the decisive round in most processes (Lesson 1.4), and it is run by the person who will manage you. They care less about polish and more about evidence that you can do the actual tasks, learn the work, and not damage the team. This lesson explains who the user is and what they fear, what changes compared with the HR round (deeper probing, technical vocabulary, day-one questions, questions about specific CV lines), the four user-specific question families with local seed questions, and the questions to ask the user that preview Module 8. It also keeps the current Rope’s peer-round material: the “Tuesday question”, help as a signal, and interviewing the team back.",
-      "id": "Di kebanyakan proses seleksi, wawancara user adalah babak yang menentukan (Pelajaran 1.4), dan yang memimpinnya adalah orang yang kelak akan menjadi atasanmu. Ia tidak terlalu peduli pada penampilan yang mulus. Yang ia cari adalah bukti bahwa kamu bisa mengerjakan tugas-tugas yang sebenarnya, bisa mempelajari pekerjaannya, dan tidak akan merusak timnya. Pelajaran ini menjelaskan siapa user itu dan apa yang ia takutkan, apa yang berubah dibandingkan babak HR (galian yang lebih dalam, istilah teknis, pertanyaan soal hari pertama, pertanyaan tentang baris tertentu di CV-mu), empat kelompok pertanyaan khas user beserta contoh pertanyaan lokalnya, dan pertanyaan yang bisa kamu ajukan kepada user sebagai pemanasan untuk Modul 8. Materi dari The Rope versi sebelumnya soal babak dengan calon rekan kerja juga tetap dipakai: “pertanyaan hari Selasa”, meminta bantuan sebagai sinyal, dan balik mewawancarai timnya."
+      "id": "Di kebanyakan proses seleksi, wawancara user adalah babak yang menentukan (Pelajaran 1.4), dan yang memimpinnya adalah orang yang kelak akan menjadi atasanmu. Ia tidak terlalu peduli pada penampilan yang mulus. Yang ia cari adalah bukti bahwa kamu bisa mengerjakan tugas-tugas yang sebenarnya, bisa mempelajari pekerjaannya, dan tidak akan merusak timnya. Pelajaran ini menjelaskan siapa user itu dan apa yang ia takutkan, apa yang berubah dibandingkan babak HR (pertanyaan lanjutan yang lebih dalam, istilah teknis, pertanyaan soal hari pertama, pertanyaan tentang baris tertentu di CV-mu), empat kelompok pertanyaan khas user beserta contoh pertanyaan lokalnya, dan pertanyaan yang bisa kamu ajukan kepada user sebagai pemanasan untuk Modul 8. Materi dari The Rope versi sebelumnya soal babak dengan calon rekan kerja juga tetap dipakai: “pertanyaan hari Selasa”, meminta bantuan sebagai sinyal, dan balik mewawancarai timnya."
      },
      "objectives": [
       {
@@ -33604,7 +33604,7 @@ window.MT_LMS['the-rope'] = {
        "story": [
         {
          "en": "Every user question is one of three fears in work clothes",
-         "id": "Setiap pertanyaan user adalah salah satu dari tiga ketakutan dalam baju kerja"
+         "id": "Setiap pertanyaan user sebenarnya adalah salah satu dari tiga kekhawatiran, yang ditanyakan dengan istilah pekerjaan sehari-hari"
         },
         {
          "en": "The user interview goes deeper, in the work’s own vocabulary; this is the room for depth cards",
@@ -33670,7 +33670,7 @@ window.MT_LMS['the-rope'] = {
          "kind": "body",
          "t": {
           "en": "Every user question is one of three fears in work clothes",
-          "id": "Setiap pertanyaan user adalah salah satu dari tiga ketakutan dalam baju kerja"
+          "id": "Setiap pertanyaan user sebenarnya adalah salah satu dari tiga kekhawatiran, yang ditanyakan dengan istilah pekerjaan sehari-hari"
          },
          "layout": "pillars",
          "items": [
@@ -33722,8 +33722,7 @@ window.MT_LMS['the-rope'] = {
           "id": "Setiap pertanyaan user adalah salah satu ketakutan ini dalam baju kerja."
          },
          "em": {
-          "en": "three fears in work clothes",
-          "id": "tiga ketakutan dalam baju kerja"
+          "en": "three fears in work clothes"
          }
         },
         {
@@ -33737,14 +33736,14 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "layers",
            "en": "Three to four follow-ups is normal",
-           "id": "Tiga sampai empat galian itu biasa",
+           "id": "Tiga sampai empat pertanyaan lanjutan itu biasa",
            "l": {
             "en": "Follow-ups",
-            "id": "Galian lanjutan"
+            "id": "Pertanyaan lanjutan lanjutan"
            },
            "d": {
             "en": "Three to four on one story is normal; the third decides.",
-            "id": "Tiga sampai empat galian untuk satu cerita itu biasa; galian ketiga yang menentukan."
+            "id": "Tiga sampai empat pertanyaan lanjutan untuk satu cerita itu biasa; pertanyaan lanjutan ketiga yang menentukan."
            },
            "img": "../../assets/lms/spots/rope/pyramid.svg"
           },
@@ -34006,7 +34005,7 @@ window.MT_LMS['the-rope'] = {
           {
            "l": {
             "en": "Going vague at the third probe",
-            "id": "Menjadi samar di galian ketiga"
+            "id": "Menjadi samar di pertanyaan lanjutan ketiga"
            },
            "en": "The depth card; “approx.” where honest; never “kurang lebih begitu”.",
            "id": "Kartu Kedalaman; “kira-kira” kalau memang jujurnya begitu; jangan pernah “kurang lebih begitu”."
@@ -34054,7 +34053,7 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "users",
            "en": "The user set, with probes",
-           "id": "Set user, lengkap dengan galian"
+           "id": "Set user, lengkap dengan pertanyaan lanjutan"
           },
           {
            "icon": "coin",
@@ -34106,7 +34105,7 @@ window.MT_LMS['the-rope'] = {
         "points": [
          {
           "en": "Three to four follow-ups is normal · the work’s own vocabulary · “what would you do on day one” · questions about a specific CV line.",
-          "id": "Tiga sampai empat galian itu biasa · istilah dari pekerjaan itu sendiri · “apa yang kamu lakukan di hari pertama” · pertanyaan soal baris tertentu di CV."
+          "id": "Tiga sampai empat pertanyaan lanjutan itu biasa · istilah dari pekerjaan itu sendiri · “apa yang kamu lakukan di hari pertama” · pertanyaan soal baris tertentu di CV."
          },
          {
           "en": "Depth cards (2.3) and the deep version (2.4) are for this room.",
@@ -34234,7 +34233,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Four things change when the interviewer is the manager, and a candidate who stays in HR mode fails all four. <b>Probing goes deeper:</b> three or four follow-ups on one story is normal, not hostile. The manager is descending to the level at which the work actually happens, and the depth card from Lesson 2.3 is what keeps you specific at the third probe. <b>The vocabulary is the work’s own:</b> “rekonsiliasi harian”, “selisih terminal”, “batas waktu serah terima”, “drop-off per tahap onboarding”, the words from the responsibilities layer of the posting (Lesson 3.1), used correctly and without decoration. A manager hears a candidate who uses them as someone who has been near the work. <b>Practical day-one questions appear:</b> “what would you do first if a customer complained that their balance was cut?”, hypothetical but scored on whether you would do the sensible thing and in the sensible order (section 3). <b>Questions target specific CV lines:</b> “you wrote ‘built the reconciliation checklist’, walk me through it, column by column”; the manager has read the CV as a list of claims to test, and the answer is the deep version from Lesson 2.4 with its tools, dates and numbers. The right length also changes: HR wanted forty-five seconds; the user wants ninety, followed by whatever the probes need. And the register shifts with the person. A Kepala Cabang who says “Mbak Nadia” and asks about the till is still formal; a startup head of operations who uses first names and says “walk me through” is relaxed formal, but it does not become casual in either.",
-        "id": "Ada empat hal yang berubah saat pewawancaranya adalah calon atasan, dan kandidat yang tetap dalam mode HR akan gagal di keempatnya. <b>Galiannya lebih dalam:</b> tiga atau empat pertanyaan lanjutan untuk satu cerita itu biasa, bukan tanda permusuhan. Atasan sedang turun ke tingkat tempat pekerjaan itu benar-benar terjadi, dan Kartu Kedalaman dari Pelajaran 2.3 yang menjagamu tetap spesifik di galian ketiga. <b>Istilahnya milik pekerjaan itu sendiri:</b> “rekonsiliasi harian”, “selisih terminal”, “batas waktu serah terima”, “drop-off per tahap onboarding”, yaitu kata-kata dari lapisan tanggung jawab di lowongan (Pelajaran 3.1), dipakai dengan benar dan tanpa hiasan. Atasan mendengar kandidat yang memakainya sebagai orang yang pernah dekat dengan pekerjaan itu. <b>Muncul pertanyaan praktis soal hari pertama:</b> “apa yang pertama kamu lakukan kalau ada nasabah komplain saldonya terpotong?”, yang sifatnya hipotetis tetapi dinilai dari apakah kamu akan melakukan hal yang masuk akal dengan urutan yang masuk akal (bagian 3). <b>Pertanyaannya menyasar baris tertentu di CV:</b> “kamu menulis ‘menyusun daftar periksa rekonsiliasi’, coba jelaskan, kolom demi kolom”. Atasan membaca CV sebagai daftar klaim yang perlu diuji, dan jawabannya adalah versi panjang dari Pelajaran 2.4 lengkap dengan alat, tanggal, dan angkanya. Panjang jawaban yang tepat juga berubah: HR butuh empat puluh lima detik; user butuh sembilan puluh, lalu sepanjang apa pun yang dibutuhkan galiannya. Gaya bahasanya juga mengikuti orangnya. Kepala Cabang yang memanggil “Mbak Nadia” dan bertanya soal laci kas tetap formal; kepala operasional startup yang memakai nama depan dan bilang “walk me through” lebih santai tapi tetap sopan, dan di kedua ruangan itu tidak berubah menjadi obrolan santai."
+        "id": "Ada empat hal yang berubah saat pewawancaranya adalah calon atasan, dan kandidat yang tetap dalam mode HR akan gagal di keempatnya. <b>Pertanyaan lanjutannya lebih dalam:</b> tiga atau empat pertanyaan lanjutan untuk satu cerita itu biasa, bukan tanda permusuhan. Atasan sedang turun ke tingkat tempat pekerjaan itu benar-benar terjadi, dan Kartu Kedalaman dari Pelajaran 2.3 yang menjagamu tetap spesifik di pertanyaan lanjutan ketiga. <b>Istilahnya milik pekerjaan itu sendiri:</b> “rekonsiliasi harian”, “selisih terminal”, “batas waktu serah terima”, “drop-off per tahap onboarding”, yaitu kata-kata dari lapisan tanggung jawab di lowongan (Pelajaran 3.1), dipakai dengan benar dan tanpa hiasan. Atasan mendengar kandidat yang memakainya sebagai orang yang pernah dekat dengan pekerjaan itu. <b>Muncul pertanyaan praktis soal hari pertama:</b> “apa yang pertama kamu lakukan kalau ada nasabah komplain saldonya terpotong?”, yang sifatnya hipotetis tetapi dinilai dari apakah kamu akan melakukan hal yang masuk akal dengan urutan yang masuk akal (bagian 3). <b>Pertanyaannya menyasar baris tertentu di CV:</b> “kamu menulis ‘menyusun daftar periksa rekonsiliasi’, coba jelaskan, kolom demi kolom”. Atasan membaca CV sebagai daftar klaim yang perlu diuji, dan jawabannya adalah versi panjang dari Pelajaran 2.4 lengkap dengan alat, tanggal, dan angkanya. Panjang jawaban yang tepat juga berubah: HR butuh empat puluh lima detik; user butuh sembilan puluh, lalu sepanjang apa pun yang dibutuhkan pertanyaan lanjutannya. Gaya bahasanya juga mengikuti orangnya. Kepala Cabang yang memanggil “Mbak Nadia” dan bertanya soal laci kas tetap formal; kepala operasional startup yang memakai nama depan dan bilang “walk me through” lebih santai tapi tetap sopan, dan di kedua ruangan itu tidak berubah menjadi obrolan santai."
        },
        "table": {
         "cols": [
@@ -34255,7 +34254,7 @@ window.MT_LMS['the-rope'] = {
          [
           {
            "en": "<b>Follow-ups per story</b>",
-           "id": "<b>Galian per cerita</b>"
+           "id": "<b>Pertanyaan lanjutan per cerita</b>"
           },
           {
            "en": "0–1",
@@ -34305,7 +34304,7 @@ window.MT_LMS['the-rope'] = {
           },
           {
            "en": "90 s, then the probes",
-           "id": "90 dtk, lalu galiannya"
+           "id": "90 dtk, lalu pertanyaan lanjutannya"
           }
          ],
          [
@@ -34495,7 +34494,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "Deep versions, 90 s + three probes",
-          "id": "Versi panjang, 90 dtk + tiga galian"
+          "id": "Versi panjang, 90 dtk + tiga pertanyaan lanjutan"
          },
          {
           "en": "The work’s own words",
@@ -34580,15 +34579,15 @@ window.MT_LMS['the-rope'] = {
       {
        "h": {
         "en": "Drill 2 · The user set, with probes",
-        "id": "Latihan 2 · Set user, lengkap dengan galian"
+        "id": "Latihan 2 · Set user, lengkap dengan pertanyaan lanjutan"
        },
        "body": {
         "en": "Run the tryit below: five user-family questions with the Hiring Manager in direct style and three-level probes. Answer at ninety seconds in the work’s vocabulary, then hold specificity through the probes from your depth cards. Afterwards, note which probe produced a vague answer.",
-        "id": "Jalankan latihan di bawah: lima pertanyaan dari kelompok-kelompok user bersama Hiring Manager dengan gaya yang lugas dan galian tiga tingkat. Jawab selama sembilan puluh detik dengan istilah pekerjaan itu, lalu jaga jawabanmu tetap spesifik sepanjang galian dengan bantuan Kartu Kedalaman. Sesudahnya, catat galian mana yang menghasilkan jawaban samar."
+        "id": "Jalankan latihan di bawah: lima pertanyaan dari kelompok-kelompok user bersama Hiring Manager dengan gaya yang lugas dan pertanyaan lanjutan tiga tingkat. Jawab selama sembilan puluh detik dengan istilah pekerjaan itu, lalu jaga jawabanmu tetap spesifik sepanjang pertanyaan lanjutan dengan bantuan Kartu Kedalaman. Sesudahnya, catat pertanyaan lanjutan mana yang menghasilkan jawaban samar."
        },
        "debrief": {
         "en": "The third probe is where user rounds are won or lost. A vague third answer (“ya, kurang lebih begitu”) means the depth card for that story is missing a family, usually Detail or Reasoning (Lesson 2.3). If your day-one scenario answer was a list of adjectives (“saya akan tenang dan profesional”), rewrite it as ordered actions with reasons. If your learning answer had no number (a module, a week, a count), add one.",
-        "id": "Galian ketiga adalah tempat babak user dimenangkan atau hilang. Jawaban ketiga yang samar (“ya, kurang lebih begitu”) berarti Kartu Kedalaman untuk cerita itu kehilangan satu jenis galian, biasanya Detail atau Alasan (Pelajaran 2.3). Kalau jawaban skenario hari pertamamu berupa daftar kata sifat (“saya akan tenang dan profesional”), tulis ulang menjadi tindakan berurutan beserta alasannya. Kalau jawaban soal belajarmu tidak memuat angka (nomor modul, minggu ke berapa, jumlah), tambahkan."
+        "id": "Pertanyaan lanjutan ketiga adalah tempat babak user dimenangkan atau hilang. Jawaban ketiga yang samar (“ya, kurang lebih begitu”) berarti Kartu Kedalaman untuk cerita itu kehilangan satu jenis pertanyaan lanjutan, biasanya Detail atau Alasan (Pelajaran 2.3). Kalau jawaban skenario hari pertamamu berupa daftar kata sifat (“saya akan tenang dan profesional”), tulis ulang menjadi tindakan berurutan beserta alasannya. Kalau jawaban soal belajarmu tidak memuat angka (nomor modul, minggu ke berapa, jumlah), tambahkan."
        }
       },
       {
@@ -34631,7 +34630,7 @@ window.MT_LMS['the-rope'] = {
        {
         "h": {
          "en": "Going vague at the third probe",
-         "id": "Menjadi samar di galian ketiga"
+         "id": "Menjadi samar di pertanyaan lanjutan ketiga"
         },
         "fix": {
          "en": "The depth card; “approx.” where honest; never “kurang lebih begitu”.",
@@ -34719,7 +34718,7 @@ window.MT_LMS['the-rope'] = {
        "correct": 1,
        "why": {
         "en": "Three to four probes is the user round’s normal depth; a true story gets richer under them.",
-        "id": "Tiga sampai empat galian adalah kedalaman yang biasa di babak user; cerita yang benar justru makin kaya saat digali."
+        "id": "Tiga sampai empat pertanyaan lanjutan adalah kedalaman yang biasa di babak user; cerita yang benar justru makin kaya saat digali."
        }
       },
       {
@@ -34796,11 +34795,11 @@ window.MT_LMS['the-rope'] = {
       "returnTo": 2,
       "label": {
        "en": "User round set: four families, three-level probes",
-       "id": "Set babak user: empat kelompok, galian tiga tingkat"
+       "id": "Set babak user: empat kelompok, pertanyaan lanjutan tiga tingkat"
       },
       "desc": {
        "en": "Five questions with the Hiring Manager in direct style: a day-one scenario, a work-sample method, a learning question, a team question, and a mistake noticed, each followed by up to three probes. Answer at ninety seconds in the work’s vocabulary and hold specificity through the third probe.",
-       "id": "Lima pertanyaan bersama Hiring Manager dengan gaya yang lugas: skenario hari pertama, cara kerja dalam contoh kerja, pertanyaan soal belajar, pertanyaan soal tim, dan kesalahan yang kamu sadari, masing-masing disusul paling banyak tiga galian. Jawab selama sembilan puluh detik dengan istilah pekerjaan itu dan jaga tetap spesifik sampai galian ketiga."
+       "id": "Lima pertanyaan bersama Hiring Manager dengan gaya yang lugas: skenario hari pertama, cara kerja dalam contoh kerja, pertanyaan soal belajar, pertanyaan soal tim, dan kesalahan yang kamu sadari, masing-masing disusul paling banyak tiga pertanyaan lanjutan. Jawab selama sembilan puluh detik dengan istilah pekerjaan itu dan jaga tetap spesifik sampai pertanyaan lanjutan ketiga."
       }
      },
      "takeaways": [
@@ -34810,7 +34809,7 @@ window.MT_LMS['the-rope'] = {
       },
       {
        "en": "Deeper, more technical, more specific to the CV, and the third probe decides.",
-       "id": "Lebih dalam, lebih teknis, lebih spesifik pada isi CV, dan galian ketiga yang menentukan."
+       "id": "Lebih dalam, lebih teknis, lebih spesifik pada isi CV, dan pertanyaan lanjutan ketiga yang menentukan."
       },
       {
        "en": "Ask the user two questions and treat the hesitations as data.",
@@ -35605,7 +35604,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "The way to explain a technical concept in an interview is the way you would explain it to a new colleague who needs to use it tomorrow: four moves, in order. <b>Definition</b>: one plain sentence, no textbook phrasing: “Akrual itu mencatat pendapatan atau biaya saat terjadinya, bukan saat uangnya pindah.” <b>Why it matters</b>: the consequence for the work: “Jadi laporan bulan ini bisa untung di kertas padahal kasnya belum masuk.” <b>An example you used</b>: from your own work, with a number if there is one: “Di HIMA, sponsor yang sudah tanda tangan tapi belum transfer saya catat sebagai piutang, bukan pendapatan, supaya saldo kas yang saya laporkan ke ketua tidak menyesatkan.” <b>A limitation</b>: where the concept stops being useful, or what it hides: “Kelemahannya, kalau piutangnya tidak pernah cair, laporan akrual tetap kelihatan sehat sampai kita hapus bukukan.” The fourth move is the one that separates understanding from recitation, and it is the one graduates most often omit; a candidate who can name a limitation has used the thing. Four sentences is the target; forty-five seconds; and then let the probe come. The deep-dive five each get this four-move treatment on the Kit card.",
-        "id": "Cara menjelaskan konsep teknis dalam wawancara sama dengan cara kamu menjelaskannya kepada rekan kerja baru yang harus memakainya besok: empat langkah, berurutan. <b>Definisi</b>: satu kalimat sederhana, tanpa bahasa buku teks: “Akrual itu mencatat pendapatan atau biaya saat terjadinya, bukan saat uangnya pindah.” <b>Kenapa penting</b>: akibatnya bagi pekerjaan: “Jadi laporan bulan ini bisa untung di kertas padahal kasnya belum masuk.” <b>Contoh yang pernah kamu pakai</b>: dari pekerjaanmu sendiri, dengan angka kalau ada: “Di HIMA, sponsor yang sudah tanda tangan tapi belum transfer saya catat sebagai piutang, bukan pendapatan, supaya saldo kas yang saya laporkan ke ketua tidak menyesatkan.” <b>Keterbatasannya</b>: di mana konsep itu berhenti berguna, atau apa yang disembunyikannya: “Kelemahannya, kalau piutangnya tidak pernah cair, laporan akrual tetap kelihatan sehat sampai kita hapus bukukan.” Langkah keempat inilah yang membedakan paham dari hafal, dan justru paling sering dilewatkan lulusan. Kandidat yang bisa menyebut keterbatasan sebuah konsep pasti pernah memakainya. Targetnya empat kalimat, empat puluh lima detik, lalu biarkan galiannya datang. Setiap topik di lima topik pendalamanmu mendapat perlakuan empat langkah ini di kartu Perangkat Wawancara."
+        "id": "Cara menjelaskan konsep teknis dalam wawancara sama dengan cara kamu menjelaskannya kepada rekan kerja baru yang harus memakainya besok: empat langkah, berurutan. <b>Definisi</b>: satu kalimat sederhana, tanpa bahasa buku teks: “Akrual itu mencatat pendapatan atau biaya saat terjadinya, bukan saat uangnya pindah.” <b>Kenapa penting</b>: akibatnya bagi pekerjaan: “Jadi laporan bulan ini bisa untung di kertas padahal kasnya belum masuk.” <b>Contoh yang pernah kamu pakai</b>: dari pekerjaanmu sendiri, dengan angka kalau ada: “Di HIMA, sponsor yang sudah tanda tangan tapi belum transfer saya catat sebagai piutang, bukan pendapatan, supaya saldo kas yang saya laporkan ke ketua tidak menyesatkan.” <b>Keterbatasannya</b>: di mana konsep itu berhenti berguna, atau apa yang disembunyikannya: “Kelemahannya, kalau piutangnya tidak pernah cair, laporan akrual tetap kelihatan sehat sampai kita hapus bukukan.” Langkah keempat inilah yang membedakan paham dari hafal, dan justru paling sering dilewatkan lulusan. Kandidat yang bisa menyebut keterbatasan sebuah konsep pasti pernah memakainya. Targetnya empat kalimat, empat puluh lima detik, lalu biarkan pertanyaan lanjutannya datang. Setiap topik di lima topik pendalamanmu mendapat perlakuan empat langkah ini di kartu Perangkat Wawancara."
        },
        "bullets": [
         {
@@ -35760,7 +35759,7 @@ window.MT_LMS['the-rope'] = {
       },
       "title": {
        "en": "Four moves, forty-five seconds, then the probe",
-       "id": "Empat langkah, empat puluh lima detik, lalu galiannya"
+       "id": "Empat langkah, empat puluh lima detik, lalu pertanyaan lanjutannya"
       },
       "items": [
        {
@@ -35884,7 +35883,7 @@ window.MT_LMS['the-rope'] = {
        },
        "debrief": {
         "en": "The thesis summary fails if it uses the thesis’s own vocabulary (“variabel independen”, “uji regresi”); a customer would not follow it. It fails silently if the limitation is missing: the probe will find it, and finding it is worse than saying it. At the edge, score yourself on three things: did you say what you knew first; did you reason toward the answer; did you name a specific check. If you said “saya tidak tahu” and stopped, you froze; if you answered fluently something you did not know, you bluffed, and the debrief is specified to flag both.",
-        "id": "Ringkasan skripsi gagal kalau memakai istilah skripsi itu sendiri (“variabel independen”, “uji regresi”); pelanggan tidak akan bisa mengikutinya. Ringkasan itu gagal diam-diam kalau keterbatasannya tidak disebut: galiannya akan menemukannya, dan ditemukan jauh lebih buruk daripada mengakuinya sendiri. Di batas pengetahuan, nilai dirimu dari tiga hal: apakah kamu menyebutkan yang kamu tahu lebih dulu; apakah kamu bernalar menuju jawabannya; apakah kamu menyebut satu pengecekan yang spesifik. Kalau kamu bilang “saya tidak tahu” lalu berhenti, kamu membeku. Kalau kamu menjawab dengan lancar sesuatu yang sebenarnya tidak kamu tahu, kamu menggertak, dan evaluasinya dirancang untuk menandai keduanya."
+        "id": "Ringkasan skripsi gagal kalau memakai istilah skripsi itu sendiri (“variabel independen”, “uji regresi”); pelanggan tidak akan bisa mengikutinya. Ringkasan itu gagal diam-diam kalau keterbatasannya tidak disebut: pertanyaan lanjutannya akan menemukannya, dan ditemukan jauh lebih buruk daripada mengakuinya sendiri. Di batas pengetahuan, nilai dirimu dari tiga hal: apakah kamu menyebutkan yang kamu tahu lebih dulu; apakah kamu bernalar menuju jawabannya; apakah kamu menyebut satu pengecekan yang spesifik. Kalau kamu bilang “saya tidak tahu” lalu berhenti, kamu membeku. Kalau kamu menjawab dengan lancar sesuatu yang sebenarnya tidak kamu tahu, kamu menggertak, dan evaluasinya dirancang untuk menandai keduanya."
        }
       },
       {
@@ -36105,7 +36104,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Four questions with the Hiring Manager: your thesis as if to a customer, why a profitable company can run out of cash, a time you had to say “I don’t know”, and how you verify your own work, each with probes. At the edge, run the protocol; the debrief flags bluffing and freezing.",
-       "id": "Empat pertanyaan bersama Hiring Manager: skripsimu seolah dijelaskan kepada pelanggan, kenapa perusahaan yang untung bisa kehabisan kas, saat kamu harus bilang “saya tidak tahu”, dan cara kamu memeriksa pekerjaanmu sendiri, masing-masing dengan galian. Di batas pengetahuan, jalankan protokolnya; evaluasi menandai gertakan dan sikap membeku."
+       "id": "Empat pertanyaan bersama Hiring Manager: skripsimu seolah dijelaskan kepada pelanggan, kenapa perusahaan yang untung bisa kehabisan kas, saat kamu harus bilang “saya tidak tahu”, dan cara kamu memeriksa pekerjaanmu sendiri, masing-masing dengan pertanyaan lanjutan. Di batas pengetahuan, jalankan protokolnya; evaluasi menandai gertakan dan sikap membeku."
       }
      },
      "takeaways": [
@@ -36237,7 +36236,7 @@ window.MT_LMS['the-rope'] = {
       },
       {
        "en": "Build a custom three- or four-branch structure from the case’s own words instead of forcing a named framework.",
-       "id": "Menyusun struktur tiga atau empat cabang dari kata-kata kasus itu sendiri, alih-alih memaksakan kerangka yang sudah punya nama."
+       "id": "Menyusun struktur tiga atau empat cabang dari kata-kata kasus itu sendiri, bukan memaksakan kerangka yang sudah punya nama."
       },
       {
        "en": "Signpost, summarise at transitions, buy thinking time, and update gracefully when pushed back.",
@@ -36273,7 +36272,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "Scaffolds come from the case’s own words; a 4Ps on a cost problem fails",
-         "id": "Rangkanya berasal dari kata-kata kasus itu sendiri; 4P untuk masalah biaya pasti gagal"
+         "id": "Kerangka analisis disusun dari kata-kata di kasus itu sendiri; kerangka 4P untuk masalah biaya pasti gagal"
         },
         {
          "en": "Indonesian realities belong in the structure as branches, not afterthoughts",
@@ -36468,7 +36467,7 @@ window.MT_LMS['the-rope'] = {
          "kind": "body",
          "t": {
           "en": "Scaffolds come from the case’s own words; a 4Ps on a cost problem fails",
-          "id": "Rangkanya berasal dari kata-kata kasus itu sendiri; 4P untuk masalah biaya pasti gagal"
+          "id": "Kerangka analisis disusun dari kata-kata di kasus itu sendiri; kerangka 4P untuk masalah biaya pasti gagal"
          },
          "img": "../../assets/lms/spots/rope/scene-coin-bars-compass.svg",
          "layout": "list",
@@ -36844,7 +36843,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Case questions appear in more places than consulting: KilatPay’s take-home, Arunika’s assessment-centre case, a bank user asking “a branch’s new-account openings dropped 30% in three months; how would you investigate?” Four things are scored, and none of them is the answer. <b>Structure:</b> do you impose usable order on ambiguity: a clear tree, a sequence, explicit priorities? <b>Numeracy:</b> clean arithmetic at conversation speed, orders of magnitude held correctly, percentages that mean something. <b>Business sense:</b> when data arrives, do you notice what matters, connect it to the question, and adjust? <b>Communication:</b> answer-first delivery, visible signposting, composure when corrected. Interviewers mark all four continuously, which means every minute offers recovery: a stumbled calculation followed by a caught error and a clean correction often scores higher than an unremarkable clean run. The junior bar, honestly stated: open with a structured approach within a minute; do percentage and multiplication arithmetic without drama; state assumptions out loud before using them; read an exhibit and extract its one message; close with a recommendation that follows from what was discussed, plus its main risk. Nobody expects industry expertise from a fresh graduate. What fails candidates is memorised frameworks recited regardless of fit, silent long pauses instead of narrated thinking, and defending errors instead of correcting them.",
-        "id": "Pertanyaan kasus muncul di lebih banyak tempat daripada sekadar konsultan: tugas take-home KilatPay, kasus assessment center Arunika, atau user di bank yang bertanya “pembukaan rekening baru di satu cabang turun 30% dalam tiga bulan; bagaimana kamu menyelidikinya?”. Ada empat hal yang dinilai, dan tidak satu pun berupa jawabannya. <b>Struktur:</b> apakah kamu bisa memberi tatanan yang bisa dipakai pada situasi yang kabur: pohon yang jelas, urutan, prioritas yang terang? <b>Kemampuan berhitung:</b> hitungan yang rapi dengan kecepatan orang mengobrol, besaran angka yang dipegang dengan benar, dan persentase yang ada artinya. <b>Naluri bisnis:</b> saat data datang, apakah kamu menyadari mana yang penting, mengaitkannya dengan pertanyaan, dan menyesuaikan diri? <b>Komunikasi:</b> penyampaian yang mendahulukan jawaban, penanda arah yang terlihat, dan ketenangan saat dikoreksi. Pewawancara menilai keempatnya sepanjang waktu, sehingga setiap menit memberi kesempatan untuk bangkit lagi: hitungan yang sempat keliru, lalu kesalahannya ketahuan dan diperbaiki dengan rapi, sering bernilai lebih tinggi daripada pengerjaan mulus yang biasa-biasa saja. Standar untuk kandidat junior, disampaikan apa adanya: buka dengan pendekatan yang terstruktur dalam waktu semenit; hitung persentase dan perkalian tanpa drama; ucapkan asumsi sebelum memakainya; baca sebuah peraga dan ambil satu pesannya; tutup dengan rekomendasi yang mengikuti pembahasan, ditambah risiko utamanya. Tidak ada yang mengharapkan keahlian industri dari lulusan baru. Yang menggugurkan kandidat adalah kerangka hafalan yang dibacakan tanpa peduli cocok atau tidak, diam panjang alih-alih menceritakan jalan pikiran, dan membela kesalahan alih-alih memperbaikinya."
+        "id": "Pertanyaan kasus muncul di lebih banyak tempat daripada sekadar konsultan: tugas take-home KilatPay, kasus assessment center Arunika, atau user di bank yang bertanya “pembukaan rekening baru di satu cabang turun 30% dalam tiga bulan; bagaimana kamu menyelidikinya?”. Ada empat hal yang dinilai, dan tidak satu pun berupa jawabannya. <b>Struktur:</b> apakah kamu bisa memberi tatanan yang bisa dipakai pada situasi yang kabur: pohon yang jelas, urutan, prioritas yang terang? <b>Kemampuan berhitung:</b> hitungan yang rapi dengan kecepatan orang mengobrol, besaran angka yang dipegang dengan benar, dan persentase yang ada artinya. <b>Naluri bisnis:</b> saat data datang, apakah kamu menyadari mana yang penting, mengaitkannya dengan pertanyaan, dan menyesuaikan diri? <b>Komunikasi:</b> penyampaian yang mendahulukan jawaban, penanda arah yang terlihat, dan ketenangan saat dikoreksi. Pewawancara menilai keempatnya sepanjang waktu, sehingga setiap menit memberi kesempatan untuk bangkit lagi: hitungan yang sempat keliru, lalu kesalahannya ketahuan dan diperbaiki dengan rapi, sering bernilai lebih tinggi daripada pengerjaan mulus yang biasa-biasa saja. Standar untuk kandidat junior, disampaikan apa adanya: buka dengan pendekatan yang terstruktur dalam waktu semenit; hitung persentase dan perkalian tanpa drama; ucapkan asumsi sebelum memakainya; baca sebuah peraga dan ambil satu pesannya; tutup dengan rekomendasi yang mengikuti pembahasan, ditambah risiko utamanya. Tidak ada yang mengharapkan keahlian industri dari lulusan baru. Yang menggugurkan kandidat adalah kerangka hafalan yang dibacakan tanpa peduli cocok atau tidak, diam panjang, bukan menceritakan jalan pikiran, dan membela kesalahan, bukan memperbaikinya."
        },
        "table": {
         "cols": [
@@ -37636,7 +37635,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Two case questions with the Hiring Manager (a branch’s new-account openings down 30% in three months, and a key metric down 20% this month), with probes that play the interviewer’s pushback. Run the five steps aloud and close in four sentences. The simulator’s full case mode with data reveals is specified and not yet built; narrate your data requests and reason from what a branch would plausibly have.",
-       "id": "Dua pertanyaan kasus bersama Hiring Manager (pembukaan rekening baru di satu cabang turun 30% dalam tiga bulan, dan satu metrik utama turun 20% bulan ini), dengan galian yang memerankan bantahan pewawancara. Jalankan lima langkahnya dengan suara keras dan tutup dengan empat kalimat. Mode kasus lengkap di simulator, yang membuka data saat diminta, sudah dirancang tetapi belum dibuat; ucapkan permintaan datamu dan bernalarlah dari data yang masuk akal dimiliki sebuah cabang."
+       "id": "Dua pertanyaan kasus bersama Hiring Manager (pembukaan rekening baru di satu cabang turun 30% dalam tiga bulan, dan satu metrik utama turun 20% bulan ini), dengan pertanyaan lanjutan yang memerankan bantahan pewawancara. Jalankan lima langkahnya dengan suara keras dan tutup dengan empat kalimat. Mode kasus lengkap di simulator, yang membuka data saat diminta, sudah dirancang tetapi belum dibuat; ucapkan permintaan datamu dan bernalarlah dari data yang masuk akal dimiliki sebuah cabang."
       }
      },
      "takeaways": [
@@ -38759,7 +38758,7 @@ window.MT_LMS['the-rope'] = {
        },
        "why": {
         "en": "The guess names two numbers a factor of two apart with no chain, nothing to audit, nothing to correct. The estimate chooses bottom-up, flags every assumption as an assumption, works with round numbers on paper, cross-checks top-down against a population anchor (marked as needing a check), converts the result to a per-person figure to test plausibility, gives a range rather than a false point, and names the weakest assumption. The number may be wrong by a factor of two; the method is exactly right, and the method is what is scored. The figures are illustrative.",
-        "id": "Tebakan itu menyebut dua angka yang berbeda dua kali lipat tanpa rantai hitungan, sehingga tidak ada yang bisa diperiksa dan tidak ada yang bisa dikoreksi. Estimasinya memilih cara dari bawah ke atas, menyebut setiap asumsi sebagai asumsi, memakai angka bulat di kertas, membandingkannya dengan cara dari atas berdasarkan angka acuan penduduk (ditandai perlu dicek), mengubah hasilnya menjadi angka per orang untuk menguji kewajarannya, memberikan rentang alih-alih satu titik yang palsu, dan menyebut asumsi yang paling lemah. Angkanya mungkin meleset dua kali lipat, tetapi caranya tepat, dan caralah yang dinilai. Angka-angkanya hanya ilustrasi."
+        "id": "Tebakan itu menyebut dua angka yang berbeda dua kali lipat tanpa rantai hitungan, sehingga tidak ada yang bisa diperiksa dan tidak ada yang bisa dikoreksi. Estimasinya memilih cara dari bawah ke atas, menyebut setiap asumsi sebagai asumsi, memakai angka bulat di kertas, membandingkannya dengan cara dari atas berdasarkan angka acuan penduduk (ditandai perlu dicek), mengubah hasilnya menjadi angka per orang untuk menguji kewajarannya, memberikan rentang, bukan satu titik yang palsu, dan menyebut asumsi yang paling lemah. Angkanya mungkin meleset dua kali lipat, tetapi caranya tepat, dan caralah yang dinilai. Angka-angkanya hanya ilustrasi."
        }
       }
      ],
@@ -39036,7 +39035,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three numeric questions with the Hiring Manager (motorbike taxis in a city of two million, coffee in this city, and why a profitable company runs out of cash), each with probes on your assumptions. Flag every assumption, write the running product, end with a per-person sanity check and your weakest assumption.",
-       "id": "Tiga pertanyaan angka bersama Hiring Manager (ojek di kota berpenduduk dua juta, kopi di kota ini, dan kenapa perusahaan yang untung bisa kehabisan kas), masing-masing dengan galian soal asumsimu. Sebutkan setiap asumsi, tulis hasil perkalian berjalannya, lalu akhiri dengan uji kewajaran per orang dan asumsimu yang paling lemah."
+       "id": "Tiga pertanyaan angka bersama Hiring Manager (ojek di kota berpenduduk dua juta, kopi di kota ini, dan kenapa perusahaan yang untung bisa kehabisan kas), masing-masing dengan pertanyaan lanjutan soal asumsimu. Sebutkan setiap asumsi, tulis hasil perkalian berjalannya, lalu akhiri dengan uji kewajaran per orang dan asumsimu yang paling lemah."
       }
      },
      "takeaways": [
@@ -40023,7 +40022,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "The ten minutes are the price of admission; the twenty minutes after are the interview. Questions come in four families, and each has a right shape. <b>“Kenapa kamu asumsikan…?”</b> is a probe on judgement: name the assumption, the alternative you considered, why you chose, and what would change if it were wrong. Never “karena datanya tidak ada”. <b>“Kenapa bukan …?”</b> is the rejected alternative: say you considered it, give the one reason it lost, and concede the case where it would win. <b>“Kalau kami lakukan ini, apa yang berubah?”</b> is implementation: the first week, the first metric to watch, the person who would own it. And <b>“Berapa lama ini?”</b> is the time-box: the honest hours, and the assumptions page has them. Sometimes a question reveals a real error (a wrong denominator, a double-counted segment). Take it in one sentence (“Betul. Saya pakai total pendaftar, seharusnya yang sampai tahap unggah”), give the corrected direction if you can (“berarti angkanya lebih tinggi, bukan lebih rendah, jadi rekomendasinya tetap”), and move on. Interviewers report that the candidates they remember are not the ones with the cleanest deck but the ones who took a correction without collapsing and without arguing; Lesson 6.1 called it the “corrected” test, and this is where it is run. Close with one question of your own about what they would have done with the same data; it is the most useful thing you can learn in the room.",
-        "id": "Sepuluh menit presentasi hanyalah tiket masuk; dua puluh menit sesudahnya itulah wawancaranya. Pertanyaannya terbagi dalam empat kelompok, dan masing-masing punya bentuk jawaban yang tepat. <b>“Kenapa kamu asumsikan…?”</b> adalah galian soal pertimbangan: sebutkan asumsinya, alternatif yang kamu pertimbangkan, kenapa kamu memilihnya, dan apa yang berubah kalau asumsi itu keliru. Jangan pernah menjawab “karena datanya tidak ada”. <b>“Kenapa bukan …?”</b> soal alternatif yang kamu tolak: katakan kamu sudah mempertimbangkannya, berikan satu alasan kenapa alternatif itu kalah, dan akui situasi ketika alternatif itu justru menang. <b>“Kalau kami lakukan ini, apa yang berubah?”</b> soal pelaksanaan: minggu pertama, metrik pertama yang perlu diawasi, dan siapa yang akan memegangnya. Lalu <b>“Berapa lama ini?”</b> soal batas waktu: jumlah jam yang jujur, dan halaman asumsi memuatnya. Kadang sebuah pertanyaan membongkar kesalahan sungguhan (penyebut yang salah, segmen yang terhitung dua kali). Terima dalam satu kalimat (“Betul. Saya pakai total pendaftar, seharusnya yang sampai tahap unggah”), sebutkan arah koreksinya kalau bisa (“berarti angkanya lebih tinggi, bukan lebih rendah, jadi rekomendasinya tetap”), lalu lanjutkan. Para pewawancara bercerita bahwa kandidat yang mereka ingat bukanlah yang deknya paling rapi, melainkan yang menerima koreksi tanpa runtuh dan tanpa membantah; Pelajaran 6.1 menyebutnya ujian “dikoreksi”, dan di sinilah ujian itu dijalankan. Tutup dengan satu pertanyaanmu sendiri tentang apa yang akan mereka lakukan dengan data yang sama; itulah hal paling berguna yang bisa kamu pelajari di ruangan itu."
+        "id": "Sepuluh menit presentasi hanyalah tiket masuk; dua puluh menit sesudahnya itulah wawancaranya. Pertanyaannya terbagi dalam empat kelompok, dan masing-masing punya bentuk jawaban yang tepat. <b>“Kenapa kamu asumsikan…?”</b> adalah pertanyaan lanjutan soal pertimbangan: sebutkan asumsinya, alternatif yang kamu pertimbangkan, kenapa kamu memilihnya, dan apa yang berubah kalau asumsi itu keliru. Jangan pernah menjawab “karena datanya tidak ada”. <b>“Kenapa bukan …?”</b> soal alternatif yang kamu tolak: katakan kamu sudah mempertimbangkannya, berikan satu alasan kenapa alternatif itu kalah, dan akui situasi ketika alternatif itu justru menang. <b>“Kalau kami lakukan ini, apa yang berubah?”</b> soal pelaksanaan: minggu pertama, metrik pertama yang perlu diawasi, dan siapa yang akan memegangnya. Lalu <b>“Berapa lama ini?”</b> soal batas waktu: jumlah jam yang jujur, dan halaman asumsi memuatnya. Kadang sebuah pertanyaan membongkar kesalahan sungguhan (penyebut yang salah, segmen yang terhitung dua kali). Terima dalam satu kalimat (“Betul. Saya pakai total pendaftar, seharusnya yang sampai tahap unggah”), sebutkan arah koreksinya kalau bisa (“berarti angkanya lebih tinggi, bukan lebih rendah, jadi rekomendasinya tetap”), lalu lanjutkan. Para pewawancara bercerita bahwa kandidat yang mereka ingat bukanlah yang deknya paling rapi, melainkan yang menerima koreksi tanpa runtuh dan tanpa membantah; Pelajaran 6.1 menyebutnya ujian “dikoreksi”, dan di sinilah ujian itu dijalankan. Tutup dengan satu pertanyaanmu sendiri tentang apa yang akan mereka lakukan dengan data yang sama; itulah hal paling berguna yang bisa kamu pelajari di ruangan itu."
        }
       }
      ],
@@ -40180,7 +40179,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Run the tryit below with the Hiring Manager: explain your take-home as you would to someone outside the field, defend a trade-off you made under the time-box, and design the follow-up experiment you proposed as the mitigation. Two probes each. Answer with the assumption-alternative-why shape; disclose your tools if asked.",
-        "id": "Jalankan latihan di bawah bersama Hiring Manager: jelaskan take-home-mu seperti kepada orang di luar bidangnya, pertahankan satu pertimbangan yang kamu ambil karena batas waktu, dan rancang eksperimen lanjutan yang kamu usulkan sebagai cara mengatasi risikonya. Masing-masing dengan dua galian. Jawab dengan bentuk asumsi-alternatif-alasan; sebutkan alat yang kamu pakai kalau ditanya."
+        "id": "Jalankan latihan di bawah bersama Hiring Manager: jelaskan take-home-mu seperti kepada orang di luar bidangnya, pertahankan satu pertimbangan yang kamu ambil karena batas waktu, dan rancang eksperimen lanjutan yang kamu usulkan sebagai cara mengatasi risikonya. Masing-masing dengan dua pertanyaan lanjutan. Jawab dengan bentuk asumsi-alternatif-alasan; sebutkan alat yang kamu pakai kalau ditanya."
        },
        "debrief": {
         "en": "In the debrief, check three things: did the first answer start with what the work decides, not how it was done; did the trade-off answer name what you knowingly gave up and the flag you planted; did the experiment have a metric, a sample and a stopping rule. Anything you could not explain about your own deck is the line to rewrite before the real presentation.",
@@ -40410,7 +40409,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three questions with the Hiring Manager, two probes each: explain your take-home to someone outside the field, defend a trade-off you made under the time-box, and design the follow-up experiment you proposed. Answer with the assumption–alternative–why shape and disclose your tools if asked. The blueprint’s five-minute presentation mode is not yet built; use the three questions as the Q&A.",
-       "id": "Tiga pertanyaan bersama Hiring Manager, masing-masing dengan dua galian: jelaskan take-home-mu kepada orang di luar bidangnya, pertahankan satu pertimbangan yang kamu ambil karena batas waktu, dan rancang eksperimen lanjutan yang kamu usulkan. Jawab dengan bentuk asumsi–alternatif–alasan dan sebutkan alat yang kamu pakai kalau ditanya. Mode presentasi lima menit dari cetak biru kursus belum dibuat; pakai ketiga pertanyaan ini sebagai sesi tanya jawabnya."
+       "id": "Tiga pertanyaan bersama Hiring Manager, masing-masing dengan dua pertanyaan lanjutan: jelaskan take-home-mu kepada orang di luar bidangnya, pertahankan satu pertimbangan yang kamu ambil karena batas waktu, dan rancang eksperimen lanjutan yang kamu usulkan. Jawab dengan bentuk asumsi–alternatif–alasan dan sebutkan alat yang kamu pakai kalau ditanya. Mode presentasi lima menit dari cetak biru kursus belum dibuat; pakai ketiga pertanyaan ini sebagai sesi tanya jawabnya."
       }
      },
      "takeaways": [
@@ -40611,7 +40610,7 @@ window.MT_LMS['the-rope'] = {
          },
          "p": {
           "en": "Round 6 is the user interview: four competency questions with probes, two technical, one short case.",
-          "id": "Putaran 6 adalah wawancara user: empat pertanyaan kompetensi dengan galian, dua pertanyaan teknis, satu kasus singkat."
+          "id": "Putaran 6 adalah wawancara user: empat pertanyaan kompetensi dengan pertanyaan lanjutan, dua pertanyaan teknis, satu kasus singkat."
          }
         }
        ],
@@ -40675,7 +40674,7 @@ window.MT_LMS['the-rope'] = {
          ],
          "take": {
           "en": "Round 6 is the user interview: four competency questions with probes, two technical, one short case.",
-          "id": "Putaran 6 adalah wawancara user: empat pertanyaan kompetensi dengan galian, dua pertanyaan teknis, satu kasus singkat."
+          "id": "Putaran 6 adalah wawancara user: empat pertanyaan kompetensi dengan pertanyaan lanjutan, dua pertanyaan teknis, satu kasus singkat."
          },
          "em": {
           "en": "Round 6 is the user interview",
@@ -40794,7 +40793,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "Round 6 is the user interview: four competency questions with probes, two technical, one short case.",
-          "id": "Putaran 6 adalah wawancara user: empat pertanyaan kompetensi dengan galian, dua pertanyaan teknis, satu kasus singkat."
+          "id": "Putaran 6 adalah wawancara user: empat pertanyaan kompetensi dengan pertanyaan lanjutan, dua pertanyaan teknis, satu kasus singkat."
          }
         ]
        }
@@ -41759,7 +41758,7 @@ window.MT_LMS['the-rope'] = {
        },
        "doneBody": {
         "en": "Your answers are locked on this device. Compare with the model answer, then run Round 6, the user interview: four competency questions with three-level probes, two technical questions, and a short case, and check in the debrief whether every case answer began with the recommendation.",
-        "id": "Jawabanmu terkunci di perangkat ini. Bandingkan dengan jawaban model, lalu jalankan Putaran 6, yaitu wawancara user: empat pertanyaan kompetensi dengan galian tiga tingkat, dua pertanyaan teknis, dan satu kasus singkat. Saat evaluasi, cek apakah setiap jawaban kasus dimulai dengan rekomendasinya."
+        "id": "Jawabanmu terkunci di perangkat ini. Bandingkan dengan jawaban model, lalu jalankan Putaran 6, yaitu wawancara user: empat pertanyaan kompetensi dengan pertanyaan lanjutan tiga tingkat, dua pertanyaan teknis, dan satu kasus singkat. Saat evaluasi, cek apakah setiap jawaban kasus dimulai dengan rekomendasinya."
        }
       }
      },
@@ -41975,7 +41974,7 @@ window.MT_LMS['the-rope'] = {
       "returnTo": 5,
       "label": {
        "en": "Round 6 · The user interview (seven questions, three-level probes)",
-       "id": "Putaran 6 · Wawancara user (tujuh pertanyaan, galian tiga tingkat)"
+       "id": "Putaran 6 · Wawancara user (tujuh pertanyaan, pertanyaan lanjutan tiga tingkat)"
       },
       "desc": {
        "en": "The user round with the Hiring Manager: four competency questions probed to three levels, a difficult problem, two urgent tasks, a mistake you noticed, a tool you learned, then two technical questions (finding a bottleneck; a reconciliation that does not balance) and a short case on late deliveries. Answer from your Story Bank, your technical five and your case-protocol card; start every case answer with the recommendation.",
@@ -41987,11 +41986,11 @@ window.MT_LMS['the-rope'] = {
       "mode": "history",
       "title": {
        "en": "Round 6 probes",
-       "id": "Galian di Putaran 6"
+       "id": "Pertanyaan lanjutan di Putaran 6"
       },
       "body": {
        "en": "After Round 6, read the session history for the four competency questions: at which probe level did each answer run out of detail: the first (“lalu apa yang kamu lakukan?”), the second (“kenapa itu?”), or the third (“apa yang akan kamu ubah?”)? A story that empties at level one is a headline without a body; the Depth Card from Lesson 2.3 is where it is filled. For the short case, check whether the first sentence was the recommendation.",
-       "id": "Setelah Putaran 6, baca riwayat sesi untuk empat pertanyaan kompetensinya: di tingkat galian ke berapa setiap jawaban kehabisan detail? Tingkat pertama (“lalu apa yang kamu lakukan?”), kedua (“kenapa itu?”), atau ketiga (“apa yang akan kamu ubah?”)? Cerita yang sudah kosong di tingkat pertama hanyalah judul tanpa isi; Kartu Kedalaman dari Pelajaran 2.3 adalah tempat mengisinya. Untuk kasus singkatnya, cek apakah kalimat pertamamu adalah rekomendasinya."
+       "id": "Setelah Putaran 6, baca riwayat sesi untuk empat pertanyaan kompetensinya: di tingkat pertanyaan lanjutan ke berapa setiap jawaban kehabisan detail? Tingkat pertama (“lalu apa yang kamu lakukan?”), kedua (“kenapa itu?”), atau ketiga (“apa yang akan kamu ubah?”)? Cerita yang sudah kosong di tingkat pertama hanyalah judul tanpa isi; Kartu Kedalaman dari Pelajaran 2.3 adalah tempat mengisinya. Untuk kasus singkatnya, cek apakah kalimat pertamamu adalah rekomendasinya."
       },
       "cta": {
        "en": "Open session history →",
@@ -42020,7 +42019,7 @@ window.MT_LMS['the-rope'] = {
        },
        "desc": {
         "en": "The user interview and its probes, technical questions and the “I don’t know” protocol, the five-step case protocol, estimation and exhibits, take-home tasks and presentations.",
-        "id": "Wawancara user dan galiannya, pertanyaan teknis dan protokol “saya tidak tahu”, protokol kasus lima langkah, estimasi dan peraga, tugas take-home dan presentasi."
+        "id": "Wawancara user dan pertanyaan lanjutannya, pertanyaan teknis dan protokol “saya tidak tahu”, protokol kasus lima langkah, estimasi dan peraga, tugas take-home dan presentasi."
        }
       },
       "now": {
@@ -42051,7 +42050,7 @@ window.MT_LMS['the-rope'] = {
    "heroPos": "56% 22%",
    "round": {
     "en": "Round 6 · User interview: four competency questions probed to three levels, two technical questions and a short case with the Hiring Manager; the debrief is the probe level at which each story ran out of detail and whether the case answer began with the recommendation.",
-    "id": "Putaran 6 · Wawancara user: empat pertanyaan kompetensi yang digali sampai tiga tingkat, dua pertanyaan teknis, dan satu kasus singkat bersama Hiring Manager. Saat evaluasi, yang dilihat adalah di tingkat galian ke berapa tiap cerita kehabisan detail, dan apakah jawaban kasusnya dimulai dengan rekomendasi."
+    "id": "Putaran 6 · Wawancara user: empat pertanyaan kompetensi yang digali sampai tiga tingkat, dua pertanyaan teknis, dan satu kasus singkat bersama Hiring Manager. Saat evaluasi, yang dilihat adalah di tingkat pertanyaan lanjutan ke berapa tiap cerita kehabisan detail, dan apakah jawaban kasusnya dimulai dengan rekomendasi."
    }
   },
   {
@@ -43354,7 +43353,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three questions with the Hiring Manager, two probes each, criticism you thought unfair, persuading someone more senior, saying no. Show disagreement stated with a reason and a question, and a correction taken in one sentence. The Group Assessment Room described in the blueprint is not yet built; this is the composure dimension practised one-to-one.",
-       "id": "Tiga pertanyaan bersama persona Hiring Manager, masing-masing dengan dua pertanyaan galian: kritik yang menurutmu tidak adil, meyakinkan orang yang lebih senior, dan berkata tidak. Tunjukkan ketidaksetujuan yang disampaikan dengan alasan dan pertanyaan, serta koreksi yang diterima dalam satu kalimat. Group Assessment Room yang dirancang dalam cetak biru belum dibangun; ini latihan dimensi ketenangan secara empat mata."
+       "id": "Tiga pertanyaan bersama persona Hiring Manager, masing-masing dengan dua pertanyaan lanjutan: kritik yang menurutmu tidak adil, meyakinkan orang yang lebih senior, dan berkata tidak. Tunjukkan ketidaksetujuan yang disampaikan dengan alasan dan pertanyaan, serta koreksi yang diterima dalam satu kalimat. Group Assessment Room yang dirancang dalam cetak biru belum dibangun; ini latihan dimensi ketenangan secara empat mata."
       }
      },
      "takeaways": [
@@ -44786,7 +44785,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three questions with the Hiring Manager, two probes each; a member who did not contribute, someone very different from you, a senior who handed you their work. Show the invitation, the bridge and the respectful disagreement as things you actually said, with the person named. The blueprint’s Group Assessment Room with scripted participants is not yet built; this is the phrase bank practised as evidence.",
-       "id": "Tiga pertanyaan bersama persona Hiring Manager, masing-masing dengan dua pertanyaan galian: anggota tim yang tidak berkontribusi, orang yang sangat berbeda darimu, dan senior yang melimpahkan pekerjaannya kepadamu. Tunjukkan ajakan, menjembatani, dan berbeda pendapat dengan sopan sebagai hal yang benar-benar kamu ucapkan, lengkap dengan nama orangnya. Group Assessment Room dengan peserta bernaskah yang dirancang dalam cetak biru belum dibangun; ini latihan kumpulan frasa sebagai bukti."
+       "id": "Tiga pertanyaan bersama persona Hiring Manager, masing-masing dengan dua pertanyaan lanjutan: anggota tim yang tidak berkontribusi, orang yang sangat berbeda darimu, dan senior yang melimpahkan pekerjaannya kepadamu. Tunjukkan ajakan, menjembatani, dan berbeda pendapat dengan sopan sebagai hal yang benar-benar kamu ucapkan, lengkap dengan nama orangnya. Group Assessment Room dengan peserta bernaskah yang dirancang dalam cetak biru belum dibangun; ini latihan kumpulan frasa sebagai bukti."
       }
      },
      "takeaways": [
@@ -45856,11 +45855,11 @@ window.MT_LMS['the-rope'] = {
           },
           {
            "en": "Story Bank; three-level probes",
-           "id": "Bank Cerita; galian sampai tiga lapis"
+           "id": "Bank Cerita; pertanyaan lanjutan sampai tiga lapis"
           },
           {
            "en": "“Held detail to the third probe”",
-           "id": "“Detailnya tetap kuat sampai galian ketiga”"
+           "id": "“Detailnya tetap kuat sampai pertanyaan lanjutan ketiga”"
           }
          ]
         ],
@@ -46024,7 +46023,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Run the tryit below with the HR persona as a stand-in for the actor: a public complaint about your team, a frustrated customer you helped, and two stakeholders with conflicting deadlines. Answer each as you would act in the scene, the interest inferred, the listening move, the questions, the agreement said back, and hold your voice level through the probes.",
-        "id": "Jalankan fitur coba di bawah bersama persona HR sebagai pengganti aktor: keluhan terbuka tentang timmu, pelanggan kesal yang pernah kamu bantu, dan dua pihak dengan tenggat yang bertabrakan. Jawab masing-masing seperti yang akan kamu lakukan di adegannya, yaitu kepentingan yang diperkirakan, cara mendengarkan, pertanyaan-pertanyaannya, dan kesepakatan yang diulang, sambil menjaga suaramu tetap datar sepanjang pertanyaan galian."
+        "id": "Jalankan fitur coba di bawah bersama persona HR sebagai pengganti aktor: keluhan terbuka tentang timmu, pelanggan kesal yang pernah kamu bantu, dan dua pihak dengan tenggat yang bertabrakan. Jawab masing-masing seperti yang akan kamu lakukan di adegannya, yaitu kepentingan yang diperkirakan, cara mendengarkan, pertanyaan-pertanyaannya, dan kesepakatan yang diulang, sambil menjaga suaramu tetap datar sepanjang pertanyaan lanjutan."
        },
        "debrief": {
         "en": "In the debrief, check that each answer contained a question before a proposal and an agreement with a time or a date. If your first sentence in the complaint scenario was an explanation, that is the weak column of the compare above. The blueprint’s “upset customer” role-play persona is part of the simulator v3 work; until it exists, a friend reading the actor’s brief in the resources card is the better rehearsal.",
@@ -46234,7 +46233,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three situational questions with the HR persona standing in for the actor, two probes each, a public complaint about your team, a frustrated customer, and two stakeholders with conflicting deadlines. Answer as you would act in the scene: the interest, the listening move, the questions, the agreement said back. The blueprint’s “upset customer” role-play persona is not yet built.",
-       "id": "Tiga pertanyaan situasional bersama persona HR sebagai pengganti aktor, masing-masing dengan dua pertanyaan galian: keluhan terbuka tentang timmu, pelanggan yang kesal, dan dua pihak dengan tenggat yang bertabrakan. Jawab seperti yang akan kamu lakukan di adegannya: kepentingannya, cara mendengarkan, pertanyaan-pertanyaannya, dan kesepakatan yang diulang. Persona role-play “pelanggan yang marah” dari cetak biru belum dibangun."
+       "id": "Tiga pertanyaan situasional bersama persona HR sebagai pengganti aktor, masing-masing dengan dua pertanyaan lanjutan: keluhan terbuka tentang timmu, pelanggan yang kesal, dan dua pihak dengan tenggat yang bertabrakan. Jawab seperti yang akan kamu lakukan di adegannya: kepentingannya, cara mendengarkan, pertanyaan-pertanyaannya, dan kesepakatan yang diulang. Persona role-play “pelanggan yang marah” dari cetak biru belum dibangun."
       }
      },
      "takeaways": [
@@ -47641,7 +47640,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Six questions with the Hiring Manager, two probes each: a member who did not contribute, persuading someone senior, working with someone very different, criticism you thought unfair, choosing between three projects for one team, and conflicting deadlines. Answer with the words you actually said and the decision the group reached. The blueprint’s Group Assessment Room, a full discussion with scripted participants and the scorecard, is not yet built; this round practises the same behaviours as one-to-one evidence, and a practice discussion with friends is scored on the self-score sheet.",
-       "id": "Enam pertanyaan bersama persona Hiring Manager, masing-masing dengan dua pertanyaan galian: anggota tim yang tidak berkontribusi, meyakinkan orang yang lebih senior, bekerja dengan orang yang sangat berbeda, kritik yang menurutmu tidak adil, memilih satu dari tiga proyek untuk satu tim, dan tenggat yang bertabrakan. Jawab dengan kata-kata yang benar-benar kamu ucapkan dan keputusan yang dicapai kelompok. Group Assessment Room dari cetak biru, yaitu diskusi lengkap dengan peserta bernaskah dan lembar penilaian, belum dibangun. Putaran ini melatih perilaku yang sama sebagai bukti empat mata, dan latihan diskusi bersama teman dinilai dengan lembar penilaian diri."
+       "id": "Enam pertanyaan bersama persona Hiring Manager, masing-masing dengan dua pertanyaan lanjutan: anggota tim yang tidak berkontribusi, meyakinkan orang yang lebih senior, bekerja dengan orang yang sangat berbeda, kritik yang menurutmu tidak adil, memilih satu dari tiga proyek untuk satu tim, dan tenggat yang bertabrakan. Jawab dengan kata-kata yang benar-benar kamu ucapkan dan keputusan yang dicapai kelompok. Group Assessment Room dari cetak biru, yaitu diskusi lengkap dengan peserta bernaskah dan lembar penilaian, belum dibangun. Putaran ini melatih perilaku yang sama sebagai bukti empat mata, dan latihan diskusi bersama teman dinilai dengan lembar penilaian diri."
       }
      },
      "tool": {
@@ -47713,7 +47712,7 @@ window.MT_LMS['the-rope'] = {
    "heroPos": "56% 22%",
    "round": {
     "en": "Round 7 · Group behaviours as evidence, six questions with the Hiring Manager on inclusion, influence, disagreement and decisions, two probes each; the debrief scores each answer on the GD scorecard as if it were a turn. The full Group Assessment Room is not yet built; practice discussions with friends use the self-score sheet.",
-    "id": "Putaran 7 · Perilaku kelompok sebagai bukti: enam pertanyaan bersama Hiring Manager tentang mengajak orang lain bicara, memengaruhi, berbeda pendapat, dan mengambil keputusan, masing-masing dengan dua galian. Saat evaluasi, tiap jawaban dinilai dengan lembar penilaian diskusi kelompok seolah-olah itu satu giliran bicara. Group Assessment Room versi lengkap belum dibuat; latihan diskusi bersama teman memakai lembar penilaian mandiri."
+    "id": "Putaran 7 · Perilaku kelompok sebagai bukti: enam pertanyaan bersama Hiring Manager tentang mengajak orang lain bicara, memengaruhi, berbeda pendapat, dan mengambil keputusan, masing-masing dengan dua pertanyaan lanjutan. Saat evaluasi, tiap jawaban dinilai dengan lembar penilaian diskusi kelompok seolah-olah itu satu giliran bicara. Group Assessment Room versi lengkap belum dibuat; latihan diskusi bersama teman memakai lembar penilaian mandiri."
    }
   },
   {
@@ -47914,7 +47913,7 @@ window.MT_LMS['the-rope'] = {
            },
            "d": {
             "en": "Scores depth; asks the second and third follow-up.",
-            "id": "Menilai kedalaman; mengajukan galian kedua dan ketiga."
+            "id": "Menilai kedalaman; mengajukan pertanyaan lanjutan kedua dan ketiga."
            },
            "img": "../../assets/lms/spots/rope/gear.svg"
           },
@@ -48610,7 +48609,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "Technical / line: whether the number and the decision are real; the probe to follow",
-          "id": "Teknis / lini: apakah angka dan keputusannya nyata; pertanyaan galian berikutnya"
+          "id": "Teknis / lini: apakah angka dan keputusannya nyata; pertanyaan lanjutan berikutnya"
          },
          {
           "en": "HR partner: the same story as in Round 2 and Round 5; the eligibility sentences unchanged",
@@ -48733,7 +48732,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Run the tryit below with the Executive persona: the short self-introduction, a values story, and your hardest call with incomplete data, one probe each. Hold every answer under sixty seconds and end each with a line of direction or value.",
-        "id": "Jalankan fitur coba di bawah bersama persona Executive: perkenalan diri singkat, satu cerita tentang nilai, dan keputusan tersulitmu dengan data yang belum lengkap, masing-masing dengan satu pertanyaan galian. Jaga setiap jawaban di bawah enam puluh detik dan tutup masing-masing dengan satu kalimat tentang arah atau nilai."
+        "id": "Jalankan fitur coba di bawah bersama persona Executive: perkenalan diri singkat, satu cerita tentang nilai, dan keputusan tersulitmu dengan data yang belum lengkap, masing-masing dengan satu pertanyaan lanjutan. Jaga setiap jawaban di bawah enam puluh detik dan tutup masing-masing dengan satu kalimat tentang arah atau nilai."
        },
        "debrief": {
         "en": "In the debrief, read the three lengths. The senior room forgives a short answer and punishes a long one; if any ran past seventy seconds, find the wind-up. Check that the values story named the value in its last line and that the hard-call answer said whether you would make it again; seniors ask that because they are hiring your judgement, not your record.",
@@ -48943,7 +48942,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three questions with the Executive persona, one probe each; the short self-introduction, a time you did the right thing at a cost, and your hardest call with incomplete data. Every answer under sixty seconds, headline first, ending with a value or a direction. The blueprint’s panel mode with three personas taking turns is not yet built; this is the senior seat one-to-one.",
-       "id": "Tiga pertanyaan bersama persona Executive, masing-masing dengan satu pertanyaan galian: perkenalan diri singkat, saat kamu melakukan hal yang benar meski ada harga yang harus dibayar, dan keputusan tersulitmu dengan data yang belum lengkap. Setiap jawaban di bawah enam puluh detik, inti lebih dulu, ditutup dengan nilai atau arah. Mode panel dengan tiga persona yang bergantian bertanya, seperti yang dirancang dalam cetak biru, belum dibangun; ini latihan kursi senior secara empat mata."
+       "id": "Tiga pertanyaan bersama persona Executive, masing-masing dengan satu pertanyaan lanjutan: perkenalan diri singkat, saat kamu melakukan hal yang benar meski ada harga yang harus dibayar, dan keputusan tersulitmu dengan data yang belum lengkap. Setiap jawaban di bawah enam puluh detik, inti lebih dulu, ditutup dengan nilai atau arah. Mode panel dengan tiga persona yang bergantian bertanya, seperti yang dirancang dalam cetak biru, belum dibangun; ini latihan kursi senior secara empat mata."
       }
      },
      "takeaways": [
@@ -52452,7 +52451,7 @@ window.MT_LMS['the-rope'] = {
        },
        {
         "en": "One honest line for her own decision: “Ibu Ratna’s answer about how mistakes reach customers was the clearest thing anyone has told me about this job; I want it.” The thank-you goes to Bapak Yusuf at 19.20 the same evening, with the better internship story as the addition. The unpredicted question about a hostile branch head goes into the predicted set for Module 9. The offer arrives on day nine, before the follow-up date.",
-        "id": "Satu baris jujur untuk keputusannya sendiri: “Jawaban Ibu Ratna tentang bagaimana kesalahan sampai ke nasabah adalah penjelasan paling jernih yang pernah saya dengar tentang pekerjaan ini; saya menginginkannya.” Pesan terima kasih terkirim ke Bapak Yusuf pukul 19.20 malam itu juga, dengan cerita magang yang lebih tepat sebagai tambahannya. Pertanyaan tak terduga soal kepala cabang yang tidak ramah masuk ke daftar prediksi untuk Modul 9. Tawaran kerja datang di hari kesembilan, sebelum tanggal tindak lanjut."
+        "id": "Satu baris jujur untuk keputusannya sendiri: “Jawaban Ibu Ratna tentang bagaimana kesalahan sampai ke nasabah adalah penjelasan paling jernih yang pernah saya dengar tentang pekerjaan ini; saya menginginkannya.” Pesan terima kasih terkirim ke Bapak Yusuf pukul 19.20 malam itu juga, dengan cerita magang yang lebih tepat sebagai tambahannya. Pertanyaan tidak terduga soal kepala cabang yang tidak ramah masuk ke daftar prediksi untuk Modul 9. Tawaran kerja datang di hari kesembilan, sebelum tanggal tindak lanjut."
        }
       ]
      },
@@ -52777,7 +52776,7 @@ window.MT_LMS['the-rope'] = {
         "body": [
          {
           "en": "THANK-YOU (ID): “Subjek: Terima kasih, wawancara [posisi], [tanggal]. Yth. [Bapak/Ibu Nama], terima kasih atas waktu [Bapak/Ibu dan panel] hari ini, terutama [satu momen]. Satu tambahan: [poin yang tak sempat / koreksi / jawaban yang dijanjikan]. [Satu kalimat minat konkret]. Saya menantikan kabar [langkah berikutnya sebagaimana dinyatakan]. Hormat saya, [Nama].”",
-          "id": "TERIMA KASIH (ID): “Subjek: Terima kasih, wawancara [posisi], [tanggal]. Yth. [Bapak/Ibu Nama], terima kasih atas waktu [Bapak/Ibu dan panel] hari ini, terutama [satu momen]. Satu tambahan: [poin yang tak sempat / koreksi / jawaban yang dijanjikan]. [Satu kalimat minat konkret]. Saya menantikan kabar [langkah berikutnya sebagaimana dinyatakan]. Hormat saya, [Nama].”"
+          "id": "TERIMA KASIH (ID): “Subjek: Terima kasih, wawancara [posisi], [tanggal]. Yth. [Bapak/Ibu Nama], terima kasih atas waktu [Bapak/Ibu dan panel] hari ini, terutama [satu momen]. Satu tambahan: [poin yang tidak sempat / koreksi / jawaban yang dijanjikan]. [Satu kalimat minat konkret]. Saya menantikan kabar [langkah berikutnya sebagaimana dinyatakan]. Hormat saya, [Nama].”"
          },
          {
           "en": "THANK-YOU (EN): “Subject: Thank you, [role] interview, [date]. Dear [Mr/Ms Name], thank you for your time today, especially [one moment]. One addition: [the point / correction / promised answer]. [One concrete line of interest]. I look forward to hearing [the next step as stated]. Kind regards, [Name].”",
@@ -53408,7 +53407,7 @@ window.MT_LMS['the-rope'] = {
            "items": [
             {
              "en": "Opening (4.2) at sixty seconds · five points (4.1): trusted with money, learns systems fast, calm with customers, works without supervision, chooses the programme for the rotation · REC for the bank (4.3) · real weakness (4.4): finishing alone instead of asking early.",
-             "id": "Pembukaan (4.2) enam puluh detik · lima poin (4.1): dipercaya memegang uang, cepat belajar sistem, tenang menghadapi nasabah, bisa bekerja tanpa pengawasan, memilih program karena rotasinya · REC untuk bank (4.3) · kelemahan sungguhan (4.4): menyelesaikan sendiri alih-alih bertanya sejak awal."
+             "id": "Pembukaan (4.2) enam puluh detik · lima poin (4.1): dipercaya memegang uang, cepat belajar sistem, tenang menghadapi nasabah, bisa bekerja tanpa pengawasan, memilih program karena rotasinya · REC untuk bank (4.3) · kelemahan sungguhan (4.4): menyelesaikan sendiri, bukan bertanya sejak awal."
             },
             {
              "en": "On file from Round 5 (Bapak Yusuf): placement; “bersedia, sudah dibicarakan dengan keluarga”; bond, “bersedia”, with a question about the terms; salary, the researched range, gross; difficult question, the three-month internship, three parts.",
@@ -54114,7 +54113,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "The final round with the Executive persona, one probe each: the short introduction, a values story, your leadership style, what you would change about the company, an industry trend, a challenge to your example, how you want to have grown, and “ada pertanyaan?” Then your close. Every answer at panel length; the curious counter on the challenge; two direction questions and the four-beat close at the end. The blueprint’s panel mode with three personas taking turns is not yet built; this is the chair’s seat one-to-one.",
-       "id": "Babak final bersama persona Executive, satu galian untuk tiap pertanyaan: perkenalan singkat, cerita nilai, gaya kepemimpinanmu, apa yang akan kamu ubah dari perusahaan, tren industri, bantahan atas contohmu, ingin berkembang seperti apa, dan “ada pertanyaan?”. Lalu penutupmu. Semua jawaban dalam versi panel; jurus tanya balik untuk bantahan; dua pertanyaan arah dan penutup empat ketukan di akhir. Mode panel dari cetak biru kursus, dengan tiga persona yang bergantian, belum dibuat; latihan ini adalah kursi ketua panel secara empat mata."
+       "id": "Babak final bersama persona Executive, satu pertanyaan lanjutan untuk tiap pertanyaan: perkenalan singkat, cerita nilai, gaya kepemimpinanmu, apa yang akan kamu ubah dari perusahaan, tren industri, bantahan atas contohmu, ingin berkembang seperti apa, dan “ada pertanyaan?”. Lalu penutupmu. Semua jawaban dalam versi panel; jurus tanya balik untuk bantahan; dua pertanyaan arah dan penutup empat ketukan di akhir. Mode panel dari cetak biru kursus, dengan tiga persona yang bergantian, belum dibuat; latihan ini adalah kursi ketua panel secara empat mata."
       }
      },
      "tool": {
@@ -54186,7 +54185,7 @@ window.MT_LMS['the-rope'] = {
    "heroPos": "center 30%",
    "round": {
     "en": "Round 8 · The senior seat, eight prompts with the Executive persona from the short introduction to “ada pertanyaan?” and the close, one probe each; the debrief is each answer’s length against the sixty-second target, the curious counter on the challenge, and the four beats of the close. The blueprint’s three-persona panel mode is not yet built.",
-    "id": "Putaran 8 · Kursi senior: delapan pertanyaan bersama persona Executive, dari perkenalan singkat sampai “ada pertanyaan?” dan penutup, masing-masing dengan satu galian. Saat evaluasi, yang dilihat adalah durasi tiap jawaban dibandingkan target enam puluh detik, jurus tanya balik saat dibantah, dan empat ketukan penutup. Mode panel tiga persona dari cetak biru kursus belum dibuat."
+    "id": "Putaran 8 · Kursi senior: delapan pertanyaan bersama persona Executive, dari perkenalan singkat sampai “ada pertanyaan?” dan penutup, masing-masing dengan satu pertanyaan lanjutan. Saat evaluasi, yang dilihat adalah durasi tiap jawaban dibandingkan target enam puluh detik, jurus tanya balik saat dibantah, dan empat ketukan penutup. Mode panel tiga persona dari cetak biru kursus belum dibuat."
    }
   },
   {
@@ -54223,7 +54222,7 @@ window.MT_LMS['the-rope'] = {
      },
      "overview": {
       "en": "Most interview practice is just repetition: reading answers aloud until they sound smooth. That builds recitation, and recitation breaks at the second probe. Deliberate practice is different: short sessions, one skill at a time, immediate feedback, one specific fix, and repetition of the fix under realistic conditions. This lesson gives you the practice loop, spaced rehearsal over days rather than one night, the realism ladder from text answers to a human partner, and the resolution of the oldest argument in interview books: what to memorise (facts, numbers, your five points, your questions) and what never to memorise (sentences). The current Rope’s solo drill protocol and transcript-review rubric are retained.",
-      "id": "Kebanyakan latihan wawancara hanyalah pengulangan: membaca jawaban dengan suara keras sampai terdengar mulus. Cara itu membangun hafalan, dan hafalan runtuh di galian kedua. Latihan terarah berbeda: sesi pendek, satu keterampilan setiap kali, umpan balik langsung, satu perbaikan yang spesifik, dan pengulangan perbaikan itu dalam kondisi yang mendekati aslinya. Pelajaran ini memberimu putaran latihan, latihan berjarak selama beberapa hari alih-alih satu malam, tangga realisme dari jawaban tertulis sampai pasangan latihan sungguhan, dan jalan keluar dari perdebatan tertua di buku-buku wawancara: apa yang perlu dihafal (fakta, angka, lima poinmu, pertanyaanmu) dan apa yang jangan pernah dihafal (kalimat). Protokol latihan mandiri dan rubrik membaca transkrip dari The Rope versi sebelumnya tetap dipakai."
+      "id": "Kebanyakan latihan wawancara hanyalah pengulangan: membaca jawaban dengan suara keras sampai terdengar mulus. Cara itu membangun hafalan, dan hafalan runtuh di pertanyaan lanjutan kedua. Latihan terarah berbeda: sesi pendek, satu keterampilan setiap kali, umpan balik langsung, satu perbaikan yang spesifik, dan pengulangan perbaikan itu dalam kondisi yang mendekati aslinya. Pelajaran ini memberimu putaran latihan, latihan berjarak selama beberapa hari, bukan satu malam, tangga realisme dari jawaban tertulis sampai pasangan latihan sungguhan, dan jalan keluar dari perdebatan tertua di buku-buku wawancara: apa yang perlu dihafal (fakta, angka, lima poinmu, pertanyaanmu) dan apa yang jangan pernah dihafal (kalimat). Protokol latihan mandiri dan rubrik membaca transkrip dari The Rope versi sebelumnya tetap dipakai."
      },
      "objectives": [
       {
@@ -54510,14 +54509,14 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "video",
            "en": "3 video, timer, follow-ups",
-           "id": "3 video, pengatur waktu, galian",
+           "id": "3 video, pengatur waktu, pertanyaan lanjutan",
            "l": {
             "en": "Level 3",
             "id": "Tingkat 3"
            },
            "d": {
             "en": "Camera on, follow-ups on; the third probe arrives.",
-            "id": "Kamera menyala, pertanyaan lanjutan aktif; galian ketiga datang."
+            "id": "Kamera menyala, pertanyaan lanjutan aktif; pertanyaan lanjutan ketiga datang."
            }
           },
           {
@@ -54613,7 +54612,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Lemah"
            },
            "en": "Learner A, the night before: writes a full answer to “ceritakan saat target Anda meleset”, reads it aloud twelve times until it is smooth, times it once (1:50), sleeps at 01.30. In the room: the answer arrives word for word. Probe 1 (“lalu apa yang Anda lakukan pertama?”) is answered from the script. Probe 2 (“kenapa itu, bukan yang lain?”) enters from the side; there is no sentence for it; the answer becomes “ya… karena itu yang paling masuk akal saat itu”. Probe 3 is not asked.",
-           "id": "Peserta A, malam sebelumnya: menulis jawaban lengkap untuk “ceritakan saat target Anda meleset”, membacanya dengan suara keras dua belas kali sampai mulus, menghitung waktunya sekali (1:50), dan tidur pukul 01.30. Di ruangan, jawabannya keluar kata per kata. Galian 1 (“lalu apa yang Anda lakukan pertama?”) dijawab dari naskah. Galian 2 (“kenapa itu, bukan yang lain?”) masuk dari samping; tidak ada kalimat untuknya; jawabannya menjadi “ya… karena itu yang paling masuk akal saat itu”. Galian 3 tidak pernah ditanyakan."
+           "id": "Peserta A, malam sebelumnya: menulis jawaban lengkap untuk “ceritakan saat target Anda meleset”, membacanya dengan suara keras dua belas kali sampai mulus, menghitung waktunya sekali (1:50), dan tidur pukul 01.30. Di ruangan, jawabannya keluar kata per kata. Pertanyaan lanjutan 1 (“lalu apa yang Anda lakukan pertama?”) dijawab dari naskah. Pertanyaan lanjutan 2 (“kenapa itu, bukan yang lain?”) masuk dari samping; tidak ada kalimat untuknya; jawabannya menjadi “ya… karena itu yang paling masuk akal saat itu”. Pertanyaan lanjutan 3 tidak pernah ditanyakan."
           },
           {
            "l": {
@@ -54621,7 +54620,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Kuat"
            },
            "en": "Learner B, over six days: Day 1, target “the reason before the action”, three goal-missed questions, voice memo, one fix, one redo. Day 2, the same target, the same three, from the facts, a different phrasing each time. Day 4, target “a number in the first ten seconds”, video on, guidance light. Day 5, Level 4: Hiring Manager persona, shuffled, guidance off; the story appears from the side and holds. Day 6, one story aloud once, lightly. In the room: Probe 1 answered from the facts; Probe 2 (“kenapa itu?”) answered with the reason that was practised as a fact; Probe 3 (“apa yang akan Anda ubah?”) answered with the learning line. The interviewer’s note: “detail nyata; alasan jelas”.",
-           "id": "Peserta B, selama enam hari: Hari 1, target “alasan sebelum tindakan”, tiga pertanyaan soal target meleset, memo suara, satu perbaikan, satu kali ulang. Hari 2, target yang sama, tiga pertanyaan yang sama, dari faktanya, dengan susunan kata yang berbeda setiap kali. Hari 4, target “angka di sepuluh detik pertama”, video menyala, panduan ringan. Hari 5, Tingkat 4: persona Hiring Manager, urutan diacak, panduan mati; ceritanya muncul dari samping dan tetap utuh. Hari 6, satu cerita diucapkan sekali, ringan saja. Di ruangan: Galian 1 dijawab dari fakta; Galian 2 (“kenapa itu?”) dijawab dengan alasan yang sudah dilatih sebagai fakta; Galian 3 (“apa yang akan Anda ubah?”) dijawab dengan kalimat pelajarannya. Catatan pewawancara: “detail nyata; alasan jelas”."
+           "id": "Peserta B, selama enam hari: Hari 1, target “alasan sebelum tindakan”, tiga pertanyaan soal target meleset, memo suara, satu perbaikan, satu kali ulang. Hari 2, target yang sama, tiga pertanyaan yang sama, dari faktanya, dengan susunan kata yang berbeda setiap kali. Hari 4, target “angka di sepuluh detik pertama”, video menyala, panduan ringan. Hari 5, Tingkat 4: persona Hiring Manager, urutan diacak, panduan mati; ceritanya muncul dari samping dan tetap utuh. Hari 6, satu cerita diucapkan sekali, ringan saja. Di ruangan: Pertanyaan lanjutan 1 dijawab dari fakta; Pertanyaan lanjutan 2 (“kenapa itu?”) dijawab dengan alasan yang sudah dilatih sebagai fakta; Pertanyaan lanjutan 3 (“apa yang akan Anda ubah?”) dijawab dengan kalimat pelajarannya. Catatan pewawancara: “detail nyata; alasan jelas”."
           }
          ],
          "em": {
@@ -54629,11 +54628,11 @@ window.MT_LMS['the-rope'] = {
          },
          "sub": {
           "en": "Two learners’ practice logs before a user round with three-level probes.",
-          "id": "Catatan latihan dua peserta sebelum babak user dengan galian tiga tingkat."
+          "id": "Catatan latihan dua peserta sebelum babak user dengan pertanyaan lanjutan tiga tingkat."
          },
          "band": {
           "en": "Learner A built recitation: one path through one answer, smooth at Level 2 and gone at the second probe, on four hours of sleep.",
-          "id": "Peserta A membangun hafalan: satu jalan untuk satu jawaban, mulus di Tingkat 2 dan lenyap di galian kedua, dengan tidur empat jam."
+          "id": "Peserta A membangun hafalan: satu jalan untuk satu jawaban, mulus di Tingkat 2 dan lenyap di pertanyaan lanjutan kedua, dengan tidur empat jam."
          }
         },
         {
@@ -54810,7 +54809,7 @@ window.MT_LMS['the-rope'] = {
         "points": [
          {
           "en": "1 text, no timer → 2 voice, timer → 3 video, timer, follow-ups → 4 video, harder persona, random order, guidance off → 5 a human.",
-          "id": "1 tulisan, tanpa pengatur waktu → 2 suara, pengatur waktu → 3 video, pengatur waktu, galian → 4 video, persona lebih keras, urutan acak, panduan mati → 5 manusia."
+          "id": "1 tulisan, tanpa pengatur waktu → 2 suara, pengatur waktu → 3 video, pengatur waktu, pertanyaan lanjutan → 4 video, persona lebih keras, urutan acak, panduan mati → 5 manusia."
          },
          {
           "en": "Move up when your scores stabilise, not when you feel ready.",
@@ -54979,7 +54978,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Practice should get harder in steps, because each step exposes a different failure. <b>Level 1, text, no timer:</b> you write the answer; useful for structure and for building a story the first time, useless for delivery. <b>Level 2, voice, timer:</b> you say it against a clock; length, fillers and the missing number appear. <b>Level 3, video, timer, follow-ups:</b> the camera is on and the simulator probes; presence and the second-probe collapse appear. <b>Level 4, video, a harder persona, random order, Live Guidance off:</b> the Hiring Manager or Executive persona, questions in an order you did not choose, no coaching notes; this is the closest the tool gets to the room, and it is where most candidates discover that their Level 2 fluency was recitation. <b>Level 5, a human:</b> a partner, a peer group or a mentor, with the social pressure of real eyes, in Lesson 9.3. The rule for moving up is <b>when your scores stabilise</b> at the current level (three sessions within a few points of each other), not when you feel ready, because feeling ready is what Level 2 produces. Two cautions. Do not skip to Level 4 on day one: the collapse teaches nothing if you cannot tell which part collapsed. And do not stay at Level 2 because it feels good: it is the level at which scripts sound best and survive least. The simulator’s guidance switch (full, light, off) is the dial for Levels 2 to 4; the personas and random order are the dial for Level 4.",
-        "id": "Latihan sebaiknya makin sulit secara bertahap, karena setiap tahap memperlihatkan kegagalan yang berbeda. <b>Tingkat 1, tulisan, tanpa pengatur waktu:</b> kamu menulis jawabannya; berguna untuk struktur dan untuk menyusun sebuah cerita pertama kali, tidak berguna untuk penyampaian. <b>Tingkat 2, suara, pengatur waktu:</b> kamu mengucapkannya sambil diburu waktu; panjang jawaban, kata pengisi, dan angka yang hilang mulai terlihat. <b>Tingkat 3, video, pengatur waktu, galian:</b> kamera menyala dan simulator menggali; cara membawa diri dan jawaban yang runtuh di galian kedua mulai terlihat. <b>Tingkat 4, video, persona yang lebih keras, urutan acak, Live Guidance dimatikan:</b> persona Hiring Manager atau Executive, pertanyaan dalam urutan yang bukan pilihanmu, tanpa catatan bimbingan. Inilah yang paling mendekati ruangan sungguhan, dan di sinilah kebanyakan kandidat sadar bahwa kelancaran mereka di Tingkat 2 ternyata hanya hafalan. <b>Tingkat 5, manusia:</b> pasangan latihan, kelompok sebaya, atau mentor, dengan tekanan sosial dari mata yang sungguhan, di Pelajaran 9.3. Aturan untuk naik adalah <b>saat nilaimu sudah stabil</b> di tingkat itu (tiga sesi dengan selisih nilai hanya beberapa poin), bukan saat kamu merasa siap, karena rasa siap itulah yang dihasilkan Tingkat 2. Ada dua peringatan. Jangan melompat ke Tingkat 4 di hari pertama: keruntuhannya tidak mengajarkan apa-apa kalau kamu tidak tahu bagian mana yang runtuh. Dan jangan bertahan di Tingkat 2 karena rasanya enak: di tingkat itulah naskah terdengar paling bagus dan paling tidak tahan uji. Tombol panduan di simulator (penuh, ringan, mati) adalah pengatur untuk Tingkat 2 sampai 4; persona dan urutan acak adalah pengatur untuk Tingkat 4."
+        "id": "Latihan sebaiknya makin sulit secara bertahap, karena setiap tahap memperlihatkan kegagalan yang berbeda. <b>Tingkat 1, tulisan, tanpa pengatur waktu:</b> kamu menulis jawabannya; berguna untuk struktur dan untuk menyusun sebuah cerita pertama kali, tidak berguna untuk penyampaian. <b>Tingkat 2, suara, pengatur waktu:</b> kamu mengucapkannya sambil diburu waktu; panjang jawaban, kata pengisi, dan angka yang hilang mulai terlihat. <b>Tingkat 3, video, pengatur waktu, pertanyaan lanjutan:</b> kamera menyala dan simulator menggali; cara membawa diri dan jawaban yang runtuh di pertanyaan lanjutan kedua mulai terlihat. <b>Tingkat 4, video, persona yang lebih keras, urutan acak, Live Guidance dimatikan:</b> persona Hiring Manager atau Executive, pertanyaan dalam urutan yang bukan pilihanmu, tanpa catatan bimbingan. Inilah yang paling mendekati ruangan sungguhan, dan di sinilah kebanyakan kandidat sadar bahwa kelancaran mereka di Tingkat 2 ternyata hanya hafalan. <b>Tingkat 5, manusia:</b> pasangan latihan, kelompok sebaya, atau mentor, dengan tekanan sosial dari mata yang sungguhan, di Pelajaran 9.3. Aturan untuk naik adalah <b>saat nilaimu sudah stabil</b> di tingkat itu (tiga sesi dengan selisih nilai hanya beberapa poin), bukan saat kamu merasa siap, karena rasa siap itulah yang dihasilkan Tingkat 2. Ada dua peringatan. Jangan melompat ke Tingkat 4 di hari pertama: keruntuhannya tidak mengajarkan apa-apa kalau kamu tidak tahu bagian mana yang runtuh. Dan jangan bertahan di Tingkat 2 karena rasanya enak: di tingkat itulah naskah terdengar paling bagus dan paling tidak tahan uji. Tombol panduan di simulator (penuh, ringan, mati) adalah pengatur untuk Tingkat 2 sampai 4; persona dan urutan acak adalah pengatur untuk Tingkat 4."
        },
        "table": {
         "cols": [
@@ -55044,11 +55043,11 @@ window.MT_LMS['the-rope'] = {
           },
           {
            "en": "Video, timer, follow-ups",
-           "id": "Video, pengatur waktu, galian"
+           "id": "Video, pengatur waktu, pertanyaan lanjutan"
           },
           {
            "en": "Presence; the second-probe collapse",
-           "id": "Cara membawa diri; runtuh di galian kedua"
+           "id": "Cara membawa diri; runtuh di pertanyaan lanjutan kedua"
           },
           {
            "en": "Live mode, camera on, guidance light",
@@ -55106,7 +55105,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "The interview books disagree here more than anywhere else. Some recommend memorised model answers; others warn that recruiters spot templates in the first sentence and that a memorised answer collapses at the first probe. The course resolves it, as its evidence register records: <b>memorise facts and structure, not sentences</b>. <b>Memorise:</b> your five points (Lesson 4.1), word for word, because they are the spine of every answer; the facts and numbers of each Core 10 story (the Rp 25 juta, the sixteen days, the eleven sponsors, the three branches), because a number retrieved under pressure is the evidence and a number fumbled is a doubt; the company research facts and the two-year priority; your salary range, gross, with its sources; your questions for each stage; and your eligibility sentences exactly as filed. <b>Do not memorise:</b> sentences, paragraphs, transitions, the “natural” phrasing that sounded good on Tuesday. A memorised sentence has one path through it, and a probe that enters from the side (“kenapa itu?”) finds no path at all; a story held as facts and a structure can be entered anywhere, cut to any length, and told to any seat. Ryan’s and Graham’s warning stands: interviewers hear a script as a script. The test of whether you have memorised the wrong thing is Level 4 of the ladder: if random order and a harder persona make the answer disappear, it was a script. Rebuild it from the Depth Card as facts, and rehearse the facts in five different phrasings; Lesson 4.2’s rule for the opening applies to every story.",
-        "id": "Di bagian inilah buku-buku wawancara paling tidak sepakat. Sebagian menganjurkan jawaban model yang dihafal; sebagian lagi memperingatkan bahwa rekruter mengenali templat sejak kalimat pertama, dan bahwa jawaban hafalan runtuh di galian pertama. Kursus ini menyelesaikannya, seperti tercatat di daftar buktinya: <b>hafalkan fakta dan struktur, bukan kalimat</b>. <b>Hafalkan:</b> lima poinmu (Pelajaran 4.1), kata per kata, karena itulah tulang punggung setiap jawaban; fakta dan angka setiap cerita Core 10 (Rp 25 juta, enam belas hari, sebelas sponsor, tiga cabang), karena angka yang bisa kamu ambil di bawah tekanan adalah buktinya, dan angka yang tersendat menimbulkan keraguan; fakta hasil riset perusahaan dan prioritas dua tahunnya; rentang gajimu, gaji kotor, beserta sumbernya; pertanyaan-pertanyaanmu untuk tiap tahap; dan kalimat kelayakanmu persis seperti yang tercatat di berkas. <b>Jangan hafalkan:</b> kalimat, paragraf, kalimat peralihan, susunan kata yang terdengar “luwes” hari Selasa lalu. Kalimat hafalan hanya punya satu jalan, dan galian yang masuk dari samping (“kenapa itu?”) tidak menemukan jalan sama sekali. Cerita yang dipegang sebagai fakta dan struktur bisa dimasuki dari mana saja, dipotong ke panjang berapa pun, dan diceritakan kepada kursi mana pun. Peringatan Ryan dan Graham tetap berlaku: pewawancara mendengar naskah sebagai naskah. Ujian apakah kamu menghafal hal yang salah ada di Tingkat 4 tangga realisme: kalau urutan acak dan persona yang lebih keras membuat jawabannya lenyap, berarti itu naskah. Susun ulang dari Kartu Kedalaman sebagai fakta, lalu latih faktanya dengan lima susunan kata yang berbeda; aturan Pelajaran 4.2 untuk pembukaan berlaku untuk setiap cerita."
+        "id": "Di bagian inilah buku-buku wawancara paling tidak sepakat. Sebagian menganjurkan jawaban model yang dihafal; sebagian lagi memperingatkan bahwa rekruter mengenali templat sejak kalimat pertama, dan bahwa jawaban hafalan runtuh di pertanyaan lanjutan pertama. Kursus ini menyelesaikannya, seperti tercatat di daftar buktinya: <b>hafalkan fakta dan struktur, bukan kalimat</b>. <b>Hafalkan:</b> lima poinmu (Pelajaran 4.1), kata per kata, karena itulah tulang punggung setiap jawaban; fakta dan angka setiap cerita Core 10 (Rp 25 juta, enam belas hari, sebelas sponsor, tiga cabang), karena angka yang bisa kamu ambil di bawah tekanan adalah buktinya, dan angka yang tersendat menimbulkan keraguan; fakta hasil riset perusahaan dan prioritas dua tahunnya; rentang gajimu, gaji kotor, beserta sumbernya; pertanyaan-pertanyaanmu untuk tiap tahap; dan kalimat kelayakanmu persis seperti yang tercatat di berkas. <b>Jangan hafalkan:</b> kalimat, paragraf, kalimat peralihan, susunan kata yang terdengar “luwes” hari Selasa lalu. Kalimat hafalan hanya punya satu jalan, dan pertanyaan lanjutan yang masuk dari samping (“kenapa itu?”) tidak menemukan jalan sama sekali. Cerita yang dipegang sebagai fakta dan struktur bisa dimasuki dari mana saja, dipotong ke panjang berapa pun, dan diceritakan kepada kursi mana pun. Peringatan Ryan dan Graham tetap berlaku: pewawancara mendengar naskah sebagai naskah. Ujian apakah kamu menghafal hal yang salah ada di Tingkat 4 tangga realisme: kalau urutan acak dan persona yang lebih keras membuat jawabannya lenyap, berarti itu naskah. Susun ulang dari Kartu Kedalaman sebagai fakta, lalu latih faktanya dengan lima susunan kata yang berbeda; aturan Pelajaran 4.2 untuk pembukaan berlaku untuk setiap cerita."
        },
        "table": {
         "cols": [
@@ -55143,7 +55142,7 @@ window.MT_LMS['the-rope'] = {
           },
           {
            "en": "One path; a probe from the side finds none",
-           "id": "Hanya satu jalan; galian dari samping tidak menemukan jalan"
+           "id": "Hanya satu jalan; pertanyaan lanjutan dari samping tidak menemukan jalan"
           }
          ],
          [
@@ -55288,19 +55287,19 @@ window.MT_LMS['the-rope'] = {
        },
        "q": {
         "en": "Two learners’ practice logs before a user round with three-level probes.",
-        "id": "Catatan latihan dua peserta sebelum babak user dengan galian tiga tingkat."
+        "id": "Catatan latihan dua peserta sebelum babak user dengan pertanyaan lanjutan tiga tingkat."
        },
        "weak": {
         "en": "Learner A, the night before: writes a full answer to “ceritakan saat target Anda meleset”, reads it aloud twelve times until it is smooth, times it once (1:50), sleeps at 01.30. In the room: the answer arrives word for word. Probe 1 (“lalu apa yang Anda lakukan pertama?”) is answered from the script. Probe 2 (“kenapa itu, bukan yang lain?”) enters from the side; there is no sentence for it; the answer becomes “ya… karena itu yang paling masuk akal saat itu”. Probe 3 is not asked.",
-        "id": "Peserta A, malam sebelumnya: menulis jawaban lengkap untuk “ceritakan saat target Anda meleset”, membacanya dengan suara keras dua belas kali sampai mulus, menghitung waktunya sekali (1:50), dan tidur pukul 01.30. Di ruangan, jawabannya keluar kata per kata. Galian 1 (“lalu apa yang Anda lakukan pertama?”) dijawab dari naskah. Galian 2 (“kenapa itu, bukan yang lain?”) masuk dari samping; tidak ada kalimat untuknya; jawabannya menjadi “ya… karena itu yang paling masuk akal saat itu”. Galian 3 tidak pernah ditanyakan."
+        "id": "Peserta A, malam sebelumnya: menulis jawaban lengkap untuk “ceritakan saat target Anda meleset”, membacanya dengan suara keras dua belas kali sampai mulus, menghitung waktunya sekali (1:50), dan tidur pukul 01.30. Di ruangan, jawabannya keluar kata per kata. Pertanyaan lanjutan 1 (“lalu apa yang Anda lakukan pertama?”) dijawab dari naskah. Pertanyaan lanjutan 2 (“kenapa itu, bukan yang lain?”) masuk dari samping; tidak ada kalimat untuknya; jawabannya menjadi “ya… karena itu yang paling masuk akal saat itu”. Pertanyaan lanjutan 3 tidak pernah ditanyakan."
        },
        "strong": {
         "en": "Learner B, over six days: Day 1, target “the reason before the action”, three goal-missed questions, voice memo, one fix, one redo. Day 2, the same target, the same three, from the facts, a different phrasing each time. Day 4, target “a number in the first ten seconds”, video on, guidance light. Day 5, Level 4: Hiring Manager persona, shuffled, guidance off; the story appears from the side and holds. Day 6, one story aloud once, lightly. In the room: Probe 1 answered from the facts; Probe 2 (“kenapa itu?”) answered with the reason that was practised as a fact; Probe 3 (“apa yang akan Anda ubah?”) answered with the learning line. The interviewer’s note: “detail nyata; alasan jelas”.",
-        "id": "Peserta B, selama enam hari: Hari 1, target “alasan sebelum tindakan”, tiga pertanyaan soal target meleset, memo suara, satu perbaikan, satu kali ulang. Hari 2, target yang sama, tiga pertanyaan yang sama, dari faktanya, dengan susunan kata yang berbeda setiap kali. Hari 4, target “angka di sepuluh detik pertama”, video menyala, panduan ringan. Hari 5, Tingkat 4: persona Hiring Manager, urutan diacak, panduan mati; ceritanya muncul dari samping dan tetap utuh. Hari 6, satu cerita diucapkan sekali, ringan saja. Di ruangan: Galian 1 dijawab dari fakta; Galian 2 (“kenapa itu?”) dijawab dengan alasan yang sudah dilatih sebagai fakta; Galian 3 (“apa yang akan Anda ubah?”) dijawab dengan kalimat pelajarannya. Catatan pewawancara: “detail nyata; alasan jelas”."
+        "id": "Peserta B, selama enam hari: Hari 1, target “alasan sebelum tindakan”, tiga pertanyaan soal target meleset, memo suara, satu perbaikan, satu kali ulang. Hari 2, target yang sama, tiga pertanyaan yang sama, dari faktanya, dengan susunan kata yang berbeda setiap kali. Hari 4, target “angka di sepuluh detik pertama”, video menyala, panduan ringan. Hari 5, Tingkat 4: persona Hiring Manager, urutan diacak, panduan mati; ceritanya muncul dari samping dan tetap utuh. Hari 6, satu cerita diucapkan sekali, ringan saja. Di ruangan: Pertanyaan lanjutan 1 dijawab dari fakta; Pertanyaan lanjutan 2 (“kenapa itu?”) dijawab dengan alasan yang sudah dilatih sebagai fakta; Pertanyaan lanjutan 3 (“apa yang akan Anda ubah?”) dijawab dengan kalimat pelajarannya. Catatan pewawancara: “detail nyata; alasan jelas”."
        },
        "why": {
         "en": "Learner A built recitation: one path through one answer, smooth at Level 2 and gone at the second probe, on four hours of sleep. Learner B built retrieval: facts and a structure practised with one target at a time, spaced over days, climbed to Level 4 before the room, so that a probe from any side found something to hold. The total practice time was similar; what differed was the loop, the spacing and the ladder.",
-        "id": "Peserta A membangun hafalan: satu jalan untuk satu jawaban, mulus di Tingkat 2 dan lenyap di galian kedua, dengan tidur empat jam. Peserta B membangun kemampuan mengingat: fakta dan struktur dilatih dengan satu target setiap kali, diberi jarak beberapa hari, dan naik sampai Tingkat 4 sebelum ke ruangan, sehingga galian dari sisi mana pun menemukan sesuatu untuk dipegang. Total waktu latihannya mirip; yang berbeda adalah putarannya, jaraknya, dan tangganya."
+        "id": "Peserta A membangun hafalan: satu jalan untuk satu jawaban, mulus di Tingkat 2 dan lenyap di pertanyaan lanjutan kedua, dengan tidur empat jam. Peserta B membangun kemampuan mengingat: fakta dan struktur dilatih dengan satu target setiap kali, diberi jarak beberapa hari, dan naik sampai Tingkat 4 sebelum ke ruangan, sehingga pertanyaan lanjutan dari sisi mana pun menemukan sesuatu untuk dipegang. Total waktu latihannya mirip; yang berbeda adalah putarannya, jaraknya, dan tangganya."
        }
       }
      ],
@@ -55313,7 +55312,7 @@ window.MT_LMS['the-rope'] = {
       "body": [
        {
         "en": "Nadia can tell the sponsorship story beautifully on Tuesday. On Friday, at Level 4 (Hiring Manager persona, shuffled set, guidance off), it comes third instead of first, after a question about a mistake, and she cannot find the opening sentence she has been using. She stalls for four seconds, then starts from the number: “Rp 25 juta, enam belas hari.” The story comes out in a different order, shorter, with the reason before the action, and the probe “kenapa enam orang, bukan seluruh panitia?” finds an answer because the reason was practised as a fact on Day 2.",
-        "id": "Hari Selasa, Nadia bisa menceritakan kisah sponsorship-nya dengan sangat baik. Hari Jumat, di Tingkat 4 (persona Hiring Manager, set diacak, panduan mati), cerita itu muncul di urutan ketiga, bukan pertama, setelah pertanyaan soal kesalahan, dan ia tidak bisa menemukan kalimat pembuka yang biasa ia pakai. Ia terdiam empat detik, lalu mulai dari angkanya: “Rp 25 juta, enam belas hari.” Ceritanya keluar dengan urutan berbeda, lebih pendek, dengan alasan sebelum tindakan, dan galian “kenapa enam orang, bukan seluruh panitia?” menemukan jawabannya, karena alasan itu sudah dilatih sebagai fakta di Hari 2."
+        "id": "Hari Selasa, Nadia bisa menceritakan kisah sponsorship-nya dengan sangat baik. Hari Jumat, di Tingkat 4 (persona Hiring Manager, set diacak, panduan mati), cerita itu muncul di urutan ketiga, bukan pertama, setelah pertanyaan soal kesalahan, dan ia tidak bisa menemukan kalimat pembuka yang biasa ia pakai. Ia terdiam empat detik, lalu mulai dari angkanya: “Rp 25 juta, enam belas hari.” Ceritanya keluar dengan urutan berbeda, lebih pendek, dengan alasan sebelum tindakan, dan pertanyaan lanjutan “kenapa enam orang, bukan seluruh panitia?” menemukan jawabannya, karena alasan itu sudah dilatih sebagai fakta di Hari 2."
        },
        {
         "en": "Her improvement log for the session says: “Opening sentence was a script, gone under shuffle. Story held from the facts. Fix: rehearse the first ten seconds five ways, never one.” That is the lesson of the ladder: Level 2 would have told her the story was ready. Level 4 told her which part was a script.",
@@ -55357,7 +55356,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Run the tryit below with one target chosen before you start: three behavioural questions with two probes each. After the debrief, find the weakest of the three on your target only, and run that question again with the one fix.",
-        "id": "Jalankan latihan di bawah dengan satu target yang dipilih sebelum mulai: tiga pertanyaan perilaku, masing-masing dengan dua galian. Setelah evaluasi, temukan jawaban terlemah dari ketiganya, hanya dilihat dari targetmu, lalu jalankan pertanyaan itu sekali lagi dengan satu perbaikan."
+        "id": "Jalankan latihan di bawah dengan satu target yang dipilih sebelum mulai: tiga pertanyaan perilaku, masing-masing dengan dua pertanyaan lanjutan. Setelah evaluasi, temukan jawaban terlemah dari ketiganya, hanya dilihat dari targetmu, lalu jalankan pertanyaan itu sekali lagi dengan satu perbaikan."
        },
        "debrief": {
         "en": "Read the debrief for the target only; ignore the other dimensions this session. The redo is the practice; the first run was the diagnosis. If the redo did not move on the target, the fix was not specific enough: “more reasoning” is a wish; “say ‘karena’ before the first action” is a fix.",
@@ -55457,7 +55456,7 @@ window.MT_LMS['the-rope'] = {
        },
        "def": {
         "en": "A memorised answer with one path through it, smooth at Level 2, gone at the second probe.",
-        "id": "Jawaban yang dihafal dengan satu jalan saja, mulus di Tingkat 2 dan lenyap di galian kedua."
+        "id": "Jawaban yang dihafal dengan satu jalan saja, mulus di Tingkat 2 dan lenyap di pertanyaan lanjutan kedua."
        }
       }
      ],
@@ -55546,7 +55545,7 @@ window.MT_LMS['the-rope'] = {
        "correct": 1,
        "why": {
         "en": "Facts and structure can be entered from any side; a memorised sentence has one path and a probe finds none.",
-        "id": "Fakta dan struktur bisa dimasuki dari sisi mana pun; kalimat hafalan hanya punya satu jalan, dan galian tidak menemukannya."
+        "id": "Fakta dan struktur bisa dimasuki dari sisi mana pun; kalimat hafalan hanya punya satu jalan, dan pertanyaan lanjutan tidak menemukannya."
        }
       }
      ],
@@ -55567,7 +55566,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Choose one target before you start: a habit you can hear in a sentence. Three behavioural questions with the Hiring Manager, two probes each. Read the debrief for the target only, find the weakest of the three, and run that question again with the one fix. The blueprint’s “redo” mode with side-by-side comparison is not yet built; open the session again with the same question and compare in the history.",
-       "id": "Pilih satu target sebelum mulai: kebiasaan yang bisa kamu dengar dalam satu kalimat. Tiga pertanyaan perilaku bersama Hiring Manager, masing-masing dengan dua galian. Baca evaluasinya hanya untuk targetmu, temukan jawaban terlemah dari ketiganya, lalu jalankan pertanyaan itu sekali lagi dengan satu perbaikan. Mode “ulangi” dari cetak biru kursus, dengan perbandingan berdampingan, belum dibuat; buka lagi sesinya dengan pertanyaan yang sama dan bandingkan di riwayatnya."
+       "id": "Pilih satu target sebelum mulai: kebiasaan yang bisa kamu dengar dalam satu kalimat. Tiga pertanyaan perilaku bersama Hiring Manager, masing-masing dengan dua pertanyaan lanjutan. Baca evaluasinya hanya untuk targetmu, temukan jawaban terlemah dari ketiganya, lalu jalankan pertanyaan itu sekali lagi dengan satu perbaikan. Mode “ulangi” dari cetak biru kursus, dengan perbandingan berdampingan, belum dibuat; buka lagi sesinya dengan pertanyaan yang sama dan bandingkan di riwayatnya."
       }
      },
      "takeaways": [
@@ -55690,7 +55689,7 @@ window.MT_LMS['the-rope'] = {
      },
      "overview": {
       "en": "The simulator gives you scores, the transcript that produced them, and suggestions. Used badly, it becomes a number to chase: answers get longer, numbers get inserted everywhere, and the score rises while the interview gets worse. Used well, it tells you exactly what one thing to change next. This lesson states plainly what the simulator measures and what it does not, walks through the debrief in the order that produces a fix, teaches the one-fix rule (the lowest dimension with the biggest gap to your target, then the same question again), shows how to read progress over three sessions rather than one, and what to do when the tool is wrong. The Kit item is your improvement log.",
-      "id": "Simulator memberimu nilai, transkrip yang menghasilkan nilai itu, dan saran. Kalau dipakai dengan buruk, simulator berubah menjadi angka yang dikejar: jawaban makin panjang, angka disisipkan di mana-mana, dan nilainya naik sementara wawancaranya makin buruk. Kalau dipakai dengan baik, simulator memberi tahu persis satu hal yang perlu diubah berikutnya. Pelajaran ini menyatakan dengan terus terang apa yang diukur simulator dan apa yang tidak, menelusuri evaluasinya dengan urutan yang menghasilkan perbaikan, mengajarkan aturan satu perbaikan (dimensi terendah dengan celah terbesar terhadap targetmu, lalu pertanyaan yang sama sekali lagi), menunjukkan cara membaca kemajuan dari tiga sesi alih-alih satu, dan apa yang harus dilakukan saat alatnya keliru. Isi Perangkat Wawancaranya adalah catatan perbaikanmu."
+      "id": "Simulator memberimu nilai, transkrip yang menghasilkan nilai itu, dan saran. Kalau dipakai dengan buruk, simulator berubah menjadi angka yang dikejar: jawaban makin panjang, angka disisipkan di mana-mana, dan nilainya naik sementara wawancaranya makin buruk. Kalau dipakai dengan baik, simulator memberi tahu persis satu hal yang perlu diubah berikutnya. Pelajaran ini menyatakan dengan terus terang apa yang diukur simulator dan apa yang tidak, menelusuri evaluasinya dengan urutan yang menghasilkan perbaikan, mengajarkan aturan satu perbaikan (dimensi terendah dengan celah terbesar terhadap targetmu, lalu pertanyaan yang sama sekali lagi), menunjukkan cara membaca kemajuan dari tiga sesi, bukan satu, dan apa yang harus dilakukan saat alatnya keliru. Isi Perangkat Wawancaranya adalah catatan perbaikanmu."
      },
      "objectives": [
       {
@@ -55859,7 +55858,7 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "search",
            "en": "the probe where it weakened",
-           "id": "galian tempat jawabannya melemah",
+           "id": "pertanyaan lanjutan tempat jawabannya melemah",
            "d": {
             "en": "The follow-up where the answer thinned.",
             "id": "Pertanyaan lanjutan tempat jawaban mulai menipis."
@@ -55994,7 +55993,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Kuat"
            },
            "en": "Learner B reads the evidence sentence first. Week one, one fix: “the reason before the first action”, the same three goal-missed questions, redo each time, logged. Week two, one fix: “the result in the last sentence, with its number”. Week two scores: content 63, structure 68, communication 66; average answer 1:20. In the mock user round: probe two (“kenapa itu?”) is answered because the reason is now where the story keeps it; the interviewer’s note reads “alasan jelas; bisa dipersingkat kalau diminta”.",
-           "id": "Peserta B membaca kalimat buktinya lebih dulu. Minggu pertama, satu perbaikan: “alasan sebelum tindakan pertama”, tiga pertanyaan target meleset yang sama, diulang setiap kali, dicatat. Minggu kedua, satu perbaikan: “hasil di kalimat terakhir, lengkap dengan angkanya”. Nilai di minggu kedua: isi 63, struktur 68, komunikasi 66; rata-rata jawaban 1:20. Di babak user latihan, galian kedua (“kenapa itu?”) terjawab, karena alasannya sekarang ada di tempat yang dijaga ceritanya. Catatan pewawancara berbunyi “alasan jelas; bisa dipersingkat kalau diminta”."
+           "id": "Peserta B membaca kalimat buktinya lebih dulu. Minggu pertama, satu perbaikan: “alasan sebelum tindakan pertama”, tiga pertanyaan target meleset yang sama, diulang setiap kali, dicatat. Minggu kedua, satu perbaikan: “hasil di kalimat terakhir, lengkap dengan angkanya”. Nilai di minggu kedua: isi 63, struktur 68, komunikasi 66; rata-rata jawaban 1:20. Di babak user latihan, pertanyaan lanjutan kedua (“kenapa itu?”) terjawab, karena alasannya sekarang ada di tempat yang dijaga ceritanya. Catatan pewawancara berbunyi “alasan jelas; bisa dipersingkat kalau diminta”."
           }
          ],
          "em": {
@@ -56042,7 +56041,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Membuka nilai total lebih dulu"
            },
            "en": "Concern, evidence sentence, probe, fix, lesson; the number last.",
-           "id": "Kekhawatiran, kalimat bukti, galian, perbaikan, pelajaran; angkanya terakhir."
+           "id": "Kekhawatiran, kalimat bukti, pertanyaan lanjutan, perbaikan, pelajaran; angkanya terakhir."
           },
           {
            "l": {
@@ -56163,7 +56162,7 @@ window.MT_LMS['the-rope'] = {
         "points": [
          {
           "en": "The question’s hidden concern → the dimension scores with the sentence that earned or lost them → the probe where it weakened → the one fix → the lesson it belongs to.",
-          "id": "Kekhawatiran tersembunyi di balik pertanyaannya → nilai tiap dimensi beserta kalimat yang membuatnya naik atau turun → galian tempat jawabannya melemah → satu perbaikan → pelajaran tempat perbaikan itu diajarkan."
+          "id": "Kekhawatiran tersembunyi di balik pertanyaannya → nilai tiap dimensi beserta kalimat yang membuatnya naik atau turun → pertanyaan lanjutan tempat jawabannya melemah → satu perbaikan → pelajaran tempat perbaikan itu diajarkan."
          },
          {
           "en": "Evidence first; the number last.",
@@ -56285,7 +56284,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Most learners open a debrief, see the overall number, and feel something. Read it instead in the order that produces a fix. <b>(a) The hidden concern of the question</b>: what the interviewer was really checking (Lesson 1.3); if your answer addressed a different concern, that is the fix, before any dimension. <b>(b) The dimension scores with the sentence from your transcript that earned or lost them</b>: the evidence line is the whole point: “Action arrived at word 84 of 140” is a fix; “structure 62” is a feeling. <b>(c) The probe where your answer weakened</b>: which level did the detail run out at, and what did you say instead (“ya… kira-kira begitu”)? That probe is your Depth Card gap. <b>(d) “Your answer, strengthened”</b>: the blueprint specifies a rewrite using only your own facts with changes highlighted; the current simulator gives strengths, weaknesses and concrete changes per question rather than a rewrite, so do the rewrite yourself from its notes, in your own words, and read it aloud once. <b>(e) The one fix to try next</b>, chosen by the rule in the next section. <b>(f) The lesson section it belongs to</b>: a missing number is Lesson 2.4; a probe collapse is 2.3; a wrong concern is 1.3; a long opening is 4.2; “Pak” eleven times is 8.1. The whole read takes five minutes per question and ends with one line in the improvement log. Two habits protect you from the number: read the evidence sentence before the score, every time; and never open the overall score first; it is the least actionable thing on the page.",
-        "id": "Kebanyakan peserta membuka evaluasi, melihat angka totalnya, lalu merasakan sesuatu. Bacalah dengan urutan yang menghasilkan perbaikan. <b>(a) Kekhawatiran tersembunyi di balik pertanyaannya</b>: apa yang sebenarnya diperiksa pewawancara (Pelajaran 1.3). Kalau jawabanmu menjawab kekhawatiran yang lain, itulah perbaikannya, sebelum dimensi apa pun. <b>(b) Nilai tiap dimensi beserta kalimat di transkripmu yang membuatnya naik atau turun</b>: kalimat bukti itulah intinya. “Tindakan muncul di kata ke-84 dari 140” adalah perbaikan; “struktur 62” hanyalah perasaan. <b>(c) Galian tempat jawabanmu melemah</b>: di tingkat berapa detailnya habis, dan apa yang kamu ucapkan sebagai gantinya (“ya… kira-kira begitu”)? Galian itu adalah celah di Kartu Kedalamanmu. <b>(d) “Jawabanmu, diperkuat”</b>: cetak biru kursus merancang tulisan ulang yang hanya memakai faktamu sendiri, dengan perubahan yang ditandai. Simulator saat ini memberi kelebihan, kelemahan, dan perubahan konkret untuk tiap pertanyaan, bukan tulisan ulang, jadi tulis ulang sendiri dari catatannya dengan kata-katamu, lalu bacakan sekali dengan suara keras. <b>(e) Satu perbaikan yang akan dicoba berikutnya</b>, dipilih dengan aturan di bagian berikut. <b>(f) Bagian pelajaran tempat perbaikan itu diajarkan</b>: angka yang hilang ada di Pelajaran 2.4; jawaban yang runtuh saat digali di 2.3; kekhawatiran yang salah di 1.3; pembukaan yang kepanjangan di 4.2; “Pak” sebelas kali di 8.1. Membaca seluruhnya butuh lima menit per pertanyaan dan berakhir dengan satu baris di catatan perbaikan. Ada dua kebiasaan yang melindungimu dari angkanya: baca kalimat bukti sebelum nilainya, setiap kali; dan jangan pernah membuka nilai totalnya lebih dulu, karena itulah hal yang paling tidak bisa ditindaklanjuti di halaman itu."
+        "id": "Kebanyakan peserta membuka evaluasi, melihat angka totalnya, lalu merasakan sesuatu. Bacalah dengan urutan yang menghasilkan perbaikan. <b>(a) Kekhawatiran tersembunyi di balik pertanyaannya</b>: apa yang sebenarnya diperiksa pewawancara (Pelajaran 1.3). Kalau jawabanmu menjawab kekhawatiran yang lain, itulah perbaikannya, sebelum dimensi apa pun. <b>(b) Nilai tiap dimensi beserta kalimat di transkripmu yang membuatnya naik atau turun</b>: kalimat bukti itulah intinya. “Tindakan muncul di kata ke-84 dari 140” adalah perbaikan; “struktur 62” hanyalah perasaan. <b>(c) Pertanyaan lanjutan tempat jawabanmu melemah</b>: di tingkat berapa detailnya habis, dan apa yang kamu ucapkan sebagai gantinya (“ya… kira-kira begitu”)? Pertanyaan lanjutan itu adalah celah di Kartu Kedalamanmu. <b>(d) “Jawabanmu, diperkuat”</b>: cetak biru kursus merancang tulisan ulang yang hanya memakai faktamu sendiri, dengan perubahan yang ditandai. Simulator saat ini memberi kelebihan, kelemahan, dan perubahan konkret untuk tiap pertanyaan, bukan tulisan ulang, jadi tulis ulang sendiri dari catatannya dengan kata-katamu, lalu bacakan sekali dengan suara keras. <b>(e) Satu perbaikan yang akan dicoba berikutnya</b>, dipilih dengan aturan di bagian berikut. <b>(f) Bagian pelajaran tempat perbaikan itu diajarkan</b>: angka yang hilang ada di Pelajaran 2.4; jawaban yang runtuh saat digali di 2.3; kekhawatiran yang salah di 1.3; pembukaan yang kepanjangan di 4.2; “Pak” sebelas kali di 8.1. Membaca seluruhnya butuh lima menit per pertanyaan dan berakhir dengan satu baris di catatan perbaikan. Ada dua kebiasaan yang melindungimu dari angkanya: baca kalimat bukti sebelum nilainya, setiap kali; dan jangan pernah membuka nilai totalnya lebih dulu, karena itulah hal yang paling tidak bisa ditindaklanjuti di halaman itu."
        },
        "table": {
         "cols": [
@@ -56334,7 +56333,7 @@ window.MT_LMS['the-rope'] = {
          [
           {
            "en": "<b>(c) The probe that weakened</b>",
-           "id": "<b>(c) Galian yang melemah</b>"
+           "id": "<b>(c) Pertanyaan lanjutan yang melemah</b>"
           },
           {
            "en": "At which level did detail run out?",
@@ -56384,7 +56383,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "A debrief lists five things; you change one. The rule for choosing it is <b>the lowest dimension with the biggest gap to your target</b>: not the lowest score in the abstract, and not all of them. Your target is the level the round needs: an HR screen needs communication (length, consistency) more than content depth; a user round needs content and structure under probing; a panel needs communication at sixty seconds. So a content score of 58 in an HR-screen practice is not the fix if communication is at 61 and the screen is on Tuesday. Choose, say the fix aloud as a habit you can hear (“the number in the first ten seconds”), and <b>redo the same question immediately</b> with only that change. The redo is the practice; the first run was the diagnosis. Then log four things: the dimension, the evidence sentence, the fix, the redo result. Why one? Because two fixes at once produce an answer that is longer and stranger and a debrief you cannot read (you will not know which change did what), and because a habit installs by repetition of one thing until it is automatic, after which the next thing gets its turn. The learner who chases the overall score adds numbers everywhere, lengthens every answer to hit the structure elements, and produces a transcript that scores well and sounds like a form; the learner who fixes reasoning only, for a week, gets a score that rises more slowly and an answer that survives the second probe. The compare below shows both.",
-        "id": "Evaluasi memuat lima hal; kamu mengubah satu. Aturan memilihnya adalah <b>dimensi terendah dengan celah terbesar terhadap targetmu</b>: bukan nilai terendah secara umum, dan bukan semuanya. Targetmu adalah tingkat yang dibutuhkan babaknya: seleksi HR lebih butuh komunikasi (panjang jawaban, konsistensi) daripada kedalaman isi; babak user butuh isi dan struktur yang tahan digali; panel butuh komunikasi dalam enam puluh detik. Jadi nilai isi 58 di latihan seleksi HR belum tentu yang perlu diperbaiki kalau komunikasinya 61 dan seleksinya hari Selasa. Pilih, ucapkan perbaikannya sebagai kebiasaan yang bisa didengar (“angka di sepuluh detik pertama”), lalu <b>ulangi pertanyaan yang sama saat itu juga</b> dengan perubahan itu saja. Pengulangannya itulah latihan; percobaan pertama hanyalah diagnosis. Lalu catat empat hal: dimensinya, kalimat buktinya, perbaikannya, hasil pengulangannya. Kenapa hanya satu? Karena dua perbaikan sekaligus menghasilkan jawaban yang lebih panjang dan lebih aneh, serta evaluasi yang tidak bisa kamu baca (kamu tidak akan tahu perubahan mana yang berpengaruh pada apa), dan karena kebiasaan terbentuk lewat pengulangan satu hal sampai otomatis, baru setelah itu hal berikutnya mendapat gilirannya. Peserta yang mengejar nilai total menambahkan angka di mana-mana, memperpanjang setiap jawaban supaya semua unsur struktur muncul, dan menghasilkan transkrip yang bernilai bagus tetapi terdengar seperti formulir. Peserta yang hanya memperbaiki soal alasan selama seminggu mendapat nilai yang naik lebih lambat, tetapi jawabannya tahan di galian kedua. Perbandingan di bawah memperlihatkan keduanya."
+        "id": "Evaluasi memuat lima hal; kamu mengubah satu. Aturan memilihnya adalah <b>dimensi terendah dengan celah terbesar terhadap targetmu</b>: bukan nilai terendah secara umum, dan bukan semuanya. Targetmu adalah tingkat yang dibutuhkan babaknya: seleksi HR lebih butuh komunikasi (panjang jawaban, konsistensi) daripada kedalaman isi; babak user butuh isi dan struktur yang tahan digali; panel butuh komunikasi dalam enam puluh detik. Jadi nilai isi 58 di latihan seleksi HR belum tentu yang perlu diperbaiki kalau komunikasinya 61 dan seleksinya hari Selasa. Pilih, ucapkan perbaikannya sebagai kebiasaan yang bisa didengar (“angka di sepuluh detik pertama”), lalu <b>ulangi pertanyaan yang sama saat itu juga</b> dengan perubahan itu saja. Pengulangannya itulah latihan; percobaan pertama hanyalah diagnosis. Lalu catat empat hal: dimensinya, kalimat buktinya, perbaikannya, hasil pengulangannya. Kenapa hanya satu? Karena dua perbaikan sekaligus menghasilkan jawaban yang lebih panjang dan lebih aneh, serta evaluasi yang tidak bisa kamu baca (kamu tidak akan tahu perubahan mana yang berpengaruh pada apa), dan karena kebiasaan terbentuk lewat pengulangan satu hal sampai otomatis, baru setelah itu hal berikutnya mendapat gilirannya. Peserta yang mengejar nilai total menambahkan angka di mana-mana, memperpanjang setiap jawaban supaya semua unsur struktur muncul, dan menghasilkan transkrip yang bernilai bagus tetapi terdengar seperti formulir. Peserta yang hanya memperbaiki soal alasan selama seminggu mendapat nilai yang naik lebih lambat, tetapi jawabannya tahan di pertanyaan lanjutan kedua. Perbandingan di bawah memperlihatkan keduanya."
        },
        "bullets": [
         {
@@ -56499,7 +56498,7 @@ window.MT_LMS['the-rope'] = {
       },
       "title": {
        "en": "Concern → evidence sentence → the probe → one fix → redo → log",
-       "id": "Kekhawatiran → kalimat bukti → galian → satu perbaikan → ulangi → catat"
+       "id": "Kekhawatiran → kalimat bukti → pertanyaan lanjutan → satu perbaikan → ulangi → catat"
       },
       "items": [
        {
@@ -56528,7 +56527,7 @@ window.MT_LMS['the-rope'] = {
         "icon": "compass",
         "h": {
          "en": "The probe",
-         "id": "Galiannya"
+         "id": "Pertanyaan lanjutannya"
         },
         "sub": {
          "en": "Where detail ran out; a Depth Card gap.",
@@ -56564,7 +56563,7 @@ window.MT_LMS['the-rope'] = {
       },
       "longdesc": {
        "en": "A five-stage flow for using a debrief: check the hidden concern; find the evidence sentence in the transcript; locate the probe where detail ran out; choose one fix by gap to the round’s target; redo the same question immediately and write the four-part improvement-log line.",
-       "id": "Alur lima tahap untuk memakai evaluasi: cek kekhawatiran tersembunyinya; temukan kalimat bukti di transkrip; tentukan galian tempat detailnya habis; pilih satu perbaikan berdasarkan celah terhadap target babaknya; ulangi pertanyaan yang sama saat itu juga dan tulis catatan perbaikan empat bagian."
+       "id": "Alur lima tahap untuk memakai evaluasi: cek kekhawatiran tersembunyinya; temukan kalimat bukti di transkrip; tentukan pertanyaan lanjutan tempat detailnya habis; pilih satu perbaikan berdasarkan celah terhadap target babaknya; ulangi pertanyaan yang sama saat itu juga dan tulis catatan perbaikan empat bagian."
       }
      },
      "compare": [
@@ -56583,7 +56582,7 @@ window.MT_LMS['the-rope'] = {
        },
        "strong": {
         "en": "Learner B reads the evidence sentence first. Week one, one fix: “the reason before the first action”, the same three goal-missed questions, redo each time, logged. Week two, one fix: “the result in the last sentence, with its number”. Week two scores: content 63, structure 68, communication 66; average answer 1:20. In the mock user round: probe two (“kenapa itu?”) is answered because the reason is now where the story keeps it; the interviewer’s note reads “alasan jelas; bisa dipersingkat kalau diminta”.",
-        "id": "Peserta B membaca kalimat buktinya lebih dulu. Minggu pertama, satu perbaikan: “alasan sebelum tindakan pertama”, tiga pertanyaan target meleset yang sama, diulang setiap kali, dicatat. Minggu kedua, satu perbaikan: “hasil di kalimat terakhir, lengkap dengan angkanya”. Nilai di minggu kedua: isi 63, struktur 68, komunikasi 66; rata-rata jawaban 1:20. Di babak user latihan, galian kedua (“kenapa itu?”) terjawab, karena alasannya sekarang ada di tempat yang dijaga ceritanya. Catatan pewawancara berbunyi “alasan jelas; bisa dipersingkat kalau diminta”."
+        "id": "Peserta B membaca kalimat buktinya lebih dulu. Minggu pertama, satu perbaikan: “alasan sebelum tindakan pertama”, tiga pertanyaan target meleset yang sama, diulang setiap kali, dicatat. Minggu kedua, satu perbaikan: “hasil di kalimat terakhir, lengkap dengan angkanya”. Nilai di minggu kedua: isi 63, struktur 68, komunikasi 66; rata-rata jawaban 1:20. Di babak user latihan, pertanyaan lanjutan kedua (“kenapa itu?”) terjawab, karena alasannya sekarang ada di tempat yang dijaga ceritanya. Catatan pewawancara berbunyi “alasan jelas; bisa dipersingkat kalau diminta”."
        },
        "why": {
         "en": "Learner A’s numbers rose faster because the rules were being fed what they count; the answers got longer, less natural and impossible to cut, and communication fell: the score improved while the interview got worse. Learner B’s numbers rose more slowly because one habit was being installed at a time; the answers got shorter and survived the probe. The tool measured both accurately. Only one of them read it as a signal rather than a verdict. The figures are illustrative.",
@@ -56616,7 +56615,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Open your two weakest past sessions in the history. For each, read in order (concern, evidence sentence, the probe, one fix, the lesson) for the lowest-scoring question, without looking at the overall number. Write one improvement-log line per session: dimension, evidence sentence, fix, and the lesson it belongs to.",
-        "id": "Buka dua sesi terlemahmu di riwayat. Untuk masing-masing, baca dengan urutannya (kekhawatiran, kalimat bukti, galian, satu perbaikan, pelajarannya) untuk pertanyaan dengan nilai terendah, tanpa melihat angka totalnya. Tulis satu baris catatan perbaikan untuk tiap sesi: dimensinya, kalimat buktinya, perbaikannya, dan pelajaran tempat perbaikan itu diajarkan."
+        "id": "Buka dua sesi terlemahmu di riwayat. Untuk masing-masing, baca dengan urutannya (kekhawatiran, kalimat bukti, pertanyaan lanjutan, satu perbaikan, pelajarannya) untuk pertanyaan dengan nilai terendah, tanpa melihat angka totalnya. Tulis satu baris catatan perbaikan untuk tiap sesi: dimensinya, kalimat buktinya, perbaikannya, dan pelajaran tempat perbaikan itu diajarkan."
        },
        "debrief": {
         "en": "If your fix is not a sentence you could hear in the next transcript, it is a wish; rewrite it. If the two sessions produced the same fix, that is your target for the week. If one low score is a rule misreading (a values answer with no metric), log the disagreement with the reason and move on.",
@@ -56661,7 +56660,7 @@ window.MT_LMS['the-rope'] = {
         },
         "fix": {
          "en": "Concern, evidence sentence, probe, fix, lesson; the number last.",
-         "id": "Kekhawatiran, kalimat bukti, galian, perbaikan, pelajaran; angkanya terakhir."
+         "id": "Kekhawatiran, kalimat bukti, pertanyaan lanjutan, perbaikan, pelajaran; angkanya terakhir."
         }
        },
        {
@@ -56853,7 +56852,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Two goal-and-plan questions with the Hiring Manager, two probes each. Read the debrief in order (concern, evidence sentence, probe, fix, lesson), choose one fix by gap to target, then open the same two questions again with only that fix and compare in the session history. The blueprint’s side-by-side redo mode is not yet built.",
-       "id": "Dua pertanyaan soal tujuan dan rencana bersama Hiring Manager, masing-masing dengan dua galian. Baca evaluasinya dengan urutannya (kekhawatiran, kalimat bukti, galian, perbaikan, pelajaran), pilih satu perbaikan berdasarkan celah terhadap target, lalu buka lagi dua pertanyaan yang sama dengan perbaikan itu saja dan bandingkan di riwayat sesi. Mode ulangi berdampingan dari cetak biru kursus belum dibuat."
+       "id": "Dua pertanyaan soal tujuan dan rencana bersama Hiring Manager, masing-masing dengan dua pertanyaan lanjutan. Baca evaluasinya dengan urutannya (kekhawatiran, kalimat bukti, pertanyaan lanjutan, perbaikan, pelajaran), pilih satu perbaikan berdasarkan celah terhadap target, lalu buka lagi dua pertanyaan yang sama dengan perbaikan itu saja dan bandingkan di riwayat sesi. Mode ulangi berdampingan dari cetak biru kursus belum dibuat."
       }
      },
      "tool": {
@@ -56984,12 +56983,12 @@ window.MT_LMS['the-rope'] = {
      },
      "overview": {
       "en": "The simulator measures; a human adds what machines honestly cannot: the social pressure of real eyes, a probe that follows your actual weakness, and a note written the way an interviewer would write it. This lesson gives you the partner protocol (interviewer, candidate, observer; twenty-minute rounds; rotate), the peer scorecard with the same anchored dimensions the course uses everywhere and a notes column for quoted evidence, how to give feedback a peer can use (specific, behavioural, one strength and one fix, from their words), how to ask a mentor for one hard mock in your field, and group practice for discussions with friends. The current Rope’s forty-minute peer protocol and debrief discipline are retained.",
-      "id": "Simulator mengukur. Manusia menambahkan hal yang memang tidak bisa diberikan mesin: tekanan dari tatapan orang sungguhan, galian yang mengejar kelemahanmu yang sebenarnya, dan catatan yang ditulis persis seperti pewawancara menulisnya. Pelajaran ini memberimu protokol latihan berpasangan (pewawancara, kandidat, pengamat; babak dua puluh menit; bergiliran), lembar penilaian teman dengan dimensi berjangkar yang sama seperti di seluruh kursus plus kolom catatan untuk bukti berupa kutipan, cara memberi masukan yang bisa dipakai teman (spesifik, tentang perilaku, satu kekuatan dan satu perbaikan, dari kata-katanya sendiri), cara meminta satu wawancara tiruan yang keras kepada mentor di bidangmu, dan latihan diskusi kelompok bersama teman. Protokol latihan dengan teman selama empat puluh menit dan disiplin evaluasi dari The Rope versi sekarang tetap dipakai."
+      "id": "Simulator mengukur. Manusia menambahkan hal yang memang tidak bisa diberikan mesin: tekanan dari tatapan orang sungguhan, pertanyaan lanjutan yang mengejar kelemahanmu yang sebenarnya, dan catatan yang ditulis persis seperti pewawancara menulisnya. Pelajaran ini memberimu protokol latihan berpasangan (pewawancara, kandidat, pengamat; babak dua puluh menit; bergiliran), lembar penilaian teman dengan dimensi berjangkar yang sama seperti di seluruh kursus plus kolom catatan untuk bukti berupa kutipan, cara memberi masukan yang bisa dipakai teman (spesifik, tentang perilaku, satu kekuatan dan satu perbaikan, dari kata-katanya sendiri), cara meminta satu wawancara tiruan yang keras kepada mentor di bidangmu, dan latihan diskusi kelompok bersama teman. Protokol latihan dengan teman selama empat puluh menit dan disiplin evaluasi dari The Rope versi sekarang tetap dipakai."
      },
      "objectives": [
       {
        "en": "Run a three-role partner session in twenty-minute rounds with the question card and probe ladder.",
-       "id": "Menjalankan sesi berpasangan tiga peran dalam babak dua puluh menit, dengan kartu pertanyaan dan tangga galian."
+       "id": "Menjalankan sesi berpasangan tiga peran dalam babak dua puluh menit, dengan kartu pertanyaan dan tangga pertanyaan lanjutan."
       },
       {
        "en": "Score a peer on the anchored scorecard with quoted evidence, not impressions.",
@@ -57095,7 +57094,7 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "users",
            "en": "Three roles: interviewer (question card, probe ladder), candidate, observer (scorecard). Twenty-minute rounds; rotate.",
-           "id": "Tiga peran: pewawancara (kartu pertanyaan, tangga galian), kandidat, pengamat (lembar penilaian). Babak dua puluh menit; bergiliran."
+           "id": "Tiga peran: pewawancara (kartu pertanyaan, tangga pertanyaan lanjutan), kandidat, pengamat (lembar penilaian). Babak dua puluh menit; bergiliran."
           }
          ],
          "take": {
@@ -57255,7 +57254,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Kuat"
            },
            "en": "“Yang paling kuat: kamu menutup dengan angka, ‘Rp 25 juta, enam belas hari’, di 1:05. Pertahankan. Satu hal yang saya dengar: ‘saya’ pertama baru muncul di 0:40; sebelum itu semuanya ‘kami’ dan konteks. Di galian kedua, ‘kenapa enam orang?’ Jawabannya ‘ya, karena yang lain sibuk’, dan detailnya berhenti di situ. Coba ulang sekarang: mulai dari keputusanmu di kalimat kedua, dan siapkan alasan enam orang itu sebagai fakta.”",
-           "id": "“Yang paling kuat: kamu menutup dengan angka, ‘Rp 25 juta, enam belas hari’, di 1:05. Pertahankan. Satu hal yang saya dengar: ‘saya’ pertama baru muncul di 0:40; sebelum itu semuanya ‘kami’ dan konteks. Di galian kedua, ‘kenapa enam orang?’, jawabannya ‘ya, karena yang lain sibuk’, dan detailnya berhenti di situ. Coba ulang sekarang: mulai dari keputusanmu di kalimat kedua, dan siapkan alasan enam orang itu sebagai fakta.”"
+           "id": "“Yang paling kuat: kamu menutup dengan angka, ‘Rp 25 juta, enam belas hari’, di 1:05. Pertahankan. Satu hal yang saya dengar: ‘saya’ pertama baru muncul di 0:40; sebelum itu semuanya ‘kami’ dan konteks. Di pertanyaan lanjutan kedua, ‘kenapa enam orang?’, jawabannya ‘ya, karena yang lain sibuk’, dan detailnya berhenti di situ. Coba ulang sekarang: mulai dari keputusanmu di kalimat kedua, dan siapkan alasan enam orang itu sebagai fakta.”"
           }
          ],
          "em": {
@@ -57303,7 +57302,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Dua teman mengobrol soal wawancara"
            },
            "en": "Roles, a question card, a probe ladder, a clock, and character held.",
-           "id": "Peran, kartu pertanyaan, tangga galian, jam, dan peran yang dijaga sampai selesai."
+           "id": "Peran, kartu pertanyaan, tangga pertanyaan lanjutan, jam, dan peran yang dijaga sampai selesai."
           },
           {
            "l": {
@@ -57401,7 +57400,7 @@ window.MT_LMS['the-rope'] = {
       },
       "title": {
        "en": "Real eyes, real probes, real notes",
-       "id": "Mata sungguhan, galian sungguhan, catatan sungguhan"
+       "id": "Mata sungguhan, pertanyaan lanjutan sungguhan, catatan sungguhan"
       },
       "intro": {
        "en": "Level 5 of the realism ladder is a person. The protocol makes a friend as useful as a coach, and the scorecard makes their feedback something you can act on.",
@@ -57416,7 +57415,7 @@ window.MT_LMS['the-rope'] = {
         "points": [
          {
           "en": "Three roles: interviewer (question card, probe ladder), candidate, observer (scorecard). Twenty-minute rounds; rotate.",
-          "id": "Tiga peran: pewawancara (kartu pertanyaan, tangga galian), kandidat, pengamat (lembar penilaian). Babak dua puluh menit; bergiliran."
+          "id": "Tiga peran: pewawancara (kartu pertanyaan, tangga pertanyaan lanjutan), kandidat, pengamat (lembar penilaian). Babak dua puluh menit; bergiliran."
          },
          {
           "en": "Two people works too: the interviewer scores after.",
@@ -57485,7 +57484,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "A partner session works when it has roles, a script and a clock; without them it becomes two friends chatting about interviews. <b>Three roles.</b> The <b>interviewer</b> holds the question card (five or six questions chosen for the candidate’s real target and stage, including one difficult-case question the candidate actually fears) and the probe ladder from Lesson 2.3: “lalu apa yang kamu lakukan?” → “kenapa itu?” → “apa yang akan kamu ubah?”. They stay in character for the whole round: no coaching mid-interview, no breaking to chat, a follow-up whenever an answer is vague, exactly as the simulator does. The <b>candidate</b> answers as in the room, aloud, timed, no restarts, and asks two questions and closes at the end. The <b>observer</b> holds the scorecard and fills it <b>during</b> the round with quotes and timestamps, not after from memory. <b>Twenty-minute rounds</b>: two minutes for the interviewer to state the role and the round, fifteen of questions with one probe each, three for the candidate’s questions and close. Then ten minutes of debrief in the strict format below, then <b>rotate</b>. Every seat teaches something: the interviewer learns what vagueness sounds like from the outside, the observer learns to hear evidence, the candidate learns what a stranger’s order does to a script. With two people, the interviewer scores after the round; with four or more, two observers score independently and compare. The current Rope’s forty-minute two-person protocol is retained in the resources card for when you have one partner and an hour.",
-        "id": "Sesi berpasangan berjalan kalau ada peran, naskah, dan jam. Tanpa ketiganya, sesi itu berubah jadi dua teman mengobrol soal wawancara. <b>Tiga peran.</b> <b>Pewawancara</b> memegang kartu pertanyaan, berisi lima atau enam pertanyaan yang dipilih sesuai sasaran dan tahap kandidat yang sebenarnya, termasuk satu pertanyaan kasus sulit yang benar-benar ditakuti kandidat. Ia juga memegang tangga galian dari Pelajaran 2.3: “lalu apa yang kamu lakukan?” → “kenapa itu?” → “apa yang akan kamu ubah?”. Ia tetap dalam peran sepanjang babak: tidak melatih di tengah wawancara, tidak berhenti untuk mengobrol, dan selalu menggali setiap jawaban yang samar, persis seperti simulator. <b>Kandidat</b> menjawab seperti di ruangan sungguhan: bersuara, dengan waktu, tanpa mengulang dari awal, lalu mengajukan dua pertanyaan dan menutup di akhir. <b>Pengamat</b> memegang lembar penilaian dan mengisinya <b>selama</b> babak dengan kutipan dan menit, bukan sesudahnya dari ingatan. <b>Babak dua puluh menit</b>: dua menit bagi pewawancara untuk menyebut posisi dan babaknya, lima belas menit pertanyaan dengan satu galian masing-masing, tiga menit untuk pertanyaan kandidat dan penutup. Setelah itu sepuluh menit evaluasi dengan format ketat di bawah, lalu <b>bergiliran</b>. Setiap kursi mengajarkan sesuatu. Pewawancara belajar seperti apa jawaban samar terdengar dari luar, pengamat belajar mendengar bukti, kandidat belajar apa yang terjadi pada naskahnya ketika urutan pertanyaan ditentukan orang lain. Kalau hanya berdua, pewawancara menilai setelah babak selesai. Kalau empat orang atau lebih, dua pengamat menilai sendiri-sendiri lalu membandingkan. Protokol berdua empat puluh menit dari The Rope versi sekarang tetap ada di kartu sumber, untuk saat kamu hanya punya satu teman dan satu jam."
+        "id": "Sesi berpasangan berjalan kalau ada peran, naskah, dan jam. Tanpa ketiganya, sesi itu berubah jadi dua teman mengobrol soal wawancara. <b>Tiga peran.</b> <b>Pewawancara</b> memegang kartu pertanyaan, berisi lima atau enam pertanyaan yang dipilih sesuai sasaran dan tahap kandidat yang sebenarnya, termasuk satu pertanyaan kasus sulit yang benar-benar ditakuti kandidat. Ia juga memegang tangga pertanyaan lanjutan dari Pelajaran 2.3: “lalu apa yang kamu lakukan?” → “kenapa itu?” → “apa yang akan kamu ubah?”. Ia tetap dalam peran sepanjang babak: tidak melatih di tengah wawancara, tidak berhenti untuk mengobrol, dan selalu menggali setiap jawaban yang samar, persis seperti simulator. <b>Kandidat</b> menjawab seperti di ruangan sungguhan: bersuara, dengan waktu, tanpa mengulang dari awal, lalu mengajukan dua pertanyaan dan menutup di akhir. <b>Pengamat</b> memegang lembar penilaian dan mengisinya <b>selama</b> babak dengan kutipan dan menit, bukan sesudahnya dari ingatan. <b>Babak dua puluh menit</b>: dua menit bagi pewawancara untuk menyebut posisi dan babaknya, lima belas menit pertanyaan dengan satu pertanyaan lanjutan masing-masing, tiga menit untuk pertanyaan kandidat dan penutup. Setelah itu sepuluh menit evaluasi dengan format ketat di bawah, lalu <b>bergiliran</b>. Setiap kursi mengajarkan sesuatu. Pewawancara belajar seperti apa jawaban samar terdengar dari luar, pengamat belajar mendengar bukti, kandidat belajar apa yang terjadi pada naskahnya ketika urutan pertanyaan ditentukan orang lain. Kalau hanya berdua, pewawancara menilai setelah babak selesai. Kalau empat orang atau lebih, dua pengamat menilai sendiri-sendiri lalu membandingkan. Protokol berdua empat puluh menit dari The Rope versi sekarang tetap ada di kartu sumber, untuk saat kamu hanya punya satu teman dan satu jam."
        },
        "table": {
         "cols": [
@@ -57514,7 +57513,7 @@ window.MT_LMS['the-rope'] = {
           },
           {
            "en": "The question card (5–6 for the candidate’s target and stage) and the probe ladder",
-           "id": "Kartu pertanyaan (5–6 sesuai sasaran dan tahap kandidat) dan tangga galian"
+           "id": "Kartu pertanyaan (5–6 sesuai sasaran dan tahap kandidat) dan tangga pertanyaan lanjutan"
           },
           {
            "en": "States the role and round; asks; probes vagueness; stays in character",
@@ -57576,7 +57575,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "The observer scores on the same anchored dimensions the course uses everywhere (the ones the simulator reports and the interviewer scoresheets in Lesson 1.2 describe), so that a friend’s score and a machine’s score and a real interviewer’s note are comparable. The dimensions: <b>content</b> (a specific situation, actions in “I”, a result with a number, a learning line), <b>structure</b> (context in one or two sentences; the action arriving early; a landing, not a trailing off), <b>communication</b> (length against the round’s target; fillers; pace; a level voice under the probe), and for a user or panel round, <b>probe resilience</b> (the level at which detail ran out). Each is scored one to four against the anchors on the card, and (the part that makes the card useful) each has a <b>notes column for evidence</b>: not “good structure” but “Q2: context was four sentences before the first ‘saya’ at 0:48”; not “weak ownership” but “said ‘kami’ for every action in Q3”. Quotes and timestamps, written during the round while the sentence is still in the air. The blueprint describes this card as printable and shareable from the tool; it is not yet built there, so the resources card gives the paper version. Two rules for the observer. Score the transcript you heard, not the candidate you like. A friend’s score inflated by friendship teaches nothing. And fill in every row: a blank is “I did not hear evidence”, which is itself a score, as Lesson 7.1 taught.",
-        "id": "Pengamat menilai dengan dimensi berjangkar yang sama seperti di seluruh kursus, yaitu dimensi yang dilaporkan simulator dan yang dijelaskan lembar penilaian pewawancara di Pelajaran 1.2. Dengan begitu, nilai dari teman, nilai dari mesin, dan catatan pewawancara sungguhan bisa dibandingkan. Dimensinya: <b>isi</b> (situasi yang spesifik, tindakan dengan “saya”, hasil dengan angka, satu kalimat pembelajaran), <b>struktur</b> (konteks dalam satu atau dua kalimat; tindakan muncul lebih awal; jawaban mendarat, tidak menggantung), <b>komunikasi</b> (panjang dibanding target babak; kata pengisi; tempo; suara tetap tenang saat digali), dan untuk babak user atau panel, <b>ketahanan saat digali</b> (di galian ke berapa detailnya habis). Masing-masing dinilai satu sampai empat sesuai jangkar di kartu. Bagian yang membuat kartu ini berguna: tiap dimensi punya <b>kolom catatan untuk bukti</b>. Bukan “strukturnya bagus”, tetapi “P2: konteks empat kalimat sebelum ‘saya’ pertama di 0:48”. Bukan “kepemilikan lemah”, tetapi “bilang ‘kami’ untuk semua tindakan di P3”. Kutipan dan menit, ditulis selama babak selagi kalimatnya masih terngiang. Cetak biru kursus menyebut kartu ini bisa dicetak dan dibagikan langsung dari alat. Fitur itu belum dibuat, jadi kartu sumber menyediakan versi kertasnya. Ada dua aturan untuk pengamat. Nilai transkrip yang kamu dengar, bukan kandidat yang kamu sukai. Nilai yang dinaikkan karena pertemanan tidak mengajarkan apa-apa. Lalu isi setiap baris: baris kosong artinya “saya tidak mendengar bukti”, dan itu sendiri sudah sebuah nilai, seperti yang diajarkan Pelajaran 7.1."
+        "id": "Pengamat menilai dengan dimensi berjangkar yang sama seperti di seluruh kursus, yaitu dimensi yang dilaporkan simulator dan yang dijelaskan lembar penilaian pewawancara di Pelajaran 1.2. Dengan begitu, nilai dari teman, nilai dari mesin, dan catatan pewawancara sungguhan bisa dibandingkan. Dimensinya: <b>isi</b> (situasi yang spesifik, tindakan dengan “saya”, hasil dengan angka, satu kalimat pembelajaran), <b>struktur</b> (konteks dalam satu atau dua kalimat; tindakan muncul lebih awal; jawaban mendarat, tidak menggantung), <b>komunikasi</b> (panjang dibanding target babak; kata pengisi; tempo; suara tetap tenang saat digali), dan untuk babak user atau panel, <b>ketahanan saat digali</b> (di pertanyaan lanjutan ke berapa detailnya habis). Masing-masing dinilai satu sampai empat sesuai jangkar di kartu. Bagian yang membuat kartu ini berguna: tiap dimensi punya <b>kolom catatan untuk bukti</b>. Bukan “strukturnya bagus”, tetapi “P2: konteks empat kalimat sebelum ‘saya’ pertama di 0:48”. Bukan “kepemilikan lemah”, tetapi “bilang ‘kami’ untuk semua tindakan di P3”. Kutipan dan menit, ditulis selama babak selagi kalimatnya masih terngiang. Cetak biru kursus menyebut kartu ini bisa dicetak dan dibagikan langsung dari alat. Fitur itu belum dibuat, jadi kartu sumber menyediakan versi kertasnya. Ada dua aturan untuk pengamat. Nilai transkrip yang kamu dengar, bukan kandidat yang kamu sukai. Nilai yang dinaikkan karena pertemanan tidak mengajarkan apa-apa. Lalu isi setiap baris: baris kosong artinya “saya tidak mendengar bukti”, dan itu sendiri sudah sebuah nilai, seperti yang diajarkan Pelajaran 7.1."
        },
        "table": {
         "cols": [
@@ -57659,15 +57658,15 @@ window.MT_LMS['the-rope'] = {
           },
           {
            "en": "Detail gone at probe one",
-           "id": "Detail sudah habis di galian pertama"
+           "id": "Detail sudah habis di pertanyaan lanjutan pertama"
           },
           {
            "en": "Detail held to probe three; the reason and the change both present",
-           "id": "Detail bertahan sampai galian ketiga; alasan dan perubahannya sama-sama ada"
+           "id": "Detail bertahan sampai pertanyaan lanjutan ketiga; alasan dan perubahannya sama-sama ada"
           },
           {
            "en": "“Q3: probe 2 ‘kenapa itu?’ → ‘ya… kira-kira begitu’”",
-           "id": "“P3: galian 2 ‘kenapa itu?’ → ‘ya… kira-kira begitu’”"
+           "id": "“P3: pertanyaan lanjutan 2 ‘kenapa itu?’ → ‘ya… kira-kira begitu’”"
           }
          ]
         ]
@@ -57681,7 +57680,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Peer feedback fails in two directions: the compliment sandwich that hides the fix, and the opinion that cannot be acted on (“kamu kurang percaya diri”). The course’s format is retained and strict: <b>specific, behavioural, one strength and one fix, from their words not your opinion</b>, then a five-minute retry. <b>Specific</b>: a question number and a timestamp. <b>Behavioural</b>: something they said or did, not a trait; “the first ‘saya’ came at 0:48” rather than “you were slow to get going”. <b>One strength</b>, quoted, so they keep it: “Q1 ended on the number, ‘tiga puluh menit sehari, tiga cabang’; keep that.” <b>One fix</b>, as a habit they can hear: “in Q3, say ‘karena’ before the first action.” Not three fixes; Lesson 9.2’s rule applies to humans too. <b>From their words</b>: read the quote from your notes; do not paraphrase into your impression. Then the <b>retry</b>: the candidate re-answers the weakest question immediately with only that fix, and the observer says whether the fix appeared. The local phrasing matters, because respectful directness is not the default register between friends: “Yang paling kuat tadi, [kutipan]. Satu hal yang saya dengar: di P3, ‘kami’ untuk semua tindakan; coba ulang dengan ‘saya’ untuk keputusanmu.” Skip “sebenarnya sudah bagus, cuma…”. The retained rule is that respectful directness with evidence is kinder than comfortable vagueness, because it is the only kind that changes the next interview. The retained debrief order for a three-person session: observer first (the scorecard), interviewer second (what they would write in the note), candidate last (what felt hard).",
-        "id": "Masukan antarteman biasanya gagal dengan dua cara: pujian yang membungkus perbaikan sampai tak terlihat, dan pendapat yang tidak bisa ditindaklanjuti (“kamu kurang percaya diri”). Format kursus ini tetap dipakai dan ketat: <b>spesifik, tentang perilaku, satu kekuatan dan satu perbaikan, dari kata-katanya, bukan pendapatmu</b>. Lalu ulangi lima menit. <b>Spesifik</b>: nomor pertanyaan dan menitnya. <b>Tentang perilaku</b>: sesuatu yang ia ucapkan atau lakukan, bukan sifatnya. “‘Saya’ pertama baru muncul di 0:48”, bukan “kamu lambat panasnya”. <b>Satu kekuatan</b>, dikutip, supaya ia mempertahankannya: “P1 ditutup dengan angka, ‘tiga puluh menit sehari, tiga cabang’; pertahankan.” <b>Satu perbaikan</b>, sebagai kebiasaan yang bisa didengar: “di P3, ucapkan ‘karena’ sebelum tindakan pertama.” Bukan tiga perbaikan; aturan Pelajaran 9.2 berlaku juga untuk manusia. <b>Dari kata-katanya</b>: bacakan kutipan dari catatanmu, jangan diubah menjadi kesanmu. Lalu <b>ulangi</b>: kandidat langsung menjawab lagi pertanyaan terlemahnya dengan perbaikan itu saja, dan pengamat menyebut apakah perbaikannya muncul. Cara menyampaikannya penting, karena bicara terus terang dengan sopan bukan kebiasaan sehari-hari di antara teman: “Yang paling kuat tadi, [kutipan]. Satu hal yang saya dengar: di P3, ‘kami’ untuk semua tindakan; coba ulang dengan ‘saya’ untuk keputusanmu.” Hindari “sebenarnya sudah bagus, cuma…”. Prinsip yang dipertahankan: terus terang dengan sopan dan dengan bukti lebih baik hati daripada samar-samar yang nyaman, karena hanya itu yang mengubah wawancara berikutnya. Urutan evaluasi untuk sesi tiga orang tetap sama: pengamat dulu (lembar penilaian), pewawancara kedua (apa yang akan ia tulis di catatan), kandidat terakhir (bagian mana yang terasa sulit)."
+        "id": "Masukan antarteman biasanya gagal dengan dua cara: pujian yang membungkus perbaikan sampai tidak terlihat, dan pendapat yang tidak bisa ditindaklanjuti (“kamu kurang percaya diri”). Format kursus ini tetap dipakai dan ketat: <b>spesifik, tentang perilaku, satu kekuatan dan satu perbaikan, dari kata-katanya, bukan pendapatmu</b>. Lalu ulangi lima menit. <b>Spesifik</b>: nomor pertanyaan dan menitnya. <b>Tentang perilaku</b>: sesuatu yang ia ucapkan atau lakukan, bukan sifatnya. “‘Saya’ pertama baru muncul di 0:48”, bukan “kamu lambat panasnya”. <b>Satu kekuatan</b>, dikutip, supaya ia mempertahankannya: “P1 ditutup dengan angka, ‘tiga puluh menit sehari, tiga cabang’; pertahankan.” <b>Satu perbaikan</b>, sebagai kebiasaan yang bisa didengar: “di P3, ucapkan ‘karena’ sebelum tindakan pertama.” Bukan tiga perbaikan; aturan Pelajaran 9.2 berlaku juga untuk manusia. <b>Dari kata-katanya</b>: bacakan kutipan dari catatanmu, jangan diubah menjadi kesanmu. Lalu <b>ulangi</b>: kandidat langsung menjawab lagi pertanyaan terlemahnya dengan perbaikan itu saja, dan pengamat menyebut apakah perbaikannya muncul. Cara menyampaikannya penting, karena bicara terus terang dengan sopan bukan kebiasaan sehari-hari di antara teman: “Yang paling kuat tadi, [kutipan]. Satu hal yang saya dengar: di P3, ‘kami’ untuk semua tindakan; coba ulang dengan ‘saya’ untuk keputusanmu.” Hindari “sebenarnya sudah bagus, cuma…”. Prinsip yang dipertahankan: terus terang dengan sopan dan dengan bukti lebih baik hati daripada samar-samar yang nyaman, karena hanya itu yang mengubah wawancara berikutnya. Urutan evaluasi untuk sesi tiga orang tetap sama: pengamat dulu (lembar penilaian), pewawancara kedua (apa yang akan ia tulis di catatan), kandidat terakhir (bagian mana yang terasa sulit)."
        },
        "table": {
         "cols": [
@@ -57730,11 +57729,11 @@ window.MT_LMS['the-rope'] = {
          [
           {
            "en": "<b>The probe report</b>",
-           "id": "<b>Laporan galian</b>"
+           "id": "<b>Laporan pertanyaan lanjutan</b>"
           },
           {
            "en": "“Detailnya habis di galian kedua; ‘kenapa itu?’ dijawab ‘ya… kira-kira begitu’. Itu celah Kartu Kedalaman.”",
-           "id": "“Detailnya habis di galian kedua; ‘kenapa itu?’ dijawab ‘ya… kira-kira begitu’. Itu celah Kartu Kedalaman.”"
+           "id": "“Detailnya habis di pertanyaan lanjutan kedua; ‘kenapa itu?’ dijawab ‘ya… kira-kira begitu’. Itu celah Kartu Kedalaman.”"
           },
           {
            "en": "“Detail ran out at probe two; that is a Depth Card gap.”",
@@ -57766,7 +57765,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "<b>A mentor</b> (someone who works in your target field, an alumnus of the programme, a Route mentor if you have one) gives you the thing neither the simulator nor a peer can: a probe that follows the real weakness in your field, and a note written the way a hiring manager writes it. Ask for <b>one mock user interview</b>, thirty minutes, in your field; bring your Kit and your decode of the target posting; and ask them explicitly to <b>probe hard</b>: mentors default to kindness unless asked, and kindness is not what you came for. Afterwards, the same debrief format: one strength, one fix, from your words; and write it in your improvement log within the hour with the lesson it points to. One mentor mock is worth five simulator sessions for the content dimension, and nothing for the others. Keep using the tool for length, structure and fillers. <b>Group discussions need a group.</b> Four or five friends, a brief from Module 7 (the village-fund ranking, the Arunika budget), twenty-five minutes, one observer with the GD scorecard from Lesson 7.1 and the self-score sheet for everyone afterwards. Rotate the observer. The blueprint specifies the Group Assessment Room with a “human seats” mode for exactly this; it is not yet built, and the paper version (a brief, a timer, a scorecard) is what assessment centres themselves use <span class=\"ev ev-contested\">Course guidance; the human-seats mode and the shareable scorecard are specified in the blueprint and not yet built</span>. The Interview Tracker that would log human sessions alongside simulator sessions is also not yet built; the simulation record from Lesson 9.2 has a row for them.",
-        "id": "<b>Mentor</b>, yaitu orang yang bekerja di bidang sasaranmu, alumni program, atau mentor The Route kalau kamu punya, memberimu sesuatu yang tidak bisa diberikan simulator maupun teman: galian yang mengejar kelemahan nyata di bidangmu, dan catatan yang ditulis seperti manajer perekrut menulisnya. Minta <b>satu wawancara user tiruan</b>, tiga puluh menit, di bidangmu. Bawa Perangkat Wawancaramu dan hasil bedah lowongan sasaranmu, lalu minta dengan jelas agar ia <b>menggali sekeras mungkin</b>. Mentor cenderung bersikap baik kecuali diminta lain, dan kebaikan bukan yang kamu cari. Sesudahnya, pakai format evaluasi yang sama: satu kekuatan, satu perbaikan, dari kata-katamu. Tulis di catatan perbaikanmu dalam satu jam, lengkap dengan pelajaran yang dituju. Satu wawancara tiruan dengan mentor setara lima sesi simulator untuk dimensi isi, dan tidak menambah apa-apa untuk dimensi lain. Tetap pakai alat untuk panjang jawaban, struktur, dan kata pengisi. <b>Diskusi kelompok butuh kelompok.</b> Empat atau lima teman, satu kasus dari Modul 7 (pemeringkatan dana desa, anggaran Arunika), dua puluh lima menit, satu pengamat dengan lembar penilaian diskusi kelompok dari Pelajaran 7.1, dan lembar penilaian diri untuk semua orang sesudahnya. Pengamatnya bergiliran. Cetak biru kursus menyebut Group Assessment Room dengan mode “kursi manusia” untuk keperluan ini. Mode itu belum dibuat, dan versi kertasnya (satu kasus, pengatur waktu, lembar penilaian) adalah yang dipakai pusat asesmen sendiri <span class=\"ev ev-contested\">Panduan kursus; mode kursi manusia dan lembar penilaian yang bisa dibagikan sudah dirancang di cetak biru, tetapi belum dibuat</span>. Interview Tracker yang akan mencatat sesi dengan manusia di samping sesi simulator juga belum dibuat; catatan simulasi dari Pelajaran 9.2 sudah punya baris untuk itu."
+        "id": "<b>Mentor</b>, yaitu orang yang bekerja di bidang sasaranmu, alumni program, atau mentor The Route kalau kamu punya, memberimu sesuatu yang tidak bisa diberikan simulator maupun teman: pertanyaan lanjutan yang mengejar kelemahan nyata di bidangmu, dan catatan yang ditulis seperti manajer perekrut menulisnya. Minta <b>satu wawancara user tiruan</b>, tiga puluh menit, di bidangmu. Bawa Perangkat Wawancaramu dan hasil bedah lowongan sasaranmu, lalu minta dengan jelas agar ia <b>menggali sekeras mungkin</b>. Mentor cenderung bersikap baik kecuali diminta lain, dan kebaikan bukan yang kamu cari. Sesudahnya, pakai format evaluasi yang sama: satu kekuatan, satu perbaikan, dari kata-katamu. Tulis di catatan perbaikanmu dalam satu jam, lengkap dengan pelajaran yang dituju. Satu wawancara tiruan dengan mentor setara lima sesi simulator untuk dimensi isi, dan tidak menambah apa-apa untuk dimensi lain. Tetap pakai alat untuk panjang jawaban, struktur, dan kata pengisi. <b>Diskusi kelompok butuh kelompok.</b> Empat atau lima teman, satu kasus dari Modul 7 (pemeringkatan dana desa, anggaran Arunika), dua puluh lima menit, satu pengamat dengan lembar penilaian diskusi kelompok dari Pelajaran 7.1, dan lembar penilaian diri untuk semua orang sesudahnya. Pengamatnya bergiliran. Cetak biru kursus menyebut Group Assessment Room dengan mode “kursi manusia” untuk keperluan ini. Mode itu belum dibuat, dan versi kertasnya (satu kasus, pengatur waktu, lembar penilaian) adalah yang dipakai pusat asesmen sendiri <span class=\"ev ev-contested\">Panduan kursus; mode kursi manusia dan lembar penilaian yang bisa dibagikan sudah dirancang di cetak biru, tetapi belum dibuat</span>. Interview Tracker yang akan mencatat sesi dengan manusia di samping sesi simulator juga belum dibuat; catatan simulasi dari Pelajaran 9.2 sudah punya baris untuk itu."
        },
        "bullets": [
         {
@@ -57814,7 +57813,7 @@ window.MT_LMS['the-rope'] = {
         "icon": "chat",
         "h": {
          "en": "2–17 · Five questions, one probe each",
-         "id": "2–17 · Lima pertanyaan, satu galian masing-masing"
+         "id": "2–17 · Lima pertanyaan, satu pertanyaan lanjutan masing-masing"
         },
         "sub": {
          "en": "In character; a follow-up on every vague answer; the observer writes quotes and timestamps.",
@@ -57861,7 +57860,7 @@ window.MT_LMS['the-rope'] = {
       },
       "longdesc": {
        "en": "A five-stage timeline for a thirty-minute partner round: two minutes of set-up, fifteen minutes of five questions with one probe each while the observer writes quotes, three minutes for the candidate’s questions and close, seven minutes of debrief in the strict format, and a retry of the weakest question before rotating seats.",
-       "id": "Linimasa lima tahap untuk satu babak berpasangan tiga puluh menit: dua menit persiapan, lima belas menit untuk lima pertanyaan dengan satu galian masing-masing sementara pengamat menulis kutipan, tiga menit untuk pertanyaan kandidat dan penutup, tujuh menit evaluasi dengan format ketat, lalu mengulang pertanyaan terlemah sebelum bertukar kursi."
+       "id": "Linimasa lima tahap untuk satu babak berpasangan tiga puluh menit: dua menit persiapan, lima belas menit untuk lima pertanyaan dengan satu pertanyaan lanjutan masing-masing sementara pengamat menulis kutipan, tiga menit untuk pertanyaan kandidat dan penutup, tujuh menit evaluasi dengan format ketat, lalu mengulang pertanyaan terlemah sebelum bertukar kursi."
       }
      },
      "compare": [
@@ -57880,11 +57879,11 @@ window.MT_LMS['the-rope'] = {
        },
        "strong": {
         "en": "“Yang paling kuat: kamu menutup dengan angka, ‘Rp 25 juta, enam belas hari’, di 1:05. Pertahankan. Satu hal yang saya dengar: ‘saya’ pertama baru muncul di 0:40; sebelum itu semuanya ‘kami’ dan konteks. Di galian kedua, ‘kenapa enam orang?’ Jawabannya ‘ya, karena yang lain sibuk’, dan detailnya berhenti di situ. Coba ulang sekarang: mulai dari keputusanmu di kalimat kedua, dan siapkan alasan enam orang itu sebagai fakta.”",
-        "id": "“Yang paling kuat: kamu menutup dengan angka, ‘Rp 25 juta, enam belas hari’, di 1:05. Pertahankan. Satu hal yang saya dengar: ‘saya’ pertama baru muncul di 0:40; sebelum itu semuanya ‘kami’ dan konteks. Di galian kedua, ‘kenapa enam orang?’, jawabannya ‘ya, karena yang lain sibuk’, dan detailnya berhenti di situ. Coba ulang sekarang: mulai dari keputusanmu di kalimat kedua, dan siapkan alasan enam orang itu sebagai fakta.”"
+        "id": "“Yang paling kuat: kamu menutup dengan angka, ‘Rp 25 juta, enam belas hari’, di 1:05. Pertahankan. Satu hal yang saya dengar: ‘saya’ pertama baru muncul di 0:40; sebelum itu semuanya ‘kami’ dan konteks. Di pertanyaan lanjutan kedua, ‘kenapa enam orang?’, jawabannya ‘ya, karena yang lain sibuk’, dan detailnya berhenti di situ. Coba ulang sekarang: mulai dari keputusanmu di kalimat kedua, dan siapkan alasan enam orang itu sebagai fakta.”"
        },
        "why": {
         "en": "The weak feedback is a sandwich around two opinions (“kurang percaya diri”, “bisa lebih terstruktur”) with a prediction of hiring nobody can make; the candidate leaves warm and unchanged. The strong feedback quotes one strength with a timestamp, names one fix as a habit with the sentence that showed it, reports where the probe found the gap, and sends the candidate into a retry with a single instruction. Same round; only one observer was scoring the transcript rather than the friend.",
-        "id": "Masukan yang lemah adalah pujian yang membungkus dua pendapat (“kurang percaya diri”, “bisa lebih terstruktur”) plus ramalan lolos yang tidak bisa dibuat siapa pun. Kandidat pulang dengan hati senang dan tanpa perubahan. Masukan yang kuat mengutip satu kekuatan lengkap dengan menitnya, menyebut satu perbaikan sebagai kebiasaan beserta kalimat yang menunjukkannya, melaporkan di mana galian menemukan celah, lalu mengirim kandidat mengulang dengan satu instruksi. Babaknya sama; hanya satu pengamat yang menilai transkrip, bukan temannya."
+        "id": "Masukan yang lemah adalah pujian yang membungkus dua pendapat (“kurang percaya diri”, “bisa lebih terstruktur”) plus ramalan lolos yang tidak bisa dibuat siapa pun. Kandidat pulang dengan hati senang dan tanpa perubahan. Masukan yang kuat mengutip satu kekuatan lengkap dengan menitnya, menyebut satu perbaikan sebagai kebiasaan beserta kalimat yang menunjukkannya, melaporkan di mana pertanyaan lanjutan menemukan celah, lalu mengirim kandidat mengulang dengan satu instruksi. Babaknya sama; hanya satu pengamat yang menilai transkrip, bukan temannya."
        }
       }
      ],
@@ -57897,11 +57896,11 @@ window.MT_LMS['the-rope'] = {
       "body": [
        {
         "en": "Nadia asks Rina for a mock user interview for the bank (thirty minutes, the reconciliation story, the Rp 500.000 cash-difference scenario) and adds one sentence to the request: “Tolong gali sekeras yang Ibu bisa; saya butuh tahu di mana habisnya.” Rina, who has run branch teams, does. At the third probe on the reconciliation story (“kalau supervisor tidak ada dan selisihnya Rp 5 juta, bukan Rp 500 ribu, dan tutup buku sepuluh menit lagi?”), Nadia’s answer becomes “saya… akan tetap lapor, Bu.” Rina writes in her note: “Prinsipnya benar; prosedurnya tidak ada. Tidak tahu siapa yang dihubungi kalau supervisor tidak ada.”",
-        "id": "Nadia meminta Rina menjadi pewawancara dalam wawancara user tiruan untuk posisi di bank: tiga puluh menit, cerita rekonsiliasi, dan skenario selisih kas Rp 500.000. Ia menambahkan satu kalimat pada permintaannya: “Tolong gali sekeras yang Ibu bisa; saya butuh tahu di mana habisnya.” Rina, yang pernah memimpin tim cabang, benar-benar melakukannya. Di galian ketiga pada cerita rekonsiliasi (“kalau supervisor tidak ada dan selisihnya Rp 5 juta, bukan Rp 500 ribu, dan tutup buku sepuluh menit lagi?”), jawaban Nadia tinggal “saya… akan tetap lapor, Bu.” Rina menulis di catatannya: “Prinsipnya benar; prosedurnya tidak ada. Tidak tahu siapa yang dihubungi kalau supervisor tidak ada.”"
+        "id": "Nadia meminta Rina menjadi pewawancara dalam wawancara user tiruan untuk posisi di bank: tiga puluh menit, cerita rekonsiliasi, dan skenario selisih kas Rp 500.000. Ia menambahkan satu kalimat pada permintaannya: “Tolong gali sekeras yang Ibu bisa; saya butuh tahu di mana habisnya.” Rina, yang pernah memimpin tim cabang, benar-benar melakukannya. Di pertanyaan lanjutan ketiga pada cerita rekonsiliasi (“kalau supervisor tidak ada dan selisihnya Rp 5 juta, bukan Rp 500 ribu, dan tutup buku sepuluh menit lagi?”), jawaban Nadia tinggal “saya… akan tetap lapor, Bu.” Rina menulis di catatannya: “Prinsipnya benar; prosedurnya tidak ada. Tidak tahu siapa yang dihubungi kalau supervisor tidak ada.”"
        },
        {
         "en": "That is a content gap no simulator rule would have found (the answer had a number, a structure and ownership), and it is fixed in an evening: Nadia asks her internship supervisor what the escalation path actually was, adds it to the Depth Card as a fact, and the next mock holds to the fourth probe. One strength, one fix, from her words, logged within the hour with the lesson: 2.3.",
-        "id": "Celah isi seperti itu tidak akan ditemukan aturan simulator mana pun, karena jawabannya sudah punya angka, struktur, dan kepemilikan. Perbaikannya cukup satu malam: Nadia bertanya kepada supervisor magangnya tentang jalur eskalasi yang sebenarnya, menambahkannya ke Kartu Kedalaman sebagai fakta, dan di wawancara tiruan berikutnya jawabannya bertahan sampai galian keempat. Satu kekuatan, satu perbaikan, dari kata-katanya, dicatat dalam satu jam bersama pelajarannya: 2.3."
+        "id": "Celah isi seperti itu tidak akan ditemukan aturan simulator mana pun, karena jawabannya sudah punya angka, struktur, dan kepemilikan. Perbaikannya cukup satu malam: Nadia bertanya kepada supervisor magangnya tentang jalur eskalasi yang sebenarnya, menambahkannya ke Kartu Kedalaman sebagai fakta, dan di wawancara tiruan berikutnya jawabannya bertahan sampai pertanyaan lanjutan keempat. Satu kekuatan, satu perbaikan, dari kata-katanya, dicatat dalam satu jam bersama pelajarannya: 2.3."
        }
       ]
      },
@@ -57913,7 +57912,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Prepare a session for one partner: the question card (five or six questions from your predicted set for your real target, one of them the difficult case you fear), the probe ladder written on the card, two printed scorecards from the resources, and a timer. Send the card to your partner with the role and the round named. Run the round with the retained forty-minute protocol if there are two of you.",
-        "id": "Siapkan sesi untuk satu teman: kartu pertanyaan (lima atau enam pertanyaan dari daftar prediksimu untuk sasaran yang sebenarnya, salah satunya kasus sulit yang kamu takuti), tangga galian yang ditulis di kartu, dua lembar penilaian yang dicetak dari kartu sumber, dan pengatur waktu. Kirim kartunya ke temanmu dengan menyebut posisi dan babaknya. Kalau hanya berdua, jalankan babaknya dengan protokol empat puluh menit yang dipertahankan."
+        "id": "Siapkan sesi untuk satu teman: kartu pertanyaan (lima atau enam pertanyaan dari daftar prediksimu untuk sasaran yang sebenarnya, salah satunya kasus sulit yang kamu takuti), tangga pertanyaan lanjutan yang ditulis di kartu, dua lembar penilaian yang dicetak dari kartu sumber, dan pengatur waktu. Kirim kartunya ke temanmu dengan menyebut posisi dan babaknya. Kalau hanya berdua, jalankan babaknya dengan protokol empat puluh menit yang dipertahankan."
        },
        "debrief": {
         "en": "If the card has no difficult-case question, you have built a comfortable session; add the one you fear. If your partner broke character to coach mid-round, that is the most common failure; remind them the simulator never does. If the scorecard was filled after the round from memory, the quotes will be paraphrases; next time the observer writes while you speak.",
@@ -57927,7 +57926,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Take the observer seat for a friend, or score any recorded mock interview you can find. Fill every row of the scorecard during, with quotes and timestamps. Then deliver the feedback in the strict format aloud: one strength quoted, one fix as a habit, the probe report, then the retry instruction, in Indonesian.",
-        "id": "Duduklah di kursi pengamat untuk seorang teman, atau nilai rekaman wawancara tiruan apa pun yang bisa kamu temukan. Isi setiap baris lembar penilaian selama wawancara berlangsung, dengan kutipan dan menit. Lalu sampaikan masukannya dengan format ketat, bersuara, dalam bahasa Indonesia: satu kekuatan yang dikutip, satu perbaikan sebagai kebiasaan, laporan galian, lalu instruksi untuk mengulang."
+        "id": "Duduklah di kursi pengamat untuk seorang teman, atau nilai rekaman wawancara tiruan apa pun yang bisa kamu temukan. Isi setiap baris lembar penilaian selama wawancara berlangsung, dengan kutipan dan menit. Lalu sampaikan masukannya dengan format ketat, bersuara, dalam bahasa Indonesia: satu kekuatan yang dikutip, satu perbaikan sebagai kebiasaan, laporan pertanyaan lanjutan, lalu instruksi untuk mengulang."
        },
        "debrief": {
         "en": "If you said “kurang percaya diri” or “bisa lebih terstruktur”, you gave an opinion; find the sentence that made you think it and give that instead. If you gave two fixes, cut one. Observing is half the value of a peer session: the habit of hearing evidence transfers to your own recordings.",
@@ -57958,7 +57957,7 @@ window.MT_LMS['the-rope'] = {
         },
         "fix": {
          "en": "Roles, a question card, a probe ladder, a clock, and character held.",
-         "id": "Peran, kartu pertanyaan, tangga galian, jam, dan peran yang dijaga sampai selesai."
+         "id": "Peran, kartu pertanyaan, tangga pertanyaan lanjutan, jam, dan peran yang dijaga sampai selesai."
         }
        },
        {
@@ -58058,7 +58057,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "To hold the frame; ask from the card, probe every vague answer with the ladder, stay in character for the whole round",
-         "id": "Menjaga peran: bertanya dari kartu, menggali setiap jawaban samar dengan tangga galian, dan tetap dalam peran sepanjang babak"
+         "id": "Menjaga peran: bertanya dari kartu, menggali setiap jawaban samar dengan tangga pertanyaan lanjutan, dan tetap dalam peran sepanjang babak"
         },
         {
          "en": "To score the candidate",
@@ -58130,7 +58129,7 @@ window.MT_LMS['the-rope'] = {
        "correct": 1,
        "why": {
         "en": "A mentor’s value is the probe that follows the real weakness in your field; kindness is the default unless asked otherwise.",
-        "id": "Nilai seorang mentor ada pada galian yang mengejar kelemahan nyata di bidangmu; tanpa diminta, ia akan cenderung bersikap baik."
+        "id": "Nilai seorang mentor ada pada pertanyaan lanjutan yang mengejar kelemahan nyata di bidangmu; tanpa diminta, ia akan cenderung bersikap baik."
        }
       }
      ],
@@ -58153,7 +58152,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "The retained question script for a peer mock (two behavioural, one technical-method, one strategic, one difficult case), run solo with the Hiring Manager, one probe each, so you know your baseline before a partner hears it. Note the weakest question; ask your partner to probe it hardest.",
-       "id": "Naskah pertanyaan wawancara tiruan dengan teman yang dipertahankan (dua pertanyaan perilaku, satu metode teknis, satu strategis, satu kasus sulit), dijalankan solo dengan Hiring Manager, satu galian masing-masing, supaya kamu tahu titik awalmu sebelum seorang teman mendengarnya. Catat pertanyaan terlemah; minta temanmu menggali bagian itu paling keras."
+       "id": "Naskah pertanyaan wawancara tiruan dengan teman yang dipertahankan (dua pertanyaan perilaku, satu metode teknis, satu strategis, satu kasus sulit), dijalankan solo dengan Hiring Manager, satu pertanyaan lanjutan masing-masing, supaya kamu tahu titik awalmu sebelum seorang teman mendengarnya. Catat pertanyaan terlemah; minta temanmu menggali bagian itu paling keras."
       }
      },
      "takeaways": [
@@ -58214,7 +58213,7 @@ window.MT_LMS['the-rope'] = {
         "body": [
          {
           "en": "Content 1–4 (situation · “I” actions · result with number · learning) · Structure 1–4 (context ≤ 2 sentences · action early · a landing) · Communication 1–4 (length vs target · fillers · pace · level under probe) · Probe resilience 1–4 (level at which detail ran out), each with: evidence (quote + timestamp)",
-          "id": "Isi 1–4 (situasi · tindakan dengan “saya” · hasil dengan angka · pembelajaran) · Struktur 1–4 (konteks ≤ 2 kalimat · tindakan di awal · jawaban mendarat) · Komunikasi 1–4 (panjang vs target · kata pengisi · tempo · tenang saat digali) · Ketahanan saat digali 1–4 (galian ke berapa detailnya habis), masing-masing dengan: bukti (kutipan + menit)"
+          "id": "Isi 1–4 (situasi · tindakan dengan “saya” · hasil dengan angka · pembelajaran) · Struktur 1–4 (konteks ≤ 2 kalimat · tindakan di awal · jawaban mendarat) · Komunikasi 1–4 (panjang vs target · kata pengisi · tempo · tenang saat digali) · Ketahanan saat digali 1–4 (pertanyaan lanjutan ke berapa detailnya habis), masing-masing dengan: bukti (kutipan + menit)"
          },
          {
           "en": "0–2 min: interviewer states the role and the round · 2–17: five questions, one follow-up each on the weakest beat; observer times and scores · 17–20: candidate asks two questions and closes · 20–30: debrief, observer first, interviewer second, candidate last · 30–40: candidate re-answers the two weakest questions",
@@ -58239,7 +58238,7 @@ window.MT_LMS['the-rope'] = {
         "body": [
          {
           "en": "“Yang paling kuat tadi: [kutipan] di [waktu]. Pertahankan.” · “Satu hal yang saya dengar: [kalimat]. Coba ulang dengan [kebiasaan].” · “Detailnya habis di galian [n]; [kutipan]. Itu celah Kartu Kedalaman.” · “Kalau saya pewawancaranya, catatan saya: [satu baris].”",
-          "id": "“Yang paling kuat tadi: [kutipan] di [waktu]. Pertahankan.” · “Satu hal yang saya dengar: [kalimat]. Coba ulang dengan [kebiasaan].” · “Detailnya habis di galian [n]; [kutipan]. Itu celah Kartu Kedalaman.” · “Kalau saya pewawancaranya, catatan saya: [satu baris].”"
+          "id": "“Yang paling kuat tadi: [kutipan] di [waktu]. Pertahankan.” · “Satu hal yang saya dengar: [kalimat]. Coba ulang dengan [kebiasaan].” · “Detailnya habis di pertanyaan lanjutan [n]; [kutipan]. Itu celah Kartu Kedalaman.” · “Kalau saya pewawancaranya, catatan saya: [satu baris].”"
          },
          {
           "en": "Mentor request: “Yth. [Nama], saya sedang menyiapkan wawancara user untuk [posisi] di [bidang]. Bolehkah saya minta tiga puluh menit wawancara tiruan? Saya akan membawa ringkasan persiapan saya. Tolong gali sekeras yang [Bapak/Ibu] bisa; saya perlu tahu di mana jawaban saya habis. Terima kasih.”",
@@ -59963,7 +59962,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Lemah"
            },
            "en": "Candidate A opens the invitation, feels ready, and does nothing for eight days. Night 2: reads the posting, writes answers to fifteen questions, reads them aloud until 01.00. Night 1: three simulator sessions back to back until 00.30, each worse than the last; the outfit is chosen at 07.00; the route is guessed; the transkrip copy is forgotten. In the room: the opening runs to ninety seconds because it was written the night before last; probe two on the main story finds nothing; the pace is 180 words a minute; the close is “semoga saya lolos, Pak”.",
-           "id": "Kandidat A membuka undangan, merasa sudah siap, dan tidak melakukan apa-apa selama delapan hari. Malam ke-2: membaca lowongan, menulis jawaban untuk lima belas pertanyaan, membacanya keras-keras sampai pukul 01.00. Malam ke-1: tiga sesi simulator berturut-turut sampai pukul 00.30, masing-masing lebih buruk dari sebelumnya. Pakaian baru dipilih pukul 07.00, rute ditebak, fotokopi transkrip ketinggalan. Di ruangan: pembukanya molor sampai sembilan puluh detik karena baru ditulis dua malam sebelumnya; galian kedua pada cerita utama tidak menemukan apa-apa; temponya 180 kata per menit; penutupnya “semoga saya lolos, Pak”."
+           "id": "Kandidat A membuka undangan, merasa sudah siap, dan tidak melakukan apa-apa selama delapan hari. Malam ke-2: membaca lowongan, menulis jawaban untuk lima belas pertanyaan, membacanya keras-keras sampai pukul 01.00. Malam ke-1: tiga sesi simulator berturut-turut sampai pukul 00.30, masing-masing lebih buruk dari sebelumnya. Pakaian baru dipilih pukul 07.00, rute ditebak, fotokopi transkrip ketinggalan. Di ruangan: pembukanya molor sampai sembilan puluh detik karena baru ditulis dua malam sebelumnya; pertanyaan lanjutan kedua pada cerita utama tidak menemukan apa-apa; temponya 180 kata per menit; penutupnya “semoga saya lolos, Pak”."
           },
           {
            "l": {
@@ -59971,7 +59970,7 @@ window.MT_LMS['the-rope'] = {
             "id": "Kuat"
            },
            "en": "Candidate B, days 10–8: the posting decoded, twelve questions predicted, a baseline session, weakest dimension: content, no numbers in results. Days 7–5: three stories at three lengths with the numbers on the Depth Cards; two sessions, fix “the result with its number”; a peer mock on day 5. Days 4–3: the user round with the Hiring Manager persona at realism 4, three-level probes, guidance off; the fix holds. Day 2: a mock with a friend, one strength, one fix. Day 1: the checklist done by 18.00, three stories aloud once, asleep by 22.30. In the room: the opening at sixty seconds; probe three on the main story answered from the facts; 140 words a minute; the four-beat close. Total practice time: about seven hours, spread over ten days.",
-           "id": "Kandidat B, hari 10–8: lowongan dibedah, dua belas pertanyaan diprediksi, satu sesi titik awal; dimensi terlemah: isi, tidak ada angka di hasil. Hari 7–5: tiga cerita dalam tiga panjang dengan angka di Kartu Kedalaman; dua sesi dengan perbaikan “hasil beserta angkanya”; wawancara tiruan dengan teman di hari 5. Hari 4–3: babak user dengan persona Hiring Manager di realisme 4, galian tiga tingkat, panduan mati; perbaikannya bertahan. Hari 2: wawancara tiruan dengan seorang teman, satu kekuatan, satu perbaikan. Hari 1: daftar periksa beres pukul 18.00, tiga cerita diucapkan sekali, tidur pukul 22.30. Di ruangan: pembuka enam puluh detik; galian ketiga pada cerita utama dijawab dari fakta; 140 kata per menit; penutup empat bagian. Total waktu latihan: sekitar tujuh jam, tersebar dalam sepuluh hari."
+           "id": "Kandidat B, hari 10–8: lowongan dibedah, dua belas pertanyaan diprediksi, satu sesi titik awal; dimensi terlemah: isi, tidak ada angka di hasil. Hari 7–5: tiga cerita dalam tiga panjang dengan angka di Kartu Kedalaman; dua sesi dengan perbaikan “hasil beserta angkanya”; wawancara tiruan dengan teman di hari 5. Hari 4–3: babak user dengan persona Hiring Manager di realisme 4, pertanyaan lanjutan tiga tingkat, panduan mati; perbaikannya bertahan. Hari 2: wawancara tiruan dengan seorang teman, satu kekuatan, satu perbaikan. Hari 1: daftar periksa beres pukul 18.00, tiga cerita diucapkan sekali, tidur pukul 22.30. Di ruangan: pembuka enam puluh detik; pertanyaan lanjutan ketiga pada cerita utama dijawab dari fakta; 140 kata per menit; penutup empat bagian. Total waktu latihan: sekitar tujuh jam, tersebar dalam sepuluh hari."
           }
          ],
          "em": {
@@ -60201,7 +60200,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "The sprint is the course’s modules arranged against a date, and its shape is deliberate: heavy early, specific in the middle, human near the end, light at the last. <b>Days 10 to 8. Decode and predict.</b> Decode the posting into its scorecard (Lesson 3.1); run the ninety-minute research sprint (3.2); write the twelve predicted questions in the interviewer’s voice and map them to your Core 10, marking the gaps (3.3). Run one simulator session in the format you will face first, guidance full, as the <b>baseline</b> for this sprint, and note the weakest dimension. <b>Days 7 to 5. Stories and opening refresh.</b> The three workhorse stories rehearsed at three lengths (2.4), the opening rebuilt for this employer (4.2), the five points and the weakness (4.1, 4.4), your difficult case (5.2) and salary range (5.3) confirmed. Two simulator sessions, one fix each, logged. Day 5 is when a peer mock is most useful if you can get one. <b>Days 4 to 3. The format-specific round.</b> Whatever you will face (an HR screen, a user round with probes, a panel, a group discussion), practised at realism level 3 or 4: camera on, the right persona, guidance light then off. One session a day, one fix each. <b>Day 2. A full mock with a person</b>, from Lesson 9.3, in the employer’s sequence, with the strict debrief; log it. <b>Day 1. Light review, logistics, rest.</b> Three stories aloud once, the questions you will ask, the close; the day-before checklist below; then stop. The blueprint specifies a Rehearsal Scheduler that would generate this calendar from your interview date; until it is built, the tracker in the resources card is the calendar, and the retained day-by-day tracker from the current Rope sits beside it.",
-        "id": "Sprint ini adalah modul-modul kursus yang disusun menuju satu tanggal, dan bentuknya sengaja dibuat begitu: berat di awal, spesifik di tengah, bersama manusia menjelang akhir, ringan di ujung. <b>Hari 10 sampai 8. Bedah dan prediksi.</b> Bedah lowongan menjadi lembar penilaiannya (Pelajaran 3.1); jalankan sprint riset sembilan puluh menit (3.2); tulis dua belas pertanyaan prediksi dengan suara pewawancara, lalu petakan ke Core 10 milikmu sambil menandai celahnya (3.3). Jalankan satu sesi simulator dengan format yang akan kamu hadapi lebih dulu, panduan penuh, sebagai <b>titik awal</b> sprint ini, lalu catat dimensi yang paling lemah. <b>Hari 7 sampai 5. Menyegarkan cerita dan pembuka.</b> Tiga cerita andalan dilatih dalam tiga panjang (2.4), pembuka disusun ulang untuk perusahaan ini (4.2), lima poin dan kelemahan (4.1, 4.4), kasus sulitmu (5.2), dan rentang gaji (5.3) dipastikan. Dua sesi simulator, masing-masing satu perbaikan, dicatat. Hari 5 adalah saat wawancara tiruan dengan teman paling berguna, kalau bisa didapat. <b>Hari 4 sampai 3. Babak sesuai format.</b> Apa pun yang akan kamu hadapi (wawancara HR, babak user dengan galian, panel, diskusi kelompok), latih di tingkat realisme 3 atau 4: kamera menyala, persona yang tepat, panduan ringan lalu mati. Satu sesi sehari, masing-masing satu perbaikan. <b>Hari 2. Wawancara tiruan lengkap dengan manusia</b>, dari Pelajaran 9.3, dengan urutan seperti di perusahaan itu dan evaluasi yang ketat; catat hasilnya. <b>Hari 1. Tinjauan ringan, logistik, istirahat.</b> Tiga cerita diucapkan sekali, pertanyaan yang akan kamu ajukan, penutup; daftar periksa di bawah; lalu berhenti. Cetak biru kursus merancang Rehearsal Scheduler yang akan menyusun kalender ini dari tanggal wawancaramu. Sampai fitur itu dibuat, pelacak di kartu sumber adalah kalendernya, dan pelacak harian dari The Rope versi sekarang ada di sampingnya."
+        "id": "Sprint ini adalah modul-modul kursus yang disusun menuju satu tanggal, dan bentuknya sengaja dibuat begitu: berat di awal, spesifik di tengah, bersama manusia menjelang akhir, ringan di ujung. <b>Hari 10 sampai 8. Bedah dan prediksi.</b> Bedah lowongan menjadi lembar penilaiannya (Pelajaran 3.1); jalankan sprint riset sembilan puluh menit (3.2); tulis dua belas pertanyaan prediksi dengan suara pewawancara, lalu petakan ke Core 10 milikmu sambil menandai celahnya (3.3). Jalankan satu sesi simulator dengan format yang akan kamu hadapi lebih dulu, panduan penuh, sebagai <b>titik awal</b> sprint ini, lalu catat dimensi yang paling lemah. <b>Hari 7 sampai 5. Menyegarkan cerita dan pembuka.</b> Tiga cerita andalan dilatih dalam tiga panjang (2.4), pembuka disusun ulang untuk perusahaan ini (4.2), lima poin dan kelemahan (4.1, 4.4), kasus sulitmu (5.2), dan rentang gaji (5.3) dipastikan. Dua sesi simulator, masing-masing satu perbaikan, dicatat. Hari 5 adalah saat wawancara tiruan dengan teman paling berguna, kalau bisa didapat. <b>Hari 4 sampai 3. Babak sesuai format.</b> Apa pun yang akan kamu hadapi (wawancara HR, babak user dengan pertanyaan lanjutan, panel, diskusi kelompok), latih di tingkat realisme 3 atau 4: kamera menyala, persona yang tepat, panduan ringan lalu mati. Satu sesi sehari, masing-masing satu perbaikan. <b>Hari 2. Wawancara tiruan lengkap dengan manusia</b>, dari Pelajaran 9.3, dengan urutan seperti di perusahaan itu dan evaluasi yang ketat; catat hasilnya. <b>Hari 1. Tinjauan ringan, logistik, istirahat.</b> Tiga cerita diucapkan sekali, pertanyaan yang akan kamu ajukan, penutup; daftar periksa di bawah; lalu berhenti. Cetak biru kursus merancang Rehearsal Scheduler yang akan menyusun kalender ini dari tanggal wawancaramu. Sampai fitur itu dibuat, pelacak di kartu sumber adalah kalendernya, dan pelacak harian dari The Rope versi sekarang ada di sampingnya."
        },
        "table": {
         "cols": [
@@ -60576,15 +60575,15 @@ window.MT_LMS['the-rope'] = {
        },
        "weak": {
         "en": "Candidate A opens the invitation, feels ready, and does nothing for eight days. Night 2: reads the posting, writes answers to fifteen questions, reads them aloud until 01.00. Night 1: three simulator sessions back to back until 00.30, each worse than the last; the outfit is chosen at 07.00; the route is guessed; the transkrip copy is forgotten. In the room: the opening runs to ninety seconds because it was written the night before last; probe two on the main story finds nothing; the pace is 180 words a minute; the close is “semoga saya lolos, Pak”.",
-        "id": "Kandidat A membuka undangan, merasa sudah siap, dan tidak melakukan apa-apa selama delapan hari. Malam ke-2: membaca lowongan, menulis jawaban untuk lima belas pertanyaan, membacanya keras-keras sampai pukul 01.00. Malam ke-1: tiga sesi simulator berturut-turut sampai pukul 00.30, masing-masing lebih buruk dari sebelumnya. Pakaian baru dipilih pukul 07.00, rute ditebak, fotokopi transkrip ketinggalan. Di ruangan: pembukanya molor sampai sembilan puluh detik karena baru ditulis dua malam sebelumnya; galian kedua pada cerita utama tidak menemukan apa-apa; temponya 180 kata per menit; penutupnya “semoga saya lolos, Pak”."
+        "id": "Kandidat A membuka undangan, merasa sudah siap, dan tidak melakukan apa-apa selama delapan hari. Malam ke-2: membaca lowongan, menulis jawaban untuk lima belas pertanyaan, membacanya keras-keras sampai pukul 01.00. Malam ke-1: tiga sesi simulator berturut-turut sampai pukul 00.30, masing-masing lebih buruk dari sebelumnya. Pakaian baru dipilih pukul 07.00, rute ditebak, fotokopi transkrip ketinggalan. Di ruangan: pembukanya molor sampai sembilan puluh detik karena baru ditulis dua malam sebelumnya; pertanyaan lanjutan kedua pada cerita utama tidak menemukan apa-apa; temponya 180 kata per menit; penutupnya “semoga saya lolos, Pak”."
        },
        "strong": {
         "en": "Candidate B, days 10–8: the posting decoded, twelve questions predicted, a baseline session, weakest dimension: content, no numbers in results. Days 7–5: three stories at three lengths with the numbers on the Depth Cards; two sessions, fix “the result with its number”; a peer mock on day 5. Days 4–3: the user round with the Hiring Manager persona at realism 4, three-level probes, guidance off; the fix holds. Day 2: a mock with a friend, one strength, one fix. Day 1: the checklist done by 18.00, three stories aloud once, asleep by 22.30. In the room: the opening at sixty seconds; probe three on the main story answered from the facts; 140 words a minute; the four-beat close. Total practice time: about seven hours, spread over ten days.",
-        "id": "Kandidat B, hari 10–8: lowongan dibedah, dua belas pertanyaan diprediksi, satu sesi titik awal; dimensi terlemah: isi, tidak ada angka di hasil. Hari 7–5: tiga cerita dalam tiga panjang dengan angka di Kartu Kedalaman; dua sesi dengan perbaikan “hasil beserta angkanya”; wawancara tiruan dengan teman di hari 5. Hari 4–3: babak user dengan persona Hiring Manager di realisme 4, galian tiga tingkat, panduan mati; perbaikannya bertahan. Hari 2: wawancara tiruan dengan seorang teman, satu kekuatan, satu perbaikan. Hari 1: daftar periksa beres pukul 18.00, tiga cerita diucapkan sekali, tidur pukul 22.30. Di ruangan: pembuka enam puluh detik; galian ketiga pada cerita utama dijawab dari fakta; 140 kata per menit; penutup empat bagian. Total waktu latihan: sekitar tujuh jam, tersebar dalam sepuluh hari."
+        "id": "Kandidat B, hari 10–8: lowongan dibedah, dua belas pertanyaan diprediksi, satu sesi titik awal; dimensi terlemah: isi, tidak ada angka di hasil. Hari 7–5: tiga cerita dalam tiga panjang dengan angka di Kartu Kedalaman; dua sesi dengan perbaikan “hasil beserta angkanya”; wawancara tiruan dengan teman di hari 5. Hari 4–3: babak user dengan persona Hiring Manager di realisme 4, pertanyaan lanjutan tiga tingkat, panduan mati; perbaikannya bertahan. Hari 2: wawancara tiruan dengan seorang teman, satu kekuatan, satu perbaikan. Hari 1: daftar periksa beres pukul 18.00, tiga cerita diucapkan sekali, tidur pukul 22.30. Di ruangan: pembuka enam puluh detik; pertanyaan lanjutan ketiga pada cerita utama dijawab dari fakta; 140 kata per menit; penutup empat bagian. Total waktu latihan: sekitar tujuh jam, tersebar dalam sepuluh hari."
        },
        "why": {
         "en": "Candidate A spent roughly the same number of hours as Candidate B, all of them in the last forty-eight, and arrived with recitation, a raised pace, four hours of sleep and a missing document. Candidate B spent them spaced, with one fix per session and the weakest dimension as the target throughout, and arrived rested with retrieval that held to the third probe. The sprint is not more work; it is the same work in the order and spacing that makes it stay.",
-        "id": "Jumlah jam yang dipakai Kandidat A kurang lebih sama dengan Kandidat B, tetapi semuanya di empat puluh delapan jam terakhir. Ia datang dengan hafalan, tempo yang naik, tidur empat jam, dan satu dokumen yang ketinggalan. Kandidat B memakai jam-jam itu dengan berjarak, satu perbaikan per sesi, dan dimensi terlemah sebagai target dari awal sampai akhir. Ia datang dalam keadaan segar, dan ingatannya bertahan sampai galian ketiga. Sprint bukan soal kerja lebih banyak, tetapi kerja yang sama dengan urutan dan jarak yang membuatnya menempel."
+        "id": "Jumlah jam yang dipakai Kandidat A kurang lebih sama dengan Kandidat B, tetapi semuanya di empat puluh delapan jam terakhir. Ia datang dengan hafalan, tempo yang naik, tidur empat jam, dan satu dokumen yang ketinggalan. Kandidat B memakai jam-jam itu dengan berjarak, satu perbaikan per sesi, dan dimensi terlemah sebagai target dari awal sampai akhir. Ia datang dalam keadaan segar, dan ingatannya bertahan sampai pertanyaan lanjutan ketiga. Sprint bukan soal kerja lebih banyak, tetapi kerja yang sama dengan urutan dan jarak yang membuatnya menempel."
        }
       }
      ],
@@ -60641,7 +60640,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Run the tryit below as the day-1 read-through it is meant to be: the opening, why this company, and “ada pertanyaan?” with the HR persona, one probe, once, lightly, from the one page, not from the Depth Cards. Then close the laptop. The point of the drill is to practise stopping.",
-        "id": "Jalankan simulasi di bawah sebagai bacaan ringan Hari 1 seperti tujuannya: pembuka, kenapa perusahaan ini, dan “ada pertanyaan?” dengan persona HR, satu galian, sekali, santai, dari ringkasan satu halaman, bukan dari Kartu Kedalaman. Lalu tutup laptop. Inti latihan ini adalah berlatih berhenti."
+        "id": "Jalankan simulasi di bawah sebagai bacaan ringan Hari 1 seperti tujuannya: pembuka, kenapa perusahaan ini, dan “ada pertanyaan?” dengan persona HR, satu pertanyaan lanjutan, sekali, santai, dari ringkasan satu halaman, bukan dari Kartu Kedalaman. Lalu tutup laptop. Inti latihan ini adalah berlatih berhenti."
        },
        "debrief": {
         "en": "If you ran it twice, you have found the habit the sprint exists to break. Read the debrief for length only, write one line in the log, and do the checklist. The night-before session is the one the sprint forbids; this one is the light read that replaces it.",
@@ -60851,7 +60850,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "The opening, why this company, and “ada pertanyaan?” with the HR persona, one probe, once, lightly, from your one-page summary. Read the debrief for length only, write one line in the log, close the laptop and do the checklist. This is the light read that replaces the night-before session.",
-       "id": "Pembuka, kenapa perusahaan ini, dan “ada pertanyaan?” dengan persona HR, satu galian, sekali, santai, dari ringkasan satu halamanmu. Baca evaluasi hanya untuk panjang jawaban, tulis satu baris di catatan, tutup laptop, lalu kerjakan daftar periksa. Inilah bacaan ringan yang menggantikan sesi malam sebelumnya."
+       "id": "Pembuka, kenapa perusahaan ini, dan “ada pertanyaan?” dengan persona HR, satu pertanyaan lanjutan, sekali, santai, dari ringkasan satu halamanmu. Baca evaluasi hanya untuk panjang jawaban, tulis satu baris di catatan, tutup laptop, lalu kerjakan daftar periksa. Inilah bacaan ringan yang menggantikan sesi malam sebelumnya."
       }
      },
      "takeaways": [
@@ -61461,7 +61460,7 @@ window.MT_LMS['the-rope'] = {
            "items": [
             {
              "en": "Round A, HR phone screen (HR persona, phone format, twelve questions incl. eligibility) → Round B, user interview with three-level probes (Hiring Manager, user profile) → Round C, a short case (Hiring Manager, case profile: a branch metric that dropped) → Round D, regional panel with values and the close (Executive, final profile).",
-             "id": "Babak A, wawancara HR lewat telepon (persona HR, format telepon, dua belas pertanyaan termasuk kelayakan) → Babak B, wawancara user dengan galian tiga tingkat (Hiring Manager, profil user) → Babak C, kasus singkat (Hiring Manager, profil kasus: metrik cabang yang turun) → Babak D, panel wilayah dengan pertanyaan nilai dan penutup (Executive, profil final)."
+             "id": "Babak A, wawancara HR lewat telepon (persona HR, format telepon, dua belas pertanyaan termasuk kelayakan) → Babak B, wawancara user dengan pertanyaan lanjutan tiga tingkat (Hiring Manager, profil user) → Babak C, kasus singkat (Hiring Manager, profil kasus: metrik cabang yang turun) → Babak D, panel wilayah dengan pertanyaan nilai dan penutup (Executive, profil final)."
             }
            ]
           },
@@ -61475,7 +61474,7 @@ window.MT_LMS['the-rope'] = {
            "items": [
             {
              "en": "Round A, one-way video, five questions (HR, one-way format) → Round B, the group discussion stand-in: six group-behaviour questions (Hiring Manager) plus a practice LGD with friends if possible → Round C, the supply-chain case (Hiring Manager, case profile) → Round D, user interview with probes (Hiring Manager, user profile).",
-             "id": "Babak A, video satu arah, lima pertanyaan (HR, format satu arah) → Babak B, pengganti diskusi kelompok: enam pertanyaan perilaku dalam kelompok (Hiring Manager), ditambah latihan LGD dengan teman kalau bisa → Babak C, kasus rantai pasok (Hiring Manager, profil kasus) → Babak D, wawancara user dengan galian (Hiring Manager, profil user)."
+             "id": "Babak A, video satu arah, lima pertanyaan (HR, format satu arah) → Babak B, pengganti diskusi kelompok: enam pertanyaan perilaku dalam kelompok (Hiring Manager), ditambah latihan LGD dengan teman kalau bisa → Babak C, kasus rantai pasok (Hiring Manager, profil kasus) → Babak D, wawancara user dengan pertanyaan lanjutan (Hiring Manager, profil user)."
             }
            ]
           },
@@ -61503,7 +61502,7 @@ window.MT_LMS['the-rope'] = {
            "items": [
             {
              "en": "Realism level 3 or higher: camera on, follow-ups on. Live Guidance off. The persona the round would have. The final mixed session: eight questions across types, two probes each, with the Executive persona. The blueprint’s stress persona and random order are not yet built; use the Executive persona and the order given.",
-             "id": "Tingkat realisme 3 atau lebih: kamera menyala, pertanyaan lanjutan aktif. Live Guidance mati. Persona sesuai babaknya. Sesi akhir campuran: delapan pertanyaan dari berbagai jenis, dua galian masing-masing, dengan persona Executive. Persona penekan dan urutan acak dari cetak biru kursus belum dibuat; pakai persona Executive dan urutan yang diberikan."
+             "id": "Tingkat realisme 3 atau lebih: kamera menyala, pertanyaan lanjutan aktif. Live Guidance mati. Persona sesuai babaknya. Sesi akhir campuran: delapan pertanyaan dari berbagai jenis, dua pertanyaan lanjutan masing-masing, dengan persona Executive. Persona penekan dan urutan acak dari cetak biru kursus belum dibuat; pakai persona Executive dan urutan yang diberikan."
             }
            ]
           }
@@ -61580,7 +61579,7 @@ window.MT_LMS['the-rope'] = {
           },
           "placeholder": {
            "en": "Target: … · Sequence: A … → B … → C … → D …\nScorecard (weighted): … / … / … / …\nTwelve predicted questions → story or gap: 1 … (#…) · 2 … (#…) · … · 12 … (gap)\nKit confirmed: five points … · opening first line … · REC … · weakness (System) … · difficult case (A/A/A) … · salary range (gross, sources) … · questions per stage …\nSettings: A, HR, phone, realism 3, guidance off · B, Hiring Manager, user, realism 4, probes 3, guidance off · C, … · D, Executive, final, realism 4, guidance off\nBaseline (from history): content … structure … communication … length …",
-           "id": "Sasaran: … · Urutan: A … → B … → C … → D …\nLembar penilaian (berbobot): … / … / … / …\nDua belas pertanyaan prediksi → cerita atau celah: 1 … (#…) · 2 … (#…) · … · 12 … (celah)\nPerangkat Wawancara dipastikan: lima poin … · kalimat pertama pembuka … · REC … · kelemahan (Sistem) … · kasus sulit (A/A/A) … · rentang gaji (gaji kotor, sumber) … · pertanyaan per tahap …\nPengaturan: A, HR, telepon, realisme 3, panduan mati · B, Hiring Manager, user, realisme 4, galian 3, panduan mati · C, … · D, Executive, final, realisme 4, panduan mati\nTitik awal (dari riwayat): isi … struktur … komunikasi … panjang …"
+           "id": "Sasaran: … · Urutan: A … → B … → C … → D …\nLembar penilaian (berbobot): … / … / … / …\nDua belas pertanyaan prediksi → cerita atau celah: 1 … (#…) · 2 … (#…) · … · 12 … (celah)\nPerangkat Wawancara dipastikan: lima poin … · kalimat pertama pembuka … · REC … · kelemahan (Sistem) … · kasus sulit (A/A/A) … · rentang gaji (gaji kotor, sumber) … · pertanyaan per tahap …\nPengaturan: A, HR, telepon, realisme 3, panduan mati · B, Hiring Manager, user, realisme 4, pertanyaan lanjutan 3, panduan mati · C, … · D, Executive, final, realisme 4, panduan mati\nTitik awal (dari riwayat): isi … struktur … komunikasi … panjang …"
           },
           "keywords": [
            [
@@ -61672,7 +61671,7 @@ window.MT_LMS['the-rope'] = {
           },
           "placeholder": {
            "en": "Round A · date · HR / phone / realism 3 / off · content … structure … communication … · avg length … · lowest: … · evidence: “…” (Q…, 0:…)\nRound B · date · Hiring Manager / user / realism 4 / probes 3 / off · … · lowest: … · evidence: “…”\nRound C · date · … · lowest: … · evidence: “…”\nRound D · date · Executive / final / realism 4 / off · … · lowest: … · evidence: “…”\nHuman sessions: … (one strength, one fix)\nDisagreements: … (rule · reason · excluded)",
-           "id": "Babak A · tanggal · HR / telepon / realisme 3 / mati · isi … struktur … komunikasi … · rata-rata panjang … · terendah: … · bukti: “…” (P…, 0:…)\nBabak B · tanggal · Hiring Manager / user / realisme 4 / galian 3 / mati · … · terendah: … · bukti: “…”\nBabak C · tanggal · … · terendah: … · bukti: “…”\nBabak D · tanggal · Executive / final / realisme 4 / mati · … · terendah: … · bukti: “…”\nSesi dengan manusia: … (satu kekuatan, satu perbaikan)\nKetidaksetujuan: … (aturan · alasan · dikeluarkan)"
+           "id": "Babak A · tanggal · HR / telepon / realisme 3 / mati · isi … struktur … komunikasi … · rata-rata panjang … · terendah: … · bukti: “…” (P…, 0:…)\nBabak B · tanggal · Hiring Manager / user / realisme 4 / pertanyaan lanjutan 3 / mati · … · terendah: … · bukti: “…”\nBabak C · tanggal · … · terendah: … · bukti: “…”\nBabak D · tanggal · Executive / final / realisme 4 / mati · … · terendah: … · bukti: “…”\nSesi dengan manusia: … (satu kekuatan, satu perbaikan)\nKetidaksetujuan: … (aturan · alasan · dikeluarkan)"
           },
           "keywords": [
            [
@@ -61825,7 +61824,7 @@ window.MT_LMS['the-rope'] = {
         },
         "guide": {
          "en": "Run the tryit below as the final session: eight questions across types with the Executive persona, two probes each, camera on, guidance off, once, with no redo. Log the line: scores, average length, and every dimension against the “meets” band. Then complete the record: baseline versus final per dimension; the number of sessions; the two or more dimensions that improved as a trend; any dimension still below “meets” and the redo you will do before calling the capstone finished.",
-         "id": "Jalankan simulasi di bawah sebagai sesi akhir: delapan pertanyaan dari berbagai jenis dengan persona Executive, dua galian masing-masing, kamera menyala, panduan mati, sekali saja, tanpa pengulangan. Catat barisnya: nilai, rata-rata panjang jawaban, dan setiap dimensi dibanding rentang “memenuhi”. Lalu lengkapi catatannya: titik awal dibanding sesi akhir per dimensi; jumlah sesi; dua dimensi atau lebih yang naik sebagai tren; dimensi yang masih di bawah “memenuhi”, beserta pengulangan yang akan kamu lakukan sebelum menyebut proyek akhir ini selesai."
+         "id": "Jalankan simulasi di bawah sebagai sesi akhir: delapan pertanyaan dari berbagai jenis dengan persona Executive, dua pertanyaan lanjutan masing-masing, kamera menyala, panduan mati, sekali saja, tanpa pengulangan. Catat barisnya: nilai, rata-rata panjang jawaban, dan setiap dimensi dibanding rentang “memenuhi”. Lalu lengkapi catatannya: titik awal dibanding sesi akhir per dimensi; jumlah sesi; dua dimensi atau lebih yang naik sebagai tren; dimensi yang masih di bawah “memenuhi”, beserta pengulangan yang akan kamu lakukan sebelum menyebut proyek akhir ini selesai."
         },
         "questions": [
          {
@@ -61842,7 +61841,7 @@ window.MT_LMS['the-rope'] = {
           },
           "placeholder": {
            "en": "Final · date · Executive / mixed / realism 4 / probes 2 / off · content … structure … communication … · avg length … · all ≥ meets? …\nBaseline → final: content … → … · structure … → … · communication … → … · length … → …\nSessions in the record: … (≥ 5?) · dimensions improved as a trend: … and … · below meets: none / … → redo planned: …\nCriteria: Kit complete ☐ · ≥ 5 sessions ☐ · ≥ 2 dimensions improved ☐ · no dimension below meets ☐ · reflection ☐",
-           "id": "Akhir · tanggal · Executive / campuran / realisme 4 / galian 2 / mati · isi … struktur … komunikasi … · rata-rata panjang … · semua ≥ memenuhi? …\nTitik awal → akhir: isi … → … · struktur … → … · komunikasi … → … · panjang … → …\nSesi di catatan: … (≥ 5?) · dimensi yang naik sebagai tren: … dan … · di bawah memenuhi: tidak ada / … → rencana ulang: …\nKriteria: Perangkat Wawancara lengkap ☐ · ≥ 5 sesi ☐ · ≥ 2 dimensi naik ☐ · tidak ada dimensi di bawah memenuhi ☐ · refleksi ☐"
+           "id": "Akhir · tanggal · Executive / campuran / realisme 4 / pertanyaan lanjutan 2 / mati · isi … struktur … komunikasi … · rata-rata panjang … · semua ≥ memenuhi? …\nTitik awal → akhir: isi … → … · struktur … → … · komunikasi … → … · panjang … → …\nSesi di catatan: … (≥ 5?) · dimensi yang naik sebagai tren: … dan … · di bawah memenuhi: tidak ada / … → rencana ulang: …\nKriteria: Perangkat Wawancara lengkap ☐ · ≥ 5 sesi ☐ · ≥ 2 dimensi naik ☐ · tidak ada dimensi di bawah memenuhi ☐ · refleksi ☐"
           },
           "keywords": [
            [
@@ -62030,7 +62029,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "Nadia’s target is Bank Sinar Nusantara’s officer programme; the sequence from her research is an HR phone screen, a user interview with probes, a short case, and the regional panel. Her scorecard, built with the Lesson 3.1 method, weights integrity and prudence 30, working without supervision 25, service 20, collaboration 15, learning systems 10. The twelve predicted questions follow the standard proportions; ten map to Core 10 stories and two are gaps: “what would you do if your branch head disliked new staff?” (a situational she had not prepared) and a technical question on a reconciliation that does not balance, which she assigns to her technical five. The Kit confirmed: the five points from Lesson 4.1, the opening for the bank at sixty seconds, the REC, the weakness with its System, the internship difficult case in three parts, the range from Lesson 5.5 with three sources, and three questions per stage. Settings: HR / phone / realism 3; Hiring Manager / user / realism 4 / probes 3; Hiring Manager / case / realism 4; Executive / final / realism 4, guidance off throughout. Her baseline is her Round 1 session from Module 1; the evidence sentence she keeps from it is “jadi laporannya lebih rapi”, a result with no number.",
-         "id": "Sasaran Nadia adalah program officer Bank Sinar Nusantara. Dari risetnya, urutan seleksinya adalah wawancara HR lewat telepon, wawancara user dengan galian, kasus singkat, lalu panel wilayah. Lembar penilaiannya, yang disusun dengan cara dari Pelajaran 3.1, memberi bobot integritas dan kehati-hatian 30, bekerja tanpa diawasi 25, pelayanan 20, kerja sama 15, dan belajar sistem 10. Dua belas pertanyaan prediksinya mengikuti proporsi standar: sepuluh terpetakan ke cerita Core 10 dan dua menjadi celah, yaitu “apa yang akan kamu lakukan kalau kepala cabangmu tidak suka karyawan baru?” (pertanyaan situasional yang belum ia siapkan) dan pertanyaan teknis soal rekonsiliasi yang tidak seimbang, yang ia masukkan ke lima jawaban teknisnya. Perangkat Wawancara dipastikan: lima poin dari Pelajaran 4.1, pembuka enam puluh detik untuk bank, REC, kelemahan beserta Sistemnya, kasus sulit dari masa magang dalam tiga bagian, rentang gaji dari Pelajaran 5.5 dengan tiga sumber, dan tiga pertanyaan per tahap. Pengaturan: HR / telepon / realisme 3; Hiring Manager / user / realisme 4 / galian 3; Hiring Manager / kasus / realisme 4; Executive / final / realisme 4, dengan panduan mati di semua babak. Titik awalnya adalah sesi Putaran 1 dari Modul 1, dan kalimat bukti yang ia simpan dari sesi itu adalah “jadi laporannya lebih rapi”, hasil tanpa angka."
+         "id": "Sasaran Nadia adalah program officer Bank Sinar Nusantara. Dari risetnya, urutan seleksinya adalah wawancara HR lewat telepon, wawancara user dengan pertanyaan lanjutan, kasus singkat, lalu panel wilayah. Lembar penilaiannya, yang disusun dengan cara dari Pelajaran 3.1, memberi bobot integritas dan kehati-hatian 30, bekerja tanpa diawasi 25, pelayanan 20, kerja sama 15, dan belajar sistem 10. Dua belas pertanyaan prediksinya mengikuti proporsi standar: sepuluh terpetakan ke cerita Core 10 dan dua menjadi celah, yaitu “apa yang akan kamu lakukan kalau kepala cabangmu tidak suka karyawan baru?” (pertanyaan situasional yang belum ia siapkan) dan pertanyaan teknis soal rekonsiliasi yang tidak seimbang, yang ia masukkan ke lima jawaban teknisnya. Perangkat Wawancara dipastikan: lima poin dari Pelajaran 4.1, pembuka enam puluh detik untuk bank, REC, kelemahan beserta Sistemnya, kasus sulit dari masa magang dalam tiga bagian, rentang gaji dari Pelajaran 5.5 dengan tiga sumber, dan tiga pertanyaan per tahap. Pengaturan: HR / telepon / realisme 3; Hiring Manager / user / realisme 4 / pertanyaan lanjutan 3; Hiring Manager / kasus / realisme 4; Executive / final / realisme 4, dengan panduan mati di semua babak. Titik awalnya adalah sesi Putaran 1 dari Modul 1, dan kalimat bukti yang ia simpan dari sesi itu adalah “jadi laporannya lebih rapi”, hasil tanpa angka."
         },
         {
          "h": {
@@ -62040,7 +62039,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "Four rounds over three days. Round A, the screen: communication lowest, evidence “A1 ran to 1:35; the opening for a screen is sixty seconds”. Fix “stop at sixty”, lesson 4.2; the redo brings the opening to 0:58 and nothing else moves. Round B, the user round: content lowest, evidence “probe 3 on the reconciliation story: ‘ya, kira-kira begitu’”, a Depth Card gap rather than a delivery fix, so the fix is “the escalation path as a fact” (she asks her internship supervisor, adds it to the card), lesson 2.3; the redo holds to probe three. Round C, the case: structure lowest, evidence “answer began with analysis; the recommendation arrived at 2:10”. Fix “rekomendasi saya… in the first sentence”, lesson 6.3; the redo opens with the answer and the length falls by forty seconds. Round D, the panel: communication lowest, evidence “Pak ×11 in one answer; 172 words a minute”. Fix “a pause before the number, the decision, the result”, lesson 9.4; the redo reads 141 words a minute. One disagreement logged: the values question in Round D scored low on content for having no metric; excluded with the reason. Trend after three sessions: content rises and stays; communication rises and stays; structure rises and falls once (the case fix applied once, not yet a habit), so one more case redo before the final.",
-         "id": "Empat babak dalam tiga hari. Babak A, wawancara HR: komunikasi terendah, dengan bukti “J1 sampai 1:35; pembuka untuk wawancara HR itu enam puluh detik”. Perbaikannya “berhenti di enam puluh”, pelajaran 4.2; pengulangan membawa pembukanya ke 0:58 dan tidak ada yang lain bergerak. Babak B, wawancara user: isi terendah, dengan bukti “galian 3 pada cerita rekonsiliasi: ‘ya, kira-kira begitu’”. Ini celah Kartu Kedalaman, bukan soal cara menyampaikan, jadi perbaikannya “jalur eskalasi sebagai fakta” (ia bertanya kepada supervisor magangnya lalu menambahkannya ke kartu), pelajaran 2.3; pengulangannya bertahan sampai galian ketiga. Babak C, kasus: struktur terendah, dengan bukti “jawaban dimulai dari analisis; rekomendasi baru muncul di 2:10”. Perbaikannya “rekomendasi saya… di kalimat pertama”, pelajaran 6.3; pengulangannya dibuka dengan jawaban, dan panjangnya turun empat puluh detik. Babak D, panel: komunikasi terendah, dengan bukti “Pak ×11 dalam satu jawaban; 172 kata per menit”. Perbaikannya “jeda sebelum angka, keputusan, hasil”, pelajaran 9.4; pengulangannya mencatat 141 kata per menit. Satu ketidaksetujuan dicatat: pertanyaan nilai di Babak D mendapat nilai isi rendah karena tidak ada metriknya, lalu dikeluarkan beserta alasannya. Tren setelah tiga sesi: isi naik dan bertahan; komunikasi naik dan bertahan; struktur naik lalu turun sekali (perbaikan kasus baru diterapkan sekali, belum jadi kebiasaan), jadi ada satu pengulangan kasus lagi sebelum sesi akhir."
+         "id": "Empat babak dalam tiga hari. Babak A, wawancara HR: komunikasi terendah, dengan bukti “J1 sampai 1:35; pembuka untuk wawancara HR itu enam puluh detik”. Perbaikannya “berhenti di enam puluh”, pelajaran 4.2; pengulangan membawa pembukanya ke 0:58 dan tidak ada yang lain bergerak. Babak B, wawancara user: isi terendah, dengan bukti “pertanyaan lanjutan 3 pada cerita rekonsiliasi: ‘ya, kira-kira begitu’”. Ini celah Kartu Kedalaman, bukan soal cara menyampaikan, jadi perbaikannya “jalur eskalasi sebagai fakta” (ia bertanya kepada supervisor magangnya lalu menambahkannya ke kartu), pelajaran 2.3; pengulangannya bertahan sampai pertanyaan lanjutan ketiga. Babak C, kasus: struktur terendah, dengan bukti “jawaban dimulai dari analisis; rekomendasi baru muncul di 2:10”. Perbaikannya “rekomendasi saya… di kalimat pertama”, pelajaran 6.3; pengulangannya dibuka dengan jawaban, dan panjangnya turun empat puluh detik. Babak D, panel: komunikasi terendah, dengan bukti “Pak ×11 dalam satu jawaban; 172 kata per menit”. Perbaikannya “jeda sebelum angka, keputusan, hasil”, pelajaran 9.4; pengulangannya mencatat 141 kata per menit. Satu ketidaksetujuan dicatat: pertanyaan nilai di Babak D mendapat nilai isi rendah karena tidak ada metriknya, lalu dikeluarkan beserta alasannya. Tren setelah tiga sesi: isi naik dan bertahan; komunikasi naik dan bertahan; struktur naik lalu turun sekali (perbaikan kasus baru diterapkan sekali, belum jadi kebiasaan), jadi ada satu pengulangan kasus lagi sebelum sesi akhir."
         },
         {
          "h": {
@@ -62050,7 +62049,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "The final mixed session: eight questions with the Executive persona, two probes each, camera on, guidance off, once. Every dimension at or above the “meets” band; average length 1:05; the challenge met with the curious counter; the close in four beats. The record: baseline to final, content and communication up as trends across five of the six sessions, structure up as a trend after the extra case redo; ten sessions in the record including four redos and one extra, plus the mentor mock logged alongside. The five criteria checked: Kit complete for Modules 1–9; ten sessions; two dimensions improved as trends (three, in fact); no dimension below meets in the final; the reflection written within the hour. The numbers are hers; the shape (one fix per round from an evidence sentence, a Depth Card gap treated as a content fix, a disagreement logged, an extra redo where a trend fell) is the model.",
-         "id": "Sesi akhir campuran: delapan pertanyaan dengan persona Executive, dua galian masing-masing, kamera menyala, panduan mati, sekali saja. Semua dimensi di atau di atas rentang “memenuhi”; rata-rata panjang jawaban 1:05; tantangan dijawab dengan balasan yang penasaran; penutup empat bagian. Catatannya: dari titik awal sampai sesi akhir, isi dan komunikasi naik sebagai tren di lima dari enam sesi, dan struktur naik sebagai tren setelah pengulangan kasus tambahan. Ada sepuluh sesi di catatan, termasuk empat pengulangan dan satu tambahan, ditambah wawancara tiruan dengan mentor yang dicatat berdampingan. Kelima kriteria diperiksa: Perangkat Wawancara lengkap untuk Modul 1–9; sepuluh sesi; dua dimensi naik sebagai tren (malah tiga); tidak ada dimensi di bawah memenuhi di sesi akhir; refleksi ditulis dalam satu jam. Angkanya milik Nadia. Bentuknya yang menjadi model: satu perbaikan per babak dari kalimat bukti, celah Kartu Kedalaman diperlakukan sebagai perbaikan isi, satu ketidaksetujuan dicatat, dan pengulangan tambahan di tempat trennya turun."
+         "id": "Sesi akhir campuran: delapan pertanyaan dengan persona Executive, dua pertanyaan lanjutan masing-masing, kamera menyala, panduan mati, sekali saja. Semua dimensi di atau di atas rentang “memenuhi”; rata-rata panjang jawaban 1:05; tantangan dijawab dengan balasan yang penasaran; penutup empat bagian. Catatannya: dari titik awal sampai sesi akhir, isi dan komunikasi naik sebagai tren di lima dari enam sesi, dan struktur naik sebagai tren setelah pengulangan kasus tambahan. Ada sepuluh sesi di catatan, termasuk empat pengulangan dan satu tambahan, ditambah wawancara tiruan dengan mentor yang dicatat berdampingan. Kelima kriteria diperiksa: Perangkat Wawancara lengkap untuk Modul 1–9; sepuluh sesi; dua dimensi naik sebagai tren (malah tiga); tidak ada dimensi di bawah memenuhi di sesi akhir; refleksi ditulis dalam satu jam. Angkanya milik Nadia. Bentuknya yang menjadi model: satu perbaikan per babak dari kalimat bukti, celah Kartu Kedalaman diperlakukan sebagai perbaikan isi, satu ketidaksetujuan dicatat, dan pengulangan tambahan di tempat trennya turun."
         },
         {
          "h": {
@@ -62302,7 +62301,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "The capstone’s final session with the Executive persona, two probes each, camera on, Live Guidance off: the opening, a difficult problem, a cash-difference scenario, a reconciliation that does not balance, a values story, a difficult-case question, a flat challenge, and “ada pertanyaan?” with your close. Once, no redo; log the line and check the criteria. The blueprint’s stress persona and random order are not yet built; the Executive persona and this order stand in.",
-       "id": "Sesi akhir proyek akhir dengan persona Executive, dua galian masing-masing, kamera menyala, Live Guidance mati: pembuka, satu masalah sulit, skenario selisih kas, rekonsiliasi yang tidak seimbang, cerita tentang nilai, pertanyaan kasus sulit, tantangan yang datar, dan “ada pertanyaan?” bersama penutupmu. Sekali saja, tanpa pengulangan; catat barisnya dan periksa kriterianya. Persona penekan dan urutan acak dari cetak biru kursus belum dibuat; untuk sementara diganti persona Executive dan urutan ini."
+       "id": "Sesi akhir proyek akhir dengan persona Executive, dua pertanyaan lanjutan masing-masing, kamera menyala, Live Guidance mati: pembuka, satu masalah sulit, skenario selisih kas, rekonsiliasi yang tidak seimbang, cerita tentang nilai, pertanyaan kasus sulit, tantangan yang datar, dan “ada pertanyaan?” bersama penutupmu. Sekali saja, tanpa pengulangan; catat barisnya dan periksa kriterianya. Persona penekan dan urutan acak dari cetak biru kursus belum dibuat; untuk sementara diganti persona Executive dan urutan ini."
       }
      },
      "tool": {
@@ -62374,7 +62373,7 @@ window.MT_LMS['the-rope'] = {
    "heroPos": "center 40%",
    "round": {
     "en": "Round 9 · The capstone’s final mixed session: eight questions across types with the Executive persona, two probes each, camera on, Live Guidance off, once with no redo; the debrief is every dimension against the “meets” band and the record from baseline to final. The blueprint’s stress persona and random order are not yet built.",
-    "id": "Putaran 9 · Sesi akhir campuran dari proyek akhir: delapan pertanyaan dari berbagai jenis dengan persona Executive, dua galian masing-masing, kamera menyala, Live Guidance mati, sekali saja tanpa pengulangan. Evaluasinya membandingkan setiap dimensi dengan rentang “memenuhi” dan membaca catatanmu dari titik awal sampai sesi akhir. Persona penekan dan urutan acak dari cetak biru kursus belum dibuat."
+    "id": "Putaran 9 · Sesi akhir campuran dari proyek akhir: delapan pertanyaan dari berbagai jenis dengan persona Executive, dua pertanyaan lanjutan masing-masing, kamera menyala, Live Guidance mati, sekali saja tanpa pengulangan. Evaluasinya membandingkan setiap dimensi dengan rentang “memenuhi” dan membaca catatanmu dari titik awal sampai sesi akhir. Persona penekan dan urutan acak dari cetak biru kursus belum dibuat."
    }
   },
   {
@@ -63341,12 +63340,12 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "The retained “invisible lines” from the current Rope belong next to the money, scored one to five with one sentence of evidence each so the number is not a mood: <b>learning</b> (a structured programme, a mentor, a rotation), <b>placement city and cost of living</b>, <b>working hours and overtime policy</b>, <b>contract security</b> (Lesson 10.2), <b>career path</b> (what did the last person in this seat learn in a year?), <b>commute</b>, and <b>the team you met</b>, especially the manager, because a good one compounds your value for years. Bolles and others argue that fit and growth predict satisfaction more than a small pay difference, and early in a career a scope you would own rather than assist often compounds for longer than a salary gap does. The sheet does not make the decision; it makes the decision honest. And then the rule the current Rope already taught, kept here: <b>nothing is final until written</b>. Everything that mattered in the interviews (“you’ll be permanent after six months”, the salary review, the placement preference, the laptop) either appears in the letter or the contract, or it does not yet exist. Managers change; budgets change; a promise the letter does not carry has no owner in a year. The move is a calm sentence that treats the omission as administration: “Boleh evaluasi gaji enam bulan yang kita bicarakan dicantumkan di surat penawaran atau di email konfirmasi?” Employers who meant it add the line; employers who hesitate have told you something useful before you signed.",
-        "id": "“Baris tak terlihat” dari The Rope versi sekarang tetap dipakai dan diletakkan di samping hitungan uang. Masing-masing dinilai satu sampai lima dengan satu kalimat bukti, supaya angkanya bukan sekadar suasana hati: <b>kesempatan belajar</b> (program terstruktur, mentor, rotasi), <b>kota penempatan dan biaya hidup</b>, <b>jam kerja dan kebijakan lembur</b>, <b>keamanan kontrak</b> (Pelajaran 10.2), <b>jenjang karier</b> (apa yang dipelajari orang terakhir di kursi ini dalam setahun?), <b>jarak tempuh</b>, dan <b>tim yang kamu temui</b>, terutama atasannya, karena atasan yang baik melipatgandakan nilaimu selama bertahun-tahun. Bolles dan beberapa penulis lain berpendapat bahwa kecocokan dan pertumbuhan lebih menentukan kepuasan kerja daripada selisih gaji yang kecil. Di awal karier, cakupan kerja yang kamu pegang sendiri, bukan sekadar membantu, sering memberi manfaat lebih lama daripada selisih gaji. Lembar ini tidak mengambil keputusan untukmu; ia membuat keputusanmu jujur. Lalu aturan yang sudah diajarkan The Rope versi sekarang, tetap dipakai di sini: <b>tidak ada yang final sampai tertulis</b>. Semua hal penting yang muncul di wawancara (“nanti diangkat tetap setelah enam bulan”, evaluasi gaji, pilihan penempatan, laptop) harus muncul di surat penawaran atau kontrak. Kalau tidak, hal itu belum ada. Atasan berganti, anggaran berubah, dan janji yang tidak tertulis di surat tidak punya pemilik setahun kemudian. Caranya cukup dengan satu kalimat tenang yang memperlakukan kelalaian itu sebagai urusan administrasi: “Boleh evaluasi gaji enam bulan yang kita bicarakan dicantumkan di surat penawaran atau di email konfirmasi?” Perusahaan yang sungguh-sungguh akan menambahkan barisnya. Perusahaan yang ragu sudah memberitahumu sesuatu yang berguna sebelum kamu tanda tangan."
+        "id": "“Baris tidak terlihat” dari The Rope versi sekarang tetap dipakai dan diletakkan di samping hitungan uang. Masing-masing dinilai satu sampai lima dengan satu kalimat bukti, supaya angkanya bukan sekadar suasana hati: <b>kesempatan belajar</b> (program terstruktur, mentor, rotasi), <b>kota penempatan dan biaya hidup</b>, <b>jam kerja dan kebijakan lembur</b>, <b>keamanan kontrak</b> (Pelajaran 10.2), <b>jenjang karier</b> (apa yang dipelajari orang terakhir di kursi ini dalam setahun?), <b>jarak tempuh</b>, dan <b>tim yang kamu temui</b>, terutama atasannya, karena atasan yang baik melipatgandakan nilaimu selama bertahun-tahun. Bolles dan beberapa penulis lain berpendapat bahwa kecocokan dan pertumbuhan lebih menentukan kepuasan kerja daripada selisih gaji yang kecil. Di awal karier, cakupan kerja yang kamu pegang sendiri, bukan sekadar membantu, sering memberi manfaat lebih lama daripada selisih gaji. Lembar ini tidak mengambil keputusan untukmu; ia membuat keputusanmu jujur. Lalu aturan yang sudah diajarkan The Rope versi sekarang, tetap dipakai di sini: <b>tidak ada yang final sampai tertulis</b>. Semua hal penting yang muncul di wawancara (“nanti diangkat tetap setelah enam bulan”, evaluasi gaji, pilihan penempatan, laptop) harus muncul di surat penawaran atau kontrak. Kalau tidak, hal itu belum ada. Atasan berganti, anggaran berubah, dan janji yang tidak tertulis di surat tidak punya pemilik setahun kemudian. Caranya cukup dengan satu kalimat tenang yang memperlakukan kelalaian itu sebagai urusan administrasi: “Boleh evaluasi gaji enam bulan yang kita bicarakan dicantumkan di surat penawaran atau di email konfirmasi?” Perusahaan yang sungguh-sungguh akan menambahkan barisnya. Perusahaan yang ragu sudah memberitahumu sesuatu yang berguna sebelum kamu tanda tangan."
        },
        "bullets": [
         {
          "en": "<b>Score the invisible lines</b>: learning, placement, hours, security, path, commute, team; 1–5 with evidence.",
-         "id": "<b>Nilai baris yang tak terlihat</b>: belajar, penempatan, jam kerja, keamanan, jenjang, jarak tempuh, tim; 1–5 dengan bukti."
+         "id": "<b>Nilai baris yang tidak terlihat</b>: belajar, penempatan, jam kerja, keamanan, jenjang, jarak tempuh, tim; 1–5 dengan bukti."
         },
         {
          "en": "<b>Fit and growth</b>: often worth more early on than a small pay gap (Bolles).",
@@ -63371,7 +63370,7 @@ window.MT_LMS['the-rope'] = {
       },
       "title": {
        "en": "Headline → components → gross vs take-home → annual value → invisible lines",
-       "id": "Angka utama → komponen → gaji kotor lawan take-home → nilai tahunan → baris tak terlihat"
+       "id": "Angka utama → komponen → gaji kotor lawan take-home → nilai tahunan → baris tidak terlihat"
       },
       "items": [
        {
@@ -63422,7 +63421,7 @@ window.MT_LMS['the-rope'] = {
         "icon": "compass",
         "h": {
          "en": "Invisible lines",
-         "id": "Baris tak terlihat"
+         "id": "Baris tidak terlihat"
         },
         "sub": {
          "en": "Learning, placement, security, path, team, scored with evidence.",
@@ -63502,11 +63501,11 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Using the retained total-compensation calculator, put the blueprint’s two fictional offers (A at Rp 8 juta with 30% variable allowances on a 12-month PKWT; B at Rp 7 juta with housing, private insurance and PKWTT) on one annual sheet. Take variable lines conservatively, value the benefits you would otherwise buy at a price you look up, and leave the regulatory rates as blanks marked “verify”. Then score the invisible lines for both.",
-        "id": "Dengan kalkulator total kompensasi yang dipertahankan, taruh dua tawaran fiktif dari cetak biru kursus (A sebesar Rp 8 juta dengan 30% tunjangan tidak tetap dan PKWT 12 bulan; B sebesar Rp 7 juta dengan tempat tinggal, asuransi swasta, dan PKWTT) di satu lembar tahunan. Hitung baris yang tidak tetap dengan hati-hati, beri nilai pada tunjangan yang kalau tidak ada harus kamu beli sendiri dengan harga yang kamu cari, dan biarkan tarif regulasi kosong dengan tanda “periksa”. Lalu nilai baris tak terlihat untuk keduanya."
+        "id": "Dengan kalkulator total kompensasi yang dipertahankan, taruh dua tawaran fiktif dari cetak biru kursus (A sebesar Rp 8 juta dengan 30% tunjangan tidak tetap dan PKWT 12 bulan; B sebesar Rp 7 juta dengan tempat tinggal, asuransi swasta, dan PKWTT) di satu lembar tahunan. Hitung baris yang tidak tetap dengan hati-hati, beri nilai pada tunjangan yang kalau tidak ada harus kamu beli sendiri dengan harga yang kamu cari, dan biarkan tarif regulasi kosong dengan tanda “periksa”. Lalu nilai baris tidak terlihat untuk keduanya."
        },
        "debrief": {
         "en": "If A still wins on your sheet, check whether you counted its variable allowances at full attendance and B’s housing at zero. If the two are close on money, the contract and the invisible lines decide, which is the point. The rates left blank are not a gap in your work; filling them from memory would be.",
-        "id": "Kalau A masih menang di lembarmu, periksa apakah kamu menghitung tunjangan tidak tetapnya dengan kehadiran penuh dan tempat tinggal B dengan nilai nol. Kalau hitungan uangnya berdekatan, kontrak dan baris tak terlihat yang menentukan, dan memang itu intinya. Tarif yang dibiarkan kosong bukan kekurangan di pekerjaanmu; mengisinya dari ingatan barulah kekurangan."
+        "id": "Kalau A masih menang di lembarmu, periksa apakah kamu menghitung tunjangan tidak tetapnya dengan kehadiran penuh dan tempat tinggal B dengan nilai nol. Kalau hitungan uangnya berdekatan, kontrak dan baris tidak terlihat yang menentukan, dan memang itu intinya. Tarif yang dibiarkan kosong bukan kekurangan di pekerjaanmu; mengisinya dari ingatan barulah kekurangan."
        }
       },
       {
@@ -63725,7 +63724,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Two salary questions with the HR persona, one probe each. Answer with your researched range, the word “kotor”, and, if pressed about an offer you hold, its components rather than its headline. The blueprint’s Offer Decoder is not yet built; use the worksheet in the resources card for the arithmetic.",
-       "id": "Dua pertanyaan soal gaji dengan persona HR, satu galian masing-masing. Jawab dengan rentang hasil risetmu, kata “kotor”, dan kalau didesak soal tawaran yang kamu pegang, sebutkan komponennya, bukan angka utamanya. Offer Decoder dari cetak biru kursus belum dibuat; pakai lembar kerja di kartu sumber untuk hitungannya."
+       "id": "Dua pertanyaan soal gaji dengan persona HR, satu pertanyaan lanjutan masing-masing. Jawab dengan rentang hasil risetmu, kata “kotor”, dan kalau didesak soal tawaran yang kamu pegang, sebutkan komponennya, bukan angka utamanya. Offer Decoder dari cetak biru kursus belum dibuat; pakai lembar kerja di kartu sumber untuk hitungannya."
       }
      },
      "takeaways": [
@@ -63739,7 +63738,7 @@ window.MT_LMS['the-rope'] = {
       },
       {
        "en": "Score the invisible lines with evidence, and get every verbal promise into writing.",
-       "id": "Nilai baris yang tak terlihat dengan bukti, dan pastikan setiap janji lisan masuk ke dokumen tertulis."
+       "id": "Nilai baris yang tidak terlihat dengan bukti, dan pastikan setiap janji lisan masuk ke dokumen tertulis."
       }
      ],
      "resources": {
@@ -63769,7 +63768,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "R. N. Bolles: fit and growth as predictors of satisfaction beside pay. The Rope (current), “Total compensation anatomy”: the visible and invisible lines and the calculator, retained.",
-          "id": "R. N. Bolles: kecocokan dan pertumbuhan sebagai penentu kepuasan kerja di samping gaji. The Rope (versi sekarang), “Total compensation anatomy”: baris yang terlihat dan tak terlihat serta kalkulatornya, dipertahankan."
+          "id": "R. N. Bolles: kecocokan dan pertumbuhan sebagai penentu kepuasan kerja di samping gaji. The Rope (versi sekarang), “Total compensation anatomy”: baris yang terlihat dan tidak terlihat serta kalkulatornya, dipertahankan."
          },
          {
           "en": "<span class=\"ev ev-contested\">Course guidance</span> The Offer Decoder specified in the blueprint (THP estimate from dated parameters, annual value, flags) is not yet built; the worksheet below stands in, with rates left for you to fill from a verified source.",
@@ -63798,7 +63797,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "Take-home estimate (monthly): gross … − employee BPJS (rate …, verified on …) − PPh 21 (method …, verified on …) − other … = … (ESTIMATE) · Invisible lines 1–5 with one sentence of evidence: learning · placement · hours · contract security · path · commute · team",
-          "id": "Perkiraan take-home (bulanan): gaji kotor … − iuran BPJS bagian karyawan (tarif …, diperiksa pada …) − PPh 21 (metode …, diperiksa pada …) − lainnya … = … (PERKIRAAN) · Baris tak terlihat 1–5 dengan satu kalimat bukti: belajar · penempatan · jam kerja · keamanan kontrak · jenjang · jarak tempuh · tim"
+          "id": "Perkiraan take-home (bulanan): gaji kotor … − iuran BPJS bagian karyawan (tarif …, diperiksa pada …) − PPh 21 (metode …, diperiksa pada …) − lainnya … = … (PERKIRAAN) · Baris tidak terlihat 1–5 dengan satu kalimat bukti: belajar · penempatan · jam kerja · keamanan kontrak · jenjang · jarak tempuh · tim"
          }
         ]
        },
@@ -63904,7 +63903,7 @@ window.MT_LMS['the-rope'] = {
          },
          "p": {
           "en": "All against current rules: verify.",
-          "id": "Semuanya mengikuti aturan terkini; periksa."
+          "id": "Semuanya mengikuti aturan terbaru; cek kembali sebelum mengandalkannya."
          }
         },
         {
@@ -63970,7 +63969,7 @@ window.MT_LMS['the-rope'] = {
          ],
          "take": {
           "en": "All against current rules: verify.",
-          "id": "Semuanya mengikuti aturan terkini; periksa."
+          "id": "Semuanya mengikuti aturan terbaru; cek kembali sebelum mengandalkannya."
          },
          "em": {
           "en": "verify current rules",
@@ -64952,7 +64951,7 @@ window.MT_LMS['the-rope'] = {
         "id": "PKWT"
        },
        "def": {
-        "en": "Perjanjian kerja waktu tertentu; a fixed-term contract for temporary or time-bound work, with a maximum duration and compensation money at its end (verify current rules).",
+        "en": "Perjanjian kerja waktu tertentu; a fixed-term contract for temporary or time-bound work, with a maximum duration and compensation money at its end (check the current rules).",
         "id": "Perjanjian kerja waktu tertentu; kontrak berjangka waktu untuk pekerjaan yang sementara atau terikat waktu, dengan durasi maksimum dan uang kompensasi di akhirnya (periksa aturan terkini)."
        }
       },
@@ -64962,8 +64961,8 @@ window.MT_LMS['the-rope'] = {
         "id": "PKWTT"
        },
        "def": {
-        "en": "Perjanjian kerja waktu tidak tertentu; open-ended employment; the only contract in which probation is permitted (verify).",
-        "id": "Perjanjian kerja waktu tidak tertentu; hubungan kerja yang tidak berbatas waktu; satu-satunya kontrak yang boleh memakai masa percobaan (periksa)."
+        "en": "Perjanjian kerja waktu tidak tertentu; open-ended employment; the only contract in which probation is permitted (check the current rules).",
+        "id": "Perjanjian kerja waktu tidak tertentu; hubungan kerja yang tidak berbatas waktu; satu-satunya kontrak yang boleh memakai masa percobaan (cek aturan terbaru)."
        }
       },
       {
@@ -64982,7 +64981,7 @@ window.MT_LMS['the-rope'] = {
         "id": "Uang kompensasi"
        },
        "def": {
-        "en": "Compensation money generally owed at the end of a PKWT, pro-rated by service (verify current formula).",
+        "en": "Compensation money generally owed at the end of a PKWT, pro-rated by service (check the current formula).",
         "id": "Uang yang umumnya wajib dibayar saat PKWT berakhir, proporsional menurut masa kerja (periksa rumus terkini)."
        }
       }
@@ -65013,8 +65012,8 @@ window.MT_LMS['the-rope'] = {
        ],
        "correct": 1,
        "why": {
-        "en": "Under current rules probation is permitted only in a PKWTT, maximum three months (verify); ask, don’t litigate.",
-        "id": "Menurut aturan yang berlaku sekarang, masa percobaan hanya diperbolehkan di PKWTT, paling lama tiga bulan (periksa); bertanyalah, jangan berperkara."
+        "en": "Under current rules probation is permitted only in a PKWTT, maximum three months (check the current rules); ask, don’t litigate.",
+        "id": "Menurut aturan yang berlaku sekarang, masa percobaan hanya diperbolehkan di PKWTT, paling lama tiga bulan (cek aturan terbaru); bertanyalah, jangan berperkara."
        }
       },
       {
@@ -65093,7 +65092,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three eligibility questions with the HR persona, one probe each. Answer with the sentences you decided in Lesson 5.1, and add one calm clarifying question about the bond’s terms: “apakah jumlahnya berkurang sesuai masa kerja?” The blueprint’s Offer Decoder contract checklist is not yet built; the twelve-question checklist is in the resources card.",
-       "id": "Tiga pertanyaan soal kelayakan dengan persona HR, satu galian masing-masing. Jawab dengan kalimat yang sudah kamu putuskan di Pelajaran 5.1, lalu tambahkan satu pertanyaan klarifikasi yang tenang tentang ketentuan ikatan dinasnya: “apakah jumlahnya berkurang sesuai masa kerja?” Daftar periksa kontrak di Offer Decoder dari cetak biru kursus belum dibuat; daftar periksa dua belas pertanyaan ada di kartu sumber."
+       "id": "Tiga pertanyaan soal kelayakan dengan persona HR, satu pertanyaan lanjutan masing-masing. Jawab dengan kalimat yang sudah kamu putuskan di Pelajaran 5.1, lalu tambahkan satu pertanyaan klarifikasi yang tenang tentang ketentuan ikatan dinasnya: “apakah jumlahnya berkurang sesuai masa kerja?” Daftar periksa kontrak di Offer Decoder dari cetak biru kursus belum dibuat; daftar periksa dua belas pertanyaan ada di kartu sumber."
       }
      },
      "takeaways": [
@@ -66515,7 +66514,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three questions with the HR persona and two probes each. Practise one reasoned request, the pause, the alternative when the base is fixed, and a truthful answer about other processes. The blueprint’s Negotiation Practice tool, with recruiter modes for fixed, grade and negotiable pay, is not yet built; this uses the existing HR persona, and the six-point negotiation debrief is yours to apply.",
-       "id": "Tiga pertanyaan dengan persona HR, dua galian masing-masing. Latih satu permintaan beralasan, jeda, pilihan pengganti saat gaji pokoknya tetap, dan jawaban jujur soal proses lain. Alat Negotiation Practice dari cetak biru kursus, dengan mode rekruter untuk gaji tetap, golongan, dan yang bisa dinegosiasikan, belum dibuat. Sesi ini memakai persona HR yang sudah ada, dan evaluasi negosiasi enam poin kamu terapkan sendiri."
+       "id": "Tiga pertanyaan dengan persona HR, dua pertanyaan lanjutan masing-masing. Latih satu permintaan beralasan, jeda, pilihan pengganti saat gaji pokoknya tetap, dan jawaban jujur soal proses lain. Alat Negotiation Practice dari cetak biru kursus, dengan mode rekruter untuk gaji tetap, golongan, dan yang bisa dinegosiasikan, belum dibuat. Sesi ini memakai persona HR yang sudah ada, dan evaluasi negosiasi enam poin kamu terapkan sendiri."
       }
      },
      "takeaways": [
@@ -67674,7 +67673,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three questions with the HR persona, one probe each. Practise an honest answer about other processes, a short extension request with a date, and a start date you would actually accept. The blueprint’s decision-matrix tool is not yet built; the matrix template is in the resources card.",
-       "id": "Tiga pertanyaan dengan persona HR, satu galian masing-masing. Latih jawaban jujur soal proses lain, permintaan perpanjangan waktu singkat dengan tanggalnya, dan tanggal mulai yang benar-benar akan kamu terima. Alat matriks keputusan dari cetak biru kursus belum dibuat; templat matriksnya ada di kartu sumber."
+       "id": "Tiga pertanyaan dengan persona HR, satu pertanyaan lanjutan masing-masing. Latih jawaban jujur soal proses lain, permintaan perpanjangan waktu singkat dengan tanggalnya, dan tanggal mulai yang benar-benar akan kamu terima. Alat matriks keputusan dari cetak biru kursus belum dibuat; templat matriksnya ada di kartu sumber."
       }
      },
      "takeaways": [
@@ -68407,8 +68406,8 @@ window.MT_LMS['the-rope'] = {
            "id": "Tunjukkan hitungannya dalam juta rupiah. Lalu satu kalimat: apakah selisih angka utama Rp 1,7 juta per bulan itu nyata, dan berapa selisih setelah dibedah jika dihitung per bulan?"
           },
           "placeholder": {
-           "en": "Bank Sinar (out of town): 12 × 6,5 = 78 · THR 6,5 (verify) · bonus ½ × 6,5 = 3,25 · housing 12 × 1,5 = 18 · private insurance ≈ 3 (Nadia’s estimate) · rent −24 · total ≈ …\nBank Sinar (Semarang): 78 + 6,5 + 3,25 + 3 = …\nKilatPay: base 12 × 7,0 = 84 · allowance ≈ 14,4 (variable) · THR on base 7,0 (verify) · bonus 0 (no history) · compensation at end ≈ 7,0 (verify) · rent −24 · total ≈ …\nHeadline gap vs decoded gap: …",
-           "id": "Bank Sinar (luar kota): 12 × 6,5 = 78 · THR 6,5 (periksa) · bonus ½ × 6,5 = 3,25 · tempat tinggal 12 × 1,5 = 18 · asuransi swasta ≈ 3 (perkiraan Nadia) · sewa −24 · total ≈ …\nBank Sinar (Semarang): 78 + 6,5 + 3,25 + 3 = …\nKilatPay: gaji pokok 12 × 7,0 = 84 · tunjangan ≈ 14,4 (tidak tetap) · THR dari gaji pokok 7,0 (periksa) · bonus 0 (tanpa riwayat) · uang kompensasi di akhir ≈ 7,0 (periksa) · sewa −24 · total ≈ …\nSelisih angka utama lawan selisih setelah dibedah: …"
+           "en": "Bank Sinar (out of town): 12 × 6,5 = 78 · THR 6,5 (check the current rules) · bonus ½ × 6,5 = 3,25 · housing 12 × 1,5 = 18 · private insurance ≈ 3 (Nadia’s estimate) · rent −24 · total ≈ …\nBank Sinar (Semarang): 78 + 6,5 + 3,25 + 3 = …\nKilatPay: base 12 × 7,0 = 84 · allowance ≈ 14,4 (variable) · THR on base 7,0 (check the current rules) · bonus 0 (no history) · compensation at end ≈ 7,0 (check the current rules) · rent −24 · total ≈ …\nHeadline gap vs decoded gap: …",
+           "id": "Bank Sinar (luar kota): 12 × 6,5 = 78 · THR 6,5 (cek aturan terbaru) · bonus ½ × 6,5 = 3,25 · tempat tinggal 12 × 1,5 = 18 · asuransi swasta ≈ 3 (perkiraan Nadia) · sewa −24 · total ≈ …\nBank Sinar (Semarang): 78 + 6,5 + 3,25 + 3 = …\nKilatPay: gaji pokok 12 × 7,0 = 84 · tunjangan ≈ 14,4 (tidak tetap) · THR dari gaji pokok 7,0 (cek aturan terbaru) · bonus 0 (tanpa riwayat) · uang kompensasi di akhir ≈ 7,0 (cek aturan terbaru) · sewa −24 · total ≈ …\nSelisih angka utama lawan selisih setelah dibedah: …"
           },
           "keywords": [
            [
@@ -69040,8 +69039,8 @@ window.MT_LMS['the-rope'] = {
        ],
        "correct": 1,
        "why": {
-        "en": "Variable allowances tied to attendance are not guaranteed and may not count toward THR (verify).",
-        "id": "Tunjangan tidak tetap yang bergantung pada kehadiran tidak dijamin dan bisa tidak dihitung untuk THR (periksa)."
+        "en": "Variable allowances tied to attendance are not guaranteed and may not count toward THR (check the current rules).",
+        "id": "Tunjangan tidak tetap yang bergantung pada kehadiran tidak dijamin dan bisa tidak dihitung untuk THR (cek aturan terbaru)."
        }
       },
       {
@@ -69124,7 +69123,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "The offer conversation with the HR persona, two probes each: salary expectation, gross or take-home, other processes, the bond, the start date, whether you might leave in the first year, and your closing questions. Use your prep sheet: one reasoned request or a clarification by pay style, the pause, an alternative, a truthful answer about other offers, and written confirmation. The blueprint’s Negotiation Practice tool, with recruiter modes for fixed, grade and negotiable pay, and its Offer Decoder are not yet built; the decode and prep sheet are in Lessons 10.1 and 10.3.",
-       "id": "Percakapan soal tawaran dengan persona HR, dua galian masing-masing: ekspektasi gaji, kotor atau take-home, proses lain, ikatan dinas, tanggal mulai, kemungkinan kamu keluar di tahun pertama, dan pertanyaan penutupmu. Pakai lembar persiapanmu: satu permintaan beralasan atau klarifikasi sesuai gaya penggajiannya, jeda, pilihan pengganti, jawaban jujur soal tawaran lain, dan konfirmasi tertulis. Alat Negotiation Practice dari cetak biru kursus, dengan mode rekruter untuk gaji tetap, golongan, dan yang bisa dinegosiasikan, serta Offer Decoder-nya, belum dibuat; bedah tawaran dan lembar persiapannya ada di Pelajaran 10.1 dan 10.3."
+       "id": "Percakapan soal tawaran dengan persona HR, dua pertanyaan lanjutan masing-masing: ekspektasi gaji, kotor atau take-home, proses lain, ikatan dinas, tanggal mulai, kemungkinan kamu keluar di tahun pertama, dan pertanyaan penutupmu. Pakai lembar persiapanmu: satu permintaan beralasan atau klarifikasi sesuai gaya penggajiannya, jeda, pilihan pengganti, jawaban jujur soal tawaran lain, dan konfirmasi tertulis. Alat Negotiation Practice dari cetak biru kursus, dengan mode rekruter untuk gaji tetap, golongan, dan yang bisa dinegosiasikan, serta Offer Decoder-nya, belum dibuat; bedah tawaran dan lembar persiapannya ada di Pelajaran 10.1 dan 10.3."
       }
      },
      "tool": {
@@ -69196,7 +69195,7 @@ window.MT_LMS['the-rope'] = {
    "heroPos": "center 30%",
    "round": {
     "en": "Round 10 · The offer conversation, seven prompts with the HR persona, two probes each: salary expectation, gross or take-home, other processes, the bond, the start date, leaving in the first year, and your closing questions; the debrief adds the six negotiation checks: a clear request, a reason, the pause, an alternative, a grateful tone, written confirmation. The blueprint’s Negotiation Practice tool and Offer Decoder are not yet built.",
-    "id": "Putaran 10 · Percakapan soal tawaran: tujuh pertanyaan dengan persona HR, dua galian masing-masing, yaitu ekspektasi gaji, kotor atau take-home, proses lain, ikatan dinas, tanggal mulai, kemungkinan keluar di tahun pertama, dan pertanyaan penutupmu. Evaluasinya ditambah enam pemeriksaan negosiasi: permintaan yang jelas, alasan, jeda, pilihan pengganti, nada penuh terima kasih, dan konfirmasi tertulis. Alat Negotiation Practice dan Offer Decoder dari cetak biru kursus belum dibuat."
+    "id": "Putaran 10 · Percakapan soal tawaran: tujuh pertanyaan dengan persona HR, dua pertanyaan lanjutan masing-masing, yaitu ekspektasi gaji, kotor atau take-home, proses lain, ikatan dinas, tanggal mulai, kemungkinan keluar di tahun pertama, dan pertanyaan penutupmu. Evaluasinya ditambah enam pemeriksaan negosiasi: permintaan yang jelas, alasan, jeda, pilihan pengganti, nada penuh terima kasih, dan konfirmasi tertulis. Alat Negotiation Practice dan Offer Decoder dari cetak biru kursus belum dibuat."
    }
   },
   {
@@ -69233,7 +69232,7 @@ window.MT_LMS['the-rope'] = {
      },
      "overview": {
       "en": "The offer is converted in probation, not on signing. Most fresh graduates assume probation measures output (how much you produce in three months). It mostly does not: a new hire’s output in month two is small by design. What managers are actually forming is a prediction: will this person be reliable, learn fast, take feedback, work well with the people around them, and produce work that does not need checking? This lesson recaps the rules from Module 10, sets out the five things managers evaluate, names the unwritten criteria that decide close cases, and explains how structured ODP and MT programmes turn all of this into rotation evaluations with forms and scores.",
-      "id": "Tawaran kerja baru benar-benar jadi milikmu di masa percobaan, bukan saat tanda tangan. Kebanyakan lulusan baru mengira masa percobaan mengukur hasil kerja, yaitu seberapa banyak yang kamu kerjakan dalam tiga bulan. Sebagian besar tidak begitu, karena hasil kerja karyawan baru di bulan kedua memang kecil. Yang sebenarnya sedang dibentuk atasan adalah sebuah perkiraan: apakah orang ini bisa diandalkan, cepat belajar, mau menerima masukan, enak diajak bekerja oleh orang-orang di sekitarnya, dan menghasilkan pekerjaan yang tidak perlu diperiksa ulang? Pelajaran ini mengulang aturan dari Modul 10, menjelaskan lima hal yang dinilai atasan, menyebut kriteria tak tertulis yang menentukan kasus-kasus yang tipis, dan menjelaskan bagaimana program ODP dan MT yang terstruktur mengubah semua itu menjadi evaluasi rotasi lengkap dengan formulir dan nilai."
+      "id": "Tawaran kerja baru benar-benar jadi milikmu di masa percobaan, bukan saat tanda tangan. Kebanyakan lulusan baru mengira masa percobaan mengukur hasil kerja, yaitu seberapa banyak yang kamu kerjakan dalam tiga bulan. Sebagian besar tidak begitu, karena hasil kerja karyawan baru di bulan kedua memang kecil. Yang sebenarnya sedang dibentuk atasan adalah sebuah perkiraan: apakah orang ini bisa diandalkan, cepat belajar, mau menerima masukan, enak diajak bekerja oleh orang-orang di sekitarnya, dan menghasilkan pekerjaan yang tidak perlu diperiksa ulang? Pelajaran ini mengulang aturan dari Modul 10, menjelaskan lima hal yang dinilai atasan, menyebut kriteria tidak tertulis yang menentukan kasus-kasus yang tipis, dan menjelaskan bagaimana program ODP dan MT yang terstruktur mengubah semua itu menjadi evaluasi rotasi lengkap dengan formulir dan nilai."
      },
      "objectives": [
       {
@@ -69246,7 +69245,7 @@ window.MT_LMS['the-rope'] = {
       },
       {
        "en": "Recognise the unwritten criteria that decide close cases.",
-       "id": "Mengenali kriteria tak tertulis yang menentukan kasus-kasus yang tipis."
+       "id": "Mengenali kriteria tidak tertulis yang menentukan kasus-kasus yang tipis."
       },
       {
        "en": "Read an ODP or MT rotation evaluation form before the rotation starts.",
@@ -69311,7 +69310,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "The unwritten criteria: good questions, no repeated mistakes, errors owned early",
-         "id": "Kriteria tak tertulis: pertanyaan yang baik, tidak mengulang kesalahan, kesalahan diakui sejak awal"
+         "id": "Kriteria tidak tertulis: pertanyaan yang baik, tidak mengulang kesalahan, kesalahan diakui sejak awal"
         },
         {
          "en": "Officer and MT programmes score probation on forms; ask to see yours in week one",
@@ -69346,11 +69345,11 @@ window.MT_LMS['the-rope'] = {
         {
          "h": {
           "en": "The unwritten ones",
-          "id": "Yang tak tertulis"
+          "id": "Yang tidak tertulis"
          },
          "p": {
           "en": "The unwritten criteria: good questions, no repeated mistakes, errors owned early",
-          "id": "Kriteria tak tertulis: pertanyaan yang baik, tidak mengulang kesalahan, kesalahan diakui sejak awal"
+          "id": "Kriteria tidak tertulis: pertanyaan yang baik, tidak mengulang kesalahan, kesalahan diakui sejak awal"
          }
         },
         {
@@ -69458,7 +69457,7 @@ window.MT_LMS['the-rope'] = {
          "kind": "body",
          "t": {
           "en": "The unwritten criteria: good questions, no repeated mistakes, errors owned early",
-          "id": "Kriteria tak tertulis: pertanyaan yang baik, tidak mengulang kesalahan, kesalahan diakui sejak awal"
+          "id": "Kriteria tidak tertulis: pertanyaan yang baik, tidak mengulang kesalahan, kesalahan diakui sejak awal"
          },
          "layout": "grid",
          "items": [
@@ -69495,7 +69494,7 @@ window.MT_LMS['the-rope'] = {
          ],
          "em": {
           "en": "The unwritten criteria",
-          "id": "Kriteria tak tertulis"
+          "id": "Kriteria tidak tertulis"
          }
         },
         {
@@ -69730,7 +69729,7 @@ window.MT_LMS['the-rope'] = {
        {
         "h": {
          "en": "The unwritten ones",
-         "id": "Yang tak tertulis"
+         "id": "Yang tidak tertulis"
         },
         "points": [
          {
@@ -69793,7 +69792,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Ask experienced managers what they are really looking at in a new hire’s first three months and the answers converge on five things. <b>Reliability</b>: does work arrive when promised, and does the person warn early when it will not? It is the fastest-forming judgement and the hardest to reverse. <b>Learning speed</b>: how quickly does the person stop needing the same explanation (systems, processes, the unwritten rules)? Managers compare you with the last few new hires, not with the team’s veterans. <b>Attitude</b>: willingness to do the unglamorous tasks well, to accept correction without defending, and to help without being asked; in workplaces this is often what “sikap” in an evaluation form means. <b>Relationships</b>: whether peers, seniors and support staff find you easy to work with: a judgement your manager mostly hears second-hand. <b>Quality</b>: whether the work needs checking. A new hire’s output is small; the question is whether what there is can be trusted without a second pair of eyes. Notice what is not on the list: brilliance, speed of output, or big ideas in month one. Each of the five runs on small, repeated, observable evidence, which is why Lesson 11.4’s weekly log exists, and why the old Rope’s advice still holds: trust in a new role is built in small denominations and lost the same way.",
-        "id": "Tanyakan kepada atasan yang berpengalaman apa yang sebenarnya mereka perhatikan dari karyawan baru di tiga bulan pertama, dan jawabannya mengerucut ke lima hal. <b>Bisa diandalkan</b>: apakah pekerjaan selesai sesuai janji, dan apakah orangnya memberi tahu lebih awal kalau tidak akan selesai? Inilah penilaian yang paling cepat terbentuk dan paling sulit diubah. <b>Kecepatan belajar</b>: seberapa cepat orangnya tidak lagi butuh penjelasan yang sama (soal sistem, proses, aturan tak tertulis)? Atasan membandingkanmu dengan beberapa karyawan baru sebelumnya, bukan dengan para senior di tim. <b>Sikap</b>: mau mengerjakan tugas yang tidak bergengsi dengan baik, menerima koreksi tanpa membela diri, dan membantu tanpa diminta. Di banyak tempat kerja, inilah yang dimaksud dengan “sikap” di formulir evaluasi. <b>Hubungan kerja</b>: apakah rekan, senior, dan staf pendukung merasa mudah bekerja denganmu. Penilaian ini kebanyakan didengar atasanmu dari orang lain. <b>Mutu</b>: apakah pekerjaannya perlu diperiksa ulang. Hasil kerja karyawan baru memang sedikit; pertanyaannya adalah apakah yang sedikit itu bisa dipercaya tanpa dicek orang kedua. Perhatikan apa yang tidak ada di daftar ini: kecemerlangan, kecepatan menghasilkan, atau gagasan besar di bulan pertama. Kelima hal tadi bertumpu pada bukti-bukti kecil yang berulang dan bisa diamati. Karena itulah catatan mingguan di Pelajaran 11.4 dibuat, dan karena itu pula saran The Rope versi lama masih berlaku: kepercayaan di posisi baru dibangun sedikit demi sedikit, dan hilang dengan cara yang sama."
+        "id": "Tanyakan kepada atasan yang berpengalaman apa yang sebenarnya mereka perhatikan dari karyawan baru di tiga bulan pertama, dan jawabannya mengerucut ke lima hal. <b>Bisa diandalkan</b>: apakah pekerjaan selesai sesuai janji, dan apakah orangnya memberi tahu lebih awal kalau tidak akan selesai? Inilah penilaian yang paling cepat terbentuk dan paling sulit diubah. <b>Kecepatan belajar</b>: seberapa cepat orangnya tidak lagi butuh penjelasan yang sama (soal sistem, proses, aturan tidak tertulis)? Atasan membandingkanmu dengan beberapa karyawan baru sebelumnya, bukan dengan para senior di tim. <b>Sikap</b>: mau mengerjakan tugas yang tidak bergengsi dengan baik, menerima koreksi tanpa membela diri, dan membantu tanpa diminta. Di banyak tempat kerja, inilah yang dimaksud dengan “sikap” di formulir evaluasi. <b>Hubungan kerja</b>: apakah rekan, senior, dan staf pendukung merasa mudah bekerja denganmu. Penilaian ini kebanyakan didengar atasanmu dari orang lain. <b>Mutu</b>: apakah pekerjaannya perlu diperiksa ulang. Hasil kerja karyawan baru memang sedikit; pertanyaannya adalah apakah yang sedikit itu bisa dipercaya tanpa dicek orang kedua. Perhatikan apa yang tidak ada di daftar ini: kecemerlangan, kecepatan menghasilkan, atau gagasan besar di bulan pertama. Kelima hal tadi bertumpu pada bukti-bukti kecil yang berulang dan bisa diamati. Karena itulah catatan mingguan di Pelajaran 11.4 dibuat, dan karena itu pula saran The Rope versi lama masih berlaku: kepercayaan di posisi baru dibangun sedikit demi sedikit, dan hilang dengan cara yang sama."
        },
        "table": {
         "cols": [
@@ -69892,11 +69891,11 @@ window.MT_LMS['the-rope'] = {
        "icon": "eye",
        "h": {
         "en": "The unwritten criteria that decide close cases",
-        "id": "Kriteria tak tertulis yang menentukan kasus yang tipis"
+        "id": "Kriteria tidak tertulis yang menentukan kasus yang tipis"
        },
        "body": {
         "en": "Most probations are not close; they are decided by week six. The close ones are decided by three things that appear on no form. <b>Asking good questions.</b> A good question is asked before starting, not after finishing wrong; shows what you already tried or read; and is batched: three questions at a set time, not one every twenty minutes. “Sebelum saya mulai, saya sudah baca SOP-nya; yang belum jelas bagi saya adalah langkah verifikasi, apakah dilakukan sebelum atau sesudah input?” is a good question. “Ini gimana ya, Mbak?” three times a morning is not. <b>Not repeating mistakes.</b> Everyone makes mistakes in month one, and managers expect it; what they do not forgive is the same mistake twice. The habit that prevents it is simple: the first time something goes wrong, write the fix into your own notes and check it next time. <b>Owning errors early.</b> A mistake reported by you, early, with a fix proposed, is almost always survivable and often raises trust; the same mistake discovered by someone else a week later is a different event entirely. Lesson 11.3 gives the structure (report, own, fix, prevent), which is the same structure as the failure story you prepared in Module 2. The three unwritten criteria have one thing in common: each is about whether the manager can stop worrying about you. That is what confirmation actually means.",
-        "id": "Kebanyakan masa percobaan tidak tipis; hasilnya sudah jelas di minggu keenam. Yang tipis ditentukan oleh tiga hal yang tidak ada di formulir mana pun. <b>Mengajukan pertanyaan yang baik.</b> Pertanyaan yang baik diajukan sebelum mulai, bukan setelah selesai dan salah; menunjukkan apa yang sudah kamu coba atau baca; dan dikumpulkan dulu, misalnya tiga pertanyaan di waktu yang disepakati, bukan satu pertanyaan setiap dua puluh menit. “Sebelum saya mulai, saya sudah baca SOP-nya; yang belum jelas bagi saya adalah langkah verifikasi, apakah dilakukan sebelum atau sesudah input?” adalah pertanyaan yang baik. “Ini gimana ya, Mbak?” tiga kali dalam satu pagi bukan. <b>Tidak mengulang kesalahan.</b> Semua orang membuat kesalahan di bulan pertama, dan atasan memakluminya. Yang tidak mereka maafkan adalah kesalahan yang sama terjadi dua kali. Kebiasaan untuk mencegahnya sederhana: begitu ada yang salah untuk pertama kali, tulis cara memperbaikinya di catatanmu sendiri, lalu cek catatan itu di kesempatan berikutnya. <b>Mengakui kesalahan sejak awal.</b> Kesalahan yang kamu laporkan sendiri, lebih awal, lengkap dengan usulan perbaikannya, hampir selalu bisa dilewati dan sering malah menambah kepercayaan. Kesalahan yang sama, kalau baru ditemukan orang lain seminggu kemudian, adalah kejadian yang sama sekali berbeda. Pelajaran 11.3 memberi strukturnya (laporkan, akui, perbaiki, cegah), yang sama dengan struktur cerita kegagalan yang kamu siapkan di Modul 2. Ketiga kriteria tak tertulis ini punya satu kesamaan: semuanya soal apakah atasanmu bisa berhenti mengkhawatirkanmu. Itulah arti sebenarnya dari diangkat."
+        "id": "Kebanyakan masa percobaan tidak tipis; hasilnya sudah jelas di minggu keenam. Yang tipis ditentukan oleh tiga hal yang tidak ada di formulir mana pun. <b>Mengajukan pertanyaan yang baik.</b> Pertanyaan yang baik diajukan sebelum mulai, bukan setelah selesai dan salah; menunjukkan apa yang sudah kamu coba atau baca; dan dikumpulkan dulu, misalnya tiga pertanyaan di waktu yang disepakati, bukan satu pertanyaan setiap dua puluh menit. “Sebelum saya mulai, saya sudah baca SOP-nya; yang belum jelas bagi saya adalah langkah verifikasi, apakah dilakukan sebelum atau sesudah input?” adalah pertanyaan yang baik. “Ini gimana ya, Mbak?” tiga kali dalam satu pagi bukan. <b>Tidak mengulang kesalahan.</b> Semua orang membuat kesalahan di bulan pertama, dan atasan memakluminya. Yang tidak mereka maafkan adalah kesalahan yang sama terjadi dua kali. Kebiasaan untuk mencegahnya sederhana: begitu ada yang salah untuk pertama kali, tulis cara memperbaikinya di catatanmu sendiri, lalu cek catatan itu di kesempatan berikutnya. <b>Mengakui kesalahan sejak awal.</b> Kesalahan yang kamu laporkan sendiri, lebih awal, lengkap dengan usulan perbaikannya, hampir selalu bisa dilewati dan sering malah menambah kepercayaan. Kesalahan yang sama, kalau baru ditemukan orang lain seminggu kemudian, adalah kejadian yang sama sekali berbeda. Pelajaran 11.3 memberi strukturnya (laporkan, akui, perbaiki, cegah), yang sama dengan struktur cerita kegagalan yang kamu siapkan di Modul 2. Ketiga kriteria tidak tertulis ini punya satu kesamaan: semuanya soal apakah atasanmu bisa berhenti mengkhawatirkanmu. Itulah arti sebenarnya dari diangkat."
        },
        "bullets": [
         {
@@ -70090,7 +70089,7 @@ window.MT_LMS['the-rope'] = {
       },
       "longdesc": {
        "en": "A flow showing how a probation judgement forms: small, early evidence of reliability, learning speed, attitude and relationships, and quality adds up to a prediction about the person in year two, and confirmation means the manager can stop worrying about them. Close cases turn on three unwritten criteria.",
-       "id": "Alur yang menunjukkan bagaimana penilaian masa percobaan terbentuk: bukti kecil sejak awal tentang keandalan, kecepatan belajar, sikap dan hubungan kerja, serta mutu, terkumpul menjadi perkiraan tentang orang itu di tahun kedua, dan diangkat berarti atasan bisa berhenti mengkhawatirkannya. Kasus yang tipis bergantung pada tiga kriteria tak tertulis."
+       "id": "Alur yang menunjukkan bagaimana penilaian masa percobaan terbentuk: bukti kecil sejak awal tentang keandalan, kecepatan belajar, sikap dan hubungan kerja, serta mutu, terkumpul menjadi perkiraan tentang orang itu di tahun kedua, dan diangkat berarti atasan bisa berhenti mengkhawatirkannya. Kasus yang tipis bergantung pada tiga kriteria tidak tertulis."
       }
      },
      "compare": [
@@ -70239,8 +70238,8 @@ window.MT_LMS['the-rope'] = {
         "id": "Masa percobaan"
        },
        "def": {
-        "en": "Probation: permitted only in a PKWTT, at most three months, wages not below the applicable minimum (verify).",
-        "id": "Hanya diperbolehkan di PKWTT, paling lama tiga bulan, dengan upah tidak di bawah upah minimum yang berlaku (periksa)."
+        "en": "Probation: permitted only in a PKWTT, at most three months, wages not below the applicable minimum (check the current rules).",
+        "id": "Hanya diperbolehkan di PKWTT, paling lama tiga bulan, dengan upah tidak di bawah upah minimum yang berlaku (cek aturan terbaru)."
        }
       },
       {
@@ -70256,7 +70255,7 @@ window.MT_LMS['the-rope'] = {
       {
        "term": {
         "en": "Unwritten criteria",
-        "id": "Kriteria tak tertulis"
+        "id": "Kriteria tidak tertulis"
        },
        "def": {
         "en": "Good questions, no repeated mistakes, errors owned early; the things that decide close probations.",
@@ -70370,7 +70369,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three questions with the Hiring Manager persona, one probe each: something you taught yourself, learning a new tool, and a mistake you noticed someone else make. Tell each with the result and, for the mistake, how you raised it and the prevention at the end. The blueprint’s Probation Planner is not yet built; the four-things checklist is in the resources card.",
-       "id": "Tiga pertanyaan dengan persona Hiring Manager, satu galian masing-masing: sesuatu yang kamu pelajari sendiri, mempelajari alat baru, dan kesalahan orang lain yang kamu sadari. Ceritakan masing-masing sampai ke hasilnya, dan untuk soal kesalahan, cara kamu menyampaikannya serta pencegahannya di akhir. Probation Planner dari cetak biru kursus belum dibuat; daftar periksa empat hal ada di kartu sumber."
+       "id": "Tiga pertanyaan dengan persona Hiring Manager, satu pertanyaan lanjutan masing-masing: sesuatu yang kamu pelajari sendiri, mempelajari alat baru, dan kesalahan orang lain yang kamu sadari. Ceritakan masing-masing sampai ke hasilnya, dan untuk soal kesalahan, cara kamu menyampaikannya serta pencegahannya di akhir. Probation Planner dari cetak biru kursus belum dibuat; daftar periksa empat hal ada di kartu sumber."
       }
      },
      "takeaways": [
@@ -70414,7 +70413,7 @@ window.MT_LMS['the-rope'] = {
          },
          {
           "en": "<span class=\"ev ev-contested\">Course guidance</span> The five evaluated qualities and the three unwritten criteria are course guidance drawn from common practice; your employer’s form and weights are the authority.",
-          "id": "<span class=\"ev ev-contested\">Panduan kursus</span> Lima hal yang dinilai dan tiga kriteria tak tertulis adalah panduan kursus berdasarkan praktik yang umum; formulir dan bobot di perusahaanmu yang menjadi acuan."
+          "id": "<span class=\"ev ev-contested\">Panduan kursus</span> Lima hal yang dinilai dan tiga kriteria tidak tertulis adalah panduan kursus berdasarkan praktik yang umum; formulir dan bobot di perusahaanmu yang menjadi acuan."
          },
          {
           "en": "The Rope (current), “Stakeholder mapping”: trust built in small denominations, retained here and in Lesson 11.3.",
@@ -70999,7 +70998,7 @@ window.MT_LMS['the-rope'] = {
           },
           {
            "en": "The invisible clean-up nobody knows happened",
-           "id": "Beres-beres yang tak terlihat dan tak ada yang tahu pernah terjadi"
+           "id": "Beres-beres yang tidak terlihat dan tidak ada yang tahu pernah terjadi"
           }
          ],
          [
@@ -71445,7 +71444,7 @@ window.MT_LMS['the-rope'] = {
         },
         {
          "en": "Invisible clean-up work",
-         "id": "Beres-beres yang tak terlihat"
+         "id": "Beres-beres yang tidak terlihat"
         },
         {
          "en": "A change to a live process, to show courage",
@@ -71505,7 +71504,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three questions with the Hiring Manager persona, one probe each: a process you improved, a repetitive task, and two urgent tasks at once. Credit the people who did the work before you, say how the change was validated, and state what came first and why. The blueprint’s Probation Planner is not yet built; the plan template is in the resources card.",
-       "id": "Tiga pertanyaan dengan persona Hiring Manager, satu galian masing-masing: proses yang pernah kamu perbaiki, tugas yang berulang, dan dua tugas mendesak sekaligus. Hargai orang-orang yang mengerjakannya sebelum kamu, sebutkan bagaimana perubahannya disetujui, dan katakan apa yang didahulukan beserta alasannya. Probation Planner dari cetak biru kursus belum dibuat; templat rencananya ada di kartu sumber."
+       "id": "Tiga pertanyaan dengan persona Hiring Manager, satu pertanyaan lanjutan masing-masing: proses yang pernah kamu perbaiki, tugas yang berulang, dan dua tugas mendesak sekaligus. Hargai orang-orang yang mengerjakannya sebelum kamu, sebutkan bagaimana perubahannya disetujui, dan katakan apa yang didahulukan beserta alasannya. Probation Planner dari cetak biru kursus belum dibuat; templat rencananya ada di kartu sumber."
       }
      },
      "takeaways": [
@@ -72022,8 +72021,8 @@ window.MT_LMS['the-rope'] = {
             "en": "Accepting a “small” gift after an approval",
             "id": "Menerima hadiah “kecil” setelah persetujuan"
            },
-           "en": "Decline politely or report the same day, per the rules and policy (verify).",
-           "id": "Tolak dengan sopan atau laporkan di hari yang sama, sesuai aturan dan kebijakan (periksa)."
+           "en": "Decline politely or report the same day, per the rules and policy (check the current rules).",
+           "id": "Tolak dengan sopan atau laporkan di hari yang sama, sesuai aturan dan kebijakan (cek aturan terbaru)."
           }
          ]
         },
@@ -72270,7 +72269,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "Every workplace has unwritten rules, and Indonesian workplaces share several that new graduates meet in week one. None is universal: a start-up in Jakarta and a regional bank branch can feel like different countries, so treat these as things to watch for, not laws. <b>Hierarchy and address.</b> Use Bapak or Ibu for anyone senior or older until invited otherwise; Mas and Mbak for peers once the team does; never first names alone for seniors. In meetings, seniors usually speak first and decisions are often signalled rather than announced. <b>Sungkan.</b> The reluctance to impose, disagree or ask, felt by juniors toward seniors, and sometimes by everyone. It is why a new hire does not ask the question they need to ask, and why a senior says “boleh” when they mean “sebaiknya jangan”. The skill is not to abandon politeness but to make directness polite: ask in private rather than in the group, frame disagreement as a question (“apakah mungkin kalau…?”), and read the answer behind the answer. <b>Senioritas.</b> Length of service carries weight beyond title; a senior staff member with fifteen years in the branch may hold more practical authority than a new officer who technically outranks them. Respect it, learn from it, and never correct a senior in front of others. <b>WhatsApp groups.</b> Much of the real coordination happens there. Read everything; reply promptly to anything addressed to you; keep messages short and formal in work groups; do not post at night unless it is urgent; and never share work information in personal groups. <b>Gatherings.</b> Lunches, birthdays, farewells, <i>syukuran</i>, team outings, religious or cultural occasions: attend when you can, respectfully and whatever your own background, because relationships formed there make work easier later, and it is always acceptable to decline politely what you cannot join.",
-        "id": "Setiap tempat kerja punya aturan tak tertulis, dan tempat kerja di Indonesia punya beberapa yang sama, yang biasanya ditemui lulusan baru di minggu pertama. Tidak ada yang berlaku di mana-mana: start-up di Jakarta dan kantor cabang bank di daerah bisa terasa seperti dua negara yang berbeda, jadi perlakukan ini sebagai hal yang perlu diperhatikan, bukan hukum. <b>Hierarki dan cara menyapa.</b> Pakai Bapak atau Ibu untuk siapa pun yang lebih senior atau lebih tua sampai kamu dipersilakan memanggil dengan cara lain; Mas dan Mbak untuk rekan setim kalau tim memang memakainya; jangan pernah memanggil senior hanya dengan namanya. Dalam rapat, para senior biasanya bicara lebih dulu, dan keputusan sering diisyaratkan, bukan diumumkan. <b>Sungkan.</b> Rasa enggan untuk merepotkan, membantah, atau bertanya, yang dirasakan junior kepada senior, dan kadang oleh semua orang. Inilah alasan karyawan baru tidak menanyakan hal yang perlu ia tanyakan, dan alasan seorang senior bilang “boleh” padahal maksudnya “sebaiknya jangan”. Keterampilannya bukan meninggalkan kesopanan, tetapi membuat keterusterangan tetap sopan: bertanya empat mata, bukan di depan kelompok; menyampaikan ketidaksetujuan sebagai pertanyaan (“apakah mungkin kalau…?”); dan membaca jawaban di balik jawabannya. <b>Senioritas.</b> Lama bekerja punya bobot di luar jabatan. Staf senior yang sudah lima belas tahun di cabang itu bisa punya wewenang praktis yang lebih besar daripada officer baru yang secara struktur lebih tinggi. Hormati itu, belajarlah darinya, dan jangan pernah mengoreksi senior di depan orang lain. <b>Grup WhatsApp.</b> Banyak koordinasi yang sebenarnya terjadi di sana. Baca semuanya; balas dengan cepat apa pun yang ditujukan kepadamu; tulis pesan singkat dan formal di grup kerja; jangan mengirim pesan di malam hari kecuali mendesak; dan jangan pernah membagikan informasi kerja di grup pribadi. <b>Acara kumpul-kumpul.</b> Makan siang, ulang tahun, perpisahan, <i>syukuran</i>, jalan-jalan tim, acara keagamaan atau budaya: datanglah kalau bisa, dengan hormat, apa pun latar belakangmu, karena hubungan yang terbentuk di sana membuat pekerjaan lebih mudah nantinya. Menolak dengan sopan acara yang tidak bisa kamu ikuti selalu bisa diterima."
+        "id": "Setiap tempat kerja punya aturan tidak tertulis, dan tempat kerja di Indonesia punya beberapa yang sama, yang biasanya ditemui lulusan baru di minggu pertama. Tidak ada yang berlaku di mana-mana: start-up di Jakarta dan kantor cabang bank di daerah bisa terasa seperti dua negara yang berbeda, jadi perlakukan ini sebagai hal yang perlu diperhatikan, bukan hukum. <b>Hierarki dan cara menyapa.</b> Pakai Bapak atau Ibu untuk siapa pun yang lebih senior atau lebih tua sampai kamu dipersilakan memanggil dengan cara lain; Mas dan Mbak untuk rekan setim kalau tim memang memakainya; jangan pernah memanggil senior hanya dengan namanya. Dalam rapat, para senior biasanya bicara lebih dulu, dan keputusan sering diisyaratkan, bukan diumumkan. <b>Sungkan.</b> Rasa enggan untuk merepotkan, membantah, atau bertanya, yang dirasakan junior kepada senior, dan kadang oleh semua orang. Inilah alasan karyawan baru tidak menanyakan hal yang perlu ia tanyakan, dan alasan seorang senior bilang “boleh” padahal maksudnya “sebaiknya jangan”. Keterampilannya bukan meninggalkan kesopanan, tetapi membuat keterusterangan tetap sopan: bertanya empat mata, bukan di depan kelompok; menyampaikan ketidaksetujuan sebagai pertanyaan (“apakah mungkin kalau…?”); dan membaca jawaban di balik jawabannya. <b>Senioritas.</b> Lama bekerja punya bobot di luar jabatan. Staf senior yang sudah lima belas tahun di cabang itu bisa punya wewenang praktis yang lebih besar daripada officer baru yang secara struktur lebih tinggi. Hormati itu, belajarlah darinya, dan jangan pernah mengoreksi senior di depan orang lain. <b>Grup WhatsApp.</b> Banyak koordinasi yang sebenarnya terjadi di sana. Baca semuanya; balas dengan cepat apa pun yang ditujukan kepadamu; tulis pesan singkat dan formal di grup kerja; jangan mengirim pesan di malam hari kecuali mendesak; dan jangan pernah membagikan informasi kerja di grup pribadi. <b>Acara kumpul-kumpul.</b> Makan siang, ulang tahun, perpisahan, <i>syukuran</i>, jalan-jalan tim, acara keagamaan atau budaya: datanglah kalau bisa, dengan hormat, apa pun latar belakangmu, karena hubungan yang terbentuk di sana membuat pekerjaan lebih mudah nantinya. Menolak dengan sopan acara yang tidak bisa kamu ikuti selalu bisa diterima."
        },
        "bullets": [
         {
@@ -72523,7 +72522,7 @@ window.MT_LMS['the-rope'] = {
        },
        {
         "en": "It is Pak Joko. So Nadia changes approach: she stops asking him questions in the middle of his busiest hour, batches three at 15.30 when the counters close, and shows what she already tried. By week three he is explaining the unwritten rules of the vault. Lesson 11.5 is where you plan this relationship properly.",
-        "id": "Jawabannya Pak Joko. Jadi Nadia mengubah caranya. Ia berhenti bertanya di tengah jam tersibuk Pak Joko, mengumpulkan tiga pertanyaan untuk pukul 15.30 saat loket tutup, dan menunjukkan apa yang sudah ia coba. Di minggu ketiga, Pak Joko sudah menjelaskan aturan-aturan tak tertulis soal ruang khazanah. Di Pelajaran 11.5, kamu akan merencanakan hubungan ini dengan sungguh-sungguh."
+        "id": "Jawabannya Pak Joko. Jadi Nadia mengubah caranya. Ia berhenti bertanya di tengah jam tersibuk Pak Joko, mengumpulkan tiga pertanyaan untuk pukul 15.30 saat loket tutup, dan menunjukkan apa yang sudah ia coba. Di minggu ketiga, Pak Joko sudah menjelaskan aturan-aturan tidak tertulis soal ruang khazanah. Di Pelajaran 11.5, kamu akan merencanakan hubungan ini dengan sungguh-sungguh."
        }
       ]
      },
@@ -72619,8 +72618,8 @@ window.MT_LMS['the-rope'] = {
          "id": "Menerima hadiah “kecil” setelah persetujuan"
         },
         "fix": {
-         "en": "Decline politely or report the same day, per the rules and policy (verify).",
-         "id": "Tolak dengan sopan atau laporkan di hari yang sama, sesuai aturan dan kebijakan (periksa)."
+         "en": "Decline politely or report the same day, per the rules and policy (check the current rules).",
+         "id": "Tolak dengan sopan atau laporkan di hari yang sama, sesuai aturan dan kebijakan (cek aturan terbaru)."
         }
        }
       ]
@@ -72652,8 +72651,8 @@ window.MT_LMS['the-rope'] = {
         "id": "Gratifikasi"
        },
        "def": {
-        "en": "Gifts in the broad sense (money, goods, discounts, travel, hospitality), regulated for civil servants and state officials and, through policy, in many BUMN and private employers (verify).",
-        "id": "Hadiah dalam arti luas (uang, barang, diskon, perjalanan, jamuan), diatur untuk pegawai negeri dan penyelenggara negara, dan lewat kebijakan perusahaan juga di banyak BUMN dan perusahaan swasta (periksa)."
+        "en": "Gifts in the broad sense (money, goods, discounts, travel, hospitality), regulated for civil servants and state officials and, through policy, in many BUMN and private employers (check the current rules).",
+        "id": "Hadiah dalam arti luas (uang, barang, diskon, perjalanan, jamuan), diatur untuk pegawai negeri dan penyelenggara negara, dan lewat kebijakan perusahaan juga di banyak BUMN dan perusahaan swasta (cek aturan terbaru)."
        }
       },
       {
@@ -72751,7 +72750,7 @@ window.MT_LMS['the-rope'] = {
        ],
        "correct": 2,
        "why": {
-        "en": "Timing after an approval is exactly what gratifikasi rules and codes of conduct address (verify your sector and policy).",
+        "en": "Timing after an approval is exactly what gratifikasi rules and codes of conduct address (check your sector and policy).",
         "id": "Waktu setelah persetujuan justru yang diatur dalam aturan gratifikasi dan kode etik (periksa aturan sektormu dan kebijakan perusahaanmu)."
        }
       }
@@ -72774,7 +72773,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Four questions with the Hiring Manager persona, one probe each: a cash difference, a vendor’s gift after an approval, a senior who hands you their work, and unfair criticism. Report, own, fix, prevent; decline or report the gift per policy; respect seniority without giving up what is right. The blueprint’s “report a mistake to your manager” role-play is not yet built; these are the closest questions in the bank.",
-       "id": "Empat pertanyaan dengan persona Hiring Manager, satu galian masing-masing: selisih kas, hadiah dari vendor setelah persetujuan, senior yang melimpahkan pekerjaannya kepadamu, dan kritik yang tidak adil. Laporkan, akui, perbaiki, cegah; tolak atau laporkan hadiahnya sesuai kebijakan; hormati senioritas tanpa melepaskan hal yang benar. Simulasi peran “melaporkan kesalahan kepada atasan” dari cetak biru kursus belum dibuat; ini pertanyaan yang paling mendekati di bank pertanyaan."
+       "id": "Empat pertanyaan dengan persona Hiring Manager, satu pertanyaan lanjutan masing-masing: selisih kas, hadiah dari vendor setelah persetujuan, senior yang melimpahkan pekerjaannya kepadamu, dan kritik yang tidak adil. Laporkan, akui, perbaiki, cegah; tolak atau laporkan hadiahnya sesuai kebijakan; hormati senioritas tanpa melepaskan hal yang benar. Simulasi peran “melaporkan kesalahan kepada atasan” dari cetak biru kursus belum dibuat; ini pertanyaan yang paling mendekati di bank pertanyaan."
       }
      },
      "takeaways": [
@@ -73526,7 +73525,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "<b>In the room</b>, the current Rope’s advice holds. Open briefly with the self-review (the three strongest results, not the whole page). When improvement feedback comes (it will, and its presence is normal, not a warning), take notes visibly, ask one clarifying question, and answer with a plan rather than a defence: “Masukan yang adil, Bu. Untuk tiga bulan ke depan, saya akan…”. Then close forward: confirm the expectations for the next six months and the one capability you intend to grow. You leave having turned an evaluation into a planning meeting, which is exactly what confirmed employees do. <b>If probation is not going well</b>, the worst time to find out is the review. The signals usually arrive earlier: the same correction twice, a task quietly given to someone else, a supervisor who has stopped explaining, a week-six check-in that feels cool. When you see them, ask for an <b>early conversation</b> around week six or seven, not week twelve: “Bu, saya ingin memastikan saya berada di jalur yang benar. Dari yang Ibu lihat sejauh ini, apa yang paling perlu saya perbaiki agar di akhir masa percobaan Ibu yakin?” Then agree a <b>specific plan</b>: two or three things, each with what good looks like and by when, and a check-in in two weeks. Write it down and send the summary. This does three things: it gives you the information while there is still time to act on it, it shows the attitude the form is scoring, and it turns an unspoken doubt into a shared plan. It does not guarantee the outcome (some roles are the wrong fit, and an honest early conversation is also the kindest way to find that out), but a probation extended or ended after an early conversation and a plan is a very different event from one that surprises you.",
-        "id": "<b>Di dalam ruangan</b>, saran The Rope versi sekarang tetap berlaku. Buka dengan singkat memakai tinjauan dirimu (tiga hasil terkuat, bukan seluruh halaman). Saat masukan perbaikan datang (dan pasti datang, karena itu wajar, bukan tanda bahaya), catat dengan terlihat, ajukan satu pertanyaan klarifikasi, lalu jawab dengan rencana, bukan pembelaan: “Masukan yang adil, Bu. Untuk tiga bulan ke depan, saya akan…”. Lalu tutup dengan melihat ke depan: pastikan harapan untuk enam bulan berikutnya dan satu kemampuan yang ingin kamu kembangkan. Kamu keluar dari ruangan setelah mengubah sebuah evaluasi menjadi rapat perencanaan, dan itulah yang dilakukan karyawan yang diangkat. <b>Kalau masa percobaan tidak berjalan baik</b>, waktu terburuk untuk mengetahuinya adalah saat evaluasi. Tanda-tandanya biasanya datang lebih awal: koreksi yang sama dua kali, tugas yang diam-diam diberikan ke orang lain, supervisor yang berhenti menjelaskan, obrolan di minggu keenam yang terasa dingin. Begitu kamu melihatnya, minta <b>percakapan lebih awal</b> di sekitar minggu keenam atau ketujuh, bukan minggu kedua belas: “Bu, saya ingin memastikan saya berada di jalur yang benar. Dari yang Ibu lihat sejauh ini, apa yang paling perlu saya perbaiki agar di akhir masa percobaan Ibu yakin?” Lalu sepakati <b>rencana yang spesifik</b>: dua atau tiga hal, masing-masing dengan gambaran seperti apa yang baik dan kapan, dan satu obrolan lanjutan dua minggu kemudian. Tuliskan, lalu kirim rangkumannya. Langkah ini melakukan tiga hal: memberimu informasi selagi masih ada waktu untuk bertindak, menunjukkan sikap yang sedang dinilai di formulir, dan mengubah keraguan yang tak diucapkan menjadi rencana bersama. Hasilnya tetap tidak dijamin (sebagian posisi memang tidak cocok, dan percakapan yang jujur sejak awal juga cara paling baik untuk mengetahuinya), tetapi masa percobaan yang diperpanjang atau diakhiri setelah percakapan lebih awal dan sebuah rencana adalah kejadian yang sangat berbeda dari yang datang sebagai kejutan."
+        "id": "<b>Di dalam ruangan</b>, saran The Rope versi sekarang tetap berlaku. Buka dengan singkat memakai tinjauan dirimu (tiga hasil terkuat, bukan seluruh halaman). Saat masukan perbaikan datang (dan pasti datang, karena itu wajar, bukan tanda bahaya), catat dengan terlihat, ajukan satu pertanyaan klarifikasi, lalu jawab dengan rencana, bukan pembelaan: “Masukan yang adil, Bu. Untuk tiga bulan ke depan, saya akan…”. Lalu tutup dengan melihat ke depan: pastikan harapan untuk enam bulan berikutnya dan satu kemampuan yang ingin kamu kembangkan. Kamu keluar dari ruangan setelah mengubah sebuah evaluasi menjadi rapat perencanaan, dan itulah yang dilakukan karyawan yang diangkat. <b>Kalau masa percobaan tidak berjalan baik</b>, waktu terburuk untuk mengetahuinya adalah saat evaluasi. Tanda-tandanya biasanya datang lebih awal: koreksi yang sama dua kali, tugas yang diam-diam diberikan ke orang lain, supervisor yang berhenti menjelaskan, obrolan di minggu keenam yang terasa dingin. Begitu kamu melihatnya, minta <b>percakapan lebih awal</b> di sekitar minggu keenam atau ketujuh, bukan minggu kedua belas: “Bu, saya ingin memastikan saya berada di jalur yang benar. Dari yang Ibu lihat sejauh ini, apa yang paling perlu saya perbaiki agar di akhir masa percobaan Ibu yakin?” Lalu sepakati <b>rencana yang spesifik</b>: dua atau tiga hal, masing-masing dengan gambaran seperti apa yang baik dan kapan, dan satu obrolan lanjutan dua minggu kemudian. Tuliskan, lalu kirim rangkumannya. Langkah ini melakukan tiga hal: memberimu informasi selagi masih ada waktu untuk bertindak, menunjukkan sikap yang sedang dinilai di formulir, dan mengubah keraguan yang tidak diucapkan menjadi rencana bersama. Hasilnya tetap tidak dijamin (sebagian posisi memang tidak cocok, dan percakapan yang jujur sejak awal juga cara paling baik untuk mengetahuinya), tetapi masa percobaan yang diperpanjang atau diakhiri setelah percakapan lebih awal dan sebuah rencana adalah kejadian yang sangat berbeda dari yang datang sebagai kejutan."
        },
        "table": {
         "cols": [
@@ -73597,7 +73596,7 @@ window.MT_LMS['the-rope'] = {
        },
        "body": {
         "en": "This course began, in Module 2, by mining your past for evidence: the stories hidden in an internship, an organisation, a part-time job, which you then structured, probed and flexed until they could survive any interviewer. The evidence log is the same mine, opened in the present. Every entry (task, result, feedback, learning) is already most of a STAR+L story: the situation and task, the action implied, the result with its number, and the learning line Module 2 taught you to end on. The mistake you reported in week two is next year’s failure story, already structured in four steps. The first contribution you shipped in month two is your “improved a process” answer. The relationship with the senior who did not answer you is your “difficult colleague” story. So once a month, read the log and mark the entries that could become stories; once a quarter, write one of them up properly in your Story Bank, with its headline number. The blueprint’s Probation Planner will do this with a “convert to story” button that sends an entry to the Story Bank as a candidate; until it exists, a star in the margin and a quarterly hour do the same job. The payoff arrives later, when you are the experienced hire being interviewed for the next role, or the manager on the other side of the table, listening for a number and a learning line. Then you hand the rest over: The Route, for mentoring through the years ahead, and The Compass, for the direction they take.",
-        "id": "Kursus ini dimulai di Modul 2 dengan menggali masa lalumu untuk mencari bukti: cerita-cerita yang tersembunyi di magang, organisasi, dan kerja paruh waktu, yang lalu kamu susun, uji dengan galian, dan lenturkan sampai bisa bertahan di depan pewawancara mana pun. Catatan bukti adalah tambang yang sama, kali ini dibuka di masa sekarang. Setiap entri (tugas, hasil, masukan, pelajaran) sudah merupakan sebagian besar cerita STAR+L: situasi dan tugasnya, tindakan yang tersirat, hasil beserta angkanya, dan kalimat pelajaran yang diajarkan Modul 2 sebagai penutup. Kesalahan yang kamu laporkan di minggu kedua adalah cerita kegagalanmu tahun depan, sudah tersusun dalam empat langkah. Kontribusi pertama yang kamu selesaikan di bulan kedua adalah jawabanmu untuk “pernah memperbaiki sebuah proses”. Hubunganmu dengan senior yang dulu tidak menjawabmu adalah cerita “rekan kerja yang sulit”. Jadi sebulan sekali, baca catatanmu dan tandai entri yang bisa menjadi cerita; tiga bulan sekali, tulis salah satunya dengan lengkap di Bank Ceritamu, beserta angka utamanya. Probation Planner dari cetak biru kursus nantinya akan melakukan ini dengan tombol “jadikan cerita” yang mengirim sebuah entri ke Bank Cerita sebagai kandidat. Sampai fitur itu ada, tanda bintang di pinggir halaman dan satu jam setiap tiga bulan melakukan tugas yang sama. Hasilnya baru terasa nanti, saat kamu menjadi kandidat berpengalaman yang diwawancarai untuk posisi berikutnya, atau atasan di seberang meja yang mendengarkan angka dan kalimat pelajaran. Lalu kamu menyerahkan sisanya: The Route, untuk pendampingan di tahun-tahun mendatang, dan The Compass, untuk arah yang akan kamu ambil."
+        "id": "Kursus ini dimulai di Modul 2 dengan menggali masa lalumu untuk mencari bukti: cerita-cerita yang tersembunyi di magang, organisasi, dan kerja paruh waktu, yang lalu kamu susun, uji dengan pertanyaan lanjutan, dan lenturkan sampai bisa bertahan di depan pewawancara mana pun. Catatan bukti adalah tambang yang sama, kali ini dibuka di masa sekarang. Setiap entri (tugas, hasil, masukan, pelajaran) sudah merupakan sebagian besar cerita STAR+L: situasi dan tugasnya, tindakan yang tersirat, hasil beserta angkanya, dan kalimat pelajaran yang diajarkan Modul 2 sebagai penutup. Kesalahan yang kamu laporkan di minggu kedua adalah cerita kegagalanmu tahun depan, sudah tersusun dalam empat langkah. Kontribusi pertama yang kamu selesaikan di bulan kedua adalah jawabanmu untuk “pernah memperbaiki sebuah proses”. Hubunganmu dengan senior yang dulu tidak menjawabmu adalah cerita “rekan kerja yang sulit”. Jadi sebulan sekali, baca catatanmu dan tandai entri yang bisa menjadi cerita; tiga bulan sekali, tulis salah satunya dengan lengkap di Bank Ceritamu, beserta angka utamanya. Probation Planner dari cetak biru kursus nantinya akan melakukan ini dengan tombol “jadikan cerita” yang mengirim sebuah entri ke Bank Cerita sebagai kandidat. Sampai fitur itu ada, tanda bintang di pinggir halaman dan satu jam setiap tiga bulan melakukan tugas yang sama. Hasilnya baru terasa nanti, saat kamu menjadi kandidat berpengalaman yang diwawancarai untuk posisi berikutnya, atau atasan di seberang meja yang mendengarkan angka dan kalimat pelajaran. Lalu kamu menyerahkan sisanya: The Route, untuk pendampingan di tahun-tahun mendatang, dan The Compass, untuk arah yang akan kamu ambil."
        },
        "bullets": [
         {
@@ -73957,7 +73956,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "Three questions with the Hiring Manager persona, one probe each: what your supervisor would say you need to improve, a goal you missed, and the hardest part of a past role. Evidence, then the plan; end on what you now do differently. The blueprint’s Probation Planner (evidence log, Friday reminder, “convert to story” and review export) is not yet built; the templates are in the resources card.",
-       "id": "Tiga pertanyaan dengan persona Hiring Manager, satu galian masing-masing: hal yang menurut supervisormu perlu kamu perbaiki, sasaran yang pernah meleset, dan bagian tersulit dari peran sebelumnya. Bukti dulu, lalu rencananya; akhiri dengan apa yang sekarang kamu lakukan berbeda. Probation Planner dari cetak biru kursus (catatan bukti, pengingat setiap Jumat, “jadikan cerita”, dan ekspor untuk evaluasi) belum dibuat; templatnya ada di kartu sumber."
+       "id": "Tiga pertanyaan dengan persona Hiring Manager, satu pertanyaan lanjutan masing-masing: hal yang menurut supervisormu perlu kamu perbaiki, sasaran yang pernah meleset, dan bagian tersulit dari peran sebelumnya. Bukti dulu, lalu rencananya; akhiri dengan apa yang sekarang kamu lakukan berbeda. Probation Planner dari cetak biru kursus (catatan bukti, pengingat setiap Jumat, “jadikan cerita”, dan ekspor untuk evaluasi) belum dibuat; templatnya ada di kartu sumber."
       }
      },
      "takeaways": [
@@ -75276,7 +75275,7 @@ window.MT_LMS['the-rope'] = {
       },
       "desc": {
        "en": "The first-month conversations with the Hiring Manager persona, two probes each: a mistake you noticed someone else make, a senior who hands you their work, a cash difference, a gift after an approval, unfair criticism, what your supervisor would say you need to improve, and your questions. Report-own-fix-prevent; senioritas respected in private; the gift declined or reported per policy; improvement answered with a plan. The blueprint’s “report a mistake to your manager” role-play and Probation Planner are not yet built; these are the closest questions in the bank.",
-       "id": "Percakapan-percakapan bulan pertama dengan persona Hiring Manager, dua galian masing-masing: kesalahan orang lain yang kamu sadari, senior yang melimpahkan pekerjaannya kepadamu, selisih kas, hadiah setelah persetujuan, kritik yang tidak adil, hal yang menurut supervisormu perlu kamu perbaiki, dan pertanyaanmu. Laporkan-akui-perbaiki-cegah; senioritas dihormati secara empat mata; hadiah ditolak atau dilaporkan sesuai kebijakan; masukan perbaikan dijawab dengan rencana. Simulasi peran “melaporkan kesalahan kepada atasan” dan Probation Planner dari cetak biru kursus belum dibuat; ini pertanyaan yang paling mendekati di bank pertanyaan."
+       "id": "Percakapan-percakapan bulan pertama dengan persona Hiring Manager, dua pertanyaan lanjutan masing-masing: kesalahan orang lain yang kamu sadari, senior yang melimpahkan pekerjaannya kepadamu, selisih kas, hadiah setelah persetujuan, kritik yang tidak adil, hal yang menurut supervisormu perlu kamu perbaiki, dan pertanyaanmu. Laporkan-akui-perbaiki-cegah; senioritas dihormati secara empat mata; hadiah ditolak atau dilaporkan sesuai kebijakan; masukan perbaikan dijawab dengan rencana. Simulasi peran “melaporkan kesalahan kepada atasan” dan Probation Planner dari cetak biru kursus belum dibuat; ini pertanyaan yang paling mendekati di bank pertanyaan."
       }
      },
      "tool": {
@@ -75352,7 +75351,7 @@ window.MT_LMS['the-rope'] = {
    "heroPos": "center 40%",
    "round": {
     "en": "Round 11 · The first-month conversations: seven prompts with the Hiring Manager persona, two probes each: a mistake you noticed someone else make, a senior who hands you their work, a cash difference, a gift after an approval, unfair criticism, what you need to improve, and your questions; the debrief checks report-own-fix-prevent and the gift policy. The blueprint’s “report a mistake to your manager” role-play and Probation Planner are not yet built.",
-    "id": "Putaran 11 · Percakapan-percakapan bulan pertama: tujuh pertanyaan dengan persona Hiring Manager, dua galian masing-masing, yaitu kesalahan orang lain yang kamu sadari, senior yang melimpahkan pekerjaannya kepadamu, selisih kas, hadiah setelah persetujuan, kritik yang tidak adil, hal yang perlu kamu perbaiki, dan pertanyaanmu. Evaluasinya memeriksa laporkan-akui-perbaiki-cegah dan kebijakan soal hadiah. Simulasi peran “melaporkan kesalahan kepada atasan” dan Probation Planner dari cetak biru kursus belum dibuat."
+    "id": "Putaran 11 · Percakapan-percakapan bulan pertama: tujuh pertanyaan dengan persona Hiring Manager, dua pertanyaan lanjutan masing-masing, yaitu kesalahan orang lain yang kamu sadari, senior yang melimpahkan pekerjaannya kepadamu, selisih kas, hadiah setelah persetujuan, kritik yang tidak adil, hal yang perlu kamu perbaiki, dan pertanyaanmu. Evaluasinya memeriksa laporkan-akui-perbaiki-cegah dan kebijakan soal hadiah. Simulasi peran “melaporkan kesalahan kepada atasan” dan Probation Planner dari cetak biru kursus belum dibuat."
    }
   }
  ]
