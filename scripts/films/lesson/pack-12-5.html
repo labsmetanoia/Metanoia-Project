@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Pack · Lesson 12.5 "TPA Figural and Spatial at Speed" · lesson film.
+     The attribute method in forty seconds, counting cubes by layers, directions on a drawn compass, and the
+     ten-second flag decision. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 12.5 · Forty seconds a figure</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'pack-12-5-forty-seconds', look: 'pack', module: 12, lesson: '12.5', title: ['Forty seconds a figure', 'Empat puluh detik per gambar'], who: 'RAKA',
+  beats: [
+    { cap: [['Forty seconds,', 'Empat puluh detik,'], ['*skip at sixty.*', '*lewati di detik 60.*']],
+      say: [['At test speed, a figural item gets about forty seconds. Run the attribute table in its fixed order.', 'Dengan tempo tes, satu soal figural mendapat sekitar empat puluh detik. Jalankan urutan ciri dengan urutan yang tetap.'],
+            ['If nothing has clicked within ten seconds, flag it and come back. At sixty seconds, move on.', 'Kalau dalam sepuluh detik belum ada yang terlihat, tandai dan kembali nanti. Di detik keenam puluh, pindah.']],
+      v: 'num', n: '40', unit: ['SECONDS PER FIGURE', 'DETIK PER GAMBAR'], note: ['flag at 10 · skip at 60', 'tandai di 10 · lewati di 60'], ic: 'stopwatch' },
+    { cap: [['Cubes:', 'Kubus:'], ['*count by layers.*', '*hitung per lapis.*']],
+      say: [['For a stack of cubes, count one layer at a time from the bottom, including the cubes you cannot see but that must be there.', 'Untuk tumpukan kubus, hitung satu lapis demi satu lapis dari bawah, termasuk kubus yang tidak terlihat tetapi pasti ada.'],
+            ['A cube on the top layer must stand on a cube below it.', 'Kubus di lapisan atas pasti berdiri di atas kubus di bawahnya.']],
+      v: 'list', items: [['BOTTOM LAYER · 6', 'LAPIS BAWAH · 6'], ['MIDDLE LAYER · 3', 'LAPIS TENGAH · 3'], ['TOP LAYER · 1', 'LAPIS ATAS · 1'], ['TOTAL · 10', 'TOTAL · 10']] },
+    { cap: [['Directions:', 'Arah:'], ['*draw the compass.*', '*gambar kompasnya.*']],
+      say: [['Direction items are text, not pictures. Draw a small compass, then write each turn as you read it.', 'Soal arah berupa teks, bukan gambar. Gambar kompas kecil, lalu tulis setiap belokan sambil membaca.'],
+            ['Facing north, turn right: east. Turn right again: south. Never hold three turns in your head.', 'Menghadap utara, belok kanan: timur. Belok kanan lagi: selatan. Jangan simpan tiga belokan di kepala.']],
+      v: 'pics', pics: [{ ic: 'compass', label: ['DRAW IT', 'GAMBARKAN'] }, { ic: 'pencil', label: ['WRITE EACH TURN', 'TULIS TIAP BELOKAN'] }] }
+  ],
+  end: { title: ['On paper,', 'Di atas kertas,'], word: ['NOT IN YOUR HEAD', 'BUKAN DI KEPALA'], say: [['Forty seconds a figure, cubes by layers, and every turn written on a drawn compass.', 'Empat puluh detik per gambar, kubus dihitung per lapis, dan setiap belokan ditulis pada kompas yang digambar.']] }
+});
+</script></body></html>

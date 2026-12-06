@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- The Pack · Lesson 1.5 "Case Assignment: Nadia's First Ninety Days" · lesson film.
+     Sets up the case: the learner is Nadia's campus career coach; read her numbers, find the leaking stage,
+     move a month toward targeting, and write one message home. The people are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 1.5 · Coach Nadia</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'pack-1-5-coach-nadia', look: 'pack', module: 1, lesson: '1.5', title: ['Coach Nadia', 'Jadi pelatih Nadia'], who: 'NADIA',
+  beats: [
+    { cap: [['This time,', 'Kali ini,'], ['*you* are the coach.', '*kamu* pelatihnya.']],
+      say: [['In this case you work at the campus career centre. Nadia has sent you her numbers and three plain questions.', 'Dalam kasus ini kamu bekerja di pusat karier kampus. Nadia mengirimkan angka-angkanya dan tiga pertanyaan sederhana.'],
+            ['Why is nothing working? What should I do this month? And what do I tell my parents?', 'Kenapa tidak ada yang berhasil? Apa yang harus kulakukan bulan ini? Dan apa yang harus kukatakan kepada orang tuaku?']],
+      v: 'sheet', kicker: ['NADIA ASKS', 'NADIA BERTANYA'], rows: [{ t: ['Why is nothing working?', 'Kenapa tidak ada yang berhasil?'] }, { t: ['What do I do this month?', 'Apa yang kulakukan bulan ini?'] }, { t: ['What do I tell my parents?', 'Apa yang kukatakan ke orang tua?'] }] },
+    { cap: [['Compute', 'Hitung dulu,'], ['*before you write.*', '*baru menulis.*']],
+      say: [['Read every tab of the brief first. Then work out the conversion at each stage of her search.', 'Baca dulu setiap tab dalam berkas kasus. Lalu hitung tingkat konversi di setiap tahap pencarian kerjanya.'],
+            ['A diagnosis is a stage and a number, plus an honest note of what the data cannot tell you yet.', 'Diagnosis adalah satu tahap dan satu angka, ditambah catatan jujur tentang apa yang belum bisa ditunjukkan datanya.']],
+      v: 'list', items: [['READ ALL THE TABS', 'BACA SEMUA TAB'], ['COMPUTE EACH STAGE', 'HITUNG TIAP TAHAP'], ['NAME THE LEAK, WITH A NUMBER', 'SEBUT KEBOCORANNYA, DENGAN ANGKA']], who: false },
+    { cap: [['Same hours,', 'Jam yang sama,'], ['*a better month.*', '*bulan yang lebih baik.*']],
+      say: [['Rebalance her month without adding hours. Move time from broadcasting to targeting, and keep both tracks running.', 'Susun ulang bulannya tanpa menambah jam. Pindahkan waktu dari menyebar lamaran ke membidik, dan tetap jalankan kedua jalur.'],
+            ['Then give her a weekly system someone else could start on Monday.', 'Lalu berikan sistem mingguan yang bisa langsung dijalankan orang lain mulai hari Senin.']],
+      v: 'versus', a: { title: ['HER MONTH NOW', 'BULANNYA SEKARANG'], lines: [['mostly quick clicks,', 'kebanyakan klik cepat,'], ['no follow-ups', 'tanpa tindak lanjut']] }, b: { title: ['YOUR PLAN', 'RENCANAMU'], lines: [['a Top 5, tailored,', 'Lima Teratas, disesuaikan,'], ['a Friday review', 'tinjauan hari Jumat']] } },
+    { cap: [['Write for', 'Tulis untuk'], ['*Nadia,*', '*Nadia,*'], ['not for the examiner.', 'bukan untuk penilai.']],
+      say: [['Use the module’s tools by name: the tracks, the funnel, the tracker. Write in words Nadia could act on today.', 'Pakai alat-alat modul ini dengan namanya: dua jalur, corong, dan tabel pelacak. Tulis dengan kata-kata yang bisa langsung dipakai Nadia hari ini.'],
+            ['And end with the message she can send home.', 'Lalu tutup dengan pesan yang bisa ia kirim kepada keluarganya.']],
+      v: 'bubble', s: ['“Ma, this month I am talking to people, not just clicking.”', '“Ma, bulan ini aku ngobrol dengan orang, bukan cuma klik lamaran.”'], ic: 'phone', tag: ['THE MESSAGE HOME', 'PESAN UNTUK KELUARGA'] }
+  ],
+  end: { title: ['A plan she can', 'Rencana yang bisa'], word: ['START MONDAY', 'DIMULAI SENIN'], say: [['Names, dates, columns, and one message home. That is a plan another person can follow.', 'Nama, tanggal, kolom, dan satu pesan untuk keluarga. Itulah rencana yang bisa diikuti orang lain.']] }
+});
+</script></body></html>

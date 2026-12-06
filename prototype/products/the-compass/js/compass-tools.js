@@ -386,9 +386,11 @@
     var rp = C.isDemoMode ? null : readLS('mt_route_plan');
     if (rp && rp.plan && rp.plan.goal) sug.push({ icon: 'calendar', title: rp.plan.goal, why: '', product: 'horizon', due: rp.plan.started ? iso(rp.plan.started + 90 * DAY) : '', src: { en: 'Your 90-day goal from the Route Planner', id: 'Tujuan 90 harimu dari Route Planner' } });
     var sc = C.calculateScores();
-    var dims = [['careerIntelligence', { en: 'Raise Career Intelligence: finish the next Map module', id: 'Naikkan Kecerdasan Karier: selesaikan modul The Map berikutnya' }, 'aladin'], ['profileStrength', { en: 'Raise Profile Strength: finish the next Pack module', id: 'Naikkan Kekuatan Profil: selesaikan modul The Pack berikutnya' }, 'maverick'], ['interviewReadiness', { en: 'Raise Interview Readiness: finish the next Rope module', id: 'Naikkan Kesiapan Wawancara: selesaikan modul The Rope berikutnya' }, 'nexus'], ['networkCapital', { en: 'Grow Network Capital: two conversations a week', id: 'Tumbuhkan Modal Jaringan: dua percakapan seminggu' }, ''], ['careerMindset', { en: 'Strengthen Career Mindset: three routes a week', id: 'Perkuat Pola Pikir Karier, tiga rute seminggu' }, 'horizon']];
-    var lowest = dims.slice().sort(function (a, b) { return sc[a[0]] - sc[b[0]]; })[0];
-    sug.push({ icon: 'trendUp', title: SH.txt(lowest[1]), why: T('Lowest Compass Point at ' + sc[lowest[0]] + ' / 100', 'Titik Kompas terendah di ' + sc[lowest[0]] + ' / 100'), product: lowest[2], src: { en: 'From your Bearing', id: 'Dari Bearing-mu' } });
+    /* the lowest measured Compass Point, or the first not yet measured, as a goal built from its next step */
+    var PROD = { careerIntelligence: 'aladin', profileStrength: 'maverick', assessmentReadiness: 'maverick', interviewReadiness: 'nexus', networkCapital: 'horizon', careerMindset: 'horizon' };
+    var pts = sc.points || [], unm = pts.filter(function (p) { return !p.measured; })[0];
+    var lowest = unm || pts.slice().sort(function (a, b) { return a.score - b.score; })[0];
+    if (lowest) sug.push({ icon: 'trendUp', title: SH.txt(lowest.name) + ': ' + SH.txt(lowest.next.t), why: unm ? T('Not measured yet', 'Belum terukur') : T('Lowest Compass Point at ' + lowest.score + ' / 100', 'Titik Kompas terendah di ' + lowest.score + ' / 100'), product: PROD[lowest.key], src: { en: 'From your Bearing', id: 'Dari Bearing-mu' } });
     host.appendChild(section({ en: 'Suggested goals', id: 'Tujuan yang disarankan' }));
     var tiles = el('div', 'ts-tiles');
     sug.forEach(function (s) {

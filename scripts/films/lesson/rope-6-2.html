@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Rope · Lesson 6.2 "Technical Questions and the 'I Don't Know' Protocol" · lesson film.
+     A seven-part question at a whiteboard; constraints first, assumptions aloud, the edge named; explaining a
+     concept like a colleague. People are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 6.2 · The edge of what you know</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'rope-6-2-edge-of-knowledge', look: 'rope', module: 6, lesson: '6.2', title: ['The edge of what you know', 'Batas pengetahuanmu'], who: 'CANDIDATE',
+  beats: [
+    { cap: [['Every user round', 'Setiap tahap user'], ['reaches *the edge.*', 'sampai di *batasnya.*']],
+      say: [['A candidate faces a seven-part question at the whiteboard. He knows maybe four parts.', 'Seorang kandidat menghadapi soal tujuh bagian di papan tulis. Ia mungkin hanya menguasai empat bagian.'],
+            ['The candidate before him answered fast and confidently, and was wrong twice without noticing.', 'Kandidat sebelumnya menjawab cepat dan yakin, tetapi salah dua kali tanpa menyadarinya.']],
+      v: 'pair', a: { title: ['BLUFF', 'MENGGERTAK'], lines: [['fast, confident,', 'cepat, yakin,'], ['wrong twice', 'salah dua kali']] }, b: { title: ['FREEZE', 'MEMBEKU'], lines: [['silence,', 'diam,'], ['reads as panic', 'terbaca panik']] } },
+    { cap: [['Say what you know,', 'Katakan yang kamu tahu,'], ['*reason aloud.*', '*berpikir dengan suara.*']],
+      say: [['He does something different. He asks about the constraints, states two assumptions out loud, and solves the four parts he knows.', 'Ia melakukan hal lain. Ia bertanya tentang batasannya, menyebutkan dua asumsi dengan suara, lalu menyelesaikan empat bagian yang ia kuasai.'],
+            ['For the other three, he says what he would check, and how. The edge becomes evidence of honesty.', 'Untuk tiga sisanya, ia menyebutkan apa yang akan ia periksa, dan caranya. Batas pengetahuannya justru menjadi bukti kejujuran.']],
+      v: 'rise', items: [{ label: ['CONSTRAINTS FIRST', 'BATASAN DULU'] }, { label: ['ASSUMPTIONS ALOUD', 'ASUMSI DISEBUTKAN'] }, { label: ['SOLVE WHAT YOU KNOW', 'SELESAIKAN YANG DIKUASAI'] }, { label: ['NAME HOW YOU’D CHECK', 'SEBUT CARA MEMERIKSA'] }], who: false },
+    { cap: [['Explain it', 'Jelaskan'], ['*like a colleague.*', '*seperti ke rekan kerja.*']],
+      say: [['Prepare five technical topics. For each: a definition, why it matters, an example you used, and where it stops working.', 'Siapkan lima topik teknis. Untuk masing-masing: definisinya, kenapa penting, contoh yang pernah kamu pakai, dan kapan tidak lagi berlaku.'],
+            ['And a sixty-second summary of your thesis, in case they ask.', 'Dan ringkasan skripsimu dalam enam puluh detik, kalau-kalau ditanya.']],
+      v: 'row', items: [{ ic: 'book', label: ['DEFINITION', 'DEFINISI'] }, { ic: 'lamp', label: ['WHY IT MATTERS', 'KENAPA PENTING'] }, { ic: 'wrench', label: ['YOUR EXAMPLE', 'CONTOHMU'] }, { ic: 'warn', label: ['ITS LIMIT', 'BATASNYA'] }], who: false }
+  ],
+  end: { title: ['Honest at the edge,', 'Jujur di batasnya,'], word: ['CLEAR INSIDE IT', 'JELAS DI DALAMNYA'], say: [['Say what you know, reason aloud, and name what you would check. Never bluff, and never freeze.', 'Katakan yang kamu tahu, berpikirlah dengan suara, dan sebutkan apa yang akan kamu periksa. Jangan menggertak, dan jangan membeku.']] }
+});
+</script></body></html>

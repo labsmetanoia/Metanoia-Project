@@ -78,7 +78,7 @@
   var css = '' +
   '#packStudio{position:fixed;inset:0;z-index:1250;display:none;background:var(--bg-base,#050A12);overflow:hidden}' +
   '#packStudio.open{display:flex;flex-direction:column}' +
-  '#packStudio .ps-bg{position:absolute;inset:0;z-index:0;pointer-events:none;background:url("../../assets/bg/gate-01.jpg") center 30%/cover no-repeat;opacity:.14}' +
+  '#packStudio .ps-bg{position:absolute;inset:0;z-index:0;pointer-events:none;background:url("../../assets/bg/gauntlet/gate-01-submission.jpg") center 30%/cover no-repeat;opacity:.14}' +
   '#packStudio .ps-veil{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,10,18,.66),rgba(5,10,18,.92) 45%,rgba(5,10,18,.97))}' +
   ':root[data-theme="light"] #packStudio .ps-bg{opacity:.08}' +
   ':root[data-theme="light"] #packStudio .ps-veil{background:linear-gradient(180deg,rgba(238,241,246,.86),rgba(238,241,246,.97) 45%)}' +

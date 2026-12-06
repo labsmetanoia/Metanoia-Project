@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* Renders a module film (scripts/films/module/<film>.html) in English and Bahasa Indonesia.
-     node scripts/films/module/render.js <page.html> [--lang en,id] [--out dir] [--stills t1,t2,… | beats] [--fps 24] [--crf 27]
+     node scripts/films/module/render.js <page.html> [--lang en,id] [--out dir] [--stills t1,t2,… | beats] [--fps 24] [--crf 27] [--abr 128k]
    Writes to prototype/assets/lms/films/ (or --out):
      <id>-<lang>.mp4          1280 x 720, H.264 with AAC sound
      <id>-<lang>.vtt          the spoken lines of the film, for subtitles
@@ -11,7 +11,7 @@
    are computed by ../collage/audio.py from the film's own timeline. */
 const { chromium } = require('playwright'); const { spawn, execFileSync } = require('child_process'); const path = require('path'); const fs = require('fs'); const os = require('os');
 const args = process.argv.slice(2); const flag = n => { const i = args.indexOf('--' + n); return i === -1 ? null : args.splice(i, 2)[1]; };
-const stills = flag('stills'), fps = +(flag('fps') || 24), crf = flag('crf') || '27', langs = (flag('lang') || 'en,id').split(',');
+const stills = flag('stills'), fps = +(flag('fps') || 24), crf = flag('crf') || '27', abr = flag('abr') || '128k', langs = (flag('lang') || 'en,id').split(',');
 const ROOT = path.resolve(__dirname, '..', '..', '..'), OUT = path.resolve(flag('out') || path.join(ROOT, 'prototype', 'assets', 'lms', 'films')); const [page] = args;
 if (!page) { console.error('usage: render.js <page.html> [--lang en,id] [--out dir] [--stills t1,t2]'); process.exit(2); }
 const stamp = s => { const ms = Math.round(s * 1000), h = Math.floor(ms / 3600000), m = Math.floor(ms % 3600000 / 60000), sec = Math.floor(ms % 60000 / 1000); return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')}.${String(ms % 1000).padStart(3, '0')}`; };
@@ -29,7 +29,7 @@ const STYLE = { pack: 'kit', rope: 'room', route: 'ascent' };
     const key = ((meta.module * 3 + meta.id.length) % 7) - 3, bpm = (meta.look === 'rope' ? 88 : meta.look === 'route' ? 96 : 108) + (meta.module % 4) * 3;
     execFileSync('python3', [path.join(__dirname, '..', 'collage', 'audio.py'), cues, wav, String(key), String(bpm), STYLE[meta.look] || 'map'], { stdio: ['ignore', 'ignore', 'inherit'] });
     const n = Math.ceil(F.seconds * fps), posterAt = Math.round((meta.poster || 3) * fps), t0 = Date.now();
-    const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', crf, '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', base + '.mp4'], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', crf, '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', abr, '-shortest', '-movflags', '+faststart', base + '.mp4'], { stdio: ['pipe', 'inherit', 'inherit'] });
     const closed = new Promise((res, rej) => ff.on('close', c => (c === 0 ? res() : rej(new Error('ffmpeg exited ' + c)))));
     for (let i = 0; i < n; i++) {
       await p.evaluate(x => window.render(x), i / fps); const buf = await p.screenshot({ type: 'jpeg', quality: 94 });

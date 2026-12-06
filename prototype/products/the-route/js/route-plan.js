@@ -30,7 +30,17 @@
   function T(en, id) { return lang() === 'id' ? id : en; }
   function P(en, id) { return { en: en, id: id }; }
   function L(p) { return p ? (p[lang()] || p.en) : ''; }
-  function store() { try { return JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch (e) { return {}; } }
+  /* every read gets a well-formed record: a member who has not started yet has an empty plan and an empty log,
+     never a missing one (the screens and the save callbacks read s.plan.krs, s.plan.wk, s.wins directly) */
+  function store() {
+    var s; try { s = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { s = null; }
+    if (!s || typeof s !== 'object' || Array.isArray(s)) s = {};
+    var pl = s.plan = s.plan && typeof s.plan === 'object' && !Array.isArray(s.plan) ? s.plan : {};
+    pl.krs = Array.isArray(pl.krs) ? pl.krs : []; pl.ms = Array.isArray(pl.ms) ? pl.ms : [];
+    pl.wk = pl.wk && typeof pl.wk === 'object' ? pl.wk : {}; pl.rev = pl.rev && typeof pl.rev === 'object' ? pl.rev : {};
+    s.wins = Array.isArray(s.wins) ? s.wins : [];
+    return s;
+  }
   function save(s) { try { localStorage.setItem(LS, JSON.stringify(s)); } catch (e) {} }
   var pending = [], inFlush = false;
   function update(fn) { if (!inFlush && pending && pending.length) { inFlush = true; try { flush(); } finally { inFlush = false; } } var s = store(); fn(s); save(s); return s; }
@@ -229,7 +239,7 @@
         var row2 = el('div', 'ts-row'); row2.appendChild(ab); bodyEl.appendChild(row2);
       }
       bodyEl.appendChild(err); bodyEl.appendChild(out); bodyEl.appendChild(left);
-      bodyEl.appendChild(el('p', 'rp-fine', esc(T('Written by an AI model and sometimes wrong: check it against your situation. What you send is used for this one answer and not stored on our servers.', 'Ditulis oleh model AI dan kadang keliru: cocokkan dengan situasimu. Yang kamu kirim dipakai untuk jawaban ini saja dan tidak disimpan di server kami.'))));
+      bodyEl.appendChild(el('p', 'rp-fine', esc(r.C.privacy ? r.C.privacy(r.st, true) : T('Written by an AI model and sometimes wrong: check it against your situation. What you send is used for this one answer and not stored on our servers.', 'Ditulis oleh model AI dan kadang keliru: cocokkan dengan situasimu. Yang kamu kirim dipakai untuk jawaban ini saja dan tidak disimpan di server kami.'))));
     });
     return box;
   }

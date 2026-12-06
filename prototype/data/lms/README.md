@@ -286,3 +286,23 @@ closes. `css/product-light.css` carries the light-theme corrections for the prod
 An exhibit headline is split automatically: "Exhibit 1: The recovery loop: fifteen minutes…"
 becomes the kicker "Exhibit 1", the headline, and the second clause in gold italics. Items that
 carry their own numbering ("0 · Arguable?", "II · Building") are not numbered again.
+
+## Pictures in The Pack, The Rope and The Route
+
+A photograph appears in a lesson only when the slide, card or section it sits on is about what the
+photograph shows. `scripts/decks/images.json` describes each photograph literally (`shows`) and lists
+the words that name it (`t`); a card's own label and text must name it, a slide photograph must be
+named in the slide title, and each scene appears once per deck. Brand imagery (mountains, doors,
+dice, arrows: `mood`) never illustrates lesson content. Everything else is drawn by
+`scripts/spots/build.js` with the lesson films' drawing kit, in the product's paper and ink: one
+drawing per card, three joined by a route beside a slide, a strip across a section or a module cover.
+
+| Step | Command |
+|---|---|
+| Compose the decks (pictures included) | `node scripts/{pack,rope,route}-decks/compose.js` |
+| Section pictures and module heroes | `node scripts/spots/sections.js` |
+| Licence rows for the drawings | `node scripts/spots/manifest.js` |
+| Check (integrity step 20) | `node scripts/spots/check.js` |
+
+Module covers (a photograph of the module's subject, or the icons of a drawn cover) are set in
+`scripts/spots/covers.js`.

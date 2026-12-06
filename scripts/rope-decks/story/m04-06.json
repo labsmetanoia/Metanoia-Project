@@ -13,7 +13,7 @@
     { "t": { "en": "The CV already says it; the opening argues it, so leave the chronology out", "id": "CV sudah menyebutkannya; pembuka bertugas meyakinkan, jadi buang kronologinya" },
       "lay": "grid", "items": [
         { "en": "Birthplace", "id": "Tempat lahir" }, { "en": "Family", "id": "Keluarga" }, { "en": "Hobbies", "id": "Hobi" }, { "en": "A full chronology", "id": "Kronologi lengkap" }, { "en": "The GPA", "id": "IPK" }, { "en": "“Saya orangnya…” plus adjectives", "id": "“Saya orangnya…” ditambah kata sifat" } ],
-      "take": { "en": "The CV already says it; the opening argues it.", "id": "CV sudah mengatakannya; pembuka memperdebatkannya." } },
+      "take": { "en": "The CV already says it; the opening argues it.", "id": "CV sudah menyebutkannya; pembuka bertugas meyakinkan." } },
     { "t": { "en": "Same facts, four audiences; HR hears motivation, the user hears capability, the panel hears direction", "id": "Fakta sama, empat pendengar: HR mendengar motivasi, user mendengar kemampuan, panel mendengar arah" } },
     { "t": { "en": "Memorise the structure and the facts, not the sentences, and keep the register polite", "id": "Hafalkan susunan dan faktanya, bukan kalimatnya, dan jaga gaya bahasa tetap sopan" } }
   ] },
@@ -34,7 +34,7 @@
     { "t": { "en": "Use feedback you actually received, including one developmental point; the interviewer may call them", "id": "Pakai masukan yang benar-benar pernah kamu terima, termasuk satu hal yang perlu diperbaiki; pewawancara bisa menelepon orangnya" } }
   ] },
   "4.5": { "s": [
-    { "t": { "en": "The format sets the structure: no handover, no probe, a hard stop at ninety seconds", "id": "Format menentukan susunannya: tanpa umpan balik, tanpa galian, dan berhenti tepat di detik sembilan puluh" } },
+    { "t": { "en": "The format sets the structure: no handover, no probe, a hard stop at ninety seconds", "id": "Format menentukan susunannya: tanpa umpan balik, tanpa pertanyaan lanjutan, dan berhenti tepat di detik sembilan puluh" } },
     { "t": { "en": "Record your own five in one take each, compare timings, not wordings", "id": "Rekam lima jawabanmu sendiri, masing-masing sekali; bandingkan waktunya, bukan kata-katanya" } }
   ] },
   "5.1": { "s": [
@@ -67,7 +67,7 @@
     { "t": { "en": "Each rewrite has a target length and a Kit item behind it; the salary range has sources and a floor", "id": "Setiap penulisan ulang punya target durasi dan isi Perangkat Wawancara di belakangnya; rentang gajinya punya sumber dan batas bawah" } }
   ] },
   "6.1": { "s": [
-    { "t": { "en": "Every user question is one of three fears in work clothes", "id": "Setiap pertanyaan user adalah salah satu dari tiga ketakutan dalam baju kerja" } },
+    { "t": { "en": "Every user question is one of three fears in work clothes", "id": "Setiap pertanyaan user sebenarnya adalah salah satu dari tiga kekhawatiran, yang ditanyakan dengan istilah pekerjaan sehari-hari" } },
     { "t": { "en": "The user interview goes deeper, in the work’s own vocabulary; this is the room for depth cards", "id": "Wawancara user lebih dalam, dengan istilah dari pekerjaan itu sendiri; inilah ruangan untuk Kartu Kedalaman" } },
     { "t": { "en": "Four question families: concrete, tool-level answers beat polished general ones", "id": "Empat kelompok pertanyaan: jawaban konkret sampai ke tingkat alat mengalahkan jawaban umum yang terdengar mulus" } },
     { "t": { "en": "Ask about the first ninety days, the team’s challenge and feedback; their hesitations are data", "id": "Tanyakan sembilan puluh hari pertama, tantangan tim, dan cara mereka memberi masukan; keraguan mereka adalah data" } }
@@ -81,7 +81,7 @@
   "6.3": { "s": [
     { "t": { "en": "A case scores four things continuously; a stumble caught and corrected often beats a clean run", "id": "Kasus menilai empat hal sepanjang waktu; kesalahan yang ketahuan lalu diperbaiki sering mengalahkan pengerjaan yang mulus" } },
     { "t": { "en": "Five steps, said aloud: clarify, structure, analyse, answer, sanity-check; recommendation before reasons", "id": "Lima langkah, diucapkan: klarifikasi, struktur, analisis, jawab, uji kewajaran; rekomendasi sebelum alasan" } },
-    { "t": { "en": "Scaffolds come from the case’s own words; a 4Ps on a cost problem fails", "id": "Rangkanya berasal dari kata-kata kasus itu sendiri; 4P untuk masalah biaya pasti gagal" } },
+    { "t": { "en": "Scaffolds come from the case’s own words; a 4Ps on a cost problem fails", "id": "Kerangka analisis disusun dari kata-kata di kasus itu sendiri; kerangka 4P untuk masalah biaya pasti gagal" } },
     { "t": { "en": "Indonesian realities belong in the structure as branches, not afterthoughts", "id": "Kenyataan di Indonesia masuk ke struktur sebagai cabang, bukan tambahan di akhir" } }
   ] },
   "6.4": { "s": [

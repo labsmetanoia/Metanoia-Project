@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Rope · Lesson 6.6 "Case Assignment: Arunika's Supply-Chain Case" · lesson film.
+     Sets up the case: one sentence, four exhibits, twenty-five minutes; clarify, structure, find the lead-time jump
+     and the order batching, recommend first. People and company are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 6.6 · Why the shelves emptied</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'rope-6-6-empty-shelves', look: 'rope', module: 6, lesson: '6.6', title: ['Why the shelves emptied', 'Kenapa raknya kosong'], who: 'NADIA',
+  beats: [
+    { cap: [['4% to 11%', '4% menjadi 11%'], ['*in two quarters.*', '*dalam dua kuartal.*']],
+      say: [['The case opens with one sentence: out-of-stock in Eastern Indonesia rose from four to eleven percent after a new distributor was appointed.', 'Kasusnya dibuka dengan satu kalimat: tingkat kehabisan stok di Indonesia Timur naik dari empat menjadi sebelas persen setelah distributor baru ditunjuk.'],
+            ['Four exhibits are available on request. Twenty-five minutes.', 'Empat data tersedia kalau diminta. Dua puluh lima menit.']],
+      v: 'num', n: '4→11%', unit: ['OUT-OF-STOCK, EASTERN INDONESIA', 'KEHABISAN STOK, INDONESIA TIMUR'], note: ['after a new distributor', 'setelah distributor baru'], ic: 'parcels' },
+    { cap: [['Clarify,', 'Klarifikasi,'], ['*then structure.*', '*lalu susun.*']],
+      say: [['Ask two or three clarifying questions first: the objective, the scope, the constraints. Then state a structure of three or four branches.', 'Ajukan dua atau tiga pertanyaan klarifikasi dulu: tujuannya, cakupannya, batasannya. Lalu sebutkan struktur dengan tiga atau empat cabang.'],
+            ['Let the exhibits prune the tree. Thirty seconds each.', 'Biarkan data-datanya memangkas pohon itu. Tiga puluh detik untuk masing-masing.']],
+      v: 'row', items: [{ ic: 'bars', label: ['FILL RATE', 'TINGKAT PEMENUHAN'] }, { ic: 'clock', label: ['LEAD TIME', 'WAKTU TUNGGU'] }, { ic: 'calendar', label: ['ORDER FREQUENCY', 'FREKUENSI PESAN'] }, { ic: 'building', label: ['CAPACITY', 'KAPASITAS'] }], who: false },
+    { cap: [['Two numbers', 'Dua angka'], ['*change the story.*', '*mengubah cerita.*']],
+      say: [['Two numbers change the story: lead time jumped, and the new distributor batches orders. Shelves empty between deliveries.', 'Dua angka mengubah ceritanya: waktu tunggu melonjak, dan distributor baru menggabungkan pesanan. Rak kosong di sela-sela pengiriman.'],
+            ['Recommend first, with reasons, a trade-off, the risks, and the next thing to verify.', 'Sampaikan rekomendasi lebih dulu, dengan alasan, untung-ruginya, risikonya, dan hal berikutnya yang perlu dicek.']],
+      v: 'sheet', kicker: ['RECOMMENDATION FIRST', 'REKOMENDASI DULU'], rows: [{ t: ['ship smaller orders, more often', 'kirim lebih sering, jumlah lebih kecil'], mark: 'ok' }, { t: ['trade-off: higher freight cost', 'untung-rugi: ongkos kirim naik'] }, { t: ['verify: distributor capacity', 'cek: kapasitas distributor'] }] }
+  ],
+  end: { title: ['Find the cause,', 'Temukan penyebabnya,'], word: ['SAY IT FIRST', 'SAMPAIKAN DULU'], say: [['Clarify, structure, let the exhibits prune, and lead with the recommendation.', 'Klarifikasi, susun, biarkan data memangkas, dan mulai dengan rekomendasinya.']] }
+});
+</script></body></html>

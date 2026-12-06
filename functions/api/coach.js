@@ -1,8 +1,11 @@
 /**
  * The AI coach for members (server/lib/coach.js; docs/21 N-01).
  *
- *   GET  /api/coach    → { ok, available, trial, remaining, per_member }   whether this visitor may use it now
+ *   GET  /api/coach    → { ok, available, trial, remaining, per_member, device }   whether this visitor may use it now
  *   GET  /api/coach?product=the-pack|the-rope|the-route   the same, for the kinds of that product
+ *                      `available` is the Cloudflare engine; `device` is the on-device engine (js/mt-ai-local.js), which
+ *                      runs in the member's browser, costs nothing and sends no text here. The owner chooses who sees
+ *                      it in the admin page: off, admins only (the pilot) or every member.
  *   POST /api/coach    { kind: 'interview' | 'cv' | 'ats' | 'session' | 'plan' | 'win' | 'ask', question?, text, lang? }
  *                      (ats: question = the job description; ask: question = the plan or log the question is about)
  *                      → { ok, feedback, usage: { remaining, per_member } }
@@ -14,7 +17,7 @@
  */
 import { json, fail, readJson, sameOrigin, rateLimit } from '../../server/lib/http.js';
 import { getUser } from '../../server/lib/auth.js';
-import { coachConfigured, coachMode, usage, perMember, validate, review, PRODUCT_OF } from '../../server/lib/coach.js';
+import { coachConfigured, coachMode, deviceConfigured, deviceMode, usage, perMember, validate, review, PRODUCT_OF } from '../../server/lib/coach.js';
 import { accessFor } from '../../server/lib/entitlements.js';
 
 async function gate(request, env, product) {
@@ -23,16 +26,18 @@ async function gate(request, env, product) {
   const mode = coachConfigured(env) ? await coachMode(env) : 'off';
   /* each kind belongs to a product: once paid access has started it needs a pass that covers it (admins always have one) */
   const covered = !!(await accessFor(env, user)).products[product || 'the-rope'];
-  return { user, mode, open: coachConfigured(env) && covered && (mode === 'on' || user.role === 'admin') };
+  const dmode = deviceConfigured(env) ? await deviceMode(env) : 'off';
+  return { user, mode, open: coachConfigured(env) && covered && (mode === 'on' || user.role === 'admin'),
+    device: covered && (dmode === 'members' || (dmode === 'admins' && user.role === 'admin')) };
 }
 
 export async function onRequestGet({ request, env }) {
   if (!env.DB) return json({ ok: true, available: false });
   const asked = new URL(request.url).searchParams.get('product');
   const g = await gate(request, env, Object.values(PRODUCT_OF).includes(asked) ? asked : 'the-rope');
-  if (!g.user || !g.open) return json({ ok: true, available: false, signed_in: !!g.user });
+  if (!g.user || !g.open) return json({ ok: true, available: false, signed_in: !!g.user, device: !!(g.user && g.device) });
   const u = await usage(env, g.user.id);
-  return json({ ok: true, available: !u.pending_migration && u.budget_left > 0, trial: g.mode !== 'on', remaining: u.remaining, per_member: perMember(env) });
+  return json({ ok: true, available: !u.pending_migration && u.budget_left > 0, trial: g.mode !== 'on', remaining: u.remaining, per_member: perMember(env), device: !!g.device });
 }
 
 export async function onRequestPost({ request, env }) {

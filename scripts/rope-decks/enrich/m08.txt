@@ -7,7 +7,7 @@ l1: Technical || Pewawancara teknis
 l2: HR || HR
 l3: Observer || Pengamat
 d0: Runs the room; scores fit and judgement. || Memimpin ruangan; menilai kecocokan dan pertimbangan.
-d1: Scores depth; asks the second and third follow-up. || Menilai kedalaman; mengajukan galian kedua dan ketiga.
+d1: Scores depth; asks the second and third follow-up. || Menilai kedalaman; mengajukan pertanyaan lanjutan kedua dan ketiga.
 d2: Scores consistency, values and eligibility against the file. || Menilai konsistensi, nilai, dan kelayakan dibandingkan dengan berkas.
 d3: Scores behaviour; says little, misses nothing. || Menilai perilaku; jarang bicara, tidak ada yang terlewat.
 i: flag,gear,clipboard,eye

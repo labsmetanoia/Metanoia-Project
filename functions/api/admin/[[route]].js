@@ -38,6 +38,7 @@
  *   GET   /api/admin/coach?days=14                     the AI coach: whether members can use it, calls and Neurons per day
  *   POST  /api/admin/coach/trial { kind, question?, text, lang }   one review of any kind, to judge the quality (counts against the budget)
  *   POST  /api/admin/coach/mode  { mode: 'on' | 'off' }            opens the coach to members or closes it
+ *   POST  /api/admin/coach/device { mode: 'off' | 'admins' | 'members' }   who sees the on-device AI (runs in the browser, no cost)
  *   GET   /api/admin/content[.csv]?days=30             lessons: members who completed each one, where members stop, opens and quiz
  *                                                      answers in the window, sample-lesson funnel, certificates per product
  *   GET   /api/admin/profiles                          public readiness profiles that are on, or taken down by the team
@@ -69,7 +70,7 @@ import { runReminders, perRun } from '../../../server/lib/reminders.js';
 import { runLifecycle, lifecyclePreview, lifecycleBudget, LIFECYCLE_DAILY_CAP, LIFECYCLE_MONTHLY_CAP } from '../../../server/lib/lifecycle.js';
 import { LEAD_KINDS as KINDS, LEAD_STATUSES as STATUSES, CLOSED_STATUSES, jakartaDay, leadRow as row, cleanLeadPatch, createManualLead, pipelineSummary, readTemplates, saveTemplates, resetTemplates, convertMentor } from '../../../server/lib/leads.js';
 import { SLUG as PROFILE_SLUG, listProfiles, hideProfile } from '../../../server/lib/profile.js';
-import { coachConfigured, coachMode, setCoachMode, validate as coachValidate, review as coachReview, report as coachReport } from '../../../server/lib/coach.js';
+import { coachConfigured, coachMode, setCoachMode, deviceConfigured, deviceMode, setDeviceMode, validate as coachValidate, review as coachReview, report as coachReport } from '../../../server/lib/coach.js';
 import { PRODUCTS, PLANS, accessMode, readLaunch, betaEndsAt, listEntitlements, resolveAccess, grantEntitlement, revokeEntitlement, grantFounding } from '../../../server/lib/entitlements.js';
 
 const FB_STATUSES = ['new', 'reviewing', 'planned', 'done', 'declined'];
@@ -311,7 +312,7 @@ export async function onRequestGet({ request, env, params }) {
 
   if (route === 'coach') {
     const days = Math.min(60, Math.max(1, parseInt(url.searchParams.get('days') || '14', 10) || 14));
-    return json({ ok: true, configured: coachConfigured(env), binding: !!env.AI, mock: env.COACH_MOCK === '1', mode: await coachMode(env), ...(await coachReport(env, days)) });
+    return json({ ok: true, configured: coachConfigured(env), binding: !!env.AI, mock: env.COACH_MOCK === '1', mode: await coachMode(env), device: { configured: deviceConfigured(env), mode: deviceConfigured(env) ? await deviceMode(env) : 'off' }, ...(await coachReport(env, days)) });
   }
 
   if (route === 'trends') {
@@ -503,6 +504,15 @@ export async function onRequestPost({ request, env, params }) {
     const mode = await setCoachMode(env, mb.mode, g.actor).catch(() => null);
     if (!mode) return fail(503, 'settings not available');   /* before migration 0009 */
     await audit(env, g.actor, 'coach.mode', null, { mode });
+    return json({ ok: true, mode });
+  }
+  if (parts[0] === 'coach' && parts[1] === 'device' && parts.length === 2) {
+    const db = (await readJson(request)) || {};
+    if (!['off', 'admins', 'members'].includes(db.mode)) return fail(400, 'mode must be off, admins or members', { field: 'mode' });
+    if (!deviceConfigured(env)) return fail(503, 'the on-device AI is switched off on this host');
+    const mode = await setDeviceMode(env, db.mode, g.actor).catch(() => null);
+    if (!mode) return fail(503, 'settings not available');   /* before migration 0009 */
+    await audit(env, g.actor, 'coach.device', null, { mode });
     return json({ ok: true, mode });
   }
   if (parts[0] === 'coach' && parts[1] === 'trial' && parts.length === 2) {

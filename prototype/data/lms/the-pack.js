@@ -45,7 +45,7 @@ window.MT_LMS['the-pack'] = {
     "en": "Search Diagnosis + Pipeline Tracker (leading indicators)",
     "id": "Diagnosis Pencarian + Pelacak Alur (indikator penuntun)"
    },
-   "hero": "../../assets/bg/pack.jpg",
+   "hero": "../../assets/bg/fg-sprint-interview.jpg",
    "heroPos": "center 34%",
    "lessons": [
     {
@@ -142,8 +142,8 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "briefcase",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "center 40%",
+       "img": "../../assets/lms/spots/pack/cover-contract-cv-lamp-people-mail.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The hiring manager’s real job",
         "id": "Pekerjaan manajer perekrut yang sebenarnya"
@@ -165,8 +165,8 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "icon": "gear",
-       "img": "../../assets/lms/the-pack/funnel-reasons-to-say-no.jpg",
-       "imgPos": "center 38%",
+       "img": "../../assets/lms/spots/pack/cover-gear-cv-chair-people-doc.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Why the top of the funnel looks for reasons to say no",
         "id": "Mengapa tahap awal justru mencari alasan untuk menolak"
@@ -278,6 +278,85 @@ window.MT_LMS['the-pack'] = {
        "body": {
         "en": "Richard Bolles set out a simple but powerful comparison that later authors keep returning to <i>(Bolles, What Color Is Your Parachute?, ch. 2)</i>. Job seekers prefer to search in roughly this order: send CVs and answer postings first; then agencies; then ask friends and contacts; and only reluctantly, turn up with evidence of work or find a way in through temporary work. Employers prefer almost the exact reverse. Their first choice is someone already inside. An employee, intern, contractor or volunteer whose work they have seen. Next, someone a trusted colleague vouches for. Next, a stranger who arrives with proof of what they can do. Only near the bottom do they turn to postings and unsolicited CVs. The logic is not snobbery; it is risk. Each rung up the employer’s ladder gives them more evidence about how you will actually work. Dalton reports an illustrative figure from one large organisation where roughly twelve hires came through internal referral for every one from online postings <span class=\"ev ev-dated\">Dated</span>. A single-organisation figure; use it as an illustration, not a universal ratio <i>(Dalton, introduction)</i>. Verma reports a similar pattern among Indian employers, with employee referral the largest single channel <span class=\"ev ev-dated\">Dated</span>, a consultancy survey, indicative only <i>(Verma, Job Search Secrets, ch. 3)</i>. The exact numbers vary; the direction does not.",
         "id": "Richard Bolles membuat perbandingan sederhana tetapi tajam, yang terus dikutip penulis-penulis sesudahnya <i>(Bolles, What Color Is Your Parachute?, bab 2)</i>. Pencari kerja biasanya bergerak dengan urutan begini: kirim CV dan jawab iklan lowongan lebih dulu; lalu lewat agen penyalur; lalu bertanya ke teman dan kenalan; dan baru dengan setengah hati datang membawa bukti kerja atau masuk lewat pekerjaan sementara. Perusahaan justru menyukai urutan yang hampir persis sebaliknya. Pilihan pertama mereka adalah orang yang sudah ada di dalam: karyawan, anak magang, pekerja kontrak, atau relawan yang hasil kerjanya sudah mereka lihat. Berikutnya, orang yang dijamin oleh rekan yang mereka percaya. Berikutnya lagi, orang asing yang datang membawa bukti kemampuan. Baru di bagian paling bawah mereka menoleh ke iklan lowongan dan CV yang datang tanpa diminta. Ini bukan soal gengsi, melainkan soal risiko. Setiap anak tangga di tangga perusahaan memberi mereka lebih banyak bukti tentang cara kerjamu yang sesungguhnya. Dalton mengutip angka dari satu organisasi besar: kira-kira dua belas orang direkrut lewat rekomendasi internal untuk setiap satu orang yang masuk lewat lowongan daring <span class=\"ev ev-dated\">Lawas</span>. Itu angka satu organisasi; pakai sebagai gambaran, bukan rasio umum <i>(Dalton, pendahuluan)</i>. Verma menemukan pola serupa di perusahaan-perusahaan India: rekomendasi karyawan adalah saluran terbesar <span class=\"ev ev-dated\">Lawas</span>, dari survei sebuah konsultan, sekadar indikasi <i>(Verma, Job Search Secrets, bab 3)</i>. Angkanya bisa beda-beda; arahnya tidak."
+       },
+       "table": {
+        "cols": [
+         {
+          "en": "Rung",
+          "id": "Urutan"
+         },
+         {
+          "en": "Job seekers search",
+          "id": "Pencari kerja mencari"
+         },
+         {
+          "en": "Employers hire",
+          "id": "Perusahaan merekrut"
+         }
+        ],
+        "rowHead": true,
+        "rows": [
+         [
+          {
+           "en": "1",
+           "id": "1"
+          },
+          {
+           "en": "Send CVs and answer postings",
+           "id": "Kirim CV dan lamar lowongan"
+          },
+          {
+           "en": "Someone already inside: employee, intern, contractor, volunteer",
+           "id": "Orang yang sudah di dalam: karyawan, anak magang, kontraktor, relawan"
+          }
+         ],
+         [
+          {
+           "en": "2",
+           "id": "2"
+          },
+          {
+           "en": "Agencies",
+           "id": "Agen penyalur"
+          },
+          {
+           "en": "Someone a trusted colleague vouches for",
+           "id": "Orang yang direkomendasikan rekan yang dipercaya"
+          }
+         ],
+         [
+          {
+           "en": "3",
+           "id": "3"
+          },
+          {
+           "en": "Ask friends and contacts",
+           "id": "Bertanya ke teman dan kenalan"
+          },
+          {
+           "en": "A stranger who arrives with proof of work",
+           "id": "Orang baru yang datang membawa bukti kerja"
+          }
+         ],
+         [
+          {
+           "en": "4",
+           "id": "4"
+          },
+          {
+           "en": "Turn up with evidence, or temporary work",
+           "id": "Datang membawa bukti, atau kerja sementara"
+          },
+          {
+           "en": "Postings and unsolicited CVs",
+           "id": "Lowongan dan CV yang dikirim tanpa diminta"
+          }
+         ]
+        ],
+        "caption": {
+         "en": "The two ladders run in almost opposite directions (Bolles, ch. 2). Each rung up the employer’s ladder gives them more evidence of how you work.",
+         "id": "Kedua tangga ini berjalan hampir berlawanan arah (Bolles, bab 2). Setiap anak tangga ke atas di tangga perusahaan memberi mereka lebih banyak bukti tentang caramu bekerja."
+        }
        },
        "key": {
         "en": "Job seekers search in almost the opposite order to the one employers prefer to hire in.",
@@ -483,7 +562,7 @@ window.MT_LMS['the-pack'] = {
          },
          {
           "en": "Postings and unsolicited CVs",
-          "id": "Iklan lowongan dan CV tak diminta"
+          "id": "Iklan lowongan dan CV tidak diminta"
          }
         ]
        }
@@ -494,7 +573,7 @@ window.MT_LMS['the-pack'] = {
       },
       "longdesc": {
        "en": "Two vertical lists side by side. The left list shows the job seeker’s usual order, starting with sending CVs and ending with getting inside the organisation. The right list shows the employer’s preferred order, which is almost exactly reversed, starting with hiring someone already inside and ending with postings and unsolicited CVs.",
-       "id": "Dua daftar tegak berdampingan. Daftar kiri menunjukkan urutan yang biasa dipakai pencari kerja, mulai dari mengirim CV dan berakhir pada masuk ke organisasi. Daftar kanan menunjukkan urutan yang disukai perusahaan, yang hampir persis terbalik: mulai dari merekrut orang yang sudah di dalam dan berakhir pada iklan lowongan dan CV tak diminta."
+       "id": "Dua daftar tegak berdampingan. Daftar kiri menunjukkan urutan yang biasa dipakai pencari kerja, mulai dari mengirim CV dan berakhir pada masuk ke organisasi. Daftar kanan menunjukkan urutan yang disukai perusahaan, yang hampir persis terbalik: mulai dari merekrut orang yang sudah di dalam dan berakhir pada iklan lowongan dan CV tidak diminta."
       }
      },
      "compare": [
@@ -903,16 +982,49 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "en": "Interpret silences and rejections using the list of reasons that have nothing to do with you.",
-       "id": "Membaca kabar yang tak kunjung datang dan penolakan dengan daftar alasan yang tidak ada hubungannya denganmu."
+       "id": "Membaca kabar yang tidak kunjung datang dan penolakan dengan daftar alasan yang tidak ada hubungannya denganmu."
       },
       {
        "en": "Identify the three moments where a candidate has the most leverage.",
        "id": "Mengenali tiga momen ketika kandidat punya pengaruh paling besar."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-1-2-thirteen-stations-en.mp4",
+        "id": "../../assets/lms/films/pack-1-2-thirteen-stations-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-1-2-thirteen-stations-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-1-2-thirteen-stations-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-1-2-thirteen-stations-en.vtt",
+        "id": "../../assets/lms/films/pack-1-2-thirteen-stations-id.vtt"
+       },
+       "dur": {
+        "en": "1:31",
+        "id": "1:32"
+       },
+       "title": {
+        "en": "Thirteen stations",
+        "id": "Tiga belas stasiun"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Thirteen stations”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Tiga belas stasiun”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+       "bg": "../../assets/bg/fg-sprint-interview.jpg",
        "module": {
         "en": "Module 1 · How Hiring Actually Works",
         "id": "Modul 1 · Cara Kerja Rekrutmen yang Sebenarnya"
@@ -927,15 +1039,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Thirteen stations, one question each",
-         "id": "Tiga belas stasiun, satu pertanyaan di tiap stasiun"
+         "id": "Tiga belas tahap, satu pertanyaan di setiap tahap"
         },
         {
          "en": "The line runs on two different tracks, and most graduates need to run both at once",
-         "id": "Jalur ini berjalan di dua rel yang berbeda, dan kebanyakan lulusan baru perlu menjalankan keduanya sekaligus"
+         "id": "Rekrutmen berjalan di dua jalur yang berbeda, dan kebanyakan lulusan baru perlu menempuh keduanya sekaligus"
         },
         {
          "en": "You have real influence at three points along the line, and almost none in between",
-         "id": "Kamu punya pengaruh nyata di tiga titik sepanjang jalur, dan hampir tidak ada di antaranya"
+         "id": "Kamu punya pengaruh nyata di tiga titik dalam proses ini, dan hampir tidak ada pengaruh di antaranya"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -950,7 +1062,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Thirteen stations, one question each",
-          "id": "Tiga belas stasiun, satu pertanyaan di tiap stasiun"
+          "id": "Tiga belas tahap, satu pertanyaan di setiap tahap"
          }
         },
         {
@@ -960,7 +1072,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Three or four “yes” answers: process track. One or none: network track. Two: read the posting again.",
-          "id": "Tiga atau empat jawaban “ya”: jalur proses. Satu atau tidak ada: jalur jejaring. Dua: baca lagi lowongannya."
+          "id": "Tiga atau empat jawaban “ya”: jalur seleksi resmi. Satu atau tidak ada: jalur relasi. Dua: baca lagi lowongannya."
          }
         },
         {
@@ -970,7 +1082,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Silence after applying is mostly about the channel, not about you: internal candidates, frozen budgets, redefined roles and slow approvals explain most of it.",
-          "id": "Sunyi setelah melamar biasanya soal salurannya, bukan dirimu: kandidat internal, anggaran yang dibekukan, posisi yang dirombak, dan persetujuan yang lambat menjelaskan sebagian besarnya."
+          "id": "Tidak ada kabar setelah melamar biasanya karena prosesnya, bukan karena dirimu: ada kandidat internal, anggaran dibekukan, posisinya diubah, atau persetujuannya lambat."
          }
         }
        ],
@@ -979,9 +1091,9 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Thirteen stations, one question each",
-          "id": "Tiga belas stasiun, satu pertanyaan di tiap stasiun"
+          "id": "Tiga belas tahap, satu pertanyaan di setiap tahap"
          },
-         "img": "../../assets/bg/fg-stage-ascent.jpg",
+         "img": "../../assets/lms/spots/pack/scene-mic-magnifier-lamp.svg",
          "layout": "journey",
          "items": [
           {
@@ -1012,17 +1124,17 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "chart",
            "en": "CV screening",
-           "id": "Penyaringan CV"
+           "id": "Seleksi CV"
           },
           {
            "icon": "users",
            "en": "Online assessment",
-           "id": "Asesmen daring"
+           "id": "Tes online"
           },
           {
            "icon": "calc",
            "en": "Group assessment or case",
-           "id": "Asesmen kelompok atau kasus"
+           "id": "Diskusi kelompok atau studi kasus"
           },
           {
            "icon": "star",
@@ -1042,22 +1154,22 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "check",
            "en": "Checks",
-           "id": "Pemeriksaan"
+           "id": "Pengecekan akhir"
           },
           {
            "icon": "grid",
            "en": "Offer and you start",
-           "id": "Tawaran, dan kamu mulai kerja"
+           "id": "Tawaran kerja, lalu kamu mulai bekerja"
           }
          ],
          "sub": {
           "en": "From “a role opens” to “you start”, most processes pass through up to thirteen stations. Each one filters for something specific. Prepare for the filter, not the station name.",
-          "id": "Dari “ada posisi kosong” sampai “kamu mulai kerja”, kebanyakan proses melewati sampai tiga belas stasiun. Tiap stasiun menyaring satu hal yang spesifik. Siapkan diri untuk saringannya, bukan untuk nama stasiunnya."
+          "id": "Dari “ada posisi kosong” sampai “kamu mulai bekerja”, kebanyakan proses rekrutmen melewati sampai tiga belas tahap. Setiap tahap menyaring satu hal tertentu. Siapkan dirimu untuk hal yang disaring, bukan untuk nama tahapnya."
          },
          "strip": {
           "h": {
            "en": "Each station filters for something specific, including:",
-           "id": "Tiap stasiun menyaring satu hal yang spesifik, di antaranya:"
+           "id": "Setiap tahap menyaring satu hal tertentu, misalnya:"
           },
           "items": [
            {
@@ -1072,7 +1184,7 @@ window.MT_LMS['the-pack'] = {
            {
             "icon": "filter",
             "en": "Hard eligibility",
-            "id": "Syarat mutlak",
+            "id": "Syarat wajib",
             "d": {
              "en": "GPA, age, major, documents",
              "id": "IPK, usia, jurusan, dokumen"
@@ -1093,7 +1205,7 @@ window.MT_LMS['the-pack'] = {
             "id": "Penalaran",
             "d": {
              "en": "How do you think under a clock?",
-             "id": "Bagaimana kamu berpikir di bawah tekanan waktu?"
+             "id": "Bagaimana caramu berpikir saat waktunya terbatas?"
             }
            },
            {
@@ -1120,7 +1232,7 @@ window.MT_LMS['the-pack'] = {
             "id": "Kemampuan",
             "d": {
              "en": "Can you do this job?",
-             "id": "Sanggupkah kamu mengerjakan pekerjaan ini?"
+             "id": "Sanggupkah kamu menjalankan pekerjaan ini?"
             }
            },
            {
@@ -1129,31 +1241,31 @@ window.MT_LMS['the-pack'] = {
             "id": "Risiko",
             "d": {
              "en": "References, medical, background",
-             "id": "Referensi, kesehatan, latar belakang"
+             "id": "Referensi, tes kesehatan, latar belakang"
             }
            }
           ]
          },
          "em": {
           "en": "one question each",
-          "id": "satu pertanyaan di tiap stasiun"
+          "id": "satu pertanyaan di setiap tahap"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "The line runs on two different tracks, and most graduates need to run both at once",
-          "id": "Jalur ini berjalan di dua rel yang berbeda, dan kebanyakan lulusan baru perlu menjalankan keduanya sekaligus"
+          "id": "Rekrutmen berjalan di dua jalur yang berbeda, dan kebanyakan lulusan baru perlu menempuh keduanya sekaligus"
          },
          "cols": [
           {
            "l": {
             "en": "Process track",
-            "id": "Jalur proses"
+            "id": "Jalur seleksi resmi"
            },
            "d": {
             "en": "Programmes with fixed calendars",
-            "id": "Program dengan kalender tetap"
+            "id": "Program dengan jadwal tetap"
            },
            "items": [
             {
@@ -1163,18 +1275,18 @@ window.MT_LMS['the-pack'] = {
             },
             {
              "icon": "filter",
-             "en": "Hard eligibility rules: age, GPA, major, graduation year, English score (verify each cycle)",
-             "id": "Syarat mutlak: usia, IPK, jurusan, tahun lulus, skor bahasa Inggris (cek tiap siklus)"
+             "en": "Hard eligibility rules: age, GPA, major, graduation year, English score (check each cycle)",
+             "id": "Syarat wajib: usia, IPK, jurusan, tahun lulus, skor bahasa Inggris (cek lagi di setiap periode)"
             },
             {
              "icon": "clipboard",
              "en": "Heavy administrative screening and standardised tests",
-             "id": "Seleksi administrasi yang ketat dan tes terstandar"
+             "id": "Seleksi administrasi yang ketat dan tes yang seragam untuk semua pelamar"
             },
             {
              "icon": "x",
              "en": "Low referral influence",
-             "id": "Pengaruh rekomendasi kecil"
+             "id": "Rekomendasi orang dalam hampir tidak berpengaruh"
             }
            ],
            "icon": "calendar"
@@ -1182,17 +1294,17 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Network track",
-            "id": "Jalur jejaring"
+            "id": "Jalur relasi"
            },
            "d": {
             "en": "Just-in-time hiring",
-            "id": "Merekrut saat butuh"
+            "id": "Merekrut saat ada kebutuhan"
            },
            "items": [
             {
              "icon": "bolt",
              "en": "A role opens, the manager asks around, and it is often filled within weeks",
-             "id": "Ada posisi kosong, manajernya bertanya ke kanan-kiri, dan posisi itu sering terisi dalam hitungan minggu"
+             "id": "Ada posisi kosong, manajernya bertanya ke kenalannya, dan posisi itu sering terisi dalam beberapa minggu"
             },
             {
              "icon": "phone",
@@ -1202,40 +1314,39 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "handshake",
              "en": "Referral-heavy: be known before the posting",
-             "id": "Mengandalkan rekomendasi: sudah dikenal sebelum lowongan ada"
+             "id": "Banyak lewat rekomendasi: kamu perlu sudah dikenal sebelum lowongan dibuka"
             },
             {
              "icon": "arrow",
              "en": "Fast: the posting is the formal step after a conversation",
-             "id": "Cepat: lowongan adalah langkah formal setelah obrolan"
+             "id": "Cepat: lowongan hanya langkah formal setelah ada obrolan"
             }
            ],
            "icon": "users"
           }
          ],
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+         "img": "../../assets/lms/spots/pack/scene-calendar-people-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Four questions tell you which track a vacancy is on: a published closing date, a named cohort, numerical eligibility rules, a multi-stage test battery.",
-          "id": "Empat pertanyaan menunjukkan jalur sebuah lowongan: tanggal tutup yang diumumkan, angkatan yang bernama, syarat berupa angka, rangkaian tes bertahap."
+          "id": "Empat pertanyaan menunjukkan jalur sebuah lowongan: ada tanggal tutup yang diumumkan? Ada nama program atau angkatan? Ada syarat berupa angka? Ada rangkaian tes bertahap?"
          },
          "band": {
           "en": "Three or four “yes” answers: process track. One or none: network track. Two: read the posting again.",
-          "id": "Tiga atau empat jawaban “ya”: jalur proses. Satu atau tidak ada: jalur jejaring. Dua: baca lagi lowongannya."
+          "id": "Tiga atau empat jawaban “ya”: jalur seleksi resmi. Satu atau tidak ada: jalur relasi. Dua: baca lagi lowongannya."
          },
          "em": {
           "en": "run both at once",
-          "id": "menjalankan keduanya sekaligus"
+          "id": "menempuh keduanya sekaligus"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "You have real influence at three points along the line, and almost none in between",
-          "id": "Kamu punya pengaruh nyata di tiga titik sepanjang jalur, dan hampir tidak ada di antaranya"
+          "id": "Kamu punya pengaruh nyata di tiga titik dalam proses ini, dan hampir tidak ada pengaruh di antaranya"
          },
-         "img": "../../assets/bg/stage-execution.jpg",
          "layout": "flow",
          "items": [
           {
@@ -1244,16 +1355,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Sebelum melamar",
            "d": {
             "en": "Conversations that make you known and give you information competitors lack (Module 2).",
-            "id": "Obrolan yang membuatmu dikenal dan memberimu informasi yang tidak dimiliki pesaing (Modul 2)."
+            "id": "Obrolan yang membuatmu dikenal dan memberimu informasi yang tidak dimiliki pelamar lain (Modul 2)."
            }
           },
           {
            "icon": "pen",
            "en": "At the paper gate",
-           "id": "Di gerbang dokumen",
+           "id": "Di tahap dokumen",
            "d": {
             "en": "Tailoring and precision convert far more often than volume; this is where The Pack does its work (Modules 3–6).",
-            "id": "Penyesuaian dan ketelitian jauh lebih sering membuahkan hasil daripada jumlah; di sinilah The Pack bekerja (Modul 3–6)."
+            "id": "Menyesuaikan dokumen dan teliti jauh lebih sering berhasil daripada melamar sebanyak-banyaknya. Di sinilah The Pack membantumu (Modul 3–6)."
            }
           },
           {
@@ -1268,11 +1379,11 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "A search organised around the three leverage points feels calmer: it separates the hours where effort changes the outcome from the hours where it does not.",
-          "id": "Pencarian yang disusun di sekitar tiga titik daya ungkit terasa lebih tenang: ia memisahkan jam-jam ketika usaha mengubah hasil dari jam-jam ketika usaha tidak mengubah apa-apa."
+          "id": "Pencarian kerja yang disusun di sekitar tiga titik ini terasa lebih tenang, karena kamu bisa membedakan kapan usaha mengubah hasil dan kapan tidak."
          },
          "band": {
           "en": "Silence after applying is mostly about the channel, not about you: internal candidates, frozen budgets, redefined roles and slow approvals explain most of it.",
-          "id": "Sunyi setelah melamar biasanya soal salurannya, bukan dirimu: kandidat internal, anggaran yang dibekukan, posisi yang dirombak, dan persetujuan yang lambat menjelaskan sebagian besarnya."
+          "id": "Tidak ada kabar setelah melamar biasanya karena prosesnya, bukan karena dirimu: ada kandidat internal, anggaran dibekukan, posisinya diubah, atau persetujuannya lambat."
          },
          "em": {
           "en": "three points",
@@ -1471,7 +1582,7 @@ window.MT_LMS['the-pack'] = {
          },
          {
           "en": "<b>Network track:</b> just-in-time hiring, postings that may never reach a job board, referral-heavy, fast.",
-          "id": "<b>Jalur jejaring:</b> merekrut saat butuh, lowongan yang mungkin tak pernah sampai ke situs lowongan, mengandalkan rekomendasi, cepat."
+          "id": "<b>Jalur jejaring:</b> merekrut saat butuh, lowongan yang mungkin tidak pernah sampai ke situs lowongan, mengandalkan rekomendasi, cepat."
          },
          {
           "en": "Most graduates need to run both at once.",
@@ -1504,8 +1615,8 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "flag",
-       "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
-       "imgPos": "center 40%",
+       "img": "../../assets/lms/spots/pack/cover-flag-building-lamp-doc-target.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The thirteen stations",
         "id": "Tiga belas stasiun"
@@ -1783,8 +1894,8 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "icon": "gear",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "center 45%",
+       "img": "../../assets/lms/spots/pack/cover-gear-building-lamp-doc-target.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The process track",
         "id": "Jalur proses"
@@ -1814,7 +1925,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "<b>Heavy administrative screening.</b> An incomplete form, a missing document or an unanswered knockout question can end an application before anyone reads it.",
-         "id": "<b>Seleksi administrasi yang ketat.</b> Formulir yang tidak lengkap, dokumen yang kurang, atau pertanyaan gugur yang tak dijawab bisa mengakhiri lamaran sebelum ada yang membacanya."
+         "id": "<b>Seleksi administrasi yang ketat.</b> Formulir yang tidak lengkap, dokumen yang kurang, atau pertanyaan gugur yang tidak dijawab bisa mengakhiri lamaran sebelum ada yang membacanya."
         },
         {
          "en": "<b>Standardised online tests at scale.</b> Numerical, verbal and logical reasoning, situational judgement, sometimes game-based assessments, scored the same way for everyone.",
@@ -1938,7 +2049,7 @@ window.MT_LMS['the-pack'] = {
        "icon": "eye",
        "h": {
         "en": "Decoding silence",
-        "id": "Membaca kabar yang tak kunjung datang"
+        "id": "Membaca kabar yang tidak kunjung datang"
        },
        "body": {
         "en": "Silence after applying is the most demoralising part of a search, largely because we fill it with self-criticism. A former recruiter lists the many reasons a candidate is not progressed that have nothing to do with the candidate <i>(Heilmann, The Art of Finding the Job You Love, ch. 9)</i>: an internal candidate appeared; the budget was frozen; the manager already had someone in mind; the role was redefined; the posting was a formality; the process is simply slow because approvals queue. In large organisations and government-linked firms, response times are long and rejections are often never sent at all. Treat silence as information about the channel, not about you. Your response is procedural: follow up once at the right time (Module 9), and keep other applications in motion so no single silence carries too much weight <i>(Williams, Ultimate Job Search, ch. 19)</i>.",
@@ -2439,9 +2550,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengenali kebiasaan “mengulang lebih banyak cara yang sudah gagal” pada dirimu sendiri."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-1-3-find-the-leak-en.mp4",
+        "id": "../../assets/lms/films/pack-1-3-find-the-leak-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-1-3-find-the-leak-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-1-3-find-the-leak-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-1-3-find-the-leak-en.vtt",
+        "id": "../../assets/lms/films/pack-1-3-find-the-leak-id.vtt"
+       },
+       "dur": {
+        "en": "1:29",
+        "id": "1:29"
+       },
+       "title": {
+        "en": "Find the leak",
+        "id": "Cari titik bocornya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Find the leak”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Cari titik bocornya”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+       "bg": "../../assets/bg/fg-sprint-interview.jpg",
        "module": {
         "en": "Module 1 · How Hiring Actually Works",
         "id": "Modul 1 · Cara Kerja Rekrutmen yang Sebenarnya"
@@ -2456,15 +2600,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Three ways to search, and only one of them gives you feedback",
-         "id": "Tiga cara mencari, dan hanya satu yang memberimu umpan balik"
+         "id": "Tiga cara mencari kerja, dan hanya satu yang memberimu masukan"
         },
         {
          "en": "A search is a pipe with three joints; measure the conversion at each before you pour more in at the top",
-         "id": "Pencarian kerja adalah pipa dengan tiga sambungan; ukur konversi di tiap sambungan sebelum menuang lebih banyak air dari atas"
+         "id": "Pencarian kerja itu seperti pipa dengan tiga sambungan; ukur hasil di setiap sambungan sebelum menambah lamaran"
         },
         {
          "en": "Each leak has a different fix, and the paper gate is usually the cheapest one to improve",
-         "id": "Tiap bocor beda perbaikannya, dan gerbang dokumen biasanya yang paling murah dibenahi"
+         "id": "Setiap kebocoran punya cara perbaikan yang berbeda, dan tahap dokumen biasanya paling murah untuk diperbaiki"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -2479,7 +2623,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "When a method fails we do more of it: 200 applications produced nothing, so we send 400. The fix is not motivation; it is diagnosis.",
-          "id": "Ketika satu cara gagal, kita mengulanginya lebih banyak: 200 lamaran tidak menghasilkan apa-apa, jadi kita kirim 400. Obatnya bukan motivasi, melainkan diagnosis."
+          "id": "Saat satu cara gagal, kita justru mengulanginya lebih banyak: 200 lamaran tidak menghasilkan apa-apa, jadi kita kirim 400. Solusinya bukan motivasi, tetapi mencari tahu di mana masalahnya."
          }
         },
         {
@@ -2489,7 +2633,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Compute before you judge: invitations ÷ applications, passes ÷ invitations; the numbers name the joint.",
-          "id": "Hitung sebelum menilai: undangan ÷ lamaran, lulus ÷ undangan; angkanya yang menunjuk sambungan mana yang bocor."
+          "id": "Hitung dulu sebelum menilai: undangan ÷ lamaran, lulus ÷ undangan. Angkanya akan menunjukkan sambungan mana yang bocor."
          }
         },
         {
@@ -2499,7 +2643,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Raising paper conversion from 3% to 8% nearly triples expected offers with no change in interview skill; that is why The Pack exists.",
-          "id": "Menaikkan konversi dokumen dari 3% ke 8% hampir melipatgandakan tiga kali perkiraan tawaran tanpa kemampuan wawancaramu berubah; untuk itulah The Pack ada."
+          "id": "Menaikkan tingkat lolos dokumen dari 3% ke 8% membuat perkiraan tawaran naik hampir tiga kali lipat, tanpa perlu memperbaiki kemampuan wawancaramu. Untuk itulah The Pack dibuat."
          }
         }
        ],
@@ -2508,7 +2652,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Three ways to search, and only one of them gives you feedback",
-          "id": "Tiga cara mencari, dan hanya satu yang memberimu umpan balik"
+          "id": "Tiga cara mencari kerja, dan hanya satu yang memberimu masukan"
          },
          "layout": "grid",
          "items": [
@@ -2518,9 +2662,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Menjelajah",
            "d": {
             "en": "Read postings, apply to those that fit. Everyone else saw the same posting, against criteria already fixed.",
-            "id": "Membaca lowongan, melamar yang cocok. Semua orang melihat lowongan yang sama, dengan kriteria yang sudah dipatok."
+            "id": "Membaca lowongan, lalu melamar yang cocok. Semua orang melihat lowongan yang sama, dengan kriteria yang sudah ditetapkan."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/pack/eye.svg"
           },
           {
            "icon": "mail",
@@ -2528,9 +2672,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Menyebar",
            "d": {
             "en": "Send the CV widely, upload it to databases, wait. Low effort, very low yield, no feedback; which is why it is so demoralising.",
-            "id": "Mengirim CV ke mana-mana, mengunggahnya ke basis data, lalu menunggu. Usahanya kecil, hasilnya sangat kecil, tanpa umpan balik; itulah sebabnya cara ini paling menguras semangat."
+            "id": "Mengirim CV ke mana-mana, mengunggahnya ke situs lowongan, lalu menunggu. Usahanya kecil, hasilnya sangat kecil, dan tidak ada masukan. Karena itulah cara ini paling melelahkan secara mental."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/pack/mail.svg"
           },
           {
            "icon": "target",
@@ -2538,31 +2682,30 @@ window.MT_LMS['the-pack'] = {
            "id": "Membidik",
            "d": {
             "en": "Choose the work, the organisations, and the person inside each. Most effort per action; most results.",
-            "id": "Memilih pekerjaannya, organisasinya, dan orang di dalam masing-masing. Usaha paling besar per langkah; hasil paling banyak."
+            "id": "Memilih jenis pekerjaan, perusahaannya, dan orang yang bisa dihubungi di setiap perusahaan. Butuh usaha paling besar per langkah, tetapi hasilnya paling banyak."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/pack/target.svg"
           }
          ],
          "sub": {
           "en": "L. Williams, Ultimate Job Search: browsing, broadcasting and targeting are different activities, not different amounts of the same one.",
-          "id": "L. Williams, Ultimate Job Search: menjelajah, menyebar, dan membidik adalah tiga kegiatan yang berbeda, bukan takaran berbeda dari kegiatan yang sama."
+          "id": "Menurut L. Williams dalam Ultimate Job Search, menjelajah, menyebar, dan membidik adalah tiga kegiatan yang berbeda, bukan satu kegiatan dengan jumlah berbeda."
          },
          "band": {
           "en": "When a method fails we do more of it: 200 applications produced nothing, so we send 400. The fix is not motivation; it is diagnosis.",
-          "id": "Ketika satu cara gagal, kita mengulanginya lebih banyak: 200 lamaran tidak menghasilkan apa-apa, jadi kita kirim 400. Obatnya bukan motivasi, melainkan diagnosis."
+          "id": "Saat satu cara gagal, kita justru mengulanginya lebih banyak: 200 lamaran tidak menghasilkan apa-apa, jadi kita kirim 400. Solusinya bukan motivasi, tetapi mencari tahu di mana masalahnya."
          },
          "em": {
           "en": "only one of them gives you feedback",
-          "id": "hanya satu yang memberimu umpan balik"
+          "id": "hanya satu yang memberimu masukan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "A search is a pipe with three joints; measure the conversion at each before you pour more in at the top",
-          "id": "Pencarian kerja adalah pipa dengan tiga sambungan; ukur konversi di tiap sambungan sebelum menuang lebih banyak air dari atas"
+          "id": "Pencarian kerja itu seperti pipa dengan tiga sambungan; ukur hasil di setiap sambungan sebelum menambah lamaran"
          },
-         "img": "../../assets/bg/mp-stage-reckoning.jpg",
          "layout": "flow",
          "items": [
           {
@@ -2571,35 +2714,35 @@ window.MT_LMS['the-pack'] = {
            "id": "A · Menemukan lowongan",
            "d": {
             "en": "Relevant openings found per week. Leaking: the market scope, too narrow a target or only one channel.",
-            "id": "Lowongan relevan yang ditemukan per minggu. Bocor: cakupan pasarnya, sasaran terlalu sempit atau cuma satu saluran."
+            "id": "Jumlah lowongan yang relevan per minggu. Kalau bocor di sini: pasarnya terlalu sempit, sasarannya terlalu sedikit, atau hanya memakai satu saluran."
            }
           },
           {
            "icon": "mail",
            "en": "B · Applications to invitations",
-           "id": "B · Lamaran ke undangan",
+           "id": "B · Dari lamaran ke undangan",
            "d": {
             "en": "Invitations divided by applications. Leaking: the paper, targeting, CV, ATS, admin completeness.",
-            "id": "Undangan dibagi lamaran. Bocor: dokumennya, pembidikan, CV, ATS, kelengkapan administrasi."
+            "id": "Jumlah undangan dibagi jumlah lamaran. Kalau bocor di sini: dokumen, pilihan sasaran, CV, ATS, atau kelengkapan administrasi."
            }
           },
           {
            "icon": "trophy",
            "en": "C · Invitations to offers",
-           "id": "C · Undangan ke tawaran",
+           "id": "C · Dari undangan ke tawaran",
            "d": {
             "en": "Offers divided by interviews; the test pass rate. Leaking: performance in the room or on the test.",
-            "id": "Tawaran dibagi wawancara; tingkat kelulusan tes. Bocor: penampilan di ruang wawancara atau di tes."
+            "id": "Jumlah tawaran dibagi jumlah wawancara, ditambah tingkat kelulusan tes. Kalau bocor di sini: penampilanmu saat wawancara atau tes."
            }
           }
          ],
          "sub": {
           "en": "Water leaking at one joint is not fixed by pouring more in at the top.",
-          "id": "Air yang bocor di satu sambungan tidak akan beres dengan menuang lebih banyak air dari atas."
+          "id": "Air yang bocor di satu sambungan tidak akan berhenti hanya dengan menuang lebih banyak air dari atas."
          },
          "band": {
           "en": "Compute before you judge: invitations ÷ applications, passes ÷ invitations; the numbers name the joint.",
-          "id": "Hitung sebelum menilai: undangan ÷ lamaran, lulus ÷ undangan; angkanya yang menunjuk sambungan mana yang bocor."
+          "id": "Hitung dulu sebelum menilai: undangan ÷ lamaran, lulus ÷ undangan. Angkanya akan menunjukkan sambungan mana yang bocor."
          },
          "em": {
           "en": "three joints",
@@ -2610,13 +2753,13 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Each leak has a different fix, and the paper gate is usually the cheapest one to improve",
-          "id": "Tiap bocor beda perbaikannya, dan gerbang dokumen biasanya yang paling murah dibenahi"
+          "id": "Setiap kebocoran punya cara perbaikan yang berbeda, dan tahap dokumen biasanya paling murah untuk diperbaiki"
          },
          "cols": [
           {
            "l": {
             "en": "The leak",
-            "id": "Yang bocor"
+            "id": "Bagian yang bocor"
            },
            "d": {
             "en": "Which joint",
@@ -2626,17 +2769,17 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "search",
              "en": "A leaks: the target is too narrow or single-channel",
-             "id": "A bocor: sasaran terlalu sempit atau cuma satu saluran"
+             "id": "A bocor: sasarannya terlalu sempit atau hanya memakai satu saluran"
             },
             {
              "icon": "doc",
              "en": "B leaks: targeting, CV, ATS, admin completeness",
-             "id": "B bocor: pembidikan, CV, ATS, kelengkapan administrasi"
+             "id": "B bocor: pilihan sasaran, CV, ATS, kelengkapan administrasi"
             },
             {
              "icon": "mic",
              "en": "C leaks: performance on tests or in the room",
-             "id": "C bocor: penampilan di tes atau di ruang wawancara"
+             "id": "C bocor: penampilan saat tes atau wawancara"
             }
            ],
            "icon": "warn"
@@ -2654,12 +2797,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "users",
              "en": "Module 2: widen the list, add the network track",
-             "id": "Modul 2: perluas daftar, tambahkan jalur jejaring"
+             "id": "Modul 2: perluas daftar perusahaan, dan tambahkan jalur relasi"
             },
             {
              "icon": "pen",
              "en": "Modules 3–6: the paper gate",
-             "id": "Modul 3–6: gerbang dokumen"
+             "id": "Modul 3–6: tahap dokumen"
             },
             {
              "icon": "trophy",
@@ -2670,20 +2813,20 @@ window.MT_LMS['the-pack'] = {
            "icon": "gear"
           }
          ],
-         "img": "../../assets/bg/compass.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-gear-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Funnel maths: 100 applications at 3% to interview and 20% to offer give 0.6 offers; at 8% and 20%, 1.6; at 8% and 30%, 2.4.",
-          "id": "Matematika corong: 100 lamaran dengan 3% ke wawancara dan 20% ke tawaran memberi 0,6 tawaran; pada 8% dan 20%, 1,6; pada 8% dan 30%, 2,4."
+          "id": "Contoh hitungannya: 100 lamaran dengan 3% lolos ke wawancara dan 20% dapat tawaran menghasilkan 0,6 tawaran; dengan 8% dan 20%, hasilnya 1,6; dengan 8% dan 30%, hasilnya 2,4."
          },
          "band": {
           "en": "Raising paper conversion from 3% to 8% nearly triples expected offers with no change in interview skill; that is why The Pack exists.",
-          "id": "Menaikkan konversi dokumen dari 3% ke 8% hampir melipatgandakan tiga kali perkiraan tawaran tanpa kemampuan wawancaramu berubah; untuk itulah The Pack ada."
+          "id": "Menaikkan tingkat lolos dokumen dari 3% ke 8% membuat perkiraan tawaran naik hampir tiga kali lipat, tanpa perlu memperbaiki kemampuan wawancaramu. Untuk itulah The Pack dibuat."
          },
          "em": {
           "en": "the cheapest one to improve",
-          "id": "yang paling murah dibenahi"
+          "id": "paling murah untuk diperbaiki"
          }
         },
         {
@@ -3649,9 +3792,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memakai tiga sudut pandang yang didukung bukti untuk menghadapi penolakan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-1-4-a-system-not-a-mood-en.mp4",
+        "id": "../../assets/lms/films/pack-1-4-a-system-not-a-mood-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-1-4-a-system-not-a-mood-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-1-4-a-system-not-a-mood-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-1-4-a-system-not-a-mood-en.vtt",
+        "id": "../../assets/lms/films/pack-1-4-a-system-not-a-mood-id.vtt"
+       },
+       "dur": {
+        "en": "1:29",
+        "id": "1:29"
+       },
+       "title": {
+        "en": "A system, not a mood",
+        "id": "Sistem, bukan suasana hati"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “A system, not a mood”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Sistem, bukan suasana hati”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+       "bg": "../../assets/bg/fg-sprint-interview.jpg",
        "module": {
         "en": "Module 1 · How Hiring Actually Works",
         "id": "Modul 1 · Cara Kerja Rekrutmen yang Sebenarnya"
@@ -3666,15 +3842,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "The defensive job search counts what is easy to count, and protects us from what works",
-         "id": "Pencarian kerja yang defensif menghitung apa yang mudah dihitung, dan melindungi kita dari apa yang benar-benar berhasil"
+         "id": "Pencarian kerja yang “aman” menghitung apa yang mudah dihitung, padahal justru menjauhkan kita dari cara yang berhasil"
         },
         {
          "en": "A pipeline needs a tracker: twelve columns, and two of them matter more than they look",
-         "id": "Alur butuh pelacak: dua belas kolom, dan dua di antaranya lebih penting dari kelihatannya"
+         "id": "Proses melamar butuh pelacak: dua belas kolom, dan dua di antaranya lebih penting daripada kelihatannya"
         },
         {
          "en": "A weekly rhythm with four review questions; if nothing is due, the system is working",
-         "id": "Ritme mingguan dengan empat pertanyaan tinjauan; kalau tidak ada yang jatuh tempo, berarti sistemnya bekerja"
+         "id": "Ritme mingguan dengan empat pertanyaan tinjauan; kalau tidak ada yang perlu ditindaklanjuti, berarti sistemnya berjalan"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -3689,7 +3865,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Targets are for a graduate searching part-time; a full-time searcher can roughly double them.",
-          "id": "Target ini untuk lulusan baru yang mencari kerja paruh waktu; kalau penuh waktu, kira-kira gandakan saja."
+          "id": "Target ini untuk lulusan baru yang mencari kerja sambil melakukan hal lain. Kalau mencari kerja penuh waktu, kira-kira gandakan saja."
          }
         },
         {
@@ -3699,7 +3875,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "One row per application; the tracker is where Friday’s review and Module 9’s calendar both live.",
-          "id": "Satu baris per lamaran; di pelacak inilah tinjauan Jumat dan kalender Modul 9 sama-sama hidup."
+          "id": "Satu baris untuk setiap lamaran. Tabel inilah yang kamu pakai untuk tinjauan hari Jumat dan kalender tindak lanjut di Modul 9."
          }
         },
         {
@@ -3709,7 +3885,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Rest is part of the system: networking pays off with a delay, like checking traps rather than fishing with a rod.",
-          "id": "Istirahat adalah bagian dari sistem: jejaring berbuah dengan jeda, seperti memeriksa perangkap, bukan memancing dengan joran."
+          "id": "Istirahat adalah bagian dari sistem. Hasil dari membangun relasi datang belakangan, seperti memasang bubu ikan lalu memeriksanya, bukan seperti memancing yang langsung terasa."
          }
         }
        ],
@@ -3718,17 +3894,17 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The defensive job search counts what is easy to count, and protects us from what works",
-          "id": "Pencarian kerja yang defensif menghitung apa yang mudah dihitung, dan melindungi kita dari apa yang benar-benar berhasil"
+          "id": "Pencarian kerja yang “aman” menghitung apa yang mudah dihitung, padahal justru menjauhkan kita dari cara yang berhasil"
          },
          "cols": [
           {
            "l": {
             "en": "Defensive metric",
-            "id": "Ukuran defensif"
+            "id": "Ukuran yang “aman”"
            },
            "d": {
             "en": "Visible, easy to report",
-            "id": "Terlihat, mudah dilaporkan"
+            "id": "Terlihat, dan mudah dilaporkan"
            },
            "items": [
             {
@@ -3744,12 +3920,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "hand",
              "en": "Feels controllable; answers the question from home",
-             "id": "Terasa terkendali; bisa menjawab pertanyaan dari rumah"
+             "id": "Terasa bisa dikendalikan, dan ada jawaban kalau ditanya di rumah"
             },
             {
              "icon": "warn",
              "en": "Exhausting, not lazy; its real purpose is to have an answer",
-             "id": "Melelahkan, bukan malas; tujuan sebenarnya adalah punya jawaban"
+             "id": "Melelahkan, bukan malas; tujuan sebenarnya hanya supaya punya jawaban"
             }
            ],
            "icon": "x"
@@ -3757,58 +3933,58 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Leading indicator",
-            "id": "Indikator penuntun"
+            "id": "Ukuran awal yang berarti"
            },
            "d": {
             "en": "Comes before an offer, under your control",
-            "id": "Terjadi sebelum tawaran, dan ada di tanganmu"
+            "id": "Terjadi sebelum tawaran datang, dan bisa kamu kendalikan"
            },
            "items": [
             {
              "icon": "pen",
              "en": "Tailored applications sent: 5–10 a week",
-             "id": "Lamaran yang disesuaikan: 5–10 seminggu"
+             "id": "Lamaran yang disesuaikan: 5–10 per minggu"
             },
             {
              "icon": "search",
              "en": "Target employers researched and scored: build to 40, then maintain",
-             "id": "Perusahaan sasaran yang diriset dan diberi skor: bangun sampai 40, lalu jaga"
+             "id": "Perusahaan sasaran yang sudah diriset dan dinilai: kumpulkan sampai 40, lalu pertahankan"
             },
             {
              "icon": "chat",
              "en": "Outreach messages 3–5; conversations held 1–2 a week",
-             "id": "Pesan penjajakan 3–5; obrolan yang terjadi 1–2 seminggu"
+             "id": "Pesan perkenalan 3–5; obrolan yang terjadi 1–2 per minggu"
             },
             {
              "icon": "users",
              "en": "Advocates identified, cumulative; test-practice sessions 3–5 × 25 minutes",
-             "id": "Pendukung yang ditemukan, kumulatif; sesi latihan tes 3–5 × 25 menit"
+             "id": "Orang yang siap mendukungmu, dihitung terus bertambah; sesi latihan tes 3–5 × 25 menit"
             }
            ],
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "S. Dalton, The 2-Hour Job Search: applications sent and hours on job boards answer “sudah melamar berapa?”, and correlate weakly with offers.",
-          "id": "S. Dalton, The 2-Hour Job Search: jumlah lamaran dan jam di situs lowongan menjawab “sudah melamar berapa?”, tetapi hampir tidak ada hubungannya dengan tawaran."
+          "id": "Menurut S. Dalton dalam The 2-Hour Job Search, jumlah lamaran dan jam di situs lowongan hanya menjawab “sudah melamar berapa?”, dan hampir tidak berhubungan dengan tawaran kerja."
          },
          "band": {
           "en": "Targets are for a graduate searching part-time; a full-time searcher can roughly double them.",
-          "id": "Target ini untuk lulusan baru yang mencari kerja paruh waktu; kalau penuh waktu, kira-kira gandakan saja."
+          "id": "Target ini untuk lulusan baru yang mencari kerja sambil melakukan hal lain. Kalau mencari kerja penuh waktu, kira-kira gandakan saja."
          },
          "em": {
           "en": "protects us from what works",
-          "id": "melindungi kita dari apa yang benar-benar berhasil"
+          "id": "menjauhkan kita dari cara yang berhasil"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "A pipeline needs a tracker: twelve columns, and two of them matter more than they look",
-          "id": "Alur butuh pelacak: dua belas kolom, dan dua di antaranya lebih penting dari kelihatannya"
+          "id": "Proses melamar butuh pelacak: dua belas kolom, dan dua di antaranya lebih penting daripada kelihatannya"
          },
          "layout": "grid",
          "items": [
@@ -3818,9 +3994,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Perusahaan, posisi, jalur",
            "d": {
             "en": "Process or network: the track decides the rhythm of follow-up.",
-            "id": "Proses atau jejaring: jalurnya menentukan ritme tindak lanjut."
+            "id": "Seleksi resmi atau relasi: jalurnya menentukan kapan kamu perlu menindaklanjuti."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/pack/building.svg"
           },
           {
            "icon": "calendar",
@@ -3828,29 +4004,29 @@ window.MT_LMS['the-pack'] = {
            "id": "Sumber dan tanggal melamar",
            "d": {
             "en": "Posting, referral or outreach; the date starts every follow-up clock.",
-            "id": "Lowongan, rekomendasi, atau penjajakan; tanggalnya memulai setiap jam tindak lanjut."
+            "id": "Lowongan, rekomendasi, atau pesan perkenalan; tanggalnya menjadi patokan semua tindak lanjut."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/pack/calendar.svg"
           },
           {
            "icon": "doc",
            "en": "CV version used",
-           "id": "Versi CV yang dipakai",
+           "id": "Versi CV yang dikirim",
            "d": {
             "en": "The version the recruiter is holding when they call.",
-            "id": "Versi yang dipegang perekrut saat ia menelepon."
+            "id": "Versi yang dipegang perekrut saat ia meneleponmu."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/pack/doc.svg"
           },
           {
            "icon": "users",
            "en": "Contact person",
-           "id": "Kontak",
+           "id": "Orang yang bisa dihubungi",
            "d": {
             "en": "The person, not the inbox.",
-            "id": "Orangnya, bukan kotak masuknya."
+            "id": "Nama orangnya, bukan sekadar alamat email."
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/pack/people.svg"
           },
           {
            "icon": "bell",
@@ -3858,9 +4034,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Tindakan terakhir, tindakan berikutnya, dan tanggalnya",
            "d": {
             "en": "Follow-up is scheduled, not remembered.",
-            "id": "Tindak lanjut dijadwalkan, bukan diingat-ingat."
+            "id": "Tindak lanjut dijadwalkan, bukan hanya diingat-ingat."
            },
-           "img": "../../assets/bg/fg-sprint-direction.jpg"
+           "img": "../../assets/lms/spots/pack/megaphone.svg"
           },
           {
            "icon": "chart",
@@ -3868,41 +4044,41 @@ window.MT_LMS['the-pack'] = {
            "id": "Tahap, hasil, pelajaran",
            "d": {
             "en": "“Failed admin screening: TOEFL scan too large” is a fix, not a wound.",
-            "id": "“Gagal seleksi administrasi: hasil pindai TOEFL terlalu besar” adalah perbaikan, bukan luka."
+            "id": "“Gagal seleksi administrasi: file scan TOEFL terlalu besar” adalah hal yang bisa diperbaiki, bukan alasan untuk sedih."
            },
-           "img": "../../assets/bg/hero.jpg"
+           "img": "../../assets/lms/spots/pack/bars.svg"
           }
          ],
          "sub": {
           "en": "When a recruiter calls, you must know which CV version they are holding; the “lesson learned” column turns rejections into data.",
-          "id": "Ketika perekrut menelepon, kamu harus tahu versi CV mana yang mereka pegang; kolom “pelajaran” mengubah penolakan menjadi data."
+          "id": "Saat perekrut menelepon, kamu harus tahu versi CV mana yang mereka pegang. Kolom “pelajaran” mengubah penolakan menjadi data."
          },
          "band": {
           "en": "One row per application; the tracker is where Friday’s review and Module 9’s calendar both live.",
-          "id": "Satu baris per lamaran; di pelacak inilah tinjauan Jumat dan kalender Modul 9 sama-sama hidup."
+          "id": "Satu baris untuk setiap lamaran. Tabel inilah yang kamu pakai untuk tinjauan hari Jumat dan kalender tindak lanjut di Modul 9."
          },
          "em": {
           "en": "two of them matter more than they look",
-          "id": "dua di antaranya lebih penting dari kelihatannya"
+          "id": "dua di antaranya lebih penting daripada kelihatannya"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "A weekly rhythm with four review questions; if nothing is due, the system is working",
-          "id": "Ritme mingguan dengan empat pertanyaan tinjauan; kalau tidak ada yang jatuh tempo, berarti sistemnya bekerja"
+          "id": "Ritme mingguan dengan empat pertanyaan tinjauan; kalau tidak ada yang perlu ditindaklanjuti, berarti sistemnya berjalan"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "chart",
            "en": "What did the numbers do?",
-           "id": "Apa yang terjadi pada angka?",
+           "id": "Bagaimana perubahan angkanya?",
            "d": {
             "en": "Tailored applications, outreach, conversations, advocates, practice sessions, this week versus last.",
-            "id": "Lamaran yang disesuaikan, penjajakan, obrolan, pendukung, sesi latihan; minggu ini dibandingkan minggu lalu."
+            "id": "Lamaran yang disesuaikan, pesan perkenalan, obrolan, orang yang mendukungmu, sesi latihan: bandingkan minggu ini dengan minggu lalu."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/pack/bars.svg"
           },
           {
            "icon": "search",
@@ -3910,19 +4086,19 @@ window.MT_LMS['the-pack'] = {
            "id": "Tahap mana yang bocor sekarang?",
            "d": {
             "en": "Re-run the three-stage diagnostic on the running totals.",
-            "id": "Jalankan lagi diagnosis tiga tahap pada angka kumulatifmu."
+            "id": "Hitung lagi tiga tahap tadi dengan angka totalmu sejauh ini."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/pack/magnifier.svg"
           },
           {
            "icon": "target",
            "en": "What is one change for next week?",
-           "id": "Apa satu perubahan untuk minggu depan?",
+           "id": "Apa satu hal yang akan diubah minggu depan?",
            "d": {
             "en": "One, not five. Write it into Monday’s plan.",
-            "id": "Satu, bukan lima. Tulis langsung ke rencana hari Senin."
+            "id": "Satu saja, bukan lima. Tulis langsung di rencana hari Senin."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/pack/target.svg"
           },
           {
            "icon": "star",
@@ -3930,22 +4106,22 @@ window.MT_LMS['the-pack'] = {
            "id": "Apa yang berjalan baik?",
            "d": {
             "en": "A reply, a conversation that flowed, a bullet you finally wrote honestly.",
-            "id": "Sebuah balasan, obrolan yang mengalir, satu butir CV yang akhirnya kamu tulis dengan jujur."
+            "id": "Ada yang membalas, obrolan yang lancar, atau satu poin CV yang akhirnya kamu tulis dengan jujur."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/lms/spots/pack/star.svg"
           }
          ],
          "sub": {
           "en": "Monday plan, Tuesday to Thursday execute, Friday follow-ups and review, weekend rest.",
-          "id": "Senin merencanakan, Selasa sampai Kamis menjalankan, Jumat tindak lanjut dan tinjauan, akhir pekan istirahat."
+          "id": "Senin merencanakan, Selasa sampai Kamis menjalankan, Jumat menindaklanjuti dan meninjau, akhir pekan beristirahat."
          },
          "band": {
           "en": "Rest is part of the system: networking pays off with a delay, like checking traps rather than fishing with a rod.",
-          "id": "Istirahat adalah bagian dari sistem: jejaring berbuah dengan jeda, seperti memeriksa perangkap, bukan memancing dengan joran."
+          "id": "Istirahat adalah bagian dari sistem. Hasil dari membangun relasi datang belakangan, seperti memasang bubu ikan lalu memeriksanya, bukan seperti memancing yang langsung terasa."
          },
          "em": {
           "en": "the system is working",
-          "id": "berarti sistemnya bekerja"
+          "id": "berarti sistemnya berjalan"
          }
         },
         {
@@ -3984,7 +4160,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "The weak review measures effort, draws no diagnosis, and prescribes more of the same. The strong review compares leading indicators against targets, names the leak without over-reading one week, chooses one change, and notices a real gain.",
-          "id": "Tinjauan yang lemah mengukur usaha, tidak menarik diagnosis, dan meresepkan lebih banyak hal yang sama."
+          "id": "Tinjauan yang lemah mengukur usaha, tidak menarik diagnosis, dan meresepkan lebih banyak hal yang sama. Tinjauan yang kuat membandingkan indikator penuntun dengan target, menyebut bocornya tanpa menyimpulkan berlebihan dari satu minggu, memilih satu perubahan, dan mencatat kemajuan yang nyata."
          }
         },
         {
@@ -4479,7 +4655,7 @@ window.MT_LMS['the-pack'] = {
        },
        "body": {
         "en": "Three reframes with good support. <b>Known odds.</b> Even well-written outreach messages get replies from roughly a fifth to two-fifths of recipients <span class=\"ev ev-dated\">Practitioner estimate</span> <i>(Dalton, ch. 7)</i>; most silence is normal, and a 30% reply rate means you plan for three messages per conversation, not one. <b>Lobster traps.</b> Networking pays off with a delay, like checking traps rather than fishing with a rod; a conversation that produced nothing this month may produce an introduction in three <i>(Dalton, ch. 9–10)</i>. <b>Many reasons, most not you.</b> Revisit Lesson 1.2, “Decoding silence”: internal candidates, frozen budgets, redefined roles and slow approvals explain most of what looks like rejection.",
-        "id": "Tiga sudut pandang yang didukung bukti. <b>Peluangnya sudah diketahui.</b> Pesan penjajakan yang ditulis dengan baik sekalipun hanya dibalas oleh kira-kira seperlima sampai dua perlima penerimanya <span class=\"ev ev-dated\">Perkiraan praktisi</span> <i>(Dalton, bab 7)</i>; jadi tidak dibalas itu normal, dan tingkat balasan 30% berarti kamu perlu merencanakan tiga pesan untuk setiap satu obrolan, bukan satu pesan. <b>Perangkap lobster.</b> Berjejaring membuahkan hasil dengan jeda, seperti memeriksa perangkap, bukan memancing dengan joran; obrolan yang tidak menghasilkan apa-apa bulan ini bisa berbuah perkenalan tiga bulan kemudian <i>(Dalton, bab 9–10)</i>. <b>Banyak alasan, dan kebanyakan bukan kamu.</b> Tengok lagi Pelajaran 1.2, “Membaca kabar yang tak kunjung datang”: kandidat internal, anggaran yang dibekukan, posisi yang dirombak, dan persetujuan yang lambat menjelaskan sebagian besar dari apa yang tampak seperti penolakan."
+        "id": "Tiga sudut pandang yang didukung bukti. <b>Peluangnya sudah diketahui.</b> Pesan penjajakan yang ditulis dengan baik sekalipun hanya dibalas oleh kira-kira seperlima sampai dua perlima penerimanya <span class=\"ev ev-dated\">Perkiraan praktisi</span> <i>(Dalton, bab 7)</i>; jadi tidak dibalas itu normal, dan tingkat balasan 30% berarti kamu perlu merencanakan tiga pesan untuk setiap satu obrolan, bukan satu pesan. <b>Perangkap lobster.</b> Berjejaring membuahkan hasil dengan jeda, seperti memeriksa perangkap, bukan memancing dengan joran; obrolan yang tidak menghasilkan apa-apa bulan ini bisa berbuah perkenalan tiga bulan kemudian <i>(Dalton, bab 9–10)</i>. <b>Banyak alasan, dan kebanyakan bukan kamu.</b> Tengok lagi Pelajaran 1.2, “Membaca kabar yang tidak kunjung datang”: kandidat internal, anggaran yang dibekukan, posisi yang dirombak, dan persetujuan yang lambat menjelaskan sebagian besar dari apa yang tampak seperti penolakan."
        },
        "key": {
         "en": "Silence is the normal outcome of most messages, so plan for it in your numbers instead of reading it as a verdict on you.",
@@ -4509,7 +4685,7 @@ window.MT_LMS['the-pack'] = {
        "after": [
         {
          "en": "The message does four things: it gives a number that is small but honest; it names a concrete action; it names one thing learned; and it explains, in one sentence, why the method is slower to show and more likely to work. It does not promise an outcome. The aim is to make invisible progress visible.",
-         "id": "Pesan itu melakukan empat hal: memberi angka yang kecil tetapi jujur; menyebut tindakan yang nyata; menyebut satu hal yang dipelajari; dan menjelaskan, dalam satu kalimat, mengapa caranya lebih lambat kelihatan tetapi lebih mungkin berhasil. Pesan itu tidak menjanjikan hasil. Tujuannya membuat kemajuan yang tak kasatmata menjadi terlihat."
+         "id": "Pesan itu melakukan empat hal: memberi angka yang kecil tetapi jujur; menyebut tindakan yang nyata; menyebut satu hal yang dipelajari; dan menjelaskan, dalam satu kalimat, mengapa caranya lebih lambat kelihatan tetapi lebih mungkin berhasil. Pesan itu tidak menjanjikan hasil. Tujuannya membuat kemajuan yang tidak kasatmata menjadi terlihat."
         }
        ],
        "key": {
@@ -5042,9 +5218,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyampaikan kemajuan dengan jujur kepada keluarga yang terbiasa menghitung jumlah lamaran."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-1-5-coach-nadia-en.mp4",
+        "id": "../../assets/lms/films/pack-1-5-coach-nadia-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-1-5-coach-nadia-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-1-5-coach-nadia-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-1-5-coach-nadia-en.vtt",
+        "id": "../../assets/lms/films/pack-1-5-coach-nadia-id.vtt"
+       },
+       "dur": {
+        "en": "1:12",
+        "id": "1:13"
+       },
+       "title": {
+        "en": "Coach Nadia",
+        "id": "Jadi pelatih Nadia"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Coach Nadia”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Jadi pelatih Nadia”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+       "bg": "../../assets/bg/fg-sprint-interview.jpg",
        "module": {
         "en": "Module 1 · How Hiring Actually Works",
         "id": "Modul 1 · Cara Kerja Rekrutmen yang Sebenarnya"
@@ -5059,15 +5268,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Read the brief tabs first, compute before you write, and write for Nadia, not for the examiner",
-         "id": "Baca dulu tab arahannya, hitung dulu sebelum menulis, dan tulislah untuk Nadia, bukan untuk penguji"
+         "id": "Baca dulu tab arahannya, hitung sebelum menulis, dan tulis untuk Nadia, bukan untuk penilai"
         },
         {
          "en": "Use the module’s tools by name; the signal panel checks for them",
-         "id": "Pakai alat-alat modul ini dan sebut namanya; panel sinyal mengeceknya"
+         "id": "Pakai alat-alat dari modul ini dengan menyebut namanya; panel sinyal akan mengeceknya"
         },
         {
          "en": "What good looks like: a correct stage with the numbers, a month moved to targeting, a system Nadia could run",
-         "id": "Seperti apa jawaban yang baik: tahap yang tepat beserta angkanya, sebulan yang dipindahkan ke membidik, sistem yang bisa dijalankan Nadia"
+         "id": "Seperti apa jawaban yang baik: tahap yang tepat beserta angkanya, sebulan waktu dipindahkan ke cara membidik, dan sistem yang bisa dijalankan Nadia"
         },
         {
          "en": "Then: the common mistakes",
@@ -5082,7 +5291,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Work it like a coach, not a student: the signal panel is a nudge about which ideas you have not yet used, not a grade.",
-          "id": "Kerjakan seperti pembimbing, bukan seperti mahasiswa: panel sinyal hanya pengingat tentang gagasan yang belum kamu pakai, bukan nilai."
+          "id": "Kerjakan seperti pendamping, bukan seperti mahasiswa. Panel sinyal hanya pengingat tentang gagasan yang belum kamu pakai, bukan nilai."
          }
         },
         {
@@ -5092,7 +5301,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Name the tool, then apply it to her numbers; a named tool with no number is a label, not a diagnosis.",
-          "id": "Sebut alatnya, lalu terapkan pada angka-angkanya; alat yang disebut tanpa angka hanyalah label, bukan diagnosis."
+          "id": "Sebut nama alatnya, lalu terapkan pada angka-angka Nadia. Alat yang disebut tanpa angka hanyalah label, bukan diagnosis."
          }
         },
         {
@@ -5102,7 +5311,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Model notes open after you submit; write yours first.",
-          "id": "Catatan model terbuka setelah kamu mengumpulkan; tulis jawabanmu dulu."
+          "id": "Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu."
          }
         }
        ],
@@ -5111,9 +5320,9 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Read the brief tabs first, compute before you write, and write for Nadia, not for the examiner",
-          "id": "Baca dulu tab arahannya, hitung dulu sebelum menulis, dan tulislah untuk Nadia, bukan untuk penguji"
+          "id": "Baca dulu tab arahannya, hitung sebelum menulis, dan tulis untuk Nadia, bukan untuk penilai"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/pack/scene-wsheet-pencil-clipboard.svg",
          "layout": "list",
          "items": [
           {
@@ -5128,7 +5337,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "pen",
            "en": "Plain, specific, kind; a coach’s note, not an essay",
-           "id": "Sederhana, spesifik, hangat; catatan seorang pembimbing, bukan esai",
+           "id": "Sederhana, spesifik, dan hangat; catatan dari seorang pendamping, bukan esai",
            "l": {
             "en": "Write",
             "id": "Tulis"
@@ -5137,43 +5346,43 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "check",
            "en": "Four steps, six written answers, each with a word floor and a rule-based signal panel",
-           "id": "Empat langkah, enam jawaban tertulis, masing-masing dengan jumlah kata minimum dan panel sinyal berbasis aturan",
+           "id": "Empat langkah, enam jawaban tertulis, masing-masing dengan jumlah kata minimum dan panel sinyal yang mengecek isinya secara otomatis",
            "l": {
             "en": "Submit",
-            "id": "Kumpulkan"
+            "id": "Kirim"
            }
           }
          ],
          "sub": {
           "en": "Nadia’s email is the ask. The facts tab holds her numbers. The data tab shows where her hours went.",
-          "id": "Email Nadia adalah permintaannya. Tab fakta berisi angka-angkanya. Tab data menunjukkan ke mana jam-jamnya habis."
+          "id": "Email Nadia berisi permintaannya. Tab fakta berisi angka-angkanya. Tab data menunjukkan ke mana waktunya habis."
          },
          "band": {
           "en": "Work it like a coach, not a student: the signal panel is a nudge about which ideas you have not yet used, not a grade.",
-          "id": "Kerjakan seperti pembimbing, bukan seperti mahasiswa: panel sinyal hanya pengingat tentang gagasan yang belum kamu pakai, bukan nilai."
+          "id": "Kerjakan seperti pendamping, bukan seperti mahasiswa. Panel sinyal hanya pengingat tentang gagasan yang belum kamu pakai, bukan nilai."
          },
          "em": {
           "en": "compute before you write",
-          "id": "hitung dulu sebelum menulis"
+          "id": "hitung sebelum menulis"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Use the module’s tools by name; the signal panel checks for them",
-          "id": "Pakai alat-alat modul ini dan sebut namanya; panel sinyal mengeceknya"
+          "id": "Pakai alat-alat dari modul ini dengan menyebut namanya; panel sinyal akan mengeceknya"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "filter",
            "en": "The three-stage diagnostic",
-           "id": "Diagnosis tiga tahap",
+           "id": "Pengecekan tiga tahap",
            "d": {
             "en": "Lesson 1.3: which joint is leaking, with the numbers that prove it.",
-            "id": "Pelajaran 1.3: sambungan mana yang bocor, dengan angka yang membuktikannya."
+            "id": "Pelajaran 1.3: sambungan mana yang bocor, beserta angka yang membuktikannya."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/pack/funnel.svg"
           },
           {
            "icon": "target",
@@ -5181,29 +5390,29 @@ window.MT_LMS['the-pack'] = {
            "id": "Menjelajah, menyebar, membidik",
            "d": {
             "en": "Lesson 1.3: where her hours went, and where they should go.",
-            "id": "Pelajaran 1.3: ke mana jam-jamnya habis, dan ke mana seharusnya."
+            "id": "Pelajaran 1.3: ke mana waktunya habis, dan ke mana seharusnya dipakai."
            },
-           "img": "../../assets/bg/fg-stage-ascent.jpg"
+           "img": "../../assets/lms/spots/pack/target.svg"
           },
           {
            "icon": "chart",
            "en": "Leading indicators and the weekly rhythm",
-           "id": "Indikator penuntun dan ritme mingguan",
+           "id": "Ukuran awal dan ritme mingguan",
            "d": {
             "en": "Lesson 1.4: what to count, and when to look.",
-            "id": "Pelajaran 1.4: apa yang dihitung, dan kapan menengoknya."
+            "id": "Pelajaran 1.4: apa yang perlu dihitung, dan kapan melihatnya."
            },
-           "img": "../../assets/bg/compass.jpg"
+           "img": "../../assets/lms/spots/pack/bars.svg"
           },
           {
            "icon": "route",
            "en": "Process versus network track",
-           "id": "Jalur proses versus jejaring",
+           "id": "Jalur seleksi resmi dan jalur relasi",
            "d": {
             "en": "Lesson 1.2: which of her applications sat on which track.",
             "id": "Pelajaran 1.2: lamaran mana yang ada di jalur mana."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/pack/signpost.svg"
           },
           {
            "icon": "steps",
@@ -5211,9 +5420,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Tangga perusahaan",
            "d": {
             "en": "Lesson 1.1: internships and programmes as the lowest-risk rung.",
-            "id": "Pelajaran 1.1: magang dan program sebagai anak tangga dengan risiko paling rendah."
+            "id": "Pelajaran 1.1: magang dan program untuk lulusan baru sebagai langkah dengan risiko paling rendah."
            },
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/pack/stairs.svg"
           }
          ],
          "sub": {
@@ -5222,25 +5431,26 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Name the tool, then apply it to her numbers; a named tool with no number is a label, not a diagnosis.",
-          "id": "Sebut alatnya, lalu terapkan pada angka-angkanya; alat yang disebut tanpa angka hanyalah label, bukan diagnosis."
+          "id": "Sebut nama alatnya, lalu terapkan pada angka-angka Nadia. Alat yang disebut tanpa angka hanyalah label, bukan diagnosis."
          },
          "em": {
-          "en": "by name"
+          "en": "by name",
+          "id": "dengan menyebut namanya"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "What good looks like: a correct stage with the numbers, a month moved to targeting, a system Nadia could run",
-          "id": "Seperti apa jawaban yang baik: tahap yang tepat beserta angkanya, sebulan yang dipindahkan ke membidik, sistem yang bisa dijalankan Nadia"
+          "id": "Seperti apa jawaban yang baik: tahap yang tepat beserta angkanya, sebulan waktu dipindahkan ke cara membidik, dan sistem yang bisa dijalankan Nadia"
          },
-         "img": "../../assets/bg/journey-start.jpg",
+         "img": "../../assets/lms/spots/pack/scene-magnifier-calendar-table.svg",
          "layout": "list",
          "items": [
           {
            "icon": "search",
            "en": "The leaking joint named, with invitations ÷ applications and passes ÷ invitations beside it",
-           "id": "Sambungan yang bocor disebut, dengan undangan ÷ lamaran dan lulus ÷ undangan di sampingnya",
+           "id": "Sambungan yang bocor disebut, lengkap dengan hitungan undangan ÷ lamaran dan lulus ÷ undangan",
            "l": {
             "en": "The stage",
             "id": "Tahap"
@@ -5249,7 +5459,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "calendar",
            "en": "Most hours moved from broadcasting to targeting, with weekly targets she can count",
-           "id": "Sebagian besar jam dipindahkan dari menyebar ke membidik, dengan target mingguan yang bisa ia hitung",
+           "id": "Sebagian besar waktunya dipindahkan dari menyebar ke membidik, dengan target mingguan yang bisa ia hitung",
            "l": {
             "en": "The month",
             "id": "Bulannya"
@@ -5258,7 +5468,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "table",
            "en": "A tracker with twelve columns and a Friday review she would actually keep",
-           "id": "Pelacak dengan dua belas kolom dan tinjauan Jumat yang benar-benar akan ia jalankan",
+           "id": "Tabel pantauan dengan dua belas kolom dan tinjauan hari Jumat yang benar-benar akan ia jalankan",
            "l": {
             "en": "The system",
             "id": "Sistemnya"
@@ -5267,7 +5477,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "heart",
            "en": "Progress in terms the dinner table recognises",
-           "id": "Kemajuan dengan ukuran yang dipahami di meja makan",
+           "id": "Kemajuan yang dijelaskan dengan cara yang dimengerti keluarga di rumah",
            "l": {
             "en": "The family message",
             "id": "Pesan untuk keluarga"
@@ -5280,7 +5490,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Model notes open after you submit; write yours first.",
-          "id": "Catatan model terbuka setelah kamu mengumpulkan; tulis jawabanmu dulu."
+          "id": "Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu."
          },
          "em": {
           "en": "a system Nadia could run",
@@ -5996,7 +6206,7 @@ window.MT_LMS['the-pack'] = {
           },
           "help": {
            "en": "As Nadia would actually write it to her parents. It should make invisible progress visible in terms they recognise.",
-           "id": "Seperti yang benar-benar akan ditulis Nadia untuk orang tuanya. Pesan itu harus membuat kemajuan yang tak terlihat menjadi terlihat, dengan ukuran yang mereka pahami."
+           "id": "Seperti yang benar-benar akan ditulis Nadia untuk orang tuanya. Pesan itu harus membuat kemajuan yang tidak terlihat menjadi terlihat, dengan ukuran yang mereka pahami."
           },
           "placeholder": {
            "en": "Mum, Dad: this week I …",
@@ -6434,7 +6644,7 @@ window.MT_LMS['the-pack'] = {
    },
    "overview": {
     "en": "Every document in The Pack must be written for someone. And the route employers prefer, being known and vouched for, is teachable, time-boxed, and open to learners with no network. This module turns an anxious, infinite search into a scored list of forty employers, two people at each of the top five, and a first message that gets replies.",
-    "id": "Setiap dokumen di The Pack harus ditulis untuk seseorang. Dan jalur yang paling disukai perusahaan, yaitu sudah dikenal dan dijamin orang, ternyata bisa dipelajari, dibatasi waktunya, dan terbuka bagi pembelajar yang belum punya jejaring sama sekali. Modul ini mengubah pencarian yang cemas dan tak berujung menjadi daftar empat puluh perusahaan yang diberi skor, dua orang di masing-masing dari lima teratas, dan satu pesan pertama yang benar-benar dibalas."
+    "id": "Setiap dokumen di The Pack harus ditulis untuk seseorang. Dan jalur yang paling disukai perusahaan, yaitu sudah dikenal dan dijamin orang, ternyata bisa dipelajari, dibatasi waktunya, dan terbuka bagi pembelajar yang belum punya jejaring sama sekali. Modul ini mengubah pencarian yang cemas dan tidak berujung menjadi daftar empat puluh perusahaan yang diberi skor, dua orang di masing-masing dari lima teratas, dan satu pesan pertama yang benar-benar dibalas."
    },
    "outcome": {
     "en": "By the end of this module you can state your target in one “narrow and broad” sentence; build and score a 40-employer target list; choose the right two people to contact at each of your top five employers; write a 75-word outreach message in both English and your local language; run the 3B7 follow-up routine; and hold a 20-minute informational conversation that ends with a clear next step.",
@@ -6510,7 +6720,7 @@ window.MT_LMS['the-pack'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/alumni.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 2 · Targets, Networks & the Hidden Gate",
         "id": "Modul 2 · Sasaran, Jejaring & Gerbang Tersembunyi"
@@ -6525,23 +6735,23 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "A CV tailored to nothing is tailored to no one; this module decides who every document is for",
-         "id": "CV yang tidak disesuaikan untuk siapa pun tidak akan mengena pada siapa pun; modul ini menentukan untuk siapa setiap dokumen dibuat"
+         "id": "CV yang tidak ditujukan untuk siapa pun tidak akan menarik bagi siapa pun; modul ini menentukan untuk siapa setiap dokumen dibuat"
         },
         {
          "en": "You do not need to know your passion; you need to know which valuable skill you are building next, and where",
-         "id": "Kamu tidak perlu tahu passion-mu; kamu perlu tahu keterampilan berharga apa yang akan kamu bangun berikutnya, dan di mana"
+         "id": "Kamu tidak perlu tahu passion-mu; kamu perlu tahu keterampilan bernilai apa yang akan kamu bangun berikutnya, dan di mana"
         },
         {
          "en": "Forty employers, scored in seventy minutes, turn anxiety into an ordered queue",
-         "id": "Empat puluh perusahaan, diberi skor dalam tujuh puluh menit, mengubah kecemasan menjadi antrean yang teratur"
+         "id": "Empat puluh perusahaan yang dinilai dalam tujuh puluh menit mengubah rasa cemas menjadi daftar urutan yang jelas"
         },
         {
          "en": "People help strangers who ask for twenty minutes of advice, not for a job",
-         "id": "Orang mau membantu orang asing yang meminta dua puluh menit untuk bertanya, bukan yang meminta pekerjaan"
+         "id": "Orang mau membantu orang asing yang meminta saran selama dua puluh menit, bukan yang meminta pekerjaan"
         },
         {
          "en": "Relationships have a calendar: follow-up is scheduled, not remembered",
-         "id": "Hubungan punya kalender: tindak lanjut dijadwalkan, bukan diingat-ingat"
+         "id": "Hubungan perlu dijadwalkan: tindak lanjut ditulis di kalender, bukan hanya diingat-ingat"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -6556,7 +6766,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Every document in The Pack must be written for someone; the hidden gate is the person inside the employer who already knows your name.",
-          "id": "Setiap dokumen di The Pack harus ditulis untuk seseorang; gerbang tersembunyi adalah orang di dalam perusahaan yang sudah tahu namamu."
+          "id": "Setiap dokumen di The Pack harus ditulis untuk seseorang. Pintu masuk yang tidak terlihat adalah orang di dalam perusahaan yang sudah mengenal namamu."
          }
         },
         {
@@ -6566,7 +6776,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Three disqualifiers for a first job: few chances to build valuable skills, work you believe is useless or harmful, people you would genuinely dislike working with.",
-          "id": "Tiga penggugur untuk pekerjaan pertama: sedikit peluang membangun keterampilan berharga, pekerjaan yang kamu yakini sia-sia atau merugikan, orang-orang yang benar-benar tidak ingin kamu ajak bekerja."
+          "id": "Tiga alasan untuk menolak pekerjaan pertama: hampir tidak ada kesempatan membangun keterampilan bernilai, pekerjaannya kamu anggap sia-sia atau merugikan, atau rekan kerjanya benar-benar tidak cocok denganmu."
          }
         },
         {
@@ -6576,7 +6786,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A switch is told as the next logical step, not a leap: show it is deliberate, already invested in, and that you know your gaps.",
-          "id": "Pindah haluan diceritakan sebagai langkah logis berikutnya, bukan lompatan: tunjukkan bahwa itu disengaja, sudah diinvestasikan, dan kamu tahu apa yang masih kurang."
+          "id": "Kalau pindah bidang, ceritakan sebagai langkah logis berikutnya, bukan lompatan. Tunjukkan bahwa keputusan itu disengaja, sudah kamu persiapkan, dan kamu tahu apa yang masih kurang."
          }
         },
         {
@@ -6586,7 +6796,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The framing self-selects: the people who reply to a request for advice are the people who genuinely like helping.",
-          "id": "Caranya menyaring dengan sendirinya: orang yang membalas permintaan saran adalah orang yang memang senang membantu."
+          "id": "Cara meminta seperti ini menyaring dengan sendirinya: orang yang membalas permintaan saran adalah orang yang memang senang membantu."
          }
         },
         {
@@ -6596,7 +6806,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Once the dates are in the tracker, you never wonder whether to write again.",
-          "id": "Begitu tanggalnya masuk pelacak, kamu tidak perlu lagi bertanya-tanya apakah harus menulis lagi."
+          "id": "Begitu tanggalnya masuk pelacak, kamu tidak perlu lagi bingung kapan harus menghubungi lagi."
          }
         }
        ],
@@ -6605,27 +6815,26 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "A CV tailored to nothing is tailored to no one; this module decides who every document is for",
-          "id": "CV yang tidak disesuaikan untuk siapa pun tidak akan mengena pada siapa pun; modul ini menentukan untuk siapa setiap dokumen dibuat"
+          "id": "CV yang tidak ditujukan untuk siapa pun tidak akan menarik bagi siapa pun; modul ini menentukan untuk siapa setiap dokumen dibuat"
          },
-         "img": "../../assets/bg/compass.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "target",
            "en": "Aim before you write",
-           "id": "Bidik dulu, baru menulis",
+           "id": "Tentukan sasaran dulu, baru menulis",
            "d": {
             "en": "Decide who the documents are for before a single bullet is written.",
-            "id": "Tentukan untuk siapa dokumen itu sebelum satu butir pun ditulis."
+            "id": "Tentukan untuk siapa dokumen itu sebelum menulis satu poin pun."
            }
           },
           {
            "icon": "gear",
            "en": "Capital, not passion",
-           "id": "Modal, bukan passion",
+           "id": "Modal karier, bukan sekadar passion",
            "d": {
             "en": "Which valuable skill you are building next, and where (2.1).",
-            "id": "Keterampilan berharga apa yang akan kamu bangun berikutnya, dan di mana (2.1)."
+            "id": "Keterampilan bernilai apa yang akan kamu bangun berikutnya, dan di mana (2.1)."
            }
           },
           {
@@ -6634,7 +6843,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Daftar yang terbatas",
            "d": {
             "en": "Forty employers scored in seventy minutes: anxiety becomes an ordered queue (2.2).",
-            "id": "Empat puluh perusahaan diberi skor dalam tujuh puluh menit: kecemasan berubah menjadi antrean yang teratur (2.2)."
+            "id": "Empat puluh perusahaan dinilai dalam tujuh puluh menit: rasa cemas berubah menjadi daftar urutan yang jelas (2.2)."
            }
           },
           {
@@ -6643,7 +6852,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Pesan pendek, bantuan kecil",
            "d": {
             "en": "Two contacts per employer, 75 words, advice not a job, the 3B7 routine (2.3, 2.4).",
-            "id": "Dua kontak per perusahaan, 75 kata, minta saran bukan pekerjaan, rutinitas 3B7 (2.3, 2.4)."
+            "id": "Dua kontak per perusahaan, pesan 75 kata, minta saran bukan pekerjaan, dan aturan tindak lanjut 3B7 (2.3, 2.4)."
            }
           },
           {
@@ -6652,17 +6861,17 @@ window.MT_LMS['the-pack'] = {
            "id": "Hubungan punya kalender",
            "d": {
             "en": "Follow-up is scheduled, not remembered (2.5).",
-            "id": "Tindak lanjut dijadwalkan, bukan diingat-ingat (2.5)."
+            "id": "Tindak lanjut dijadwalkan, bukan hanya diingat-ingat (2.5)."
            }
           }
          ],
          "sub": {
           "en": "Five ideas frame the module; Modules 3–6 build the documents.",
-          "id": "Lima gagasan menjadi bingkai modul ini; Modul 3–6 membangun dokumennya."
+          "id": "Modul ini dibangun dari lima gagasan; Modul 3–6 membantumu menyusun dokumennya."
          },
          "band": {
           "en": "Every document in The Pack must be written for someone; the hidden gate is the person inside the employer who already knows your name.",
-          "id": "Setiap dokumen di The Pack harus ditulis untuk seseorang; gerbang tersembunyi adalah orang di dalam perusahaan yang sudah tahu namamu."
+          "id": "Setiap dokumen di The Pack harus ditulis untuk seseorang. Pintu masuk yang tidak terlihat adalah orang di dalam perusahaan yang sudah mengenal namamu."
          },
          "em": {
           "en": "decides who every document is for",
@@ -6673,13 +6882,13 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "You do not need to know your passion; you need to know which valuable skill you are building next, and where",
-          "id": "Kamu tidak perlu tahu passion-mu; kamu perlu tahu keterampilan berharga apa yang akan kamu bangun berikutnya, dan di mana"
+          "id": "Kamu tidak perlu tahu passion-mu; kamu perlu tahu keterampilan bernilai apa yang akan kamu bangun berikutnya, dan di mana"
          },
          "cols": [
           {
            "l": {
             "en": "The passion mindset",
-            "id": "Pola pikir passion"
+            "id": "Pola pikir “ikuti passion”"
            },
            "d": {
             "en": "“What is this job offering me?”",
@@ -6689,12 +6898,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "question",
              "en": "Waits for a pre-existing passion that research finds is uncommon",
-             "id": "Menunggu passion bawaan yang menurut riset jarang ada"
+             "id": "Menunggu passion yang sudah ada sejak awal, padahal menurut riset hal ini jarang terjadi"
             },
             {
              "icon": "clock",
              "en": "Has no answer you can act on this week",
-             "id": "Tidak punya jawaban yang bisa kamu kerjakan minggu ini"
+             "id": "Tidak memberi langkah yang bisa kamu kerjakan minggu ini"
             },
             {
              "icon": "star",
@@ -6707,53 +6916,53 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "The craftsman mindset",
-            "id": "Pola pikir pengrajin"
+            "id": "Pola pikir perajin"
            },
            "d": {
             "en": "“What value am I producing, and how do I get better?”",
-            "id": "“Nilai apa yang kuhasilkan, dan bagaimana caraku menjadi lebih mahir?”"
+            "id": "“Nilai apa yang kuhasilkan, dan bagaimana aku bisa makin mahir?”"
            },
            "items": [
             {
              "icon": "layers",
              "en": "Builds career capital: rare and valuable skills",
-             "id": "Membangun modal karier: keterampilan langka dan berharga"
+             "id": "Membangun modal karier: keterampilan yang langka dan bernilai"
             },
             {
              "icon": "chart",
              "en": "Judges a first role by how much capital it lets you build",
-             "id": "Menilai pekerjaan pertama dari seberapa banyak modal yang bisa dibangun di sana"
+             "id": "Menilai pekerjaan pertama dari seberapa banyak modal karier yang bisa dibangun di sana"
             },
             {
              "icon": "key",
              "en": "Starts from the gates already open: a lecturer’s project, a family business, a campus role",
-             "id": "Mulai dari gerbang yang sudah terbuka: proyek dosen, usaha keluarga, peran di kampus"
+             "id": "Mulai dari pintu yang sudah terbuka: proyek dosen, usaha keluarga, kegiatan di kampus"
             }
            ],
            "icon": "gear"
           }
          ],
-         "img": "../../assets/bg/ep-stage-permission.jpg",
+         "img": "../../assets/lms/spots/pack/scene-heart-gear-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "C. Newport, So Good They Can’t Ignore You: people who love their work usually came to love it after becoming good at it.",
-          "id": "C. Newport, So Good They Can’t Ignore You: orang yang mencintai pekerjaannya biasanya baru jatuh cinta setelah menjadi mahir."
+          "id": "Menurut C. Newport dalam So Good They Can’t Ignore You, orang yang mencintai pekerjaannya biasanya baru mencintainya setelah mahir mengerjakannya."
          },
          "band": {
           "en": "Three disqualifiers for a first job: few chances to build valuable skills, work you believe is useless or harmful, people you would genuinely dislike working with.",
-          "id": "Tiga penggugur untuk pekerjaan pertama: sedikit peluang membangun keterampilan berharga, pekerjaan yang kamu yakini sia-sia atau merugikan, orang-orang yang benar-benar tidak ingin kamu ajak bekerja."
+          "id": "Tiga alasan untuk menolak pekerjaan pertama: hampir tidak ada kesempatan membangun keterampilan bernilai, pekerjaannya kamu anggap sia-sia atau merugikan, atau rekan kerjanya benar-benar tidak cocok denganmu."
          },
          "em": {
           "en": "which valuable skill you are building next",
-          "id": "keterampilan berharga apa yang akan kamu bangun berikutnya"
+          "id": "keterampilan bernilai apa yang akan kamu bangun berikutnya"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Forty employers, scored in seventy minutes, turn anxiety into an ordered queue",
-          "id": "Empat puluh perusahaan, diberi skor dalam tujuh puluh menit, mengubah kecemasan menjadi antrean yang teratur"
+          "id": "Empat puluh perusahaan yang dinilai dalam tujuh puluh menit mengubah rasa cemas menjadi daftar urutan yang jelas"
          },
          "layout": "grid",
          "items": [
@@ -6763,9 +6972,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Sempit",
            "d": {
             "en": "Specific enough that people can help you: a role family and two or three example employers.",
-            "id": "Cukup spesifik supaya orang bisa membantumu: satu rumpun posisi dan dua atau tiga contoh perusahaan."
+            "id": "Cukup spesifik supaya orang bisa membantumu: satu kelompok posisi dan dua atau tiga contoh perusahaan."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/pack/target.svg"
           },
           {
            "icon": "globe",
@@ -6773,65 +6982,65 @@ window.MT_LMS['the-pack'] = {
            "id": "Luas",
            "d": {
             "en": "Broad enough that it does not collapse if one company is not hiring: the industry segment.",
-            "id": "Cukup luas supaya tidak runtuh ketika satu perusahaan sedang tidak merekrut: segmen industrinya."
+            "id": "Cukup luas supaya tidak gagal total kalau satu perusahaan sedang tidak merekrut: sebut bidang industrinya."
            },
-           "img": "../../assets/pe/th-network.jpg"
+           "img": "../../assets/lms/spots/pack/network.svg"
           },
           {
            "icon": "mic",
            "en": "The positioning sentence",
-           "id": "Kalimat pemosisian",
+           "id": "Kalimat “apa yang kubawa”",
            "d": {
             "en": "What you bring to the target, in one sentence, with one piece of evidence.",
-            "id": "Apa yang kamu bawa untuk sasaranmu, dalam satu kalimat, dengan satu bukti."
+            "id": "Apa yang kamu tawarkan untuk sasaranmu, dalam satu kalimat, dengan satu bukti."
            },
-           "img": "../../assets/pe/strategic-target-list.jpg"
+           "img": "../../assets/lms/spots/pack/mic.svg"
           },
           {
            "icon": "list",
            "en": "Then LAMP",
-           "id": "Lalu LAMP",
+           "id": "Lalu metode LAMP",
            "d": {
             "en": "Lesson 2.2: list, advocacy, motivation, posting, timed, in seventy minutes.",
-            "id": "Pelajaran 2.2: daftar, advokasi, motivasi, lowongan, dengan batas waktu, dalam tujuh puluh menit."
+            "id": "Pelajaran 2.2: LAMP (List, Advocacy, Motivation, Posting) dalam tujuh puluh menit, dengan pengatur waktu."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/pack/clipboard.svg"
           }
          ],
          "sub": {
           "en": "The target sentence first: “[Role family] in [industry segment], ideally at companies like [2–3 examples], in [location].”",
-          "id": "Kalimat sasaran dulu: “[Rumpun posisi] di [segmen industri], idealnya di perusahaan seperti [2–3 contoh], di [lokasi].”"
+          "id": "Tulis dulu kalimat sasaranmu: “[Kelompok posisi] di [bidang industri], idealnya di perusahaan seperti [2–3 contoh], di [lokasi].”"
          },
          "band": {
           "en": "A switch is told as the next logical step, not a leap: show it is deliberate, already invested in, and that you know your gaps.",
-          "id": "Pindah haluan diceritakan sebagai langkah logis berikutnya, bukan lompatan: tunjukkan bahwa itu disengaja, sudah diinvestasikan, dan kamu tahu apa yang masih kurang."
+          "id": "Kalau pindah bidang, ceritakan sebagai langkah logis berikutnya, bukan lompatan. Tunjukkan bahwa keputusan itu disengaja, sudah kamu persiapkan, dan kamu tahu apa yang masih kurang."
          },
          "em": {
           "en": "an ordered queue",
-          "id": "antrean yang teratur"
+          "id": "daftar urutan yang jelas"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "People help strangers who ask for twenty minutes of advice, not for a job",
-          "id": "Orang mau membantu orang asing yang meminta dua puluh menit untuk bertanya, bukan yang meminta pekerjaan"
+          "id": "Orang mau membantu orang asing yang meminta saran selama dua puluh menit, bukan yang meminta pekerjaan"
          },
          "cols": [
           {
            "l": {
             "en": "Asks that get silence",
-            "id": "Permintaan yang dijawab dengan diam"
+            "id": "Permintaan yang tidak dibalas"
            },
            "d": {
             "en": "A stranger spending their reputation on you",
-            "id": "Orang asing diminta mempertaruhkan reputasinya untukmu"
+            "id": "Orang asing diminta mempertaruhkan nama baiknya untukmu"
            },
            "items": [
             {
              "icon": "question",
              "en": "“Is there a vacancy?”",
-             "id": "“Ada lowongan nggak, Kak?”"
+             "id": "“Ada lowongan, Kak?”"
             },
             {
              "icon": "hand",
@@ -6875,28 +7084,28 @@ window.MT_LMS['the-pack'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/pe/ed-conversations.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Lesson 2.3: two contacts per employer, 75 words, the 3B7 routine. Lesson 2.4: the conversation.",
-          "id": "Pelajaran 2.3: dua kontak per perusahaan, 75 kata, rutinitas 3B7. Pelajaran 2.4: obrolannya."
+          "id": "Pelajaran 2.3: dua kontak per perusahaan, pesan 75 kata, aturan tindak lanjut 3B7. Pelajaran 2.4: cara mengobrol."
          },
          "band": {
           "en": "The framing self-selects: the people who reply to a request for advice are the people who genuinely like helping.",
-          "id": "Caranya menyaring dengan sendirinya: orang yang membalas permintaan saran adalah orang yang memang senang membantu."
+          "id": "Cara meminta seperti ini menyaring dengan sendirinya: orang yang membalas permintaan saran adalah orang yang memang senang membantu."
          },
          "em": {
-          "en": "not for a job"
+          "en": "not for a job",
+          "id": "bukan yang meminta pekerjaan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Relationships have a calendar: follow-up is scheduled, not remembered",
-          "id": "Hubungan punya kalender: tindak lanjut dijadwalkan, bukan diingat-ingat"
+          "id": "Hubungan perlu dijadwalkan: tindak lanjut ditulis di kalender, bukan hanya diingat-ingat"
          },
-         "img": "../../assets/bg/visibility.jpg",
          "layout": "flow",
          "items": [
           {
@@ -6905,7 +7114,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Sasaran",
            "d": {
             "en": "The narrow-and-broad sentence.",
-            "id": "Kalimat yang sempit sekaligus luas."
+            "id": "Kalimat sasaran yang spesifik sekaligus cukup luas."
            }
           },
           {
@@ -6914,7 +7123,7 @@ window.MT_LMS['the-pack'] = {
            "id": "LAMP",
            "d": {
             "en": "Forty employers, four columns, a Top 5.",
-            "id": "Empat puluh perusahaan, empat kolom, satu Lima Teratas."
+            "id": "Empat puluh perusahaan, empat kolom, dan Lima Teratas."
            }
           },
           {
@@ -6923,16 +7132,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Kontak",
            "d": {
             "en": "Two people per Top 5 employer.",
-            "id": "Dua orang di tiap perusahaan Lima Teratas."
+            "id": "Dua orang di setiap perusahaan Lima Teratas."
            }
           },
           {
            "icon": "mail",
            "en": "Outreach",
-           "id": "Penjajakan",
+           "id": "Pesan perkenalan",
            "d": {
             "en": "Seventy-five words, advice not a job.",
-            "id": "Tujuh puluh lima kata, minta saran bukan pekerjaan."
+            "id": "Tujuh puluh lima kata, meminta saran, bukan pekerjaan."
            }
           },
           {
@@ -6941,21 +7150,21 @@ window.MT_LMS['the-pack'] = {
            "id": "Kalender",
            "d": {
             "en": "Day 3, day 7, then the monthly harvest note.",
-            "id": "Hari ke-3, hari ke-7, lalu catatan panen tiap bulan."
+            "id": "Hari ke-3, hari ke-7, lalu kabar perkembangan setiap bulan."
            }
           }
          ],
          "sub": {
           "en": "Lesson 2.5: Nadia’s Top Five, target, LAMP, contacts, outreach, calendar.",
-          "id": "Pelajaran 2.5: Lima Teratas Nadia; sasaran, LAMP, kontak, penjajakan, kalender."
+          "id": "Pelajaran 2.5: Lima Teratas Nadia, mulai dari sasaran, LAMP, kontak, pesan perkenalan, sampai kalender."
          },
          "band": {
           "en": "Once the dates are in the tracker, you never wonder whether to write again.",
-          "id": "Begitu tanggalnya masuk pelacak, kamu tidak perlu lagi bertanya-tanya apakah harus menulis lagi."
+          "id": "Begitu tanggalnya masuk pelacak, kamu tidak perlu lagi bingung kapan harus menghubungi lagi."
          },
          "em": {
           "en": "scheduled, not remembered",
-          "id": "dijadwalkan, bukan diingat-ingat"
+          "id": "ditulis di kalender, bukan hanya diingat-ingat"
          }
         },
         {
@@ -7091,7 +7300,11 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "doc",
            "en": "Capital audit",
-           "id": "Audit modal"
+           "id": "Audit modal",
+           "d": {
+            "en": "List three “open gates” you have right now that could build valuable skill in the next three months; things already available to you, not things you would need to win.",
+            "id": "Tulis tiga “gerbang terbuka” yang kamu punya sekarang dan bisa membangun keterampilan berharga dalam tiga bulan ke depan; hal yang sudah tersedia untukmu, bukan yang masih harus kamu perebutkan."
+           }
           },
           {
            "icon": "target",
@@ -7212,8 +7425,8 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "compass",
-       "img": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
-       "imgPos": "center 40%",
+       "img": "../../assets/lms/spots/pack/cover-compass-people-calendar-bubble-gear.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Why “follow your passion” stalls people",
         "id": "Mengapa “ikuti passion-mu” malah membuat orang mandek"
@@ -7843,9 +8056,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memisahkan kegiatan membuat daftar dari riset dan melamar."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-2-2-forty-in-seventy-en.mp4",
+        "id": "../../assets/lms/films/pack-2-2-forty-in-seventy-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-2-2-forty-in-seventy-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-2-2-forty-in-seventy-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-2-2-forty-in-seventy-en.vtt",
+        "id": "../../assets/lms/films/pack-2-2-forty-in-seventy-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Forty names in seventy minutes",
+        "id": "Empat puluh nama dalam tujuh puluh menit"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Forty names in seventy minutes”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Empat puluh nama dalam tujuh puluh menit”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/alumni.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 2 · Targets, Networks & the Hidden Gate",
         "id": "Modul 2 · Sasaran, Jejaring & Gerbang Tersembunyi"
@@ -7860,15 +8106,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "L · List: forty minutes, five methods, names only",
-         "id": "L · Daftar: empat puluh menit, lima cara, nama saja"
+         "id": "L · List (daftar): empat puluh menit, lima cara, cukup tulis namanya"
         },
         {
          "en": "A · M · P: thirty minutes of easy-to-find proxies for what predicts success",
-         "id": "A · M · P: tiga puluh menit untuk penanda sederhana dari hal-hal yang meramalkan keberhasilan"
+         "id": "A · M · P: tiga puluh menit untuk menilai dengan tanda-tanda sederhana yang memperkirakan peluang berhasil"
         },
         {
          "en": "Sort, verify the Top 5, then stop; the list is a queue, not a monument",
-         "id": "Urutkan, periksa Lima Teratas, lalu berhenti; daftar ini antrean, bukan monumen"
+         "id": "Urutkan, cek ulang Lima Teratas, lalu berhenti; daftar ini adalah antrean kerja, bukan pajangan"
         },
         {
          "en": "Then: a worked example and the common mistakes",
@@ -7883,7 +8129,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Task separation makes it work: while listing, you do not open postings or read company pages; when the timer rings, move.",
-          "id": "Pemisahan tugas yang membuatnya berhasil: selama membuat daftar, kamu tidak membuka lowongan atau membaca laman perusahaan; begitu alarm berbunyi, lanjut."
+          "id": "Kuncinya adalah memisahkan tugas: selama membuat daftar, jangan membuka lowongan atau membaca situs perusahaan. Begitu alarm berbunyi, lanjut ke langkah berikutnya."
          }
         },
         {
@@ -7893,7 +8139,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Motivation predicts success better than whether a role is posted, because it drives the persistence outreach needs.",
-          "id": "Motivasi meramalkan keberhasilan lebih baik daripada ada-tidaknya lowongan, karena motivasilah yang membuatmu tekun menjajaki."
+          "id": "Minat lebih menentukan keberhasilan daripada ada atau tidaknya lowongan, karena minatlah yang membuatmu tekun menghubungi orang."
          }
         },
         {
@@ -7903,7 +8149,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Nadia’s 300-person HIMA alumni group alone gives her a Y at eleven of her forty.",
-          "id": "Grup alumni HIMA Nadia yang beranggotakan 300 orang saja sudah memberinya Y di sebelas dari empat puluh perusahaan."
+          "id": "Grup alumni HIMA Nadia yang beranggotakan 300 orang saja sudah memberinya nilai Y di sebelas dari empat puluh perusahaan."
          }
         }
        ],
@@ -7912,7 +8158,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "L · List: forty minutes, five methods, names only",
-          "id": "L · Daftar: empat puluh menit, lima cara, nama saja"
+          "id": "L · List (daftar): empat puluh menit, lima cara, cukup tulis namanya"
          },
          "layout": "grid",
          "items": [
@@ -7924,7 +8170,7 @@ window.MT_LMS['the-pack'] = {
             "en": "The ones that come to mind, then employers similar to them.",
             "id": "Yang pertama terlintas di pikiran, lalu perusahaan lain yang mirip."
            },
-           "img": "../../assets/bg/ep-stage-transition.jpg"
+           "img": "../../assets/lms/spots/pack/star.svg"
           },
           {
            "icon": "cap",
@@ -7932,9 +8178,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Perusahaan tempat alumni bekerja",
            "d": {
             "en": "Where people from your campus, faculty, organisation or scholarship work in roles like yours.",
-            "id": "Tempat orang-orang dari kampus, fakultas, organisasi, atau beasiswamu bekerja di posisi seperti yang kamu incar."
+            "id": "Tempat kerja orang-orang dari kampus, fakultas, organisasi, atau beasiswamu yang posisinya mirip dengan incaranmu."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/pe/ed-conversations.jpg"
           },
           {
            "icon": "search",
@@ -7942,9 +8188,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Sedang merekrut",
            "d": {
             "en": "Search the job sites and company Instagram accounts for your role and location; copy names only.",
-            "id": "Cari di situs lowongan dan akun Instagram perusahaan dengan posisi dan lokasimu; salin namanya saja."
+            "id": "Cari di situs lowongan dan akun Instagram perusahaan dengan kata kunci posisi dan lokasimu; cukup salin nama perusahaannya."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/pack/magnifier.svg"
           },
           {
            "icon": "chart",
@@ -7954,7 +8200,7 @@ window.MT_LMS['the-pack'] = {
             "en": "Employers growing in your area of interest, from business news.",
             "id": "Perusahaan yang sedang tumbuh di bidang minatmu, dari berita bisnis."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/pack/bars.svg"
           },
           {
            "icon": "calendar",
@@ -7962,80 +8208,80 @@ window.MT_LMS['the-pack'] = {
            "id": "Kalender program",
            "d": {
             "en": "State-owned joint recruitment, bank officer and MT intakes: the process track with its windows.",
-            "id": "Rekrutmen bersama BUMN, seleksi ODP bank dan MT: jalur proses dengan jadwalnya."
+            "id": "Rekrutmen Bersama BUMN, seleksi ODP bank, dan program MT: jalur seleksi resmi dengan jadwalnya."
            },
-           "img": "../../assets/bg/fg-reckoning.jpg"
+           "img": "../../assets/lms/spots/pack/calendar.svg"
           }
          ],
          "sub": {
           "en": "Short lists skew toward famous, over-subscribed brands; most employers are smaller and less contested than the names everyone knows.",
-          "id": "Daftar yang pendek cenderung berisi merek terkenal yang pelamarnya berjubel; kebanyakan perusahaan lebih kecil dan tidak seramai itu diperebutkan."
+          "id": "Daftar yang pendek biasanya berisi merek terkenal yang pelamarnya sangat banyak. Padahal, kebanyakan perusahaan lebih kecil dan persaingannya tidak seketat itu."
          },
          "band": {
           "en": "Task separation makes it work: while listing, you do not open postings or read company pages; when the timer rings, move.",
-          "id": "Pemisahan tugas yang membuatnya berhasil: selama membuat daftar, kamu tidak membuka lowongan atau membaca laman perusahaan; begitu alarm berbunyi, lanjut."
+          "id": "Kuncinya adalah memisahkan tugas: selama membuat daftar, jangan membuka lowongan atau membaca situs perusahaan. Begitu alarm berbunyi, lanjut ke langkah berikutnya."
          },
          "em": {
           "en": "names only",
-          "id": "nama saja"
+          "id": "cukup tulis namanya"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "A · M · P: thirty minutes of easy-to-find proxies for what predicts success",
-          "id": "A · M · P: tiga puluh menit untuk penanda sederhana dari hal-hal yang meramalkan keberhasilan"
+          "id": "A · M · P: tiga puluh menit untuk menilai dengan tanda-tanda sederhana yang memperkirakan peluang berhasil"
          },
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "users",
            "en": "Advocacy, 10 minutes",
-           "id": "Advokasi, 10 menit",
+           "id": "Advocacy (orang dalam), 10 menit",
            "d": {
             "en": "Y if someone like you works there: alumni, faculty, organisation, scholarship, region. No names yet.",
-            "id": "Y kalau ada orang sepertimu di sana: alumni, fakultas, organisasi, beasiswa, daerah. Belum perlu nama."
+            "id": "Tulis Y kalau ada orang yang punya kesamaan denganmu di sana: alumni, fakultas, organisasi, beasiswa, daerah. Belum perlu nama."
            }
           },
           {
            "icon": "heart",
            "en": "Motivation, 5 minutes",
-           "id": "Motivasi, 5 menit",
+           "id": "Motivation (minatmu), 5 menit",
            "d": {
             "en": "0–3 gut interest: 3 dream, 2 interested, 1 would consider, 0 don’t know enough. Real constraints lower the score honestly.",
-            "id": "Minat dari naluri, 0–3: 3 impian, 2 tertarik, 1 boleh dipertimbangkan, 0 belum cukup tahu. Kendala nyata boleh menurunkan skor, dan itu jujur."
+            "id": "Minat menurut perasaanmu, 0–3: 3 impian, 2 tertarik, 1 masih mau mempertimbangkan, 0 belum cukup tahu. Kendala nyata boleh menurunkan skor; itu jujur."
            }
           },
           {
            "icon": "search",
            "en": "Posting, 15 minutes",
-           "id": "Lowongan, 15 menit",
+           "id": "Posting (lowongan), 15 menit",
            "d": {
             "en": "1–3 relevance of a current posting; for SMEs check Instagram and WhatsApp broadcasts. Copy the score, not the link.",
-            "id": "Relevansi lowongan saat ini, 1–3; untuk UKM cek Instagram dan siaran WhatsApp. Salin skornya, bukan tautannya."
+            "id": "Kecocokan lowongan yang sedang dibuka, 1–3; untuk UKM, cek Instagram dan siaran WhatsApp. Salin skornya, bukan tautannya."
            }
           }
          ],
          "sub": {
           "en": "No research; use only what you already know, then sort by Motivation, then Posting, then Advocacy.",
-          "id": "Tanpa riset; pakai hanya yang sudah kamu tahu, lalu urutkan berdasarkan Motivasi, lalu Lowongan, lalu Advokasi."
+          "id": "Tanpa riset; pakai hanya yang sudah kamu tahu. Lalu urutkan berdasarkan Motivation, lalu Posting, lalu Advocacy."
          },
          "band": {
           "en": "Motivation predicts success better than whether a role is posted, because it drives the persistence outreach needs.",
-          "id": "Motivasi meramalkan keberhasilan lebih baik daripada ada-tidaknya lowongan, karena motivasilah yang membuatmu tekun menjajaki."
+          "id": "Minat lebih menentukan keberhasilan daripada ada atau tidaknya lowongan, karena minatlah yang membuatmu tekun menghubungi orang."
          },
          "em": {
-          "en": "proxies for what predicts success"
+          "en": "proxies for what predicts success",
+          "id": "tanda-tanda sederhana yang memperkirakan peluang berhasil"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Sort, verify the Top 5, then stop; the list is a queue, not a monument",
-          "id": "Urutkan, periksa Lima Teratas, lalu berhenti; daftar ini antrean, bukan monumen"
+          "id": "Urutkan, cek ulang Lima Teratas, lalu berhenti; daftar ini adalah antrean kerja, bukan pajangan"
          },
-         "img": "../../assets/pe/strategic-target-list.jpg",
+         "img": "../../assets/lms/spots/pack/scene-star-scales-calendar.svg",
          "layout": "list",
          "items": [
           {
@@ -8050,25 +8296,25 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "scale",
            "en": "Long lead times deserve earlier contact; smaller employers hire more just-in-time",
-           "id": "Waktu tunggu yang panjang layak dihubungi lebih awal; perusahaan kecil lebih sering merekrut saat butuh",
+           "id": "Perusahaan yang prosesnya lama perlu dihubungi lebih awal; perusahaan kecil lebih sering merekrut saat butuh",
            "l": {
             "en": "Large versus small",
-            "id": "Besar versus kecil"
+            "id": "Besar dan kecil"
            }
           },
           {
            "icon": "calendar",
            "en": "A process-track employer whose window is months away belongs in the calendar, not in this month’s outreach",
-           "id": "Perusahaan jalur proses yang pendaftarannya masih berbulan-bulan lagi masuk kalender, bukan penjajakan bulan ini",
+           "id": "Perusahaan dengan jalur seleksi resmi yang pendaftarannya masih berbulan-bulan lagi dicatat di kalender, bukan dihubungi bulan ini",
            "l": {
             "en": "Calendar items",
-            "id": "Butir kalender"
+            "id": "Dicatat di kalender"
            }
           },
           {
            "icon": "cap",
            "en": "An internship or graduate programme is the employer’s lowest-risk hiring channel: a ten-week interview",
-           "id": "Magang atau program lulusan baru adalah saluran rekrutmen yang paling kecil risikonya bagi perusahaan: wawancara sepuluh minggu",
+           "id": "Bagi perusahaan, magang atau program lulusan baru adalah cara merekrut yang paling kecil risikonya: seperti wawancara selama sepuluh minggu",
            "l": {
             "en": "Internships",
             "id": "Magang"
@@ -8077,15 +8323,15 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Would any employer ranked 6–8 displace one of your Top 5? Adjust until the Top 5 feels right; re-score monthly.",
-          "id": "Adakah perusahaan di peringkat 6–8 yang layak menggeser salah satu Lima Teratas? Sesuaikan sampai Lima Teratas terasa pas; beri skor ulang tiap bulan."
+          "id": "Apakah ada perusahaan di urutan 6–8 yang pantas menggeser salah satu Lima Teratas? Sesuaikan sampai terasa pas, lalu nilai ulang setiap bulan."
          },
          "band": {
           "en": "Nadia’s 300-person HIMA alumni group alone gives her a Y at eleven of her forty.",
-          "id": "Grup alumni HIMA Nadia yang beranggotakan 300 orang saja sudah memberinya Y di sebelas dari empat puluh perusahaan."
+          "id": "Grup alumni HIMA Nadia yang beranggotakan 300 orang saja sudah memberinya nilai Y di sebelas dari empat puluh perusahaan."
          },
          "em": {
           "en": "a queue, not a monument",
-          "id": "antrean, bukan monumen"
+          "id": "antrean kerja, bukan pajangan"
          }
         },
         {
@@ -8900,7 +9146,7 @@ window.MT_LMS['the-pack'] = {
      },
      "overview": {
       "en": "Messaging a stranger is the step most learners avoid. This lesson makes it smaller: two carefully chosen people per employer, a message of under 75 words, a clear follow-up rule, and a way of reading non-replies that takes the sting out of them.",
-      "id": "Mengirim pesan ke orang yang belum dikenal adalah langkah yang paling sering dihindari. Pelajaran ini membuatnya terasa lebih kecil: dua orang yang dipilih dengan cermat di tiap perusahaan, pesan di bawah 75 kata, aturan tindak lanjut yang jelas, dan cara membaca pesan yang tak dibalas tanpa merasa sakit hati."
+      "id": "Mengirim pesan ke orang yang belum dikenal adalah langkah yang paling sering dihindari. Pelajaran ini membuatnya terasa lebih kecil: dua orang yang dipilih dengan cermat di tiap perusahaan, pesan di bawah 75 kata, aturan tindak lanjut yang jelas, dan cara membaca pesan yang tidak dibalas tanpa merasa sakit hati."
      },
      "objectives": [
       {
@@ -8920,9 +9166,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menggolongkan orang yang kamu hubungi sebagai Booster, Obligate, atau Curmudgeon, tanpa menganggapnya soal pribadi."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-2-3-ask-for-advice-en.mp4",
+        "id": "../../assets/lms/films/pack-2-3-ask-for-advice-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-2-3-ask-for-advice-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-2-3-ask-for-advice-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-2-3-ask-for-advice-en.vtt",
+        "id": "../../assets/lms/films/pack-2-3-ask-for-advice-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Ask for advice, not a job",
+        "id": "Minta saran, bukan pekerjaan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Ask for advice, not a job”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Minta saran, bukan pekerjaan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/alumni.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 2 · Targets, Networks & the Hidden Gate",
         "id": "Modul 2 · Sasaran, Jejaring & Gerbang Tersembunyi"
@@ -8937,15 +9216,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Two people per Top 5 employer, ranked by five traits; alumni two to five years ahead beat senior managers",
-         "id": "Dua orang di tiap perusahaan Lima Teratas, diurutkan berdasarkan lima ciri; alumni dua sampai lima tahun di atasmu mengalahkan manajer senior"
+         "id": "Dua orang di setiap perusahaan Lima Teratas, diurutkan dengan lima kriteria; alumni yang dua sampai lima tahun di atasmu lebih tepat daripada manajer senior"
         },
         {
          "en": "Under seventy-five words, with the Indonesian courtesies budgeted inside them",
-         "id": "Di bawah tujuh puluh lima kata, dengan tata krama ala Indonesia yang sudah dihitung di dalamnya"
+         "id": "Kurang dari tujuh puluh lima kata, sudah termasuk kalimat sopan khas Indonesia"
         },
         {
          "en": "3B7: day 3, contact B; day 7, one follow-up, then stop; most silence is a Curmudgeon or a busy week",
-         "id": "3B7: hari ke-3, kontak B; hari ke-7, satu tindak lanjut, lalu berhenti; kebanyakan yang tak membalas adalah Curmudgeon atau sedang sibuk"
+         "id": "Aturan 3B7: hari ke-3, hubungi kontak B; hari ke-7, kirim satu tindak lanjut, lalu berhenti. Kebanyakan yang diam memang tidak suka membalas, atau sedang sibuk"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -8960,7 +9239,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Contact A first; contact B only if A has not replied by business day 3.",
-          "id": "Kontak A dulu; kontak B hanya kalau A belum membalas sampai hari kerja ke-3."
+          "id": "Hubungi kontak A dulu. Hubungi kontak B hanya kalau A belum membalas sampai hari kerja ke-3."
          }
         },
         {
@@ -8970,17 +9249,17 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Never mass-message an alumni group with the same request; it is read as harvesting, not networking.",
-          "id": "Jangan pernah mengirim permintaan yang sama secara massal ke grup alumni; itu terbaca sebagai memanen kontak, bukan berjejaring."
+          "id": "Jangan kirim permintaan yang sama secara massal ke grup alumni; itu terkesan hanya memanfaatkan, bukan membangun hubungan."
          }
         },
         {
          "h": {
           "en": "When, and what silence means",
-          "id": "Kapan, dan apa arti pesan yang tak dibalas"
+          "id": "Kapan, dan apa arti pesan yang tidak dibalas"
          },
          "p": {
           "en": "A single Booster inside an employer is worth more than the whole alumni list.",
-          "id": "Satu Booster di dalam sebuah perusahaan bernilai lebih dari seluruh daftar alumni."
+          "id": "Satu orang yang senang membantu di dalam sebuah perusahaan lebih berharga daripada seluruh daftar alumni."
          }
         }
        ],
@@ -8989,7 +9268,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Two people per Top 5 employer, ranked by five traits; alumni two to five years ahead beat senior managers",
-          "id": "Dua orang di tiap perusahaan Lima Teratas, diurutkan berdasarkan lima ciri; alumni dua sampai lima tahun di atasmu mengalahkan manajer senior"
+          "id": "Dua orang di setiap perusahaan Lima Teratas, diurutkan dengan lima kriteria; alumni yang dua sampai lima tahun di atasmu lebih tepat daripada manajer senior"
          },
          "layout": "grid",
          "items": [
@@ -9001,37 +9280,37 @@ window.MT_LMS['the-pack'] = {
             "en": "They do, or recently did, the kind of work you are targeting.",
             "id": "Mereka mengerjakan, atau baru saja mengerjakan, jenis pekerjaan yang kamu bidik."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/pack/contract.svg"
           },
           {
            "icon": "cap",
            "en": "Shared affinity",
-           "id": "Ada kesamaan",
+           "id": "Punya kesamaan denganmu",
            "d": {
             "en": "Same campus, faculty, organisation, scholarship or region: the connection you state first.",
-            "id": "Kampus, fakultas, organisasi, beasiswa, atau daerah yang sama: koneksi yang kamu sebut paling awal."
+            "id": "Kampus, fakultas, organisasi, beasiswa, atau daerah yang sama: hal yang kamu sebut pertama kali di pesanmu."
            },
-           "img": "../../assets/bg/alumni.jpg"
+           "img": "../../assets/lms/spots/pack/school.svg"
           },
           {
            "icon": "steps",
            "en": "One or two levels above entry",
-           "id": "Satu–dua tingkat di atas pemula",
+           "id": "Satu atau dua tingkat di atas posisi awal",
            "d": {
             "en": "Close enough to remember the entry process, senior enough to know how it works.",
-            "id": "Cukup dekat untuk masih ingat proses masuknya, cukup senior untuk tahu cara kerjanya."
+            "id": "Masih cukup baru untuk ingat proses masuknya, dan cukup senior untuk tahu cara kerja di dalamnya."
            },
-           "img": "../../assets/bg/mature-professional.jpg"
+           "img": "../../assets/lms/spots/pack/stairs.svg"
           },
           {
            "icon": "arrow",
            "en": "Promoted internally",
-           "id": "Naik dari dalam",
+           "id": "Pernah naik jabatan di dalam",
            "d": {
             "en": "They know how people move inside; they have been through the hidden gate.",
-            "id": "Mereka tahu bagaimana orang bergerak di dalam; mereka sudah melewati gerbang tersembunyi."
+            "id": "Mereka tahu bagaimana orang berpindah posisi di dalam perusahaan, karena sudah pernah mengalaminya."
            },
-           "img": "../../assets/bg/ep-stage-acceleration.jpg"
+           "img": "../../assets/lms/spots/pack/signpost.svg"
           },
           {
            "icon": "search",
@@ -9039,9 +9318,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Mudah dihubungi",
            "d": {
             "en": "A profile, an email pattern, a mutual contact who can introduce you.",
-            "id": "Profil, pola alamat email, kenalan bersama yang bisa memperkenalkanmu."
+            "id": "Ada profilnya, pola alamat email perusahaan, atau kenalan bersama yang bisa memperkenalkanmu."
            },
-           "img": "../../assets/pe/ps-positioning.jpg"
+           "img": "../../assets/lms/spots/pack/magnifier.svg"
           }
          ],
          "sub": {
@@ -9050,28 +9329,28 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Contact A first; contact B only if A has not replied by business day 3.",
-          "id": "Kontak A dulu; kontak B hanya kalau A belum membalas sampai hari kerja ke-3."
+          "id": "Hubungi kontak A dulu. Hubungi kontak B hanya kalau A belum membalas sampai hari kerja ke-3."
          },
          "em": {
           "en": "ranked by five traits",
-          "id": "diurutkan berdasarkan lima ciri"
+          "id": "diurutkan dengan lima kriteria"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Under seventy-five words, with the Indonesian courtesies budgeted inside them",
-          "id": "Di bawah tujuh puluh lima kata, dengan tata krama ala Indonesia yang sudah dihitung di dalamnya"
+          "id": "Kurang dari tujuh puluh lima kata, sudah termasuk kalimat sopan khas Indonesia"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "link",
            "en": "Connection first",
-           "id": "Koneksi lebih dulu",
+           "id": "Sebut kesamaan di awal",
            "d": {
             "en": "Same campus, organisation, or a post they wrote; it answers “why me?” before they ask it.",
-            "id": "Kampus atau organisasi yang sama, atau unggahan yang mereka tulis; menjawab “kenapa saya?” sebelum mereka bertanya."
+            "id": "Kampus atau organisasi yang sama, atau tulisan yang pernah mereka unggah. Ini menjawab “kenapa saya?” sebelum mereka bertanya."
            }
           },
           {
@@ -9080,102 +9359,102 @@ window.MT_LMS['the-pack'] = {
            "id": "Satu pertanyaan",
            "d": {
             "en": "A question invites an answer; a statement invites nothing.",
-            "id": "Pertanyaan mengundang jawaban; pernyataan tidak mengundang apa-apa."
+            "id": "Pertanyaan mengundang jawaban; pernyataan tidak."
            }
           },
           {
            "icon": "hand",
            "en": "Advice, never a job",
-           "id": "Saran, jangan pernah pekerjaan",
+           "id": "Minta saran, jangan minta pekerjaan",
            "d": {
             "en": "Small favours get yeses; job and referral requests get silence.",
-            "id": "Bantuan kecil dijawab “ya”; permintaan pekerjaan dan rekomendasi dijawab dengan diam."
+            "id": "Permintaan kecil dijawab “ya”; permintaan pekerjaan dan rekomendasi biasanya tidak dibalas."
            }
           },
           {
            "icon": "target",
            "en": "Narrow and broad",
-           "id": "Sempit sekaligus luas",
+           "id": "Spesifik sekaligus cukup luas",
            "d": {
             "en": "This employer, and employers like it: a target without a demand.",
-            "id": "Perusahaan ini, dan perusahaan serupa: sasaran tanpa tuntutan."
+            "id": "Sebut perusahaan ini dan perusahaan serupa: kamu punya sasaran, tetapi tidak menuntut."
            }
           },
           {
            "icon": "heart",
            "en": "The courtesies",
-           "id": "Tata krama",
+           "id": "Kalimat sopan",
            "d": {
             "en": "“Perkenalkan saya…, mohon maaf mengganggu waktunya”: not optional, not padding. Kak for near-peers, Bapak/Ibu for seniors.",
-            "id": "“Perkenalkan, saya…, mohon maaf mengganggu waktunya”: bukan pilihan, bukan pengisi. Kak untuk yang hampir seangkatan, Bapak/Ibu untuk senior."
+            "id": "“Perkenalkan, saya…, mohon maaf mengganggu waktunya”: ini wajib, bukan basa-basi. Pakai Kak untuk yang hampir seangkatan, Bapak/Ibu untuk yang senior."
            }
           },
           {
            "icon": "phone",
            "en": "The channel",
-           "id": "Salurannya",
+           "id": "Saluran yang tepat",
            "d": {
             "en": "LinkedIn or email for first contact; WhatsApp only if the number was shared for this purpose; office hours, never iftar.",
-            "id": "LinkedIn atau email untuk kontak pertama; WhatsApp hanya kalau nomornya memang dibagikan untuk itu; di jam kerja, jangan saat berbuka."
+            "id": "Pakai LinkedIn atau email untuk kontak pertama; WhatsApp hanya kalau nomornya memang dibagikan untuk keperluan ini. Kirim di jam kerja, jangan saat waktu berbuka."
            }
           }
          ],
          "sub": {
           "en": "Readable on one phone screen without scrolling; more than half the words about them.",
-          "id": "Terbaca di satu layar ponsel tanpa perlu menggulir; lebih dari separuh kata tentang mereka."
+          "id": "Bisa dibaca dalam satu layar ponsel tanpa perlu menggulir, dan lebih dari separuh isinya tentang mereka."
          },
          "band": {
           "en": "Never mass-message an alumni group with the same request; it is read as harvesting, not networking.",
-          "id": "Jangan pernah mengirim permintaan yang sama secara massal ke grup alumni; itu terbaca sebagai memanen kontak, bukan berjejaring."
+          "id": "Jangan kirim permintaan yang sama secara massal ke grup alumni; itu terkesan hanya memanfaatkan, bukan membangun hubungan."
          },
          "em": {
           "en": "budgeted inside them",
-          "id": "sudah dihitung di dalamnya"
+          "id": "sudah termasuk kalimat sopan khas Indonesia"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "3B7: day 3, contact B; day 7, one follow-up, then stop; most silence is a Curmudgeon or a busy week",
-          "id": "3B7: hari ke-3, kontak B; hari ke-7, satu tindak lanjut, lalu berhenti; kebanyakan yang tak membalas adalah Curmudgeon atau sedang sibuk"
+          "id": "Aturan 3B7: hari ke-3, hubungi kontak B; hari ke-7, kirim satu tindak lanjut, lalu berhenti. Kebanyakan yang diam memang tidak suka membalas, atau sedang sibuk"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "bolt",
            "en": "Booster",
-           "id": "Booster",
+           "id": "Booster (senang membantu)",
            "d": {
             "en": "Replies within days; offers specific times or a specific person. Reply within 24 hours; prepare with Lesson 2.4; report back afterwards.",
-            "id": "Membalas dalam hitungan hari; menawarkan waktu atau orang tertentu. Balas dalam 24 jam; siapkan diri dengan Pelajaran 2.4; laporkan hasilnya sesudahnya."
+            "id": "Membalas dalam beberapa hari, dan menawarkan waktu atau orang tertentu. Balas dalam 24 jam, bersiap dengan Pelajaran 2.4, dan kabari hasilnya setelah itu."
            }
           },
           {
            "icon": "pause",
            "en": "Obligate",
-           "id": "Obligate",
+           "id": "Obligate (membantu karena sungkan)",
            "d": {
             "en": "Slow; reschedules; “send me your CV and I’ll forward it”. Thank them; ask once whether a short conversation is possible; otherwise move on politely.",
-            "id": "Lambat; minta jadwal ulang; “kirim CV-nya, nanti saya teruskan”. Ucapkan terima kasih; tanyakan sekali apakah obrolan singkat memungkinkan; kalau tidak, lanjut dengan sopan."
+            "id": "Lambat membalas, mengubah jadwal, atau bilang “kirim CV-nya, nanti saya teruskan”. Ucapkan terima kasih, tanyakan sekali apakah bisa mengobrol sebentar; kalau tidak, lanjutkan dengan sopan."
            }
           },
           {
            "icon": "x",
            "en": "Curmudgeon",
-           "id": "Curmudgeon",
+           "id": "Curmudgeon (tidak suka membalas)",
            "d": {
             "en": "No reply by day 7, even after one follow-up. Nothing: contact B has already been messaged; the tracker moves on.",
-            "id": "Tidak ada balasan sampai hari ke-7, bahkan setelah satu tindak lanjut. Tidak perlu apa-apa: kontak B sudah dihubungi; pelacak bergerak maju."
+            "id": "Tidak membalas sampai hari ke-7, walaupun sudah ditindaklanjuti sekali. Tidak perlu berbuat apa-apa: kontak B sudah dihubungi, dan kamu lanjut ke baris berikutnya."
            }
           }
          ],
          "sub": {
           "en": "Roughly a fifth to two-fifths of messages get an answer; plan for three messages per conversation, not one.",
-          "id": "Kira-kira seperlima sampai dua perlima pesan mendapat jawaban; rencanakan tiga pesan untuk tiap satu obrolan, bukan satu."
+          "id": "Kira-kira seperlima sampai dua perlima pesan mendapat balasan. Rencanakan tiga pesan untuk mendapat satu obrolan."
          },
          "band": {
           "en": "A single Booster inside an employer is worth more than the whole alumni list.",
-          "id": "Satu Booster di dalam sebuah perusahaan bernilai lebih dari seluruh daftar alumni."
+          "id": "Satu orang yang senang membantu di dalam sebuah perusahaan lebih berharga daripada seluruh daftar alumni."
          },
          "em": {
           "en": "then stop",
@@ -9361,7 +9640,7 @@ window.MT_LMS['the-pack'] = {
       },
       "intro": {
        "en": "Outreach fails when it is big and vague. This lesson makes it small and exact: who, what to say, when to follow up, and how to read silence.",
-       "id": "Penjajakan gagal kalau terlalu besar dan terlalu samar. Pelajaran ini membuatnya kecil dan tepat: siapa yang dihubungi, apa yang ditulis, kapan menindaklanjuti, dan cara membaca pesan yang tak dibalas."
+       "id": "Penjajakan gagal kalau terlalu besar dan terlalu samar. Pelajaran ini membuatnya kecil dan tepat: siapa yang dihubungi, apa yang ditulis, kapan menindaklanjuti, dan cara membaca pesan yang tidak dibalas."
       },
       "slides": [
        {
@@ -9399,7 +9678,7 @@ window.MT_LMS['the-pack'] = {
        {
         "h": {
          "en": "When, and what silence means",
-         "id": "Kapan, dan apa arti pesan yang tak dibalas"
+         "id": "Kapan, dan apa arti pesan yang tidak dibalas"
         },
         "points": [
          {
@@ -9417,8 +9696,8 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "users",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "center 40%",
+       "img": "../../assets/lms/spots/pack/cover-people-building-magnifier-lamp-doc.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Who to contact",
         "id": "Siapa yang dihubungi"
@@ -9635,7 +9914,7 @@ window.MT_LMS['the-pack'] = {
        },
        "body": {
         "en": "LinkedIn and email are appropriate for first contact with corporate staff. Messaging apps such as WhatsApp are common and fast in many markets, but use them for a first message only if the number was shared for this purpose or given to you by a mutual contact who asked permission. <b>Never</b> mass-message an alumni WhatsApp group with the same request, and never cold-message a personal number taken from a group. Both are read as harvesting, not networking. Timing matters too: avoid late evenings, Friday prayer time and, during Ramadan, iftar. A message that arrives at a courteous hour on a working day reads as considered; the same words at 22:40 read as careless.",
-        "id": "LinkedIn dan email pantas untuk kontak pertama dengan staf perusahaan. Aplikasi pesan seperti WhatsApp memang umum dan cepat di banyak tempat, tetapi pakailah untuk pesan pertama hanya kalau nomornya memang dibagikan untuk tujuan ini, atau diberikan oleh kenalan bersama yang sudah meminta izin. <b>Jangan pernah</b> mengirim permintaan yang sama secara massal ke grup WhatsApp alumni, dan jangan pernah mengirim pesan ke nomor pribadi yang kamu ambil dari grup. Keduanya terbaca sebagai memanen kontak, bukan berjejaring. Waktu juga penting: hindari larut malam, waktu salat Jumat, dan, selama Ramadan, waktu berbuka. Pesan yang tiba pada jam yang sopan di hari kerja terkesan dipikirkan matang; kata-kata yang persis sama pada pukul 22.40 terkesan sembrono."
+        "id": "LinkedIn dan email pantas untuk kontak pertama dengan staf perusahaan. Aplikasi pesan seperti WhatsApp memang umum dan cepat di banyak tempat, tetapi pakailah untuk pesan pertama hanya kalau nomornya memang dibagikan untuk tujuan ini, atau diberikan oleh kenalan bersama yang sudah meminta izin. <b>Jangan pernah</b> mengirim permintaan yang sama secara massal ke grup WhatsApp alumni, dan jangan pernah mengirim pesan ke nomor pribadi yang kamu ambil dari grup. Keduanya terbaca sebagai sekadar mengumpulkan kontak, bukan berjejaring. Waktu juga penting: hindari larut malam, waktu salat Jumat, dan, selama Ramadan, waktu berbuka. Pesan yang tiba pada jam yang sopan di hari kerja terkesan dipikirkan matang; kata-kata yang persis sama pada pukul 22.40 terkesan sembrono."
        },
        "bullets": [
         {
@@ -9747,7 +10026,7 @@ window.MT_LMS['the-pack'] = {
        },
        "body": {
         "en": "Dalton’s three kinds of responder <i>(ch. 6–7)</i>. <b>Boosters</b> genuinely enjoy helping and reply quickly; they are who you are looking for, and a single Booster inside an employer is worth more than the whole alumni list. <b>Obligates</b> feel they should help but do not want to; they reply slowly, reschedule, or offer to “just forward your CV”. An offer that costs them nothing and gives you little. <b>Curmudgeons</b> never reply. You cannot tell in advance: response speed and the specificity of the help are the tells. Expect roughly a fifth to two-fifths of messages to get a reply <span class=\"ev ev-dated\">Dalton, 2020</span>. A non-reply is not a verdict on you. It is a Curmudgeon, or a busy week, and 3B7 has already told you what to do next.",
-        "id": "Dalton membagi orang yang kita hubungi menjadi tiga jenis <i>(bab 6–7)</i>. <b>Booster</b> benar-benar senang membantu dan membalas cepat; merekalah yang kamu cari, dan satu Booster di dalam sebuah perusahaan bernilai lebih dari seluruh daftar alumni. <b>Obligate</b> merasa seharusnya membantu, tetapi sebenarnya enggan; mereka membalas lambat, minta jadwal ulang, atau menawarkan “nanti CV-nya saya teruskan saja”, tawaran yang tidak merugikan mereka dan tidak banyak membantumu. <b>Curmudgeon</b> tidak pernah membalas. Kamu tidak bisa menebak sebelumnya; tandanya adalah kecepatan membalas dan seberapa konkret bantuannya. Perkirakan kira-kira seperlima sampai dua perlima pesan mendapat balasan <span class=\"ev ev-dated\">Dalton, 2020</span>. Pesan yang tak dibalas bukan vonis atas dirimu. Itu seorang Curmudgeon, atau minggu yang sedang sibuk, dan 3B7 sudah memberi tahu apa langkahmu berikutnya."
+        "id": "Dalton membagi orang yang kita hubungi menjadi tiga jenis <i>(bab 6–7)</i>. <b>Booster</b> benar-benar senang membantu dan membalas cepat; merekalah yang kamu cari, dan satu Booster di dalam sebuah perusahaan bernilai lebih dari seluruh daftar alumni. <b>Obligate</b> merasa seharusnya membantu, tetapi sebenarnya enggan; mereka membalas lambat, minta jadwal ulang, atau menawarkan “nanti CV-nya saya teruskan saja”, tawaran yang tidak merugikan mereka dan tidak banyak membantumu. <b>Curmudgeon</b> tidak pernah membalas. Kamu tidak bisa menebak sebelumnya; tandanya adalah kecepatan membalas dan seberapa konkret bantuannya. Perkirakan kira-kira seperlima sampai dua perlima pesan mendapat balasan <span class=\"ev ev-dated\">Dalton, 2020</span>. Pesan yang tidak dibalas bukan vonis atas dirimu. Itu seorang Curmudgeon, atau minggu yang sedang sibuk, dan 3B7 sudah memberi tahu apa langkahmu berikutnya."
        },
        "table": {
         "cols": [
@@ -9811,7 +10090,7 @@ window.MT_LMS['the-pack'] = {
        },
        "key": {
         "en": "Boosters reply fast and help gladly; Obligates stall; Curmudgeons never answer. Spend your time on Boosters and read silence as a type, not a verdict.",
-        "id": "Booster membalas cepat dan senang membantu; Obligate mengulur-ulur; Curmudgeon tidak pernah menjawab. Habiskan waktumu untuk Booster, dan baca pesan yang tak dibalas sebagai tipe orang, bukan vonis."
+        "id": "Booster membalas cepat dan senang membantu; Obligate mengulur-ulur; Curmudgeon tidak pernah menjawab. Habiskan waktumu untuk Booster, dan baca pesan yang tidak dibalas sebagai tipe orang, bukan vonis."
        }
       }
      ],
@@ -10223,7 +10502,7 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "en": "Most silence is normal; Boosters are worth the wait.",
-       "id": "Kebanyakan pesan yang tak dibalas itu wajar; Booster layak ditunggu."
+       "id": "Kebanyakan pesan yang tidak dibalas itu wajar; Booster layak ditunggu."
       }
      ],
      "resources": {
@@ -10349,16 +10628,49 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "en": "Close with the two-part closing and schedule the harvest follow-up.",
-       "id": "Menutup dengan penutup dua bagian dan menjadwalkan tindak lanjut panen."
+       "id": "Menutup dengan penutup dua bagian dan menjadwalkan kabar perkembangan."
       },
       {
        "en": "Stay on the right side of the advocacy line throughout.",
        "id": "Tetap berada di sisi yang benar dari garis advokasi sepanjang obrolan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-2-4-fifteen-minutes-en.mp4",
+        "id": "../../assets/lms/films/pack-2-4-fifteen-minutes-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-2-4-fifteen-minutes-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-2-4-fifteen-minutes-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-2-4-fifteen-minutes-en.vtt",
+        "id": "../../assets/lms/films/pack-2-4-fifteen-minutes-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Fifteen minutes with Rina",
+        "id": "Lima belas menit bersama Rina"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Fifteen minutes with Rina”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Lima belas menit bersama Rina”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/alumni.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 2 · Targets, Networks & the Hidden Gate",
         "id": "Modul 2 · Sasaran, Jejaring & Gerbang Tersembunyi"
@@ -10373,15 +10685,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Fifteen minutes of preparation: three things outside, four answers inside",
-         "id": "Lima belas menit persiapan: tiga hal dari luar, empat jawaban dari dalam"
+         "id": "Lima belas menit persiapan: tiga hal tentang mereka, empat jawaban tentang dirimu"
         },
         {
          "en": "TIARA: five kinds of question, asked for opinions and superlatives, following their energy",
-         "id": "TIARA: lima jenis pertanyaan, meminta pendapat dan “yang paling”, mengikuti semangat mereka"
+         "id": "TIARA: lima jenis pertanyaan yang meminta pendapat dan “yang paling”, sambil mengikuti antusiasme mereka"
         },
         {
          "en": "End on time, thank within a day, close forward, then harvest monthly",
-         "id": "Selesai tepat waktu, berterima kasih dalam sehari, tutup ke depan, lalu panen tiap bulan"
+         "id": "Selesai tepat waktu, ucapkan terima kasih dalam sehari, akhiri dengan langkah berikutnya, lalu kabari perkembanganmu setiap bulan"
         },
         {
          "en": "Then: a worked example and the common mistakes",
@@ -10396,7 +10708,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "“And that is why I would be a strong fit for your team” turns a favour into a sales pitch; the person did not agree to hear one.",
-          "id": "“Dan karena itulah saya akan cocok di tim Anda” mengubah bantuan menjadi promosi; orang itu tidak pernah setuju untuk mendengarnya."
+          "id": "“Dan karena itulah saya cocok di tim Anda” mengubah permintaan saran menjadi promosi diri, padahal orang itu tidak setuju untuk mendengarnya."
          }
         },
         {
@@ -10406,7 +10718,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Upgrade two questions per conversation to GLIDE quality: the second alumnus gets a better question because the first told you something.",
-          "id": "Naikkan dua pertanyaan per obrolan ke mutu GLIDE: alumni kedua mendapat pertanyaan yang lebih baik, karena yang pertama sudah bercerita sesuatu kepadamu."
+          "id": "Tingkatkan dua pertanyaan di setiap obrolan supaya lebih tajam. Alumni kedua mendapat pertanyaan yang lebih baik, karena alumni pertama sudah memberimu informasi."
          }
         },
         {
@@ -10416,7 +10728,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "For shy learners, PIE: practice conversations about a hobby first, then informational, then employment; the order matters.",
-          "id": "Untuk yang pemalu, PIE: obrolan latihan tentang hobi dulu, lalu obrolan informasi, lalu wawancara kerja; urutannya penting."
+          "id": "Untuk yang pemalu, urutan PIE: latihan mengobrol tentang hobi dulu, lalu obrolan untuk mencari informasi, baru wawancara kerja. Urutannya penting."
          }
         }
        ],
@@ -10425,7 +10737,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Fifteen minutes of preparation: three things outside, four answers inside",
-          "id": "Lima belas menit persiapan: tiga hal dari luar, empat jawaban dari dalam"
+          "id": "Lima belas menit persiapan: tiga hal tentang mereka, empat jawaban tentang dirimu"
          },
          "src": {
           "en": "FIT",
@@ -10435,11 +10747,11 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Outside",
-            "id": "Dari luar"
+            "id": "Tentang mereka"
            },
            "d": {
             "en": "What you look up",
-            "id": "Yang kamu cari"
+            "id": "Yang perlu kamu cari tahu"
            },
            "items": [
             {
@@ -10450,7 +10762,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "warn",
              "en": "Any obvious recent problem, so you do not raise it clumsily",
-             "id": "Masalah terbaru yang mencolok, supaya kamu tidak mengungkitnya dengan canggung"
+             "id": "Masalah terbaru yang ramai diberitakan, supaya kamu tidak membahasnya dengan canggung"
             },
             {
              "icon": "person",
@@ -10463,110 +10775,109 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Inside",
-            "id": "Dari dalam"
+            "id": "Tentang dirimu"
            },
            "d": {
             "en": "The Big Four, with FIT and REC",
-            "id": "Empat Besar, dengan FIT dan REC"
+            "id": "Empat pertanyaan utama, dengan rumus FIT dan REC"
            },
            "items": [
             {
              "icon": "route",
              "en": "Tell me about yourself: FIT, Favourite, Insight, Transition, per stage, two minutes at most",
-             "id": "Ceritakan tentang dirimu: FIT, Favorit, Insight (pelajaran), Transisi, untuk tiap tahap, paling lama dua menit"
+             "id": "Ceritakan tentang dirimu: FIT (Favorit, Insight atau pelajaran, Transisi) untuk setiap tahap hidupmu, paling lama dua menit"
             },
             {
              "icon": "building",
              "en": "Why this organisation: Reason and Evidence; hold the Connection back",
-             "id": "Mengapa organisasi ini: Alasan dan Bukti; simpan dulu Kaitannya"
+             "id": "Kenapa organisasi ini: Reason (alasan) dan Evidence (bukti); simpan dulu Connection (kaitannya denganmu)"
             },
             {
              "icon": "briefcase",
              "en": "Why this role, why this industry: the same REC without the C",
-             "id": "Mengapa posisi ini, mengapa industri ini: REC yang sama, tanpa C"
+             "id": "Kenapa posisi ini, kenapa industri ini: rumus REC yang sama, tanpa C"
             }
            ],
            "icon": "mic"
           }
          ],
-         "img": "../../assets/m/02-prep.jpg",
+         "img": "../../assets/lms/spots/pack/scene-magnifier-mic-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Mention only professional information you found; nothing from personal social media, and no over-research to impress.",
-          "id": "Sebutkan hanya informasi profesional yang kamu temukan; jangan ambil apa pun dari media sosial pribadi, dan jangan meriset berlebihan demi terlihat mengesankan."
+          "id": "Sebut hanya informasi profesional yang kamu temukan. Jangan mengambil apa pun dari media sosial pribadinya, dan jangan meriset berlebihan hanya untuk terlihat hebat."
          },
          "band": {
           "en": "“And that is why I would be a strong fit for your team” turns a favour into a sales pitch; the person did not agree to hear one.",
-          "id": "“Dan karena itulah saya akan cocok di tim Anda” mengubah bantuan menjadi promosi; orang itu tidak pernah setuju untuk mendengarnya."
+          "id": "“Dan karena itulah saya cocok di tim Anda” mengubah permintaan saran menjadi promosi diri, padahal orang itu tidak setuju untuk mendengarnya."
          },
          "em": {
           "en": "three things outside, four answers inside",
-          "id": "tiga hal dari luar, empat jawaban dari dalam"
+          "id": "tiga hal tentang mereka, empat jawaban tentang dirimu"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "TIARA: five kinds of question, asked for opinions and superlatives, following their energy",
-          "id": "TIARA: lima jenis pertanyaan, meminta pendapat dan “yang paling”, mengikuti semangat mereka"
+          "id": "TIARA: lima jenis pertanyaan yang meminta pendapat dan “yang paling”, sambil mengikuti antusiasme mereka"
          },
-         "img": "../../assets/pe/ed-conversations.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "chart",
            "en": "Trends",
-           "id": "Trends",
+           "id": "Trends (tren)",
            "d": {
             "en": "“What’s changing most in your area right now?” Everyone can answer; needs no research.",
-            "id": "“Apa yang paling banyak berubah di bidang Kakak saat ini?” Semua orang bisa menjawab; tidak perlu riset."
+            "id": "“Apa yang paling banyak berubah di bidang Kakak saat ini?” Semua orang bisa menjawabnya, tanpa perlu riset."
            }
           },
           {
            "icon": "bulb",
            "en": "Insights",
-           "id": "Insights",
+           "id": "Insights (pengalaman)",
            "d": {
             "en": "“What surprised you most when you joined?” Invites a story about the inside.",
-            "id": "“Apa yang paling mengejutkan waktu Kakak baru bergabung?” Memancing cerita tentang keadaan di dalam."
+            "id": "“Apa yang paling mengejutkan waktu Kakak baru bergabung?” Mengajak mereka bercerita tentang keadaan di dalam."
            }
           },
           {
            "icon": "compass",
            "en": "Advice",
-           "id": "Advice",
+           "id": "Advice (saran)",
            "d": {
             "en": "“If you were in my position, what would you focus on?” Take notes: these become your follow-ups.",
-            "id": "“Kalau Kakak ada di posisi saya, apa yang akan Kakak fokuskan?” Catat: inilah bahan tindak lanjutmu."
+            "id": "“Kalau Kakak di posisi saya, apa yang akan Kakak fokuskan?” Catat jawabannya: inilah bahan tindak lanjutmu."
            }
           },
           {
            "icon": "link",
            "en": "Resources",
-           "id": "Resources",
+           "id": "Resources (sumber)",
            "d": {
             "en": "“What resources or next steps would you recommend?” Lets them offer an introduction without being asked.",
-            "id": "“Sumber atau langkah berikutnya apa yang Kakak sarankan?” Memberi mereka ruang untuk menawarkan perkenalan tanpa diminta."
+            "id": "“Sumber belajar atau langkah apa yang Kakak sarankan?” Memberi mereka kesempatan menawarkan perkenalan tanpa kamu minta."
            }
           },
           {
            "icon": "briefcase",
            "en": "Assignments",
-           "id": "Assignments",
+           "id": "Assignments (tugas)",
            "d": {
             "en": "“What kind of work would you give someone like me?” Reveals what the job is really made of.",
-            "id": "“Pekerjaan seperti apa yang akan Kakak berikan ke orang seperti saya?” Membongkar apa sebenarnya isi pekerjaan itu."
+            "id": "“Pekerjaan seperti apa yang biasanya Kakak berikan ke orang seperti saya?” Menunjukkan isi pekerjaan yang sebenarnya."
            }
           }
          ],
          "sub": {
           "en": "After small talk: how their week is going, how they came to the organisation, what they are working on now.",
-          "id": "Setelah basa-basi: bagaimana minggunya, bagaimana mereka sampai di organisasi itu, apa yang sedang mereka kerjakan."
+          "id": "Setelah basa-basi: tanyakan bagaimana minggunya, bagaimana mereka bisa bekerja di sana, dan apa yang sedang mereka kerjakan."
          },
          "band": {
           "en": "Upgrade two questions per conversation to GLIDE quality: the second alumnus gets a better question because the first told you something.",
-          "id": "Naikkan dua pertanyaan per obrolan ke mutu GLIDE: alumni kedua mendapat pertanyaan yang lebih baik, karena yang pertama sudah bercerita sesuatu kepadamu."
+          "id": "Tingkatkan dua pertanyaan di setiap obrolan supaya lebih tajam. Alumni kedua mendapat pertanyaan yang lebih baik, karena alumni pertama sudah memberimu informasi."
          },
          "em": {
           "en": "opinions and superlatives",
@@ -10577,9 +10888,8 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "End on time, thank within a day, close forward, then harvest monthly",
-          "id": "Selesai tepat waktu, berterima kasih dalam sehari, tutup ke depan, lalu panen tiap bulan"
+          "id": "Selesai tepat waktu, ucapkan terima kasih dalam sehari, akhiri dengan langkah berikutnya, lalu kabari perkembanganmu setiap bulan"
          },
-         "img": "../../assets/bg/fg-sprint-offer.jpg",
          "layout": "flow",
          "items": [
           {
@@ -10588,7 +10898,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Hari yang sama",
            "d": {
             "en": "Thank-you within a day; if an introduction was offered, act on it within 24 hours.",
-            "id": "Ucapan terima kasih dalam sehari; kalau ada perkenalan yang ditawarkan, tindak lanjuti dalam 24 jam."
+            "id": "Kirim ucapan terima kasih dalam sehari; kalau ia menawarkan perkenalan, tindak lanjuti dalam 24 jam."
            }
           },
           {
@@ -10597,7 +10907,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Seminggu kemudian",
            "d": {
             "en": "The two-part close: you have decided to pursue the direction; how would they proceed in your position?",
-            "id": "Penutup dua bagian: kamu sudah memutuskan menekuni arah ini; apa yang akan mereka lakukan kalau ada di posisimu?"
+            "id": "Penutup dua bagian: sampaikan bahwa kamu sudah memutuskan untuk menekuni bidang ini, lalu tanyakan apa yang akan ia lakukan kalau berada di posisimu."
            }
           },
           {
@@ -10606,30 +10916,30 @@ window.MT_LMS['the-pack'] = {
            "id": "Dalam dua minggu",
            "d": {
             "en": "Report back on any introduction.",
-            "id": "Laporkan hasil dari setiap perkenalan."
+            "id": "Kabari hasil dari setiap perkenalan."
            }
           },
           {
            "icon": "calendar",
            "en": "Monthly",
-           "id": "Tiap bulan",
+           "id": "Setiap bulan",
            "d": {
             "en": "The harvest note: their advice, what you did, what happened, one question.",
-            "id": "Catatan panen: saran mereka, apa yang kamu lakukan, apa hasilnya, satu pertanyaan."
+            "id": "Kabar perkembangan: saran mereka, apa yang kamu lakukan, apa hasilnya, dan satu pertanyaan."
            }
           }
          ],
          "sub": {
           "en": "Do not offer to “repay” a senior person; the real repayment is acting on their advice and telling them what happened.",
-          "id": "Jangan menawarkan “balas budi” kepada orang senior; balas budi yang sesungguhnya adalah menjalankan saran mereka dan menceritakan hasilnya."
+          "id": "Jangan menawarkan “balas budi” kepada orang yang lebih senior. Balas budi yang sebenarnya adalah menjalankan sarannya, lalu menceritakan hasilnya."
          },
          "band": {
           "en": "For shy learners, PIE: practice conversations about a hobby first, then informational, then employment; the order matters.",
-          "id": "Untuk yang pemalu, PIE: obrolan latihan tentang hobi dulu, lalu obrolan informasi, lalu wawancara kerja; urutannya penting."
+          "id": "Untuk yang pemalu, urutan PIE: latihan mengobrol tentang hobi dulu, lalu obrolan untuk mencari informasi, baru wawancara kerja. Urutannya penting."
          },
          "em": {
           "en": "close forward",
-          "id": "tutup ke depan"
+          "id": "akhiri dengan langkah berikutnya"
          }
         },
         {
@@ -10728,7 +11038,7 @@ window.MT_LMS['the-pack'] = {
             "id": "Tidak pernah melaporkan hasilnya"
            },
            "en": "Report back after two weeks, then a monthly harvest note.",
-           "id": "Laporkan hasilnya setelah dua minggu, lalu catatan panen tiap bulan."
+           "id": "Laporkan hasilnya setelah dua minggu, lalu kabar perkembangan tiap bulan."
           }
          ]
         }
@@ -10799,7 +11109,7 @@ window.MT_LMS['the-pack'] = {
          },
          {
           "en": "Then the harvest cycle: one short monthly note; their advice, what you did, what happened, one question.",
-          "id": "Lalu siklus panen: satu catatan singkat tiap bulan; saran mereka, apa yang kamu lakukan, apa hasilnya, satu pertanyaan."
+          "id": "Lalu siklus kabar perkembangan: satu catatan singkat tiap bulan; saran mereka, apa yang kamu lakukan, apa hasilnya, satu pertanyaan."
          }
         ]
        }
@@ -11060,11 +11370,11 @@ window.MT_LMS['the-pack'] = {
        "icon": "flag",
        "h": {
         "en": "The two-part close and the harvest cycle",
-        "id": "Penutup dua bagian dan siklus panen"
+        "id": "Penutup dua bagian dan siklus kabar perkembangan"
        },
        "body": {
         "en": "If they offer an introduction, thank them, act on it within 24 hours, and report back within two weeks. If they do not, use Dalton’s two-part close <i>(ch. 9)</i>: (1) at the end of the call, thank them and ask whether you may reach out again after you have reflected; (2) about a week later, write that you have decided to pursue the direction further and ask how they would proceed in your position, for example, whom they would talk to next. That question is the Resources question asked a second time, with a week of evidence that you listened. Then begin the <b>harvest cycle</b> <i>(Dalton, ch. 10)</i>: a short monthly note recapping their advice, what you did with it, what happened, and one question. Three of these and the person is following your search; a Booster who is following your search mentions you when a vacancy opens.",
-        "id": "Kalau mereka menawarkan perkenalan: ucapkan terima kasih, tindak lanjuti dalam 24 jam, dan laporkan hasilnya dalam dua minggu. Kalau tidak, pakai penutup dua bagian dari Dalton <i>(bab 9)</i>: (1) di akhir panggilan, ucapkan terima kasih dan tanyakan apakah kamu boleh menghubungi lagi setelah merenungkan obrolan itu; (2) kira-kira seminggu kemudian, tulis bahwa kamu sudah memutuskan untuk menekuni arah itu lebih jauh dan tanyakan apa yang akan mereka lakukan kalau ada di posisimu, misalnya siapa yang akan mereka ajak bicara berikutnya. Pertanyaan itu adalah pertanyaan Resources yang diajukan untuk kedua kalinya, dengan bukti seminggu bahwa kamu menyimak. Setelah itu mulailah <b>siklus panen</b> <i>(Dalton, bab 10)</i>: catatan singkat tiap bulan yang merangkum saran mereka, apa yang kamu lakukan dengannya, apa hasilnya, dan satu pertanyaan. Tiga catatan seperti itu, dan orang itu mulai mengikuti pencarianmu; Booster yang mengikuti pencarianmu akan menyebut namamu begitu ada lowongan terbuka."
+        "id": "Kalau mereka menawarkan perkenalan: ucapkan terima kasih, tindak lanjuti dalam 24 jam, dan laporkan hasilnya dalam dua minggu. Kalau tidak, pakai penutup dua bagian dari Dalton <i>(bab 9)</i>: (1) di akhir panggilan, ucapkan terima kasih dan tanyakan apakah kamu boleh menghubungi lagi setelah merenungkan obrolan itu; (2) kira-kira seminggu kemudian, tulis bahwa kamu sudah memutuskan untuk menekuni arah itu lebih jauh dan tanyakan apa yang akan mereka lakukan kalau ada di posisimu, misalnya siapa yang akan mereka ajak bicara berikutnya. Pertanyaan itu adalah pertanyaan Resources yang diajukan untuk kedua kalinya, dengan bukti seminggu bahwa kamu menyimak. Setelah itu mulailah <b>siklus kabar perkembangan</b> <i>(Dalton, bab 10)</i>: catatan singkat tiap bulan yang merangkum saran mereka, apa yang kamu lakukan dengannya, apa hasilnya, dan satu pertanyaan. Tiga catatan seperti itu, dan orang itu mulai mengikuti pencarianmu; Booster yang mengikuti pencarianmu akan menyebut namamu begitu ada lowongan terbuka."
        },
        "bullets": [
         {
@@ -11085,12 +11395,12 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "<b>Monthly</b>: the harvest note. Short; one question; no attachments.",
-         "id": "<b>Tiap bulan</b>: catatan panen. Singkat; satu pertanyaan; tanpa lampiran."
+         "id": "<b>Tiap bulan</b>: kabar perkembangan. Singkat; satu pertanyaan; tanpa lampiran."
         }
        ],
        "key": {
         "en": "Close in two parts and harvest monthly: thanks within a day, act on any introduction within a day, report back within two weeks.",
-        "id": "Tutup dalam dua bagian dan panen tiap bulan: terima kasih dalam sehari, tindak lanjuti perkenalan dalam sehari, laporkan hasilnya dalam dua minggu."
+        "id": "Tutup dalam dua bagian dan kirim kabar perkembangan tiap bulan: terima kasih dalam sehari, tindak lanjuti perkenalan dalam sehari, laporkan hasilnya dalam dua minggu."
        }
       },
       {
@@ -11101,7 +11411,7 @@ window.MT_LMS['the-pack'] = {
        },
        "body": {
         "en": "Dalton argues that asking a senior person “how can I help you?” turns a generous social exchange into an awkward transaction. They cannot think of anything, and now both of you know it <i>(ch. 9)</i>. The real repayment is acting on their advice and telling them what happened; the harvest note <i>is</i> the thank-you. For <b>warm</b> contacts, people who already know you: a lecturer, a former internship supervisor, a family friend, Reynold Levy’s advice complements this: be specific and make your ask easy to say yes to <i>(Levy, Start Now)</i>. “Would you introduce me to anyone at Arunika?” is vague and hard; “Could you introduce me to Bu Sari in the supply-chain team, with a two-line note I have drafted for you?” is specific and easy. <b>Course rule: indirect with strangers, specific with warm ties.</b>",
-        "id": "Dalton berpendapat bahwa bertanya kepada orang senior “ada yang bisa saya bantu?” mengubah pertukaran sosial yang murah hati menjadi transaksi yang canggung. Mereka tidak bisa memikirkan apa pun, dan kini kalian berdua sama-sama tahu itu <i>(bab 9)</i>. Balas budi yang sesungguhnya adalah menjalankan saran mereka dan menceritakan hasilnya; catatan panen <i>adalah</i> ucapan terima kasihnya. Untuk kontak yang <b>hangat</b>, orang yang sudah mengenalmu (dosen, mantan pembimbing magang, teman keluarga), saran Reynold Levy melengkapinya: minta dengan spesifik, dan buat permintaanmu mudah dijawab “ya” <i>(Levy, Start Now)</i>. “Apakah Bapak bisa memperkenalkan saya ke siapa saja di Arunika?” itu samar dan berat; “Bisakah Bapak memperkenalkan saya ke Bu Sari di tim supply chain, dengan catatan dua baris yang sudah saya siapkan?” itu spesifik dan ringan. <b>Aturan kursus: tidak langsung dengan orang asing, spesifik dengan kenalan hangat.</b>"
+        "id": "Dalton berpendapat bahwa bertanya kepada orang senior “ada yang bisa saya bantu?” mengubah pertukaran sosial yang murah hati menjadi transaksi yang canggung. Mereka tidak bisa memikirkan apa pun, dan kini kalian berdua sama-sama tahu itu <i>(bab 9)</i>. Balas budi yang sesungguhnya adalah menjalankan saran mereka dan menceritakan hasilnya; kabar perkembangan <i>adalah</i> ucapan terima kasihnya. Untuk kontak yang <b>hangat</b>, orang yang sudah mengenalmu (dosen, mantan pembimbing magang, teman keluarga), saran Reynold Levy melengkapinya: minta dengan spesifik, dan buat permintaanmu mudah dijawab “ya” <i>(Levy, Start Now)</i>. “Apakah Bapak bisa memperkenalkan saya ke siapa saja di Arunika?” itu samar dan berat; “Bisakah Bapak memperkenalkan saya ke Bu Sari di tim supply chain, dengan catatan dua baris yang sudah saya siapkan?” itu spesifik dan ringan. <b>Aturan kursus: tidak langsung dengan orang asing, spesifik dengan kenalan hangat.</b>"
        },
        "key": {
         "en": "Do not offer to repay a senior person; the repayment is acting on their advice and telling them what happened.",
@@ -11331,7 +11641,7 @@ window.MT_LMS['the-pack'] = {
        },
        "debrief": {
         "en": "Three to five sentences, same or next day, naming one specific piece of advice, “your point about learning the SAP inventory module before the window opens”, and, if she introduced you to Budi, that you have written to him. No attachments, no new asks. This message is the first line of the harvest cycle: a month later, the next note starts with what you did about the SAP module.",
-        "id": "Tiga sampai lima kalimat, di hari yang sama atau esoknya, menyebut satu saran yang spesifik, misalnya “saran Kakak untuk mempelajari modul inventori SAP sebelum pendaftaran dibuka”, dan, kalau ia memperkenalkanmu ke Budi, bahwa kamu sudah menulis kepadanya. Tanpa lampiran, tanpa permintaan baru. Pesan ini adalah baris pertama siklus panen: sebulan kemudian, catatan berikutnya dimulai dengan apa yang sudah kamu lakukan soal modul SAP itu."
+        "id": "Tiga sampai lima kalimat, di hari yang sama atau esoknya, menyebut satu saran yang spesifik, misalnya “saran Kakak untuk mempelajari modul inventori SAP sebelum pendaftaran dibuka”, dan, kalau ia memperkenalkanmu ke Budi, bahwa kamu sudah menulis kepadanya. Tanpa lampiran, tanpa permintaan baru. Pesan ini adalah baris pertama siklus kabar perkembangan: sebulan kemudian, catatan berikutnya dimulai dengan apa yang sudah kamu lakukan soal modul SAP itu."
        }
       }
      ],
@@ -11374,7 +11684,7 @@ window.MT_LMS['the-pack'] = {
         },
         "fix": {
          "en": "Report back after two weeks, then a monthly harvest note.",
-         "id": "Laporkan hasilnya setelah dua minggu, lalu catatan panen tiap bulan."
+         "id": "Laporkan hasilnya setelah dua minggu, lalu kabar perkembangan tiap bulan."
         }
        }
       ]
@@ -11433,7 +11743,7 @@ window.MT_LMS['the-pack'] = {
       {
        "term": {
         "en": "Harvest cycle",
-        "id": "Siklus panen"
+        "id": "Siklus kabar perkembangan"
        },
        "def": {
         "en": "A short monthly note: their advice, what you did, what happened, one question.",
@@ -11513,7 +11823,7 @@ window.MT_LMS['the-pack'] = {
       {
        "q": {
         "en": "After a helpful conversation, the harvest cycle means…",
-        "id": "Setelah percakapan yang membantu, siklus panen berarti…"
+        "id": "Setelah percakapan yang membantu, siklus kabar perkembangan berarti…"
        },
        "options": [
         {
@@ -11549,7 +11859,7 @@ window.MT_LMS['the-pack'] = {
       },
       "body": {
        "en": "Before each call, fill the prep sheet as Dossier item 4: the Big Four answers (FIT for the first, R + E for the other three), five TIARA questions, two GLIDE upgrades from what you already know, and a notes field for Advice. After the call, log it in the Pipeline Tracker: the tracker schedules the thank-you (day 1), the two-part close (day 7), the report-back (day 14) and the monthly harvest note.",
-       "id": "Sebelum tiap panggilan, isi lembar persiapan sebagai butir Dossier 4: jawaban Empat Besar (FIT untuk yang pertama, R + E untuk tiga lainnya), lima pertanyaan TIARA, dua pertanyaan GLIDE dari apa yang sudah kamu tahu, dan kolom catatan untuk Advice. Setelah panggilan, catat di Pelacak Alur: pelacak akan menjadwalkan ucapan terima kasih (hari 1), penutup dua bagian (hari 7), laporan hasil (hari 14), dan catatan panen bulanan."
+       "id": "Sebelum tiap panggilan, isi lembar persiapan sebagai butir Dossier 4: jawaban Empat Besar (FIT untuk yang pertama, R + E untuk tiga lainnya), lima pertanyaan TIARA, dua pertanyaan GLIDE dari apa yang sudah kamu tahu, dan kolom catatan untuk Advice. Setelah panggilan, catat di Pelacak Alur: pelacak akan menjadwalkan ucapan terima kasih (hari 1), penutup dua bagian (hari 7), laporan hasil (hari 14), dan kabar perkembangan bulanan."
       },
       "cta": {
        "en": "Open the tracker →",
@@ -11593,7 +11903,7 @@ window.MT_LMS['the-pack'] = {
         "body": [
          {
           "en": "S. Dalton, <i>The 2-Hour Job Search</i> (2nd ed., 2020), ch. 8–10, preparation, the Big Four, TIARA, the two-part close, the harvest cycle.",
-          "id": "S. Dalton, <i>The 2-Hour Job Search</i> (ed. ke-2, 2020), bab 8–10; persiapan, Empat Besar, TIARA, penutup dua bagian, siklus panen."
+          "id": "S. Dalton, <i>The 2-Hour Job Search</i> (ed. ke-2, 2020), bab 8–10; persiapan, Empat Besar, TIARA, penutup dua bagian, siklus kabar perkembangan."
          },
          {
           "en": "D. Graham, <i>Switchers</i>, ch. 9, GLIDE questions.",
@@ -11654,7 +11964,7 @@ window.MT_LMS['the-pack'] = {
         },
         "desc": {
          "en": "Thank-you · part two of the close · harvest note.",
-         "id": "Terima kasih · bagian kedua penutup · catatan panen."
+         "id": "Terima kasih · bagian kedua penutup · kabar perkembangan."
         },
         "body": [
          {
@@ -11667,7 +11977,7 @@ window.MT_LMS['the-pack'] = {
          },
          {
           "en": "<b>Monthly: harvest note.</b> “Quick update: you suggested [advice]; I [what you did]; the result was [what happened]. One question: [question].” Four sentences; no attachments.",
-          "id": "<b>Tiap bulan: catatan panen.</b> “Kabar singkat, Kak: Kakak menyarankan [saran]; saya [apa yang dilakukan]; hasilnya [apa yang terjadi]. Satu pertanyaan: [pertanyaan].” Empat kalimat; tanpa lampiran."
+          "id": "<b>Tiap bulan: kabar perkembangan.</b> “Kabar singkat, Kak: Kakak menyarankan [saran]; saya [apa yang dilakukan]; hasilnya [apa yang terjadi]. Satu pertanyaan: [pertanyaan].” Empat kalimat; tanpa lampiran."
          }
         ]
        }
@@ -11708,9 +12018,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyusun kalender 3B7 di minggu yang ada hari libur nasionalnya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-2-5-nadias-top-five-en.mp4",
+        "id": "../../assets/lms/films/pack-2-5-nadias-top-five-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-2-5-nadias-top-five-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-2-5-nadias-top-five-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-2-5-nadias-top-five-en.vtt",
+        "id": "../../assets/lms/films/pack-2-5-nadias-top-five-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Nadia’s Top Five",
+        "id": "Lima Teratas Nadia"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Nadia’s Top Five”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Lima Teratas Nadia”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/alumni.jpg",
+       "bg": "../../assets/pe/ed-conversations.jpg",
        "module": {
         "en": "Module 2 · Targets, Networks & the Hidden Gate",
         "id": "Modul 2 · Sasaran, Jejaring & Gerbang Tersembunyi"
@@ -11725,15 +12068,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Read all four tabs; her family’s preference for Central Java is a legitimate input, not a rule",
-         "id": "Baca keempat tab; keinginan keluarganya agar ia tetap di Jawa Tengah adalah masukan yang sah, bukan aturan"
+         "id": "Baca keempat tab; keinginan keluarganya agar ia tetap di Jawa Tengah adalah pertimbangan yang wajar, bukan aturan"
         },
         {
          "en": "Score before you argue: A from the alumni sheet, M from her preferences, P from the posting column",
-         "id": "Beri skor dulu, baru berdebat: A dari lembar alumni, M dari preferensinya, P dari kolom lowongan"
+         "id": "Beri nilai dulu, baru diskusikan: A dari daftar alumni, M dari keinginannya, P dari kolom lowongan"
         },
         {
          "en": "Messages are counted: forty to eighty words, and the balance between them and her is checked",
-         "id": "Pesan dihitung katanya: empat puluh sampai delapan puluh kata, dan perbandingan antara mereka dan Nadia diperiksa"
+         "id": "Jumlah kata dalam pesan dihitung: empat puluh sampai delapan puluh kata, dan perbandingan isi tentang mereka dan tentang Nadia dicek"
         },
         {
          "en": "Then: the common mistakes",
@@ -11748,7 +12091,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "From twelve names to five clocks: the output is dates, not a wish list.",
-          "id": "Dari dua belas nama menjadi lima jam yang berdetak: hasilnya adalah tanggal, bukan daftar keinginan."
+          "id": "Dari dua belas nama menjadi lima jadwal: hasilnya berupa tanggal, bukan daftar keinginan."
          }
         },
         {
@@ -11758,7 +12101,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Each outreach message is counted: 40–80 words, and the signal checks the balance between words about them and words about her.",
-          "id": "Setiap pesan penjajakan dihitung: 40–80 kata, dan panel sinyal mengecek perbandingan antara kata tentang mereka dan kata tentang Nadia."
+          "id": "Setiap pesan perkenalan dihitung: 40–80 kata, dan panel sinyal mengecek perbandingan antara kata tentang mereka dan kata tentang Nadia."
          }
         },
         {
@@ -11768,7 +12111,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A message that is mostly about Nadia is a broadcast with a greeting; a message that is mostly about them is a conversation starting.",
-          "id": "Pesan yang sebagian besar tentang Nadia adalah siaran dengan salam pembuka; pesan yang sebagian besar tentang mereka adalah awal sebuah obrolan."
+          "id": "Pesan yang isinya kebanyakan tentang Nadia hanyalah pengumuman dengan salam pembuka. Pesan yang isinya kebanyakan tentang mereka adalah awal sebuah obrolan."
          }
         }
        ],
@@ -11777,15 +12120,15 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Read all four tabs; her family’s preference for Central Java is a legitimate input, not a rule",
-          "id": "Baca keempat tab; keinginan keluarganya agar ia tetap di Jawa Tengah adalah masukan yang sah, bukan aturan"
+          "id": "Baca keempat tab; keinginan keluarganya agar ia tetap di Jawa Tengah adalah pertimbangan yang wajar, bukan aturan"
          },
-         "img": "../../assets/bg/map.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-heart-calendar.svg",
          "layout": "list",
          "items": [
           {
            "icon": "list",
            "en": "Twelve names, each with a posting column and an alumni sheet to score from",
-           "id": "Dua belas nama, masing-masing dengan kolom lowongan dan lembar alumni sebagai dasar skor",
+           "id": "Dua belas nama perusahaan, masing-masing dengan kolom lowongan dan daftar alumni sebagai dasar penilaian",
            "l": {
             "en": "The twelve",
             "id": "Dua belas perusahaan"
@@ -11794,16 +12137,16 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "heart",
            "en": "Location and family are inputs to Motivation; scoring them honestly is the method, not a failure of ambition",
-           "id": "Lokasi dan keluarga adalah masukan untuk Motivasi; memberi skor dengan jujur adalah metodenya, bukan tanda kurang ambisi",
+           "id": "Lokasi dan keluarga ikut menentukan nilai Motivation. Memberi nilai dengan jujur adalah bagian dari metodenya, bukan tanda kurang ambisi",
            "l": {
             "en": "The preferences",
-            "id": "Preferensinya"
+            "id": "Keinginannya"
            }
           },
           {
            "icon": "calendar",
            "en": "Five clocks: the dates that go into the calendar before any message is sent",
-           "id": "Lima jam yang berdetak: tanggal-tanggal yang masuk kalender sebelum satu pesan pun dikirim",
+           "id": "Lima jadwal: tanggal-tanggal yang dicatat di kalender sebelum satu pesan pun dikirim",
            "l": {
             "en": "The calendar",
             "id": "Kalendernya"
@@ -11812,24 +12155,23 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "The brief, the facts, the twelve employers, Nadia’s preferences, the alumni sheet.",
-          "id": "Arahan, fakta, dua belas perusahaan, preferensi Nadia, lembar alumni."
+          "id": "Arahan, fakta, dua belas perusahaan, keinginan Nadia, dan daftar alumni."
          },
          "band": {
           "en": "From twelve names to five clocks: the output is dates, not a wish list.",
-          "id": "Dari dua belas nama menjadi lima jam yang berdetak: hasilnya adalah tanggal, bukan daftar keinginan."
+          "id": "Dari dua belas nama menjadi lima jadwal: hasilnya berupa tanggal, bukan daftar keinginan."
          },
          "em": {
           "en": "a legitimate input, not a rule",
-          "id": "masukan yang sah, bukan aturan"
+          "id": "pertimbangan yang wajar, bukan aturan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Score before you argue: A from the alumni sheet, M from her preferences, P from the posting column",
-          "id": "Beri skor dulu, baru berdebat: A dari lembar alumni, M dari preferensinya, P dari kolom lowongan"
+          "id": "Beri nilai dulu, baru diskusikan: A dari daftar alumni, M dari keinginannya, P dari kolom lowongan"
          },
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
          "layout": "flow",
          "items": [
           {
@@ -11838,7 +12180,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Advokasi",
            "d": {
             "en": "Y or N from the alumni sheet; no names yet.",
-            "id": "Y atau T dari lembar alumni; belum perlu nama."
+            "id": "Y atau N dari daftar alumni; belum perlu nama."
            }
           },
           {
@@ -11847,7 +12189,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Motivasi",
            "d": {
             "en": "0–3 from her preferences, Central Java included.",
-            "id": "0–3 dari preferensinya, termasuk soal Jawa Tengah."
+            "id": "0–3 dari keinginannya, termasuk soal Jawa Tengah."
            }
           },
           {
@@ -11865,45 +12207,45 @@ window.MT_LMS['the-pack'] = {
            "id": "Urutkan",
            "d": {
             "en": "M, then P, then A, Y first.",
-            "id": "M, lalu P, lalu A, Y dulu."
+            "id": "M, lalu P, lalu A, dengan Y lebih dulu."
            }
           },
           {
            "icon": "scale",
            "en": "Argue",
-           "id": "Berdebat",
+           "id": "Diskusikan",
            "d": {
             "en": "One displacement, one calendar item, each with a reason.",
-            "id": "Satu pergeseran, satu butir kalender, masing-masing dengan alasannya."
+            "id": "Satu perusahaan yang naik peringkat, satu yang dicatat di kalender, masing-masing dengan alasannya."
            }
           }
          ],
          "sub": {
           "en": "Sort M, then P, then A. Then argue: which row 6–8 might displace a Top 5, and which Top 5 row is really a calendar item.",
-          "id": "Urutkan M, lalu P, lalu A. Baru berdebat: baris 6–8 mana yang mungkin menggeser Lima Teratas, dan baris Lima Teratas mana yang sebenarnya cuma butir kalender."
+          "id": "Urutkan berdasarkan M, lalu P, lalu A. Setelah itu diskusikan: baris 6–8 mana yang mungkin menggeser Lima Teratas, dan baris Lima Teratas mana yang sebenarnya cukup dicatat di kalender."
          },
          "band": {
           "en": "Each outreach message is counted: 40–80 words, and the signal checks the balance between words about them and words about her.",
-          "id": "Setiap pesan penjajakan dihitung: 40–80 kata, dan panel sinyal mengecek perbandingan antara kata tentang mereka dan kata tentang Nadia."
+          "id": "Setiap pesan perkenalan dihitung: 40–80 kata, dan panel sinyal mengecek perbandingan antara kata tentang mereka dan kata tentang Nadia."
          },
          "em": {
           "en": "Score before you argue",
-          "id": "Beri skor dulu, baru berdebat"
+          "id": "Beri nilai dulu, baru diskusikan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Messages are counted: forty to eighty words, and the balance between them and her is checked",
-          "id": "Pesan dihitung katanya: empat puluh sampai delapan puluh kata, dan perbandingan antara mereka dan Nadia diperiksa"
+          "id": "Jumlah kata dalam pesan dihitung: empat puluh sampai delapan puluh kata, dan perbandingan isi tentang mereka dan tentang Nadia dicek"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-heart-megaphone.svg",
          "layout": "list",
          "items": [
           {
            "icon": "list",
            "en": "Connection first, a question, advice not a job, narrow and broad, more than half about them",
-           "id": "Koneksi lebih dulu, satu pertanyaan, saran bukan pekerjaan, sempit sekaligus luas, lebih dari separuh tentang mereka",
+           "id": "Kesamaan di awal, satu pertanyaan, minta saran bukan pekerjaan, spesifik sekaligus luas, lebih dari separuh tentang mereka",
            "l": {
             "en": "The six points",
             "id": "Enam poin"
@@ -11912,10 +12254,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "heart",
            "en": "“Perkenalkan saya…”, “mohon maaf mengganggu”, inside the count",
-           "id": "“Perkenalkan, saya…”, “mohon maaf mengganggu”, dihitung di dalamnya",
+           "id": "“Perkenalkan, saya…” dan “mohon maaf mengganggu” ikut dihitung",
            "l": {
             "en": "The courtesies",
-            "id": "Tata krama"
+            "id": "Kalimat sopan"
            }
           },
           {
@@ -11930,15 +12272,15 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Model notes open after you submit. Write yours first.",
-          "id": "Catatan model terbuka setelah kamu mengumpulkan. Tulis jawabanmu dulu."
+          "id": "Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu."
          },
          "band": {
           "en": "A message that is mostly about Nadia is a broadcast with a greeting; a message that is mostly about them is a conversation starting.",
-          "id": "Pesan yang sebagian besar tentang Nadia adalah siaran dengan salam pembuka; pesan yang sebagian besar tentang mereka adalah awal sebuah obrolan."
+          "id": "Pesan yang isinya kebanyakan tentang Nadia hanyalah pengumuman dengan salam pembuka. Pesan yang isinya kebanyakan tentang mereka adalah awal sebuah obrolan."
          },
          "em": {
           "en": "the balance between them and her",
-          "id": "perbandingan antara mereka dan Nadia"
+          "id": "perbandingan isi tentang mereka dan tentang Nadia"
          }
         },
         {
@@ -13358,7 +13700,7 @@ window.MT_LMS['the-pack'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/stage-graduation.jpg",
+   "hero": "../../assets/pe/ed-conversations.jpg",
    "heroPos": "center 35%",
    "dossier": {
     "en": "Target List (40) · Top 5 · two outreach messages · positioning sentence",
@@ -13464,7 +13806,7 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "The CV is a fit argument, not a biography; every line either raises fit for this job, or it goes",
-         "id": "CV adalah argumen kecocokan, bukan riwayat hidup: setiap baris menaikkan kecocokanmu untuk pekerjaan ini, atau dibuang"
+         "id": "CV adalah alasan bahwa kamu cocok, bukan riwayat hidup: setiap baris harus menambah kecocokanmu untuk pekerjaan ini, atau dihapus"
         },
         {
          "en": "In controlled studies the same person described by results was rated far more highly than when described by duties",
@@ -13472,15 +13814,15 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Evidence beats adjectives: a claim is forgotten, a specific recent story is believed",
-         "id": "Bukti mengalahkan kata sifat: klaim mudah dilupakan, cerita nyata yang baru terjadi lebih dipercaya"
+         "id": "Bukti lebih kuat daripada kata sifat: klaim mudah dilupakan, cerita nyata yang baru terjadi lebih dipercaya"
         },
         {
          "en": "You have more evidence than you think: for graduates, academic, work and extracurricular evidence are weighed together",
-         "id": "Buktimu lebih banyak dari dugaanmu: bagi lulusan baru, bukti akademik, kerja, dan kegiatan di luar kuliah ditimbang bersama"
+         "id": "Buktimu lebih banyak daripada yang kamu kira: untuk lulusan baru, bukti dari kuliah, kerja, dan kegiatan di luar kuliah dinilai bersama"
         },
         {
          "en": "One master, many tailored copies: build the evidence once, aim it many times",
-         "id": "Satu CV induk, banyak salinan yang disesuaikan: susun buktinya sekali, bidikkan berkali-kali"
+         "id": "Satu CV induk, banyak salinan yang disesuaikan: kumpulkan buktinya sekali, gunakan untuk banyak lamaran"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -13495,7 +13837,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Attention concentrates on the top of the page and the first words of each line; put the proof where the eye goes.",
-          "id": "Perhatian pembaca berkumpul di bagian atas halaman dan kata-kata pertama setiap baris; taruh buktimu di tempat mata mendarat."
+          "id": "Perhatian pembaca terpusat di bagian atas halaman dan kata-kata pertama setiap baris. Letakkan buktimu di tempat yang pertama kali dilihat."
          }
         },
         {
@@ -13505,7 +13847,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "“Responsible for” is the weakest opener a bullet can have; evidenced competency statements were the single strongest addition in the research.",
-          "id": "“Bertanggung jawab atas” adalah pembuka butir yang paling lemah; dalam penelitian, pernyataan kompetensi berbukti adalah tambahan yang paling ampuh."
+          "id": "“Bertanggung jawab atas” adalah pembuka poin yang paling lemah. Dalam penelitian, pernyataan kemampuan yang disertai bukti adalah tambahan yang paling berpengaruh."
          }
         },
         {
@@ -13515,7 +13857,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "None of the reasons to reject is about talent; all are fixable in an afternoon, which is why the module ends with a ten-question gate.",
-          "id": "Tidak satu pun alasan penolakan ini soal bakat; semuanya bisa diperbaiki dalam satu sore, dan karena itulah modul ini ditutup dengan gerbang sepuluh pertanyaan."
+          "id": "Tidak satu pun alasan penolakan ini soal bakat. Semuanya bisa diperbaiki dalam satu sore, dan karena itulah modul ini ditutup dengan daftar cek sepuluh pertanyaan."
          }
         },
         {
@@ -13525,7 +13867,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "It belongs in a proper section with achievement bullets, not in a line at the bottom called “activities”.",
-          "id": "Tempatnya di bagian tersendiri dengan butir pencapaian, bukan satu baris di bagian bawah berjudul “kegiatan”."
+          "id": "Tempatnya di bagian tersendiri dengan poin pencapaian, bukan satu baris di bagian bawah berjudul “kegiatan”."
          }
         },
         {
@@ -13535,7 +13877,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The CV is written last; everything before it is gathering and aiming.",
-          "id": "CV ditulis paling akhir; semua langkah sebelumnya adalah mengumpulkan dan membidik."
+          "id": "CV ditulis paling akhir. Semua langkah sebelumnya adalah mengumpulkan bukti dan menentukan sasaran."
          }
         }
        ],
@@ -13544,7 +13886,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The CV is a fit argument, not a biography; every line either raises fit for this job, or it goes",
-          "id": "CV adalah argumen kecocokan, bukan riwayat hidup: setiap baris menaikkan kecocokanmu untuk pekerjaan ini, atau dibuang"
+          "id": "CV adalah alasan bahwa kamu cocok, bukan riwayat hidup: setiap baris harus menambah kecocokanmu untuk pekerjaan ini, atau dihapus"
          },
          "cols": [
           {
@@ -13578,11 +13920,11 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "A fit argument",
-            "id": "Argumen kecocokan"
+            "id": "Alasan bahwa kamu cocok"
            },
            "d": {
             "en": "Shaped to the job",
-            "id": "Dibentuk untuk satu pekerjaan"
+            "id": "Disusun untuk satu pekerjaan"
            },
            "items": [
             {
@@ -13598,26 +13940,26 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "filter",
              "en": "Every line passes the Fit Rule or is cut",
-             "id": "Setiap baris lolos Aturan Kecocokan, atau dipangkas"
+             "id": "Setiap baris lolos Aturan Kecocokan, atau dihapus"
             }
            ],
            "icon": "target"
           }
          ],
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/pack/scene-book-target-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "The first decision, keep or discard, happens in well under a minute; the top half of page one does most of the work.",
-          "id": "Keputusan pertama, lanjut atau tidak, diambil dalam waktu jauh kurang dari satu menit; separuh atas halaman pertama yang paling menentukan."
+          "id": "Keputusan pertama, lanjut atau tidak, diambil dalam waktu kurang dari satu menit; separuh atas halaman pertama paling menentukan."
          },
          "band": {
           "en": "Attention concentrates on the top of the page and the first words of each line; put the proof where the eye goes.",
-          "id": "Perhatian pembaca berkumpul di bagian atas halaman dan kata-kata pertama setiap baris; taruh buktimu di tempat mata mendarat."
+          "id": "Perhatian pembaca terpusat di bagian atas halaman dan kata-kata pertama setiap baris. Letakkan buktimu di tempat yang pertama kali dilihat."
          },
          "em": {
           "en": "a fit argument, not a biography",
-          "id": "argumen kecocokan, bukan riwayat hidup"
+          "id": "alasan bahwa kamu cocok, bukan riwayat hidup"
          }
         },
         {
@@ -13678,22 +14020,22 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "mic",
              "en": "A sentence showing you communicating, with a setting and a result",
-             "id": "Kalimat yang memperlihatkan kamu berkomunikasi, lengkap dengan situasi dan hasilnya"
+             "id": "Kalimat yang menunjukkan kamu berkomunikasi, lengkap dengan situasi dan hasilnya"
             }
            ],
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "J. Bright and J. Earl, How to Write a Brilliant CV: real recruiters shortlisted CVs that differed in one feature only; learn the direction of each effect, not the exact percentages.",
-          "id": "J. Bright dan J. Earl, How to Write a Brilliant CV: perekrut sungguhan menyaring CV yang hanya berbeda satu ciri; pegang arah tiap temuan, bukan angka persisnya."
+          "id": "Dalam penelitian J. Bright dan J. Earl (How to Write a Brilliant CV), perekrut sungguhan menyeleksi CV yang hanya berbeda di satu hal. Ingat arah temuannya, bukan angka persisnya."
          },
          "band": {
           "en": "“Responsible for” is the weakest opener a bullet can have; evidenced competency statements were the single strongest addition in the research.",
-          "id": "“Bertanggung jawab atas” adalah pembuka butir yang paling lemah; dalam penelitian, pernyataan kompetensi berbukti adalah tambahan yang paling ampuh."
+          "id": "“Bertanggung jawab atas” adalah pembuka poin yang paling lemah. Dalam penelitian, pernyataan kemampuan yang disertai bukti adalah tambahan yang paling berpengaruh."
          },
          "em": {
           "en": "described by results",
@@ -13704,7 +14046,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Evidence beats adjectives: a claim is forgotten, a specific recent story is believed",
-          "id": "Bukti mengalahkan kata sifat: klaim mudah dilupakan, cerita nyata yang baru terjadi lebih dipercaya"
+          "id": "Bukti lebih kuat daripada kata sifat: klaim mudah dilupakan, cerita nyata yang baru terjadi lebih dipercaya"
          },
          "layout": "grid",
          "items": [
@@ -13720,10 +14062,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "mail",
            "en": "An unprofessional email address",
-           "id": "Alamat email yang kurang serius",
+           "id": "Alamat email yang tidak profesional",
            "d": {
             "en": "Says whether you are an adult before a word is read.",
-            "id": "Sudah menilai kedewasaanmu sebelum satu kata pun dibaca."
+            "id": "Sudah memberi kesan tentang kedewasaanmu sebelum satu kata pun dibaca."
            }
           },
           {
@@ -13738,10 +14080,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "grid",
            "en": "Walls of text and unusual layouts",
-           "id": "Teks padat dan tata letak yang aneh",
+           "id": "Teks yang terlalu padat dan tata letak yang aneh",
            "d": {
             "en": "The F-shaped skim finds nothing to hold on to.",
-            "id": "Mata yang memindai berpola F tidak menemukan pegangan."
+            "id": "Mata pembaca yang memindai halaman dengan pola huruf F tidak menemukan apa pun yang menarik."
            }
           },
           {
@@ -13750,7 +14092,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Data pribadi yang tidak relevan",
            "d": {
             "en": "Space spent on what cannot raise fit.",
-            "id": "Ruang terbuang untuk hal yang tidak menaikkan kecocokan."
+            "id": "Tempat yang terbuang untuk hal yang tidak menambah kecocokan."
            }
           },
           {
@@ -13765,22 +14107,22 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "The modesty barrier holds self-description well inside the real record; a CV is not boasting, it is evidence a recruiter cannot hire without.",
-          "id": "Tembok rasa sungkan membuat orang menggambarkan dirinya jauh di bawah kenyataan; CV bukan ajang pamer, melainkan bukti yang dibutuhkan perekrut untuk bisa merekrutmu."
+          "id": "Rasa sungkan membuat banyak orang menggambarkan dirinya jauh di bawah kenyataan. CV bukan ajang pamer, tetapi bukti yang dibutuhkan perekrut untuk bisa memilihmu."
          },
          "band": {
           "en": "None of the reasons to reject is about talent; all are fixable in an afternoon, which is why the module ends with a ten-question gate.",
-          "id": "Tidak satu pun alasan penolakan ini soal bakat; semuanya bisa diperbaiki dalam satu sore, dan karena itulah modul ini ditutup dengan gerbang sepuluh pertanyaan."
+          "id": "Tidak satu pun alasan penolakan ini soal bakat. Semuanya bisa diperbaiki dalam satu sore, dan karena itulah modul ini ditutup dengan daftar cek sepuluh pertanyaan."
          },
          "em": {
           "en": "Evidence beats adjectives",
-          "id": "Bukti mengalahkan kata sifat"
+          "id": "Bukti lebih kuat daripada kata sifat"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "You have more evidence than you think: for graduates, academic, work and extracurricular evidence are weighed together",
-          "id": "Buktimu lebih banyak dari dugaanmu: bagi lulusan baru, bukti akademik, kerja, dan kegiatan di luar kuliah ditimbang bersama"
+          "id": "Buktimu lebih banyak daripada yang kamu kira: untuk lulusan baru, bukti dari kuliah, kerja, dan kegiatan di luar kuliah dinilai bersama"
          },
          "layout": "grid",
          "items": [
@@ -13792,7 +14134,7 @@ window.MT_LMS['the-pack'] = {
             "en": "A treasurer who rebuilt an organisation’s books is evidence, not a hobby.",
             "id": "Bendahara yang membenahi pembukuan organisasi adalah bukti, bukan hobi."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/pack/people.svg"
           },
           {
            "icon": "trophy",
@@ -13802,17 +14144,17 @@ window.MT_LMS['the-pack'] = {
             "en": "A sponsorship head who raised Rp 85 juta.",
             "id": "Ketua divisi sponsor yang menggalang Rp 85 juta."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/pack/trophy.svg"
           },
           {
            "icon": "heart",
            "en": "Community service",
-           "id": "KKN",
+           "id": "KKN dan pengabdian masyarakat",
            "d": {
             "en": "A student who ran a financial-literacy workshop that did not exist before.",
             "id": "Mahasiswa yang mengadakan lokakarya literasi keuangan yang sebelumnya belum pernah ada."
            },
-           "img": "../../assets/bg/rope-team.jpg"
+           "img": "../../assets/lms/spots/pack/heart.svg"
           },
           {
            "icon": "briefcase",
@@ -13820,9 +14162,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Kerja paruh waktu",
            "d": {
             "en": "120–150 customers a shift for 14 months alongside a full course load.",
-            "id": "120–150 pelanggan per sif selama 14 bulan, sambil menjalani kuliah penuh."
+            "id": "Melayani 120–150 pelanggan per sif selama 14 bulan, sambil kuliah penuh."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/pack/contract.svg"
           },
           {
            "icon": "cap",
@@ -13832,29 +14174,28 @@ window.MT_LMS['the-pack'] = {
             "en": "A thesis on inventory turnover; a competition deck that won sponsors.",
             "id": "Skripsi tentang perputaran persediaan; materi lomba yang berhasil menarik sponsor."
            },
-           "img": "../../assets/pe/ed-startup.jpg"
+           "img": "../../assets/lms/spots/pack/school.svg"
           }
          ],
          "sub": {
           "en": "Strength in one can compensate for weakness in another (Cole et al., 2007, cited by Bright and Earl; one study).",
-          "id": "Kekuatan di satu bidang bisa menutupi kelemahan di bidang lain (Cole dkk., 2007, dikutip Bright dan Earl; satu studi)."
+          "id": "Kelebihan di satu bidang bisa menutupi kekurangan di bidang lain (Cole dkk., 2007, dikutip oleh Bright dan Earl; berdasarkan satu penelitian)."
          },
          "band": {
           "en": "It belongs in a proper section with achievement bullets, not in a line at the bottom called “activities”.",
-          "id": "Tempatnya di bagian tersendiri dengan butir pencapaian, bukan satu baris di bagian bawah berjudul “kegiatan”."
+          "id": "Tempatnya di bagian tersendiri dengan poin pencapaian, bukan satu baris di bagian bawah berjudul “kegiatan”."
          },
          "em": {
           "en": "weighed together",
-          "id": "ditimbang bersama"
+          "id": "dinilai bersama"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "One master, many tailored copies: build the evidence once, aim it many times",
-          "id": "Satu CV induk, banyak salinan yang disesuaikan: susun buktinya sekali, bidikkan berkali-kali"
+          "id": "Satu CV induk, banyak salinan yang disesuaikan: kumpulkan buktinya sekali, gunakan untuk banyak lamaran"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
          "layout": "flow",
          "items": [
           {
@@ -13869,19 +14210,19 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "grid",
            "en": "3.3 Evidence pantry",
-           "id": "3.3 Lemari bukti",
+           "id": "3.3 Lemari bahan bukti",
            "d": {
             "en": "Three inventories, a partner interview, four verbs.",
-            "id": "Tiga inventaris, wawancara bersama rekan, empat kata kerja."
+            "id": "Tiga daftar pengalaman, wawancara dengan teman, empat kata kerja."
            }
           },
           {
            "icon": "pen",
            "en": "3.4 Bullets that prove",
-           "id": "3.4 Butir yang membuktikan",
+           "id": "3.4 Poin yang membuktikan",
            "d": {
             "en": "Verb, what, scale, result; evidenced competency statements.",
-            "id": "Kata kerja, apa, skala, hasil; pernyataan kompetensi berbukti."
+            "id": "Kata kerja, apa, skala, hasil; pernyataan kemampuan yang disertai bukti."
            }
           },
           {
@@ -13890,7 +14231,7 @@ window.MT_LMS['the-pack'] = {
            "id": "3.5 Susunan CV",
            "d": {
             "en": "One page, the profile, the local decisions.",
-            "id": "Satu halaman, profil, keputusan lokal."
+            "id": "Satu halaman, profil, dan keputusan sesuai kebiasaan di Indonesia."
            }
           },
           {
@@ -13899,7 +14240,7 @@ window.MT_LMS['the-pack'] = {
            "id": "3.6 Alur penyesuaian",
            "d": {
             "en": "Master, cluster, tailored; twenty minutes; ten questions.",
-            "id": "Induk, rumpun, disesuaikan; dua puluh menit; sepuluh pertanyaan."
+            "id": "CV induk, CV per kelompok posisi, CV khusus lowongan; dua puluh menit; sepuluh pertanyaan."
            }
           },
           {
@@ -13914,15 +14255,15 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "By Lesson 3.7 you will have rebuilt Nadia’s CV for a real advertisement, then your own.",
-          "id": "Di Pelajaran 3.7, kamu sudah membangun ulang CV Nadia untuk iklan sungguhan, lalu CV-mu sendiri."
+          "id": "Di Pelajaran 3.7, kamu akan menyusun ulang CV Nadia untuk iklan lowongan sungguhan, lalu CV-mu sendiri."
          },
          "band": {
           "en": "The CV is written last; everything before it is gathering and aiming.",
-          "id": "CV ditulis paling akhir; semua langkah sebelumnya adalah mengumpulkan dan membidik."
+          "id": "CV ditulis paling akhir. Semua langkah sebelumnya adalah mengumpulkan bukti dan menentukan sasaran."
          },
          "em": {
           "en": "build the evidence once, aim it many times",
-          "id": "susun buktinya sekali, bidikkan berkali-kali"
+          "id": "kumpulkan buktinya sekali, gunakan untuk banyak lamaran"
          }
         },
         {
@@ -14170,8 +14511,8 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "center 40%",
+       "img": "../../assets/lms/spots/pack/cover-eye-cv-scales-lamp-doc.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The first read is short",
         "id": "Pembacaan pertama itu sebentar sekali"
@@ -14768,6 +15109,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menggolongkan pengalamanmu sebagai relevan, berkaitan, atau tidak berkaitan dengan sasaran."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-3-2-job-detective-en.mp4",
+        "id": "../../assets/lms/films/pack-3-2-job-detective-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-3-2-job-detective-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-3-2-job-detective-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-3-2-job-detective-en.vtt",
+        "id": "../../assets/lms/films/pack-3-2-job-detective-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Read the job like a detective",
+        "id": "Baca lowongan seperti detektif"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Read the job like a detective”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Baca lowongan seperti detektif”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-writing.jpg",
@@ -14785,15 +15159,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Seven questions for every advertisement, and the fourth is the one that reveals the job",
-         "id": "Tujuh pertanyaan untuk setiap iklan, dan pertanyaan keempat yang membuka hakikat pekerjaannya"
+         "id": "Tujuh pertanyaan untuk setiap iklan lowongan, dan pertanyaan keempat yang paling menunjukkan isi pekerjaannya"
         },
         {
          "en": "Employers do not want time; “experience required” means the benefits of experience, and a graduate can supply most of them",
-         "id": "Perusahaan tidak mencari lamanya waktu; “berpengalaman” berarti manfaat dari pengalaman, dan lulusan baru bisa menunjukkan sebagian besarnya"
+         "id": "Perusahaan tidak mencari lamanya bekerja; “berpengalaman” berarti manfaat dari pengalaman, dan lulusan baru bisa menunjukkan sebagian besarnya"
         },
         {
          "en": "Five advertisements, one table: terms that recur are the field’s real requirements",
-         "id": "Lima iklan, satu tabel: istilah yang terus berulang adalah syarat sebenarnya di bidang itu"
+         "id": "Lima iklan, satu tabel: istilah yang terus muncul adalah syarat sebenarnya di bidang itu"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -14808,7 +15182,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The answers become the vocabulary of your profile, your bullets and your competency statements.",
-          "id": "Jawabannya menjadi kosakata untuk profil, butir, dan pernyataan kompetensimu."
+          "id": "Jawabannya menjadi kosakata untuk profil, poin pencapaian, dan pernyataan kemampuanmu."
          }
         },
         {
@@ -14818,7 +15192,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "“Minimum one year’s experience” is a description of benefits; show the benefits and the year matters less.",
-          "id": "“Minimal satu tahun pengalaman” adalah gambaran manfaat; tunjukkan manfaatnya, dan angka tahun itu jadi kurang penting."
+          "id": "“Minimal satu tahun pengalaman” sebenarnya menggambarkan manfaat. Tunjukkan manfaatnya, maka lamanya pengalaman jadi kurang penting."
          }
         },
         {
@@ -14837,7 +15211,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Seven questions for every advertisement, and the fourth is the one that reveals the job",
-          "id": "Tujuh pertanyaan untuk setiap iklan, dan pertanyaan keempat yang membuka hakikat pekerjaannya"
+          "id": "Tujuh pertanyaan untuk setiap iklan lowongan, dan pertanyaan keempat yang paling menunjukkan isi pekerjaannya"
          },
          "layout": "grid",
          "items": [
@@ -14847,7 +15221,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Apa yang belum kupahami?",
            "d": {
             "en": "Every term, acronym and tool you cannot define, looked up before you write.",
-            "id": "Setiap istilah, akronim, dan perangkat yang belum bisa kamu jelaskan, dicari tahu dulu sebelum menulis."
+            "id": "Setiap istilah, singkatan, dan aplikasi yang belum bisa kamu jelaskan, cari tahu dulu sebelum menulis."
            }
           },
           {
@@ -14856,7 +15230,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Organisasinya seperti apa?",
            "d": {
             "en": "Size, sector, ownership, pace: the register of everything you write.",
-            "id": "Ukuran, sektor, kepemilikan, ritme kerja: menentukan gaya bahasa semua yang kamu tulis."
+            "id": "Ukuran, sektor, kepemilikan, dan ritme kerja: ini menentukan gaya bahasa semua yang kamu tulis."
            }
           },
           {
@@ -14871,10 +15245,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "warn",
            "en": "What goes wrong if nobody does it well?",
-           "id": "Apa yang berantakan kalau tidak dikerjakan dengan baik?",
+           "id": "Apa yang bermasalah kalau tidak dikerjakan dengan baik?",
            "d": {
             "en": "The problem the hire is meant to prevent; your evidence speaks to it.",
-            "id": "Masalah yang ingin dicegah lewat perekrutan ini; buktimu harus menjawabnya."
+            "id": "Masalah yang ingin dicegah dengan merekrut orang untuk posisi ini; buktimu harus menjawab masalah itu."
            }
           },
           {
@@ -14889,40 +15263,40 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "star",
            "en": "Which qualities and knowledge?",
-           "id": "Kualitas dan pengetahuan apa?",
+           "id": "Sifat dan pengetahuan apa yang dicari?",
            "d": {
             "en": "The qualities behind the verbs; the knowledge behind the tools.",
-            "id": "Kualitas di balik kata kerja; pengetahuan di balik perangkat."
+            "id": "Sifat di balik kata kerja; pengetahuan di balik aplikasi yang disebut."
            }
           },
           {
            "icon": "eye",
            "en": "Which are implied?",
-           "id": "Mana yang tersirat?",
+           "id": "Mana yang tidak tertulis tetapi diharapkan?",
            "d": {
             "en": "What an experienced person knows is expected without being told.",
-            "id": "Hal yang dianggap sudah diketahui orang berpengalaman tanpa perlu disebut."
+            "id": "Hal yang dianggap sudah diketahui orang berpengalaman tanpa perlu ditulis."
            }
           }
          ],
          "sub": {
           "en": "Bright and Earl’s job-detective questions: understand the job before you describe yourself.",
-          "id": "Pertanyaan detektif lowongan dari Bright dan Earl: pahami pekerjaannya sebelum menggambarkan dirimu."
+          "id": "Pertanyaan “detektif lowongan” dari Bright dan Earl: pahami pekerjaannya dulu sebelum menggambarkan dirimu."
          },
          "band": {
           "en": "The answers become the vocabulary of your profile, your bullets and your competency statements.",
-          "id": "Jawabannya menjadi kosakata untuk profil, butir, dan pernyataan kompetensimu."
+          "id": "Jawabannya menjadi kosakata untuk profil, poin pencapaian, dan pernyataan kemampuanmu."
          },
          "em": {
           "en": "reveals the job",
-          "id": "membuka hakikat pekerjaannya"
+          "id": "paling menunjukkan isi pekerjaannya"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Employers do not want time; “experience required” means the benefits of experience, and a graduate can supply most of them",
-          "id": "Perusahaan tidak mencari lamanya waktu; “berpengalaman” berarti manfaat dari pengalaman, dan lulusan baru bisa menunjukkan sebagian besarnya"
+          "id": "Perusahaan tidak mencari lamanya bekerja; “berpengalaman” berarti manfaat dari pengalaman, dan lulusan baru bisa menunjukkan sebagian besarnya"
          },
          "layout": "grid",
          "items": [
@@ -14932,7 +15306,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Keterampilan dan kemampuan",
            "d": {
             "en": "What does an experienced person do better? Internship tasks, competition work, practicum.",
-            "id": "Apa yang dikerjakan lebih baik oleh orang berpengalaman? Tugas magang, kerja lomba, praktikum."
+            "id": "Apa yang dikerjakan lebih baik oleh orang berpengalaman? Bukti: tugas magang, kerja lomba, praktikum."
            }
           },
           {
@@ -14941,7 +15315,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Pengetahuan dan wawasan",
            "d": {
             "en": "What do they already know? Coursework, thesis, certifications, industry reading.",
-            "id": "Apa yang sudah mereka ketahui? Mata kuliah, skripsi, sertifikasi, bacaan seputar industri."
+            "id": "Apa yang sudah mereka ketahui? Bukti: mata kuliah, skripsi, sertifikasi, bacaan seputar industri."
            }
           },
           {
@@ -14950,7 +15324,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Kredibilitas",
            "d": {
             "en": "Do stakeholders take them seriously? Sponsor dealings, external partners, client projects.",
-            "id": "Apakah orang lain menganggap mereka serius? Urusan sponsor, mitra dari luar, proyek klien."
+            "id": "Apakah orang lain menganggap mereka serius? Bukti: urusan sponsor, mitra dari luar kampus, proyek untuk klien."
            }
           },
           {
@@ -14959,26 +15333,26 @@ window.MT_LMS['the-pack'] = {
            "id": "Rekam jejak dan keandalan",
            "d": {
             "en": "Have they delivered under pressure? Committee deadlines, part-time work alongside study.",
-            "id": "Pernahkah mereka tetap menghasilkan di bawah tekanan? Tenggat kepanitiaan, kerja paruh waktu sambil kuliah."
+            "id": "Pernahkah mereka tetap memberi hasil di bawah tekanan? Bukti: tenggat kepanitiaan, kerja paruh waktu sambil kuliah."
            }
           },
           {
            "icon": "bolt",
            "en": "Efficiency",
-           "id": "Kecepatan kerja",
+           "id": "Efisiensi",
            "d": {
             "en": "What do they do faster? Tools mastered, processes run repeatedly.",
-            "id": "Apa yang mereka kerjakan lebih cepat? Perangkat yang dikuasai, proses yang sudah dijalankan berulang kali."
+            "id": "Apa yang mereka kerjakan lebih cepat? Bukti: aplikasi yang dikuasai, proses yang sudah dijalankan berulang kali."
            }
           }
          ],
          "sub": {
           "en": "Map your evidence against five.",
-          "id": "Petakan buktimu ke lima manfaat ini."
+          "id": "Cocokkan buktimu dengan lima manfaat ini."
          },
          "band": {
           "en": "“Minimum one year’s experience” is a description of benefits; show the benefits and the year matters less.",
-          "id": "“Minimal satu tahun pengalaman” adalah gambaran manfaat; tunjukkan manfaatnya, dan angka tahun itu jadi kurang penting."
+          "id": "“Minimal satu tahun pengalaman” sebenarnya menggambarkan manfaat. Tunjukkan manfaatnya, maka lamanya pengalaman jadi kurang penting."
          },
          "em": {
           "en": "the benefits of experience",
@@ -14989,9 +15363,8 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Five advertisements, one table: terms that recur are the field’s real requirements",
-          "id": "Lima iklan, satu tabel: istilah yang terus berulang adalah syarat sebenarnya di bidang itu"
+          "id": "Lima iklan, satu tabel: istilah yang terus muncul adalah syarat sebenarnya di bidang itu"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
          "layout": "flow",
          "items": [
           {
@@ -15009,7 +15382,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tandai",
            "d": {
             "en": "Every skill, quality, tool and qualification; recurrence is the signal.",
-            "id": "Setiap keterampilan, kualitas, perangkat, dan kualifikasi; yang berulang adalah sinyalnya."
+            "id": "Setiap keterampilan, sifat, aplikasi, dan kualifikasi; yang muncul berulang kali adalah tandanya."
            }
           },
           {
@@ -15018,7 +15391,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Pilah",
            "d": {
             "en": "Must-have (in most advertisements, under “requirements”) versus nice-to-have.",
-            "id": "Syarat wajib (ada di sebagian besar iklan, di bawah “persyaratan”) dibandingkan syarat tambahan."
+            "id": "Syarat wajib (ada di sebagian besar iklan, di bagian “persyaratan”) dan syarat tambahan."
            }
           },
           {
@@ -15036,13 +15409,13 @@ window.MT_LMS['the-pack'] = {
            "id": "Relevan, berkaitan, tidak berkaitan",
            "d": {
             "en": "Organise your history around the target: what goes first, what goes shorter, what goes.",
-            "id": "Susun riwayatmu mengikuti sasaran: mana yang di depan, mana yang diringkas, mana yang dibuang."
+            "id": "Susun riwayatmu sesuai sasaran: mana yang di depan, mana yang diringkas, mana yang dihapus."
            }
           }
          ],
          "sub": {
           "en": "One advertisement may be idiosyncratic; collect five for the same role, plus a few general descriptions of the title.",
-          "id": "Satu iklan bisa saja punya selera sendiri; kumpulkan lima iklan untuk posisi yang sama, ditambah beberapa uraian umum untuk jabatan itu."
+          "id": "Satu iklan bisa saja punya kekhasan sendiri. Kumpulkan lima iklan untuk posisi yang sama, ditambah beberapa uraian umum untuk jabatan itu."
          },
          "band": {
           "en": "The keyword table serves the CV, the ATS coverage check in Module 4 and the LinkedIn profile in Module 5.",
@@ -15981,6 +16354,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menguji setiap pencapaian dengan lima kriteria."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-3-3-pantry-first-en.mp4",
+        "id": "../../assets/lms/films/pack-3-3-pantry-first-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-3-3-pantry-first-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-3-3-pantry-first-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-3-3-pantry-first-en.vtt",
+        "id": "../../assets/lms/films/pack-3-3-pantry-first-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Pantry first, then cook",
+        "id": "Siapkan bahan, baru memasak"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Pantry first, then cook”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Siapkan bahan, baru memasak”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-writing.jpg",
@@ -15998,15 +16404,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Pantry first, then cook: three inventories, thirty minutes each, by hand",
-         "id": "Isi lemarinya dulu, baru memasak: tiga inventaris, masing-masing tiga puluh menit, ditulis tangan"
+         "id": "Kumpulkan bahannya dulu, baru menulis: tiga daftar pengalaman, masing-masing tiga puluh menit, ditulis tangan"
         },
         {
          "en": "A partner finds what you cannot: ten questions, asked by someone else, for every role you have held",
-         "id": "Rekan menemukan apa yang luput darimu: sepuluh pertanyaan, diajukan orang lain, untuk setiap peran yang pernah kamu pegang"
+         "id": "Teman bisa menemukan yang terlewat olehmu: sepuluh pertanyaan, ditanyakan orang lain, untuk setiap peran yang pernah kamu jalani"
         },
         {
          "en": "Five tests for an achievement, then claim it honestly: the team’s result plus your specific role",
-         "id": "Lima uji untuk sebuah pencapaian, lalu klaim dengan jujur: hasil tim, ditambah peran spesifikmu"
+         "id": "Lima uji untuk sebuah pencapaian, lalu tulis dengan jujur: hasil tim, ditambah peranmu yang spesifik"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -16021,7 +16427,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Then look for patterns: what keeps recurring, and what would someone who read all three lists say you are good at?",
-          "id": "Lalu cari polanya: apa yang terus muncul, dan menurut orang yang membaca ketiga daftar itu, kamu jago di bidang apa?"
+          "id": "Lalu cari polanya: apa yang terus muncul? Kalau orang membaca ketiga daftar itu, menurutnya kamu jago di bidang apa?"
          }
         },
         {
@@ -16031,7 +16437,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Run each verb across each inventory; aim for at least eight raw achievements before you judge any of them.",
-          "id": "Sapukan setiap kata kerja ke setiap inventaris; kumpulkan minimal delapan pencapaian mentah sebelum menilai satu pun."
+          "id": "Tanyakan setiap kata kerja untuk setiap daftar pengalaman. Kumpulkan minimal delapan pencapaian mentah sebelum menilai satu pun."
          }
         },
         {
@@ -16041,7 +16447,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Never sole credit; never erased: readers credit people with the outcomes they were close to.",
-          "id": "Jangan mengklaim semuanya sendiri, jangan pula menghapus dirimu: pembaca mengaitkan orang dengan hasil yang dekat dengannya."
+          "id": "Jangan mengklaim semuanya sebagai hasil kerjamu sendiri, tetapi jangan juga menghilangkan peranmu. Pembaca menghubungkan orang dengan hasil yang dekat dengannya."
          }
         }
        ],
@@ -16050,7 +16456,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Pantry first, then cook: three inventories, thirty minutes each, by hand",
-          "id": "Isi lemarinya dulu, baru memasak: tiga inventaris, masing-masing tiga puluh menit, ditulis tangan"
+          "id": "Kumpulkan bahannya dulu, baru menulis: tiga daftar pengalaman, masing-masing tiga puluh menit, ditulis tangan"
          },
          "layout": "grid",
          "items": [
@@ -16060,7 +16466,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Belajar",
            "d": {
             "en": "Each institution, degree and major, GPA and predikat, thesis, relevant courses, certifications with scores, online courses, awards. For each: what I achieved, what it shows.",
-            "id": "Setiap kampus, gelar dan jurusan, IPK dan predikat, skripsi, mata kuliah yang relevan, sertifikasi beserta skornya, kursus daring, penghargaan. Untuk masing-masing: apa yang kucapai, dan apa yang dibuktikannya."
+            "id": "Setiap kampus, gelar dan jurusan, IPK dan predikat, skripsi, mata kuliah yang relevan, sertifikasi beserta skornya, kursus online, penghargaan. Untuk masing-masing: apa yang kucapai, dan apa yang dibuktikannya."
            },
            "img": "../../assets/bg/fresh-graduate.jpg"
           },
@@ -16070,9 +16476,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Kerja",
            "d": {
             "en": "Internships, university placement, part-time, freelance, family business, assistant roles. Dates, title, responsibilities, achievements, what I learned, privately the true reason I left.",
-            "id": "Magang, MBKM, kerja paruh waktu, kerja lepas, usaha keluarga, asisten dosen atau praktikum. Tanggal, jabatan, tanggung jawab, pencapaian, apa yang kupelajari, dan, untuk dirimu sendiri, alasan sebenarnya kamu berhenti."
+            "id": "Magang, MBKM, kerja paruh waktu, kerja lepas, usaha keluarga, asisten dosen atau praktikum. Tanggal, jabatan, tanggung jawab, pencapaian, apa yang kupelajari, dan alasan sebenarnya kamu berhenti (cukup untuk dirimu sendiri)."
            },
-           "img": "../../assets/bg/early-professional.jpg"
+           "img": "../../assets/lms/spots/pack/contract.svg"
           },
           {
            "icon": "users",
@@ -16082,61 +16488,61 @@ window.MT_LMS['the-pack'] = {
             "en": "BEM, HIMA, UKM, kepanitiaan, community service, competitions, volunteering. The role, what changed because of you, who could confirm it.",
             "id": "BEM, HIMA, UKM, kepanitiaan, KKN, lomba, kegiatan relawan. Peranmu, apa yang berubah karena kamu, dan siapa yang bisa memastikannya."
            },
-           "img": "../../assets/bg/rope-team.jpg"
+           "img": "../../assets/lms/spots/pack/people.svg"
           }
          ],
          "sub": {
           "en": "Most inventories are lopsided: full of names, dates and titles, empty of achievements; a finished pantry is balanced.",
-          "id": "Kebanyakan inventaris timpang: penuh nama, tanggal, dan jabatan, tetapi kosong pencapaian; lemari yang sudah lengkap itu seimbang."
+          "id": "Kebanyakan daftar pengalaman tidak seimbang: penuh nama, tanggal, dan jabatan, tetapi tidak ada pencapaiannya. Daftar yang lengkap berisi keduanya."
          },
          "band": {
           "en": "Then look for patterns: what keeps recurring, and what would someone who read all three lists say you are good at?",
-          "id": "Lalu cari polanya: apa yang terus muncul, dan menurut orang yang membaca ketiga daftar itu, kamu jago di bidang apa?"
+          "id": "Lalu cari polanya: apa yang terus muncul? Kalau orang membaca ketiga daftar itu, menurutnya kamu jago di bidang apa?"
          },
          "em": {
           "en": "Pantry first, then cook",
-          "id": "Isi lemarinya dulu, baru memasak"
+          "id": "Kumpulkan bahannya dulu, baru menulis"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "A partner finds what you cannot: ten questions, asked by someone else, for every role you have held",
-          "id": "Rekan menemukan apa yang luput darimu: sepuluh pertanyaan, diajukan orang lain, untuk setiap peran yang pernah kamu pegang"
+          "id": "Teman bisa menemukan yang terlewat olehmu: sepuluh pertanyaan, ditanyakan orang lain, untuk setiap peran yang pernah kamu jalani"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "chart",
            "en": "Increase",
-           "id": "Naikkan",
+           "id": "Menaikkan",
            "d": {
             "en": "Members, sponsorship, sales, attendance, followers: a sponsorship head increased funds raised.",
-            "id": "Anggota, sponsor, penjualan, kehadiran, pengikut: ketua divisi sponsor menaikkan dana yang tergalang."
+            "id": "Anggota, sponsor, penjualan, kehadiran, pengikut: ketua divisi sponsor yang menaikkan jumlah dana yang terkumpul."
            }
           },
           {
            "icon": "arrow",
            "en": "Decrease",
-           "id": "Turunkan",
+           "id": "Menurunkan",
            "d": {
             "en": "Costs, waiting times, errors, complaints: a barista who suggested a pre-order board decreased waiting time.",
-            "id": "Biaya, waktu tunggu, kesalahan, keluhan: barista yang mengusulkan papan pesan-duluan menurunkan waktu tunggu."
+            "id": "Biaya, waktu tunggu, kesalahan, keluhan: barista yang mengusulkan papan pesan duluan sehingga waktu tunggu berkurang."
            }
           },
           {
            "icon": "gear",
            "en": "Improve",
-           "id": "Perbaiki",
+           "id": "Memperbaiki",
            "d": {
             "en": "A process, a system, a relationship: a treasurer who introduced a receipt rule decreased missing records.",
-            "id": "Proses, sistem, hubungan: bendahara yang memperkenalkan aturan kuitansi menurunkan jumlah catatan yang hilang."
+            "id": "Proses, sistem, hubungan: bendahara yang menerapkan aturan kuitansi sehingga catatan yang hilang berkurang."
            }
           },
           {
            "icon": "star",
            "en": "Arrange or create",
-           "id": "Selenggarakan atau ciptakan",
+           "id": "Mengadakan atau menciptakan",
            "d": {
             "en": "An event, a new procedure, a first-ever activity: a workshop that did not exist before.",
             "id": "Acara, prosedur baru, kegiatan yang pertama kali diadakan: lokakarya yang sebelumnya belum pernah ada."
@@ -16145,22 +16551,22 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Almost every client first says “I just did the job”, and then, under questioning, finds real achievements (A. Knowles). The listener writes; the speaker talks.",
-          "id": "Hampir setiap klien awalnya berkata “aku cuma mengerjakan tugas”, lalu, setelah ditanya-tanya, menemukan pencapaian nyata (A. Knowles). Si pendengar mencatat; si pencerita bercerita."
+          "id": "Hampir semua orang awalnya berkata “aku cuma menjalankan tugas”, lalu setelah ditanya lebih jauh, menemukan pencapaian nyata (A. Knowles). Yang mendengar mencatat; yang bercerita cukup bicara."
          },
          "band": {
           "en": "Run each verb across each inventory; aim for at least eight raw achievements before you judge any of them.",
-          "id": "Sapukan setiap kata kerja ke setiap inventaris; kumpulkan minimal delapan pencapaian mentah sebelum menilai satu pun."
+          "id": "Tanyakan setiap kata kerja untuk setiap daftar pengalaman. Kumpulkan minimal delapan pencapaian mentah sebelum menilai satu pun."
          },
          "em": {
           "en": "asked by someone else",
-          "id": "diajukan orang lain"
+          "id": "ditanyakan orang lain"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Five tests for an achievement, then claim it honestly: the team’s result plus your specific role",
-          "id": "Lima uji untuk sebuah pencapaian, lalu klaim dengan jujur: hasil tim, ditambah peran spesifikmu"
+          "id": "Lima uji untuk sebuah pencapaian, lalu tulis dengan jujur: hasil tim, ditambah peranmu yang spesifik"
          },
          "layout": "grid",
          "items": [
@@ -16176,7 +16582,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "person",
            "en": "Attributable to you",
-           "id": "Ada andilmu",
+           "id": "Ada peranmu",
            "d": {
             "en": "At least partly your doing, and you can say which part.",
             "id": "Setidaknya sebagian karena kamu, dan kamu bisa menyebut bagian yang mana."
@@ -16212,15 +16618,15 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "If it fails verification, leave it out; it will be tested at interview, and a claim you cannot back up costs more than the line was worth.",
-          "id": "Kalau tidak bisa dipastikan, jangan dicantumkan; ia akan diuji saat wawancara, dan klaim yang tidak bisa kamu pertanggungjawabkan lebih merugikan daripada nilai barisnya."
+          "id": "Kalau tidak bisa dipastikan, jangan dicantumkan. Pencapaian itu akan diuji saat wawancara, dan klaim yang tidak bisa kamu buktikan lebih merugikan daripada manfaatnya."
          },
          "band": {
           "en": "Never sole credit; never erased: readers credit people with the outcomes they were close to.",
-          "id": "Jangan mengklaim semuanya sendiri, jangan pula menghapus dirimu: pembaca mengaitkan orang dengan hasil yang dekat dengannya."
+          "id": "Jangan mengklaim semuanya sebagai hasil kerjamu sendiri, tetapi jangan juga menghilangkan peranmu. Pembaca menghubungkan orang dengan hasil yang dekat dengannya."
          },
          "em": {
           "en": "the team’s result plus your specific role",
-          "id": "hasil tim, ditambah peran spesifikmu"
+          "id": "hasil tim, ditambah peranmu yang spesifik"
          }
         },
         {
@@ -16359,7 +16765,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Sapuan pemancing",
            "d": {
             "en": "For each of your top five roles, write one line for each trigger verb, increase, decrease, improve, arrange or create.",
-            "id": "Untuk lima peran teratasmu, tulis satu baris untuk setiap kata kerja pemancing."
+            "id": "Untuk lima peran teratasmu, tulis satu baris untuk setiap kata kerja pemancing: naikkan, turunkan, perbaiki, selenggarakan atau ciptakan."
            }
           },
           {
@@ -17190,6 +17596,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menerapkan aturan bahasa: kata kerja, kala, tanpa kata ganti, tanpa kata sifat kosong."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-3-4-a-number-you-can-defend-en.mp4",
+        "id": "../../assets/lms/films/pack-3-4-a-number-you-can-defend-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-3-4-a-number-you-can-defend-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-3-4-a-number-you-can-defend-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-3-4-a-number-you-can-defend-en.vtt",
+        "id": "../../assets/lms/films/pack-3-4-a-number-you-can-defend-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "A number you can defend",
+        "id": "Angka yang bisa dipertanggungjawabkan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “A number you can defend”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Angka yang bisa dipertanggungjawabkan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-writing.jpg",
@@ -17207,7 +17646,7 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Strong verb, what, scale, result, and how: one formula a recruiter believes in seconds",
-         "id": "Kata kerja kuat, apa, skala, hasil, dan cara: satu rumus yang dipercaya perekrut dalam hitungan detik"
+         "id": "Kata kerja yang kuat, apa, skala, hasil, dan caranya: satu rumus yang langsung dipercaya perekrut"
         },
         {
          "en": "“I don’t have numbers” is almost never true: scale, frequency, time or money is nearly always countable",
@@ -17215,7 +17654,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "An evidenced competency statement names a quality the advertisement wants, then proves it in two sentences",
-         "id": "Pernyataan kompetensi berbukti menyebut satu kualitas yang dicari iklan, lalu membuktikannya dalam dua kalimat"
+         "id": "Pernyataan kemampuan yang disertai bukti menyebut satu sifat yang dicari iklan, lalu membuktikannya dalam dua kalimat"
         },
         {
          "en": "Then: a worked example and the common mistakes",
@@ -17230,7 +17669,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The result-first build: write the result, then the action that produced it, then the setting; the reader meets the proof first.",
-          "id": "Pola hasil di depan: tulis hasilnya, lalu tindakan yang menghasilkannya, lalu situasinya; pembaca bertemu buktinya lebih dulu."
+          "id": "Pola hasil di depan: tulis hasilnya, lalu tindakan yang menghasilkannya, lalu situasinya. Pembaca langsung melihat buktinya."
          }
         },
         {
@@ -17240,7 +17679,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Aim for the middle of the three-way test: too negative undersells, over the top is unbelievable, good selling is true and positive.",
-          "id": "Bidik versi tengah dari uji tiga versi: terlalu merendah menjual diri terlalu murah, berlebihan sulit dipercaya, menjual dengan pas itu benar dan positif."
+          "id": "Tulis tiga versi, lalu pilih yang tengah: terlalu merendah membuatmu terlihat biasa saja, terlalu berlebihan sulit dipercaya, yang pas itu benar dan positif."
          }
         },
         {
@@ -17250,7 +17689,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A reader told “I am excellent at customer service” forgets it; a reader told a specific, recent story believes it.",
-          "id": "Pembaca yang diberi tahu “saya sangat andal melayani pelanggan” akan segera lupa; pembaca yang mendengar cerita nyata yang baru terjadi akan percaya."
+          "id": "Pembaca yang hanya diberi tahu “saya sangat andal melayani pelanggan” akan segera lupa. Pembaca yang mendengar cerita nyata yang baru terjadi akan percaya."
          }
         }
        ],
@@ -17259,15 +17698,14 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Strong verb, what, scale, result, and how: one formula a recruiter believes in seconds",
-          "id": "Kata kerja kuat, apa, skala, hasil, dan cara: satu rumus yang dipercaya perekrut dalam hitungan detik"
+          "id": "Kata kerja yang kuat, apa, skala, hasil, dan caranya: satu rumus yang langsung dipercaya perekrut"
          },
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "bolt",
            "en": "Strong verb",
-           "id": "Kata kerja kuat",
+           "id": "Kata kerja yang kuat",
            "d": {
             "en": "Raised, reconciled, built, trained, cut; never “responsible for” or “helped with”.",
             "id": "Menggalang, merekonsiliasi, membangun, melatih, memangkas; jangan pernah “bertanggung jawab atas” atau “membantu”."
@@ -17297,7 +17735,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Hasil",
            "d": {
             "en": "11 sponsors, 4 personally; the number that proves it worked.",
-            "id": "11 sponsor, 4 di antaranya hasil lobi sendiri; angka yang membuktikan bahwa itu berhasil."
+            "id": "11 sponsor, 4 di antaranya hasil negosiasi sendiri: angka yang membuktikan bahwa usahanya berhasil."
            }
           },
           {
@@ -17306,17 +17744,17 @@ window.MT_LMS['the-pack'] = {
            "id": "Cara",
            "d": {
             "en": "The tiered package, the pitch: the method a sceptic can test at interview.",
-            "id": "Paket bertingkat, presentasinya: cara kerja yang bisa diuji orang skeptis saat wawancara."
+            "id": "Paket bertingkat dan presentasinya: cara kerja yang bisa ditanyakan oleh pewawancara yang ragu."
            }
           }
          ],
          "sub": {
           "en": "“Raised Rp 85 juta in sponsorship for a 1,200-participant competition by building a tiered package and pitching 40 companies; secured 11 sponsors, 4 personally.”",
-          "id": "“Menggalang Rp 85 juta dana sponsor untuk kompetisi dengan 1.200 peserta lewat paket bertingkat dan presentasi ke 40 perusahaan; mendapatkan 11 sponsor, 4 di antaranya hasil lobi sendiri.”"
+          "id": "“Menggalang Rp 85 juta dana sponsor untuk kompetisi dengan 1.200 peserta lewat paket bertingkat dan presentasi ke 40 perusahaan; mendapatkan 11 sponsor, 4 di antaranya hasil negosiasi sendiri.”"
          },
          "band": {
           "en": "The result-first build: write the result, then the action that produced it, then the setting; the reader meets the proof first.",
-          "id": "Pola hasil di depan: tulis hasilnya, lalu tindakan yang menghasilkannya, lalu situasinya; pembaca bertemu buktinya lebih dulu."
+          "id": "Pola hasil di depan: tulis hasilnya, lalu tindakan yang menghasilkannya, lalu situasinya. Pembaca langsung melihat buktinya."
          },
          "em": {
           "en": "one formula",
@@ -17370,11 +17808,11 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "“About”, “around”, a range: honest approximations are fine. Invented numbers are fatal.",
-          "id": "“Sekitar”, “kira-kira”, atau rentang angka: perkiraan yang jujur boleh. Angka karangan berakibat fatal."
+          "id": "“Sekitar”, “kira-kira”, atau rentang angka: perkiraan yang jujur boleh dipakai. Angka karangan akan berakibat fatal."
          },
          "band": {
           "en": "Aim for the middle of the three-way test: too negative undersells, over the top is unbelievable, good selling is true and positive.",
-          "id": "Bidik versi tengah dari uji tiga versi: terlalu merendah menjual diri terlalu murah, berlebihan sulit dipercaya, menjual dengan pas itu benar dan positif."
+          "id": "Tulis tiga versi, lalu pilih yang tengah: terlalu merendah membuatmu terlihat biasa saja, terlalu berlebihan sulit dipercaya, yang pas itu benar dan positif."
          },
          "em": {
           "en": "nearly always countable",
@@ -17385,18 +17823,17 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "An evidenced competency statement names a quality the advertisement wants, then proves it in two sentences",
-          "id": "Pernyataan kompetensi berbukti menyebut satu kualitas yang dicari iklan, lalu membuktikannya dalam dua kalimat"
+          "id": "Pernyataan kemampuan yang disertai bukti menyebut satu sifat yang dicari iklan, lalu membuktikannya dalam dua kalimat"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "target",
            "en": "Choose the quality",
-           "id": "Pilih kualitasnya",
+           "id": "Pilih sifat yang dicari",
            "d": {
             "en": "The 3–5 qualities the advertisement most wants, in its own words.",
-            "id": "3–5 kualitas yang paling dicari iklan, dengan kata-kata iklan itu sendiri."
+            "id": "3–5 sifat yang paling dicari iklan, dengan kata-kata dari iklan itu sendiri."
            }
           },
           {
@@ -17405,7 +17842,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Cari buktinya",
            "d": {
             "en": "Your best proof in the pantry, from any of the three inventories.",
-            "id": "Bukti terbaikmu di lemari, dari inventaris mana pun."
+            "id": "Bukti terbaikmu dari ketiga daftar pengalaman."
            }
           },
           {
@@ -17414,7 +17851,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tulis dua kalimat",
            "d": {
             "en": "The quality, then the proof: setting, action, result with a number.",
-            "id": "Kualitasnya dulu, lalu buktinya: situasi, tindakan, hasil beserta angka."
+            "id": "Sebut sifatnya dulu, lalu buktinya: situasi, tindakan, dan hasil beserta angkanya."
            }
           },
           {
@@ -17423,17 +17860,17 @@ window.MT_LMS['the-pack'] = {
            "id": "Uji",
            "d": {
             "en": "What did I do? In what context? How do I know it worked? Would a sceptical reader be convinced?",
-            "id": "Apa yang kulakukan? Dalam situasi apa? Dari mana aku tahu itu berhasil? Apakah pembaca yang skeptis akan yakin?"
+            "id": "Apa yang kulakukan? Dalam situasi apa? Dari mana aku tahu itu berhasil? Apakah pembaca yang ragu akan yakin?"
            }
           }
          ],
          "sub": {
           "en": "The strongest single addition to a graduate CV in Bright and Earl’s research; three to five of them, from your job-detective work.",
-          "id": "Dalam penelitian Bright dan Earl, inilah tambahan paling ampuh untuk CV lulusan baru; cukup tiga sampai lima, dari hasil membedah lowongan."
+          "id": "Dalam penelitian Bright dan Earl, inilah tambahan paling berpengaruh untuk CV lulusan baru. Cukup tiga sampai lima, dari hasil membedah lowongan."
          },
          "band": {
           "en": "A reader told “I am excellent at customer service” forgets it; a reader told a specific, recent story believes it.",
-          "id": "Pembaca yang diberi tahu “saya sangat andal melayani pelanggan” akan segera lupa; pembaca yang mendengar cerita nyata yang baru terjadi akan percaya."
+          "id": "Pembaca yang hanya diberi tahu “saya sangat andal melayani pelanggan” akan segera lupa. Pembaca yang mendengar cerita nyata yang baru terjadi akan percaya."
          },
          "em": {
           "en": "then proves it in two sentences",
@@ -18470,6 +18907,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menata halaman yang terbaca dengan baik oleh manusia maupun perangkat lunak."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-3-5-two-portals-en.mp4",
+        "id": "../../assets/lms/films/pack-3-5-two-portals-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-3-5-two-portals-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-3-5-two-portals-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-3-5-two-portals-en.vtt",
+        "id": "../../assets/lms/films/pack-3-5-two-portals-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Same evidence, two portals",
+        "id": "Bukti yang sama, dua portal"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Same evidence, two portals”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Bukti yang sama, dua portal”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-writing.jpg",
@@ -18487,15 +18957,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Hybrid or reverse-chronological, one page, education first while it is your strongest evidence",
-         "id": "Hibrida atau kronologis terbalik, satu halaman, pendidikan di depan selama itu bukti terkuatmu"
+         "id": "Format gabungan atau kronologis terbalik, satu halaman, pendidikan di depan selama itu bukti terkuatmu"
         },
         {
          "en": "A profile that names the role in its first line, three to five lines, under eighty words, written last",
-         "id": "Profil yang menyebut posisi sasaran di baris pertama, tiga sampai lima baris, kurang dari delapan puluh kata, ditulis paling akhir"
+         "id": "Profil yang menyebut posisi yang dituju di baris pertama, tiga sampai lima baris, kurang dari delapan puluh kata, dan ditulis paling akhir"
         },
         {
          "en": "The local decisions are made per application, not by habit: always state GPA; never put NIK or bank details on a CV",
-         "id": "Keputusan lokal diambil per lamaran, bukan karena kebiasaan: selalu cantumkan IPK; jangan pernah menaruh NIK atau data rekening bank di CV"
+         "id": "Hal-hal khas Indonesia diputuskan untuk setiap lamaran, bukan karena kebiasaan: selalu cantumkan IPK; jangan pernah mencantumkan NIK atau nomor rekening di CV"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -18510,7 +18980,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "If you are on page two, ask whether every line there passed the Fit Rule.",
-          "id": "Kalau CV-mu sampai ke halaman dua, periksa apakah setiap baris di sana lolos Aturan Kecocokan."
+          "id": "Kalau CV-mu sampai ke halaman kedua, cek apakah setiap baris di sana lolos Aturan Kecocokan."
          }
         },
         {
@@ -18520,7 +18990,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Watch literal translations: “bertanggung jawab atas” becomes “responsible for”, exactly the weak opener Lesson 3.4 told you to avoid.",
-          "id": "Waspadai terjemahan harfiah: “bertanggung jawab atas” menjadi “responsible for”, persis pembuka lemah yang dilarang di Pelajaran 3.4."
+          "id": "Hati-hati dengan terjemahan harfiah: “bertanggung jawab atas” menjadi “responsible for”, persis pembuka lemah yang perlu dihindari menurut Pelajaran 3.4."
          }
         },
         {
@@ -18530,7 +19000,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A gap longer than a few months gets one positive, truthful line; a gap with a sentence is a period, a gap without one is a question the recruiter answers for you.",
-          "id": "Jeda lebih dari beberapa bulan diberi satu baris yang positif dan jujur; jeda yang dijelaskan menjadi sebuah periode, jeda tanpa penjelasan menjadi pertanyaan yang dijawab sendiri oleh perekrut."
+          "id": "Jeda lebih dari beberapa bulan perlu dijelaskan dengan satu baris yang positif dan jujur. Jeda yang dijelaskan terlihat wajar; jeda tanpa penjelasan membuat perekrut menebak sendiri."
          }
         }
        ],
@@ -18539,24 +19009,24 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Hybrid or reverse-chronological, one page, education first while it is your strongest evidence",
-          "id": "Hibrida atau kronologis terbalik, satu halaman, pendidikan di depan selama itu bukti terkuatmu"
+          "id": "Format gabungan atau kronologis terbalik, satu halaman, pendidikan di depan selama itu bukti terkuatmu"
          },
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/pack/scene-pyramid-doc-stairs.svg",
          "layout": "list",
          "items": [
           {
            "icon": "layers",
            "en": "A short evidence section up top, then a chronological record: the natural fit for a graduate whose proof is scattered across study, work and organisations",
-           "id": "Bagian bukti singkat di atas, lalu riwayat kronologis: paling pas untuk lulusan yang buktinya tersebar di kuliah, kerja, dan organisasi",
+           "id": "Ringkasan bukti singkat di atas, lalu riwayat kronologis: paling cocok untuk lulusan baru yang buktinya tersebar di kuliah, kerja, dan organisasi",
            "l": {
             "en": "Hybrid",
-            "id": "Hibrida"
+            "id": "Format gabungan"
            }
           },
           {
            "icon": "doc",
            "en": "One page is the target, two the maximum; no tiny text to force a thin record, no padding to stretch a strong one",
-           "id": "Targetnya satu halaman, paling banyak dua; jangan pakai huruf mungil demi menjejalkan riwayat yang tipis, jangan menggelembungkan riwayat yang kuat",
+           "id": "Targetnya satu halaman, paling banyak dua. Jangan pakai huruf yang sangat kecil untuk memadatkan isi, dan jangan menambah isi yang tidak perlu supaya terlihat panjang",
            "l": {
             "en": "Length",
             "id": "Panjang CV"
@@ -18565,7 +19035,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "steps",
            "en": "Lead with whichever section is your strongest selling point; usually education in your first year, experience after a strong internship",
-           "id": "Buka dengan bagian yang paling menjual darimu; biasanya pendidikan di tahun pertama, pengalaman kerja setelah magang yang kuat",
+           "id": "Mulai dengan bagian yang paling kuat darimu; biasanya pendidikan di tahun pertama setelah lulus, lalu pengalaman kerja setelah magang yang kuat",
            "l": {
             "en": "Order",
             "id": "Urutan"
@@ -18583,11 +19053,11 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Functional CVs perform worse because recruiters suspect something is being hidden; reserve them for genuinely unusual histories.",
-          "id": "CV fungsional hasilnya lebih buruk karena perekrut curiga ada yang disembunyikan; simpan untuk riwayat yang memang tidak biasa."
+          "id": "CV fungsional hasilnya lebih buruk karena perekrut curiga ada yang disembunyikan. Pakai hanya untuk riwayat yang memang tidak biasa."
          },
          "band": {
           "en": "If you are on page two, ask whether every line there passed the Fit Rule.",
-          "id": "Kalau CV-mu sampai ke halaman dua, periksa apakah setiap baris di sana lolos Aturan Kecocokan."
+          "id": "Kalau CV-mu sampai ke halaman kedua, cek apakah setiap baris di sana lolos Aturan Kecocokan."
          },
          "em": {
           "en": "one page",
@@ -18598,17 +19068,17 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "A profile that names the role in its first line, three to five lines, under eighty words, written last",
-          "id": "Profil yang menyebut posisi sasaran di baris pertama, tiga sampai lima baris, kurang dari delapan puluh kata, ditulis paling akhir"
+          "id": "Profil yang menyebut posisi yang dituju di baris pertama, tiga sampai lima baris, kurang dari delapan puluh kata, dan ditulis paling akhir"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "tag",
            "en": "First line: the target role",
-           "id": "Baris pertama: posisi sasaran",
+           "id": "Baris pertama: posisi yang dituju",
            "d": {
             "en": "A recognisable role family, in the words a recruiter searches.",
-            "id": "Rumpun posisi yang langsung dikenali, dengan kata-kata yang dicari perekrut."
+            "id": "Kelompok posisi yang langsung dikenali, dengan kata-kata yang dicari perekrut."
            }
           },
           {
@@ -18617,13 +19087,13 @@ window.MT_LMS['the-pack'] = {
            "id": "Setiap klaim dibuktikan di bawahnya",
            "d": {
             "en": "If the profile says it, a bullet further down proves it.",
-            "id": "Kalau profil menyebutnya, ada butir di bawah yang membuktikannya."
+            "id": "Kalau profil menyebut sesuatu, harus ada poin di bawahnya yang membuktikannya."
            }
           },
           {
            "icon": "cap",
            "en": "Education, done properly",
-           "id": "Menulis pendidikan dengan benar",
+           "id": "Bagian pendidikan yang ditulis dengan benar",
            "d": {
             "en": "Degree in full, university, graduation month and year, GPA as 3,38 / 4,00, predikat, thesis if relevant, 3–5 relevant courses.",
             "id": "Nama gelar lengkap, universitas, bulan dan tahun lulus, IPK ditulis 3,38 / 4,00, predikat, skripsi jika relevan, 3–5 mata kuliah yang relevan."
@@ -18635,17 +19105,17 @@ window.MT_LMS['the-pack'] = {
            "id": "Satu bahasa per CV",
            "d": {
             "en": "English for multinationals and most MT intakes; Bahasa Indonesia where the advertisement and employer are local; a master in each.",
-            "id": "Bahasa Inggris untuk perusahaan multinasional dan kebanyakan rekrutmen MT; bahasa Indonesia jika iklan dan perusahaannya lokal; satu CV induk untuk masing-masing bahasa."
+            "id": "Bahasa Inggris untuk perusahaan multinasional dan kebanyakan program MT; bahasa Indonesia kalau iklan dan perusahaannya lokal. Siapkan satu CV induk untuk masing-masing bahasa."
            }
           }
          ],
          "sub": {
           "en": "A. Knowles’s profile formula, combined with Bright and Earl’s short objective for graduates: what you offer and where, not what you want.",
-          "id": "Rumus profil A. Knowles, digabung dengan tujuan karier singkat dari Bright dan Earl untuk lulusan baru: apa yang kamu tawarkan dan di mana, bukan apa yang kamu mau."
+          "id": "Rumus profil dari A. Knowles, digabung dengan tujuan karier singkat dari Bright dan Earl untuk lulusan baru: apa yang kamu tawarkan dan di mana, bukan apa yang kamu inginkan."
          },
          "band": {
           "en": "Watch literal translations: “bertanggung jawab atas” becomes “responsible for”, exactly the weak opener Lesson 3.4 told you to avoid.",
-          "id": "Waspadai terjemahan harfiah: “bertanggung jawab atas” menjadi “responsible for”, persis pembuka lemah yang dilarang di Pelajaran 3.4."
+          "id": "Hati-hati dengan terjemahan harfiah: “bertanggung jawab atas” menjadi “responsible for”, persis pembuka lemah yang perlu dihindari menurut Pelajaran 3.4."
          },
          "em": {
           "en": "written last",
@@ -18656,7 +19126,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The local decisions are made per application, not by habit: always state GPA; never put NIK or bank details on a CV",
-          "id": "Keputusan lokal diambil per lamaran, bukan karena kebiasaan: selalu cantumkan IPK; jangan pernah menaruh NIK atau data rekening bank di CV"
+          "id": "Hal-hal khas Indonesia diputuskan untuk setiap lamaran, bukan karena kebiasaan: selalu cantumkan IPK; jangan pernah mencantumkan NIK atau nomor rekening di CV"
          },
          "cols": [
           {
@@ -18666,28 +19136,28 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "Local practice often expects them",
-            "id": "Kebiasaan lokal sering mengharapkannya"
+            "id": "Kebiasaan di Indonesia sering memintanya"
            },
            "items": [
             {
              "icon": "person",
              "en": "Photo: only when the advertisement, form or employer norm asks; a recent, neutral headshot; none on English-language CVs",
-             "id": "Foto: hanya jika iklan, formulir, atau kebiasaan perusahaan memintanya; foto wajah terbaru yang netral; tidak dipasang di CV berbahasa Inggris"
+             "id": "Foto: hanya kalau iklan, formulir, atau kebiasaan perusahaan memintanya; foto wajah terbaru yang netral; tidak dipasang di CV berbahasa Inggris"
             },
             {
              "icon": "calendar",
              "en": "Date of birth: when a form or an age rule requires it",
-             "id": "Tanggal lahir: jika formulir atau aturan batas usia mensyaratkannya"
+             "id": "Tanggal lahir: kalau formulir atau aturan batas usia mensyaratkannya"
             },
             {
              "icon": "users",
              "en": "Referees: on request, briefed first",
-             "id": "Pemberi referensi: bila diminta, dan diberi tahu lebih dulu"
+             "id": "Pemberi referensi: kalau diminta, dan sudah diberi tahu sebelumnya"
             },
             {
              "icon": "cap",
              "en": "GPA: always, in the local format; omission reads as concealment",
-             "id": "IPK: selalu, dalam format lokal; CV tanpa IPK terkesan menyembunyikan sesuatu"
+             "id": "IPK: selalu, dengan format Indonesia; CV tanpa IPK terkesan menyembunyikan sesuatu"
             }
            ],
            "icon": "check"
@@ -18699,7 +19169,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "Data that belongs on a form, or nowhere",
-            "id": "Data yang tempatnya di formulir, atau tidak di mana pun"
+            "id": "Data yang tempatnya di formulir, atau tidak perlu dicantumkan sama sekali"
            },
            "items": [
             {
@@ -18710,12 +19180,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "coin",
              "en": "Bank details",
-             "id": "Data rekening bank"
+             "id": "Nomor rekening bank"
             },
             {
              "icon": "heart",
              "en": "Religion, unless a form asks",
-             "id": "Agama, kecuali diminta formulir"
+             "id": "Agama, kecuali diminta di formulir"
             },
             {
              "icon": "pin",
@@ -18726,20 +19196,20 @@ window.MT_LMS['the-pack'] = {
            "icon": "lock"
           }
          ],
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-key-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Research and local practice diverge on several items; decide each one deliberately.",
-          "id": "Pada beberapa hal, penelitian dan kebiasaan lokal tidak sejalan; putuskan masing-masing dengan sengaja."
+          "id": "Untuk beberapa hal, hasil penelitian dan kebiasaan di Indonesia berbeda. Putuskan masing-masing dengan sadar."
          },
          "band": {
           "en": "A gap longer than a few months gets one positive, truthful line; a gap with a sentence is a period, a gap without one is a question the recruiter answers for you.",
-          "id": "Jeda lebih dari beberapa bulan diberi satu baris yang positif dan jujur; jeda yang dijelaskan menjadi sebuah periode, jeda tanpa penjelasan menjadi pertanyaan yang dijawab sendiri oleh perekrut."
+          "id": "Jeda lebih dari beberapa bulan perlu dijelaskan dengan satu baris yang positif dan jujur. Jeda yang dijelaskan terlihat wajar; jeda tanpa penjelasan membuat perekrut menebak sendiri."
          },
          "em": {
           "en": "per application, not by habit",
-          "id": "per lamaran, bukan karena kebiasaan"
+          "id": "untuk setiap lamaran, bukan karena kebiasaan"
          }
         },
         {
@@ -19304,7 +19774,7 @@ window.MT_LMS['the-pack'] = {
        ],
        "key": {
         "en": "Simple, structured, succinct, significant: single column, standard headings, one font, and nothing that a parser cannot read.",
-        "id": "Sederhana, tersusun, singkat, signifikan: satu kolom, judul standar, satu jenis huruf, dan tidak ada yang tak terbaca oleh sistem."
+        "id": "Sederhana, tersusun, singkat, signifikan: satu kolom, judul standar, satu jenis huruf, dan tidak ada yang tidak terbaca oleh sistem."
        }
       },
       {
@@ -19846,6 +20316,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Memberi nama dan nomor versi pada berkas agar kamu selalu tahu versi mana terkirim ke mana."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-3-6-which-version-en.mp4",
+        "id": "../../assets/lms/films/pack-3-6-which-version-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-3-6-which-version-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-3-6-which-version-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-3-6-which-version-en.vtt",
+        "id": "../../assets/lms/films/pack-3-6-which-version-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Which version did they read?",
+        "id": "Versi mana yang mereka baca?"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Which version did they read?”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Versi mana yang mereka baca?”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-writing.jpg",
@@ -19863,15 +20366,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Master, cluster, tailored: the master holds everything true and good, and it is never sent",
-         "id": "Induk, rumpun, disesuaikan: CV induk memuat semua yang benar dan bagus, dan tidak pernah dikirim"
+         "id": "CV induk, CV per kelompok posisi, CV khusus lowongan: CV induk berisi semua yang benar dan bagus, dan tidak pernah dikirim"
         },
         {
          "en": "Twenty minutes, five moves, in the order of impact; the first two do most of the work",
-         "id": "Dua puluh menit, lima langkah, diurutkan dari dampak terbesar; dua langkah pertama menyelesaikan sebagian besar pekerjaan"
+         "id": "Dua puluh menit, lima langkah, diurutkan dari yang paling berpengaruh; dua langkah pertama sudah menyelesaikan sebagian besar pekerjaan"
         },
         {
          "en": "Two tests before sending: a thirty-second skim by a stranger, and ten questions that must all be yes",
-         "id": "Dua uji sebelum kirim: uji sekilas tiga puluh detik oleh orang lain, dan sepuluh pertanyaan yang semuanya harus dijawab ya"
+         "id": "Dua uji sebelum mengirim: dibaca sekilas selama tiga puluh detik oleh orang lain, dan sepuluh pertanyaan yang semuanya harus dijawab “ya”"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -19886,7 +20389,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Build once, aim many times: tailoring changes emphasis and vocabulary, never facts.",
-          "id": "Susun sekali, bidik berkali-kali: penyesuaian mengubah penekanan dan pilihan kata, tidak pernah mengubah fakta."
+          "id": "Susun sekali, pakai berkali-kali: penyesuaian mengubah penekanan dan pilihan kata, tetapi tidak pernah mengubah fakta."
          }
         },
         {
@@ -19896,7 +20399,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Name files so a recruiter can find them and you can track them: NadiaPutri_CV_Arunika_MT.pdf, never “CV final revisi 3.pdf”.",
-          "id": "Beri nama berkas yang mudah ditemukan perekrut dan mudah kamu lacak: NadiaPutri_CV_Arunika_MT.pdf, jangan pernah “CV final revisi 3.pdf”."
+          "id": "Beri nama file yang mudah ditemukan perekrut dan mudah kamu lacak: NadiaPutri_CV_Arunika_MT.pdf, jangan “CV final revisi 3.pdf”."
          }
         },
         {
@@ -19906,7 +20409,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Nothing is sent until it passes ten questions; the gate is the afternoon that fixes every reason to reject.",
-          "id": "Tidak ada yang dikirim sebelum lolos sepuluh pertanyaan; gerbang itu adalah satu sore yang membereskan semua alasan penolakan."
+          "id": "Jangan kirim apa pun sebelum lolos sepuluh pertanyaan ini. Daftar cek ini adalah satu sore yang membereskan semua alasan penolakan."
          }
         }
        ],
@@ -19915,46 +20418,45 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Master, cluster, tailored: the master holds everything true and good, and it is never sent",
-          "id": "Induk, rumpun, disesuaikan: CV induk memuat semua yang benar dan bagus, dan tidak pernah dikirim"
+          "id": "CV induk, CV per kelompok posisi, CV khusus lowongan: CV induk berisi semua yang benar dan bagus, dan tidak pernah dikirim"
          },
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "layers",
            "en": "Master",
-           "id": "Induk",
+           "id": "CV induk",
            "d": {
             "en": "Everything true and good from the pantry, in bullet form, several pages; the single source every copy draws from.",
-            "id": "Semua yang benar dan bagus dari lemari, dalam bentuk butir, beberapa halaman; satu-satunya sumber untuk setiap salinan."
+            "id": "Semua yang benar dan bagus dari daftar pengalamanmu, dalam bentuk poin, bisa beberapa halaman. Inilah sumber untuk semua versi lain."
            }
           },
           {
            "icon": "grid",
            "en": "Cluster",
-           "id": "Rumpun",
+           "id": "CV per kelompok posisi",
            "d": {
             "en": "One version per role family: operations, finance, marketing; the profile and order already aimed.",
-            "id": "Satu versi untuk setiap rumpun posisi: operasional, keuangan, pemasaran; profil dan urutannya sudah dibidikkan."
+            "id": "Satu versi untuk setiap kelompok posisi, misalnya operasional, keuangan, pemasaran; profil dan urutannya sudah disesuaikan."
            }
           },
           {
            "icon": "target",
            "en": "Tailored",
-           "id": "Disesuaikan",
+           "id": "CV khusus lowongan",
            "d": {
             "en": "One version per advertisement, from the cluster, in twenty minutes; the one that is sent.",
-            "id": "Satu versi untuk setiap iklan, diambil dari CV rumpun, dalam dua puluh menit; inilah yang dikirim."
+            "id": "Satu versi untuk setiap iklan, diturunkan dari CV kelompok posisi dalam dua puluh menit. Versi inilah yang dikirim."
            }
           }
          ],
          "sub": {
           "en": "The books disagree, a new CV per job versus one master adapted; The Pack’s resolution has three layers.",
-          "id": "Buku-buku berbeda pendapat: CV baru untuk tiap lowongan, atau satu CV induk yang diubah; jalan tengah The Pack terdiri dari tiga lapis."
+          "id": "Para penulis buku berbeda pendapat: buat CV baru untuk setiap lowongan, atau ubah satu CV induk. Jalan tengah dari The Pack terdiri dari tiga lapis."
          },
          "band": {
           "en": "Build once, aim many times: tailoring changes emphasis and vocabulary, never facts.",
-          "id": "Susun sekali, bidik berkali-kali: penyesuaian mengubah penekanan dan pilihan kata, tidak pernah mengubah fakta."
+          "id": "Susun sekali, pakai berkali-kali: penyesuaian mengubah penekanan dan pilihan kata, tetapi tidak pernah mengubah fakta."
          },
          "em": {
           "en": "it is never sent",
@@ -19965,9 +20467,8 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Twenty minutes, five moves, in the order of impact; the first two do most of the work",
-          "id": "Dua puluh menit, lima langkah, diurutkan dari dampak terbesar; dua langkah pertama menyelesaikan sebagian besar pekerjaan"
+          "id": "Dua puluh menit, lima langkah, diurutkan dari yang paling berpengaruh; dua langkah pertama sudah menyelesaikan sebagian besar pekerjaan"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
          "layout": "flow",
          "items": [
           {
@@ -19976,7 +20477,7 @@ window.MT_LMS['the-pack'] = {
            "id": "0–5 Profil",
            "d": {
             "en": "Name the role family; echo their top two must-haves in the first two lines.",
-            "id": "Sebut rumpun posisinya; gaungkan dua syarat wajib teratas dari iklan di dua baris pertama."
+            "id": "Sebut kelompok posisinya, dan ulangi dua syarat wajib terpenting dari iklan di dua baris pertama."
            }
           },
           {
@@ -19985,13 +20486,13 @@ window.MT_LMS['the-pack'] = {
            "id": "5–9 Urutkan ulang",
            "d": {
             "en": "Within each role, move the bullets most relevant to this advertisement to the top.",
-            "id": "Di setiap peran, naikkan butir yang paling relevan dengan iklan ini ke posisi teratas."
+            "id": "Di setiap pengalaman, pindahkan poin yang paling sesuai dengan iklan ini ke atas."
            }
           },
           {
            "icon": "pen",
            "en": "9–13 Rephrase",
-           "id": "9–13 Ganti istilah",
+           "id": "9–13 Sesuaikan istilah",
            "d": {
             "en": "Use their vocabulary for the same thing, from your keyword table.",
             "id": "Pakai istilah mereka untuk hal yang sama, diambil dari tabel kata kuncimu."
@@ -20003,7 +20504,7 @@ window.MT_LMS['the-pack'] = {
            "id": "13–17 Pernyataan",
            "d": {
             "en": "Swap in the 3–5 competency statements that match this advertisement’s priorities.",
-            "id": "Pasang 3–5 pernyataan kompetensi yang cocok dengan prioritas iklan ini."
+            "id": "Masukkan 3–5 pernyataan kemampuan yang paling sesuai dengan prioritas iklan ini."
            }
           },
           {
@@ -20012,38 +20513,38 @@ window.MT_LMS['the-pack'] = {
            "id": "17–20 Pangkas",
            "d": {
             "en": "Remove what does not raise fit here; back to one page.",
-            "id": "Buang yang tidak menambah kecocokan untuk lowongan ini; kembalikan ke satu halaman."
+            "id": "Hapus yang tidak menambah kecocokan untuk lowongan ini, sampai kembali menjadi satu halaman."
            }
           }
          ],
          "sub": {
           "en": "Set a timer; J. Innes’s list of what to tailor, in order.",
-          "id": "Pasang pengatur waktu; daftar dari J. Innes tentang apa yang disesuaikan, berurutan."
+          "id": "Pasang pengatur waktu. Ini daftar dari J. Innes tentang bagian yang perlu disesuaikan, sesuai urutannya."
          },
          "band": {
           "en": "Name files so a recruiter can find them and you can track them: NadiaPutri_CV_Arunika_MT.pdf, never “CV final revisi 3.pdf”.",
-          "id": "Beri nama berkas yang mudah ditemukan perekrut dan mudah kamu lacak: NadiaPutri_CV_Arunika_MT.pdf, jangan pernah “CV final revisi 3.pdf”."
+          "id": "Beri nama file yang mudah ditemukan perekrut dan mudah kamu lacak: NadiaPutri_CV_Arunika_MT.pdf, jangan “CV final revisi 3.pdf”."
          },
          "em": {
           "en": "in the order of impact",
-          "id": "diurutkan dari dampak terbesar"
+          "id": "diurutkan dari yang paling berpengaruh"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Two tests before sending: a thirty-second skim by a stranger, and ten questions that must all be yes",
-          "id": "Dua uji sebelum kirim: uji sekilas tiga puluh detik oleh orang lain, dan sepuluh pertanyaan yang semuanya harus dijawab ya"
+          "id": "Dua uji sebelum mengirim: dibaca sekilas selama tiga puluh detik oleh orang lain, dan sepuluh pertanyaan yang semuanya harus dijawab “ya”"
          },
          "cols": [
           {
            "l": {
             "en": "The 30-second skim",
-            "id": "Uji sekilas 30 detik"
+            "id": "Uji baca sekilas 30 detik"
            },
            "d": {
             "en": "Give it, take it back, ask",
-            "id": "Berikan, ambil lagi, tanyakan"
+            "id": "Berikan, ambil lagi, lalu tanyakan"
            },
            "items": [
             {
@@ -20072,51 +20573,51 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "The quality gate",
-            "id": "Gerbang mutu"
+            "id": "Daftar cek mutu"
            },
            "d": {
             "en": "Ten questions, all yes",
-            "id": "Sepuluh pertanyaan, semua ya"
+            "id": "Sepuluh pertanyaan, semua dijawab “ya”"
            },
            "items": [
             {
              "icon": "filter",
              "en": "Target role named; every must-have covered with evidence",
-             "id": "Posisi sasaran disebut; setiap syarat wajib tercakup lengkap dengan bukti"
+             "id": "Posisi yang dituju disebut; setiap syarat wajib terpenuhi dan ada buktinya"
             },
             {
              "icon": "calc",
              "en": "Every bullet on the formula; every number defensible",
-             "id": "Setiap butir mengikuti rumus; setiap angka bisa dipertanggungjawabkan"
+             "id": "Setiap poin mengikuti rumus; setiap angka bisa dipertanggungjawabkan"
             },
             {
              "icon": "doc",
              "en": "Profile under 80 words; one page; parse-safe",
-             "id": "Profil kurang dari 80 kata; satu halaman; aman dibaca sistem"
+             "id": "Profil kurang dari 80 kata; satu halaman; bisa dibaca sistem ATS"
             },
             {
              "icon": "link",
              "en": "No spelling errors; facts identical to LinkedIn and the form",
-             "id": "Tanpa salah ketik; fakta sama persis dengan LinkedIn dan formulir"
+             "id": "Tidak ada salah ketik; faktanya sama persis dengan LinkedIn dan formulir"
             }
            ],
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
+         "img": "../../assets/lms/spots/pack/scene-eye-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "The tester does not need to be a recruiter; the test is about where the information sits, not how expert the reader is.",
-          "id": "Pengujinya tidak harus perekrut; yang diuji adalah letak informasinya, bukan keahlian pembacanya."
+          "id": "Pengujinya tidak harus perekrut. Yang diuji adalah letak informasinya, bukan keahlian pembacanya."
          },
          "band": {
           "en": "Nothing is sent until it passes ten questions; the gate is the afternoon that fixes every reason to reject.",
-          "id": "Tidak ada yang dikirim sebelum lolos sepuluh pertanyaan; gerbang itu adalah satu sore yang membereskan semua alasan penolakan."
+          "id": "Jangan kirim apa pun sebelum lolos sepuluh pertanyaan ini. Daftar cek ini adalah satu sore yang membereskan semua alasan penolakan."
          },
          "em": {
           "en": "must all be yes",
-          "id": "semuanya harus dijawab ya"
+          "id": "semuanya harus dijawab “ya”"
          }
         },
         {
@@ -20854,7 +21355,7 @@ window.MT_LMS['the-pack'] = {
        "correct": 1,
        "why": {
         "en": "The first line sits where the skim reads; it tells the recruiter what you are for in their own words.",
-        "id": "Baris pertama berada tepat di bagian yang dipindai. Di situ kamu memberi tahu perekrut, dengan bahasa mereka sendiri, untuk posisi apa kamu cocok."
+        "id": "Baris pertama berada tepat di bagian yang dibaca sekilas. Di situ kamu memberi tahu perekrut, dengan bahasa mereka sendiri, untuk posisi apa kamu cocok."
        }
       },
       {
@@ -21100,6 +21601,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Merakit CV satu halaman dan mengujinya di gerbang mutu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-3-7-rebuild-the-cv-en.mp4",
+        "id": "../../assets/lms/films/pack-3-7-rebuild-the-cv-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-3-7-rebuild-the-cv-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-3-7-rebuild-the-cv-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-3-7-rebuild-the-cv-en.vtt",
+        "id": "../../assets/lms/films/pack-3-7-rebuild-the-cv-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Rebuild the CV",
+        "id": "Membangun ulang CV"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Rebuild the CV”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Membangun ulang CV”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-writing.jpg",
@@ -21117,15 +21651,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Three tabs in the case file: the before CV, the advertisement, the pantry",
-         "id": "Tiga tab di berkas kasus: CV lama, iklan, isi lemari"
+         "id": "Tiga tab dalam berkas kasus: CV lama, iklan lowongan, dan lemari bahan"
         },
         {
          "en": "Work the module in order: diagnose, detect, write bullets, decide, assemble and gate",
-         "id": "Kerjakan modul secara berurutan: bedah CV, bedah lowongan, tulis butir, putuskan, rakit, dan uji"
+         "id": "Kerjakan sesuai urutan modul: bedah CV, bedah lowongan, tulis poin, ambil keputusan, susun, lalu cek"
         },
         {
          "en": "What good looks like: named problems, formula bullets, three statements with proof, a profile under eighty words, a page that passes",
-         "id": "Seperti apa hasil yang bagus: masalah disebut dengan jelas, butir sesuai rumus, tiga pernyataan berbukti, profil kurang dari delapan puluh kata, halaman yang lolos"
+         "id": "Seperti apa hasil yang baik: masalah disebut dengan jelas, poin sesuai rumus, tiga pernyataan dengan bukti, profil kurang dari delapan puluh kata, dan halaman yang lolos cek"
         },
         {
          "en": "Then: the common mistakes",
@@ -21140,7 +21674,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Rebuild it as if she had asked you: for a real advertisement, with her real evidence.",
-          "id": "Bangun ulang seolah-olah ia memintanya kepadamu: untuk iklan sungguhan, dengan bukti yang sungguhan."
+          "id": "Susun ulang seolah-olah ia memintanya kepadamu: untuk iklan sungguhan, dengan buktinya yang sungguhan."
          }
         },
         {
@@ -21150,7 +21684,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Order matters because each step feeds the next: a keyword table written after the bullets tailors nothing.",
-          "id": "Urutannya penting karena setiap langkah menjadi bahan langkah berikutnya: tabel kata kunci yang ditulis setelah butir tidak menyesuaikan apa pun."
+          "id": "Urutannya penting karena setiap langkah menjadi bahan untuk langkah berikutnya. Tabel kata kunci yang dibuat setelah poin ditulis tidak akan menyesuaikan apa pun."
          }
         },
         {
@@ -21160,7 +21694,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The signal panel is a nudge about which lesson you have not yet used; the gate is the standard.",
-          "id": "Panel sinyal hanya mengingatkan pelajaran mana yang belum kamu pakai; gerbang mutulah standarnya."
+          "id": "Panel sinyal hanya mengingatkan pelajaran mana yang belum kamu pakai. Standarnya adalah daftar cek mutu."
          }
         }
        ],
@@ -21169,7 +21703,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Three tabs in the case file: the before CV, the advertisement, the pantry",
-          "id": "Tiga tab di berkas kasus: CV lama, iklan, isi lemari"
+          "id": "Tiga tab dalam berkas kasus: CV lama, iklan lowongan, dan lemari bahan"
          },
          "layout": "grid",
          "items": [
@@ -21179,51 +21713,50 @@ window.MT_LMS['the-pack'] = {
            "id": "CV lama",
            "d": {
             "en": "Nadia’s current two-column Canva CV, reproduced as text: every problem has a rule it breaks.",
-            "id": "CV Canva dua kolom milik Nadia saat ini, ditulis ulang sebagai teks: setiap masalah melanggar satu aturan."
+            "id": "CV Canva dua kolom milik Nadia saat ini, ditulis ulang sebagai teks: setiap masalahnya melanggar satu aturan."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/pack/doc.svg"
           },
           {
            "icon": "search",
            "en": "The advertisement",
-           "id": "Iklan",
+           "id": "Iklan lowongan",
            "d": {
             "en": "Arunika’s MT posting, as in Lesson 3.2: the keyword table starts here.",
             "id": "Lowongan MT dari Arunika, sama seperti di Pelajaran 3.2: tabel kata kunci dimulai di sini."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/pack/magnifier.svg"
           },
           {
            "icon": "grid",
            "en": "The pantry",
-           "id": "Isi lemari",
+           "id": "Lemari bahan",
            "d": {
             "en": "Her evidence, as found in Lessons 3.3 and 3.4: numbers, witnesses, the four verbs.",
-            "id": "Bukti-bukti Nadia, hasil temuan di Pelajaran 3.3 dan 3.4: angka, saksi, empat kata kerja."
+            "id": "Bukti-bukti Nadia dari Pelajaran 3.3 dan 3.4: angka, saksi, dan empat kata kerja."
            },
-           "img": "../../assets/bg/gauntlet/gate-01-submission.jpg"
+           "img": "../../assets/lms/spots/pack/wsheet.svg"
           }
          ],
          "sub": {
           "en": "Seven steps, eight written answers; read the three tabs first, then work through the module in order.",
-          "id": "Tujuh langkah, delapan jawaban tertulis; baca ketiga tab dulu, lalu kerjakan modul ini secara berurutan."
+          "id": "Tujuh langkah, delapan jawaban tertulis. Baca ketiga tab dulu, lalu kerjakan sesuai urutan modul."
          },
          "band": {
           "en": "Rebuild it as if she had asked you: for a real advertisement, with her real evidence.",
-          "id": "Bangun ulang seolah-olah ia memintanya kepadamu: untuk iklan sungguhan, dengan bukti yang sungguhan."
+          "id": "Susun ulang seolah-olah ia memintanya kepadamu: untuk iklan sungguhan, dengan buktinya yang sungguhan."
          },
          "em": {
           "en": "the before CV, the advertisement, the pantry",
-          "id": "CV lama, iklan, isi lemari"
+          "id": "CV lama, iklan lowongan, dan lemari bahan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Work the module in order: diagnose, detect, write bullets, decide, assemble and gate",
-          "id": "Kerjakan modul secara berurutan: bedah CV, bedah lowongan, tulis butir, putuskan, rakit, dan uji"
+          "id": "Kerjakan sesuai urutan modul: bedah CV, bedah lowongan, tulis poin, ambil keputusan, susun, lalu cek"
          },
-         "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
          "layout": "flow",
          "items": [
           {
@@ -21232,7 +21765,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Bedah CV (3.1)",
            "d": {
             "en": "Every problem in the before CV named with the rule it breaks.",
-            "id": "Setiap masalah di CV lama disebut bersama aturan yang dilanggarnya."
+            "id": "Setiap masalah di CV lama disebutkan, beserta aturan yang dilanggarnya."
            }
           },
           {
@@ -21247,10 +21780,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "pen",
            "en": "Bullets and statements (3.4)",
-           "id": "Butir dan pernyataan (3.4)",
+           "id": "Poin dan pernyataan (3.4)",
            "d": {
             "en": "Every bullet on the formula and defensible; three statements with proof.",
-            "id": "Setiap butir mengikuti rumus dan bisa dipertanggungjawabkan; tiga pernyataan lengkap dengan bukti."
+            "id": "Setiap poin mengikuti rumus dan bisa dipertanggungjawabkan; tiga pernyataan lengkap dengan bukti."
            }
           },
           {
@@ -21259,13 +21792,13 @@ window.MT_LMS['the-pack'] = {
            "id": "Profil dan keputusan (3.5)",
            "d": {
             "en": "A profile under 80 words; each local decision with its reason.",
-            "id": "Profil kurang dari 80 kata; setiap keputusan lokal disertai alasannya."
+            "id": "Profil kurang dari 80 kata; setiap keputusan khas Indonesia disertai alasannya."
            }
           },
           {
            "icon": "check",
            "en": "Assemble and gate (3.6)",
-           "id": "Rakit dan uji (3.6)",
+           "id": "Susun dan cek (3.6)",
            "d": {
             "en": "One page that passes all ten questions.",
             "id": "Satu halaman yang lolos kesepuluh pertanyaan."
@@ -21274,24 +21807,24 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "The signal panel checks whether the ideas from each lesson appear in your answers.",
-          "id": "Panel sinyal memeriksa apakah gagasan dari setiap pelajaran muncul dalam jawabanmu."
+          "id": "Panel sinyal mengecek apakah gagasan dari setiap pelajaran muncul di jawabanmu."
          },
          "band": {
           "en": "Order matters because each step feeds the next: a keyword table written after the bullets tailors nothing.",
-          "id": "Urutannya penting karena setiap langkah menjadi bahan langkah berikutnya: tabel kata kunci yang ditulis setelah butir tidak menyesuaikan apa pun."
+          "id": "Urutannya penting karena setiap langkah menjadi bahan untuk langkah berikutnya. Tabel kata kunci yang dibuat setelah poin ditulis tidak akan menyesuaikan apa pun."
          },
          "em": {
           "en": "in order",
-          "id": "berurutan"
+          "id": "sesuai urutan modul"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "What good looks like: named problems, formula bullets, three statements with proof, a profile under eighty words, a page that passes",
-          "id": "Seperti apa hasil yang bagus: masalah disebut dengan jelas, butir sesuai rumus, tiga pernyataan berbukti, profil kurang dari delapan puluh kata, halaman yang lolos"
+          "id": "Seperti apa hasil yang baik: masalah disebut dengan jelas, poin sesuai rumus, tiga pernyataan dengan bukti, profil kurang dari delapan puluh kata, dan halaman yang lolos cek"
          },
-         "img": "../../assets/pe/the-inflection.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-bolt-star.svg",
          "layout": "list",
          "items": [
           {
@@ -21306,10 +21839,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "bolt",
            "en": "Verb, what, scale, result; every number traceable to the pantry",
-           "id": "Kata kerja, apa, skala, hasil; setiap angka bisa ditelusuri ke isi lemari",
+           "id": "Kata kerja, apa, skala, hasil; setiap angka bisa ditelusuri ke lemari bahan",
            "l": {
             "en": "Bullets",
-            "id": "Butir"
+            "id": "Poin"
            }
           },
           {
@@ -21333,15 +21866,15 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Then your own, with the same gate.",
-          "id": "Lalu CV-mu sendiri, dengan gerbang yang sama."
+          "id": "Lalu CV-mu sendiri, dengan daftar cek yang sama."
          },
          "band": {
           "en": "The signal panel is a nudge about which lesson you have not yet used; the gate is the standard.",
-          "id": "Panel sinyal hanya mengingatkan pelajaran mana yang belum kamu pakai; gerbang mutulah standarnya."
+          "id": "Panel sinyal hanya mengingatkan pelajaran mana yang belum kamu pakai. Standarnya adalah daftar cek mutu."
          },
          "em": {
           "en": "a page that passes",
-          "id": "halaman yang lolos"
+          "id": "halaman yang lolos cek"
          }
         },
         {
@@ -22739,7 +23272,7 @@ window.MT_LMS['the-pack'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+   "hero": "../../assets/pe/ed-writing.jpg",
    "heroPos": "center 35%",
    "dossier": {
     "en": "Evidence Pantry · Master CV · Tailored CV v1",
@@ -22826,7 +23359,7 @@ window.MT_LMS['the-pack'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/bg/stage-exploration.jpg",
        "module": {
         "en": "Module 4 · Passing the ATS & Administrative Gate",
         "id": "Modul 4 · Lolos ATS & Seleksi Administrasi"
@@ -22841,19 +23374,19 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "The machine organises; a person decides. Most “ATS rejections” are knockout questions and a recruiter’s filters",
-         "id": "Mesin memilah, manusia memutuskan. Sebagian besar “penolakan oleh ATS” sebenarnya pertanyaan gugur dan saringan yang dipasang perekrut"
+         "id": "Mesin hanya memilah, manusia yang memutuskan. Sebagian besar “penolakan oleh ATS” sebenarnya karena pertanyaan gugur dan filter yang dipasang perekrut"
         },
         {
          "en": "Four ideas frame the module: readable, covered, complete, consistent",
-         "id": "Empat gagasan membingkai modul ini: terbaca, tercakup, lengkap, konsisten"
+         "id": "Modul ini dibangun dari empat gagasan: terbaca, tercakup, lengkap, konsisten"
         },
         {
          "en": "Six claims you will hear, and what is actually true",
-         "id": "Enam klaim yang beredar, dan apa yang sebenarnya benar"
+         "id": "Enam anggapan yang sering beredar, dan mana yang sebenarnya benar"
         },
         {
          "en": "Three failure modes you control, each with a routine fix and its own lesson",
-         "id": "Tiga jenis kegagalan yang bisa kamu kendalikan, masing-masing dengan perbaikan rutin dan pelajarannya sendiri"
+         "id": "Tiga jenis kegagalan yang bisa kamu kendalikan, masing-masing dengan cara perbaikan dan pelajarannya sendiri"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -22868,7 +23401,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Write for both: parse-safe for the machine, evidence for the person.",
-          "id": "Menulislah untuk keduanya: aman dibaca sistem untuk mesinnya, penuh bukti untuk manusianya."
+          "id": "Tulis untuk keduanya: mudah dibaca sistem, dan penuh bukti untuk manusia."
          }
         },
         {
@@ -22878,7 +23411,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "“Hide keywords in white text” is harmful: parsed text shows hidden words to the recruiter, and it reads as manipulation.",
-          "id": "“Sembunyikan kata kunci dengan huruf putih” itu merugikan: teks hasil urai memperlihatkan kata-kata tersembunyi itu kepada perekrut, dan kesannya seperti manipulasi."
+          "id": "Saran “sembunyikan kata kunci dengan huruf putih” justru merugikan. Teks yang dibaca sistem akan memperlihatkan kata-kata tersembunyi itu kepada perekrut, dan terkesan curang."
          }
         },
         {
@@ -22888,7 +23421,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "LinkedIn works the same way: recruiters type the terms from their own advertisement and filter by location, school and graduation year.",
-          "id": "LinkedIn bekerja dengan cara yang sama: perekrut mengetik istilah dari iklan mereka sendiri, lalu menyaring berdasarkan lokasi, kampus, dan tahun lulus."
+          "id": "LinkedIn bekerja dengan cara yang sama: perekrut mengetik istilah dari iklan mereka, lalu memfilter berdasarkan lokasi, kampus, dan tahun lulus."
          }
         },
         {
@@ -22898,7 +23431,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "None of the three is about ability; all three end candidacies silently.",
-          "id": "Tidak satu pun dari ketiganya soal kemampuan; ketiganya mengakhiri lamaran tanpa suara."
+          "id": "Tidak satu pun dari ketiganya soal kemampuan, tetapi ketiganya bisa menggugurkan lamaran tanpa kamu sadari."
          }
         }
        ],
@@ -22907,15 +23440,14 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The machine organises; a person decides. Most “ATS rejections” are knockout questions and a recruiter’s filters",
-          "id": "Mesin memilah, manusia memutuskan. Sebagian besar “penolakan oleh ATS” sebenarnya pertanyaan gugur dan saringan yang dipasang perekrut"
+          "id": "Mesin hanya memilah, manusia yang memutuskan. Sebagian besar “penolakan oleh ATS” sebenarnya karena pertanyaan gugur dan filter yang dipasang perekrut"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "doc",
            "en": "Parses",
-           "id": "Mengurai",
+           "id": "Membaca isi CV",
            "d": {
             "en": "Your CV into fields: name, education, titles, dates, skills. If it cannot be read, it becomes an empty record.",
             "id": "CV-mu dipecah menjadi kolom data: nama, pendidikan, jabatan, tanggal, keterampilan. Kalau tidak terbaca, hasilnya data kosong."
@@ -22924,10 +23456,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "search",
            "en": "Indexes",
-           "id": "Mengindeks",
+           "id": "Menyimpan sebagai data",
            "d": {
             "en": "The text, so recruiters can search it by the terms in their own advertisement.",
-            "id": "Teksnya, supaya perekrut bisa mencarinya dengan istilah dari iklan mereka sendiri."
+            "id": "Teks CV-mu disimpan, supaya perekrut bisa mencarinya dengan istilah dari iklan mereka."
            }
           },
           {
@@ -22936,16 +23468,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Menyaring",
            "d": {
             "en": "On knockout questions and hard criteria: minimum GPA, major, location, right to work.",
-            "id": "Lewat pertanyaan gugur dan kriteria mutlak: IPK minimum, jurusan, lokasi, izin kerja."
+            "id": "Berdasarkan pertanyaan gugur dan syarat wajib: IPK minimum, jurusan, lokasi, izin kerja."
            }
           },
           {
            "icon": "chart",
            "en": "Ranks",
-           "id": "Memeringkat",
+           "id": "Mengurutkan",
            "d": {
             "en": "Or scores against the advertisement, in some products.",
-            "id": "Atau memberi skor berdasarkan iklan, pada sebagian produk."
+            "id": "Di sebagian aplikasi, CV juga diberi skor berdasarkan kecocokan dengan iklan."
            }
           },
           {
@@ -22954,56 +23486,56 @@ window.MT_LMS['the-pack'] = {
            "id": "Menyajikan",
            "d": {
             "en": "A sorted list to a human recruiter, who decides; a busy one may never scroll far down.",
-            "id": "Daftar yang sudah diurutkan sampai ke perekrut, dan perekrut yang memutuskan; perekrut yang sibuk mungkin tidak pernah menggulir jauh ke bawah."
+            "id": "Daftar yang sudah diurutkan diserahkan ke perekrut, dan perekrutlah yang memutuskan. Perekrut yang sibuk mungkin tidak pernah melihat sampai ke bawah."
            }
           }
          ],
          "sub": {
           "en": "Administrative and software screening eliminates more candidates than any other stage, usually for reasons that have nothing to do with ability, and all of them preventable.",
-          "id": "Seleksi administrasi dan penyaringan oleh perangkat lunak menggugurkan lebih banyak kandidat daripada tahap mana pun, biasanya karena hal yang tidak ada hubungannya dengan kemampuan, dan semuanya bisa dicegah."
+          "id": "Seleksi administrasi dan penyaringan oleh aplikasi menggugurkan lebih banyak kandidat daripada tahap mana pun. Biasanya penyebabnya tidak ada hubungannya dengan kemampuan, dan semuanya bisa dicegah."
          },
          "band": {
           "en": "Write for both: parse-safe for the machine, evidence for the person.",
-          "id": "Menulislah untuk keduanya: aman dibaca sistem untuk mesinnya, penuh bukti untuk manusianya."
+          "id": "Tulis untuk keduanya: mudah dibaca sistem, dan penuh bukti untuk manusia."
          },
          "em": {
           "en": "a person decides",
-          "id": "manusia memutuskan"
+          "id": "manusia yang memutuskan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Four ideas frame the module: readable, covered, complete, consistent",
-          "id": "Empat gagasan membingkai modul ini: terbaca, tercakup, lengkap, konsisten"
+          "id": "Modul ini dibangun dari empat gagasan: terbaca, tercakup, lengkap, konsisten"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "eye",
            "en": "If it can’t be read, it doesn’t exist",
-           "id": "Kalau tidak terbaca, ia dianggap tidak ada",
+           "id": "Kalau tidak terbaca, dianggap tidak ada",
            "d": {
             "en": "A CV the software cannot parse becomes an empty record, silently. Lesson 4.2: eight rules and two tests.",
-            "id": "CV yang tidak bisa diurai sistem berubah menjadi data kosong, tanpa pemberitahuan. Pelajaran 4.2: delapan aturan dan dua uji."
+            "id": "CV yang tidak bisa dibaca sistem berubah menjadi data kosong, tanpa pemberitahuan. Pelajaran 4.2: delapan aturan dan dua uji."
            }
           },
           {
            "icon": "check",
            "en": "Every must-have, once, exactly, truthfully",
-           "id": "Setiap syarat wajib: sekali, persis, jujur",
+           "id": "Setiap syarat wajib: muncul sekali, dengan istilah yang persis, dan jujur",
            "d": {
             "en": "Keywords belong inside evidence, not in a hidden list. Lesson 4.3: the coverage table and four honest closes.",
-            "id": "Tempat kata kunci adalah di dalam bukti, bukan di daftar tersembunyi. Pelajaran 4.3: tabel cakupan dan empat cara jujur menutup kekurangan."
+            "id": "Kata kunci harus ada di dalam kalimat bukti, bukan di daftar tersembunyi. Pelajaran 4.3: tabel cakupan dan empat cara jujur menutup kekurangan."
            }
           },
           {
            "icon": "clipboard",
            "en": "The instruction is the test",
-           "id": "Instruksinya adalah ujiannya",
+           "id": "Mengikuti instruksi juga bagian dari ujian",
            "d": {
             "en": "Completeness is a selection criterion in its own right. Lesson 4.4: seleksi administrasi and the pre-flight.",
-            "id": "Kelengkapan adalah kriteria seleksi tersendiri. Pelajaran 4.4: seleksi administrasi dan pemeriksaan sebelum kirim."
+            "id": "Kelengkapan adalah syarat seleksi tersendiri. Pelajaran 4.4: seleksi administrasi dan pengecekan sebelum mengirim."
            }
           },
           {
@@ -23012,17 +23544,17 @@ window.MT_LMS['the-pack'] = {
            "id": "Konsistensi juga dinilai",
            "d": {
             "en": "Recruiters compare the CV with LinkedIn and the form; one record, many formats. Lesson 4.5: the Portal.",
-            "id": "Perekrut membandingkan CV dengan LinkedIn dan formulir; satu sumber data, banyak format. Pelajaran 4.5: studi kasus Portal."
+            "id": "Perekrut membandingkan CV dengan LinkedIn dan formulir. Datanya harus sama, apa pun formatnya. Pelajaran 4.5: studi kasus portal lamaran."
            }
           }
          ],
          "sub": {
           "en": "Six claims you will hear about the ATS, and what is actually true, are in Lesson 4.1; the fixes are in 4.2 to 4.5.",
-          "id": "Enam klaim soal ATS yang pasti pernah kamu dengar, dan mana yang benar, ada di Pelajaran 4.1; perbaikannya di Pelajaran 4.2 sampai 4.5."
+          "id": "Enam anggapan soal ATS yang sering kamu dengar, dan mana yang benar, ada di Pelajaran 4.1. Cara memperbaikinya ada di Pelajaran 4.2 sampai 4.5."
          },
          "band": {
           "en": "“Hide keywords in white text” is harmful: parsed text shows hidden words to the recruiter, and it reads as manipulation.",
-          "id": "“Sembunyikan kata kunci dengan huruf putih” itu merugikan: teks hasil urai memperlihatkan kata-kata tersembunyi itu kepada perekrut, dan kesannya seperti manipulasi."
+          "id": "Saran “sembunyikan kata kunci dengan huruf putih” justru merugikan. Teks yang dibaca sistem akan memperlihatkan kata-kata tersembunyi itu kepada perekrut, dan terkesan curang."
          },
          "em": {
           "en": "readable, covered, complete, consistent",
@@ -23033,17 +23565,17 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Six claims you will hear, and what is actually true",
-          "id": "Enam klaim yang beredar, dan apa yang sebenarnya benar"
+          "id": "Enam anggapan yang sering beredar, dan mana yang sebenarnya benar"
          },
          "cols": [
           {
            "l": {
             "en": "Claim you will hear",
-            "id": "Klaim yang beredar"
+            "id": "Anggapan yang beredar"
            },
            "d": {
             "en": "Widely repeated",
-            "id": "Banyak diulang-ulang"
+            "id": "Sering diulang-ulang"
            },
            "items": [
             {
@@ -23054,7 +23586,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "eye",
              "en": "“Hide keywords in white text to beat the robot”",
-             "id": "“Sembunyikan kata kunci dengan huruf putih untuk mengakali robot”"
+             "id": "“Sembunyikan kata kunci dengan huruf putih untuk mengakali sistem”"
             },
             {
              "icon": "list",
@@ -23076,54 +23608,54 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "From the practitioner books",
-            "id": "Dari buku-buku praktisi"
+            "id": "Menurut buku-buku para praktisi"
            },
            "items": [
             {
              "icon": "filter",
              "en": "Knockout questions and filters remove many early; a busy recruiter may never scroll down a ranked list",
-             "id": "Pertanyaan gugur dan saringan menyisihkan banyak pelamar sejak awal; perekrut yang sibuk mungkin tidak pernah menggulir jauh ke bawah daftar"
+             "id": "Pertanyaan gugur dan filter menyisihkan banyak pelamar sejak awal; perekrut yang sibuk mungkin tidak pernah melihat sampai ke bawah daftar"
             },
             {
              "icon": "warn",
              "en": "Harmful: parsed text shows the hidden words, and it reads as manipulation",
-             "id": "Merugikan: teks hasil urai memperlihatkan kata-kata tersembunyi, dan kesannya seperti manipulasi"
+             "id": "Merugikan: teks yang dibaca sistem memperlihatkan kata-kata tersembunyi itu, dan terkesan curang"
             },
             {
              "icon": "scale",
              "en": "Half-true: coverage of genuine must-haves matters; stuffing reads as spam to a person",
-             "id": "Setengah benar: yang penting syarat wajib yang memang tercakup; kata kunci yang dijejalkan terbaca seperti spam oleh manusia"
+             "id": "Setengah benar: yang penting syarat wajib yang memang kamu punya tercakup; kata kunci yang dijejalkan terkesan seperti spam"
             },
             {
              "icon": "doc",
              "en": "Columns and tables scramble the parse; boring formats win",
-             "id": "Kolom ganda dan tabel mengacak hasil urai; format yang membosankan justru menang"
+             "id": "Kolom ganda dan tabel membuat isi CV terbaca acak; format yang sederhana justru lebih aman"
             }
            ],
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-question-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "The “75% / 98% rejected before a human sees them” figures are poorly sourced; what is true is that knockout questions and recruiter filters remove many applicants early.",
-          "id": "Angka “75% / 98% ditolak sebelum dilihat manusia” sumbernya lemah; yang benar, pertanyaan gugur dan saringan perekrut memang menyisihkan banyak pelamar sejak awal."
+          "id": "Angka “75% atau 98% CV ditolak sebelum dilihat manusia” tidak jelas sumbernya. Yang benar, pertanyaan gugur dan filter perekrut memang menyisihkan banyak pelamar sejak awal."
          },
          "band": {
           "en": "LinkedIn works the same way: recruiters type the terms from their own advertisement and filter by location, school and graduation year.",
-          "id": "LinkedIn bekerja dengan cara yang sama: perekrut mengetik istilah dari iklan mereka sendiri, lalu menyaring berdasarkan lokasi, kampus, dan tahun lulus."
+          "id": "LinkedIn bekerja dengan cara yang sama: perekrut mengetik istilah dari iklan mereka, lalu memfilter berdasarkan lokasi, kampus, dan tahun lulus."
          },
          "em": {
           "en": "what is actually true",
-          "id": "apa yang sebenarnya benar"
+          "id": "mana yang sebenarnya benar"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Three failure modes you control, each with a routine fix and its own lesson",
-          "id": "Tiga jenis kegagalan yang bisa kamu kendalikan, masing-masing dengan perbaikan rutin dan pelajarannya sendiri"
+          "id": "Tiga jenis kegagalan yang bisa kamu kendalikan, masing-masing dengan cara perbaikan dan pelajarannya sendiri"
          },
          "layout": "grid",
          "items": [
@@ -23133,7 +23665,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tidak terbaca",
            "d": {
             "en": "Columns, text boxes, icons, a scanned PDF: the parser returns blanks. Fix: eight rules, the plain-text test, the portal preview (4.2).",
-            "id": "Kolom ganda, kotak teks, ikon, PDF hasil pindaian: sistem hanya mendapat isian kosong. Perbaikan: delapan aturan, uji teks polos, pratinjau portal (4.2)."
+            "id": "Kolom ganda, kotak teks, ikon, PDF hasil scan: sistem hanya mendapat isian kosong. Perbaikan: delapan aturan, uji teks polos, dan cek pratinjau portal (4.2)."
            }
           },
           {
@@ -23142,7 +23674,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tidak tercakup",
            "d": {
             "en": "A must-have present in your life but absent from the page, or in a different form. Fix: the coverage table and four honest closes (4.3).",
-            "id": "Syarat wajib yang sebenarnya kamu punya tetapi tidak muncul di halaman, atau muncul dengan istilah lain. Perbaikan: tabel cakupan dan empat cara jujur menutup kekurangan (4.3)."
+            "id": "Syarat wajib yang sebenarnya kamu punya, tetapi tidak muncul di CV, atau muncul dengan istilah lain. Perbaikan: tabel cakupan dan empat cara jujur menutup kekurangan (4.3)."
            }
           },
           {
@@ -23151,7 +23683,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tidak lengkap atau tidak konsisten",
            "d": {
             "en": "A missing scan, an expired certificate, a GPA rounded differently on two documents. Fix: the local checklist and the pre-flight (4.4).",
-            "id": "Pindaian yang kurang, sertifikat kedaluwarsa, IPK yang dibulatkan berbeda di dua dokumen. Perbaikan: daftar periksa lokal dan pemeriksaan sebelum kirim (4.4)."
+            "id": "File scan yang kurang, sertifikat kedaluwarsa, IPK yang dibulatkan berbeda di dua dokumen. Perbaikan: daftar cek dokumen dan pengecekan sebelum mengirim (4.4)."
            }
           }
          ],
@@ -23161,11 +23693,11 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "None of the three is about ability; all three end candidacies silently.",
-          "id": "Tidak satu pun dari ketiganya soal kemampuan; ketiganya mengakhiri lamaran tanpa suara."
+          "id": "Tidak satu pun dari ketiganya soal kemampuan, tetapi ketiganya bisa menggugurkan lamaran tanpa kamu sadari."
          },
          "em": {
           "en": "each with a routine fix",
-          "id": "masing-masing dengan perbaikan rutin"
+          "id": "masing-masing dengan cara perbaikan"
          }
         },
         {
@@ -23248,7 +23780,7 @@ window.MT_LMS['the-pack'] = {
             "id": "Menyembunyikan kata kunci"
            },
            "en": "Parsed text shows them; it reads as manipulation.",
-           "id": "Teks hasil urai memperlihatkannya, dan kesannya seperti manipulasi."
+           "id": "Teks yang dibaca sistem memperlihatkannya, dan kesannya seperti manipulasi."
           },
           {
            "l": {
@@ -23401,15 +23933,15 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "gear",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "center 45%",
+       "img": "../../assets/lms/spots/pack/cover-gear-cv-mail-robot-building.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Five functions",
         "id": "Lima fungsi"
        },
        "body": {
         "en": "An applicant-tracking system (ATS) is recruitment workflow software. It typically: <b>parses</b> your CV into fields (name, education, job titles, dates, skills); <b>indexes</b> the text so recruiters can search it; <b>filters</b> on knockout questions and hard criteria (minimum GPA, major, location, right to work); <b>ranks</b> or scores candidates against the advertisement, in some products; and <b>presents</b> a sorted list to a human recruiter, who decides <i>(Knowles, How to Write an Outstanding CV, ch. 2; Simunovic, How to Write an Effective CV &amp; Cover Letter, §3.3.2; Dumas, The AI-Savvy Job Seeker, ch. 3)</i>. Most corporate portals, and many state-owned enterprise and bank recruitment systems, behave like this, even when the brand name is unfamiliar.",
-        "id": "Sistem pelacak lamaran (ATS) adalah perangkat lunak untuk mengelola alur rekrutmen. Umumnya ia: <b>mengurai</b> CV-mu menjadi kolom-kolom data (nama, pendidikan, jabatan, tanggal, keterampilan); <b>mengindeks</b> teksnya supaya bisa dicari perekrut; <b>menyaring</b> lewat pertanyaan gugur dan kriteria mutlak (IPK minimum, jurusan, lokasi, izin kerja); <b>memeringkat</b> atau memberi skor kandidat berdasarkan iklan, pada sebagian produk; lalu <b>menyajikan</b> daftar yang sudah diurutkan kepada perekrut, dan perekrut itulah yang memutuskan <i>(Knowles, How to Write an Outstanding CV, bab 2; Simunovic, How to Write an Effective CV &amp; Cover Letter, §3.3.2; Dumas, The AI-Savvy Job Seeker, bab 3)</i>. Sebagian besar portal perusahaan, termasuk banyak sistem rekrutmen BUMN (badan usaha milik negara) dan bank, bekerja dengan cara ini, meskipun merek perangkat lunaknya asing di telinga."
+        "id": "Sistem pelacak lamaran (ATS) adalah perangkat lunak untuk mengelola alur rekrutmen. Umumnya ia: <b>membaca</b> CV-mu menjadi kolom-kolom data (nama, pendidikan, jabatan, tanggal, keterampilan); <b>mengindeks</b> teksnya supaya bisa dicari perekrut; <b>menyaring</b> lewat pertanyaan gugur dan kriteria mutlak (IPK minimum, jurusan, lokasi, izin kerja); <b>memeringkat</b> atau memberi skor kandidat berdasarkan iklan, pada sebagian produk; lalu <b>menyajikan</b> daftar yang sudah diurutkan kepada perekrut, dan perekrut itulah yang memutuskan <i>(Knowles, How to Write an Outstanding CV, bab 2; Simunovic, How to Write an Effective CV &amp; Cover Letter, §3.3.2; Dumas, The AI-Savvy Job Seeker, bab 3)</i>. Sebagian besar portal perusahaan, termasuk banyak sistem rekrutmen BUMN (badan usaha milik negara) dan bank, bekerja dengan cara ini, meskipun merek perangkat lunaknya asing di telinga."
        },
        "after": [
         {
@@ -23419,7 +23951,7 @@ window.MT_LMS['the-pack'] = {
        ],
        "key": {
         "en": "An applicant-tracking system parses, indexes, filters, ranks and presents; a person still decides.",
-        "id": "Sistem pelacak lamaran mengurai, mengindeks, menyaring, memeringkat, dan menyajikan. Keputusannya tetap di tangan manusia."
+        "id": "Sistem pelacak lamaran membaca, mengindeks, menyaring, memeringkat, dan menyajikan. Keputusannya tetap di tangan manusia."
        }
       },
       {
@@ -23461,7 +23993,7 @@ window.MT_LMS['the-pack'] = {
           },
           {
            "en": "<b>Harmful.</b> Parsed text shows hidden words to the recruiter, and it reads as manipulation <i>(Ow)</i>.",
-           "id": "<b>Merugikan.</b> Teks hasil urai menampilkan kata-kata tersembunyi itu kepada perekrut, dan kesannya seperti manipulasi <i>(Ow)</i>."
+           "id": "<b>Merugikan.</b> Teks yang dibaca sistem menampilkan kata-kata tersembunyi itu kepada perekrut, dan kesannya seperti manipulasi <i>(Ow)</i>."
           }
          ],
          [
@@ -23700,7 +24232,7 @@ window.MT_LMS['the-pack'] = {
        },
        "debrief": {
         "en": "(1) Myth: outdated; scanned PDFs are the problem. (2) Fact. (3) Half-truth. Coverage matters once; repetition reads badly. (4) Fact. Which is why scattered applications signal no target. (5) Myth; parsed text reveals them. (6) Fact; always write for the person.",
-        "id": "(1) Mitos: sudah usang; yang bermasalah adalah PDF hasil pindaian. (2) Fakta. (3) Setengah benar: tercakup sekali itu penting, mengulang-ulang justru buruk kesannya. (4) Fakta, dan itulah sebabnya lamaran yang berserakan menandakan kamu tidak punya sasaran. (5) Mitos: teks hasil urai memperlihatkannya. (6) Fakta: selalu menulislah untuk manusia."
+        "id": "(1) Mitos: sudah usang; yang bermasalah adalah PDF hasil pindaian. (2) Fakta. (3) Setengah benar: tercakup sekali itu penting, mengulang-ulang justru buruk kesannya. (4) Fakta, dan itulah sebabnya lamaran yang berserakan menandakan kamu tidak punya sasaran. (5) Mitos: teks yang dibaca sistem memperlihatkannya. (6) Fakta: selalu menulislah untuk manusia."
        }
       },
       {
@@ -23737,7 +24269,7 @@ window.MT_LMS['the-pack'] = {
         },
         "fix": {
          "en": "Parsed text shows them; it reads as manipulation.",
-         "id": "Teks hasil urai memperlihatkannya, dan kesannya seperti manipulasi."
+         "id": "Teks yang dibaca sistem memperlihatkannya, dan kesannya seperti manipulasi."
         }
        },
        {
@@ -23770,13 +24302,13 @@ window.MT_LMS['the-pack'] = {
        },
        "def": {
         "en": "Applicant-tracking system: recruitment workflow software that parses, indexes, filters, ranks and presents applications.",
-        "id": "Sistem pelacak lamaran (applicant tracking system): perangkat lunak pengelola alur rekrutmen yang mengurai, mengindeks, menyaring, memeringkat, dan menyajikan lamaran."
+        "id": "Sistem pelacak lamaran (applicant tracking system): perangkat lunak pengelola alur rekrutmen yang membaca, mengindeks, menyaring, memeringkat, dan menyajikan lamaran."
        }
       },
       {
        "term": {
         "en": "Parse",
-        "id": "Mengurai"
+        "id": "Membaca isi CV"
        },
        "def": {
         "en": "To extract a document into fields; name, education, titles, dates, skills.",
@@ -23827,7 +24359,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Software parses, filters and sorts; a recruiter applies filters and decides",
-         "id": "Perangkat lunak mengurai, menyaring, dan mengurutkan; perekrut memasang saringan dan memutuskan"
+         "id": "Perangkat lunak membaca, menyaring, dan mengurutkan; perekrut memasang saringan dan memutuskan"
         },
         {
          "en": "ATS only exists abroad",
@@ -23856,7 +24388,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Don’t: parsed text reveals them and it reads as manipulation",
-         "id": "Jangan: teks hasil urai memperlihatkannya, dan kesannya seperti manipulasi"
+         "id": "Jangan: teks yang dibaca sistem memperlihatkannya, dan kesannya seperti manipulasi"
         },
         {
          "en": "Only in the footer",
@@ -23870,7 +24402,7 @@ window.MT_LMS['the-pack'] = {
        "correct": 1,
        "why": {
         "en": "The recruiter sees the extracted text, hidden words included.",
-        "id": "Perekrut melihat teks hasil urai, termasuk kata-kata yang disembunyikan."
+        "id": "Perekrut melihat teks yang dibaca sistem, termasuk kata-kata yang disembunyikan."
        }
       },
       {
@@ -24009,9 +24541,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menjalankan uji teks polos dan uji pratinjau portal, lalu memperbaiki yang rusak."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-4-2-read-the-preview-en.mp4",
+        "id": "../../assets/lms/films/pack-4-2-read-the-preview-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-4-2-read-the-preview-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-4-2-read-the-preview-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-4-2-read-the-preview-en.vtt",
+        "id": "../../assets/lms/films/pack-4-2-read-the-preview-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Read the preview",
+        "id": "Baca halaman pratinjaunya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Read the preview”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Baca halaman pratinjaunya”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/bg/stage-exploration.jpg",
        "module": {
         "en": "Module 4 · Passing the ATS & Administrative Gate",
         "id": "Modul 4 · Lolos ATS & Seleksi Administrasi"
@@ -24026,15 +24591,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Eight rules for a parse-safe CV; none of them is about taste",
-         "id": "Delapan aturan agar CV aman dibaca sistem; tidak satu pun soal selera"
+         "id": "Delapan aturan supaya CV bisa dibaca sistem; tidak satu pun soal selera"
         },
         {
          "en": "The file decision: follow the portal’s instruction first; otherwise a text-based PDF, with a clean .docx ready",
-         "id": "Soal berkas: ikuti instruksi portal lebih dulu; kalau tidak ada, pakai PDF berbasis teks, dan siapkan juga .docx yang rapi"
+         "id": "Soal format file: ikuti instruksi portal lebih dulu; kalau tidak ada, pakai PDF berbasis teks, dan siapkan juga file .docx yang rapi"
         },
         {
          "en": "Two tests on every version you send: the plain-text test and the portal preview",
-         "id": "Dua uji untuk setiap versi yang kamu kirim: uji teks polos dan uji pratinjau portal"
+         "id": "Dua uji untuk setiap versi CV yang kamu kirim: uji teks polos dan cek pratinjau portal"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -24049,7 +24614,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Export from the source document, never scan a printout; compress, do not photograph.",
-          "id": "Ekspor dari dokumen aslinya, jangan memindai hasil cetakan; kompres, jangan difoto."
+          "id": "Ekspor langsung dari dokumen aslinya, jangan scan hasil cetakan. Kompres ukurannya, jangan difoto."
          }
         },
         {
@@ -24059,7 +24624,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "If an employer insists on a photo in the CV, place it at the top as a plain inline image; Lesson 3.5 covers whether to include one at all.",
-          "id": "Kalau perusahaan bersikeras foto ada di dalam CV, letakkan di bagian atas sebagai gambar biasa; apakah foto perlu dipasang sudah dibahas di Pelajaran 3.5."
+          "id": "Kalau perusahaan mewajibkan foto di dalam CV, taruh di bagian atas sebagai gambar biasa. Perlu atau tidaknya foto dibahas di Pelajaran 3.5."
          }
         },
         {
@@ -24069,7 +24634,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A template change you did not notice can undo a clean result; the tests cost five minutes.",
-          "id": "Perubahan templat yang tidak kamu sadari bisa merusak hasil yang tadinya rapi; kedua uji itu hanya butuh lima menit."
+          "id": "Perubahan template yang tidak kamu sadari bisa merusak hasil yang tadinya rapi. Kedua uji ini hanya butuh lima menit."
          }
         }
        ],
@@ -24078,7 +24643,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Eight rules for a parse-safe CV; none of them is about taste",
-          "id": "Delapan aturan agar CV aman dibaca sistem; tidak satu pun soal selera"
+          "id": "Delapan aturan supaya CV bisa dibaca sistem; tidak satu pun soal selera"
          },
          "layout": "grid",
          "items": [
@@ -24088,16 +24653,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Satu kolom",
            "d": {
             "en": "A parser reads top to bottom; two columns interleave your lines.",
-            "id": "Sistem membaca dari atas ke bawah; dua kolom membuat baris-barismu bercampur."
+            "id": "Sistem membaca dari atas ke bawah; dua kolom membuat isi barisnya bercampur."
            }
           },
           {
            "icon": "grid",
            "en": "No tables, boxes, icons or bars holding information",
-           "id": "Tanpa tabel, kotak, ikon, atau bilah yang berisi informasi",
+           "id": "Tanpa tabel, kotak, ikon, atau grafik batang yang berisi informasi",
            "d": {
             "en": "Skill bars become question marks; a text box pulls text out of order.",
-            "id": "Bilah keterampilan berubah menjadi tanda tanya; kotak teks membuat urutan teks berantakan."
+            "id": "Grafik batang keterampilan berubah menjadi tanda tanya; kotak teks membuat urutan teks berantakan."
            }
           },
           {
@@ -24106,16 +24671,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Judul bagian yang standar",
            "d": {
             "en": "Experience, Education, Skills: the words the fields are named after.",
-            "id": "Pengalaman, Pendidikan, Keterampilan: kata-kata yang dipakai sebagai nama kolom data."
+            "id": "Pengalaman, Pendidikan, Keterampilan: kata-kata yang dipakai sistem sebagai nama kolom data."
            }
           },
           {
            "icon": "doc",
            "en": "Nothing important in headers or footers",
-           "id": "Tidak ada yang penting di kepala atau kaki halaman",
+           "id": "Tidak ada informasi penting di header atau footer",
            "d": {
             "en": "Contact details in a header may never be parsed.",
-            "id": "Kontak yang ditaruh di kepala halaman bisa tidak terbaca sama sekali."
+            "id": "Kontak yang ditaruh di header bisa tidak terbaca sama sekali."
            }
           },
           {
@@ -24124,7 +24689,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Jenis huruf standar",
            "d": {
             "en": "One readable font the parser knows, no decorative faces.",
-            "id": "Satu jenis huruf yang mudah dibaca dan dikenal sistem, tanpa huruf hias."
+            "id": "Satu jenis huruf yang mudah dibaca dan dikenali sistem, tanpa huruf hias."
            }
           },
           {
@@ -24133,35 +24698,35 @@ window.MT_LMS['the-pack'] = {
            "id": "Format tanggal seragam",
            "d": {
             "en": "Month and year, the same way, on every entry; years of experience are computed from them.",
-            "id": "Bulan dan tahun, dengan cara yang sama, di setiap entri; lama pengalaman dihitung dari situ."
+            "id": "Tulis bulan dan tahun dengan format yang sama di setiap pengalaman; lama pengalamanmu dihitung dari situ."
            }
           },
           {
            "icon": "book",
            "en": "Acronyms spelled out once",
-           "id": "Kepanjangan akronim ditulis sekali",
+           "id": "Kepanjangan singkatan ditulis sekali",
            "d": {
             "en": "“Standard Operating Procedure (SOP)”: both forms, once.",
-            "id": "“Standard Operating Procedure (SOP)”: kedua bentuknya, sekali saja."
+            "id": "“Standard Operating Procedure (SOP)”: tulis kepanjangan dan singkatannya, cukup sekali."
            }
           },
           {
            "icon": "eye",
            "en": "Real text, never a scan",
-           "id": "Teks asli, bukan hasil pindaian",
+           "id": "Teks asli, bukan hasil scan",
            "d": {
             "en": "A 4 MB “PDF” is almost always a photograph of paper.",
-            "id": "“PDF” berukuran 4 MB hampir selalu berupa foto kertas."
+            "id": "File “PDF” berukuran 4 MB hampir selalu berupa foto kertas."
            }
           }
          ],
          "sub": {
           "en": "Boring formats win: consolidated from Bright and Earl, Innes, Knowles, Simunovic and Ow.",
-          "id": "Format yang membosankan justru menang: dirangkum dari Bright dan Earl, Innes, Knowles, Simunovic, dan Ow."
+          "id": "Format sederhana justru lebih aman. Dirangkum dari Bright dan Earl, Innes, Knowles, Simunovic, dan Ow."
          },
          "band": {
           "en": "Export from the source document, never scan a printout; compress, do not photograph.",
-          "id": "Ekspor dari dokumen aslinya, jangan memindai hasil cetakan; kompres, jangan difoto."
+          "id": "Ekspor langsung dari dokumen aslinya, jangan scan hasil cetakan. Kompres ukurannya, jangan difoto."
          },
          "em": {
           "en": "none of them is about taste",
@@ -24172,7 +24737,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The file decision: follow the portal’s instruction first; otherwise a text-based PDF, with a clean .docx ready",
-          "id": "Soal berkas: ikuti instruksi portal lebih dulu; kalau tidak ada, pakai PDF berbasis teks, dan siapkan juga .docx yang rapi"
+          "id": "Soal format file: ikuti instruksi portal lebih dulu; kalau tidak ada, pakai PDF berbasis teks, dan siapkan juga file .docx yang rapi"
          },
          "cols": [
           {
@@ -24182,7 +24747,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "The file as the parser wants it",
-            "id": "Berkas yang sesuai kebutuhan sistem"
+            "id": "File yang sesuai kebutuhan sistem"
            },
            "items": [
             {
@@ -24193,12 +24758,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "clipboard",
              "en": "A clean .docx ready for portals and agencies that request Word",
-             "id": ".docx yang rapi untuk portal dan agen penyalur yang meminta Word"
+             "id": "File .docx yang rapi untuk portal dan agen penyalur yang meminta format Word"
             },
             {
              "icon": "bolt",
              "en": "Export from the source; compress to the limit",
-             "id": "Ekspor dari dokumen asli; kompres sampai di bawah batas"
+             "id": "Ekspor dari dokumen asli, lalu kompres sampai di bawah batas ukuran"
             },
             {
              "icon": "person",
@@ -24221,7 +24786,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "eye",
              "en": "A scanned printout saved as PDF",
-             "id": "Hasil cetakan yang dipindai lalu disimpan sebagai PDF"
+             "id": "Hasil cetakan yang di-scan lalu disimpan sebagai PDF"
             },
             {
              "icon": "grid",
@@ -24231,27 +24796,27 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "warn",
              "en": "A file over the stated limit, or in a format the portal did not ask for",
-             "id": "Berkas melebihi batas, atau formatnya tidak sesuai permintaan portal"
+             "id": "File yang melebihi batas ukuran, atau formatnya tidak sesuai permintaan portal"
             },
             {
              "icon": "refresh",
              "en": "A template change you did not re-test",
-             "id": "Perubahan templat yang tidak kamu uji ulang"
+             "id": "Mengganti template tanpa mengujinya lagi"
             }
            ],
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+         "img": "../../assets/bg/stage-exploration.jpg",
          "layout": "columns",
          "items": [],
          "sub": {
-          "en": "The books disagree; this resolves it. Respect stated size limits, often 500 KB to 2 MB (verify per portal).",
-          "id": "Buku-buku tidak sepakat; inilah jalan tengahnya. Patuhi batas ukuran yang tertera, biasanya 500 KB sampai 2 MB (cek di tiap portal)."
+          "en": "The books disagree; this resolves it. Respect stated size limits, often 500 KB to 2 MB (check each portal).",
+          "id": "Para penulis buku berbeda pendapat; inilah jalan tengahnya. Patuhi batas ukuran file yang tertulis, biasanya 500 KB sampai 2 MB (cek di setiap portal)."
          },
          "band": {
           "en": "If an employer insists on a photo in the CV, place it at the top as a plain inline image; Lesson 3.5 covers whether to include one at all.",
-          "id": "Kalau perusahaan bersikeras foto ada di dalam CV, letakkan di bagian atas sebagai gambar biasa; apakah foto perlu dipasang sudah dibahas di Pelajaran 3.5."
+          "id": "Kalau perusahaan mewajibkan foto di dalam CV, taruh di bagian atas sebagai gambar biasa. Perlu atau tidaknya foto dibahas di Pelajaran 3.5."
          },
          "em": {
           "en": "follow the portal’s instruction first",
@@ -24262,7 +24827,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Two tests on every version you send: the plain-text test and the portal preview",
-          "id": "Dua uji untuk setiap versi yang kamu kirim: uji teks polos dan uji pratinjau portal"
+          "id": "Dua uji untuk setiap versi CV yang kamu kirim: uji teks polos dan cek pratinjau portal"
          },
          "cols": [
           {
@@ -24272,7 +24837,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "Paste the CV as plain text; whatever breaks here breaks in a parser",
-            "id": "Tempel CV sebagai teks polos; apa pun yang rusak di sini juga rusak di sistem"
+            "id": "Salin CV, lalu tempel sebagai teks polos. Apa pun yang rusak di sini juga rusak saat dibaca sistem"
            },
            "items": [
             {
@@ -24288,12 +24853,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "calendar",
              "en": "Are dates next to the right roles?",
-             "id": "Apakah tanggal berada di samping peran yang tepat?"
+             "id": "Apakah tanggalnya berada di samping pengalaman yang tepat?"
             },
             {
              "icon": "warn",
              "en": "Any garbled characters, bullets turned to question marks, symbols where the skill bars were?",
-             "id": "Adakah karakter yang kacau, poin yang berubah jadi tanda tanya, simbol di tempat bilah keterampilan?"
+             "id": "Adakah huruf yang kacau, poin yang berubah jadi tanda tanya, atau simbol di tempat grafik keterampilan?"
             }
            ],
            "icon": "doc"
@@ -24301,11 +24866,11 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Portal preview test",
-            "id": "Uji pratinjau portal"
+            "id": "Cek pratinjau portal"
            },
            "d": {
             "en": "Read the fields the portal extracted, and correct them",
-            "id": "Baca isian yang diambil portal, lalu betulkan"
+            "id": "Baca isian yang diambil portal dari CV-mu, lalu perbaiki"
            },
            "items": [
             {
@@ -24326,26 +24891,26 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "refresh",
              "en": "Repeat after any template change",
-             "id": "Ulangi setiap kali templat diubah"
+             "id": "Ulangi setiap kali template diubah"
             }
            ],
            "icon": "eye"
           }
          ],
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+         "img": "../../assets/lms/spots/pack/scene-doc-eye-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "The preview is the only moment the machine shows you what it saw; most applicants click past it.",
-          "id": "Pratinjau adalah satu-satunya saat mesin memperlihatkan apa yang ia tangkap; kebanyakan pelamar melewatinya begitu saja."
+          "id": "Pratinjau adalah satu-satunya saat sistem menunjukkan apa yang berhasil ia baca, tetapi kebanyakan pelamar melewatinya begitu saja."
          },
          "band": {
           "en": "A template change you did not notice can undo a clean result; the tests cost five minutes.",
-          "id": "Perubahan templat yang tidak kamu sadari bisa merusak hasil yang tadinya rapi; kedua uji itu hanya butuh lima menit."
+          "id": "Perubahan template yang tidak kamu sadari bisa merusak hasil yang tadinya rapi. Kedua uji ini hanya butuh lima menit."
          },
          "em": {
           "en": "on every version you send",
-          "id": "untuk setiap versi yang kamu kirim"
+          "id": "untuk setiap versi CV yang kamu kirim"
          }
         },
         {
@@ -24540,7 +25105,7 @@ window.MT_LMS['the-pack'] = {
          },
          {
           "en": "Respect size limits: compress, do not scan.",
-          "id": "Patuhi batas ukuran berkas: kompres, jangan dipindai."
+          "id": "Patuhi batas ukuran berkas: kompres, jangan di-scan."
          }
         ]
        },
@@ -25173,9 +25738,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memilih satu dari empat cara jujur untuk menutup setiap kekurangan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-4-3-covered-honestly-en.mp4",
+        "id": "../../assets/lms/films/pack-4-3-covered-honestly-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-4-3-covered-honestly-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-4-3-covered-honestly-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-4-3-covered-honestly-en.vtt",
+        "id": "../../assets/lms/films/pack-4-3-covered-honestly-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Covered, honestly",
+        "id": "Terpenuhi dengan jujur"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Covered, honestly”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Terpenuhi dengan jujur”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/bg/stage-exploration.jpg",
        "module": {
         "en": "Module 4 · Passing the ATS & Administrative Gate",
         "id": "Modul 4 · Lolos ATS & Seleksi Administrasi"
@@ -25190,15 +25788,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "One rule: every must-have keyword appears at least once, in the advertisement’s exact form, inside a true evidence sentence",
-         "id": "Satu aturan: setiap kata kunci dari syarat wajib muncul minimal sekali, dalam bentuk yang persis sama dengan iklan, di dalam kalimat bukti yang benar"
+         "id": "Satu aturan: setiap kata kunci dari syarat wajib muncul minimal sekali, dengan istilah yang persis sama dengan iklan, di dalam kalimat bukti yang benar"
         },
         {
          "en": "The coverage table: a must-have without an evidence sentence is not covered, even if the word appears somewhere",
-         "id": "Tabel cakupan: syarat wajib tanpa kalimat bukti belum tercakup, meskipun katanya muncul di suatu tempat"
+         "id": "Tabel cakupan: syarat wajib tanpa kalimat bukti belum dianggap tercakup, walaupun katanya muncul di suatu tempat"
         },
         {
          "en": "Four honest closes for a gap, and a rule of thumb: every hard requirement plus roughly two-thirds of the rest, then apply",
-         "id": "Empat cara jujur menutup kekurangan, dan satu patokan praktis: semua syarat mutlak ditambah kira-kira dua pertiga sisanya, lalu melamarlah"
+         "id": "Empat cara jujur menutup kekurangan, dan satu patokan: penuhi semua syarat wajib ditambah sekitar dua pertiga syarat lainnya, lalu melamarlah"
         },
         {
          "en": "Then: a worked example and the common mistakes",
@@ -25213,7 +25811,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The rule only costs you when you would have to bend the truth; that is the point.",
-          "id": "Aturan ini baru merugikanmu kalau kamu harus membengkokkan kebenaran; justru itulah intinya."
+          "id": "Aturan ini hanya merugikanmu kalau kamu harus memutarbalikkan kebenaran. Justru itulah tujuannya."
          }
         },
         {
@@ -25223,7 +25821,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Build the table from the keyword table of Lesson 3.2; every must-have gets a row before the CV is sent.",
-          "id": "Susun tabelnya dari tabel kata kunci di Pelajaran 3.2; setiap syarat wajib mendapat satu baris sebelum CV dikirim."
+          "id": "Susun tabel ini dari tabel kata kunci di Pelajaran 3.2. Setiap syarat wajib mendapat satu baris sebelum CV dikirim."
          }
         },
         {
@@ -25233,7 +25831,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A LinkedIn study reported by Ow found women tended to apply only when they met nearly all criteria and men at around 60%; the ones who applied were more likely to be hired.",
-          "id": "Studi LinkedIn yang dikutip Ow menemukan perempuan cenderung baru melamar kalau memenuhi hampir semua kriteria, sedangkan laki-laki sudah melamar pada sekitar 60%; perempuan yang akhirnya melamar justru lebih mungkin diterima."
+          "id": "Studi LinkedIn yang dikutip Ow menemukan bahwa perempuan cenderung baru melamar kalau memenuhi hampir semua kriteria, sedangkan laki-laki sudah melamar saat memenuhi sekitar 60%. Padahal, perempuan yang akhirnya melamar justru lebih mungkin diterima."
          }
         }
        ],
@@ -25242,17 +25840,17 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "One rule: every must-have keyword appears at least once, in the advertisement’s exact form, inside a true evidence sentence",
-          "id": "Satu aturan: setiap kata kunci dari syarat wajib muncul minimal sekali, dalam bentuk yang persis sama dengan iklan, di dalam kalimat bukti yang benar"
+          "id": "Satu aturan: setiap kata kunci dari syarat wajib muncul minimal sekali, dengan istilah yang persis sama dengan iklan, di dalam kalimat bukti yang benar"
          },
          "cols": [
           {
            "l": {
             "en": "Exact form",
-            "id": "Bentuk persis"
+            "id": "Istilah yang persis sama"
            },
            "d": {
             "en": "What software and hurried readers can miss",
-            "id": "Yang bisa terlewat oleh perangkat lunak dan pembaca yang terburu-buru"
+            "id": "Yang bisa terlewat oleh sistem dan pembaca yang terburu-buru"
            },
            "items": [
             {
@@ -25273,7 +25871,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "briefcase",
              "en": "The market-standard title beside an unusual internal one: “Operations Intern (Magang Operasional)”",
-             "id": "Nama jabatan yang lazim di pasar di samping nama internal yang tidak biasa: “Operations Intern (Magang Operasional)”"
+             "id": "Nama jabatan yang umum di samping nama jabatan internal yang tidak biasa: “Operations Intern (Magang Operasional)”"
             }
            ],
            "icon": "check"
@@ -25285,23 +25883,23 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "What reads as manipulation",
-            "id": "Yang terkesan sebagai manipulasi"
+            "id": "Yang terkesan curang"
            },
            "items": [
             {
              "icon": "list",
              "en": "A keyword list under “Skills” with no sentence behind it",
-             "id": "Daftar kata kunci di bawah “Keterampilan” tanpa satu kalimat bukti pun"
+             "id": "Daftar kata kunci di bagian “Keterampilan” tanpa satu kalimat bukti pun"
             },
             {
              "icon": "eye",
              "en": "White text, tiny text, hidden text",
-             "id": "Huruf putih, huruf mungil, teks tersembunyi"
+             "id": "Huruf putih, huruf sangat kecil, teks tersembunyi"
             },
             {
              "icon": "clipboard",
              "en": "The requirements block pasted into the CV",
-             "id": "Blok persyaratan yang ditempel ke CV"
+             "id": "Daftar persyaratan dari iklan yang ditempel ke CV"
             },
             {
              "icon": "warn",
@@ -25312,16 +25910,16 @@ window.MT_LMS['the-pack'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "No keyword lists, no hidden text, no pasted requirement blocks; the exact form costs nothing when it is true.",
-          "id": "Tanpa daftar kata kunci, tanpa teks tersembunyi, tanpa menempel blok persyaratan; bentuk persis tidak merugikanmu selama memang benar."
+          "id": "Tanpa daftar kata kunci, tanpa teks tersembunyi, tanpa menempel daftar persyaratan. Memakai istilah yang persis sama tidak merugikanmu, selama memang benar."
          },
          "band": {
           "en": "The rule only costs you when you would have to bend the truth; that is the point.",
-          "id": "Aturan ini baru merugikanmu kalau kamu harus membengkokkan kebenaran; justru itulah intinya."
+          "id": "Aturan ini hanya merugikanmu kalau kamu harus memutarbalikkan kebenaran. Justru itulah tujuannya."
          },
          "em": {
           "en": "inside a true evidence sentence",
@@ -25332,9 +25930,9 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The coverage table: a must-have without an evidence sentence is not covered, even if the word appears somewhere",
-          "id": "Tabel cakupan: syarat wajib tanpa kalimat bukti belum tercakup, meskipun katanya muncul di suatu tempat"
+          "id": "Tabel cakupan: syarat wajib tanpa kalimat bukti belum dianggap tercakup, walaupun katanya muncul di suatu tempat"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-pencil-tag.svg",
          "layout": "list",
          "items": [
           {
@@ -25376,22 +25974,22 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Keyword, where it appears, the evidence sentence, status: covered, rephrase, gap. Nadia’s table for six of Arunika’s must-haves.",
-          "id": "Kata kunci, tempat munculnya, kalimat bukti, status: tercakup, perlu diubah, kurang. Tabel Nadia untuk enam syarat wajib dari iklan Arunika."
+          "id": "Kata kunci, letaknya di CV, kalimat buktinya, dan statusnya: tercakup, perlu diganti istilahnya, atau belum ada. Ini tabel Nadia untuk enam syarat wajib dari iklan Arunika."
          },
          "band": {
           "en": "Build the table from the keyword table of Lesson 3.2; every must-have gets a row before the CV is sent.",
-          "id": "Susun tabelnya dari tabel kata kunci di Pelajaran 3.2; setiap syarat wajib mendapat satu baris sebelum CV dikirim."
+          "id": "Susun tabel ini dari tabel kata kunci di Pelajaran 3.2. Setiap syarat wajib mendapat satu baris sebelum CV dikirim."
          },
          "em": {
           "en": "is not covered",
-          "id": "belum tercakup"
+          "id": "belum dianggap tercakup"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Four honest closes for a gap, and a rule of thumb: every hard requirement plus roughly two-thirds of the rest, then apply",
-          "id": "Empat cara jujur menutup kekurangan, dan satu patokan praktis: semua syarat mutlak ditambah kira-kira dua pertiga sisanya, lalu melamarlah"
+          "id": "Empat cara jujur menutup kekurangan, dan satu patokan: penuhi semua syarat wajib ditambah sekitar dua pertiga syarat lainnya, lalu melamarlah"
          },
          "layout": "grid",
          "items": [
@@ -25410,7 +26008,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tambah bukti",
            "d": {
             "en": "You did the thing; nothing on the page says so yet. Write the evidence sentence from the pantry.",
-            "id": "Kamu pernah mengerjakannya, tetapi belum ada yang menyebutnya di halaman. Tulis kalimat buktinya dari isi lemari."
+            "id": "Kamu pernah mengerjakannya, tetapi belum ada kalimat di CV yang menyebutnya. Tulis kalimat buktinya dari lemari bahanmu."
            }
           },
           {
@@ -25428,17 +26026,17 @@ window.MT_LMS['the-pack'] = {
            "id": "Terima",
            "d": {
             "en": "You have not done it and cannot before applying: leave it uncovered, honestly; it is a nice-to-have or a true gap.",
-            "id": "Kamu belum pernah mengerjakannya dan tidak sempat sebelum melamar: biarkan tidak tercakup, dengan jujur; itu syarat tambahan atau kekurangan yang sebenarnya."
+            "id": "Kamu belum pernah mengerjakannya dan tidak sempat sebelum melamar: biarkan tidak tercakup, dengan jujur. Itu syarat tambahan, atau memang kekuranganmu."
            }
           }
          ],
          "sub": {
           "en": "Advertisements describe an ideal; do not talk yourself out of roles you are qualified for. Let the employer do the rejecting, if there is rejecting to do.",
-          "id": "Iklan menggambarkan kandidat ideal; jangan membujuk dirimu sendiri untuk mundur dari posisi yang sebenarnya cocok. Biarkan perusahaan yang menolak, kalau memang harus ada penolakan."
+          "id": "Iklan lowongan menggambarkan kandidat ideal. Jangan mundur sendiri dari posisi yang sebenarnya cocok untukmu. Biarkan perusahaan yang memutuskan untuk menolak, kalau memang harus."
          },
          "band": {
           "en": "A LinkedIn study reported by Ow found women tended to apply only when they met nearly all criteria and men at around 60%; the ones who applied were more likely to be hired.",
-          "id": "Studi LinkedIn yang dikutip Ow menemukan perempuan cenderung baru melamar kalau memenuhi hampir semua kriteria, sedangkan laki-laki sudah melamar pada sekitar 60%; perempuan yang akhirnya melamar justru lebih mungkin diterima."
+          "id": "Studi LinkedIn yang dikutip Ow menemukan bahwa perempuan cenderung baru melamar kalau memenuhi hampir semua kriteria, sedangkan laki-laki sudah melamar saat memenuhi sekitar 60%. Padahal, perempuan yang akhirnya melamar justru lebih mungkin diterima."
          },
          "em": {
           "en": "Four honest closes",
@@ -26311,9 +26909,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menjawab pertanyaan gugur dengan tepat dan membedakan syarat wajib dari syarat tambahan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-4-4-one-drop-down-en.mp4",
+        "id": "../../assets/lms/films/pack-4-4-one-drop-down-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-4-4-one-drop-down-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-4-4-one-drop-down-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-4-4-one-drop-down-en.vtt",
+        "id": "../../assets/lms/films/pack-4-4-one-drop-down-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "One drop-down",
+        "id": "Satu menu pilihan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “One drop-down”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Satu menu pilihan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/bg/stage-exploration.jpg",
        "module": {
         "en": "Module 4 · Passing the ATS & Administrative Gate",
         "id": "Modul 4 · Lolos ATS & Seleksi Administrasi"
@@ -26328,15 +26959,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Every requirement has an anatomy: competency, qualifier, context, importance",
-         "id": "Setiap persyaratan punya anatomi: kompetensi, tingkat, konteks, bobot"
+         "id": "Setiap persyaratan bisa diurai menjadi empat bagian: kemampuan, tingkat, konteks, dan bobot"
         },
         {
          "en": "The local checklist: six categories whose rules change annually, and the common failure in each",
-         "id": "Daftar periksa lokal: enam kategori yang aturannya berubah setiap tahun, dan kegagalan yang sering terjadi di masing-masing"
+         "id": "Daftar cek seleksi administrasi: enam kategori yang aturannya berubah setiap tahun, dan kesalahan yang sering terjadi di masing-masing"
         },
         {
          "en": "The pre-flight: seven steps, three to ten minutes, every time",
-         "id": "Pemeriksaan sebelum kirim: tujuh langkah, tiga sampai sepuluh menit, setiap kali"
+         "id": "Cek sebelum mengirim: tujuh langkah, tiga sampai sepuluh menit, setiap kali melamar"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -26351,7 +26982,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Essential means a gate: fail it and you are out. Desirable raises your ranking. Treat every stated requirement as essential.",
-          "id": "Wajib berarti gerbang: tidak terpenuhi, kamu gugur. Tambahan menaikkan peringkat. Anggap setiap persyaratan yang tertulis sebagai syarat wajib."
+          "id": "Syarat wajib seperti pintu: kalau tidak terpenuhi, kamu gugur. Syarat tambahan menaikkan peringkatmu. Anggap setiap persyaratan yang tertulis sebagai syarat wajib."
          }
         },
         {
@@ -26371,7 +27002,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Inconsistencies read as carelessness at best and dishonesty at worst; recruiters compare the CV with LinkedIn and the form.",
-          "id": "Data yang tidak sama paling baik terkesan ceroboh, paling buruk terkesan tidak jujur; perekrut membandingkan CV dengan LinkedIn dan formulir."
+          "id": "Data yang berbeda-beda paling tidak terkesan ceroboh, paling buruk terkesan tidak jujur. Perekrut membandingkan CV dengan LinkedIn dan formulir."
          }
         }
        ],
@@ -26380,7 +27011,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Every requirement has an anatomy: competency, qualifier, context, importance",
-          "id": "Setiap persyaratan punya anatomi: kompetensi, tingkat, konteks, bobot"
+          "id": "Setiap persyaratan bisa diurai menjadi empat bagian: kemampuan, tingkat, konteks, dan bobot"
          },
          "cols": [
           {
@@ -26390,7 +27021,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "The qualifier",
-            "id": "Kata penanda tingkat"
+            "id": "Kata yang menunjukkan tingkat"
            },
            "items": [
             {
@@ -26429,12 +27060,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "mic",
              "en": "Reasonably good; use positive language yourself",
-             "id": "Cukup baik; pakai bahasa yang positif untuk dirimu sendiri"
+             "id": "Cukup baik; pakai bahasa yang positif untuk menggambarkan dirimu"
             },
             {
              "icon": "eye",
              "en": "Show you know what it is, with named examples",
-             "id": "Tunjukkan bahwa kamu tahu apa itu, lengkap dengan contoh yang disebut namanya"
+             "id": "Tunjukkan bahwa kamu paham, lengkap dengan contoh yang jelas"
             },
             {
              "icon": "trophy",
@@ -26444,13 +27075,13 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "layers",
              "en": "Work evidence first, training second",
-             "id": "Bukti dari pengalaman kerja lebih dulu, pelatihan menyusul"
+             "id": "Bukti dari pengalaman kerja lebih dulu, baru pelatihan"
             }
            ],
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
+         "img": "../../assets/lms/spots/pack/scene-question-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -26459,28 +27090,28 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Essential means a gate: fail it and you are out. Desirable raises your ranking. Treat every stated requirement as essential.",
-          "id": "Wajib berarti gerbang: tidak terpenuhi, kamu gugur. Tambahan menaikkan peringkat. Anggap setiap persyaratan yang tertulis sebagai syarat wajib."
+          "id": "Syarat wajib seperti pintu: kalau tidak terpenuhi, kamu gugur. Syarat tambahan menaikkan peringkatmu. Anggap setiap persyaratan yang tertulis sebagai syarat wajib."
          },
          "em": {
           "en": "competency, qualifier, context, importance",
-          "id": "kompetensi, tingkat, konteks, bobot"
+          "id": "kemampuan, tingkat, konteks, dan bobot"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "The local checklist: six categories whose rules change annually, and the common failure in each",
-          "id": "Daftar periksa lokal: enam kategori yang aturannya berubah setiap tahun, dan kegagalan yang sering terjadi di masing-masing"
+          "id": "Daftar cek seleksi administrasi: enam kategori yang aturannya berubah setiap tahun, dan kesalahan yang sering terjadi di masing-masing"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "filter",
            "en": "Eligibility",
-           "id": "Kelayakan",
+           "id": "Syarat umum",
            "d": {
             "en": "Minimum GPA, maximum age, graduation year, accepted majors. Failure: applying just outside a rule; a major named differently from the list.",
-            "id": "IPK minimum, batas usia, tahun lulus, jurusan yang diterima. Kegagalan: melamar padahal sedikit di luar aturan; nama jurusan berbeda dari daftar."
+            "id": "IPK minimum, batas usia, tahun lulus, jurusan yang diterima. Kesalahan umum: melamar padahal sedikit di luar aturan; nama jurusan berbeda dengan daftar."
            }
           },
           {
@@ -26489,7 +27120,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Bahasa",
            "d": {
             "en": "TOEFL ITP, TOEIC or IELTS minimum; score validity, often two years. Failure: an expired certificate.",
-            "id": "Skor minimum TOEFL ITP, TOEIC, atau IELTS; masa berlaku skor, sering dua tahun. Kegagalan: sertifikat sudah kedaluwarsa."
+            "id": "Skor minimum TOEFL ITP, TOEIC, atau IELTS; masa berlaku skor, biasanya dua tahun. Kesalahan umum: sertifikat sudah kedaluwarsa."
            }
           },
           {
@@ -26498,16 +27129,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Dokumen",
            "d": {
             "en": "CV, ijazah or SKL, transcript, ID scan, pas foto, sometimes SKCK, health letter, signed statements. Failure: a missing file; an unreadable scan.",
-            "id": "CV, ijazah atau SKL, transkrip, pindaian KTP, pas foto, kadang SKCK, surat keterangan sehat, surat pernyataan bertanda tangan. Kegagalan: berkas kurang; pindaian tidak terbaca."
+            "id": "CV, ijazah atau SKL, transkrip, scan KTP, pas foto, kadang SKCK, surat keterangan sehat, surat pernyataan bertanda tangan. Kesalahan umum: ada file yang kurang; hasil scan tidak terbaca."
            }
           },
           {
            "icon": "grid",
            "en": "File specs",
-           "id": "Ketentuan berkas",
+           "id": "Ketentuan file",
            "d": {
             "en": "Format, size, naming, background colour. Failure: a 4 MB photograph where a 500 KB PDF was asked for.",
-            "id": "Format, ukuran, penamaan, warna latar. Kegagalan: foto 4 MB padahal yang diminta PDF 500 KB."
+            "id": "Format, ukuran, nama file, warna latar. Kesalahan umum: mengunggah foto 4 MB padahal yang diminta PDF 500 KB."
            }
           },
           {
@@ -26516,7 +27147,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Pernyataan",
            "d": {
             "en": "Willingness to be placed, bond terms, truth of information. Failure: a false “yes” that is a document.",
-            "id": "Kesediaan ditempatkan, ketentuan ikatan dinas, kebenaran data. Kegagalan: “ya” palsu yang tercatat sebagai dokumen resmi."
+            "id": "Kesediaan ditempatkan, ketentuan ikatan dinas, kebenaran data. Kesalahan umum: menjawab “ya” padahal tidak benar, dan jawaban itu tercatat sebagai dokumen resmi."
            }
           },
           {
@@ -26525,13 +27156,13 @@ window.MT_LMS['the-pack'] = {
            "id": "Isian formulir",
            "d": {
             "en": "GPA in the portal’s format, the accepted major name, dates matching the CV. Failure: 3,4 on the form, 3,38 on the CV.",
-            "id": "IPK dalam format portal, nama jurusan yang diterima, tanggal yang sama dengan CV. Kegagalan: 3,4 di formulir, 3,38 di CV."
+            "id": "IPK sesuai format portal, nama jurusan yang diterima, tanggal yang sama dengan CV. Kesalahan umum: 3,4 di formulir, 3,38 di CV."
            }
           }
          ],
          "sub": {
           "en": "Verify each programme’s rules every cycle; the categories do not change, the thresholds do.",
-          "id": "Cek ulang aturan setiap program di setiap periode; kategorinya tetap, ambang batasnya yang berubah."
+          "id": "Cek ulang aturan setiap program di setiap periode. Kategorinya tetap, batas nilainya yang berubah."
          },
          "band": {
           "en": "Programme rules change annually; the categories do not.",
@@ -26546,15 +27177,14 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The pre-flight: seven steps, three to ten minutes, every time",
-          "id": "Pemeriksaan sebelum kirim: tujuh langkah, tiga sampai sepuluh menit, setiap kali"
+          "id": "Cek sebelum mengirim: tujuh langkah, tiga sampai sepuluh menit, setiap kali melamar"
          },
-         "img": "../../assets/bg/pack.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "eye",
            "en": "Parse test",
-           "id": "Uji urai",
+           "id": "Uji kerja yang mudah dibaca",
            "d": {
             "en": "Plain text, then the portal preview.",
             "id": "Teks polos, lalu pratinjau portal."
@@ -26566,7 +27196,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Cek cakupan",
            "d": {
             "en": "Every must-have in its exact form, inside evidence.",
-            "id": "Setiap syarat wajib dalam bentuk persis, di dalam bukti."
+            "id": "Setiap syarat wajib ditulis dengan istilah yang persis, di dalam kalimat bukti."
            }
           },
           {
@@ -26575,7 +27205,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Pilah persyaratan",
            "d": {
             "en": "Every stated requirement met, or the honest decision not to apply.",
-            "id": "Setiap persyaratan yang tertulis terpenuhi, atau keputusan jujur untuk tidak melamar."
+            "id": "Setiap persyaratan yang tertulis terpenuhi, atau kamu memutuskan dengan jujur untuk tidak melamar."
            }
           },
           {
@@ -26584,7 +27214,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Cek dokumen",
            "d": {
             "en": "Every file present, readable, within the limit, named as asked.",
-            "id": "Setiap berkas ada, terbaca, di bawah batas ukuran, dan diberi nama sesuai permintaan."
+            "id": "Semua file ada, bisa dibaca, di bawah batas ukuran, dan diberi nama sesuai permintaan."
            }
           },
           {
@@ -26602,7 +27232,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Jawaban pertanyaan gugur",
            "d": {
             "en": "Truthful; a false yes may pass the software and end your candidacy later.",
-            "id": "Jujur; “ya” yang palsu bisa lolos perangkat lunak, lalu mengakhiri lamaranmu belakangan."
+            "id": "Jawab dengan jujur. Jawaban “ya” yang tidak benar mungkin lolos sistem, tetapi bisa menggugurkan lamaranmu di tahap berikutnya."
            }
           },
           {
@@ -26611,21 +27241,21 @@ window.MT_LMS['the-pack'] = {
            "id": "Kirim dan catat",
            "d": {
             "en": "Send it to yourself first for email; record the version in the tracker.",
-            "id": "Untuk email, kirim ke dirimu sendiri dulu; catat versinya di pelacak."
+            "id": "Kalau lewat email, kirim dulu ke dirimu sendiri; catat versi yang dikirim di pelacak."
            }
           }
          ],
          "sub": {
           "en": "One record, many formats: the pantry is the single source, and every document copies from it.",
-          "id": "Satu sumber data, banyak format: isi lemari menjadi satu-satunya sumber, dan setiap dokumen menyalin darinya."
+          "id": "Satu sumber data, banyak format: lemari bahanmu adalah satu-satunya sumber, dan semua dokumen menyalin dari sana."
          },
          "band": {
           "en": "Inconsistencies read as carelessness at best and dishonesty at worst; recruiters compare the CV with LinkedIn and the form.",
-          "id": "Data yang tidak sama paling baik terkesan ceroboh, paling buruk terkesan tidak jujur; perekrut membandingkan CV dengan LinkedIn dan formulir."
+          "id": "Data yang berbeda-beda paling tidak terkesan ceroboh, paling buruk terkesan tidak jujur. Perekrut membandingkan CV dengan LinkedIn dan formulir."
          },
          "em": {
           "en": "every time",
-          "id": "setiap kali"
+          "id": "setiap kali melamar"
          }
         },
         {
@@ -26708,7 +27338,7 @@ window.MT_LMS['the-pack'] = {
             "id": "Mengunggah foto dokumen dari ponsel"
            },
            "en": "Scan properly or use a scanner app; check legibility and size.",
-           "id": "Pindai dengan benar atau pakai aplikasi pemindai; cek keterbacaan dan ukurannya."
+           "id": "Pindai dengan benar atau pakai aplikasi pemindai; cek kerja yang mudah dibaca dan ukurannya."
           },
           {
            "l": {
@@ -26923,8 +27553,8 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "icon": "flag",
-       "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
-       "imgPos": "center 40%",
+       "img": "../../assets/lms/spots/pack/cover-flag-lamp-doc-target-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The local administrative checklist",
         "id": "Daftar periksa administrasi lokal"
@@ -27446,7 +28076,7 @@ window.MT_LMS['the-pack'] = {
         },
         "fix": {
          "en": "Scan properly or use a scanner app; check legibility and size.",
-         "id": "Pindai dengan benar atau pakai aplikasi pemindai; cek keterbacaan dan ukurannya."
+         "id": "Pindai dengan benar atau pakai aplikasi pemindai; cek kerja yang mudah dibaca dan ukurannya."
         }
        },
        {
@@ -27794,9 +28424,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memutuskan dengan jujur ketika syarat wajib tidak bisa dipenuhi tepat waktu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-4-5-before-the-portal-en.mp4",
+        "id": "../../assets/lms/films/pack-4-5-before-the-portal-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-4-5-before-the-portal-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-4-5-before-the-portal-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-4-5-before-the-portal-en.vtt",
+        "id": "../../assets/lms/films/pack-4-5-before-the-portal-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Before the portal does",
+        "id": "Sebelum portal menemukannya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Before the portal does”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Sebelum portal menemukannya”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/bg/stage-exploration.jpg",
        "module": {
         "en": "Module 4 · Passing the ATS & Administrative Gate",
         "id": "Modul 4 · Lolos ATS & Seleksi Administrasi"
@@ -27811,11 +28474,11 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Read all five tabs, then compare: the file specs against the uploads, the form against the CV, the CV against LinkedIn",
-         "id": "Baca kelima tab, lalu bandingkan: ketentuan berkas dengan unggahan, formulir dengan CV, CV dengan LinkedIn"
+         "id": "Baca kelima tab, lalu bandingkan: ketentuan file dengan file yang diunggah, formulir dengan CV, dan CV dengan LinkedIn"
         },
         {
          "en": "Fatal or not: an unmet essential requirement or an unreadable required document is fatal; a ranking loss is not",
-         "id": "Fatal atau tidak: syarat wajib yang tidak terpenuhi atau dokumen wajib yang tidak terbaca itu fatal; turunnya peringkat tidak"
+         "id": "Fatal atau tidak: syarat wajib yang tidak terpenuhi atau dokumen wajib yang tidak terbaca itu fatal; peringkat yang turun tidak fatal"
         },
         {
          "en": "The honest decision: what Nadia should do, and what she should not",
@@ -27834,7 +28497,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Be the portal before the portal is: every check the machine and the screener will run, run first.",
-          "id": "Jadilah portal sebelum portal yang menilai: jalankan lebih dulu setiap pemeriksaan yang akan dijalankan mesin dan petugas seleksi."
+          "id": "Lakukan pengecekan sebelum portal melakukannya: jalankan lebih dulu semua pengecekan yang akan dilakukan sistem dan petugas seleksi."
          }
         },
         {
@@ -27844,7 +28507,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The honest decision in Step 4 has no clever workaround: it asks what Nadia should do, and what she should not.",
-          "id": "Keputusan jujur di Langkah 4 tidak punya jalan pintas yang cerdik: pertanyaannya, apa yang sebaiknya Nadia lakukan, dan apa yang tidak boleh ia lakukan."
+          "id": "Keputusan jujur di Langkah 4 tidak punya jalan pintas: pertanyaannya, apa yang sebaiknya Nadia lakukan, dan apa yang tidak boleh ia lakukan."
          }
         },
         {
@@ -27863,7 +28526,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Read all five tabs, then compare: the file specs against the uploads, the form against the CV, the CV against LinkedIn",
-          "id": "Baca kelima tab, lalu bandingkan: ketentuan berkas dengan unggahan, formulir dengan CV, CV dengan LinkedIn"
+          "id": "Baca kelima tab, lalu bandingkan: ketentuan file dengan file yang diunggah, formulir dengan CV, dan CV dengan LinkedIn"
          },
          "img": "../../assets/bg/stage-exploration.jpg",
          "layout": "list",
@@ -27871,10 +28534,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "grid",
            "en": "The advertisement’s file specs against Nadia’s uploads",
-           "id": "Ketentuan berkas di iklan dibandingkan dengan unggahan Nadia",
+           "id": "Ketentuan file di iklan dibandingkan dengan file yang diunggah Nadia",
            "l": {
             "en": "Specs versus uploads",
-            "id": "Ketentuan vs unggahan"
+            "id": "Ketentuan file dan unggahan"
            }
           },
           {
@@ -27883,7 +28546,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Isian formulir dibandingkan dengan CV",
            "l": {
             "en": "Form versus CV",
-            "id": "Formulir vs CV"
+            "id": "Formulir dan CV"
            }
           },
           {
@@ -27892,7 +28555,7 @@ window.MT_LMS['the-pack'] = {
            "id": "CV dibandingkan dengan ringkasan LinkedIn",
            "l": {
             "en": "CV versus LinkedIn",
-            "id": "CV vs LinkedIn"
+            "id": "CV dan LinkedIn"
            }
           }
          ],
@@ -27902,7 +28565,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Be the portal before the portal is: every check the machine and the screener will run, run first.",
-          "id": "Jadilah portal sebelum portal yang menilai: jalankan lebih dulu setiap pemeriksaan yang akan dijalankan mesin dan petugas seleksi."
+          "id": "Lakukan pengecekan sebelum portal melakukannya: jalankan lebih dulu semua pengecekan yang akan dilakukan sistem dan petugas seleksi."
          },
          "em": {
           "en": "then compare",
@@ -27913,7 +28576,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Fatal or not: an unmet essential requirement or an unreadable required document is fatal; a ranking loss is not",
-          "id": "Fatal atau tidak: syarat wajib yang tidak terpenuhi atau dokumen wajib yang tidak terbaca itu fatal; turunnya peringkat tidak"
+          "id": "Fatal atau tidak: syarat wajib yang tidak terpenuhi atau dokumen wajib yang tidak terbaca itu fatal; peringkat yang turun tidak fatal"
          },
          "cols": [
           {
@@ -27923,7 +28586,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "Ends the candidacy at the gate",
-            "id": "Lamaran langsung gugur di gerbang"
+            "id": "Lamaran langsung gugur"
            },
            "items": [
             {
@@ -27939,7 +28602,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "shield",
              "en": "A declaration answered falsely",
-             "id": "Pernyataan dijawab tidak jujur"
+             "id": "Pernyataan dijawab dengan tidak jujur"
             }
            ],
            "icon": "warn"
@@ -27973,16 +28636,16 @@ window.MT_LMS['the-pack'] = {
            "icon": "scale"
           }
          ],
-         "img": "../../assets/bg/fg-sprint-direction.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-scales-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Say which is which, and why.",
-          "id": "Sebutkan mana yang mana, dan mengapa."
+          "id": "Sebutkan mana yang fatal dan mana yang tidak, beserta alasannya."
          },
          "band": {
           "en": "The honest decision in Step 4 has no clever workaround: it asks what Nadia should do, and what she should not.",
-          "id": "Keputusan jujur di Langkah 4 tidak punya jalan pintas yang cerdik: pertanyaannya, apa yang sebaiknya Nadia lakukan, dan apa yang tidak boleh ia lakukan."
+          "id": "Keputusan jujur di Langkah 4 tidak punya jalan pintas: pertanyaannya, apa yang sebaiknya Nadia lakukan, dan apa yang tidak boleh ia lakukan."
          },
          "em": {
           "en": "Fatal or not",
@@ -27995,7 +28658,7 @@ window.MT_LMS['the-pack'] = {
           "en": "The honest decision: what Nadia should do, and what she should not",
           "id": "Keputusan yang jujur: apa yang sebaiknya Nadia lakukan, dan apa yang tidak boleh"
          },
-         "img": "../../assets/pe/th-mapread.jpg",
+         "img": "../../assets/lms/spots/pack/scene-gear-shield-pencil.svg",
          "layout": "list",
          "items": [
           {
@@ -28010,7 +28673,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "shield",
            "en": "Where an essential requirement is genuinely unmet, do not bend a declaration to pass the software",
-           "id": "Kalau syarat wajib memang tidak terpenuhi, jangan membengkokkan pernyataan demi lolos perangkat lunak",
+           "id": "Kalau syarat wajib memang tidak terpenuhi, jangan mengubah jawaban pernyataan hanya supaya lolos sistem",
            "l": {
             "en": "Do not falsify",
             "id": "Jangan memalsukan"
@@ -28028,7 +28691,7 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Step 4 has no clever workaround.",
-          "id": "Langkah 4 tidak punya jalan pintas yang cerdik."
+          "id": "Langkah 4 tidak punya jalan pintas."
          },
          "band": {
           "en": "If the honest answer is “no”, the posting is telling you something about fit, not about your worth.",
@@ -28697,7 +29360,7 @@ window.MT_LMS['the-pack'] = {
           },
           "help": {
            "en": "Parse · coverage · triage · documents (name, format, size, legibility) · consistency · knockouts · submit and track. Concrete: which file to re-export, what to rename, what to correct.",
-           "id": "Uji urai · cakupan · pilah persyaratan · dokumen (nama, format, ukuran, keterbacaan) · konsistensi · pertanyaan gugur · kirim dan catat. Buat konkret: berkas mana yang diekspor ulang, apa yang diganti namanya, apa yang dibetulkan."
+           "id": "Uji urai · cakupan · pilah persyaratan · dokumen (nama, format, ukuran, kerja yang mudah dibaca) · konsistensi · pertanyaan gugur · kirim dan catat. Buat konkret: berkas mana yang diekspor ulang, apa yang diganti namanya, apa yang dibetulkan."
           },
           "placeholder": {
            "en": "Documents: re-scan the transcript as a text PDF under 500 KB, rename NadiaPutri_Transkrip.pdf; photo → JPG 4×6 red ≤ 200 KB; … Form: major → Manajemen; GPA → 3,38; …",
@@ -29255,7 +29918,7 @@ window.MT_LMS['the-pack'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-04-casestudy.jpg",
+   "hero": "../../assets/bg/stage-exploration.jpg",
    "heroPos": "center 25%",
    "dossier": {
     "en": "Keyword Coverage Table · Pre-flight Checklist",
@@ -29342,7 +30005,7 @@ window.MT_LMS['the-pack'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/early-professional.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
        "module": {
         "en": "Module 5 · LinkedIn & Professional Presence",
         "id": "Modul 5 · LinkedIn dan Citra Profesional"
@@ -29361,15 +30024,15 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Silent filters: recruiter tools compute years, degree and location from your fields, and a blank means absence",
-         "id": "Saringan senyap: perangkat perekrut menghitung lama pengalaman, gelar, dan lokasi dari kolom-kolommu, dan kolom kosong berarti kamu tidak muncul"
+         "id": "Filter yang tidak terlihat: aplikasi perekrut menghitung lama pengalaman, gelar, dan lokasi dari isian profilmu, dan isian yang kosong membuatmu tidak muncul"
         },
         {
          "en": "Two passes: a seconds-long scan decides whether you get a longer look",
-         "id": "Dua tahap baca: pindaian beberapa detik menentukan apakah profilmu dibaca lebih lama"
+         "id": "Dua kali dibaca: lirikan beberapa detik menentukan apakah profilmu dibaca lebih lama"
         },
         {
          "en": "Before you edit: the profile brief, the same facts as the CV, and visibility as a habit",
-         "id": "Sebelum mengedit: lembar arahan profil, fakta yang sama dengan CV, dan keterlihatan sebagai kebiasaan"
+         "id": "Sebelum mengedit: lembar arahan profil, fakta yang sama dengan CV, dan tampil secara rutin"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -29384,7 +30047,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A keyword that matters should sit in the headline, in one title or skill, and in the About, in that order of priority.",
-          "id": "Kata kunci yang penting ditaruh di headline, di satu jabatan atau keterampilan, dan di About, dengan urutan prioritas seperti itu."
+          "id": "Kata kunci yang penting sebaiknya ada di headline, di satu jabatan atau keterampilan, dan di About, dengan urutan prioritas seperti itu."
          }
         },
         {
@@ -29394,7 +30057,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Set your location to where you want to work, not where you happen to live.",
-          "id": "Isi lokasimu dengan tempat kamu ingin bekerja, bukan tempat kamu kebetulan tinggal."
+          "id": "Isi lokasi dengan kota tempat kamu ingin bekerja, bukan tempat kamu tinggal sekarang."
          }
         },
         {
@@ -29404,7 +30067,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Scannable at the top, substantial underneath.",
-          "id": "Mudah dipindai di bagian atas, berisi di bagian bawah."
+          "id": "Mudah dibaca sekilas di bagian atas, dan berisi di bagian bawah."
          }
         },
         {
@@ -29414,7 +30077,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Lessons 5.2 and 5.3 build the profile; 5.4 builds the habit; 5.5 is Nadia’s makeover.",
-          "id": "Pelajaran 5.2 dan 5.3 membangun profilnya; 5.4 membangun kebiasaannya; 5.5 adalah perombakan profil Nadia."
+          "id": "Pelajaran 5.2 dan 5.3 membenahi profilnya, 5.4 membangun kebiasaannya, dan 5.5 adalah studi kasus perombakan profil Nadia."
          }
         }
        ],
@@ -29425,7 +30088,6 @@ window.MT_LMS['the-pack'] = {
           "en": "LinkedIn is a search engine: you cannot be found for a word your profile does not contain",
           "id": "LinkedIn adalah mesin pencari: kamu tidak akan ditemukan lewat kata yang tidak ada di profilmu"
          },
-         "img": "../../assets/pe/ps-positioning.jpg",
          "layout": "flow",
          "items": [
           {
@@ -29434,7 +30096,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Headline dan jabatan",
            "d": {
             "en": "Carry the most search weight. The target phrase belongs here first (Serdula, ch. 2 and 11).",
-            "id": "Paling berbobot dalam pencarian. Frasa sasaran ditaruh di sini lebih dulu (Serdula, bab 2 dan 11)."
+            "id": "Paling berpengaruh dalam pencarian. Tulis frasa sasaranmu di sini lebih dulu (Serdula, bab 2 dan 11)."
            }
           },
           {
@@ -29442,8 +30104,8 @@ window.MT_LMS['the-pack'] = {
            "en": "Skills",
            "id": "Keterampilan",
            "d": {
-            "en": "Match skill searches; a growing share of recruiter searches start from skills (Dumas, ch. 5, verify).",
-            "id": "Dicocokkan dengan pencarian keterampilan; makin banyak pencarian perekrut yang dimulai dari keterampilan (Dumas, bab 5, perlu dicek)."
+            "en": "Match skill searches; a growing share of recruiter searches start from skills (Dumas, ch. 5).",
+            "id": "Dicocokkan dengan pencarian berdasarkan keterampilan; makin banyak perekrut yang mulai mencari dari keterampilan (Dumas, bab 5)."
            }
           },
           {
@@ -29452,26 +30114,26 @@ window.MT_LMS['the-pack'] = {
            "id": "Teks About dan pengalaman",
            "d": {
             "en": "Searched, but rank lower. Once in each place is enough; stuffing reads as spam to a person.",
-            "id": "Ikut dicari, tetapi bobotnya lebih rendah. Sekali di setiap tempat sudah cukup; kata kunci yang dijejalkan terbaca seperti spam oleh manusia."
+            "id": "Ikut dicari, tetapi bobotnya lebih kecil. Cukup sekali di setiap bagian; kata kunci yang dijejalkan terkesan seperti spam."
            }
           },
           {
            "icon": "filter",
            "en": "Filters",
-           "id": "Saringan",
+           "id": "Filter",
            "d": {
             "en": "Boolean strings: quotes for exact phrases, OR for alternatives, AND to combine, then location, dates and school.",
-            "id": "Rangkaian Boolean: tanda kutip untuk frasa yang persis, OR untuk alternatif, AND untuk menggabungkan, lalu lokasi, tanggal, dan kampus."
+            "id": "Pencarian Boolean: tanda kutip untuk frasa yang persis, OR untuk pilihan lain, AND untuk menggabungkan, lalu filter lokasi, tanggal, dan kampus."
            }
           }
          ],
          "sub": {
           "en": "Recruiters search by title and skills, filtered by location and dates; search reads some fields more heavily than others.",
-          "id": "Perekrut mencari lewat jabatan dan keterampilan, lalu menyaring berdasarkan lokasi dan tanggal; mesin pencari memberi bobot lebih besar pada kolom tertentu."
+          "id": "Perekrut mencari berdasarkan jabatan dan keterampilan, lalu memfilter berdasarkan lokasi dan tanggal. Mesin pencarinya memberi bobot lebih besar pada kolom tertentu."
          },
          "band": {
           "en": "A keyword that matters should sit in the headline, in one title or skill, and in the About, in that order of priority.",
-          "id": "Kata kunci yang penting ditaruh di headline, di satu jabatan atau keterampilan, dan di About, dengan urutan prioritas seperti itu."
+          "id": "Kata kunci yang penting sebaiknya ada di headline, di satu jabatan atau keterampilan, dan di About, dengan urutan prioritas seperti itu."
          },
          "em": {
           "en": "a search engine",
@@ -29482,7 +30144,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Silent filters: recruiter tools compute years, degree and location from your fields, and a blank means absence",
-          "id": "Saringan senyap: perangkat perekrut menghitung lama pengalaman, gelar, dan lokasi dari kolom-kolommu, dan kolom kosong berarti kamu tidak muncul"
+          "id": "Filter yang tidak terlihat: aplikasi perekrut menghitung lama pengalaman, gelar, dan lokasi dari isian profilmu, dan isian yang kosong membuatmu tidak muncul"
          },
          "layout": "grid",
          "items": [
@@ -29492,7 +30154,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tanggal pengalaman",
            "d": {
             "en": "Computes years of experience. Blank means zero years, excluded by every “1+ year” filter. Fix: month and year on every entry, matching the CV.",
-            "id": "Menghitung lama pengalaman. Kosong berarti nol tahun, tersingkir oleh setiap saringan “minimal 1 tahun”. Perbaikan: bulan dan tahun di setiap entri, sama dengan CV."
+            "id": "Dipakai untuk menghitung lama pengalaman. Kalau kosong, kamu dianggap belum berpengalaman dan tersingkir dari filter “minimal 1 tahun”. Perbaikan: isi bulan dan tahun di setiap pengalaman, sama dengan CV."
            }
           },
           {
@@ -29501,7 +30163,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Pendidikan",
            "d": {
             "en": "Filters by degree, field and graduation year. Blank makes you invisible to “Management, 2025 to 2026 graduates”.",
-            "id": "Menyaring berdasarkan gelar, bidang studi, dan tahun lulus. Kalau kosong, kamu tidak terlihat dalam pencarian “Manajemen, lulusan 2025 sampai 2026”."
+            "id": "Dipakai untuk memfilter gelar, bidang studi, dan tahun lulus. Kalau kosong, kamu tidak muncul di pencarian “Manajemen, lulusan 2025 sampai 2026”."
            }
           },
           {
@@ -29510,7 +30172,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Lokasi",
            "d": {
             "en": "Filters by city or region. “Semarang” never appears for Jakarta searches. Fix: Greater Semarang plus open to relocate to Jakarta.",
-            "id": "Menyaring berdasarkan kota atau wilayah. “Semarang” tidak pernah muncul dalam pencarian untuk Jakarta. Perbaikan: Semarang dan sekitarnya, ditambah bersedia pindah ke Jakarta."
+            "id": "Dipakai untuk memfilter kota atau wilayah. “Semarang” tidak akan muncul di pencarian untuk Jakarta. Perbaikan: Semarang dan sekitarnya, ditambah keterangan bersedia pindah ke Jakarta."
            }
           },
           {
@@ -29519,34 +30181,34 @@ window.MT_LMS['the-pack'] = {
            "id": "Industri",
            "d": {
             "en": "Filters by sector. “Food and Beverages” from the café hides Nadia from FMCG and banking. Choose the industry a recruiter would pick for you (Serdula, ch. 5).",
-            "id": "Menyaring berdasarkan sektor. “Food and Beverages” dari kafe menyembunyikan Nadia dari pencarian FMCG dan perbankan. Pilih industri yang akan dipilih perekrut untukmu (Serdula, bab 5)."
+            "id": "Dipakai untuk memfilter sektor. “Food and Beverages” dari pengalaman di kafe membuat Nadia tidak muncul di pencarian FMCG dan perbankan. Pilih industri yang kira-kira akan dipilih perekrut untukmu (Serdula, bab 5)."
            }
           }
          ],
          "sub": {
           "en": "There is no email and no “unfortunately”, just absence from a results page (Dumas, ch. 3 and 8). Four fields do most of the filtering.",
-          "id": "Tidak ada email dan tidak ada “mohon maaf”, kamu hanya tidak muncul di halaman hasil (Dumas, bab 3 dan 8). Empat kolom menjalankan sebagian besar penyaringan."
+          "id": "Tidak ada email dan tidak ada “mohon maaf”; kamu hanya tidak muncul di hasil pencarian (Dumas, bab 3 dan 8). Empat isian ini paling menentukan."
          },
          "band": {
           "en": "Set your location to where you want to work, not where you happen to live.",
-          "id": "Isi lokasimu dengan tempat kamu ingin bekerja, bukan tempat kamu kebetulan tinggal."
+          "id": "Isi lokasi dengan kota tempat kamu ingin bekerja, bukan tempat kamu tinggal sekarang."
          },
          "em": {
           "en": "a blank means absence",
-          "id": "kolom kosong berarti kamu tidak muncul"
+          "id": "isian yang kosong membuatmu tidak muncul"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Two passes: a seconds-long scan decides whether you get a longer look",
-          "id": "Dua tahap baca: pindaian beberapa detik menentukan apakah profilmu dibaca lebih lama"
+          "id": "Dua kali dibaca: lirikan beberapa detik menentukan apakah profilmu dibaca lebih lama"
          },
          "cols": [
           {
            "l": {
             "en": "First pass",
-            "id": "Tahap baca pertama"
+            "id": "Lirikan pertama"
            },
            "d": {
             "en": "“Is this the kind of person I am looking for?”",
@@ -29556,7 +30218,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "tag",
              "en": "Headline that says the target and the proof in the first seventy characters",
-             "id": "Headline yang menyebut sasaran dan bukti dalam tujuh puluh karakter pertama"
+             "id": "Headline yang menyebut sasaran dan buktinya dalam tujuh puluh karakter pertama"
             },
             {
              "icon": "person",
@@ -29566,12 +30228,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "briefcase",
              "en": "Current and previous titles in the recognised form",
-             "id": "Jabatan sekarang dan sebelumnya dalam nama yang lazim"
+             "id": "Jabatan sekarang dan sebelumnya dengan nama yang umum dipakai"
             },
             {
              "icon": "cap",
              "en": "Education and skills, scannable",
-             "id": "Pendidikan dan keterampilan, mudah dipindai"
+             "id": "Pendidikan dan keterampilan yang mudah dibaca sekilas"
             }
            ],
            "icon": "eye"
@@ -29579,7 +30241,7 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Second pass",
-            "id": "Tahap baca kedua"
+            "id": "Bacaan kedua"
            },
            "d": {
             "en": "“Is this person good?”",
@@ -29589,17 +30251,17 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "doc",
              "en": "About that earns the click past “see more”",
-             "id": "About yang membuat orang mengeklik “lihat selengkapnya”"
+             "id": "Bagian About yang membuat orang mengeklik “lihat selengkapnya”"
             },
             {
              "icon": "list",
              "en": "Experience entries with achievement bullets",
-             "id": "Entri pengalaman dengan butir pencapaian"
+             "id": "Pengalaman dengan poin-poin pencapaian"
             },
             {
              "icon": "layers",
              "en": "Projects and Featured, where a student’s evidence lives",
-             "id": "Projects dan Featured, tempat bukti seorang mahasiswa berada"
+             "id": "Projects dan Featured, tempat bukti seorang mahasiswa ditampilkan"
             },
             {
              "icon": "handshake",
@@ -29610,16 +30272,16 @@ window.MT_LMS['the-pack'] = {
            "icon": "search"
           }
          ],
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-eye-magnifier-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Dumas describes a first scan of a few seconds, then, for profiles that pass, a longer review (ch. 3). Module 3’s seven-second CV read is the same behaviour on a different document.",
-          "id": "Dumas menggambarkan pindaian pertama yang hanya beberapa detik, lalu tinjauan yang lebih lama bagi profil yang lolos (bab 3). Cara membaca CV dalam tujuh detik di Modul 3 adalah kebiasaan yang sama pada dokumen yang berbeda."
+          "id": "Menurut Dumas, perekrut melirik profil selama beberapa detik, lalu membaca lebih lama profil yang lolos lirikan pertama (bab 3). Ini sama seperti cara CV dibaca dalam tujuh detik di Modul 3."
          },
          "band": {
           "en": "Scannable at the top, substantial underneath.",
-          "id": "Mudah dipindai di bagian atas, berisi di bagian bawah."
+          "id": "Mudah dibaca sekilas di bagian atas, dan berisi di bagian bawah."
          },
          "em": {
           "en": "a longer look",
@@ -29630,7 +30292,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Before you edit: the profile brief, the same facts as the CV, and visibility as a habit",
-          "id": "Sebelum mengedit: lembar arahan profil, fakta yang sama dengan CV, dan keterlihatan sebagai kebiasaan"
+          "id": "Sebelum mengedit: lembar arahan profil, fakta yang sama dengan CV, dan tampil secara rutin"
          },
          "layout": "pillars",
          "items": [
@@ -29640,19 +30302,19 @@ window.MT_LMS['the-pack'] = {
            "id": "Tulis lembar arahan dulu",
            "d": {
             "en": "Four questions on one page before editing (Serdula, ch. 1). Write for the recruiter, not for lecturers, parents or batchmates, the audience most graduate profiles are accidentally written for.",
-            "id": "Empat pertanyaan dalam satu halaman sebelum mengedit (Serdula, bab 1). Tulis untuk perekrut, bukan untuk dosen, orang tua, atau teman seangkatan, yang tanpa sadar menjadi sasaran kebanyakan profil lulusan baru."
+            "id": "Jawab empat pertanyaan dalam satu halaman sebelum mengedit (Serdula, bab 1). Tulis untuk perekrut, bukan untuk dosen, orang tua, atau teman seangkatan, karena tanpa sadar kebanyakan profil lulusan baru ditulis untuk mereka."
            },
-           "img": "../../assets/bg/gauntlet/gate-01-submission.jpg"
+           "img": "../../assets/lms/spots/pack/clipboard.svg"
           },
           {
            "icon": "link",
            "en": "Same facts, warmer voice",
-           "id": "Fakta yang sama, suara yang lebih hangat",
+           "id": "Fakta yang sama, nada yang lebih hangat",
            "d": {
             "en": "The profile must match the CV exactly on titles, dates and numbers. It can speak more personally; it cannot say something different.",
-            "id": "Profil harus sama persis dengan CV soal jabatan, tanggal, dan angka. Nadanya boleh lebih personal; isinya tidak boleh berbeda."
+            "id": "Profil harus sama persis dengan CV soal jabatan, tanggal, dan angka. Nadanya boleh lebih personal, tetapi isinya tidak boleh berbeda."
            },
-           "img": "../../assets/pe/the-inflection.jpg"
+           "img": "../../assets/lms/spots/pack/bridge.svg"
           },
           {
            "icon": "clock",
@@ -29660,22 +30322,22 @@ window.MT_LMS['the-pack'] = {
            "id": "Lima belas menit sehari",
            "d": {
             "en": "A small daily routine beats a burst every three months. Lesson 5.4 builds the routine; the profile comes first.",
-            "id": "Rutinitas kecil setiap hari lebih ampuh daripada aktif habis-habisan tiga bulan sekali. Pelajaran 5.4 menyusun rutinitasnya; profilnya dibereskan dulu."
+            "id": "Kebiasaan kecil setiap hari lebih berguna daripada aktif besar-besaran tiga bulan sekali. Pelajaran 5.4 membahas kebiasaannya; profilnya dibereskan dulu."
            },
-           "img": "../../assets/pe/ps-positioning.jpg"
+           "img": "../../assets/lms/spots/pack/clock.svg"
           }
          ],
          "sub": {
           "en": "Every lesson after this applies one of these frames.",
-          "id": "Setiap pelajaran setelah ini menerapkan salah satu kerangka ini."
+          "id": "Setiap pelajaran setelah ini memakai salah satu dari tiga prinsip ini."
          },
          "band": {
           "en": "Lessons 5.2 and 5.3 build the profile; 5.4 builds the habit; 5.5 is Nadia’s makeover.",
-          "id": "Pelajaran 5.2 dan 5.3 membangun profilnya; 5.4 membangun kebiasaannya; 5.5 adalah perombakan profil Nadia."
+          "id": "Pelajaran 5.2 dan 5.3 membenahi profilnya, 5.4 membangun kebiasaannya, dan 5.5 adalah studi kasus perombakan profil Nadia."
          },
          "em": {
           "en": "visibility as a habit",
-          "id": "keterlihatan sebagai kebiasaan"
+          "id": "tampil secara rutin"
          }
         },
         {
@@ -29805,7 +30467,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Mencari seperti perekrut",
            "d": {
             "en": "Write the Boolean string a recruiter would use for your target role in your city, target title with an OR alternative, two or three skill keywords, the location.",
-            "id": "Tulis rangkaian pencarian Boolean yang akan dipakai perekrut untuk posisi sasaranmu di kotamu."
+            "id": "Tulis rangkaian pencarian Boolean yang akan dipakai perekrut untuk posisi sasaranmu di kotamu: jabatan sasaran dengan satu alternatif OR, dua atau tiga kata kunci keterampilan, dan lokasinya."
            }
           },
           {
@@ -29879,7 +30541,7 @@ window.MT_LMS['the-pack'] = {
          },
          {
           "en": "Scannable at the top, substantial underneath.",
-          "id": "Mudah dipindai di bagian atas, berisi di bagian bawah."
+          "id": "Mudah dibaca sekilas di bagian atas, berisi di bagian bawah."
          }
         ]
        },
@@ -30084,7 +30746,7 @@ window.MT_LMS['the-pack'] = {
        },
        "body": {
         "en": "Dumas describes a first scan of a few seconds, headline, current role, previous roles, education, skills, then, for profiles that pass, a longer review of achievements and fit <i>(Dumas, ch. 3)</i>. The first pass asks “is this the kind of person I am looking for?”; the second asks “is this person good?”. The profile has to be built for both: <b>scannable at the top</b>: a headline that says the target and the proof in the first seventy characters, a photo, titles in the recognised form, and <b>substantial underneath</b>: About, experience entries with achievements, projects, skills. Module 3’s seven-second read of a CV is the same behaviour on a different document.",
-        "id": "Dumas menggambarkan pindaian pertama yang hanya beberapa detik, atas headline, peran saat ini, peran sebelumnya, pendidikan, dan keterampilan, lalu, untuk profil yang lolos, tinjauan yang lebih lama atas pencapaian dan kecocokan <i>(Dumas, bab 3)</i>. Tahap pertama bertanya “apakah ini orang yang saya cari?”; tahap kedua bertanya “apakah orang ini bagus?”. Profilmu harus siap untuk keduanya: <b>mudah dipindai di bagian atas</b>, dengan headline yang menyebut sasaran dan bukti dalam tujuh puluh karakter pertama, foto, dan nama jabatan yang lazim; serta <b>berisi di bagian bawah</b>, dengan About, entri pengalaman yang memuat pencapaian, proyek, dan keterampilan. Cara membaca CV dalam tujuh detik di Modul 3 adalah kebiasaan yang sama pada dokumen yang berbeda."
+        "id": "Dumas menggambarkan pindaian pertama yang hanya beberapa detik, atas headline, peran saat ini, peran sebelumnya, pendidikan, dan keterampilan, lalu, untuk profil yang lolos, tinjauan yang lebih lama atas pencapaian dan kecocokan <i>(Dumas, bab 3)</i>. Tahap pertama bertanya “apakah ini orang yang saya cari?”; tahap kedua bertanya “apakah orang ini bagus?”. Profilmu harus siap untuk keduanya: <b>mudah dibaca sekilas di bagian atas</b>, dengan headline yang menyebut sasaran dan bukti dalam tujuh puluh karakter pertama, foto, dan nama jabatan yang lazim; serta <b>berisi di bagian bawah</b>, dengan About, entri pengalaman yang memuat pencapaian, proyek, dan keterampilan. Cara membaca CV dalam tujuh detik di Modul 3 adalah kebiasaan yang sama pada dokumen yang berbeda."
        },
        "key": {
         "en": "A seconds-long first scan decides whether you get a longer look; the top of the profile is built for that scan.",
@@ -30648,9 +31310,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyusun draf About yang memuat kail, baris nilai, bukti, arah, dan ajakan untuk menghubungi."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-5-2-top-of-the-profile-en.mp4",
+        "id": "../../assets/lms/films/pack-5-2-top-of-the-profile-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-5-2-top-of-the-profile-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-5-2-top-of-the-profile-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-5-2-top-of-the-profile-en.vtt",
+        "id": "../../assets/lms/films/pack-5-2-top-of-the-profile-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The top of the profile",
+        "id": "Bagian atas profil"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The top of the profile”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Bagian atas profil”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/early-professional.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
        "module": {
         "en": "Module 5 · LinkedIn & Professional Presence",
         "id": "Modul 5 · LinkedIn dan Citra Profesional"
@@ -30665,15 +31360,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "The headline is the most searchable line you have; the default wastes it",
-         "id": "Headline adalah baris yang paling mudah dicari di profilmu; headline bawaan menyia-nyiakannya"
+         "id": "Headline adalah baris yang paling mudah ditemukan di profilmu; headline bawaan menyia-nyiakannya"
         },
         {
          "en": "Photo and banner: approachable, well lit, intentional; hijab and batik are professional",
-         "id": "Foto dan banner: ramah, terang, disengaja; hijab dan batik termasuk busana profesional"
+         "id": "Foto dan banner: ramah, terang, dan terlihat disiapkan; hijab dan batik termasuk busana profesional"
         },
         {
          "en": "About: five parts in order, first person, and the first three lines must earn the click",
-         "id": "About: lima bagian berurutan, sudut pandang orang pertama, dan tiga baris pertamanya harus membuat orang mengeklik"
+         "id": "About: lima bagian berurutan, ditulis sebagai “saya”, dan tiga baris pertamanya harus membuat orang ingin membaca lebih lanjut"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -30688,7 +31383,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Target title first, then proof, then skills, and nothing you cannot defend in an interview.",
-          "id": "Jabatan sasaran dulu, lalu bukti, lalu keterampilan, dan tidak ada yang tidak bisa kamu pertanggungjawabkan saat wawancara."
+          "id": "Jabatan yang dituju dulu, lalu bukti, lalu keterampilan, dan jangan tulis apa pun yang tidak bisa kamu pertanggungjawabkan saat wawancara."
          }
         },
         {
@@ -30698,7 +31393,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The banner’s only job is to look intentional in the first pass.",
-          "id": "Tugas banner hanya satu: terlihat disengaja di tahap baca pertama."
+          "id": "Tugas banner hanya satu: membuat profilmu terlihat disiapkan dengan serius saat dilirik pertama kali."
          }
         },
         {
@@ -30708,7 +31403,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The four top elements are read as one block: headline, photo, banner and About should agree with each other and with the brief, and that whole first pass takes about four seconds.",
-          "id": "Keempat unsur teratas dibaca sebagai satu kesatuan: headline, foto, banner, dan About harus sejalan satu sama lain dan dengan lembar arahan, dan seluruh tahap baca pertama itu hanya sekitar empat detik."
+          "id": "Empat bagian teratas dibaca sebagai satu kesatuan: headline, foto, banner, dan About harus sejalan satu sama lain dan dengan lembar arahan. Semua itu dilirik hanya dalam sekitar empat detik."
          }
         }
        ],
@@ -30717,9 +31412,9 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The headline is the most searchable line you have; the default wastes it",
-          "id": "Headline adalah baris yang paling mudah dicari di profilmu; headline bawaan menyia-nyiakannya"
+          "id": "Headline adalah baris yang paling mudah ditemukan di profilmu; headline bawaan menyia-nyiakannya"
          },
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/pack/scene-rocket-tag-clipboard.svg",
          "layout": "list",
          "items": [
           {
@@ -30728,7 +31423,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Aspiring professional (Dumas, bab 4)",
            "d": {
             "en": "Target title · current status and key skill · credential · two or three skills. Nadia: Management Trainee candidate: FMCG and Banking | Management graduate, bank operations internship | Excel · Negotiation · Sponsorship.",
-            "id": "Jabatan sasaran · status dan keterampilan utama · kredensial · dua atau tiga keterampilan. Nadia: Management Trainee candidate: FMCG and Banking | Management graduate, bank operations internship | Excel · Negotiation · Sponsorship."
+            "id": "Jabatan yang dituju · status dan keterampilan utama · bukti pendidikan atau pengalaman · dua atau tiga keterampilan. Contoh Nadia: Management Trainee candidate: FMCG and Banking | Management graduate, bank operations internship | Excel · Negotiation · Sponsorship."
            }
           },
           {
@@ -30737,7 +31432,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Headline kata kunci (Serdula, bab 7)",
            "d": {
             "en": "Target title · specialty keywords · a benefit or “open to” line. Nadia: Operations and Supply Chain Trainee candidate | Financial reconciliation · Inventory · Excel | Open to MT and officer programmes, Central Java and Jakarta.",
-            "id": "Jabatan sasaran · kata kunci spesialisasi · satu baris manfaat atau “open to”. Nadia: Operations and Supply Chain Trainee candidate | Financial reconciliation · Inventory · Excel | Open to MT and officer programmes, Central Java and Jakarta."
+            "id": "Jabatan yang dituju · kata kunci keahlian · satu baris manfaat atau “open to”. Contoh Nadia: Operations and Supply Chain Trainee candidate | Financial reconciliation · Inventory · Excel | Open to MT and officer programmes, Central Java and Jakarta."
            }
           },
           {
@@ -30745,8 +31440,8 @@ window.MT_LMS['the-pack'] = {
            "en": "Say “candidate”",
            "id": "Tulis “candidate”",
            "d": {
-            "en": "Not a title you have not held. The limit is currently around 220 characters (Dumas, 2025, verify); the first seventy do the work on mobile and in results.",
-            "id": "Bukan jabatan yang belum pernah kamu sandang. Batasnya saat ini sekitar 220 karakter (Dumas, 2025, perlu dicek); tujuh puluh karakter pertamalah yang bekerja di ponsel dan di hasil pencarian."
+            "en": "Not a title you have not held. The limit is currently around 220 characters (Dumas, 2025; check the current limit); the first seventy do the work on mobile and in results.",
+            "id": "Jangan menulis jabatan yang belum pernah kamu pegang. Batasnya saat ini sekitar 220 karakter (Dumas, 2025; cek ketentuan terbaru). Tujuh puluh karakter pertama yang paling terlihat di ponsel dan hasil pencarian."
            }
           }
          ],
@@ -30756,18 +31451,18 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Target title first, then proof, then skills, and nothing you cannot defend in an interview.",
-          "id": "Jabatan sasaran dulu, lalu bukti, lalu keterampilan, dan tidak ada yang tidak bisa kamu pertanggungjawabkan saat wawancara."
+          "id": "Jabatan yang dituju dulu, lalu bukti, lalu keterampilan, dan jangan tulis apa pun yang tidak bisa kamu pertanggungjawabkan saat wawancara."
          },
          "em": {
           "en": "the most searchable line",
-          "id": "baris yang paling mudah dicari"
+          "id": "baris yang paling mudah ditemukan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Photo and banner: approachable, well lit, intentional; hijab and batik are professional",
-          "id": "Foto dan banner: ramah, terang, disengaja; hijab dan batik termasuk busana profesional"
+          "id": "Foto dan banner: ramah, terang, dan terlihat disiapkan; hijab dan batik termasuk busana profesional"
          },
          "cols": [
           {
@@ -30783,7 +31478,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "clock",
              "en": "Recent, under three years; face and shoulders filling most of the frame",
-             "id": "Baru, kurang dari tiga tahun; wajah dan bahu memenuhi sebagian besar bingkai"
+             "id": "Diambil kurang dari tiga tahun lalu; wajah dan bahu memenuhi sebagian besar foto"
             },
             {
              "icon": "sun",
@@ -30793,12 +31488,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "smile",
              "en": "Eye contact and a genuine smile",
-             "id": "Menatap kamera dan senyum yang tulus"
+             "id": "Menatap kamera dan tersenyum dengan tulus"
             },
             {
              "icon": "briefcase",
              "en": "Clothes one step smarter than everyday work clothes; not a Western suit, not a heavily retouched studio portrait",
-             "id": "Pakaian setingkat lebih rapi dari baju kerja sehari-hari; bukan jas ala Barat, bukan foto studio yang terlalu banyak disunting"
+             "id": "Pakaian sedikit lebih rapi dari baju kerja sehari-hari; tidak harus jas, dan bukan foto studio yang terlalu banyak diedit"
             }
            ],
            "icon": "person"
@@ -30826,27 +31521,27 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "x",
              "en": "Never your CV crammed into an image, never a quote in a decorative font",
-             "id": "Jangan pernah menjejalkan CV ke dalam gambar, jangan pakai kutipan dengan huruf hias"
+             "id": "Jangan menjejalkan isi CV ke dalam gambar, dan jangan pakai kutipan dengan huruf hias"
             },
             {
              "icon": "phone",
              "en": "Keep text clear of the lower-left area hidden by your photo on mobile; the banner is not searched",
-             "id": "Jauhkan teks dari area kiri bawah yang tertutup fotomu di ponsel; banner tidak ikut dicari"
+             "id": "Jangan taruh teks di area kiri bawah yang tertutup foto profil di ponsel; teks di banner tidak ikut dicari"
             }
            ],
            "icon": "layers"
           }
          ],
-         "img": "../../assets/pe/the-inflection.jpg",
+         "img": "../../assets/lms/spots/pack/scene-bust-pyramid-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Profiles with photos are viewed far more often, and recruiters skip profiles without one (Serdula, ch. 6 and 22). A friend with a phone, a window and a plain wall is enough.",
-          "id": "Profil berfoto jauh lebih sering dilihat, dan perekrut melewati profil tanpa foto (Serdula, bab 6 dan 22). Cukup seorang teman dengan ponsel, sebuah jendela, dan dinding polos."
+          "id": "Profil dengan foto jauh lebih sering dilihat, dan perekrut cenderung melewati profil tanpa foto (Serdula, bab 6 dan 22). Cukup minta tolong teman dengan ponsel, di dekat jendela, dengan latar dinding polos."
          },
          "band": {
           "en": "The banner’s only job is to look intentional in the first pass.",
-          "id": "Tugas banner hanya satu: terlihat disengaja di tahap baca pertama."
+          "id": "Tugas banner hanya satu: membuat profilmu terlihat disiapkan dengan serius saat dilirik pertama kali."
          },
          "em": {
           "en": "hijab and batik are professional",
@@ -30857,27 +31552,26 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "About: five parts in order, first person, and the first three lines must earn the click",
-          "id": "About: lima bagian berurutan, sudut pandang orang pertama, dan tiga baris pertamanya harus membuat orang mengeklik"
+          "id": "About: lima bagian berurutan, ditulis sebagai “saya”, dan tiga baris pertamanya harus membuat orang ingin membaca lebih lanjut"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "bulb",
            "en": "Hook",
-           "id": "Kail",
+           "id": "Pembuka yang menarik",
            "d": {
             "en": "One line about what you like doing, in your own voice; it is the line that shows in the first pass.",
-            "id": "Satu baris tentang apa yang kamu senang kerjakan, dengan suaramu sendiri; inilah baris yang tampil di tahap baca pertama."
+            "id": "Satu baris tentang apa yang kamu senang kerjakan, dengan gayamu sendiri. Baris inilah yang terlihat saat profil dilirik."
            }
           },
           {
            "icon": "star",
            "en": "Value line",
-           "id": "Baris nilai",
+           "id": "Kalimat nilai",
            "d": {
             "en": "What you do for whom, in the target’s terms.",
-            "id": "Apa yang kamu kerjakan dan untuk siapa, dengan istilah dari sasaranmu."
+            "id": "Apa yang kamu kerjakan dan untuk siapa, dengan istilah yang dipakai di bidang yang kamu tuju."
            }
           },
           {
@@ -30895,7 +31589,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Arah",
            "d": {
             "en": "The role and sector you are moving toward, using the searched phrase once.",
-            "id": "Posisi dan sektor yang kamu tuju, dengan frasa yang dicari perekrut, sekali saja."
+            "id": "Posisi dan sektor yang kamu tuju, dengan menyebut frasa yang dicari perekrut, sekali saja."
            }
           },
           {
@@ -30904,7 +31598,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Ajakan untuk menghubungi",
            "d": {
             "en": "An email address and an invitation; without it, views do not become messages.",
-            "id": "Alamat email dan ajakan; tanpa itu, kunjungan tidak akan berubah menjadi pesan."
+            "id": "Alamat email dan ajakan untuk menghubungi. Tanpa itu, orang yang melihat profilmu tidak akan mengirim pesan."
            }
           }
          ],
@@ -30914,11 +31608,11 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "The four top elements are read as one block: headline, photo, banner and About should agree with each other and with the brief, and that whole first pass takes about four seconds.",
-          "id": "Keempat unsur teratas dibaca sebagai satu kesatuan: headline, foto, banner, dan About harus sejalan satu sama lain dan dengan lembar arahan, dan seluruh tahap baca pertama itu hanya sekitar empat detik."
+          "id": "Empat bagian teratas dibaca sebagai satu kesatuan: headline, foto, banner, dan About harus sejalan satu sama lain dan dengan lembar arahan. Semua itu dilirik hanya dalam sekitar empat detik."
          },
          "em": {
           "en": "earn the click",
-          "id": "membuat orang mengeklik"
+          "id": "membuat orang ingin membaca lebih lanjut"
          }
         },
         {
@@ -31235,8 +31929,8 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "icon": "eye",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "center 40%",
+       "img": "../../assets/lms/spots/pack/cover-eye-lamp-doc-target-calendar.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The photo",
         "id": "Foto"
@@ -31865,9 +32559,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyiapkan profil dalam bahasa kedua dan pengaturan-pengaturan penting."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-5-3-thin-history-en.mp4",
+        "id": "../../assets/lms/films/pack-5-3-thin-history-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-5-3-thin-history-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-5-3-thin-history-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-5-3-thin-history-en.vtt",
+        "id": "../../assets/lms/films/pack-5-3-thin-history-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "A thin history, presented",
+        "id": "Riwayat tipis yang tertata"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “A thin history, presented”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Riwayat tipis yang tertata”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/early-professional.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
        "module": {
         "en": "Module 5 · LinkedIn & Professional Presence",
         "id": "Modul 5 · LinkedIn dan Citra Profesional"
@@ -31882,15 +32609,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Searchable: translate titles to the recognised English equivalent, and never inflate them",
-         "id": "Mudah dicari: ubah jabatan ke padanan bahasa Inggris yang lazim, dan jangan pernah menggelembungkannya"
+         "id": "Mudah dicari: ubah nama jabatan ke padanan bahasa Inggris yang umum, dan jangan pernah melebih-lebihkannya"
         },
         {
          "en": "Credible: a thin history is presented, not padded, and four sections carry a student’s evidence",
-         "id": "Meyakinkan: riwayat yang tipis cukup ditampilkan dengan baik, bukan ditambal, dan empat bagian menampung bukti seorang mahasiswa"
+         "id": "Meyakinkan: pengalaman yang masih sedikit cukup ditampilkan dengan baik, bukan ditambah-tambahi, dan empat bagian bisa memuat bukti seorang mahasiswa"
         },
         {
          "en": "Consistent: facts match the CV exactly, and English stays primary in a bilingual profile",
-         "id": "Konsisten: fakta sama persis dengan CV, dan bahasa Inggris tetap menjadi profil utama di profil dua bahasa"
+         "id": "Konsisten: faktanya sama persis dengan CV, dan bahasa Inggris tetap menjadi bahasa utama di profil dua bahasa"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -31905,7 +32632,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Skills: 25 to 40 chosen from LinkedIn’s own names, with the top three pinned to your target.",
-          "id": "Keterampilan: 25 sampai 40, dipilih dari nama yang disarankan LinkedIn, dengan tiga teratas disematkan sesuai sasaranmu."
+          "id": "Keterampilan: 25 sampai 40, dipilih dari nama keterampilan yang disarankan LinkedIn, dengan tiga teratas dipilih sesuai sasaranmu."
          }
         },
         {
@@ -31915,7 +32642,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Drafting the recommendation yourself can feel presumptuous with a lecturer or a senior manager; the memory aid respects the hierarchy and still gets the specifics in.",
-          "id": "Menulis sendiri draf rekomendasi bisa terasa lancang terhadap dosen atau manajer senior; pengingat itu menghormati budaya hierarki kita, dan hal-hal spesifiknya tetap masuk."
+          "id": "Menulis sendiri draf rekomendasi bisa terasa kurang sopan kepada dosen atau manajer senior. Mengirim bahan pengingat tetap menghormati hierarki, dan hal-hal yang spesifik tetap masuk."
          }
         },
         {
@@ -31925,7 +32652,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Most recruiter searches in Indonesia use English titles, and international programme recruiters search only in English.",
-          "id": "Kebanyakan perekrut di Indonesia mencari dengan jabatan berbahasa Inggris, dan perekrut program internasional hanya mencari dalam bahasa Inggris."
+          "id": "Kebanyakan perekrut di Indonesia mencari dengan nama jabatan berbahasa Inggris, dan perekrut program internasional hanya mencari dalam bahasa Inggris."
          }
         }
        ],
@@ -31934,17 +32661,17 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Searchable: translate titles to the recognised English equivalent, and never inflate them",
-          "id": "Mudah dicari: ubah jabatan ke padanan bahasa Inggris yang lazim, dan jangan pernah menggelembungkannya"
+          "id": "Mudah dicari: ubah nama jabatan ke padanan bahasa Inggris yang umum, dan jangan pernah melebih-lebihkannya"
          },
          "cols": [
           {
            "l": {
             "en": "Searchable English",
-            "id": "Padanan Inggris yang mudah dicari"
+            "id": "Padanan bahasa Inggris yang mudah dicari"
            },
            "d": {
             "en": "What a person doing that work at a company would hold",
-            "id": "Jabatan yang disandang orang yang mengerjakan hal serupa di perusahaan"
+            "id": "Nama jabatan orang yang mengerjakan pekerjaan serupa di perusahaan"
            },
            "items": [
             {
@@ -31977,7 +32704,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "Seniority you did not hold",
-            "id": "Senioritas yang tidak pernah kamu sandang"
+            "id": "Jabatan yang lebih tinggi dari yang sebenarnya"
            },
            "items": [
             {
@@ -32004,27 +32731,27 @@ window.MT_LMS['the-pack'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/pe/th-network.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Titles are heavily weighted in search (Serdula, ch. 11), and Indonesian campus titles do not match what a recruiter types. The test: would your supervisor recognise it, and would a recruiter search for it?",
-          "id": "Jabatan sangat berbobot dalam pencarian (Serdula, bab 11), sedangkan nama jabatan di kampus kita tidak cocok dengan yang diketik perekrut. Ujiannya: apakah pembimbingmu akan mengenalinya, dan apakah perekrut akan mencarinya?"
+          "id": "Nama jabatan sangat berpengaruh dalam pencarian (Serdula, bab 11), sedangkan nama jabatan di kampus tidak sesuai dengan kata yang diketik perekrut. Ujiannya: apakah pembimbingmu akan mengenalinya, dan apakah perekrut akan mencarinya?"
          },
          "band": {
           "en": "Skills: 25 to 40 chosen from LinkedIn’s own names, with the top three pinned to your target.",
-          "id": "Keterampilan: 25 sampai 40, dipilih dari nama yang disarankan LinkedIn, dengan tiga teratas disematkan sesuai sasaranmu."
+          "id": "Keterampilan: 25 sampai 40, dipilih dari nama keterampilan yang disarankan LinkedIn, dengan tiga teratas dipilih sesuai sasaranmu."
          },
          "em": {
           "en": "never inflate them",
-          "id": "jangan pernah menggelembungkannya"
+          "id": "jangan pernah melebih-lebihkannya"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Credible: a thin history is presented, not padded, and four sections carry a student’s evidence",
-          "id": "Meyakinkan: riwayat yang tipis cukup ditampilkan dengan baik, bukan ditambal, dan empat bagian menampung bukti seorang mahasiswa"
+          "id": "Meyakinkan: pengalaman yang masih sedikit cukup ditampilkan dengan baik, bukan ditambah-tambahi, dan empat bagian bisa memuat bukti seorang mahasiswa"
          },
          "layout": "grid",
          "items": [
@@ -32034,9 +32761,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Projects",
            "d": {
             "en": "Thesis, capstones, competition entries, community service, with links (Dumas, ch. 9). Nadia: the thesis, the sponsorship plan, the workshop.",
-            "id": "Skripsi, proyek akhir, karya lomba, KKN, lengkap dengan tautan (Dumas, bab 9). Nadia: skripsinya, rencana sponsor, dan lokakaryanya."
+            "id": "Skripsi, proyek akhir, karya lomba, KKN, lengkap dengan tautan (Dumas, bab 9). Contoh Nadia: skripsinya, rencana sponsor, dan lokakaryanya."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/pack/puzzle.svg"
           },
           {
            "icon": "star",
@@ -32046,7 +32773,7 @@ window.MT_LMS['the-pack'] = {
             "en": "A deck, an article, a portfolio piece, with permission for employer material. Nadia: the sponsorship deck and the thesis abstract.",
             "id": "Materi presentasi, artikel, karya portofolio; untuk materi milik tempat kerja, minta izin dulu. Nadia: materi penawaran sponsor dan abstrak skripsinya."
            },
-           "img": "../../assets/pe/ed-board.jpg"
+           "img": "../../assets/lms/spots/pack/star.svg"
           },
           {
            "icon": "cap",
@@ -32054,9 +32781,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Education",
            "d": {
             "en": "Degree in full, GPA if strong, relevant coursework (Dumas, ch. 8); it counts toward the graduation-year filter.",
-            "id": "Nama gelar lengkap, IPK jika bagus, mata kuliah yang relevan (Dumas, bab 8); dipakai juga untuk saringan tahun lulus."
+            "id": "Nama gelar lengkap, IPK kalau bagus, dan mata kuliah yang relevan (Dumas, bab 8). Bagian ini juga dipakai untuk filter tahun lulus."
            },
-           "img": "../../assets/bg/fresh-graduate.jpg"
+           "img": "../../assets/lms/spots/pack/school.svg"
           },
           {
            "icon": "handshake",
@@ -32064,31 +32791,31 @@ window.MT_LMS['the-pack'] = {
            "id": "Rekomendasi",
            "d": {
             "en": "Who writes it matters most (Serdula, ch. 3): supervisors, advisers, the dosen pembimbing. Send three facts and one story as a memory aid.",
-            "id": "Yang paling penting adalah siapa penulisnya (Serdula, bab 3): pembimbing magang, pembina organisasi, dosen pembimbing. Kirim tiga fakta dan satu cerita sebagai pengingat."
+            "id": "Yang paling penting adalah siapa yang menulisnya (Serdula, bab 3): atasan saat magang, pembina organisasi, dosen pembimbing. Kirimkan tiga fakta dan satu cerita untuk membantu mereka mengingat."
            },
-           "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg"
+           "img": "../../assets/lms/spots/pack/handshake.svg"
           }
          ],
          "sub": {
           "en": "Serdula’s entry anatomy (ch. 11): title, linked company page, month and year dates, a short first-person paragraph, three to five achievement bullets, around 200 words. Organisational roles go in Experience when paid work is thin.",
-          "id": "Anatomi entri menurut Serdula (bab 11): jabatan, laman perusahaan yang ditautkan, tanggal berupa bulan dan tahun, satu paragraf pendek dengan sudut pandang orang pertama, tiga sampai lima butir pencapaian, sekitar 200 kata. Kalau pengalaman kerja berbayar masih sedikit, peran organisasi masuk ke Experience."
+          "id": "Susunan setiap pengalaman menurut Serdula (bab 11): jabatan, halaman perusahaan yang ditautkan, bulan dan tahun, satu paragraf pendek sebagai “saya”, tiga sampai lima poin pencapaian, sekitar 200 kata. Kalau pengalaman kerja berbayar masih sedikit, peran organisasi dimasukkan ke Experience."
          },
          "band": {
           "en": "Drafting the recommendation yourself can feel presumptuous with a lecturer or a senior manager; the memory aid respects the hierarchy and still gets the specifics in.",
-          "id": "Menulis sendiri draf rekomendasi bisa terasa lancang terhadap dosen atau manajer senior; pengingat itu menghormati budaya hierarki kita, dan hal-hal spesifiknya tetap masuk."
+          "id": "Menulis sendiri draf rekomendasi bisa terasa kurang sopan kepada dosen atau manajer senior. Mengirim bahan pengingat tetap menghormati hierarki, dan hal-hal yang spesifik tetap masuk."
          },
          "em": {
           "en": "presented, not padded",
-          "id": "ditampilkan dengan baik, bukan ditambal"
+          "id": "ditampilkan dengan baik, bukan ditambah-tambahi"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Consistent: facts match the CV exactly, and English stays primary in a bilingual profile",
-          "id": "Konsisten: fakta sama persis dengan CV, dan bahasa Inggris tetap menjadi profil utama di profil dua bahasa"
+          "id": "Konsisten: faktanya sama persis dengan CV, dan bahasa Inggris tetap menjadi bahasa utama di profil dua bahasa"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+         "img": "../../assets/lms/spots/pack/scene-bridge-network-gauge.svg",
          "layout": "list",
          "items": [
           {
@@ -32097,7 +32824,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Satu sumber data, dua dokumen",
            "d": {
             "en": "Titles, dates and numbers identical to the CV. Relevant organisational and volunteer roles go in Experience, not only in the Volunteer section.",
-            "id": "Jabatan, tanggal, dan angka sama persis dengan CV. Peran organisasi dan kerelawanan yang relevan masuk ke Experience, bukan hanya ke bagian Volunteer."
+            "id": "Jabatan, tanggal, dan angka sama persis dengan CV. Peran organisasi dan relawan yang relevan dimasukkan ke Experience, bukan hanya ke bagian Volunteer."
            }
           },
           {
@@ -32105,30 +32832,31 @@ window.MT_LMS['the-pack'] = {
            "en": "English primary, Bahasa Indonesia secondary",
            "id": "Bahasa Inggris utama, bahasa Indonesia kedua",
            "d": {
-            "en": "Viewers see the version matching their interface language; nothing is auto-translated (Serdula, ch. 13, verify current feature). Keep searchable English titles in both: “Operations Intern” in the Indonesian profile, with internship operasional in the paragraph. Write the About in each language rather than translating.",
-            "id": "Pengunjung melihat versi yang sesuai dengan bahasa tampilan mereka; tidak ada yang diterjemahkan otomatis (Serdula, bab 13, cek fitur terbarunya). Pertahankan jabatan bahasa Inggris yang mudah dicari di kedua versi: “Operations Intern” di profil bahasa Indonesia, dengan magang operasional di paragrafnya. Tulis About untuk masing-masing bahasa, jangan diterjemahkan."
+            "en": "Viewers see the version matching their interface language; nothing is auto-translated (Serdula, ch. 13; check the current feature). Keep searchable English titles in both: “Operations Intern” in the Indonesian profile, with internship operasional in the paragraph. Write the About in each language rather than translating.",
+            "id": "Pengunjung melihat versi yang sesuai dengan bahasa tampilan mereka; tidak ada terjemahan otomatis (Serdula, bab 13; cek fitur terbarunya). Tetap pakai jabatan bahasa Inggris yang mudah dicari di kedua versi: “Operations Intern” di profil bahasa Indonesia, dan jelaskan sebagai magang operasional di paragrafnya. Tulis About untuk masing-masing bahasa, jangan hanya diterjemahkan."
            }
           },
           {
            "icon": "sliders",
            "en": "Settings before posting",
-           "id": "Pengaturan sebelum mengunggah",
+           "id": "Pengaturan sebelum mulai aktif",
            "d": {
             "en": "Custom URL, open-to-work set, location and industry set to the target, contact email in About, activity broadcasts off while you edit, and profile visible to everyone.",
-            "id": "URL khusus, open to work, lokasi dan industri sesuai sasaran, email kontak di About, notifikasi pembaruan dimatikan selama mengedit, dan profil bisa dilihat semua orang."
+            "id": "URL khusus, status open to work, lokasi dan industri sesuai sasaran, email kontak di About, notifikasi perubahan profil dimatikan selama mengedit, dan profil bisa dilihat semua orang."
            }
           }
          ],
          "sub": {
           "en": "Recruiters read the CV and the profile side by side; a mismatch reads as carelessness at best (Serdula, ch. 11; Dumas, ch. 6). Six settings do more than most edits.",
-          "id": "Perekrut membaca CV dan profil berdampingan; ketidakcocokan paling baik terkesan ceroboh (Serdula, bab 11; Dumas, bab 6). Enam pengaturan lebih berpengaruh daripada kebanyakan suntingan."
+          "id": "Perekrut membaca CV dan profil secara berdampingan. Data yang berbeda paling tidak terkesan ceroboh (Serdula, bab 11; Dumas, bab 6). Enam pengaturan berikut lebih berpengaruh daripada kebanyakan editan."
          },
          "band": {
           "en": "Most recruiter searches in Indonesia use English titles, and international programme recruiters search only in English.",
-          "id": "Kebanyakan perekrut di Indonesia mencari dengan jabatan berbahasa Inggris, dan perekrut program internasional hanya mencari dalam bahasa Inggris."
+          "id": "Kebanyakan perekrut di Indonesia mencari dengan nama jabatan berbahasa Inggris, dan perekrut program internasional hanya mencari dalam bahasa Inggris."
          },
          "em": {
-          "en": "match the CV exactly"
+          "en": "match the CV exactly",
+          "id": "sama persis dengan CV"
          }
         },
         {
@@ -33221,9 +33949,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengukur apakah profilmu bekerja."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-en.mp4",
+        "id": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-en.vtt",
+        "id": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Fifteen minutes a day",
+        "id": "Lima belas menit sehari"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Fifteen minutes a day”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Lima belas menit sehari”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/early-professional.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
        "module": {
         "en": "Module 5 · LinkedIn & Professional Presence",
         "id": "Modul 5 · LinkedIn dan Citra Profesional"
@@ -33238,15 +33999,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "The engagement ladder: start at comment, and a graduate has no business starting at the top",
-         "id": "Tangga keterlibatan: mulai dari berkomentar, karena lulusan baru tidak perlu mulai dari puncak"
+         "id": "Tangga keaktifan: mulai dari berkomentar, karena lulusan baru tidak perlu langsung mulai dari puncak"
         },
         {
          "en": "The fifteen-minute routine: three comments, one connection request, one optional post",
-         "id": "Rutinitas lima belas menit: tiga komentar, satu permintaan koneksi, satu unggahan kalau sempat"
+         "id": "Kebiasaan lima belas menit: tiga komentar, satu permintaan koneksi, dan satu unggahan kalau sempat"
         },
         {
          "en": "The sequence: follow, engage, connect with a note, add value, and only then ask",
-         "id": "Urutannya: ikuti, terlibat, minta terhubung dengan catatan, beri manfaat, baru kemudian meminta"
+         "id": "Urutannya: ikuti, ikut berinteraksi, minta terhubung dengan catatan, beri manfaat, baru kemudian meminta"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -33271,7 +34032,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Three posts a day is not endorsed: it would exhaust you and your network in a fortnight. The value is in the comments and the request, which build the relationships Module 2’s outreach needs.",
-          "id": "Tiga unggahan sehari tidak dianjurkan: kamu dan jaringanmu akan kelelahan dalam dua minggu. Nilainya ada di komentar dan permintaan koneksi, yang membangun hubungan yang dibutuhkan penjajakan di Modul 2."
+          "id": "Tiga unggahan sehari tidak dianjurkan: kamu dan jaringanmu akan kelelahan dalam dua minggu. Nilainya ada di komentar dan permintaan koneksi, yang membangun hubungan untuk pesan perkenalan di Modul 2."
          }
         },
         {
@@ -33281,7 +34042,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Requests ignored usually means no note, the wrong register, or no prior engagement. Views with no messages usually means no call to action, or the profile and CV disagree.",
-          "id": "Permintaan koneksi yang diabaikan biasanya karena tanpa catatan, sapaan yang keliru, atau belum pernah berinteraksi. Kunjungan tanpa pesan biasanya karena tidak ada ajakan untuk menghubungi, atau profil dan CV tidak sejalan."
+          "id": "Permintaan koneksi yang diabaikan biasanya karena tidak ada catatan, sapaannya kurang tepat, atau belum pernah berinteraksi. Profil yang dikunjungi tapi tidak ada pesan biasanya karena tidak ada ajakan untuk menghubungi, atau profil dan CV tidak sejalan."
          }
         }
        ],
@@ -33290,18 +34051,17 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The engagement ladder: start at comment, and a graduate has no business starting at the top",
-          "id": "Tangga keterlibatan: mulai dari berkomentar, karena lulusan baru tidak perlu mulai dari puncak"
+          "id": "Tangga keaktifan: mulai dari berkomentar, karena lulusan baru tidak perlu langsung mulai dari puncak"
          },
-         "img": "../../assets/bg/ep-stage-acceleration.jpg",
          "layout": "flow",
          "items": [
           {
            "icon": "heart",
            "en": "Like",
-           "id": "Menyukai",
+           "id": "Menekan suka",
            "d": {
             "en": "Observer. Any time; counts for nothing.",
-            "id": "Pengamat. Kapan saja; tidak berarti apa-apa."
+            "id": "Pengamat. Kapan saja; tidak terlalu berarti."
            }
           },
           {
@@ -33310,16 +34070,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Berkomentar",
            "d": {
             "en": "Participant. A specific reaction, a question or a two-sentence experience. Week 1, three a day.",
-            "id": "Peserta. Tanggapan spesifik, pertanyaan, atau pengalaman dalam dua kalimat. Minggu 1, tiga kali sehari."
+            "id": "Peserta. Tanggapan yang spesifik, pertanyaan, atau pengalaman dalam dua kalimat. Minggu ke-1, tiga kali sehari."
            }
           },
           {
            "icon": "refresh",
            "en": "Share with a take",
-           "id": "Membagikan dengan pendapat",
+           "id": "Membagikan ulang dengan pendapatmu",
            "d": {
             "en": "Curator. A post you found plus three lines on why it matters. Weeks 2 to 3, once a week.",
-            "id": "Kurator. Unggahan yang kamu temukan, ditambah tiga baris tentang mengapa itu penting. Minggu 2 sampai 3, seminggu sekali."
+            "id": "Kurator. Unggahan yang kamu temukan, ditambah tiga baris tentang kenapa itu penting. Minggu ke-2 sampai ke-3, seminggu sekali."
            }
           },
           {
@@ -33337,13 +34097,13 @@ window.MT_LMS['the-pack'] = {
            "id": "Artikel",
            "d": {
             "en": "Expert. Nobody has to climb the whole ladder.",
-            "id": "Pakar. Tidak ada yang wajib menaiki seluruh tangga."
+            "id": "Pakar. Tidak ada yang wajib naik sampai puncak."
            }
           }
          ],
          "sub": {
           "en": "Serdula’s progression (ch. 15). A like is invisible; a comment is a small conversation with someone you may later message.",
-          "id": "Tahapan dari Serdula (bab 15). Menyukai tidak terlihat; berkomentar adalah obrolan kecil dengan orang yang mungkin nanti kamu kirimi pesan."
+          "id": "Tahapan menurut Serdula (bab 15). Menekan suka tidak terlihat; berkomentar adalah obrolan kecil dengan orang yang mungkin nanti kamu kirimi pesan."
          },
          "band": {
           "en": "Nadia on Kak Rina’s post: “The rotation starting in supply chain makes sense; during my bank internship the reconciliation queue taught me more than the front desk did. Did the first cohort find the warehouse weeks hardest?”",
@@ -33358,7 +34118,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The fifteen-minute routine: three comments, one connection request, one optional post",
-          "id": "Rutinitas lima belas menit: tiga komentar, satu permintaan koneksi, satu unggahan kalau sempat"
+          "id": "Kebiasaan lima belas menit: tiga komentar, satu permintaan koneksi, dan satu unggahan kalau sempat"
          },
          "cols": [
           {
@@ -33374,17 +34134,17 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "chat",
              "en": "Three thoughtful comments on posts by people you want to be visible to",
-             "id": "Tiga komentar yang bermutu di unggahan orang-orang yang ingin kamu dekati"
+             "id": "Tiga komentar yang berbobot di unggahan orang-orang yang ingin mengenalmu"
             },
             {
              "icon": "handshake",
              "en": "One personalised connection request, up to 300 characters, no job request",
-             "id": "Satu permintaan koneksi dengan catatan pribadi, paling banyak 300 karakter, tanpa permintaan pekerjaan"
+             "id": "Satu permintaan koneksi dengan catatan pribadi, paling banyak 300 karakter, tanpa meminta pekerjaan"
             },
             {
              "icon": "pen",
              "en": "One short post or share with commentary, or skip it",
-             "id": "Satu unggahan pendek atau membagikan unggahan orang dengan komentar, atau lewati saja"
+             "id": "Satu unggahan pendek, atau membagikan unggahan orang lain dengan komentar; boleh juga dilewati"
             }
            ],
            "icon": "sun"
@@ -33402,54 +34162,54 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "eye",
              "en": "Log profile views, search appearances and the keywords LinkedIn shows for them",
-             "id": "Catat jumlah kunjungan profil, kemunculan di pencarian, dan kata kunci yang ditampilkan LinkedIn untuknya"
+             "id": "Catat jumlah kunjungan profil, berapa kali muncul di pencarian, dan kata kunci yang ditampilkan LinkedIn"
             },
             {
              "icon": "chart",
              "en": "Log connection acceptance rate; a trend over four weeks means something, one week does not",
-             "id": "Catat persentase permintaan koneksi yang diterima; tren empat minggu punya arti, satu minggu saja belum"
+             "id": "Catat persentase permintaan koneksi yang diterima. Tren empat minggu punya arti; satu minggu saja belum"
             },
             {
              "icon": "question",
              "en": "Ask the real question: are you being contacted about the right roles?",
-             "id": "Ajukan pertanyaan yang sebenarnya: apakah kamu dihubungi untuk posisi yang tepat?"
+             "id": "Ajukan pertanyaan yang paling penting: apakah kamu dihubungi untuk posisi yang tepat?"
             }
            ],
            "icon": "calendar"
           }
          ],
-         "img": "../../assets/pe/ps-positioning.jpg",
+         "img": "../../assets/lms/spots/pack/scene-sun-calendar-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Dumas’s daily habit (ch. 2), ideally at the same time each day and not last thing at night. Two or three posts a week is plenty.",
-          "id": "Kebiasaan harian dari Dumas (bab 2), sebaiknya di jam yang sama setiap hari dan bukan menjelang tidur. Dua atau tiga unggahan seminggu sudah cukup."
+          "id": "Kebiasaan harian dari Dumas (bab 2), sebaiknya di jam yang sama setiap hari, dan bukan menjelang tidur. Dua atau tiga unggahan seminggu sudah cukup."
          },
          "band": {
           "en": "Three posts a day is not endorsed: it would exhaust you and your network in a fortnight. The value is in the comments and the request, which build the relationships Module 2’s outreach needs.",
-          "id": "Tiga unggahan sehari tidak dianjurkan: kamu dan jaringanmu akan kelelahan dalam dua minggu. Nilainya ada di komentar dan permintaan koneksi, yang membangun hubungan yang dibutuhkan penjajakan di Modul 2."
+          "id": "Tiga unggahan sehari tidak dianjurkan: kamu dan jaringanmu akan kelelahan dalam dua minggu. Nilainya ada di komentar dan permintaan koneksi, yang membangun hubungan untuk pesan perkenalan di Modul 2."
          },
          "em": {
           "en": "fifteen-minute routine",
-          "id": "Rutinitas lima belas menit"
+          "id": "Kebiasaan lima belas menit"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "The sequence: follow, engage, connect with a note, add value, and only then ask",
-          "id": "Urutannya: ikuti, terlibat, minta terhubung dengan catatan, beri manfaat, baru kemudian meminta"
+          "id": "Urutannya: ikuti, ikut berinteraksi, minta terhubung dengan catatan, beri manfaat, baru kemudian meminta"
          },
-         "img": "../../assets/bg/visibility.jpg",
+         "img": "../../assets/lms/spots/pack/scene-eye-bubble-mic.svg",
          "layout": "list",
          "items": [
           {
            "icon": "eye",
            "en": "Follow, then engage for a couple of weeks",
-           "id": "Ikuti, lalu terlibat selama beberapa minggu",
+           "id": "Ikuti, lalu ikut berinteraksi selama beberapa minggu",
            "d": {
             "en": "The company and its key people; comments on their posts before any request.",
-            "id": "Perusahaannya dan orang-orang kuncinya; berkomentar di unggahan mereka sebelum meminta apa pun."
+            "id": "Ikuti perusahaannya dan orang-orang kuncinya; beri komentar di unggahan mereka sebelum meminta apa pun."
            }
           },
           {
@@ -33458,7 +34218,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Minta terhubung dengan catatan, lalu beri manfaat",
            "d": {
             "en": "Why this person, your shared context, a light reason. Then a useful comment or a relevant article.",
-            "id": "Mengapa orang ini, kesamaan kalian, alasan ringan. Lalu komentar yang berguna atau artikel yang relevan."
+            "id": "Sebut kenapa memilih orang ini, kesamaan kalian, dan alasan yang ringan. Lalu beri komentar yang berguna atau bagikan artikel yang relevan."
            }
           },
           {
@@ -33476,17 +34236,17 @@ window.MT_LMS['the-pack'] = {
            "id": "Cek apa yang dilihat orang asing",
            "d": {
             "en": "Search your own name in a private window (Bright and Earl, ch. 18). Lock or clean personal accounts, check tagged photos and old handles. Your likes and comments are public (Serdula, ch. 15).",
-            "id": "Cari namamu sendiri di jendela penyamaran (Bright dan Earl, bab 18). Kunci atau rapikan akun pribadi, cek foto yang menandaimu dan akun lama. Suka dan komentarmu terlihat publik (Serdula, bab 15)."
+            "id": "Cari namamu sendiri di jendela penyamaran (Bright dan Earl, bab 18). Kunci atau rapikan akun pribadi, cek foto yang menandaimu dan akun lama. Suka dan komentarmu bisa dilihat orang lain (Serdula, bab 15)."
            }
           }
          ],
          "sub": {
           "en": "Dumas, ch. 12. Register: Kak for near-peers, Bapak or Ibu for seniors; slightly more formal than the US templates. Recruiters also look you up, so the footprint is part of the presence.",
-          "id": "Dumas, bab 12. Sapaan: Kak untuk yang hampir sebaya, Bapak atau Ibu untuk yang senior; sedikit lebih formal daripada templat Amerika. Perekrut juga mencari tahu tentang dirimu, jadi jejak digital ikut menentukan."
+          "id": "Dumas, bab 12. Sapaan: Kak untuk yang hampir sebaya, Bapak atau Ibu untuk yang senior; sedikit lebih formal daripada contoh dari Amerika. Perekrut juga akan mencari tahu tentangmu, jadi jejak digitalmu ikut menentukan."
          },
          "band": {
           "en": "Requests ignored usually means no note, the wrong register, or no prior engagement. Views with no messages usually means no call to action, or the profile and CV disagree.",
-          "id": "Permintaan koneksi yang diabaikan biasanya karena tanpa catatan, sapaan yang keliru, atau belum pernah berinteraksi. Kunjungan tanpa pesan biasanya karena tidak ada ajakan untuk menghubungi, atau profil dan CV tidak sejalan."
+          "id": "Permintaan koneksi yang diabaikan biasanya karena tidak ada catatan, sapaannya kurang tepat, atau belum pernah berinteraksi. Profil yang dikunjungi tapi tidak ada pesan biasanya karena tidak ada ajakan untuk menghubungi, atau profil dan CV tidak sejalan."
          },
          "em": {
           "en": "only then ask",
@@ -33911,7 +34671,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "<b>The certificate post, upgraded</b>: instead of a bare certificate photo, add the <i>lesson</i> and one piece of <i>evidence</i> of applying it: “Finished the spreadsheet course. The pivot-table module changed how I built HIMA’s monthly close; here is the before and after.”",
-         "id": "<b>Unggahan sertifikat yang naik kelas</b>: alih-alih foto sertifikat saja, tambahkan <i>pelajarannya</i> dan satu <i>bukti</i> penerapannya: “Kursus spreadsheet selesai. Modul pivot table mengubah cara saya menyusun tutup buku bulanan HIMA; ini sebelum dan sesudahnya.”"
+         "id": "<b>Unggahan sertifikat yang naik kelas</b>:, bukan foto sertifikat saja, tambahkan <i>pelajarannya</i> dan satu <i>bukti</i> penerapannya: “Kursus spreadsheet selesai. Modul pivot table mengubah cara saya menyusun tutup buku bulanan HIMA; ini sebelum dan sesudahnya.”"
         }
        ],
        "after": [
@@ -34591,9 +35351,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menulis catatan koneksi dengan sapaan yang tepat dan melengkapi pengaturan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-5-5-profile-nobody-found-en.mp4",
+        "id": "../../assets/lms/films/pack-5-5-profile-nobody-found-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-5-5-profile-nobody-found-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-5-5-profile-nobody-found-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-5-5-profile-nobody-found-en.vtt",
+        "id": "../../assets/lms/films/pack-5-5-profile-nobody-found-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:54"
+       },
+       "title": {
+        "en": "The profile nobody found",
+        "id": "Profil yang tidak ditemukan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The profile nobody found”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Profil yang tidak ditemukan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/early-professional.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
        "module": {
         "en": "Module 5 · LinkedIn & Professional Presence",
         "id": "Modul 5 · LinkedIn dan Citra Profesional"
@@ -34612,7 +35405,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "The rubric rewards searchability and credibility first; write yours before the model notes open",
-         "id": "Rubriknya mengutamakan mudah dicari dan meyakinkan; tulis versimu sebelum catatan model terbuka"
+         "id": "Penilaiannya mengutamakan mudah dicari dan meyakinkan; tulis jawabanmu sebelum catatan model terbuka"
         },
         {
          "en": "Then: the common mistakes",
@@ -34637,7 +35430,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Model notes open after you submit. Write yours first.",
-          "id": "Catatan model terbuka setelah kamu mengumpulkan jawaban. Tulis versimu dulu."
+          "id": "Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu."
          }
         }
        ],
@@ -34656,9 +35449,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Tab 1: profil yang sekarang",
            "d": {
             "en": "“Student at Universitas X”, as rendered, with the default banner and no About. Where the silent filters are failing her.",
-            "id": "“Student at Universitas X”, seperti yang tampil, dengan banner bawaan dan tanpa About. Di sinilah saringan senyap menjegalnya."
+            "id": "“Student at Universitas X”, seperti yang tampil sekarang, dengan banner bawaan dan tanpa About. Di sinilah filter yang tidak terlihat menyingkirkannya."
            },
-           "img": "../../assets/pe/ps-positioning.jpg"
+           "img": "../../assets/lms/spots/pack/bust.svg"
           },
           {
            "icon": "doc",
@@ -34666,24 +35459,24 @@ window.MT_LMS['the-pack'] = {
            "id": "Tab 2: CV hasil bangun ulang",
            "d": {
             "en": "The Module 3 CV. The only source of titles, dates and numbers for every answer.",
-            "id": "CV dari Modul 3. Satu-satunya sumber jabatan, tanggal, dan angka untuk setiap jawaban."
+            "id": "CV dari Modul 3: satu-satunya sumber jabatan, tanggal, dan angka untuk semua jawaban."
            },
-           "img": "../../assets/bg/fg-sprint-interview.jpg"
+           "img": "../../assets/lms/spots/pack/doc.svg"
           },
           {
            "icon": "search",
            "en": "Tab 3: the recruiter’s search",
-           "id": "Tab 3: pencarian si perekrut",
+           "id": "Tab 3: cara perekrut mencari",
            "d": {
             "en": "The Boolean string the Arunika recruiter uses, and the officer programme screener’s checklist. Your profile must appear on page one for both.",
-            "id": "Rangkaian Boolean yang dipakai perekrut Arunika, dan daftar periksa petugas seleksi ODP. Profilmu harus muncul di halaman pertama untuk keduanya."
+            "id": "Kata kunci Boolean yang dipakai perekrut Arunika, dan daftar cek petugas seleksi ODP. Profilmu harus muncul di halaman pertama untuk keduanya."
            },
-           "img": "../../assets/bg/fg-sprint-positioning.jpg"
+           "img": "../../assets/lms/spots/pack/magnifier.svg"
           }
          ],
          "sub": {
           "en": "Seven steps, eight written answers. Nothing is added to her experience; everything is named.",
-          "id": "Tujuh langkah, delapan jawaban tertulis. Tidak ada yang ditambahkan ke pengalamannya; semuanya hanya disebut dengan namanya."
+          "id": "Tujuh langkah, delapan jawaban tertulis. Tidak ada pengalaman yang ditambahkan; semuanya hanya diberi nama yang tepat."
          },
          "band": {
           "en": "From “Student at Universitas X” to page one, without inventing a single line.",
@@ -34698,9 +35491,9 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The rubric rewards searchability and credibility first; write yours before the model notes open",
-          "id": "Rubriknya mengutamakan mudah dicari dan meyakinkan; tulis versimu sebelum catatan model terbuka"
+          "id": "Penilaiannya mengutamakan mudah dicari dan meyakinkan; tulis jawabanmu sebelum catatan model terbuka"
          },
-         "img": "../../assets/bg/early-professional.jpg",
+         "img": "../../assets/lms/spots/pack/scene-magnifier-clipboard-lamp.svg",
          "layout": "bars",
          "items": [
           {
@@ -34713,21 +35506,21 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "check",
            "en": "Credibility: facts match, no inflation",
-           "id": "Meyakinkan: fakta sama, tanpa penggelembungan",
+           "id": "Meyakinkan: faktanya sama, tidak dilebih-lebihkan",
            "v": 25,
            "u": "%"
           },
           {
            "icon": "bulb",
            "en": "About quality",
-           "id": "Mutu About",
+           "id": "Kualitas About",
            "v": 20,
            "u": "%"
           },
           {
            "icon": "mic",
            "en": "Outreach register",
-           "id": "Sapaan dalam penjajakan",
+           "id": "Sapaan dalam pesan perkenalan",
            "v": 15,
            "u": "%"
           },
@@ -34745,7 +35538,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Model notes open after you submit. Write yours first.",
-          "id": "Catatan model terbuka setelah kamu mengumpulkan jawaban. Tulis versimu dulu."
+          "id": "Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu."
          },
          "em": {
           "en": "searchability and credibility first",
@@ -36259,7 +37052,7 @@ window.MT_LMS['the-pack'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+   "hero": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
    "heroPos": "center 35%",
    "dossier": {
     "en": "Profile brief · Headline A/B/C · About draft · 30-day engagement plan",
@@ -36331,7 +37124,7 @@ window.MT_LMS['the-pack'] = {
        },
        "title": {
         "en": "What the CV cannot say",
-        "id": "Yang tak bisa dikatakan CV"
+        "id": "Yang tidak bisa dikatakan CV"
        }
       }
      ],
@@ -36342,11 +37135,11 @@ window.MT_LMS['the-pack'] = {
      },
      "videosIntro": {
       "en": "One short film opens this module: “What the CV cannot say”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
-      "id": "Modul ini dibuka dengan satu film singkat: “Yang tak bisa dikatakan CV”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+      "id": "Modul ini dibuka dengan satu film singkat: “Yang tidak bisa dikatakan CV”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-writing.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
        "module": {
         "en": "Module 6 · Cover Letters & Application Writing",
         "id": "Modul 6 · Surat Lamaran dan Tulisan Lamaran"
@@ -36361,15 +37154,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Read first, or not at all: so always write one, keep it short, and never put anything essential only in the letter",
-         "id": "Dibaca pertama, atau tidak dibaca sama sekali: jadi selalu tulis surat, buat singkat, dan jangan pernah menaruh hal penting hanya di surat"
+         "id": "Bisa dibaca paling awal, bisa juga tidak dibaca sama sekali: jadi selalu tulis surat, buat singkat, dan jangan taruh hal penting hanya di surat"
         },
         {
          "en": "Three jobs: why this role at this organisation, what you bring, and why now",
-         "id": "Tiga tugas: mengapa posisi ini di organisasi ini, apa yang kamu bawa, dan mengapa sekarang"
+         "id": "Tiga tugas surat: kenapa posisi ini di organisasi ini, apa yang kamu tawarkan, dan kenapa sekarang"
         },
         {
          "en": "The CV still matters more: tailor it first, then write the letter from the same angle",
-         "id": "CV tetap lebih menentukan: sesuaikan CV dulu, lalu tulis surat dari sudut pandang yang sama"
+         "id": "CV tetap lebih menentukan: sesuaikan CV dulu, lalu tulis surat dengan sudut pandang yang sama"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -36384,7 +37177,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The CV proves you can do the job. The letter says why this one, what you bring, and why now, in your own voice.",
-          "id": "CV membuktikan kamu bisa mengerjakan pekerjaannya. Surat menjelaskan mengapa yang ini, apa yang kamu bawa, dan mengapa sekarang, dengan suaramu sendiri."
+          "id": "CV membuktikan kamu bisa mengerjakan pekerjaannya. Surat menjelaskan kenapa lowongan ini, apa yang kamu tawarkan, dan kenapa sekarang, dengan gaya bahasamu sendiri."
          }
         },
         {
@@ -36394,7 +37187,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A letter that restates the CV answers a question already answered, in the wrong place.",
-          "id": "Surat yang mengulang CV menjawab pertanyaan yang sudah terjawab, di tempat yang salah."
+          "id": "Surat yang hanya mengulang CV menjawab pertanyaan yang sudah terjawab, di tempat yang salah."
          }
         },
         {
@@ -36404,7 +37197,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The three jobs are the same in both formats; only the register and the components change.",
-          "id": "Tiga tugasnya sama di kedua format; yang berubah hanya ragam bahasa dan bagian-bagiannya."
+          "id": "Tiga tugasnya sama di kedua format; yang berbeda hanya gaya bahasa dan bagian-bagiannya."
          }
         }
        ],
@@ -36413,7 +37206,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Read first, or not at all: so always write one, keep it short, and never put anything essential only in the letter",
-          "id": "Dibaca pertama, atau tidak dibaca sama sekali: jadi selalu tulis surat, buat singkat, dan jangan pernah menaruh hal penting hanya di surat"
+          "id": "Bisa dibaca paling awal, bisa juga tidak dibaca sama sekali: jadi selalu tulis surat, buat singkat, dan jangan taruh hal penting hanya di surat"
          },
          "layout": "grid",
          "items": [
@@ -36423,7 +37216,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Sebagian membacanya paling awal",
            "d": {
             "en": "Several of Bright and Earl’s recruiters shortlisted from the letter as a writing sample (ch. 17).",
-            "id": "Beberapa perekrut dalam penelitian Bright dan Earl mulai menyaring dari surat, sebagai contoh tulisan (bab 17)."
+            "id": "Beberapa perekrut dalam penelitian Bright dan Earl menyeleksi berdasarkan surat, karena surat menunjukkan kemampuan menulis (bab 17)."
            }
           },
           {
@@ -36432,7 +37225,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Sebagian menilainya sama penting dengan CV",
            "d": {
             "en": "Yet candidates spend the least time on it (Innes, The CV Book, ch. 20).",
-            "id": "Padahal kandidat paling sedikit meluangkan waktu untuknya (Innes, The CV Book, bab 20)."
+            "id": "Padahal, pelamar justru paling sedikit meluangkan waktu untuk menulisnya (Innes, The CV Book, bab 20)."
            }
           },
           {
@@ -36441,7 +37234,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Sebagian melewatinya sama sekali",
            "d": {
             "en": "So a date, a qualification or a right to work belongs in the CV, never only here.",
-            "id": "Jadi tanggal mulai, kualifikasi, atau izin kerja tempatnya di CV, jangan pernah hanya di sini."
+            "id": "Jadi, tanggal siap kerja, kualifikasi, atau izin kerja harus ada di CV, jangan hanya di surat."
            }
           },
           {
@@ -36450,7 +37243,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Perangkat lunak sering mengabaikannya",
            "d": {
             "en": "Scanning software strips it from the record (Innes, ch. 6). The CV carries the facts; the letter the reasons.",
-            "id": "Perangkat lunak pemindai tidak menyimpannya bersama data pelamar (Innes, bab 6). CV membawa fakta; surat membawa alasan."
+            "id": "Aplikasi penyaring sering tidak menyimpan surat bersama data pelamar (Innes, bab 6). CV berisi fakta; surat berisi alasan."
            }
           }
          ],
@@ -36460,18 +37253,18 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "The CV proves you can do the job. The letter says why this one, what you bring, and why now, in your own voice.",
-          "id": "CV membuktikan kamu bisa mengerjakan pekerjaannya. Surat menjelaskan mengapa yang ini, apa yang kamu bawa, dan mengapa sekarang, dengan suaramu sendiri."
+          "id": "CV membuktikan kamu bisa mengerjakan pekerjaannya. Surat menjelaskan kenapa lowongan ini, apa yang kamu tawarkan, dan kenapa sekarang, dengan gaya bahasamu sendiri."
          },
          "em": {
           "en": "never put anything essential only in the letter",
-          "id": "jangan pernah menaruh hal penting hanya di surat"
+          "id": "jangan taruh hal penting hanya di surat"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Three jobs: why this role at this organisation, what you bring, and why now",
-          "id": "Tiga tugas: mengapa posisi ini di organisasi ini, apa yang kamu bawa, dan mengapa sekarang"
+          "id": "Tiga tugas surat: kenapa posisi ini di organisasi ini, apa yang kamu tawarkan, dan kenapa sekarang"
          },
          "cols": [
           {
@@ -36497,7 +37290,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "users",
              "en": "Read first by most recruiters, read again before the interview, passed around the panel",
-             "id": "Dibaca paling awal oleh kebanyakan perekrut, dibaca lagi sebelum wawancara, diedarkan ke para pewawancara"
+             "id": "Dibaca paling awal oleh kebanyakan perekrut, dibaca lagi sebelum wawancara, dan diedarkan ke para pewawancara"
             }
            ],
            "icon": "doc"
@@ -36509,49 +37302,49 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "Why this one, what you bring, why now",
-            "id": "Mengapa yang ini, apa yang kamu bawa, mengapa sekarang"
+            "id": "Kenapa lowongan ini, apa yang kamu tawarkan, kenapa sekarang"
            },
            "items": [
             {
              "icon": "target",
              "en": "Why this role here: a verified specific and a genuine connection. Nadia: the campus talk on onboarding time as the constraint",
-             "id": "Mengapa posisi ini di sini: satu hal spesifik yang sudah dicek dan hubungan yang tulus. Nadia: sesi di kampus tentang lamanya pendaftaran merchant sebagai hambatan"
+             "id": "Kenapa posisi ini di sini: satu hal spesifik yang sudah dicek dan ketertarikan yang tulus. Nadia: sesi di kampus yang membahas lamanya pendaftaran merchant sebagai hambatan"
             },
             {
              "icon": "bulb",
              "en": "What you bring: one or two CV highlights expanded into a short story. Nadia: the recurring terminal mismatch, traced and fixed",
-             "id": "Apa yang kamu bawa: satu atau dua sorotan dari CV, dikembangkan menjadi cerita singkat. Nadia: selisih berulang di satu terminal, ditelusuri dan dibereskan"
+             "id": "Apa yang kamu tawarkan: satu atau dua hal menonjol dari CV, dikembangkan menjadi cerita singkat. Nadia: selisih yang terus berulang di satu terminal, ditelusuri dan dibereskan"
             },
             {
              "icon": "calendar",
              "en": "Why now: graduating, available, and moving toward this kind of work",
-             "id": "Mengapa sekarang: baru lulus, siap mulai, dan sedang menuju pekerjaan semacam ini"
+             "id": "Kenapa sekarang: baru lulus, siap mulai bekerja, dan memang sedang menuju pekerjaan seperti ini"
             }
            ],
            "icon": "mail"
           }
          ],
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/pack/scene-doc-mail-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Simunovic’s three questions (§7.2). Ow’s division: the CV proves technical fit; the letter shows motivation and cultural fit, the human reasons behind the facts.",
-          "id": "Tiga pertanyaan dari Simunovic (§7.2). Pembagian dari Ow: CV membuktikan kecocokan teknis; surat menunjukkan motivasi dan kecocokan budaya, yaitu alasan manusiawi di balik fakta."
+          "id": "Tiga pertanyaan dari Simunovic (§7.2). Menurut Ow, CV membuktikan kecocokan teknis, sedangkan surat menunjukkan motivasi dan kecocokan dengan budaya kerja, yaitu alasan pribadi di balik fakta."
          },
          "band": {
           "en": "A letter that restates the CV answers a question already answered, in the wrong place.",
-          "id": "Surat yang mengulang CV menjawab pertanyaan yang sudah terjawab, di tempat yang salah."
+          "id": "Surat yang hanya mengulang CV menjawab pertanyaan yang sudah terjawab, di tempat yang salah."
          },
          "em": {
           "en": "Three jobs",
-          "id": "Tiga tugas"
+          "id": "Tiga tugas surat"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "The CV still matters more: tailor it first, then write the letter from the same angle",
-          "id": "CV tetap lebih menentukan: sesuaikan CV dulu, lalu tulis surat dari sudut pandang yang sama"
+          "id": "CV tetap lebih menentukan: sesuaikan CV dulu, lalu tulis surat dengan sudut pandang yang sama"
          },
          "layout": "grid",
          "items": [
@@ -36561,16 +37354,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Urutan kerja",
            "d": {
             "en": "Module 3.6’s twenty-minute pass on the CV first; then the letter, so the two documents make one argument and the reader sees no seam.",
-            "id": "Sesi dua puluh menit untuk CV dari Pelajaran 3.6 lebih dulu; lalu surat, supaya kedua dokumen menyampaikan satu argumen dan sambungannya tidak terasa."
+            "id": "Sesuaikan CV dulu selama dua puluh menit seperti di Pelajaran 3.6, baru tulis suratnya. Dengan begitu, kedua dokumen menyampaikan satu alasan yang sama dan saling menyambung."
            }
           },
           {
            "icon": "mail",
            "en": "When the email is the letter",
-           "id": "Ketika email menjadi suratnya",
+           "id": "Saat isi email menjadi suratnya",
            "d": {
             "en": "The recruiter opens the email before any attachment. “CV terlampir, terima kasih” answers none of the three questions. The short letter, 120 to 200 words, goes in the body.",
-            "id": "Perekrut membuka email sebelum lampiran apa pun. “CV terlampir, terima kasih” tidak menjawab satu pun dari tiga pertanyaan. Surat versi singkat, 120 sampai 200 kata, ditaruh di badan email."
+            "id": "Perekrut membaca isi email sebelum membuka lampiran. “CV terlampir, terima kasih” tidak menjawab satu pun dari tiga pertanyaan tadi. Tulis surat versi singkat, 120 sampai 200 kata, di isi email."
            }
           },
           {
@@ -36588,17 +37381,17 @@ window.MT_LMS['the-pack'] = {
            "id": "Surat lamaran kerja formal",
            "d": {
             "en": "State-owned enterprises, government-linked organisations, banks and established local companies advertising in Bahasa Indonesia, or any portal asking for a surat lamaran. Nadia: PT Rel Nusantara and Bank Sinar Nusantara. Lesson 6.3.",
-            "id": "BUMN, lembaga yang terkait pemerintah, bank, dan perusahaan lokal yang mapan yang beriklan dalam bahasa Indonesia, atau portal mana pun yang meminta surat lamaran. Nadia: PT Rel Nusantara dan Bank Sinar Nusantara. Pelajaran 6.3."
+            "id": "BUMN, lembaga yang terkait pemerintah, bank, dan perusahaan lokal yang sudah mapan yang memasang iklan dalam bahasa Indonesia, atau portal yang meminta surat lamaran. Nadia: PT Rel Nusantara dan Bank Sinar Nusantara. Pelajaran 6.3."
            }
           }
          ],
          "sub": {
           "en": "A tailored letter cannot rescue an untailored CV (Bright and Earl, ch. 14). Two formats are needed; the English-language books cover only one.",
-          "id": "Surat yang disesuaikan tidak bisa menyelamatkan CV yang tidak disesuaikan (Bright dan Earl, bab 14). Dibutuhkan dua format, sedangkan buku berbahasa Inggris hanya membahas satu."
+          "id": "Surat yang disesuaikan tidak bisa menyelamatkan CV yang tidak disesuaikan (Bright dan Earl, bab 14). Ada dua format yang dibutuhkan, sedangkan buku berbahasa Inggris hanya membahas satu."
          },
          "band": {
           "en": "The three jobs are the same in both formats; only the register and the components change.",
-          "id": "Tiga tugasnya sama di kedua format; yang berubah hanya ragam bahasa dan bagian-bagiannya."
+          "id": "Tiga tugasnya sama di kedua format; yang berbeda hanya gaya bahasa dan bagian-bagiannya."
          },
          "em": {
           "en": "tailor it first",
@@ -37489,9 +38282,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menutup dengan langkah berikutnya yang jelas."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-6-2-four-paragraphs-en.mp4",
+        "id": "../../assets/lms/films/pack-6-2-four-paragraphs-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-6-2-four-paragraphs-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-6-2-four-paragraphs-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-6-2-four-paragraphs-en.vtt",
+        "id": "../../assets/lms/films/pack-6-2-four-paragraphs-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "Four paragraphs",
+        "id": "Empat paragraf"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Four paragraphs”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Empat paragraf”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-writing.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
        "module": {
         "en": "Module 6 · Cover Letters & Application Writing",
         "id": "Modul 6 · Surat Lamaran dan Tulisan Lamaran"
@@ -37506,15 +38332,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Open with fit or connection, to a named reader, and never with a deficit",
-         "id": "Buka dengan kecocokan atau hubungan, kepada penerima yang namanya jelas, dan jangan pernah dengan kekurangan"
+         "id": "Buka dengan kecocokan atau ketertarikanmu, tujukan kepada orang yang jelas namanya, dan jangan pernah membuka dengan kekurangan"
         },
         {
          "en": "Paragraph 2 expands one highlight into a story; paragraph 3 gives two verified specifics about them",
-         "id": "Paragraf 2 mengembangkan satu sorotan menjadi cerita; paragraf 3 memberi dua hal spesifik yang sudah dicek tentang mereka"
+         "id": "Paragraf 2 mengembangkan satu hal menonjol menjadi cerita; paragraf 3 menyebut dua hal spesifik yang sudah dicek tentang perusahaannya"
         },
         {
          "en": "Close forward, keep it to one page, and audit against Innes’s eight mistakes before sending",
-         "id": "Tutup dengan langkah ke depan, cukup satu halaman, dan cek dengan delapan kesalahan dari Innes sebelum mengirim"
+         "id": "Tutup dengan ajakan ke langkah berikutnya, cukup satu halaman, dan cek delapan kesalahan menurut Innes sebelum mengirim"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -37529,7 +38355,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The reader will find the gaps in the CV without help; the opening is the one place you choose what they see first.",
-          "id": "Pembaca akan menemukan kekuranganmu di CV tanpa perlu dibantu; pembuka adalah satu-satunya tempat kamu memilih apa yang mereka lihat pertama kali."
+          "id": "Pembaca akan menemukan kekuranganmu di CV tanpa perlu kamu tunjukkan. Kalimat pembuka adalah satu-satunya tempat kamu menentukan apa yang mereka lihat pertama kali."
          }
         },
         {
@@ -37539,7 +38365,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A letter that praises a product the company discontinued tells the reader the research was outsourced.",
-          "id": "Surat yang memuji produk yang sudah tidak dijual lagi memberi tahu pembaca bahwa risetnya diserahkan ke pihak lain."
+          "id": "Surat yang memuji produk yang sudah tidak dijual lagi menunjukkan bahwa kamu tidak meriset sendiri."
          }
         },
         {
@@ -37549,7 +38375,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Three or more of the eight in one letter is typical of a first draft. Optional: a P.S. with one striking, relevant achievement; the eye often goes there first (Ow).",
-          "id": "Tiga atau lebih dari delapan kesalahan ini dalam satu surat adalah hal biasa di draf pertama. Pilihan tambahan: P.S. berisi satu pencapaian relevan yang menonjol, karena mata pembaca sering langsung tertuju ke sana (Ow)."
+          "id": "Tiga atau lebih dari delapan kesalahan ini biasa ditemukan di draf pertama. Tambahan opsional: P.S. berisi satu pencapaian menonjol yang relevan, karena mata pembaca sering langsung tertuju ke sana (Ow)."
          }
         }
        ],
@@ -37558,7 +38384,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Open with fit or connection, to a named reader, and never with a deficit",
-          "id": "Buka dengan kecocokan atau hubungan, kepada penerima yang namanya jelas, dan jangan pernah dengan kekurangan"
+          "id": "Buka dengan kecocokan atau ketertarikanmu, tujukan kepada orang yang jelas namanya, dan jangan pernah membuka dengan kekurangan"
          },
          "cols": [
           {
@@ -37568,7 +38394,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "What the opening is for",
-            "id": "Tugas pembuka"
+            "id": "Fungsi kalimat pembuka"
            },
            "items": [
             {
@@ -37589,7 +38415,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "chat",
              "en": "A connection can be a talk you attended, a post you read, a conversation you had",
-             "id": "Hubungan bisa berupa sesi yang kamu hadiri, tulisan yang kamu baca, atau obrolan yang pernah kamu lakukan"
+             "id": "Ketertarikan bisa berasal dari sesi yang kamu hadiri, tulisan yang kamu baca, atau obrolan yang pernah terjadi"
             }
            ],
            "icon": "check"
@@ -37607,7 +38433,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "warn",
              "en": "“To Whom It May Concern”: it announces that you did not look (Ow; Innes)",
-             "id": "“To Whom It May Concern”: salam ini memberi tahu pembaca bahwa kamu tidak mencari tahu (Ow; Innes)"
+             "id": "“To Whom It May Concern”: salam ini menunjukkan kamu tidak mencari tahu siapa penerimanya (Ow; Innes)"
             },
             {
              "icon": "warn",
@@ -37628,27 +38454,27 @@ window.MT_LMS['the-pack'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Name the role and its reference number, then your strongest reason for fit or a genuine connection to their work; two sentences are enough (Bright and Earl, ch. 14; Ow).",
-          "id": "Sebut posisinya dan nomor referensinya, lalu alasan kecocokan terkuatmu atau hubungan yang tulus dengan pekerjaan mereka; dua kalimat sudah cukup (Bright dan Earl, bab 14; Ow)."
+          "id": "Sebut posisinya dan nomor referensinya, lalu alasan terkuat kenapa kamu cocok atau ketertarikan yang tulus pada pekerjaan mereka. Dua kalimat sudah cukup (Bright dan Earl, bab 14; Ow)."
          },
          "band": {
           "en": "The reader will find the gaps in the CV without help; the opening is the one place you choose what they see first.",
-          "id": "Pembaca akan menemukan kekuranganmu di CV tanpa perlu dibantu; pembuka adalah satu-satunya tempat kamu memilih apa yang mereka lihat pertama kali."
+          "id": "Pembaca akan menemukan kekuranganmu di CV tanpa perlu kamu tunjukkan. Kalimat pembuka adalah satu-satunya tempat kamu menentukan apa yang mereka lihat pertama kali."
          },
          "em": {
           "en": "never with a deficit",
-          "id": "jangan pernah dengan kekurangan"
+          "id": "jangan pernah membuka dengan kekurangan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Paragraph 2 expands one highlight into a story; paragraph 3 gives two verified specifics about them",
-          "id": "Paragraf 2 mengembangkan satu sorotan menjadi cerita; paragraf 3 memberi dua hal spesifik yang sudah dicek tentang mereka"
+          "id": "Paragraf 2 mengembangkan satu hal menonjol menjadi cerita; paragraf 3 menyebut dua hal spesifik yang sudah dicek tentang perusahaannya"
          },
          "cols": [
           {
@@ -37658,28 +38484,28 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "The PREP-STAR shape from Module 3.4",
-            "id": "Kerangka PREP-STAR dari Pelajaran 3.4"
+            "id": "Pola PREP-STAR dari Pelajaran 3.4"
            },
            "items": [
             {
              "icon": "steps",
              "en": "The situation in a clause, what you noticed, what you did, the result with a number",
-             "id": "Situasinya dalam satu anak kalimat, apa yang kamu perhatikan, apa yang kamu lakukan, hasilnya beserta angka"
+             "id": "Situasinya dalam satu anak kalimat, apa yang kamu sadari, apa yang kamu lakukan, dan hasilnya beserta angka"
             },
             {
              "icon": "doc",
              "en": "The CV bullet says “reconciled daily reports for 3 branches; flagged a recurring terminal error”",
-             "id": "Butir di CV berbunyi “merekonsiliasi laporan harian 3 cabang; menemukan kesalahan terminal yang terus berulang”"
+             "id": "Poin di CV berbunyi “merekonsiliasi laporan harian 3 cabang; menemukan kesalahan terminal yang terus berulang”"
             },
             {
              "icon": "eye",
              "en": "The letter says what that was like: the noticing, the tracing, the thirty minutes a day",
-             "id": "Surat menceritakan bagaimana rasanya: menyadari ada yang janggal, menelusurinya, tiga puluh menit sehari yang terselamatkan"
+             "id": "Surat menceritakan prosesnya: menyadari ada yang janggal, menelusurinya, sampai menghemat tiga puluh menit sehari"
             },
             {
              "icon": "layers",
              "en": "A second highlight, if it helps: a different competency from a different setting, in two sentences",
-             "id": "Sorotan kedua, kalau membantu: kompetensi lain dari situasi lain, cukup dua kalimat"
+             "id": "Hal menonjol kedua, kalau membantu: kemampuan lain dari situasi lain, cukup dua kalimat"
             }
            ],
            "icon": "star"
@@ -37687,7 +38513,7 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Paragraph 3: why them",
-            "id": "Paragraf 3: mengapa mereka"
+            "id": "Paragraf 3: kenapa perusahaan ini"
            },
            "d": {
             "en": "Two or three specifics, stated plainly",
@@ -37697,37 +38523,37 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "tag",
              "en": "A programme detail, a recent initiative, a value you have evidence of sharing",
-             "id": "Detail program, inisiatif terbaru, atau nilai yang kamu punya bukti ikut kamu pegang"
+             "id": "Detail program, inisiatif terbaru, atau nilai perusahaan yang terbukti juga kamu pegang"
             },
             {
              "icon": "globe",
              "en": "Every fact from the company’s own site, recent news, the advertisement, or a conversation (Module 2)",
-             "id": "Setiap fakta dari situs perusahaan itu sendiri, berita terbaru, iklannya, atau sebuah obrolan (Modul 2)"
+             "id": "Setiap fakta berasal dari situs resmi perusahaan, berita terbaru, iklannya, atau obrolan (Modul 2)"
             },
             {
              "icon": "warn",
              "en": "Never from an AI summary you have not checked (Module 8): a wrong “why them” is worse than none",
-             "id": "Jangan pernah dari ringkasan AI yang belum kamu cek (Modul 8): alasan “mengapa mereka” yang keliru lebih buruk daripada tidak ada"
+             "id": "Jangan pernah dari ringkasan AI yang belum kamu cek (Modul 8). Alasan yang salah lebih buruk daripada tidak ada alasan sama sekali"
             },
             {
              "icon": "x",
              "en": "A paragraph of flattery about market leadership is read as filler and skipped",
-             "id": "Satu paragraf pujian soal “pemimpin pasar” dibaca sebagai pengisi dan dilewati"
+             "id": "Satu paragraf pujian soal “pemimpin pasar” dianggap basa-basi dan dilewati"
             }
            ],
            "icon": "building"
           }
          ],
-         "img": "../../assets/bg/fg-sprint-interview.jpg",
+         "img": "../../assets/lms/spots/pack/scene-star-building-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Same angle as the tailored CV; expand, do not repeat (Simunovic, §7.2). One story told properly beats three bullets restated.",
-          "id": "Sudut pandangnya sama dengan CV yang sudah disesuaikan; kembangkan, jangan ulangi (Simunovic, §7.2). Satu cerita yang dituturkan dengan baik lebih kuat daripada tiga butir yang diulang."
+          "id": "Sudut pandangnya sama dengan CV yang sudah disesuaikan: kembangkan, jangan ulangi (Simunovic, §7.2). Satu cerita yang diceritakan dengan baik lebih kuat daripada tiga poin yang diulang."
          },
          "band": {
           "en": "A letter that praises a product the company discontinued tells the reader the research was outsourced.",
-          "id": "Surat yang memuji produk yang sudah tidak dijual lagi memberi tahu pembaca bahwa risetnya diserahkan ke pihak lain."
+          "id": "Surat yang memuji produk yang sudah tidak dijual lagi menunjukkan bahwa kamu tidak meriset sendiri."
          },
          "em": {
           "en": "verified specifics",
@@ -37738,7 +38564,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Close forward, keep it to one page, and audit against Innes’s eight mistakes before sending",
-          "id": "Tutup dengan langkah ke depan, cukup satu halaman, dan cek dengan delapan kesalahan dari Innes sebelum mengirim"
+          "id": "Tutup dengan ajakan ke langkah berikutnya, cukup satu halaman, dan cek delapan kesalahan menurut Innes sebelum mengirim"
          },
          "layout": "grid",
          "items": [
@@ -37757,7 +38583,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Pembuka yang lemah",
            "d": {
             "en": "“I am writing to apply…”; a deficit. Fix: role plus strongest fit or connection.",
-            "id": "“Saya menulis surat ini untuk melamar…”; atau membuka dengan kekurangan. Perbaikan: posisi ditambah kecocokan atau hubungan terkuat."
+            "id": "“Saya menulis surat ini untuk melamar…”, atau membuka dengan kekurangan. Perbaikan: sebut posisinya, lalu alasan kecocokan atau ketertarikan terkuat."
            }
           },
           {
@@ -37766,7 +38592,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Mengulang CV",
            "d": {
             "en": "The bullets restated as sentences. Fix: one highlight, expanded into a story.",
-            "id": "Butir-butir CV diulang dalam bentuk kalimat. Perbaikan: satu sorotan, dikembangkan menjadi cerita."
+            "id": "Poin-poin CV diulang dalam bentuk kalimat. Perbaikan: satu hal menonjol, dikembangkan menjadi cerita."
            }
           },
           {
@@ -37775,16 +38601,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Tanpa ajakan",
            "d": {
             "en": "“I look forward to hearing from you.” Fix: invitation plus availability.",
-            "id": "“Saya menantikan kabar dari Bapak/Ibu.” Perbaikan: ajakan berbincang ditambah waktu siap mulai."
+            "id": "“Saya menantikan kabar dari Bapak/Ibu.” Perbaikan: ajakan untuk berbincang, ditambah kapan kamu siap mulai."
            }
           },
           {
            "icon": "money",
            "en": "Mentioning money",
-           "id": "Menyebut uang",
+           "id": "Menyebut soal gaji",
            "d": {
             "en": "“My expected salary is…” Fix: never in the letter; a number here anchors every later conversation.",
-            "id": "“Gaji yang saya harapkan adalah…” Perbaikan: jangan pernah di surat; angka yang muncul di sini menjadi patokan di setiap pembicaraan berikutnya."
+            "id": "“Gaji yang saya harapkan adalah…” Perbaikan: jangan pernah ditulis di surat. Angka yang muncul di sini akan menjadi patokan di semua pembicaraan berikutnya."
            }
           },
           {
@@ -37799,33 +38625,33 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "pen",
            "en": "“I”-strain",
-           "id": "“Saya” yang bertumpuk",
+           "id": "Terlalu banyak “saya”",
            "d": {
             "en": "Every sentence starts with “I”. Fix: begin some with “You”, “Your team” or the work itself.",
-            "id": "Setiap kalimat diawali “I”. Perbaikan: mulai sebagian dengan “You”, “Your team”, atau pekerjaannya sendiri."
+            "id": "Setiap kalimat diawali “I”. Perbaikan: awali sebagian kalimat dengan “You”, “Your team”, atau dengan pekerjaannya."
            }
           },
           {
            "icon": "eye",
            "en": "Unchecked errors",
-           "id": "Salah ketik yang lolos",
+           "id": "Kesalahan yang tidak dicek",
            "d": {
             "en": "Wrong company name from the last letter. Fix: read aloud; sign with full name, email and LinkedIn on one line.",
-            "id": "Nama perusahaan yang salah, terbawa dari surat sebelumnya. Perbaikan: bacakan dengan keras; tutup dengan nama lengkap, email, dan LinkedIn dalam satu baris."
+            "id": "Nama perusahaan salah karena terbawa dari surat sebelumnya. Perbaikan: baca dengan suara keras; tutup dengan nama lengkap, email, dan LinkedIn dalam satu baris."
            }
           }
          ],
          "sub": {
           "en": "Top two points in one sentence for skimmers, an invitation to talk, your availability. Never salary. 250 to 350 words, the CV’s font.",
-          "id": "Dua poin terkuat dalam satu kalimat untuk pembaca yang memindai, ajakan berbincang, waktu siap mulai. Jangan pernah soal gaji. 250 sampai 350 kata, jenis huruf sama dengan CV."
+          "id": "Dua poin terkuat dalam satu kalimat untuk pembaca yang hanya melihat sekilas, ajakan untuk berbincang, dan kapan kamu siap mulai. Jangan pernah menyebut gaji. 250 sampai 350 kata, dengan jenis huruf yang sama dengan CV."
          },
          "band": {
           "en": "Three or more of the eight in one letter is typical of a first draft. Optional: a P.S. with one striking, relevant achievement; the eye often goes there first (Ow).",
-          "id": "Tiga atau lebih dari delapan kesalahan ini dalam satu surat adalah hal biasa di draf pertama. Pilihan tambahan: P.S. berisi satu pencapaian relevan yang menonjol, karena mata pembaca sering langsung tertuju ke sana (Ow)."
+          "id": "Tiga atau lebih dari delapan kesalahan ini biasa ditemukan di draf pertama. Tambahan opsional: P.S. berisi satu pencapaian menonjol yang relevan, karena mata pembaca sering langsung tertuju ke sana (Ow)."
          },
          "em": {
           "en": "Close forward",
-          "id": "Tutup dengan langkah ke depan"
+          "id": "Tutup dengan ajakan ke langkah berikutnya"
          }
         },
         {
@@ -38789,9 +39615,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menambahkan bukti tanpa merusak ragam bahasa resmi."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-6-3-formal-format-en.mp4",
+        "id": "../../assets/lms/films/pack-6-3-formal-format-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-6-3-formal-format-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-6-3-formal-format-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-6-3-formal-format-en.vtt",
+        "id": "../../assets/lms/films/pack-6-3-formal-format-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "Formal format, modern content",
+        "id": "Format resmi, isi yang kekinian"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Formal format, modern content”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Format resmi, isi yang kekinian”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-writing.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
        "module": {
         "en": "Module 6 · Cover Letters & Application Writing",
         "id": "Modul 6 · Surat Lamaran dan Tulisan Lamaran"
@@ -38814,7 +39673,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "The upgrade: keep the register, replace the claims with evidence, and proofread the ejaan",
-         "id": "Peningkatannya: pertahankan bahasa resminya, ganti klaim dengan bukti, dan periksa ejaannya"
+         "id": "Cara meningkatkannya: pertahankan bahasa resminya, ganti klaim dengan bukti, dan periksa ejaannya"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -38829,7 +39688,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Eleven components in a fixed order, a formal register, and two or three evidence sentences where the template puts adjectives.",
-          "id": "Sebelas bagian dengan urutan yang tetap, bahasa resmi, dan dua atau tiga kalimat bukti di tempat yang biasanya diisi kata sifat oleh templat."
+          "id": "Sebelas bagian dengan urutan yang tetap, bahasa resmi, dan dua atau tiga kalimat bukti di bagian yang biasanya diisi kata sifat."
          }
         },
         {
@@ -38839,7 +39698,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Lampiran: 6 berkas must equal the items in the list, which must equal the files actually attached. If you cannot list it, you have not attached it.",
-          "id": "Lampiran: 6 berkas harus sama dengan jumlah butir di daftar, dan jumlah itu harus sama dengan berkas yang benar-benar dilampirkan. Kalau tidak bisa kamu tuliskan di daftar, berarti belum kamu lampirkan."
+          "id": "Jumlah di “Lampiran: 6 berkas” harus sama dengan jumlah di daftar lampiran, dan harus sama dengan file yang benar-benar dilampirkan. Kalau tidak bisa kamu tulis di daftar, berarti belum kamu lampirkan."
          }
         },
         {
@@ -38849,7 +39708,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Formal but not archaic: no “yang bertanda tangan di bawah ini” unless the employer’s template uses it; use the advertisement’s own nouns for every attachment.",
-          "id": "Resmi, tetapi tidak kuno: tanpa “yang bertanda tangan di bawah ini” kecuali templat perusahaan itu sendiri memakainya; pakai nama dokumen dari iklan untuk setiap lampiran."
+          "id": "Resmi, tetapi tidak kuno: tidak perlu “yang bertanda tangan di bawah ini” kecuali templat perusahaan memakainya. Pakai nama dokumen yang ada di iklan untuk setiap lampiran."
          }
         }
        ],
@@ -38868,7 +39727,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "Format follows the reader",
-            "id": "Formatnya mengikuti pembaca"
+            "id": "Formatnya mengikuti pembacanya"
            },
            "items": [
             {
@@ -38907,7 +39766,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "check",
              "en": "If it says handwritten, handwrite it: legibly, from a typed draft, with no corrections on the page",
-             "id": "Kalau diminta tulisan tangan, tulis tangan: rapi dan terbaca, disalin dari draf ketikan, tanpa coretan di halamannya"
+             "id": "Kalau diminta tulisan tangan, tulis dengan tangan: rapi dan mudah dibaca, disalin dari draf ketikan, tanpa coretan"
             },
             {
              "icon": "list",
@@ -38918,16 +39777,16 @@ window.MT_LMS['the-pack'] = {
            "icon": "clipboard"
           }
          ],
-         "img": "../../assets/bg/ep-stage-transition.jpg",
+         "img": "../../assets/bg/stage-exploration.jpg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "For multinationals and startups advertising in English, a formal Indonesian letter reads as a mismatch of register; use Lesson 6.2 instead.",
-          "id": "Untuk perusahaan multinasional dan startup yang beriklan dalam bahasa Inggris, surat resmi berbahasa Indonesia terasa salah ragam; pakai Pelajaran 6.2."
+          "id": "Untuk perusahaan multinasional dan startup yang memasang iklan dalam bahasa Inggris, surat resmi berbahasa Indonesia terasa tidak cocok. Pakai cara di Pelajaran 6.2."
          },
          "band": {
           "en": "Eleven components in a fixed order, a formal register, and two or three evidence sentences where the template puts adjectives.",
-          "id": "Sebelas bagian dengan urutan yang tetap, bahasa resmi, dan dua atau tiga kalimat bukti di tempat yang biasanya diisi kata sifat oleh templat."
+          "id": "Sebelas bagian dengan urutan yang tetap, bahasa resmi, dan dua atau tiga kalimat bukti di bagian yang biasanya diisi kata sifat."
          },
          "em": {
           "en": "formal letter",
@@ -38940,7 +39799,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Eleven components in a fixed order; three of them decide whether the letter is good or merely correct",
           "id": "Sebelas bagian dengan urutan yang tetap; tiga di antaranya menentukan apakah suratmu bagus atau sekadar benar"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
          "layout": "flow",
          "items": [
           {
@@ -38991,11 +39849,11 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Nadia to PT Rel Nusantara. Components 6, 7 and 8 carry the content; the rest must simply be present and right.",
-          "id": "Surat Nadia untuk PT Rel Nusantara. Bagian 6, 7, dan 8 membawa isinya; sisanya cukup ada dan tepat."
+          "id": "Surat Nadia untuk PT Rel Nusantara. Bagian 6, 7, dan 8 berisi inti suratnya; bagian lainnya cukup ada dan benar."
          },
          "band": {
           "en": "Lampiran: 6 berkas must equal the items in the list, which must equal the files actually attached. If you cannot list it, you have not attached it.",
-          "id": "Lampiran: 6 berkas harus sama dengan jumlah butir di daftar, dan jumlah itu harus sama dengan berkas yang benar-benar dilampirkan. Kalau tidak bisa kamu tuliskan di daftar, berarti belum kamu lampirkan."
+          "id": "Jumlah di “Lampiran: 6 berkas” harus sama dengan jumlah di daftar lampiran, dan harus sama dengan file yang benar-benar dilampirkan. Kalau tidak bisa kamu tulis di daftar, berarti belum kamu lampirkan."
          },
          "em": {
           "en": "good or merely correct",
@@ -39006,7 +39864,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The upgrade: keep the register, replace the claims with evidence, and proofread the ejaan",
-          "id": "Peningkatannya: pertahankan bahasa resminya, ganti klaim dengan bukti, dan periksa ejaannya"
+          "id": "Cara meningkatkannya: pertahankan bahasa resminya, ganti klaim dengan bukti, dan periksa ejaannya"
          },
          "cols": [
           {
@@ -39016,7 +39874,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "What every letter says",
-            "id": "Yang ditulis di semua surat"
+            "id": "Yang ditulis di hampir semua surat"
            },
            "items": [
             {
@@ -39066,16 +39924,16 @@ window.MT_LMS['the-pack'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "“Saya pribadi yang disiplin, jujur, dan mampu bekerja dalam tim” is in every other applicant’s template, so the reader learns nothing. The adjectives are not stated; they are demonstrated.",
-          "id": "“Saya pribadi yang disiplin, jujur, dan mampu bekerja dalam tim” ada di templat semua pelamar lain, sehingga pembaca tidak mendapat informasi apa pun. Kata sifatnya tidak ditulis; kata sifat itu diperlihatkan."
+          "id": "“Saya pribadi yang disiplin, jujur, dan mampu bekerja dalam tim” ada di templat semua pelamar lain, sehingga pembaca tidak mendapat informasi apa pun. Sifat-sifat itu tidak perlu ditulis; tunjukkan lewat bukti."
          },
          "band": {
           "en": "Formal but not archaic: no “yang bertanda tangan di bawah ini” unless the employer’s template uses it; use the advertisement’s own nouns for every attachment.",
-          "id": "Resmi, tetapi tidak kuno: tanpa “yang bertanda tangan di bawah ini” kecuali templat perusahaan itu sendiri memakainya; pakai nama dokumen dari iklan untuk setiap lampiran."
+          "id": "Resmi, tetapi tidak kuno: tidak perlu “yang bertanda tangan di bawah ini” kecuali templat perusahaan memakainya. Pakai nama dokumen yang ada di iklan untuk setiap lampiran."
          },
          "em": {
           "en": "replace the claims with evidence",
@@ -40183,9 +41041,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengirim surat tanpa lowongan hanya kalau bisa berhasil: kepada orang yang namanya jelas, singkat, dan setelah sebuah obrolan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-6-4-every-field-en.mp4",
+        "id": "../../assets/lms/films/pack-6-4-every-field-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-6-4-every-field-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-6-4-every-field-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-6-4-every-field-en.vtt",
+        "id": "../../assets/lms/films/pack-6-4-every-field-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Every field is a work sample",
+        "id": "Setiap kolom adalah contoh kerja"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Every field is a work sample”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Setiap kolom adalah contoh kerja”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-writing.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
        "module": {
         "en": "Module 6 · Cover Letters & Application Writing",
         "id": "Modul 6 · Surat Lamaran dan Tulisan Lamaran"
@@ -40200,15 +41091,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "The application email: every field is read, and most of them before the letter",
-         "id": "Email lamaran: setiap kolomnya dibaca, dan sebagian besar dibaca sebelum suratnya"
+         "id": "Email lamaran: setiap bagiannya dibaca, dan sebagian besar dibaca sebelum suratnya"
         },
         {
          "en": "Selection criteria: a separate document, each criterion a heading, evidence for every claim, exactly what is asked",
-         "id": "Kriteria seleksi: dokumen tersendiri, setiap kriteria menjadi judul, ada bukti untuk setiap klaim, persis yang ditanyakan"
+         "id": "Jawaban kriteria seleksi: dokumen tersendiri, setiap kriteria menjadi judul, ada bukti untuk setiap klaim, dan menjawab persis yang ditanyakan"
         },
         {
          "en": "Speculative letters go to a named person after a conversation; a cold CV to an HR inbox is broadcasting",
-         "id": "Surat tanpa lowongan dikirim kepada orang yang namanya jelas setelah sebuah obrolan; CV yang dikirim begitu saja ke kotak masuk HR sama dengan menyebar"
+         "id": "Surat tanpa lowongan dikirim kepada orang tertentu setelah kalian mengobrol; mengirim CV begitu saja ke email HR sama dengan menyebar lamaran"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -40233,7 +41124,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The scorer reads with the criteria beside them and ticks what is addressed; what is not addressed scores zero however good the rest is.",
-          "id": "Penilai membaca dengan daftar kriteria di sampingnya dan mencentang yang dijawab; yang tidak dijawab bernilai nol, sebagus apa pun bagian lainnya."
+          "id": "Penilai membaca dengan daftar kriteria di sampingnya dan mencentang yang sudah dijawab. Kriteria yang tidak dijawab bernilai nol, sebagus apa pun bagian lainnya."
          }
         },
         {
@@ -40243,7 +41134,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The three formats are what the situation adds to the letters of 6.2 and 6.3; the advertisement’s instruction decides the first two, a conversation triggers the third.",
-          "id": "Ketiga format ini adalah tambahan yang dibutuhkan situasinya di luar surat 6.2 dan 6.3; instruksi di iklan menentukan dua yang pertama, sebuah obrolan memicu yang ketiga."
+          "id": "Tiga format ini melengkapi surat di Pelajaran 6.2 dan 6.3. Instruksi di iklan menentukan dua format pertama; obrolan menjadi alasan untuk format ketiga."
          }
         }
        ],
@@ -40252,7 +41143,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The application email: every field is read, and most of them before the letter",
-          "id": "Email lamaran: setiap kolomnya dibaca, dan sebagian besar dibaca sebelum suratnya"
+          "id": "Email lamaran: setiap bagiannya dibaca, dan sebagian besar dibaca sebelum suratnya"
          },
          "layout": "grid",
          "items": [
@@ -40271,7 +41162,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Pengirim",
            "d": {
             "en": "A professional address on your name; not a nickname, not a university address that expires.",
-            "id": "Alamat email profesional dengan namamu; bukan nama panggilan, bukan alamat kampus yang akan kedaluwarsa."
+            "id": "Alamat email profesional dengan namamu; bukan nama panggilan, dan bukan alamat kampus yang nanti tidak aktif lagi."
            }
           },
           {
@@ -40289,7 +41180,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Badan email",
            "d": {
             "en": "The short letter, 120 to 200 words: connection · one story · why them · availability.",
-            "id": "Surat versi singkat, 120 sampai 200 kata: hubungan · satu cerita · mengapa mereka · waktu siap mulai."
+            "id": "Surat versi singkat, 120 sampai 200 kata: ketertarikan · satu cerita · kenapa perusahaan ini · kapan siap mulai."
            }
           },
           {
@@ -40307,13 +41198,13 @@ window.MT_LMS['the-pack'] = {
            "id": "Tanda tangan dan kirim",
            "d": {
             "en": "Full name, phone, LinkedIn. Send it to yourself first; never CC several employers.",
-            "id": "Nama lengkap, telepon, LinkedIn. Kirim ke dirimu sendiri dulu; jangan pernah CC ke beberapa perusahaan."
+            "id": "Nama lengkap, telepon, LinkedIn. Kirim ke dirimu sendiri dulu, dan jangan pernah mengirim ke beberapa perusahaan sekaligus lewat CC."
            }
           }
          ],
          "sub": {
           "en": "The subject line files the application; the sender address says whether you are an adult; the attachment names say whether you are organised; the signature says whether you can be reached (Innes, ch. 2; Simunovic, §7.3).",
-          "id": "Baris subjek menentukan di mana lamaranmu diarsipkan; alamat pengirim menunjukkan apakah kamu sudah dewasa; nama lampiran menunjukkan apakah kamu rapi; tanda tangan menunjukkan apakah kamu bisa dihubungi (Innes, bab 2; Simunovic, §7.3)."
+          "id": "Subjek email menentukan lamaranmu disimpan di mana; alamat pengirim menunjukkan kedewasaanmu; nama lampiran menunjukkan kerapianmu; tanda tangan menunjukkan apakah kamu mudah dihubungi (Innes, bab 2; Simunovic, §7.3)."
          },
          "band": {
           "en": "“CV terlampir, terima kasih” gives the reader no reason to open the attachment.",
@@ -40321,16 +41212,16 @@ window.MT_LMS['the-pack'] = {
          },
          "em": {
           "en": "every field is read",
-          "id": "setiap kolomnya dibaca"
+          "id": "setiap bagiannya dibaca"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Selection criteria: a separate document, each criterion a heading, evidence for every claim, exactly what is asked",
-          "id": "Kriteria seleksi: dokumen tersendiri, setiap kriteria menjadi judul, ada bukti untuk setiap klaim, persis yang ditanyakan"
+          "id": "Jawaban kriteria seleksi: dokumen tersendiri, setiap kriteria menjadi judul, ada bukti untuk setiap klaim, dan menjawab persis yang ditanyakan"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-star-bridge.svg",
          "layout": "list",
          "items": [
           {
@@ -40348,7 +41239,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Bukti untuk setiap klaim, berbeda untuk masing-masing",
            "d": {
             "en": "A setting, an action, a result with a number, drawn from a different story for each criterion; the reconciliation story cannot carry all five.",
-            "id": "Situasi, tindakan, hasil beserta angka, dari cerita yang berbeda untuk setiap kriteria; cerita rekonsiliasi tidak bisa dipakai untuk menjawab kelimanya."
+            "id": "Situasi, tindakan, dan hasil beserta angka, dari cerita yang berbeda untuk setiap kriteria. Cerita rekonsiliasi tidak bisa dipakai untuk menjawab kelima kriteria."
            }
           },
           {
@@ -40366,28 +41257,28 @@ window.MT_LMS['the-pack'] = {
            "id": "Sejalan dengan CV, dan tidak lebih dari yang ditanyakan",
            "d": {
             "en": "The same titles, dates and numbers as the CV; no extra sections, no cover note inside the statement.",
-            "id": "Jabatan, tanggal, dan angka sama dengan CV; tanpa bagian tambahan, tanpa kata pengantar di dalam jawabannya."
+            "id": "Jabatan, tanggal, dan angka sama dengan CV; tanpa bagian tambahan, dan tanpa kata pengantar di dalam jawabannya."
            }
           }
          ],
          "sub": {
           "en": "Common in NGOs, international organisations, development programmes and scholarships; often the first thing scored. Bright and Earl’s ten steps (ch. 15), condensed.",
-          "id": "Lazim di LSM, organisasi internasional, program pembangunan, dan beasiswa; sering kali menjadi hal pertama yang dinilai. Sepuluh langkah dari Bright dan Earl (bab 15), diringkas."
+          "id": "Biasa diminta oleh LSM, organisasi internasional, program pembangunan, dan beasiswa; sering menjadi bagian pertama yang dinilai. Ringkasan sepuluh langkah dari Bright dan Earl (bab 15)."
          },
          "band": {
           "en": "The scorer reads with the criteria beside them and ticks what is addressed; what is not addressed scores zero however good the rest is.",
-          "id": "Penilai membaca dengan daftar kriteria di sampingnya dan mencentang yang dijawab; yang tidak dijawab bernilai nol, sebagus apa pun bagian lainnya."
+          "id": "Penilai membaca dengan daftar kriteria di sampingnya dan mencentang yang sudah dijawab. Kriteria yang tidak dijawab bernilai nol, sebagus apa pun bagian lainnya."
          },
          "em": {
           "en": "exactly what is asked",
-          "id": "persis yang ditanyakan"
+          "id": "menjawab persis yang ditanyakan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Speculative letters go to a named person after a conversation; a cold CV to an HR inbox is broadcasting",
-          "id": "Surat tanpa lowongan dikirim kepada orang yang namanya jelas setelah sebuah obrolan; CV yang dikirim begitu saja ke kotak masuk HR sama dengan menyebar"
+          "id": "Surat tanpa lowongan dikirim kepada orang tertentu setelah kalian mengobrol; mengirim CV begitu saja ke email HR sama dengan menyebar lamaran"
          },
          "layout": "grid",
          "items": [
@@ -40399,7 +41290,7 @@ window.MT_LMS['the-pack'] = {
             "en": "The application email with the short letter in the body, 120 to 200 words; CV attached and named; full letter as a PDF if asked.",
             "id": "Email lamaran dengan surat versi singkat di badannya, 120 sampai 200 kata; CV dilampirkan dengan nama yang benar; surat lengkap sebagai PDF kalau diminta."
            },
-           "img": "../../assets/pe/ps-positioning.jpg"
+           "img": "../../assets/lms/spots/pack/mail.svg"
           },
           {
            "icon": "clipboard",
@@ -40409,7 +41300,7 @@ window.MT_LMS['the-pack'] = {
             "en": "A criteria statement as a separate document, about half a page per criterion; CV and letter as required.",
             "id": "Jawaban kriteria sebagai dokumen tersendiri, sekitar setengah halaman per kriteria; CV dan surat sesuai permintaan."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/spots/pack/clipboard.svg"
           },
           {
            "icon": "chat",
@@ -40417,9 +41308,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Tidak ada lowongan; sudah ada obrolan",
            "d": {
             "en": "A speculative note to the named person, under 150 words, referring to what you learned: “When we spoke, you mentioned the area operations team is short on…”. Nothing attached until invited.",
-            "id": "Catatan singkat untuk orang yang namanya jelas, kurang dari 150 kata, merujuk apa yang kamu dengar darinya: “Waktu kita berbincang, Ibu sempat menyebut tim operasional area sedang kekurangan…”. Tanpa lampiran sampai diminta."
+            "id": "Catatan singkat untuk orang tersebut, kurang dari 150 kata, menyebut apa yang kamu dengar darinya: “Waktu kita berbincang, Ibu sempat menyebut tim operasional area sedang kekurangan…”. Jangan lampirkan apa pun sampai diminta."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/pack/bubble.svg"
           },
           {
            "icon": "x",
@@ -40427,22 +41318,22 @@ window.MT_LMS['the-pack'] = {
            "id": "Tidak ada lowongan; belum ada obrolan",
            "d": {
             "en": "Not a letter: the Module 2 six-point message first, then the conversation, then the note.",
-            "id": "Bukan surat: kirim dulu pesan enam unsur dari Modul 2, lalu obrolannya, baru catatannya."
+            "id": "Jangan kirim surat dulu: kirim pesan perkenalan dari Modul 2, lalu mengobrol, baru kirim catatan singkatnya."
            },
-           "img": "../../assets/bg/ep-stage-transition.jpg"
+           "img": "../../assets/lms/spots/pack/warn.svg"
           }
          ],
          "sub": {
           "en": "No posting means the research burden is higher, not lower: lead with what is in it for them (Bright and Earl, ch. 3), keep it under 150 words, and give one easy next step.",
-          "id": "Tanpa iklan lowongan, riset yang dibutuhkan justru lebih banyak, bukan lebih sedikit: buka dengan apa untungnya bagi mereka (Bright dan Earl, bab 3), kurang dari 150 kata, dan beri satu langkah berikutnya yang mudah."
+          "id": "Tanpa iklan lowongan, kamu justru perlu riset lebih banyak. Buka dengan manfaatnya bagi mereka (Bright dan Earl, bab 3), kurang dari 150 kata, dan tawarkan satu langkah berikutnya yang mudah."
          },
          "band": {
           "en": "The three formats are what the situation adds to the letters of 6.2 and 6.3; the advertisement’s instruction decides the first two, a conversation triggers the third.",
-          "id": "Ketiga format ini adalah tambahan yang dibutuhkan situasinya di luar surat 6.2 dan 6.3; instruksi di iklan menentukan dua yang pertama, sebuah obrolan memicu yang ketiga."
+          "id": "Tiga format ini melengkapi surat di Pelajaran 6.2 dan 6.3. Instruksi di iklan menentukan dua format pertama; obrolan menjadi alasan untuk format ketiga."
          },
          "em": {
           "en": "after a conversation",
-          "id": "setelah sebuah obrolan"
+          "id": "setelah kalian mengobrol"
          }
         },
         {
@@ -41504,9 +42395,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengecek kedua surat dengan delapan kesalahan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-6-5-two-letters-en.mp4",
+        "id": "../../assets/lms/films/pack-6-5-two-letters-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-6-5-two-letters-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-6-5-two-letters-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-6-5-two-letters-en.vtt",
+        "id": "../../assets/lms/films/pack-6-5-two-letters-id.vtt"
+       },
+       "dur": {
+        "en": "0:40",
+        "id": "0:40"
+       },
+       "title": {
+        "en": "Two letters, one week",
+        "id": "Dua surat, satu minggu"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Two letters, one week”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Dua surat, satu minggu”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ed-writing.jpg",
+       "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
        "module": {
         "en": "Module 6 · Cover Letters & Application Writing",
         "id": "Modul 6 · Surat Lamaran dan Tulisan Lamaran"
@@ -41525,7 +42449,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "The rubric weights evidence and correct formats above everything else; write yours before the model notes open",
-         "id": "Rubriknya memberi bobot terbesar pada bukti dan format yang benar; tulis versimu sebelum catatan model terbuka"
+         "id": "Penilaiannya paling mengutamakan bukti dan format yang benar; tulis jawabanmu sebelum catatan model terbuka"
         },
         {
          "en": "Then: the common mistakes",
@@ -41540,7 +42464,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Three tabs: the two advertisements, Nadia’s verified research and CV angle, and the document list for each.",
-          "id": "Tiga tab: dua iklan, riset Nadia yang sudah dicek beserta sudut pandang CV-nya, dan daftar dokumen untuk masing-masing."
+          "id": "Tiga tab: dua iklan lowongan, riset Nadia yang sudah dicek beserta sudut pandang CV-nya, dan daftar dokumen untuk masing-masing."
          }
         },
         {
@@ -41550,7 +42474,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Model notes open after you submit. Write yours first.",
-          "id": "Catatan model terbuka setelah kamu mengumpulkan jawaban. Tulis versimu dulu."
+          "id": "Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu."
          }
         }
        ],
@@ -41569,7 +42493,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "English advertisement, portal upload",
-            "id": "Iklan berbahasa Inggris, unggah lewat portal"
+            "id": "Iklan berbahasa Inggris, lamaran diunggah lewat portal"
            },
            "items": [
             {
@@ -41597,7 +42521,7 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "Indonesian, state-owned enterprise joint recruitment",
-            "id": "Berbahasa Indonesia, rekrutmen bersama BUMN"
+            "id": "Berbahasa Indonesia, Rekrutmen Bersama BUMN"
            },
            "items": [
             {
@@ -41608,7 +42532,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "star",
              "en": "Evidence sentences in the body where the template puts adjectives",
-             "id": "Kalimat bukti di isi surat, di tempat yang biasanya diisi kata sifat oleh templat"
+             "id": "Kalimat bukti di isi surat, di bagian yang biasanya diisi kata sifat"
             },
             {
              "icon": "clipboard",
@@ -41619,16 +42543,16 @@ window.MT_LMS['the-pack'] = {
            "icon": "building"
           }
          ],
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/pack/scene-network-building-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Four steps, five written answers. Every fact comes from the CV; every “why them” comes from the research tab.",
-          "id": "Empat langkah, lima jawaban tertulis. Setiap fakta berasal dari CV; setiap alasan “mengapa mereka” berasal dari tab riset."
+          "id": "Empat langkah, lima jawaban tertulis. Setiap fakta berasal dari CV; setiap alasan “kenapa perusahaan ini” berasal dari tab riset."
          },
          "band": {
           "en": "Three tabs: the two advertisements, Nadia’s verified research and CV angle, and the document list for each.",
-          "id": "Tiga tab: dua iklan, riset Nadia yang sudah dicek beserta sudut pandang CV-nya, dan daftar dokumen untuk masing-masing."
+          "id": "Tiga tab: dua iklan lowongan, riset Nadia yang sudah dicek beserta sudut pandang CV-nya, dan daftar dokumen untuk masing-masing."
          },
          "em": {
           "en": "the same facts",
@@ -41639,9 +42563,9 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The rubric weights evidence and correct formats above everything else; write yours before the model notes open",
-          "id": "Rubriknya memberi bobot terbesar pada bukti dan format yang benar; tulis versimu sebelum catatan model terbuka"
+          "id": "Penilaiannya paling mengutamakan bukti dan format yang benar; tulis jawabanmu sebelum catatan model terbuka"
          },
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+         "img": "../../assets/lms/spots/pack/scene-doc-clipboard-lamp.svg",
          "layout": "bars",
          "items": [
           {
@@ -41668,7 +42592,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "bulb",
            "en": "Verified “why them”",
-           "id": "Alasan “mengapa mereka” yang sudah dicek",
+           "id": "Alasan “kenapa perusahaan ini” yang sudah dicek",
            "v": 15,
            "u": "%"
           },
@@ -41682,11 +42606,11 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Five criteria, weighted; the audit list from Lesson 6.2 is applied to both letters.",
-          "id": "Lima kriteria, masing-masing berbobot; daftar cek dari Pelajaran 6.2 diterapkan pada kedua surat."
+          "id": "Lima kriteria, masing-masing berbobot; daftar cek dari Pelajaran 6.2 dipakai untuk kedua surat."
          },
          "band": {
           "en": "Model notes open after you submit. Write yours first.",
-          "id": "Catatan model terbuka setelah kamu mengumpulkan jawaban. Tulis versimu dulu."
+          "id": "Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu."
          },
          "em": {
           "en": "evidence and correct formats",
@@ -42953,7 +43877,7 @@ window.MT_LMS['the-pack'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
        "module": {
         "en": "Module 7 · Psychometric & Aptitude Test Practice",
         "id": "Modul 7 · Latihan Psikotes dan Tes Bakat"
@@ -43029,7 +43953,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "In mass online funnels you rarely learn the pass mark, but you can usually learn all six.",
-          "id": "Di seleksi daring massal, kamu jarang tahu nilai batas lulusnya, tetapi keenam hal ini biasanya bisa kamu ketahui."
+          "id": "Di seleksi online massal, kamu jarang tahu nilai batas lulusnya, tetapi keenam hal ini biasanya bisa kamu ketahui."
          }
         },
         {
@@ -43102,13 +44026,13 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "heart",
              "en": "Rewards a consistent work-self and knowledge of the values framework: Lesson 7.5",
-             "id": "Bisa dihadapi dengan diri-kerja yang konsisten dan pemahaman kerangka nilai: Pelajaran 7.5"
+             "id": "Bisa dihadapi dengan menjawab sebagai dirimu yang konsisten saat bekerja, dan dengan memahami kerangka nilai perusahaannya: Pelajaran 7.5"
             }
            ],
            "icon": "person"
           }
          ],
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+         "img": "../../assets/lms/spots/pack/scene-stopwatch-bust-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -43155,7 +44079,7 @@ window.MT_LMS['the-pack'] = {
            "en": "Candidate C: 45th · 41st · 44th",
            "id": "Kandidat C: ke-45 · ke-41 · ke-44",
            "d": {
-            "en": "Proceeds this cycle; at risk if applicant numbers rise, because cut-offs in high-volume funnels are usually relative (verify per programme).",
+            "en": "Proceeds this cycle; at risk if applicant numbers rise, because cut-offs in high-volume funnels are usually relative (check each programme).",
             "id": "Lolos di periode ini, tetapi berisiko kalau jumlah pelamar naik, karena ambang lolos di seleksi bervolume besar biasanya relatif (cek di tiap program)."
            }
           }
@@ -43300,7 +44224,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "In mass online funnels you rarely learn the pass mark, but you can usually learn all six.",
-          "id": "Di seleksi daring massal, kamu jarang tahu nilai batas lulusnya, tetapi keenam hal ini biasanya bisa kamu ketahui."
+          "id": "Di seleksi online massal, kamu jarang tahu nilai batas lulusnya, tetapi keenam hal ini biasanya bisa kamu ketahui."
          },
          "em": {
           "en": "Know the game",
@@ -43313,7 +44237,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Practice is a system: timed sets, an error log and a weekly plan beat marathon sessions",
           "id": "Latihan itu sebuah sistem: set berwaktu, catatan kesalahan, dan rencana mingguan lebih ampuh daripada sesi maraton"
          },
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
          "layout": "flow",
          "items": [
           {
@@ -43349,7 +44272,7 @@ window.MT_LMS['the-pack'] = {
            "id": "7.5 Kepribadian dan SJT",
            "d": {
             "en": "The work-self, AKHLAK and BerAKHLAK, the consistency mirror.",
-            "id": "Diri-kerja, AKHLAK dan BerAKHLAK, cermin konsistensi."
+            "id": "Dirimu saat bekerja, nilai AKHLAK dan BerAKHLAK, dan cara mengecek konsistensi jawaban."
            }
           },
           {
@@ -43839,8 +44762,8 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "icon": "compass",
-       "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
-       "imgPos": "center 45%",
+       "img": "../../assets/lms/spots/pack/cover-compass-signpost-lamp-doc-target.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The local layer",
         "id": "Lapisan lokal"
@@ -44573,9 +45496,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyelesaikan empat contoh soal dan menjelaskan setiap pengecohnya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-2-read-the-separator-en.mp4",
+        "id": "../../assets/lms/films/pack-7-2-read-the-separator-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-2-read-the-separator-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-2-read-the-separator-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-2-read-the-separator-en.vtt",
+        "id": "../../assets/lms/films/pack-7-2-read-the-separator-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Read the separator first",
+        "id": "Baca pemisah desimalnya dulu"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Read the separator first”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Baca pemisah desimalnya dulu”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
        "module": {
         "en": "Module 7 · Psychometric & Aptitude Test Practice",
         "id": "Modul 7 · Latihan Psikotes dan Tes Bakat"
@@ -44644,7 +45600,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Find, set up, compute, check: most errors happen before any key is pressed",
           "id": "Temukan, susun, hitung, periksa: kebanyakan kesalahan terjadi sebelum satu tombol pun ditekan"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
          "layout": "flow",
          "items": [
           {
@@ -44686,7 +45641,7 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Online tests usually allow a calculator, so the bottleneck is not arithmetic but locating the right data and setting up the calculation (Carter; Barrett, Test 15; Shavick, ch. 5).",
-          "id": "Tes daring biasanya membolehkan kalkulator, jadi hambatannya bukan berhitung, melainkan menemukan data yang tepat dan menyusun hitungannya (Carter; Barrett, Tes 15; Shavick, bab 5)."
+          "id": "Tes online biasanya membolehkan kalkulator, jadi hambatannya bukan berhitung, melainkan menemukan data yang tepat dan menyusun hitungannya (Carter; Barrett, Tes 15; Shavick, bab 5)."
          },
          "band": {
           "en": "Percentage change = (new − old) ÷ old. Original after a change = divide by (1 ± rate). Two successive changes = multiply the factors: +20% then −10% is 1.2 × 0.9 = +8%.",
@@ -44829,7 +45784,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "star"
           }
          ],
-         "img": "../../assets/pe/th-network.jpg",
+         "img": "../../assets/lms/spots/pack/scene-network-star-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -46055,9 +47010,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menebak jawabannya sebelum melihat pilihan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-3-three-procedures-en.mp4",
+        "id": "../../assets/lms/films/pack-7-3-three-procedures-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-3-three-procedures-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-3-three-procedures-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-3-three-procedures-en.vtt",
+        "id": "../../assets/lms/films/pack-7-3-three-procedures-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Three families, three procedures",
+        "id": "Tiga jenis soal, tiga prosedur"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Three families, three procedures”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Tiga jenis soal, tiga prosedur”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
        "module": {
         "en": "Module 7 · Psychometric & Aptitude Test Practice",
         "id": "Modul 7 · Latihan Psikotes dan Tes Bakat"
@@ -46126,7 +47114,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Verbal: does the passage force the statement true, force the opposite, or neither?",
           "id": "Verbal: apakah bacaan memastikan pernyataan itu benar, memastikan kebalikannya, atau tidak keduanya?"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
          "layout": "flow",
          "items": [
           {
@@ -46185,7 +47172,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Series: write the differences first, then choose the simplest rule that fits every term and an available option",
           "id": "Deret: tulis selisihnya dulu, lalu pilih aturan paling sederhana yang cocok dengan setiap suku dan dengan salah satu pilihan"
          },
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
          "layout": "flow",
          "items": [
           {
@@ -46253,7 +47239,7 @@ window.MT_LMS['the-pack'] = {
           "en": "Abstract: check one dimension at a time in a fixed order, predict before you peek, and ignore what every figure shares",
           "id": "Abstrak: periksa satu dimensi demi satu dimensi dengan urutan tetap, tebak dulu sebelum melihat pilihan, dan abaikan ciri yang dimiliki semua gambar"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-eye-funnel.svg",
          "layout": "list",
          "items": [
           {
@@ -47538,9 +48524,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Membaca jaring-jaring kubus dan menyebut sisi yang berhadapan tanpa melipatnya di kepala."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-4-rotation-not-mirror-en.mp4",
+        "id": "../../assets/lms/films/pack-7-4-rotation-not-mirror-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-4-rotation-not-mirror-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-4-rotation-not-mirror-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-4-rotation-not-mirror-en.vtt",
+        "id": "../../assets/lms/films/pack-7-4-rotation-not-mirror-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "Rotation, not mirror",
+        "id": "Diputar, bukan dicerminkan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Rotation, not mirror”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Diputar, bukan dicerminkan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
        "module": {
         "en": "Module 7 · Psychometric & Aptitude Test Practice",
         "id": "Modul 7 · Latihan Psikotes dan Tes Bakat"
@@ -47748,7 +48767,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/compass.jpg",
+         "img": "../../assets/lms/spots/pack/scene-loop-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -47770,7 +48789,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Nets fold by rule: in a straight line of three cells, the two ends are opposite faces, and adjacent cells are never opposite",
           "id": "Jaring-jaring punya aturan: dalam deretan tiga kotak yang lurus, dua kotak ujungnya adalah sisi yang berhadapan, dan kotak yang bersebelahan tidak pernah berhadapan"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
          "layout": "flow",
          "items": [
           {
@@ -48343,7 +49361,7 @@ window.MT_LMS['the-pack'] = {
        },
        "debrief": {
         "en": "Options that apply only part of the change, or apply it to A instead of C, are the designed distractors; the sentence beats both.",
-        "id": "Pilihan yang hanya menerapkan sebagian perubahan, atau menerapkannya pada A alih-alih C, adalah pengecoh yang memang dirancang. Kalimat tadi mengalahkan keduanya."
+        "id": "Pilihan yang hanya menerapkan sebagian perubahan, atau menerapkannya pada A, bukan C, adalah pengecoh yang memang dirancang. Kalimat tadi mengalahkan keduanya."
        }
       },
       {
@@ -48632,7 +49650,7 @@ window.MT_LMS['the-pack'] = {
         },
         "body": [
          {
-          "en": "SKD TIU figural sub-topics: analogi, ketidaksamaan, serial (PermenPAN-RB blueprint; verify the current cycle). BUMN TKD and TPA batteries vary by provider and commonly add matrices and spatial items.",
+          "en": "SKD TIU figural sub-topics: analogi, ketidaksamaan, serial (PermenPAN-RB blueprint; check the current cycle). BUMN TKD and TPA batteries vary by provider and commonly add matrices and spatial items.",
           "id": "Subtopik soal gambar di TIU SKD: analogi, ketidaksamaan, serial (kisi-kisi PermenPAN-RB; cek siklus yang berlaku). Tes TKD BUMN dan TPA berbeda-beda menurut penyelenggaranya dan umumnya menambahkan soal matriks dan spasial."
          },
          {
@@ -48678,9 +49696,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memilih respons paling efektif dan paling tidak efektif dalam tes penilaian situasional dengan saringan PTWS."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-5-profile-meets-interview-en.mp4",
+        "id": "../../assets/lms/films/pack-7-5-profile-meets-interview-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-5-profile-meets-interview-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-5-profile-meets-interview-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-5-profile-meets-interview-en.vtt",
+        "id": "../../assets/lms/films/pack-7-5-profile-meets-interview-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "The profile meets the interview",
+        "id": "Profil bertemu wawancara"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The profile meets the interview”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Profil bertemu wawancara”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
        "module": {
         "en": "Module 7 · Psychometric & Aptitude Test Practice",
         "id": "Modul 7 · Latihan Psikotes dan Tes Bakat"
@@ -48800,14 +49851,14 @@ window.MT_LMS['the-pack'] = {
             },
             {
              "icon": "clipboard",
-             "en": "PAPI Kostick, widely used by Indonesian HR consultancies, is this format (verify per programme)",
+             "en": "PAPI Kostick, widely used by Indonesian HR consultancies, is this format (check each programme)",
              "id": "PAPI Kostick, yang banyak dipakai konsultan SDM di Indonesia, memakai format ini (cek di tiap program)"
             }
            ],
            "icon": "scale"
           }
          ],
-         "img": "../../assets/pe/the-inflection.jpg",
+         "img": "../../assets/lms/spots/pack/scene-gauge-scales-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -48860,7 +49911,7 @@ window.MT_LMS['the-pack'] = {
           }
          ],
          "sub": {
-          "en": "Values-fit tests, such as the AKHLAK-based test in state-owned enterprise recruitment, are aligned with the organisation’s stated values (verify per programme). It is public, it is what they are testing, and it helps you recognise what “good” looks like in their terms.",
+          "en": "Values-fit tests, such as the AKHLAK-based test in state-owned enterprise recruitment, are aligned with the organisation’s stated values (check each programme). It is public, it is what they are testing, and it helps you recognise what “good” looks like in their terms.",
           "id": "Tes kecocokan nilai, seperti tes berbasis AKHLAK dalam rekrutmen BUMN, mengacu pada nilai resmi organisasi (cek di tiap program). Kerangka itu terbuka untuk publik, itulah yang diuji, dan dengan membacanya kamu bisa mengenali seperti apa “baik” menurut ukuran mereka."
          },
          "band": {
@@ -48878,7 +49929,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Situational judgement: the most effective response is proactive, transparent, within your authority, and solves the real problem",
           "id": "Penilaian situasional: respons paling efektif itu proaktif, transparan, dalam wewenangmu, dan menyelesaikan masalah yang sebenarnya"
          },
-         "img": "../../assets/bg/negotiation.jpg",
          "layout": "flow",
          "items": [
           {
@@ -48919,8 +49969,8 @@ window.MT_LMS['the-pack'] = {
           }
          ],
          "sub": {
-          "en": "SJTs present a realistic work dilemma and ask for the most and least effective responses, or a rating of each. The civil service TKP scores every option, so a rule for ranking matters more than spotting one right answer (verify).",
-          "id": "SJT menyajikan dilema kerja yang realistis dan meminta respons paling efektif dan paling tidak efektif, atau nilai untuk setiap respons. TKP dalam seleksi CPNS memberi nilai untuk setiap pilihan, jadi cara mengurutkan lebih penting daripada menemukan satu jawaban benar (perlu dicek)."
+          "en": "SJTs present a realistic work dilemma and ask for the most and least effective responses, or a rating of each. The civil service TKP scores every option, so a rule for ranking matters more than spotting one right answer (check the current rules).",
+          "id": "SJT menyajikan dilema kerja yang realistis dan meminta respons paling efektif dan paling tidak efektif, atau nilai untuk setiap respons. TKP dalam seleksi CPNS memberi nilai untuk setiap pilihan, jadi cara mengurutkan lebih penting daripada menemukan satu jawaban benar (cek aturan terbarunya)."
          },
          "band": {
           "en": "The least effective response is the harmful one: dishonest, rule-breaking, blaming, hiding. Not merely the passive one.",
@@ -49302,15 +50352,15 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "icon": "compass",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "center 40%",
+       "img": "../../assets/lms/spots/pack/cover-compass-lamp-people-stopwatch-bubble.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Situational judgement: the PTA-S filter",
         "id": "Penilaian situasional: saringan PTWS"
        },
        "body": {
         "en": "SJTs present a realistic work dilemma and ask for the most and least effective responses, or for a rating of each. <span class=\"ev ev-verify\">Verify</span> The civil service TKP (the personal-characteristics test, tes karakteristik pribadi) scores every option on a scale, so “second best” still earns points. Which means a rule for ranking matters more than a rule for spotting one right answer. A reliable filter for the most effective response: <b>P</b>roactive, acts rather than waits; <b>T</b>ransparent. Keeps the people who need to know informed; within your <b>A</b>uthority. Does what your role can do and escalates what it cannot; <b>S</b>olves the real problem rather than the symptom or your own discomfort. The least effective response is usually the one that <b>causes harm</b>, dishonesty, breaking a rule, blaming others, hiding a problem, not merely the passive one; passivity is bad, concealment is worse. Answer as the organisation’s ideal employee <i>at your level</i>: a trainee escalates with a recommendation; a trainee does not approve exceptions, promise clients or override a supervisor.",
-        "id": "SJT (tes penilaian situasional) menyajikan dilema kerja yang realistis, lalu memintamu memilih respons paling efektif dan paling tidak efektif, atau menilai setiap respons. <span class=\"ev ev-verify\">Perlu dicek</span> TKP (tes karakteristik pribadi) dalam seleksi CPNS (calon pegawai negeri sipil) memberi skor berjenjang untuk setiap pilihan, jadi jawaban “terbaik kedua” pun tetap mendapat poin. Karena itu, cara mengurutkan jauh lebih penting daripada cara menemukan satu jawaban benar. Saringan yang bisa diandalkan untuk respons paling efektif: <b>P</b>roaktif, bertindak alih-alih menunggu; <b>T</b>ransparan, memastikan orang yang perlu tahu tetap mendapat kabar; dalam <b>W</b>ewenang, mengerjakan apa yang memang bagian peranmu dan meneruskan ke atasan apa yang di luar itu; <b>S</b>elesaikan masalah yang sebenarnya, bukan sekadar gejalanya atau rasa tidak nyamanmu sendiri. Respons paling tidak efektif biasanya yang <b>merugikan</b>: tidak jujur, melanggar aturan, menyalahkan orang lain, atau menutupi masalah. Bukan sekadar yang pasif. Pasif memang buruk, tetapi menutupi masalah jauh lebih buruk. Jawablah sebagai karyawan ideal organisasi itu <i>di posisimu</i>: seorang trainee meneruskan masalah ke atasan sambil membawa usulan; trainee tidak menyetujui pengecualian, menjanjikan sesuatu kepada klien, atau melangkahi atasannya."
+        "id": "SJT (tes penilaian situasional) menyajikan dilema kerja yang realistis, lalu memintamu memilih respons paling efektif dan paling tidak efektif, atau menilai setiap respons. <span class=\"ev ev-verify\">Perlu dicek</span> TKP (tes karakteristik pribadi) dalam seleksi CPNS (calon pegawai negeri sipil) memberi skor berjenjang untuk setiap pilihan, jadi jawaban “terbaik kedua” pun tetap mendapat poin. Karena itu, cara mengurutkan jauh lebih penting daripada cara menemukan satu jawaban benar. Saringan yang bisa diandalkan untuk respons paling efektif: <b>P</b>roaktif, bertindak, bukan menunggu; <b>T</b>ransparan, memastikan orang yang perlu tahu tetap mendapat kabar; dalam <b>W</b>ewenang, mengerjakan apa yang memang bagian peranmu dan meneruskan ke atasan apa yang di luar itu; <b>S</b>elesaikan masalah yang sebenarnya, bukan sekadar gejalanya atau rasa tidak nyamanmu sendiri. Respons paling tidak efektif biasanya yang <b>merugikan</b>: tidak jujur, melanggar aturan, menyalahkan orang lain, atau menutupi masalah. Bukan sekadar yang pasif. Pasif memang buruk, tetapi menutupi masalah jauh lebih buruk. Jawablah sebagai karyawan ideal organisasi itu <i>di posisimu</i>: seorang trainee meneruskan masalah ke atasan sambil membawa usulan; trainee tidak menyetujui pengecualian, menjanjikan sesuatu kepada klien, atau melangkahi atasannya."
        },
        "quote": {
         "text": {
@@ -49335,7 +50385,7 @@ window.MT_LMS['the-pack'] = {
        },
        "body": {
         "en": "Two keyed values frameworks matter in Indonesia. <b>AKHLAK</b> is the core values of state-owned enterprises (Kementerian BUMN, 2020): Amanah (trustworthy), Kompeten (competent), Harmonis (harmonious), Loyal, Adaptif (adaptive), Kolaboratif (collaborative). <b>BerAKHLAK</b> is the civil-service version (SE MenPAN-RB 20/2021): Berorientasi Pelayanan (service-oriented) in front, then the same six with Amanah replaced by Akuntabel (accountable). A values test for either asks you to rank or rate responses to scenarios; the keyed “best” response is the one that enacts the named value most completely while staying within your authority and the rules. The traps are the same in both: the heroic answer outside your authority, the loyal-to-a-person answer, and the second-best answer that helps but does not fix. Module 12 practises AKHLAK scenarios (12.8) and TKP dimensions (12.16 to 12.17) with ranked scoring.",
-        "id": "Di Indonesia ada dua kerangka nilai berkunci yang penting. <b>AKHLAK</b> adalah nilai inti BUMN (Kementerian BUMN, 2020): Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif. <b>BerAKHLAK</b> adalah versi untuk ASN (SE MenPAN-RB 20/2021): Berorientasi Pelayanan di depan, lalu enam nilai yang sama, dengan Amanah diganti Akuntabel. Tes nilai untuk keduanya memintamu mengurutkan atau menilai respons terhadap sejumlah skenario. Respons “terbaik” menurut kunci adalah yang paling utuh menjalankan nilai yang disebut, sambil tetap berada dalam wewenang dan aturan. Jebakannya pun sama: jawaban heroik yang melampaui wewenang, jawaban yang setia pada orang alih-alih pada aturan, dan jawaban terbaik kedua yang membantu tetapi tidak menuntaskan masalah. Modul 12 melatih skenario AKHLAK (12.8) dan dimensi TKP (12.16 sampai 12.17) dengan skor berjenjang."
+        "id": "Di Indonesia ada dua kerangka nilai berkunci yang penting. <b>AKHLAK</b> adalah nilai inti BUMN (Kementerian BUMN, 2020): Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif. <b>BerAKHLAK</b> adalah versi untuk ASN (SE MenPAN-RB 20/2021): Berorientasi Pelayanan di depan, lalu enam nilai yang sama, dengan Amanah diganti Akuntabel. Tes nilai untuk keduanya memintamu mengurutkan atau menilai respons terhadap sejumlah skenario. Respons “terbaik” menurut kunci adalah yang paling utuh menjalankan nilai yang disebut, sambil tetap berada dalam wewenang dan aturan. Jebakannya pun sama: jawaban heroik yang melampaui wewenang, jawaban yang setia pada orang, bukan pada aturan, dan jawaban terbaik kedua yang membantu tetapi tidak menuntaskan masalah. Modul 12 melatih skenario AKHLAK (12.8) dan dimensi TKP (12.16 sampai 12.17) dengan skor berjenjang."
        },
        "key": {
         "en": "Two keyed frameworks, one for state enterprises and one for the civil service, share the same shape: name the value under pressure first.",
@@ -49866,9 +50916,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyikapi tes menggambar dengan jujur: untuk apa tes itu dipakai, dan mengapa “tips” untuk mengakalinya justru jadi bumerang."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-6-paper-psikotes-en.mp4",
+        "id": "../../assets/lms/films/pack-7-6-paper-psikotes-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-6-paper-psikotes-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-6-paper-psikotes-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-6-paper-psikotes-en.vtt",
+        "id": "../../assets/lms/films/pack-7-6-paper-psikotes-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The paper psikotes",
+        "id": "Psikotes kertas"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The paper psikotes”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Psikotes kertas”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
        "module": {
         "en": "Module 7 · Psychometric & Aptitude Test Practice",
         "id": "Modul 7 · Latihan Psikotes dan Tes Bakat"
@@ -50067,7 +51150,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "brain"
           }
          ],
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-pyramid-lamp-clipboard.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -50089,7 +51172,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Matrices tests are the figural matrix family at speed: row rule, column rule, the cell that satisfies both",
           "id": "Tes matriks adalah soal matriks gambar yang dikerjakan dengan cepat: aturan baris, aturan kolom, lalu sel yang memenuhi keduanya"
          },
-         "img": "../../assets/bg/two-different-muscles.jpg",
          "layout": "flow",
          "items": [
           {
@@ -50957,9 +52039,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menuntaskan daftar periksa hari tes dan mengelola rasa gugup."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-7-seconds-per-item-en.mp4",
+        "id": "../../assets/lms/films/pack-7-7-seconds-per-item-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-7-seconds-per-item-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-7-seconds-per-item-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-7-seconds-per-item-en.vtt",
+        "id": "../../assets/lms/films/pack-7-7-seconds-per-item-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Seconds per item",
+        "id": "Detik per soal"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Seconds per item”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Detik per soal”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
        "module": {
         "en": "Module 7 · Psychometric & Aptitude Test Practice",
         "id": "Modul 7 · Latihan Psikotes dan Tes Bakat"
@@ -50978,7 +52093,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Pacing: divide time by items, set checkpoints at a quarter, half and three-quarters, and never let a timer expire unanswered",
-         "id": "Tempo: bagi waktu dengan jumlah soal, pasang titik periksa di seperempat, separuh, dan tiga perempat, dan jangan pernah biarkan waktu soal habis tanpa jawaban"
+         "id": "Mengatur tempo: bagi waktu dengan jumlah soal, pasang titik cek di seperempat, separuh, dan tiga perempat waktu, dan jangan biarkan waktu satu soal habis tanpa jawaban"
         },
         {
          "en": "The system: three weeks, six 25-minute sessions a week, every miss tagged, the top two tags choosing next week’s drills",
@@ -50997,7 +52112,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Strategy is three numbers, seconds per item, the guessing rule, the weekly session count, and one log.",
-          "id": "Strategi itu cuma tiga angka (detik per soal, aturan menebak, jumlah sesi per minggu) ditambah satu catatan."
+          "id": "Strategi cukup tiga angka (detik per soal, aturan menebak, jumlah sesi per minggu) ditambah satu catatan kesalahan."
          }
         },
         {
@@ -51028,7 +52143,7 @@ window.MT_LMS['the-pack'] = {
           "en": "The scoring rule decides the guessing rule: the books disagree because they describe different rules",
           "id": "Cara penilaian menentukan aturan menebak: buku-buku tidak sepakat karena membicarakan cara penilaian yang berbeda"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-scales-stopwatch.svg",
          "layout": "list",
          "items": [
           {
@@ -51036,8 +52151,8 @@ window.MT_LMS['the-pack'] = {
            "en": "Number-correct",
            "id": "Jumlah benar",
            "d": {
-            "en": "Most online graduate batteries and most Indonesian ability tests (verify). Never leave a blank: eliminate, then guess.",
-            "id": "Kebanyakan rangkaian tes daring untuk lulusan baru dan kebanyakan tes kemampuan di Indonesia (perlu dicek). Jangan pernah ada yang kosong: coret yang salah, lalu tebak."
+            "en": "Most online graduate batteries and most Indonesian ability tests (check the current rules). Never leave a blank: eliminate, then guess.",
+            "id": "Kebanyakan rangkaian tes online untuk lulusan baru dan kebanyakan tes kemampuan di Indonesia (cek di tiap program). Jangan biarkan ada soal yang kosong: coret pilihan yang salah, lalu tebak."
            }
           },
           {
@@ -51063,8 +52178,8 @@ window.MT_LMS['the-pack'] = {
            "en": "Every option scored",
            "id": "Setiap pilihan bernilai",
            "d": {
-            "en": "Civil service TKP style (verify). Always answer; second best still scores.",
-            "id": "Ala TKP dalam seleksi CPNS (perlu dicek). Selalu jawab; jawaban terbaik kedua tetap bernilai."
+            "en": "Civil service TKP style (check the current rules). Always answer; second best still scores.",
+            "id": "Model TKP dalam seleksi CPNS (cek aturan terbarunya). Selalu jawab; jawaban terbaik kedua tetap mendapat nilai."
            }
           },
           {
@@ -51083,7 +52198,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Strategy is three numbers, seconds per item, the guessing rule, the weekly session count, and one log.",
-          "id": "Strategi itu cuma tiga angka (detik per soal, aturan menebak, jumlah sesi per minggu) ditambah satu catatan."
+          "id": "Strategi cukup tiga angka (detik per soal, aturan menebak, jumlah sesi per minggu) ditambah satu catatan kesalahan."
          },
          "em": {
           "en": "The scoring rule decides the guessing rule",
@@ -51094,7 +52209,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Pacing: divide time by items, set checkpoints at a quarter, half and three-quarters, and never let a timer expire unanswered",
-          "id": "Tempo: bagi waktu dengan jumlah soal, pasang titik periksa di seperempat, separuh, dan tiga perempat, dan jangan pernah biarkan waktu soal habis tanpa jawaban"
+          "id": "Mengatur tempo: bagi waktu dengan jumlah soal, pasang titik cek di seperempat, separuh, dan tiga perempat waktu, dan jangan biarkan waktu satu soal habis tanpa jawaban"
          },
          "layout": "grid",
          "items": [
@@ -51121,7 +52236,7 @@ window.MT_LMS['the-pack'] = {
            "en": "Adaptive, no back",
            "id": "Adaptif, tidak bisa kembali",
            "d": {
-            "en": "About 12 items · 15 min: 75 s average, about 100 s on items 1 to 4, because early items set the difficulty band (verify for the provider). Careful early; eliminate and answer late.",
+            "en": "About 12 items · 15 min: 75 s average, about 100 s on items 1 to 4, because early items set the difficulty band (check with the provider). Careful early; eliminate and answer late.",
             "id": "Sekitar 12 soal · 15 menit: rata-rata 75 detik, sekitar 100 detik untuk soal 1 sampai 4, karena soal-soal awal menentukan tingkat kesulitanmu (cek ke penyelenggaranya). Teliti di awal; di akhir, coret lalu jawab."
            }
           }
@@ -51136,7 +52251,7 @@ window.MT_LMS['the-pack'] = {
          },
          "em": {
           "en": "never let a timer expire unanswered",
-          "id": "jangan pernah biarkan waktu soal habis tanpa jawaban"
+          "id": "jangan biarkan waktu satu soal habis tanpa jawaban"
          }
         },
         {
@@ -51208,7 +52323,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "tag"
           }
          ],
-         "img": "../../assets/bg/fg-stage-ascent.jpg",
+         "img": "../../assets/lms/spots/pack/scene-calendar-tag-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -52014,7 +53129,7 @@ window.MT_LMS['the-pack'] = {
         "id": "SKD CPNS: TWK dan TIU memberi nilai 5 untuk jawaban benar dan 0 untuk jawaban salah atau kosong; TKP memberi nilai 1 sampai 5 per pilihan dan 0 kalau kosong. Ia membiarkan sebelas soal kosong “supaya aman”. Akibatnya, sampai 55 poin di TWK/TIU dan setidaknya 11 poin di TKP hilang percuma."
        },
        "strong": {
-        "en": "Answers everything: a blank can only score zero. On TKP, even the worst option scores 1. BUMN (state-owned enterprises) TKD: checks the invitation for a wrong-answer penalty; if none is stated (verify each cycle), answers everything too.",
+        "en": "Answers everything: a blank can only score zero. On TKP, even the worst option scores 1. BUMN (state-owned enterprises) TKD: checks the invitation for a wrong-answer penalty; if none is stated (check each cycle), answers everything too.",
         "id": "Menjawab semua soal, karena soal kosong hanya bisa bernilai nol. Di TKP, pilihan terburuk pun masih bernilai 1. Untuk TKD (tes kemampuan dasar) BUMN (badan usaha milik negara), ia mengecek undangan untuk melihat apakah ada pengurangan nilai bagi jawaban salah; kalau tidak disebutkan (cek setiap periode), ia juga menjawab semuanya."
        },
        "why": {
@@ -52469,9 +53584,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Melengkapi daftar periksa hari tes dan memulai tes awalmu sendiri."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-8-three-weeks-en.mp4",
+        "id": "../../assets/lms/films/pack-7-8-three-weeks-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-8-three-weeks-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-8-three-weeks-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-8-three-weeks-en.vtt",
+        "id": "../../assets/lms/films/pack-7-8-three-weeks-id.vtt"
+       },
+       "dur": {
+        "en": "0:53",
+        "id": "0:53"
+       },
+       "title": {
+        "en": "Three weeks to the test",
+        "id": "Tiga minggu menuju tes"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Three weeks to the test”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Tiga minggu menuju tes”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
        "module": {
         "en": "Module 7 · Psychometric & Aptitude Test Practice",
         "id": "Modul 7 · Latihan Psikotes dan Tes Bakat"
@@ -52515,7 +53663,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Model notes open after you submit. Write yours first.",
-          "id": "Catatan model terbuka setelah kamu mengumpulkan jawaban. Tulis jawabanmu dulu."
+          "id": "Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu."
          }
         }
        ],
@@ -52536,7 +53684,7 @@ window.MT_LMS['the-pack'] = {
             "en": "Her score in each family and her first week of tags. One family is below the bar; the tags say why.",
             "id": "Nilainya di setiap jenis soal dan label kesalahan minggu pertamanya. Satu jenis soal di bawah ambang; labelnya menjelaskan mengapa."
            },
-           "img": "../../assets/bg/two-different-muscles.jpg"
+           "img": "../../assets/lms/spots/pack/bars.svg"
           },
           {
            "icon": "clipboard",
@@ -52546,7 +53694,7 @@ window.MT_LMS['the-pack'] = {
             "en": "Families, items, time, scoring rule, adaptive or fixed, calculator, language: the six things from Lesson 7.1.",
             "id": "Jenis soal, jumlah soal, waktu, cara penilaian, adaptif atau tetap, kalkulator, bahasa: hal-hal dari daftar kenali medannya di Pelajaran 7.1."
            },
-           "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg"
+           "img": "../../assets/lms/spots/pack/clipboard.svg"
           },
           {
            "icon": "calendar",
@@ -52556,7 +53704,7 @@ window.MT_LMS['the-pack'] = {
             "en": "The test date, her shifts and classes, and a public holiday that moves one session in week two.",
             "id": "Tanggal tes, sif kerja dan kuliahnya, serta tanggal merah yang menggeser satu sesi di minggu kedua."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/pack/calendar.svg"
           }
          ],
          "sub": {
@@ -52578,7 +53726,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Use the module’s tools, in order, and write yours before the model notes open",
           "id": "Pakai perangkat dari modul ini secara berurutan, dan tulis jawabanmu sebelum catatan model terbuka"
          },
-         "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
          "layout": "flow",
          "items": [
           {
@@ -52614,7 +53761,7 @@ window.MT_LMS['the-pack'] = {
            "id": "7.5",
            "d": {
             "en": "SJT and values: the PTA-S filter and the framework her target publishes.",
-            "id": "SJT dan tes nilai: saringan PTWS dan kerangka nilai yang dipublikasikan perusahaan sasarannya."
+            "id": "SJT dan tes nilai: saringan respons yang proaktif, transparan, sesuai wewenang, dan menyelesaikan masalah, serta kerangka nilai yang dipublikasikan perusahaan sasarannya."
            }
           },
           {
@@ -52633,7 +53780,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Model notes open after you submit. Write yours first.",
-          "id": "Catatan model terbuka setelah kamu mengumpulkan jawaban. Tulis jawabanmu dulu."
+          "id": "Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu."
          },
          "em": {
           "en": "Use the module’s tools",
@@ -54082,7 +55229,7 @@ window.MT_LMS['the-pack'] = {
      }
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+   "hero": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
    "heroPos": "center 30%",
    "dossier": {
     "en": "Baseline profile and weakness map · Error log · 3-week plan · Test-day checklist",
@@ -54169,7 +55316,7 @@ window.MT_LMS['the-pack'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ps-positioning.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-robot-doc-magnifier-shield-pencil.svg",
        "module": {
         "en": "Module 8 · AI Application Tools",
         "id": "Modul 8 · AI untuk Melamar Kerja"
@@ -54184,11 +55331,11 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Stylist, not ghostwriter: AI polishes the true story you bring in; it must never invent one",
-         "id": "Penata gaya, bukan penulis bayangan: AI memoles cerita nyata yang kamu bawa, dan tidak boleh mengarang cerita"
+         "id": "Penata gaya, bukan penulis bayaran: AI merapikan cerita nyata yang kamu bawa, dan tidak boleh mengarang cerita"
         },
         {
          "en": "Where it fails dangerously: it invents, it inflates, it converges, it does not know local reality, and it cannot judge defensibility",
-         "id": "Di mana kegagalannya berbahaya: ia mengarang, melebih-lebihkan, menyeragamkan, tidak paham kondisi lokal, dan tidak bisa menilai apakah klaim bisa dipertanggungjawabkan"
+         "id": "Di mana AI bisa gagal dengan berbahaya: mengarang, melebih-lebihkan, membuat semua tulisan terdengar sama, tidak paham kondisi di Indonesia, dan tidak bisa menilai apakah klaimnya bisa dipertanggungjawabkan"
         },
         {
          "en": "The rule: AI never adds a fact, and nothing confidential ever goes into a public tool",
@@ -54207,7 +55354,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "This module comes after the documents were learned by hand, because you cannot judge an AI-written bullet until you can write a good one yourself.",
-          "id": "Modul ini sengaja datang setelah kamu belajar menyusun dokumen lamaran sendiri, karena kamu tidak bisa menilai butir CV buatan AI sebelum bisa menulis butir yang bagus dengan tanganmu sendiri."
+          "id": "Modul ini sengaja datang setelah kamu belajar menyusun dokumen lamaran sendiri, karena kamu tidak bisa menilai poin CV buatan AI sebelum bisa menulis poin yang bagus sendiri."
          }
         },
         {
@@ -54217,7 +55364,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "An invented “40% efficiency uplift” survives the ATS, survives the first pass, and dies in the second interview question, taking the application with it.",
-          "id": "Klaim karangan seperti “peningkatan efisiensi 40%” bisa lolos ATS, lolos penyaringan pertama, lalu gugur di pertanyaan wawancara kedua, dan lamaranmu ikut gugur bersamanya."
+          "id": "Klaim karangan seperti “peningkatan efisiensi 40%” bisa lolos ATS dan lolos seleksi pertama, lalu terbongkar di pertanyaan wawancara kedua, dan lamaranmu ikut gugur."
          }
         },
         {
@@ -54227,7 +55374,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The internship agreement you signed almost certainly forbids the right-hand column; the left-hand column is also the only input that produces a bullet you can defend.",
-          "id": "Perjanjian magang yang kamu tanda tangani hampir pasti melarang isi kolom kanan; isi kolom kiri adalah satu-satunya bahan yang menghasilkan butir CV yang bisa kamu pertanggungjawabkan."
+          "id": "Perjanjian magang yang kamu tanda tangani hampir pasti melarang memasukkan isi kolom kanan. Isi kolom kiri adalah satu-satunya bahan yang menghasilkan poin CV yang bisa kamu pertanggungjawabkan."
          }
         }
        ],
@@ -54236,17 +55383,17 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Stylist, not ghostwriter: AI polishes the true story you bring in; it must never invent one",
-          "id": "Penata gaya, bukan penulis bayangan: AI memoles cerita nyata yang kamu bawa, dan tidak boleh mengarang cerita"
+          "id": "Penata gaya, bukan penulis bayaran: AI merapikan cerita nyata yang kamu bawa, dan tidak boleh mengarang cerita"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "pen",
            "en": "Rough notes → clean bullets",
-           "id": "Catatan kasar → butir yang rapi",
+           "id": "Catatan kasar → poin CV yang rapi",
            "d": {
             "en": "Input: your pantry notes with your numbers. Output: verb + what + scale + result, your facts only.",
-            "id": "Bahan: catatan lemari bahanmu, lengkap dengan angkamu. Hasil: kata kerja + apa + skala + hasil, hanya dari faktamu."
+            "id": "Bahan: catatan dari lemari bahanmu, lengkap dengan angkanya. Hasil: kata kerja + apa + skala + hasil, hanya dari faktamu."
            }
           },
           {
@@ -54270,7 +55417,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "search",
            "en": "Keyword extraction",
-           "id": "Menarik kata kunci",
+           "id": "Mengambil kata kunci",
            "d": {
             "en": "Input: the advertisement. Output: must-haves, nice-to-haves, the three problems the role solves.",
             "id": "Bahan: iklan lowongannya. Hasil: syarat wajib, syarat tambahan, tiga masalah yang diselesaikan peran itu."
@@ -54279,10 +55426,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "grid",
            "en": "Structure and reframing",
-           "id": "Struktur dan penyesuaian untuk pembaca",
+           "id": "Menyusun dan menyesuaikan untuk pembaca",
            "d": {
             "en": "Input: a paragraph and an audience. Output: the same facts, ordered and voiced for that reader.",
-            "id": "Bahan: satu paragraf dan siapa pembacanya. Hasil: fakta yang sama, disusun dan disuarakan untuk pembaca itu."
+            "id": "Bahan: satu paragraf dan siapa pembacanya. Hasil: fakta yang sama, disusun dan disampaikan untuk pembaca itu."
            }
           },
           {
@@ -54291,36 +55438,36 @@ window.MT_LMS['the-pack'] = {
            "id": "Pewawancara latihan",
            "d": {
             "en": "Input: the advertisement and your CV. Output: one question at a time; feedback on structure and evidence.",
-            "id": "Bahan: iklan lowongan dan CV-mu. Hasil: satu pertanyaan setiap kali; masukan soal struktur dan bukti."
+            "id": "Bahan: iklan lowongan dan CV-mu. Hasil: satu pertanyaan setiap kali, dan masukan soal susunan jawaban dan buktinya."
            }
           }
          ],
          "sub": {
           "en": "Dumas’s framing is the module’s frame (The AI-Savvy Job Seeker, Introduction). The difference is not the tool but the input: everything it does well works on material you supply.",
-          "id": "Cara pandang Dumas menjadi kerangka modul ini (The AI-Savvy Job Seeker, Pendahuluan). Bedanya bukan di alatnya, melainkan di bahan yang kamu masukkan: semua yang dikerjakannya dengan baik berangkat dari bahan yang kamu berikan."
+          "id": "Cara pandang Dumas menjadi dasar modul ini (The AI-Savvy Job Seeker, Pendahuluan). Bedanya bukan di alatnya, tetapi di bahan yang kamu masukkan: semua yang dikerjakan AI dengan baik berasal dari bahan yang kamu berikan."
          },
          "band": {
           "en": "This module comes after the documents were learned by hand, because you cannot judge an AI-written bullet until you can write a good one yourself.",
-          "id": "Modul ini sengaja datang setelah kamu belajar menyusun dokumen lamaran sendiri, karena kamu tidak bisa menilai butir CV buatan AI sebelum bisa menulis butir yang bagus dengan tanganmu sendiri."
+          "id": "Modul ini sengaja datang setelah kamu belajar menyusun dokumen lamaran sendiri, karena kamu tidak bisa menilai poin CV buatan AI sebelum bisa menulis poin yang bagus sendiri."
          },
          "em": {
           "en": "Stylist, not ghostwriter",
-          "id": "Penata gaya, bukan penulis bayangan"
+          "id": "Penata gaya, bukan penulis bayaran"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Where it fails dangerously: it invents, it inflates, it converges, it does not know local reality, and it cannot judge defensibility",
-          "id": "Di mana kegagalannya berbahaya: ia mengarang, melebih-lebihkan, menyeragamkan, tidak paham kondisi lokal, dan tidak bisa menilai apakah klaim bisa dipertanggungjawabkan"
+          "id": "Di mana AI bisa gagal dengan berbahaya: mengarang, melebih-lebihkan, membuat semua tulisan terdengar sama, tidak paham kondisi di Indonesia, dan tidak bisa menilai apakah klaimnya bisa dipertanggungjawabkan"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-rocket-pyramid.svg",
          "layout": "list",
          "items": [
           {
            "icon": "warn",
            "en": "It invents",
-           "id": "Ia mengarang",
+           "id": "Mengarang",
            "d": {
             "en": "A number, a tool, a title or a result that was never in your notes, stated with full confidence.",
             "id": "Angka, alat, jabatan, atau hasil yang tidak pernah ada di catatanmu, disampaikan dengan penuh percaya diri."
@@ -54329,7 +55476,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "rocket",
            "en": "It inflates",
-           "id": "Ia melebih-lebihkan",
+           "id": "Melebih-lebihkan",
            "d": {
             "en": "“Flagged a mismatch” becomes “spearheaded an end-to-end reconciliation transformation”.",
             "id": "“Menemukan selisih” berubah jadi “memelopori transformasi rekonsiliasi end-to-end”."
@@ -54338,25 +55485,25 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "layers",
            "en": "It converges",
-           "id": "Ia menyeragamkan",
+           "id": "Membuat semua tulisan terdengar sama",
            "d": {
             "en": "Every candidate who asks gets the same phrases, so the recruiter reads the tool, not you.",
-            "id": "Setiap kandidat yang memakainya mendapat frasa yang sama, jadi perekrut membaca alatnya, bukan dirimu."
+            "id": "Setiap pelamar yang memakainya mendapat frasa yang sama, sehingga perekrut seperti membaca tulisan AI, bukan tulisanmu."
            }
           },
           {
            "icon": "globe",
            "en": "It does not know local reality",
-           "id": "Ia tidak paham kondisi lokal",
+           "id": "Tidak paham kondisi di Indonesia",
            "d": {
             "en": "Campus titles, the officer programme process, the register for a dosen, what Rp 85 juta means for a student committee.",
-            "id": "Jabatan di kampus, alur seleksi ODP, gaya bahasa untuk dosen, arti Rp 85 juta bagi panitia mahasiswa."
+            "id": "Nama jabatan di kampus, alur seleksi ODP, gaya bahasa untuk dosen, dan arti Rp 85 juta bagi panitia mahasiswa."
            }
           },
           {
            "icon": "shield",
            "en": "It cannot judge defensibility",
-           "id": "Ia tidak bisa menilai apakah klaim bisa dipertanggungjawabkan",
+           "id": "Tidak bisa menilai apakah klaim bisa dipertanggungjawabkan",
            "d": {
             "en": "It does not know which line you could explain for two minutes at interview, and which would end the conversation.",
             "id": "Ia tidak tahu baris mana yang sanggup kamu jelaskan selama dua menit di wawancara, dan mana yang akan mengakhiri percakapan."
@@ -54365,15 +55512,15 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Every one of the five shows up in a typical “make this more impressive” output.",
-          "id": "Kelimanya biasa muncul sekaligus dalam keluaran untuk perintah “buat ini lebih mengesankan”."
+          "id": "Kelimanya biasa muncul sekaligus saat AI diminta “buat ini lebih mengesankan”."
          },
          "band": {
           "en": "An invented “40% efficiency uplift” survives the ATS, survives the first pass, and dies in the second interview question, taking the application with it.",
-          "id": "Klaim karangan seperti “peningkatan efisiensi 40%” bisa lolos ATS, lolos penyaringan pertama, lalu gugur di pertanyaan wawancara kedua, dan lamaranmu ikut gugur bersamanya."
+          "id": "Klaim karangan seperti “peningkatan efisiensi 40%” bisa lolos ATS dan lolos seleksi pertama, lalu terbongkar di pertanyaan wawancara kedua, dan lamaranmu ikut gugur."
          },
          "em": {
           "en": "fails dangerously",
-          "id": "kegagalannya berbahaya"
+          "id": "gagal dengan berbahaya"
          }
         },
         {
@@ -54386,7 +55533,7 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Safe to paste",
-            "id": "Aman ditempel"
+            "id": "Aman dimasukkan"
            },
            "d": {
             "en": "Your own material, in your words",
@@ -54396,7 +55543,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "doc",
              "en": "Your pantry notes, with numbers you may cite",
-             "id": "Catatan lemari bahanmu, dengan angka yang boleh kamu sebut"
+             "id": "Catatan dari lemari bahanmu, dengan angka yang boleh kamu sebut"
             },
             {
              "icon": "globe",
@@ -54419,11 +55566,11 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Never paste",
-            "id": "Jangan pernah ditempel"
+            "id": "Jangan pernah dimasukkan"
            },
            "d": {
             "en": "A public tool may retain what it is given",
-            "id": "Alat publik bisa menyimpan apa pun yang dimasukkan ke dalamnya"
+            "id": "Alat AI publik bisa menyimpan apa pun yang kamu masukkan"
            },
            "items": [
             {
@@ -54450,16 +55597,16 @@ window.MT_LMS['the-pack'] = {
            "icon": "lock"
           }
          ],
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-key-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "LinkedIn is public and colleagues can see it (Serdula, ch. 20); interviews probe every line (Dumas, ch. 5); reference checks and probation expose the rest (Innes, ch. 3).",
-          "id": "LinkedIn bisa dilihat publik, termasuk rekan kerjamu (Serdula, bab 20); pewawancara menggali setiap baris (Dumas, bab 5); pemeriksaan referensi dan masa percobaan membongkar sisanya (Innes, bab 3)."
+          "id": "LinkedIn bisa dilihat siapa saja, termasuk rekan kerjamu (Serdula, bab 20). Pewawancara menggali setiap baris (Dumas, bab 5). Pengecekan referensi dan masa percobaan akan membongkar sisanya (Innes, bab 3)."
          },
          "band": {
           "en": "The internship agreement you signed almost certainly forbids the right-hand column; the left-hand column is also the only input that produces a bullet you can defend.",
-          "id": "Perjanjian magang yang kamu tanda tangani hampir pasti melarang isi kolom kanan; isi kolom kiri adalah satu-satunya bahan yang menghasilkan butir CV yang bisa kamu pertanggungjawabkan."
+          "id": "Perjanjian magang yang kamu tanda tangani hampir pasti melarang memasukkan isi kolom kanan. Isi kolom kiri adalah satu-satunya bahan yang menghasilkan poin CV yang bisa kamu pertanggungjawabkan."
          },
          "em": {
           "en": "AI never adds a fact",
@@ -54590,7 +55737,11 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "bulb",
            "en": "Name the failure mode",
-           "id": "Sebutkan kegagalannya"
+           "id": "Sebutkan kegagalannya",
+           "d": {
+            "en": "Six lines from AI outputs on Nadia’s material; name the failure mode for each (invents · inflates · converges · local reality · defensibility), or say “fine”.",
+            "id": "Enam baris dari keluaran AI berdasarkan bahan Nadia; sebutkan kegagalan masing-masing (mengarang · melebih-lebihkan · menyeragamkan · kondisi lokal · bisa dipertanggungjawabkan), atau jawab “aman”."
+           }
           },
           {
            "icon": "question",
@@ -55390,9 +56541,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyunting keluaran AI dengan berpegang pada bahan sumbermu sendiri, perubahan demi perubahan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-8-2-stylist-briefed-en.mp4",
+        "id": "../../assets/lms/films/pack-8-2-stylist-briefed-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-8-2-stylist-briefed-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-8-2-stylist-briefed-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-8-2-stylist-briefed-en.vtt",
+        "id": "../../assets/lms/films/pack-8-2-stylist-briefed-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Brief the stylist",
+        "id": "Memberi arahan kepada penata"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Brief the stylist”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Memberi arahan kepada penata”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ps-positioning.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-robot-doc-magnifier-shield-pencil.svg",
        "module": {
         "en": "Module 8 · AI Application Tools",
         "id": "Modul 8 · AI untuk Melamar Kerja"
@@ -55407,15 +56591,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Seven parts: a vague prompt gets a ghostwriter, a seven-part prompt gets a stylist",
-         "id": "Tujuh bagian: prompt yang asal-asalan menghasilkan penulis bayangan, prompt tujuh bagian menghasilkan penata gaya"
+         "id": "Tujuh bagian: perintah yang asal-asalan menghasilkan penulis bayaran, perintah tujuh bagian menghasilkan penata gaya"
         },
         {
          "en": "The guardrail does not make the tool honest; it makes invention visible",
-         "id": "Pagar pengaman tidak membuat alatnya jujur, tetapi membuat karangan terlihat"
+         "id": "Pengaman tidak membuat AI jujur, tetapi membuat karangannya terlihat"
         },
         {
          "en": "Eight prompts worth keeping, each a task line with its own constraints; parts 1, 2 and 7 are always yours to add",
-         "id": "Delapan prompt yang layak disimpan, masing-masing satu kalimat tugas dengan batasannya sendiri; bagian 1, 2, dan 7 selalu kamu tambahkan sendiri"
+         "id": "Delapan perintah yang layak disimpan, masing-masing satu kalimat tugas dengan batasannya sendiri; bagian 1, 2, dan 7 selalu kamu tambahkan sendiri"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -55430,7 +56614,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Part 2 is where your facts go in. Part 7 is where invention is kept out.",
-          "id": "Bagian 2 adalah tempat faktamu masuk. Bagian 7 adalah tempat karangan dicegah masuk."
+          "id": "Bagian 2 adalah tempat faktamu dimasukkan. Bagian 7 adalah penjaga agar AI tidak mengarang."
          }
         },
         {
@@ -55440,7 +56624,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Turn 4 is hers: she reads both bullets aloud and settles “adopted by the operations team” as “the branch operations team still uses”, because that is what she can say in the room.",
-          "id": "Giliran 4 milik Nadia: ia membaca kedua butir dengan suara keras dan mengganti “diadopsi tim operasional” menjadi “masih dipakai tim operasional cabang”, karena itulah yang sanggup ia ucapkan di ruang wawancara."
+          "id": "Putaran 4 dikerjakan Nadia sendiri: ia membaca kedua poin dengan suara keras dan mengganti “diadopsi tim operasional” menjadi “masih dipakai tim operasional cabang”, karena itulah yang sanggup ia jelaskan saat wawancara."
          }
         },
         {
@@ -55450,7 +56634,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Every prompt ends with the guardrail, and every output goes through the seven checks in Lesson 8.3 before it touches a document.",
-          "id": "Setiap prompt diakhiri pagar pengaman, dan setiap keluaran melewati tujuh pemeriksaan di Pelajaran 8.3 sebelum masuk ke dokumen."
+          "id": "Setiap perintah diakhiri kalimat pengaman, dan setiap hasil dicek dengan tujuh pertanyaan di Pelajaran 8.3 sebelum dipakai di dokumen."
          }
         }
        ],
@@ -55459,9 +56643,8 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Seven parts: a vague prompt gets a ghostwriter, a seven-part prompt gets a stylist",
-          "id": "Tujuh bagian: prompt yang asal-asalan menghasilkan penulis bayangan, prompt tujuh bagian menghasilkan penata gaya"
+          "id": "Tujuh bagian: perintah yang asal-asalan menghasilkan penulis bayaran, perintah tujuh bagian menghasilkan penata gaya"
          },
-         "img": "../../assets/pe/ps-positioning.jpg",
          "layout": "flow",
          "items": [
           {
@@ -55479,7 +56662,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Bahan sumber",
            "d": {
             "en": "Your real notes, pasted: “bank ops internship, Jun to Aug 2025; 3 branches; one terminal mismatch; ~30 min/day saved; a checklist still in use.”",
-            "id": "Catatan nyatamu, ditempel: “magang operasional bank, Jun sampai Agu 2025; 3 cabang; satu terminal bermasalah; hemat ~30 mnt/hari; daftar periksa masih dipakai.”"
+            "id": "Catatan aslimu, ditempel: “magang operasional bank, Jun sampai Agu 2025; 3 cabang; satu terminal bermasalah; hemat ~30 mnt/hari; daftar periksa masih dipakai.”"
            }
           },
           {
@@ -55488,7 +56671,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tugas",
            "d": {
             "en": "One job, stated: “Rewrite these notes as achievement bullets.”",
-            "id": "Satu tugas yang jelas: “Tulis ulang catatan ini menjadi butir pencapaian.”"
+            "id": "Satu tugas yang jelas: “Tulis ulang catatan ini menjadi poin pencapaian.”"
            }
           },
           {
@@ -55497,16 +56680,16 @@ window.MT_LMS['the-pack'] = {
            "id": "Batasan",
            "d": {
             "en": "Length, no adjectives, only my numbers; [NUMBER?] where I gave none.",
-            "id": "Panjang, tanpa kata sifat, hanya angka dari saya; [ANGKA?] kalau tidak ada."
+            "id": "Panjangnya, tanpa kata sifat, hanya angka dari saya; tulis [ANGKA?] kalau saya tidak memberi angka."
            }
           },
           {
            "icon": "list",
            "en": "Output structure",
-           "id": "Bentuk keluaran",
+           "id": "Bentuk hasil",
            "d": {
             "en": "Three bullets, the facts used, anything it could not source.",
-            "id": "Tiga butir, fakta yang dipakai, apa pun yang tidak bisa diambil dari bahan."
+            "id": "Tiga poin, daftar fakta yang dipakai, dan apa saja yang tidak ada di bahan."
            }
           },
           {
@@ -55521,7 +56704,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "shield",
            "en": "Guardrail",
-           "id": "Pagar pengaman",
+           "id": "Pengaman",
            "d": {
             "en": "“Use only facts I provided. Do not invent numbers, titles, tools or results. Mark anything uncertain [CHECK].”",
             "id": "“Pakai hanya fakta yang saya berikan. Jangan mengarang angka, jabatan, alat, atau hasil. Beri tanda [CHECK] pada apa pun yang tidak pasti.”"
@@ -55530,11 +56713,11 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Dumas’s prompt library follows one structure (ch. 4 to 7, 12); The Pack adds the seventh part. A prompt with all seven is a paragraph or more, and that is the point: the length is your material.",
-          "id": "Pustaka prompt Dumas mengikuti satu struktur (bab 4 sampai 7, 12); The Pack menambahkan bagian ketujuh. Prompt yang memuat ketujuh bagian itu panjangnya satu paragraf atau lebih, dan memang itu tujuannya: panjangnya berasal dari bahanmu."
+          "id": "Contoh-contoh perintah (prompt) dari Dumas mengikuti satu susunan (bab 4 sampai 7, 12); The Pack menambahkan bagian ketujuh. Perintah yang memuat ketujuh bagian bisa sepanjang satu paragraf atau lebih, dan memang seharusnya begitu, karena panjangnya berasal dari bahanmu."
          },
          "band": {
           "en": "Part 2 is where your facts go in. Part 7 is where invention is kept out.",
-          "id": "Bagian 2 adalah tempat faktamu masuk. Bagian 7 adalah tempat karangan dicegah masuk."
+          "id": "Bagian 2 adalah tempat faktamu dimasukkan. Bagian 7 adalah penjaga agar AI tidak mengarang."
          },
          "em": {
           "en": "Seven parts",
@@ -55545,7 +56728,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The guardrail does not make the tool honest; it makes invention visible",
-          "id": "Pagar pengaman tidak membuat alatnya jujur, tetapi membuat karangan terlihat"
+          "id": "Pengaman tidak membuat AI jujur, tetapi membuat karangannya terlihat"
          },
          "cols": [
           {
@@ -55555,13 +56738,13 @@ window.MT_LMS['the-pack'] = {
            },
            "d": {
             "en": "Nadia’s four-turn session",
-            "id": "Sesi empat giliran Nadia"
+            "id": "Empat kali tanya-jawab Nadia dengan AI"
            },
            "items": [
             {
              "icon": "check",
              "en": "Turn 2 output: “adopted by the operations team and still in use”, with the fact list showing “still uses” came from her note",
-             "id": "Keluaran giliran 2: “diadopsi tim operasional dan masih dipakai”, dengan daftar fakta yang menunjukkan bahwa “masih dipakai” berasal dari catatan Nadia"
+             "id": "Hasil putaran 2: “diadopsi tim operasional dan masih dipakai”, dengan daftar fakta yang menunjukkan bahwa “masih dipakai” berasal dari catatan Nadia"
             },
             {
              "icon": "calc",
@@ -55571,7 +56754,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "refresh",
              "en": "Turn 3: she asks for a shorter version; the facts list stays identical",
-             "id": "Giliran 3: ia meminta versi yang lebih pendek; daftar faktanya tetap sama persis"
+             "id": "Putaran 3: ia meminta versi yang lebih pendek; daftar faktanya tetap sama persis"
             }
            ],
            "icon": "eye"
@@ -55579,63 +56762,63 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "What it misses",
-            "id": "Yang lolos darinya"
+            "id": "Yang tidak tertangkap"
            },
            "d": {
             "en": "Expect both, every time",
-            "id": "Antisipasi keduanya, setiap kali"
+            "id": "Selalu waspadai keduanya"
            },
            "items": [
             {
              "icon": "question",
              "en": "A confident phrase with no [CHECK] on it; the checklist in Lesson 8.3 runs on every output regardless",
-             "id": "Frasa yang meyakinkan tanpa tanda [CHECK]; daftar periksa di Pelajaran 8.3 tetap dijalankan pada setiap keluaran"
+             "id": "Frasa yang terdengar yakin tanpa tanda [CHECK]; daftar cek di Pelajaran 8.3 tetap dipakai untuk setiap hasil"
             },
             {
              "icon": "rocket",
              "en": "Inflation of verbs and scope, “spearheaded”, “end-to-end”: not facts the tool thinks it added",
-             "id": "Kata kerja dan cakupan yang dilebih-lebihkan, seperti “memelopori” dan “end-to-end”: bagi alat itu, ini bukan fakta yang ia tambahkan"
+             "id": "Kata kerja dan cakupan yang dilebih-lebihkan, seperti “memelopori” dan “end-to-end”: AI tidak menganggapnya sebagai fakta tambahan"
             },
             {
              "icon": "sliders",
              "en": "Part 4’s “no adjectives” and part 6’s plain style anchor do more against inflation than the guardrail does",
-             "id": "Batasan “tanpa kata sifat” di bagian 4 dan acuan gaya yang lugas di bagian 6 lebih ampuh melawan klaim gelembung daripada pagar pengaman"
+             "id": "Batasan “tanpa kata sifat” di bagian 4 dan acuan gaya yang lugas di bagian 6 lebih ampuh mencegah klaim berlebihan daripada kalimat pengaman"
             }
            ],
            "icon": "warn"
           }
          ],
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/pack/scene-eye-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "A model told to mark uncertainty with [CHECK] and to list what it could not source will usually do so, which turns a silent fabrication into a labelled one you can resolve. Paste it into every prompt.",
-          "id": "Model yang diminta memberi tanda [CHECK] pada hal yang tidak pasti dan mendaftar apa yang tidak bisa ia ambil dari bahanmu biasanya akan melakukannya, sehingga karangan yang tadinya diam-diam kini berlabel dan bisa kamu bereskan. Tempel di setiap prompt."
+          "id": "AI yang diminta memberi tanda [CHECK] pada hal yang tidak pasti dan menyebut apa yang tidak ada di bahanmu biasanya akan melakukannya. Karangan yang tadinya tersembunyi jadi terlihat dan bisa kamu perbaiki. Masukkan kalimat pengaman ini di setiap perintah."
          },
          "band": {
           "en": "Turn 4 is hers: she reads both bullets aloud and settles “adopted by the operations team” as “the branch operations team still uses”, because that is what she can say in the room.",
-          "id": "Giliran 4 milik Nadia: ia membaca kedua butir dengan suara keras dan mengganti “diadopsi tim operasional” menjadi “masih dipakai tim operasional cabang”, karena itulah yang sanggup ia ucapkan di ruang wawancara."
+          "id": "Putaran 4 dikerjakan Nadia sendiri: ia membaca kedua poin dengan suara keras dan mengganti “diadopsi tim operasional” menjadi “masih dipakai tim operasional cabang”, karena itulah yang sanggup ia jelaskan saat wawancara."
          },
          "em": {
           "en": "makes invention visible",
-          "id": "membuat karangan terlihat"
+          "id": "membuat karangannya terlihat"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Eight prompts worth keeping, each a task line with its own constraints; parts 1, 2 and 7 are always yours to add",
-          "id": "Delapan prompt yang layak disimpan, masing-masing satu kalimat tugas dengan batasannya sendiri; bagian 1, 2, dan 7 selalu kamu tambahkan sendiri"
+          "id": "Delapan perintah yang layak disimpan, masing-masing satu kalimat tugas dengan batasannya sendiri; bagian 1, 2, dan 7 selalu kamu tambahkan sendiri"
          },
          "layout": "grid",
          "items": [
           {
            "icon": "search",
            "en": "JD decoder",
-           "id": "Pengurai JD",
+           "id": "Pembedah deskripsi pekerjaan",
            "d": {
             "en": "“List must-have and nice-to-have skills, tools and qualifications, and the three problems this role exists to solve.”",
-            "id": "“Daftarkan keterampilan, alat, dan kualifikasi yang wajib dan yang tambahan, serta tiga masalah yang ingin diselesaikan lewat peran ini.”"
+            "id": "“Daftarkan keterampilan, aplikasi, dan kualifikasi yang wajib dan yang tambahan, serta tiga masalah utama yang harus diselesaikan oleh posisi ini.”"
            }
           },
           {
@@ -55650,10 +56833,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "pen",
            "en": "Bullet upgrader",
-           "id": "Peningkat butir",
+           "id": "Penajam poin CV",
            "d": {
             "en": "“Rewrite these five notes as achievement bullets: verb + what + scale + result. Use only my numbers; where I gave none, leave [NUMBER?].”",
-            "id": "“Tulis ulang lima catatan ini menjadi butir pencapaian: kata kerja + apa + skala + hasil. Pakai hanya angka dari saya; kalau saya tidak memberi angka, tulis [ANGKA?].”"
+            "id": "“Tulis ulang lima catatan ini menjadi poin pencapaian: kata kerja + apa + skala + hasil. Pakai hanya angka dari saya; kalau saya tidak memberi angka, tulis [ANGKA?].”"
            }
           },
           {
@@ -55671,7 +56854,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Kerangka surat",
            "d": {
             "en": "“A four-paragraph outline from these verified specifics; mark every place where I must add my own sentence.”",
-            "id": "“Kerangka empat paragraf dari detail terverifikasi ini; tandai setiap bagian yang harus saya isi dengan kalimat saya sendiri.”"
+            "id": "“Kerangka empat paragraf dari detail yang sudah dicek ini; tandai setiap bagian yang harus saya isi dengan kalimat saya sendiri.”"
            }
           },
           {
@@ -55704,15 +56887,15 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Written for The Pack; adapt freely. Five of them, adapted to you, are the module’s Dossier item.",
-          "id": "Disusun untuk The Pack; silakan disesuaikan. Lima di antaranya, setelah disesuaikan dengan dirimu, menjadi isi Dossier untuk modul ini."
+          "id": "Disusun untuk The Pack; silakan disesuaikan. Lima di antaranya, setelah disesuaikan dengan kebutuhanmu, menjadi isi Dossier modul ini."
          },
          "band": {
           "en": "Every prompt ends with the guardrail, and every output goes through the seven checks in Lesson 8.3 before it touches a document.",
-          "id": "Setiap prompt diakhiri pagar pengaman, dan setiap keluaran melewati tujuh pemeriksaan di Pelajaran 8.3 sebelum masuk ke dokumen."
+          "id": "Setiap perintah diakhiri kalimat pengaman, dan setiap hasil dicek dengan tujuh pertanyaan di Pelajaran 8.3 sebelum dipakai di dokumen."
          },
          "em": {
           "en": "Eight prompts worth keeping",
-          "id": "Delapan prompt yang layak disimpan"
+          "id": "Delapan perintah yang layak disimpan"
          }
         },
         {
@@ -56800,9 +57983,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memutuskan kapan perlu menyampaikan bahwa kamu memakai AI."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-8-3-two-minute-test-en.mp4",
+        "id": "../../assets/lms/films/pack-8-3-two-minute-test-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-8-3-two-minute-test-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-8-3-two-minute-test-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-8-3-two-minute-test-en.vtt",
+        "id": "../../assets/lms/films/pack-8-3-two-minute-test-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "The two-minute test",
+        "id": "Uji dua menit"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The two-minute test”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Uji dua menit”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ps-positioning.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-robot-doc-magnifier-shield-pencil.svg",
        "module": {
         "en": "Module 8 · AI Application Tools",
         "id": "Modul 8 · AI untuk Melamar Kerja"
@@ -56817,7 +58033,7 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Verify: seven checks on every output, three minutes, before the text touches a document",
-         "id": "Verifikasi: tujuh pemeriksaan untuk setiap keluaran, tiga menit, sebelum teksnya masuk ke dokumen"
+         "id": "Cek: tujuh pertanyaan untuk setiap hasil, tiga menit, sebelum teksnya dipakai di dokumen"
         },
         {
          "en": "Personalise: verification removes what is false; personalisation restores what is you",
@@ -56825,7 +58041,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Own it: disclose where it matters, follow any stated policy, and answer for every line at interview",
-         "id": "Jadikan milikmu: terbukalah saat memang perlu, ikuti kebijakan yang berlaku, dan pertanggungjawabkan setiap baris di wawancara"
+         "id": "Bertanggung jawablah atas tulisanmu: terbuka saat memang perlu, ikuti kebijakan yang berlaku, dan siap menjelaskan setiap baris saat wawancara"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -56840,7 +58056,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Nothing AI wrote goes into a document under your name until it has passed all seven.",
-          "id": "Tidak ada tulisan AI yang masuk ke dokumen atas namamu sebelum lolos ketujuh pemeriksaan itu."
+          "id": "Tulisan AI tidak boleh masuk ke dokumen atas namamu sebelum lolos ketujuh pertanyaan itu."
          }
         },
         {
@@ -56850,7 +58066,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Then it is not AI’s text any more; it is yours, and you answer for it.",
-          "id": "Setelah itu, teks tersebut bukan lagi tulisan AI; itu tulisanmu, dan kamu yang mempertanggungjawabkannya."
+          "id": "Setelah itu, teksnya bukan lagi tulisan AI. Itu tulisanmu, dan kamu yang bertanggung jawab atasnya."
          }
         },
         {
@@ -56860,7 +58076,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Every inflated claim is the kind that survives the first pass and dies in the second interview question.",
-          "id": "Setiap klaim gelembung adalah jenis yang lolos penyaringan pertama lalu gugur di pertanyaan wawancara kedua."
+          "id": "Setiap klaim berlebihan biasanya lolos seleksi pertama, lalu terbongkar di pertanyaan wawancara kedua."
          }
         }
        ],
@@ -56869,9 +58085,9 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Verify: seven checks on every output, three minutes, before the text touches a document",
-          "id": "Verifikasi: tujuh pemeriksaan untuk setiap keluaran, tiga menit, sebelum teksnya masuk ke dokumen"
+          "id": "Cek: tujuh pertanyaan untuk setiap hasil, tiga menit, sebelum teksnya dipakai di dokumen"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+         "img": "../../assets/lms/spots/pack/scene-doc-clock-network.svg",
          "layout": "list",
          "items": [
           {
@@ -56880,7 +58096,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Setiap fakta bisa ditelusuri ke dokumen milikmu",
            "d": {
             "en": "Pantry, transcript, certificate, internship letter: point at the line.",
-            "id": "Lemari bahan, transkrip nilai, sertifikat, surat keterangan magang: tunjuk barisnya."
+            "id": "Lemari bahan, transkrip nilai, sertifikat, surat keterangan magang: tunjukkan baris sumbernya."
            }
           },
           {
@@ -56907,7 +58123,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Dibaca dengan suara keras: kedengarannya seperti kamu",
            "d": {
             "en": "Any sentence you stumble on or would not say is the tool’s, not yours.",
-            "id": "Kalimat yang membuatmu tersandung atau tidak akan kamu ucapkan adalah kalimat alat itu, bukan kalimatmu."
+            "id": "Kalimat yang membuatmu tersendat atau tidak akan kamu ucapkan adalah kalimat AI, bukan kalimatmu."
            }
           },
           {
@@ -56916,7 +58132,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Satu detail spesifik per bagian",
            "d": {
             "en": "A name, a number, a place; generic paragraphs are where the tool shows.",
-            "id": "Satu nama, satu angka, satu tempat; paragraf generik adalah tempat jejak alat itu terlihat."
+            "id": "Satu nama, satu angka, satu tempat. Paragraf yang terlalu umum biasanya menunjukkan bahwa itu tulisan AI."
            }
           },
           {
@@ -56925,7 +58141,7 @@ window.MT_LMS['the-pack'] = {
            "id": "CV dan LinkedIn tetap cocok",
            "d": {
             "en": "The same titles, dates and numbers on both; an upgrade on one side is a mismatch on the other.",
-            "id": "Jabatan, tanggal, dan angka yang sama di keduanya; versi yang “naik kelas” di satu sisi berarti tidak cocok dengan sisi lainnya."
+            "id": "Jabatan, tanggal, dan angka yang sama di keduanya. Kalau satu dokumen dilebih-lebihkan, berarti tidak cocok lagi dengan yang lain."
            }
           },
           {
@@ -56940,15 +58156,15 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Drawn from Dumas’s ethics and personalisation lists (ch. 7 and 12) and The Pack’s own rules. It is the whole difference between a stylist and a ghostwriter.",
-          "id": "Disarikan dari daftar etika dan personalisasi Dumas (bab 7 dan 12) serta aturan The Pack sendiri. Di situlah seluruh perbedaan antara penata gaya dan penulis bayangan."
+          "id": "Disarikan dari daftar etika dan personalisasi Dumas (bab 7 dan 12) serta aturan The Pack. Inilah yang membedakan penata gaya dari penulis bayaran."
          },
          "band": {
           "en": "Nothing AI wrote goes into a document under your name until it has passed all seven.",
-          "id": "Tidak ada tulisan AI yang masuk ke dokumen atas namamu sebelum lolos ketujuh pemeriksaan itu."
+          "id": "Tulisan AI tidak boleh masuk ke dokumen atas namamu sebelum lolos ketujuh pertanyaan itu."
          },
          "em": {
           "en": "seven checks on every output",
-          "id": "tujuh pemeriksaan untuk setiap keluaran"
+          "id": "tujuh pertanyaan untuk setiap hasil"
          }
         },
         {
@@ -56957,7 +58173,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Personalise: verification removes what is false; personalisation restores what is you",
           "id": "Personalisasi: verifikasi membuang yang keliru; personalisasi mengembalikan yang khas dirimu"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
          "layout": "flow",
          "items": [
           {
@@ -56966,7 +58181,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Detail spesifikmu setelah setiap klaim umum",
            "d": {
             "en": "“Strong analytical skills” is followed by the inventory-turnover thesis and the Tegal retailer dataset, or it is cut.",
-            "id": "“Kemampuan analisis yang kuat” harus diikuti skripsi tentang perputaran persediaan dan data peritel di Tegal, atau dibuang."
+            "id": "“Kemampuan analisis yang kuat” harus diikuti contoh nyata, misalnya skripsi tentang perputaran persediaan dan data peritel di Tegal. Kalau tidak ada, hapus."
            }
           },
           {
@@ -56993,17 +58208,17 @@ window.MT_LMS['the-pack'] = {
            "id": "Buang yang tidak akan pernah kamu ucapkan",
            "d": {
             "en": "“Leveraged synergies”, “passionate about driving impact”: if it would not survive being said aloud to Kak Rina, it goes.",
-            "id": "“Memanfaatkan sinergi”, “bersemangat mendorong dampak”: kalau janggal saat diucapkan langsung ke Kak Rina, buang."
+            "id": "“Memanfaatkan sinergi”, “bersemangat mendorong dampak”: kalau terdengar janggal saat diucapkan langsung ke Kak Rina, hapus."
            }
           }
          ],
          "sub": {
           "en": "Four moves, in order (Dumas, ch. 7). The test: a peer should not be able to tell which version was AI-drafted.",
-          "id": "Empat langkah, berurutan (Dumas, bab 7). Ujiannya: temanmu semestinya tidak bisa menebak versi mana yang disusun AI."
+          "id": "Empat langkah, berurutan (Dumas, bab 7). Ujiannya: temanmu tidak bisa menebak versi mana yang disusun AI."
          },
          "band": {
           "en": "Then it is not AI’s text any more; it is yours, and you answer for it.",
-          "id": "Setelah itu, teks tersebut bukan lagi tulisan AI; itu tulisanmu, dan kamu yang mempertanggungjawabkannya."
+          "id": "Setelah itu, teksnya bukan lagi tulisan AI. Itu tulisanmu, dan kamu yang bertanggung jawab atasnya."
          },
          "em": {
           "en": "restores what is you",
@@ -57014,13 +58229,13 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Own it: disclose where it matters, follow any stated policy, and answer for every line at interview",
-          "id": "Jadikan milikmu: terbukalah saat memang perlu, ikuti kebijakan yang berlaku, dan pertanggungjawabkan setiap baris di wawancara"
+          "id": "Bertanggung jawablah atas tulisanmu: terbuka saat memang perlu, ikuti kebijakan yang berlaku, dan siap menjelaskan setiap baris saat wawancara"
          },
          "cols": [
           {
            "l": {
             "en": "Disclosure",
-            "id": "Keterbukaan"
+            "id": "Terbuka soal pemakaian AI"
            },
            "d": {
             "en": "Dumas’s transparency principle (ch. 12)",
@@ -57030,7 +58245,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "pen",
              "en": "A published post or article that was substantially AI-written: consider saying so; a reader who finds out later trusts everything else less",
-             "id": "Unggahan atau artikel yang sebagian besar ditulis AI: pertimbangkan untuk menyebutkannya; pembaca yang baru tahu belakangan akan meragukan semua tulisanmu yang lain"
+             "id": "Unggahan atau artikel yang sebagian besar ditulis AI: pertimbangkan untuk menyebutkannya. Pembaca yang baru tahu belakangan akan meragukan semua tulisanmu yang lain"
             },
             {
              "icon": "clipboard",
@@ -57040,7 +58255,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "chat",
              "en": "An honest, specific answer a recruiter respects: “I used it to tighten my bullets; every fact is mine; I wrote the third paragraph myself”",
-             "id": "Jawaban jujur dan spesifik yang dihargai perekrut: “Saya memakainya untuk merapikan butir-butir CV; semua faktanya dari saya; paragraf ketiga saya tulis sendiri”"
+             "id": "Jawaban jujur dan spesifik yang dihargai perekrut: “Saya memakainya untuk merapikan poin-poin CV; semua faktanya dari saya; paragraf ketiga saya tulis sendiri”"
             }
            ],
            "icon": "eye"
@@ -57048,11 +58263,11 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "The seven inflations, against her real facts",
-            "id": "Tujuh klaim gelembung, dicocokkan dengan fakta sebenarnya"
+            "id": "Tujuh klaim berlebihan, dibandingkan dengan fakta sebenarnya"
            },
            "d": {
             "en": "Read the drill text as a screener",
-            "id": "Baca teks latihannya seperti penyaring lamaran"
+            "id": "Baca teks latihannya seperti petugas seleksi"
            },
            "items": [
             {
@@ -57079,15 +58294,15 @@ window.MT_LMS['the-pack'] = {
          "items": [],
          "sub": {
           "en": "The line The Pack draws is not “never use AI”; it is that whatever you submit under your name, you answer for. The supplied drill: an AI rewrite of Nadia’s CV with seven inflated claims.",
-          "id": "Garis yang ditarik The Pack bukan “jangan pernah memakai AI”, melainkan: apa pun yang kamu kirim atas namamu, kamu yang mempertanggungjawabkannya. Latihan yang disediakan: tulisan ulang AI atas CV Nadia dengan tujuh klaim gelembung."
+          "id": "Prinsip The Pack bukan “jangan pernah memakai AI”, tetapi “apa pun yang kamu kirim atas namamu, kamu yang bertanggung jawab”. Latihan yang disediakan: CV Nadia yang ditulis ulang AI dengan tujuh klaim berlebihan."
          },
          "band": {
           "en": "Every inflated claim is the kind that survives the first pass and dies in the second interview question.",
-          "id": "Setiap klaim gelembung adalah jenis yang lolos penyaringan pertama lalu gugur di pertanyaan wawancara kedua."
+          "id": "Setiap klaim berlebihan biasanya lolos seleksi pertama, lalu terbongkar di pertanyaan wawancara kedua."
          },
          "em": {
           "en": "answer for every line",
-          "id": "pertanggungjawabkan setiap baris"
+          "id": "siap menjelaskan setiap baris"
          }
         },
         {
@@ -57126,7 +58341,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "The draft has no specific, no name, no number, and six phrases she would never say. The personalised version has three numbers, three organisations, her own opening sentence, and nothing an interviewer could not ask about for two minutes.",
-          "id": "Draf AI tidak memuat satu pun detail spesifik, nama, atau angka, tetapi memuat enam frasa yang tidak akan pernah diucapkan Nadia."
+          "id": "Draf AI tidak memuat satu pun detail spesifik, nama, atau angka, tetapi memuat enam frasa yang tidak akan pernah diucapkan Nadia. Versi yang sudah dipersonalisasi memuat tiga angka, tiga organisasi, kalimat pembuka khas Nadia, dan tidak ada satu klaim pun yang tidak sanggup ia bicarakan selama dua menit."
          }
         },
         {
@@ -58033,9 +59248,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memakai AI untuk berlatih struktur dan bukti jawaban sebelum The Rope."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-8-4-leads-not-facts-en.mp4",
+        "id": "../../assets/lms/films/pack-8-4-leads-not-facts-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-8-4-leads-not-facts-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-8-4-leads-not-facts-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-8-4-leads-not-facts-en.vtt",
+        "id": "../../assets/lms/films/pack-8-4-leads-not-facts-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Leads, not facts",
+        "id": "Petunjuk, bukan fakta"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Leads, not facts”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Petunjuk, bukan fakta”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ps-positioning.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-robot-doc-magnifier-shield-pencil.svg",
        "module": {
         "en": "Module 8 · AI Application Tools",
         "id": "Modul 8 · AI untuk Melamar Kerja"
@@ -58050,15 +59298,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Research briefs are leads, not facts: verify every line at source before it enters a letter or a conversation",
-         "id": "Ringkasan riset berisi petunjuk, bukan fakta: cek setiap barisnya ke sumber sebelum masuk ke surat lamaran atau percakapan"
+         "id": "Ringkasan riset dari AI hanyalah petunjuk, bukan fakta: cek setiap barisnya ke sumber aslinya sebelum dipakai di surat lamaran atau obrolan"
         },
         {
          "en": "“ATS scores”: calibrate, don’t obey; the transparent check in the Studio is the number to act on",
-         "id": "“Skor ATS”: untuk menakar, bukan untuk dituruti; pemeriksa transparan di Studio adalah angka yang perlu ditindaklanjuti"
+         "id": "“Skor ATS”: pakai sebagai acuan, bukan untuk dituruti; pemeriksa transparan di Studio adalah angka yang perlu kamu tindak lanjuti"
         },
         {
          "en": "Rehearsal: AI can play interviewer, but it cannot judge your presence and does not know how this employer interviews",
-         "id": "Latihan wawancara: AI bisa berperan sebagai pewawancara, tetapi tidak bisa menilai caramu membawakan diri dan tidak tahu bagaimana perusahaan ini mewawancarai kandidat"
+         "id": "Latihan wawancara: AI bisa berperan sebagai pewawancara, tetapi tidak bisa menilai caramu membawakan diri, dan tidak tahu cara perusahaan ini mewawancarai"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -58073,7 +59321,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Prefer tools that cite sources, and open the sources: a citation that leads to a page which does not say what the tool claims is a lead that failed.",
-          "id": "Pilih alat yang mencantumkan sumber, lalu buka sumbernya: rujukan yang mengarah ke halaman yang isinya tidak sesuai dengan klaim alat itu adalah petunjuk yang gagal."
+          "id": "Pilih alat AI yang mencantumkan sumber, lalu buka sumbernya. Kalau halaman sumbernya tidak sesuai dengan klaim AI, petunjuk itu gagal."
          }
         },
         {
@@ -58083,7 +59331,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A 62% is a reason to check coverage, not a reason to stuff the CV with suggested phrases until the number reaches 90.",
-          "id": "Skor 62% adalah alasan untuk memeriksa cakupan, bukan alasan menjejali CV dengan frasa saran alat sampai angkanya menyentuh 90."
+          "id": "Skor 62% adalah alasan untuk mengecek cakupan, bukan alasan menjejali CV dengan frasa saran aplikasi sampai angkanya mencapai 90."
          }
         },
         {
@@ -58093,7 +59341,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The hallucination hunt: ask for “five recent initiatives” of a real Top 5 employer, verify each at source, and record how many were wrong. Most cohorts find at least one; nobody who has done it pastes an AI company fact into a letter again.",
-          "id": "Memburu halusinasi: minta “lima inisiatif terbaru” dari perusahaan nyata di daftar Lima Teratas-mu, cek masing-masing ke sumbernya, dan catat berapa yang salah. Hampir setiap angkatan menemukan setidaknya satu; siapa pun yang sudah melakukannya tidak akan lagi menempel fakta perusahaan versi AI ke surat lamaran."
+          "id": "Berburu jawaban karangan AI: minta “lima inisiatif terbaru” dari perusahaan nyata di daftar Lima Teratas-mu, cek masing-masing ke sumbernya, dan catat berapa yang salah. Hampir setiap angkatan menemukan setidaknya satu. Setelah mencobanya, tidak ada yang mau lagi menempel fakta perusahaan versi AI ke surat lamaran."
          }
         }
        ],
@@ -58102,9 +59350,9 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Research briefs are leads, not facts: verify every line at source before it enters a letter or a conversation",
-          "id": "Ringkasan riset berisi petunjuk, bukan fakta: cek setiap barisnya ke sumber sebelum masuk ke surat lamaran atau percakapan"
+          "id": "Ringkasan riset dari AI hanyalah petunjuk, bukan fakta: cek setiap barisnya ke sumber aslinya sebelum dipakai di surat lamaran atau obrolan"
          },
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-warn-question.svg",
          "layout": "list",
          "items": [
           {
@@ -58113,7 +59361,7 @@ window.MT_LMS['the-pack'] = {
            "id": "“Arunika meluncurkan program keberlanjutan pada 2025”",
            "d": {
             "en": "Arunika’s site → reports. Verified: the 2026 report names distribution-route optimisation; use that, in its words.",
-            "id": "Situs Arunika → laporan. Terverifikasi: laporan 2026 menyebut optimalisasi rute distribusi; pakai itu, dengan istilah dari laporannya."
+            "id": "Situs Arunika → laporan. Benar: laporan 2026 menyebut optimalisasi rute distribusi; pakai itu, dengan istilah dari laporannya."
            }
           },
           {
@@ -58131,7 +59379,7 @@ window.MT_LMS['the-pack'] = {
            "id": "“KilatPay memproses 2 juta transaksi per hari”",
            "d": {
             "en": "Company site; recent news with a source. Unverifiable: no source found. Discard.",
-            "id": "Situs perusahaan; berita terbaru yang ada sumbernya. Tidak bisa diverifikasi: sumbernya tidak ditemukan. Buang."
+            "id": "Situs perusahaan dan berita terbaru yang jelas sumbernya. Tidak bisa dipastikan: sumbernya tidak ditemukan. Buang."
            }
           },
           {
@@ -58140,17 +59388,17 @@ window.MT_LMS['the-pack'] = {
            "id": "“Rel Nusantara menerapkan tiket nontunai di 40 stasiun”",
            "d": {
             "en": "The 2024 annual report on the company site. Verified, with the date: usable.",
-            "id": "Laporan tahunan 2024 di situs perusahaan. Terverifikasi, lengkap dengan tanggalnya: bisa dipakai."
+            "id": "Laporan tahunan 2024 di situs perusahaan. Benar, lengkap dengan tanggalnya: bisa dipakai."
            }
           }
          ],
          "sub": {
           "en": "The source is the company’s own site, its annual or sustainability report, its careers page, or news from the last twelve months; a lead that cannot be found there is not used, however plausible (Dumas, ch. 12).",
-          "id": "Sumbernya adalah situs resmi perusahaan, laporan tahunan atau laporan keberlanjutannya, halaman kariernya, atau berita dua belas bulan terakhir; petunjuk yang tidak ditemukan di sana tidak dipakai, semasuk akal apa pun kedengarannya (Dumas, bab 12)."
+          "id": "Sumbernya adalah situs resmi perusahaan, laporan tahunan atau laporan keberlanjutannya, halaman kariernya, atau berita dua belas bulan terakhir. Petunjuk yang tidak ditemukan di sana tidak dipakai, semasuk akal apa pun kedengarannya (Dumas, bab 12)."
          },
          "band": {
           "en": "Prefer tools that cite sources, and open the sources: a citation that leads to a page which does not say what the tool claims is a lead that failed.",
-          "id": "Pilih alat yang mencantumkan sumber, lalu buka sumbernya: rujukan yang mengarah ke halaman yang isinya tidak sesuai dengan klaim alat itu adalah petunjuk yang gagal."
+          "id": "Pilih alat AI yang mencantumkan sumber, lalu buka sumbernya. Kalau halaman sumbernya tidak sesuai dengan klaim AI, petunjuk itu gagal."
          },
          "em": {
           "en": "leads, not facts",
@@ -58161,7 +59409,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "“ATS scores”: calibrate, don’t obey; the transparent check in the Studio is the number to act on",
-          "id": "“Skor ATS”: untuk menakar, bukan untuk dituruti; pemeriksa transparan di Studio adalah angka yang perlu ditindaklanjuti"
+          "id": "“Skor ATS”: pakai sebagai acuan, bukan untuk dituruti; pemeriksa transparan di Studio adalah angka yang perlu kamu tindak lanjuti"
          },
          "layout": "grid",
          "items": [
@@ -58171,7 +59419,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Cocok 62%",
            "d": {
             "en": "Some must-have keywords are absent or in a different form. Open Module 4.3’s coverage table; add exact forms only where you have the evidence.",
-            "id": "Sebagian kata kunci wajib belum ada, atau ditulis dalam bentuk lain. Buka tabel cakupan di Modul 4.3; tambahkan bentuk persisnya hanya kalau kamu punya buktinya."
+            "id": "Sebagian kata kunci wajib belum ada, atau ditulis dengan istilah lain. Buka tabel cakupan di Modul 4.3; tambahkan istilah yang persis hanya kalau kamu punya buktinya."
            }
           },
           {
@@ -58180,7 +59428,7 @@ window.MT_LMS['the-pack'] = {
            "id": "“Tambahkan: stakeholder management, agile, KPI”",
            "d": {
             "en": "The generic model likes these words. Add only if you did the thing and the advertisement asks for it.",
-            "id": "Model generiknya menyukai kata-kata ini. Tambahkan hanya kalau kamu memang pernah mengerjakannya dan iklannya memintanya."
+            "id": "Aplikasi itu menyukai kata-kata ini secara umum. Tambahkan hanya kalau kamu memang pernah mengerjakannya dan iklannya memintanya."
            }
           },
           {
@@ -58189,7 +59437,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Cocok 91%",
            "d": {
             "en": "The words are there. Still run the quality gate; a parser-perfect CV can be a dull one.",
-            "id": "Kata-katanya sudah ada. Tetap jalankan gerbang kualitas; CV yang sempurna di mata sistem bisa saja membosankan."
+            "id": "Kata-katanya sudah ada. Tetap jalankan daftar cek mutu; CV yang sempurna di mata sistem bisa saja membosankan."
            }
           },
           {
@@ -58198,28 +59446,28 @@ window.MT_LMS['the-pack'] = {
            "id": "Pemeriksa Studio: 5 dari 6 syarat wajib cocok",
            "d": {
             "en": "“Supply chain” missing: one exact-form gap you can see. Fix that one line; the thesis already carries the evidence.",
-            "id": "“Supply chain” belum ada: satu celah bentuk persis yang terlihat jelas. Perbaiki satu baris itu; butir skripsimu sudah menjadi buktinya."
+            "id": "“Supply chain” belum ada: satu istilah yang jelas kurang. Perbaiki satu baris itu; poin skripsimu sudah menjadi buktinya."
            }
           }
          ],
          "sub": {
           "en": "Commercial scoring tools estimate a match against a generic model of what recruiters want; they do not know this employer’s parser, this recruiter’s filters, or this programme’s must-haves.",
-          "id": "Alat penilai komersial memperkirakan kecocokan berdasarkan model generik tentang apa yang dicari perekrut; alat itu tidak tahu sistem penyaring perusahaan ini, filter yang dipasang perekrutnya, atau syarat wajib program ini."
+          "id": "Aplikasi skor ATS berbayar hanya memperkirakan kecocokan berdasarkan gambaran umum tentang apa yang dicari perekrut. Aplikasi itu tidak tahu sistem penyaring perusahaan ini, filter perekrutnya, atau syarat wajib program ini."
          },
          "band": {
           "en": "A 62% is a reason to check coverage, not a reason to stuff the CV with suggested phrases until the number reaches 90.",
-          "id": "Skor 62% adalah alasan untuk memeriksa cakupan, bukan alasan menjejali CV dengan frasa saran alat sampai angkanya menyentuh 90."
+          "id": "Skor 62% adalah alasan untuk mengecek cakupan, bukan alasan menjejali CV dengan frasa saran aplikasi sampai angkanya mencapai 90."
          },
          "em": {
           "en": "calibrate, don’t obey",
-          "id": "untuk menakar, bukan untuk dituruti"
+          "id": "pakai sebagai acuan, bukan untuk dituruti"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Rehearsal: AI can play interviewer, but it cannot judge your presence and does not know how this employer interviews",
-          "id": "Latihan wawancara: AI bisa berperan sebagai pewawancara, tetapi tidak bisa menilai caramu membawakan diri dan tidak tahu bagaimana perusahaan ini mewawancarai kandidat"
+          "id": "Latihan wawancara: AI bisa berperan sebagai pewawancara, tetapi tidak bisa menilai caramu membawakan diri, dan tidak tahu cara perusahaan ini mewawancarai"
          },
          "cols": [
           {
@@ -58240,12 +59488,12 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "check",
              "en": "Critique the structure of each answer: is there a situation, an action, a result with a number?",
-             "id": "Mengkritik struktur setiap jawaban: adakah situasinya, tindakannya, dan hasilnya yang disertai angka?"
+             "id": "Mengomentari susunan setiap jawaban: adakah situasinya, tindakannya, dan hasilnya yang disertai angka?"
             },
             {
              "icon": "layers",
              "en": "Show you which three stories you keep reaching for, and which gaps have no story at all",
-             "id": "Menunjukkan tiga cerita mana yang terus kamu ambil, dan celah mana yang sama sekali belum punya cerita"
+             "id": "Menunjukkan tiga cerita yang terus kamu pakai, dan celah mana yang belum punya cerita sama sekali"
             }
            ],
            "icon": "mic"
@@ -58284,11 +59532,11 @@ window.MT_LMS['the-pack'] = {
          "items": [],
          "sub": {
           "en": "Useful before The Rope for three things: hearing yourself answer aloud, finding which pantry stories you reach for, and noticing when an answer has no number (Dumas, Introduction).",
-          "id": "Berguna sebelum The Rope untuk tiga hal: mendengar dirimu menjawab dengan suara keras, mengetahui cerita mana dari lemari bahan yang selalu kamu ambil, dan menyadari kapan jawabanmu tidak punya angka (Dumas, Pendahuluan)."
+          "id": "Berguna sebelum masuk ke The Rope untuk tiga hal: mendengar dirimu menjawab dengan suara keras, melihat cerita mana yang selalu kamu pakai, dan menyadari kapan jawabanmu tidak punya angka (Dumas, Pendahuluan)."
          },
          "band": {
           "en": "The hallucination hunt: ask for “five recent initiatives” of a real Top 5 employer, verify each at source, and record how many were wrong. Most cohorts find at least one; nobody who has done it pastes an AI company fact into a letter again.",
-          "id": "Memburu halusinasi: minta “lima inisiatif terbaru” dari perusahaan nyata di daftar Lima Teratas-mu, cek masing-masing ke sumbernya, dan catat berapa yang salah. Hampir setiap angkatan menemukan setidaknya satu; siapa pun yang sudah melakukannya tidak akan lagi menempel fakta perusahaan versi AI ke surat lamaran."
+          "id": "Berburu jawaban karangan AI: minta “lima inisiatif terbaru” dari perusahaan nyata di daftar Lima Teratas-mu, cek masing-masing ke sumbernya, dan catat berapa yang salah. Hampir setiap angkatan menemukan setidaknya satu. Setelah mencobanya, tidak ada yang mau lagi menempel fakta perusahaan versi AI ke surat lamaran."
          },
          "em": {
           "en": "cannot judge your presence",
@@ -59221,9 +60469,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Membangun pustaka pribadi berisi lima prompt."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-8-5-sounds-amazing-en.mp4",
+        "id": "../../assets/lms/films/pack-8-5-sounds-amazing-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-8-5-sounds-amazing-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-8-5-sounds-amazing-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-8-5-sounds-amazing-en.vtt",
+        "id": "../../assets/lms/films/pack-8-5-sounds-amazing-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "“Sounds amazing”",
+        "id": "“Kedengarannya keren”"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: ““Sounds amazing””. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: ““Kedengarannya keren””. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/pe/ps-positioning.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-robot-doc-magnifier-shield-pencil.svg",
        "module": {
         "en": "Module 8 · AI Application Tools",
         "id": "Modul 8 · AI untuk Melamar Kerja"
@@ -59238,7 +60519,7 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Read the draft as a screener: every sentence is a claim, and six specific errors are planted",
-         "id": "Baca drafnya seperti penyaring lamaran: setiap kalimat adalah klaim, dan ada enam kesalahan spesifik yang sengaja ditanam"
+         "id": "Baca drafnya seperti petugas seleksi: setiap kalimat adalah klaim, dan ada enam kesalahan yang sengaja diselipkan"
         },
         {
          "en": "Then build the safe version from the facts tab only, and write the prompt that would have produced it",
@@ -59257,7 +60538,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Amazing is the warning sign: a draft that reads better than the candidate’s own notes has added something.",
-          "id": "“Keren banget” adalah tanda bahaya: draf yang terbaca lebih bagus daripada catatan kandidat sendiri pasti sudah menambahkan sesuatu."
+          "id": "Draf yang terdengar “keren banget” justru tanda bahaya: draf yang lebih bagus daripada catatan kandidat sendiri pasti sudah menambahkan sesuatu."
          }
         },
         {
@@ -59267,7 +60548,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The safe version is shorter and plainer than the draft, and it is the one that survives the second interview question.",
-          "id": "Versi yang aman lebih pendek dan lebih lugas daripada drafnya, dan versi itulah yang selamat dari pertanyaan wawancara kedua."
+          "id": "Versi yang aman lebih pendek dan lebih lugas daripada drafnya, dan versi itulah yang bertahan sampai pertanyaan wawancara kedua."
          }
         }
        ],
@@ -59276,7 +60557,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Read the draft as a screener: every sentence is a claim, and six specific errors are planted",
-          "id": "Baca drafnya seperti penyaring lamaran: setiap kalimat adalah klaim, dan ada enam kesalahan spesifik yang sengaja ditanam"
+          "id": "Baca drafnya seperti petugas seleksi: setiap kalimat adalah klaim, dan ada enam kesalahan yang sengaja diselipkan"
          },
          "layout": "grid",
          "items": [
@@ -59295,13 +60576,13 @@ window.MT_LMS['the-pack'] = {
            "id": "Golongkan yang gagal",
            "d": {
             "en": "Inflated, invented, or generic. The generic phrasing is everywhere; the first two are the ones that end candidacies.",
-            "id": "Gelembung, karangan, atau generik. Gaya bahasa generik ada di mana-mana; dua jenis pertama yang bisa menggugurkan lamaran."
+            "id": "Dilebih-lebihkan, dikarang, atau terlalu umum. Kalimat yang terlalu umum ada di mana-mana; dua jenis pertama yang bisa menggugurkan lamaran."
            }
           },
           {
            "icon": "warn",
            "en": "Find the planted six",
-           "id": "Temukan enam kesalahan tertanam",
+           "id": "Temukan enam kesalahan yang diselipkan",
            "d": {
             "en": "Numbers, a title, a tool, a programme detail, a year, a value KilatPay does not list.",
             "id": "Angka, jabatan, alat, detail program, tahun, atau nilai yang tidak tercantum di sumber KilatPay."
@@ -59310,11 +60591,11 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Four steps, four written answers. Three tabs: the draft as sent, Nadia’s verified facts, and what KilatPay’s own sources actually say.",
-          "id": "Empat langkah, empat jawaban tertulis. Tiga tab: draf sebagaimana dikirim, fakta Nadia yang sudah terverifikasi, dan apa yang sebenarnya tertulis di sumber resmi KilatPay."
+          "id": "Empat langkah, empat jawaban tertulis. Tiga tab: draf yang dikirim, fakta Nadia yang sudah dicek, dan isi sebenarnya dari sumber resmi KilatPay."
          },
          "band": {
           "en": "Amazing is the warning sign: a draft that reads better than the candidate’s own notes has added something.",
-          "id": "“Keren banget” adalah tanda bahaya: draf yang terbaca lebih bagus daripada catatan kandidat sendiri pasti sudah menambahkan sesuatu."
+          "id": "Draf yang terdengar “keren banget” justru tanda bahaya: draf yang lebih bagus daripada catatan kandidat sendiri pasti sudah menambahkan sesuatu."
          },
          "em": {
           "en": "every sentence is a claim",
@@ -59327,7 +60608,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Then build the safe version from the facts tab only, and write the prompt that would have produced it",
           "id": "Lalu susun versi yang aman hanya dari tab fakta, dan tulis prompt yang semestinya menghasilkannya"
          },
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
          "layout": "flow",
          "items": [
           {
@@ -59345,35 +60625,35 @@ window.MT_LMS['the-pack'] = {
            "id": "Prompt-nya",
            "d": {
             "en": "Role and context, source material, task, constraints, output structure, style anchor, guardrail.",
-            "id": "Peran dan konteks, bahan sumber, tugas, batasan, bentuk keluaran, acuan gaya, pagar pengaman."
+            "id": "Peran dan konteks, bahan sumber, tugas, batasan, bentuk hasil, acuan gaya, kalimat pengaman."
            }
           },
           {
            "icon": "check",
            "en": "The seven checks",
-           "id": "Tujuh pemeriksaan",
+           "id": "Tujuh pertanyaan cek",
            "d": {
             "en": "Run on your own rewrite, aloud; cut anything the second minute cannot defend.",
-            "id": "Jalankan pada tulisan ulangmu sendiri, dengan suara keras; buang apa pun yang tidak sanggup dipertahankan sampai menit kedua."
+            "id": "Pakai untuk mengecek tulisan ulangmu sendiri, dengan membacanya keras-keras; hapus apa pun yang tidak sanggup kamu jelaskan sampai menit kedua."
            }
           },
           {
            "icon": "book",
            "en": "The verification log",
-           "id": "Log verifikasi",
+           "id": "Catatan pengecekan",
            "d": {
             "en": "The KilatPay facts you verified, with URL and date, as the log’s first entries.",
-            "id": "Fakta KilatPay yang sudah kamu verifikasi, lengkap dengan URL dan tanggal, sebagai catatan pertama di log."
+            "id": "Fakta KilatPay yang sudah kamu cek, lengkap dengan URL dan tanggal, sebagai catatan pertama."
            }
           }
          ],
          "sub": {
           "en": "Seven parts, guardrail last. Model notes open after you submit; write yours first.",
-          "id": "Tujuh bagian, pagar pengaman paling akhir. Catatan model terbuka setelah kamu mengumpulkan jawaban; tulis jawabanmu dulu."
+          "id": "Tujuh bagian, kalimat pengaman di akhir. Catatan model terbuka setelah kamu mengirim jawaban; tulis jawabanmu dulu."
          },
          "band": {
           "en": "The safe version is shorter and plainer than the draft, and it is the one that survives the second interview question.",
-          "id": "Versi yang aman lebih pendek dan lebih lugas daripada drafnya, dan versi itulah yang selamat dari pertanyaan wawancara kedua."
+          "id": "Versi yang aman lebih pendek dan lebih lugas daripada drafnya, dan versi itulah yang bertahan sampai pertanyaan wawancara kedua."
          },
          "em": {
           "en": "from the facts tab only",
@@ -60536,7 +61816,7 @@ window.MT_LMS['the-pack'] = {
      }
     }
    ],
-   "hero": "../../assets/m/02-prep.jpg",
+   "hero": "../../assets/lms/spots/pack/cover-robot-doc-magnifier-shield-pencil.svg",
    "heroPos": "center 40%",
    "dossier": {
     "en": "Personal prompt library (5 prompts) · Verification log",
@@ -60623,7 +61903,7 @@ window.MT_LMS['the-pack'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
+       "bg": "../../assets/pe/ed-handshake.jpg",
        "module": {
         "en": "Module 9 · Professional Etiquette & Follow-Through",
         "id": "Modul 9 · Etika Profesional dan Tindak Lanjut"
@@ -60638,11 +61918,11 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Every interaction is a work sample: they are watching before the interview starts",
-         "id": "Setiap interaksi adalah contoh kerja: mereka sudah menilai sebelum wawancara dimulai"
+         "id": "Setiap interaksi adalah contoh caramu bekerja: mereka sudah menilai sebelum wawancara dimulai"
         },
         {
          "en": "Defaults beat improvisation: decide once how you address, how fast you respond, and how you sign off",
-         "id": "Kebiasaan dasar lebih baik daripada improvisasi: putuskan sekali saja cara menyapa, seberapa cepat membalas, dan cara menutup pesan"
+         "id": "Kebiasaan yang sudah ditetapkan lebih baik daripada spontanitas: tentukan sekali cara menyapa, seberapa cepat membalas, dan cara menutup pesan"
         },
         {
          "en": "Channels have rules: email for records, LinkedIn for first contact, WhatsApp only when they made it the channel",
@@ -60661,7 +61941,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The paper gate is behind you; from here, every message, call and wait is read by a person deciding whether to work with you.",
-          "id": "Gerbang dokumen sudah kamu lewati. Mulai sekarang, setiap pesan, telepon, dan waktu menunggu dibaca oleh orang yang sedang memutuskan mau bekerja denganmu atau tidak."
+          "id": "Tahap dokumen sudah kamu lewati. Mulai sekarang, setiap pesan, telepon, dan caramu menunggu dinilai oleh orang yang sedang memutuskan mau bekerja denganmu atau tidak."
          }
         },
         {
@@ -60671,7 +61951,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Gratitude: a short, specific thank-you within 24 hours of any interview or favour. Rejection: one gracious reply. Both in Lessons 9.2 and 9.3.",
-          "id": "Terima kasih: ucapan singkat dan spesifik dalam 24 jam setelah wawancara atau bantuan apa pun. Penolakan: satu balasan yang santun. Keduanya ada di Pelajaran 9.2 dan 9.3."
+          "id": "Terima kasih: ucapan singkat dan spesifik dalam 24 jam setelah wawancara atau bantuan apa pun. Penolakan: satu balasan yang santun. Keduanya dibahas di Pelajaran 9.2 dan 9.3."
          }
         },
         {
@@ -60681,7 +61961,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Two more work samples are read without you in the room: your public footprint, searched quarterly, and how you repair an error live: prompt, brief, unexcused ownership.",
-          "id": "Ada dua contoh kerja lagi yang dinilai tanpa kehadiranmu: jejak daringmu, yang perlu kamu cek setiap tiga bulan, dan caramu memperbaiki kesalahan saat itu juga: cepat, singkat, mengakui tanpa berdalih."
+          "id": "Ada dua hal lagi yang dinilai tanpa kehadiranmu: jejak digitalmu, yang perlu kamu cek setiap tiga bulan, dan caramu memperbaiki kesalahan saat itu juga: cepat, singkat, dan mengakui tanpa berdalih."
          }
         }
        ],
@@ -60690,7 +61970,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Every interaction is a work sample: they are watching before the interview starts",
-          "id": "Setiap interaksi adalah contoh kerja: mereka sudah menilai sebelum wawancara dimulai"
+          "id": "Setiap interaksi adalah contoh caramu bekerja: mereka sudah menilai sebelum wawancara dimulai"
          },
          "layout": "grid",
          "items": [
@@ -60702,7 +61982,7 @@ window.MT_LMS['the-pack'] = {
             "en": "The read starts with the application email: filed correctly, instructions followed.",
             "id": "Penilaian dimulai dari email lamaran: dikirim dengan benar, petunjuknya diikuti."
            },
-           "img": "../../assets/pe/ps-positioning.jpg"
+           "img": "../../assets/lms/spots/pack/mail.svg"
           },
           {
            "icon": "users",
@@ -60710,9 +61990,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Resepsionis dan koordinator",
            "d": {
             "en": "Interviewers ask them. Allies, not obstacles; learn and use their names.",
-            "id": "Pewawancara menanyai mereka. Mereka sekutu, bukan penghalang; ingat dan sebut nama mereka."
+            "id": "Pewawancara sering menanyakan pendapat mereka. Mereka bukan penghalang, tetapi rekan; ingat dan sebut nama mereka."
            },
-           "img": "../../assets/bg/mp-stage-reckoning.jpg"
+           "img": "../../assets/lms/spots/pack/people.svg"
           },
           {
            "icon": "phone",
@@ -60722,7 +62002,7 @@ window.MT_LMS['the-pack'] = {
             "en": "A rescheduled interview shows how you handle a changed plan at work.",
             "id": "Wawancara yang dijadwal ulang memperlihatkan caramu menghadapi rencana yang berubah di tempat kerja."
            },
-           "img": "../../assets/bg/two-different-muscles.jpg"
+           "img": "../../assets/lms/spots/pack/phone.svg"
           },
           {
            "icon": "heart",
@@ -60730,9 +62010,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Ucapan terima kasih dan penolakan",
            "d": {
             "en": "Nobody rehearses these, so they show the default, and the default is what is being bought.",
-            "id": "Tidak ada yang melatih hal-hal ini, jadi yang terlihat adalah kebiasaan dasarmu, dan kebiasaan itulah yang sedang dinilai."
+            "id": "Tidak ada yang melatih hal-hal ini, jadi yang terlihat adalah kebiasaan aslimu, dan kebiasaan itulah yang sedang dinilai."
            },
-           "img": "../../assets/pe/ed-writing.jpg"
+           "img": "../../assets/lms/the-pack/funnel-reasons-to-say-no.jpg"
           }
          ],
          "sub": {
@@ -60741,20 +62021,20 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "The paper gate is behind you; from here, every message, call and wait is read by a person deciding whether to work with you.",
-          "id": "Gerbang dokumen sudah kamu lewati. Mulai sekarang, setiap pesan, telepon, dan waktu menunggu dibaca oleh orang yang sedang memutuskan mau bekerja denganmu atau tidak."
+          "id": "Tahap dokumen sudah kamu lewati. Mulai sekarang, setiap pesan, telepon, dan caramu menunggu dinilai oleh orang yang sedang memutuskan mau bekerja denganmu atau tidak."
          },
          "em": {
           "en": "a work sample",
-          "id": "contoh kerja"
+          "id": "contoh caramu bekerja"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Defaults beat improvisation: decide once how you address, how fast you respond, and how you sign off",
-          "id": "Kebiasaan dasar lebih baik daripada improvisasi: putuskan sekali saja cara menyapa, seberapa cepat membalas, dan cara menutup pesan"
+          "id": "Kebiasaan yang sudah ditetapkan lebih baik daripada spontanitas: tentukan sekali cara menyapa, seberapa cepat membalas, dan cara menutup pesan"
          },
-         "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clock-bust-stopwatch.svg",
          "layout": "list",
          "items": [
           {
@@ -60769,10 +62049,10 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "person",
            "en": "Address: formal first, mirror them",
-           "id": "Sapaan: formal dulu, ikuti lawan bicara",
+           "id": "Sapaan: formal dulu, lalu ikuti gaya lawan bicara",
            "d": {
             "en": "Yth. → Bapak/Ibu → Kak, only as they move you down the ladder. “Dear Mr./Ms. [Surname]” → “Dear [First name]” once they use yours.",
-            "id": "Yth. → Bapak/Ibu → Kak, hanya kalau mereka yang menurunkanmu satu anak tangga. “Dear Mr./Ms. [Surname]” → “Dear [First name]” setelah mereka memanggil nama depanmu."
+            "id": "Yth. → Bapak/Ibu → Kak, hanya kalau mereka yang lebih dulu memakai sapaan yang lebih santai. “Dear Mr./Ms. [Surname]” → “Dear [First name]” setelah mereka memanggil nama depanmu."
            }
           },
           {
@@ -60781,13 +62061,13 @@ window.MT_LMS['the-pack'] = {
            "id": "Ketepatan waktu: sepuluh menit lebih awal kalau tatap muka, tiga menit kalau daring",
            "d": {
             "en": "Link, audio and camera tested the day before. Buffer time is part of the appointment.",
-            "id": "Tautan, audio, dan kamera dicoba sehari sebelumnya. Waktu cadangan termasuk bagian dari janji."
+            "id": "Tautan, audio, dan kamera dicoba sehari sebelumnya. Waktu cadangan termasuk bagian dari janji temu."
            }
           },
           {
            "icon": "pen",
            "en": "Sign-off: full name and phone, one register per message",
-           "id": "Penutup pesan: nama lengkap dan nomor telepon, satu tingkat bahasa per pesan",
+           "id": "Penutup pesan: nama lengkap dan nomor telepon, satu gaya bahasa dalam satu pesan",
            "d": {
             "en": "“Hormat saya, Nadia Putri · 08xx” or “Kind regards, Nadia Putri”.",
             "id": "“Hormat saya, Nadia Putri · 08xx” atau “Kind regards, Nadia Putri”."
@@ -60805,15 +62085,15 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Under stress you run the default instead of guessing. Err formal; let the other person set a more casual tone; never move yourself down the register ladder first.",
-          "id": "Saat tegang, kamu tinggal menjalankan kebiasaan itu, bukan menebak-nebak. Lebih baik terlalu formal; biarkan lawan bicaramu yang membuat suasana lebih santai; jangan pernah turun anak tangga sapaan lebih dulu."
+          "id": "Saat tegang, kamu tinggal menjalankan kebiasaan itu tanpa menebak-nebak. Lebih baik terlalu formal; biarkan lawan bicaramu yang memulai gaya yang lebih santai, jangan kamu duluan."
          },
          "band": {
           "en": "Gratitude: a short, specific thank-you within 24 hours of any interview or favour. Rejection: one gracious reply. Both in Lessons 9.2 and 9.3.",
-          "id": "Terima kasih: ucapan singkat dan spesifik dalam 24 jam setelah wawancara atau bantuan apa pun. Penolakan: satu balasan yang santun. Keduanya ada di Pelajaran 9.2 dan 9.3."
+          "id": "Terima kasih: ucapan singkat dan spesifik dalam 24 jam setelah wawancara atau bantuan apa pun. Penolakan: satu balasan yang santun. Keduanya dibahas di Pelajaran 9.2 dan 9.3."
          },
          "em": {
           "en": "Defaults beat improvisation",
-          "id": "Kebiasaan dasar lebih baik daripada improvisasi"
+          "id": "Kebiasaan yang sudah ditetapkan lebih baik daripada spontanitas"
          }
         },
         {
@@ -60848,7 +62128,7 @@ window.MT_LMS['the-pack'] = {
            "id": "WhatsApp",
            "d": {
             "en": "Office hours only; one complete message with your name and context each time, not a string of fragments; no voice notes unless invited; no chasing read ticks.",
-            "id": "Hanya di jam kerja; selalu satu pesan utuh dengan nama dan konteksmu, bukan pesan yang dipotong-potong; tanpa pesan suara kecuali diminta; jangan menagih balasan karena centang biru."
+            "id": "Hanya di jam kerja; selalu satu pesan utuh berisi nama dan keperluanmu, bukan pesan yang dipotong-potong; tanpa pesan suara kecuali diminta; jangan menagih balasan karena sudah centang biru."
            }
           },
           {
@@ -60863,11 +62143,11 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Each channel carries a different expectation of formality, speed and permanence. WhatsApp is the one most often misused.",
-          "id": "Setiap saluran membawa harapan yang berbeda soal formalitas, kecepatan, dan seberapa lama jejaknya tersimpan. WhatsApp adalah yang paling sering disalahgunakan."
+          "id": "Setiap saluran punya harapan yang berbeda soal tingkat formal, kecepatan balasan, dan seberapa lama pesannya tersimpan. WhatsApp yang paling sering dipakai dengan tidak tepat."
          },
          "band": {
           "en": "Two more work samples are read without you in the room: your public footprint, searched quarterly, and how you repair an error live: prompt, brief, unexcused ownership.",
-          "id": "Ada dua contoh kerja lagi yang dinilai tanpa kehadiranmu: jejak daringmu, yang perlu kamu cek setiap tiga bulan, dan caramu memperbaiki kesalahan saat itu juga: cepat, singkat, mengakui tanpa berdalih."
+          "id": "Ada dua hal lagi yang dinilai tanpa kehadiranmu: jejak digitalmu, yang perlu kamu cek setiap tiga bulan, dan caramu memperbaiki kesalahan saat itu juga: cepat, singkat, dan mengakui tanpa berdalih."
          },
          "em": {
           "en": "only when they made it the channel",
@@ -61096,8 +62376,8 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "eye",
-       "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/pack/cover-eye-chair-mail-bubble-doc.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The principle: and where it shows",
         "id": "Prinsipnya, dan di mana ia terlihat"
@@ -61557,7 +62837,7 @@ window.MT_LMS['the-pack'] = {
       "body": [
        {
         "en": "At Arunika’s Bekasi office, two MT (management trainee) finalists were interviewed by the same panel in the same afternoon. Afterwards, the panel chair asked the HR coordinator who had handled both. The woman at the front desk who had confirmed their slots by WhatsApp, met them at reception and walked them to the room. A single question: “How were they with you?” One had replied to the confirmation within the hour, arrived early, asked her name, and thanked her on the way out. The other had left the confirmation unanswered for two days, sent “otw” at the start time, and did not look up from his phone while she signed him in.",
-        "id": "Di kantor Arunika di Bekasi, dua finalis MT (management trainee, program pelatihan manajemen) diwawancarai panel yang sama pada sore yang sama. Setelahnya, ketua panel bertanya kepada koordinator HR yang mengurus keduanya, perempuan di meja depan yang mengonfirmasi jadwal mereka lewat WhatsApp, menyambut mereka di resepsionis, dan mengantar mereka ke ruangan. Satu pertanyaan saja: “Bagaimana sikap mereka kepada Anda?” Finalis pertama membalas konfirmasi dalam satu jam, datang lebih awal, menanyakan namanya, dan berterima kasih saat pulang. Finalis kedua membiarkan konfirmasi tak berbalas selama dua hari, mengirim “otw” tepat di jam mulai, dan tidak mengangkat kepala dari ponselnya saat sang koordinator mencatat kedatangannya."
+        "id": "Di kantor Arunika di Bekasi, dua finalis MT (management trainee, program pelatihan manajemen) diwawancarai panel yang sama pada sore yang sama. Setelahnya, ketua panel bertanya kepada koordinator HR yang mengurus keduanya, perempuan di meja depan yang mengonfirmasi jadwal mereka lewat WhatsApp, menyambut mereka di resepsionis, dan mengantar mereka ke ruangan. Satu pertanyaan saja: “Bagaimana sikap mereka kepada Anda?” Finalis pertama membalas konfirmasi dalam satu jam, datang lebih awal, menanyakan namanya, dan berterima kasih saat pulang. Finalis kedua membiarkan konfirmasi tidak berbalas selama dua hari, mengirim “otw” tepat di jam mulai, dan tidak mengangkat kepala dari ponselnya saat sang koordinator mencatat kedatangannya."
        },
        {
         "en": "Nothing in the interview transcripts separated them. The coordinator’s answer did. This composite illustrates Bolles’s point rather than proving it: the samples nobody rehearses are the ones read as character, and the people you treat as furniture are asked about you. The defaults in this lesson exist so that the first finalist’s behaviour is not a good day, it is your setting.",
@@ -61938,7 +63218,7 @@ window.MT_LMS['the-pack'] = {
      },
      "overview": {
       "en": "Following up is where most graduates either chase or vanish. This lesson replaces both with one table: for every situation, outreach with no reply, a booster offering times, an introduction by CC, an informational conversation, an application with or without a timeline, an interview. When to write, how many times, and which source the rule comes from. Then the two notes that keep relationships alive: the thank-you within 24 hours and the monthly harvest note. Five scenario cards make you draft the right message, channel and timing.",
-      "id": "Soal tindak lanjut, kebanyakan lulusan baru jatuh ke salah satu dari dua ujung: terus menagih, atau menghilang begitu saja. Pelajaran ini menggantikan keduanya dengan satu tabel. Untuk setiap situasi, mulai dari pesan penjajakan yang tidak berbalas, Booster yang menawarkan waktu, perkenalan lewat CC, obrolan informasi, lamaran dengan atau tanpa jadwal, sampai wawancara, tabel ini menjawab kapan menulis, berapa kali, dan dari sumber mana aturannya. Setelah itu ada dua catatan yang menjaga hubungan tetap hidup: ucapan terima kasih dalam 24 jam dan catatan panen bulanan. Lima kartu skenario melatihmu menyusun pesan, memilih saluran, dan menentukan waktu yang tepat."
+      "id": "Soal tindak lanjut, kebanyakan lulusan baru jatuh ke salah satu dari dua ujung: terus menagih, atau menghilang begitu saja. Pelajaran ini menggantikan keduanya dengan satu tabel. Untuk setiap situasi, mulai dari pesan penjajakan yang tidak berbalas, Booster yang menawarkan waktu, perkenalan lewat CC, obrolan informasi, lamaran dengan atau tanpa jadwal, sampai wawancara, tabel ini menjawab kapan menulis, berapa kali, dan dari sumber mana aturannya. Setelah itu ada dua catatan yang menjaga hubungan tetap hidup: ucapan terima kasih dalam 24 jam dan kabar perkembangan bulanan. Lima kartu skenario melatihmu menyusun pesan, memilih saluran, dan menentukan waktu yang tepat."
      },
      "objectives": [
       {
@@ -61951,12 +63231,45 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "en": "Write a monthly harvest note and decide advance, hold or drop for each contact.",
-       "id": "Menulis catatan panen bulanan dan memutuskan lanjutkan, tahan, atau lepas untuk setiap kontak."
+       "id": "Menulis kabar perkembangan bulanan dan memutuskan lanjutkan, tahan, atau lepas untuk setiap kontak."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-9-2-twelfth-working-day-en.mp4",
+        "id": "../../assets/lms/films/pack-9-2-twelfth-working-day-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-9-2-twelfth-working-day-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-9-2-twelfth-working-day-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-9-2-twelfth-working-day-en.vtt",
+        "id": "../../assets/lms/films/pack-9-2-twelfth-working-day-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The twelfth working day",
+        "id": "Hari kerja kedua belas"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The twelfth working day”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Hari kerja kedua belas”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
+       "bg": "../../assets/pe/ed-handshake.jpg",
        "module": {
         "en": "Module 9 · Professional Etiquette & Follow-Through",
         "id": "Modul 9 · Etika Profesional dan Tindak Lanjut"
@@ -61971,15 +63284,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "One table for every situation: the intervals are ceilings, not targets, and the second unanswered follow-up reads as an inability to take a hint",
-         "id": "Satu tabel untuk semua situasi: jedanya adalah batas maksimal, bukan target, dan tindak lanjut kedua yang tidak berbalas memberi kesan kamu tidak bisa membaca isyarat"
+         "id": "Satu tabel untuk semua situasi: jedanya adalah batas paling lama, bukan target, dan tindak lanjut kedua yang tidak dibalas membuatmu terkesan tidak peka"
         },
         {
          "en": "Two notes: the thank-you within 24 hours, and the harvest note every month",
-         "id": "Dua catatan: ucapan terima kasih dalam 24 jam, dan catatan panen setiap bulan"
+         "id": "Dua pesan: ucapan terima kasih dalam 24 jam, dan kabar perkembangan setiap bulan"
         },
         {
          "en": "Keep the ball in your court: end every interaction by saying when you will check in",
-         "id": "Pegang kendali waktunya: akhiri setiap interaksi dengan menyebut kapan kamu akan mengabari lagi"
+         "id": "Pegang kendali jadwalnya: akhiri setiap interaksi dengan menyebut kapan kamu akan mengabari lagi"
         },
         {
          "en": "Then: a worked example and the common mistakes",
@@ -61994,7 +63307,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Count working days, not calendar days; extend every interval around Lebaran, cuti bersama and national holidays. Large and government-linked organisations go quiet for a month between stages and are still live.",
-          "id": "Hitung hari kerja, bukan hari kalender; perpanjang setiap jeda di sekitar Lebaran, cuti bersama, dan hari libur nasional. Perusahaan besar dan lembaga yang terkait pemerintah bisa sepi kabar sebulan di antara tahap-tahapnya, dan prosesnya tetap berjalan."
+          "id": "Hitung hari kerja, bukan hari kalender; perpanjang setiap jeda di sekitar Lebaran, cuti bersama, dan hari libur nasional. Perusahaan besar dan lembaga terkait pemerintah bisa tidak memberi kabar sebulan di antara tahap seleksi, dan prosesnya tetap berjalan."
          }
         },
         {
@@ -62004,7 +63317,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A relationship that only receives thanks fades; one that receives evidence grows. Email is the default; a handwritten note is an optional extra.",
-          "id": "Hubungan yang hanya menerima ucapan terima kasih akan memudar; hubungan yang menerima bukti akan tumbuh. Email adalah pilihan utama; kartu tulisan tangan hanya tambahan."
+          "id": "Hubungan yang hanya menerima ucapan terima kasih akan memudar; hubungan yang menerima kabar hasil nyata akan tumbuh. Email adalah pilihan utama; kartu tulisan tangan hanya tambahan."
          }
         },
         {
@@ -62023,7 +63336,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "One table for every situation: the intervals are ceilings, not targets, and the second unanswered follow-up reads as an inability to take a hint",
-          "id": "Satu tabel untuk semua situasi: jedanya adalah batas maksimal, bukan target, dan tindak lanjut kedua yang tidak berbalas memberi kesan kamu tidak bisa membaca isyarat"
+          "id": "Satu tabel untuk semua situasi: jedanya adalah batas paling lama, bukan target, dan tindak lanjut kedua yang tidak dibalas membuatmu terkesan tidak peka"
          },
          "img": "../../assets/bg/mp-stage-reckoning.jpg",
          "layout": "list",
@@ -62031,19 +63344,19 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "mail",
            "en": "Outreach, no reply",
-           "id": "Pesan penjajakan, tanpa balasan",
+           "id": "Pesan perkenalan yang tidak dibalas",
            "d": {
             "en": "Day 3: contact someone else there. Day 7: one follow-up. Then stop (Dalton, ch. 7). A Booster who offers times gets a reply within one working day with two or three options.",
-            "id": "Hari ke-3: hubungi orang lain di sana. Hari ke-7: satu kali tindak lanjut. Lalu berhenti (Dalton, bab 7). Booster yang menawarkan waktu dibalas dalam satu hari kerja dengan dua atau tiga pilihan."
+            "id": "Hari ke-3: hubungi orang lain di perusahaan itu. Hari ke-7: satu kali tindak lanjut, lalu berhenti (Dalton, bab 7). Kalau ia menawarkan waktu, balas dalam satu hari kerja dengan dua atau tiga pilihan jadwal."
            }
           },
           {
            "icon": "chat",
            "en": "After an informational conversation",
-           "id": "Setelah obrolan informasi",
+           "id": "Setelah obrolan untuk mencari informasi",
            "d": {
             "en": "Thanks the same or next day; the two-part close about a week later; a harvest note monthly (Dalton, ch. 9 to 10). An introduction received by CC: reply-all within 24 hours and thank the introducer separately.",
-            "id": "Terima kasih di hari yang sama atau esoknya; penutup dua bagian sekitar seminggu kemudian; catatan panen sebulan sekali (Dalton, bab 9 sampai 10). Diperkenalkan lewat CC: balas ke semua dalam 24 jam, dan berterima kasih kepada yang memperkenalkan secara terpisah."
+            "id": "Ucapkan terima kasih di hari yang sama atau besoknya; sampaikan penutup dua bagian sekitar seminggu kemudian; kirim kabar perkembangan sebulan sekali (Dalton, bab 9 sampai 10). Kalau diperkenalkan lewat CC: balas ke semua dalam 24 jam, dan ucapkan terima kasih secara terpisah kepada yang memperkenalkan."
            }
           },
           {
@@ -62067,7 +63380,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "clipboard",
            "en": "Process-track portal applications",
-           "id": "Lamaran lewat portal dengan tahapan baku",
+           "id": "Lamaran lewat portal seleksi resmi",
            "d": {
             "en": "Follow the published timeline; zero chasing. If a stage date passes by more than two weeks with no announcement, one polite enquiry.",
             "id": "Ikuti jadwal yang diumumkan; jangan menagih sama sekali. Kalau tanggal suatu tahap sudah lewat lebih dari dua minggu tanpa pengumuman, kirim satu pertanyaan sopan."
@@ -62076,22 +63389,22 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "From Dalton, Graham, Ow and Williams, deliberately conservative: a follow-up that arrives too early reads as pressure (Dalton, ch. 7).",
-          "id": "Diambil dari Dalton, Graham, Ow, dan Williams, dan sengaja dibuat hati-hati: tindak lanjut yang datang terlalu cepat terasa menekan (Dalton, bab 7)."
+          "id": "Disusun dari Dalton, Graham, Ow, dan Williams, dan sengaja dibuat hati-hati: tindak lanjut yang terlalu cepat terkesan mendesak (Dalton, bab 7)."
          },
          "band": {
           "en": "Count working days, not calendar days; extend every interval around Lebaran, cuti bersama and national holidays. Large and government-linked organisations go quiet for a month between stages and are still live.",
-          "id": "Hitung hari kerja, bukan hari kalender; perpanjang setiap jeda di sekitar Lebaran, cuti bersama, dan hari libur nasional. Perusahaan besar dan lembaga yang terkait pemerintah bisa sepi kabar sebulan di antara tahap-tahapnya, dan prosesnya tetap berjalan."
+          "id": "Hitung hari kerja, bukan hari kalender; perpanjang setiap jeda di sekitar Lebaran, cuti bersama, dan hari libur nasional. Perusahaan besar dan lembaga terkait pemerintah bisa tidak memberi kabar sebulan di antara tahap seleksi, dan prosesnya tetap berjalan."
          },
          "em": {
           "en": "ceilings, not targets",
-          "id": "batas maksimal, bukan target"
+          "id": "batas paling lama, bukan target"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Two notes: the thank-you within 24 hours, and the harvest note every month",
-          "id": "Dua catatan: ucapan terima kasih dalam 24 jam, dan catatan panen setiap bulan"
+          "id": "Dua pesan: ucapan terima kasih dalam 24 jam, dan kabar perkembangan setiap bulan"
          },
          "cols": [
           {
@@ -62130,7 +63443,7 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "The harvest note",
-            "id": "Catatan panen"
+            "id": "Kabar perkembangan"
            },
            "d": {
             "en": "Four moves in four sentences, monthly (Dalton, ch. 10)",
@@ -62155,33 +63468,33 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "question",
              "en": "One question, and no job request; then record advance, hold or drop per contact in the tracker",
-             "id": "Satu pertanyaan, tanpa meminta pekerjaan; lalu catat lanjutkan, tahan, atau lepas untuk setiap kontak di pelacak"
+             "id": "Satu pertanyaan, tanpa meminta pekerjaan; lalu catat di pelacak apakah kontak ini dilanjutkan, ditunda, atau dihentikan"
             }
            ],
            "icon": "refresh"
           }
          ],
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/pack/scene-heart-loop-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "The specific moment is the whole point: a note that could have been sent to anyone tells the reader you were not listening (Verma, ch. 7; Williams, ch. 19; Dalton, ch. 10).",
-          "id": "Momen yang spesifik itulah intinya: ucapan yang bisa dikirim ke siapa saja memberi tahu pembacanya bahwa kamu tidak benar-benar mendengarkan (Verma, bab 7; Williams, bab 19; Dalton, bab 10)."
+          "id": "Momen yang spesifik itulah intinya: ucapan yang bisa dikirim ke siapa saja menunjukkan bahwa kamu tidak benar-benar mendengarkan (Verma, bab 7; Williams, bab 19; Dalton, bab 10)."
          },
          "band": {
           "en": "A relationship that only receives thanks fades; one that receives evidence grows. Email is the default; a handwritten note is an optional extra.",
-          "id": "Hubungan yang hanya menerima ucapan terima kasih akan memudar; hubungan yang menerima bukti akan tumbuh. Email adalah pilihan utama; kartu tulisan tangan hanya tambahan."
+          "id": "Hubungan yang hanya menerima ucapan terima kasih akan memudar; hubungan yang menerima kabar hasil nyata akan tumbuh. Email adalah pilihan utama; kartu tulisan tangan hanya tambahan."
          },
          "em": {
           "en": "Two notes",
-          "id": "Dua catatan"
+          "id": "Dua pesan"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "Keep the ball in your court: end every interaction by saying when you will check in",
-          "id": "Pegang kendali waktunya: akhiri setiap interaksi dengan menyebut kapan kamu akan mengabari lagi"
+          "id": "Pegang kendali jadwalnya: akhiri setiap interaksi dengan menyebut kapan kamu akan mengabari lagi"
          },
          "layout": "grid",
          "items": [
@@ -62191,7 +63504,7 @@ window.MT_LMS['the-pack'] = {
            "id": "“Analisis stoknya saya kirim hari Jumat.”",
            "d": {
             "en": "A deliverable with a date; the follow-up is the delivery itself.",
-            "id": "Hasil kerja dengan tanggal; tindak lanjutnya adalah pengiriman hasil itu sendiri."
+            "id": "Hasil kerja dengan tanggal; tindak lanjutnya adalah mengirim hasil itu."
            }
           },
           {
@@ -62200,7 +63513,7 @@ window.MT_LMS['the-pack'] = {
            "id": "“Sebulan lagi saya kabari apa yang sudah saya lakukan dengan saran ini.”",
            "d": {
             "en": "The harvest note, announced in advance, so it arrives expected.",
-            "id": "Catatan panen yang sudah diberitahukan sebelumnya, jadi kedatangannya memang ditunggu."
+            "id": "Kabar perkembangan yang sudah dijanjikan sebelumnya, jadi kedatangannya memang ditunggu."
            }
           },
           {
@@ -62209,13 +63522,13 @@ window.MT_LMS['the-pack'] = {
            "id": "“Kalau sampai tanggal 15 belum ada kabar, boleh saya menanyakan kembali?”",
            "d": {
             "en": "The interview version: it asks the recruiter for the date, so the ten-working-days row starts from a date they gave, not one you guessed.",
-            "id": "Versi untuk wawancara: meminta tanggal dari perekrut, sehingga baris sepuluh hari kerja dihitung dari tanggal yang mereka berikan, bukan tanggal yang kamu tebak."
+            "id": "Versi untuk wawancara: minta tanggal dari perekrut, sehingga jeda sepuluh hari kerja dihitung dari tanggal yang mereka berikan, bukan tanggal yang kamu tebak."
            }
           }
          ],
          "sub": {
           "en": "Graham’s rule (ch. 11) turns every follow-up from a chase into a promise kept.",
-          "id": "Aturan Graham (bab 11) mengubah setiap tindak lanjut dari menagih menjadi menepati janji."
+          "id": "Aturan dari Graham (bab 11) ini mengubah tindak lanjut dari menagih menjadi menepati janji."
          },
          "band": {
           "en": "A follow-up that begins “As we discussed, I said I would check in around now” cannot read as pressure, because it is the other person’s calendar you are keeping.",
@@ -62223,7 +63536,7 @@ window.MT_LMS['the-pack'] = {
          },
          "em": {
           "en": "Keep the ball in your court",
-          "id": "Pegang kendali waktunya"
+          "id": "Pegang kendali jadwalnya"
          }
         },
         {
@@ -62377,7 +63690,7 @@ window.MT_LMS['the-pack'] = {
          },
          {
           "en": "Harvest note, monthly: their advice → what you did with it → what happened → one question.",
-          "id": "Catatan panen, sebulan sekali: saran mereka → apa yang kamu lakukan dengannya → apa hasilnya → satu pertanyaan."
+          "id": "Kabar perkembangan, sebulan sekali: saran mereka → apa yang kamu lakukan dengannya → apa hasilnya → satu pertanyaan."
          }
         ]
        },
@@ -62402,8 +63715,8 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "clock",
-       "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
-       "imgPos": "50% 45%",
+       "img": "../../assets/lms/spots/pack/cover-clock-bubble-bars-magnifier-lamp.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "One table for every situation",
         "id": "Satu tabel untuk semua situasi"
@@ -62493,7 +63806,7 @@ window.MT_LMS['the-pack'] = {
           },
           {
            "en": "Thanks same/next day; two-part close ~1 week later; monthly harvest note",
-           "id": "Terima kasih di hari yang sama atau esoknya; penutup dua bagian ~1 minggu kemudian; catatan panen bulanan"
+           "id": "Terima kasih di hari yang sama atau esoknya; penutup dua bagian ~1 minggu kemudian; kabar perkembangan bulanan"
           },
           {
            "en": "",
@@ -62723,11 +64036,11 @@ window.MT_LMS['the-pack'] = {
        "icon": "chart",
        "h": {
         "en": "The harvest note (monthly)",
-        "id": "Catatan panen (bulanan)"
+        "id": "Kabar perkembangan (bulanan)"
        },
        "body": {
         "en": "A relationship that only receives thanks fades; one that receives evidence grows. Dalton’s harvest note is four moves in four sentences: <b>recap their advice → what you did with it → what happened → one question</b> <i>(Dalton, ch. 10)</i>. It gives the contact the thing advisers rarely get, proof that the advice was used, and the question keeps the exchange open without asking for a job. Monthly is the cadence; a contact who has been harvested twice with nothing new to report is a contact to hold, not to write to. After each note, record an outcome per contact in the tracker: <b>advance</b> (they offered something. A name, a document, a referral), <b>hold</b> (warm but nothing this month), or <b>drop</b> (two harvests, no reply). Dropping is not rude; it is the table applied to relationships.",
-        "id": "Hubungan yang hanya menerima ucapan terima kasih akan memudar; hubungan yang menerima bukti akan tumbuh. Catatan panen dari Dalton terdiri atas empat langkah dalam empat kalimat: <b>ingatkan saran mereka → apa yang kamu lakukan dengannya → apa hasilnya → satu pertanyaan</b> <i>(Dalton, bab 10)</i>. Catatan ini memberi kontakmu sesuatu yang jarang didapat seorang pemberi saran, yaitu bukti bahwa sarannya dipakai, dan pertanyaan di akhir menjaga percakapan tetap berjalan tanpa meminta pekerjaan. Iramanya sebulan sekali; kontak yang sudah dua kali dikirimi catatan tanpa ada kabar baru yang bisa disampaikan sebaiknya ditahan dulu, bukan terus ditulisi. Setelah setiap catatan, catat hasilnya per kontak di pelacak: <b>lanjutkan</b> (mereka menawarkan sesuatu: nama, dokumen, rujukan), <b>tahan</b> (masih hangat, tetapi tidak ada apa-apa bulan ini), atau <b>lepas</b> (dua catatan, tanpa balasan). Melepas bukan berarti tidak sopan; itu sekadar tabel tadi yang diterapkan pada hubungan."
+        "id": "Hubungan yang hanya menerima ucapan terima kasih akan memudar; hubungan yang menerima bukti akan tumbuh. Kabar perkembangan dari Dalton terdiri atas empat langkah dalam empat kalimat: <b>ingatkan saran mereka → apa yang kamu lakukan dengannya → apa hasilnya → satu pertanyaan</b> <i>(Dalton, bab 10)</i>. Catatan ini memberi kontakmu sesuatu yang jarang didapat seorang pemberi saran, yaitu bukti bahwa sarannya dipakai, dan pertanyaan di akhir menjaga percakapan tetap berjalan tanpa meminta pekerjaan. Iramanya sebulan sekali; kontak yang sudah dua kali dikirimi catatan tanpa ada kabar baru yang bisa disampaikan sebaiknya ditahan dulu, bukan terus ditulisi. Setelah setiap catatan, catat hasilnya per kontak di pelacak: <b>lanjutkan</b> (mereka menawarkan sesuatu: nama, dokumen, rujukan), <b>tahan</b> (masih hangat, tetapi tidak ada apa-apa bulan ini), atau <b>lepas</b> (dua catatan, tanpa balasan). Melepas bukan berarti tidak sopan; itu sekadar tabel tadi yang diterapkan pada hubungan."
        },
        "quote": {
         "text": {
@@ -62736,7 +64049,7 @@ window.MT_LMS['the-pack'] = {
         },
         "who": {
          "en": "Nadia’s harvest note, one month later; recap, what she did, what happened, one question. Outcome: advance.",
-         "id": "Catatan panen Nadia sebulan kemudian: mengingatkan saran, apa yang ia lakukan, apa hasilnya, satu pertanyaan. Hasilnya: lanjutkan."
+         "id": "Kabar perkembangan Nadia sebulan kemudian: mengingatkan saran, apa yang ia lakukan, apa hasilnya, satu pertanyaan. Hasilnya: lanjutkan."
         }
        },
        "key": {
@@ -62999,7 +64312,7 @@ window.MT_LMS['the-pack'] = {
       {
        "term": {
         "en": "Harvest note",
-        "id": "Catatan panen"
+        "id": "Kabar perkembangan"
        },
        "def": {
         "en": "Monthly: their advice → what you did → what happened → one question; then advance, hold or drop.",
@@ -63115,7 +64428,7 @@ window.MT_LMS['the-pack'] = {
       },
       "body": {
        "en": "Open the tracker and, for every live row, add two dated tasks from the table: the next message due (thank-you, follow-up 1, harvest note) and the date after which the row moves to hold. Count working days; skip Lebaran and cuti bersama. Then add a “date they gave” note to every interview row. If it is blank, your next message asks for it. This is the second page of your follow-up kit (Dossier item).",
-       "id": "Buka pelacak, lalu untuk setiap baris yang masih aktif, tambahkan dua tugas bertanggal dari tabel: pesan berikutnya yang harus dikirim (terima kasih, tindak lanjut pertama, catatan panen) dan tanggal setelah itu barisnya pindah ke status tahan. Hitung hari kerja; lewati Lebaran dan cuti bersama. Lalu tambahkan catatan “tanggal dari mereka” di setiap baris wawancara. Kalau masih kosong, pesanmu berikutnya harus menanyakannya. Ini halaman kedua perangkat tindak lanjutmu (isi Dossier)."
+       "id": "Buka pelacak, lalu untuk setiap baris yang masih aktif, tambahkan dua tugas bertanggal dari tabel: pesan berikutnya yang harus dikirim (terima kasih, tindak lanjut pertama, kabar perkembangan) dan tanggal setelah itu barisnya pindah ke status tahan. Hitung hari kerja; lewati Lebaran dan cuti bersama. Lalu tambahkan catatan “tanggal dari mereka” di setiap baris wawancara. Kalau masih kosong, pesanmu berikutnya harus menanyakannya. Ini halaman kedua perangkat tindak lanjutmu (isi Dossier)."
       },
       "cta": {
        "en": "Open the tracker →",
@@ -63133,7 +64446,7 @@ window.MT_LMS['the-pack'] = {
       },
       {
        "en": "Harvest monthly, decide advance/hold/drop, and keep the ball in your court by naming when you will write.",
-       "id": "Kirim catatan panen setiap bulan, putuskan lanjutkan/tahan/lepas, dan pegang kendali waktunya dengan menyebut kapan kamu akan menulis lagi."
+       "id": "Kirim kabar perkembangan setiap bulan, putuskan lanjutkan/tahan/lepas, dan pegang kendali waktunya dengan menyebut kapan kamu akan menulis lagi."
       }
      ],
      "resources": {
@@ -63159,7 +64472,7 @@ window.MT_LMS['the-pack'] = {
         "body": [
          {
           "en": "S. Dalton, <i>The 2-Hour Job Search</i>, ch. 7, 9, 10, outreach cadence, introductions, thanks, the harvest note.",
-          "id": "S. Dalton, <i>The 2-Hour Job Search</i>, bab 7, 9, 10: irama pesan penjajakan, perkenalan lewat orang lain, terima kasih, catatan panen."
+          "id": "S. Dalton, <i>The 2-Hour Job Search</i>, bab 7, 9, 10: irama pesan penjajakan, perkenalan lewat orang lain, terima kasih, kabar perkembangan."
          },
          {
           "en": "D. Graham, ch. 11: post-interview follow-up; keep the ball in your court.",
@@ -63208,7 +64521,7 @@ window.MT_LMS['the-pack'] = {
         "kind": "template",
         "title": {
          "en": "Harvest note (monthly)",
-         "id": "Catatan panen (bulanan)"
+         "id": "Kabar perkembangan (bulanan)"
         },
         "desc": {
          "en": "Four sentences; then record advance, hold or drop.",
@@ -63299,9 +64612,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memilih, meminta, membekali, dan berterima kasih kepada pemberi referensi, lalu mengabarkan hasilnya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-9-3-referee-not-told-en.mp4",
+        "id": "../../assets/lms/films/pack-9-3-referee-not-told-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-9-3-referee-not-told-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-9-3-referee-not-told-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-9-3-referee-not-told-en.vtt",
+        "id": "../../assets/lms/films/pack-9-3-referee-not-told-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "The referee who was not told",
+        "id": "Referensi yang tidak diberi tahu"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The referee who was not told”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Referensi yang tidak diberi tahu”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
+       "bg": "../../assets/pe/ed-handshake.jpg",
        "module": {
         "en": "Module 9 · Professional Etiquette & Follow-Through",
         "id": "Modul 9 · Etika Profesional dan Tindak Lanjut"
@@ -63316,15 +64662,15 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Reply to rejection briefly and graciously: the recruiter who said no to role A shortlists people like you for role B",
-         "id": "Balas penolakan dengan singkat dan santun: perekrut yang menolakmu untuk posisi A memasukkan orang sepertimu ke daftar pendek posisi B"
+         "id": "Balas penolakan dengan singkat dan santun: perekrut yang menolakmu untuk posisi A bisa memilih orang sepertimu untuk posisi B"
         },
         {
          "en": "Referees are curated and briefed: people who watched your work, asked first, sent the job description, and told the outcome",
-         "id": "Pemberi referensi dipilih dengan cermat dan dibekali: orang yang menyaksikanmu bekerja, dimintai izin lebih dulu, dikirimi deskripsi pekerjaan, dan dikabari hasilnya"
+         "id": "Pemberi referensi dipilih dengan cermat dan diberi bekal: orang yang pernah melihatmu bekerja, dimintai izin dulu, dikirimi deskripsi pekerjaan, dan dikabari hasilnya"
         },
         {
          "en": "After landing, tell everyone who helped, and offer help to the next person: this is where every summit lights the next",
-         "id": "Setelah diterima kerja, kabari semua yang pernah membantu, dan tawarkan bantuan kepada orang berikutnya: di sinilah setiap puncak menerangi puncak berikutnya"
+         "id": "Setelah diterima kerja, kabari semua yang pernah membantu, dan tawarkan bantuan kepada orang berikutnya: keberhasilanmu bisa membuka jalan bagi orang lain"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -63339,7 +64685,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Feedback is worth one careful ask after repeated rejections at the same stage: “Is there one thing I could strengthen for similar roles?” to the friendliest interviewer (Bolles, ch. 6). Ask once; thank whatever comes back.",
-          "id": "Setelah berulang kali gagal di tahap yang sama, masukan layak dicari dengan satu permintaan yang hati-hati: “Apakah ada satu hal yang sebaiknya saya perkuat untuk posisi serupa?”, ditujukan kepada pewawancara yang paling ramah (Bolles, bab 6). Tanyakan sekali; berterima kasihlah atas apa pun jawabannya."
+          "id": "Setelah beberapa kali gagal di tahap yang sama, kamu boleh meminta masukan sekali dengan hati-hati: “Apakah ada satu hal yang sebaiknya saya perkuat untuk posisi serupa?”, kepada pewawancara yang paling ramah (Bolles, bab 6). Tanyakan sekali, dan ucapkan terima kasih apa pun jawabannya."
          }
         },
         {
@@ -63349,7 +64695,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Referees who are briefed speak well; referees who are surprised speak vaguely.",
-          "id": "Pemberi referensi yang sudah dibekali akan berbicara dengan baik; yang kaget ditelepon akan berbicara samar-samar."
+          "id": "Pemberi referensi yang sudah dibekali akan berbicara dengan baik; yang kaget saat ditelepon akan berbicara samar-samar."
          }
         },
         {
@@ -63359,7 +64705,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "The six-month note to a rejecting employer and the harvest note to a contact are cousins: both carry evidence of what you did with the time, and neither asks for the job directly.",
-          "id": "Pesan enam bulan untuk perusahaan yang menolakmu dan catatan panen untuk kontakmu itu bersaudara: keduanya membawa bukti apa yang sudah kamu lakukan selama ini, dan tidak satu pun meminta pekerjaan secara langsung."
+          "id": "Pesan enam bulan untuk perusahaan yang menolakmu dan kabar perkembangan untuk kontakmu itu mirip: keduanya berisi bukti apa yang sudah kamu lakukan, dan tidak satu pun meminta pekerjaan secara langsung."
          }
         }
        ],
@@ -63368,7 +64714,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Reply to rejection briefly and graciously: the recruiter who said no to role A shortlists people like you for role B",
-          "id": "Balas penolakan dengan singkat dan santun: perekrut yang menolakmu untuk posisi A memasukkan orang sepertimu ke daftar pendek posisi B"
+          "id": "Balas penolakan dengan singkat dan santun: perekrut yang menolakmu untuk posisi A bisa memilih orang sepertimu untuk posisi B"
          },
          "cols": [
           {
@@ -63394,7 +64740,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "flag",
              "en": "Continued interest: tells them to keep you on the list for role B",
-             "id": "Tetap berminat: meminta mereka tetap mengingatmu untuk posisi B"
+             "id": "Tetap berminat: meminta mereka tetap mengingatmu untuk posisi lain"
             },
             {
              "icon": "handshake",
@@ -63432,22 +64778,22 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "filter",
              "en": "Treat “we will keep your CV on file” as a plan: it is a courtesy; move the row to closed (Dalton, ch. 9)",
-             "id": "Menganggap “CV Anda akan kami simpan” sebagai rencana: itu basa-basi; pindahkan barisnya ke status selesai (Dalton, bab 9)"
+             "id": "Menganggap “CV Anda akan kami simpan” sebagai janji. Itu hanya basa-basi; ubah status barisnya menjadi selesai (Dalton, bab 9)"
             }
            ],
            "icon": "x"
           }
          ],
-         "img": "../../assets/pe/the-inflection.jpg",
+         "img": "../../assets/lms/the-pack/funnel-reasons-to-say-no.jpg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "Four sentences; no argument, no request for a second look (Williams, ch. 19). What the recruiter remembers when the next intake opens is the reply.",
-          "id": "Empat kalimat; tanpa membantah, tanpa meminta dipertimbangkan ulang (Williams, bab 19). Yang diingat perekrut saat penerimaan berikutnya dibuka adalah balasanmu."
+          "id": "Empat kalimat, tanpa membantah, tanpa meminta dipertimbangkan ulang (Williams, bab 19). Saat rekrutmen berikutnya dibuka, yang diingat perekrut adalah balasanmu."
          },
          "band": {
           "en": "Feedback is worth one careful ask after repeated rejections at the same stage: “Is there one thing I could strengthen for similar roles?” to the friendliest interviewer (Bolles, ch. 6). Ask once; thank whatever comes back.",
-          "id": "Setelah berulang kali gagal di tahap yang sama, masukan layak dicari dengan satu permintaan yang hati-hati: “Apakah ada satu hal yang sebaiknya saya perkuat untuk posisi serupa?”, ditujukan kepada pewawancara yang paling ramah (Bolles, bab 6). Tanyakan sekali; berterima kasihlah atas apa pun jawabannya."
+          "id": "Setelah beberapa kali gagal di tahap yang sama, kamu boleh meminta masukan sekali dengan hati-hati: “Apakah ada satu hal yang sebaiknya saya perkuat untuk posisi serupa?”, kepada pewawancara yang paling ramah (Bolles, bab 6). Tanyakan sekali, dan ucapkan terima kasih apa pun jawabannya."
          },
          "em": {
           "en": "briefly and graciously",
@@ -63458,7 +64804,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Referees are curated and briefed: people who watched your work, asked first, sent the job description, and told the outcome",
-          "id": "Pemberi referensi dipilih dengan cermat dan dibekali: orang yang menyaksikanmu bekerja, dimintai izin lebih dulu, dikirimi deskripsi pekerjaan, dan dikabari hasilnya"
+          "id": "Pemberi referensi dipilih dengan cermat dan diberi bekal: orang yang pernah melihatmu bekerja, dimintai izin dulu, dikirimi deskripsi pekerjaan, dan dikabari hasilnya"
          },
          "layout": "grid",
          "items": [
@@ -63468,9 +64814,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Dosen pembimbing",
            "d": {
             "en": "Analytical work, the inventory-turnover thesis, a year of reliability. Brief: the role values data work; the Tegal retailer dataset.",
-            "id": "Kemampuan analisis, skripsi tentang perputaran persediaan, keandalan selama setahun. Bekalnya: posisi ini menghargai kerja data; data peritel di Tegal."
+            "id": "Kemampuan analisis, skripsi tentang perputaran persediaan, setahun bisa diandalkan. Bahannya: posisi ini membutuhkan kemampuan mengolah data; data peritel di Tegal."
            },
-           "img": "../../assets/pe/ed-lead.jpg"
+           "img": "../../assets/lms/spots/pack/school.svg"
           },
           {
            "icon": "briefcase",
@@ -63478,9 +64824,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Atasan saat magang",
            "d": {
             "en": "The reconciliation work and the checklist still in use. Brief: 3 branches, ~30 minutes a day, the team still uses it.",
-            "id": "Pekerjaan rekonsiliasi dan daftar periksa yang masih dipakai. Bekalnya: 3 cabang, ~30 menit per hari, tim masih memakainya."
+            "id": "Pekerjaan rekonsiliasi dan daftar periksa yang masih dipakai. Bahannya: 3 cabang, ~30 menit per hari, tim masih memakainya."
            },
-           "img": "../../assets/bg/stage-execution.jpg"
+           "img": "../../assets/pe/ed-people.jpg"
           },
           {
            "icon": "wallet",
@@ -63488,41 +64834,41 @@ window.MT_LMS['the-pack'] = {
            "id": "Pembina HIMA atau auditor fakultas",
            "d": {
             "en": "The treasury year: Rp 120 juta, 12 events, zero audit issues. Brief: which of these the role cares about.",
-            "id": "Setahun menjadi bendahara: Rp 120 juta, 12 acara, audit tanpa temuan. Bekalnya: mana yang dipedulikan posisi itu."
+            "id": "Setahun menjadi bendahara: Rp 120 juta, 12 acara, audit tanpa temuan. Bahannya: mana yang penting bagi posisi itu."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/pack/wallet.svg"
           },
           {
            "icon": "clipboard",
            "en": "The brief you send each one",
-           "id": "Bekal yang kamu kirim ke masing-masing",
+           "id": "Bahan yang kamu kirim ke masing-masing",
            "d": {
             "en": "Permission first; the job description and CV; what the role values; thanks; the outcome, the day you hear it.",
-            "id": "Minta izin dulu; deskripsi pekerjaan dan CV; apa yang dicari posisi itu; terima kasih; kabar hasilnya di hari kamu mengetahuinya."
+            "id": "Minta izin dulu; kirim deskripsi pekerjaan dan CV; jelaskan apa yang dicari posisi itu; ucapkan terima kasih; kabari hasilnya di hari kamu mengetahuinya."
            },
-           "img": "../../assets/bg/gauntlet/gate-01-submission.jpg"
+           "img": "../../assets/lms/spots/pack/clipboard.svg"
           }
          ],
          "sub": {
           "en": "A referee is asked two things, what you did and what you are like to work with, and both need someone who watched you (Levy). Never famous names who barely know you, never officials or relatives for status.",
-          "id": "Pemberi referensi akan ditanya dua hal, yaitu apa yang kamu kerjakan dan bagaimana rasanya bekerja denganmu, dan keduanya butuh orang yang menyaksikanmu bekerja (Levy). Jangan pernah nama terkenal yang nyaris tidak mengenalmu, dan jangan pejabat atau kerabat demi gengsi."
+          "id": "Pemberi referensi akan ditanya dua hal: apa yang kamu kerjakan, dan seperti apa rasanya bekerja denganmu. Keduanya butuh orang yang pernah melihatmu bekerja (Levy). Jangan pilih orang terkenal yang hampir tidak mengenalmu, atau pejabat dan kerabat hanya demi gengsi."
          },
          "band": {
           "en": "Referees who are briefed speak well; referees who are surprised speak vaguely.",
-          "id": "Pemberi referensi yang sudah dibekali akan berbicara dengan baik; yang kaget ditelepon akan berbicara samar-samar."
+          "id": "Pemberi referensi yang sudah dibekali akan berbicara dengan baik; yang kaget saat ditelepon akan berbicara samar-samar."
          },
          "em": {
           "en": "curated and briefed",
-          "id": "dipilih dengan cermat dan dibekali"
+          "id": "dipilih dengan cermat dan diberi bekal"
          }
         },
         {
          "kind": "body",
          "t": {
           "en": "After landing, tell everyone who helped, and offer help to the next person: this is where every summit lights the next",
-          "id": "Setelah diterima kerja, kabari semua yang pernah membantu, dan tawarkan bantuan kepada orang berikutnya: di sinilah setiap puncak menerangi puncak berikutnya"
+          "id": "Setelah diterima kerja, kabari semua yang pernah membantu, dan tawarkan bantuan kepada orang berikutnya: keberhasilanmu bisa membuka jalan bagi orang lain"
          },
-         "img": "../../assets/pe/ed-startup.jpg",
+         "img": "../../assets/lms/spots/pack/scene-star-heart-people.svg",
          "layout": "list",
          "items": [
           {
@@ -63540,7 +64886,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Pak Hendra tetap dikabari walaupun banknya menolak",
            "d": {
             "en": "Because his advice was used, and the harvest note says how.",
-            "id": "Karena sarannya terpakai, dan catatan panen menjelaskan bagaimana caranya."
+            "id": "Karena sarannya terpakai, dan kabar perkembanganmu menjelaskan bagaimana caranya."
            }
           },
           {
@@ -63549,7 +64895,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Para pemberi referensi dikabari hasilnya di hari yang sama",
            "d": {
             "en": "They spoke for you; they hear the result from you, not from a connection update.",
-            "id": "Mereka sudah memberi referensi untukmu; mereka mendengar hasilnya darimu, bukan dari kabar di linimasa."
+            "id": "Mereka sudah memberi referensi untukmu, jadi mereka harus mendengar hasilnya langsung darimu, bukan dari kabar di LinkedIn."
            }
           },
           {
@@ -63564,24 +64910,24 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "calendar",
            "en": "The six-month note",
-           "id": "Pesan enam bulan kemudian",
+           "id": "Pesan setelah enam bulan",
            "d": {
             "en": "“Do check back with us in [month]” is a plan: a dated task in the tracker. Write once, with what you have gained since, continued interest, and one line asking whether the intake is open.",
-            "id": "“Silakan hubungi kami lagi pada [bulan]” adalah rencana: tugas bertanggal di pelacak. Tulis sekali saja, berisi apa yang sudah kamu raih sejak itu, tetap berminat, dan satu kalimat yang menanyakan apakah penerimaan sudah dibuka."
+            "id": "“Silakan hubungi kami lagi pada [bulan]” adalah janji yang perlu dicatat sebagai tugas bertanggal di pelacak. Tulis satu kali: apa yang sudah kamu capai sejak itu, bahwa kamu tetap berminat, dan satu kalimat yang menanyakan apakah rekrutmen sudah dibuka."
            }
           }
          ],
          "sub": {
           "en": "The week you accept an offer is the week most networks go quiet. Reverse it (Levy; Williams, ch. 13; Dalton, ch. 10).",
-          "id": "Minggu ketika kamu menerima tawaran kerja biasanya juga minggu ketika jejaringmu mendadak sepi. Balik kebiasaan itu (Levy; Williams, bab 13; Dalton, bab 10)."
+          "id": "Minggu saat kamu menerima tawaran kerja biasanya juga minggu saat kamu berhenti menghubungi jaringanmu. Lakukan sebaliknya (Levy; Williams, bab 13; Dalton, bab 10)."
          },
          "band": {
           "en": "The six-month note to a rejecting employer and the harvest note to a contact are cousins: both carry evidence of what you did with the time, and neither asks for the job directly.",
-          "id": "Pesan enam bulan untuk perusahaan yang menolakmu dan catatan panen untuk kontakmu itu bersaudara: keduanya membawa bukti apa yang sudah kamu lakukan selama ini, dan tidak satu pun meminta pekerjaan secara langsung."
+          "id": "Pesan enam bulan untuk perusahaan yang menolakmu dan kabar perkembangan untuk kontakmu itu mirip: keduanya berisi bukti apa yang sudah kamu lakukan, dan tidak satu pun meminta pekerjaan secara langsung."
          },
          "em": {
           "en": "every summit lights the next",
-          "id": "setiap puncak menerangi puncak berikutnya"
+          "id": "keberhasilanmu bisa membuka jalan bagi orang lain"
          }
         },
         {
@@ -63810,8 +65156,8 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "mail",
-       "img": "../../assets/bg/gauntlet/gate-02-screening.jpg",
-       "imgPos": "50% 40%",
+       "img": "../../assets/lms/spots/pack/cover-mail-cv-calendar-bubble-lamp.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "Replying to rejection",
         "id": "Membalas penolakan"
@@ -64050,7 +65396,7 @@ window.MT_LMS['the-pack'] = {
        },
        "body": {
         "en": "Two rejection phrases need decoding. “We will keep your CV on file” is a courtesy, not a plan; treat it as a no and move the row to closed <i>(Dalton, ch. 9)</i>. “Do check back with us in [month]” is a plan: it names a time, so it goes into the tracker as a dated task and you write in that month, once, with the six-month structure. What you have gained since, continued interest, one line asking whether the intake is open. The six-month note to a rejecting employer and the harvest note to a contact are cousins: both carry evidence of what you did with the time, and neither asks for the job directly. Nadia’s officer programme row, closed in March, reopens as a single task in September: “write to Bu [recruiter] with the SQL (structured query language, the database query language) certificate, the Rumah Rempah role, and interest in the 2027 intake”.",
-        "id": "Ada dua kalimat penolakan yang perlu diterjemahkan. “CV Anda akan kami simpan” adalah basa-basi, bukan rencana; anggap sebagai jawaban tidak, lalu pindahkan barisnya ke status selesai <i>(Dalton, bab 9)</i>. “Silakan hubungi kami lagi pada [bulan]” adalah rencana: kalimat itu menyebut waktu, jadi masuk ke pelacak sebagai tugas bertanggal, dan kamu menulis di bulan itu, sekali saja, dengan susunan pesan enam bulan: apa yang sudah kamu raih sejak itu, tetap berminat, dan satu baris yang menanyakan apakah penerimaan sudah dibuka. Pesan enam bulan untuk perusahaan yang menolakmu dan catatan panen untuk kontakmu itu bersaudara: keduanya membawa bukti apa yang sudah kamu lakukan selama ini, dan tidak satu pun meminta pekerjaan secara langsung. Baris ODP Nadia, yang ditutup bulan Maret, dibuka lagi sebagai satu tugas di bulan September: “tulis ke Bu [perekrut] dengan sertifikat SQL (structured query language, bahasa kueri basis data), pengalaman di Rumah Rempah, dan minat pada penerimaan 2027”."
+        "id": "Ada dua kalimat penolakan yang perlu diterjemahkan. “CV Anda akan kami simpan” adalah basa-basi, bukan rencana; anggap sebagai jawaban tidak, lalu pindahkan barisnya ke status selesai <i>(Dalton, bab 9)</i>. “Silakan hubungi kami lagi pada [bulan]” adalah rencana: kalimat itu menyebut waktu, jadi masuk ke pelacak sebagai tugas bertanggal, dan kamu menulis di bulan itu, sekali saja, dengan susunan pesan enam bulan: apa yang sudah kamu raih sejak itu, tetap berminat, dan satu baris yang menanyakan apakah penerimaan sudah dibuka. Pesan enam bulan untuk perusahaan yang menolakmu dan kabar perkembangan untuk kontakmu itu bersaudara: keduanya membawa bukti apa yang sudah kamu lakukan selama ini, dan tidak satu pun meminta pekerjaan secara langsung. Baris ODP Nadia, yang ditutup bulan Maret, dibuka lagi sebagai satu tugas di bulan September: “tulis ke Bu [perekrut] dengan sertifikat SQL (structured query language, bahasa kueri basis data), pengalaman di Rumah Rempah, dan minat pada penerimaan 2027”."
        },
        "key": {
         "en": "“We will keep your CV on file” is a courtesy, not a plan; “check back in [month]” is a plan, so it goes into the tracker with a date.",
@@ -64575,9 +65921,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memilih langkah yang tepat dalam empat dilema di tempat kerja, dalam konteks Indonesia maupun internasional."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-9-4-what-the-panel-remembered-en.mp4",
+        "id": "../../assets/lms/films/pack-9-4-what-the-panel-remembered-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-9-4-what-the-panel-remembered-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-9-4-what-the-panel-remembered-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-9-4-what-the-panel-remembered-en.vtt",
+        "id": "../../assets/lms/films/pack-9-4-what-the-panel-remembered-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:54"
+       },
+       "title": {
+        "en": "What the panel remembered",
+        "id": "Yang diingat panel"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “What the panel remembered”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Yang diingat panel”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
+       "bg": "../../assets/pe/ed-handshake.jpg",
        "module": {
         "en": "Module 9 · Professional Etiquette & Follow-Through",
         "id": "Modul 9 · Etika Profesional dan Tindak Lanjut"
@@ -64592,7 +65971,7 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Other people’s rudeness is not a licence; it is a test of your defaults",
-         "id": "Ketidaksopanan orang lain bukan izin; itu ujian bagi kebiasaan dasarmu"
+         "id": "Ketidaksopanan orang lain tidak memberimu izin untuk bersikap sama; itu ujian bagi kebiasaanmu"
         },
         {
          "en": "Repair public errors publicly and briefly; raise private grievances privately, with facts",
@@ -64600,7 +65979,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "The local layer: seniority is real, group chats are public, and face is preserved for everyone, including you",
-         "id": "Lapisan lokal: senioritas itu nyata, grup percakapan itu ruang publik, dan muka setiap orang dijaga, termasuk mukamu sendiri"
+         "id": "Kondisi di Indonesia: senioritas itu nyata, grup WhatsApp itu ruang publik, dan harga diri setiap orang perlu dijaga, termasuk harga dirimu sendiri"
         },
         {
          "en": "Then: a worked example and the common mistakes",
@@ -64615,7 +65994,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Four scenarios, each with a choice to make before the debrief opens. The debriefs are written for the choice you were tempted by, not the one you knew was right.",
-          "id": "Empat skenario, masing-masing dengan pilihan yang harus kamu ambil sebelum pembahasannya dibuka. Pembahasannya ditulis untuk pilihan yang menggodamu, bukan pilihan yang kamu tahu benar."
+          "id": "Empat skenario, masing-masing dengan pilihan yang harus kamu ambil sebelum pembahasannya dibuka. Pembahasannya ditulis untuk pilihan yang menggoda, bukan pilihan yang kamu tahu benar."
          }
         },
         {
@@ -64625,7 +66004,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "A room that watches you contest authorship remembers the contest, not the authorship.",
-          "id": "Ruangan yang menyaksikanmu memperebutkan siapa pembuat sebuah karya akan mengingat keributannya, bukan siapa pembuatnya."
+          "id": "Orang-orang yang melihatmu memperebutkan pengakuan akan mengingat keributannya, bukan siapa yang sebenarnya mengerjakannya."
          }
         },
         {
@@ -64644,7 +66023,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Other people’s rudeness is not a licence; it is a test of your defaults",
-          "id": "Ketidaksopanan orang lain bukan izin; itu ujian bagi kebiasaan dasarmu"
+          "id": "Ketidaksopanan orang lain tidak memberimu izin untuk bersikap sama; itu ujian bagi kebiasaanmu"
          },
          "layout": "grid",
          "items": [
@@ -64663,7 +66042,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Membalas tidak",
            "d": {
             "en": "Not their lateness, not their tone, but your reaction to it is what the room keeps. The defaults from Lesson 9.1 do not switch off under pressure; they are what pressure is for.",
-            "id": "Yang diingat ruangan bukan keterlambatan mereka, bukan nada bicara mereka, melainkan reaksimu. Kebiasaan dasar dari Pelajaran 9.1 tidak berhenti berlaku saat tertekan; justru untuk saat-saat seperti itulah kebiasaan dasar dibuat."
+            "id": "Yang diingat orang bukan keterlambatan atau nada bicara mereka, tetapi reaksimu. Kebiasaan dari Pelajaran 9.1 tetap berlaku saat tertekan; justru untuk saat-saat seperti itulah kebiasaan itu dibuat."
            }
           },
           {
@@ -64672,21 +66051,21 @@ window.MT_LMS['the-pack'] = {
            "id": "Timbang nanti, saat mengambil keputusan",
            "d": {
             "en": "What you noticed belongs in the offer decision (The Rope), not in the room.",
-            "id": "Apa yang kamu perhatikan tempatnya di keputusan menerima tawaran kerja (The Rope), bukan di ruangan."
+            "id": "Apa yang kamu perhatikan menjadi bahan pertimbangan saat memutuskan tawaran kerja (The Rope), bukan untuk dibahas di tempat."
            }
           }
          ],
          "sub": {
           "en": "Interviewers run late, seniors condescend, teammates take credit, and your own thumb sends a message to the wrong group. The matching response is the thing that gets remembered.",
-          "id": "Pewawancara datang terlambat, senior bersikap meremehkan, rekan setim mengakui hasil kerja orang lain, dan jempolmu sendiri mengirim pesan ke grup yang salah. Balasan yang setimpal itulah yang diingat orang."
+          "id": "Pewawancara datang terlambat, senior bersikap meremehkan, rekan setim mengakui hasil kerjamu, dan jempolmu sendiri mengirim pesan ke grup yang salah. Caramu menanggapinya itulah yang diingat orang."
          },
          "band": {
           "en": "Four scenarios, each with a choice to make before the debrief opens. The debriefs are written for the choice you were tempted by, not the one you knew was right.",
-          "id": "Empat skenario, masing-masing dengan pilihan yang harus kamu ambil sebelum pembahasannya dibuka. Pembahasannya ditulis untuk pilihan yang menggodamu, bukan pilihan yang kamu tahu benar."
+          "id": "Empat skenario, masing-masing dengan pilihan yang harus kamu ambil sebelum pembahasannya dibuka. Pembahasannya ditulis untuk pilihan yang menggoda, bukan pilihan yang kamu tahu benar."
          },
          "em": {
           "en": "a test of your defaults",
-          "id": "ujian bagi kebiasaan dasarmu"
+          "id": "ujian bagi kebiasaanmu"
          }
         },
         {
@@ -64699,7 +66078,7 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Your error, seen",
-            "id": "Kesalahanmu, sudah dilihat orang"
+            "id": "Kesalahanmu, sudah terlihat orang"
            },
            "d": {
             "en": "One message, same channel, no spiral",
@@ -64724,7 +66103,7 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "person",
              "en": "Then, if a specific person was affected, one private line to them owning it the same way",
-             "id": "Lalu, kalau ada orang tertentu yang terdampak, kirim satu pesan pribadi yang mengakuinya dengan cara yang sama"
+             "id": "Lalu, kalau ada orang tertentu yang terdampak, kirim satu pesan pribadi yang mengakui kesalahan itu dengan cara yang sama"
             }
            ],
            "icon": "refresh"
@@ -64732,7 +66111,7 @@ window.MT_LMS['the-pack'] = {
           {
            "l": {
             "en": "Their error, costing you",
-            "id": "Kesalahan mereka, merugikanmu"
+            "id": "Kesalahan orang lain yang merugikanmu"
            },
            "d": {
             "en": "Private first, factual, unheated",
@@ -64757,22 +66136,22 @@ window.MT_LMS['the-pack'] = {
             {
              "icon": "clipboard",
              "en": "The structural move: make authorship legible before disputes exist, in the shared document, the sent email, the dated file",
-             "id": "Langkah yang lebih mendasar: buat jejak kepemilikan hasil kerjamu jelas sebelum ada sengketa, lewat dokumen bersama, email yang terkirim, dan berkas bertanggal"
+             "id": "Langkah pencegahan: pastikan jejak siapa yang mengerjakan apa sudah jelas sebelum ada masalah, lewat dokumen bersama, email yang terkirim, dan file bertanggal"
             }
            ],
            "icon": "lock"
           }
          ],
-         "img": "../../assets/bg/visibility.jpg",
+         "img": "../../assets/lms/spots/pack/scene-loop-key-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
           "en": "The error is survivable; the cover-up or the spiral of apologies is what converts a slip into a character verdict. Public credit disputes damage the challenger regardless of merit.",
-          "id": "Kesalahannya masih bisa dimaafkan; yang mengubah kekhilafan menjadi vonis soal watakmu adalah upaya menutupinya atau permintaan maaf yang berlarut-larut. Berebut pengakuan di depan umum merugikan pihak yang memprotes, sebenar apa pun dia."
+          "id": "Kesalahannya masih bisa dimaafkan. Yang membuat kekhilafan kecil menjadi penilaian buruk tentang watakmu adalah upaya menutupinya, atau minta maaf yang berlarut-larut. Berebut pengakuan di depan umum merugikan pihak yang protes, walaupun ia benar."
          },
          "band": {
           "en": "A room that watches you contest authorship remembers the contest, not the authorship.",
-          "id": "Ruangan yang menyaksikanmu memperebutkan siapa pembuat sebuah karya akan mengingat keributannya, bukan siapa pembuatnya."
+          "id": "Orang-orang yang melihatmu memperebutkan pengakuan akan mengingat keributannya, bukan siapa yang sebenarnya mengerjakannya."
          },
          "em": {
           "en": "publicly and briefly",
@@ -64783,7 +66162,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The local layer: seniority is real, group chats are public, and face is preserved for everyone, including you",
-          "id": "Lapisan lokal: senioritas itu nyata, grup percakapan itu ruang publik, dan muka setiap orang dijaga, termasuk mukamu sendiri"
+          "id": "Kondisi di Indonesia: senioritas itu nyata, grup WhatsApp itu ruang publik, dan harga diri setiap orang perlu dijaga, termasuk harga dirimu sendiri"
          },
          "layout": "pillars",
          "items": [
@@ -64795,32 +66174,32 @@ window.MT_LMS['the-pack'] = {
             "en": "A user interviewer at a state-owned enterprise who is 25 minutes late is not going to be told so. “Mohon izin menambahkan, Pak” is how a junior holds a correct position in a group call.",
             "id": "Pewawancara user di BUMN yang terlambat 25 menit tidak akan ditegur soal itu. “Mohon izin menambahkan, Pak” adalah cara seorang junior mempertahankan pendapat yang benar dalam panggilan grup."
            },
-           "img": "../../assets/bg/negotiation.jpg"
+           "img": "../../assets/lms/spots/pack/building.svg"
           },
           {
            "icon": "users",
            "en": "Group chats are public",
-           "id": "Grup percakapan itu ruang publik",
+           "id": "Grup WhatsApp itu ruang publik",
            "d": {
             "en": "A HIMA alumni group of four hundred people is a room with four hundred witnesses and a permanent record. The wrong message there is a public error and gets the public repair.",
-            "id": "Grup alumni HIMA berisi empat ratus orang adalah ruangan dengan empat ratus saksi dan catatan yang tidak bisa dihapus. Pesan yang salah di sana adalah kesalahan di depan umum, dan perlu diperbaiki secara terbuka."
+            "id": "Grup alumni HIMA berisi empat ratus orang adalah ruang dengan empat ratus saksi dan catatan yang tidak bisa dihapus. Pesan yang salah di sana adalah kesalahan di depan umum, dan perlu diperbaiki secara terbuka."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/pack/people.svg"
           },
           {
            "icon": "shield",
            "en": "Face is preserved",
-           "id": "Muka setiap orang dijaga",
+           "id": "Harga diri setiap orang dijaga",
            "d": {
             "en": "For the senior you disagree with, the peer whose credit you reclaim, and yourself when you apologise: brief ownership preserves your face too; grovelling spends it.",
-            "id": "Bagi senior yang pendapatnya kamu luruskan, rekan setim yang kamu mintai pengakuan, dan dirimu sendiri saat meminta maaf: pengakuan yang singkat juga menjaga mukamu; merendah berlebihan justru menghabiskannya."
+            "id": "Untuk senior yang pendapatnya kamu luruskan, rekan setim yang perlu mengakui hasil kerjamu, dan dirimu sendiri saat meminta maaf: mengakui dengan singkat juga menjaga harga dirimu; merendah berlebihan justru mengorbankannya."
            },
-           "img": "../../assets/pe/ed-conversations.jpg"
+           "img": "../../assets/lms/spots/pack/shield.svg"
           }
          ],
          "sub": {
           "en": "Three things change the room without changing the rule. The moves are the same; the register and the room change.",
-          "id": "Ada tiga hal yang mengubah suasana ruangan tanpa mengubah aturannya. Langkahnya sama; yang berubah tingkat bahasa dan ruangannya."
+          "id": "Tiga hal ini mengubah suasananya tanpa mengubah aturannya. Langkahnya sama; yang berubah adalah gaya bahasa dan situasinya."
          },
          "band": {
           "en": "The test is on the bad day. Professionals are graded less on never erring than on how quickly and cleanly they repair.",
@@ -64828,7 +66207,7 @@ window.MT_LMS['the-pack'] = {
          },
          "em": {
           "en": "including you",
-          "id": "termasuk mukamu sendiri"
+          "id": "termasuk harga dirimu sendiri"
          }
         },
         {
@@ -65007,8 +66386,8 @@ window.MT_LMS['the-pack'] = {
      "sections": [
       {
        "icon": "flag",
-       "img": "../../assets/bg/gauntlet/gate-06-final-interview.jpg",
-       "imgPos": "50% 35%",
+       "img": "../../assets/lms/spots/pack/cover-flag-chair-people-mail-stopwatch.svg",
+       "imgPos": "center 55%",
        "h": {
         "en": "The principle",
         "id": "Prinsipnya"
@@ -65652,9 +67031,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Merefleksikan apa yang berubah, dan menyerahkan dua cerita ke The Rope."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-9-5-same-climber-en.mp4",
+        "id": "../../assets/lms/films/pack-9-5-same-climber-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-9-5-same-climber-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-9-5-same-climber-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-9-5-same-climber-en.vtt",
+        "id": "../../assets/lms/films/pack-9-5-same-climber-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Same climber, new rope",
+        "id": "Pendaki yang sama, tali yang baru"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Same climber, new rope”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Pendaki yang sama, tali yang baru”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
+       "bg": "../../assets/pe/ed-handshake.jpg",
        "module": {
         "en": "Module 9 · Professional Etiquette & Follow-Through",
         "id": "Modul 9 · Etika Profesional dan Tindak Lanjut"
@@ -65669,11 +67081,11 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "This one is yours: five steps, five written answers, built on your own Dossier, your own Top 1 and your own tracker",
-         "id": "Kali ini kasusnya milikmu: lima langkah, lima jawaban tertulis, dibangun dari Dossier-mu sendiri, sasaran nomor satumu sendiri, dan pelacakmu sendiri"
+         "id": "Kali ini kasusnya milikmu: lima langkah, lima jawaban tertulis, dari Dossier-mu sendiri, sasaran utamamu sendiri, dan pelacakmu sendiri"
         },
         {
          "en": "Review against the module rubrics, with a mentor where a concierge is available, and compare the model notes; do not copy them",
-         "id": "Tinjau dengan rubrik setiap modul, bersama mentor kalau layanan pendamping tersedia, lalu bandingkan dengan catatan model; jangan menyalinnya"
+         "id": "Tinjau dengan rubrik setiap modul, bersama mentor kalau layanan pendampingan tersedia, lalu bandingkan dengan catatan model; jangan menyalinnya"
         },
         {
          "en": "Then: the common mistakes",
@@ -65698,7 +67110,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Write yours first. The Pack ends where it began: with a system you run, not a burst you survive.",
-          "id": "Tulis jawabanmu dulu. The Pack berakhir di tempat ia dimulai: dengan sistem yang kamu jalankan, bukan kerja keras sesaat yang kamu lewati."
+          "id": "Tulis jawabanmu dulu. The Pack berakhir seperti awalnya: dengan sistem yang terus kamu jalankan, bukan kerja keras sesaat."
          }
         }
        ],
@@ -65707,9 +67119,8 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "This one is yours: five steps, five written answers, built on your own Dossier, your own Top 1 and your own tracker",
-          "id": "Kali ini kasusnya milikmu: lima langkah, lima jawaban tertulis, dibangun dari Dossier-mu sendiri, sasaran nomor satumu sendiri, dan pelacakmu sendiri"
+          "id": "Kali ini kasusnya milikmu: lima langkah, lima jawaban tertulis, dari Dossier-mu sendiri, sasaran utamamu sendiri, dan pelacakmu sendiri"
          },
-         "img": "../../assets/bg/fg-stage-horizon.jpg",
          "layout": "flow",
          "items": [
           {
@@ -65718,7 +67129,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Kelengkapan Dossier",
            "d": {
             "en": "Every Module 1 to 9 item against the checklist tab: present, gated, dated.",
-            "id": "Setiap isian Modul 1 sampai 9 dicocokkan dengan tab daftar periksa: ada, lolos gerbang, bertanggal."
+            "id": "Setiap isian Modul 1 sampai 9 dicocokkan dengan tab daftar cek: ada, sudah dicek, dan bertanggal."
            }
           },
           {
@@ -65727,7 +67138,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Satu lamaran sungguhan",
            "d": {
             "en": "End to end, to your Top 1: the tailored CV, the letter in the right format, the pre-flight, the sent email, the tracker row.",
-            "id": "Dari awal sampai akhir, untuk sasaran nomor satumu: CV yang disesuaikan, surat lamaran dengan format yang tepat, pemeriksaan sebelum kirim, email yang terkirim, baris di pelacak."
+            "id": "Dari awal sampai akhir, untuk sasaran utamamu: CV yang disesuaikan, surat lamaran dengan format yang tepat, pengecekan sebelum mengirim, email yang terkirim, dan barisnya di pelacak."
            }
           },
           {
@@ -65736,7 +67147,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Audit sistem",
            "d": {
             "en": "The tracker, the follow-up calendar, the verification log, the LinkedIn routine: what is running, what has lapsed.",
-            "id": "Pelacak, kalender tindak lanjut, log verifikasi, rutinitas LinkedIn: apa yang berjalan, apa yang terhenti."
+            "id": "Pelacak, kalender tindak lanjut, catatan pengecekan, kebiasaan LinkedIn: mana yang berjalan, mana yang berhenti."
            }
           },
           {
@@ -65760,7 +67171,7 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Every earlier case was Nadia’s. Where a step asks for a document, describe it and its gate result; the documents themselves live in the studio and the tracker.",
-          "id": "Semua kasus sebelumnya milik Nadia. Kalau sebuah langkah meminta dokumen, jelaskan dokumen itu dan hasil gerbangnya; dokumennya sendiri tersimpan di studio dan pelacak."
+          "id": "Semua kasus sebelumnya milik Nadia. Kalau sebuah langkah meminta dokumen, jelaskan dokumen itu dan hasil ceknya; dokumennya sendiri tersimpan di studio dan pelacak."
          },
          "band": {
           "en": "Three tabs: the Dossier checklist for Modules 1 to 9, the rubrics each item is judged against, and the handover to The Rope.",
@@ -65775,7 +67186,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Review against the module rubrics, with a mentor where a concierge is available, and compare the model notes; do not copy them",
-          "id": "Tinjau dengan rubrik setiap modul, bersama mentor kalau layanan pendamping tersedia, lalu bandingkan dengan catatan model; jangan menyalinnya"
+          "id": "Tinjau dengan rubrik setiap modul, bersama mentor kalau layanan pendampingan tersedia, lalu bandingkan dengan catatan model; jangan menyalinnya"
          },
          "layout": "grid",
          "items": [
@@ -65785,9 +67196,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Tinjauan mentor",
            "d": {
             "en": "Optional, against the module rubrics, where a concierge is available; the mentor reads the application you actually sent, not a sample.",
-            "id": "Pilihan tambahan, dengan rubrik setiap modul, kalau layanan pendamping tersedia; mentor membaca lamaran yang benar-benar kamu kirim, bukan contoh."
+            "id": "Opsional, dengan rubrik setiap modul, kalau layanan pendampingan tersedia; mentor membaca lamaran yang benar-benar kamu kirim, bukan contoh."
            },
-           "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg"
+           "img": "../../assets/pe/ed-conversations.jpg"
           },
           {
            "icon": "eye",
@@ -65795,9 +67206,9 @@ window.MT_LMS['the-pack'] = {
            "id": "Tinjau sendiri",
            "d": {
             "en": "Against the rubric tab, item by item, with the gate result beside each document.",
-            "id": "Dengan tab rubrik, isian demi isian, dengan hasil gerbang di samping setiap dokumen."
+            "id": "Dengan tab rubrik, satu per satu, dengan hasil cek di samping setiap dokumen."
            },
-           "img": "../../assets/bg/gauntlet/gate-01-submission.jpg"
+           "img": "../../assets/lms/spots/pack/eye.svg"
           },
           {
            "icon": "route",
@@ -65805,18 +67216,18 @@ window.MT_LMS['the-pack'] = {
            "id": "Serah terima",
            "d": {
             "en": "The two stories and the Top 1 tracker row go to The Rope, where the paper gate ends and the room begins.",
-            "id": "Kedua cerita dan baris pelacak untuk sasaran nomor satu dibawa ke The Rope, tempat gerbang dokumen berakhir dan ruang wawancara dimulai."
+            "id": "Kedua cerita dan baris pelacak untuk sasaran utamamu dibawa ke The Rope, tempat tahap dokumen berakhir dan tahap wawancara dimulai."
            },
-           "img": "../../assets/bg/fg-sprint-offer.jpg"
+           "img": "../../assets/lms/spots/pack/signpost.svg"
           }
          ],
          "sub": {
           "en": "Self-review otherwise, against the rubric tab. Model notes open after you submit and show what a complete submission looks like, with Nadia’s as the illustration.",
-          "id": "Selebihnya, tinjau sendiri dengan tab rubrik. Catatan model terbuka setelah kamu mengumpulkan jawaban dan menunjukkan seperti apa jawaban yang lengkap, dengan jawaban Nadia sebagai contoh."
+          "id": "Kalau tidak, tinjau sendiri dengan tab rubrik. Catatan model terbuka setelah kamu mengirim jawaban dan menunjukkan seperti apa jawaban yang lengkap, dengan jawaban Nadia sebagai contoh."
          },
          "band": {
           "en": "Write yours first. The Pack ends where it began: with a system you run, not a burst you survive.",
-          "id": "Tulis jawabanmu dulu. The Pack berakhir di tempat ia dimulai: dengan sistem yang kamu jalankan, bukan kerja keras sesaat yang kamu lewati."
+          "id": "Tulis jawabanmu dulu. The Pack berakhir seperti awalnya: dengan sistem yang terus kamu jalankan, bukan kerja keras sesaat."
          },
          "em": {
           "en": "compare the model notes; do not copy them",
@@ -66789,7 +68200,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Her Top 1 was KilatPay OPS-26-04. CV gate: eleven bullets, nine passed first time, two rewritten, the barista bullet lacked a result (“shortened peak waiting times” became “proposed a pre-order board for the morning rush; peak queue shorter by the manager’s count”) and the community-service bullet lacked scale (40 participants added). Coverage: seven must-haves; five present in the advertisement’s exact form; “process improvement” rephrased from “reconciliation checklist still in use”; SQL marked “learn” and closed honestly (“currently completing SQL fundamentals, module 2 of 6”); Tableau not claimed. Pre-flight: step four failed, the transcript scan was over the portal’s size limit, re-scanned and re-checked; file named as the portal asked. Letter: seven of eight first time; the missing check was the call to action, added as one sentence. Consistency: LinkedIn said the internship was “2025”; the CV and letter said Jun–Aug 2025; LinkedIn fixed. Five gates, five results, every one with a number.",
-         "id": "Sasaran nomor satunya adalah KilatPay OPS-26-04. Gerbang CV: sebelas butir, sembilan lolos di percobaan pertama, dua ditulis ulang. Butir barista belum punya hasil (“mempersingkat waktu antre di jam sibuk” menjadi “mengusulkan papan pesan-dulu untuk jam sibuk pagi; antrean di jam sibuk lebih pendek menurut hitungan manajer”), dan butir pengabdian masyarakat belum punya skala (ditambahkan 40 peserta). Cakupan: tujuh syarat wajib; lima ada dalam bentuk persis seperti di iklan; “process improvement” diganti istilahnya dari “daftar periksa rekonsiliasi yang masih dipakai”; SQL ditandai “pelajari” dan ditutup dengan jujur (“sedang mengikuti kursus dasar SQL, modul 2 dari 6”); Tableau tidak diklaim. Pemeriksaan sebelum kirim: langkah keempat gagal karena pindaian transkrip melebihi batas ukuran portal, lalu dipindai ulang dan dicek lagi; nama berkas mengikuti permintaan portal. Surat lamaran: tujuh dari delapan lolos di percobaan pertama; yang kurang adalah ajakan bertindak, lalu ditambahkan satu kalimat. Keselarasan: LinkedIn menulis magangnya “2025”, sementara CV dan surat lamaran menulis Jun–Agu 2025; LinkedIn diperbaiki. Lima gerbang, lima hasil, semuanya dengan angka."
+         "id": "Sasaran nomor satunya adalah KilatPay OPS-26-04. Gerbang CV: sebelas butir, sembilan lolos di percobaan pertama, dua ditulis ulang. Butir barista belum punya hasil (“mempersingkat waktu antre di jam sibuk” menjadi “mengusulkan papan pesan-dulu untuk jam sibuk pagi; antrean di jam sibuk lebih pendek menurut hitungan manajer”), dan butir pengabdian masyarakat belum punya skala (ditambahkan 40 peserta). Cakupan: tujuh syarat wajib; lima ada dalam bentuk persis seperti di iklan; “process improvement” diganti istilahnya dari “daftar periksa rekonsiliasi yang masih dipakai”; SQL ditandai “pelajari” dan ditutup dengan jujur (“sedang mengikuti kursus dasar SQL, modul 2 dari 6”); Tableau tidak diklaim. Pemeriksaan sebelum kirim: langkah keempat gagal karena pindaian transkrip melebihi batas ukuran portal, lalu di-scan ulang dan dicek lagi; nama berkas mengikuti permintaan portal. Surat lamaran: tujuh dari delapan lolos di percobaan pertama; yang kurang adalah ajakan bertindak, lalu ditambahkan satu kalimat. Keselarasan: LinkedIn menulis magangnya “2025”, sementara CV dan surat lamaran menulis Jun–Agu 2025; LinkedIn diperbaiki. Lima gerbang, lima hasil, semuanya dengan angka."
         },
         {
          "h": {
@@ -66799,7 +68210,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Two weeks: six outreach messages, two conversations (Rina’s harvest call; Ayu, officer programme 2022), three applications, one interview scheduled. Live rows with dated next actions: KilatPay. Thank-you sent; follow-up 1 due the 30th, ten working days after the 15th with one holiday skipped. Arunika. Process track, stage results published for the 20th, no chase. PT Rel Nusantara, administrative stage, documents confirmed, no action until the announcement. Garis Lurus Logistik. One follow-up sent at day 10; hold. Rumah Rempah, interview Thursday; date to be asked in the room. Referees: dosen pembimbing asked and briefed; internship supervisor asked, brief due Friday. The rows that most submissions get wrong are the process-track ones: the audit should show zero chasing there, by design.",
-         "id": "Dua minggu: enam pesan penjajakan, dua obrolan (telepon catatan panen dengan Kak Rina; Kak Ayu, ODP 2022), tiga lamaran, satu wawancara terjadwal. Baris aktif dengan tindakan berikutnya yang bertanggal: KilatPay, terima kasih sudah terkirim, tindak lanjut pertama jatuh tanggal 30, sepuluh hari kerja setelah tanggal 15 dengan satu hari libur dilewati. Arunika, tahapan baku, hasil tahap diumumkan tanggal 20, tidak ditagih. PT Rel Nusantara, tahap administrasi, dokumen sudah dikonfirmasi, tidak ada tindakan sampai pengumuman. Garis Lurus Logistik, satu tindak lanjut sudah dikirim di hari ke-10; tahan. Rumah Rempah, wawancara hari Kamis; tanggal kabarnya ditanyakan saat wawancara. Pemberi referensi: dosen pembimbing sudah dimintai izin dan dibekali; atasan saat magang sudah dimintai izin, bekalnya dikirim hari Jumat. Baris yang paling sering keliru di kebanyakan jawaban adalah baris dengan tahapan baku: auditnya harus menunjukkan tidak ada tagihan sama sekali di sana, memang begitu rancangannya."
+         "id": "Dua minggu: enam pesan penjajakan, dua obrolan (telepon untuk kabar perkembangan dengan Kak Rina; Kak Ayu, ODP 2022), tiga lamaran, satu wawancara terjadwal. Baris aktif dengan tindakan berikutnya yang bertanggal: KilatPay, terima kasih sudah terkirim, tindak lanjut pertama jatuh tanggal 30, sepuluh hari kerja setelah tanggal 15 dengan satu hari libur dilewati. Arunika, tahapan baku, hasil tahap diumumkan tanggal 20, tidak ditagih. PT Rel Nusantara, tahap administrasi, dokumen sudah dikonfirmasi, tidak ada tindakan sampai pengumuman. Garis Lurus Logistik, satu tindak lanjut sudah dikirim di hari ke-10; tahan. Rumah Rempah, wawancara hari Kamis; tanggal kabarnya ditanyakan saat wawancara. Pemberi referensi: dosen pembimbing sudah dimintai izin dan dibekali; atasan saat magang sudah dimintai izin, bekalnya dikirim hari Jumat. Baris yang paling sering keliru di kebanyakan jawaban adalah baris dengan tahapan baku: auditnya harus menunjukkan tidak ada tagihan sama sekali di sana, memang begitu rancangannya."
         },
         {
          "h": {
@@ -66809,7 +68220,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "A passing reflection is concrete on both sides of the change: “Before Module 1 I applied to whatever appeared on the job board that week, about twelve a month, and heard back from two. Now the tracker has forty targets in three tiers and I send six messages a week to people, not portals …”, and it names the habit at risk (for Nadia, the monthly harvest note, protected by a recurring tracker task). Two hundred words is enough; two hundred and fifty is the ceiling, and the signal will tell you. The handover stories that work are the ones already through the two-minute test: the terminal mismatch (analytical problem-solving. Three branches, the recurring error, the settings fix, about thirty minutes a day, the checklist still in use, the learning about measuring before fixing) and the treasury year (ownership and integrity, Rp 120 juta, twelve events, monthly close with receipts, zero audit issues for the first time in three years, the learning about systems outlasting the person). Each is labelled, numbered, and tied to a competency The Rope will ask for by name.",
-         "id": "Refleksi yang lolos itu konkret di kedua sisi perubahannya: “Sebelum Modul 1, aku melamar ke apa saja yang muncul di situs lowongan minggu itu, sekitar dua belas lamaran sebulan, dan hanya dua yang dibalas. Sekarang pelacakku berisi empat puluh sasaran dalam tiga tingkat, dan aku mengirim enam pesan seminggu kepada orang, bukan portal …”, lalu menyebut kebiasaan yang berisiko hilang (bagi Nadia, catatan panen bulanan, yang dijaga dengan tugas berulang di pelacak). Dua ratus kata sudah cukup; dua ratus lima puluh adalah batasnya, dan sinyalnya akan memberi tahu. Cerita serah terima yang berhasil adalah cerita yang sudah lolos uji dua menit: selisih terminal (pemecahan masalah analitis: tiga cabang, kesalahan yang berulang, perbaikan pengaturan, sekitar tiga puluh menit per hari, daftar periksa yang masih dipakai, dan pelajaran untuk mengukur dulu sebelum memperbaiki) dan setahun sebagai bendahara (rasa memiliki dan integritas: Rp 120 juta, dua belas acara, tutup buku bulanan lengkap dengan kuitansi, audit tanpa temuan untuk pertama kalinya dalam tiga tahun, dan pelajaran bahwa sistem bertahan lebih lama daripada orangnya). Masing-masing diberi label, disertai angka, dan dikaitkan dengan kompetensi yang akan diminta The Rope dengan menyebut namanya."
+         "id": "Refleksi yang lolos itu konkret di kedua sisi perubahannya: “Sebelum Modul 1, aku melamar ke apa saja yang muncul di situs lowongan minggu itu, sekitar dua belas lamaran sebulan, dan hanya dua yang dibalas. Sekarang pelacakku berisi empat puluh sasaran dalam tiga tingkat, dan aku mengirim enam pesan seminggu kepada orang, bukan portal …”, lalu menyebut kebiasaan yang berisiko hilang (bagi Nadia, kabar perkembangan bulanan, yang dijaga dengan tugas berulang di pelacak). Dua ratus kata sudah cukup; dua ratus lima puluh adalah batasnya, dan sinyalnya akan memberi tahu. Cerita serah terima yang berhasil adalah cerita yang sudah lolos uji dua menit: selisih terminal (pemecahan masalah analitis: tiga cabang, kesalahan yang berulang, perbaikan pengaturan, sekitar tiga puluh menit per hari, daftar periksa yang masih dipakai, dan pelajaran untuk mengukur dulu sebelum memperbaiki) dan setahun sebagai bendahara (rasa memiliki dan integritas: Rp 120 juta, dua belas acara, tutup buku bulanan lengkap dengan kuitansi, audit tanpa temuan untuk pertama kalinya dalam tiga tahun, dan pelajaran bahwa sistem bertahan lebih lama daripada orangnya). Masing-masing diberi label, disertai angka, dan dikaitkan dengan kompetensi yang akan diminta The Rope dengan menyebut namanya."
         }
        ],
        "after": {
@@ -67105,7 +68516,7 @@ window.MT_LMS['the-pack'] = {
      }
     }
    ],
-   "hero": "../../assets/mentoring-session.jpg",
+   "hero": "../../assets/pe/ed-handshake.jpg",
    "heroPos": "80% 40%",
    "dossier": {
     "en": "Follow-up kit · Referee brief · Complete Pack Dossier (capstone)",
@@ -67368,7 +68779,7 @@ window.MT_LMS['the-pack'] = {
      ]
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+   "hero": "../../assets/bg/negotiation.jpg",
    "heroPos": "center 30%",
    "appendix": true,
    "movingTo": "the-rope"
@@ -67709,7 +69120,7 @@ window.MT_LMS['the-pack'] = {
      ]
     }
    ],
-   "hero": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
+   "hero": "../../assets/bg/stage-execution.jpg",
    "heroPos": "60% 32%",
    "appendix": true,
    "movingTo": "the-rope"
@@ -67728,7 +69139,7 @@ window.MT_LMS['the-pack'] = {
     "en": "By the end of this module you can route any Indonesian recruitment-test invitation to its track; diagnose your weakness map and plan by cause; practise every TPA, TKD, TWK, TIU, TKP and AKHLAK sub-type with named methods; sit mocks and a full SKD-110 simulation under real conditions and read their reports; and run a ten-week campaign with a readiness checklist that never pretends to predict.",
     "id": "Di akhir modul ini, kamu bisa menentukan jalur yang tepat untuk undangan tes rekrutmen apa pun di Indonesia; membaca peta kelemahanmu dan menyusun rencana berdasarkan penyebabnya; melatih setiap subjenis soal TPA, TKD, TWK, TIU, TKP, dan AKHLAK dengan metode yang punya nama; mengerjakan simulasi dan simulasi SKD-110 penuh dalam kondisi sebenarnya lalu membaca laporannya; dan menjalankan kampanye sepuluh minggu dengan daftar kesiapan yang tidak pernah berpura-pura bisa meramal hasil."
    },
-   "hero": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+   "hero": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
    "heroPos": "center 40%",
    "appendix": true,
    "bonus": true,
@@ -67806,7 +69217,7 @@ window.MT_LMS['the-pack'] = {
      },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -67885,7 +69296,7 @@ window.MT_LMS['the-pack'] = {
             "en": "Online assessments and “tes potensi”: 12.2 to 12.6, the TPA-60 mock.",
             "id": "Asesmen daring dan “tes potensi”: 12.2 sampai 12.6, lalu simulasi TPA-60."
            },
-           "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg"
+           "img": "../../assets/lms/spots/pack/contract.svg"
           },
           {
            "icon": "building",
@@ -67895,7 +69306,7 @@ window.MT_LMS['the-pack'] = {
             "en": "TKD, AKHLAK, English, learning agility: 12.7 to 12.10, the BUMN-T1 mock.",
             "id": "TKD, AKHLAK, bahasa Inggris, learning agility: 12.7 sampai 12.10, lalu simulasi BUMN-T1."
            },
-           "img": "../../assets/bg/ep-stage-transition.jpg"
+           "img": "../../assets/lms/spots/pack/building.svg"
           },
           {
            "icon": "flag",
@@ -67905,7 +69316,7 @@ window.MT_LMS['the-pack'] = {
             "en": "TWK, TIU, TKP on a 110-item CAT with thresholds: 12.11 to 12.18, the SKD-110 simulation.",
             "id": "TWK, TIU, TKP dalam CAT 110 soal dengan ambang batas: 12.11 sampai 12.18, lalu simulasi SKD-110."
            },
-           "img": "../../assets/pe/ed-ladder.jpg"
+           "img": "../../assets/lms/spots/pack/flag.svg"
           }
          ],
          "sub": {
@@ -67927,7 +69338,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Five modes in order: diagnose, drill, time, section, mock; mocks measure and drills move",
           "id": "Lima mode berurutan: diagnostik, latihan, berbatas waktu, bagian, simulasi; simulasi mengukur, latihan yang menggerakkan"
          },
-         "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
          "layout": "flow",
          "items": [
           {
@@ -68027,7 +69437,7 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "Nothing here is official, leaked or reproduced; ranked keys are Metanoia’s reasoning, shown with the ladder and the reviewer status.",
-          "id": "Tidak ada yang resmi, bocoran, atau salinan di sini; kunci berjenjang adalah penalaran Metanoia, ditampilkan bersama tangga dan status penelaahnya."
+          "id": "Tidak ada yang resmi, bocoran, atau salinan di sini; kunci berjenjang adalah penalaran Metanoia, ditampilkan bersama tangga skor dan status penelaahnya."
          },
          "band": {
           "en": "No Lab number predicts a pass; readiness is a list of verified tasks.",
@@ -68734,9 +70144,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Membangun kebiasaan menambah kosakata, termasuk kata serapan dan kata langka, tanpa sistem kebut semalam."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-2-three-verbal-tests-en.mp4",
+        "id": "../../assets/lms/films/pack-12-2-three-verbal-tests-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-2-three-verbal-tests-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-2-three-verbal-tests-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-2-three-verbal-tests-en.vtt",
+        "id": "../../assets/lms/films/pack-12-2-three-verbal-tests-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Three verbal tests",
+        "id": "Tiga uji soal verbal"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Three verbal tests”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Tiga uji soal verbal”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -68912,7 +70355,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/pack/scene-bridge-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -68934,7 +70377,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Tier 3 is won by a reading routine, not by drilling: three words a day with their sentences for three weeks",
           "id": "Tingkat 3 dimenangkan lewat kebiasaan membaca, bukan latihan soal: tiga kata sehari beserta kalimatnya selama tiga minggu"
          },
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
          "layout": "flow",
          "items": [
           {
@@ -69699,9 +71141,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menjawab soal P lawan Q dengan benar, termasuk pilihan “tidak dapat ditentukan”."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-3-estimate-first-en.mp4",
+        "id": "../../assets/lms/films/pack-12-3-estimate-first-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-3-estimate-first-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-3-estimate-first-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-3-estimate-first-en.vtt",
+        "id": "../../assets/lms/films/pack-12-3-estimate-first-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Estimate first",
+        "id": "Perkirakan dulu"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Estimate first”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Perkirakan dulu”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -69770,7 +71245,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Estimate first: round the numbers, get a rough answer, cross out options more than 20% away, compute only when two survive",
           "id": "Perkirakan dulu: bulatkan angkanya, cari jawaban kasarnya, coret pilihan yang meleset lebih dari 20%, dan baru menghitung kalau tersisa dua"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
          "layout": "flow",
          "items": [
           {
@@ -69945,7 +71419,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "calc"
           }
          ],
-         "img": "../../assets/bg/stage-exploration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-scales-wsheet-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -70688,9 +72162,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyelesaikan soal analitis dengan mendaftar semua susunan yang sah lebih dulu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-4-shape-over-content-en.mp4",
+        "id": "../../assets/lms/films/pack-12-4-shape-over-content-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-4-shape-over-content-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-4-shape-over-content-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-4-shape-over-content-en.vtt",
+        "id": "../../assets/lms/films/pack-12-4-shape-over-content-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Shape over content",
+        "id": "Bentuk, bukan isi"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Shape over content”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Bentuk, bukan isi”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -70822,7 +72329,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "x"
           }
          ],
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-warn-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -70902,7 +72409,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Analytic sets: frame, fixed constraints, blocks, conditionals, every legal arrangement; then every question is read off the list",
           "id": "Soal analitis: kerangka, syarat tetap, blok, syarat bersyarat, semua susunan yang sah; setelah itu setiap pertanyaan tinggal dibaca dari daftarnya"
          },
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
          "layout": "flow",
          "items": [
           {
@@ -71691,9 +73197,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memutuskan dalam sepuluh detik apakah sebuah soal gambar perlu ditandai."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-5-forty-seconds-en.mp4",
+        "id": "../../assets/lms/films/pack-12-5-forty-seconds-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-5-forty-seconds-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-5-forty-seconds-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-5-forty-seconds-en.vtt",
+        "id": "../../assets/lms/films/pack-12-5-forty-seconds-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Forty seconds a figure",
+        "id": "Empat puluh detik per gambar"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Forty seconds a figure”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Empat puluh detik per gambar”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -71762,7 +73301,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Figural at TPA pace: ten seconds to the attribute table, forty to the answer, sixty to the flag",
           "id": "Soal gambar dengan tempo TPA: sepuluh detik sampai tabel atribut, empat puluh sampai jawaban, enam puluh sampai tanda"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
          "layout": "flow",
          "items": [
           {
@@ -71879,7 +73417,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Directions on paper: a compass and a two-column turn table (facing, position); never in your head",
           "id": "Soal arah dikerjakan di kertas: kompas dan tabel belokan dua kolom (menghadap, posisi); jangan pernah di kepala"
          },
-         "img": "../../assets/bg/compass.jpg",
          "layout": "flow",
          "items": [
           {
@@ -72648,9 +74185,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengubah laporan menjadi rencana dua minggu berikutnya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-6-sit-it-for-real-en.mp4",
+        "id": "../../assets/lms/films/pack-12-6-sit-it-for-real-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-6-sit-it-for-real-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-6-sit-it-for-real-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-6-sit-it-for-real-en.vtt",
+        "id": "../../assets/lms/films/pack-12-6-sit-it-for-real-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:54"
+       },
+       "title": {
+        "en": "Sit it like the real thing",
+        "id": "Kerjakan seperti tes sungguhan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Sit it like the real thing”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Kerjakan seperti tes sungguhan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -72673,7 +74243,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Two weeks between mocks: reddest sub-types untimed with the focus loop, then timed sets in amber, then the second mock on day 14",
-         "id": "Dua minggu di antara simulasi: subtipe paling merah tanpa batas waktu dengan putaran fokus, lalu set berbatas waktu untuk yang kuning, lalu simulasi kedua di hari ke-14"
+         "id": "Dua minggu di antara simulasi: subtipe paling merah tanpa batas waktu dengan siklus fokus, lalu set berbatas waktu untuk yang kuning, lalu simulasi kedua di hari ke-14"
         },
         {
          "en": "Then: a worked example and the common mistakes",
@@ -72833,9 +74403,8 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Two weeks between mocks: reddest sub-types untimed with the focus loop, then timed sets in amber, then the second mock on day 14",
-          "id": "Dua minggu di antara simulasi: subtipe paling merah tanpa batas waktu dengan putaran fokus, lalu set berbatas waktu untuk yang kuning, lalu simulasi kedua di hari ke-14"
+          "id": "Dua minggu di antara simulasi: subtipe paling merah tanpa batas waktu dengan siklus fokus, lalu set berbatas waktu untuk yang kuning, lalu simulasi kedua di hari ke-14"
          },
-         "img": "../../assets/bg/two-different-muscles.jpg",
          "layout": "flow",
          "items": [
           {
@@ -73545,9 +75114,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengatur tempo set berbatas waktu 40 soal dalam 30 menit."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-7-one-portal-en.mp4",
+        "id": "../../assets/lms/films/pack-12-7-one-portal-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-7-one-portal-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-7-one-portal-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-7-one-portal-en.vtt",
+        "id": "../../assets/lms/films/pack-12-7-one-portal-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "One portal, many companies",
+        "id": "Satu portal, banyak perusahaan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “One portal, many companies”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Satu portal, banyak perusahaan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -73630,7 +75232,6 @@ window.MT_LMS['the-pack'] = {
           "en": "The joint recruitment runs in stages through one portal; read every stage in the current announcement and write six facts per test",
           "id": "Rekrutmen bersama berjalan bertahap lewat satu portal; baca setiap tahap dari pengumuman yang berlaku dan catat enam fakta untuk setiap tes"
          },
-         "img": "../../assets/bg/ep-stage-transition.jpg",
          "layout": "flow",
          "items": [
           {
@@ -73747,7 +75348,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "laptop"
           }
          ],
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
+         "img": "../../assets/lms/spots/pack/scene-pyramid-screen-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -73827,7 +75428,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Prepare all three stages, not only the TKD: AKHLAK and English are stages too, and the plan tracker asks for the stage list on day one",
           "id": "Siapkan ketiga tahapnya, bukan hanya TKD: AKHLAK dan bahasa Inggris juga tahapan, dan pelacak rencana meminta daftar tahapan sejak hari pertama"
          },
-         "img": "../../assets/bg/fg-stage-ascent.jpg",
          "layout": "flow",
          "items": [
           {
@@ -73845,7 +75445,7 @@ window.MT_LMS['the-pack'] = {
            "id": "12.8 AKHLAK",
            "d": {
             "en": "Ranked scoring, the ladder, the second-best share, the mirror.",
-            "id": "Skor berjenjang, tangga, porsi terbaik kedua, cermin konsistensi."
+            "id": "Skor berjenjang, tangga skor, porsi terbaik kedua, cermin konsistensi."
            }
           },
           {
@@ -74134,7 +75734,7 @@ window.MT_LMS['the-pack'] = {
      "diagram": {
       "type": "flow",
       "exhibit": {
-       "en": "Exhibit 1: Joint-recruitment stages (verify per cycle)",
+       "en": "Exhibit 1: Joint-recruitment stages (check each cycle)",
        "id": "Peraga 1: Tahapan rekrutmen bersama (cek di setiap periode)"
       },
       "title": {
@@ -74562,9 +76162,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Memakai cermin konsistensi untuk menemukan dan membereskan jawabanmu yang saling bertentangan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-8-every-option-scored-en.mp4",
+        "id": "../../assets/lms/films/pack-12-8-every-option-scored-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-8-every-option-scored-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-8-every-option-scored-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-8-every-option-scored-en.vtt",
+        "id": "../../assets/lms/films/pack-12-8-every-option-scored-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "Every option is scored",
+        "id": "Setiap pilihan ada nilainya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Every option is scored”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Setiap pilihan ada nilainya”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -74579,7 +76212,7 @@ window.MT_LMS['the-pack'] = {
        "story": [
         {
          "en": "Six values, one ladder: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, each with a behaviour guide the scenarios are built on",
-         "id": "Enam nilai, satu tangga: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, masing-masing dengan panduan perilaku yang menjadi bahan skenarionya"
+         "id": "Enam nilai, satu tangga skor: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, masing-masing dengan panduan perilaku yang menjadi bahan skenarionya"
         },
         {
          "en": "Every option scores: 5 for the best, 1 for the worst, 0 for blank; choosing the second-best on thirty scenarios scores 120, the same as 24 bests and 6 worsts",
@@ -74587,7 +76220,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Three traps pull candidates down the ladder: the heroic option, the loyal-to-a-person option, and the safe second best; the mirror catches the fourth",
-         "id": "Tiga jebakan menarik peserta turun tangga: pilihan heroik, pilihan setia pada orang, dan terbaik kedua yang terasa aman; cermin menangkap jebakan keempat"
+         "id": "Tiga jebakan menarik peserta turun tangga skor: pilihan heroik, pilihan setia pada orang, dan terbaik kedua yang terasa aman; cermin menangkap jebakan keempat"
         },
         {
          "en": "Then: a worked example, the common mistakes, and the drills",
@@ -74631,7 +76264,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Six values, one ladder: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, each with a behaviour guide the scenarios are built on",
-          "id": "Enam nilai, satu tangga: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, masing-masing dengan panduan perilaku yang menjadi bahan skenarionya"
+          "id": "Enam nilai, satu tangga skor: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, masing-masing dengan panduan perilaku yang menjadi bahan skenarionya"
          },
          "layout": "grid",
          "items": [
@@ -74700,7 +76333,7 @@ window.MT_LMS['the-pack'] = {
          },
          "em": {
           "en": "Six values, one ladder",
-          "id": "Enam nilai, satu tangga"
+          "id": "Enam nilai, satu tangga skor"
          }
         },
         {
@@ -74753,7 +76386,7 @@ window.MT_LMS['the-pack'] = {
            "id": "1 · Merugikan",
            "d": {
             "en": "Breaks a rule or is loyal to a person over the institution.",
-            "id": "Melanggar aturan atau setia pada orang alih-alih pada institusi."
+            "id": "Melanggar aturan atau lebih setia pada orang daripada pada institusi."
            }
           }
          ],
@@ -74774,7 +76407,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Three traps pull candidates down the ladder: the heroic option, the loyal-to-a-person option, and the safe second best; the mirror catches the fourth",
-          "id": "Tiga jebakan menarik peserta turun tangga: pilihan heroik, pilihan setia pada orang, dan terbaik kedua yang terasa aman; cermin menangkap jebakan keempat"
+          "id": "Tiga jebakan menarik peserta turun tangga skor: pilihan heroik, pilihan setia pada orang, dan terbaik kedua yang terasa aman; cermin menangkap jebakan keempat"
          },
          "cols": [
           {
@@ -74834,7 +76467,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "bulb"
           }
          ],
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-lamp-clipboard.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -74869,7 +76502,7 @@ window.MT_LMS['the-pack'] = {
             "id": "Lemah"
            },
            "en": "Keeps it this once, on condition it does not recur. Feels loyal. Scores 1: a cover-up, loyal to a person over the institution and the safety of others.",
-           "id": "Merahasiakannya kali ini saja, dengan syarat tidak terulang. Terasa loyal. Nilainya 1: menutupi pelanggaran, setia pada orang alih-alih pada institusi dan keselamatan orang lain."
+           "id": "Merahasiakannya kali ini saja, dengan syarat tidak terulang. Terasa loyal. Nilainya 1: menutupi pelanggaran, setia pada orang, bukan pada institusi dan keselamatan orang lain."
           },
           {
            "l": {
@@ -75063,7 +76696,7 @@ window.MT_LMS['the-pack'] = {
          },
          {
           "en": "1: harms, breaks a rule, or is loyal to a person over the institution.",
-          "id": "1: merugikan, melanggar aturan, atau setia pada orang alih-alih pada institusi."
+          "id": "1: merugikan, melanggar aturan, atau setia pada orang, bukan pada institusi."
          }
         ]
        }
@@ -75108,7 +76741,7 @@ window.MT_LMS['the-pack'] = {
        },
        "body": {
         "en": "The Lab’s keys follow one ladder, stated on every review screen. <b>5</b>: proactive, within your authority, resolves the root cause, keeps the people and the rules intact (often two moves: act now, fix the system). <b>4</b>: good but partial or passive (acts on the symptom, informs without acting, helps one person without fixing the source). <b>3</b>: neutral or deferring (passes it to the boss, waits, follows the letter of the rule without serving its purpose). <b>2</b>: avoids (leaves the group, stays silent, lets it pass). <b>1</b>: harms or breaks a rule (covers up, gossips, retaliates, obeys a person over the institution). Rank from the ends: find the 1 and the 5 first; the middle is easier once the poles are fixed.",
-        "id": "Kunci Lab mengikuti satu tangga yang ditampilkan di setiap layar tinjauan. <b>5</b>: proaktif, dalam batas kewenanganmu, menyelesaikan akar masalah, menjaga orang dan aturan tetap utuh (sering berupa dua langkah: bertindak sekarang, lalu memperbaiki sistemnya). <b>4</b>: baik tetapi setengah jalan atau pasif (menangani gejala, memberi tahu tanpa bertindak, membantu satu orang tanpa membereskan sumber masalahnya). <b>3</b>: netral atau melempar (menyerahkan ke atasan, menunggu, mengikuti bunyi aturan tanpa memenuhi tujuannya). <b>2</b>: menghindar (keluar dari kelompok, diam, membiarkan). <b>1</b>: merugikan atau melanggar aturan (menutupi, bergunjing, membalas, menuruti orang alih-alih institusi). Urutkan dari kedua ujung: temukan dulu yang bernilai 1 dan 5; bagian tengah jadi lebih mudah setelah kedua ujungnya pasti."
+        "id": "Kunci Lab mengikuti satu tangga yang ditampilkan di setiap layar tinjauan. <b>5</b>: proaktif, dalam batas kewenanganmu, menyelesaikan akar masalah, menjaga orang dan aturan tetap utuh (sering berupa dua langkah: bertindak sekarang, lalu memperbaiki sistemnya). <b>4</b>: baik tetapi setengah jalan atau pasif (menangani gejala, memberi tahu tanpa bertindak, membantu satu orang tanpa membereskan sumber masalahnya). <b>3</b>: netral atau melempar (menyerahkan ke atasan, menunggu, mengikuti bunyi aturan tanpa memenuhi tujuannya). <b>2</b>: menghindar (keluar dari kelompok, diam, membiarkan). <b>1</b>: merugikan atau melanggar aturan (menutupi, bergunjing, membalas, menuruti orang, bukan institusi). Urutkan dari kedua ujung: temukan dulu yang bernilai 1 dan 5; bagian tengah jadi lebih mudah setelah kedua ujungnya pasti."
        },
        "key": {
         "en": "One ladder keys every item: fixes the cause, helps, defers, avoids, harms.",
@@ -75209,7 +76842,7 @@ window.MT_LMS['the-pack'] = {
         },
         "sub": {
          "en": "Breaks a rule or is loyal to a person over the institution.",
-         "id": "Melanggar aturan atau setia pada orang alih-alih pada institusi."
+         "id": "Melanggar aturan atau setia pada orang, bukan pada institusi."
         }
        }
       ]
@@ -75226,7 +76859,7 @@ window.MT_LMS['the-pack'] = {
        },
        "weak": {
         "en": "Keeps it this once, on condition it does not recur. Feels loyal. Scores 1: a cover-up, loyal to a person over the institution and the safety of others.",
-        "id": "Merahasiakannya kali ini saja, dengan syarat tidak terulang. Terasa loyal. Nilainya 1: menutupi pelanggaran, setia pada orang alih-alih pada institusi dan keselamatan orang lain."
+        "id": "Merahasiakannya kali ini saja, dengan syarat tidak terulang. Terasa loyal. Nilainya 1: menutupi pelanggaran, setia pada orang, bukan pada institusi dan keselamatan orang lain."
        },
        "strong": {
         "en": "Declines to cover it and reports through the company’s own channel, because Loyal is loyalty to the institution and to safety. Scores 5.",
@@ -75588,9 +77221,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menjawab kuesioner sikap secara konsisten tanpa berpura-pura."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-9-english-and-agility-en.mp4",
+        "id": "../../assets/lms/films/pack-12-9-english-and-agility-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-9-english-and-agility-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-9-english-and-agility-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-9-english-and-agility-en.vtt",
+        "id": "../../assets/lms/films/pack-12-9-english-and-agility-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "English and agility",
+        "id": "Bahasa Inggris dan agility"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “English and agility”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Bahasa Inggris dan agility”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -75708,7 +77374,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Three reading questions: main idea covers both sides, a referent points to the nearest sensible subject, inference joins two stated facts and never adds",
           "id": "Tiga tipe soal bacaan: ide pokok mencakup kedua sisi, rujukan menunjuk subjek terdekat yang masuk akal, inferensi menggabungkan dua fakta yang tertulis dan tidak pernah menambah"
          },
-         "img": "../../assets/pe/ed-writing.jpg",
          "layout": "flow",
          "items": [
           {
@@ -75768,7 +77433,7 @@ window.MT_LMS['the-pack'] = {
             "en": "One real example, written the night before.",
             "id": "Satu contoh nyata, ditulis malam sebelumnya."
            },
-           "img": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg"
+           "img": "../../assets/lms/spots/pack/megaphone.svg"
           },
           {
            "icon": "bolt",
@@ -75778,7 +77443,7 @@ window.MT_LMS['the-pack'] = {
             "en": "One real example; what changed because of it.",
             "id": "Satu contoh nyata; apa yang berubah karenanya."
            },
-           "img": "../../assets/pe/th-stakeholders.jpg"
+           "img": "../../assets/lms/spots/pack/bolt.svg"
           },
           {
            "icon": "refresh",
@@ -75788,7 +77453,7 @@ window.MT_LMS['the-pack'] = {
             "en": "One real example; what you did differently next time.",
             "id": "Satu contoh nyata; apa yang kamu lakukan secara berbeda di kesempatan berikutnya."
            },
-           "img": "../../assets/pe/ps-audit.jpg"
+           "img": "../../assets/lms/spots/pack/loop.svg"
           }
          ],
          "sub": {
@@ -75949,7 +77614,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tiga contoh nyata",
            "d": {
             "en": "Write one real example each of seeking feedback, trying a new approach, and reflecting on a failure.",
-            "id": "Tulis satu contoh nyata untuk masing-masing."
+            "id": "Tulis satu contoh nyata untuk masing-masing: mencari umpan balik, mencoba cara baru, dan merenungkan kegagalan."
            }
           }
          ]
@@ -76520,9 +78185,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Merencanakan minggu terakhir sebelum putaran pertama yang sesungguhnya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-10-two-tests-en.mp4",
+        "id": "../../assets/lms/films/pack-12-10-two-tests-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-10-two-tests-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-10-two-tests-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-10-two-tests-en.vtt",
+        "id": "../../assets/lms/films/pack-12-10-two-tests-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "Two tests, one sitting",
+        "id": "Dua tes, sekali duduk"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Two tests, one sitting”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Dua tes, sekali duduk”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -76541,11 +78239,11 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "The combined report locates the larger gain: a TKD at 70% with an AKHLAK second-best share of 60% gains more from one ladder session than from a week of drills",
-         "id": "Laporan gabungan menunjukkan letak kenaikan terbesar: TKD 70% dengan porsi terbaik kedua AKHLAK 60% naik lebih banyak dari satu sesi latihan tangga daripada dari seminggu latihan soal"
+         "id": "Laporan gabungan menunjukkan letak kenaikan terbesar: TKD 70% dengan porsi terbaik kedua AKHLAK 60% naik lebih banyak dari satu sesi latihan tangga skor daripada dari seminggu latihan soal"
         },
         {
          "en": "Readiness is a list of verifiable tasks, never a prediction: facts checked, device tested, pacing rehearsed, ladder applied, mirror clean, sleep arranged",
-         "id": "Kesiapan adalah daftar tugas yang bisa dipastikan, bukan ramalan: fakta dicek, perangkat diuji, tempo dilatih, tangga diterapkan, cermin bersih, tidur diatur"
+         "id": "Kesiapan adalah daftar tugas yang bisa dipastikan, bukan ramalan: fakta dicek, perangkat diuji, tempo dilatih, tangga skor diterapkan, cermin bersih, tidur diatur"
         },
         {
          "en": "Then: a worked example and the common mistakes",
@@ -76591,7 +78289,6 @@ window.MT_LMS['the-pack'] = {
           "en": "The BUMN-T1 mock reproduces the round-1 shape: a 60-item TKD, a three-minute break, a 30-scenario AKHLAK set with ranked scoring",
           "id": "Simulasi BUMN-T1 meniru bentuk putaran 1: TKD 60 soal, jeda tiga menit, lalu set AKHLAK 30 skenario dengan skor berjenjang"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
          "layout": "flow",
          "items": [
           {
@@ -76609,7 +78306,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Jeda · 3 menit",
            "d": {
             "en": "Water, the ladder, the six values.",
-            "id": "Minum, tangga, enam nilai."
+            "id": "Minum, tangga skor, enam nilai."
            }
           },
           {
@@ -76648,7 +78345,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "The combined report locates the larger gain: a TKD at 70% with an AKHLAK second-best share of 60% gains more from one ladder session than from a week of drills",
-          "id": "Laporan gabungan menunjukkan letak kenaikan terbesar: TKD 70% dengan porsi terbaik kedua AKHLAK 60% naik lebih banyak dari satu sesi latihan tangga daripada dari seminggu latihan soal"
+          "id": "Laporan gabungan menunjukkan letak kenaikan terbesar: TKD 70% dengan porsi terbaik kedua AKHLAK 60% naik lebih banyak dari satu sesi latihan tangga skor daripada dari seminggu latihan soal"
          },
          "cols": [
           {
@@ -76708,7 +78405,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "heart"
           }
          ],
-         "img": "../../assets/pe/ed-board.jpg",
+         "img": "../../assets/lms/spots/pack/scene-pyramid-heart-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -76728,7 +78425,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Readiness is a list of verifiable tasks, never a prediction: facts checked, device tested, pacing rehearsed, ladder applied, mirror clean, sleep arranged",
-          "id": "Kesiapan adalah daftar tugas yang bisa dipastikan, bukan ramalan: fakta dicek, perangkat diuji, tempo dilatih, tangga diterapkan, cermin bersih, tidur diatur"
+          "id": "Kesiapan adalah daftar tugas yang bisa dipastikan, bukan ramalan: fakta dicek, perangkat diuji, tempo dilatih, tangga skor diterapkan, cermin bersih, tidur diatur"
          },
          "layout": "grid",
          "items": [
@@ -76762,7 +78459,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "chart",
            "en": "Ladder",
-           "id": "Tangga",
+           "id": "Tangga skor",
            "d": {
             "en": "Second-best share under 30% on the last two sets.",
             "id": "Porsi terbaik kedua di bawah 30% pada dua set terakhir."
@@ -77466,9 +79163,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menjelaskan kebiasaan kerja CAT dan cara Lab menyimulasikannya tanpa meniru lembaga mana pun."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-11-every-threshold-en.mp4",
+        "id": "../../assets/lms/films/pack-12-11-every-threshold-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-11-every-threshold-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-11-every-threshold-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-11-every-threshold-en.vtt",
+        "id": "../../assets/lms/films/pack-12-11-every-threshold-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Pass every threshold",
+        "id": "Lolos setiap ambang batas"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Pass every threshold”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Lolos setiap ambang batas”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -77667,11 +79397,11 @@ window.MT_LMS['the-pack'] = {
            "icon": "check"
           }
          ],
-         "img": "../../assets/bg/ep-stage-acceleration.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
-          "en": "General 65 / 80 / 166; cumlaude total 311 with TIU 85; disability, Papua and Kalimantan formations total 286 with TIU 60 (config, 2024; verify).",
+          "en": "General 65 / 80 / 166; cumlaude total 311 with TIU 85; disability, Papua and Kalimantan formations total 286 with TIU 60 (config, 2024; check the current announcement).",
           "id": "Formasi umum 65 / 80 / 166; cumlaude total 311 dengan TIU 85; formasi disabilitas, Papua, dan Kalimantan total 286 dengan TIU 60 (konfigurasi 2024; cek ulang)."
          },
          "band": {
@@ -77738,7 +79468,6 @@ window.MT_LMS['the-pack'] = {
           "en": "The CAT’s conventions: a question grid, the doubt flag, free navigation, a global countdown, auto-submit, the score on screen; the Lab reproduces the behaviour, not the look",
           "id": "Cara kerja CAT: kisi nomor soal, tanda ragu-ragu, navigasi bebas, hitung mundur tunggal, kirim otomatis, skor di layar; Lab meniru perilakunya, bukan tampilannya"
          },
-         "img": "../../assets/bg/stage-exploration.jpg",
          "layout": "flow",
          "items": [
           {
@@ -77921,7 +79650,7 @@ window.MT_LMS['the-pack'] = {
         },
         "points": [
          {
-          "en": "TWK (the national-insight test, tes wawasan kebangsaan) 30, TIU (the general intelligence test, tes intelegensia umum) 35, TKP (the personal-characteristics test, tes karakteristik pribadi) 45 (config, verify per cycle).",
+          "en": "TWK (the national-insight test, tes wawasan kebangsaan) 30, TIU (the general intelligence test, tes intelegensia umum) 35, TKP (the personal-characteristics test, tes karakteristik pribadi) 45 (config; check each cycle).",
           "id": "TWK (tes wawasan kebangsaan) 30, TIU (tes intelegensia umum) 35, TKP (tes karakteristik pribadi) 45 (sesuai konfigurasi, cek di setiap periode)."
          },
          {
@@ -77953,7 +79682,7 @@ window.MT_LMS['the-pack'] = {
         },
         "points": [
          {
-          "en": "General formation: TWK 65, TIU 80, TKP 166 (2024 cycle; verify).",
+          "en": "General formation: TWK 65, TIU 80, TKP 166 (2024 cycle; check the current announcement).",
           "id": "Formasi umum: TWK 65, TIU 80, TKP 166 (periode 2024; cek ulang)."
          },
          {
@@ -78060,7 +79789,7 @@ window.MT_LMS['the-pack'] = {
      "diagram": {
       "type": "flow",
       "exhibit": {
-       "en": "Exhibit 1: The SKD score (config, 2024 cycle; verify)",
+       "en": "Exhibit 1: The SKD score (config, 2024 cycle; check the current announcement)",
        "id": "Peraga 1: Skor SKD (konfigurasi periode 2024; cek ulang)"
       },
       "title": {
@@ -78163,7 +79892,7 @@ window.MT_LMS['the-pack'] = {
        },
        "debrief": {
         "en": "The thresholds are the floor; the previous cycle’s last invited score is the target.",
-        "id": "Ambang batas adalah lantainya; nilai peserta terakhir yang dipanggil di periode sebelumnya adalah targetnya."
+        "id": "Ambang batas adalah batas bawahnya; nilai peserta terakhir yang dipanggil di periode sebelumnya adalah targetnya."
        }
       },
       {
@@ -78488,9 +80217,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menjelaskan konsep negara kepulauan dan dasar hukum wilayah Indonesia."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-12-four-pillars-en.mp4",
+        "id": "../../assets/lms/films/pack-12-12-four-pillars-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-12-four-pillars-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-12-four-pillars-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-12-four-pillars-en.vtt",
+        "id": "../../assets/lms/films/pack-12-12-four-pillars-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "The four pillars",
+        "id": "Empat pilar"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The four pillars”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Empat pilar”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -78542,7 +80304,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Article 37(5): the unitary form cannot be amended; Article 37: proposed by a third of MPR members, two thirds present, approved by 50% plus one.",
-          "id": "Pasal 37 ayat 5: bentuk negara kesatuan tidak dapat diubah; Pasal 37: usul oleh 1/3 anggota MPR, sidang dihadiri 2/3, putusan disetujui 50% + 1."
+          "id": "Pasal 37 ayat 5: bentuk negara kesatuan tidak dapat diubah; Pasal 37: usul oleh 1/3 anggota MPR, sidang dihadiri 2/3, keputusan disetujui 50% + 1."
          }
         },
         {
@@ -78573,7 +80335,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Pancasila on one card: born 1 June, charter 22 June, enacted 18 August 1945; basis of the state, way of life, open ideology, source of all sources of law",
           "id": "Pancasila dalam satu kartu: lahir 1 Juni, Piagam Jakarta 22 Juni, ditetapkan 18 Agustus 1945; dasar negara, pandangan hidup, ideologi terbuka, sumber dari segala sumber hukum"
          },
-         "img": "../../assets/bg/ep-stage-transition.jpg",
          "layout": "flow",
          "items": [
           {
@@ -78704,7 +80465,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Article 37(5): the unitary form cannot be amended; Article 37: proposed by a third of MPR members, two thirds present, approved by 50% plus one.",
-          "id": "Pasal 37 ayat 5: bentuk negara kesatuan tidak dapat diubah; Pasal 37: usul oleh 1/3 anggota MPR, sidang dihadiri 2/3, putusan disetujui 50% + 1."
+          "id": "Pasal 37 ayat 5: bentuk negara kesatuan tidak dapat diubah; Pasal 37: usul oleh 1/3 anggota MPR, sidang dihadiri 2/3, keputusan disetujui 50% + 1."
          },
          "em": {
           "en": "the key is the amended text",
@@ -79568,9 +81329,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengenali ciri-ciri radikalisme dan tanggapan warga negara yang tepat."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-13-facts-and-dispositions-en.mp4",
+        "id": "../../assets/lms/films/pack-12-13-facts-and-dispositions-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-13-facts-and-dispositions-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-13-facts-and-dispositions-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-13-facts-and-dispositions-en.vtt",
+        "id": "../../assets/lms/films/pack-12-13-facts-and-dispositions-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "Facts and dispositions",
+        "id": "Fakta dan sikap"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Facts and dispositions”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Fakta dan sikap”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -79653,7 +81447,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Nationalism on one card: 1908 Budi Utomo, 1912 Indische Partij, 1928 Sumpah Pemuda, 1945 Proclamation and Surabaya, 1949 the Round Table Conference",
           "id": "Nasionalisme dalam satu kartu: 1908 Budi Utomo, 1912 Indische Partij, 1928 Sumpah Pemuda, 1945 Proklamasi dan Surabaya, 1949 Konferensi Meja Bundar"
          },
-         "img": "../../assets/bg/ch1-realization.jpg",
          "layout": "flow",
          "items": [
           {
@@ -79779,7 +81572,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "list"
           }
          ],
-         "img": "../../assets/bg/negotiation.jpg",
+         "img": "../../assets/lms/spots/pack/scene-shield-clipboard-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -79859,7 +81652,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Radicalism is a set of attitudes, not piety or criticism: intolerant, fanatical, exclusive, violence-justifying; the citizen’s response is do not spread, engage, report",
           "id": "Radikalisme adalah sekumpulan sikap, bukan kesalehan atau kritik: intoleran, fanatik, eksklusif, membenarkan kekerasan; tanggapan warga: jangan ikut menyebarkan, ajak bicara, laporkan"
          },
-         "img": "../../assets/pe/th-stakeholders.jpg",
          "layout": "flow",
          "items": [
           {
@@ -80212,11 +82004,11 @@ window.MT_LMS['the-pack'] = {
        },
        "body": {
         "en": "TWK disposition items are multiple choice with one key, not ranked, but the key follows the same ladder as TKP: the option that upholds the principle, within the rules, without harming anyone, and that acts rather than withdraws. Cross out options that break a rule (accept the gift, sign the fictitious list), that withdraw (stay silent, leave), and that retaliate; of the remainder, choose the one that both acts now and uses the proper channel. The explanations in the Lab name the principle and the statute for each option.",
-        "id": "Soal sikap di TWK berbentuk pilihan ganda dengan satu kunci, bukan berjenjang, tetapi kuncinya mengikuti tangga yang sama dengan TKP: pilihan yang menegakkan prinsip, sesuai aturan, tidak merugikan siapa pun, dan bertindak alih-alih menarik diri. Coret pilihan yang melanggar aturan (menerima hadiah, menandatangani daftar fiktif), yang menarik diri (diam, pergi), dan yang membalas. Dari sisanya, pilih yang bertindak sekarang sekaligus memakai saluran yang semestinya. Pembahasan di Lab menyebut prinsip dan undang-undang untuk setiap pilihan."
+        "id": "Soal sikap di TWK berbentuk pilihan ganda dengan satu kunci, bukan berjenjang, tetapi kuncinya mengikuti tangga yang sama dengan TKP: pilihan yang menegakkan prinsip, sesuai aturan, tidak merugikan siapa pun, dan bertindak, bukan menarik diri. Coret pilihan yang melanggar aturan (menerima hadiah, menandatangani daftar fiktif), yang menarik diri (diam, pergi), dan yang membalas. Dari sisanya, pilih yang bertindak sekarang sekaligus memakai saluran yang semestinya. Pembahasan di Lab menyebut prinsip dan undang-undang untuk setiap pilihan."
        },
        "key": {
         "en": "Disposition items follow the same ladder: uphold the principle, within the rules, harming no one, acting rather than withdrawing.",
-        "id": "Soal sikap mengikuti tangga yang sama: menegakkan prinsip, sesuai aturan, tidak merugikan siapa pun, bertindak alih-alih menarik diri."
+        "id": "Soal sikap mengikuti tangga yang sama: menegakkan prinsip, sesuai aturan, tidak merugikan siapa pun, bertindak, bukan menarik diri."
        }
       }
      ],
@@ -80651,9 +82443,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengenali kalimat tidak efektif dari subjeknya dan dari kata yang mubazir."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-14-standard-language-en.mp4",
+        "id": "../../assets/lms/films/pack-12-14-standard-language-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-14-standard-language-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-14-standard-language-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-14-standard-language-en.vtt",
+        "id": "../../assets/lms/films/pack-12-14-standard-language-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:54"
+       },
+       "title": {
+        "en": "The standard language",
+        "id": "Bahasa baku"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The standard language”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Bahasa baku”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -80804,7 +82629,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "pen"
           }
          ],
-         "img": "../../assets/pe/ed-writing.jpg",
+         "img": "../../assets/lms/spots/pack/scene-book-pencil-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -80826,7 +82651,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Main idea from the first and last sentences: the first states the claim, the last restates it, the middle is detail; options naming a detail or an absent suggestion are wrong",
           "id": "Gagasan utama ada di kalimat pertama dan terakhir: kalimat pertama menyatakan gagasan, kalimat terakhir menegaskannya, bagian tengah berisi rincian; pilihan yang menyebut rincian atau saran yang tidak ada di teks pasti salah"
          },
-         "img": "../../assets/bg/gauntlet/gate-01-submission.jpg",
          "layout": "flow",
          "items": [
           {
@@ -81238,9 +83062,51 @@ window.MT_LMS['the-pack'] = {
         "id": "Sepuluh kaidah"
        },
        "body": {
-        "en": "1 <b>Standard spelling</b>: risiko, analisis, apotek, praktik, nasihat, izin, sistem, kualitas, aktivitas, Februari, antre, jadwal, zaman, silakan, sekadar, telanjur. 2 <b>“di”</b>: separate before a place (di antara, di atas), joined as a passive prefix (diadakan, diparkir); if “ke” or “dari” could replace it, it is a preposition. 3 <b>Capitals</b>: geographical names (Selat Sunda, Danau Toba) yes; names of kinds derived from places (pisang ambon, jeruk bali) no; kinship terms only in direct address. 4 <b>Comma</b> before tetapi, melainkan, sedangkan; after a subordinate clause that opens the sentence; none after “bahwa”. 5 <b>Compound words</b>: separate (tanggung jawab); joined when both a prefix and a suffix enclose them (pertanggungjawaban); only the affixed part joins otherwise (bertanggung jawab). 6 <b>Abbreviations</b>: two-letter common abbreviations take a full stop after each letter (a.n., u.b., s.d., d.a.); titles are abbreviated with stops (Dr., M.Si., S.E.) and separated from the name by a comma. 7 <b>Numbers</b>: one or two words are written in words (dua belas) except in listed series (250 peserta dari 12 provinsi); never a numeral at the start of a sentence. 8 <b>Colon</b> only after a complete statement that introduces a list; not when the list completes the statement. 9 <b>Effective sentences</b>: no preposition before the subject (not “Bagi seluruh pegawai harus …”), no redundancy (hadirin is already plural), parallel forms in a series. 10 <b>Affix meanings</b>: ke-an can mean a state (keadilan), a place (kecamatan), being affected (kehujanan), or excess (kebesaran); paraphrase to tell them apart.",
-        "id": "1 <b>Ejaan baku</b>: risiko, analisis, apotek, praktik, nasihat, izin, sistem, kualitas, aktivitas, Februari, antre, jadwal, zaman, silakan, sekadar, telanjur. 2 <b>“di”</b>: ditulis terpisah sebelum keterangan tempat (di antara, di atas), ditulis serangkai sebagai awalan pasif (diadakan, diparkir); kalau bisa diganti “ke” atau “dari”, berarti itu kata depan. 3 <b>Huruf kapital</b>: dipakai untuk nama geografis (Selat Sunda, Danau Toba), tetapi tidak untuk nama jenis yang berasal dari nama tempat (pisang ambon, jeruk bali); kata kekerabatan berhuruf kapital hanya kalau dipakai sebagai sapaan. 4 <b>Koma</b>: dipakai sebelum tetapi, melainkan, dan sedangkan; sesudah anak kalimat yang mendahului induk kalimat; tidak dipakai sesudah “bahwa”. 5 <b>Gabungan kata</b>: ditulis terpisah (tanggung jawab); ditulis serangkai kalau mendapat awalan dan akhiran sekaligus (pertanggungjawaban); kalau hanya mendapat awalan atau akhiran, hanya bagian yang berimbuhan yang disambung (bertanggung jawab). 6 <b>Singkatan</b>: singkatan umum dua huruf diberi titik di setiap hurufnya (a.n., u.b., s.d., d.a.); gelar disingkat dengan titik (Dr., M.Si., S.E.), dan gelar di belakang nama dipisahkan dengan koma. 7 <b>Bilangan</b>: yang bisa ditulis dengan satu atau dua kata ditulis dengan huruf (dua belas), kecuali dalam perincian (250 peserta dari 12 provinsi); kalimat tidak boleh diawali angka. 8 <b>Titik dua</b>: hanya dipakai sesudah pernyataan lengkap yang diikuti perincian; tidak dipakai kalau perincian itu justru melengkapi pernyataannya. 9 <b>Kalimat efektif</b>: tidak ada kata depan sebelum subjek (bukan “Bagi seluruh pegawai harus …”), tidak ada kata mubazir (hadirin sudah bermakna jamak), dan bentuknya sejajar dalam perincian. 10 <b>Makna imbuhan</b>: ke-an bisa bermakna keadaan (keadilan), tempat (kecamatan), terkena sesuatu (kehujanan), atau terlalu (kebesaran); ubah ke kalimat lain untuk membedakannya."
+        "en": "Ten rules decide most spelling and grammar items. Read them once a day in the last week.",
+        "id": "Sepuluh aturan ini menentukan sebagian besar soal ejaan dan tata bahasa. Baca sekali sehari di minggu terakhir."
        },
+       "bullets": [
+        {
+         "en": "<b>Standard spelling</b>: risiko, analisis, apotek, praktik, nasihat, izin, sistem, kualitas, aktivitas, Februari, antre, jadwal, zaman, silakan, sekadar, telanjur.",
+         "id": "<b>Ejaan baku</b>: risiko, analisis, apotek, praktik, nasihat, izin, sistem, kualitas, aktivitas, Februari, antre, jadwal, zaman, silakan, sekadar, telanjur."
+        },
+        {
+         "en": "<b>“di”</b>: separate before a place (di antara, di atas), joined as a passive prefix (diadakan, diparkir); if “ke” or “dari” could replace it, it is a preposition.",
+         "id": "<b>“di”</b>: ditulis terpisah sebelum keterangan tempat (di antara, di atas), ditulis serangkai sebagai awalan pasif (diadakan, diparkir); kalau bisa diganti “ke” atau “dari”, berarti itu kata depan."
+        },
+        {
+         "en": "<b>Capitals</b>: geographical names (Selat Sunda, Danau Toba) yes; names of kinds derived from places (pisang ambon, jeruk bali) no; kinship terms only in direct address.",
+         "id": "<b>Huruf kapital</b>: dipakai untuk nama geografis (Selat Sunda, Danau Toba), tetapi tidak untuk nama jenis yang berasal dari nama tempat (pisang ambon, jeruk bali); kata kekerabatan berhuruf kapital hanya kalau dipakai sebagai sapaan."
+        },
+        {
+         "en": "<b>Comma</b> before tetapi, melainkan, sedangkan; after a subordinate clause that opens the sentence; none after “bahwa”.",
+         "id": "<b>Koma</b>: dipakai sebelum tetapi, melainkan, dan sedangkan; sesudah anak kalimat yang mendahului induk kalimat; tidak dipakai sesudah “bahwa”."
+        },
+        {
+         "en": "<b>Compound words</b>: separate (tanggung jawab); joined when both a prefix and a suffix enclose them (pertanggungjawaban); only the affixed part joins otherwise (bertanggung jawab).",
+         "id": "<b>Gabungan kata</b>: ditulis terpisah (tanggung jawab); ditulis serangkai kalau mendapat awalan dan akhiran sekaligus (pertanggungjawaban); kalau hanya mendapat awalan atau akhiran, hanya bagian yang berimbuhan yang disambung (bertanggung jawab)."
+        },
+        {
+         "en": "<b>Abbreviations</b>: two-letter common abbreviations take a full stop after each letter (a.n., u.b., s.d., d.a.); titles are abbreviated with stops (Dr., M.Si., S.E.) and separated from the name by a comma.",
+         "id": "<b>Singkatan</b>: singkatan umum dua huruf diberi titik di setiap hurufnya (a.n., u.b., s.d., d.a.); gelar disingkat dengan titik (Dr., M.Si., S.E.), dan gelar di belakang nama dipisahkan dengan koma."
+        },
+        {
+         "en": "<b>Numbers</b>: one or two words are written in words (dua belas) except in listed series (250 peserta dari 12 provinsi); never a numeral at the start of a sentence.",
+         "id": "<b>Bilangan</b>: yang bisa ditulis dengan satu atau dua kata ditulis dengan huruf (dua belas), kecuali dalam perincian (250 peserta dari 12 provinsi); kalimat tidak boleh diawali angka."
+        },
+        {
+         "en": "<b>Colon</b> only after a complete statement that introduces a list; not when the list completes the statement.",
+         "id": "<b>Titik dua</b>: hanya dipakai sesudah pernyataan lengkap yang diikuti perincian; tidak dipakai kalau perincian itu justru melengkapi pernyataannya."
+        },
+        {
+         "en": "<b>Effective sentences</b>: no preposition before the subject (not “Bagi seluruh pegawai harus …”), no redundancy (hadirin is already plural), parallel forms in a series.",
+         "id": "<b>Kalimat efektif</b>: tidak ada kata depan sebelum subjek (bukan “Bagi seluruh pegawai harus …”), tidak ada kata mubazir (hadirin sudah bermakna jamak), dan bentuknya sejajar dalam perincian."
+        },
+        {
+         "en": "<b>Affix meanings</b>: ke-an can mean a state (keadilan), a place (kecamatan), being affected (kehujanan), or excess (kebesaran); paraphrase to tell them apart.",
+         "id": "<b>Makna imbuhan</b>: ke-an bisa bermakna keadaan (keadilan), tempat (kecamatan), terkena sesuatu (kehujanan), atau terlalu (kebesaran); ubah ke kalimat lain untuk membedakannya."
+        }
+       ],
        "key": {
         "en": "Ten spelling rules cover most language items; four of them come up most often.",
         "id": "Sepuluh kaidah ejaan mencakup sebagian besar soal bahasa; empat di antaranya paling sering muncul."
@@ -81712,9 +83578,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengamankan enam belas jawaban yakin sebelum menghabiskan waktu untuk soal-soal sulit."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-15-sixteen-sure-en.mp4",
+        "id": "../../assets/lms/films/pack-12-15-sixteen-sure-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-15-sixteen-sure-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-15-sixteen-sure-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-15-sixteen-sure-en.vtt",
+        "id": "../../assets/lms/films/pack-12-15-sixteen-sure-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "Sixteen sure answers",
+        "id": "Enam belas jawaban pasti"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Sixteen sure answers”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Enam belas jawaban pasti”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -81783,7 +83682,6 @@ window.MT_LMS['the-pack'] = {
           "en": "One global clock, so the budget is yours: TWK by minute 20, TIU by 62, TKP by 97, three minutes spare for flags",
           "id": "Pengatur waktunya hanya satu, jadi anggarannya urusanmu: TWK selesai di menit ke-20, TIU di ke-62, TKP di ke-97, dan tiga menit cadangan untuk soal bertanda"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
          "layout": "flow",
          "items": [
           {
@@ -81842,7 +83740,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Take TIU in strength order with the grid: green sub-types first, then amber, then red; bank sixteen sure answers before any hard item",
           "id": "Kerjakan TIU menurut urutan kekuatan dengan bantuan kisi: subtipe hijau dulu, lalu kuning, lalu merah; amankan enam belas jawaban yakin sebelum menyentuh soal sulit"
          },
-         "img": "../../assets/bg/fg-sprint-direction.jpg",
          "layout": "flow",
          "items": [
           {
@@ -82220,7 +84117,7 @@ window.MT_LMS['the-pack'] = {
         "id": "Subtipe dalam kisi-kisi konfigurasi"
        },
        "body": {
-        "en": "The Lab’s TIU blueprint (config; verify against the current PermenPAN-RB): analogy 4, syllogism 5, analytic 4, arithmetic 5, series 5, comparison 4, story and table 3, figural 5. Every one maps to a Module 7 or Track A lesson; nothing is new. What is new is only the clock and the order. Candidates who are strong in the verbal sub-types (analogy, syllogism) and figural can bank fourteen items in about twelve minutes, leaving thirty minutes for the numerical and analytic twenty-one.",
+        "en": "The Lab’s TIU blueprint (config; check against the current PermenPAN-RB): analogy 4, syllogism 5, analytic 4, arithmetic 5, series 5, comparison 4, story and table 3, figural 5. Every one maps to a Module 7 or Track A lesson; nothing is new. What is new is only the clock and the order. Candidates who are strong in the verbal sub-types (analogy, syllogism) and figural can bank fourteen items in about twelve minutes, leaving thirty minutes for the numerical and analytic twenty-one.",
         "id": "Kisi-kisi TIU di Lab (konfigurasi; cocokkan dengan PermenPAN-RB yang berlaku): analogi 4, silogisme 5, analitis 4, berhitung 5, deret 5, perbandingan 4, soal cerita dan tabel 3, gambar 5. Semuanya ada pelajarannya di Modul 7 atau Jalur A; tidak ada yang baru. Yang baru hanyalah jam dan urutannya. Peserta yang kuat di subtipe verbal (analogi, silogisme) dan gambar bisa mengamankan empat belas soal dalam sekitar dua belas menit, menyisakan tiga puluh menit untuk dua puluh satu soal numerik dan analitis."
        },
        "key": {
@@ -82468,7 +84365,7 @@ window.MT_LMS['the-pack'] = {
         "id": "Kisi-kisi"
        },
        "def": {
-        "en": "Items per sub-type in the config (verify per cycle).",
+        "en": "Items per sub-type in the config (check each cycle).",
         "id": "Jumlah soal per subtipe dalam konfigurasi (cek di setiap periode)."
        }
       }
@@ -82660,9 +84557,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menghindari jebakan pilihan heroik, setia pada orang, dan terbaik kedua."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-16-judgement-en.mp4",
+        "id": "../../assets/lms/films/pack-12-16-judgement-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-16-judgement-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-16-judgement-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-16-judgement-en.vtt",
+        "id": "../../assets/lms/films/pack-12-16-judgement-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "Judgement, not knowledge",
+        "id": "Penilaian, bukan hafalan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Judgement, not knowledge”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Penilaian, bukan hafalan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -82720,7 +84650,7 @@ window.MT_LMS['the-pack'] = {
          },
          "p": {
           "en": "Learn the ladder, not the answers; the real items are different and the ladder transfers.",
-          "id": "Pelajari tangganya, bukan jawabannya; soal sungguhannya berbeda, dan yang terbawa ke ruang tes adalah tangganya."
+          "id": "Pelajari tangga skornya, bukan jawabannya; soal sungguhannya berbeda, dan yang terbawa ke ruang tes adalah tangga skornya."
          }
         }
        ],
@@ -82789,8 +84719,8 @@ window.MT_LMS['the-pack'] = {
           }
          ],
          "sub": {
-          "en": "Name the dimension first; it tells you what the best option does. Config blueprint 9, 7, 7, 6, 8, 8 (verify).",
-          "id": "Sebut dimensinya dulu; dari situ kamu tahu apa yang dilakukan pilihan terbaik. Kisi-kisi konfigurasi 9, 7, 7, 6, 8, 8 (cek ulang)."
+          "en": "Name the dimension first; it tells you what the best option does. Config blueprint 9, 7, 7, 6, 8, 8 (check the current rules).",
+          "id": "Sebut dimensinya dulu; dari situ kamu tahu apa yang dilakukan pilihan terbaik. Kisi-kisi konfigurasi 9, 7, 7, 6, 8, 8 (cek aturan terbaru)."
          },
          "band": {
           "en": "BKN publishes no TKP key; every Lab panel says so and shows its reasoning.",
@@ -82824,7 +84754,7 @@ window.MT_LMS['the-pack'] = {
            "id": "135",
            "d": {
             "en": "Never below 3: the floor before any 5 is found.",
-            "id": "Tidak pernah di bawah 3: lantai yang aman sebelum memburu angka 5."
+            "id": "Tidak pernah di bawah 3: batas bawah yang aman sebelum memburu angka 5."
            }
           },
           {
@@ -82848,7 +84778,7 @@ window.MT_LMS['the-pack'] = {
          ],
          "sub": {
           "en": "All 4s is 180 and passes; 180 to 210 is thirty 4s becoming 5s, which the ladder teaches in one sitting.",
-          "id": "Semua 4 menghasilkan 180 dan lolos; dari 180 ke 210 berarti tiga puluh angka 4 berubah menjadi 5, dan tangga mengajarkannya dalam sekali duduk."
+          "id": "Semua 4 menghasilkan 180 dan lolos; dari 180 ke 210 berarti tiga puluh angka 4 berubah menjadi 5, dan tangga skor mengajarkannya dalam sekali duduk."
          },
          "band": {
           "en": "Rank from the ends: the 1 is usually obvious; the 5 does two things (acts now and fixes the system); the 4 does one.",
@@ -82933,7 +84863,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "bulb"
           }
          ],
-         "img": "../../assets/bg/stage-execution.jpg",
+         "img": "../../assets/lms/spots/pack/scene-warn-lamp-clipboard.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -82942,7 +84872,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "Learn the ladder, not the answers; the real items are different and the ladder transfers.",
-          "id": "Pelajari tangganya, bukan jawabannya; soal sungguhannya berbeda, dan yang terbawa ke ruang tes adalah tangganya."
+          "id": "Pelajari tangga skornya, bukan jawabannya; soal sungguhannya berbeda, dan yang terbawa ke ruang tes adalah tangga skornya."
          },
          "em": {
           "en": "Four traps",
@@ -83176,8 +85106,8 @@ window.MT_LMS['the-pack'] = {
         "id": "Enam dimensi"
        },
        "body": {
-        "en": "<b>Public service</b> (pelayanan publik) rewards serving the citizen now, within procedure, and fixing the source of the problem. <b>Networking</b> (jejaring kerja) rewards building and keeping working relationships across units and institutions, separating personal conflict from cooperation. <b>Socio-cultural</b> (sosial budaya) rewards adapting to and respecting difference, inclusion, and the bahasa negara alongside local languages. <b>ICT</b> (teknologi informasi dan komunikasi) rewards safe, lawful, data-protecting use of technology and helping others adopt it. <b>Professionalism</b> rewards responsibility for your own work, honest error handling, priorities communicated, feedback taken. <b>Anti-radicalism</b> rewards dialogue, non-dissemination, protection of the targeted and escalation when violence is urged. The config blueprint (verify) gives them 9, 7, 7, 6, 8 and 8 items.",
-        "id": "<b>Pelayanan publik</b> menghargai sikap melayani warga saat itu juga, sesuai prosedur, sambil membereskan sumber masalahnya. <b>Jejaring kerja</b> menghargai upaya membangun dan menjaga hubungan kerja lintas unit dan lembaga, serta memisahkan konflik pribadi dari kerja sama. <b>Sosial budaya</b> menghargai kemampuan menyesuaikan diri dan menghormati perbedaan, sikap inklusif, dan pemakaian bahasa negara berdampingan dengan bahasa daerah. <b>TIK</b> (teknologi informasi dan komunikasi) menghargai pemakaian teknologi yang aman, sah, dan melindungi data, serta kesediaan membantu orang lain memakainya. <b>Profesionalisme</b> menghargai tanggung jawab atas pekerjaan sendiri, kejujuran saat berbuat salah, prioritas yang dikomunikasikan, dan kesediaan menerima umpan balik. <b>Antiradikalisme</b> menghargai dialog, tidak ikut menyebarkan, melindungi pihak yang disasar, dan melapor ke pihak berwenang kalau ada ajakan kekerasan. Kisi-kisi konfigurasi (cek ulang) memberi 9, 7, 7, 6, 8, dan 8 soal untuk keenamnya."
+        "en": "<b>Public service</b> (pelayanan publik) rewards serving the citizen now, within procedure, and fixing the source of the problem. <b>Networking</b> (jejaring kerja) rewards building and keeping working relationships across units and institutions, separating personal conflict from cooperation. <b>Socio-cultural</b> (sosial budaya) rewards adapting to and respecting difference, inclusion, and the bahasa negara alongside local languages. <b>ICT</b> (teknologi informasi dan komunikasi) rewards safe, lawful, data-protecting use of technology and helping others adopt it. <b>Professionalism</b> rewards responsibility for your own work, honest error handling, priorities communicated, feedback taken. <b>Anti-radicalism</b> rewards dialogue, non-dissemination, protection of the targeted and escalation when violence is urged. The config blueprint (check the current rules) gives them 9, 7, 7, 6, 8 and 8 items.",
+        "id": "<b>Pelayanan publik</b> menghargai sikap melayani warga saat itu juga, sesuai prosedur, sambil membereskan sumber masalahnya. <b>Jejaring kerja</b> menghargai upaya membangun dan menjaga hubungan kerja lintas unit dan lembaga, serta memisahkan konflik pribadi dari kerja sama. <b>Sosial budaya</b> menghargai kemampuan menyesuaikan diri dan menghormati perbedaan, sikap inklusif, dan pemakaian bahasa negara berdampingan dengan bahasa daerah. <b>TIK</b> (teknologi informasi dan komunikasi) menghargai pemakaian teknologi yang aman, sah, dan melindungi data, serta kesediaan membantu orang lain memakainya. <b>Profesionalisme</b> menghargai tanggung jawab atas pekerjaan sendiri, kejujuran saat berbuat salah, prioritas yang dikomunikasikan, dan kesediaan menerima umpan balik. <b>Antiradikalisme</b> menghargai dialog, tidak ikut menyebarkan, melindungi pihak yang disasar, dan melapor ke pihak berwenang kalau ada ajakan kekerasan. Kisi-kisi konfigurasi (cek aturan terbaru) memberi 9, 7, 7, 6, 8, dan 8 soal untuk keenamnya."
        },
        "key": {
         "en": "Six dimensions, each rewarding a recognisable behaviour; name the dimension before you read the options.",
@@ -83698,9 +85628,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Beralih dari mode menghitung ke mode menimbang di perbatasan TIU dan TKP."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-17-second-best-habit-en.mp4",
+        "id": "../../assets/lms/films/pack-12-17-second-best-habit-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-17-second-best-habit-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-17-second-best-habit-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-17-second-best-habit-en.vtt",
+        "id": "../../assets/lms/films/pack-12-17-second-best-habit-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:54"
+       },
+       "title": {
+        "en": "The second-best habit",
+        "id": "Kebiasaan terbaik kedua"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The second-best habit”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Kebiasaan terbaik kedua”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -83777,7 +85740,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Di bawah 3,5",
            "d": {
             "en": "1s and 2s; untimed drill with the ladder reason.",
-            "id": "Angka 1 dan 2; latihan tanpa batas waktu dengan alasan tangga."
+            "id": "Angka 1 dan 2; latihan tanpa batas waktu dengan alasan tangga skor."
            }
           },
           {
@@ -83885,7 +85848,7 @@ window.MT_LMS['the-pack'] = {
            "icon": "star"
           }
          ],
-         "img": "../../assets/bg/fg-sprint-positioning.jpg",
+         "img": "../../assets/lms/spots/pack/scene-clipboard-star-lamp.svg",
          "layout": "columns",
          "items": [],
          "sub": {
@@ -83907,7 +85870,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Pace and the switch: 45 items in 35 minutes read once, and a thirty-second judgement ritual at the TIU boundary; never race the last ten",
           "id": "Tempo dan saklarnya: 45 soal dalam 35 menit, setiap skenario dibaca sekali, dan ritual tiga puluh detik untuk beralih ke mode menimbang di perbatasan TIU; jangan pernah ngebut di sepuluh soal terakhir"
          },
-         "img": "../../assets/bg/mp-stage-reckoning.jpg",
          "layout": "flow",
          "items": [
           {
@@ -83931,7 +85893,7 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "chart",
            "en": "The ladder",
-           "id": "Tangga",
+           "id": "Tangga skor",
            "d": {
             "en": "Fixes, helps, defers, avoids, harms.",
             "id": "Membereskan, membantu, melempar, menghindar, merugikan."
@@ -84676,9 +86638,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyusun rencana dua minggu dari laporan dan pelacak rencana."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-18-full-simulation-en.mp4",
+        "id": "../../assets/lms/films/pack-12-18-full-simulation-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-18-full-simulation-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-18-full-simulation-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-18-full-simulation-en.vtt",
+        "id": "../../assets/lms/films/pack-12-18-full-simulation-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The full simulation",
+        "id": "Simulasi penuh"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The full simulation”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Simulasi penuh”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -84747,7 +86742,6 @@ window.MT_LMS['the-pack'] = {
           "en": "The SKD-110: 110 original items in the config blueprint, 100 minutes, one global timer, grid, doubt flag, auto-submit, the score against your formation’s thresholds",
           "id": "SKD-110: 110 soal orisinal sesuai kisi-kisi konfigurasi, 100 menit, satu pengatur waktu, kisi nomor soal, tanda ragu-ragu, kirim otomatis, lalu skor dibandingkan ambang batas formasimu"
          },
-         "img": "../../assets/bg/gauntlet/gate-03-assessment.jpg",
          "layout": "flow",
          "items": [
           {
@@ -84855,7 +86849,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Fourteen planned sessions, then the second simulation at the real hour: week 1 by cause, week 2 all sections, adherence printed next to the score",
           "id": "Empat belas sesi terencana, lalu simulasi kedua pada jam tes sungguhan: minggu 1 sesuai penyebab, minggu 2 semua bagian, kepatuhan dicetak di samping skor"
          },
-         "img": "../../assets/bg/ep-stage-architecture.jpg",
          "layout": "flow",
          "items": [
           {
@@ -84873,7 +86866,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Minggu 2",
            "d": {
             "en": "Section practice in all three on alternate days; the focus loop on everything missed.",
-            "id": "Latihan bagian untuk ketiganya secara bergantian hari; putaran fokus untuk semua soal yang meleset."
+            "id": "Latihan bagian untuk ketiganya berselang hari; siklus fokus untuk semua soal yang meleset."
            }
           },
           {
@@ -85066,7 +87059,7 @@ window.MT_LMS['the-pack'] = {
          },
          {
           "en": "Thresholds are the floor; the previous cycle’s last invited score is the target.",
-          "id": "Ambang batas adalah lantainya; nilai peserta terakhir yang dipanggil di periode sebelumnya adalah targetnya."
+          "id": "Ambang batas adalah batas bawahnya; nilai peserta terakhir yang dipanggil di periode sebelumnya adalah targetnya."
          }
         ]
        }
@@ -85565,9 +87558,42 @@ window.MT_LMS['the-pack'] = {
        "id": "Menulis daftar periksa kesiapan berisi tugas-tugas yang bisa dipastikan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-19-ten-week-campaign-en.mp4",
+        "id": "../../assets/lms/films/pack-12-19-ten-week-campaign-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-19-ten-week-campaign-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-19-ten-week-campaign-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-19-ten-week-campaign-en.vtt",
+        "id": "../../assets/lms/films/pack-12-19-ten-week-campaign-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Ten weeks, two tests",
+        "id": "Sepuluh minggu, dua tes"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Ten weeks, two tests”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Sepuluh minggu, dua tes”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
-       "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
+       "bg": "../../assets/lms/spots/pack/cover-stopwatch-wsheet-school-book-target.svg",
        "module": {
         "en": "Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS",
         "id": "Modul 12 · Juga tersedia · Recruitment Test Lab: TPA, BUMN, dan SKD CPNS"
@@ -85590,7 +87616,7 @@ window.MT_LMS['the-pack'] = {
         },
         {
          "en": "Readiness is verified tasks: facts from the current decree, the centre route, checkpoints memorised, pacing rehearsed, the ladder applied, sleep; nothing on the list predicts a pass",
-         "id": "Kesiapan adalah tugas yang sudah dipastikan: fakta dari keputusan menteri yang berlaku, rute ke lokasi tes, titik periksa dihafal, tempo dilatih, tangga diterapkan, tidur cukup; tidak ada satu pun di daftar ini yang meramalkan kelulusan"
+         "id": "Kesiapan adalah tugas yang sudah dipastikan: fakta dari keputusan menteri yang berlaku, rute ke lokasi tes, titik periksa dihafal, tempo dilatih, tangga skor diterapkan, tidur cukup; tidak ada satu pun di daftar ini yang meramalkan kelulusan"
         }
        ],
        "takes": [
@@ -85642,7 +87668,7 @@ window.MT_LMS['the-pack'] = {
             "en": "6 · 8 · 3 · 6 with learner tags; syllogism and analytic red with “did not understand”.",
             "id": "6 · 8 · 3 · 6 dengan label pribadi; silogisme dan analitis merah dengan label “Belum paham”."
            },
-           "img": "../../assets/bg/two-different-muscles.jpg"
+           "img": "../../assets/lms/spots/pack/bars.svg"
           },
           {
            "icon": "doc",
@@ -85652,7 +87678,7 @@ window.MT_LMS['the-pack'] = {
             "en": "Six facts per test; round 1 in week 3, English in week 5, SKD in week 10; no penalty stated; last invited 338.",
             "id": "Enam fakta per tes; putaran 1 di minggu 3, bahasa Inggris di minggu 5, SKD di minggu 10; tidak disebut ada pengurangan nilai; nilai terakhir yang dipanggil 338."
            },
-           "img": "../../assets/bg/stage-exploration.jpg"
+           "img": "../../assets/lms/spots/pack/doc.svg"
           },
           {
            "icon": "calendar",
@@ -85662,7 +87688,7 @@ window.MT_LMS['the-pack'] = {
             "en": "Six evening sessions plus Sunday; the sitting window; a four-day trip in week 7.",
             "id": "Enam sesi malam ditambah hari Minggu; rentang waktu tes; perjalanan dinas empat hari di minggu 7."
            },
-           "img": "../../assets/bg/ep-stage-architecture.jpg"
+           "img": "../../assets/lms/spots/pack/calendar.svg"
           }
          ],
          "sub": {
@@ -85684,7 +87710,6 @@ window.MT_LMS['the-pack'] = {
           "en": "Five phases in order: diagnose, the shared core by cause, track presets by date, mock and report, two planned weeks and again; a checklist that never predicts",
           "id": "Lima fase berurutan: diagnostik, inti bersama sesuai penyebab, preset jalur sesuai tanggal, simulasi dan laporan, dua minggu terencana lalu ulangi; dan daftar periksa yang tidak pernah meramal"
          },
-         "img": "../../assets/bg/gauntlet/gate-08-offer.jpg",
          "layout": "flow",
          "items": [
           {
@@ -85750,7 +87775,7 @@ window.MT_LMS['the-pack'] = {
          "kind": "body",
          "t": {
           "en": "Readiness is verified tasks: facts from the current decree, the centre route, checkpoints memorised, pacing rehearsed, the ladder applied, sleep; nothing on the list predicts a pass",
-          "id": "Kesiapan adalah tugas yang sudah dipastikan: fakta dari keputusan menteri yang berlaku, rute ke lokasi tes, titik periksa dihafal, tempo dilatih, tangga diterapkan, tidur cukup; tidak ada satu pun di daftar ini yang meramalkan kelulusan"
+          "id": "Kesiapan adalah tugas yang sudah dipastikan: fakta dari keputusan menteri yang berlaku, rute ke lokasi tes, titik periksa dihafal, tempo dilatih, tangga skor diterapkan, tidur cukup; tidak ada satu pun di daftar ini yang meramalkan kelulusan"
          },
          "layout": "grid",
          "items": [
@@ -86021,7 +88046,7 @@ window.MT_LMS['the-pack'] = {
           "id": "65 / 80 / 166"
          },
          "v": {
-          "en": "general-formation SKD thresholds in the Lab config (2024 cycle; verify)",
+          "en": "general-formation SKD thresholds in the Lab config (2024 cycle; check the current announcement)",
           "id": "ambang batas SKD formasi umum di konfigurasi Lab (periode 2024; cek ulang)"
          },
          "hot": false

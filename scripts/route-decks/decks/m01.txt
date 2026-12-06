@@ -3,7 +3,7 @@
 # subtitle (sub), body (columns, grid, flow, list, statement), key takeaway (band).
 
 @1.1#0
-t: Rented and owned || Disewa dan dimiliki
+t: Rented and owned || Yang disewa dan yang dimiliki
 em: owned || dimiliki
 sub: The company rents your time for its goals. What stays with you when you leave is what you own. || Perusahaan menyewa waktumu untuk tujuannya. Yang tetap ikut denganmu saat kamu keluar, itulah yang kamu miliki.
 lay: columns
@@ -28,9 +28,9 @@ note: Task completion is rented. Assets leave with you. || Tugas yang selesai it
 img: m/02-prep.jpg
 
 @1.1#1
-t: Four assets compound, and each is built and lost differently || Empat aset terus bertumbuh, dan masing-masing dibangun dan hilang dengan cara berbeda
+t: Four assets compound, and each is built and lost differently || Empat aset yang nilainya terus bertambah, dan masing-masing dibangun dan hilang dengan cara berbeda
 em: built and lost differently || dibangun dan hilang dengan cara berbeda
-sub: Career capital is the stock of things that make you valuable to the next employer, manager or project. || Modal karier adalah simpanan hal-hal yang membuatmu bernilai bagi pemberi kerja, atasan, atau proyek berikutnya.
+sub: Career capital is the stock of things that make you valuable to the next employer, manager or project. || Modal karier adalah kumpulan hal yang membuatmu bernilai bagi pemberi kerja, atasan, atau proyek berikutnya.
 lay: grid
 n0: Skills with evidence || Keterampilan dengan bukti
 n1: Results with numbers || Hasil dengan angka
@@ -38,47 +38,47 @@ n2: Relationships with trust || Hubungan dengan kepercayaan
 n3: Reputation with witnesses || Reputasi dengan saksi
 d0: An artefact others use, a task you are asked to do again, a demo. || Artefak yang dipakai orang lain, tugas yang diminta lagi darimu, sebuah demo.
 d1: A before-and-after number and someone who can confirm it. || Angka sebelum dan sesudah, plus seseorang yang bisa mengonfirmasinya.
-d2: People who would vouch for you, and why. || Orang yang mau menjaminmu, dan alasannya.
+d2: People who would vouch for you, and why. || Orang yang mau memberi rekomendasi untukmu, dan alasannya.
 d3: What people say about your work when you are not in the room. || Apa kata orang tentang pekerjaanmu saat kamu tidak ada di ruangan.
 i: gear,chart,users,star
 band: A skill nobody can see is, for career purposes, a skill you do not have. || Untuk urusan karier, keterampilan yang tidak dilihat siapa pun sama saja dengan keterampilan yang tidak kamu punya.
 
 @1.1#2
-t: The same seat can return a lot or almost nothing: five signals tell you which || Kursi yang sama bisa memberi banyak atau hampir tidak memberi apa-apa: lima sinyal menunjukkan yang mana
+t: The same seat can return a lot or almost nothing: five signals tell you which || Kursi yang sama bisa memberi banyak atau hampir tidak memberi apa-apa: lima sinyal membantumu menilainya
 em: five signals || lima sinyal
-sub: Every role returns a salary. Beyond it, roles differ enormously in what they return to your career. || Setiap peran memberi gaji. Di luar gaji, peran sangat berbeda dalam apa yang diberikannya untuk kariermu.
+sub: Every role returns a salary. Beyond it, roles differ enormously in what they return to your career. || Setiap peran memberi gaji. Di luar gaji, manfaat sebuah peran untuk kariermu bisa sangat berbeda.
 lay: grid
 n0: New problems || Masalah baru
-n1: Feedback density || Kerapatan masukan
-n2: Exposure || Paparan
+n1: Feedback density || Masukan yang sering
+n2: Exposure || Melihat keputusan dari dekat
 n3: Artefacts || Artefak
-n4: Transferable skills || Bisa dibawa
-d0: Something unfamiliar most weeks, not the same loop for three months. || Ada hal yang asing hampir setiap minggu, bukan putaran yang sama selama tiga bulan.
-d1: Specific comments at least monthly, not silence until the review. || Komentar spesifik setidaknya sebulan sekali, bukan diam sampai evaluasi.
+n4: Transferable skills || Keterampilan yang bisa dibawa
+d0: Something unfamiliar most weeks, not the same loop for three months. || Ada hal baru hampir setiap minggu, bukan rutinitas yang sama selama tiga bulan.
+d1: Specific comments at least monthly, not silence until the review. || Komentar spesifik setidaknya sebulan sekali, bukan diam sampai waktu evaluasi.
 d2: You see decisions made above you, not only the result. || Kamu melihat bagaimana keputusan dibuat di atasmu, bukan hanya hasilnya.
-d3: Work leaves something you can show, instead of vanishing daily. || Pekerjaanmu meninggalkan sesuatu yang bisa ditunjukkan, bukan lenyap setiap hari.
-d4: A job ad elsewhere would name the skill you are building. || Iklan lowongan di tempat lain akan menyebut keterampilan yang sedang kamu bangun.
+d3: Work leaves something you can show, instead of vanishing daily. || Pekerjaanmu meninggalkan hasil yang bisa ditunjukkan, bukan hilang begitu saja setiap hari.
+d4: A job ad elsewhere would name the skill you are building. || Iklan lowongan di perusahaan lain juga menyebut keterampilan yang sedang kamu bangun.
 i: puzzle,chat,eye,doc,route
-band: Score each signal 0 to 2 every quarter; a low total is a role to engineer, not a verdict on you. || Beri skor 0 sampai 2 untuk tiap sinyal setiap kuartal. Total yang rendah berarti perannya perlu direkayasa, bukan vonis tentang dirimu.
+band: Score each signal 0 to 2 every quarter; a low total is a role to engineer, not a verdict on you. || Beri skor 0 sampai 2 untuk tiap sinyal setiap kuartal. Total yang rendah berarti perannya perlu diatur ulang, bukan vonis tentang dirimu.
 
 @1.1#3
-t: Builders are not people with better plans; they are people with three better habits || Pembangun karier bukan orang dengan rencana yang lebih bagus, tetapi orang dengan tiga kebiasaan yang lebih baik
+t: Builders are not people with better plans; they are people with three better habits || Pembangun karier bukan orang yang rencananya lebih bagus, tetapi orang yang punya tiga kebiasaan yang lebih baik
 em: three better habits || tiga kebiasaan yang lebih baik
-sub: Ten minutes a week, one question a month, one score a quarter. || Sepuluh menit seminggu, satu pertanyaan sebulan, satu skor sekuartal.
+sub: Ten minutes a week, one question a month, one score a quarter. || Sepuluh menit setiap minggu, satu pertanyaan setiap bulan, satu skor setiap kuartal.
 lay: flow
 n0: The Friday question || Pertanyaan Jumat
 n1: The monthly ask || Permintaan bulanan
-n2: The quarterly yield check || Cek imbal hasil kuartalan
-d0: “What did this week add that I keep?” Answered in the win log, even when the answer is “nothing”. || “Apa yang ditambahkan minggu ini dan tetap jadi milikku?” Dijawab di catatan capaian, bahkan kalau jawabannya “tidak ada”.
+n2: The quarterly yield check || Cek imbal hasil setiap kuartal
+d0: “What did this week add that I keep?” Answered in the win log, even when the answer is “nothing”. || “Apa yang aku dapat minggu ini dan akan tetap jadi milikku?” Tulis jawabannya di catatan capaian, walaupun jawabannya “tidak ada”.
 d1: One specific question to your manager: “from this month’s report, what is one thing I could improve?” || Satu pertanyaan spesifik untuk atasanmu: “dari laporan bulan ini, apa satu hal yang bisa saya perbaiki?”
-d2: Score the five signals; three empty Fridays in a row mean the role’s yield needs engineering. || Beri skor untuk kelima sinyal. Tiga Jumat kosong berturut-turut berarti imbal hasil perannya perlu direkayasa.
+d2: Score the five signals; three empty Fridays in a row mean the role’s yield needs engineering. || Beri skor untuk kelima sinyal. Kalau tiga Jumat berturut-turut kosong, imbal hasil perannya perlu diatur ulang.
 i: calendar,question,chart
-band: Building assets is not disloyal: the assets you build are exactly what your employer is paying for. || Membangun aset bukan berarti tidak setia. Aset yang kamu bangun justru yang dibayar pemberi kerjamu.
+band: Building assets is not disloyal: the assets you build are exactly what your employer is paying for. || Membangun aset bukan tanda tidak setia. Aset yang kamu bangun justru hal yang dibayar oleh pemberi kerjamu.
 
 @1.2#0
 t: Write the destination as a role family, not a title || Tulis tujuanmu sebagai rumpun peran, bukan jabatan
 em: not a title || bukan jabatan
-sub: What you want to be trusted with, in what kind of organisation, recognised for what, by year five. || Di tahun kelima, hal apa yang ingin dipercayakan kepadamu, di organisasi seperti apa, dan kamu dikenal karena apa.
+sub: What you want to be trusted with, in what kind of organisation, recognised for what, by year five. || Di tahun kelima: tanggung jawab apa yang ingin dipercayakan kepadamu, di organisasi seperti apa, dan kamu dikenal karena apa.
 lay: columns
 cA: Written as a title || Ditulis sebagai jabatan
 cAd: Means different things everywhere || Artinya berbeda di setiap tempat
@@ -88,57 +88,57 @@ a2: Can arrive without the work you wanted || Bisa tercapai tanpa pekerjaan yang
 a3: Says nothing about what to do this year || Tidak memberi tahu apa yang perlu dikerjakan tahun ini
 cB: Written as a role family || Ditulis sebagai rumpun peran
 cBd: Tells you which assets to build now || Memberi tahu aset mana yang perlu dibangun sekarang
-b0: “Trusted with an SME lending portfolio in a structured bank” || “Dipercaya memegang portofolio pinjaman UKM di bank yang tertata”
+b0: “Trusted with an SME lending portfolio in a structured bank” || “Dipercaya memegang portofolio pinjaman UKM di bank yang prosesnya tertata”
 b1: “Known for careful, fast credit analysis” || “Dikenal karena analisis kreditnya teliti dan cepat”
-b2: Survives if the company name changes || Tetap berlaku walau nama perusahaannya berubah
-b3: Specific enough to research || Cukup spesifik untuk diriset
+b2: Survives if the company name changes || Tetap berlaku walaupun nama perusahaannya berubah
+b3: Specific enough to research || Cukup spesifik untuk dicari informasinya
 ic: tag,compass
 ia: x,x,warn,question
 ib: briefcase,star,shield,search
-band: A destination that names the trust, the organisation and the reputation tells you what to build this year. || Tujuan yang menyebut kepercayaan, organisasi, dan reputasinya memberi tahu apa yang perlu kamu bangun tahun ini.
+band: A destination that names the trust, the organisation and the reputation tells you what to build this year. || Tujuan yang menyebut kepercayaan, jenis organisasi, dan reputasi akan memberi tahu apa yang perlu kamu bangun tahun ini.
 img: m/06-horizon.jpg
 
 @1.2#1
-t: Three versions and a floor turn a bet you defend into a design you test || Tiga versi dan satu pegangan mengubah taruhan yang kamu bela menjadi desain yang kamu uji
-em: a design you test || desain yang kamu uji
-sub: Adapted from the odyssey plans of B. Burnett and D. Evans, Designing Your Life. || Diadaptasi dari rencana odyssey B. Burnett dan D. Evans dalam Designing Your Life.
+t: Three versions and a floor turn a bet you defend into a design you test || Tiga versi dan satu jaring pengaman mengubah taruhan yang kamu bela menjadi rancangan yang bisa kamu uji
+em: a design you test || rancangan yang bisa kamu uji
+sub: Adapted from the odyssey plans of B. Burnett and D. Evans, Designing Your Life. || Diadaptasi dari rencana odyssey dalam buku Designing Your Life karya B. Burnett dan D. Evans.
 lay: grid
 n0: Version 1: the current path || Versi 1: jalur sekarang
-n1: Version 2: if this one vanished || Versi 2: kalau ini hilang
-n2: Version 3: if nothing held you back || Versi 3: tanpa penghalang
-n3: Plan Z: the floor || Plan Z: pegangan terakhir
-d0: Where your present role and organisation lead if you steer them well. || Ke mana peran dan organisasimu sekarang membawamu kalau kamu mengarahkannya dengan baik.
-d1: Your unit closes or the industry shifts; what would you do with the capital you have? || Unitmu ditutup atau industrinya bergeser. Apa yang akan kamu lakukan dengan modal yang kamu punya?
+n1: Version 2: if this one vanished || Versi 2: kalau jalur ini hilang
+n2: Version 3: if nothing held you back || Versi 3: kalau tidak ada yang menghalangi
+n3: Plan Z: the floor || Plan Z: jaring pengaman
+d0: Where your present role and organisation lead if you steer them well. || Ke mana peran dan organisasimu sekarang bisa membawamu, kalau kamu mengarahkannya dengan baik.
+d1: Your unit closes or the industry shifts; what would you do with the capital you have? || Unitmu ditutup atau industrinya berubah. Apa yang akan kamu lakukan dengan modal yang sudah kamu punya?
 d2: A real direction you have been quietly curious about, not a fantasy. || Arah nyata yang diam-diam membuatmu penasaran, bukan khayalan.
-d3: A role you could always return to; the floor that makes the other three safe to try. || Peran yang selalu bisa kamu jadikan tempat kembali, pegangan yang membuat ketiga versi lain aman untuk dicoba.
+d3: A role you could always return to; the floor that makes the other three safe to try. || Peran yang selalu bisa menjadi tempatmu kembali. Jaring pengaman ini membuat tiga versi lainnya aman untuk dicoba.
 i: route,refresh,compass,shield
-band: The assets the three versions share are the ones worth building first. || Aset yang sama-sama dibutuhkan ketiga versi itulah yang paling layak dibangun lebih dulu.
+band: The assets the three versions share are the ones worth building first. || Aset yang dibutuhkan oleh ketiga versi sekaligus adalah aset yang paling layak dibangun lebih dulu.
 
 @1.2#2
-t: Read the destination backwards: way-stations, then the asset gate each one guards || Baca tujuannya dari belakang: persinggahan, lalu gerbang aset yang dijaga masing-masing
+t: Read the destination backwards: way-stations, then the asset gate each one guards || Baca tujuanmu dari belakang: tentukan perhentian di sepanjang jalan, lalu gerbang aset yang harus dilewati di tiap perhentian
 em: the asset gate || gerbang aset
-sub: Which role usually comes before the destination, and before that? What must the next hiring manager be able to verify? || Peran apa yang biasanya datang sebelum tujuan itu, dan sebelum itu? Apa yang harus bisa dicek manajer perekrut berikutnya?
+sub: Which role usually comes before the destination, and before that? What must the next hiring manager be able to verify? || Peran apa yang biasanya datang sebelum tujuan itu, dan peran apa sebelum itu? Apa yang harus bisa dicek oleh manajer perekrut berikutnya?
 lay: flow
 n0: Now to 18 months || Sekarang sampai 18 bulan
 n1: 18 to 36 months || 18 sampai 36 bulan
 n2: 36 to 60 months || 36 sampai 60 bulan
-d0: Officer, branch rotation: analyse a small working-capital loan end to end; two memos reviewed without major correction; a branch head who would recommend you. || Officer, rotasi cabang: menganalisis pinjaman modal kerja kecil dari awal sampai akhir; dua memo lolos tanpa koreksi besar; kepala cabang yang mau merekomendasikanmu.
+d0: Officer, branch rotation: analyse a small working-capital loan end to end; two memos reviewed without major correction; a branch head who would recommend you. || Officer, rotasi cabang: mampu menganalisis pinjaman modal kerja kecil dari awal sampai akhir; dua memo lolos tanpa koreksi besar; ada kepala cabang yang mau merekomendasikanmu.
 d1: Credit analyst, SME unit: a portfolio with a measured quality record; one improvement to the credit process; trusted by a business-unit head. || Analis kredit, unit UKM: portofolio dengan catatan kualitas yang terukur; satu perbaikan pada proses kredit; dipercaya kepala unit bisnis.
-d2: Senior analyst or portfolio owner: the destination from Version 1, with the gate written from five job ads and two conversations. || Analis senior atau pemegang portofolio: tujuan dari Versi 1, dengan gerbang yang ditulis dari lima iklan lowongan dan dua percakapan.
+d2: Senior analyst or portfolio owner: the destination from Version 1, with the gate written from five job ads and two conversations. || Analis senior atau pemegang portofolio: tujuan dari Versi 1. Gerbangnya ditulis berdasarkan lima iklan lowongan dan dua percakapan.
 i: steps,chart,flag
-band: Gates come from five job ads and two conversations with people two years ahead, not from guessing. || Gerbang ditulis dari lima iklan lowongan dan dua percakapan dengan orang yang dua tahun lebih dulu, bukan dari tebakan.
+band: Gates come from five job ads and two conversations with people two years ahead, not from guessing. || Gerbang ditulis berdasarkan lima iklan lowongan dan dua percakapan dengan orang yang dua tahun lebih dulu, bukan berdasarkan tebakan.
 
 @1.2#3
-t: Choose options by the gate they serve and how reversible they are || Pilih peluang menurut gerbang yang dilayaninya dan seberapa mudah dibatalkan
-em: how reversible they are || seberapa mudah dibatalkan
-sub: Options arrive before you are ready: an internal posting, a recruiter message, a special project, a scholarship window. || Peluang datang sebelum kamu siap: lowongan internal, pesan rekruter, proyek khusus, jendela beasiswa.
+t: Choose options by the gate they serve and how reversible they are || Pilih peluang berdasarkan gerbang yang dibukanya dan seberapa mudah langkah itu dibatalkan
+em: how reversible they are || seberapa mudah langkah itu dibatalkan
+sub: Options arrive before you are ready: an internal posting, a recruiter message, a special project, a scholarship window. || Peluang sering datang sebelum kamu siap: lowongan internal, pesan dari rekruter, proyek khusus, pendaftaran beasiswa.
 lay: columns
-cA: Which gate does it serve? || Gerbang mana yang dilayani?
+cA: Which gate does it serve? || Gerbang mana yang dibukanya?
 cAd: The first lens || Lensa pertama
 a0: Builds the exact asset your next gate requires || Membangun aset persis yang dibutuhkan gerbang berikutnya
 a1: Beats a raise that extends your profile sideways || Lebih baik daripada kenaikan gaji yang hanya melebarkan profilmu ke samping
-a2: The well-paid dead end: comfortable, and priced out of the move you wanted || Jalan buntu bergaji bagus: nyaman, tetapi membuatmu terlalu mahal untuk langkah yang kamu inginkan
-cB: How reversible is it? || Seberapa mudah dibatalkan?
+a2: The well-paid dead end: comfortable, and priced out of the move you wanted || Jalan buntu bergaji bagus: nyaman, tetapi gajimu jadi terlalu tinggi untuk langkah yang sebenarnya kamu inginkan
+cB: How reversible is it? || Seberapa mudah langkah ini dibatalkan?
 cBd: The second lens || Lensa kedua
 b0: A project, a rotation, a secondment: undo it in a year || Proyek, rotasi, penugasan sementara: bisa dibatalkan dalam setahun
 b1: A long service bond or a family relocation: deliberate longer || Ikatan dinas yang panjang atau pindah kota bersama keluarga: timbang lebih lama
@@ -146,13 +146,13 @@ b2: Prefer the move you can undo || Utamakan langkah yang masih bisa dibatalkan
 ic: target,refresh
 ia: check,scale,warn
 ib: steps,lock,arrow
-band: The option that mints the next gate beats the one that only pays more. || Peluang yang mencetak gerbang berikutnya lebih baik daripada yang hanya membayar lebih besar.
+band: The option that mints the next gate beats the one that only pays more. || Peluang yang membuka gerbang berikutnya lebih baik daripada peluang yang hanya membayar lebih besar.
 img: bg/compass.jpg
 
 @1.3#0
 t: A milestone has an artefact, a date and a witness; “grow in my role” has none || Tonggak punya artefak, tanggal, dan saksi; “berkembang di peranku” tidak punya satu pun
 em: an artefact, a date and a witness || artefak, tanggal, dan saksi
-sub: Two or three per half-year, each written so that someone else could confirm it happened. || Dua atau tiga setiap semester, masing-masing ditulis supaya orang lain bisa mengonfirmasi bahwa tonggak itu benar-benar tercapai.
+sub: Two or three per half-year, each written so that someone else could confirm it happened. || Dua atau tiga tonggak setiap enam bulan. Tulis masing-masing supaya orang lain bisa memastikan bahwa tonggak itu benar-benar tercapai.
 lay: columns
 cA: Vague intention || Niat yang samar
 cAd: Cannot fail, so cannot succeed || Tidak bisa gagal, jadi tidak bisa berhasil
@@ -167,48 +167,48 @@ b2: A reconciliation guide used by new joiners, by December, operations supervis
 ic: question,target
 ia: x,x,x
 ib: doc,mic,book
-band: Each milestone serves a line of the next asset gate; if it serves none, it is busywork with a date. || Setiap tonggak melayani satu baris gerbang aset berikutnya. Kalau tidak melayani satu pun, itu hanya kesibukan yang diberi tanggal.
+band: Each milestone serves a line of the next asset gate; if it serves none, it is busywork with a date. || Setiap tonggak mendukung satu baris di gerbang aset berikutnya. Kalau tidak mendukung satu pun, itu hanya kesibukan yang diberi tanggal.
 img: m/03-climb.jpg
 
 @1.3#1
-t: A decision gate is a date when you re-decide on purpose, with three inputs and four verdicts || Gerbang keputusan adalah tanggal untuk memutuskan ulang dengan sengaja, dengan tiga masukan dan empat putusan
-em: re-decide on purpose || memutuskan ulang dengan sengaja
-sub: Staying is a decision that never feels like one; status-quo bias (W. Samuelson and R. Zeckhauser, 1988) makes the current option look safer than it is. || Bertahan adalah keputusan yang tidak pernah terasa seperti keputusan. Bias status quo (W. Samuelson dan R. Zeckhauser, 1988) membuat pilihan yang sekarang terlihat lebih aman daripada kenyataannya.
+t: A decision gate is a date when you re-decide on purpose, with three inputs and four verdicts || Gerbang keputusan adalah tanggal saat kamu sengaja memutuskan ulang, dengan tiga masukan dan empat kemungkinan keputusan
+em: re-decide on purpose || sengaja memutuskan ulang
+sub: Staying is a decision that never feels like one; status-quo bias (W. Samuelson and R. Zeckhauser, 1988) makes the current option look safer than it is. || Bertahan juga sebuah keputusan, walaupun tidak pernah terasa seperti keputusan. Bias status quo (W. Samuelson dan R. Zeckhauser, 1988) membuat pilihan yang sekarang terlihat lebih aman daripada kenyataannya.
 lay: grid
-n0: Stay and shape || Bertahan dan membentuk
+n0: Stay and shape || Bertahan dan membentuk peran
 n1: Stay and prepare || Bertahan dan bersiap
-n2: Move within || Pindah di dalam
-n3: Move out || Pindah keluar
+n2: Move within || Pindah di dalam perusahaan
+n3: Move out || Pindah ke perusahaan lain
 d0: Yield is healthy and the next gate is reachable: write three new milestones. || Imbal hasilnya sehat dan gerbang berikutnya bisa dicapai: tulis tiga tonggak baru.
-d1: Yield is falling or the gate needs something this role cannot give: build it on the side, set a tripwire. || Imbal hasilnya turun, atau gerbangnya butuh sesuatu yang tidak bisa diberikan peran ini: bangun di sampingnya, pasang pemicu.
-d2: The organisation still fits; the role no longer does: a rotation or transfer conversation. || Organisasinya masih cocok, perannya sudah tidak: ajak bicara soal rotasi atau mutasi.
-d3: Two low-yield periods, no internal path, evidence worth more outside: start the search. || Dua periode berimbal hasil rendah, tidak ada jalur internal, buktimu lebih berharga di luar: mulai mencari.
+d1: Yield is falling or the gate needs something this role cannot give: build it on the side, set a tripwire. || Imbal hasilnya turun, atau gerbangnya butuh sesuatu yang tidak bisa diberikan peran ini: bangun aset itu sambil tetap bekerja, dan pasang pemicu.
+d2: The organisation still fits; the role no longer does: a rotation or transfer conversation. || Organisasinya masih cocok, tetapi perannya sudah tidak: bicarakan kemungkinan rotasi atau mutasi.
+d3: Two low-yield periods, no internal path, evidence worth more outside: start the search. || Dua periode dengan imbal hasil rendah, tidak ada jalur internal, dan buktimu lebih dihargai di luar: mulai mencari pekerjaan.
 i: rocket,shield,refresh,arrow
-band: Three inputs decide the verdict: yield from the win log, distance to the next gate, and what your evidence is worth outside. || Tiga masukan menentukan putusannya: imbal hasil dari catatan capaian, jarak ke gerbang berikutnya, dan nilai buktimu di luar.
+band: Three inputs decide the verdict: yield from the win log, distance to the next gate, and what your evidence is worth outside. || Tiga masukan menentukan keputusannya: imbal hasil dari catatan capaian, jarak ke gerbang berikutnya, dan nilai buktimu di luar perusahaan.
 
 @1.3#2
-t: A tripwire decides now when you will decide again: “if X happens, I re-decide within two weeks” || Pemicu memutuskan sekarang kapan kamu akan memutuskan lagi: “kalau X terjadi, aku memutuskan ulang dalam dua minggu”
-em: decides now when you will decide again || memutuskan sekarang kapan kamu akan memutuskan lagi
-sub: Careers change between gate dates: a new manager, a reorganisation, a recruiter’s call, a parent’s health. Adapted from C. Heath and D. Heath, Decisive. || Karier berubah di antara tanggal gerbang: atasan baru, reorganisasi, telepon dari rekruter, kesehatan orang tua. Diadaptasi dari C. Heath dan D. Heath, Decisive.
+t: A tripwire decides now when you will decide again: “if X happens, I re-decide within two weeks” || Pemicu menetapkan sekarang kapan kamu akan memutuskan lagi: “kalau X terjadi, aku memutuskan ulang dalam dua minggu”
+em: decides now when you will decide again || menetapkan sekarang kapan kamu akan memutuskan lagi
+sub: Careers change between gate dates: a new manager, a reorganisation, a recruiter’s call, a parent’s health. Adapted from C. Heath and D. Heath, Decisive. || Karier bisa berubah di antara dua tanggal gerbang: atasan baru, reorganisasi, telepon dari rekruter, kesehatan orang tua. Diadaptasi dari buku Decisive karya C. Heath dan D. Heath.
 lay: list
 n0: Three empty Fridays in a row in the win log || Tiga Jumat kosong berturut-turut di catatan capaian
 n1: No feedback conversation in two months || Dua bulan tanpa percakapan soal masukan
-n2: The next gate still more than a year away at the next review || Di evaluasi berikutnya, gerbang berikutnya masih lebih dari setahun lagi
-n3: An offer that pays more than 20% above the current package || Tawaran yang membayar lebih dari 20% di atas paket sekarang
-n4: Dreading Sunday evenings for a month || Cemas setiap Minggu malam selama sebulan
+n2: The next gate still more than a year away at the next review || Saat evaluasi berikutnya, gerbang berikutnya masih lebih dari setahun lagi
+n3: An offer that pays more than 20% above the current package || Tawaran gaji lebih dari 20% di atas paket yang sekarang
+n4: Dreading Sunday evenings for a month || Selama sebulan, selalu cemas setiap Minggu malam
 l0: Yield || Imbal hasil
 l1: Feedback || Masukan
 l2: Distance || Jarak
 l3: Market || Pasar
 l4: Health || Kesehatan
 i: calendar,chat,steps,coin,heart
-band: A good tripwire is observable and specific; the response is a re-decision, not an automatic exit. || Pemicu yang baik bisa diamati dan spesifik. Responsnya adalah memutuskan ulang, bukan otomatis keluar.
+band: A good tripwire is observable and specific; the response is a re-decision, not an automatic exit. || Pemicu yang baik bisa diamati dan spesifik. Responsnya adalah memutuskan ulang, bukan langsung keluar.
 img: bg/journey-start.jpg
 
 @1.3#3
 t: Red lines are written while nothing is at stake, with the sentence you will say || Garis merah ditulis saat belum ada yang dipertaruhkan, lengkap dengan kalimat yang akan kamu ucapkan
 em: while nothing is at stake || saat belum ada yang dipertaruhkan
-sub: Three to five, pre-decided, so that when the test arrives in disguise you are not negotiating with yourself. || Tiga sampai lima, diputuskan lebih dulu, supaya saat ujiannya datang dengan menyamar, kamu tidak sedang tawar-menawar dengan dirimu sendiri.
+sub: Three to five, pre-decided, so that when the test arrives in disguise you are not negotiating with yourself. || Tiga sampai lima garis merah, diputuskan lebih dulu. Jadi, saat ujiannya datang dalam bentuk yang tidak terduga, kamu tidak perlu berdebat dengan dirimu sendiri.
 lay: grid
 n0: Integrity || Integritas
 n1: Compliance || Kepatuhan
@@ -216,44 +216,44 @@ n2: Health || Kesehatan
 n3: Family || Keluarga
 d0: “Mohon maaf, saya tidak bisa mengubahnya tanpa dokumen pendukung.” || “Mohon maaf, saya tidak bisa mengubahnya tanpa dokumen pendukung.”
 d1: “Bu, ada yang perlu saya sampaikan soal berkas ini sebelum diproses lebih lanjut.” || “Bu, ada yang perlu saya sampaikan soal berkas ini sebelum diproses lebih lanjut.”
-d2: No more than one week a month past 21.00; name which deadline matters most. || Tidak lebih dari satu minggu sebulan bekerja lewat pukul 21.00; sebutkan tenggat mana yang paling penting.
-d3: The events and duties that matter more than any deadline, named in advance. || Acara dan kewajiban yang lebih penting daripada tenggat apa pun, disebutkan sejak awal.
+d2: No more than one week a month past 21.00; name which deadline matters most. || Paling banyak satu minggu dalam sebulan bekerja lewat pukul 21.00; sebutkan tenggat mana yang paling penting.
+d3: The events and duties that matter more than any deadline, named in advance. || Acara dan kewajiban yang lebih penting daripada tenggat apa pun, ditulis sejak awal.
 i: shield,bell,heart,users
-band: Few and pre-decided: a long list is a wish list; a red line without its sentence is a hope. || Sedikit dan diputuskan lebih dulu. Daftar yang panjang hanyalah daftar keinginan, dan garis merah tanpa kalimatnya hanyalah harapan.
+band: Few and pre-decided: a long list is a wish list; a red line without its sentence is a hope. || Sedikit dan diputuskan lebih dulu. Daftar yang panjang hanyalah daftar keinginan. Garis merah tanpa kalimat yang siap diucapkan hanyalah harapan.
 
 @1.4#0
 t: One standard of evidence for every entry: could someone else confirm it? || Satu standar bukti untuk setiap entri: bisakah orang lain mengonfirmasinya?
 em: could someone else confirm it? || bisakah orang lain mengonfirmasinya?
-sub: Name each skill in the words a job ad would use, then place it on the depth ladder. || Sebut setiap keterampilan dengan kata-kata yang dipakai iklan lowongan, lalu tempatkan di tangga kedalaman.
+sub: Name each skill in the words a job ad would use, then place it on the depth ladder. || Sebut setiap keterampilan dengan istilah yang dipakai di iklan lowongan, lalu tempatkan di tangga kedalaman.
 lay: flow
 n0: Aware || Tahu
 n1: With help || Dengan bantuan
 n2: Independently || Mandiri
 n3: Can teach || Bisa mengajarkan
 n4: Can shape || Bisa membentuk
-d0: You know what it is; a course or a reading is weak evidence on its own. || Kamu tahu apa itu. Kursus atau bacaan saja masih bukti yang lemah.
+d0: You know what it is; a course or a reading is weak evidence on its own. || Kamu tahu apa itu. Kursus atau bacaan saja masih menjadi bukti yang lemah.
 d1: Work that passed a supervisor’s review with corrections. || Pekerjaan yang lolos pemeriksaan supervisor dengan koreksi.
 d2: Work no longer checked, or passing without major correction. || Pekerjaan yang sudah tidak dicek lagi, atau lolos tanpa koreksi besar.
-d3: Someone you trained now does it; a guide you wrote. || Orang yang kamu latih kini mengerjakannya; ada panduan yang kamu tulis.
-d4: A change to how the work is done that others adopted. || Perubahan cara kerja yang kemudian dipakai orang lain.
+d3: Someone you trained now does it; a guide you wrote. || Orang yang kamu latih kini bisa mengerjakannya, atau ada panduan yang kamu tulis.
+d4: A change to how the work is done that others adopted. || Perubahan cara kerja yang kemudian dipakai oleh orang lain.
 i: eye,users,person,cap,gear
-band: Most people discover they have more skill than evidence, and more evidence than witnesses. || Kebanyakan orang menemukan bahwa keterampilan mereka lebih banyak daripada buktinya, dan buktinya lebih banyak daripada saksinya.
+band: Most people discover they have more skill than evidence, and more evidence than witnesses. || Kebanyakan orang ternyata punya lebih banyak keterampilan daripada bukti, dan lebih banyak bukti daripada saksi.
 
 @1.4#1
-t: An inventory says what you have; two questions per skill say what it is worth || Inventaris menunjukkan apa yang kamu punya; dua pertanyaan per keterampilan menunjukkan berapa nilainya
+t: An inventory says what you have; two questions per skill say what it is worth || Inventaris menunjukkan apa yang kamu punya. Dua pertanyaan untuk setiap keterampilan menunjukkan berapa nilainya
 em: what it is worth || berapa nilainya
-sub: Newport’s test: is it valuable, and is it rare? Five next-role ads and five Version 2 ads give the count. || Uji Newport: apakah bernilai, dan apakah langka? Lima iklan peran berikutnya dan lima iklan Versi 2 memberimu hitungannya.
+sub: Newport’s test: is it valuable, and is it rare? Five next-role ads and five Version 2 ads give the count. || Uji dari Cal Newport: apakah keterampilan ini bernilai, dan apakah langka? Hitung dari lima iklan untuk peran berikutnya dan lima iklan untuk Versi 2.
 lay: columns
 cA: Valuable || Bernilai
-cAd: Would another employer name it in an ad? || Apakah pemberi kerja lain akan menyebutnya di iklan?
+cAd: Would another employer name it in an ad? || Apakah pemberi kerja lain akan menyebutnya di iklan lowongan?
 a0: Credit analysis, small working-capital loans: 5 of 5 ads || Analisis kredit pinjaman modal kerja kecil: 5 dari 5 iklan
-a1: A skill tied to one internal screen has local value only || Keterampilan yang terikat pada satu layar internal hanya bernilai di tempat itu
-a2: Pair it with its general name and method to make it portable || Pasangkan dengan nama umum dan metodenya supaya bisa dibawa
+a1: A skill tied to one internal screen has local value only || Keterampilan yang hanya terpakai di satu sistem internal hanya bernilai di tempat itu
+a2: Pair it with its general name and method to make it portable || Sebut juga nama umum dan metodenya supaya tetap berguna di tempat lain
 cB: Rare || Langka
-cBd: How many people near you have it at this depth? || Berapa orang di sekitarmu yang punya keterampilan ini di kedalaman yang sama?
-b0: A skill everyone in your intake has at step 3 is a hygiene factor || Keterampilan yang dimiliki semua orang seangkatanmu di anak tangga 3 hanyalah syarat dasar
-b1: A skill few have at step 4 is an advantage || Keterampilan yang hanya dimiliki sedikit orang di anak tangga 4 adalah keunggulan
-b2: A local, rare skill can be part of a combination || Keterampilan lokal yang langka bisa menjadi bagian dari sebuah kombinasi
+cBd: How many people near you have it at this depth? || Berapa orang di sekitarmu yang menguasainya sampai tingkat yang sama?
+b0: A skill everyone in your intake has at step 3 is a hygiene factor || Keterampilan yang dikuasai semua orang seangkatanmu di anak tangga 3 hanyalah syarat dasar
+b1: A skill few have at step 4 is an advantage || Keterampilan yang hanya dikuasai sedikit orang di anak tangga 4 adalah keunggulan
+b2: A local, rare skill can be part of a combination || Keterampilan lokal yang langka bisa menjadi bagian dari sebuah kombinasi yang kuat
 ic: coin,star
 ia: search,pin,link
 ib: users,trophy,puzzle
@@ -261,46 +261,46 @@ band: You do not need a rare skill to start; you need to know which of yours to 
 img: bg/stage-exploration.jpg
 
 @1.4#2
-t: Four kinds of gap cost four very different amounts to close || Empat jenis celah, empat biaya yang sangat berbeda untuk menutupnya
-em: four very different amounts || empat biaya yang sangat berbeda
-sub: Lay the first asset gate beside the inventory, mark each line met, partly met or missing, then classify every gap. || Letakkan gerbang aset pertama di samping inventaris, tandai tiap baris terpenuhi, sebagian, atau belum ada, lalu golongkan setiap celahnya.
+t: Four kinds of gap cost four very different amounts to close || Empat jenis celah, dengan biaya yang sangat berbeda untuk menutupnya
+em: four very different amounts || biaya yang sangat berbeda
+sub: Lay the first asset gate beside the inventory, mark each line met, partly met or missing, then classify every gap. || Letakkan gerbang aset pertama di samping inventarismu. Tandai setiap baris: terpenuhi, sebagian, atau belum ada. Lalu tentukan jenis setiap celah.
 lay: grid
 n0: Skill gap || Celah keterampilan
 n1: Evidence gap || Celah bukti
 n2: Witness gap || Celah saksi
 n3: Relationship gap || Celah hubungan
-d0: “I can’t do this yet.” Supervised practice on real files, a focused course: months. || “Aku belum bisa melakukannya.” Latihan dengan pengawasan pada berkas sungguhan, kursus yang terarah: berbulan-bulan.
-d1: “I can, but nothing shows it.” Own a visible piece, write the guide, sign the report: weeks. || “Aku bisa, tapi tidak ada yang menunjukkannya.” Pegang satu bagian yang terlihat, tulis panduannya, tanda tangani laporannya: berminggu-minggu.
-d2: “It exists, but they haven’t seen it.” Present it, a two-line summary upward: days. || “Buktinya ada, tapi mereka belum melihatnya.” Presentasikan, kirim ringkasan dua baris ke atas: beberapa hari.
-d3: “Nobody senior knows my work.” Steady contact plus one useful piece of work for them: a few months. || “Tidak ada senior yang kenal pekerjaanku.” Kontak yang rutin plus satu pekerjaan yang berguna untuk mereka: beberapa bulan.
+d0: “I can’t do this yet.” Supervised practice on real files, a focused course: months. || “Aku belum bisa.” Latihan dengan pendampingan pada berkas sungguhan, atau kursus yang terarah: butuh berbulan-bulan.
+d1: “I can, but nothing shows it.” Own a visible piece, write the guide, sign the report: weeks. || “Aku bisa, tetapi tidak ada yang menunjukkannya.” Pegang satu bagian yang terlihat, tulis panduannya, tanda tangani laporannya: butuh beberapa minggu.
+d2: “It exists, but they haven’t seen it.” Present it, a two-line summary upward: days. || “Buktinya ada, tetapi mereka belum melihatnya.” Presentasikan, kirim ringkasan dua baris ke atasan: butuh beberapa hari.
+d3: “Nobody senior knows my work.” Steady contact plus one useful piece of work for them: a few months. || “Tidak ada senior yang kenal pekerjaanku.” Kontak yang rutin, ditambah satu pekerjaan yang berguna untuk mereka: butuh beberapa bulan.
 i: cap,doc,eye,users
-band: The last three gaps are usually cheaper than the first; close them before you buy a course. || Tiga celah terakhir biasanya lebih murah daripada yang pertama. Tutup itu dulu sebelum kamu membeli kursus.
+band: The last three gaps are usually cheaper than the first; close them before you buy a course. || Tiga celah terakhir biasanya lebih murah daripada celah pertama. Tutup tiga celah itu dulu sebelum kamu membeli kursus.
 
 @1.4#3
-t: Two moves close the gap inside the role you already have, one of them scripted || Dua langkah menutup celah di dalam peran yang sudah kamu jalani, salah satunya dengan naskah
-em: one of them scripted || salah satunya dengan naskah
-sub: How you ask decides the answer: framed in your manager’s interest, specific, small enough to say yes to, time-boxed. || Cara meminta menentukan jawabannya: dibingkai dari kepentingan atasanmu, spesifik, cukup kecil untuk disetujui, dan berbatas waktu.
+t: Two moves close the gap inside the role you already have, one of them scripted || Dua langkah untuk menutup celah di dalam peranmu sekarang, salah satunya dengan kalimat yang disiapkan
+em: one of them scripted || salah satunya dengan kalimat yang disiapkan
+sub: How you ask decides the answer: framed in your manager’s interest, specific, small enough to say yes to, time-boxed. || Cara kamu meminta menentukan jawabannya: dari sudut kepentingan atasanmu, spesifik, cukup kecil untuk disetujui, dan berbatas waktu.
 lay: columns
 cA: Without permission || Tanpa izin
 cAd: Start this week || Mulai minggu ini
 a0: Document the process you already run || Dokumentasikan proses yang sudah kamu jalankan
 a1: Build the checking template || Buat templat pengecekannya
-a2: Keep a sharper win log || Buat catatan capaian yang lebih tajam
-a3: Ask three people for their three words || Minta tiga orang memberimu tiga kata
+a2: Keep a sharper win log || Buat catatan capaian yang lebih rinci
+a3: Ask three people for their three words || Minta tiga orang menggambarkan kerjamu dalam tiga kata
 cB: With your manager’s yes || Dengan persetujuan atasan
-cBd: Scripted, in their interest || Dengan naskah, dari kepentingannya
+cBd: Scripted, in their interest || Kalimat disiapkan, dari sudut kepentingan atasan
 b0: A harder file || Berkas yang lebih sulit
 b1: Two afternoons a week on the credit desk || Dua sore seminggu di meja kredit
-b2: Preparing the pack for a meeting one level up || Menyiapkan bahan untuk rapat satu level di atas
+b2: Preparing the pack for a meeting one level up || Menyiapkan bahan rapat untuk satu level di atasmu
 b3: Reviewing a colleague’s work || Memeriksa pekerjaan rekan
 ic: hand,handshake
 ia: doc,grid,book,chat
 ib: briefcase,calendar,layers,eye
-band: Yield engineering happens inside the job you have, without working more and without leaving early. || Rekayasa imbal hasil terjadi di dalam pekerjaan yang sudah kamu punya, tanpa bekerja lebih lama dan tanpa buru-buru pergi.
+band: Yield engineering happens inside the job you have, without working more and without leaving early. || Imbal hasil peranmu bisa ditingkatkan di dalam pekerjaan yang sudah kamu punya, tanpa bekerja lebih lama dan tanpa buru-buru pergi.
 img: pe/ed-writing.jpg
 
 @1.5#0
-t: Read the case like an architect: ads price the market, conversations reveal the gates, the memo shows what is reversible || Baca kasusnya seperti arsitek: iklan menunjukkan harga pasar, percakapan mengungkap gerbangnya, memo menunjukkan apa yang bisa dibatalkan
+t: Read the case like an architect: ads price the market, conversations reveal the gates, the memo shows what is reversible || Baca kasusnya seperti arsitek: iklan lowongan menunjukkan harga pasar, percakapan mengungkap gerbangnya, memo menunjukkan apa yang bisa dibatalkan
 em: like an architect || seperti arsitek
 sub: Four tabs: Nadia’s inventory notes, the placement memo, five saved job ads, and two conversations. || Empat tab: catatan inventaris Nadia, memo penempatan, lima iklan lowongan yang ia simpan, dan dua percakapan.
 lay: grid
@@ -309,19 +309,19 @@ n1: The two conversations || Dua percakapan
 n2: The placement memo || Memo penempatan
 n3: The family duty || Kewajiban keluarga
 d0: What the market prices: the skills and results that recur across employers. || Apa yang dihargai pasar: keterampilan dan hasil yang berulang di banyak pemberi kerja.
-d1: What the gates really are, from people a few years ahead. || Seperti apa gerbang yang sebenarnya, dari orang yang beberapa tahun lebih dulu.
+d1: What the gates really are, from people a few years ahead. || Seperti apa gerbang yang sebenarnya, menurut orang yang beberapa tahun lebih dulu.
 d2: What is reversible, and what is not. || Apa yang bisa dibatalkan, dan apa yang tidak.
-d3: A constraint, not a weakness; a good map is built around it. || Batasan, bukan kelemahan. Peta yang baik justru disusun dengan memperhitungkannya.
+d3: A constraint, not a weakness; a good map is built around it. || Ini batasan, bukan kelemahan. Peta yang baik justru disusun dengan memperhitungkannya.
 i: search,chat,doc,heart
-band: Every answer is checked for the ideas Module 1 taught, not for matching a model; there is more than one defensible ranking. || Jawabanmu dinilai dari gagasan Modul 1 yang kamu pakai, bukan dari kemiripannya dengan jawaban contoh. Peringkat yang bisa dipertanggungjawabkan lebih dari satu.
+band: Every answer is checked for the ideas Module 1 taught, not for matching a model; there is more than one defensible ranking. || Jawabanmu dinilai dari gagasan Modul 1 yang kamu pakai, bukan dari kemiripannya dengan jawaban contoh. Ada lebih dari satu urutan yang bisa dipertanggungjawabkan.
 
 @1.5#1
-t: Then map yourself: your own Career Trajectory Blueprint, compared with Nadia’s, never copied || Lalu petakan dirimu: Cetak Biru Lintasan Karier milikmu sendiri, dibandingkan dengan milik Nadia, bukan disalin
-em: never copied || bukan disalin
+t: Then map yourself: your own Career Trajectory Blueprint, compared with Nadia’s, never copied || Lalu petakan dirimu: susun Cetak Biru Lintasan Karier milikmu sendiri, bandingkan dengan milik Nadia, tetapi jangan disalin
+em: never copied || jangan disalin
 sub: Step 5 is Parts A, B and C of your own blueprint. Model notes open after you submit. || Langkah 5 adalah Bagian A, B, dan C dari cetak birumu sendiri. Catatan model terbuka setelah kamu mengirim jawaban.
 lay: list
 n0: Your capital inventory and two typed gaps || Inventaris modalmu dan dua celah beserta jenisnya
-n1: Your three versions, Plan Z and way-stations with their gates || Tiga versi tujuanmu, Plan Z, dan persinggahan dengan gerbangnya
+n1: Your three versions, Plan Z and way-stations with their gates || Tiga versi tujuanmu, Plan Z, dan perhentian beserta gerbangnya
 n2: Your milestones, next decision gate and one red line || Tonggakmu, gerbang keputusan berikutnya, dan satu garis merah
 l0: Part A || Bagian A
 l1: Part B || Bagian B

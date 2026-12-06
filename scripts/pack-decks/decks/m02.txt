@@ -1,70 +1,70 @@
 # The Pack · Module 2 · Targets, Networks & the Hidden Gate
 
 @2.1#0
-t: A CV tailored to nothing is tailored to no one; this module decides who every document is for || CV yang tidak disesuaikan untuk siapa pun tidak akan mengena pada siapa pun; modul ini menentukan untuk siapa setiap dokumen dibuat
+t: A CV tailored to nothing is tailored to no one; this module decides who every document is for || CV yang tidak ditujukan untuk siapa pun tidak akan menarik bagi siapa pun; modul ini menentukan untuk siapa setiap dokumen dibuat
 em: decides who every document is for || menentukan untuk siapa setiap dokumen dibuat
-sub: Five ideas frame the module; Modules 3–6 build the documents. || Lima gagasan menjadi bingkai modul ini; Modul 3–6 membangun dokumennya.
+sub: Five ideas frame the module; Modules 3–6 build the documents. || Modul ini dibangun dari lima gagasan; Modul 3–6 membantumu menyusun dokumennya.
 lay: flow
-n0: Aim before you write || Bidik dulu, baru menulis
-n1: Capital, not passion || Modal, bukan passion
+n0: Aim before you write || Tentukan sasaran dulu, baru menulis
+n1: Capital, not passion || Modal karier, bukan sekadar passion
 n2: A finite list || Daftar yang terbatas
 n3: Short messages, small favours || Pesan pendek, bantuan kecil
 n4: Relationships have a calendar || Hubungan punya kalender
-d0: Decide who the documents are for before a single bullet is written. || Tentukan untuk siapa dokumen itu sebelum satu butir pun ditulis.
-d1: Which valuable skill you are building next, and where (2.1). || Keterampilan berharga apa yang akan kamu bangun berikutnya, dan di mana (2.1).
-d2: Forty employers scored in seventy minutes: anxiety becomes an ordered queue (2.2). || Empat puluh perusahaan diberi skor dalam tujuh puluh menit: kecemasan berubah menjadi antrean yang teratur (2.2).
-d3: Two contacts per employer, 75 words, advice not a job, the 3B7 routine (2.3, 2.4). || Dua kontak per perusahaan, 75 kata, minta saran bukan pekerjaan, rutinitas 3B7 (2.3, 2.4).
-d4: Follow-up is scheduled, not remembered (2.5). || Tindak lanjut dijadwalkan, bukan diingat-ingat (2.5).
+d0: Decide who the documents are for before a single bullet is written. || Tentukan untuk siapa dokumen itu sebelum menulis satu poin pun.
+d1: Which valuable skill you are building next, and where (2.1). || Keterampilan bernilai apa yang akan kamu bangun berikutnya, dan di mana (2.1).
+d2: Forty employers scored in seventy minutes: anxiety becomes an ordered queue (2.2). || Empat puluh perusahaan dinilai dalam tujuh puluh menit: rasa cemas berubah menjadi daftar urutan yang jelas (2.2).
+d3: Two contacts per employer, 75 words, advice not a job, the 3B7 routine (2.3, 2.4). || Dua kontak per perusahaan, pesan 75 kata, minta saran bukan pekerjaan, dan aturan tindak lanjut 3B7 (2.3, 2.4).
+d4: Follow-up is scheduled, not remembered (2.5). || Tindak lanjut dijadwalkan, bukan hanya diingat-ingat (2.5).
 i: target,gear,list,mail,calendar
-band: Every document in The Pack must be written for someone; the hidden gate is the person inside the employer who already knows your name. || Setiap dokumen di The Pack harus ditulis untuk seseorang; gerbang tersembunyi adalah orang di dalam perusahaan yang sudah tahu namamu.
+band: Every document in The Pack must be written for someone; the hidden gate is the person inside the employer who already knows your name. || Setiap dokumen di The Pack harus ditulis untuk seseorang. Pintu masuk yang tidak terlihat adalah orang di dalam perusahaan yang sudah mengenal namamu.
 img: bg/compass.jpg
 
 @2.1#1
-t: You do not need to know your passion; you need to know which valuable skill you are building next, and where || Kamu tidak perlu tahu passion-mu; kamu perlu tahu keterampilan berharga apa yang akan kamu bangun berikutnya, dan di mana
-em: which valuable skill you are building next || keterampilan berharga apa yang akan kamu bangun berikutnya
-sub: C. Newport, So Good They Can’t Ignore You: people who love their work usually came to love it after becoming good at it. || C. Newport, So Good They Can’t Ignore You: orang yang mencintai pekerjaannya biasanya baru jatuh cinta setelah menjadi mahir.
+t: You do not need to know your passion; you need to know which valuable skill you are building next, and where || Kamu tidak perlu tahu passion-mu; kamu perlu tahu keterampilan bernilai apa yang akan kamu bangun berikutnya, dan di mana
+em: which valuable skill you are building next || keterampilan bernilai apa yang akan kamu bangun berikutnya
+sub: C. Newport, So Good They Can’t Ignore You: people who love their work usually came to love it after becoming good at it. || Menurut C. Newport dalam So Good They Can’t Ignore You, orang yang mencintai pekerjaannya biasanya baru mencintainya setelah mahir mengerjakannya.
 lay: columns
-cA: The passion mindset || Pola pikir passion
+cA: The passion mindset || Pola pikir “ikuti passion”
 cAd: “What is this job offering me?” || “Apa yang bisa diberikan pekerjaan ini untukku?”
-a0: Waits for a pre-existing passion that research finds is uncommon || Menunggu passion bawaan yang menurut riset jarang ada
-a1: Has no answer you can act on this week || Tidak punya jawaban yang bisa kamu kerjakan minggu ini
+a0: Waits for a pre-existing passion that research finds is uncommon || Menunggu passion yang sudah ada sejak awal, padahal menurut riset hal ini jarang terjadi
+a1: Has no answer you can act on this week || Tidak memberi langkah yang bisa kamu kerjakan minggu ini
 a2: Judges a first job by whether it is a “dream job” || Menilai pekerjaan pertama dari apakah itu “pekerjaan impian”
-cB: The craftsman mindset || Pola pikir pengrajin
-cBd: “What value am I producing, and how do I get better?” || “Nilai apa yang kuhasilkan, dan bagaimana caraku menjadi lebih mahir?”
-b0: Builds career capital: rare and valuable skills || Membangun modal karier: keterampilan langka dan berharga
-b1: Judges a first role by how much capital it lets you build || Menilai pekerjaan pertama dari seberapa banyak modal yang bisa dibangun di sana
-b2: Starts from the gates already open: a lecturer’s project, a family business, a campus role || Mulai dari gerbang yang sudah terbuka: proyek dosen, usaha keluarga, peran di kampus
+cB: The craftsman mindset || Pola pikir perajin
+cBd: “What value am I producing, and how do I get better?” || “Nilai apa yang kuhasilkan, dan bagaimana aku bisa makin mahir?”
+b0: Builds career capital: rare and valuable skills || Membangun modal karier: keterampilan yang langka dan bernilai
+b1: Judges a first role by how much capital it lets you build || Menilai pekerjaan pertama dari seberapa banyak modal karier yang bisa dibangun di sana
+b2: Starts from the gates already open: a lecturer’s project, a family business, a campus role || Mulai dari pintu yang sudah terbuka: proyek dosen, usaha keluarga, kegiatan di kampus
 ic: heart,gear
 ia: question,clock,star
 ib: layers,chart,key
-band: Three disqualifiers for a first job: few chances to build valuable skills, work you believe is useless or harmful, people you would genuinely dislike working with. || Tiga penggugur untuk pekerjaan pertama: sedikit peluang membangun keterampilan berharga, pekerjaan yang kamu yakini sia-sia atau merugikan, orang-orang yang benar-benar tidak ingin kamu ajak bekerja.
+band: Three disqualifiers for a first job: few chances to build valuable skills, work you believe is useless or harmful, people you would genuinely dislike working with. || Tiga alasan untuk menolak pekerjaan pertama: hampir tidak ada kesempatan membangun keterampilan bernilai, pekerjaannya kamu anggap sia-sia atau merugikan, atau rekan kerjanya benar-benar tidak cocok denganmu.
 img: bg/ep-stage-permission.jpg
 
 @2.1#2
-t: Forty employers, scored in seventy minutes, turn anxiety into an ordered queue || Empat puluh perusahaan, diberi skor dalam tujuh puluh menit, mengubah kecemasan menjadi antrean yang teratur
-em: an ordered queue || antrean yang teratur
-sub: The target sentence first: “[Role family] in [industry segment], ideally at companies like [2–3 examples], in [location].” || Kalimat sasaran dulu: “[Rumpun posisi] di [segmen industri], idealnya di perusahaan seperti [2–3 contoh], di [lokasi].”
+t: Forty employers, scored in seventy minutes, turn anxiety into an ordered queue || Empat puluh perusahaan yang dinilai dalam tujuh puluh menit mengubah rasa cemas menjadi daftar urutan yang jelas
+em: an ordered queue || daftar urutan yang jelas
+sub: The target sentence first: “[Role family] in [industry segment], ideally at companies like [2–3 examples], in [location].” || Tulis dulu kalimat sasaranmu: “[Kelompok posisi] di [bidang industri], idealnya di perusahaan seperti [2–3 contoh], di [lokasi].”
 lay: grid
 n0: Narrow || Sempit
 n1: Broad || Luas
-n2: The positioning sentence || Kalimat pemosisian
-n3: Then LAMP || Lalu LAMP
-d0: Specific enough that people can help you: a role family and two or three example employers. || Cukup spesifik supaya orang bisa membantumu: satu rumpun posisi dan dua atau tiga contoh perusahaan.
-d1: Broad enough that it does not collapse if one company is not hiring: the industry segment. || Cukup luas supaya tidak runtuh ketika satu perusahaan sedang tidak merekrut: segmen industrinya.
-d2: What you bring to the target, in one sentence, with one piece of evidence. || Apa yang kamu bawa untuk sasaranmu, dalam satu kalimat, dengan satu bukti.
-d3: Lesson 2.2: list, advocacy, motivation, posting, timed, in seventy minutes. || Pelajaran 2.2: daftar, advokasi, motivasi, lowongan, dengan batas waktu, dalam tujuh puluh menit.
+n2: The positioning sentence || Kalimat “apa yang kubawa”
+n3: Then LAMP || Lalu metode LAMP
+d0: Specific enough that people can help you: a role family and two or three example employers. || Cukup spesifik supaya orang bisa membantumu: satu kelompok posisi dan dua atau tiga contoh perusahaan.
+d1: Broad enough that it does not collapse if one company is not hiring: the industry segment. || Cukup luas supaya tidak gagal total kalau satu perusahaan sedang tidak merekrut: sebut bidang industrinya.
+d2: What you bring to the target, in one sentence, with one piece of evidence. || Apa yang kamu tawarkan untuk sasaranmu, dalam satu kalimat, dengan satu bukti.
+d3: Lesson 2.2: list, advocacy, motivation, posting, timed, in seventy minutes. || Pelajaran 2.2: LAMP (List, Advocacy, Motivation, Posting) dalam tujuh puluh menit, dengan pengatur waktu.
 i: target,globe,mic,list
-band: A switch is told as the next logical step, not a leap: show it is deliberate, already invested in, and that you know your gaps. || Pindah haluan diceritakan sebagai langkah logis berikutnya, bukan lompatan: tunjukkan bahwa itu disengaja, sudah diinvestasikan, dan kamu tahu apa yang masih kurang.
+band: A switch is told as the next logical step, not a leap: show it is deliberate, already invested in, and that you know your gaps. || Kalau pindah bidang, ceritakan sebagai langkah logis berikutnya, bukan lompatan. Tunjukkan bahwa keputusan itu disengaja, sudah kamu persiapkan, dan kamu tahu apa yang masih kurang.
 imgs: bg/fg-sprint-positioning.jpg,pe/th-network.jpg,pe/strategic-target-list.jpg,bg/ep-stage-architecture.jpg
 
 @2.1#3
-t: People help strangers who ask for twenty minutes of advice, not for a job || Orang mau membantu orang asing yang meminta dua puluh menit untuk bertanya, bukan yang meminta pekerjaan
-em: not for a job || bukan pekerjaan
-sub: Lesson 2.3: two contacts per employer, 75 words, the 3B7 routine. Lesson 2.4: the conversation. || Pelajaran 2.3: dua kontak per perusahaan, 75 kata, rutinitas 3B7. Pelajaran 2.4: obrolannya.
+t: People help strangers who ask for twenty minutes of advice, not for a job || Orang mau membantu orang asing yang meminta saran selama dua puluh menit, bukan yang meminta pekerjaan
+em: not for a job || bukan yang meminta pekerjaan
+sub: Lesson 2.3: two contacts per employer, 75 words, the 3B7 routine. Lesson 2.4: the conversation. || Pelajaran 2.3: dua kontak per perusahaan, pesan 75 kata, aturan tindak lanjut 3B7. Pelajaran 2.4: cara mengobrol.
 lay: columns
-cA: Asks that get silence || Permintaan yang dijawab dengan diam
-cAd: A stranger spending their reputation on you || Orang asing diminta mempertaruhkan reputasinya untukmu
-a0: “Is there a vacancy?” || “Ada lowongan nggak, Kak?”
+cA: Asks that get silence || Permintaan yang tidak dibalas
+cAd: A stranger spending their reputation on you || Orang asing diminta mempertaruhkan nama baiknya untukmu
+a0: “Is there a vacancy?” || “Ada lowongan, Kak?”
 a1: “Could you refer me?” || “Bisa tolong rekomendasikan saya?”
 a2: “Could you forward my CV?” || “Bisa tolong teruskan CV saya?”
 cB: Asks that get yeses || Permintaan yang dijawab “ya”
@@ -75,32 +75,32 @@ b2: Afterwards: “I tried what you suggested; here is what happened.” || Sesu
 ic: x,check
 ia: question,hand,mail
 ib: chat,bulb,refresh
-band: The framing self-selects: the people who reply to a request for advice are the people who genuinely like helping. || Caranya menyaring dengan sendirinya: orang yang membalas permintaan saran adalah orang yang memang senang membantu.
+band: The framing self-selects: the people who reply to a request for advice are the people who genuinely like helping. || Cara meminta seperti ini menyaring dengan sendirinya: orang yang membalas permintaan saran adalah orang yang memang senang membantu.
 img: pe/ed-conversations.jpg
 
 @2.1#4
-t: Relationships have a calendar: follow-up is scheduled, not remembered || Hubungan punya kalender: tindak lanjut dijadwalkan, bukan diingat-ingat
-em: scheduled, not remembered || dijadwalkan, bukan diingat-ingat
-sub: Lesson 2.5: Nadia’s Top Five, target, LAMP, contacts, outreach, calendar. || Pelajaran 2.5: Lima Teratas Nadia; sasaran, LAMP, kontak, penjajakan, kalender.
+t: Relationships have a calendar: follow-up is scheduled, not remembered || Hubungan perlu dijadwalkan: tindak lanjut ditulis di kalender, bukan hanya diingat-ingat
+em: scheduled, not remembered || ditulis di kalender, bukan hanya diingat-ingat
+sub: Lesson 2.5: Nadia’s Top Five, target, LAMP, contacts, outreach, calendar. || Pelajaran 2.5: Lima Teratas Nadia, mulai dari sasaran, LAMP, kontak, pesan perkenalan, sampai kalender.
 lay: flow
 n0: Target || Sasaran
 n1: LAMP || LAMP
 n2: Contacts || Kontak
-n3: Outreach || Penjajakan
+n3: Outreach || Pesan perkenalan
 n4: Calendar || Kalender
-d0: The narrow-and-broad sentence. || Kalimat yang sempit sekaligus luas.
-d1: Forty employers, four columns, a Top 5. || Empat puluh perusahaan, empat kolom, satu Lima Teratas.
-d2: Two people per Top 5 employer. || Dua orang di tiap perusahaan Lima Teratas.
-d3: Seventy-five words, advice not a job. || Tujuh puluh lima kata, minta saran bukan pekerjaan.
-d4: Day 3, day 7, then the monthly harvest note. || Hari ke-3, hari ke-7, lalu catatan panen tiap bulan.
+d0: The narrow-and-broad sentence. || Kalimat sasaran yang spesifik sekaligus cukup luas.
+d1: Forty employers, four columns, a Top 5. || Empat puluh perusahaan, empat kolom, dan Lima Teratas.
+d2: Two people per Top 5 employer. || Dua orang di setiap perusahaan Lima Teratas.
+d3: Seventy-five words, advice not a job. || Tujuh puluh lima kata, meminta saran, bukan pekerjaan.
+d4: Day 3, day 7, then the monthly harvest note. || Hari ke-3, hari ke-7, lalu kabar perkembangan setiap bulan.
 i: target,list,users,mail,calendar
-band: Once the dates are in the tracker, you never wonder whether to write again. || Begitu tanggalnya masuk pelacak, kamu tidak perlu lagi bertanya-tanya apakah harus menulis lagi.
+band: Once the dates are in the tracker, you never wonder whether to write again. || Begitu tanggalnya masuk pelacak, kamu tidak perlu lagi bingung kapan harus menghubungi lagi.
 img: bg/visibility.jpg
 
 @2.2#0
-t: L · List: forty minutes, five methods, names only || L · Daftar: empat puluh menit, lima cara, nama saja
-em: names only || nama saja
-sub: Short lists skew toward famous, over-subscribed brands; most employers are smaller and less contested than the names everyone knows. || Daftar yang pendek cenderung berisi merek terkenal yang pelamarnya berjubel; kebanyakan perusahaan lebih kecil dan tidak seramai itu diperebutkan.
+t: L · List: forty minutes, five methods, names only || L · List (daftar): empat puluh menit, lima cara, cukup tulis namanya
+em: names only || cukup tulis namanya
+sub: Short lists skew toward famous, over-subscribed brands; most employers are smaller and less contested than the names everyone knows. || Daftar yang pendek biasanya berisi merek terkenal yang pelamarnya sangat banyak. Padahal, kebanyakan perusahaan lebih kecil dan persaingannya tidak seketat itu.
 lay: grid
 n0: Dream employers || Perusahaan impian
 n1: Alumni employers || Perusahaan tempat alumni bekerja
@@ -108,203 +108,203 @@ n2: Actively hiring || Sedang merekrut
 n3: Trending || Sedang naik daun
 n4: Programme calendars || Kalender program
 d0: The ones that come to mind, then employers similar to them. || Yang pertama terlintas di pikiran, lalu perusahaan lain yang mirip.
-d1: Where people from your campus, faculty, organisation or scholarship work in roles like yours. || Tempat orang-orang dari kampus, fakultas, organisasi, atau beasiswamu bekerja di posisi seperti yang kamu incar.
-d2: Search the job sites and company Instagram accounts for your role and location; copy names only. || Cari di situs lowongan dan akun Instagram perusahaan dengan posisi dan lokasimu; salin namanya saja.
+d1: Where people from your campus, faculty, organisation or scholarship work in roles like yours. || Tempat kerja orang-orang dari kampus, fakultas, organisasi, atau beasiswamu yang posisinya mirip dengan incaranmu.
+d2: Search the job sites and company Instagram accounts for your role and location; copy names only. || Cari di situs lowongan dan akun Instagram perusahaan dengan kata kunci posisi dan lokasimu; cukup salin nama perusahaannya.
 d3: Employers growing in your area of interest, from business news. || Perusahaan yang sedang tumbuh di bidang minatmu, dari berita bisnis.
-d4: State-owned joint recruitment, bank officer and MT intakes: the process track with its windows. || Rekrutmen bersama BUMN, seleksi ODP bank dan MT: jalur proses dengan jadwalnya.
+d4: State-owned joint recruitment, bank officer and MT intakes: the process track with its windows. || Rekrutmen Bersama BUMN, seleksi ODP bank, dan program MT: jalur seleksi resmi dengan jadwalnya.
 i: star,cap,search,chart,calendar
-band: Task separation makes it work: while listing, you do not open postings or read company pages; when the timer rings, move. || Pemisahan tugas yang membuatnya berhasil: selama membuat daftar, kamu tidak membuka lowongan atau membaca laman perusahaan; begitu alarm berbunyi, lanjut.
+band: Task separation makes it work: while listing, you do not open postings or read company pages; when the timer rings, move. || Kuncinya adalah memisahkan tugas: selama membuat daftar, jangan membuka lowongan atau membaca situs perusahaan. Begitu alarm berbunyi, lanjut ke langkah berikutnya.
 imgs: bg/ep-stage-transition.jpg,bg/alumni.jpg,bg/stage-exploration.jpg,pe/ed-board.jpg,bg/fg-reckoning.jpg
 
 @2.2#1
-t: A · M · P: thirty minutes of easy-to-find proxies for what predicts success || A · M · P: tiga puluh menit untuk penanda sederhana dari hal-hal yang meramalkan keberhasilan
-em: proxies for what predicts success || penanda dari hal-hal yang meramalkan keberhasilan
-sub: No research; use only what you already know, then sort by Motivation, then Posting, then Advocacy. || Tanpa riset; pakai hanya yang sudah kamu tahu, lalu urutkan berdasarkan Motivasi, lalu Lowongan, lalu Advokasi.
+t: A · M · P: thirty minutes of easy-to-find proxies for what predicts success || A · M · P: tiga puluh menit untuk menilai dengan tanda-tanda sederhana yang memperkirakan peluang berhasil
+em: proxies for what predicts success || tanda-tanda sederhana yang memperkirakan peluang berhasil
+sub: No research; use only what you already know, then sort by Motivation, then Posting, then Advocacy. || Tanpa riset; pakai hanya yang sudah kamu tahu. Lalu urutkan berdasarkan Motivation, lalu Posting, lalu Advocacy.
 lay: flow
-n0: Advocacy, 10 minutes || Advokasi, 10 menit
-n1: Motivation, 5 minutes || Motivasi, 5 menit
-n2: Posting, 15 minutes || Lowongan, 15 menit
-d0: Y if someone like you works there: alumni, faculty, organisation, scholarship, region. No names yet. || Y kalau ada orang sepertimu di sana: alumni, fakultas, organisasi, beasiswa, daerah. Belum perlu nama.
-d1: 0–3 gut interest: 3 dream, 2 interested, 1 would consider, 0 don’t know enough. Real constraints lower the score honestly. || Minat dari naluri, 0–3: 3 impian, 2 tertarik, 1 boleh dipertimbangkan, 0 belum cukup tahu. Kendala nyata boleh menurunkan skor, dan itu jujur.
-d2: 1–3 relevance of a current posting; for SMEs check Instagram and WhatsApp broadcasts. Copy the score, not the link. || Relevansi lowongan saat ini, 1–3; untuk UKM cek Instagram dan siaran WhatsApp. Salin skornya, bukan tautannya.
+n0: Advocacy, 10 minutes || Advocacy (orang dalam), 10 menit
+n1: Motivation, 5 minutes || Motivation (minatmu), 5 menit
+n2: Posting, 15 minutes || Posting (lowongan), 15 menit
+d0: Y if someone like you works there: alumni, faculty, organisation, scholarship, region. No names yet. || Tulis Y kalau ada orang yang punya kesamaan denganmu di sana: alumni, fakultas, organisasi, beasiswa, daerah. Belum perlu nama.
+d1: 0–3 gut interest: 3 dream, 2 interested, 1 would consider, 0 don’t know enough. Real constraints lower the score honestly. || Minat menurut perasaanmu, 0–3: 3 impian, 2 tertarik, 1 masih mau mempertimbangkan, 0 belum cukup tahu. Kendala nyata boleh menurunkan skor; itu jujur.
+d2: 1–3 relevance of a current posting; for SMEs check Instagram and WhatsApp broadcasts. Copy the score, not the link. || Kecocokan lowongan yang sedang dibuka, 1–3; untuk UKM, cek Instagram dan siaran WhatsApp. Salin skornya, bukan tautannya.
 i: users,heart,search
-band: Motivation predicts success better than whether a role is posted, because it drives the persistence outreach needs. || Motivasi meramalkan keberhasilan lebih baik daripada ada-tidaknya lowongan, karena motivasilah yang membuatmu tekun menjajaki.
+band: Motivation predicts success better than whether a role is posted, because it drives the persistence outreach needs. || Minat lebih menentukan keberhasilan daripada ada atau tidaknya lowongan, karena minatlah yang membuatmu tekun menghubungi orang.
 img: bg/fg-sprint-positioning.jpg
 
 @2.2#2
-t: Sort, verify the Top 5, then stop; the list is a queue, not a monument || Urutkan, periksa Lima Teratas, lalu berhenti; daftar ini antrean, bukan monumen
-em: a queue, not a monument || antrean, bukan monumen
-sub: Would any employer ranked 6–8 displace one of your Top 5? Adjust until the Top 5 feels right; re-score monthly. || Adakah perusahaan di peringkat 6–8 yang layak menggeser salah satu Lima Teratas? Sesuaikan sampai Lima Teratas terasa pas; beri skor ulang tiap bulan.
+t: Sort, verify the Top 5, then stop; the list is a queue, not a monument || Urutkan, cek ulang Lima Teratas, lalu berhenti; daftar ini adalah antrean kerja, bukan pajangan
+em: a queue, not a monument || antrean kerja, bukan pajangan
+sub: Would any employer ranked 6–8 displace one of your Top 5? Adjust until the Top 5 feels right; re-score monthly. || Apakah ada perusahaan di urutan 6–8 yang pantas menggeser salah satu Lima Teratas? Sesuaikan sampai terasa pas, lalu nilai ulang setiap bulan.
 lay: list
 n0: The employers you contact first in Lesson 2.3 || Perusahaan yang kamu hubungi lebih dulu di Pelajaran 2.3
-n1: Long lead times deserve earlier contact; smaller employers hire more just-in-time || Waktu tunggu yang panjang layak dihubungi lebih awal; perusahaan kecil lebih sering merekrut saat butuh
-n2: A process-track employer whose window is months away belongs in the calendar, not in this month’s outreach || Perusahaan jalur proses yang pendaftarannya masih berbulan-bulan lagi masuk kalender, bukan penjajakan bulan ini
-n3: An internship or graduate programme is the employer’s lowest-risk hiring channel: a ten-week interview || Magang atau program lulusan baru adalah saluran rekrutmen yang paling kecil risikonya bagi perusahaan: wawancara sepuluh minggu
+n1: Long lead times deserve earlier contact; smaller employers hire more just-in-time || Perusahaan yang prosesnya lama perlu dihubungi lebih awal; perusahaan kecil lebih sering merekrut saat butuh
+n2: A process-track employer whose window is months away belongs in the calendar, not in this month’s outreach || Perusahaan dengan jalur seleksi resmi yang pendaftarannya masih berbulan-bulan lagi dicatat di kalender, bukan dihubungi bulan ini
+n3: An internship or graduate programme is the employer’s lowest-risk hiring channel: a ten-week interview || Bagi perusahaan, magang atau program lulusan baru adalah cara merekrut yang paling kecil risikonya: seperti wawancara selama sepuluh minggu
 l0: Top 5 || Lima Teratas
-l1: Large versus small || Besar versus kecil
-l2: Calendar items || Butir kalender
+l1: Large versus small || Besar dan kecil
+l2: Calendar items || Dicatat di kalender
 l3: Internships || Magang
 i: star,scale,calendar,cap
-band: Nadia’s 300-person HIMA alumni group alone gives her a Y at eleven of her forty. || Grup alumni HIMA Nadia yang beranggotakan 300 orang saja sudah memberinya Y di sebelas dari empat puluh perusahaan.
+band: Nadia’s 300-person HIMA alumni group alone gives her a Y at eleven of her forty. || Grup alumni HIMA Nadia yang beranggotakan 300 orang saja sudah memberinya nilai Y di sebelas dari empat puluh perusahaan.
 img: pe/strategic-target-list.jpg
 
 @2.3#0
-t: Two people per Top 5 employer, ranked by five traits; alumni two to five years ahead beat senior managers || Dua orang di tiap perusahaan Lima Teratas, diurutkan berdasarkan lima ciri; alumni dua sampai lima tahun di atasmu mengalahkan manajer senior
-em: ranked by five traits || diurutkan berdasarkan lima ciri
+t: Two people per Top 5 employer, ranked by five traits; alumni two to five years ahead beat senior managers || Dua orang di setiap perusahaan Lima Teratas, diurutkan dengan lima kriteria; alumni yang dua sampai lima tahun di atasmu lebih tepat daripada manajer senior
+em: ranked by five traits || diurutkan dengan lima kriteria
 sub: S. Dalton, The 2-Hour Job Search, ch. 5. || S. Dalton, The 2-Hour Job Search, bab 5.
 lay: grid
 n0: Relevant work || Pekerjaannya relevan
-n1: Shared affinity || Ada kesamaan
-n2: One or two levels above entry || Satu–dua tingkat di atas pemula
-n3: Promoted internally || Naik dari dalam
+n1: Shared affinity || Punya kesamaan denganmu
+n2: One or two levels above entry || Satu atau dua tingkat di atas posisi awal
+n3: Promoted internally || Pernah naik jabatan di dalam
 n4: Findable || Mudah dihubungi
 d0: They do, or recently did, the kind of work you are targeting. || Mereka mengerjakan, atau baru saja mengerjakan, jenis pekerjaan yang kamu bidik.
-d1: Same campus, faculty, organisation, scholarship or region: the connection you state first. || Kampus, fakultas, organisasi, beasiswa, atau daerah yang sama: koneksi yang kamu sebut paling awal.
-d2: Close enough to remember the entry process, senior enough to know how it works. || Cukup dekat untuk masih ingat proses masuknya, cukup senior untuk tahu cara kerjanya.
-d3: They know how people move inside; they have been through the hidden gate. || Mereka tahu bagaimana orang bergerak di dalam; mereka sudah melewati gerbang tersembunyi.
-d4: A profile, an email pattern, a mutual contact who can introduce you. || Profil, pola alamat email, kenalan bersama yang bisa memperkenalkanmu.
+d1: Same campus, faculty, organisation, scholarship or region: the connection you state first. || Kampus, fakultas, organisasi, beasiswa, atau daerah yang sama: hal yang kamu sebut pertama kali di pesanmu.
+d2: Close enough to remember the entry process, senior enough to know how it works. || Masih cukup baru untuk ingat proses masuknya, dan cukup senior untuk tahu cara kerja di dalamnya.
+d3: They know how people move inside; they have been through the hidden gate. || Mereka tahu bagaimana orang berpindah posisi di dalam perusahaan, karena sudah pernah mengalaminya.
+d4: A profile, an email pattern, a mutual contact who can introduce you. || Ada profilnya, pola alamat email perusahaan, atau kenalan bersama yang bisa memperkenalkanmu.
 i: briefcase,cap,steps,arrow,search
-band: Contact A first; contact B only if A has not replied by business day 3. || Kontak A dulu; kontak B hanya kalau A belum membalas sampai hari kerja ke-3.
+band: Contact A first; contact B only if A has not replied by business day 3. || Hubungi kontak A dulu. Hubungi kontak B hanya kalau A belum membalas sampai hari kerja ke-3.
 imgs: bg/early-professional.jpg,bg/alumni.jpg,bg/mature-professional.jpg,bg/ep-stage-acceleration.jpg,pe/ps-positioning.jpg
 
 @2.3#1
-t: Under seventy-five words, with the Indonesian courtesies budgeted inside them || Di bawah tujuh puluh lima kata, dengan tata krama ala Indonesia yang sudah dihitung di dalamnya
-em: budgeted inside them || sudah dihitung di dalamnya
-sub: Readable on one phone screen without scrolling; more than half the words about them. || Terbaca di satu layar ponsel tanpa perlu menggulir; lebih dari separuh kata tentang mereka.
+t: Under seventy-five words, with the Indonesian courtesies budgeted inside them || Kurang dari tujuh puluh lima kata, sudah termasuk kalimat sopan khas Indonesia
+em: budgeted inside them || sudah termasuk kalimat sopan khas Indonesia
+sub: Readable on one phone screen without scrolling; more than half the words about them. || Bisa dibaca dalam satu layar ponsel tanpa perlu menggulir, dan lebih dari separuh isinya tentang mereka.
 lay: grid
-n0: Connection first || Koneksi lebih dulu
+n0: Connection first || Sebut kesamaan di awal
 n1: A question || Satu pertanyaan
-n2: Advice, never a job || Saran, jangan pernah pekerjaan
-n3: Narrow and broad || Sempit sekaligus luas
-n4: The courtesies || Tata krama
-n5: The channel || Salurannya
-d0: Same campus, organisation, or a post they wrote; it answers “why me?” before they ask it. || Kampus atau organisasi yang sama, atau unggahan yang mereka tulis; menjawab “kenapa saya?” sebelum mereka bertanya.
-d1: A question invites an answer; a statement invites nothing. || Pertanyaan mengundang jawaban; pernyataan tidak mengundang apa-apa.
-d2: Small favours get yeses; job and referral requests get silence. || Bantuan kecil dijawab “ya”; permintaan pekerjaan dan rekomendasi dijawab dengan diam.
-d3: This employer, and employers like it: a target without a demand. || Perusahaan ini, dan perusahaan serupa: sasaran tanpa tuntutan.
-d4: “Perkenalkan saya…, mohon maaf mengganggu waktunya”: not optional, not padding. Kak for near-peers, Bapak/Ibu for seniors. || “Perkenalkan, saya…, mohon maaf mengganggu waktunya”: bukan pilihan, bukan pengisi. Kak untuk yang hampir seangkatan, Bapak/Ibu untuk senior.
-d5: LinkedIn or email for first contact; WhatsApp only if the number was shared for this purpose; office hours, never iftar. || LinkedIn atau email untuk kontak pertama; WhatsApp hanya kalau nomornya memang dibagikan untuk itu; di jam kerja, jangan saat berbuka.
+n2: Advice, never a job || Minta saran, jangan minta pekerjaan
+n3: Narrow and broad || Spesifik sekaligus cukup luas
+n4: The courtesies || Kalimat sopan
+n5: The channel || Saluran yang tepat
+d0: Same campus, organisation, or a post they wrote; it answers “why me?” before they ask it. || Kampus atau organisasi yang sama, atau tulisan yang pernah mereka unggah. Ini menjawab “kenapa saya?” sebelum mereka bertanya.
+d1: A question invites an answer; a statement invites nothing. || Pertanyaan mengundang jawaban; pernyataan tidak.
+d2: Small favours get yeses; job and referral requests get silence. || Permintaan kecil dijawab “ya”; permintaan pekerjaan dan rekomendasi biasanya tidak dibalas.
+d3: This employer, and employers like it: a target without a demand. || Sebut perusahaan ini dan perusahaan serupa: kamu punya sasaran, tetapi tidak menuntut.
+d4: “Perkenalkan saya…, mohon maaf mengganggu waktunya”: not optional, not padding. Kak for near-peers, Bapak/Ibu for seniors. || “Perkenalkan, saya…, mohon maaf mengganggu waktunya”: ini wajib, bukan basa-basi. Pakai Kak untuk yang hampir seangkatan, Bapak/Ibu untuk yang senior.
+d5: LinkedIn or email for first contact; WhatsApp only if the number was shared for this purpose; office hours, never iftar. || Pakai LinkedIn atau email untuk kontak pertama; WhatsApp hanya kalau nomornya memang dibagikan untuk keperluan ini. Kirim di jam kerja, jangan saat waktu berbuka.
 i: link,question,hand,target,heart,phone
-band: Never mass-message an alumni group with the same request; it is read as harvesting, not networking. || Jangan pernah mengirim permintaan yang sama secara massal ke grup alumni; itu terbaca sebagai memanen kontak, bukan berjejaring.
+band: Never mass-message an alumni group with the same request; it is read as harvesting, not networking. || Jangan kirim permintaan yang sama secara massal ke grup alumni; itu terkesan hanya memanfaatkan, bukan membangun hubungan.
 imgs: none
 
 @2.3#2
-t: 3B7: day 3, contact B; day 7, one follow-up, then stop; most silence is a Curmudgeon or a busy week || 3B7: hari ke-3, kontak B; hari ke-7, satu tindak lanjut, lalu berhenti; kebanyakan yang tak membalas adalah Curmudgeon atau sedang sibuk
+t: 3B7: day 3, contact B; day 7, one follow-up, then stop; most silence is a Curmudgeon or a busy week || Aturan 3B7: hari ke-3, hubungi kontak B; hari ke-7, kirim satu tindak lanjut, lalu berhenti. Kebanyakan yang diam memang tidak suka membalas, atau sedang sibuk
 em: then stop || lalu berhenti
-sub: Roughly a fifth to two-fifths of messages get an answer; plan for three messages per conversation, not one. || Kira-kira seperlima sampai dua perlima pesan mendapat jawaban; rencanakan tiga pesan untuk tiap satu obrolan, bukan satu.
+sub: Roughly a fifth to two-fifths of messages get an answer; plan for three messages per conversation, not one. || Kira-kira seperlima sampai dua perlima pesan mendapat balasan. Rencanakan tiga pesan untuk mendapat satu obrolan.
 lay: grid
-n0: Booster || Booster
-n1: Obligate || Obligate
-n2: Curmudgeon || Curmudgeon
-d0: Replies within days; offers specific times or a specific person. Reply within 24 hours; prepare with Lesson 2.4; report back afterwards. || Membalas dalam hitungan hari; menawarkan waktu atau orang tertentu. Balas dalam 24 jam; siapkan diri dengan Pelajaran 2.4; laporkan hasilnya sesudahnya.
-d1: Slow; reschedules; “send me your CV and I’ll forward it”. Thank them; ask once whether a short conversation is possible; otherwise move on politely. || Lambat; minta jadwal ulang; “kirim CV-nya, nanti saya teruskan”. Ucapkan terima kasih; tanyakan sekali apakah obrolan singkat memungkinkan; kalau tidak, lanjut dengan sopan.
-d2: No reply by day 7, even after one follow-up. Nothing: contact B has already been messaged; the tracker moves on. || Tidak ada balasan sampai hari ke-7, bahkan setelah satu tindak lanjut. Tidak perlu apa-apa: kontak B sudah dihubungi; pelacak bergerak maju.
+n0: Booster || Booster (senang membantu)
+n1: Obligate || Obligate (membantu karena sungkan)
+n2: Curmudgeon || Curmudgeon (tidak suka membalas)
+d0: Replies within days; offers specific times or a specific person. Reply within 24 hours; prepare with Lesson 2.4; report back afterwards. || Membalas dalam beberapa hari, dan menawarkan waktu atau orang tertentu. Balas dalam 24 jam, bersiap dengan Pelajaran 2.4, dan kabari hasilnya setelah itu.
+d1: Slow; reschedules; “send me your CV and I’ll forward it”. Thank them; ask once whether a short conversation is possible; otherwise move on politely. || Lambat membalas, mengubah jadwal, atau bilang “kirim CV-nya, nanti saya teruskan”. Ucapkan terima kasih, tanyakan sekali apakah bisa mengobrol sebentar; kalau tidak, lanjutkan dengan sopan.
+d2: No reply by day 7, even after one follow-up. Nothing: contact B has already been messaged; the tracker moves on. || Tidak membalas sampai hari ke-7, walaupun sudah ditindaklanjuti sekali. Tidak perlu berbuat apa-apa: kontak B sudah dihubungi, dan kamu lanjut ke baris berikutnya.
 i: bolt,pause,x
-band: A single Booster inside an employer is worth more than the whole alumni list. || Satu Booster di dalam sebuah perusahaan bernilai lebih dari seluruh daftar alumni.
+band: A single Booster inside an employer is worth more than the whole alumni list. || Satu orang yang senang membantu di dalam sebuah perusahaan lebih berharga daripada seluruh daftar alumni.
 imgs: none
 
 @2.4#0
-t: Fifteen minutes of preparation: three things outside, four answers inside || Lima belas menit persiapan: tiga hal dari luar, empat jawaban dari dalam
-em: three things outside, four answers inside || tiga hal dari luar, empat jawaban dari dalam
-sub: Mention only professional information you found; nothing from personal social media, and no over-research to impress. || Sebutkan hanya informasi profesional yang kamu temukan; jangan ambil apa pun dari media sosial pribadi, dan jangan meriset berlebihan demi terlihat mengesankan.
+t: Fifteen minutes of preparation: three things outside, four answers inside || Lima belas menit persiapan: tiga hal tentang mereka, empat jawaban tentang dirimu
+em: three things outside, four answers inside || tiga hal tentang mereka, empat jawaban tentang dirimu
+sub: Mention only professional information you found; nothing from personal social media, and no over-research to impress. || Sebut hanya informasi profesional yang kamu temukan. Jangan mengambil apa pun dari media sosial pribadinya, dan jangan meriset berlebihan hanya untuk terlihat hebat.
 lay: columns
-cA: Outside || Dari luar
-cAd: What you look up || Yang kamu cari
+cA: Outside || Tentang mereka
+cAd: What you look up || Yang perlu kamu cari tahu
 a0: The organisation’s recent positive news || Kabar baik terbaru tentang organisasi itu
-a1: Any obvious recent problem, so you do not raise it clumsily || Masalah terbaru yang mencolok, supaya kamu tidak mengungkitnya dengan canggung
+a1: Any obvious recent problem, so you do not raise it clumsily || Masalah terbaru yang ramai diberitakan, supaya kamu tidak membahasnya dengan canggung
 a2: The person’s professional profile || Profil profesional orangnya
-cB: Inside || Dari dalam
-cBd: The Big Four, with FIT and REC || Empat Besar, dengan FIT dan REC
-b0: Tell me about yourself: FIT, Favourite, Insight, Transition, per stage, two minutes at most || Ceritakan tentang dirimu: FIT, Favorit, Insight (pelajaran), Transisi, untuk tiap tahap, paling lama dua menit
-b1: Why this organisation: Reason and Evidence; hold the Connection back || Mengapa organisasi ini: Alasan dan Bukti; simpan dulu Kaitannya
-b2: Why this role, why this industry: the same REC without the C || Mengapa posisi ini, mengapa industri ini: REC yang sama, tanpa C
+cB: Inside || Tentang dirimu
+cBd: The Big Four, with FIT and REC || Empat pertanyaan utama, dengan rumus FIT dan REC
+b0: Tell me about yourself: FIT, Favourite, Insight, Transition, per stage, two minutes at most || Ceritakan tentang dirimu: FIT (Favorit, Insight atau pelajaran, Transisi) untuk setiap tahap hidupmu, paling lama dua menit
+b1: Why this organisation: Reason and Evidence; hold the Connection back || Kenapa organisasi ini: Reason (alasan) dan Evidence (bukti); simpan dulu Connection (kaitannya denganmu)
+b2: Why this role, why this industry: the same REC without the C || Kenapa posisi ini, kenapa industri ini: rumus REC yang sama, tanpa C
 ic: search,mic
 ia: bell,warn,person
 ib: route,building,briefcase
-band: “And that is why I would be a strong fit for your team” turns a favour into a sales pitch; the person did not agree to hear one. || “Dan karena itulah saya akan cocok di tim Anda” mengubah bantuan menjadi promosi; orang itu tidak pernah setuju untuk mendengarnya.
+band: “And that is why I would be a strong fit for your team” turns a favour into a sales pitch; the person did not agree to hear one. || “Dan karena itulah saya cocok di tim Anda” mengubah permintaan saran menjadi promosi diri, padahal orang itu tidak setuju untuk mendengarnya.
 img: m/02-prep.jpg
 
 @2.4#1
-t: TIARA: five kinds of question, asked for opinions and superlatives, following their energy || TIARA: lima jenis pertanyaan, meminta pendapat dan “yang paling”, mengikuti semangat mereka
+t: TIARA: five kinds of question, asked for opinions and superlatives, following their energy || TIARA: lima jenis pertanyaan yang meminta pendapat dan “yang paling”, sambil mengikuti antusiasme mereka
 em: opinions and superlatives || pendapat dan “yang paling”
-sub: After small talk: how their week is going, how they came to the organisation, what they are working on now. || Setelah basa-basi: bagaimana minggunya, bagaimana mereka sampai di organisasi itu, apa yang sedang mereka kerjakan.
+sub: After small talk: how their week is going, how they came to the organisation, what they are working on now. || Setelah basa-basi: tanyakan bagaimana minggunya, bagaimana mereka bisa bekerja di sana, dan apa yang sedang mereka kerjakan.
 lay: flow
-n0: Trends || Trends
-n1: Insights || Insights
-n2: Advice || Advice
-n3: Resources || Resources
-n4: Assignments || Assignments
-d0: “What’s changing most in your area right now?” Everyone can answer; needs no research. || “Apa yang paling banyak berubah di bidang Kakak saat ini?” Semua orang bisa menjawab; tidak perlu riset.
-d1: “What surprised you most when you joined?” Invites a story about the inside. || “Apa yang paling mengejutkan waktu Kakak baru bergabung?” Memancing cerita tentang keadaan di dalam.
-d2: “If you were in my position, what would you focus on?” Take notes: these become your follow-ups. || “Kalau Kakak ada di posisi saya, apa yang akan Kakak fokuskan?” Catat: inilah bahan tindak lanjutmu.
-d3: “What resources or next steps would you recommend?” Lets them offer an introduction without being asked. || “Sumber atau langkah berikutnya apa yang Kakak sarankan?” Memberi mereka ruang untuk menawarkan perkenalan tanpa diminta.
-d4: “What kind of work would you give someone like me?” Reveals what the job is really made of. || “Pekerjaan seperti apa yang akan Kakak berikan ke orang seperti saya?” Membongkar apa sebenarnya isi pekerjaan itu.
+n0: Trends || Trends (tren)
+n1: Insights || Insights (pengalaman)
+n2: Advice || Advice (saran)
+n3: Resources || Resources (sumber)
+n4: Assignments || Assignments (tugas)
+d0: “What’s changing most in your area right now?” Everyone can answer; needs no research. || “Apa yang paling banyak berubah di bidang Kakak saat ini?” Semua orang bisa menjawabnya, tanpa perlu riset.
+d1: “What surprised you most when you joined?” Invites a story about the inside. || “Apa yang paling mengejutkan waktu Kakak baru bergabung?” Mengajak mereka bercerita tentang keadaan di dalam.
+d2: “If you were in my position, what would you focus on?” Take notes: these become your follow-ups. || “Kalau Kakak di posisi saya, apa yang akan Kakak fokuskan?” Catat jawabannya: inilah bahan tindak lanjutmu.
+d3: “What resources or next steps would you recommend?” Lets them offer an introduction without being asked. || “Sumber belajar atau langkah apa yang Kakak sarankan?” Memberi mereka kesempatan menawarkan perkenalan tanpa kamu minta.
+d4: “What kind of work would you give someone like me?” Reveals what the job is really made of. || “Pekerjaan seperti apa yang biasanya Kakak berikan ke orang seperti saya?” Menunjukkan isi pekerjaan yang sebenarnya.
 i: chart,bulb,compass,link,briefcase
-band: Upgrade two questions per conversation to GLIDE quality: the second alumnus gets a better question because the first told you something. || Naikkan dua pertanyaan per obrolan ke mutu GLIDE: alumni kedua mendapat pertanyaan yang lebih baik, karena yang pertama sudah bercerita sesuatu kepadamu.
+band: Upgrade two questions per conversation to GLIDE quality: the second alumnus gets a better question because the first told you something. || Tingkatkan dua pertanyaan di setiap obrolan supaya lebih tajam. Alumni kedua mendapat pertanyaan yang lebih baik, karena alumni pertama sudah memberimu informasi.
 img: pe/ed-conversations.jpg
 
 @2.4#2
-t: End on time, thank within a day, close forward, then harvest monthly || Selesai tepat waktu, berterima kasih dalam sehari, tutup ke depan, lalu panen tiap bulan
-em: close forward || tutup ke depan
-sub: Do not offer to “repay” a senior person; the real repayment is acting on their advice and telling them what happened. || Jangan menawarkan “balas budi” kepada orang senior; balas budi yang sesungguhnya adalah menjalankan saran mereka dan menceritakan hasilnya.
+t: End on time, thank within a day, close forward, then harvest monthly || Selesai tepat waktu, ucapkan terima kasih dalam sehari, akhiri dengan langkah berikutnya, lalu kabari perkembanganmu setiap bulan
+em: close forward || akhiri dengan langkah berikutnya
+sub: Do not offer to “repay” a senior person; the real repayment is acting on their advice and telling them what happened. || Jangan menawarkan “balas budi” kepada orang yang lebih senior. Balas budi yang sebenarnya adalah menjalankan sarannya, lalu menceritakan hasilnya.
 lay: flow
 n0: Same day || Hari yang sama
 n1: One week later || Seminggu kemudian
 n2: Within two weeks || Dalam dua minggu
-n3: Monthly || Tiap bulan
-d0: Thank-you within a day; if an introduction was offered, act on it within 24 hours. || Ucapan terima kasih dalam sehari; kalau ada perkenalan yang ditawarkan, tindak lanjuti dalam 24 jam.
-d1: The two-part close: you have decided to pursue the direction; how would they proceed in your position? || Penutup dua bagian: kamu sudah memutuskan menekuni arah ini; apa yang akan mereka lakukan kalau ada di posisimu?
-d2: Report back on any introduction. || Laporkan hasil dari setiap perkenalan.
-d3: The harvest note: their advice, what you did, what happened, one question. || Catatan panen: saran mereka, apa yang kamu lakukan, apa hasilnya, satu pertanyaan.
+n3: Monthly || Setiap bulan
+d0: Thank-you within a day; if an introduction was offered, act on it within 24 hours. || Kirim ucapan terima kasih dalam sehari; kalau ia menawarkan perkenalan, tindak lanjuti dalam 24 jam.
+d1: The two-part close: you have decided to pursue the direction; how would they proceed in your position? || Penutup dua bagian: sampaikan bahwa kamu sudah memutuskan untuk menekuni bidang ini, lalu tanyakan apa yang akan ia lakukan kalau berada di posisimu.
+d2: Report back on any introduction. || Kabari hasil dari setiap perkenalan.
+d3: The harvest note: their advice, what you did, what happened, one question. || Kabar perkembangan: saran mereka, apa yang kamu lakukan, apa hasilnya, dan satu pertanyaan.
 i: heart,question,refresh,calendar
-band: For shy learners, PIE: practice conversations about a hobby first, then informational, then employment; the order matters. || Untuk yang pemalu, PIE: obrolan latihan tentang hobi dulu, lalu obrolan informasi, lalu wawancara kerja; urutannya penting.
+band: For shy learners, PIE: practice conversations about a hobby first, then informational, then employment; the order matters. || Untuk yang pemalu, urutan PIE: latihan mengobrol tentang hobi dulu, lalu obrolan untuk mencari informasi, baru wawancara kerja. Urutannya penting.
 img: bg/fg-sprint-offer.jpg
 
 @2.5#0
-t: Read all four tabs; her family’s preference for Central Java is a legitimate input, not a rule || Baca keempat tab; keinginan keluarganya agar ia tetap di Jawa Tengah adalah masukan yang sah, bukan aturan
-em: a legitimate input, not a rule || masukan yang sah, bukan aturan
-sub: The brief, the facts, the twelve employers, Nadia’s preferences, the alumni sheet. || Arahan, fakta, dua belas perusahaan, preferensi Nadia, lembar alumni.
+t: Read all four tabs; her family’s preference for Central Java is a legitimate input, not a rule || Baca keempat tab; keinginan keluarganya agar ia tetap di Jawa Tengah adalah pertimbangan yang wajar, bukan aturan
+em: a legitimate input, not a rule || pertimbangan yang wajar, bukan aturan
+sub: The brief, the facts, the twelve employers, Nadia’s preferences, the alumni sheet. || Arahan, fakta, dua belas perusahaan, keinginan Nadia, dan daftar alumni.
 lay: list
-n0: Twelve names, each with a posting column and an alumni sheet to score from || Dua belas nama, masing-masing dengan kolom lowongan dan lembar alumni sebagai dasar skor
-n1: Location and family are inputs to Motivation; scoring them honestly is the method, not a failure of ambition || Lokasi dan keluarga adalah masukan untuk Motivasi; memberi skor dengan jujur adalah metodenya, bukan tanda kurang ambisi
-n2: Five clocks: the dates that go into the calendar before any message is sent || Lima jam yang berdetak: tanggal-tanggal yang masuk kalender sebelum satu pesan pun dikirim
+n0: Twelve names, each with a posting column and an alumni sheet to score from || Dua belas nama perusahaan, masing-masing dengan kolom lowongan dan daftar alumni sebagai dasar penilaian
+n1: Location and family are inputs to Motivation; scoring them honestly is the method, not a failure of ambition || Lokasi dan keluarga ikut menentukan nilai Motivation. Memberi nilai dengan jujur adalah bagian dari metodenya, bukan tanda kurang ambisi
+n2: Five clocks: the dates that go into the calendar before any message is sent || Lima jadwal: tanggal-tanggal yang dicatat di kalender sebelum satu pesan pun dikirim
 l0: The twelve || Dua belas perusahaan
-l1: The preferences || Preferensinya
+l1: The preferences || Keinginannya
 l2: The calendar || Kalendernya
 i: list,heart,calendar
-band: From twelve names to five clocks: the output is dates, not a wish list. || Dari dua belas nama menjadi lima jam yang berdetak: hasilnya adalah tanggal, bukan daftar keinginan.
+band: From twelve names to five clocks: the output is dates, not a wish list. || Dari dua belas nama menjadi lima jadwal: hasilnya berupa tanggal, bukan daftar keinginan.
 img: bg/map.jpg
 
 @2.5#1
-t: Score before you argue: A from the alumni sheet, M from her preferences, P from the posting column || Beri skor dulu, baru berdebat: A dari lembar alumni, M dari preferensinya, P dari kolom lowongan
-em: score before you argue || beri skor dulu, baru berdebat
-sub: Sort M, then P, then A. Then argue: which row 6–8 might displace a Top 5, and which Top 5 row is really a calendar item. || Urutkan M, lalu P, lalu A. Baru berdebat: baris 6–8 mana yang mungkin menggeser Lima Teratas, dan baris Lima Teratas mana yang sebenarnya cuma butir kalender.
+t: Score before you argue: A from the alumni sheet, M from her preferences, P from the posting column || Beri nilai dulu, baru diskusikan: A dari daftar alumni, M dari keinginannya, P dari kolom lowongan
+em: score before you argue || Beri nilai dulu, baru diskusikan
+sub: Sort M, then P, then A. Then argue: which row 6–8 might displace a Top 5, and which Top 5 row is really a calendar item. || Urutkan berdasarkan M, lalu P, lalu A. Setelah itu diskusikan: baris 6–8 mana yang mungkin menggeser Lima Teratas, dan baris Lima Teratas mana yang sebenarnya cukup dicatat di kalender.
 lay: flow
 n0: Advocacy || Advokasi
 n1: Motivation || Motivasi
 n2: Posting || Lowongan
 n3: Sort || Urutkan
-n4: Argue || Berdebat
-d0: Y or N from the alumni sheet; no names yet. || Y atau T dari lembar alumni; belum perlu nama.
-d1: 0–3 from her preferences, Central Java included. || 0–3 dari preferensinya, termasuk soal Jawa Tengah.
+n4: Argue || Diskusikan
+d0: Y or N from the alumni sheet; no names yet. || Y atau N dari daftar alumni; belum perlu nama.
+d1: 0–3 from her preferences, Central Java included. || 0–3 dari keinginannya, termasuk soal Jawa Tengah.
 d2: 1–3 from the posting column. || 1–3 dari kolom lowongan.
-d3: M, then P, then A, Y first. || M, lalu P, lalu A, Y dulu.
-d4: One displacement, one calendar item, each with a reason. || Satu pergeseran, satu butir kalender, masing-masing dengan alasannya.
+d3: M, then P, then A, Y first. || M, lalu P, lalu A, dengan Y lebih dulu.
+d4: One displacement, one calendar item, each with a reason. || Satu perusahaan yang naik peringkat, satu yang dicatat di kalender, masing-masing dengan alasannya.
 i: users,heart,search,list,scale
-band: Each outreach message is counted: 40–80 words, and the signal checks the balance between words about them and words about her. || Setiap pesan penjajakan dihitung: 40–80 kata, dan panel sinyal mengecek perbandingan antara kata tentang mereka dan kata tentang Nadia.
+band: Each outreach message is counted: 40–80 words, and the signal checks the balance between words about them and words about her. || Setiap pesan perkenalan dihitung: 40–80 kata, dan panel sinyal mengecek perbandingan antara kata tentang mereka dan kata tentang Nadia.
 img: bg/ep-stage-architecture.jpg
 
 @2.5#2
-t: Messages are counted: forty to eighty words, and the balance between them and her is checked || Pesan dihitung katanya: empat puluh sampai delapan puluh kata, dan perbandingan antara mereka dan Nadia diperiksa
-em: the balance between them and her || perbandingan antara mereka dan Nadia
-sub: Model notes open after you submit. Write yours first. || Catatan model terbuka setelah kamu mengumpulkan. Tulis jawabanmu dulu.
+t: Messages are counted: forty to eighty words, and the balance between them and her is checked || Jumlah kata dalam pesan dihitung: empat puluh sampai delapan puluh kata, dan perbandingan isi tentang mereka dan tentang Nadia dicek
+em: the balance between them and her || perbandingan isi tentang mereka dan tentang Nadia
+sub: Model notes open after you submit. Write yours first. || Catatan model terbuka setelah kamu mengirim jawaban. Tulis jawabanmu dulu.
 lay: list
-n0: Connection first, a question, advice not a job, narrow and broad, more than half about them || Koneksi lebih dulu, satu pertanyaan, saran bukan pekerjaan, sempit sekaligus luas, lebih dari separuh tentang mereka
-n1: “Perkenalkan saya…”, “mohon maaf mengganggu”, inside the count || “Perkenalkan, saya…”, “mohon maaf mengganggu”, dihitung di dalamnya
+n0: Connection first, a question, advice not a job, narrow and broad, more than half about them || Kesamaan di awal, satu pertanyaan, minta saran bukan pekerjaan, spesifik sekaligus luas, lebih dari separuh tentang mereka
+n1: “Perkenalkan saya…”, “mohon maaf mengganggu”, inside the count || “Perkenalkan, saya…” dan “mohon maaf mengganggu” ikut dihitung
 n2: Two reminders per contact A: business day 3 and business day 7 || Dua pengingat untuk tiap kontak A: hari kerja ke-3 dan ke-7
 l0: The six points || Enam poin
-l1: The courtesies || Tata krama
+l1: The courtesies || Kalimat sopan
 l2: The reminders || Pengingat
 i: list,heart,bell
-band: A message that is mostly about Nadia is a broadcast with a greeting; a message that is mostly about them is a conversation starting. || Pesan yang sebagian besar tentang Nadia adalah siaran dengan salam pembuka; pesan yang sebagian besar tentang mereka adalah awal sebuah obrolan.
+band: A message that is mostly about Nadia is a broadcast with a greeting; a message that is mostly about them is a conversation starting. || Pesan yang isinya kebanyakan tentang Nadia hanyalah pengumuman dengan salam pembuka. Pesan yang isinya kebanyakan tentang mereka adalah awal sebuah obrolan.
 img: pe/ed-writing.jpg

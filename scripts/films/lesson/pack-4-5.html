@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Pack · Lesson 4.5 "Case Assignment: The Portal" · lesson film.
+     Sets up the case: compare every file against the specs and against each other, mark what is fatal, build
+     the coverage table, and decide honestly about an expired certificate. People and bank are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 4.5 · Before the portal does</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'pack-4-5-before-the-portal', look: 'pack', module: 4, lesson: '4.5', title: ['Before the portal does', 'Sebelum portal menemukannya'], who: 'NADIA',
+  beats: [
+    { cap: [['Five tabs,', 'Lima tab,'], ['*one submission.*', '*satu pengiriman.*']],
+      say: [['Nadia is about to submit her bank application. The case file holds the advertisement, her uploaded files, her form, her CV and her LinkedIn summary.', 'Nadia akan mengirim lamarannya ke bank. Berkas kasus berisi iklan lowongan, file yang ia unggah, formulirnya, CV-nya, dan ringkasan LinkedIn-nya.'],
+            ['Find the problems before the portal does.', 'Temukan masalahnya sebelum portal menemukannya.']],
+      v: 'row', items: [{ ic: 'screen', label: ['ADVERTISEMENT', 'IKLAN'] }, { ic: 'doc', label: ['FILES', 'FILE'] }, { ic: 'clipboard', label: ['FORM', 'FORMULIR'] }, { ic: 'cv', label: ['CV', 'CV'] }] },
+    { cap: [['Fatal,', 'Fatal,'], ['or *just costly?*', 'atau *hanya merugikan?*']],
+      say: [['Compare each document against the specs, then against each other. Most failures only show up in the comparison.', 'Bandingkan setiap dokumen dengan ketentuannya, lalu dengan dokumen lainnya. Kebanyakan kesalahan baru terlihat saat dibandingkan.'],
+            ['Fatal means an unmet essential requirement or an unusable required file. Everything else only costs ranking.', 'Fatal berarti syarat wajib tidak terpenuhi atau file wajib tidak bisa dipakai. Selain itu, hanya menurunkan peringkat.']],
+      v: 'pair', a: { title: ['FATAL', 'FATAL'], lines: [['essential not met,', 'syarat wajib tak terpenuhi,'], ['required file unusable', 'file wajib tak terbaca']] }, b: { title: ['COSTLY', 'MERUGIKAN'], lines: [['dates that differ,', 'tanggal yang berbeda,'], ['a weak summary', 'ringkasan yang lemah']] } },
+    { cap: [['An expired', 'Sertifikat yang'], ['*certificate.*', '*kedaluwarsa.*']],
+      say: [['Her English test certificate expired last month, and it is essential. It cannot be renewed before the deadline.', 'Sertifikat tes bahasa Inggrisnya kedaluwarsa bulan lalu, padahal itu syarat wajib. Sertifikat itu tidak bisa diperbarui sebelum tenggat.'],
+            ['The honest decision is the next cycle, and a month redirected to the employers she can still reach.', 'Keputusan yang jujur adalah menunggu periode berikutnya, dan mengalihkan bulan ini ke perusahaan yang masih bisa ia lamar.']],
+      v: 'pics', pics: [{ ic: 'doc', label: ['EXPIRED LAST MONTH', 'KEDALUWARSA BULAN LALU'] }, { ic: 'calendar', label: ['NEXT CYCLE', 'PERIODE BERIKUTNYA'] }], seal: ['HONEST CALL', 'KEPUTUSAN JUJUR'] }
+  ],
+  end: { title: ['Compare,', 'Bandingkan,'], word: ['THEN SUBMIT', 'BARU KIRIM'], say: [['Check every document against the specs and against each other. When an essential cannot be met honestly, wait for the next round.', 'Periksa setiap dokumen terhadap ketentuan dan terhadap dokumen lain. Kalau syarat wajib tidak bisa dipenuhi dengan jujur, tunggu putaran berikutnya.']] }
+});
+</script></body></html>

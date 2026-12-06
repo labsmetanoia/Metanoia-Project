@@ -1,7 +1,7 @@
 # The Rope · Module 6 · The User, Technical and Case Interview
 
 @6.1#0
-em: three fears in work clothes || tiga ketakutan dalam baju kerja
+em: three fears in work clothes || tiga kekhawatiran
 l0: Supervision || Pengawasan
 l1: Learning || Belajar
 l2: The team || Tim
@@ -12,11 +12,11 @@ i: eye,cap,users
 
 @6.1#1
 em: the room for depth cards || inilah ruangan untuk Kartu Kedalaman
-l0: Follow-ups || Galian lanjutan
+l0: Follow-ups || Pertanyaan lanjutan lanjutan
 l1: Vocabulary || Istilah
 l2: Day one || Hari pertama
 l3: Your CV || CV-mu
-d0: Three to four on one story is normal; the third decides. || Tiga sampai empat galian untuk satu cerita itu biasa; galian ketiga yang menentukan.
+d0: Three to four on one story is normal; the third decides. || Tiga sampai empat pertanyaan lanjutan untuk satu cerita itu biasa; pertanyaan lanjutan ketiga yang menentukan.
 d1: Asked in the work’s own words; answer in them. || Ditanyakan dengan istilah pekerjaan itu; jawab dengan istilah yang sama.
 d2: “What would you do first?” wants a plan, not a mood. || “Apa yang pertama kamu lakukan?” meminta rencana, bukan suasana hati.
 d3: One line on the CV, opened and tested in detail. || Satu baris di CV, dibuka dan diuji sampai rinci.

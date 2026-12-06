@@ -73,6 +73,7 @@
   var DIMS = [
     ['careerIntelligence', P('Career Intelligence', 'Kecerdasan Karier')],
     ['profileStrength', P('Profile Strength', 'Kekuatan Profil')],
+    ['assessmentReadiness', P('Assessment Readiness', 'Kesiapan Tes')],
     ['interviewReadiness', P('Interview Readiness', 'Kesiapan Wawancara')],
     ['networkCapital', P('Network Capital', 'Modal Jaringan')],
     ['careerMindset', P('Career Mindset', 'Pola Pikir Karier')]
@@ -394,7 +395,7 @@
         steps: [P('What you delivered, its number, who can verify it', 'Apa yang kamu tunaikan, angkanya, siapa yang bisa memverifikasi')],
         cta: { label: P('Open the Win Log', 'Buka Catatan Kemenangan'), href: '/products/the-route/?tool=plan&mode=wins' }, src: P('Resources', 'Sumber Daya') });
     }
-    var lowest = DIMS.slice().sort(function (a, b) { return s.sc[a[0]] - s.sc[b[0]]; })[0];
+    var lowest = DIMS.filter(function (d) { return measured(s, d[0]); }).sort(function (a, b) { return s.sc[a[0]] - s.sc[b[0]]; })[0] || ['none'];
     if (lowest[0] === 'networkCapital' && !s.habits.some(function (h) { return h.key === 'reach'; })) push({ id: 'reach', w: 40, icon: 'users', cat: P('Network', 'Jaringan'), mins: 15,
       title: P('Reach out to one person each week', 'Hubungi satu orang setiap minggu'),
       why: P('Network Capital is your lowest Compass Point (' + s.sc.networkCapital + '/100). Opportunities and referrals travel through people; one specific message a week compounds.', 'Modal Jaringan adalah Titik Kompas terendahmu (' + s.sc.networkCapital + '/100). Peluang dan referensi mengalir lewat orang; satu pesan spesifik per minggu akan berlipat.'),
@@ -411,17 +412,17 @@
     return w >= 90 ? P('Time-critical', 'Mendesak') : w >= 70 ? P('Unblocks progress', 'Membuka jalan') : w >= 50 ? P('Builds momentum', 'Membangun momentum') : P('Keeps you on course', 'Menjaga arah');
   }
 
+  function measured(s, key) { var p = (s.sc.points || []).filter(function (x) { return x.key === key; })[0]; return !!(p && p.measured); }
+
   /* ─── gaps ─── */
   function gaps(s) {
     var G = [];
-    var EV = {
-      careerIntelligence: [P('The Map ' + s.sc.aladinDone + '/6 modules', 'The Map ' + s.sc.aladinDone + '/6 modul'), P('Finish the next Map module and the Personal Audit.', 'Selesaikan modul The Map berikutnya dan Audit Pribadi.')],
-      profileStrength: [P('The Pack ' + s.sc.mavDone + '/9 modules · ATS Check ' + (s.ck.ats ? 'done' : 'not done'), 'The Pack ' + s.sc.mavDone + '/9 modul · ATS Check ' + (s.ck.ats ? 'selesai' : 'belum')), P('Rebuild the CV (Pack Modules 3–4) and run one ATS Check.', 'Bangun ulang CV (Pack Modul 3–4) dan jalankan satu ATS Check.')],
-      interviewReadiness: [P('The Rope ' + s.sc.nexusDone + '/11 modules · ' + s.sc.debriefsAll + ' interview debriefs', 'The Rope ' + s.sc.nexusDone + '/11 modul · ' + s.sc.debriefsAll + ' debrief wawancara'), P('Build the story bank and debrief every real interview.', 'Bangun bank cerita dan debrief setiap wawancara sungguhan.')],
-      networkCapital: [P('Self-reported on the Navigation Briefing', 'Dilaporkan sendiri di Pengarahan Navigasi'), P('One outreach message a week; ask a peer to form a practice pod.', 'Satu pesan perkenalan per minggu; ajak rekan membentuk pod latihan.')],
-      careerMindset: [P(s.sc.recentCount + ' routes in 30 days · ' + s.sc.rejectionDebriefs + ' setback debriefs', s.sc.recentCount + ' rute dalam 30 hari · ' + s.sc.rejectionDebriefs + ' debrief kemunduran'), P('A fixed weekly block for applications, and a debrief for every closed route.', 'Blok mingguan tetap untuk melamar, dan debrief untuk setiap rute yang ditutup.')]
-    };
-    DIMS.forEach(function (d) { var v = s.sc[d[0]]; if (v < 40) G.push({ sev: v < 25 ? 2 : 1, icon: 'chart', title: P(d[1].en + ' is ' + v + '/100', d[1].id + ' di ' + v + '/100'), ev: EV[d[0]][0], fix: EV[d[0]][1], go: { tab: 'bearing' } }); });
+    /* measured Compass Points under 40: what was counted and the step that moves the point (js/compass-evidence.js) */
+    (s.sc.points || []).forEach(function (p) {
+      if (!p.measured || p.score >= 40) return;
+      G.push({ sev: p.score < 25 ? 2 : 1, icon: 'chart', title: P(p.name.en + ' is ' + p.score + '/100', p.name.id + ' di ' + p.score + '/100'),
+        ev: p.lines[0] || P('Few results yet', 'Hasil masih sedikit'), fix: p.next.t, go: p.next.href ? { href: p.next.href } : p.next.tab ? { tab: p.next.tab } : { tab: 'bearing' } });
+    });
     var REL = { prepare: ['targets', 'linkedin'], apply: ['ats', 'linkedin', 'targets', 'routes', 'followup'], assess: ['mock', 'ats'], interview: ['stories', 'mock', 'refs'], decide: ['refs'], grow: [] }[s.phase] || [];
     (s.d.CHECKLIST || []).forEach(function (c) { if (REL.indexOf(c.key) > -1 && !s.ck[c.key]) G.push({ sev: REL.indexOf(c.key) === 0 ? 2 : 1, icon: 'checkSq', title: c.text, ev: P('Not yet ticked in Resources', 'Belum dicentang di Sumber Daya'), fix: P('Relevant to the ' + PHASES[s.phase].name.en + ' phase.', 'Relevan untuk fase ' + PHASES[s.phase].name.id + '.'), go: c.href ? { href: c.href } : { tab: c.tab || 'resources' } }); });
     if (!C.isDemoMode && !s.audit && (s.phase === 'prepare' || s.phase === 'apply')) G.push({ sev: 1, icon: 'heart', title: P('No Personal Audit on file', 'Belum ada Audit Pribadi'), ev: P('Discovery has no values or strengths yet', 'Penjelajahan belum berisi nilai atau kekuatan'), fix: P('Forty minutes in The Map gives every target a filter.', 'Empat puluh menit di The Map memberi setiap target sebuah saringan.'), go: { href: '/products/the-map/?tool=audit' } });

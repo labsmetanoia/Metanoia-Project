@@ -9,13 +9,14 @@
        offline fallback, so a new deploy is never masked by yesterday's copy;
      • a response marked no-store (lessons and question banks served to a member) is never cached;
      • films are left to the browser.
-   Bump VERSION to drop every cached file on the next visit. */
+   Bump VERSION to drop every cached file on the next visit. Only this worker's own caches (mt-sw-…) are
+   dropped: the on-device AI keeps its model in caches named webllm/…, which must survive a deploy. */
 const VERSION = 'mt-sw-v2';
 const STATIC = /\.(?:woff2|woff|webp|avif|jpg|jpeg|png|svg|gif|ico|css|js|json|vtt)$/i;
 
 self.addEventListener('install', () => { self.skipWaiting(); });
 self.addEventListener('activate', event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION && k.startsWith('mt-sw-')).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 
 self.addEventListener('fetch', event => {

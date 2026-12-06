@@ -37,7 +37,7 @@ img: bg/gauntlet/gate-08-offer.jpg
 @12.1#2
 t: The honest contract: every item a labelled Metanoia practice item, every number from a versioned config with a source and a date || Janji yang jujur: setiap soal adalah soal latihan Metanoia yang berlabel, setiap angka berasal dari konfigurasi berversi lengkap dengan sumber dan tanggalnya
 em: The honest contract || Janji yang jujur
-sub: Nothing here is official, leaked or reproduced; ranked keys are Metanoia’s reasoning, shown with the ladder and the reviewer status. || Tidak ada yang resmi, bocoran, atau salinan di sini; kunci berjenjang adalah penalaran Metanoia, ditampilkan bersama tangga dan status penelaahnya.
+sub: Nothing here is official, leaked or reproduced; ranked keys are Metanoia’s reasoning, shown with the ladder and the reviewer status. || Tidak ada yang resmi, bocoran, atau salinan di sini; kunci berjenjang adalah penalaran Metanoia, ditampilkan bersama tangga skor dan status penelaahnya.
 lay: grid
 n0: Original items || Soal orisinal
 n1: Sourced numbers || Angka bersumber
@@ -301,7 +301,7 @@ band: Estimate if no blanks: score plus three points per ten blanks, the expecte
 imgs: none
 
 @12.6#2
-t: Two weeks between mocks: reddest sub-types untimed with the focus loop, then timed sets in amber, then the second mock on day 14 || Dua minggu di antara simulasi: subtipe paling merah tanpa batas waktu dengan putaran fokus, lalu set berbatas waktu untuk yang kuning, lalu simulasi kedua di hari ke-14
+t: Two weeks between mocks: reddest sub-types untimed with the focus loop, then timed sets in amber, then the second mock on day 14 || Dua minggu di antara simulasi: subtipe paling merah tanpa batas waktu dengan siklus fokus, lalu set berbatas waktu untuk yang kuning, lalu simulasi kedua di hari ke-14
 em: Two weeks between mocks || Dua minggu di antara simulasi
 sub: Repeating a mock the next day measures the same thing twice; the plan tracker prints adherence next to the second score. || Mengulang simulasi keesokan harinya hanya mengukur hal yang sama dua kali; pelacak rencana mencetak kepatuhanmu di samping skor kedua.
 lay: flow
@@ -380,7 +380,7 @@ n1: 12.8 AKHLAK || 12.8 AKHLAK
 n2: 12.9 English || 12.9 Bahasa Inggris
 n3: 12.10 Mock || 12.10 Simulasi
 d0: The 40-item timed set; six facts; device test. || Set berbatas waktu 40 soal; enam fakta; uji perangkat.
-d1: Ranked scoring, the ladder, the second-best share, the mirror. || Skor berjenjang, tangga, porsi terbaik kedua, cermin konsistensi.
+d1: Ranked scoring, the ladder, the second-best share, the mirror. || Skor berjenjang, tangga skor, porsi terbaik kedua, cermin konsistensi.
 d2: Structure and reading set; three true agility examples. || Set struktur dan bacaan; tiga contoh nyata untuk learning agility.
 d3: TKD then AKHLAK in one sitting; two reports; readiness checklist. || TKD lalu AKHLAK dalam sekali duduk; dua laporan; daftar periksa kesiapan.
 i: timer,heart,globe,check
@@ -388,8 +388,8 @@ band: A cohort that prepared only the TKD was surprised twice; the announcement 
 img: bg/fg-stage-ascent.jpg
 
 @12.8#0
-t: Six values, one ladder: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, each with a behaviour guide the scenarios are built on || Enam nilai, satu tangga: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, masing-masing dengan panduan perilaku yang menjadi bahan skenarionya
-em: Six values, one ladder || Enam nilai, satu tangga
+t: Six values, one ladder: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, each with a behaviour guide the scenarios are built on || Enam nilai, satu tangga skor: Amanah, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif, masing-masing dengan panduan perilaku yang menjadi bahan skenarionya
+em: Six values, one ladder || Enam nilai, satu tangga skor
 sub: Name the value under pressure first; it tells you what the best option does. || Sebut dulu nilai yang sedang diuji; dari situ kamu tahu apa yang dilakukan pilihan terbaik.
 lay: grid
 n0: Amanah || Amanah
@@ -422,13 +422,13 @@ d0: Proactive, within authority, root cause, people and rules intact. || Proakti
 d1: Good but partial or passive. || Baik, tetapi setengah jalan atau pasif.
 d2: Neutral; passes it on; letter without purpose. || Netral; menyerahkan ke orang lain; ikut bunyi aturan tanpa tujuannya.
 d3: Leaves, stays silent, lets it pass. || Pergi, diam, membiarkan.
-d4: Breaks a rule or is loyal to a person over the institution. || Melanggar aturan atau setia pada orang alih-alih pada institusi.
+d4: Breaks a rule or is loyal to a person over the institution. || Melanggar aturan atau lebih setia pada orang daripada pada institusi.
 i: star,check,bulb,arrow,x
 band: Rank from the ends: find the 1 and the 5 first; the middle is easier once the poles are fixed. || Urutkan dari kedua ujung: temukan angka 1 dan 5 dulu; bagian tengah jadi lebih mudah setelah kedua ujungnya pasti.
 imgs: none
 
 @12.8#2
-t: Three traps pull candidates down the ladder: the heroic option, the loyal-to-a-person option, and the safe second best; the mirror catches the fourth || Tiga jebakan menarik peserta turun tangga: pilihan heroik, pilihan setia pada orang, dan terbaik kedua yang terasa aman; cermin menangkap jebakan keempat
+t: Three traps pull candidates down the ladder: the heroic option, the loyal-to-a-person option, and the safe second best; the mirror catches the fourth || Tiga jebakan menarik peserta turun tangga skor: pilihan heroik, pilihan setia pada orang, dan terbaik kedua yang terasa aman; cermin menangkap jebakan keempat
 em: Three traps || Tiga jebakan
 sub: The consistency mirror asks six pairs in two framings; disagreement is information, not failure. || Cermin konsistensi menanyakan enam pasang pernyataan dalam dua bentuk; jawaban yang tidak sejalan adalah informasi, bukan kegagalan.
 lay: columns
@@ -503,7 +503,7 @@ n1: Break · 3 min || Jeda · 3 menit
 n2: AKHLAK · 30 in 25 || AKHLAK · 30 dalam 25
 n3: Reports || Laporan
 d0: Four families, checkpoints, flags strongest family first. || Empat jenis soal, titik periksa, soal bertanda mulai dari jenis terkuat.
-d1: Water, the ladder, the six values. || Minum, tangga, enam nilai.
+d1: Water, the ladder, the six values. || Minum, tangga skor, enam nilai.
 d2: Name the value under pressure before reading the options. || Sebut nilai yang sedang diuji sebelum membaca pilihan.
 d3: Family grid and pacing; value profile and second-best share. || Kisi jenis soal dan tempo; profil nilai dan porsi terbaik kedua.
 i: layers,clock,heart,chart
@@ -511,7 +511,7 @@ band: A Metanoia practice form in a round-1-like shape; not an imitation of any 
 img: bg/gauntlet/gate-03-assessment.jpg
 
 @12.10#1
-t: The combined report locates the larger gain: a TKD at 70% with an AKHLAK second-best share of 60% gains more from one ladder session than from a week of drills || Laporan gabungan menunjukkan letak kenaikan terbesar: TKD 70% dengan porsi terbaik kedua AKHLAK 60% naik lebih banyak dari satu sesi latihan tangga daripada dari seminggu latihan soal
+t: The combined report locates the larger gain: a TKD at 70% with an AKHLAK second-best share of 60% gains more from one ladder session than from a week of drills || Laporan gabungan menunjukkan letak kenaikan terbesar: TKD 70% dengan porsi terbaik kedua AKHLAK 60% naik lebih banyak dari satu sesi latihan tangga skor daripada dari seminggu latihan soal
 em: locates the larger gain || menunjukkan letak kenaikan terbesar
 sub: 4s become 5s in one sitting; knowledge does not. Read both grids before either number. || Angka 4 bisa jadi 5 dalam sekali duduk; pengetahuan tidak. Baca kedua kisinya sebelum melihat angka mana pun.
 lay: columns
@@ -532,14 +532,14 @@ band: If the second-best share is above 30%, the final week goes to AKHLAK; if c
 img: pe/ed-board.jpg
 
 @12.10#2
-t: Readiness is a list of verifiable tasks, never a prediction: facts checked, device tested, pacing rehearsed, ladder applied, mirror clean, sleep arranged || Kesiapan adalah daftar tugas yang bisa dipastikan, bukan ramalan: fakta dicek, perangkat diuji, tempo dilatih, tangga diterapkan, cermin bersih, tidur diatur
+t: Readiness is a list of verifiable tasks, never a prediction: facts checked, device tested, pacing rehearsed, ladder applied, mirror clean, sleep arranged || Kesiapan adalah daftar tugas yang bisa dipastikan, bukan ramalan: fakta dicek, perangkat diuji, tempo dilatih, tangga skor diterapkan, cermin bersih, tidur diatur
 em: never a prediction || bukan ramalan
 sub: No practice bank predicts an institution’s cut; a blank tick is a task, not a verdict. || Tidak ada bank soal latihan yang bisa meramalkan ambang lolos sebuah lembaga; kotak yang belum dicentang adalah tugas, bukan vonis.
 lay: grid
 n0: Facts || Fakta
 n1: Device || Perangkat
 n2: Pacing || Tempo
-n3: Ladder || Tangga
+n3: Ladder || Tangga skor
 n4: Mirror || Cermin
 n5: Body || Badan
 d0: Six facts written and checked against the current announcement. || Enam fakta ditulis dan dicocokkan dengan pengumuman yang berlaku.
@@ -572,7 +572,7 @@ imgs: none
 @12.11#1
 t: Thresholds are per section and per formation: a strong total with one section below its bar is a fail || Ambang batas berlaku per bagian dan per formasi: total yang tinggi dengan satu bagian di bawah batasnya tetap gagal
 em: one section below its bar is a fail || satu bagian di bawah batasnya tetap gagal
-sub: General 65 / 80 / 166; cumlaude total 311 with TIU 85; disability, Papua and Kalimantan formations total 286 with TIU 60 (config, 2024; verify). || Formasi umum 65 / 80 / 166; cumlaude total 311 dengan TIU 85; formasi disabilitas, Papua, dan Kalimantan total 286 dengan TIU 60 (konfigurasi 2024; cek ulang).
+sub: General 65 / 80 / 166; cumlaude total 311 with TIU 85; disability, Papua and Kalimantan formations total 286 with TIU 60 (config, 2024; check the current announcement). || Formasi umum 65 / 80 / 166; cumlaude total 311 dengan TIU 85; formasi disabilitas, Papua, dan Kalimantan total 286 dengan TIU 60 (konfigurasi 2024; cek ulang).
 lay: columns
 cA: Candidate A || Peserta A
 cAd: TWK 110 · TIU 75 · TKP 190 || TWK 110 · TIU 75 · TKP 190
@@ -659,7 +659,7 @@ d3: Reviews regulations below statute; advises grace and rehabilitation. || Meng
 d4: Audits state finances; reports to DPR, DPD, DPRD. || Memeriksa keuangan negara; melapor ke DPR, DPD, DPRD.
 d5: Elected per province through general election. || Dipilih dari setiap provinsi melalui pemilu.
 i: book,list,scale,star,coin,users
-band: Article 37(5): the unitary form cannot be amended; Article 37: proposed by a third of MPR members, two thirds present, approved by 50% plus one. || Pasal 37 ayat 5: bentuk negara kesatuan tidak dapat diubah; Pasal 37: usul oleh 1/3 anggota MPR, sidang dihadiri 2/3, putusan disetujui 50% + 1.
+band: Article 37(5): the unitary form cannot be amended; Article 37: proposed by a third of MPR members, two thirds present, approved by 50% plus one. || Pasal 37 ayat 5: bentuk negara kesatuan tidak dapat diubah; Pasal 37: usul oleh 1/3 anggota MPR, sidang dihadiri 2/3, keputusan disetujui 50% + 1.
 imgs: none
 
 @12.12#2
@@ -877,7 +877,7 @@ imgs: none
 @12.16#0
 t: Six TKP dimensions, 225 points, the highest threshold, and the first tie-break: public service, networking, socio-cultural, ICT, professionalism, anti-radicalism || Enam dimensi TKP, 225 poin, ambang batas tertinggi, dan penentu pertama saat nilai sama: pelayanan publik, jejaring kerja, sosial budaya, TIK, profesionalisme, antiradikalisme
 em: the first tie-break || penentu pertama saat nilai sama
-sub: Name the dimension first; it tells you what the best option does. Config blueprint 9, 7, 7, 6, 8, 8 (verify). || Sebut dimensinya dulu; dari situ kamu tahu apa yang dilakukan pilihan terbaik. Kisi-kisi konfigurasi 9, 7, 7, 6, 8, 8 (cek ulang).
+sub: Name the dimension first; it tells you what the best option does. Config blueprint 9, 7, 7, 6, 8, 8 (check the current rules). || Sebut dimensinya dulu; dari situ kamu tahu apa yang dilakukan pilihan terbaik. Kisi-kisi konfigurasi 9, 7, 7, 6, 8, 8 (cek aturan terbaru).
 lay: grid
 n0: Public service || Pelayanan publik
 n1: Networking || Jejaring kerja
@@ -898,14 +898,14 @@ imgs: none
 @12.16#1
 t: The arithmetic: 45 items, maximum 225, threshold 166, so a mean of 3.69; blanks are catastrophic, avoiding 1s and 2s comes first, and the 4s decide the margin || Hitungannya: 45 soal, maksimal 225, ambang batas 166, jadi rata-rata 3,69; soal kosong itu bencana, menghindari angka 1 dan 2 harus didahulukan, dan angka 4 yang menentukan selisihnya
 em: the 4s decide the margin || angka 4 yang menentukan selisihnya
-sub: All 4s is 180 and passes; 180 to 210 is thirty 4s becoming 5s, which the ladder teaches in one sitting. || Semua 4 menghasilkan 180 dan lolos; dari 180 ke 210 berarti tiga puluh angka 4 berubah menjadi 5, dan tangga mengajarkannya dalam sekali duduk.
+sub: All 4s is 180 and passes; 180 to 210 is thirty 4s becoming 5s, which the ladder teaches in one sitting. || Semua 4 menghasilkan 180 dan lolos; dari 180 ke 210 berarti tiga puluh angka 4 berubah menjadi 5, dan tangga skor mengajarkannya dalam sekali duduk.
 lay: grid
 n0: 0 || 0
 n1: 135 || 135
 n2: 180 || 180
 n3: 210 || 210
 d0: A blank; ten of them cost at least ten points and typically thirty. || Soal kosong; sepuluh soal kosong menghilangkan paling sedikit sepuluh poin, biasanya tiga puluh.
-d1: Never below 3: the floor before any 5 is found. || Tidak pernah di bawah 3: lantai yang aman sebelum memburu angka 5.
+d1: Never below 3: the floor before any 5 is found. || Tidak pernah di bawah 3: batas bawah yang aman sebelum memburu angka 5.
 d2: All 4s: passes the config threshold. || Semua 4: melewati ambang batas konfigurasi.
 d3: Thirty 4s turned into 5s. || Tiga puluh angka 4 yang berubah menjadi 5.
 i: x,chart,check,star
@@ -932,7 +932,7 @@ b3: Did the citizen get served today? || Apakah warga itu terlayani hari ini?
 ic: x,bulb
 ia: bolt,users,check,list
 ib: lock,flag,target,heart
-band: Learn the ladder, not the answers; the real items are different and the ladder transfers. || Pelajari tangganya, bukan jawabannya; soal sungguhannya berbeda, dan yang terbawa ke ruang tes adalah tangganya.
+band: Learn the ladder, not the answers; the real items are different and the ladder transfers. || Pelajari tangga skornya, bukan jawabannya; soal sungguhannya berbeda, dan yang terbawa ke ruang tes adalah tangga skornya.
 img: bg/stage-execution.jpg
 
 @12.17#0
@@ -944,7 +944,7 @@ n0: Under 3.5 || Di bawah 3,5
 n1: 3.5 to 4.2 || 3,5 sampai 4,2
 n2: Above 4.2 || Di atas 4,2
 n3: Items 36 to 45 || Soal 36 sampai 45
-d0: 1s and 2s; untimed drill with the ladder reason. || Angka 1 dan 2; latihan tanpa batas waktu dengan alasan tangga.
+d0: 1s and 2s; untimed drill with the ladder reason. || Angka 1 dan 2; latihan tanpa batas waktu dengan alasan tangga skor.
 d1: The “4 or 5?” drill. || Latihan “4 atau 5?”.
 d2: Keep warm with the section practice. || Jaga dengan latihan bagian.
 d3: Scored separately; rushed 2s show here. || Dinilai terpisah; angka 2 akibat terburu-buru terlihat di sini.
@@ -980,7 +980,7 @@ sub: A 3 chosen calmly beats a 2 chosen fast; the flagged TIU items can wait. ||
 lay: flow
 n0: Breathe || Tarik napas
 n1: Six dimensions || Enam dimensi
-n2: The ladder || Tangga
+n2: The ladder || Tangga skor
 n3: Item 1 || Soal 1
 d0: Three breaths at the checkpoint. || Tiga tarikan napas di titik periksa.
 d1: Say them once. || Ucapkan sekali.
@@ -1031,7 +1031,7 @@ n0: Week 1 || Minggu 1
 n1: Week 2 || Minggu 2
 n2: Day 14 || Hari ke-14
 d0: The weakest section by cause: three sessions knowledge, or two section practices pace, or the lowest dimension then “4 or 5?” judgement. || Bagian terlemah sesuai penyebabnya: tiga sesi untuk pengetahuan, atau dua latihan bagian untuk tempo, atau dimensi terendah lalu “4 atau 5?” untuk pertimbangan.
-d1: Section practice in all three on alternate days; the focus loop on everything missed. || Latihan bagian untuk ketiganya secara bergantian hari; putaran fokus untuk semua soal yang meleset.
+d1: Section practice in all three on alternate days; the focus loop on everything missed. || Latihan bagian untuk ketiganya berselang hari; siklus fokus untuk semua soal yang meleset.
 d2: The second simulation, same hour; Dossier item 3. || Simulasi kedua, pada jam yang sama; Dossier nomor 3.
 i: pen,list,check
 band: A section above its threshold but below the previous cycle’s last invited score is amber, not green. || Bagian yang sudah di atas ambang batas tetapi masih di bawah nilai peserta terakhir yang dipanggil di periode sebelumnya berwarna kuning, bukan hijau.
@@ -1089,7 +1089,7 @@ band: Rules you could not name are the ones to reread; rules you named and still
 imgs: none
 
 @12.19#2
-t: Readiness is verified tasks: facts from the current decree, the centre route, checkpoints memorised, pacing rehearsed, the ladder applied, sleep; nothing on the list predicts a pass || Kesiapan adalah tugas yang sudah dipastikan: fakta dari keputusan menteri yang berlaku, rute ke lokasi tes, titik periksa dihafal, tempo dilatih, tangga diterapkan, tidur cukup; tidak ada satu pun di daftar ini yang meramalkan kelulusan
+t: Readiness is verified tasks: facts from the current decree, the centre route, checkpoints memorised, pacing rehearsed, the ladder applied, sleep; nothing on the list predicts a pass || Kesiapan adalah tugas yang sudah dipastikan: fakta dari keputusan menteri yang berlaku, rute ke lokasi tes, titik periksa dihafal, tempo dilatih, tangga skor diterapkan, tidur cukup; tidak ada satu pun di daftar ini yang meramalkan kelulusan
 em: nothing on the list predicts a pass || tidak ada satu pun di daftar ini yang meramalkan kelulusan
 sub: No practice bank predicts an institution’s cut; the Lab prints this on every report and refuses to pretend otherwise. || Tidak ada bank soal latihan yang bisa meramalkan ambang lolos sebuah lembaga; Lab mencetak kalimat ini di setiap laporan dan menolak berpura-pura sebaliknya.
 lay: grid

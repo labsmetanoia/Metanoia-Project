@@ -140,6 +140,39 @@ promotion → promosi · stakeholder → pemangku kepentingan · fit → kecocok
 screening → penyaringan · rejection → penolakan · follow-up → tindak lanjut ·
 checklist → daftar periksa · benchmark → tolok ukur.
 
+## Glosarium The Pack, The Rope, The Route (mengikat)
+
+**The Pack.** pantry (evidence pantry) → lemari bahan · tracker → pelacak ·
+bullet (CV) → poin · outreach message → pesan perkenalan · harvest note → kabar
+perkembangan · process track / network track → jalur seleksi resmi / jalur
+relasi · parse → membaca (oleh sistem) · knockout question → pertanyaan gugur ·
+filter (recruiter) → filter · stylist, not ghostwriter → penata gaya, bukan
+penulis bayaran · guardrail (prompt) → kalimat pengaman · ladder (SJT, TKP,
+AKHLAK) → tangga skor · Booster / Obligate / Curmudgeon → nama tetap, dengan
+penjelasan dalam kurung saat pertama muncul.
+
+**The Rope.** Story Bank → Bank Cerita · depth card → kartu kedalaman · user
+interview → wawancara user · scorecard → lembar penilaian · the room (panel)
+→ peserta rapat / panel, bukan “ruangan”.
+
+**The Route.** yield (of a role) → imbal hasil · asset gate → gerbang aset ·
+way-station → perhentian · floor / Plan Z → jaring pengaman (Plan Z) · decision
+gate → gerbang keputusan · tripwire → pemicu · presence → wibawa · sampled
+moment → momen yang paling diingat · calibration room → rapat kalibrasi ·
+monkey (Oncken) → beban tugas (“monyet”) · two-way / one-way door → pintu dua
+arah (bisa dibatalkan) / pintu satu arah (sulit dibatalkan) · engineer the role
+→ mengatur ulang peran. Nama lembar kerja tetap: Cetak Biru Lintasan Karier,
+Sistem Visibilitas Pribadi, Berkas Kasus Promosi, Cetak Biru Lingkaran Dalam,
+Portofolio Kehadiran Kepemimpinan.
+
+**Aturan yang berubah-ubah** (pajak, BPJS, THR, PKWT, kisi-kisi seleksi):
+tulis “(cek aturan terbaru)” / “(check the current rules)”, bukan “(verify)”
+atau “(periksa)”, yang terbaca seperti catatan penulis.
+
+**Alat slide.** `node scripts/i18n/decklint.js` memeriksa pola lemah di sumber
+slide; `node scripts/i18n/deckpatch.js show|apply` menampilkan dan menerapkan
+teks Indonesia baru per baris, tanpa menyentuh bahasa Inggris.
+
 **Nada per produk**: The Map reflektif dan jelas; The Pack praktis dan taktis;
 The Rope tenang dan percaya diri; The Route strategis; The Compass ringkas dan
 suportif.

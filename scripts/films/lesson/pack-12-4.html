@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Pack · Lesson 12.4 "TPA Logical" · lesson film.
+     Syllogisms by shape, the two valid conditional forms and the two fallacies, and analytic sets solved by
+     listing every legal arrangement first. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 12.4 · Shape over content</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'pack-12-4-shape-over-content', look: 'pack', module: 12, lesson: '12.4', title: ['Shape over content', 'Bentuk, bukan isi'], who: 'RAKA',
+  beats: [
+    { cap: [['Read the *shape,*', 'Baca *bentuknya,*'], ['not the topic.', 'bukan topiknya.']],
+      say: [['Logic items reward the shape of the argument, not what it is about. All A are B, all B are C, so all A are C. Always.', 'Soal logika menilai bentuk argumennya, bukan topiknya. Semua A adalah B, semua B adalah C, maka semua A adalah C. Selalu begitu.'],
+            ['Some A are B and some B are C: no conclusion. Learn the signals that say nothing follows.', 'Sebagian A adalah B dan sebagian B adalah C: tidak ada kesimpulan. Pelajari tanda-tanda bahwa tidak ada yang bisa disimpulkan.']],
+      v: 'pair', a: { title: ['VALID', 'SAH'], lines: [['all A are B,', 'semua A adalah B,'], ['all B are C', 'semua B adalah C'], ['→ all A are C', '→ semua A adalah C']] }, b: { title: ['NO CONCLUSION', 'TIDAK ADA KESIMPULAN'], lines: [['some A are B,', 'sebagian A adalah B,'], ['some B are C', 'sebagian B adalah C'], ['→ nothing follows', '→ tidak bisa disimpulkan']] } },
+    { cap: [['If P, then Q:', 'Jika P, maka Q:'], ['*two valid, two traps.*', '*dua sah, dua jebakan.*']],
+      say: [['If it rains, the road is wet. It rains, so the road is wet: valid. The road is dry, so it did not rain: valid.', 'Jika hujan, jalan basah. Hujan, maka jalan basah: sah. Jalan kering, maka tidak hujan: sah.'],
+            ['The road is wet, so it rained: a trap. It did not rain, so the road is dry: also a trap.', 'Jalan basah, maka tadi hujan: jebakan. Tidak hujan, maka jalan kering: juga jebakan.']],
+      v: 'sheet', kicker: ['IF RAIN → WET ROAD', 'JIKA HUJAN → JALAN BASAH'], rows: [{ t: ['rain → wet', 'hujan → basah'], mark: 'ok' }, { t: ['dry → no rain', 'kering → tidak hujan'], mark: 'ok' }, { t: ['wet → rained', 'basah → tadi hujan'], mark: 'no' }, { t: ['no rain → dry', 'tidak hujan → kering'], mark: 'no' }] },
+    { cap: [['Analytic sets:', 'Soal analitis:'], ['*write them all out.*', '*tulis semuanya.*']],
+      say: [['Six people, five seats, three rules. Draw the frame, place the fixed rules, then list every legal arrangement.', 'Enam orang, lima kursi, tiga aturan. Gambar kerangkanya, letakkan aturan yang pasti, lalu tulis semua susunan yang mungkin.'],
+            ['It feels slow. But one set carries several items, and every item reads from the same list.', 'Rasanya lambat. Tetapi satu set membawa beberapa soal, dan semua soal dibaca dari daftar yang sama.']],
+      v: 'rise', items: [{ label: ['FRAME', 'KERANGKA'] }, { label: ['FIXED RULES', 'ATURAN PASTI'] }, { label: ['CONDITIONALS', 'ATURAN BERSYARAT'] }, { label: ['EVERY ARRANGEMENT', 'SEMUA SUSUNAN'] }], who: false }
+  ],
+  end: { title: ['Trust the', 'Percayai'], word: ['SHAPE', 'BENTUKNYA'], say: [['Classify the syllogism by shape, know the two conditional traps, and write out every arrangement once.', 'Kenali silogisme dari bentuknya, pahami dua jebakan pernyataan bersyarat, dan tulis semua susunan sekali saja.']] }
+});
+</script></body></html>

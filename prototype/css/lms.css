@@ -1962,3 +1962,11 @@ html[lang="id"] .lms-after::before{content:"Intinya"}
 .lms-vrow .vb-nar.on::after{content:'';position:absolute;left:10px;right:10px;bottom:5px;height:2px;border-radius:2px;background:var(--gold,#C9A84C)}
 .lms-vrow .vb-nar[disabled]{opacity:.45;cursor:not-allowed}
 @media (max-width:560px){.lms-vrow .vb-nar span{display:none}}
+
+/* drawn spot illustrations (scripts/spots/build.js): already in the product's ink and paper, so the photo
+   treatments of each product do not apply; a caption over a light drawing sits on its own dark band */
+.lms-ss .ss-comp .sc .sc-pic img[src$=".svg"],.sc .sc-pic img[src$=".svg"],.lms-ss .ss-comp .sc .sc-bg[src$=".svg"]{filter:none;mix-blend-mode:normal;opacity:1}
+.sc .sc-pic img[src$=".svg"]~.sc-note{background:rgba(18,22,30,.78);padding:9px 13px;border-radius:9px;text-shadow:none;font-size:18px}
+/* beside the card text a drawing takes the right part only, so the words never run over it */
+.sc .sc-cards:not(.tall) .sc-card .sc-pic:has(>img[src$=".svg"]){width:40%}
+.sc .sc-cards:not(.tall) .sc-card .sc-pic:has(>img[src$=".svg"])::after,.lms-ss .ss-comp .sc .sc-cards:not(.tall) .sc-card .sc-pic:has(>img[src$=".svg"])::after{background:linear-gradient(90deg,rgba(0,0,0,.18),transparent 22%)}

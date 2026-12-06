@@ -13,7 +13,7 @@
       "lay": "compare", "items": [
         { "l": { "en": "Fixed-term (PKWT)", "id": "Berjangka waktu (PKWT)" }, "en": "For temporary or time-bound work, with a maximum total duration and compensation money at its end.", "id": "Untuk pekerjaan yang sementara atau terikat waktu, dengan durasi total maksimum dan uang kompensasi di akhirnya." },
         { "l": { "en": "Permanent (PKWTT)", "id": "Tetap (PKWTT)" }, "en": "Open-ended.", "id": "Tidak berbatas waktu." } ],
-      "take": { "en": "All against current rules: verify.", "id": "Semuanya mengikuti aturan terkini; periksa." } },
+      "take": { "en": "All against current rules: verify.", "id": "Semuanya mengikuti aturan terbaru; cek kembali sebelum mengandalkannya." } },
     { "t": { "en": "Probation exists only in a PKWTT, three months at most; in a PKWT it is a red flag", "id": "Masa percobaan hanya ada di PKWTT, paling lama tiga bulan; di PKWT, itu tanda bahaya" } },
     { "t": { "en": "Read a bond for five things before signing; enforceability is a legal question", "id": "Baca lima hal dalam ikatan dinas sebelum tanda tangan; bisa tidaknya ditegakkan adalah pertanyaan hukum" } },
     { "t": { "en": "Six contract red flags, and two to five working days to review is a normal request", "id": "Enam tanda bahaya kontrak, dan meminta dua sampai lima hari kerja untuk mempelajarinya adalah permintaan yang wajar" } }
@@ -39,7 +39,7 @@
   "11.1": { "s": [
     { "t": { "en": "Probation: PKWTT only, three months at most, criteria in writing from week one", "id": "Masa percobaan: hanya di PKWTT, paling lama tiga bulan, kriteria tertulis sejak minggu pertama" } },
     { "t": { "en": "Your manager is predicting year two from five things seen early", "id": "Atasanmu sedang memperkirakan tahun kedua dari lima hal yang terlihat sejak awal" } },
-    { "t": { "en": "The unwritten criteria: good questions, no repeated mistakes, errors owned early", "id": "Kriteria tak tertulis: pertanyaan yang baik, tidak mengulang kesalahan, kesalahan diakui sejak awal" } },
+    { "t": { "en": "The unwritten criteria: good questions, no repeated mistakes, errors owned early", "id": "Kriteria tidak tertulis: pertanyaan yang baik, tidak mengulang kesalahan, kesalahan diakui sejak awal" } },
     { "t": { "en": "Officer and MT programmes score probation on forms; ask to see yours in week one", "id": "Program ODP dan MT menilai masa percobaan dengan formulir; minta untuk melihat formulirmu di minggu pertama" } }
   ] },
   "11.2": { "s": [

@@ -14,7 +14,7 @@ d4: Whether your work needs checking twice. || Apakah pekerjaanmu perlu diperiks
 i: clock,cap,smile,users,check
 
 @11.1#2
-em: The unwritten criteria || Kriteria tak tertulis
+em: The unwritten criteria || Kriteria tidak tertulis
 d0: Asked once, after you have looked yourself. || Ditanyakan sekali, setelah kamu mencari sendiri.
 d1: The same error twice is the signal managers remember. || Kesalahan yang sama dua kali adalah tanda yang diingat atasan.
 d2: Reported before it is found, with the fix proposed. || Dilaporkan sebelum ditemukan, dengan usulan perbaikannya.

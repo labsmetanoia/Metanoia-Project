@@ -75,9 +75,9 @@
     ['q-duckworth', ['slump', 'waiting', 'plateau'], P('Enthusiasm is common. Endurance is rare.', 'Antusiasme itu umum. Daya tahan itu langka. (terjemahan)'), 'Angela Duckworth', P('Grit (2016)', 'Grit (2016)')],
     ['q-dweck', ['comparison', 'growth', 'setback'], P('Becoming is better than being.', 'Menjadi lebih baik daripada sekadar ada. (terjemahan)'), 'Carol S. Dweck', P('Mindset (2006)', 'Mindset (2006)')],
     ['q-martin', ['plateau', 'newrole', 'comparison'], P('Be so good they can’t ignore you.', 'Jadilah begitu bagus sampai mereka tak bisa mengabaikanmu. (terjemahan)'), 'Steve Martin', P('advice to performers; title of Cal Newport’s 2012 book', 'nasihat untuk para penampil; judul buku Cal Newport (2012)')],
-    ['q-kihajar', ['growth', 'newrole'], P('Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani.; In front, set the example; in the middle, build the will; from behind, give encouragement.', 'Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani.; Di depan memberi teladan, di tengah membangun semangat, di belakang memberi dorongan.'), 'Ki Hajar Dewantara', P('the Taman Siswa principles of leadership', 'semboyan kepemimpinan Taman Siswa')],
-    ['q-kartini', ['setback', 'waiting', 'slump'], P('Habis gelap terbitlah terang., After darkness comes light.', 'Habis gelap terbitlah terang.'), 'R.A. Kartini', P('title given to the collected letters of R.A. Kartini', 'judul kumpulan surat R.A. Kartini')],
-    ['q-pram', ['decision', 'growth', 'newrole'], P('Seorang terpelajar harus juga berlaku adil sudah sejak dalam pikiran, apalagi dalam perbuatan.; An educated person must be fair already in thought, let alone in deed.', 'Seorang terpelajar harus juga berlaku adil sudah sejak dalam pikiran, apalagi dalam perbuatan.'), 'Pramoedya Ananta Toer', P('Bumi Manusia (1980)', 'Bumi Manusia (1980)')],
+    ['q-kihajar', ['growth', 'newrole'], P('Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani. (In front, set the example; in the middle, build the will; from behind, give encouragement.)', 'Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani. (Di depan memberi teladan, di tengah membangun semangat, di belakang memberi dorongan.)'), 'Ki Hajar Dewantara', P('the Taman Siswa principles of leadership', 'semboyan kepemimpinan Taman Siswa')],
+    ['q-kartini', ['setback', 'waiting', 'slump'], P('Habis gelap terbitlah terang. (After darkness comes light.)', 'Habis gelap terbitlah terang.'), 'R.A. Kartini', P('title given to the collected letters of R.A. Kartini', 'judul kumpulan surat R.A. Kartini')],
+    ['q-pram', ['decision', 'growth', 'newrole'], P('Seorang terpelajar harus juga berlaku adil sudah sejak dalam pikiran, apalagi dalam perbuatan. (An educated person must be fair already in thought, let alone in deed.)', 'Seorang terpelajar harus juga berlaku adil sudah sejak dalam pikiran, apalagi dalam perbuatan.'), 'Pramoedya Ananta Toer', P('Bumi Manusia (1980)', 'Bumi Manusia (1980)')],
     ['q-amabile', ['slump', 'momentum', 'plateau'], P('Of all the things that can boost emotions, motivation, and perceptions during a workday, the single most important is making progress in meaningful work.', 'Dari semua hal yang bisa mendongkrak emosi, motivasi, dan persepsi selama hari kerja, yang paling penting adalah membuat kemajuan dalam pekerjaan yang bermakna. (terjemahan)'), 'Teresa M. Amabile & Steven J. Kramer', P('“The Power of Small Wins”, Harvard Business Review (2011)', '“The Power of Small Wins”, Harvard Business Review (2011)')]
   ].forEach(function (q) { add({ id: q[0], type: 'quote', sit: q[1], text: q[2], who: q[3], src: q[4] }); });
 
@@ -125,17 +125,18 @@
     var base = F + x[2] + (x[2] === 'learning-habits' ? '' : '-brand');
     add({ id: x[0], type: 'video', sit: x[1], title: x[3], dur: x[4], src: base + '.mp4', poster: F + x[2] + '-poster.jpg', vtt: { en: F + x[2] + '-en.vtt', id: F + x[2] + '-id.vtt' }, from: x[5] });
   });
-  /* an original Metanoia Labs film, one file per language (scripts/films) */
-  add({ id: 'v-muscles', type: 'video', sit: ['newrole', 'setback', 'nerves', 'slump', 'start'], title: P('Two muscles: adaptability and resilience', 'Dua otot: adaptabilitas dan ketangguhan'), dur: P('2:37', '2:26'),
-    src: P(LMS + 'films/map-1-1-two-muscles-en.mp4', LMS + 'films/map-1-1-two-muscles-id.mp4'), poster: P(LMS + 'films/map-1-1-two-muscles-en-poster.jpg', LMS + 'films/map-1-1-two-muscles-id-poster.jpg'), from: P('The Map · Lesson 1.1', 'The Map · Pelajaran 1.1') });
-  add({ id: 'v-sentence', type: 'video', sit: ['start', 'growth', 'slump', 'momentum'], title: P('One sentence: setting a learning intention', 'Satu kalimat: menetapkan niat belajar'), dur: P('2:05', '2:06'),
-    src: P(LMS + 'films/map-1-2-one-sentence-en.mp4', LMS + 'films/map-1-2-one-sentence-id.mp4'), poster: P(LMS + 'films/map-1-2-one-sentence-en-poster.jpg', LMS + 'films/map-1-2-one-sentence-id-poster.jpg'), from: P('The Map · Lesson 1.2', 'The Map · Pelajaran 1.2') });
-  add({ id: 'v-verdict', type: 'video', sit: ['growth', 'setback', 'comparison', 'nerves'], title: P('Not a verdict: the two beliefs under every skill', 'Bukan vonis: dua keyakinan di balik setiap keterampilan'), dur: P('1:58', '1:49'),
-    src: P(LMS + 'films/map-1-3-not-a-verdict-en.mp4', LMS + 'films/map-1-3-not-a-verdict-id.mp4'), poster: P(LMS + 'films/map-1-3-not-a-verdict-en-poster.jpg', LMS + 'films/map-1-3-not-a-verdict-id-poster.jpg'), from: P('The Map · Lesson 1.3', 'The Map · Pelajaran 1.3') });
-  add({ id: 'v-gap', type: 'video', sit: ['setback', 'nerves', 'start', 'waiting'], title: P('The gap: acting inside your control', 'Celah itu: bertindak di dalam kendalimu'), dur: P('2:02', '1:49'),
-    src: P(LMS + 'films/map-2-2-the-gap-en.mp4', LMS + 'films/map-2-2-the-gap-id.mp4'), poster: P(LMS + 'films/map-2-2-the-gap-en-poster.jpg', LMS + 'films/map-2-2-the-gap-id-poster.jpg'), from: P('The Map · Lesson 2.2', 'The Map · Pelajaran 2.2') });
-  add({ id: 'v-quiet', type: 'video', sit: ['slump', 'momentum', 'plateau', 'decision'], title: P('Important, not urgent: defending the work that builds a career', 'Penting, tidak mendesak: melindungi pekerjaan yang membangun karier'), dur: P('2:10', '2:08'),
-    src: P(LMS + 'films/map-2-4-important-not-urgent-en.mp4', LMS + 'films/map-2-4-important-not-urgent-id.mp4'), poster: P(LMS + 'films/map-2-4-important-not-urgent-en-poster.jpg', LMS + 'films/map-2-4-important-not-urgent-id-poster.jpg'), from: P('The Map · Lesson 2.4', 'The Map · Pelajaran 2.4') });
+  /* an original Metanoia Labs film, one file per language (scripts/films), with its subtitles; the card draws the
+     subtitles and narrates them like the lesson player (js/lms-narrate.js) */
+  add({ id: 'v-muscles', type: 'video', sit: ['newrole', 'setback', 'nerves', 'slump', 'start'], title: P('Two muscles: adaptability and resilience', 'Dua kemampuan: adaptabilitas dan ketangguhan'), dur: '1:38',
+    src: P(LMS + 'films/map-1-1-two-muscles-en.mp4', LMS + 'films/map-1-1-two-muscles-id.mp4'), poster: P(LMS + 'films/map-1-1-two-muscles-en-poster.jpg', LMS + 'films/map-1-1-two-muscles-id-poster.jpg'), vtt: P(LMS + 'films/map-1-1-two-muscles-en.vtt', LMS + 'films/map-1-1-two-muscles-id.vtt'), from: P('The Map · Lesson 1.1', 'The Map · Pelajaran 1.1') });
+  add({ id: 'v-sentence', type: 'video', sit: ['start', 'growth', 'slump', 'momentum'], title: P('One sentence: setting a learning intention', 'Satu kalimat: menetapkan niat belajar'), dur: '1:24',
+    src: P(LMS + 'films/map-1-2-one-sentence-en.mp4', LMS + 'films/map-1-2-one-sentence-id.mp4'), poster: P(LMS + 'films/map-1-2-one-sentence-en-poster.jpg', LMS + 'films/map-1-2-one-sentence-id-poster.jpg'), vtt: P(LMS + 'films/map-1-2-one-sentence-en.vtt', LMS + 'films/map-1-2-one-sentence-id.vtt'), from: P('The Map · Lesson 1.2', 'The Map · Pelajaran 1.2') });
+  add({ id: 'v-verdict', type: 'video', sit: ['growth', 'setback', 'comparison', 'nerves'], title: P('Not a verdict: the two beliefs under every skill', 'Bukan vonis: dua keyakinan di balik setiap keterampilan'), dur: '1:26',
+    src: P(LMS + 'films/map-1-3-not-a-verdict-en.mp4', LMS + 'films/map-1-3-not-a-verdict-id.mp4'), poster: P(LMS + 'films/map-1-3-not-a-verdict-en-poster.jpg', LMS + 'films/map-1-3-not-a-verdict-id-poster.jpg'), vtt: P(LMS + 'films/map-1-3-not-a-verdict-en.vtt', LMS + 'films/map-1-3-not-a-verdict-id.vtt'), from: P('The Map · Lesson 1.3', 'The Map · Pelajaran 1.3') });
+  add({ id: 'v-gap', type: 'video', sit: ['setback', 'nerves', 'start', 'waiting'], title: P('The gap: acting inside your control', 'Jeda: bertindak di dalam kendalimu'), dur: P('1:14', '1:13'),
+    src: P(LMS + 'films/map-2-2-the-gap-en.mp4', LMS + 'films/map-2-2-the-gap-id.mp4'), poster: P(LMS + 'films/map-2-2-the-gap-en-poster.jpg', LMS + 'films/map-2-2-the-gap-id-poster.jpg'), vtt: P(LMS + 'films/map-2-2-the-gap-en.vtt', LMS + 'films/map-2-2-the-gap-id.vtt'), from: P('The Map · Lesson 2.2', 'The Map · Pelajaran 2.2') });
+  add({ id: 'v-quiet', type: 'video', sit: ['slump', 'momentum', 'plateau', 'decision'], title: P('Important, not urgent: defending the work that builds a career', 'Penting, tidak mendesak: menjaga pekerjaan yang membangun karier'), dur: '1:05',
+    src: P(LMS + 'films/map-2-4-important-not-urgent-en.mp4', LMS + 'films/map-2-4-important-not-urgent-id.mp4'), poster: P(LMS + 'films/map-2-4-important-not-urgent-en-poster.jpg', LMS + 'films/map-2-4-important-not-urgent-id-poster.jpg'), vtt: P(LMS + 'films/map-2-4-important-not-urgent-en.vtt', LMS + 'films/map-2-4-important-not-urgent-id.vtt'), from: P('The Map · Lesson 2.4', 'The Map · Pelajaran 2.4') });
   add({ id: 'v-reset', type: 'video', sit: ['slump', 'setback', 'nerves', 'waiting'], title: P('The 60-second reset', 'Jeda ulang 60 detik'), dur: '1:00', src: IMG + '03-climb.mp4', poster: IMG + 'm/03-climb.jpg', reset: true, from: P('Metanoia · guided minute', 'Metanoia · satu menit terpandu'),
     lines: [P('Put the phone down. Sit back.', 'Letakkan ponselmu. Duduk bersandar.'), P('Breathe in for four… and out for six.', 'Tarik napas empat hitungan… hembuskan enam.'), P('Name what you feel, one word is enough.', 'Namai yang kamu rasakan, satu kata cukup.'), P('Now name one thing still in your control today.', 'Sekarang sebut satu hal yang masih dalam kendalimu hari ini.'), P('Make it small: twenty-five minutes or less.', 'Buat kecil: dua puluh lima menit atau kurang.'), P('One more slow breath.', 'Satu napas pelan lagi.'), P('Progress is not a mood. It is the next small step.', 'Kemajuan bukan suasana hati. Ia adalah langkah kecil berikutnya.'), P('Go and take it.', 'Pergilah dan lakukan.')] });
 
@@ -287,9 +288,10 @@
       var th = el('button', 'mv-thumb'); th.type = 'button';
       th.innerHTML = '<img src="' + tx(it.poster) + '" alt="" loading="lazy" decoding="async"><span class="mv-play">' + SH.ico('play') + '</span><span class="mv-dur">' + esc(tx(it.dur)) + '</span>';
       th.addEventListener('click', function () { markSeen(it.id); openVideo(it); });
+      if (it.vtt) narrator();   /* fetched with the tile, so the voice is ready when the film starts */
       c.appendChild(th);
       c.appendChild(el('h4', null, esc(tx(it.title))));
-      c.appendChild(el('div', 'mv-cite', esc(tx(it.from)) + (it.reset ? '' : ' · ' + esc(T('EN/ID subtitles', 'Subtitel EN/ID')))));
+      c.appendChild(el('div', 'mv-cite', esc(tx(it.from)) + (it.reset ? '' : ' · ' + esc(it.vtt ? T('EN/ID subtitles and narration', 'Subtitel dan narasi EN/ID') : T('EN/ID subtitles', 'Subtitel EN/ID')))));
     } else if (it.type === 'deck') {
       var cv = el('button', 'mv-deck-cover'); cv.type = 'button';
       cv.style.backgroundImage = 'url(\'' + it.slides[0].img + '\')';
@@ -333,6 +335,37 @@
   }
   function closeModal() { if (!modal) return; modal.querySelectorAll('video').forEach(function (v) { try { v.pause(); } catch (e) {} }); if (modal._timer) clearInterval(modal._timer); modal._key = null; modal.classList.remove('show'); modalBody.innerHTML = ''; document.body.style.overflow = ''; if (modal._ret) try { modal._ret.focus(); } catch (e) {} }
   function openModal(label) { ensureModal(); modal._ret = document.activeElement; modal.setAttribute('aria-label', label); modal.classList.add('show'); document.body.style.overflow = 'hidden'; setTimeout(function () { var f = modal.querySelector('.mv-x'); if (f) f.focus(); }, 30); }
+  /* Subtitles drawn over the film (a <track> from the media host would need a cross-origin policy on the film) and the
+     same voice-over as the lesson player: js/lms-narrate.js reads each line aloud as it appears, with the device's
+     own voice, and holds the frame if a line needs a moment longer. The Narration choice is shared with the player. */
+  var NAR_SRC = '../../js/lms-narrate.js';
+  var NAR_ICO = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.4"/><path d="M3.5 19.5c.6-3.3 2.8-5.2 5.5-5.2s4.9 1.9 5.5 5.2M16.5 6.5a4 4 0 010 5.5M19 4.2a7.3 7.3 0 010 10"/></svg>';
+  function narrator() {
+    if (window.MT_NARRATE) return Promise.resolve(window.MT_NARRATE);
+    return new Promise(function (res) { var sc = document.createElement('script'); sc.src = NAR_SRC; sc.onload = function () { res(window.MT_NARRATE || null); }; sc.onerror = function () { res(null); }; document.head.appendChild(sc); });
+  }
+  function subtitles(v, wrap, url) {
+    var cc = el('div', 'mv-cc'); cc.setAttribute('aria-hidden', 'true'); wrap.appendChild(cc);
+    var nb = el('button', 'mv-nar', NAR_ICO + '<span>' + esc(T('Narration', 'Narasi')) + '</span>'); nb.type = 'button';
+    wrap.appendChild(nb);
+    var on = true; try { on = localStorage.getItem('mt-lms-narrate') !== 'off'; } catch (e) {}
+    var cues = [], last = null, N = null, ok = true;
+    var paint = function (st) { if (st) ok = st.supported && st.voice; nb.classList.toggle('on', on && ok); nb.setAttribute('aria-pressed', String(on && ok)); nb.disabled = !ok;
+      nb.title = ok ? T('Reads the subtitles aloud', 'Membacakan subtitel') : T('No voice for this language on this device', 'Tidak ada suara untuk bahasa ini di perangkat ini'); };
+    var draw = function () { var t = v.currentTime, c = null; for (var i = 0; i < cues.length; i++) if (t >= cues[i].start && t < cues[i].end) { c = cues[i]; break; } if (c !== last) { last = c; cc.textContent = c ? c.text : ''; cc.classList.toggle('show', !!c); } };
+    v.addEventListener('timeupdate', draw); v.addEventListener('seeked', draw);
+    nb.addEventListener('click', function () { on = !on; try { localStorage.setItem('mt-lms-narrate', on ? 'on' : 'off'); } catch (e) {} if (N) N.setOn(on); paint(null); });
+    paint(null);
+    narrator().then(function (M) {
+      if (!M) { nb.hidden = true; return; }
+      fetch(url).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { cues = M.parse(t); draw(); }).catch(function () {});
+      if (!v.isConnected) return;
+      N = M.attach({ video: v, captionsFor: function () { return url; }, lang: lang, onState: paint });
+      N.setOn(on);
+      /* the film may already be playing when the narrator arrives: start it on the line on screen now */
+      if (!v.paused) v.dispatchEvent(new Event('play'));
+    });
+  }
   function openVideo(it) {
     ensureModal(); modalBody.innerHTML = '';
     var wrap = el('div', 'mv-vwrap' + (it.reset ? ' reset' : ''));
@@ -352,8 +385,8 @@
       }, 200);
     } else {
       v.controls = true;
-      if (it.vtt) ['en', 'id'].forEach(function (l) { var tr = document.createElement('track'); tr.kind = 'subtitles'; tr.srclang = l; tr.label = l === 'en' ? 'English' : 'Bahasa Indonesia'; tr.src = it.vtt[l]; if (l === lang()) tr.default = true; v.appendChild(tr); });
       wrap.appendChild(v);
+      if (it.vtt) subtitles(v, wrap, tx(it.vtt));
     }
     modalBody.appendChild(wrap);
     modalBody.appendChild(el('div', 'mv-modal-meta', '<b>' + esc(tx(it.title)) + '</b><span>' + esc(tx(it.from)) + ' · ' + esc(tx(it.dur)) + '</span>'));

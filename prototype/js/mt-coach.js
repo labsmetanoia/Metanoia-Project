@@ -1,14 +1,21 @@
 /* Metanoia Labs: the AI coach (beta).
  *
- * A capped review of ONE interview answer or ONE CV bullet by a language model, through /api/coach
- * (functions/api/coach.js). It sits next to the on-device rubric scores, it does not replace them.
- * The member's text is sent for that one review and is not stored on the server; the feedback is kept
- * in this browser (and synced with the member's progress) so the last review of a question can be read again.
+ * A review of ONE interview answer, ONE CV bullet, a CV against a job, a practice interview, a plan, a win or a
+ * question, by a language model. It sits next to the rule-based scores, it does not replace them. Two engines:
+ *
+ *   device   the on-device AI (js/mt-ai-local.js): a small open model in the member's own browser. Free, no limits,
+ *            and the text never leaves the device. Used whenever the owner has opened it to this visitor.
+ *   cloud    Cloudflare Workers AI through /api/coach (functions/api/coach.js), capped per member and per day.
+ *            Used only once the owner has opened it to every member, and only when the device engine is not open.
+ *
+ * The feedback is kept in this browser (and synced with the member's progress) so the last review of a question
+ * can be read again.
  *
  *   MT_COACH.open({ kind: 'interview' | 'cv', question, text })   the dialog
  *   MT_COACH.attachDebrief(container, [{ q, a }], lang)            The Rope: a "review this answer" row per answer
  *   <button data-coach-open hidden>…</button>                      shown, and wired, only when the coach is available
- *   MT_COACH.statusFor(product) → Promise<{ available, remaining, per_member }>   per product (the-pack, the-rope, the-route)
+ *   MT_COACH.statusFor(product) → Promise<{ available, engine, remaining, per_member }>   per product (the-pack, the-rope, the-route)
+ *   MT_COACH.privacy(st, many) → string                                       the line on where the text goes, for this engine
  *   MT_COACH.request(kind, { question, text }) → Promise<{ ok, feedback } | { ok: false, message }>   for tools that draw the answer
  *
  * Nothing is drawn for a visitor who cannot use it: signed out, or before the owner has opened it to members.
@@ -22,6 +29,25 @@
   var bi = function (tag, cls, en, id, attrs) { return '<' + tag + (cls ? ' class="' + cls + '"' : '') + (attrs || '') + ' data-en="' + esc(en) + '" data-id="' + esc(id) + '">' + esc(T(en, id)) + '</' + tag + '>'; };
   var LS = 'mt_rope_coach', LIMITS = { interview: [40, 1800], cv: [10, 400] };
   var status = null, veil = null, kind = 'interview', lastFocus = null, onResult = null;
+  var BASE = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/[^/]*$/, '') : '';
+
+  /* the server says which engine this visitor may use; the device engine wins when both are open, because it is free */
+  function norm(j) {
+    j = j || {};
+    if (j.device) return { available: true, engine: 'device', signed_in: true, remaining: null, per_member: null };
+    if (j.available && j.trial === false) { j.engine = 'cloud'; return j; }
+    return { available: false, signed_in: j.signed_in };
+  }
+  function loadLocal() {
+    if (window.MT_LOCAL_AI) return Promise.resolve(window.MT_LOCAL_AI);
+    return new Promise(function (res) { var sc = document.createElement('script'); sc.src = (BASE || '/js/') + 'mt-ai-local.js'; sc.onload = function () { res(window.MT_LOCAL_AI || null); }; sc.onerror = function () { res(null); }; document.head.appendChild(sc); });
+  }
+  function privacy(st, many) {
+    if (st && st.engine === 'device') return many ? T('Written by an AI model on this device and sometimes wrong: keep only what is true of you. Your documents never leave this device.', 'Ditulis oleh model AI di perangkat ini dan kadang keliru: simpan hanya yang benar tentang dirimu. Dokumenmu tidak pernah keluar dari perangkat ini.')
+      : T('Written by an AI model on this device and sometimes wrong: check it against what really happened. Your text never leaves this device.', 'Ditulis oleh model AI di perangkat ini dan kadang keliru: cocokkan dengan kejadian yang sebenarnya. Teksmu tidak pernah keluar dari perangkat ini.');
+    return many ? T('Written by an AI model and sometimes wrong: keep only what is true of you. Your text is sent for this one review and is not stored on our servers.', 'Ditulis oleh model AI dan kadang keliru: simpan hanya yang benar tentang dirimu. Teksmu dikirim untuk ulasan ini saja dan tidak disimpan di server kami.')
+      : T('AI-generated and sometimes wrong: check it against what really happened. Your text is sent to the model for this one review and is not stored on our servers.', 'Dibuat oleh AI dan kadang keliru: cocokkan dengan kejadian yang sebenarnya. Teksmu dikirim ke model hanya untuk ulasan ini dan tidak disimpan di server kami.');
+  }
 
   var CSS = '' +
     '.mtc-veil{position:fixed;inset:0;z-index:100070;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(3,6,12,.74)}.mtc-veil.on{display:flex}' +
@@ -51,6 +77,7 @@
     '.mtc-sec h3{margin:0 0 4px;font-size:16px}.mtc-sec>p{margin:0 0 12px;font-size:13px;opacity:.8}' +
     '.mtc-row{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid rgba(255,255,255,.1)}.mtc-row span{font-size:13.5px;min-width:0}.mtc-row small{display:block;opacity:.65;font-size:12px}' +
     '.mtc-row button{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(201,168,76,.55);background:transparent;color:#E9D28A;font:600 13px/1 inherit;cursor:pointer}[data-theme="light"] .mtc-row button{color:#7A5C12}' +
+    '.mtc-link{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}' +
     '@media print{.mtc-veil{display:none!important}}';
   function css() { if (document.getElementById('mtcCss')) return; var st = document.createElement('style'); st.id = 'mtcCss'; st.textContent = CSS; document.head.appendChild(st); }
 
@@ -61,12 +88,21 @@
     if (statusBy[product]) return Promise.resolve(statusBy[product]);
     return fetch('/api/coach?product=' + encodeURIComponent(product), { credentials: 'same-origin', headers: { accept: 'application/json' } })
       .then(function (r) { return /json/.test(r.headers.get('content-type') || '') ? r.json() : { available: false }; })
-      .then(function (j) { statusBy[product] = j || { available: false }; return statusBy[product]; }, function () { statusBy[product] = { available: false }; return statusBy[product]; });
+      .then(function (j) { statusBy[product] = norm(j); return statusBy[product]; }, function () { statusBy[product] = { available: false }; return statusBy[product]; });
   }
   var PRODUCT_OF = { interview: 'the-rope', session: 'the-rope', cv: 'the-pack', ats: 'the-pack', plan: 'the-route', win: 'the-route', ask: 'the-route' };
   /* one request for a tool that draws the answer itself: resolves { ok, feedback, remaining } or { ok: false, message } */
   function request(kind, payload) {
     payload = payload || {};
+    return statusFor(PRODUCT_OF[kind]).then(function (st) {
+      if (st && st.engine === 'device') return loadLocal().then(function (Lx) {
+        if (!Lx) return { ok: false, message: T('The on-device AI could not start. Reload the page and try again.', 'AI di perangkat belum bisa dimulai. Muat ulang halaman lalu coba lagi.') };
+        return Lx.run(kind, payload).then(function (r) { return r.ok ? { ok: true, feedback: r.feedback, remaining: null, per: null, engine: 'device', trimmed: r.trimmed } : r; });
+      });
+      return cloud(kind, payload);
+    });
+  }
+  function cloud(kind, payload) {
     return fetch('/api/coach', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json', accept: 'application/json' },
       body: JSON.stringify({ kind: kind, question: payload.question || '', text: payload.text || '', lang: isId() ? 'id' : 'en' }) })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, j: j }; }); })
@@ -88,7 +124,7 @@
     if (status && !force) return Promise.resolve(status);
     return fetch('/api/coach', { credentials: 'same-origin', headers: { accept: 'application/json' } })
       .then(function (r) { return /json/.test(r.headers.get('content-type') || '') ? r.json() : { available: false }; })
-      .then(function (j) { status = j || { available: false }; return status; }, function () { status = { available: false }; return status; });
+      .then(function (j) { status = statusBy['the-rope'] = norm(j); return status; }, function () { status = { available: false }; return status; });
   }
 
   var saved = function () { try { return JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch (e) { return {}; } };
@@ -120,40 +156,47 @@
       bi('button', 'mtc-go', 'Get feedback', 'Minta umpan balik', ' type="submit"') +
       '<div class="mtc-err" role="alert" aria-live="polite"></div></form>' +
       '<div class="mtc-out" hidden aria-live="polite"></div>' +
-      bi('p', 'mtc-fine', 'AI-generated and sometimes wrong: check it against what really happened. Your text is sent to the model for this one review and is not stored on our servers.', 'Dibuat oleh AI dan kadang keliru: cocokkan dengan kejadian yang sebenarnya. Teksmu dikirim ke model hanya untuk ulasan ini dan tidak disimpan di server kami.') +
+      '<p class="mtc-fine" id="mtcFine"></p>' +
+      '<p class="mtc-fine" id="mtcRm" hidden><button type="button" class="mtc-link"></button></p>' +
       '</div>';
     document.body.appendChild(veil);
     var form = veil.querySelector('form'), ta = veil.querySelector('#mtcA'), err = veil.querySelector('.mtc-err'), go = veil.querySelector('.mtc-go'), out = veil.querySelector('.mtc-out');
     veil.addEventListener('click', function (e) { if (e.target === veil || e.target.closest('[data-close]')) close(); var t = e.target.closest('[data-kind]'); if (t) setKind(t.getAttribute('data-kind')); });
     veil.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
     ta.addEventListener('input', function () { err.textContent = ''; count(); });
+    veil.querySelector('#mtcRm button').addEventListener('click', function () {
+      var b = this;
+      if (!confirm(T('Remove the AI model from this device? The next review will download it again.', 'Hapus model AI dari perangkat ini? Ulasan berikutnya akan mengunduhnya lagi.'))) return;
+      b.disabled = true;
+      loadLocal().then(function (Lx) { return Lx && Lx.remove(); }).then(function () { b.disabled = false; b.parentNode.hidden = true; err.textContent = T('The AI model was removed from this device.', 'Model AI sudah dihapus dari perangkat ini.'); });
+    });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var text = ta.value.trim(), lim = LIMITS[kind], q = veil.querySelector('#mtcQ').value.trim();
       if (text.length < lim[0]) { err.textContent = kind === 'cv' ? T('Write the whole bullet first.', 'Tulis dulu butirnya secara lengkap.') : T('Write a fuller answer first: a few sentences at least.', 'Tulis dulu jawaban yang lebih lengkap: setidaknya beberapa kalimat.'); ta.focus(); return; }
       go.disabled = true; var label = go.textContent; go.textContent = T('Reading your text…', 'Membaca teksmu…'); err.textContent = '';
-      fetch('/api/coach', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json', accept: 'application/json' }, body: JSON.stringify({ kind: kind, question: q, text: text, lang: isId() ? 'id' : 'en' }) })
-        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, j: j }; }); })
-        .then(function (r) {
-          go.disabled = false; go.textContent = label;
-          if (r.status === 200 && r.j.feedback) {
-            out.innerHTML = feedbackHtml(r.j.feedback); out.hidden = false;
-            if (status && r.j.usage) status.remaining = r.j.usage.remaining; left();
-            if (kind === 'interview' && q) remember(q, r.j.feedback);
-            if (onResult) try { onResult(q, r.j.feedback); } catch (e2) {}
-            return;
-          }
-          err.textContent = r.status === 401 ? T('Sign in again to use the coach.', 'Masuk lagi untuk memakai pelatih.')
-            : r.status === 429 && r.j.scope === 'member' ? T('You have used today\'s reviews. They come back tomorrow.', 'Jatah ulasanmu hari ini sudah habis. Besok tersedia lagi.')
-            : r.status === 429 ? T('The coach has reached its limit for today. Your rubric scores still work; try again tomorrow.', 'Pelatih sudah mencapai batasnya hari ini. Skor rubrikmu tetap berjalan; coba lagi besok.')
-            : r.status === 403 ? T('The coach is not open to members yet.', 'Pelatih belum dibuka untuk anggota.')
-            : r.status === 400 ? T('That text is too short or too long for one review.', 'Teks itu terlalu pendek atau terlalu panjang untuk satu ulasan.')
-            : T('The coach could not answer just now. Your rubric scores still work; try again later.', 'Pelatih belum bisa menjawab saat ini. Skor rubrikmu tetap berjalan; coba lagi nanti.');
-        }, function () { go.disabled = false; go.textContent = label; err.textContent = T('We could not reach the server. Please try again.', 'Server belum bisa dijangkau. Coba lagi.'); });
+      request(kind, { question: q, text: text }).then(function (r) {
+        go.disabled = false; go.textContent = label;
+        if (r.ok) {
+          out.innerHTML = feedbackHtml(r.feedback); out.hidden = false;
+          left();
+          if (kind === 'interview' && q) remember(q, r.feedback);
+          if (onResult) try { onResult(q, r.feedback); } catch (e2) {}
+          return;
+        }
+        err.textContent = r.message;
+      });
     });
   }
   function count() { var ta = veil.querySelector('#mtcA'), lim = LIMITS[kind]; veil.querySelector('#mtcCount').textContent = ta.value.trim().length + ' / ' + lim[1]; ta.maxLength = lim[1]; }
-  function left() { veil.querySelector('#mtcLeft').textContent = status && typeof status.remaining === 'number' ? T(status.remaining + ' of ' + status.per_member + ' reviews left today', 'Sisa ' + status.remaining + ' dari ' + status.per_member + ' ulasan hari ini') : ''; }
+  function left() {
+    veil.querySelector('#mtcLeft').textContent = status && status.engine === 'device' ? T('Runs on this device', 'Berjalan di perangkat ini')
+      : status && typeof status.remaining === 'number' ? T(status.remaining + ' of ' + status.per_member + ' reviews left today', 'Sisa ' + status.remaining + ' dari ' + status.per_member + ' ulasan hari ini') : '';
+    veil.querySelector('#mtcFine').textContent = privacy(status);
+    var rm = veil.querySelector('#mtcRm'), b = rm.querySelector('button');
+    rm.hidden = true;
+    if (status && status.engine === 'device') loadLocal().then(function (Lx) { if (Lx) Lx.cached().then(function (has) { if (!has) return; rm.hidden = false; b.textContent = T('Remove the AI model from this device (frees about 1 GB)', 'Hapus model AI dari perangkat ini (mengosongkan ruang sekitar 1 GB)'); }); });
+  }
   function setKind(k) {
     kind = k === 'cv' ? 'cv' : 'interview';
     [].forEach.call(veil.querySelectorAll('[data-kind]'), function (b) { b.setAttribute('aria-selected', b.getAttribute('data-kind') === kind ? 'true' : 'false'); });
@@ -209,6 +252,6 @@
     getStatus().then(function (st) { if (!st.available) return; els.forEach(function (el) { el.hidden = false; el.addEventListener('click', function (e) { e.preventDefault(); open({ kind: el.getAttribute('data-coach-open') || 'interview' }); }); }); });
   }
 
-  window.MT_COACH = { open: open, close: close, attachDebrief: attachDebrief, status: getStatus, statusFor: statusFor, request: request };
+  window.MT_COACH = { open: open, close: close, attachDebrief: attachDebrief, status: getStatus, statusFor: statusFor, request: request, privacy: privacy };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire); else wire();
 })();

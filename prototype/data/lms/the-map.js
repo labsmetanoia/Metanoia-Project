@@ -84,6 +84,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-1-1-two-muscles-en-poster.jpg",
         "id": "../../assets/lms/films/map-1-1-two-muscles-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-1-1-two-muscles-en.vtt",
+        "id": "../../assets/lms/films/map-1-1-two-muscles-id.vtt"
+       },
        "dur": {
         "en": "1:38",
         "id": "1:38"
@@ -1022,6 +1026,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-1-2-one-sentence-en-poster.jpg",
         "id": "../../assets/lms/films/map-1-2-one-sentence-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-1-2-one-sentence-en.vtt",
+        "id": "../../assets/lms/films/map-1-2-one-sentence-id.vtt"
+       },
        "dur": {
         "en": "1:24",
         "id": "1:24"
@@ -1806,6 +1814,10 @@ window.MT_LMS['the-map'] = {
        "poster": {
         "en": "../../assets/lms/films/map-1-3-not-a-verdict-en-poster.jpg",
         "id": "../../assets/lms/films/map-1-3-not-a-verdict-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/map-1-3-not-a-verdict-en.vtt",
+        "id": "../../assets/lms/films/map-1-3-not-a-verdict-id.vtt"
        },
        "dur": {
         "en": "1:26",
@@ -2866,6 +2878,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-2-1-your-lens-en-poster.jpg",
         "id": "../../assets/lms/films/map-2-1-your-lens-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-2-1-your-lens-en.vtt",
+        "id": "../../assets/lms/films/map-2-1-your-lens-id.vtt"
+       },
        "dur": {
         "en": "1:13",
         "id": "1:13"
@@ -3697,6 +3713,10 @@ window.MT_LMS['the-map'] = {
        "poster": {
         "en": "../../assets/lms/films/map-2-2-the-gap-en-poster.jpg",
         "id": "../../assets/lms/films/map-2-2-the-gap-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/map-2-2-the-gap-en.vtt",
+        "id": "../../assets/lms/films/map-2-2-the-gap-id.vtt"
        },
        "dur": {
         "en": "1:14",
@@ -6251,6 +6271,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-2-3-design-first-en-poster.jpg",
         "id": "../../assets/lms/films/map-2-3-design-first-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-2-3-design-first-en.vtt",
+        "id": "../../assets/lms/films/map-2-3-design-first-id.vtt"
+       },
        "dur": {
         "en": "1:08",
         "id": "1:08"
@@ -7280,6 +7304,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-2-4-important-not-urgent-en-poster.jpg",
         "id": "../../assets/lms/films/map-2-4-important-not-urgent-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-2-4-important-not-urgent-en.vtt",
+        "id": "../../assets/lms/films/map-2-4-important-not-urgent-id.vtt"
+       },
        "dur": {
         "en": "1:05",
         "id": "1:05"
@@ -8174,6 +8202,10 @@ window.MT_LMS['the-map'] = {
        "poster": {
         "en": "../../assets/lms/films/map-3-1-complaint-to-problem-en-poster.jpg",
         "id": "../../assets/lms/films/map-3-1-complaint-to-problem-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/map-3-1-complaint-to-problem-en.vtt",
+        "id": "../../assets/lms/films/map-3-1-complaint-to-problem-id.vtt"
        },
        "dur": {
         "en": "1:13",
@@ -10434,6 +10466,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-3-2-diagnose-first-en-poster.jpg",
         "id": "../../assets/lms/films/map-3-2-diagnose-first-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-3-2-diagnose-first-en.vtt",
+        "id": "../../assets/lms/films/map-3-2-diagnose-first-id.vtt"
+       },
        "dur": {
         "en": "1:15",
         "id": "1:14"
@@ -12036,6 +12072,10 @@ window.MT_LMS['the-map'] = {
        "poster": {
         "en": "../../assets/lms/films/map-3-3-a-goal-you-can-count-en-poster.jpg",
         "id": "../../assets/lms/films/map-3-3-a-goal-you-can-count-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/map-3-3-a-goal-you-can-count-en.vtt",
+        "id": "../../assets/lms/films/map-3-3-a-goal-you-can-count-id.vtt"
        },
        "dur": {
         "en": "1:19",
@@ -16146,6 +16186,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-4-1-the-point-first-en-poster.jpg",
         "id": "../../assets/lms/films/map-4-1-the-point-first-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-4-1-the-point-first-en.vtt",
+        "id": "../../assets/lms/films/map-4-1-the-point-first-id.vtt"
+       },
        "dur": {
         "en": "1:01",
         "id": "1:02"
@@ -17531,6 +17575,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-4-2-answer-first-en-poster.jpg",
         "id": "../../assets/lms/films/map-4-2-answer-first-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-4-2-answer-first-en.vtt",
+        "id": "../../assets/lms/films/map-4-2-answer-first-id.vtt"
+       },
        "dur": {
         "en": "1:11",
         "id": "1:11"
@@ -18555,6 +18603,10 @@ window.MT_LMS['the-map'] = {
        "poster": {
         "en": "../../assets/lms/films/map-4-3-three-hard-messages-en-poster.jpg",
         "id": "../../assets/lms/films/map-4-3-three-hard-messages-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/map-4-3-three-hard-messages-en.vtt",
+        "id": "../../assets/lms/films/map-4-3-three-hard-messages-id.vtt"
        },
        "dur": {
         "en": "1:15",
@@ -19910,6 +19962,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-4-4-before-you-speak-en-poster.jpg",
         "id": "../../assets/lms/films/map-4-4-before-you-speak-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-4-4-before-you-speak-en.vtt",
+        "id": "../../assets/lms/films/map-4-4-before-you-speak-id.vtt"
+       },
        "dur": {
         "en": "1:05",
         "id": "1:04"
@@ -21016,6 +21072,10 @@ window.MT_LMS['the-map'] = {
        "poster": {
         "en": "../../assets/lms/films/map-5-1-energy-first-en-poster.jpg",
         "id": "../../assets/lms/films/map-5-1-energy-first-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/map-5-1-energy-first-en.vtt",
+        "id": "../../assets/lms/films/map-5-1-energy-first-id.vtt"
        },
        "dur": {
         "en": "1:35",
@@ -28666,6 +28726,10 @@ window.MT_LMS['the-map'] = {
         "en": "../../assets/lms/films/map-5-3-four-small-moves-en-poster.jpg",
         "id": "../../assets/lms/films/map-5-3-four-small-moves-id-poster.jpg"
        },
+       "captions": {
+        "en": "../../assets/lms/films/map-5-3-four-small-moves-en.vtt",
+        "id": "../../assets/lms/films/map-5-3-four-small-moves-id.vtt"
+       },
        "dur": {
         "en": "1:19",
         "id": "1:19"
@@ -34572,6 +34636,10 @@ window.MT_LMS['the-map'] = {
        "poster": {
         "en": "../../assets/lms/films/map-5-5-what-lasts-en-poster.jpg",
         "id": "../../assets/lms/films/map-5-5-what-lasts-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/map-5-5-what-lasts-en.vtt",
+        "id": "../../assets/lms/films/map-5-5-what-lasts-id.vtt"
        },
        "dur": {
         "en": "1:25",

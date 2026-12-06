@@ -1,165 +1,165 @@
 # The Route · Module 2 · The Performance Game
 
 @2.1#0
-t: The official system has five parts, and most people read them the week the review is due || Sistem resmi punya lima bagian, dan kebanyakan orang baru membacanya di minggu penilaian harus diserahkan
+t: The official system has five parts, and most people read them the week the review is due || Sistem penilaian resmi punya lima bagian, dan kebanyakan orang baru membacanya di minggu terakhir sebelum penilaian diserahkan
 em: five parts || lima bagian
-sub: Learn the exact wording: goals, competencies, scale, calibration, calendar. || Pelajari kata-katanya persis: sasaran, kompetensi, skala, kalibrasi, kalender.
+sub: Learn the exact wording: goals, competencies, scale, calibration, calendar. || Pelajari istilahnya persis seperti yang tertulis: sasaran, kompetensi, skala, kalibrasi, kalender.
 lay: grid
 n0: Goals or KPIs || Sasaran atau KPI
 n1: Competencies || Kompetensi
 n2: The scale || Skala
 n3: Calibration || Kalibrasi
 n4: The calendar || Kalender
-d0: Your three to five goals, their measures and weights, and which unit target each comes from. || Tiga sampai lima sasaranmu, ukuran dan bobotnya, dan dari target unit mana masing-masing berasal.
-d1: The exact words for your level and the next one, from the HR dictionary. || Kata-kata persis untuk levelmu dan level berikutnya, dari kamus kompetensi HR.
-d2: The number of points, the words attached, and what “meets” actually requires. || Jumlah poin, kata untuk tiap poin, dan apa yang sebenarnya dituntut untuk “memenuhi”.
-d3: Whether managers compare ratings across teams, and whether a distribution guideline exists. || Apakah para atasan membandingkan peringkat lintas tim, dan apakah ada pedoman distribusi.
-d4: Goal-setting, mid-year, year-end: the dates that decide when evidence must exist. || Penetapan sasaran, tengah tahun, akhir tahun: tanggal-tanggal yang menentukan kapan buktinya harus sudah ada.
+d0: Your three to five goals, their measures and weights, and which unit target each comes from. || Tiga sampai lima sasaranmu, ukuran dan bobotnya, dan target unit yang menjadi asal tiap sasaran.
+d1: The exact words for your level and the next one, from the HR dictionary. || Rumusan persis untuk levelmu dan level berikutnya, dari kamus kompetensi HR.
+d2: The number of points, the words attached, and what “meets” actually requires. || Jumlah poin skala, keterangan tiap poin, dan apa yang sebenarnya dibutuhkan untuk mendapat nilai “memenuhi”.
+d3: Whether managers compare ratings across teams, and whether a distribution guideline exists. || Apakah para atasan membandingkan nilai antartim, dan apakah ada pedoman sebaran nilai.
+d4: Goal-setting, mid-year, year-end: the dates that decide when evidence must exist. || Penetapan sasaran, tengah tahun, akhir tahun: tanggal-tanggal ini menentukan kapan buktimu harus sudah ada.
 i: target,list,chart,users,calendar
-band: You cannot play a game whose scoring you have never read; read the form in month one, not month twelve. || Kamu tidak bisa memenangkan permainan yang aturan skornya belum pernah kamu baca. Baca formulirnya di bulan pertama, bukan bulan kedua belas.
+band: You cannot play a game whose scoring you have never read; read the form in month one, not month twelve. || Kamu tidak bisa menang dalam permainan yang aturan skornya belum pernah kamu baca. Baca formulirnya di bulan pertama, bukan di bulan kedua belas.
 
 @2.1#1
-t: Your manager’s scoreboard shapes what they notice far more than the competency dictionary does || Papan skor atasanmu jauh lebih menentukan apa yang ia perhatikan daripada kamus kompetensi
-em: your manager’s scoreboard || Papan skor atasanmu
-sub: Three plain questions in a one-on-one get you most of it. || Tiga pertanyaan lugas di sesi empat mata sudah memberimu sebagian besar jawabannya.
+t: Your manager’s scoreboard shapes what they notice far more than the competency dictionary does || Papan skor atasanmu jauh lebih menentukan apa yang ia perhatikan dibandingkan kamus kompetensi
+em: your manager’s scoreboard || papan skor atasanmu
+sub: Three plain questions in a one-on-one get you most of it. || Tiga pertanyaan sederhana dalam pertemuan empat mata sudah memberimu sebagian besar jawabannya.
 lay: columns
 cA: Ask || Tanyakan
-cAd: Research, not flattery || Riset, bukan menjilat
-a0: “What are the two or three numbers our unit is judged on this year?” || “Dua atau tiga angka apa yang menjadi ukuran unit kita tahun ini?”
-a1: “Which part of our work causes you the most trouble when it goes wrong?” || “Bagian pekerjaan kita yang mana yang paling merepotkan Bapak/Ibu kalau salah?”
-a2: “If I could take one thing off your plate this quarter, what would help most?” || “Kalau saya bisa mengambil satu hal dari piring Bapak/Ibu kuartal ini, apa yang paling membantu?”
+cAd: Research, not flattery || Untuk mencari tahu, bukan untuk mengambil hati
+a0: “What are the two or three numbers our unit is judged on this year?” || “Dua atau tiga angka apa yang dipakai untuk menilai unit kita tahun ini?”
+a1: “Which part of our work causes you the most trouble when it goes wrong?” || “Bagian pekerjaan kita yang mana yang paling merepotkan Bapak/Ibu kalau ada kesalahan?”
+a2: “If I could take one thing off your plate this quarter, what would help most?” || “Kalau saya bisa mengambil alih satu pekerjaan Bapak/Ibu kuartal ini, apa yang paling membantu?”
 cB: What Pak Bambang notices || Yang diperhatikan Pak Bambang
 cBd: Nadia’s example || Contoh dari Nadia
 b0: Files that do not come back: memos right the first time || Berkas yang tidak dikembalikan: memo yang langsung benar
-b1: Risks she raised that turned out to matter || Risiko yang ia angkat dan ternyata penting
+b1: Risks she raised that turned out to matter || Risiko yang ia sampaikan dan ternyata memang penting
 b2: Zero audit findings on her files || Nol temuan audit pada berkasnya
 ic: question,eye
 ia: calc,warn,hand
 ib: check,shield,clipboard
-band: Learn what your manager is measured on, then make their numbers easier; the rating follows. || Pelajari apa yang menjadi ukuran atasanmu, lalu buat angkanya lebih mudah tercapai. Peringkatmu akan mengikuti.
+band: Learn what your manager is measured on, then make their numbers easier; the rating follows. || Pelajari apa yang dipakai untuk menilai atasanmu, lalu bantu angkanya lebih mudah tercapai. Nilaimu akan ikut naik.
 img: bg/stage-execution.jpg
 
 @2.1#2
-t: Every vague criterion becomes a behaviour someone could see and an artefact you could show || Setiap kriteria yang samar diubah menjadi perilaku yang bisa dilihat orang dan artefak yang bisa kamu tunjukkan
+t: Every vague criterion becomes a behaviour someone could see and an artefact you could show || Ubah setiap kriteria yang samar menjadi perilaku yang bisa dilihat orang dan artefak yang bisa kamu tunjukkan
 em: an artefact you could show || artefak yang bisa kamu tunjukkan
-sub: “Demonstrates initiative” tells you nothing about Tuesday; ask what a rater would have to see. || “Menunjukkan inisiatif” tidak memberitahumu apa-apa soal hari Selasa. Tanyakan apa yang harus dilihat penilai.
+sub: “Demonstrates initiative” tells you nothing about Tuesday; ask what a rater would have to see. || “Menunjukkan inisiatif” tidak memberi tahu apa yang harus kamu lakukan hari Selasa. Tanyakan apa yang perlu dilihat oleh penilai.
 lay: grid
 n0: “Demonstrates initiative” || “Menunjukkan inisiatif”
 n1: “Customer focus” || “Fokus pada nasabah”
 n2: “Collaboration” || “Kolaborasi”
-n3: Invisible: reliability || Tak terlihat: keandalan
-n4: Invisible: escalation || Tak terlihat: eskalasi
-d0: Problems spotted and handled before being asked; a dated note of each in the win log. || Masalah yang ditemukan dan ditangani sebelum diminta; catatan bertanggal untuk tiap kasus di catatan capaian.
-d1: Understanding the client’s business beyond the numbers; site-visit write-ups the unit reuses. || Memahami usaha nasabah di luar angka-angkanya; laporan kunjungan lapangan yang dipakai ulang unit.
-d2: Others’ work made easier by yours; a named colleague who would say so. || Pekerjaan orang lain jadi lebih mudah karena pekerjaanmu; ada rekan yang bisa disebut namanya dan mau mengatakannya.
-d3: Deadlines met or warned about early; a record of warnings, not only of delivery. || Tenggat dipenuhi, atau ada kabar lebih awal; catatan peringatan dini, bukan hanya catatan penyelesaian.
-d4: Bad news brought early, with a plan; never learned from someone else. || Kabar buruk disampaikan lebih awal, lengkap dengan rencananya; tidak pernah diketahui dari orang lain.
+n3: Invisible: reliability || Tidak terlihat: keandalan
+n4: Invisible: escalation || Tidak terlihat: eskalasi
+d0: Problems spotted and handled before being asked; a dated note of each in the win log. || Masalah yang kamu temukan dan tangani sebelum diminta; setiap kasus dicatat dengan tanggal di catatan capaian.
+d1: Understanding the client’s business beyond the numbers; site-visit write-ups the unit reuses. || Memahami usaha nasabah lebih dari sekadar angkanya; laporan kunjungan lapangan yang dipakai lagi oleh unit.
+d2: Others’ work made easier by yours; a named colleague who would say so. || Pekerjaanmu membuat pekerjaan orang lain jadi lebih mudah, dan ada rekan yang mau mengatakannya.
+d3: Deadlines met or warned about early; a record of warnings, not only of delivery. || Tenggat dipenuhi, atau kamu memberi kabar sejak awal kalau akan terlambat; ada catatan peringatan dini, bukan hanya catatan penyelesaian.
+d4: Bad news brought early, with a plan; never learned from someone else. || Kabar buruk disampaikan lebih awal, lengkap dengan rencananya, dan atasan tidak pernah mendengarnya dari orang lain.
 i: bolt,users,handshake,clock,bell
-band: Write your translation down and test it with your manager; the invisible criteria decide the close cases. || Tuliskan terjemahanmu dan uji ke atasanmu. Kriteria tak terlihat yang menentukan kasus-kasus yang nilainya tipis.
+band: Write your translation down and test it with your manager; the invisible criteria decide the close cases. || Tuliskan artimu untuk tiap kriteria dan pastikan bersama atasanmu. Kriteria yang tidak terlihat sering menentukan saat nilai dua orang sangat dekat.
 
 @2.1#3
-t: The rating is formed long before the form; give your manager the examples they will defend in calibration || Peringkat terbentuk jauh sebelum formulir diisi; berikan atasanmu contoh yang akan ia bela di kalibrasi
+t: The rating is formed long before the form; give your manager the examples they will defend in calibration || Nilai terbentuk jauh sebelum formulir diisi; berikan atasanmu contoh yang akan ia bela di rapat kalibrasi
 em: the examples they will defend || contoh yang akan ia bela
-sub: Recency, halo and “what they did not see did not happen” all work against steady, quiet work. || Efek kebaruan, efek halo, dan “yang tidak dilihat dianggap tidak terjadi” semuanya merugikan kerja yang tekun tapi senyap.
+sub: Recency, halo and “what they did not see did not happen” all work against steady, quiet work. || Efek kebaruan, efek halo, dan anggapan “yang tidak terlihat dianggap tidak terjadi” semuanya merugikan kerja yang tekun tapi tidak menonjol.
 lay: columns
 cA: Align || Selaraskan
-cAd: Move the number by moving the reality it measures || Gerakkan angkanya dengan menggerakkan kenyataan yang diukurnya
-a0: Two or three concrete examples per criterion, during the year || Dua atau tiga contoh konkret per kriteria, sepanjang tahun
-a1: A win log your manager can quote in the room || Catatan capaian yang bisa dikutip atasanmu di ruang rapat
-a2: Visible work in the months that weigh most || Pekerjaan yang terlihat di bulan-bulan yang paling berbobot
+cAd: Move the number by moving the reality it measures || Naikkan angkanya dengan memperbaiki kenyataan yang diukur
+a0: Two or three concrete examples per criterion, during the year || Dua atau tiga contoh konkret untuk tiap kriteria, dikumpulkan sepanjang tahun
+a1: A win log your manager can quote in the room || Catatan capaian yang bisa dikutip atasanmu di rapat
+a2: Visible work in the months that weigh most || Pekerjaan yang terlihat di bulan-bulan yang paling menentukan
 cB: Do not game || Jangan mengakali
-cBd: The line that costs trust || Garis yang membuat kepercayaan hilang
-b0: Hitting a number while the reality behind it gets worse || Mengejar angka sementara kenyataan di baliknya makin buruk
+cBd: The line that costs trust || Batas yang kalau dilanggar membuat kepercayaan hilang
+b0: Hitting a number while the reality behind it gets worse || Mengejar angka padahal kenyataan di baliknya makin buruk
 b1: Saving every win for December || Menyimpan semua capaian sampai Desember
-b2: A self-assessment written from adjectives || Penilaian diri yang ditulis dari kata sifat
+b2: A self-assessment written from adjectives || Penilaian diri yang isinya hanya kata sifat
 ic: check,x
 ia: doc,book,eye
 ib: warn,calendar,chat
-band: The practical question is not “how do I write a good self-assessment?” but “what examples will my manager hold in the calibration room?” || Pertanyaan praktisnya bukan “bagaimana menulis penilaian diri yang bagus?”, tetapi “contoh apa yang akan dipegang atasanku di ruang kalibrasi?”
+band: The practical question is not “how do I write a good self-assessment?” but “what examples will my manager hold in the calibration room?” || Pertanyaan pentingnya bukan “bagaimana menulis penilaian diri yang bagus?”, tetapi “contoh apa yang akan dibawa atasanku ke rapat kalibrasi?”
 img: pe/ed-conversations.jpg
 
 @2.2#0
-t: Between the invisible worker and the self-promoter sits legibility: factual, checkable, with credit given || Di antara pekerja tak terlihat dan pemromosi diri ada keterbacaan: faktual, bisa dicek, dan menyebut siapa yang membantu
-em: legibility || keterbacaan
-sub: Your manager sees perhaps a tenth of what you do; the question is which tenth, and whether it arrives as evidence or as noise. || Atasanmu mungkin hanya melihat sepersepuluh dari yang kamu kerjakan. Pertanyaannya, sepersepuluh yang mana, dan apakah itu sampai sebagai bukti atau sebagai kebisingan.
+t: Between the invisible worker and the self-promoter sits legibility: factual, checkable, with credit given || Di antara pekerja yang tidak terlihat dan orang yang suka memuji diri sendiri, ada cara ketiga: kerja yang mudah dibaca. Faktual, bisa dicek, dan menyebut siapa yang membantu
+em: legibility || kerja yang mudah dibaca
+sub: Your manager sees perhaps a tenth of what you do; the question is which tenth, and whether it arrives as evidence or as noise. || Atasanmu mungkin hanya melihat sepersepuluh dari yang kamu kerjakan. Pertanyaannya: sepersepuluh yang mana, dan apakah itu sampai sebagai bukti atau hanya sebagai keramaian.
 lay: grid
-n0: Invisible worker || Pekerja tak terlihat
-n1: Self-promoter || Pemromosi diri
-n2: Credit collector || Pengumpul pujian
-n3: Legible || Terbaca
-d0: Nothing: the work arrives finished, without a word. “Reliable, I think. Not sure what she does all day.” || Tidak ada: pekerjaannya datang sudah selesai, tanpa sepatah kata. “Bisa diandalkan, sepertinya. Tapi saya tidak yakin seharian dia mengerjakan apa.”
-d1: “I basically saved that deal.” The manager subtracts thirty per cent. || “Pokoknya deal itu saya yang menyelamatkan.” Atasannya memotong tiga puluh persen.
+n0: Invisible worker || Pekerja yang tidak terlihat
+n1: Self-promoter || Pemuji diri sendiri
+n2: Credit collector || Pengambil jasa orang lain
+n3: Legible || Mudah dibaca
+d0: Nothing: the work arrives finished, without a word. “Reliable, I think. Not sure what she does all day.” || Tidak ada kabar: pekerjaannya datang sudah selesai, tanpa sepatah kata pun. “Bisa diandalkan, sepertinya. Tapi saya tidak yakin seharian dia mengerjakan apa.”
+d1: “I basically saved that deal.” The manager subtracts thirty per cent. || “Pokoknya deal itu saya yang menyelamatkan.” Atasannya langsung mengurangi klaim itu sekitar tiga puluh persen.
 d2: “I built the model”, with two others. “Can I trust his reports?” || “Saya yang membangun modelnya”, padahal bertiga. “Laporannya bisa saya percaya tidak, ya?”
 d3: “Memo 14 approved first time; Yosef’s template saved a day.” “I know what she does, and I can check it.” || “Memo 14 disetujui tanpa revisi; templat Yosef menghemat satu hari.” “Saya tahu apa yang dia kerjakan, dan saya bisa mengeceknya.”
 i: eye,mic,x,check
-band: Legibility is factual (numbers, dates and artefacts); it names who helped; and it reaches the people who decide. || Keterbacaan itu faktual (angka, tanggal, artefak), menyebut siapa yang membantu, dan sampai ke orang-orang yang memutuskan.
+band: Legibility is factual (numbers, dates and artefacts); it names who helped; and it reaches the people who decide. || Kerja yang mudah dibaca itu faktual (angka, tanggal, artefak), menyebut siapa yang membantu, dan sampai ke orang-orang yang mengambil keputusan.
 
 @2.2#1
-t: A weekly line of fifteen to forty words is the highest-yield habit in the module || Laporan mingguan sepanjang lima belas sampai empat puluh kata adalah kebiasaan dengan imbal hasil tertinggi di modul ini
+t: A weekly line of fifteen to forty words is the highest-yield habit in the module || Laporan mingguan sepanjang lima belas sampai empat puluh kata adalah kebiasaan dengan hasil terbesar di modul ini
 em: fifteen to forty words || lima belas sampai empat puluh kata
-sub: Friday afternoon, the same time every week, after asking once: “Pak, boleh saya kirim ringkasan singkat tiap Jumat?” || Jumat sore, di jam yang sama setiap minggu, setelah sekali meminta izin: “Pak, boleh saya kirim ringkasan singkat tiap Jumat?”
+sub: Friday afternoon, the same time every week, after asking once: “Pak, boleh saya kirim ringkasan singkat tiap Jumat?” || Jumat sore, di jam yang sama setiap minggu, setelah sekali meminta izin: “Pak, boleh saya kirim ringkasan singkat setiap Jumat?”
 lay: grid
 n0: Weekly line || Laporan mingguan
-n1: One-on-one agenda || Agenda sesi empat mata
+n1: One-on-one agenda || Agenda pertemuan empat mata
 n2: Close-out note || Catatan penutup
-d0: Done (with a number), next (by when), blocked (what, from whom) or “none”. || Selesai (dengan angka), berikutnya (kapan), terhambat (apa, dari siapa) atau “tidak ada”.
-d1: The day before, three lines: one result, one decision or help needed, one development question. || Sehari sebelumnya, tiga baris: satu hasil, satu keputusan atau bantuan yang diperlukan, satu pertanyaan pengembangan diri.
-d2: After any work longer than a week, half a page: asked, delivered, what changed, who contributed, where the files are. || Setelah pekerjaan yang lebih dari seminggu, setengah halaman: diminta, diserahkan, apa yang berubah, siapa yang berkontribusi, di mana berkasnya.
+d0: Done (with a number), next (by when), blocked (what, from whom) or “none”. || Selesai (dengan angka), berikutnya (kapan), terhambat (apa, oleh siapa) atau “tidak ada”.
+d1: The day before, three lines: one result, one decision or help needed, one development question. || Sehari sebelumnya, tulis tiga baris: satu hasil, satu keputusan atau bantuan yang kamu perlukan, satu pertanyaan untuk pengembangan dirimu.
+d2: After any work longer than a week, half a page: asked, delivered, what changed, who contributed, where the files are. || Setelah pekerjaan yang berjalan lebih dari seminggu, tulis setengah halaman: apa yang diminta, apa yang diserahkan, apa yang berubah, siapa yang berkontribusi, dan di mana berkasnya.
 i: calendar,list,doc
-band: Three effects at once: an always-current answer to “what does she do?”, problems surfaced early, and a dated record that becomes December’s self-assessment. || Tiga efek sekaligus: jawaban yang selalu terbaru untuk “sebenarnya dia mengerjakan apa?”, masalah yang muncul lebih awal, dan catatan bertanggal yang di bulan Desember menjadi penilaian dirimu.
+band: Three effects at once: an always-current answer to “what does she do?”, problems surfaced early, and a dated record that becomes December’s self-assessment. || Tiga manfaat sekaligus: jawaban yang selalu terbaru untuk “sebenarnya dia mengerjakan apa?”, masalah yang terlihat lebih awal, dan catatan bertanggal yang di bulan Desember menjadi bahan penilaian dirimu.
 
 @2.2#2
-t: Work that becomes a named document others reuse speaks without you || Pekerjaan yang menjadi dokumen bernama dan dipakai ulang orang lain bisa bicara tanpa kehadiranmu
-em: speaks without you || bisa bicara tanpa kehadiranmu
-sub: An analysis in your head or buried in an email thread is seen once; a named, dated file in the shared folder is found, forwarded and reused. || Analisis yang hanya ada di kepalamu atau terkubur di utas email dilihat sekali saja. Berkas bernama dan bertanggal di folder bersama akan ditemukan, diteruskan, dan dipakai ulang.
+t: Work that becomes a named document others reuse speaks without you || Pekerjaan yang menjadi dokumen bernama dan dipakai lagi oleh orang lain akan bicara untukmu, walaupun kamu tidak ada
+em: speaks without you || bicara untukmu, walaupun kamu tidak ada
+sub: An analysis in your head or buried in an email thread is seen once; a named, dated file in the shared folder is found, forwarded and reused. || Analisis yang hanya ada di kepalamu atau terkubur di utas email hanya dilihat sekali. Berkas yang diberi nama dan tanggal di folder bersama akan ditemukan, diteruskan, dan dipakai lagi.
 lay: flow
 n0: A fix || Sebuah perbaikan
 n1: A repeated explanation || Penjelasan berulang
 n2: An analysis || Sebuah analisis
 n3: A finished piece of work || Pekerjaan yang selesai
-d0: Becomes a checklist or runbook; the reconciliation checklist is still used by the branch. || Menjadi daftar periksa atau panduan kerja; daftar periksa rekonsiliasi itu masih dipakai cabangnya.
-d1: Becomes a one-page guide the third time someone asks how to read a cash-flow table. || Menjadi panduan satu halaman, begitu orang ketiga bertanya cara membaca tabel arus kas.
-d2: Becomes a named, dated note: “Analisis penolakan kredit UMKM Q2, v1, Nadia”. || Menjadi catatan bernama dan bertanggal: “Analisis penolakan kredit UMKM Q2, v1, Nadia”.
-d3: Becomes a close-out note that a future colleague can pick up. || Menjadi catatan penutup yang bisa dilanjutkan rekan di masa depan.
+d0: Becomes a checklist or runbook; the reconciliation checklist is still used by the branch. || Menjadi daftar periksa atau panduan kerja; daftar periksa rekonsiliasi itu masih dipakai di cabangnya.
+d1: Becomes a one-page guide the third time someone asks how to read a cash-flow table. || Menjadi panduan satu halaman, saat orang ketiga bertanya cara membaca tabel arus kas.
+d2: Becomes a named, dated note: “Analisis penolakan kredit UMKM Q2, v1, Nadia”. || Menjadi catatan yang diberi nama dan tanggal: “Analisis penolakan kredit UMKM Q2, v1, Nadia”.
+d3: Becomes a close-out note that a future colleague can pick up. || Menjadi catatan penutup yang bisa dilanjutkan oleh rekan kerja di kemudian hari.
 i: gear,book,chart,flag
-band: Each reuse is a small piece of reputation earned while you are doing something else. || Setiap kali dipakai ulang, kamu mendapat sedikit reputasi sementara kamu sedang mengerjakan hal lain.
+band: Each reuse is a small piece of reputation earned while you are doing something else. || Setiap kali dipakai lagi, reputasimu bertambah sedikit, sementara kamu sedang mengerjakan hal lain.
 
 @2.2#3
-t: Name who helped, precisely, and bring one prepared point to every meeting || Sebut siapa yang membantu dengan tepat, dan bawa satu poin yang sudah disiapkan ke setiap rapat
-em: name who helped, precisely || Sebut siapa yang membantu dengan tepat
-sub: A person who gives credit accurately is believed when they claim some; “thanks to the team” is polite and invisible. || Orang yang memberi pujian dengan akurat juga dipercaya saat mengklaim bagiannya sendiri. “Terima kasih untuk tim” memang sopan, tetapi tidak terlihat.
+t: Name who helped, precisely, and bring one prepared point to every meeting || Sebut dengan tepat siapa yang membantu, dan bawa satu poin yang sudah disiapkan ke setiap rapat
+em: name who helped, precisely || Sebut dengan tepat siapa yang membantu
+sub: A person who gives credit accurately is believed when they claim some; “thanks to the team” is polite and invisible. || Orang yang memberi pengakuan dengan tepat akan dipercaya saat ia menyebut bagiannya sendiri. “Terima kasih untuk tim” memang sopan, tetapi tidak ada yang benar-benar terlihat.
 lay: columns
 cA: Do || Lakukan
-cAd: Credit and voice || Pujian dan suara
+cAd: Credit and voice || Pengakuan dan suara
 a0: Name the person and the contribution, in writing || Sebut nama orangnya dan kontribusinya, secara tertulis
-a1: Record it factually in the weekly line when your work is presented without your name || Catat dengan datar di laporan mingguan saat pekerjaanmu dipresentasikan tanpa namamu
-a2: One private, calm question with a proposal if it happens again || Satu pertanyaan pribadi yang tenang, dengan usulan, kalau terulang
-a3: One prepared point per meeting, said in the first half || Satu poin yang disiapkan untuk tiap rapat, disampaikan di paruh pertama
+a1: Record it factually in the weekly line when your work is presented without your name || Catat apa adanya di laporan mingguan saat pekerjaanmu dipresentasikan tanpa namamu
+a2: One private, calm question with a proposal if it happens again || Kalau terulang, ajukan satu pertanyaan dengan tenang secara empat mata, lengkap dengan usulan
+a3: One prepared point per meeting, said in the first half || Satu poin yang disiapkan untuk tiap rapat, disampaikan di paruh pertama rapat
 cB: Avoid || Hindari
-cBd: What looks small and costs a lot || Kelihatannya kecil, padahal mahal
+cBd: What looks small and costs a lot || Kelihatannya kecil, tetapi akibatnya besar
 b0: “Thanks to the team” || “Terima kasih untuk tim”
-b1: Correcting someone in the meeting || Mengoreksi orang di dalam rapat
+b1: Correcting someone in the meeting || Mengoreksi orang di depan peserta rapat
 b2: Complaining to others || Mengeluh ke orang lain
 b3: Waiting for the perfect moment to speak || Menunggu momen yang sempurna untuk bicara
 ic: check,x
 ia: pen,doc,chat,mic
 ib: users,warn,x,clock
-band: The people you name become allies who speak well of you when you are not there. || Orang yang kamu sebut namanya menjadi sekutu yang akan berbicara baik tentangmu saat kamu tidak ada.
+band: The people you name become allies who speak well of you when you are not there. || Orang yang kamu sebut namanya akan menjadi pendukungmu dan berbicara baik tentangmu saat kamu tidak ada.
 img: bg/visibility.jpg
 
 @2.3#0
-t: General questions get politeness; specific questions get information || Pertanyaan umum memancing basa-basi; pertanyaan spesifik memancing informasi
-em: specific questions get information || pertanyaan spesifik memancing informasi
+t: General questions get politeness; specific questions get information || Pertanyaan umum dijawab dengan basa-basi; pertanyaan spesifik dijawab dengan informasi
+em: specific questions get information || pertanyaan spesifik dijawab dengan informasi
 sub: “Ada masukan, Pak?” almost always gets “Sudah bagus.” That is not feedback; it is politeness. || “Ada masukan, Pak?” hampir selalu dijawab “Sudah bagus.” Itu bukan masukan, melainkan basa-basi.
 lay: columns
 cA: Vague || Samar
-cAd: Gets politeness || Memancing basa-basi
+cAd: Gets politeness || Dijawab dengan basa-basi
 a0: “Ada masukan, Pak?” || “Ada masukan, Pak?”
 a1: “Bagaimana kinerja saya?” || “Bagaimana kinerja saya?”
 a2: “Presentasi saya oke?” || “Presentasi saya oke?”
 a3: “Saya sudah bagus belum?” || “Saya sudah bagus belum?”
 cB: Specific || Spesifik
-cBd: Gets information || Memancing informasi
+cBd: Gets information || Dijawab dengan informasi
 b0: “Di memo kemarin, bagian mana yang paling perlu saya perbaiki?” || “Di memo kemarin, bagian mana yang paling perlu saya perbaiki?”
 b1: “Kalau saya hanya boleh memperbaiki satu hal bulan depan, apa itu?” || “Kalau saya hanya boleh memperbaiki satu hal bulan depan, apa itu?”
 b2: “Di menit mana Ibu mulai kehilangan alurnya?” || “Di menit mana Ibu mulai kehilangan alurnya?”
@@ -167,141 +167,141 @@ b3: “Apa yang dilakukan analis terbaik yang belum saya lakukan?” || “Apa y
 ic: x,check
 ia: question,question,question,question
 ib: doc,target,clock,star
-band: One artefact, one moment, one thing to change: a true answer becomes easy and a polite non-answer becomes awkward. || Satu artefak, satu momen, satu hal yang perlu diubah: jawaban jujur jadi mudah, dan jawaban basa-basi justru terasa janggal.
+band: One artefact, one moment, one thing to change: a true answer becomes easy and a polite non-answer becomes awkward. || Satu artefak, satu momen, satu hal yang perlu diubah: jawaban jujur jadi mudah diberikan, dan jawaban basa-basi justru terasa janggal.
 img: bg/two-different-muscles.jpg
 
 @2.3#1
-t: Hard feedback fires a trigger before thought; hold, clarify, thank, and decide later || Masukan yang pedas memicu reaksi sebelum pikiran bekerja; tahan, perjelas, berterima kasih, dan putuskan nanti
-em: hold, clarify, thank || tahan, perjelas, berterima kasih
-sub: Three triggers worth recognising in yourself, from D. Stone and S. Heen, Thanks for the Feedback. || Tiga pemicu yang layak kamu kenali dalam dirimu, dari D. Stone dan S. Heen, Thanks for the Feedback.
+t: Hard feedback fires a trigger before thought; hold, clarify, thank, and decide later || Masukan yang keras memicu reaksi sebelum kamu sempat berpikir: tahan diri, minta penjelasan, berterima kasih, dan putuskan nanti
+em: hold, clarify, thank || tahan diri, minta penjelasan, berterima kasih
+sub: Three triggers worth recognising in yourself, from D. Stone and S. Heen, Thanks for the Feedback. || Tiga pemicu yang perlu kamu kenali dalam dirimu, dari buku Thanks for the Feedback karya D. Stone dan S. Heen.
 lay: grid
-n0: Truth trigger || Pemicu kebenaran
-n1: Relationship trigger || Pemicu hubungan
-n2: Identity trigger || Pemicu identitas
-d0: “That’s not what happened.” Ask for the example; look for the part that is true. || “Bukan begitu kejadiannya.” Minta contohnya; cari bagian yang benar.
-d1: “She has no right to say that.” Separate the message from the messenger; deal with each later. || “Dia tidak berhak bilang begitu.” Pisahkan pesannya dari pembawa pesannya; urus masing-masing nanti.
-d2: “So I’m bad at my job.” Name one behaviour, not a verdict on you. || “Jadi saya memang tidak becus bekerja.” Sebut satu perilaku, bukan vonis tentang dirimu.
+n0: Truth trigger || Pemicu “itu tidak benar”
+n1: Relationship trigger || Pemicu “siapa dia?”
+n2: Identity trigger || Pemicu “jadi aku gagal”
+d0: “That’s not what happened.” Ask for the example; look for the part that is true. || “Bukan begitu kejadiannya.” Minta contohnya, lalu cari bagian yang benar.
+d1: “She has no right to say that.” Separate the message from the messenger; deal with each later. || “Dia tidak berhak bilang begitu.” Pisahkan pesannya dari orang yang menyampaikannya, lalu urus masing-masing nanti.
+d2: “So I’m bad at my job.” Name one behaviour, not a verdict on you. || “Jadi saya memang tidak becus bekerja.” Sebut satu perilaku yang perlu diubah, bukan vonis tentang dirimu.
 i: scale,users,person
-band: Do not answer the content in the first breath: “Boleh diceritakan lebih lanjut?”, then listen, then thank, then decide outside the room. || Jangan menanggapi isinya di tarikan napas pertama. “Boleh diceritakan lebih lanjut?”, lalu dengarkan, berterima kasih, dan putuskan di luar ruangan.
+band: Do not answer the content in the first breath: “Boleh diceritakan lebih lanjut?”, then listen, then thank, then decide outside the room. || Jangan langsung menanggapi isinya. Tanyakan “Boleh diceritakan lebih lanjut?”, lalu dengarkan, berterima kasih, dan putuskan setelah keluar dari ruangan.
 
 @2.3#2
-t: Sort every piece of feedback with three questions before you act on any of it || Pilah setiap masukan dengan tiga pertanyaan sebelum menindaklanjuti salah satunya
+t: Sort every piece of feedback with three questions before you act on any of it || Pilah setiap masukan dengan tiga pertanyaan sebelum kamu menindaklanjutinya
 em: three questions || tiga pertanyaan
-sub: Pattern or one-off? Who said it, about what? What would acting cost, and what would it be worth? || Pola atau sekali? Siapa yang bilang, tentang apa? Berapa biaya menindaklanjutinya, dan berapa nilainya?
+sub: Pattern or one-off? Who said it, about what? What would acting cost, and what would it be worth? || Pola atau hanya sekali? Siapa yang mengatakannya, tentang apa? Berapa biaya untuk menindaklanjutinya, dan seberapa besar manfaatnya?
 lay: list
-n0: Mbak Rara: “kalau bingung tanya saja, jangan ditebak”, with Dita’s “takut minta tolong”: act now || Mbak Rara: “kalau bingung tanya saja, jangan ditebak”, bersama “takut minta tolong” dari Dita: lakukan sekarang
-n1: Pak Bambang: “kesimpulannya taruh di depan”: one-off, cheap, high value, act now || Pak Bambang: “kesimpulannya taruh di depan”: sekali, murah, bernilai tinggi, lakukan sekarang
-n2: Yosef: “pakai Python saja biar cepat”: one-off, expensive, low value here, park || Yosef: “pakai Python saja biar cepat”: sekali, mahal, bernilai rendah di sini, simpan dulu
+n0: Mbak Rara: “kalau bingung tanya saja, jangan ditebak”, with Dita’s “takut minta tolong”: act now || Mbak Rara: “kalau bingung tanya saja, jangan ditebak”, ditambah “takut minta tolong” dari Dita: kerjakan sekarang
+n1: Pak Bambang: “kesimpulannya taruh di depan”: one-off, cheap, high value, act now || Pak Bambang: “kesimpulannya taruh di depan”: hanya sekali, murah, manfaatnya besar, kerjakan sekarang
+n2: Yosef: “pakai Python saja biar cepat”: one-off, expensive, low value here, park || Yosef: “pakai Python saja biar cepat”: hanya sekali, mahal, manfaatnya kecil di sini, simpan dulu
 l0: A pattern || Sebuah pola
-l1: A cheap one-off || Sekali yang murah
-l2: An expensive one-off || Sekali yang mahal
+l1: A cheap one-off || Sekali saja, biayanya murah
+l2: An expensive one-off || Sekali saja, biayanya mahal
 i: refresh,bolt,pause
-band: Weight feedback by the giver’s view of the work: the memo reviewer on memo quality outweighs a peer who has never read one. || Beri bobot sesuai seberapa dekat pemberinya melihat pekerjaan itu: pemeriksa memo yang bicara soal kualitas memo lebih berbobot daripada rekan yang belum pernah membacanya.
+band: Weight feedback by the giver’s view of the work: the memo reviewer on memo quality outweighs a peer who has never read one. || Beri bobot sesuai seberapa dekat pemberinya melihat pekerjaanmu: masukan pemeriksa memo soal kualitas memo lebih penting daripada masukan rekan yang belum pernah membaca memomu.
 img: pe/ed-writing.jpg
 
 @2.3#3
-t: Feedback dies when givers never learn what happened to it; close the loop within two weeks || Masukan mati ketika pemberinya tidak pernah tahu nasibnya; tutup lingkarannya dalam dua minggu
-em: close the loop within two weeks || tutup lingkarannya dalam dua minggu
-sub: From their side, they took a risk and heard nothing; next time they say “sudah bagus”. || Dari sisi mereka, mereka sudah mengambil risiko lalu tidak mendengar apa-apa. Lain kali mereka bilang “sudah bagus”.
+t: Feedback dies when givers never learn what happened to it; close the loop within two weeks || Masukan berhenti datang kalau pemberinya tidak pernah tahu apa hasilnya; kabari mereka dalam dua minggu
+em: close the loop within two weeks || kabari mereka dalam dua minggu
+sub: From their side, they took a risk and heard nothing; next time they say “sudah bagus”. || Dari sisi mereka, mereka sudah mengambil risiko, lalu tidak mendengar kabar apa pun. Lain kali, mereka hanya akan bilang “sudah bagus”.
 lay: flow
-n0: Act on one piece || Tindak lanjuti satu masukan
-n1: Tell the giver what changed || Beri tahu apa yang berubah
+n0: Act on one piece || Jalankan satu masukan
+n1: Tell the giver what changed || Kabari pemberinya apa yang berubah
 n2: Ask the next question || Ajukan pertanyaan berikutnya
-d0: One concrete change within two weeks, not a general resolution. || Satu perubahan konkret dalam dua minggu, bukan tekad yang umum.
+d0: One concrete change within two weeks, not a general resolution. || Satu perubahan nyata dalam dua minggu, bukan niat yang umum.
 d1: “Mbak, masukan soal jangan menebak itu saya coba; memo terakhir tidak ada koreksi di asumsi.” || “Mbak, masukan soal jangan menebak itu saya coba; memo terakhir tidak ada koreksi di asumsi.”
 d2: “Kalau ada satu hal lagi, apa?” The giver starts watching for your progress. || “Kalau ada satu hal lagi, apa?” Pemberinya mulai memperhatikan kemajuanmu.
 i: bolt,chat,question
-band: A closed loop teaches the giver that feedback to you works, and turns them into a witness of your progress. || Lingkaran yang tertutup mengajari pemberinya bahwa memberimu masukan itu ada hasilnya, dan menjadikannya saksi kemajuanmu.
+band: A closed loop teaches the giver that feedback to you works, and turns them into a witness of your progress. || Kabar tindak lanjut membuat pemberi masukan tahu bahwa masukannya berguna, dan menjadikannya saksi kemajuanmu.
 
 @2.4#0
-t: Overload arrives as a series of reasonable requests; see the week whole, in three bands || Kelebihan beban datang sebagai serangkaian permintaan yang masuk akal; lihat minggumu secara utuh, dalam tiga lapis
-em: three bands || tiga lapis
-sub: Committed, stretch, buffer: a sustainable week for most early-career roles is roughly 70–80%, 10–20% and 10–20%. || Komitmen, tantangan, cadangan: untuk kebanyakan peran di awal karier, minggu yang berkelanjutan kira-kira 70–80%, 10–20%, dan 10–20%.
+t: Overload arrives as a series of reasonable requests; see the week whole, in three bands || Beban berlebih datang sebagai rangkaian permintaan yang masuk akal; lihat seluruh minggumu dalam tiga bagian
+em: three bands || tiga bagian
+sub: Committed, stretch, buffer: a sustainable week for most early-career roles is roughly 70–80%, 10–20% and 10–20%. || Komitmen, tantangan, cadangan: untuk kebanyakan peran di awal karier, pembagian minggu yang sehat kira-kira 70–80%, 10–20%, dan 10–20%.
 lay: grid
 n0: Committed || Komitmen
 n1: Stretch || Tantangan
 n2: Buffer || Cadangan
-d0: Work you have promised, with dates: memos, reports, site visits. Above 90% on Monday, the week will break. || Pekerjaan yang sudah kamu janjikan, lengkap dengan tanggalnya: memo, laporan, kunjungan lapangan. Di atas 90% pada hari Senin, minggu itu akan jebol.
-d1: Work that builds the next gate: the SQL report, the checklist improvement. Zero for three weeks means your gate has stopped moving. || Pekerjaan yang membangun gerbang berikutnya: laporan SQL, perbaikan checklist. Nol selama tiga minggu berarti gerbangmu berhenti bergerak.
-d2: Unallocated time for the surprises that will certainly come. Without it, every surprise goes to your evenings. || Waktu kosong untuk kejutan yang pasti datang. Tanpa cadangan, setiap kejutan jatuh ke malammu.
+d0: Work you have promised, with dates: memos, reports, site visits. Above 90% on Monday, the week will break. || Pekerjaan yang sudah kamu janjikan, lengkap dengan tanggalnya: memo, laporan, kunjungan lapangan. Kalau di hari Senin sudah lebih dari 90%, minggu itu akan kewalahan.
+d1: Work that builds the next gate: the SQL report, the checklist improvement. Zero for three weeks means your gate has stopped moving. || Pekerjaan yang membangun gerbang berikutnya: laporan SQL, perbaikan daftar periksa. Kalau nol selama tiga minggu, gerbangmu berhenti bergerak.
+d2: Unallocated time for the surprises that will certainly come. Without it, every surprise goes to your evenings. || Waktu kosong untuk kejutan yang pasti datang. Tanpa waktu cadangan, setiap kejutan akan menyita malammu.
 i: clipboard,rocket,shield
-band: No buffer means the next surprise breaks something; load is shaped, not endured. || Tanpa cadangan, kejutan berikutnya akan merusak sesuatu. Beban itu ditata, bukan ditanggung.
+band: No buffer means the next surprise breaks something; load is shaped, not endured. || Tanpa cadangan, kejutan berikutnya akan merusak sesuatu. Beban kerja perlu diatur, bukan hanya ditahan.
 
 @2.4#1
-t: The silent yes and the flat no both fail; the professional answer is a trade-off || “Ya” yang diam dan “tidak” yang datar sama-sama gagal; jawaban profesionalnya adalah tukar prioritas
-em: a trade-off || tukar prioritas
-sub: Make the cost of the request visible and let the person who owns the priorities choose. || Tunjukkan biaya dari permintaan itu dan biarkan orang yang memegang prioritas yang memilih.
+t: The silent yes and the flat no both fail; the professional answer is a trade-off || “Ya” tanpa catatan dan “tidak” tanpa pilihan sama-sama gagal; jawaban yang profesional adalah menawarkan pertukaran prioritas
+em: a trade-off || menawarkan pertukaran prioritas
+sub: Make the cost of the request visible and let the person who owns the priorities choose. || Tunjukkan apa yang harus dikorbankan untuk permintaan itu, lalu biarkan orang yang memegang prioritas memilih.
 lay: grid
-n0: Silent yes || Ya yang diam
-n1: Flat no || Tidak yang datar
-n2: Trade-off || Tukar prioritas
-d0: “Siap, Pak.” and a late night. Something slips unannounced; trust drops. || “Siap, Pak.” lalu begadang. Ada yang meleset tanpa kabar; kepercayaan turun.
-d1: “Maaf, saya sedang penuh.” The manager solves it blind; you look unhelpful. || “Maaf, saya sedang penuh.” Atasan menyelesaikannya tanpa informasi; kamu terkesan tidak mau membantu.
+n0: Silent yes || “Ya” tanpa catatan
+n1: Flat no || “Tidak” tanpa pilihan
+n2: Trade-off || Pertukaran prioritas
+d0: “Siap, Pak.” and a late night. Something slips unannounced; trust drops. || “Siap, Pak.” lalu lembur sampai larut. Ada pekerjaan yang terlambat tanpa kabar, dan kepercayaan turun.
+d1: “Maaf, saya sedang penuh.” The manager solves it blind; you look unhelpful. || “Maaf, saya sedang penuh.” Atasan harus mencari jalan keluar tanpa informasi, dan kamu terlihat tidak mau membantu.
 d2: “Bisa: supaya selesai Kamis, X bergeser ke Senin. Bapak pilih yang mana?” The owner of the priorities decides with full information. || “Bisa: supaya selesai Kamis, X bergeser ke Senin. Bapak pilih yang mana?” Pemegang prioritas memutuskan dengan informasi lengkap.
 i: pause,x,scale
-band: Trade, do not swallow: the cost of every yes is paid by something; say what. || Tukar, jangan telan. Setiap “ya” dibayar oleh sesuatu, jadi sebutkan apa.
+band: Trade, do not swallow: the cost of every yes is paid by something; say what. || Tawarkan pertukaran, jangan dipendam sendiri. Setiap “ya” dibayar dengan sesuatu, jadi sebutkan apa yang dikorbankan.
 
 @2.4#2
-t: Recovery is part of what makes the work good, not a reward after it || Pemulihan adalah bagian dari apa yang membuat pekerjaanmu bagus, bukan hadiah setelahnya
-em: not a reward after it || bukan hadiah setelahnya
+t: Recovery is part of what makes the work good, not a reward after it || Istirahat adalah bagian dari kerja yang baik, bukan hadiah setelah bekerja
+em: not a reward after it || bukan hadiah setelah bekerja
 sub: The quality of analytical work falls measurably with lost sleep, long before you feel it. || Kualitas pekerjaan analitis turun secara terukur saat kamu kurang tidur, jauh sebelum kamu merasakannya.
 lay: list
-n0: The minimum you protect except in a genuine crunch week, named as such and ended on a date || Jumlah tidur minimum yang kamu jaga, kecuali di minggu yang benar-benar genting, yang disebut terang-terangan dan punya tanggal berakhir
-n1: A time after which you do not read work messages unless on call or agreed otherwise || Jam setelah itu kamu tidak membaca pesan kerja, kecuali sedang piket atau ada kesepakatan lain
-n2: Messages at 22.00 are usually habit, not urgency; ask once what response time is expected || Pesan pukul 22.00 biasanya kebiasaan, bukan hal mendesak; tanyakan sekali seberapa cepat balasan yang diharapkan
-l0: A sleep floor || Lantai tidur
+n0: The minimum you protect except in a genuine crunch week, named as such and ended on a date || Jam tidur minimum yang selalu kamu jaga, kecuali di minggu yang benar-benar genting, yang disebut dengan jelas dan punya tanggal selesai
+n1: A time after which you do not read work messages unless on call or agreed otherwise || Jam yang setelahnya kamu tidak membaca pesan kerja, kecuali sedang piket atau sudah ada kesepakatan lain
+n2: Messages at 22.00 are usually habit, not urgency; ask once what response time is expected || Pesan pukul 22.00 biasanya hanya kebiasaan, bukan hal mendesak; tanyakan sekali seberapa cepat balasan yang diharapkan
+l0: A sleep floor || Batas minimum tidur
 l1: An evening boundary || Batas malam
 l2: The late message || Pesan larut malam
 i: moon,clock,phone
-band: Set the rules early, while they are easy; a boundary agreed in a calm month holds in a hard one. || Tetapkan aturannya sejak awal, selagi masih mudah. Batas yang disepakati di bulan yang tenang akan bertahan di bulan yang berat.
+band: Set the rules early, while they are easy; a boundary agreed in a calm month holds in a hard one. || Tetapkan aturannya sejak awal, selagi masih mudah. Batas yang disepakati di bulan yang tenang akan tetap berlaku di bulan yang berat.
 img: bg/resilience.jpg
 
 @2.4#3
-t: Burnout has three dimensions in order; respond to the first, not the third || Burnout punya tiga dimensi yang berurutan; tanggapi yang pertama, jangan tunggu yang ketiga
-em: respond to the first || tanggapi yang pertama
-sub: The WHO’s ICD-11 describes burnout as an occupational phenomenon from chronic workplace stress not successfully managed (verify). || ICD-11 dari WHO menggambarkan burnout sebagai fenomena pekerjaan akibat stres kerja kronis yang tidak berhasil dikelola (periksa).
+t: Burnout has three dimensions in order; respond to the first, not the third || Burnout punya tiga tahap yang berurutan; tanggapi tahap pertama, jangan tunggu sampai tahap ketiga
+em: respond to the first || tanggapi tahap pertama
+sub: The WHO’s ICD-11 describes burnout as an occupational phenomenon from chronic workplace stress not successfully managed (check the current rules). || ICD-11 dari WHO menggambarkan burnout sebagai fenomena pekerjaan akibat stres kerja kronis yang tidak berhasil dikelola.
 lay: flow
 n0: Exhaustion || Kelelahan
 n1: Cynicism || Sinisme
-n2: Reduced efficacy || Efektivitas menurun
-d0: A weekend no longer restores you; Sunday dread; repeated small illnesses. Restore the sleep floor and the off-switch; move one committed item. || Akhir pekan tidak lagi memulihkanmu; cemas tiap Minggu malam; sakit ringan yang terus kambuh. Pulihkan lantai tidur dan sakelar mingguan; geser satu butir komitmen.
-d1: “Percuma”; irritation with people you used to like. Talk to a mentor; reconnect one task to its purpose and your next gate. || “Percuma”; mudah kesal pada orang yang dulu kamu sukai. Bicara dengan mentor; hubungkan lagi satu tugas dengan tujuannya dan gerbang berikutnya.
-d2: Unusual mistakes; work takes twice as long. Tell your manager with a proposal; if it persists, see a professional. || Kesalahan yang tidak biasa; pekerjaan makan waktu dua kali lipat. Beri tahu atasanmu dengan usulan; kalau berlanjut, temui tenaga profesional.
+n2: Reduced efficacy || Kinerja menurun
+d0: A weekend no longer restores you; Sunday dread; repeated small illnesses. Restore the sleep floor and the off-switch; move one committed item. || Akhir pekan tidak lagi membuatmu segar; cemas setiap Minggu malam; sering sakit ringan. Kembalikan jam tidur minimum dan waktu yang benar-benar bebas dari kerja; geser satu pekerjaan komitmen.
+d1: “Percuma”; irritation with people you used to like. Talk to a mentor; reconnect one task to its purpose and your next gate. || “Percuma”; mudah kesal pada orang yang dulu kamu sukai. Bicaralah dengan mentor; kaitkan lagi satu tugas dengan tujuannya dan dengan gerbang berikutnya.
+d2: Unusual mistakes; work takes twice as long. Tell your manager with a proposal; if it persists, see a professional. || Kesalahan yang tidak biasa; pekerjaan butuh waktu dua kali lipat. Beri tahu atasanmu sambil membawa usulan; kalau terus berlanjut, temui tenaga profesional.
 i: moon,warn,chart
-band: The first dimension is the easiest to reverse; the people who perform for ten years learned early to shape load and recover. || Dimensi pertama paling mudah dipulihkan. Orang yang tetap berkinerja selama sepuluh tahun sejak awal belajar menata beban dan memulihkan diri.
+band: The first dimension is the easiest to reverse; the people who perform for ten years learned early to shape load and recover. || Tahap pertama paling mudah dipulihkan. Orang yang tetap berkinerja baik selama sepuluh tahun sudah belajar sejak awal cara mengatur beban dan beristirahat.
 
 @2.5#0
-t: Audit like a calibrator: apply the written rules first, then argue with evidence, not adjectives || Mengaudit seperti peserta kalibrasi: terapkan aturan tertulis dulu, lalu berargumen dengan bukti, bukan kata sifat
-em: evidence, not adjectives || bukti, bukan kata sifat
-sub: Four tabs: the review form and its rating rules, Nadia’s numbers, her logs, and notes on Pak Bambang’s scoreboard. || Empat tab: formulir penilaian dan aturan peringkatnya, angka-angka Nadia, catatan-catatannya, dan catatan tentang papan skor Pak Bambang.
+t: Audit like a calibrator: apply the written rules first, then argue with evidence, not adjectives || Audit seperti peserta rapat kalibrasi: terapkan dulu aturan tertulisnya, lalu berargumen dengan bukti, bukan dengan kata sifat
+em: evidence, not adjectives || bukti, bukan dengan kata sifat
+sub: Four tabs: the review form and its rating rules, Nadia’s numbers, her logs, and notes on Pak Bambang’s scoreboard. || Empat tab: formulir penilaian dan aturan nilainya, angka-angka Nadia, catatan kerjanya, dan catatan tentang papan skor Pak Bambang.
 lay: columns
 cA: The rules || Aturannya
 cAd: Numbers have right answers || Angka punya jawaban yang benar
-a0: Apply the rating rules exactly as written || Terapkan aturan peringkat persis seperti yang tertulis
-a1: A trend is evidence for the conversation, not a reason to change the rule || Tren adalah bukti untuk percakapan, bukan alasan untuk mengubah aturan
-a2: Where the number is below the bar, say so first || Kalau angkanya di bawah batas, akui itu lebih dulu
+a0: Apply the rating rules exactly as written || Terapkan aturan penilaian persis seperti yang tertulis
+a1: A trend is evidence for the conversation, not a reason to change the rule || Tren adalah bahan untuk percakapan, bukan alasan untuk mengubah aturan
+a2: Where the number is below the bar, say so first || Kalau angkanya di bawah batas, akui hal itu lebih dulu
 cB: The evidence || Buktinya
 cBd: What the conversation is built from || Bahan untuk menyusun percakapan
 b0: Dated entries from the win log || Entri bertanggal dari catatan capaian
 b1: The weekly lines Pak Bambang already received || Laporan mingguan yang sudah diterima Pak Bambang
-b2: What his scoreboard noticed, and what it did not || Apa yang tertangkap papan skornya, dan apa yang tidak
+b2: What his scoreboard noticed, and what it did not || Apa yang tercatat di papan skornya, dan apa yang terlewat
 ic: scale,doc
 ia: clipboard,chart,hand
 ib: calendar,mail,eye
-band: Honesty with the rules buys credibility for the argument; argue the evidence after you have accepted the number. || Jujur pada aturan membuat argumenmu dipercaya. Berargumenlah dengan bukti setelah kamu menerima angkanya.
+band: Honesty with the rules buys credibility for the argument; argue the evidence after you have accepted the number. || Jujur pada aturan membuat argumenmu dipercaya. Ajukan bukti setelah kamu menerima angkanya.
 img: bg/stage-execution.jpg
 
 @2.5#1
-t: Then plan the half-year: visibility, feedback and load together, because they fail together too || Lalu rencanakan setengah tahun ke depan: visibilitas, masukan, dan beban sekaligus, karena ketiganya juga gagal bersama-sama
+t: Then plan the half-year: visibility, feedback and load together, because they fail together too || Lalu rencanakan enam bulan ke depan: visibilitas, masukan, dan beban kerja sekaligus, karena ketiganya juga gagal bersama-sama
 em: they fail together too || ketiganya juga gagal bersama-sama
 sub: Step 5 is your own audit and plan. Model notes open after you submit. || Langkah 5 adalah audit dan rencanamu sendiri. Catatan model terbuka setelah kamu mengirim jawaban.
 lay: list
-n0: The weekly line, one artefact that travels, one prepared point per meeting || Laporan mingguan, satu artefak yang beredar, satu poin yang disiapkan untuk tiap rapat
-n1: One specific question a month, one loop closed within two weeks || Satu pertanyaan spesifik setiap bulan, satu lingkaran ditutup dalam dua minggu
-n2: Committed, stretch and buffer set on Monday; a sleep floor and an evening boundary || Komitmen, tantangan, dan cadangan ditetapkan setiap Senin; lantai tidur dan batas malam
+n0: The weekly line, one artefact that travels, one prepared point per meeting || Laporan mingguan, satu artefak yang dipakai orang lain, satu poin yang disiapkan untuk tiap rapat
+n1: One specific question a month, one loop closed within two weeks || Satu pertanyaan spesifik setiap bulan, dan satu kabar tindak lanjut dalam dua minggu
+n2: Committed, stretch and buffer set on Monday; a sleep floor and an evening boundary || Komitmen, tantangan, dan cadangan ditetapkan setiap Senin; jam tidur minimum dan batas jam kerja malam
 l0: Visibility || Visibilitas
 l1: Feedback || Masukan
 l2: Load || Beban
 i: eye,chat,scale
-band: A plan that fixes one of the three and ignores the other two will be undone by month-end. || Rencana yang hanya memperbaiki satu dari ketiganya dan mengabaikan dua lainnya akan runtuh di akhir bulan.
+band: A plan that fixes one of the three and ignores the other two will be undone by month-end. || Rencana yang hanya memperbaiki satu dari ketiganya dan mengabaikan dua lainnya akan gagal sebelum akhir bulan.
 img: pe/ed-conversations.jpg
