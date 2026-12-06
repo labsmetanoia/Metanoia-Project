@@ -1345,8 +1345,8 @@ h1, h2, h3, h4, h5, h6 { font-weight: inherit; margin: 0; }
       <div class="products-section-header">
         <h2 class="products-section-title" data-en="Your Products" data-id="Produk Anda">Your Products</h2>
         <p class="products-section-sub"
-           data-en="Five instruments. One climb. Every module moves your Career Bearing."
-           data-id="Lima instrumen. Satu pendakian. Setiap modul meningkatkan Career Bearing Anda.">Five instruments. One climb. Every module moves your Career Bearing.</p>
+           data-en="Five instruments. One climb. Every test, CV check and mock interview moves your Career Bearing."
+           data-id="Lima instrumen. Satu pendakian. Setiap tes, cek CV, dan simulasi wawancara menggerakkan Career Bearing-mu.">Five instruments. One climb. Every test, CV check and mock interview moves your Career Bearing.</p>
       </div>
       <div class="products-grid" id="products-grid"></div>
     </section>
@@ -1419,6 +1419,7 @@ h1, h2, h3, h4, h5, h6 { font-weight: inherit; margin: 0; }
   </div>
 </div>
 
+<script src="products/the-compass/js/compass-evidence.js"></script>
 <script>
 (() => {
 'use strict';
@@ -1470,19 +1471,47 @@ window.setLanguage = function (l) {
 /* ═══ 3. DATA READS (Compass localStorage namespace) ═══ */
 /* A bearing exists only once the person has taken the Career Map. Until then the
    page shows its zero state — no scores, no percentages, no invented level. */
+/* Scores come from the same evidence engine as The Compass (products/the-compass/js/compass-evidence.js):
+   results from the Test Lab, ATS Check, Rope simulations, the Map audit and the conversation log, recent
+   practice and lessons. The onboarding answers set no scores. A bearing exists once onboarding is done or
+   anything is measured; until three Compass Points are measured the page shows the baseline, not a number. */
+function evidenceScores() {
+  if (!window.MT_COMPASS_EVIDENCE) return null;
+  const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } };
+  const J = (k, d) => { try { const v = JSON.parse(ls(k, 'null')); return v == null ? d : v; } catch (e) { return d; } };
+  const SLUG = { aladin: 'the-map', maverick: 'the-pack', nexus: 'the-rope', horizon: 'the-route' };
+  const modDone = (key, i) => { try { if (J('mt-lms-mods:' + SLUG[key], {})[i]) return true; } catch (e) {} try { const p = JSON.parse(sessionStorage.getItem(key + '_progress') || 'null'); return !!(p && p['module_' + i + '_complete'] === true); } catch (e) { return false; } };
+  const modulesDone = (key, n) => { const k = key.replace('_progress', ''); let d = 0; for (let i = 1; i <= n; i++) if (modDone(k, i)) d++; return d; };
+  const PST = { saved: 1, applied: 2, screening: 3, test: 4, interview: 8, final: 10, offer: 12, accepted: 13 };
+  const getApplications = () => {
+    const own = J('compass_applications', []); const seen = {};
+    (Array.isArray(own) ? own : []).forEach(a => { seen[(String(a.company) + '|' + String(a.role)).toLowerCase()] = 1; });
+    const pk = (J('mt_pack_apps', []) || []).filter(x => x && x.company && !seen[(String(x.company) + '|' + String(x.role)).toLowerCase()]).map(x => Object.assign({ interviewDebriefs: [], rejectionDebrief: null }, x.cx || {}, {
+      company: x.company, role: x.role, stage: PST[x.stage] || 2, status: x.stage === 'rejected' ? 'rejected' : x.stage === 'withdrawn' ? 'withdrawn' : 'active',
+      applicationDate: new Date(x.applied || Date.now()).toISOString().slice(0, 10) }));
+    return (Array.isArray(own) ? own : []).concat(pk);
+  };
+  return MT_COMPASS_EVIDENCE.compute({ L, lang: () => lang, getLS: ls, setLS: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }, isDemoMode: false, getApplications, modDone, modulesDone });
+}
 function hasBearing() {
   if (isDemo) return true;
-  try { return !!localStorage.getItem('compass_seed_scores'); } catch (e) { return false; }
+  try { if (localStorage.getItem('compass_seed_scores') || localStorage.getItem('metanoia_onboarded')) return true; } catch (e) {}
+  const ev = evidenceScores();
+  return !!(ev && ev.measuredCount);
 }
 
 function getCompassScores() {
-  let seeds = {};
-  if (isDemo) seeds = FIXTURE.seeds;
-  else { try { seeds = JSON.parse(localStorage.getItem('compass_seed_scores') || '{}') || {}; } catch (e) {} }
+  if (!isDemo) {
+    const ev = evidenceScores();
+    if (ev) return { overall: ev.overall, baseline: ev.baseline, measured: ev.measuredCount,
+      ci: ev.careerIntelligence, ps: ev.profileStrength, ar: ev.assessmentReadiness, ir: ev.interviewReadiness, nc: ev.networkCapital, cm: ev.careerMindset };
+  }
+  const seeds = isDemo ? FIXTURE.seeds : {};
   return {
     overall: Math.round(((seeds.careerIntelligence || 0) + (seeds.profileStrength || 0) +
                          (seeds.interviewReadiness || 0) + (seeds.networkCapital || 0) +
                          (seeds.careerMindset || 0)) / 5),
+    baseline: !isDemo, measured: isDemo ? 5 : 0,
     ci: seeds.careerIntelligence || 0,
     ps: seeds.profileStrength || 0,
     ir: seeds.interviewReadiness || 0,
@@ -1490,6 +1519,8 @@ function getCompassScores() {
     cm: seeds.careerMindset || 0
   };
 }
+/* the number shown for the bearing: the score, or the baseline step while fewer than three points are measured */
+function bearingText(sc, withMax) { return sc.baseline ? L('baseline ', 'titik awal ') + Math.min(3, sc.measured) + '/3' : sc.overall + (withMax ? '/100' : ''); }
 
 function getActiveApplicationCount() {
   if (isDemo) return FIXTURE.apps;
@@ -1580,8 +1611,8 @@ function renderWelcome() {
   const nameEl = document.getElementById('welcome-name');
   nameEl.textContent = name;
   nameEl.hidden = !name;
-  document.getElementById('welcome-score').textContent = scores.overall;
-  document.getElementById('level-name').textContent = level.name;
+  document.getElementById('welcome-score').textContent = bearingText(scores, false);
+  document.getElementById('level-name').textContent = scores.baseline ? L('Building your baseline', 'Menyusun titik awal') : level.name;
 
   const verbEl = document.getElementById('welcome-verb');
   const verb = isReturn ? ['Welcome back', 'Selamat datang kembali'] : ['Welcome', 'Selamat datang'];
@@ -1601,9 +1632,9 @@ function renderCompassCard() {
   const ctaSpan = document.getElementById('compass-cta').querySelector('[data-en]');
 
   if (hasVisited) {
-    document.getElementById('stat-bearing').textContent = scores.overall + '/100';
+    document.getElementById('stat-bearing').textContent = bearingText(scores, true);
     document.getElementById('stat-apps').textContent = appCount;
-    document.getElementById('stat-level').textContent = level.name;
+    document.getElementById('stat-level').textContent = scores.baseline ? L('Baseline', 'Titik awal') : level.name;
     statsEl.style.display = 'flex';
     ctaSpan.dataset.en = 'Continue in Compass →';
     ctaSpan.dataset.id = 'Lanjutkan di Compass →';
@@ -1693,7 +1724,7 @@ function renderProductsGrid() {
 function renderStats() {
   if (!hasBearing()) return;
   const scores = getCompassScores();
-  document.getElementById('stat-overall-score').textContent = scores.overall + '/100';
+  document.getElementById('stat-overall-score').textContent = bearingText(scores, true);
   document.getElementById('stat-applications').textContent = getActiveApplicationCount();
   document.getElementById('stat-learning-streak').textContent = getLearningStreak() + 'd';
 }
@@ -2076,13 +2107,13 @@ function paintOnb() {
     const level = getLevel(scores.overall);
     const r = 34, cf = 2 * Math.PI * r;
     c.innerHTML = '<h2 class="onb-title" style="text-align:center">' + L('Your compass is set.', 'Kompasmu sudah diatur.') + '</h2>' +
-      '<div class="onb-ring-wrap"><svg width="96" height="96" viewBox="0 0 80 80">' +
+(scores.baseline ? '<p class="onb-body-text" style="text-align:center">' + L('Your Career Bearing builds from what you do, not from a questionnaire: a Test Lab set, an ATS check on your CV, a mock interview, a conversation with a mentor. Nothing you have not tried yet counts against you. Three of these and your first bearing appears.', 'Career Bearing-mu tersusun dari apa yang kamu kerjakan, bukan dari kuesioner: satu set Test Lab, satu cek ATS untuk CV-mu, satu simulasi wawancara, satu obrolan dengan mentor. Hal yang belum kamu coba tidak dihitung sebagai nilai buruk. Tiga langkah seperti ini, dan bearing pertamamu muncul.') + '</p>' :       '<div class="onb-ring-wrap"><svg width="96" height="96" viewBox="0 0 80 80">' +
       '<circle class="score-ring-bg" cx="40" cy="40" r="' + r + '" stroke-width="6"/>' +
       '<circle class="score-ring-fill" id="onb-ring-fill" cx="40" cy="40" r="' + r + '" stroke-width="6" stroke-dasharray="' + cf.toFixed(2) + '" stroke-dashoffset="' + cf.toFixed(2) + '"/>' +
       '<text class="score-ring-text" x="40" y="40" font-size="20">' + scores.overall + '</text></svg></div>' +
       '<p class="onb-body-text" style="text-align:center">' +
-      L('Your starting Career Bearing: <b style="color:var(--gold)">' + scores.overall + ' / 100.' + level.name + '</b>.<br>Open The Compass to follow your first True North.',
-        'Career Bearing awalmu: <b style="color:var(--gold)">' + scores.overall + ' / 100.' + level.name + '</b>.<br>Buka The Compass untuk mengikuti True North pertamamu.') + '</p>' +
+      L('Your starting Career Bearing: <b style="color:var(--gold)">' + scores.overall + ' / 100 · ' + level.name + '</b>.<br>Open The Compass to follow your first True North.',
+        'Career Bearing awalmu: <b style="color:var(--gold)">' + scores.overall + ' / 100 · ' + level.name + '</b>.<br>Buka The Compass untuk mengikuti True North pertamamu.') + '</p>') +
       '<div class="onb-actions" style="justify-content:center"><button class="btn btn-primary btn-lg" id="onb-go-btn">' + L('Begin Your Ascent →', 'Mulai Pendakianmu →') + '</button></div>';
     requestAnimationFrame(() => requestAnimationFrame(() => {
       const f = document.getElementById('onb-ring-fill');
@@ -2093,21 +2124,7 @@ function paintOnb() {
 }
 function applyCalibration() {
   try { sessionStorage.setItem('compass_calibration', JSON.stringify(onbAns)); sessionStorage.setItem('compass_onboarded', 'true'); } catch (e) {}
-  const stageScores = {
-    student:                  { ci: 15, ps: 10, ir: 10, nc: 10, cm: 15 },
-    fresh_graduate:           { ci: 20, ps: 15, ir: 15, nc: 15, cm: 20 },
-    early_professional:       { ci: 30, ps: 25, ir: 25, nc: 30, cm: 30 },
-    experienced_professional: { ci: 40, ps: 35, ir: 35, nc: 45, cm: 40 },
-    senior_professional:      { ci: 50, ps: 45, ir: 45, nc: 60, cm: 50 }
-  };
-  const base = stageScores[onbAns.careerStage] || stageScores.student;
-  try {
-    localStorage.setItem('compass_seed_scores', JSON.stringify({
-      careerIntelligence: base.ci, profileStrength: base.ps, interviewReadiness: base.ir,
-      networkCapital: base.nc, careerMindset: base.cm
-    }));
-    localStorage.setItem('compass_network_capital', String(base.nc));
-  } catch (e) {}
+  /* the stage answer tunes the Navigator's advice; it sets no scores (Compass Points come only from evidence) */
 }
 function finishOnb() {
   onbOverlay.classList.remove('show');
