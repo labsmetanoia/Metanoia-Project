@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Route · Lesson 3.5 "Case Assignment: Nadia's Navigation Map" · lesson film.
+     Sets up the case: a pilot that half worked, a recommendation due in three weeks, a manager on leave, a senior
+     sceptic, and an intern with five weeks left. People are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Route 3.5 · A pilot that half worked</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'route-3-5-half-worked', look: 'route', module: 3, lesson: '3.5', title: ['A pilot that half worked', 'Uji coba yang setengah berhasil'], who: 'NADIA',
+  beats: [
+    { cap: [['One branch yes,', 'Satu cabang berhasil,'], ['*one branch not.*', '*satu tidak.*']],
+      say: [['Nadia’s document check ran at two branches. One shows a clear result. The other does not, for reasons that are about people, not paperwork.', 'Daftar periksa dokumen buatan Nadia diuji di dua cabang. Satu menunjukkan hasil yang jelas. Yang lain tidak, karena alasan yang menyangkut orang, bukan berkas.'],
+            ['The regional head wants a recommendation on fourteen branches in three weeks.', 'Kepala wilayah meminta rekomendasi untuk empat belas cabang dalam tiga minggu.']],
+      v: 'pair', a: { title: ['BRANCH A', 'CABANG A'], lines: [['returned files', 'berkas dikembalikan'], ['down by half', 'turun separuh']] }, b: { title: ['BRANCH B', 'CABANG B'], lines: [['no change,', 'tidak berubah,'], ['checklist skipped', 'daftar periksa dilewati']] } },
+    { cap: [['Every relationship', 'Setiap hubungan'], ['*in play.*', '*ikut berperan.*']],
+      say: [['Her manager is on leave next week. A respected senior sceptic has the regional head’s ear. Her intern has five weeks left.', 'Atasannya cuti minggu depan. Seorang senior yang disegani dan masih ragu punya akses ke kepala wilayah. Anak magangnya tinggal lima minggu lagi.'],
+            ['Map up, across and down before writing a word of the recommendation.', 'Petakan hubungan ke atas, ke samping, dan ke bawah sebelum menulis satu kata pun dari rekomendasinya.']],
+      v: 'row', items: [{ ic: 'flag', label: ['UP', 'KE ATAS'], note: ['manager on leave', 'atasan cuti'] }, { ic: 'people', label: ['ACROSS', 'KE SAMPING'], note: ['the sceptic', 'si peragu'] }, { ic: 'school', label: ['DOWN', 'KE BAWAH'], note: ['the intern', 'anak magang'] }], who: false },
+    { cap: [['An honest', 'Rekomendasi'], ['*recommendation.*', 'yang *jujur.*']],
+      say: [['The honest recommendation may not be fourteen branches at once. It may be four, with the reason the second branch failed fixed first.', 'Rekomendasi yang jujur mungkin bukan empat belas cabang sekaligus. Mungkin empat dulu, dengan penyebab kegagalan di cabang kedua diperbaiki lebih dulu.'],
+            ['Pre-align the sceptic, brief the manager before the leave, and plan the intern’s handover.', 'Selaraskan dulu dengan si peragu, kabari atasan sebelum ia cuti, dan rencanakan serah terima anak magangnya.']],
+      v: 'sheet', kicker: ['THE PLAN', 'RENCANANYA'], rows: [{ t: ['scale to 4 branches, not 14', 'perluas ke 4 cabang, bukan 14'], mark: 'ok' }, { t: ['fix branch B first', 'perbaiki cabang B dulu'], mark: 'ok' }, { t: ['meet the sceptic this week', 'temui si peragu minggu ini'], mark: 'ok' }, { t: ['intern handover by week 4', 'serah terima magang minggu ke-4'], mark: 'ok' }] }
+  ],
+  end: { title: ['Navigate first,', 'Navigasi dulu,'], word: ['THEN RECOMMEND', 'BARU REKOMENDASIKAN'], say: [['Read what worked and why the other did not, map every relationship, and recommend what the evidence supports.', 'Baca apa yang berhasil dan kenapa yang lain tidak, petakan setiap hubungan, dan rekomendasikan apa yang didukung bukti.']] }
+});
+</script></body></html>
