@@ -296,6 +296,21 @@ function client() {
   ok(r.status === 200 && r.j.feedback && r.j.feedback.structure && typeof r.j.feedback.structure.result === 'boolean' && r.j.feedback.improvements.length >= 1 && r.j.feedback.rewrite, 'an admin trial returns structured interview feedback', r.j);
   r = await anon('POST', '/api/admin/coach/trial', { kind: 'cv', text: 'Bertanggung jawab mengelola akun media sosial himpunan mahasiswa', lang: 'id' }, A);
   ok(r.status === 200 && r.j.feedback.checks && 'measurable' in r.j.feedback.checks && /angka/.test(JSON.stringify(r.j.feedback)), 'a CV bullet trial answers in Bahasa Indonesia with its checks', r.j);
+  /* the newer kinds: a CV against a job description, a whole practice interview, a 90-day plan, one win, one question */
+  const jdText = 'Management Trainee, Finance. Requirements: degree in accounting or finance, Excel and SQL, experience with reconciliation, clear written reports, stakeholder communication.';
+  const cvText = 'Nadia Putri. Accounting graduate, GPA 3.6. Internship at Bank Sinar: reconciled daily reports for three branches. Treasurer of the student association. Skills: Excel, PowerPoint.'.repeat(3);
+  r = await anon('POST', '/api/admin/coach/trial', { kind: 'ats', question: 'too short', text: cvText, lang: 'en' }, A);
+  ok(r.status === 400 && r.j.field === 'question', 'an ATS review needs the job description', r.j);
+  r = await anon('POST', '/api/admin/coach/trial', { kind: 'ats', question: jdText, text: cvText, lang: 'en' }, A);
+  ok(r.status === 200 && r.j.feedback.summary && Array.isArray(r.j.feedback.requirements) && Array.isArray(r.j.feedback.issues) && r.j.feedback.issues[0].fix, 'an ATS trial returns requirements and issues with fixes', r.j);
+  r = await anon('POST', '/api/admin/coach/trial', { kind: 'session', question: 'HR screen', text: 'Q1: Tell me about yourself.\nA1: ' + answerEn + '\nQ2: Why this company?\nA2: I like finance.', lang: 'id' }, A);
+  ok(r.status === 200 && r.j.feedback.overall && Array.isArray(r.j.feedback.gaps) && Array.isArray(r.j.feedback.answers), 'a session trial returns an overall view, gaps and per-answer notes', r.j);
+  r = await anon('POST', '/api/admin/coach/trial', { kind: 'plan', text: 'Objective: own the monthly sales report end to end by day 90. Key result 1: report errors per month from 6 to 1.', lang: 'en' }, A);
+  ok(r.status === 200 && r.j.feedback.verdict && Array.isArray(r.j.feedback.milestones), 'a plan trial returns a verdict and milestones', r.j);
+  r = await anon('POST', '/api/admin/coach/trial', { kind: 'win', text: 'Rebuilt the weekly stock report, prep time went down a lot', lang: 'en' }, A);
+  ok(r.status === 200 && r.j.feedback.cv_bullet && r.j.feedback.star, 'a win trial returns a STAR shape and a CV bullet', r.j);
+  r = await anon('POST', '/api/admin/coach/trial', { kind: 'ask', question: 'Objective: own the monthly report.', text: 'Is my objective too big for 90 days?', lang: 'en' }, A);
+  ok(r.status === 200 && r.j.feedback.answer, 'an ask trial returns an answer', r.j);
   r = await m2('POST', '/api/admin/coach/mode', { mode: 'on' });
   ok(r.status === 401, 'a member cannot open the coach', r.status);
   r = await anon('POST', '/api/admin/coach/mode', { mode: 'maybe' }, A);
