@@ -44552,6 +44552,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menguji sebuah pilihan secara etis sebelum berkomitmen."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-7-2-why-empty-seat-en.mp4",
+        "id": "../../assets/lms/films/route-7-2-why-empty-seat-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-7-2-why-empty-seat-en-poster.jpg",
+        "id": "../../assets/lms/films/route-7-2-why-empty-seat-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-7-2-why-empty-seat-en.vtt",
+        "id": "../../assets/lms/films/route-7-2-why-empty-seat-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Why is the seat empty?",
+        "id": "Kenapa kursinya kosong?"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Why is the seat empty?”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Kenapa kursinya kosong?”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
@@ -45944,6 +45977,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menuntaskan kepindahannya: wawancara internal, level dan gaji, pelepasan dan serah terima."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-7-3-jangan-dulu-en.mp4",
+        "id": "../../assets/lms/films/route-7-3-jangan-dulu-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-7-3-jangan-dulu-en-poster.jpg",
+        "id": "../../assets/lms/films/route-7-3-jangan-dulu-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-7-3-jangan-dulu-en.vtt",
+        "id": "../../assets/lms/films/route-7-3-jangan-dulu-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "“Jangan dulu”",
+        "id": "“Jangan dulu”"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: ““Jangan dulu””. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: ““Jangan dulu””. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
@@ -47278,6 +47344,39 @@ window.MT_LMS['the-route'] = {
        "id": "Memakai bulan terakhir untuk menyerahkan pekerjaan dengan baik dan meninggalkan reputasi yang ikut terbawa."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-7-4-handover-en.mp4",
+        "id": "../../assets/lms/films/route-7-4-handover-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-7-4-handover-en-poster.jpg",
+        "id": "../../assets/lms/films/route-7-4-handover-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-7-4-handover-en.vtt",
+        "id": "../../assets/lms/films/route-7-4-handover-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The handover that came back",
+        "id": "Serah terima yang berbalas"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The handover that came back”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Serah terima yang berbalas”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
@@ -48631,6 +48730,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menemukan risiko kontrak dan mengurutkan kepindahan ke luar dengan benar."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-7-5-stay-or-move-en.mp4",
+        "id": "../../assets/lms/films/route-7-5-stay-or-move-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-7-5-stay-or-move-en-poster.jpg",
+        "id": "../../assets/lms/films/route-7-5-stay-or-move-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-7-5-stay-or-move-en.vtt",
+        "id": "../../assets/lms/films/route-7-5-stay-or-move-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "Stay, move in, or move out",
+        "id": "Bertahan, pindah dalam, atau keluar"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Stay, move in, or move out”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Bertahan, pindah dalam, atau keluar”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-signpost-building-contract-scales.svg",
@@ -51601,6 +51733,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menerapkan aturan yang jelas untuk utang, paylater, dan permintaan bantuan dari keluarga."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-8-2-moved-at-start-en.mp4",
+        "id": "../../assets/lms/films/route-8-2-moved-at-start-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-8-2-moved-at-start-en-poster.jpg",
+        "id": "../../assets/lms/films/route-8-2-moved-at-start-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-8-2-moved-at-start-en.vtt",
+        "id": "../../assets/lms/films/route-8-2-moved-at-start-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Moved at the start",
+        "id": "Disisihkan di awal"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Moved at the start”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Disisihkan di awal”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
