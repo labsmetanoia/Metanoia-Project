@@ -4160,7 +4160,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "The weak review measures effort, draws no diagnosis, and prescribes more of the same. The strong review compares leading indicators against targets, names the leak without over-reading one week, chooses one change, and notices a real gain.",
-          "id": "Tinjauan yang lemah mengukur usaha, tidak menarik diagnosis, dan meresepkan lebih banyak hal yang sama."
+          "id": "Tinjauan yang lemah mengukur usaha, tidak menarik diagnosis, dan meresepkan lebih banyak hal yang sama. Tinjauan yang kuat membandingkan indikator penuntun dengan target, menyebut bocornya tanpa menyimpulkan berlebihan dari satu minggu, memilih satu perubahan, dan mencatat kemajuan yang nyata."
          }
         },
         {
@@ -7300,7 +7300,11 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "doc",
            "en": "Capital audit",
-           "id": "Audit modal"
+           "id": "Audit modal",
+           "d": {
+            "en": "List three “open gates” you have right now that could build valuable skill in the next three months; things already available to you, not things you would need to win.",
+            "id": "Tulis tiga “gerbang terbuka” yang kamu punya sekarang dan bisa membangun keterampilan berharga dalam tiga bulan ke depan; hal yang sudah tersedia untukmu, bukan yang masih harus kamu perebutkan."
+           }
           },
           {
            "icon": "target",
@@ -16761,7 +16765,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Sapuan pemancing",
            "d": {
             "en": "For each of your top five roles, write one line for each trigger verb, increase, decrease, improve, arrange or create.",
-            "id": "Untuk lima peran teratasmu, tulis satu baris untuk setiap kata kerja pemancing."
+            "id": "Untuk lima peran teratasmu, tulis satu baris untuk setiap kata kerja pemancing: naikkan, turunkan, perbaiki, selenggarakan atau ciptakan."
            }
           },
           {
@@ -30463,7 +30467,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Mencari seperti perekrut",
            "d": {
             "en": "Write the Boolean string a recruiter would use for your target role in your city, target title with an OR alternative, two or three skill keywords, the location.",
-            "id": "Tulis rangkaian pencarian Boolean yang akan dipakai perekrut untuk posisi sasaranmu di kotamu."
+            "id": "Tulis rangkaian pencarian Boolean yang akan dipakai perekrut untuk posisi sasaranmu di kotamu: jabatan sasaran dengan satu alternatif OR, dua atau tiga kata kunci keterampilan, dan lokasinya."
            }
           },
           {
@@ -55733,7 +55737,11 @@ window.MT_LMS['the-pack'] = {
           {
            "icon": "bulb",
            "en": "Name the failure mode",
-           "id": "Sebutkan kegagalannya"
+           "id": "Sebutkan kegagalannya",
+           "d": {
+            "en": "Six lines from AI outputs on Nadia’s material; name the failure mode for each (invents · inflates · converges · local reality · defensibility), or say “fine”.",
+            "id": "Enam baris dari keluaran AI berdasarkan bahan Nadia; sebutkan kegagalan masing-masing (mengarang · melebih-lebihkan · menyeragamkan · kondisi lokal · bisa dipertanggungjawabkan), atau jawab “aman”."
+           }
           },
           {
            "icon": "question",
@@ -58333,7 +58341,7 @@ window.MT_LMS['the-pack'] = {
          },
          "band": {
           "en": "The draft has no specific, no name, no number, and six phrases she would never say. The personalised version has three numbers, three organisations, her own opening sentence, and nothing an interviewer could not ask about for two minutes.",
-          "id": "Draf AI tidak memuat satu pun detail spesifik, nama, atau angka, tetapi memuat enam frasa yang tidak akan pernah diucapkan Nadia."
+          "id": "Draf AI tidak memuat satu pun detail spesifik, nama, atau angka, tetapi memuat enam frasa yang tidak akan pernah diucapkan Nadia. Versi yang sudah dipersonalisasi memuat tiga angka, tiga organisasi, kalimat pembuka khas Nadia, dan tidak ada satu klaim pun yang tidak sanggup ia bicarakan selama dua menit."
          }
         },
         {
@@ -77606,7 +77614,7 @@ window.MT_LMS['the-pack'] = {
            "id": "Tiga contoh nyata",
            "d": {
             "en": "Write one real example each of seeking feedback, trying a new approach, and reflecting on a failure.",
-            "id": "Tulis satu contoh nyata untuk masing-masing."
+            "id": "Tulis satu contoh nyata untuk masing-masing: mencari umpan balik, mencoba cara baru, dan merenungkan kegagalan."
            }
           }
          ]

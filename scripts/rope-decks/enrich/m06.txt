@@ -1,7 +1,7 @@
 # The Rope · Module 6 · The User, Technical and Case Interview
 
 @6.1#0
-em: three fears in work clothes || tiga ketakutan dalam baju kerja
+em: three fears in work clothes || tiga kekhawatiran
 l0: Supervision || Pengawasan
 l1: Learning || Belajar
 l2: The team || Tim

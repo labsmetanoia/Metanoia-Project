@@ -340,10 +340,16 @@ module.exports = function run(cfg) {
         const t = c.tag ? pp(c.tag) : { en: 'The same answer, weak and strong', id: 'Jawaban yang sama, versi lemah dan kuat' };
         const sp = { kind: 'body', auto: 'example', h: { en: 'Worked example', id: 'Contoh nyata' }, t, layout: 'example',
           items: [Object.assign({ l: { en: 'Weak', id: 'Lemah' } }, pp(c.weak)), Object.assign({ l: { en: 'Strong', id: 'Kuat' } }, pp(c.strong))] };
-        const ae = /→\s*(.+)$/.exec(t.en), ai = /→\s*(.+)$/.exec(t.id);
+        /* the phrase set in gold is the "after" half of the tag: after the arrow in English; the Indonesian tags say it in
+           words ("Dari X ke Y", "X, menjadi Y"), so the phrase is read from those forms too */
+        const ae = /→\s*(.+)$/.exec(t.en), ai = /→\s*(.+)$/.exec(t.id) || /,\s*menjadi\s+(.+)$/.exec(t.id) || /^Dari\s.+\ske\s+(.+)$/.exec(t.id);
         if (ae) { sp.em = { en: ae[1] }; if (ai) sp.em.id = ai[1]; }
         if (c.q) sp.sub = pp(c.q);
-        if (c.why) { const w = pp(c.why); sp.band = { en: lead2(w.en, 260), id: lead2(w.id, 280) }; }
+        /* the band says why the strong version works. The Indonesian text says the same in more, shorter sentences,
+           so it is cut by meaning, not by the same count: when the English band holds the whole reason, the
+           Indonesian holds the whole reason too; otherwise it gets room in proportion to the English it stands for */
+        if (c.why) { const w = pp(c.why), en = lead2(w.en, 260), whole = en.length >= w.en.length - 2;
+          sp.band = { en, id: whole && w.id.length <= 380 ? w.id : lead2(w.id, Math.max(280, Math.round(en.length * 1.35))) }; }
         out.push(sp); added.example++;
       }
     }
@@ -363,7 +369,10 @@ module.exports = function run(cfg) {
       const n = st.length, heads = st.map(x => { const h = pp(x.h); return { en: h.en.replace(DR, ''), id: h.id.replace(DR, '') }; });
       /* under each drill's name, the first sentence of its instruction, when it is short in both languages */
       const first = t => { const f = plain(t).split(/(?<=[.!?:])\s+/)[0] || ''; return f.replace(/:$/, '.'); };
-      st.forEach((x, i) => { if (!x.body) return; const en = first(x.body.en), id = first(x.body.id || x.body.en); if (en.length >= 24 && en.length <= 170 && id.length <= 190) heads[i].d = { en, id }; });
+      /* the Indonesian instruction is often two short sentences where the English is one: take sentences until
+         the Indonesian says about as much as the English line does */
+      const firstLike = (t, en) => { const ss = plain(t).split(/(?<=[.!?:])\s+/); let out = ss[0] || ''; for (let k = 1; k < ss.length && out.length < en.length * 0.72 && (out + ' ' + ss[k]).length <= 200; k++) out += ' ' + ss[k]; return out.replace(/:$/, '.'); };
+      st.forEach((x, i) => { if (!x.body) return; const en = first(x.body.en), id = x.body.id ? firstLike(x.body.id, en) : en; if (en.length >= 24 && en.length <= 170 && id.length <= 200) heads[i].d = { en, id }; });
       const icons = iconsFor(heads.map(x => x.en), null, new Set());
       const deb = st.every(x => x.debrief);
       out.push({ kind: 'body', auto: 'practice', h: { en: 'Practice', id: 'Latihan' },

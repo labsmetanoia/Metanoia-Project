@@ -501,7 +501,8 @@ window.MT_LMS['the-route'] = {
           }
          ],
          "em": {
-          "en": "a builder’s week"
+          "en": "a builder’s week",
+          "id": "minggu seorang pembangun"
          },
          "sub": {
           "en": "Friday, month five. Asked “how was your week?”, two officers answer in their notes.",
@@ -1973,7 +1974,8 @@ window.MT_LMS['the-route'] = {
           }
          ],
          "em": {
-          "en": "an architecture"
+          "en": "an architecture",
+          "id": "arsitektur"
          },
          "sub": {
           "en": "Asked by a mentor “where do you want to be in five years?”, two young professionals answer.",
@@ -1981,7 +1983,7 @@ window.MT_LMS['the-route'] = {
          },
          "band": {
           "en": "The second answer names a role family, the way-station before it, the gate in the hiring manager’s words, this year’s focus, and a Version 2 that reuses the same asset. The mentor can now help: with an introduction, a file to practise on, a correction.",
-          "id": "Jawaban kedua menyebut rumpun peran, persinggahan sebelumnya, gerbang dengan kata-kata manajer perekrut, fokus tahun ini, dan Versi 2 yang memakai aset yang sama. Mentornya sekarang bisa membantu: dengan perkenalan, berkas untuk latihan, atau koreksi."
+          "id": "Jawaban kedua menyebut rumpun peran, persinggahan sebelumnya, gerbang dengan kata-kata manajer perekrut, fokus tahun ini, dan Versi 2 yang memakai aset yang sama. Mentornya sekarang bisa membantu: dengan perkenalan, berkas untuk latihan, atau koreksi. Jawaban pertama hanya bisa disemangati."
          }
         },
         {
@@ -3393,7 +3395,8 @@ window.MT_LMS['the-route'] = {
           }
          ],
          "em": {
-          "en": "tripwires and gates"
+          "en": "tripwires and gates",
+          "id": "pemicu dan gerbang"
          },
          "sub": {
           "en": "Mas Arif, an ODP alumnus four years ahead of Nadia, tells her how he decided to stay in his first placement.",
@@ -3401,7 +3404,7 @@ window.MT_LMS['the-route'] = {
          },
          "band": {
           "en": "Mas Arif did nothing wrong except leave the decision to default, which status-quo bias always wins. Nadia’s version costs an hour now and turns every future surprise (a slow year, a recruiter, a family change) into a scheduled, written choice.",
-          "id": "Mas Arif tidak berbuat salah, kecuali menyerahkan keputusannya pada kebiasaan, dan bias status quo selalu menang dalam hal itu."
+          "id": "Mas Arif tidak berbuat salah, kecuali menyerahkan keputusannya pada kebiasaan, dan bias status quo selalu menang dalam hal itu. Versi Nadia hanya butuh satu jam sekarang, dan mengubah setiap kejutan di masa depan (tahun yang lambat, rekruter, perubahan di keluarga) menjadi pilihan tertulis yang terjadwal."
          }
         },
         {
@@ -4828,7 +4831,8 @@ window.MT_LMS['the-route'] = {
           }
          ],
          "em": {
-          "en": "an evidence inventory"
+          "en": "an evidence inventory",
+          "id": "inventaris bukti"
          },
          "sub": {
           "en": "Asked by a mentor to list her strengths after six months, an officer writes two versions.",
@@ -10690,7 +10694,7 @@ window.MT_LMS['the-route'] = {
          },
          "band": {
           "en": "The first answer may even be partly right, but it defends and blames, and teaches Mbak Rara that correcting Nadia costs an argument. The second holds, clarifies what good looks like, thanks, and commits to one behaviour, which is the start of a closed loop.",
-          "id": "Jawaban pertama mungkin sebagian benar, tetapi isinya membela diri dan menyalahkan, dan itu mengajari Mbak Rara bahwa mengoreksi Nadia berarti harus berdebat. Jawaban kedua menahan diri, memperjelas seperti apa yang bagus, berterima kasih, dan berkomitmen pada satu perilaku."
+          "id": "Jawaban pertama mungkin sebagian benar, tetapi isinya membela diri dan menyalahkan, dan itu mengajari Mbak Rara bahwa mengoreksi Nadia berarti harus berdebat. Jawaban kedua menahan diri, memperjelas seperti apa yang bagus, berterima kasih, dan berkomitmen pada satu perilaku. Itulah awal dari lingkaran yang tertutup."
          }
         },
         {
@@ -36443,7 +36447,7 @@ window.MT_LMS['the-route'] = {
          },
          "band": {
           "en": "The first asks a stranger to spend credibility with nothing to bet on. The second offers proof, states the ambition plainly, links it to what his programme needs, and asks only for permission to send something small: the first step in proximity.",
-          "id": "Yang pertama meminta orang asing mempertaruhkan kredibilitasnya tanpa ada yang bisa dipertaruhkan."
+          "id": "Yang pertama meminta orang asing mempertaruhkan kredibilitasnya tanpa ada yang bisa dipertaruhkan. Yang kedua menawarkan bukti, menyampaikan ambisinya dengan lugas, mengaitkannya dengan kebutuhan programnya, dan hanya meminta izin untuk mengirim sesuatu yang kecil: langkah pertama menuju kedekatan."
          }
         },
         {
@@ -47821,7 +47825,7 @@ window.MT_LMS['the-route'] = {
          },
          "band": {
           "en": "The first is formally complete and relationally careless: the manager learns from an inbox and a photo. The second gives thanks, a clear decision, a date within the notice rules, the letter and a named successor plan, so the manager can protect the branch.",
-          "id": "Yang pertama lengkap secara formal tetapi ceroboh secara hubungan: atasannya tahu dari kotak masuk dan sebuah foto."
+          "id": "Yang pertama lengkap secara formal tetapi ceroboh secara hubungan: atasannya tahu dari kotak masuk dan sebuah foto. Yang kedua menyampaikan terima kasih, keputusan yang jelas, tanggal sesuai aturan pemberitahuan, surat resmi, dan rencana pengganti yang disebut namanya, sehingga atasannya bisa melindungi cabangnya."
          }
         },
         {
@@ -57854,7 +57858,7 @@ window.MT_LMS['the-route'] = {
          },
          "band": {
           "en": "The first apologises, narrates and never reaches the ask. The second states the bad news and the decision needed in the first sentence, gives two reasons, offers an option with its risk, and asks, respectfully and in under a minute.",
-          "id": "Yang pertama meminta maaf, bercerita, dan tidak pernah sampai ke permintaannya."
+          "id": "Yang pertama meminta maaf, bercerita, dan tidak pernah sampai ke permintaannya. Yang kedua menyampaikan kabar buruk dan keputusan yang dibutuhkan di kalimat pertama, memberi dua alasan, menawarkan satu opsi beserta risikonya, lalu meminta dengan sopan, dalam waktu kurang dari semenit."
          }
         },
         {

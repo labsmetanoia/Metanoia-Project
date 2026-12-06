@@ -7689,7 +7689,7 @@ window.MT_LMS['the-rope'] = {
            "id": "Gali 25 cerita",
            "d": {
             "en": "Open your Evidence Pantry from The Pack (or your CV) and run the five prompts over every item, then over the experiences that are not on the CV.",
-            "id": "Buka Lemari Bukti dari The Pack (atau CV-mu), lalu ajukan lima pemancing untuk setiap butirnya."
+            "id": "Buka Lemari Bukti dari The Pack (atau CV-mu), lalu ajukan lima pemancing untuk setiap butirnya. Setelah itu, lakukan hal yang sama untuk pengalaman yang tidak ada di CV."
            }
           },
           {
@@ -9222,7 +9222,7 @@ window.MT_LMS['the-rope'] = {
            "id": "Tulis dua cerita Core 10 dengan STAR+L",
            "d": {
             "en": "Using the STAR+L card in the resources, write two stories from your coverage grid as six labelled rows, not as a paragraph.",
-            "id": "Pakai kartu STAR+L di bagian sumber."
+            "id": "Pakai kartu STAR+L di bagian sumber. Tulis dua cerita dari kisi cakupanmu dalam enam baris berlabel, bukan dalam bentuk paragraf."
            }
           },
           {
@@ -10667,7 +10667,7 @@ window.MT_LMS['the-rope'] = {
            "id": "Bengkel cerita kegagalan",
            "d": {
             "en": "Draft your failure story in the four-part structure, what happened (owned), what you did immediately, what you changed, evidence it worked, in under 120 words.",
-            "id": "Tulis draf cerita kegagalanmu dengan susunan empat bagian."
+            "id": "Tulis draf cerita kegagalanmu dengan susunan empat bagian: apa yang terjadi (akui bagianmu), apa yang langsung kamu lakukan, apa yang kamu ubah, dan bukti bahwa perubahan itu berhasil."
            }
           }
          ]
@@ -11829,7 +11829,7 @@ window.MT_LMS['the-rope'] = {
            "id": "Undian sudut",
            "d": {
             "en": "The simulator draws four competency questions; answer each with the same story, opening with the part that question asks about.",
-            "id": "Simulator mengundi empat pertanyaan kompetensi."
+            "id": "Simulator mengundi empat pertanyaan kompetensi. Jawab semuanya dengan cerita yang sama, dan buka setiap jawaban dengan bagian yang ditanyakan."
            }
           },
           {
@@ -11838,7 +11838,7 @@ window.MT_LMS['the-rope'] = {
            "id": "Berganti bahasa",
            "d": {
             "en": "Start one story in Indonesian; halfway through, switch to English (or the reverse) and finish it.",
-            "id": "Mulai satu cerita dalam bahasa Indonesia."
+            "id": "Mulai satu cerita dalam bahasa Indonesia. Di tengah jalan, beralih ke bahasa Inggris (atau sebaliknya) sampai selesai."
            }
           }
          ]
@@ -17625,7 +17625,7 @@ window.MT_LMS['the-rope'] = {
          },
          "band": {
           "en": "The bluff dies at the first probe (“contohnya?”) and costs trust in every other answer. The owned gap names the limit in one sentence, supplies adjacent evidence with a specific action (#14), and turns the gap into motive for the programme.",
-          "id": "Gertakan runtuh di pertanyaan lanjutan pertama (“contohnya?”) dan membuat pewawancara meragukan semua jawaban lainnya."
+          "id": "Gertakan runtuh di pertanyaan lanjutan pertama (“contohnya?”) dan membuat pewawancara meragukan semua jawaban lainnya. Mengakui kekurangan berarti menyebut batasnya dalam satu kalimat, memberi bukti terdekat dengan tindakan yang spesifik (#14), lalu mengubah kekurangan itu menjadi alasan memilih program ini."
          }
         },
         {
@@ -17721,7 +17721,7 @@ window.MT_LMS['the-rope'] = {
            "id": "Petakan dan gambar matriksnya",
            "d": {
             "en": "For each competency question, write primary and backup stories from your Core 10; mark gaps as minable or real, with the one-line plan for each.",
-            "id": "Untuk setiap pertanyaan kompetensi, tulis cerita utama dan cadangan dari Core 10-mu."
+            "id": "Untuk setiap pertanyaan kompetensi, tulis cerita utama dan cadangan dari Core 10-mu. Tandai kekurangan sebagai bisa digali atau nyata, lengkap dengan rencana satu baris untuk masing-masing."
            }
           },
           {
@@ -27524,7 +27524,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "turns to the present"
+          "en": "turns to the present",
+          "id": "diarahkan ke masa kini"
          },
          "sub": {
           "en": "“Kenapa memilih jurusan Manajemen?” Asked in the Bank Sinar phone screen.",
@@ -27620,7 +27621,11 @@ window.MT_LMS['the-rope'] = {
           {
            "icon": "users",
            "en": "The HR set, timed",
-           "id": "Set HR, dengan pengatur waktu"
+           "id": "Set HR, dengan pengatur waktu",
+           "d": {
+            "en": "Run the tryit below, the ten questions in order with the HR persona, with a target of thirty to forty-five seconds per answer and sixty for the opening.",
+            "id": "Jalankan latihan di bawah, yaitu sepuluh pertanyaan secara berurutan bersama persona HR, dengan target tiga puluh sampai empat puluh lima detik untuk tiap jawaban dan enam puluh detik untuk pembukaan."
+           }
           },
           {
            "icon": "target",
@@ -29084,7 +29089,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "three parts"
+          "en": "three parts",
+          "id": "tiga bagian"
          },
          "sub": {
           "en": "“GPA Anda di bawah syarat kami, kenapa?” The HR round, for a candidate with 2,95.",
@@ -30427,7 +30433,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "a researched range"
+          "en": "a researched range",
+          "id": "rentang hasil riset"
          },
          "sub": {
           "en": "“Berapa ekspektasi gaji Anda?” Asked in the fifth minute of a phone screen for an operations associate role in Jakarta.",
@@ -31939,7 +31946,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "balanced"
+          "en": "balanced",
+          "id": "seimbang"
          },
          "sub": {
           "en": "“Kamu sudah punya pacar? Rencana menikah kapan?” Asked warmly, in the tenth minute of a screen.",
@@ -34510,7 +34518,8 @@ window.MT_LMS['the-rope'] = {
           "id": "Setiap pertanyaan user adalah salah satu ketakutan ini dalam baju kerja."
          },
          "em": {
-          "en": "three fears in work clothes"
+          "en": "three fears in work clothes",
+          "id": "tiga kekhawatiran"
          }
         },
         {
@@ -34736,7 +34745,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "concrete and tool-level"
+          "en": "concrete and tool-level",
+          "id": "konkret sampai ke tingkat alat"
          },
          "sub": {
           "en": "“Bagaimana kamu memastikan tidak ada kesalahan di data yang kamu olah?” The Kepala Cabang, ten minutes in.",
@@ -36104,7 +36114,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "protocol"
+          "en": "protocol",
+          "id": "protokol"
          },
          "sub": {
           "en": "“Apa bedanya accrual dan cash basis, dan kenapa bank peduli?” The Kepala Cabang, testing the accounting edge of a management graduate.",
@@ -37471,7 +37482,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "the protocol"
+          "en": "the protocol",
+          "id": "protokol"
          },
          "sub": {
           "en": "“Penjualan salah satu produk kami turun 20% di Sulawesi dalam dua kuartal. Kenapa?” Arunika’s user interviewer, with data available on request.",
@@ -39007,7 +39019,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "structured estimate"
+          "en": "structured estimate",
+          "id": "estimasi yang terstruktur"
          },
          "sub": {
           "en": "“Berapa cangkir kopi susu dijual per hari di Bandung?” Asked mid-case, with paper available.",
@@ -40439,7 +40452,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "the answer"
+          "en": "the answer",
+          "id": "jawabannya"
          },
          "sub": {
           "en": "The first minute of a take-home presentation on KilatPay’s merchant-onboarding drop-off (fictional brief: 38% of merchants who start registration never activate).",
@@ -49431,7 +49445,7 @@ window.MT_LMS['the-rope'] = {
          },
          "band": {
           "en": "The weak answer is ninety seconds of chronology delivered to one face, with the decision buried in a subordinate clause and “Pak” eleven times; the HR partner hears nothing that confirms Round 5, the technical lead hears no evidence, the observer records no eye contact.",
-          "id": "Jawaban yang lemah berisi kronologi selama sembilan puluh detik yang ditujukan ke satu wajah, dengan keputusannya terkubur di anak kalimat dan kata “Pak” diulang berkali-kali."
+          "id": "Jawaban yang lemah berisi kronologi selama sembilan puluh detik yang ditujukan ke satu wajah, dengan keputusannya terkubur di anak kalimat dan kata “Pak” diulang berkali-kali. Mitra HR tidak mendengar apa pun yang mengonfirmasi Putaran 5, pewawancara teknis tidak mendengar bukti, dan pengamat tidak mencatat kontak mata apa pun."
          }
         },
         {
@@ -50692,7 +50706,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "respectful and researched"
+          "en": "respectful and researched",
+          "id": "sopan dan berbekal riset"
          },
          "sub": {
           "en": "The regional director asks: “Kalau Anda bisa memperbaiki satu hal di bank kami, apa itu?”",
@@ -50700,7 +50715,7 @@ window.MT_LMS['the-rope'] = {
          },
          "band": {
           "en": "The weak answer delivers a verdict on the whole strategy from a headline everybody has read, predicts the panel’s own branches being abandoned, and ends by reallocating their budget from a position they have not offered, arrogant, unresearched, and about people in the room.",
-          "id": "Jawaban lemah menjatuhkan vonis atas seluruh strategi berdasarkan berita yang sudah dibaca semua orang, meramalkan cabang milik panel sendiri akan ditinggalkan, dan diakhiri dengan memindahkan anggaran mereka dari posisi yang bahkan belum ditawarkan."
+          "id": "Jawaban lemah menjatuhkan vonis atas seluruh strategi berdasarkan berita yang sudah dibaca semua orang, meramalkan cabang milik panel sendiri akan ditinggalkan, dan diakhiri dengan memindahkan anggaran mereka dari posisi yang bahkan belum ditawarkan. Arogan, tanpa riset, dan menyinggung orang-orang di ruangan itu."
          }
         },
         {
@@ -52000,7 +52015,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "the last scored answer"
+          "en": "the last scored answer",
+          "id": "jawaban terakhir yang dinilai"
          },
          "sub": {
           "en": "The regional director, closing Bank Sinar’s panel: “Ada yang ingin Anda tanyakan?”",
@@ -53284,7 +53300,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "specific"
+          "en": "specific",
+          "id": "spesifik"
          },
          "sub": {
           "en": "The thank-you email to Bank Sinar’s HR business partner, the evening after the regional panel.",
@@ -56112,7 +56129,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "five short sessions"
+          "en": "five short sessions",
+          "id": "lima sesi pendek"
          },
          "sub": {
           "en": "Two learners’ practice logs before a user round with three-level probes.",
@@ -57518,7 +57536,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "fixing one thing"
+          "en": "fixing one thing",
+          "id": "memperbaiki satu hal"
          },
          "sub": {
           "en": "Two learners with the same Round 1 baseline (content 55, structure 60, communication 64), after two weeks.",
@@ -58812,7 +58831,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "evidence"
+          "en": "evidence",
+          "id": "bukti"
          },
          "sub": {
           "en": "The observer’s feedback after a partner round in which the candidate answered “ceritakan saat target Anda meleset”.",
@@ -60252,7 +60272,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "pausing instead"
+          "en": "pausing instead",
+          "id": "memberi jeda"
          },
          "sub": {
           "en": "Two takes of the same forty-second answer by a candidate whose debrief showed 178 words a minute and nine fillers.",
@@ -61594,7 +61615,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "ten days"
+          "en": "ten days",
+          "id": "sepuluh hari"
          },
          "sub": {
           "en": "Two candidates receive the same invitation to a user round, ten days out.",
@@ -64466,7 +64488,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "by decoded value and conditions"
+          "en": "by decoded value and conditions",
+          "id": "nilai yang dibedah dan syarat-syaratnya"
          },
          "sub": {
           "en": "Two offers for a fresh graduate: Offer A, Rp 8 juta a month; Offer B, Rp 7 juta a month (fictional, from the blueprint’s compare).",
@@ -65876,7 +65899,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "the checklist"
+          "en": "the checklist",
+          "id": "daftar periksa"
          },
          "sub": {
           "en": "A twelve-page contract arrives with the message “mohon ditandatangani dan dikirim kembali besok”.",
@@ -67308,7 +67332,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "collaboration"
+          "en": "collaboration",
+          "id": "kolaborasi"
          },
          "sub": {
           "en": "A grade-band employer offers Rp 7 juta base. You hold a real written offer elsewhere at Rp 7,5 juta and prefer this one.",
@@ -68615,7 +68640,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "the prompt decline"
+          "en": "the prompt decline",
+          "id": "penolakan yang cepat"
          },
          "sub": {
           "en": "You have accepted Offer B on Monday. Offer A’s recruiter, who arranged two extra interviews for you, is waiting for your answer.",
@@ -71334,7 +71360,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "evidence"
+          "en": "evidence",
+          "id": "bukti"
          },
          "sub": {
           "en": "Two new officers in the same cohort, week five. Their manager is asked by HR for an early read.",
@@ -72536,7 +72563,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "a specific one"
+          "en": "a specific one",
+          "id": "yang spesifik"
          },
          "sub": {
           "en": "A new MT shares her 30/60/90 plan with her supervisor on day 14.",
@@ -73797,7 +73825,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "owning"
+          "en": "owning",
+          "id": "mengakui"
          },
          "sub": {
           "en": "A new officer finds on Thursday that she entered twelve customer dates in the wrong format on Tuesday. The weekly recap goes to the regional office on Friday.",
@@ -75085,7 +75114,8 @@ window.MT_LMS['the-rope'] = {
           }
          ],
          "em": {
-          "en": "the log"
+          "en": "the log",
+          "id": "catatan"
          },
          "sub": {
           "en": "Month three. The manager opens the review: “Jadi, bagaimana tiga bulan ini menurutmu?”",
@@ -75093,7 +75123,7 @@ window.MT_LMS['the-rope'] = {
          },
          "band": {
           "en": "The strong answer measures three months against the manager’s own week-one words, cites dated evidence including the mistake and its prevention, and closes forward with a proposal. It could only be given by someone who wrote things down on Fridays.",
-          "id": "Jawaban yang kuat mengukur tiga bulan itu dengan kata-kata atasannya sendiri di minggu pertama, menyebut bukti bertanggal termasuk kesalahan dan pencegahannya, lalu ditutup dengan sebuah usulan untuk ke depan."
+          "id": "Jawaban yang kuat mengukur tiga bulan itu dengan kata-kata atasannya sendiri di minggu pertama, menyebut bukti bertanggal termasuk kesalahan dan pencegahannya, lalu ditutup dengan sebuah usulan untuk ke depan. Jawaban seperti itu hanya bisa diberikan orang yang mencatat setiap Jumat."
          }
         },
         {
