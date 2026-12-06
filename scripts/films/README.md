@@ -113,6 +113,8 @@ python3 scripts/films/module/wire.py                                            
 - `collage/audio.py` takes a fifth argument for the band: `kit` (The Pack, bright and busy),
   `room` (The Rope, slower, minor, no backbeat), `ascent` (The Route, straight eighths with a
   climbing figure). Without it the music is that of the lesson films.
+- After rendering, `node scripts/films/audit.js` checks every film file and its registry entry (files, encoding,
+  sound, subtitles in both languages, duration).
 - Before rendering, `node scripts/films/lesson/check.js` builds every lesson film page in both languages, and
   `node scripts/films/lesson/frame-check.js` measures the picture: no text off the frame, in the subtitle band or over
   another text. A speech bubble longer than about 72 letters is set on two lines.
