@@ -3803,5 +3803,16 @@
     if (e.detail && e.detail.tool === 'simulator') open(e.detail.mode || 'home', e.detail.qid || null, e.detail.tryit ? Object.assign({}, e.detail.tryit, { lesson: e.detail.lesson || null }) : null);
   });
 
+  /* deep link from The Pack's application tracker: ?tool=interview&path=<path id> opens that path's set-up */
+  (function () {
+    try {
+      var qs = new URLSearchParams(location.search), id = qs.get('path');
+      if (qs.get('tool') !== 'interview' || !id || !/^[a-z0-9-]{2,40}$/.test(id)) return;
+      /* never past the access gate: a member without The Rope sees the upgrade card, not the simulator */
+      var go = function () { setTimeout(function () { var v = document.getElementById('upgradeVeil'); if (v && v.classList.contains('show')) return; open('path:' + id); }, 80); };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+    } catch (e) {}
+  })();
+
   window.MT_ROPE_SIM = { open: open, close: close, stats: bankStats, paths: function () { return SP && !SP.more && SP.meta && SP.meta.total ? SP.meta.total : specPaths().length; }, _analyse: analyseAnswer, _num: bestNum, _video: function () { return state.vi || null; }, _bridge: bridgeFor, _phases: framePhases, _seat: seatLine, _quote: quoteOf };
 })();
