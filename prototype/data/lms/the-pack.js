@@ -24537,6 +24537,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menjalankan uji teks polos dan uji pratinjau portal, lalu memperbaiki yang rusak."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-4-2-read-the-preview-en.mp4",
+        "id": "../../assets/lms/films/pack-4-2-read-the-preview-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-4-2-read-the-preview-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-4-2-read-the-preview-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-4-2-read-the-preview-en.vtt",
+        "id": "../../assets/lms/films/pack-4-2-read-the-preview-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Read the preview",
+        "id": "Baca halaman pratinjaunya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Read the preview”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Baca halaman pratinjaunya”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/stage-exploration.jpg",
@@ -25701,6 +25734,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Memilih satu dari empat cara jujur untuk menutup setiap kekurangan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-4-3-covered-honestly-en.mp4",
+        "id": "../../assets/lms/films/pack-4-3-covered-honestly-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-4-3-covered-honestly-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-4-3-covered-honestly-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-4-3-covered-honestly-en.vtt",
+        "id": "../../assets/lms/films/pack-4-3-covered-honestly-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Covered, honestly",
+        "id": "Terpenuhi dengan jujur"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Covered, honestly”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Terpenuhi dengan jujur”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/stage-exploration.jpg",
@@ -26839,6 +26905,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menjawab pertanyaan gugur dengan tepat dan membedakan syarat wajib dari syarat tambahan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-4-4-one-drop-down-en.mp4",
+        "id": "../../assets/lms/films/pack-4-4-one-drop-down-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-4-4-one-drop-down-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-4-4-one-drop-down-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-4-4-one-drop-down-en.vtt",
+        "id": "../../assets/lms/films/pack-4-4-one-drop-down-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "One drop-down",
+        "id": "Satu menu pilihan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “One drop-down”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Satu menu pilihan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/stage-exploration.jpg",
@@ -28321,6 +28420,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Memutuskan dengan jujur ketika syarat wajib tidak bisa dipenuhi tepat waktu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-4-5-before-the-portal-en.mp4",
+        "id": "../../assets/lms/films/pack-4-5-before-the-portal-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-4-5-before-the-portal-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-4-5-before-the-portal-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-4-5-before-the-portal-en.vtt",
+        "id": "../../assets/lms/films/pack-4-5-before-the-portal-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Before the portal does",
+        "id": "Sebelum portal menemukannya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Before the portal does”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Sebelum portal menemukannya”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/stage-exploration.jpg",
@@ -31174,6 +31306,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyusun draf About yang memuat kail, baris nilai, bukti, arah, dan ajakan untuk menghubungi."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-5-2-top-of-the-profile-en.mp4",
+        "id": "../../assets/lms/films/pack-5-2-top-of-the-profile-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-5-2-top-of-the-profile-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-5-2-top-of-the-profile-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-5-2-top-of-the-profile-en.vtt",
+        "id": "../../assets/lms/films/pack-5-2-top-of-the-profile-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The top of the profile",
+        "id": "Bagian atas profil"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The top of the profile”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Bagian atas profil”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
@@ -32390,6 +32555,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyiapkan profil dalam bahasa kedua dan pengaturan-pengaturan penting."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-5-3-thin-history-en.mp4",
+        "id": "../../assets/lms/films/pack-5-3-thin-history-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-5-3-thin-history-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-5-3-thin-history-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-5-3-thin-history-en.vtt",
+        "id": "../../assets/lms/films/pack-5-3-thin-history-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "A thin history, presented",
+        "id": "Riwayat tipis yang tertata"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “A thin history, presented”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Riwayat tipis yang tertata”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
