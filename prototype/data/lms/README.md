@@ -177,6 +177,11 @@ adjust to the placement. `material` may also be an array of decks, and
 deck, so a lesson can run deck → videos → deck before its reading
 sections. Each deck keeps its own seen state and position.
 
+`videosPlacement: "opening"` puts the videos ahead of everything, the
+Read-first deck included. The Pack, The Rope and The Route use it for the
+module film at the top of the first lesson of each module (written by
+`scripts/films/module/wire.py`; see `scripts/films/README.md`).
+
 A `slides` lesson may carry `material{}` instead of the text `slides[]`;
 the text deck is only rendered when `slides[]` is present.
 
@@ -230,6 +235,41 @@ completion. The player derives module completion, course percentage, the
 sidebar/hero progress bars, and sequential unlocking from this map.
 `?demo=true` unlocks everything without recording progress server-side
 (there is no server yet).
+
+## Read-first decks and the product themes
+
+A Read-first deck (`readFirst.compose`) is drawn by the player on a 1600 x 900 canvas from the
+deck's words. The Pack, The Rope and The Route write their decks with `scripts/<product>-decks/
+compose.js` (engine: `scripts/decks/engine.js`), which is idempotent: run it again after editing
+a lesson and the registry comes out the same.
+
+With `extend: true` the engine continues each deck with the lesson's own practice material, so a
+deck runs idea → worked example → mistakes and fixes → drills → synthesis:
+
+| Added slide | Layout | Drawn from |
+|---|---|---|
+| Worked example | `example` | the first `compare[]` entry that fits (weak, strong, and the first sentences of `why`) |
+| Common mistakes | `fixes` | `mistakes.items[]` (`h` → `fix`) |
+| Practice | `flow` or `grid` | the names of the drills in `steps[]`, with the first sentence of each |
+
+The added slides live only inside `compose` (`slides` beyond `readFirst.slides.length`, each with
+its own `h`), with one extra storyline line and a `compose.kicker` that carries the new count.
+Edit the lesson's `compare`, `mistakes` or `steps` and run the composer; do not edit them in
+`compose`.
+
+Each product draws the same canvas in its own look, from a stylesheet loaded after `lms.css` on
+that product's page only:
+
+| Product | Stylesheet | Look |
+|---|---|---|
+| The Map | `css/map-paper.css` | paper and ink |
+| The Pack | `css/pack-kit.css` | a kit sheet: drafting grid, navy ink, cobalt, a yellow tab |
+| The Rope | `css/rope-room.css` | the room at night: warm black, tungsten light, amber |
+| The Route | `css/route-ascent.css` | the ascent at first light: dawn sky, contour lines, slate and copper |
+
+A theme only re-skins; the markup and the fit pass (`scFit`: `.tight`, then `.tighter`, when a
+slide's words do not fit) are shared. A new layout needs its base rules in `lms.css` and, where
+the look differs, a few lines in each theme.
 
 ## Exhibits, reading sections and the two themes
 

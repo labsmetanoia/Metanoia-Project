@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- The Pack · Module 9 "Professional Etiquette & Follow-Through" · module film.
+     Before any interview, an employer has already seen how Nadia works: her replies, her file
+     names, her thanks. The film sets defaults, a follow-up calendar, a reply to rejection, and
+     hands her over to The Rope. Written from lessons 9.1 to 9.5; the story is invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 9 · Every interaction is a work sample</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-9-a-work-sample', look: 'pack', module: 9, title: ['Every interaction is a work sample', 'Setiap interaksi adalah contoh kerja'], stops: 6, poster: 8.5 });
+
+/* 1 · they are watching before the interview starts */
+beat(1, 0.2, 11.0, [[0.5, 'They are *already watching.*', 'Kamu *sudah dinilai.*'], [4.0, 'Before any interview.', 'Sebelum wawancara apa pun.'], [7.4, '~every message is a sample.', '~tiap pesan itu contoh kerja.']],
+  [['Before Nadia sits in any interview, the employer has already seen how she works.', 'Sebelum Nadia duduk di wawancara mana pun, perusahaan sudah melihat cara kerjanya.'],
+   ['How fast she replied. What she called the file. Whether she said thank you.', 'Seberapa cepat ia membalas. Apa nama berkas yang ia kirim. Apakah ia mengucapkan terima kasih.'],
+   ['Every interaction is read as a preview of working with you.', 'Setiap interaksi dibaca sebagai gambaran bagaimana rasanya bekerja denganmu.']]);
+who(-420, 40, 'b', ['THE RECRUITER', 'SANG PEREKRUT'], 0.5, 1.05);
+row([{ ic: 'mail', label: ['THE REPLY', 'BALASAN'], note: ['within a day', 'dalam sehari'] }, { ic: 'doc', label: ['THE FILE NAME', 'NAMA BERKAS'], note: ['Nadia-CV.pdf', 'Nadia-CV.pdf'], arg: 3 }, { ic: 'heart', label: ['THE THANK-YOU', 'TERIMA KASIH'], note: ['always', 'selalu'] }], -130, 3.6, { step: 1.2, x0: -140, x1: 590, size: 140 });
+
+/* 2 · defaults beat improvisation: how you address, how fast you respond, how you sign off; and each channel has its rule */
+beat(2, 11.0, 22.5, [[0.5, '*Defaults* beat improvising.', '*Kebiasaan baku* lebih aman.'], [2.6, 'Decide once:', 'Putuskan sekali:'], [9.0, '~and each channel has a rule.', '~tiap kanal punya aturannya.']],
+  [['Under pressure, people improvise badly. So decide your defaults once.', 'Saat tertekan, orang cenderung berimprovisasi dengan buruk. Maka tetapkan kebiasaan bakumu sekali saja.'],
+   ['How you address people. How fast you respond. How you sign off.', 'Cara menyapa. Seberapa cepat membalas. Cara menutup pesan.'],
+   ['Email for anything that must be on record. LinkedIn for a first contact. WhatsApp only when they made it the channel.', 'Email untuk apa pun yang perlu tercatat. LinkedIn untuk kontak pertama. WhatsApp hanya bila mereka yang memulainya.']]);
+list(-110, -200, [{ label: ['HOW YOU ADDRESS PEOPLE', 'CARA MENYAPA'] }, { label: ['HOW FAST YOU RESPOND', 'KECEPATAN MEMBALAS'] }, { label: ['HOW YOU SIGN OFF', 'CARA MENUTUP PESAN'] }], 2.6, { gap: 84, step: 1.2, maxW: 420 });
+chips(260, 110, [['EMAIL: RECORD', 'EMAIL: TERCATAT'], ['LINKEDIN: FIRST CONTACT', 'LINKEDIN: KONTAK AWAL'], ['WHATSAPP: IF THEY START', 'WHATSAPP: BILA MEREKA MULAI']], 7.4, { size: 17, step: 0.8, maxW: 600 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · the follow-up calendar: thanks within a day, a check-in when you said, and never a second unanswered chase */
+beat(3, 22.5, 34.0, [[0.5, 'A follow-up *calendar.*', '*Kalender* tindak lanjut.'], [2.8, 'Thanks: within 24 hours.', 'Terima kasih: 24 jam.'], [5.8, 'Say when you’ll check in.', 'Sebut kapan menghubungi.'], [8.8, '~one unanswered chase. Not two.', '~kejar sekali. Bukan dua.']],
+  [['Follow-through runs on a calendar, not on courage.', 'Tindak lanjut dijalankan dengan kalender, bukan dengan keberanian.'],
+   ['A thank-you within twenty-four hours. And at the end of every conversation, say when you will check in.', 'Ucapan terima kasih dalam dua puluh empat jam. Dan di akhir tiap percakapan, sebutkan kapan kamu akan menghubungi lagi.'],
+   ['The intervals are ceilings, not targets. A second unanswered follow-up reads as not taking a hint.', 'Jeda waktunya adalah batas maksimal, bukan target. Tindak lanjut kedua yang tak dibalas terkesan tidak peka.']]);
+pic(-10, -140, 'calendar', 0.8, 150, -4, '24'); tag(-10, -36, ['THANKS IN 24 HOURS', 'TERIMA KASIH: 24 JAM'], 2.8, -1, 17);
+pic(215, -140, 'clock', 5.6, 150, 3, 28.3); tag(215, 12, ['“I’LL CHECK IN FRIDAY”', '“SAYA KABARI JUMAT”'], 6.2, 1, 17);
+pic(440, -140, 'megaphone', 8.6, 150, -3); no(440, -140, 9.4, 50); tag(440, -36, ['NO SECOND CHASE', 'JANGAN KEJAR LAGI'], 9.8, 2, 17, INK);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · rejection: reply briefly and graciously; the recruiter who said no to role A shortlists for role B */
+beat(4, 34.0, 45.5, [[0.5, 'Then a *no* arrives.', 'Lalu datang jawaban *tidak.*'], [3.0, 'Reply. Briefly. Graciously.', 'Balas. Singkat. Santun.'], [7.8, '~role B is filled from the same list.', '~posisi B diisi dari daftar yang sama.']],
+  [['Then a rejection arrives. Most people never answer it.', 'Lalu datang penolakan. Kebanyakan orang tidak pernah membalasnya.'],
+   ['Nadia replies in three lines: thank you, I enjoyed learning about the team, please keep me in mind.', 'Nadia membalas dalam tiga baris: terima kasih, saya senang mengenal timnya, mohon ingat saya untuk kesempatan lain.'],
+   ['The recruiter who said no for role A is the same person who shortlists for role B.', 'Perekrut yang menolak untuk posisi A adalah orang yang sama yang menyusun daftar untuk posisi B.']]);
+who(-420, 40, 'c', 'NADIA', 0.6, 1.0);
+pic(0, -140, 'mail', 0.8, 140, -4); seal(0, -140, ['NO', 'TIDAK'], 1.4, -10, 30);
+bubble(330, -150, ['“Thank you. Please keep me in mind.”', '“Terima kasih. Mohon ingat saya.”'], 3.2, 23, 1);
+who(120, 80, 'b', ['THE RECRUITER', 'SANG PEREKRUT'], 6.6, 0.9); arr(220, 80, 360, 80, 7.8, 0, 0.5); boxn(420, 80, 'B', 8.4, GOLD, 80, 84, 50); tag(420, 150, ['THE NEXT ROLE', 'POSISI BERIKUTNYA'], 8.9, 2, 18);
+
+/* 5 · referees are asked first, briefed and told the outcome; after landing, tell everyone who helped */
+beat(5, 45.5, 57.0, [[0.5, 'Referees are *asked first.*', 'Pemberi referensi *ditanya dulu.*'], [3.4, 'Briefed.', 'Diberi konteks.'], [5.4, 'Told the outcome.', 'Dikabari hasilnya.'], [8.4, '~then help the next person.', '~lalu bantu orang berikut.']],
+  [['Referees are people who watched you work. Ask them first.', 'Pemberi referensi adalah orang yang pernah melihatmu bekerja. Minta izin mereka dulu.'],
+   ['Send them the job description. And tell them how it ended, whatever the answer.', 'Kirimkan deskripsi pekerjaannya. Dan kabari mereka hasil akhirnya, apa pun jawabannya.'],
+   ['When you land the job, tell everyone who helped. Then offer the same help to the next person.', 'Saat akhirnya diterima, kabari semua yang pernah membantu. Lalu tawarkan bantuan yang sama kepada orang berikutnya.']]);
+rise(-110, 40, [['ASK FIRST', 'MINTA IZIN'], ['BRIEF THEM', 'BERI KONTEKS'], ['TELL THE OUTCOME', 'KABARI HASILNYA'], ['HELP THE NEXT', 'BANTU YANG BERIKUT']], 0.8, { sw: 176, sh: 56, step: 2.2 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.9);
+
+/* 6 · the dossier is packed; the room is next: The Rope */
+beat(6, 57.0, 68.0, [[0.5, 'The pack is *packed.*', 'Perbekalan sudah *lengkap.*'], [7.4, 'Next: *the room.*', 'Berikutnya: *ruang wawancara.*']],
+  [['Look at what Nadia now carries.', 'Lihat apa saja yang kini dibawa Nadia.'],
+   ['A target list. An evidence pantry. A CV that proves. A profile that is found. Letters, test practice, and a calendar for following through.', 'Daftar sasaran. Lumbung bukti. CV yang membuktikan. Profil yang mudah ditemukan. Surat, latihan tes, dan kalender tindak lanjut.'],
+   ['The pack is packed. What comes next is the room, and that is The Rope.', 'Perbekalannya sudah lengkap. Berikutnya adalah ruang wawancara, dan itu bagian The Rope.']]);
+pic(-20, -110, 'backpack', 0.8, 210, -3);
+chips(330, -170, [['TARGET LIST', 'DAFTAR SASARAN'], ['EVIDENCE', 'BUKTI'], ['CV', 'CV'], ['PROFILE', 'PROFIL'], ['LETTERS', 'SURAT'], ['TEST PRACTICE', 'LATIHAN TES'], ['FOLLOW-UP', 'TINDAK LANJUT']], 1.6, { size: 19, step: 0.7, maxW: 440 });
+pic(130, 110, 'door', 7.2, 124, 3); tag(370, 114, ['NEXT: THE ROPE', 'BERIKUTNYA: THE ROPE'], 7.9, 1, 20, INK);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(68.0, ['Every interaction is a work', 'Tiap interaksi adalah contoh'], ['SAMPLE', 'KERJA'], [['Every interaction is a work sample.', 'Setiap interaksi adalah contoh kerja.']]);
+fin();
+</script></body></html>

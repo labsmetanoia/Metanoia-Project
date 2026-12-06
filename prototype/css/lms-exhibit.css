@@ -195,6 +195,8 @@
 .lmsp .lms-acc .lms-vcard .vc-n{margin-bottom:9px;padding:4px 9px;border:1px solid var(--x-line2);border-radius:999px;font-size:10.5px;line-height:1;color:var(--x-gold)}
 .lmsp .lms-acc .lms-vcard b{margin-bottom:6px;font-family:var(--x-serif);font-weight:600;font-size:15.5px;line-height:1.3;color:var(--x-ink)}
 .lmsp .lms-acc .lms-vcard p{font-size:13.5px;line-height:1.6;color:var(--x-ink2)}
+/* bold words inside a card's sentence stay in the line (the card heading is the direct child) */
+.lmsp .lms-acc .lms-vcard p b,.lms-vcard p b{display:inline;margin:0;font-family:inherit;font-size:inherit;line-height:inherit;font-weight:700;color:inherit}
 .lmsp .lms-acc .lms-stat .st-v{color:var(--x-gold2)}
 .lmsp .lms-acc .lms-stat .st-l{font-size:13px;color:var(--x-ink2)}
 .lmsp .lms-acc .lms-stat .st-s{font-size:11.5px;color:var(--x-ink3)}

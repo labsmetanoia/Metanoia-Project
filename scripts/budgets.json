@@ -16,6 +16,9 @@
   "files": {
     "prototype/js/lms-player.js": 330,
     "prototype/css/lms.css": 200,
+    "prototype/css/pack-kit.css": 32,
+    "prototype/css/rope-room.css": 32,
+    "prototype/css/route-ascent.css": 32,
     "prototype/js/mob-footer.js": 40,
     "prototype/sw.js": 8,
     "prototype/data/lms/the-pack/index.js": 180,

@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- The Rope · Module 11 "The First 90 Days" · module film.
+     Nadia has signed. The film shows that the offer is converted in probation: what the manager
+     is predicting, the 30/60/90 plan, the worst morning, and four lines every Friday.
+     Written from lessons 11.1 to 11.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 11 · The first ninety days</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-11-first-ninety-days', look: 'rope', module: 11, title: ['The first ninety days', 'Sembilan puluh hari pertama'], stops: 6, poster: 31.0 });
+
+/* 1 · signing is not the finish: the offer is converted in probation */
+beat(1, 0.2, 10.5, [[0.5, 'Signed. *Not* finished.', 'Sudah teken. *Belum* selesai.'], [4.0, 'The offer is converted', 'Tawaran baru sah'], [5.2, 'in *probation.*', 'setelah *masa percobaan.*']],
+  [['Nadia has signed. It feels like the end of the climb.', 'Nadia sudah menandatangani kontrak. Rasanya seperti akhir pendakian.'],
+   ['It is not. The offer is converted in probation, not on signing.', 'Ternyata belum. Tawaran itu baru benar-benar sah setelah masa percobaan, bukan saat tanda tangan.'],
+   ['For three months, her manager is quietly predicting what year two with her will look like.', 'Selama tiga bulan, atasannya diam-diam menebak seperti apa tahun kedua bersama Nadia.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(30, -140, 'contract', 0.8, 150, -4); ok(110, -200, 1.6, 20);
+arr(120, -140, 220, -140, 3.8, 0, 0.4);
+num(330, -150, '90', 4.2, 110); tag(330, -56, ['DAYS OF PROBATION', 'HARI MASA PERCOBAAN'], 4.9, 2, 19);
+who(250, 90, 'b', ['HER MANAGER', 'ATASANNYA'], 6.6, 0.85); pic(450, 80, 'telescope', 7.4, 120, 4);
+
+/* 2 · week one: ask what good looks like, and ask for the criteria in writing */
+beat(2, 10.5, 21.5, [[0.5, 'Week one: *ask.*', 'Minggu pertama: *tanyakan.*'], [3.0, '“What does good look like', '“Seperti apa hasil baik'], [4.4, 'at ninety days?”', 'di hari ke-90?”'], [8.2, '~and get it in writing.', '~dan minta secara tertulis.']],
+  [['So in week one she asks the question most new hires never ask.', 'Maka pada minggu pertama, ia mengajukan pertanyaan yang jarang diajukan karyawan baru.'],
+   ['What does good look like at ninety days? What will you be looking at?', 'Seperti apa hasil yang baik pada hari kesembilan puluh? Apa saja yang akan Bapak perhatikan?'],
+   ['Probation has criteria. She asks to see them in writing from the start.', 'Masa percobaan punya kriteria. Ia meminta melihatnya secara tertulis sejak awal.']]);
+who(-420, 40, 'c', 'NADIA', 0.6, 1.0);
+bubble(190, -180, ['“What does good look like at ninety days?”', '“Seperti apa hasil yang baik di hari ke-90?”'], 3.0, 22, -2);
+who(470, -40, 'b', ['HER MANAGER', 'ATASANNYA'], 0.9, 0.9);
+pic(120, 60, 'clipboard', 8.0, 130, -4, 4); tag(120, 150, ['THE CRITERIA, IN WRITING', 'KRITERIA, TERTULIS'], 8.6, -1, 18, INK);
+
+/* 3 · the plan: learn, contribute, deliver */
+beat(3, 21.5, 33.5, [[0.5, 'A plan in *three thirties.*', 'Rencana *tiga kali tiga puluh.*'], [10.0, '~one page her manager could tick.', '~satu halaman yang bisa dicentang.']],
+  [['Her plan has three parts of thirty days.', 'Rencananya terdiri dari tiga bagian, masing-masing tiga puluh hari.'],
+   ['Learn: the work, the people, the criteria. Contribute: own small tasks fully and raise one careful improvement.', 'Belajar: pekerjaannya, orang-orangnya, kriterianya. Berkontribusi: tuntaskan tugas kecil sepenuhnya dan ajukan satu perbaikan dengan hati-hati.'],
+   ['Deliver: consistent output, a lane that is hers, and the review prepared.', 'Menuntaskan: hasil yang konsisten, satu area yang menjadi tanggung jawabnya, dan bahan evaluasi yang sudah siap.']]);
+rise(-80, 50, [{ label: ['1–30: LEARN', '1–30: BELAJAR'], note: ['work, people, criteria', 'kerja, orang, kriteria'] }, { label: ['31–60: CONTRIBUTE', '31–60: KONTRIBUSI'], note: ['own small tasks', 'tuntaskan tugas kecil'] }, { label: ['61–90: DELIVER', '61–90: TUNTASKAN'], note: ['a lane of her own', 'area miliknya'] }], 1.6, { sw: 216, sh: 80, step: 2.6 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · the unwritten criteria, and the worst morning: report early, own it, fix it, prevent it */
+beat(4, 33.5, 45.5, [[0.5, 'Then the *worst morning.*', 'Lalu *pagi terburuk.*'], [2.8, 'She made a mistake.', 'Ia melakukan kesalahan.'], [9.4, '~errors owned early are trusted.', '~kesalahan yang cepat diakui dipercaya.']],
+  [['In week five she sends a report with a wrong total. This is the worst morning so far.', 'Pada minggu kelima, ia mengirim laporan dengan angka total yang salah. Inilah pagi terburuknya sejauh ini.'],
+   ['She reports it early, before anyone finds it. She owns it. She fixes it. And she says what will prevent it next time.', 'Ia melaporkannya lebih dulu, sebelum ada yang menemukan. Ia mengakuinya. Ia memperbaikinya. Dan ia menyampaikan cara mencegahnya terulang.'],
+   ['Nobody expects no mistakes. They are watching for the same mistake twice, and for errors hidden.', 'Tak ada yang berharap tanpa kesalahan. Yang mereka perhatikan adalah kesalahan yang sama dua kali, dan kesalahan yang disembunyikan.']]);
+rise(-110, 60, [['REPORT EARLY', 'LAPOR DULU'], ['OWN IT', 'AKUI'], ['FIX IT', 'PERBAIKI'], ['PREVENT IT', 'CEGAH TERULANG']], 3.4, { sw: 176, sh: 58, step: 1.3 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · two relationships decide: the manager and the peer whose opinion others borrow; ask for one thing to improve */
+beat(5, 45.5, 56.5, [[0.5, '*Two people* decide.', '*Dua orang* penentunya.'], [3.0, 'Her manager.', 'Atasannya.'], [5.0, 'And one respected peer.', 'Dan rekan yang disegani.'], [8.4, '~ask each for one thing to improve.', '~minta satu hal perbaikan.']],
+  [['Two relationships decide most of it.', 'Sebagian besar hasilnya ditentukan oleh dua hubungan.'],
+   ['Her manager, and the peer whose opinion other people borrow.', 'Atasannya, dan rekan kerja yang pendapatnya sering dijadikan rujukan orang lain.'],
+   ['From each of them she asks for one thing to improve. One, so that she can actually act on it.', 'Dari masing-masing, ia meminta satu hal untuk diperbaiki. Cukup satu, agar benar-benar bisa ia kerjakan.']]);
+who(60, -110, 'b', ['HER MANAGER', 'ATASANNYA'], 3.0, 0.95); who(400, -110, 'a', ['THE PEER OTHERS TRUST', 'REKAN YANG DISEGANI'], 5.0, 0.95);
+bubble(230, 110, ['“What is one thing I should improve?”', '“Satu hal apa yang perlu saya perbaiki?”'], 8.4, 23, -2);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 6 · four lines every Friday; one page before the review; every entry a future story */
+beat(6, 56.5, 68.5, [[0.5, '*Four lines,* every Friday.', '*Empat baris,* tiap Jumat.'], [8.6, 'Each entry is a future *story.*', 'Tiap catatan calon *cerita.*']],
+  [['And every Friday, four lines in a log.', 'Dan setiap Jumat, empat baris di sebuah catatan.'],
+   ['The task. The result. The feedback. What she learned.', 'Tugasnya. Hasilnya. Umpan baliknya. Pelajaran yang ia petik.'],
+   ['Twelve Fridays later, her first review writes itself. And every entry is a story for the next climb.', 'Dua belas Jumat kemudian, bahan evaluasi pertamanya sudah tersusun sendiri. Dan tiap catatan menjadi cerita untuk pendakian berikutnya.']]);
+sheetList(60, -60, 480, ['FRIDAY · WEEK 5', 'JUMAT · MINGGU 5'], [{ t: ['Task: the branch report', 'Tugas: laporan cabang'] }, { t: ['Result: sent a day early', 'Hasil: terkirim sehari lebih awal'] }, { t: ['Feedback: check totals twice', 'Umpan balik: cek total dua kali'] }, { t: ['Learning: a checklist first', 'Pelajaran: pakai daftar cek dulu'] }], 1.2, { step: 1.3, lh: 52 });
+pic(460, -150, 'calendar', 0.8, 120, 5, '12'); tag(460, -62, ['FRIDAYS', 'JUMAT'], 1.4, 2, 19);
+tag(430, 70, ['NEXT: THE ROUTE', 'LANJUT: THE ROUTE'], 9.4, 2, 19, INK);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(68.5, ['Learn. Contribute.', 'Belajar. Berkontribusi.'], ['DELIVER', 'TUNTASKAN'], [['The offer is converted in probation. Learn, contribute, deliver.', 'Tawaran itu baru sah setelah masa percobaan. Belajar, berkontribusi, tuntaskan.']]);
+fin();
+</script></body></html>

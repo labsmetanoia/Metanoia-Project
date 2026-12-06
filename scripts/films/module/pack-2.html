@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- The Pack · Module 2 "Targets, Networks & the Hidden Gate" · module film.
+     Nadia turns an anxious, endless search into forty scored employers, two people at each of
+     her top five, one short message and a follow-up rhythm. Written from lessons 2.1 to 2.4;
+     the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 2 · Forty names, one message</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-2-forty-names', look: 'pack', module: 2, title: ['Forty names, one message', 'Empat puluh nama, satu pesan'], stops: 6, poster: 17.5 });
+
+/* 1 · a CV tailored to nothing is tailored to no one; you do not need a passion, you need the next valuable skill and a place to build it */
+beat(1, 0.2, 11.5, [[0.5, 'Who is this CV *for?*', 'CV ini *untuk siapa?*'], [4.6, 'You need no passion.', 'Tak perlu “passion”.'], [7.8, '~just the next skill, and where.', '~cukup skill berikutnya, dan di mana.']],
+  [['Nadia’s CV is written for every employer at once. So it speaks to none of them.', 'CV Nadia ditulis untuk semua perusahaan sekaligus. Akibatnya, tidak ada yang merasa dituju.'],
+   ['She thinks she must find her passion first. She does not.', 'Ia mengira harus menemukan “passion”-nya dulu. Ternyata tidak perlu.'],
+   ['She only needs to decide which valuable skill to build next, and where she could build it.', 'Ia cukup memutuskan keahlian berharga apa yang mau dibangun berikutnya, dan di mana bisa membangunnya.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.1);
+pic(40, -150, 'cv', 1.2, 150, -5); pic(215, -150, 'question', 2.0, 110, 6);
+pic(430, -130, 'signpost', 5.0, 150, 3);
+chips(215, 80, [['THE NEXT SKILL', 'SKILL BERIKUTNYA'], ['WHERE TO BUILD IT', 'TEMPAT MEMBANGUNNYA']], 7.8, { size: 22, step: 1.0 });
+
+/* 2 · forty employers, scored in seventy minutes: alumni there, your own motivation, recent postings */
+beat(2, 11.5, 24.0, [[0.5, '*Forty* employers.', '*Empat puluh* perusahaan.'], [3.4, 'Scored in 70 minutes.', 'Dinilai dalam 70 menit.'], [9.4, '~a queue, not a wish list.', '~antrean, bukan daftar mimpi.']],
+  [['First, a list. Forty employers, names only, in forty minutes.', 'Pertama, buat daftar. Empat puluh perusahaan, cukup namanya, dalam empat puluh menit.'],
+   ['Then thirty minutes to score each one on three things that are easy to look up.', 'Lalu tiga puluh menit untuk menilai tiap nama dari tiga hal yang mudah dicari.'],
+   ['Are there alumni inside? How much do you want it? Have they posted roles lately?', 'Adakah alumni di dalamnya? Seberapa besar minatmu? Apakah mereka baru membuka lowongan?'],
+   ['Sort it, and anxiety becomes an ordered queue.', 'Urutkan, dan kecemasan berubah menjadi antrean yang jelas.']]);
+num(-30, -170, '40', 0.8, 110); tag(-30, -76, ['EMPLOYERS', 'PERUSAHAAN'], 1.6, -1, 20);
+list(200, -200, [{ label: ['ALUMNI INSIDE?', 'ADA ALUMNI DI DALAM?'] }, { label: ['HOW MUCH DO YOU WANT IT?', 'SEBERAPA BESAR MINATMU?'] }, { label: ['POSTED ROLES LATELY?', 'BARU BUKA LOWONGAN?'] }], 4.6, { gap: 84, step: 1.5, maxW: 400, letters: ['A', 'M', 'P'] });
+pic(-30, 90, 'stopwatch', 3.4, 124, -4, 14.9); tag(120, 100, ['70 MIN', '70 MENIT'], 3.9, 2, 20, INK);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.9);
+
+/* 3 · two people at each of the top five; alumni two to five years ahead beat senior managers */
+beat(3, 24.0, 35.0, [[0.5, 'Top five. *Two people* each.', 'Lima teratas. *Dua orang* tiap nama.'], [6.0, 'Not the director.', 'Bukan direkturnya.'], [8.0, '~alumni, 2 to 5 years ahead.', '~alumni, 2–5 tahun di atasmu.']],
+  [['She takes the top five, and finds two people at each.', 'Ia mengambil lima teratas, lalu mencari dua orang di tiap perusahaan.'],
+   ['Not the director. Someone who did the entry job recently and remembers how they got in.', 'Bukan direkturnya. Cari orang yang belum lama menjalani posisi pemula dan masih ingat cara masuknya.'],
+   ['Alumni two to five years ahead are the people most likely to answer.', 'Alumni yang dua sampai lima tahun di atasmu adalah yang paling mungkin membalas.']]);
+num(-40, -180, '5', 0.8, 100); tag(-40, -92, ['TOP FIVE', 'LIMA TERATAS'], 1.5, -1, 20);
+arr(30, -180, 130, -180, 2.2, 0, 0.4);
+pic(240, -170, 'people', 2.6, 170, 3, 2); tag(240, -72, ['TWO PEOPLE EACH', 'DUA ORANG TIAP NAMA'], 3.3, 1, 20);
+who(60, 80, 'b', ['ALUMNUS · 3 YEARS IN', 'ALUMNI · 3 TAHUN KERJA'], 6.6, 0.95); ok(170, 60, 8.4, 20);
+who(430, 80, true, ['DIRECTOR', 'DIREKTUR'], 6.0, 0.95); no(530, 60, 7.0, 18);
+
+/* 4 · the first message: under seventy-five words, connection first, a question, advice and never a job */
+beat(4, 35.0, 47.5, [[0.5, 'One message.', 'Satu pesan.'], [1.8, 'Under *75 words.*', 'Di bawah *75 kata.*'], [9.0, 'Ask for *advice,* not a job.', 'Minta *saran,* bukan pekerjaan.']],
+  [['Then one short message. Under seventy-five words, readable on one phone screen.', 'Lalu satu pesan singkat. Kurang dari tujuh puluh lima kata, terbaca dalam satu layar ponsel.'],
+   ['What connects you comes first. Then one question. Then a small, easy request.', 'Mulai dari apa yang menghubungkan kalian. Lalu satu pertanyaan. Lalu permintaan kecil yang mudah dipenuhi.'],
+   ['People help strangers who ask for twenty minutes of advice. They go quiet when asked for a job.', 'Orang mau membantu orang asing yang meminta dua puluh menit saran. Mereka diam kalau dimintai pekerjaan.']]);
+sheetList(60, -70, 500, ['FIRST MESSAGE', 'PESAN PERTAMA'], [{ t: ['What connects us, first', 'Mulai dari yang menghubungkan'], mark: 'ok' }, { t: ['One real question', 'Satu pertanyaan sungguhan'], mark: 'ok' }, { t: ['Twenty minutes of advice', 'Dua puluh menit saran'], mark: 'ok' }, { t: ['“Do you have a job for me?”', '“Ada lowongan untuk saya?”'], mark: 'no' }], 1.2, { step: 1.7, lh: 50 });
+pic(450, -160, 'phone', 1.0, 130, 6); num(450, -20, '75', 2.2, 70); tag(450, 44, ['WORDS AT MOST', 'KATA, MAKSIMAL'], 2.8, 2, 19);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.9);
+
+/* 5 · the rhythm: day 3, write to the second person; day 7, one follow-up; then stop */
+beat(5, 47.5, 58.5, [[0.5, 'Then a *calendar.*', 'Lalu sebuah *kalender.*'], [2.6, 'Day 3: person B.', 'Hari 3: orang kedua.'], [5.6, 'Day 7: one follow-up.', 'Hari 7: satu tindak lanjut.'], [8.4, '~then stop.', '~lalu berhenti.']],
+  [['Follow-up is scheduled, not remembered.', 'Tindak lanjut itu dijadwalkan, bukan diingat-ingat.'],
+   ['No reply by the third working day? Write to the second person.', 'Belum ada balasan sampai hari kerja ketiga? Tulis pesan ke orang kedua.'],
+   ['On day seven, one polite follow-up to the first. Then stop.', 'Pada hari ketujuh, kirim satu tindak lanjut yang sopan ke orang pertama. Setelah itu, berhenti.'],
+   ['Most silence is a busy week, not a verdict on you.', 'Sebagian besar keheningan hanyalah minggu yang sibuk, bukan penilaian atas dirimu.']]);
+pic(-20, -150, 'calendar', 0.8, 150, -4, '1'); pic(215, -150, 'calendar', 2.6, 150, 3, '3'); pic(450, -150, 'calendar', 5.6, 150, -3, '7');
+arr(66, -150, 128, -150, 2.2, 0, 0.4); arr(302, -150, 364, -150, 5.2, 0, 0.4);
+tag(-20, -48, ['SEND TO PERSON A', 'KIRIM KE ORANG A'], 1.3, -1, 18); tag(215, -48, ['WRITE TO PERSON B', 'TULIS KE ORANG B'], 3.1, 1, 18); tag(450, -48, ['ONE FOLLOW-UP TO A', 'TINDAK LANJUT KE A'], 6.1, -1, 18);
+seal(215, 110, ['THEN STOP', 'LALU BERHENTI'], 8.4, -5, 30);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.9);
+
+/* 6 · the conversation itself: prepare, ask for their view, end on time, thank within a day */
+beat(6, 58.5, 70.5, [[0.5, 'Someone says *yes.*', 'Seseorang menjawab *ya.*'], [3.6, 'Ask for their view.', 'Tanyakan pandangannya.'], [6.2, 'End on time.', 'Selesai tepat waktu.'], [8.6, 'Thank within a day.', 'Ucapkan terima kasih hari itu juga.']],
+  [['Someone says yes. Twenty minutes, next Tuesday.', 'Seseorang menjawab ya. Dua puluh menit, Selasa depan.'],
+   ['Nadia prepares for fifteen minutes, then asks for opinions, not for favours.', 'Nadia menyiapkan diri lima belas menit, lalu meminta pendapat, bukan meminta bantuan.'],
+   ['She ends on time, thanks him within a day, and says when she will be in touch again.', 'Ia mengakhiri tepat waktu, berterima kasih di hari yang sama, dan menyebut kapan akan menghubungi lagi.'],
+   ['That is how a stranger becomes someone who can vouch for you.', 'Begitulah orang asing berubah menjadi orang yang bisa menjamin dirimu.']]);
+who(-420, 40, 'c', 'NADIA', 0.6, 1.0);
+who(40, -90, 'b', ['THE ALUMNUS', 'SANG ALUMNI'], 0.9, 1.0);
+bubble(330, -200, ['“What surprised you most?”', '“Apa yang paling mengejutkan?”'], 3.6, 24, -2);
+list(240, -70, [{ label: ['ASK FOR OPINIONS', 'MINTA PENDAPAT'], mark: 'ok' }, { label: ['END ON TIME', 'SELESAI TEPAT WAKTU'], mark: 'ok' }, { label: ['THANK WITHIN A DAY', 'TERIMA KASIH DI HARI ITU'], mark: 'ok' }], 4.4, { gap: 78, step: 2.0, maxW: 330 });
+
+finale(70.5, ['People help those who ask for', 'Orang membantu yang meminta'], ['ADVICE', 'SARAN'], [['People help those who ask for advice.', 'Orang mau membantu mereka yang meminta saran.']]);
+fin();
+</script></body></html>

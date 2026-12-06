@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- The Rope · Module 1 "Inside the Room" · module film.
+     Nadia prepares for her interview like an oral exam. The film takes her to the other chair:
+     one decision, three questions, a scoresheet with written anchors, and the worry behind each
+     question. Written from lessons 1.1 to 1.4; the story and the people are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 1 · One decision, three questions</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-1-one-decision', look: 'rope', module: 1, title: ['One decision, three questions', 'Satu keputusan, tiga pertanyaan'], stops: 6, poster: 20.5 });
+
+/* 1 · she memorises model answers, as if an interview were an oral exam with right answers */
+beat(1, 0.2, 10.5, [[0.5, 'Not an *oral exam.*', 'Ini bukan *ujian lisan.*'], [4.4, 'No right answers', 'Tak ada jawaban benar'], [5.6, 'to memorise.', 'untuk dihafal.']],
+  [['The night before her first interview, Nadia memorises model answers.', 'Malam sebelum wawancara pertamanya, Nadia menghafal contoh-contoh jawaban.'],
+   ['She is preparing for an oral exam. But an interview has no right answers to recite.', 'Ia bersiap seperti hendak ujian lisan. Padahal wawancara tidak punya jawaban benar untuk dilafalkan.'],
+   ['It is something else entirely.', 'Wawancara adalah hal yang sama sekali berbeda.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(20, -150, 'doc', 0.9, 120, -8, 3); pic(130, -130, 'doc', 1.2, 120, 4, 3); pic(240, -150, 'doc', 1.5, 120, -3, 3);
+tag(130, -40, ['MODEL ANSWERS', 'CONTOH JAWABAN'], 2.2, -1, 20); no(130, -140, 5.6, 60);
+note(430, -60, ['an oral exam?', 'ujian lisan?'], 3.6, 40, -4);
+
+/* 2 · an interview reduces to one decision, and three questions decide it */
+beat(2, 10.5, 23.0, [[0.5, '*One decision.*', '*Satu keputusan.*'], [2.6, 'Three questions decide it.', 'Tiga pertanyaan penentunya.']],
+  [['An interview is an attempt, under time pressure, to make one decision: if we hire this person, will it work?', 'Wawancara adalah upaya, di bawah tekanan waktu, untuk mengambil satu keputusan: kalau orang ini diterima, apakah akan berhasil?'],
+   ['Three questions decide it. Can you do the job? Will you do it, reliably? Will you work well with us?', 'Tiga pertanyaan yang menentukannya. Mampukah kamu mengerjakannya? Maukah kamu mengerjakannya dengan andal? Bisakah kamu bekerja baik bersama kami?'],
+   ['Every question you will ever be asked is one of those three, in different clothes.', 'Semua pertanyaan yang akan kamu terima adalah salah satu dari tiga itu, hanya berganti baju.']]);
+who(-420, 40, 'a', ['THE INTERVIEWER', 'PEWAWANCARA'], 0.5, 1.05);
+row([{ ic: 'wrench', label: ['CAN YOU DO IT?', 'MAMPUKAH KAMU?'], note: ['capability', 'kemampuan'] }, { ic: 'bolt', label: ['WILL YOU DO IT?', 'MAUKAH KAMU?'], note: ['motivation', 'motivasi'] }, { ic: 'people', label: ['WILL YOU FIT?', 'COCOKKAH KAMU?'], note: ['working with us', 'bekerja bersama kami'] }], -130, 3.0, { step: 2.2, x0: -140, x1: 590, size: 140 });
+
+/* 3 · a wrong yes costs the interviewer more than a missed great candidate, so they hire defensively */
+beat(3, 23.0, 34.0, [[0.5, 'A *wrong yes* costs more', '*Salah menerima* lebih mahal'], [1.9, 'than a missed star.', 'daripada melewatkan bintang.'], [7.6, '~so they hire defensively.', '~maka mereka berhati-hati.']],
+  [['For the interviewer, a wrong yes costs far more than a missed great candidate.', 'Bagi pewawancara, salah menerima orang jauh lebih mahal daripada melewatkan kandidat hebat.'],
+   ['A bad hire costs her reputation, the team’s time, and months of salary.', 'Salah rekrut merugikan reputasinya, waktu timnya, dan gaji berbulan-bulan.'],
+   ['So she hires defensively. She is looking for reasons to feel safe.', 'Karena itu ia merekrut dengan hati-hati. Ia mencari alasan untuk merasa aman.']]);
+pic(215, -140, 'scales', 0.9, 200, 0);
+tag(40, -30, ['A WRONG YES', 'SALAH MENERIMA'], 1.6, -3, 21, INK); tag(400, -70, ['A MISSED STAR', 'BINTANG TERLEWAT'], 2.4, 3, 21);
+chips(215, 100, [['REPUTATION', 'REPUTASI'], ['THE TEAM’S TIME', 'WAKTU TIM'], ['MONTHS OF SALARY', 'GAJI BERBULAN-BULAN']], 3.8, { size: 20, step: 0.9, maxW: 760 });
+who(-420, 40, 'a', ['THE INTERVIEWER', 'PEWAWANCARA'], 0.6, 0.95);
+
+/* 4 · answers are scored on a sheet: a handful of competencies, each against written anchors */
+beat(4, 34.0, 46.0, [[0.5, 'Answers are *scored.*', 'Jawaban itu *dinilai.*'], [2.4, 'On written anchors.', 'Dengan patokan tertulis.'], [8.6, 'A claim: 2. *Evidence: 4.*', 'Klaim: 2. *Bukti: 4.*']],
+  [['She does not go by feeling. She has a scoresheet: four to seven competencies, each with written anchors.', 'Ia tidak menilai dengan perasaan. Ia memegang lembar penilaian: empat sampai tujuh kompetensi, masing-masing dengan patokan tertulis.'],
+   ['A claim sounds the same from every candidate. “I am a hard worker.”', 'Sebuah klaim terdengar sama dari semua kandidat. “Saya pekerja keras.”'],
+   ['What you did last March, with a result, does not. Evidence is what moves the score.', 'Apa yang kamu kerjakan Maret lalu, lengkap dengan hasilnya, itu berbeda. Buktilah yang menaikkan nilai.']]);
+sheetList(30, -70, 460, ['SCORESHEET · 1 TO 5', 'LEMBAR NILAI · 1–5'], [{ t: ['Problem solving', 'Pemecahan masalah'] }, { t: ['Teamwork', 'Kerja sama'] }, { t: ['Communication', 'Komunikasi'] }, { t: ['Drive', 'Daya juang'] }], 0.9, { step: 0.6, lh: 50 });
+boxn(214, -122, '2', 5.0, INK, 48, 42, 28); note(420, -114, ['“I am a hard worker.”', '“Saya pekerja keras.”'], 5.4, 28, -2);
+boxn(214, -72, '4', 8.4, GOLD, 48, 42, 28); note(430, -62, ['“Last March I…”', '“Maret lalu, saya…”'], 8.8, 30, -2);
+who(-420, 40, 'a', ['THE INTERVIEWER', 'PEWAWANCARA'], 0.6, 0.95);
+
+/* 5 · behind most questions sits a worry: answer the worry, not just the words */
+beat(5, 46.0, 57.5, [[0.5, 'Behind a question:', 'Di balik pertanyaan:'], [1.7, 'a *worry.*', 'ada *kekhawatiran.*'], [8.0, 'Answer the worry.', 'Jawab kekhawatirannya.']],
+  [['Behind most questions sits a worry.', 'Di balik sebagian besar pertanyaan, ada kekhawatiran.'],
+   ['“Why did you choose this field?” is asking: will you stay?', '“Mengapa memilih bidang ini?” sebenarnya bertanya: apakah kamu akan bertahan?'],
+   ['Decide which kind of question it is, then answer the worry, not just the words.', 'Kenali dulu jenis pertanyaannya, lalu jawab kekhawatirannya, bukan sekadar kata-katanya.']]);
+who(-420, 40, 'a', ['THE INTERVIEWER', 'PEWAWANCARA'], 0.6, 1.0);
+bubble(200, -170, ['“Why did you choose this field?”', '“Mengapa memilih bidang ini?”'], 2.2, 25, -2);
+arr(200, -120, 200, -30, 4.4, 0, 0.5);
+tag(200, 10, ['WILL YOU STAY?', 'APAKAH KAMU BERTAHAN?'], 5.0, 1, 24, INK); ring(200, 10, 240, 46, 8.0);
+note(200, 100, ['seven kinds of question, a few worries', 'tujuh jenis pertanyaan, segelintir kekhawatiran'], 9.0, 30, -2);
+
+/* 6 · you are deciding too: sharp, informed questions make you look more serious */
+beat(6, 57.5, 69.0, [[0.5, 'And *you* are deciding too.', '*Kamu* juga sedang memilih.'], [5.6, 'Ask a sharp question.', 'Ajukan pertanyaan tajam.']],
+  [['One more thing changes when you see the room this way. You are deciding too.', 'Ada satu hal lagi yang berubah saat kamu melihat ruangan ini dengan cara begitu. Kamu pun sedang memutuskan.'],
+   ['So Nadia stops reciting. She brings evidence, and she brings a question of her own.', 'Maka Nadia berhenti menghafal. Ia membawa bukti, dan membawa pertanyaannya sendiri.'],
+   ['Candidates who ask sharp, informed questions look more serious to the employer.', 'Kandidat yang mengajukan pertanyaan tajam dan berdasar tampak lebih serius di mata perusahaan.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(215, 40, 'table', 0.9, 220, 0, 2);
+who(480, -120, 'a', ['THE INTERVIEWER', 'PEWAWANCARA'], 1.4, 0.9);
+bubble(150, -180, ['“What does a good first ninety days look like?”', '“Seperti apa sembilan puluh hari pertama yang baik?”'], 5.6, 22, -2);
+
+finale(69.0, ['Bring evidence into the', 'Bawa bukti ke dalam'], ['ROOM', 'RUANGAN'], [['One decision, three questions. Bring evidence into the room.', 'Satu keputusan, tiga pertanyaan. Bawa bukti ke dalam ruangan.']]);
+fin();
+</script></body></html>

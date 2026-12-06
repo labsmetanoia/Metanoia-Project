@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- The Route · Module 2 "The Performance Game" · module film.
+     Nadia's work is good and nobody can describe it. The film shows the two scoreboards, the
+     room she is not in, the weekly line, the specific question and the trade-off answer.
+     Written from lessons 2.1 to 2.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Route 2 · Legible, not loud</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'route-2-legible-not-loud', look: 'route', module: 2, title: ['Legible, not loud', 'Terbaca, bukan lantang'], stops: 6, poster: 32.0 });
+
+/* 1 · good work is necessary and not sufficient: the rating is defended in a meeting she will not attend */
+beat(1, 0.2, 11.0, [[0.5, 'Good work is *not enough.*', 'Kerja bagus *belum cukup.*'], [4.4, 'Her rating is defended', 'Nilainya dibela'], [5.6, 'in a room she is *not in.*', 'di ruang *tanpa dirinya.*']],
+  [['Nadia’s work is good. Ask her manager for three examples, and he has to think.', 'Pekerjaan Nadia bagus. Tetapi coba minta tiga contoh dari atasannya, dan ia harus berpikir dulu.'],
+   ['Her rating is formed all year, and defended in one meeting she will not attend.', 'Nilai kinerjanya terbentuk sepanjang tahun, dan dibela dalam satu rapat yang tidak ia hadiri.'],
+   ['In that room, her manager can only use the examples he remembers.', 'Di ruangan itu, atasannya hanya bisa memakai contoh yang ia ingat.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(120, -120, 'table', 4.2, 260, 0, 4); tag(120, 30, ['THE CALIBRATION ROOM', 'RAPAT KALIBRASI'], 5.0, -1, 20, INK);
+pic(490, -140, 'door', 5.8, 120, 4); note(470, -46, ['she is outside', 'ia di luar'], 6.4, 30, -3);
+
+/* 2 · two scoreboards: the written system, and the one in the manager's head */
+beat(2, 11.0, 22.0, [[0.5, '*Two* scoreboards.', '*Dua* papan nilai.'], [2.6, 'The written one.', 'Yang tertulis.'], [5.4, 'And the one in', 'Dan yang ada di'], [6.6, 'her manager’s head.', 'kepala atasannya.']],
+  [['Every organisation measures performance twice.', 'Setiap organisasi mengukur kinerja dengan dua cara.'],
+   ['Once in the written system: the form, the competencies, the rating scale. Most people read it the week the review is due.', 'Pertama, lewat sistem tertulis: formulir, kompetensi, skala penilaian. Kebanyakan orang baru membacanya seminggu sebelum penilaian.'],
+   ['And once in her manager’s head: what he is under pressure to deliver this year. That one shapes what he notices.', 'Kedua, di kepala atasannya: apa yang harus ia capai tahun ini. Itulah yang menentukan apa yang ia perhatikan.']]);
+row([{ ic: 'clipboard', label: ['THE WRITTEN SYSTEM', 'SISTEM TERTULIS'], note: ['read it now, not in December', 'baca sekarang, bukan Desember'], arg: 4 }, { ic: 'target', label: ['HIS SCOREBOARD', 'PAPAN NILAI ATASAN'], note: ['what he must deliver', 'yang harus ia capai'] }], -120, 2.4, { step: 3.0, x0: -100, x1: 540, size: 160 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · between the invisible worker and the self-promoter sits legibility */
+beat(3, 22.0, 33.5, [[0.5, 'Not invisible. Not loud.', 'Bukan tak terlihat. Bukan lantang.'], [4.0, '*Legible.*', '*Terbaca.*'], [7.6, '~factual, checkable, credit given.', '~faktual, bisa dicek, ada kreditnya.']],
+  [['There are two ways to get this wrong. The invisible worker hopes good work speaks for itself. The self-promoter talks about it constantly.', 'Ada dua cara yang keliru. Si pekerja tak terlihat berharap kerja bagus berbicara sendiri. Si tukang pamer membicarakannya terus-menerus.'],
+   ['Between them sits legibility.', 'Di antara keduanya ada satu jalan: kerja yang terbaca.'],
+   ['Factual. Checkable. With credit given to the people who helped.', 'Faktual. Bisa dicek. Dengan menyebut orang-orang yang membantu.']]);
+row([{ ic: 'moon', label: ['INVISIBLE', 'TAK TERLIHAT'] }, { ic: 'eye', label: ['LEGIBLE', 'TERBACA'] }, { ic: 'megaphone', label: ['LOUD', 'LANTANG'] }], -130, 0.9, { step: 1.5, x0: -140, x1: 560, size: 140 });
+no(-23, -130, 2.0, 50); ring(210, -130, 96, 92, 4.0); no(443, -130, 3.2, 50);
+chips(215, 110, [['FACTUAL', 'FAKTUAL'], ['CHECKABLE', 'BISA DICEK'], ['CREDIT GIVEN', 'ADA KREDITNYA']], 7.6, { size: 20, step: 0.7, maxW: 760 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · the weekly line: fifteen to forty words */
+beat(4, 33.5, 45.5, [[0.5, 'The *weekly line.*', '*Catatan mingguan.*'], [2.4, '15 to 40 words.', '15–40 kata.'], [9.6, '~his examples, written for him.', '~contoh untuknya, sudah tertulis.']],
+  [['The highest-yield habit in this module takes two minutes. One line to her manager, every week.', 'Kebiasaan paling berdampak di modul ini hanya butuh dua menit. Satu catatan untuk atasannya, setiap minggu.'],
+   ['Fifteen to forty words. What was finished, what it changed, who helped, what is next.', 'Lima belas sampai empat puluh kata. Apa yang selesai, apa dampaknya, siapa yang membantu, dan apa berikutnya.'],
+   ['By December he has fifty of them. Those are the examples he will defend in the room.', 'Sampai Desember, atasannya punya lima puluh catatan. Itulah contoh yang akan ia bela di ruang rapat.']]);
+sheetList(60, -70, 540, ['FRIDAY · TO PAK BAYU', 'JUMAT · UNTUK PAK BAYU'], [{ t: ['Done: March reconciliation, 2 days early', 'Selesai: rekonsiliasi Maret, 2 hari lebih awal'] }, { t: ['Change: checks cut from 3 hours to 40 min', 'Dampak: pengecekan dari 3 jam jadi 40 menit'] }, { t: ['Thanks: Dimas wrote the script', 'Terima kasih: skripnya ditulis Dimas'] }, { t: ['Next: the branch audit', 'Berikutnya: audit cabang'] }], 1.2, { step: 1.6, lh: 52, size: 23 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · feedback: specific questions get information; hold, clarify, thank, decide later; close the loop */
+beat(5, 45.5, 57.0, [[0.5, 'Ask a *specific* question.', 'Ajukan pertanyaan *spesifik.*'], [5.0, 'Hold. Clarify. Thank.', 'Tahan. Perjelas. Terima kasih.'], [8.6, '~then close the loop.', '~lalu kabari hasilnya.']],
+  [['“Any feedback?” gets politeness. A specific question gets information.', '“Ada masukan?” hanya menghasilkan basa-basi. Pertanyaan spesifik menghasilkan informasi.'],
+   ['When the answer stings, she holds, asks one clarifying question, says thank you, and decides later.', 'Saat jawabannya terasa pedas, ia menahan diri, bertanya satu hal untuk memperjelas, berterima kasih, lalu memutuskan belakangan.'],
+   ['Within two weeks she tells them what she did with it. Feedback dies when givers never hear what happened.', 'Dalam dua minggu, ia mengabari apa yang ia lakukan dengan masukan itu. Masukan akan berhenti kalau pemberinya tak pernah tahu kelanjutannya.']]);
+bubble(215, -200, ['“Any feedback?”', '“Ada masukan?”'], 0.8, 25, -2); no(400, -200, 2.0, 20);
+bubble(215, -110, ['“What is one thing to change in my reports?”', '“Satu hal apa yang perlu diubah dari laporan saya?”'], 2.6, 22, 1); ok(-90, -110, 4.0, 18);
+rise(-40, 150, [['HOLD', 'TAHAN'], ['CLARIFY', 'PERJELAS'], ['THANK', 'TERIMA KASIH'], ['CLOSE THE LOOP', 'KABARI HASILNYA']], 5.0, { sw: 160, sh: 32, step: 0.9 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · sustainable performance: overload arrives as reasonable requests; the professional answer is a trade-off */
+beat(6, 57.0, 68.5, [[0.5, 'Overload arrives as', 'Beban berlebih datang sebagai'], [1.7, '*reasonable requests.*', '*permintaan yang wajar.*'], [6.6, 'Answer with a *trade-off.*', 'Jawab dengan *tukar prioritas.*']],
+  [['High performance has to last. Overload never arrives as one unreasonable demand. It arrives as a series of reasonable requests.', 'Kinerja tinggi harus bisa bertahan lama. Beban berlebih tak pernah datang sebagai satu tuntutan yang tak masuk akal, melainkan sebagai serangkaian permintaan yang wajar.'],
+   ['The silent yes fails. So does the flat no.', 'Mengiyakan dalam diam itu gagal. Menolak mentah-mentah juga gagal.'],
+   ['The professional answer is a trade-off: yes, and that moves the audit to Friday. Which comes first?', 'Jawaban yang profesional adalah tukar prioritas: bisa, tetapi audit jadi mundur ke Jumat. Mana yang didahulukan?']]);
+versus(215, -110, { title: ['SILENT YES · FLAT NO', 'IYA DIAM · TIDAK MENTAH'], lines: [['“Okay.”', '“Baik.”'], ['“I can’t.”', '“Tidak bisa.”']] }, { title: ['A TRADE-OFF', 'TUKAR PRIORITAS'], lines: [['“Yes, and the audit', '“Bisa, tetapi audit'], ['moves to Friday.', 'mundur ke Jumat.'], ['Which comes first?”', 'Mana yang didahulukan?”']] }, 0.9, { w: 350, gap: 400, lag: 5.6 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+finale(68.5, ['Make your work', 'Buat kerjamu'], ['LEGIBLE', 'TERBACA'], [['Not invisible, not loud. Make your work legible.', 'Bukan tak terlihat, bukan lantang. Buat kerjamu terbaca.']]);
+fin();
+</script></body></html>

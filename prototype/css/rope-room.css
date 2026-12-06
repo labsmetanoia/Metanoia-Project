@@ -1,0 +1,171 @@
+/* The Rope · the-room theme for the Read-first slide decks.
+   Loaded only on The Rope, after lms.css. It re-skins the composed slides (the .sc canvas drawn by
+   the lesson player) as a rehearsal room at night: a warm black stage under one tungsten light,
+   ivory type, amber accents, score discs for the numbers and a length of rope under the header.
+   Markup is untouched, so every deck keeps its structure. */
+.lms-ss .ss-comp{background:#0A0806}
+.lms-ss .ss-comp .sc{background:#14100C;color:#F8F1E5;--g:#F0B25B;--g2:#FFD493;--hair:rgba(240,178,91,.34);--ink:#F8F1E5;--mut:rgba(248,241,229,.8);--stage:#1D1711}
+/* the room: one light from the upper right, the floor falling into shadow */
+.lms-ss .ss-comp .sc.sc-body-slide .sc-bg{opacity:0}
+.lms-ss .ss-comp .sc.sc-body-slide .sc-veil{background:
+  radial-gradient(58% 78% at 86% -14%,rgba(255,206,132,.26),rgba(255,206,132,.07) 46%,transparent 68%),
+  radial-gradient(40% 50% at 0 100%,rgba(240,178,91,.07),transparent 70%),
+  linear-gradient(180deg,rgba(0,0,0,0) 62%,rgba(0,0,0,.42) 100%),#14100C}
+.lms-ss .ss-comp .sc.sc-cover .sc-bg,.lms-ss .ss-comp .sc.sc-close .sc-bg{filter:sepia(.34) saturate(1.05) contrast(1.06) brightness(.95)}
+.lms-ss .ss-comp .sc.sc-cover .sc-veil,.lms-ss .ss-comp .sc.sc-close .sc-veil{background:
+  radial-gradient(46% 70% at 90% -8%,rgba(255,206,132,.3),transparent 66%),
+  linear-gradient(90deg,rgba(16,12,8,.98) 0,rgba(16,12,8,.93) 46%,rgba(16,12,8,.58) 76%,rgba(16,12,8,.4) 100%),
+  linear-gradient(180deg,rgba(16,12,8,.55),transparent 30%,transparent 60%,rgba(16,12,8,.9))}
+/* the header sits on a length of rope */
+.lms-ss .ss-comp .sc .sc-top{border-bottom:0}
+.lms-ss .ss-comp .sc .sc-top::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:6px;border-radius:3px;
+  background:repeating-linear-gradient(116deg,#D79A45 0 8px,#8F5F25 8px 11px);box-shadow:0 2px 6px rgba(0,0,0,.5)}
+.lms-ss .ss-comp .sc .sc-top .sc-mod{color:var(--g2);letter-spacing:.24em}
+.lms-ss .ss-comp .sc .sc-prog s{height:5px;border-radius:3px;background:rgba(248,241,229,.16)}.lms-ss .ss-comp .sc .sc-prog s.on{background:var(--g)}
+.lms-ss .ss-comp .sc .sc-foot{border-top-color:rgba(248,241,229,.12)}
+/* headings: large, with the carried phrase in amber italics */
+.lms-ss .ss-comp .sc .sc-tag{color:var(--g);letter-spacing:.32em}
+.lms-ss .ss-comp .sc .sc-tag::before{content:"";display:inline-block;width:26px;height:2px;background:var(--g);vertical-align:.3em;margin-right:14px}
+.lms-ss .ss-comp .sc .sc-h1{font-size:48px;line-height:1.14;margin-top:12px;color:#FFF9EE}
+.lms-ss .ss-comp .sc .sc-h1.long{font-size:42px}.lms-ss .ss-comp .sc .sc-h1.xlong{font-size:36px}
+.lms-ss .ss-comp .sc .sc-h1 em,.lms-ss .ss-comp .sc .sc-strip-h em{font-style:italic;color:var(--g2)}
+.lms-ss .ss-comp .sc .sc-sub{font-size:22px;max-width:1300px}
+.lms-ss .ss-comp .sc .sc-lead{font-size:23px;color:rgba(248,241,229,.86)}
+.lms-ss .ss-comp .sc .sc-cap{font-size:20px;border-left:0;padding-left:0;color:rgba(248,241,229,.82)}
+.lms-ss .ss-comp .sc .sc-cap::before{content:"";display:block;width:120px;height:5px;border-radius:3px;margin-bottom:12px;background:repeating-linear-gradient(116deg,#D79A45 0 8px,#8F5F25 8px 11px)}
+/* numbers: score discs, the way a panel holds up a mark */
+.lms-ss .ss-comp .sc .sc-n{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--g);color:#1B140B;font-size:15px;letter-spacing:.02em;font-weight:800;font-variant-numeric:tabular-nums;box-shadow:0 0 0 4px rgba(240,178,91,.18)}
+.lms-ss .ss-comp .sc .sc-ic{background:rgba(240,178,91,.1);border-color:rgba(240,178,91,.42);color:var(--g2)}
+/* cards: panels of the room, lit from above */
+.lms-ss .ss-comp .sc .sc-card,.lms-ss .ss-comp .sc .sc-cmp,.lms-ss .ss-comp .sc .sc-col,.lms-ss .ss-comp .sc .sc-journey{background:var(--stage);border:1px solid rgba(255,214,150,.2);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,236,205,.2),0 18px 36px rgba(0,0,0,.38)}
+.lms-ss .ss-comp .sc .sc-cards{gap:18px}
+.lms-ss .ss-comp .sc .sc-card .sc-pic::after{background:linear-gradient(90deg,#1D1711 0,rgba(29,23,17,.92) 18%,rgba(29,23,17,.45) 56%,rgba(29,23,17,.12) 100%),linear-gradient(180deg,rgba(29,23,17,.15),transparent 40%,rgba(29,23,17,.7) 100%)}
+.lms-ss .ss-comp .sc .sc-cards.tall .sc-card .sc-pic::after,.lms-ss .ss-comp .sc .sc-cmp .sc-pic.top::after{background:linear-gradient(180deg,rgba(29,23,17,.05),rgba(29,23,17,.2) 58%,#1D1711 100%)}
+.lms-ss .ss-comp .sc .sc-pic img{filter:sepia(.3) saturate(1.05) contrast(1.05) brightness(.94)}
+.lms-ss .ss-comp .sc .sc-card.nopic{background:linear-gradient(150deg,rgba(240,178,91,.16),rgba(240,178,91,.03) 46%,rgba(29,23,17,0) 72%),var(--stage)}
+.lms-ss .ss-comp .sc .sc-card-in{padding:22px 24px;gap:10px}
+.lms-ss .ss-comp .sc .sc-card .sc-ic{display:none}
+.lms-ss .ss-comp .sc .sc-card.nopic .sc-ic{display:grid}
+.lms-ss .ss-comp .sc .sc-card h4{font-size:27px;margin-top:6px}
+.lms-ss .ss-comp .sc .sc-card p{font-size:17px;line-height:1.42}
+.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card h4{font-size:31px}.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card p{font-size:19.5px}
+.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card h4{font-size:25px}.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card p{font-size:16.5px}
+.lms-ss .ss-comp .sc .sc-cards.rows3 .sc-card h4{font-size:20px}.lms-ss .ss-comp .sc .sc-cards.rows3 .sc-card p{font-size:14.5px}
+.lms-ss .ss-comp .sc .sc-cards.rows3 .sc-n,.lms-ss .ss-comp .sc .sc-cards.n8 .sc-n,.lms-ss .ss-comp .sc .sc-cards.n10 .sc-n{width:32px;height:32px;font-size:13px}
+.lms-ss .ss-comp .sc .sc-cards.tall .sc-card .sc-pic{height:50%}
+.lms-ss .ss-comp .sc .sc-cards.tall .sc-card-in{margin-top:-44px;padding:0 28px 26px}
+.lms-ss .ss-comp .sc .sc-cards.tall .sc-card h4{font-size:30px}.lms-ss .ss-comp .sc .sc-cards.tall .sc-card p{font-size:19px}
+.lms-ss .ss-comp .sc .sc-cards.tall.n4 .sc-card h4{font-size:26px}.lms-ss .ss-comp .sc .sc-cards.tall.n4 .sc-card p{font-size:17px}
+.lms-ss .ss-comp .sc .sc-pic.panel{border-radius:18px;border-color:rgba(255,214,150,.24);box-shadow:0 22px 44px rgba(0,0,0,.45)}
+.lms-ss .ss-comp .sc .sc-pic.panel::after{background:linear-gradient(180deg,rgba(20,16,12,0) 46%,rgba(20,16,12,.66) 100%)}
+.lms-ss .ss-comp .sc .sc-pic.panel::before{width:70px;height:5px;border-radius:3px;background:repeating-linear-gradient(116deg,#D79A45 0 8px,#8F5F25 8px 11px)}
+/* list: cue cards, one per point, each filling its share of the stage */
+.lms-ss .ss-comp .sc .sc-list{gap:16px;justify-content:stretch}
+.lms-ss .ss-comp .sc .sc-row,.lms-ss .ss-comp .sc .sc-row:first-child,.lms-ss .ss-comp .sc .sc-row:last-child{flex:1 1 0;border:1px solid rgba(255,214,150,.2);border-radius:18px;background:var(--stage);padding:22px 30px;box-shadow:inset 0 1px 0 rgba(255,236,205,.2),0 14px 30px rgba(0,0,0,.32);grid-template-columns:84px 54px 1fr;gap:22px}
+.lms-ss .ss-comp .sc .sc-row i{font-style:italic;font-size:64px;color:var(--g)}
+.lms-ss .ss-comp .sc .sc-row .sc-ic{width:54px;height:54px}.lms-ss .ss-comp .sc .sc-row .sc-ic svg{width:26px;height:26px}
+.lms-ss .ss-comp .sc .sc-row p{font-size:25px;line-height:1.38}
+.lms-ss .ss-comp .sc .sc-row .sc-lb{font-size:30px;margin-bottom:6px}.lms-ss .ss-comp .sc .sc-row .sc-lb+p{font-size:21px}
+.lms-ss .ss-comp .sc .sc-list.n2 .sc-row{padding:28px 34px}.lms-ss .ss-comp .sc .sc-list.n2 .sc-row p{font-size:29px}.lms-ss .ss-comp .sc .sc-list.n2 .sc-row .sc-lb{font-size:34px}.lms-ss .ss-comp .sc .sc-list.n2 .sc-row .sc-lb+p{font-size:23px}
+.lms-ss .ss-comp .sc .sc-list.n2 .sc-row i{font-size:84px}
+.lms-ss .ss-comp .sc .sc-list.n4 .sc-row{padding:14px 26px;grid-template-columns:64px 46px 1fr}.lms-ss .ss-comp .sc .sc-list.n4 .sc-row i{font-size:46px}
+.lms-ss .ss-comp .sc .sc-list.n4 .sc-row p{font-size:21px}.lms-ss .ss-comp .sc .sc-list.n4 .sc-row .sc-lb{font-size:25px;margin-bottom:2px}.lms-ss .ss-comp .sc .sc-list.n4 .sc-row .sc-lb+p{font-size:18px}
+.lms-ss .ss-comp .sc .sc-list.n4 .sc-row .sc-ic{width:46px;height:46px}
+/* flow: rounds of the process; the last one carries the light */
+.lms-ss .ss-comp .sc .sc-flow,.lms-ss .ss-comp .sc .sc-flow.n6,.lms-ss .ss-comp .sc .sc-flow.n7,.lms-ss .ss-comp .sc .sc-flow.nodesc{max-height:none;margin:0}
+.lms-ss .ss-comp .sc .sc-step{background:rgba(255,236,205,.06);border:0;padding:34px 44px 30px 48px;gap:14px}
+.lms-ss .ss-comp .sc .sc-step:first-child{padding-left:32px}
+.lms-ss .ss-comp .sc .sc-step:nth-child(even){background:rgba(255,236,205,.11)}
+.lms-ss .ss-comp .sc .sc-step:last-child{background:linear-gradient(160deg,#F5C272,#E2A046);border:0}
+.lms-ss .ss-comp .sc .sc-step:last-child b,.lms-ss .ss-comp .sc .sc-step:last-child p{color:#1B140B}
+.lms-ss .ss-comp .sc .sc-step:last-child .sc-n{background:#1B140B;color:var(--g2);box-shadow:none}
+.lms-ss .ss-comp .sc .sc-step:last-child .sc-ic{background:rgba(27,20,11,.12);border-color:rgba(27,20,11,.5);color:#1B140B}
+.lms-ss .ss-comp .sc .sc-step .sc-ic{width:56px;height:56px;margin-top:8px}.lms-ss .ss-comp .sc .sc-step .sc-ic svg{width:27px;height:27px}
+.lms-ss .ss-comp .sc .sc-step b{font-size:32px;margin-top:10px}.lms-ss .ss-comp .sc .sc-step p{font-size:21px;line-height:1.45}
+.lms-ss .ss-comp .sc .sc-flow.n3 .sc-step b{font-size:38px}.lms-ss .ss-comp .sc .sc-flow.n3 .sc-step p{font-size:24px}
+.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step{padding:30px 36px 26px 42px}.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step:first-child{padding-left:26px}
+.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step b{font-size:28px}.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step p{font-size:19px}
+.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step,.lms-ss .ss-comp .sc .sc-flow.n7 .sc-step{padding:26px 30px 22px 36px}
+.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step b,.lms-ss .ss-comp .sc .sc-flow.n7 .sc-step b{font-size:22px}.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step p,.lms-ss .ss-comp .sc .sc-flow.n7 .sc-step p{font-size:15.5px}
+.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step .sc-ic,.lms-ss .ss-comp .sc .sc-flow.n7 .sc-step .sc-ic{width:44px;height:44px}
+/* compare: two takes of the same answer */
+.lms-ss .ss-comp .sc .sc-compare{max-height:none;margin:0}
+.lms-ss .ss-comp .sc .sc-cmp .sc-pic.top{height:46%}
+.lms-ss .ss-comp .sc .sc-cmp-in{padding:0 34px 30px;margin-top:-34px;gap:10px}
+.lms-ss .ss-comp .sc .sc-cmp .sc-lb{font-size:36px}.lms-ss .ss-comp .sc .sc-cmp p{font-size:24px}
+.lms-ss .ss-comp .sc .sc-cmp.a{border-color:rgba(240,178,91,.6)}
+.lms-ss .ss-comp .sc .sc-cmp.b .sc-pic.top::before{background:rgba(248,241,229,.28)}
+.lms-ss .ss-comp .sc .sc-cmp.b .sc-pic img{filter:grayscale(.85) contrast(1.02) brightness(.8)}
+.lms-ss .ss-comp .sc .sc-vs{background:#14100C;border-color:var(--g);color:var(--g2);width:58px;height:58px;font-family:var(--serif,"Playfair Display",Georgia,serif);font-style:italic;font-size:19px;letter-spacing:0;text-transform:none}
+/* bars: the share of an answer each part should take */
+.lms-ss .ss-comp .sc .sc-bars{gap:18px}
+.lms-ss .ss-comp .sc .sc-bar{grid-template-columns:270px 1fr 96px}
+.lms-ss .ss-comp .sc .sc-bar b{font-size:30px}.lms-ss .ss-comp .sc .sc-bar b small{font-size:15px}
+.lms-ss .ss-comp .sc .sc-bar-t{height:38px;border-radius:19px;background:rgba(248,241,229,.09)}
+.lms-ss .ss-comp .sc .sc-bar-t span{border-radius:19px;background:linear-gradient(90deg,#B77A2C,#F5C272)}
+.lms-ss .ss-comp .sc .sc-bar em{font-size:28px}
+/* statement: one line under the light */
+.lms-ss .ss-comp .sc .sc-statement{gap:26px;padding-right:56px}
+.lms-ss .ss-comp .sc .sc-statement p{font-size:48px;line-height:1.24;border-left:0;padding-left:0;color:#FFF9EE;max-width:920px}
+.lms-ss .ss-comp .sc .sc-statement p::after{content:"";display:block;width:150px;height:6px;border-radius:3px;margin-top:30px;background:repeating-linear-gradient(116deg,#D79A45 0 8px,#8F5F25 8px 11px)}
+.lms-ss .ss-comp .sc .sc-q{width:84px;height:84px;background:var(--g);border:0;color:#1B140B;box-shadow:0 0 0 8px rgba(240,178,91,.16),0 0 60px rgba(240,178,91,.35)}.lms-ss .ss-comp .sc .sc-q svg{width:38px;height:38px}
+.lms-ss .ss-comp .sc .sc-split.st .sc-pic.panel{width:560px}
+/* cover and close */
+.lms-ss .ss-comp .sc .sc-ct{font-size:68px;color:#FFF9EE}
+.lms-ss .ss-comp .sc .sc-lede{font-size:24px}
+.lms-ss .ss-comp .sc .sc-cv-r{border-left:0;padding:30px 34px;background:rgba(20,16,12,.72);border:1px solid rgba(255,214,150,.22);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,236,205,.2),0 22px 44px rgba(0,0,0,.4)}
+.lms-ss .ss-comp .sc .sc-story{gap:0}
+.lms-ss .ss-comp .sc .sc-story li{padding:12px 0;border-top:1px solid rgba(248,241,229,.12);font-size:19.5px}
+.lms-ss .ss-comp .sc .sc-story li:first-child{border-top:0;padding-top:0}
+.lms-ss .ss-comp .sc .sc-story li i{font-style:italic;font-size:27px}
+.lms-ss .ss-comp .sc .sc-takes li{border-top:0;padding:18px 22px;background:rgba(20,16,12,.7);border:1px solid rgba(255,214,150,.2);border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,236,205,.16)}
+.lms-ss .ss-comp .sc .sc-takes{gap:16px 20px}
+.lms-ss .ss-comp .sc .sc-takes li i{font-style:italic;font-size:40px}
+.lms-ss .ss-comp .sc .sc-cl .sc-ct{font-size:56px;margin-bottom:30px}
+/* thumbnails */
+.lms-vitem .vi-comp{background:#14100C}
+.lms-vitem .vi-comp img{filter:sepia(.4) brightness(.5) saturate(.9)}
+.lms-vitem .vi-comp::before{background:repeating-linear-gradient(116deg,#D79A45 0 4px,#8F5F25 4px 6px);height:3px;width:28px;border-radius:2px}
+/* exhibits in the light lesson theme take the room colours: burnt amber on warm ivory */
+:root[data-theme="light"] .lmsp.lmsp{--x-gold:#8A4B12;--x-gold2:#8A4B12;--x-dot:#D08A2E;
+  --x-line:rgba(138,75,18,.22);--x-line2:rgba(138,75,18,.46);
+  --x-frame:linear-gradient(155deg,#FFFDF9 0%,#FAF1E1 58%,#F4E4C9 100%);--x-wash:rgba(208,138,46,.07);
+  --x-tier:linear-gradient(100deg,#F8E6C6 0%,#FFFFFF 42%,#FFFFFF 100%);--x-med:radial-gradient(circle at 50% 32%,#FFFFFF,#F4DDB4 82%);--x-glow:rgba(208,138,46,.24)}
+/* the glow and the watermark stay inside their card, so the fit pass measures only the words */
+.lms-ss .ss-comp .sc .sc-card.nopic::after{right:0;bottom:0;width:180px;height:180px;border-radius:0;background:radial-gradient(circle at 100% 100%,rgba(240,178,91,.2),rgba(240,178,91,0) 70%)}
+.lms-ss .ss-comp .sc .sc-card.nopic .sc-wm{right:10px;bottom:8px;line-height:0;transform:none;opacity:.12}
+.lms-ss .ss-comp .sc .sc-card.nopic .sc-wm svg{width:120px;height:120px}
+.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card.nopic .sc-wm svg,.lms-ss .ss-comp .sc .sc-cards.rows3 .sc-card.nopic .sc-wm svg,.lms-ss .ss-comp .sc .sc-cards.n8 .sc-card.nopic .sc-wm svg,.lms-ss .ss-comp .sc .sc-cards.n10 .sc-card.nopic .sc-wm svg{width:78px;height:78px}
+/* the fit pass: when a body would overflow, the player marks the slide tight, then tighter; the theme's own sizes step down with it */
+.lms-ss .ss-comp .sc.tight .sc-card h4{font-size:23px!important}.lms-ss .ss-comp .sc.tight .sc-card p{font-size:15.5px!important;line-height:1.34!important}
+.lms-ss .ss-comp .sc.tight .sc-card-in{padding:14px 18px!important;gap:6px!important}
+.lms-ss .ss-comp .sc.tight .sc-step b{font-size:24px!important}.lms-ss .ss-comp .sc.tight .sc-step p{font-size:16.5px!important;line-height:1.34!important}
+.lms-ss .ss-comp .sc.tight .sc-step{padding-top:20px!important;padding-bottom:18px!important;gap:9px!important}
+.lms-ss .ss-comp .sc.tight .sc-step .sc-ic{width:44px!important;height:44px!important}
+.lms-ss .ss-comp .sc.tight .sc-col li{font-size:16px!important;padding:6px 0!important}.lms-ss .ss-comp .sc.tight .sc-col-h{padding:12px 20px!important}.lms-ss .ss-comp .sc.tight .sc-col-h b{font-size:22px!important}
+.lms-ss .ss-comp .sc.tight .sc-row{padding-top:10px!important;padding-bottom:10px!important}.lms-ss .ss-comp .sc.tight .sc-row p{font-size:19px!important}.lms-ss .ss-comp .sc.tight .sc-row .sc-lb{font-size:22px!important}.lms-ss .ss-comp .sc.tight .sc-row .sc-lb+p{font-size:16px!important}
+.lms-ss .ss-comp .sc.tight .sc-band{padding:10px 20px!important;margin-top:12px!important}.lms-ss .ss-comp .sc.tight .sc-band p{font-size:17px!important}
+.lms-ss .ss-comp .sc.tight .sc-cmp p{font-size:19px!important}.lms-ss .ss-comp .sc.tight .sc-cmp .sc-lb{font-size:27px!important}.lms-ss .ss-comp .sc.tight .sc-statement p{font-size:36px!important}
+.lms-ss .ss-comp .sc.tighter .sc-card h4{font-size:19.5px!important}.lms-ss .ss-comp .sc.tighter .sc-card p{font-size:13.5px!important;line-height:1.3!important}
+.lms-ss .ss-comp .sc.tighter .sc-card-in{padding:11px 15px!important;gap:4px!important}
+.lms-ss .ss-comp .sc.tighter .sc-card .sc-ic,.lms-ss .ss-comp .sc.tighter .sc-step .sc-ic{width:36px!important;height:36px!important}
+.lms-ss .ss-comp .sc.tighter .sc-card .sc-ic svg,.lms-ss .ss-comp .sc.tighter .sc-step .sc-ic svg{width:18px!important;height:18px!important}
+.lms-ss .ss-comp .sc.tighter .sc-step b{font-size:20.5px!important;margin-top:2px!important}.lms-ss .ss-comp .sc.tighter .sc-step p{font-size:14.5px!important;line-height:1.3!important}
+.lms-ss .ss-comp .sc.tighter .sc-step{padding-top:14px!important;padding-bottom:12px!important;gap:6px!important}
+.lms-ss .ss-comp .sc.tighter .sc-col li{font-size:14px!important;padding:4px 0!important;gap:10px!important}.lms-ss .ss-comp .sc.tighter .sc-col li .sc-ic{width:30px!important;height:30px!important}
+.lms-ss .ss-comp .sc.tighter .sc-col-h{padding:9px 16px!important}.lms-ss .ss-comp .sc.tighter .sc-col-h b{font-size:19px!important}.lms-ss .ss-comp .sc.tighter .sc-col-h .sc-ic.big{width:44px!important;height:44px!important}
+.lms-ss .ss-comp .sc.tighter .sc-row{padding-top:6px!important;padding-bottom:6px!important}.lms-ss .ss-comp .sc.tighter .sc-row p{font-size:17px!important}.lms-ss .ss-comp .sc.tighter .sc-row .sc-lb{font-size:19.5px!important}.lms-ss .ss-comp .sc.tighter .sc-row .sc-lb+p{font-size:14.5px!important}
+.lms-ss .ss-comp .sc.tighter .sc-row i{font-size:30px!important}.lms-ss .ss-comp .sc.tighter .sc-row .sc-ic{width:36px!important;height:36px!important}
+.lms-ss .ss-comp .sc.tighter .sc-band{padding:8px 18px!important;margin-top:10px!important}.lms-ss .ss-comp .sc.tighter .sc-band p{font-size:15.5px!important}.lms-ss .ss-comp .sc.tighter .sc-band .sc-ic{width:38px!important;height:38px!important}
+.lms-ss .ss-comp .sc.tighter .sc-cmp p{font-size:17px!important}.lms-ss .ss-comp .sc.tighter .sc-cmp .sc-lb{font-size:24px!important}.lms-ss .ss-comp .sc.tighter .sc-statement p{font-size:30px!important}
+.lms-ss .ss-comp .sc.tighter .sc-h1{font-size:36px!important}.lms-ss .ss-comp .sc.tighter .sc-sub{font-size:18px!important}
+/* long storylines step down a size so the card stays inside the frame */
+.lms-ss .ss-comp .sc .sc-story:has(li:nth-child(6)) li{font-size:17px;padding:8px 0;line-height:1.34}
+/* worked example: the weak answer in the dark, the strong one under the light; mistakes and fixes on one board */
+.lms-ss .ss-comp .sc .sc-exc{background:var(--stage);border:1px solid rgba(255,214,150,.2);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,236,205,.2),0 18px 36px rgba(0,0,0,.38)}
+.lms-ss .ss-comp .sc .sc-exc.no{background:rgba(24,19,14,.72)}.lms-ss .ss-comp .sc .sc-exc.no p{color:rgba(248,241,229,.72)}
+.lms-ss .ss-comp .sc .sc-exc.ok{border-color:var(--g);box-shadow:inset 0 5px 0 var(--g),0 0 70px rgba(240,178,91,.16),0 18px 36px rgba(0,0,0,.38)}
+.lms-ss .ss-comp .sc .sc-fixes{background:var(--stage);border:1px solid rgba(255,214,150,.2);border-radius:18px;padding:18px 34px;flex:0 1 auto;margin:auto 0;box-shadow:inset 0 1px 0 rgba(255,236,205,.2),0 18px 36px rgba(0,0,0,.38)}
+.lms-ss .ss-comp .sc .sc-fix{border-top:1px solid rgba(255,214,150,.16)}.lms-ss .ss-comp .sc .sc-fix.hd{border-top:0;border-bottom:1px solid rgba(240,178,91,.5)}.lms-ss .ss-comp .sc .sc-fix.hd+.sc-fix{border-top:0}
+.lms-ss .ss-comp .sc .sc-fix.hd b{color:var(--g)}.lms-ss .ss-comp .sc .sc-fix i{font-style:italic}
+.lms-ss .ss-comp .sc .sc-fix p.no{color:rgba(248,241,229,.72)}

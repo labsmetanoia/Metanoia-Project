@@ -106,6 +106,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Builders are not people with better plans; they are people with three better habits",
          "id": "Pembangun karier bukan orang dengan rencana yang lebih bagus, tetapi orang dengan tiga kebiasaan yang lebih baik"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -433,11 +437,176 @@ window.MT_LMS['the-route'] = {
           "en": "three better habits",
           "id": "tiga kebiasaan yang lebih baik"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A busy week → a builder’s week",
+          "id": "Dari minggu yang sibuk ke minggu seorang pembangun"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Sibuk banget. 22 pembukaan rekening, rekap KUR, bantu loket dua hari, rapat cabang. Capek tapi lancar.” Accurate, and nothing in it will be findable or useful in six months.",
+           "id": "“Sibuk banget. 22 pembukaan rekening, rekap KUR, bantu loket dua hari, rapat cabang. Capek tapi lancar.” Akurat, tetapi tidak ada isinya yang bisa ditemukan atau dipakai enam bulan lagi."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“22 account openings, zero returned, first week since I started checking the tax number field first. Took notes in the branch meeting; learned how Ibu Maya decides which overdue files to escalate. Pak Joko asked me to show Dita the reconciliation. Keep: accuracy habit, escalation logic, first time teaching.”",
+           "id": "“22 pembukaan rekening, nol yang dikembalikan; minggu pertama sejak saya mengecek kolom NPWP paling dulu. Jadi notulis di rapat cabang; belajar cara Ibu Maya memutuskan berkas tunggakan mana yang perlu dieskalasi. Pak Joko meminta saya mengajari Dita rekonsiliasi. Disimpan: kebiasaan teliti, logika eskalasi, pertama kali mengajar.”"
+          }
+         ],
+         "em": {
+          "en": "a builder’s week"
+         },
+         "sub": {
+          "en": "Friday, month five. Asked “how was your week?”, two officers answer in their notes.",
+          "id": "Jumat, bulan kelima. Ditanya “bagaimana minggumu?”, dua officer menjawab di catatan mereka."
+         },
+         "band": {
+          "en": "Same week, same work. The second entry records a result with a number, a skill glimpsed from one level up, and a relationship signal (three of the four assets) in four lines.",
+          "id": "Minggunya sama, pekerjaannya sama. Entri kedua mencatat hasil dengan angka, keterampilan yang terlihat dari satu tingkat di atas, dan tanda hubungan kerja (tiga dari empat aset) dalam empat baris."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Measuring a year by effort",
+            "id": "Menilai satu tahun dari usahanya"
+           },
+           "en": "Measure it by what the next role’s hiring manager could verify.",
+           "id": "Nilai dari apa yang bisa diverifikasi manajer perekrut di posisi berikutnya."
+          },
+          {
+           "l": {
+            "en": "Waiting for the review to learn how you are doing",
+            "id": "Menunggu evaluasi untuk tahu kinerjamu"
+           },
+           "en": "One specific question to your manager every month.",
+           "id": "Satu pertanyaan spesifik untuk atasanmu setiap bulan."
+          },
+          {
+           "l": {
+            "en": "Optimising for the next title",
+            "id": "Mengejar jabatan berikutnya"
+           },
+           "en": "Titles are local currency; skills, evidence and relationships travel.",
+           "id": "Jabatan hanya berlaku di tempat itu; keterampilan, bukti, dan hubungan bisa dibawa ke mana saja."
+          },
+          {
+           "l": {
+            "en": "Logging only big wins",
+            "id": "Hanya mencatat capaian besar"
+           },
+           "en": "A promotion file is built from twenty small dated entries; ten minutes every Friday.",
+           "id": "Berkas promosi dibangun dari dua puluh entri kecil bertanggal; sepuluh menit setiap Jumat."
+          },
+          {
+           "l": {
+            "en": "Leaving a low-yield role before trying to raise its yield",
+            "id": "Meninggalkan peran berimbal hasil rendah sebelum mencoba menaikkannya"
+           },
+           "en": "Engineer first; raising yield from inside is itself a skill worth showing.",
+           "id": "Rekayasa dulu; menaikkan imbal hasil dari dalam adalah keterampilan yang layak ditunjukkan."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "Rewrite three weeks",
+           "id": "Tulis ulang tiga minggu",
+           "d": {
+            "en": "Take your last three weeks of work (or study, or organisation work) and write one builder entry for each.",
+            "id": "Ambil tiga minggu terakhir pekerjaanmu (atau kuliah, atau kegiatan organisasi), lalu tulis satu entri pembangun untuk masing-masing."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Sort your assets",
+           "id": "Pilah asetmu",
+           "d": {
+            "en": "List ten things you have done in the last six months.",
+            "id": "Tulis sepuluh hal yang kamu kerjakan dalam enam bulan terakhir."
+           }
+          },
+          {
+           "icon": "chart",
+           "en": "Score your role’s yield",
+           "id": "Nilai imbal hasil peranmu",
+           "d": {
+            "en": "Score your current role (or your most recent one) on the five signals, 0–2 each.",
+            "id": "Nilai peranmu sekarang (atau peran terakhirmu) dengan lima tanda, masing-masing 0–2."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -1378,6 +1547,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Choose options by the gate they serve and how reversible they are",
          "id": "Pilih peluang menurut gerbang yang dilayaninya dan seberapa mudah dibatalkan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -1704,11 +1877,176 @@ window.MT_LMS['the-route'] = {
           "en": "how reversible they are",
           "id": "seberapa mudah dibatalkan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A wish → an architecture",
+          "id": "Dari keinginan ke arsitektur"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Jadi manajer, Kak. Pokoknya berkembang terus. Kalau ada kesempatan yang lebih bagus, ya ambil.” Sincere, and it gives neither of them anything to do on Monday.",
+           "id": "“Jadi manajer, Kak. Pokoknya berkembang terus. Kalau ada kesempatan yang lebih bagus, ya ambil.” Tulus, tetapi tidak memberi apa pun untuk dikerjakan hari Senin."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Dipercaya memegang portofolio kredit UMKM di bank terstruktur, dikenal karena analisisnya cermat. Sebelum itu biasanya analis kredit; untuk ke sana saya perlu bisa menganalisis kredit modal kerja kecil sendiri dan punya dua memo yang lolos tanpa koreksi besar. Tahun ini saya kejar itu. Kalau jalur ini tertutup, analis risiko di fintech, analisis kreditnya tetap terpakai.”",
+           "id": "“Dipercaya memegang portofolio kredit UMKM di bank yang terstruktur, dikenal karena analisisnya cermat. Sebelum itu biasanya analis kredit; untuk ke sana saya perlu bisa menganalisis kredit modal kerja kecil sendiri dan punya dua memo yang lolos tanpa koreksi besar. Tahun ini saya kejar itu. Kalau jalur ini tertutup, analis risiko di fintech; analisis kreditnya tetap terpakai.”"
+          }
+         ],
+         "em": {
+          "en": "an architecture"
+         },
+         "sub": {
+          "en": "Asked by a mentor “where do you want to be in five years?”, two young professionals answer.",
+          "id": "Ditanya mentor “lima tahun lagi kamu mau di mana?”, dua profesional muda menjawab."
+         },
+         "band": {
+          "en": "The second answer names a role family, the way-station before it, the gate in the hiring manager’s words, this year’s focus, and a Version 2 that reuses the same asset. The mentor can now help: with an introduction, a file to practise on, a correction.",
+          "id": "Jawaban kedua menyebut rumpun peran, persinggahan sebelumnya, gerbang dengan kata-kata manajer perekrut, fokus tahun ini, dan Versi 2 yang memakai aset yang sama. Mentornya sekarang bisa membantu: dengan perkenalan, berkas untuk latihan, atau koreksi."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "A title as a destination",
+            "id": "Jabatan sebagai tujuan"
+           },
+           "en": "Trusted with what, in what kind of organisation, known for what.",
+           "id": "Dipercaya memegang apa, di organisasi seperti apa, dikenal karena apa."
+          },
+          {
+           "l": {
+            "en": "One plan, defended",
+            "id": "Satu rencana yang dibela mati-matian"
+           },
+           "en": "Three versions and a Plan Z; invest first in the assets they share.",
+           "id": "Tiga versi dan sebuah Plan Z; investasikan dulu di aset yang muncul di semuanya."
+          },
+          {
+           "l": {
+            "en": "Guessing the gate",
+            "id": "Menebak gerbangnya"
+           },
+           "en": "Five job ads and two prototype conversations.",
+           "id": "Lima iklan lowongan dan dua percakapan uji coba."
+          },
+          {
+           "l": {
+            "en": "Choosing by salary alone",
+            "id": "Memilih hanya berdasarkan gaji"
+           },
+           "en": "Score the gate it serves and how reversible it is; avoid the well-paid dead end.",
+           "id": "Nilai gerbang yang dilayaninya dan seberapa mudah dibatalkan; hindari jalan buntu bergaji bagus."
+          },
+          {
+           "l": {
+            "en": "Never revisiting the plan",
+            "id": "Tidak pernah meninjau ulang rencananya"
+           },
+           "en": "Ninety minutes a year: did reality vote, did the gates move, is the role still yielding?",
+           "id": "Sembilan puluh menit setahun: apakah kenyataan sudah memberi suara, apakah gerbangnya bergeser, apakah peranmu masih memberi imbal hasil?"
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Rewrite your destination",
+           "id": "Tulis ulang tujuanmu",
+           "d": {
+            "en": "Write where you want to be in five years as a title first.",
+            "id": "Tulis di mana kamu ingin berada lima tahun lagi, mula-mula sebagai jabatan."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Three versions and a floor",
+           "id": "Tiga versi dan sebuah lantai",
+           "d": {
+            "en": "Sketch Version 1 (current path), Version 2 (if it vanished) and Version 3 (if nothing held you back) in three lines each.",
+            "id": "Buat sketsa Versi 1 (jalur yang sekarang), Versi 2 (kalau jalur itu hilang), dan Versi 3 (kalau tidak ada yang menahanmu), masing-masing tiga baris."
+           }
+          },
+          {
+           "icon": "steps",
+           "en": "Find the first gate",
+           "id": "Temukan gerbang pertama",
+           "d": {
+            "en": "Find five job ads for your next way-station and underline repeated requirements.",
+            "id": "Cari lima iklan lowongan untuk persinggahan berikutnya dan garis bawahi persyaratan yang berulang."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -2606,6 +2944,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Red lines are written while nothing is at stake, with the sentence you will say",
          "id": "Garis merah ditulis saat belum ada yang dipertaruhkan, lengkap dengan kalimat yang akan kamu ucapkan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -2922,11 +3264,176 @@ window.MT_LMS['the-route'] = {
           "en": "while nothing is at stake",
           "id": "saat belum ada yang dipertaruhkan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“I’ll know when it’s time” → tripwires and gates",
+          "id": "Dari “nanti juga tahu kapan” ke pemicu dan gerbang"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Aku nggak pernah benar-benar memutuskan. Tiap tahun rasanya ‘nanti saja’. Tahun ketiga baru sadar teman seangkatanku yang pindah ke unit kredit sudah jadi analis, dan aku masih mengerjakan hal yang sama. Nggak ada yang salah, cuma… tertinggal.”",
+           "id": "“Aku nggak pernah benar-benar memutuskan. Tiap tahun rasanya ‘nanti saja’. Tahun ketiga baru sadar teman seangkatanku yang pindah ke unit kredit sudah jadi analis, dan aku masih mengerjakan hal yang sama. Nggak ada yang salah, cuma… tertinggal.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Nadia, after this lesson, writes in her calendar: a gate every April with the review, and at the end of the ODP when placement is decided. Tripwires: three empty Fridays in a row; no feedback for two months; any offer more than 20% above her package triggers a two-week gate, not an answer. Red lines: no figure changed without a document; home for her father’s check-ups.",
+           "id": "Setelah pelajaran ini, Nadia menulis di kalendernya: satu gerbang setiap April bersamaan dengan evaluasi, dan satu lagi di akhir ODP saat penempatan diputuskan. Pemicu: tiga Jumat kosong berturut-turut; dua bulan tanpa masukan; tawaran apa pun yang lebih dari 20% di atas paketnya memicu gerbang dua minggu, bukan jawaban. Garis merah: tidak ada angka yang diubah tanpa dokumen; menemani ayahnya setiap kontrol ke dokter."
+          }
+         ],
+         "em": {
+          "en": "tripwires and gates"
+         },
+         "sub": {
+          "en": "Mas Arif, an ODP alumnus four years ahead of Nadia, tells her how he decided to stay in his first placement.",
+          "id": "Mas Arif, alumni ODP empat tahun di atas Nadia, bercerita bagaimana ia memutuskan bertahan di penempatan pertamanya."
+         },
+         "band": {
+          "en": "Mas Arif did nothing wrong except leave the decision to default, which status-quo bias always wins. Nadia’s version costs an hour now and turns every future surprise (a slow year, a recruiter, a family change) into a scheduled, written choice.",
+          "id": "Mas Arif tidak berbuat salah, kecuali menyerahkan keputusannya pada kebiasaan, dan bias status quo selalu menang dalam hal itu."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Milestones without a witness",
+            "id": "Tonggak tanpa saksi"
+           },
+           "en": "Artefact, date, witness: and a gate line it serves.",
+           "id": "Artefak, tanggal, saksi, dan satu baris gerbang yang dilayaninya."
+          },
+          {
+           "l": {
+            "en": "Letting default decide",
+            "id": "Membiarkan kebiasaan yang memutuskan"
+           },
+           "en": "Dated gates in the calendar, with the three inputs and four verdicts.",
+           "id": "Gerbang bertanggal di kalender, dengan tiga bahan pertimbangan dan empat putusan."
+          },
+          {
+           "l": {
+            "en": "Deciding a surprise offer on the spot",
+            "id": "Memutuskan tawaran mendadak di tempat"
+           },
+           "en": "It is a tripwire: a written mini-gate within two weeks.",
+           "id": "Itu pemicu: gerbang mini tertulis dalam dua minggu."
+          },
+          {
+           "l": {
+            "en": "Twelve red lines",
+            "id": "Dua belas garis merah"
+           },
+           "en": "Three to five; the rest are preferences.",
+           "id": "Tiga sampai lima; sisanya preferensi."
+          },
+          {
+           "l": {
+            "en": "A red line without a sentence",
+            "id": "Garis merah tanpa kalimat"
+           },
+           "en": "Write the no, the reason and the legitimate route in your own register.",
+           "id": "Tulis penolakannya, alasannya, dan jalur yang sah, dengan gaya bahasamu sendiri."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "Three milestones",
+           "id": "Tiga tonggak",
+           "d": {
+            "en": "Write three milestones for the next six months, each with an artefact, a month and a witness, and next to each the line of your first asset gate (Lesson 1.2) it serves.",
+            "id": "Tulis tiga tonggak untuk enam bulan ke depan, masing-masing dengan artefak, bulan, dan saksi, lalu di sebelahnya tulis baris gerbang aset pertamamu (Pelajaran 1.2) yang dilayaninya."
+           }
+          },
+          {
+           "icon": "clock",
+           "en": "Gates and tripwires in the calendar",
+           "id": "Gerbang dan pemicu di kalender",
+           "d": {
+            "en": "Put your next two decision gates in your calendar now, with a reminder two weeks before.",
+            "id": "Masukkan dua gerbang keputusan berikutnya ke kalendermu sekarang, dengan pengingat dua minggu sebelumnya."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Red lines and the sentence",
+           "id": "Garis merah dan kalimatnya",
+           "d": {
+            "en": "Write three to five red lines across integrity, compliance, health and family.",
+            "id": "Tulis tiga sampai lima garis merah di bidang integritas, kepatuhan, kesehatan, dan keluarga."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -3812,6 +4319,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Two moves close the gap inside the role you already have, one of them scripted",
          "id": "Dua langkah menutup celah di dalam peran yang sudah kamu jalani, salah satunya dengan naskah"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -4156,11 +4667,172 @@ window.MT_LMS['the-route'] = {
           "en": "one of them scripted",
           "id": "salah satunya dengan naskah"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Adjectives → an evidence inventory",
+          "id": "Dari kata sifat ke inventaris bukti"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Teliti, cepat belajar, bisa kerja sama tim, jago Excel, komunikatif.” Five adjectives any graduate could write, and no way for the mentor to tell which is true or what to build next.",
+           "id": "“Teliti, cepat belajar, bisa kerja sama tim, jago Excel, komunikatif.” Lima kata sifat yang bisa ditulis lulusan mana pun, dan mentornya tidak punya cara untuk tahu mana yang benar atau apa yang perlu dibangun berikutnya."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Rekonsiliasi harian: langkah 4: saya melatih Dita, dan panduan saya dipakai cabang. Makro cek data KUR, langkah 5: dua unit lain memakainya. Analisis kredit, langkah 2: dua memo dengan koreksi. Hasil: rekonsiliasi dari lewat 16.00 ke sebelum 14.30, dipastikan Ibu Maya. Tiga kata dari rekan: ‘teliti, pendiam, bisa diandalkan’.”",
+           "id": "“Rekonsiliasi harian: anak tangga 4: saya melatih Dita, dan panduan saya dipakai cabang. Makro cek data KUR, anak tangga 5: dua unit lain memakainya. Analisis kredit, anak tangga 2: dua memo dengan koreksi. Hasil: rekonsiliasi dari lewat 16.00 ke sebelum 14.30, dikonfirmasi Ibu Maya. Tiga kata dari rekan: ‘teliti, pendiam, bisa diandalkan’.”"
+          }
+         ],
+         "em": {
+          "en": "an evidence inventory"
+         },
+         "sub": {
+          "en": "Asked by a mentor to list her strengths after six months, an officer writes two versions.",
+          "id": "Diminta mentornya menulis daftar kekuatannya setelah enam bulan, seorang officer menulis dua versi."
+         },
+         "band": {
+          "en": "The second version shows depth, evidence and a witness for each claim, and it reveals the plan by itself: credit analysis is at step 2 and it is the next gate’s core skill; “pendiam” is a reputation word worth knowing before a promotion committee meets.",
+          "id": "Versi kedua menunjukkan kedalaman, bukti, dan saksi untuk setiap klaim, dan rencananya terlihat dengan sendirinya: analisis kredit masih di anak tangga 2 padahal itu keterampilan inti di gerbang berikutnya; “pendiam” adalah kata reputasi yang perlu diketahui sebelum komite promosi bersidang."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Adjectives instead of evidence",
+            "id": "Kata sifat, bukan bukti"
+           },
+           "en": "Every skill with a depth step and something someone else could confirm.",
+           "id": "Setiap keterampilan dengan anak tangga kedalaman dan sesuatu yang bisa dikonfirmasi orang lain."
+          },
+          {
+           "l": {
+            "en": "Guessing your reputation",
+            "id": "Menebak reputasimu"
+           },
+           "en": "Ask three people for three words; write them exactly.",
+           "id": "Minta tiga kata dari tiga orang; tulis persis seperti yang dikatakan."
+          },
+          {
+           "l": {
+            "en": "Treating every gap as a skill gap",
+            "id": "Menganggap semua celah sebagai celah keterampilan"
+           },
+           "en": "Type each: skill, evidence, witness, relationship; the last three are cheaper.",
+           "id": "Golongkan masing-masing: keterampilan, bukti, saksi, hubungan; tiga yang terakhir lebih murah."
+          },
+          {
+           "l": {
+            "en": "Valuing only internal skills",
+            "id": "Hanya menghargai keterampilan internal"
+           },
+           "en": "Pair each with its general name and method; check it in outside ads.",
+           "id": "Pasangkan masing-masing dengan nama umum dan metodenya; cek di iklan lowongan perusahaan lain."
+          },
+          {
+           "l": {
+            "en": "Asking your manager for “more challenge”",
+            "id": "Meminta “lebih banyak tantangan” kepada atasan"
+           },
+           "en": "A specific, small, time-boxed offer framed as help, with evidence of capacity.",
+           "id": "Tawaran yang spesifik, kecil, dibatasi waktunya, dibingkai sebagai bantuan, disertai bukti kapasitas."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "x",
+           "en": "The inventory (20 minutes)",
+           "id": "Inventarisnya (20 menit)"
+          },
+          {
+           "icon": "list",
+           "en": "The gap, typed and costed",
+           "id": "Celahnya, digolongkan dan ditakar",
+           "d": {
+            "en": "Lay your first gate beside the inventory.",
+            "id": "Taruh gerbang pertamamu di sebelah inventaris."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Two moves and the script",
+           "id": "Dua langkah dan naskahnya",
+           "d": {
+            "en": "Write one yield-engineering move you can make without permission this week, and one that needs your manager’s yes.",
+            "id": "Tulis satu langkah rekayasa imbal hasil yang bisa kamu lakukan tanpa izin minggu ini, dan satu yang butuh persetujuan atasanmu."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -5104,6 +5776,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Then map yourself: your own Career Trajectory Blueprint, compared with Nadia’s, never copied",
          "id": "Lalu petakan dirimu: Cetak Biru Lintasan Karier milikmu sendiri, dibandingkan dengan milik Nadia, bukan disalin"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -5240,6 +5916,67 @@ window.MT_LMS['the-route'] = {
           "en": "never copied",
           "id": "bukan disalin"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Ranking by the sound of the track",
+            "id": "Memeringkat dari kesan nama jalurnya"
+           },
+           "en": "Rank by what each track builds, where it leads and how reversible it is.",
+           "id": "Peringkatkan menurut apa yang dibangun tiap jalur, ke mana arahnya, dan seberapa mudah dibatalkan."
+          },
+          {
+           "l": {
+            "en": "Accepting self-scored levels",
+            "id": "Menerima anak tangga yang dinilai sendiri"
+           },
+           "en": "A level stands only on evidence someone else could check.",
+           "id": "Anak tangga hanya sah kalau buktinya bisa dicek orang lain."
+          },
+          {
+           "l": {
+            "en": "Letting one constraint decide alone",
+            "id": "Membiarkan satu batasan memutuskan sendirian"
+           },
+           "en": "Weigh family, bond and yield together, and say which one won, and why.",
+           "id": "Timbang keluarga, ikatan dinas, dan imbal hasil bersama-sama, lalu katakan mana yang menang dan mengapa."
+          },
+          {
+           "l": {
+            "en": "Answering the recruiter before the gate",
+            "id": "Menjawab rekruter sebelum gerbangnya tiba"
+           },
+           "en": "A message is a tripwire input, not a decision. Keep the contact; keep the date.",
+           "id": "Pesan itu masukan untuk pemicu, bukan keputusan. Simpan kontaknya; pegang tanggalnya."
+          }
+         ]
         }
        ],
        "product": {
@@ -6578,6 +7315,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "The rating is formed long before the form; give your manager the examples they will defend in calibration",
          "id": "Peringkat terbentuk jauh sebelum formulir diisi; berikan atasanmu contoh yang akan ia bela di kalibrasi"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -6926,11 +7667,177 @@ window.MT_LMS['the-route'] = {
           "en": "the examples they will defend",
           "id": "contoh yang akan ia bela"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Adjectives → evidence against the criteria",
+          "id": "Kata sifat → bukti sesuai kriteria"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Saya selalu proaktif dan berinisiatif dalam bekerja, serta siap membantu tim kapan pun dibutuhkan.”",
+           "id": "“Saya selalu proaktif dan berinisiatif dalam bekerja, serta siap membantu tim kapan pun dibutuhkan.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Menandai dokumen yang kurang di hari pertama pada 11 dari 14 berkas sejak April, sehingga tidak ada berkas saya yang kembali karena kelengkapan. Mengusulkan penambahan dua butir ke daftar periksa arus kas; dipakai unit sejak Mei (Mbak Rara).”",
+           "id": "“Menandai dokumen yang kurang di hari pertama pada 11 dari 14 berkas sejak April, sehingga tidak ada berkas saya yang kembali karena kelengkapan. Mengusulkan penambahan dua butir ke daftar periksa arus kas; dipakai unit sejak Mei (Mbak Rara).”"
+          }
+         ],
+         "em": {
+          "en": "evidence against the criteria",
+          "id": "bukti sesuai kriteria"
+         },
+         "sub": {
+          "en": "Nadia’s first draft of the “initiative” box in her mid-year self-assessment, and her second.",
+          "id": "Draf pertama Nadia untuk kotak “inisiatif” di penilaian diri tengah tahunnya, dan draf keduanya."
+         },
+         "band": {
+          "en": "The first could be written by anyone about anything. The second maps to the criterion’s observable meaning, carries numbers and a witness, and touches two lines of Pak Bambang’s scoreboard (turnaround and audit), so he can use it in calibration word for word.",
+          "id": "Draf pertama bisa ditulis siapa saja tentang apa saja. Draf kedua sesuai dengan arti kriteria yang bisa diamati, memuat angka dan saksi, dan menyentuh dua baris papan skor Pak Bambang (waktu proses dan audit), sehingga ia bisa memakainya kata per kata di rapat kalibrasi."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Reading the form for the first time the week it is due",
+            "id": "Baru membaca formulirnya di minggu harus diserahkan"
+           },
+           "en": "Decode it at goal-setting; keep evidence against each criterion all year.",
+           "id": "Bedah formulirnya saat penetapan sasaran, lalu kumpulkan bukti untuk tiap kriteria sepanjang tahun."
+          },
+          {
+           "l": {
+            "en": "Guessing what your manager is measured on",
+            "id": "Menebak-nebak apa ukuran atasanmu"
+           },
+           "en": "Ask the three scoreboard questions, plainly and respectfully.",
+           "id": "Ajukan tiga pertanyaan papan skor dengan lugas dan sopan."
+          },
+          {
+           "l": {
+            "en": "Self-assessments full of adjectives",
+            "id": "Penilaian diri yang penuh kata sifat"
+           },
+           "en": "Numbers, artefacts and a witness per criterion.",
+           "id": "Angka, artefak, dan satu saksi untuk tiap kriteria."
+          },
+          {
+           "l": {
+            "en": "Ignoring the invisible criteria",
+            "id": "Mengabaikan kriteria tak terlihat"
+           },
+           "en": "Reliability, low maintenance, escalation, mistakes, temperature: rate yourself monthly.",
+           "id": "Keandalan, tidak merepotkan, eskalasi, kesalahan, suhu: nilai dirimu setiap bulan."
+          },
+          {
+           "l": {
+            "en": "Moving the number without moving the reality",
+            "id": "Menggerakkan angka tanpa menggerakkan kenyataan"
+           },
+           "en": "Apply the gaming test before you “optimise” anything.",
+           "id": "Jalankan uji mengakali sebelum kamu “mengoptimalkan” apa pun."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "gear",
+           "en": "Decode your official system",
+           "id": "Bedah sistem resmimu",
+           "d": {
+            "en": "Fill the five rows of the official-system table for your own employer.",
+            "id": "Isi kelima baris tabel sistem resmi untuk pemberi kerjamu sendiri."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Three scoreboard questions",
+           "id": "Tiga pertanyaan papan skor",
+           "d": {
+            "en": "Write the three scoreboard questions in the words you would actually use with your manager, with a one-line frame.",
+            "id": "Tulis tiga pertanyaan papan skor dengan kata-kata yang benar-benar akan kamu pakai di depan atasanmu, lengkap dengan satu kalimat pembuka."
+           }
+          },
+          {
+           "icon": "target",
+           "en": "Translate three criteria and name the invisible ones",
+           "id": "Terjemahkan tiga kriteria dan sebut yang tak terlihat",
+           "d": {
+            "en": "Take three competencies from your template.",
+            "id": "Ambil tiga kompetensi dari templatemu."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -7844,6 +8751,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Name who helped, precisely, and bring one prepared point to every meeting",
          "id": "Sebut siapa yang membantu dengan tepat, dan bawa satu poin yang sudah disiapkan ke setiap rapat"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -8151,11 +9062,173 @@ window.MT_LMS['the-route'] = {
           "en": "Name who helped, precisely",
           "id": "Sebut siapa yang membantu dengan tepat"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A status report → a weekly line",
+          "id": "Laporan status → laporan mingguan"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Selamat sore Pak, minggu ini saya mengerjakan beberapa memo dan membantu Mbak Rara. Semua lancar. Terima kasih Pak.”",
+           "id": "“Selamat sore Pak, minggu ini saya mengerjakan beberapa memo dan membantu Mbak Rara. Semua lancar. Terima kasih Pak.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Selesai: 3 memo (CV Sumber Tani, UD Makmur, Toko Ananda), 2 disetujui tanpa koreksi; templat arus kas Yosef menghemat ±1 hari. Berikutnya: kunjungan UD Karya Selasa, memo Kamis. Terhambat: laporan keuangan 2024 CV Laris belum ada; sudah saya minta ke RM, perlu dibantu jika Senin belum masuk.”",
+           "id": "“Selesai: 3 memo (CV Sumber Tani, UD Makmur, Toko Ananda), 2 disetujui tanpa koreksi; templat arus kas Yosef menghemat ±1 hari. Berikutnya: kunjungan UD Karya Selasa, memo Kamis. Terhambat: laporan keuangan 2024 CV Laris belum ada; sudah saya minta ke RM, perlu dibantu jika Senin belum masuk.”"
+          }
+         ],
+         "em": {
+          "en": "a weekly line",
+          "id": "laporan mingguan"
+         },
+         "sub": {
+          "en": "Nadia’s Friday message to Pak Bambang, before and after this lesson.",
+          "id": "Pesan Jumat Nadia untuk Pak Bambang, sebelum dan sesudah pelajaran ini."
+         },
+         "band": {
+          "en": "The second is longer by twenty words and more useful by a mile: numbers, named files, a credit to Yosef, a date for the next result and an early escalation with a proposed trigger. Pak Bambang can forward it, act on it, and quote it in December.",
+          "id": "Pesan kedua lebih panjang dua puluh kata, tetapi jauh lebih berguna: ada angka, nama berkas, pujian untuk Yosef, tanggal untuk hasil berikutnya, dan eskalasi dini dengan pemicu yang jelas. Pak Bambang bisa meneruskannya, menindaklanjutinya, dan mengutipnya di bulan Desember."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Believing good work speaks for itself",
+            "id": "Percaya pekerjaan yang baik akan bicara sendiri"
+           },
+           "en": "It speaks through a record, an artefact and a witness.",
+           "id": "Pekerjaan bicara lewat catatan, artefak, dan saksi."
+          },
+          {
+           "l": {
+            "en": "Adjectives in updates",
+            "id": "Kata sifat di laporan"
+           },
+           "en": "Done · next · blocked, with numbers and names.",
+           "id": "Selesai · berikutnya · terhambat, dengan angka dan nama."
+          },
+          {
+           "l": {
+            "en": "“Thanks to the team”",
+            "id": "“Terima kasih untuk tim”"
+           },
+           "en": "A name and a specific contribution.",
+           "id": "Satu nama dan satu kontribusi yang spesifik."
+          },
+          {
+           "l": {
+            "en": "Correcting credit in public",
+            "id": "Meluruskan soal pujian di depan umum"
+           },
+           "en": "Record it in writing; ask privately if it repeats.",
+           "id": "Catat secara tertulis; tanyakan secara pribadi kalau terulang."
+          },
+          {
+           "l": {
+            "en": "Waiting for the perfect moment to speak",
+            "id": "Menunggu momen sempurna untuk bicara"
+           },
+           "en": "One prepared point, in the first half.",
+           "id": "Satu poin yang disiapkan, disampaikan di paruh pertama."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "clock",
+           "en": "Your first weekly line",
+           "id": "Laporan mingguan pertamamu"
+          },
+          {
+           "icon": "bulb",
+           "en": "Find two artefact conversions",
+           "id": "Temukan dua bahan artefak",
+           "d": {
+            "en": "List the last ten things you did at work or in your organisation.",
+            "id": "Daftar sepuluh hal terakhir yang kamu kerjakan di kantor atau di organisasimu."
+           }
+          },
+          {
+           "icon": "pen",
+           "en": "Credit and one prepared point",
+           "id": "Pujian dan satu poin yang disiapkan",
+           "d": {
+            "en": "Rewrite your last thank-you so it names a person and a specific contribution.",
+            "id": "Tulis ulang ucapan terima kasih terakhirmu sehingga menyebut satu nama dan satu kontribusi yang spesifik."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -9027,6 +10100,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Feedback dies when givers never learn what happened to it; close the loop within two weeks",
          "id": "Masukan mati ketika pemberinya tidak pernah tahu nasibnya; tutup lingkarannya dalam dua minggu"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -9313,11 +10390,177 @@ window.MT_LMS['the-route'] = {
           "en": "close the loop within two weeks",
           "id": "tutup lingkarannya dalam dua minggu"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Defending → receiving",
+          "id": "Membela diri → menerima"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Itu sudah wajar kok, Mbak, rata-rata industri kan segitu. Lagi pula datanya memang belum lengkap dari RM.”",
+           "id": "“Itu sudah wajar kok, Mbak, rata-rata industri kan segitu. Lagi pula datanya memang belum lengkap dari RM.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Boleh saya tanya, Mbak; kalau datanya belum lengkap, sebaiknya saya pakai asumsi apa, atau tanya dulu ke siapa? … Baik, terima kasih. Saya perbaiki hari ini dan mulai sekarang saya tanya dulu sebelum menebak.”",
+           "id": "“Boleh saya tanya, Mbak; kalau datanya belum lengkap, sebaiknya saya pakai asumsi apa, atau tanya dulu ke siapa? … Baik, terima kasih. Saya perbaiki hari ini dan mulai sekarang saya tanya dulu sebelum menebak.”"
+          }
+         ],
+         "em": {
+          "en": "receiving",
+          "id": "menerima"
+         },
+         "sub": {
+          "en": "Mbak Rara returns Nadia’s memo: “Asumsi pertumbuhan penjualannya dari mana? Jangan ditebak.”",
+          "id": "Mbak Rara mengembalikan memo Nadia: “Asumsi pertumbuhan penjualannya dari mana? Jangan ditebak.”"
+         },
+         "band": {
+          "en": "The first answer may even be partly right, but it defends and blames, and teaches Mbak Rara that correcting Nadia costs an argument. The second holds, clarifies what good looks like, thanks, and commits to one behaviour, which is the start of a closed loop.",
+          "id": "Jawaban pertama mungkin sebagian benar, tetapi isinya membela diri dan menyalahkan, dan itu mengajari Mbak Rara bahwa mengoreksi Nadia berarti harus berdebat. Jawaban kedua menahan diri, memperjelas seperti apa yang bagus, berterima kasih, dan berkomitmen pada satu perilaku."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "“Ada masukan?”",
+            "id": "“Ada masukan?”"
+           },
+           "en": "One artefact, one moment, one change.",
+           "id": "Satu artefak, satu momen, satu perubahan."
+          },
+          {
+           "l": {
+            "en": "Arguing in the room",
+            "id": "Berdebat di ruangan"
+           },
+           "en": "Hold, clarify, thank; decide later, return with evidence if you disagree.",
+           "id": "Tahan, perjelas, berterima kasih; putuskan nanti, dan kembali dengan bukti kalau tidak setuju."
+          },
+          {
+           "l": {
+            "en": "Only asking upward",
+            "id": "Hanya bertanya ke atas"
+           },
+           "en": "Peers and juniors see what managers do not.",
+           "id": "Rekan sejawat dan junior melihat hal yang tidak dilihat atasan."
+          },
+          {
+           "l": {
+            "en": "Acting on everything at once",
+            "id": "Menindaklanjuti semuanya sekaligus"
+           },
+           "en": "One behaviour a month; the rest wait in the log.",
+           "id": "Satu perilaku setiap bulan; sisanya menunggu di catatan."
+          },
+          {
+           "l": {
+            "en": "Never telling the giver what changed",
+            "id": "Tidak pernah memberi tahu pemberinya apa yang berubah"
+           },
+           "en": "Close the loop within two weeks and ask the next question.",
+           "id": "Tutup lingkarannya dalam dua minggu dan ajukan pertanyaan berikutnya."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "Rewrite three questions",
+           "id": "Tulis ulang tiga pertanyaan",
+           "d": {
+            "en": "Write three feedback questions you will ask in the next two weeks.",
+            "id": "Tulis tiga pertanyaan masukan yang akan kamu ajukan dalam dua minggu ke depan."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Name your trigger",
+           "id": "Kenali pemicumu",
+           "d": {
+            "en": "Recall the last piece of feedback that stung.",
+            "id": "Ingat lagi masukan terakhir yang terasa menyengat."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "Start the feedback log and close one loop",
+           "id": "Mulai catatan masukan dan tutup satu lingkaran",
+           "d": {
+            "en": "Log every piece of feedback you can remember from the last three months.",
+            "id": "Catat setiap masukan yang masih kamu ingat dari tiga bulan terakhir."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -10175,6 +11418,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Burnout has three dimensions in order; respond to the first, not the third",
          "id": "Burnout punya tiga dimensi yang berurutan; tanggapi yang pertama, jangan tunggu yang ketiga"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -10423,11 +11670,177 @@ window.MT_LMS['the-route'] = {
           "en": "respond to the first",
           "id": "tanggapi yang pertama"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Silent yes → trade-off",
+          "id": "Ya yang diam → tukar prioritas"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Siap, Pak.” She works until 01.00, sends all three on time, and one contains an arithmetic error in the repayment schedule that Mbak Rara catches on Friday.",
+           "id": "“Siap, Pak.” Nadia bekerja sampai pukul 01.00 dan mengirim ketiganya tepat waktu, tetapi salah satunya berisi kesalahan hitung di jadwal angsuran yang ditemukan Mbak Rara hari Jumat."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Bisa, Pak. Kamis saya sudah janji memo UD Makmur dan Toko Ananda. Supaya yang ini selesai Kamis siang, Toko Ananda saya geser ke Jumat pagi, atau Bapak lebih pilih yang ini Jumat?” Pak Bambang moves Toko Ananda himself and tells the RM.",
+           "id": "“Bisa, Pak. Kamis saya sudah janji memo UD Makmur dan Toko Ananda. Supaya yang ini selesai Kamis siang, Toko Ananda saya geser ke Jumat pagi, atau Bapak lebih pilih yang ini Jumat?” Pak Bambang sendiri yang menggeser Toko Ananda dan memberi tahu RM-nya."
+          }
+         ],
+         "em": {
+          "en": "trade-off",
+          "id": "tukar prioritas"
+         },
+         "sub": {
+          "en": "Wednesday, 15.00. Pak Bambang asks Nadia for an urgent memo by Thursday noon. She already has two memos promised for Thursday.",
+          "id": "Rabu, 15.00. Pak Bambang meminta Nadia membuat memo mendesak paling lambat Kamis siang. Untuk hari Kamis, ia sudah menjanjikan dua memo lain."
+         },
+         "band": {
+          "en": "The silent yes looked committed and produced the one outcome that hurts most in a credit unit: an error in a memo. The trade-off took thirty seconds, gave the priority decision to the person who owns it, and protected quality and sleep.",
+          "id": "“Ya” yang diam terlihat penuh komitmen, tetapi menghasilkan satu hal yang paling merugikan di unit kredit: kesalahan di memo. Tukar prioritas hanya butuh tiga puluh detik, menyerahkan keputusan prioritas ke orang yang memegangnya, dan menjaga kualitas sekaligus jam tidur."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Discovering overload on Thursday night",
+            "id": "Baru sadar kelebihan beban di Kamis malam"
+           },
+           "en": "Map the week on Monday, estimates plus 30%.",
+           "id": "Petakan minggunya di hari Senin, dengan perkiraan ditambah 30%."
+          },
+          {
+           "l": {
+            "en": "The silent yes",
+            "id": "Ya yang diam"
+           },
+           "en": "“Bisa: X bergeser. Pilih yang mana?”",
+           "id": "“Bisa: X bergeser. Pilih yang mana?”"
+          },
+          {
+           "l": {
+            "en": "Sacrificing stretch work first",
+            "id": "Mengorbankan pekerjaan tantangan lebih dulu"
+           },
+           "en": "Protect one block a week for the next gate.",
+           "id": "Lindungi satu blok waktu setiap minggu untuk gerbang berikutnya."
+          },
+          {
+           "l": {
+            "en": "Treating recovery as a reward",
+            "id": "Menganggap pemulihan sebagai hadiah"
+           },
+           "en": "Sleep floor, evening boundary and off-switch are part of the job.",
+           "id": "Lantai tidur, batas malam, dan sakelar mingguan adalah bagian dari pekerjaan."
+          },
+          {
+           "l": {
+            "en": "Waiting for the third warning sign",
+            "id": "Menunggu sampai tanda bahaya ketiga"
+           },
+           "en": "At the first sign: name it, change one input, tell one person.",
+           "id": "Di tanda pertama: namai, ubah satu hal, ceritakan ke satu orang."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "clock",
+           "en": "Map next week",
+           "id": "Petakan minggu depan",
+           "d": {
+            "en": "List next week’s committed work with an honest estimate for each item, add 30%, and compare with your hours.",
+            "id": "Daftar pekerjaan komitmen minggu depan dengan perkiraan waktu yang jujur untuk tiap butir, tambahkan 30%, lalu bandingkan dengan jam kerjamu."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Write three trade-offs",
+           "id": "Tulis tiga tukar prioritas",
+           "d": {
+            "en": "Write the exact sentence for three requests.",
+            "id": "Tulis kalimat persisnya untuk tiga permintaan."
+           }
+          },
+          {
+           "icon": "warn",
+           "en": "Your recovery rules and warning signs",
+           "id": "Aturan pemulihan dan tanda bahayamu",
+           "d": {
+            "en": "Write your sleep floor, your evening boundary (and the one question you will ask your manager about night messages), and your weekly off-switch.",
+            "id": "Tulis lantai tidurmu, batas malammu (dan satu pertanyaan yang akan kamu ajukan ke atasanmu soal pesan malam), serta sakelar mingguanmu."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -11263,6 +12676,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Then plan the half-year: visibility, feedback and load together, because they fail together too",
          "id": "Lalu rencanakan setengah tahun ke depan: visibilitas, masukan, dan beban sekaligus, karena ketiganya juga gagal bersama-sama"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -11417,6 +12834,67 @@ window.MT_LMS['the-route'] = {
           "en": "they fail together too",
           "id": "ketiganya juga gagal bersama-sama"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Rating by feeling or by fear",
+            "id": "Menilai berdasarkan perasaan atau rasa takut"
+           },
+           "en": "Apply the written rules first; argue with evidence second.",
+           "id": "Terapkan aturan tertulis lebih dulu; berargumen dengan bukti belakangan."
+          },
+          {
+           "l": {
+            "en": "Letting the trend change the rating",
+            "id": "Membiarkan tren mengubah peringkat"
+           },
+           "en": "The trend is the headline of the conversation, not a new rule.",
+           "id": "Tren adalah pokok percakapan, bukan aturan baru."
+          },
+          {
+           "l": {
+            "en": "A visibility plan that is only about Nadia",
+            "id": "Rencana visibilitas yang hanya tentang Nadia"
+           },
+           "en": "Artefacts that take work off the manager’s plate; credit that names others.",
+           "id": "Artefak yang mengambil pekerjaan dari piring atasan; pengakuan yang menyebut nama orang lain."
+          },
+          {
+           "l": {
+            "en": "A load rule that only repairs",
+            "id": "Aturan beban yang hanya memperbaiki"
+           },
+           "en": "The first Monday of month-end, not the fourth.",
+           "id": "Senin pertama di akhir bulan, bukan Senin keempat."
+          }
+         ]
         }
        ],
        "product": {
@@ -12724,6 +14202,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Disagree upward privately, with data and options, then commit; a difficult manager needs a pattern read",
          "id": "Sampaikan ketidaksetujuan ke atas secara empat mata, dengan data dan pilihan, lalu jalankan; atasan yang sulit perlu dibaca polanya"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -13041,11 +14523,177 @@ window.MT_LMS['the-route'] = {
           "en": "privately, with data and options, then commit",
           "id": "secara empat mata, dengan data dan pilihan, lalu jalankan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Waiting to fix it → the same-day protocol",
+          "id": "Menunggu sampai beres → protokol di hari yang sama"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "She says nothing, works late all week hoping to catch up, and on Friday afternoon writes: “Pak, mohon maaf memonya belum selesai, datanya telat dari RM.” Pak Bambang learns about it from the regional report on Monday.",
+           "id": "Ia diam saja, lembur sepanjang minggu berharap bisa mengejar, dan Jumat sore menulis: “Pak, mohon maaf memonya belum selesai, datanya telat dari RM.” Pak Bambang baru tahu dari laporan wilayah hari Senin."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Tuesday, 10.00: “Pak, satu kabar kurang baik: memo CV Laris akan mundur ke Selasa depan, laporan keuangannya baru masuk hari ini. Dampaknya masuk laporan waktu penyelesaian minggu depan. Dua angka janggal sudah saya tanyakan ke RM; saya kerjakan besok. Perlukah saya kabari kepala regional, atau Bapak?”",
+           "id": "Selasa, 10.00: “Pak, satu kabar kurang baik: memo CV Laris akan mundur ke Selasa depan, laporan keuangannya baru masuk hari ini. Dampaknya masuk laporan waktu penyelesaian minggu depan. Dua angka janggal sudah saya tanyakan ke RM; saya kerjakan besok. Perlukah saya kabari kepala regional, atau Bapak?”"
+          }
+         ],
+         "em": {
+          "en": "the same-day protocol",
+          "id": "protokol di hari yang sama"
+         },
+         "sub": {
+          "en": "Tuesday: Nadia realises a memo promised for Friday will be four days late because the client’s statements arrived today.",
+          "id": "Selasa: Nadia sadar memo yang dijanjikan untuk Jumat akan terlambat empat hari karena laporan keuangan nasabah baru masuk hari ini."
+         },
+         "band": {
+          "en": "The delay is identical. The first version turns a delay into a surprise and adds blame; the second turns it into evidence of judgement, protects Pak Bambang in his own Monday call, and asks for the one decision that is his.",
+          "id": "Keterlambatannya sama persis. Versi pertama mengubah keterlambatan menjadi kejutan dan menambahkan saling menyalahkan. Versi kedua mengubahnya menjadi bukti penilaian yang baik, melindungi Pak Bambang di rapat Seninnya sendiri, dan meminta satu keputusan yang memang wewenangnya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Waiting to be managed",
+            "id": "Menunggu dikelola"
+           },
+           "en": "Run your half: map, match, report, escalate.",
+           "id": "Jalankan separuh bagianmu: petakan, sesuaikan, laporkan, eskalasi."
+          },
+          {
+           "l": {
+            "en": "Right content, wrong form",
+            "id": "Isi benar, bentuk salah"
+           },
+           "en": "Reader or listener, options or answer: adapt the packaging.",
+           "id": "Pembaca atau pendengar, pilihan atau jawaban: sesuaikan kemasannya."
+          },
+          {
+           "l": {
+            "en": "Fixing it before reporting it",
+            "id": "Membereskan dulu baru melapor"
+           },
+           "en": "Same day, four parts, with a plan.",
+           "id": "Di hari yang sama, empat bagian, dengan rencana."
+          },
+          {
+           "l": {
+            "en": "Silent disagreement, or public correction",
+            "id": "Diam saat tidak setuju, atau mengoreksi di depan umum"
+           },
+           "en": "Private, permission, data and options, then commit.",
+           "id": "Empat mata, minta izin, data dan pilihan, lalu jalankan."
+          },
+          {
+           "l": {
+            "en": "Taking a manager’s stress personally",
+            "id": "Menganggap stres atasan sebagai masalah pribadi"
+           },
+           "en": "Check the map: what is red for them today?",
+           "id": "Cek petanya: apa yang sedang merah baginya hari ini?"
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "users",
+           "en": "Your manager map",
+           "id": "Peta atasanmu",
+           "d": {
+            "en": "Fill the three headings for your manager (pressures, priorities, preferences), with at least two specific notes under each.",
+            "id": "Isi ketiga judul untuk atasanmu (tekanan, prioritas, kebiasaan) dengan setidaknya dua catatan spesifik di masing-masing."
+           }
+          },
+          {
+           "icon": "search",
+           "en": "One bad-news message",
+           "id": "Satu pesan kabar buruk",
+           "d": {
+            "en": "Take something that is slipping or likely to slip in your work now.",
+            "id": "Ambil sesuatu dalam pekerjaanmu yang sedang meleset atau kemungkinan akan meleset."
+           }
+          },
+          {
+           "icon": "steps",
+           "en": "Disagree in writing first",
+           "id": "Tulis dulu ketidaksetujuanmu",
+           "d": {
+            "en": "Recall a decision you disagreed with but did not raise.",
+            "id": "Ingat satu keputusan yang tidak kamu setujui tetapi tidak kamu angkat."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -13935,6 +15583,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Friction handled early is small; raise it with situation, behaviour, impact and a request",
          "id": "Gesekan yang ditangani sejak awal tetap kecil; angkat dengan situasi, perilaku, dampak, dan satu permintaan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -14313,11 +15965,177 @@ window.MT_LMS['the-route'] = {
           "en": "situation, behaviour, impact and a request",
           "id": "situasi, perilaku, dampak, dan satu permintaan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A request that waits → a request that moves",
+          "id": "Permintaan yang menunggu → permintaan yang bergerak"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Mas, minta data penolakan kredit UMKM ya, ASAP. Thanks.”",
+           "id": "“Mas, minta data penolakan kredit UMKM ya, ASAP. Thanks.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Mas Dimas, saya sedang menyiapkan satu halaman untuk Bu Lestari hari Kamis tentang berkas UMKM yang ditolak karena dokumen kurang, tujuannya supaya berkas nasabah Mas lebih cepat lolos. Boleh minta daftar berkas yang dikembalikan karena kelengkapan, April–Juni, cukup nomor berkas dan dokumen yang kurang? Kalau bisa sebelum Rabu siang. Kalau lebih mudah, saya mampir ke cabang dan kita lihat bersama di layar.”",
+           "id": "“Mas Dimas, saya sedang menyiapkan satu halaman untuk Bu Lestari hari Kamis tentang berkas UMKM yang ditolak karena dokumen kurang, tujuannya supaya berkas nasabah Mas lebih cepat lolos. Boleh minta daftar berkas yang dikembalikan karena kelengkapan, April–Juni, cukup nomor berkas dan dokumen yang kurang? Kalau bisa sebelum Rabu siang. Kalau lebih mudah, saya mampir ke cabang dan kita lihat bersama di layar.”"
+          }
+         ],
+         "em": {
+          "en": "a request that moves",
+          "id": "permintaan yang bergerak"
+         },
+         "sub": {
+          "en": "Nadia needs branch document-rejection data from Mas Dimas, who leads the relationship managers at the Semarang branch.",
+          "id": "Nadia butuh data penolakan dokumen di cabang dari Mas Dimas, yang memimpin para RM di cabang Semarang."
+         },
+         "band": {
+          "en": "The second has context, an exact ask, a deadline with a reason, the benefit to Mas Dimas’s own clients, and an offer that makes it easy. It is longer, and it will be answered first.",
+          "id": "Permintaan kedua punya konteks, permintaan yang persis, tenggat beserta alasannya, manfaat bagi nasabah Mas Dimas sendiri, dan tawaran yang memudahkan. Memang lebih panjang, tetapi akan dijawab lebih dulu."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Casual promises",
+            "id": "Janji sambil lalu"
+           },
+           "en": "A day and a time, or no promise.",
+           "id": "Hari dan jam, atau jangan berjanji."
+          },
+          {
+           "l": {
+            "en": "Silent lateness",
+            "id": "Terlambat tanpa kabar"
+           },
+           "en": "Warn as soon as you know, with a new time.",
+           "id": "Beri kabar begitu kamu tahu, lengkap dengan waktu baru."
+          },
+          {
+           "l": {
+            "en": "Treating other functions as obstacles",
+            "id": "Menganggap fungsi lain sebagai penghalang"
+           },
+           "en": "Learn what they are accountable for; bring them in early.",
+           "id": "Pelajari tanggung jawab mereka; libatkan sejak awal."
+          },
+          {
+           "l": {
+            "en": "“ASAP” requests",
+            "id": "Permintaan “ASAP”"
+           },
+           "en": "Context, exact ask, deadline with a reason, why it matters to them.",
+           "id": "Konteks, permintaan yang persis, tenggat beserta alasannya, kenapa penting bagi mereka."
+          },
+          {
+           "l": {
+            "en": "Swallowing friction until it leaks",
+            "id": "Menelan gesekan sampai bocor"
+           },
+           "en": "Early, private SBI with a request, and hear their side.",
+           "id": "SBI sejak awal, empat mata, dengan satu permintaan, lalu dengarkan sisi mereka."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Audit your ledger",
+           "id": "Audit buku catatanmu",
+           "d": {
+            "en": "List every promise you made to a peer in the last two weeks, including casual ones.",
+            "id": "Daftar setiap janji yang kamu buat kepada rekan dalam dua minggu terakhir, termasuk yang diucapkan sambil lalu."
+           }
+          },
+          {
+           "icon": "target",
+           "en": "Map the functions around your work",
+           "id": "Petakan fungsi di sekitar pekerjaanmu",
+           "d": {
+            "en": "Name the three other functions your work depends on most.",
+            "id": "Sebutkan tiga fungsi lain yang paling diandalkan pekerjaanmu."
+           }
+          },
+          {
+           "icon": "chat",
+           "en": "One SBI conversation",
+           "id": "Satu percakapan SBI",
+           "d": {
+            "en": "Choose one friction you have been absorbing.",
+            "id": "Pilih satu gesekan yang selama ini kamu telan."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -15218,6 +17036,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Influence without authority is exchange; offer currencies honestly and stay clean",
          "id": "Memengaruhi tanpa wewenang adalah pertukaran; tawarkan mata uang dengan jujur dan tetap bersih"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -15507,11 +17329,169 @@ window.MT_LMS['the-route'] = {
           "en": "stay clean",
           "id": "tetap bersih"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "The unveiling → the sequence",
+          "id": "Pembukaan mendadak → urutannya"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "She polishes the page alone and presents it on Thursday. Mas Dimas, hearing it for the first time, says it will slow his RMs down; Pak Hadi asks whether it changes the required-documents list; the discussion ends with “dipelajari dulu”. The idea never returns.",
+           "id": "Ia memoles halamannya sendirian dan mempresentasikannya hari Kamis. Mas Dimas, yang baru pertama kali mendengarnya, bilang usulan itu akan memperlambat para RM-nya; Pak Hadi bertanya apakah daftar dokumen wajibnya berubah; diskusi berakhir dengan “dipelajari dulu”. Gagasan itu tidak pernah kembali."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Monday: Pak Bambang agrees and suggests Mbak Rara. Tuesday: Mbak Rara adds a point on collateral documents. Tuesday afternoon: Mas Dimas asks that the check sit with branch operations, not his RMs. She changes it. Wednesday: Pak Hadi confirms no required document changes. Thursday: the page lists all four, and Bu Lestari approves a two-branch pilot in ten minutes.",
+           "id": "Senin: Pak Bambang setuju dan menyarankan bicara dengan Mbak Rara. Selasa: Mbak Rara menambahkan satu poin soal dokumen agunan. Selasa sore: Mas Dimas minta pengecekan itu dipegang operasional cabang, bukan RM-nya. Nadia mengubahnya. Rabu: Pak Hadi memastikan tidak ada dokumen wajib yang berubah. Kamis: halamannya mencantumkan keempatnya, dan Bu Lestari menyetujui uji coba di dua cabang dalam sepuluh menit."
+          }
+         ],
+         "em": {
+          "en": "the sequence",
+          "id": "urutannya"
+         },
+         "sub": {
+          "en": "Nadia’s one-page proposal: a branch-level document check before SME files reach the credit centre. The decision meeting with Bu Lestari is on Thursday.",
+          "id": "Usulan satu halaman dari Nadia: pengecekan dokumen di tingkat cabang sebelum berkas UKM sampai ke pusat kredit. Rapat keputusan bersama Bu Lestari dijadwalkan hari Kamis."
+         },
+         "band": {
+          "en": "The idea was the same both times. The second version was improved by everyone who could have killed it, told the same story to each, credited their changes, and reached the decision-maker with no surprises left in the room.",
+          "id": "Gagasannya sama di kedua versi. Versi kedua diperbaiki oleh semua orang yang bisa mematikannya, menyampaikan cerita yang sama kepada masing-masing, menyebut perubahan dari mereka, dan sampai ke pengambil keputusan tanpa menyisakan kejutan di ruangan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Reading only the org chart",
+            "id": "Hanya membaca bagan organisasi"
+           },
+           "en": "Watch consultation, closure and quiet vetoes for a month.",
+           "id": "Amati konsultasi, penutup, dan veto diam-diam selama sebulan."
+          },
+          {
+           "l": {
+            "en": "Unveiling in the meeting",
+            "id": "Membuka usulan secara mendadak di rapat"
+           },
+           "en": "Nobody important hears it first in the room.",
+           "id": "Tidak ada orang penting yang pertama kali mendengarnya di ruangan itu."
+          },
+          {
+           "l": {
+            "en": "Different stories to different people",
+            "id": "Cerita berbeda untuk orang yang berbeda"
+           },
+           "en": "Adjust emphasis, never substance.",
+           "id": "Sesuaikan penekanannya, jangan isinya."
+          },
+          {
+           "l": {
+            "en": "Joining a faction",
+            "id": "Masuk kubu"
+           },
+           "en": "Work well with both sides; decline the commentary politely.",
+           "id": "Bekerja baik dengan kedua pihak; tolak ikut berkomentar dengan sopan."
+          },
+          {
+           "l": {
+            "en": "Promises you cannot keep",
+            "id": "Janji yang tidak bisa ditepati"
+           },
+           "en": "Pay in honest currencies: task, position, relationship, personal.",
+           "id": "Bayar dengan mata uang yang jujur: tugas, posisi, hubungan, pribadi."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "target",
+           "en": "Your informal map",
+           "id": "Peta informalmu"
+          },
+          {
+           "icon": "bulb",
+           "en": "Grid one proposal",
+           "id": "Kisi untuk satu usulan",
+           "d": {
+            "en": "Take an idea you want to move.",
+            "id": "Ambil satu gagasan yang ingin kamu gerakkan."
+           }
+          },
+          {
+           "icon": "steps",
+           "en": "Sequence and currencies",
+           "id": "Urutan dan mata uang"
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -16397,6 +18377,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Credit flows down and blame flows up: the simplest test of leadership character",
          "id": "Pujian mengalir ke bawah dan kesalahan mengalir ke atas: ujian paling sederhana untuk karakter kepemimpinan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -16710,11 +18694,173 @@ window.MT_LMS['the-route'] = {
           "en": "Credit flows down and blame flows up",
           "id": "Pujian mengalir ke bawah dan kesalahan mengalir ke atas"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "An unspoken level → an explicit brief",
+          "id": "Level yang tidak diucapkan → penjelasan tugas yang jelas"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Sekar, tolong bantu urus pilot cek dokumen di Kudus dan Pati ya.” Sekar, unsure, emails both branch heads directly with a new form she designed herself. One branch head calls Pak Bambang to ask who Sekar is.",
+           "id": "“Sekar, tolong bantu urus pilot cek dokumen di Kudus dan Pati ya.” Sekar, yang ragu, langsung mengirim email ke kedua kepala cabang dengan formulir baru yang ia rancang sendiri. Salah satu kepala cabang menelepon Pak Bambang untuk bertanya siapa Sekar."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Sekar, hasil yang kita perlukan: daftar berkas UMKM dua minggu terakhir di Kudus dan Pati dengan dokumen yang kurang, supaya pilotnya bisa mulai Senin. Batasnya: jangan hubungi kepala cabang langsung, lewat Tika dan Mbak Wulan di operasional; formulirnya tetap yang lama. Levelnya: cari tahu dan laporkan, belum perlu rekomendasi. Kita cek bersama Rabu jam tiga.”",
+           "id": "“Sekar, hasil yang kita perlukan: daftar berkas UMKM dua minggu terakhir di Kudus dan Pati dengan dokumen yang kurang, supaya pilotnya bisa mulai Senin. Batasnya: jangan hubungi kepala cabang langsung, lewat Tika dan Mbak Wulan di operasional; formulirnya tetap yang lama. Levelnya: cari tahu dan laporkan, belum perlu rekomendasi. Kita cek bersama Rabu jam tiga.”"
+          }
+         ],
+         "em": {
+          "en": "an explicit brief",
+          "id": "penjelasan tugas yang jelas"
+         },
+         "sub": {
+          "en": "Nadia asks Sekar to help with the document-check pilot at two branches.",
+          "id": "Nadia meminta Sekar membantu uji coba pengecekan dokumen di dua cabang."
+         },
+         "band": {
+          "en": "Sekar was not careless; “bantu urus” simply did not say the level or the limits. The second brief takes forty seconds longer and names the outcome, the limits, the rung and the check-in, which protects Sekar, the branches and Nadia.",
+          "id": "Sekar tidak ceroboh; “bantu urus” memang tidak menyebut level atau batasannya. Penjelasan kedua hanya empat puluh detik lebih lama, menyebut hasil, batasan, anak tangga, dan waktu pengecekan, dan itu melindungi Sekar, kedua cabang, dan Nadia."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "A first week of waiting",
+            "id": "Minggu pertama yang isinya menunggu"
+           },
+           "en": "One real task, one person to ask, one small win by Friday.",
+           "id": "Satu tugas nyata, satu orang untuk ditanya, satu kemenangan kecil di hari Jumat."
+          },
+          {
+           "l": {
+            "en": "“Tolong bantu urus”",
+            "id": "“Tolong bantu urus”"
+           },
+           "en": "Outcome, limits, the rung, one check-in.",
+           "id": "Hasil, batasan, anak tangga, satu waktu pengecekan."
+          },
+          {
+           "l": {
+            "en": "Silently redoing their work",
+            "id": "Diam-diam mengerjakan ulang pekerjaannya"
+           },
+           "en": "Private, specific feedback, and show them on the next piece.",
+           "id": "Masukan yang spesifik secara empat mata, lalu tunjukkan caranya di pekerjaan berikutnya."
+          },
+          {
+           "l": {
+            "en": "Keeping the interesting work",
+            "id": "Menyimpan pekerjaan yang menarik untuk diri sendiri"
+           },
+           "en": "Give at least one task that stretches them.",
+           "id": "Berikan setidaknya satu tugas yang menantangnya."
+          },
+          {
+           "l": {
+            "en": "Passing blame down",
+            "id": "Melempar kesalahan ke bawah"
+           },
+           "en": "“Saya yang awasi”: fix the process, then coach privately.",
+           "id": "“Saya yang awasi”: perbaiki prosesnya, lalu bimbing secara empat mata."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "clock",
+           "en": "Plan someone’s first week",
+           "id": "Rencanakan minggu pertama seseorang",
+           "d": {
+            "en": "For the next person who joins your team, project or organisation, write one page.",
+            "id": "Untuk orang berikutnya yang bergabung dengan tim, proyek, atau organisasimu, tulis satu halaman."
+           }
+          },
+          {
+           "icon": "briefcase",
+           "en": "Brief a delegation",
+           "id": "Jelaskan satu delegasi",
+           "d": {
+            "en": "Choose a task you could hand to someone junior or to a peer.",
+            "id": "Pilih satu tugas yang bisa kamu serahkan ke junior atau rekan sejawat."
+           }
+          },
+          {
+           "icon": "chat",
+           "en": "Feedback and credit",
+           "id": "Masukan dan pujian"
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -17592,6 +19738,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Then map your own terrain: a manager profile, five relationships and one proposal to move",
          "id": "Lalu petakan medanmu sendiri: profil atasan, lima hubungan kerja, dan satu usulan yang ingin digerakkan"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -17716,6 +19866,67 @@ window.MT_LMS['the-route'] = {
           "en": "one proposal to move",
           "id": "satu usulan yang ingin digerakkan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Letting bad news reach the manager from someone else",
+            "id": "Membiarkan kabar buruk sampai ke atasan dari orang lain"
+           },
+           "en": "Same day, four parts, before the leave.",
+           "id": "Di hari yang sama, empat bagian, sebelum ia cuti."
+          },
+          {
+           "l": {
+            "en": "Treating the Pati RMs as the problem",
+            "id": "Menganggap para RM Pati sebagai masalahnya"
+           },
+           "en": "They are accountable for targets; design a check that works at month-end.",
+           "id": "Mereka bertanggung jawab atas target; rancang pengecekan yang tetap berjalan di akhir bulan."
+          },
+          {
+           "l": {
+            "en": "Fighting the sceptic",
+            "id": "Melawan orang yang skeptis"
+           },
+           "en": "Ask for advice; let his expertise shape the rule; credit him.",
+           "id": "Minta sarannya; biarkan keahliannya membentuk aturan; sebut namanya."
+          },
+          {
+           "l": {
+            "en": "A junior’s draft sent without limits",
+            "id": "Draf junior dikirim tanpa batasan"
+           },
+           "en": "Outcome, limits, rung, check-in, and credit named.",
+           "id": "Hasil, batasan, anak tangga, waktu pengecekan, dan namanya disebut."
+          }
+         ]
         }
        ],
        "product": {
@@ -18973,6 +21184,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Earn the words through the work, then make the sampled moments carry them; repair a label once, then over months",
          "id": "Raih kata-katanya lewat pekerjaan, lalu biarkan momen yang terekam membawanya; pulihkan label dengan pengakuan sekali, lalu berbulan-bulan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -19281,11 +21496,177 @@ window.MT_LMS['the-route'] = {
           "en": "once, then over months",
           "id": "pengakuan sekali, lalu berbulan-bulan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Traits → value others can cite",
+          "id": "Sifat → nilai yang bisa disebut orang lain"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Pekerja keras, cerdas, dan team player.”",
+           "id": "“Pekerja keras, cerdas, dan team player.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Analisis kredit yang bisa dipercaya: memonya jarang kembali” and “memperbaiki prosesnya, bukan hanya berkasnya: daftar periksa arus kas, uji coba cek dokumen”.",
+           "id": "“Analisis kredit yang bisa dipercaya: memonya jarang kembali” dan “memperbaiki prosesnya, bukan hanya berkasnya: daftar periksa arus kas, uji coba cek dokumen”."
+          }
+         ],
+         "em": {
+          "en": "value others can cite",
+          "id": "nilai yang bisa disebut orang lain"
+         },
+         "sub": {
+          "en": "Nadia writes the words she wants to be known for in the credit centre.",
+          "id": "Nadia menuliskan kata-kata yang ingin dilekatkan pada namanya di pusat kredit."
+         },
+         "band": {
+          "en": "The first could describe anyone and gives a manager no reason to pick her for anything in particular. The second is scarce in her unit, each word comes with evidence a colleague could cite, and both point at the senior-analyst gate.",
+          "id": "Versi pertama bisa menggambarkan siapa saja dan tidak memberi atasan alasan untuk memilihnya untuk hal tertentu. Versi kedua langka di unitnya, setiap katanya disertai bukti yang bisa disebut seorang rekan, dan keduanya mengarah ke gerbang analis senior."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Assuming steady work shapes the reputation",
+            "id": "Mengira kerja yang tekun sudah membentuk reputasi"
+           },
+           "en": "Prepare for the moments that are sampled.",
+           "id": "Persiapkan momen-momen yang terekam."
+          },
+          {
+           "l": {
+            "en": "Choosing traits",
+            "id": "Memilih sifat"
+           },
+           "en": "Value others can cite, scarce in your organisation, serving your next gate.",
+           "id": "Nilai yang bisa disebut orang lain, langka di organisasimu, dan melayani gerbangmu berikutnya."
+          },
+          {
+           "l": {
+            "en": "Reading the audit for compliments",
+            "id": "Membaca hasil audit untuk mencari pujian"
+           },
+           "en": "Look for repeats, especially negative ones.",
+           "id": "Cari yang berulang, terutama yang negatif."
+          },
+          {
+           "l": {
+            "en": "Pencitraan",
+            "id": "Pencitraan"
+           },
+           "en": "Earn the words through work first; steer only what is real.",
+           "id": "Raih kata-katanya lewat pekerjaan dulu; arahkan hanya yang nyata."
+          },
+          {
+           "l": {
+            "en": "Repairing with apologies alone",
+            "id": "Memulihkan hanya dengan permintaan maaf"
+           },
+           "en": "Acknowledge once, then a visible pattern in the same setting, for months.",
+           "id": "Akui sekali, lalu tunjukkan pola yang terlihat di situasi yang sama, selama berbulan-bulan."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "target",
+           "en": "Choose your words",
+           "id": "Pilih kata-katamu",
+           "d": {
+            "en": "Write two or three words or phrases you want your name to trigger.",
+            "id": "Tulis dua atau tiga kata atau frasa yang ingin muncul dari namamu."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Run the three-word audit",
+           "id": "Jalankan audit tiga kata",
+           "d": {
+            "en": "Choose five people across the spread and send the request this week, in writing if easier.",
+            "id": "Pilih lima orang yang beragam dan kirim permintaannya minggu ini, secara tertulis kalau lebih mudah."
+           }
+          },
+          {
+           "icon": "pen",
+           "en": "Plan one sampled moment and one repair",
+           "id": "Rencanakan satu momen yang terekam dan satu pemulihan",
+           "d": {
+            "en": "Name one upcoming moment that will be sampled (a presentation, a difficult meeting, a first contact) and how you will prepare it to carry your words.",
+            "id": "Sebutkan satu momen mendatang yang akan terekam (presentasi, rapat yang sulit, kontak pertama) dan cara kamu mempersiapkannya supaya membawa kata-katamu."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -20143,6 +22524,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Answer recruiters politely, briefly, and consistently with your decision gates",
          "id": "Jawab rekruter dengan sopan, singkat, dan sejalan dengan gerbang keputusanmu"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -20509,11 +22894,173 @@ window.MT_LMS['the-route'] = {
           "en": "consistently with your decision gates",
           "id": "sejalan dengan gerbang keputusanmu"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A risky post → a useful one",
+          "id": "Unggahan berisiko → unggahan yang berguna"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Bangga! Uji coba saya di Bank Sinar Nusantara menurunkan berkas yang dikembalikan di Kudus dari 31% ke 9% 🎉 Terima kasih Bu Lestari & tim! (foto rapat terlampir, slide di layar)”",
+           "id": "“Bangga! Uji coba saya di Bank Sinar Nusantara menurunkan berkas yang dikembalikan di Kudus dari 31% ke 9% 🎉 Terima kasih Bu Lestari & tim! (foto rapat terlampir, slide di layar)”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Tiga hal yang saya pelajari dari memperbaiki kelengkapan dokumen kredit UMKM: (1) sebagian besar penolakan bukan karena usahanya lemah, tapi berkasnya belum lengkap; (2) cek yang baik harus dirancang bersama orang yang menjalankannya, dan versi pertama saya terlalu kaku; (3) aturan umum butuh jalur cepat untuk segmen musiman. Pandangan pribadi.”",
+           "id": "“Tiga hal yang saya pelajari dari memperbaiki kelengkapan dokumen kredit UMKM: (1) sebagian besar penolakan bukan karena usahanya lemah, tapi berkasnya belum lengkap; (2) cek yang baik harus dirancang bersama orang yang menjalankannya, dan versi pertama saya terlalu kaku; (3) aturan umum butuh jalur cepat untuk segmen musiman. Pandangan pribadi.”"
+          }
+         ],
+         "em": {
+          "en": "a useful one",
+          "id": "unggahan yang berguna"
+         },
+         "sub": {
+          "en": "Nadia drafts a post the week the document-check pilot is approved for more branches.",
+          "id": "Nadia menyusun draf unggahan di minggu uji coba pengecekan dokumen disetujui untuk lebih banyak cabang."
+         },
+         "band": {
+          "en": "The first shares internal figures, names a senior without asking, claims a team effort as “my pilot”, and attaches a photo of an internal slide: four problems in one post.",
+          "id": "Versi pertama membagikan angka internal, menyebut nama seorang senior tanpa izin, mengklaim kerja tim sebagai “uji coba saya”, dan melampirkan foto slide internal: empat masalah dalam satu unggahan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "“Open to Work” while employed",
+            "id": "“Open to Work” padahal masih bekerja"
+           },
+           "en": "Identity, not availability, unless your manager already knows.",
+           "id": "Identitas, bukan ketersediaan, kecuali atasanmu memang sudah tahu."
+          },
+          {
+           "l": {
+            "en": "The burst and the silence",
+            "id": "Rentetan unggahan lalu sunyi"
+           },
+           "en": "One contribution a month, an hour a week, planned.",
+           "id": "Satu kontribusi sebulan, satu jam seminggu, terencana."
+          },
+          {
+           "l": {
+            "en": "Internal numbers, names or screenshots",
+            "id": "Angka internal, nama, atau tangkapan layar"
+           },
+           "en": "Public or approved figures only; consent for anything that identifies a person.",
+           "id": "Hanya angka yang sudah publik atau disetujui; minta persetujuan untuk apa pun yang mengidentifikasi seseorang."
+          },
+          {
+           "l": {
+            "en": "Posts that could be anyone’s",
+            "id": "Unggahan yang bisa milik siapa saja"
+           },
+           "en": "One specific lesson from your own work, with the wrong turn.",
+           "id": "Satu pelajaran spesifik dari pekerjaanmu sendiri, termasuk belokan yang keliru."
+          },
+          {
+           "l": {
+            "en": "Answering recruiters on impulse",
+            "id": "Menjawab rekruter karena dorongan sesaat"
+           },
+           "en": "Brief, warm, consistent with your gates; information before interviews.",
+           "id": "Singkat, hangat, sejalan dengan gerbangmu; informasi dulu sebelum wawancara."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "list",
+           "en": "Rewrite four sections",
+           "id": "Tulis ulang empat bagian"
+          },
+          {
+           "icon": "coin",
+           "en": "Plan three months of contributions",
+           "id": "Rencanakan kontribusi tiga bulan",
+           "d": {
+            "en": "Write three post ideas, one per month, each a specific lesson from your own work that reinforces your reputation words.",
+            "id": "Tulis tiga ide unggahan, satu untuk tiap bulan, masing-masing berupa satu pelajaran spesifik dari pekerjaanmu sendiri yang memperkuat kata-kata reputasimu."
+           }
+          },
+          {
+           "icon": "check",
+           "en": "Your policy check and recruiter reply",
+           "id": "Cek kebijakan dan balasan untuk rekruter",
+           "d": {
+            "en": "Find your employer’s social media or communications policy and write the three rules that matter most for you.",
+            "id": "Cari kebijakan media sosial atau komunikasi pemberi kerjamu dan tulis tiga aturan yang paling penting bagimu."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -21399,6 +23946,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Credentials, communities and your employer: aligned with the next gate, not competing with the job",
          "id": "Sertifikasi, komunitas, dan pemberi kerjamu: selaras dengan gerbang berikutnya, tidak bersaing dengan pekerjaanmu"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -21718,11 +24269,177 @@ window.MT_LMS['the-route'] = {
           "en": "not competing with the job",
           "id": "tidak bersaing dengan pekerjaanmu"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Any invitation → the right rung",
+          "id": "Undangan apa saja → anak tangga yang tepat"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "She accepts the webinar because it sounds most impressive, spends two weekends preparing a topic she knows little about, and declines the other two for lack of time. The webinar has forty viewers; two ask questions she cannot answer.",
+           "id": "Ia menerima webinarnya karena terdengar paling mengesankan, menghabiskan dua akhir pekan menyiapkan topik yang tidak banyak ia ketahui, lalu menolak dua undangan lainnya karena tidak sempat. Webinarnya ditonton empat puluh orang; dua orang mengajukan pertanyaan yang tidak bisa ia jawab."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "She writes the newsletter piece first (her work, rung two), turns it into the career-night talk (rung three, same material), tells Pak Bambang about both, and politely declines the webinar: “Terima kasih, Mas. Topik itu belum bidang saya. Kalau suatu saat ada sesi tentang proses kredit UMKM, saya senang ikut.”",
+           "id": "Ia menulis artikel buletinnya lebih dulu (pekerjaannya sendiri, anak tangga dua), mengubahnya menjadi materi malam karier (anak tangga tiga, bahan yang sama), memberi tahu Pak Bambang soal keduanya, dan menolak webinarnya dengan sopan: “Terima kasih, Mas. Topik itu belum bidang saya. Kalau suatu saat ada sesi tentang proses kredit UMKM, saya senang ikut.”"
+          }
+         ],
+         "em": {
+          "en": "the right rung",
+          "id": "anak tangga yang tepat"
+         },
+         "sub": {
+          "en": "In one month, Nadia receives three invitations: a fintech webinar on “the future of digital lending”, her old student association’s career night, and the internal newsletter asking for 600 words on the document check.",
+          "id": "Dalam satu bulan, Nadia menerima tiga undangan: webinar fintech tentang “masa depan pinjaman digital”, malam karier di organisasi kemahasiswaannya dulu, dan permintaan buletin internal untuk menulis 600 kata soal pengecekan dokumen."
+         },
+         "band": {
+          "en": "The second path builds two pieces of evidence on her reputation words from one piece of work, within her time budget, with her manager informed, and leaves the door open for a better-fitting invitation.",
+          "id": "Jalan kedua membangun dua bukti di atas kata-kata reputasinya dari satu pekerjaan, tetap dalam anggaran waktunya, dengan atasannya tahu, dan tetap membuka pintu untuk undangan yang lebih cocok."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Aiming for the top rung first",
+            "id": "Langsung mengincar anak tangga teratas"
+           },
+           "en": "Start where evidence builds: answer questions, write and present inside.",
+           "id": "Mulai dari tempat bukti dibangun: jawab pertanyaan, menulis dan presentasi di dalam."
+          },
+          {
+           "l": {
+            "en": "A scattered presence",
+            "id": "Kehadiran yang tercerai-berai"
+           },
+           "en": "Every rung on your reputation words.",
+           "id": "Setiap anak tangga di atas kata-kata reputasimu."
+          },
+          {
+           "l": {
+            "en": "Writing without the wrong turns",
+            "id": "Menulis tanpa belokan yang keliru"
+           },
+           "en": "The wrong turn is the credible, useful part.",
+           "id": "Belokan yang keliru adalah bagian yang dipercaya dan berguna."
+          },
+          {
+           "l": {
+            "en": "Collecting certificates",
+            "id": "Mengoleksi sertifikat"
+           },
+           "en": "Only those your gate requires or the market prices.",
+           "id": "Hanya yang disyaratkan gerbangmu atau dihargai pasar."
+          },
+          {
+           "l": {
+            "en": "Surprising your employer",
+            "id": "Mengejutkan pemberi kerjamu"
+           },
+           "en": "Tell your manager first; ask communications when your employer is named.",
+           "id": "Beri tahu atasanmu lebih dulu; tanyakan ke tim komunikasi kalau nama pemberi kerjamu disebut."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "steps",
+           "en": "Find your first two rungs",
+           "id": "Temukan dua anak tangga pertamamu",
+           "d": {
+            "en": "List where your field gathers (groups, forums, associations) and where your organisation shares knowledge (newsletters, lunch-and-learns, regional meetings).",
+            "id": "Daftar tempat-tempat bidangmu berkumpul (grup, forum, asosiasi) dan tempat organisasimu berbagi pengetahuan (buletin, lunch-and-learn, rapat regional)."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Outline one article",
+           "id": "Susun kerangka satu artikel",
+           "d": {
+            "en": "Outline a 500–1,000-word piece about work you actually did.",
+            "id": "Susun kerangka tulisan 500–1.000 kata tentang pekerjaan yang benar-benar kamu kerjakan."
+           }
+          },
+          {
+           "icon": "users",
+           "en": "The manager conversation and the credential test",
+           "id": "Percakapan dengan atasan dan uji sertifikasi",
+           "d": {
+            "en": "Write the two-sentence message telling your manager about one planned external activity.",
+            "id": "Tulis pesan dua kalimat untuk memberi tahu atasanmu tentang satu rencana kegiatan eksternal."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -22622,6 +25339,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Visibility fails in two opposite directions: vanishing under load, or overshooting into noise",
          "id": "Visibilitas gagal ke dua arah yang berlawanan: menghilang saat beban berat, atau kebablasan menjadi kebisingan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -22998,11 +25719,177 @@ window.MT_LMS['the-route'] = {
           "en": "two opposite directions",
           "id": "dua arah yang berlawanan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A project → a system",
+          "id": "Sebuah proyek → sebuah sistem"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Yosef posted eleven times in February and March, volunteered for four events in April, then went silent through the busy season. By December his profile looked abandoned, his manager remembered the events but not his work, and two peers had started calling his posts “pencitraan”.",
+           "id": "Yosef mengunggah sebelas kali di bulan Februari dan Maret, menjadi relawan di empat acara di bulan April, lalu menghilang sepanjang musim sibuk. Di bulan Desember profilnya terlihat terbengkalai, atasannya ingat acara-acaranya tetapi tidak ingat pekerjaannya, dan dua rekan mulai menyebut unggahannya “pencitraan”."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Nadia kept the Friday half hour all year and the minimum version through month-end: 48 weekly lines, 10 contributions, 3 articles, 3 low-rung talks. In December two other regions were using her checklist and her audit words had moved toward “bisa diandalkan” and “jago proses”.",
+           "id": "Nadia menjaga setengah jam di hari Jumat sepanjang tahun dan versi minimumnya selama akhir bulan: 48 laporan mingguan, 10 kontribusi, 3 artikel, 3 presentasi di anak tangga rendah. Di bulan Desember, dua wilayah lain memakai daftar periksanya, dan kata-kata di auditnya bergerak mendekati “bisa diandalkan” dan “jago proses”."
+          }
+         ],
+         "em": {
+          "en": "a system",
+          "id": "sebuah sistem"
+         },
+         "sub": {
+          "en": "Two analysts in Nadia’s unit, one year after both decided to “be more visible”.",
+          "id": "Dua analis di unit Nadia, setahun setelah keduanya memutuskan untuk “lebih terlihat”."
+         },
+         "band": {
+          "en": "Yosef’s total effort was probably similar, but a burst followed by silence reads as performance, while a small rhythm that survives the hard months reads as substance.",
+          "id": "Total usaha Yosef mungkin hampir sama, tetapi rentetan unggahan yang disusul sunyi terbaca sebagai pertunjukan, sementara ritme kecil yang selamat melewati bulan-bulan berat terbaca sebagai isi."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Visibility as a project",
+            "id": "Visibilitas sebagai proyek"
+           },
+           "en": "A weekly, monthly, quarterly and yearly rhythm on two tracks.",
+           "id": "Ritme mingguan, bulanan, kuartalan, dan tahunan di dua jalur."
+          },
+          {
+           "l": {
+            "en": "No minimum version",
+            "id": "Tidak punya versi minimum"
+           },
+           "en": "Three habits you keep in your worst month; pause, never quit.",
+           "id": "Tiga kebiasaan yang tetap kamu jaga di bulan terburukmu; jeda, jangan pernah berhenti."
+          },
+          {
+           "l": {
+            "en": "Measuring likes",
+            "id": "Mengukur jumlah suka"
+           },
+           "en": "Pulled, quoted, invited, reached, reputation match.",
+           "id": "Dicari, dikutip, diundang, dihubungi, kecocokan reputasi."
+          },
+          {
+           "l": {
+            "en": "All external, little internal",
+            "id": "Serba eksternal, sedikit internal"
+           },
+           "en": "If your manager sees less than strangers do, rebalance.",
+           "id": "Kalau atasanmu melihat lebih sedikit daripada orang asing, seimbangkan lagi."
+          },
+          {
+           "l": {
+            "en": "Ignoring your drift",
+            "id": "Mengabaikan kecenderunganmu"
+           },
+           "en": "Design the system to lean against it.",
+           "id": "Rancang sistemnya supaya melawan kecenderungan itu."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "gear",
+           "en": "Your one-page system",
+           "id": "Sistemmu di satu halaman",
+           "d": {
+            "en": "Fill the two-track table for yourself.",
+            "id": "Isi tabel dua jalur untuk dirimu sendiri."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Budget and minimum version",
+           "id": "Anggaran dan versi minimum",
+           "d": {
+            "en": "Write your weekly time budget, the day and time of your Friday half hour, your minimum version (three habits at most), and the conditions under which it applies.",
+            "id": "Tulis anggaran waktu mingguanmu, hari dan jam setengah jammu di hari Jumat, versi minimummu (paling banyak tiga kebiasaan), dan kondisi kapan versi itu berlaku."
+           }
+          },
+          {
+           "icon": "clipboard",
+           "en": "Your signals and your drift",
+           "id": "Sinyalmu dan kecenderunganmu",
+           "d": {
+            "en": "List the four or five real signals you will check monthly.",
+            "id": "Daftar empat atau lima sinyal nyata yang akan kamu cek setiap bulan."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -23853,6 +26740,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Then design your own Personal Visibility System, budgeted, with a minimum version",
          "id": "Lalu rancang Sistem Visibilitas Pribadi milikmu sendiri, dengan anggaran dan versi minimum"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -23977,6 +26868,67 @@ window.MT_LMS['the-route'] = {
           "en": "with a minimum version",
           "id": "dengan anggaran dan versi minimum"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Choosing words the audit does not support",
+            "id": "Memilih kata yang tidak didukung hasil audit"
+           },
+           "en": "Start from repeats and evidence; build before you steer.",
+           "id": "Mulai dari yang berulang dan dari buktinya; bangun dulu sebelum mengarahkan."
+          },
+          {
+           "l": {
+            "en": "Keeping the internal figure “because it is impressive”",
+            "id": "Mempertahankan angka internal “karena mengesankan”"
+           },
+           "en": "General lessons, with approval; figures only if public.",
+           "id": "Pelajaran umum, dengan persetujuan; angka hanya kalau sudah publik."
+          },
+          {
+           "l": {
+            "en": "Saying yes to everything",
+            "id": "Mengiyakan semuanya"
+           },
+           "en": "Rung, topic, time, alignment, and reuse.",
+           "id": "Anak tangga, topik, waktu, keselarasan, dan pemakaian ulang."
+          },
+          {
+           "l": {
+            "en": "A plan that ignores month-end",
+            "id": "Rencana yang mengabaikan akhir bulan"
+           },
+           "en": "A minimum version, decided in advance.",
+           "id": "Versi minimum, diputuskan sejak awal."
+          }
+         ]
         }
        ],
        "product": {
@@ -25247,6 +28199,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Calibration compares files, not people; in a close decision the better file wins",
          "id": "Kalibrasi membandingkan berkas, bukan orang; dalam keputusan yang ketat, berkas yang lebih baik yang menang"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -25573,11 +28529,173 @@ window.MT_LMS['the-route'] = {
           "en": "files, not people",
           "id": "berkas, bukan orang"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Adjectives → a file",
+          "id": "Kata sifat → berkas"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Dia sangat teliti, sangat bisa diandalkan, pekerja keras. Saya rasa dia sudah siap.”",
+           "id": "“Dia sangat teliti, sangat bisa diandalkan, pekerja keras. Saya rasa dia sudah siap.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Tiga hal. Memonya 90% lolos tanpa koreksi besar dalam enam bulan terakhir. Dia merancang cek dokumen yang sekarang dipakai dua belas cabang, Bu Lestari yang menyetujui perluasannya. Dan dia sudah mengerjakan pekerjaan level senior: mendampingi dua anak internship dan memegang catatan portofolio bulanan sejak Juli.”",
+           "id": "“Tiga hal. Memonya 90% lolos tanpa koreksi besar dalam enam bulan terakhir. Dia merancang cek dokumen yang sekarang dipakai dua belas cabang, Bu Lestari yang menyetujui perluasannya. Dan dia sudah mengerjakan pekerjaan level senior: mendampingi dua anak internship dan memegang catatan portofolio bulanan sejak Juli.”"
+          }
+         ],
+         "em": {
+          "en": "a file",
+          "id": "berkas"
+         },
+         "sub": {
+          "en": "What two managers say about their analysts in the same calibration meeting.",
+          "id": "Apa yang dikatakan dua atasan tentang analis mereka di rapat kalibrasi yang sama."
+         },
+         "band": {
+          "en": "Both analysts may be equally good. Only the second manager can be believed by people who have never met the analyst, and the second manager could only say it because the analyst had logged, reported and made visible the work all year.",
+          "id": "Kedua analis itu mungkin sama baiknya. Hanya atasan kedua yang bisa dipercaya oleh orang-orang yang belum pernah bertemu analisnya, dan atasan kedua hanya bisa berkata begitu karena analisnya mencatat, melaporkan, dan membuat pekerjaannya terlihat sepanjang tahun."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Treating promotion as a verdict on you",
+            "id": "Menganggap promosi sebagai vonis atas dirimu"
+           },
+           "en": "It is a decision by others, from a file, on a calendar, within a budget.",
+           "id": "Promosi adalah keputusan orang lain, berdasarkan berkas, sesuai kalender, dalam batas anggaran."
+          },
+          {
+           "l": {
+            "en": "Never saying you want it",
+            "id": "Tidak pernah bilang bahwa kamu menginginkannya"
+           },
+           "en": "Tell your manager, early and plainly.",
+           "id": "Beri tahu atasanmu, sejak awal dan dengan terang."
+          },
+          {
+           "l": {
+            "en": "Ignoring the formal rules",
+            "id": "Mengabaikan aturan formal"
+           },
+           "en": "Read the policy: grade, time-in-grade, window, thresholds, assessments.",
+           "id": "Baca kebijakannya: golongan, masa kerja di golongan, jendela waktu, ambang, asesmen."
+          },
+          {
+           "l": {
+            "en": "Relying on being excellent",
+            "id": "Hanya mengandalkan kinerja yang luar biasa"
+           },
+           "en": "Be provably excellent, in a form others can carry into the room.",
+           "id": "Jadilah luar biasa yang terbukti, dalam bentuk yang bisa dibawa orang lain ke dalam ruangan."
+          },
+          {
+           "l": {
+            "en": "Starting the file when the round opens",
+            "id": "Baru menyusun berkas saat putarannya dibuka"
+           },
+           "en": "Everything in the file must exist before nominations close.",
+           "id": "Semua isi berkas harus sudah ada sebelum nominasi ditutup."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "target",
+           "en": "Map your pipeline",
+           "id": "Petakan alurmu",
+           "d": {
+            "en": "For your organisation, write the pipeline stages, who acts at each, and the dates of the next nomination and file-close.",
+            "id": "Untuk organisasimu, tulis tahap-tahap alurnya, siapa yang berperan di masing-masing, dan tanggal nominasi serta penutupan berkas berikutnya."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Score your three yeses",
+           "id": "Beri nilai tiga “ya”-mu"
+          },
+          {
+           "icon": "search",
+           "en": "Read the rulebook",
+           "id": "Baca buku aturannya",
+           "d": {
+            "en": "Write the message you will send HR asking for the promotion policy and eligibility criteria for your next level.",
+            "id": "Tulis pesan yang akan kamu kirim ke HR untuk meminta kebijakan promosi dan kriteria kelayakan level berikutnya."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -26477,6 +29595,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Arm your advocate with one page they can forward, quote and defend under questioning",
          "id": "Bekali pembelamu dengan satu halaman yang bisa ia teruskan, kutip, dan bela saat ditanya"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -26817,11 +29939,177 @@ window.MT_LMS['the-route'] = {
           "en": "forward, quote and defend",
           "id": "teruskan, kutip, dan bela"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A list of duties → a promotion argument",
+          "id": "Daftar tugas → argumen promosi"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Selama 18 bulan saya telah menyelesaikan lebih dari 60 memo kredit, membantu uji coba cek dokumen, mendampingi anak internship, dan selalu berusaha memberikan yang terbaik. Saya merasa sudah siap untuk menjadi analis senior.”",
+           "id": "“Selama 18 bulan saya telah menyelesaikan lebih dari 60 memo kredit, membantu uji coba cek dokumen, mendampingi anak internship, dan selalu berusaha memberikan yang terbaik. Saya merasa sudah siap untuk menjadi analis senior.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Analis senior: sudah menjalankan tiga dari lima harapan level: (1) merancang cek dokumen yang kini dipakai 12 cabang (disetujui Bu Lestari); (2) mendampingi dua internship dan menulis halaman orientasi unit; (3) mempresentasikan hasil uji coba di rapat regional dan duduk di kelompok kerja lintas wilayah. Dua celah (portofolio sektor dan kasus komite) sedang ditutup: rencana dan tanggal di bawah.”",
+           "id": "“Analis senior: sudah menjalankan tiga dari lima harapan level: (1) merancang cek dokumen yang kini dipakai 12 cabang (disetujui Bu Lestari); (2) mendampingi dua internship dan menulis halaman orientasi unit; (3) mempresentasikan hasil uji coba di rapat regional dan duduk di kelompok kerja lintas wilayah. Dua celah (portofolio sektor dan kasus komite) sedang ditutup: rencana dan tanggal di bawah.”"
+          }
+         ],
+         "em": {
+          "en": "a promotion argument",
+          "id": "argumen promosi"
+         },
+         "sub": {
+          "en": "The first paragraph of Nadia’s one-pager, before and after this lesson.",
+          "id": "Paragraf pertama ringkasan satu halaman Nadia, sebelum dan sesudah pelajaran ini."
+         },
+         "band": {
+          "en": "The first argues for a good rating at her current level. The second is written against the next level’s expectations, links each claim to evidence and a witness, and names its own gaps, which is exactly what makes a cautious room comfortable.",
+          "id": "Versi pertama adalah argumen untuk nilai yang bagus di level sekarang. Versi kedua ditulis terhadap harapan level berikutnya, mengaitkan setiap klaim dengan bukti dan saksi, dan menyebut celahnya sendiri, dan justru itulah yang membuat ruangan yang berhati-hati merasa nyaman."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Arguing for a good rating",
+            "id": "Berargumen untuk nilai yang bagus"
+           },
+           "en": "Argue against the next level’s expectations.",
+           "id": "Berargumenlah terhadap harapan level berikutnya."
+          },
+          {
+           "l": {
+            "en": "Everything you ever did",
+            "id": "Semua yang pernah kamu kerjakan"
+           },
+           "en": "Six to ten entries that map to the next level.",
+           "id": "Enam sampai sepuluh entri yang cocok dengan level berikutnya."
+          },
+          {
+           "l": {
+            "en": "Hiding the gaps",
+            "id": "Menyembunyikan celah"
+           },
+           "en": "Name them with a plan and a date, before the room does.",
+           "id": "Sebut celahnya, lengkap dengan rencana dan tanggal, sebelum ruangan yang menyebutnya."
+          },
+          {
+           "l": {
+            "en": "Inflating “I”",
+            "id": "Membesar-besarkan “saya”"
+           },
+           "en": "“We” for the team’s work, “I” precisely for yours.",
+           "id": "“Kami” untuk kerja tim, “saya” dengan tepat untuk bagianmu."
+          },
+          {
+           "l": {
+            "en": "Handing your manager adjectives",
+            "id": "Memberi atasanmu kata sifat"
+           },
+           "en": "One page they can forward, quote and defend.",
+           "id": "Satu halaman yang bisa ia teruskan, kutip, dan bela."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "target",
+           "en": "Write the claim map",
+           "id": "Tulis peta klaimnya",
+           "d": {
+            "en": "Find or reconstruct the expectations for your next level.",
+            "id": "Cari atau susun ulang harapan untuk level berikutnya."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "Build the evidence file",
+           "id": "Susun berkas buktinya",
+           "d": {
+            "en": "From your win log, select six to ten entries and write each in five parts.",
+            "id": "Dari catatan capaianmu, pilih enam sampai sepuluh entri dan tulis masing-masing dalam lima bagian."
+           }
+          },
+          {
+           "icon": "pen",
+           "en": "The gap plan and the one-pager",
+           "id": "Rencana menutup celah dan ringkasan satu halaman",
+           "d": {
+            "en": "For each gap, write the smallest credible evidence you could create before the file closes, the date, and who must help.",
+            "id": "Untuk setiap celah, tulis bukti terkecil yang meyakinkan yang bisa kamu ciptakan sebelum berkas ditutup, tanggalnya, dan siapa yang harus membantu."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -27735,6 +31023,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Ask how the band works; do not negotiate like an outsider",
          "id": "Tanyakan cara kerja rentangnya; jangan bernegosiasi seperti kandidat dari luar"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -28070,11 +31362,177 @@ window.MT_LMS['the-route'] = {
           "en": "do not negotiate like an outsider",
           "id": "jangan bernegosiasi seperti kandidat dari luar"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A demand → a request that recruits",
+          "id": "Tuntutan → permintaan yang mengajak bekerja sama"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Bu, saya sudah 20 bulan di sini, Yosef saja dipertimbangkan. Saya rasa saya layak dinominasikan tahun ini. Kalau tidak, saya perlu memikirkan ulang rencana saya.”",
+           "id": "“Bu, saya sudah 20 bulan di sini, Yosef saja dipertimbangkan. Saya rasa saya layak dinominasikan tahun ini. Kalau tidak, saya perlu memikirkan ulang rencana saya.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Bu, saya ingin dipertimbangkan untuk analis senior, dan saya tahu kebijakan 24 bulan berarti ini butuh percepatan. Ini satu halaman. Tiga harapan level sudah berjalan, dua sedang saya tutup. Kalau Ibu yang membawanya, bagian mana yang paling mungkin dipertanyakan? Dan menurut Ibu, lebih tepat putaran ini atau putaran berikutnya?”",
+           "id": "“Bu, saya ingin dipertimbangkan untuk analis senior, dan saya tahu kebijakan 24 bulan berarti ini butuh percepatan. Ini satu halaman. Tiga harapan level sudah berjalan, dua sedang saya tutup. Kalau Ibu yang membawanya, bagian mana yang paling mungkin dipertanyakan? Dan menurut Ibu, lebih tepat putaran ini atau putaran berikutnya?”"
+          }
+         ],
+         "em": {
+          "en": "a request that recruits",
+          "id": "permintaan yang mengajak bekerja sama"
+         },
+         "sub": {
+          "en": "Two ways Nadia could open her January conversation with Bu Sinta.",
+          "id": "Dua cara Nadia bisa membuka percakapan Januari dengan Bu Sinta."
+         },
+         "band": {
+          "en": "The first compares, pressures and hints at leaving: three moves that make a new manager defensive.",
+          "id": "Versi pertama membandingkan, menekan, dan memberi isyarat akan keluar: tiga langkah yang membuat atasan baru defensif."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Asking the week before nominations",
+            "id": "Meminta di minggu sebelum nominasi"
+           },
+           "en": "A quarter before, so gaps and evidence can still move.",
+           "id": "Satu kuartal sebelumnya, supaya celah dan bukti masih bisa bergerak."
+          },
+          {
+           "l": {
+            "en": "Comparing yourself with colleagues",
+            "id": "Membandingkan diri dengan rekan"
+           },
+           "en": "Argue from your own evidence against the level.",
+           "id": "Berargumen dari buktimu sendiri terhadap levelnya."
+          },
+          {
+           "l": {
+            "en": "Hinting that you will leave",
+            "id": "Memberi isyarat akan keluar"
+           },
+           "en": "Keep the gate separate; Module 7 handles moves.",
+           "id": "Pisahkan urusan gerbangnya; Modul 7 membahas soal pindah."
+          },
+          {
+           "l": {
+            "en": "Leaving “not yet” vague",
+            "id": "Membiarkan “belum” tetap samar"
+           },
+           "en": "Make the bar concrete, dated and confirmed in writing.",
+           "id": "Buat standarnya konkret, bertanggal, dan ditegaskan secara tertulis."
+          },
+          {
+           "l": {
+            "en": "Negotiating pay like an outsider",
+            "id": "Menegosiasikan gaji seperti orang luar"
+           },
+           "en": "Understand the band; one calm, scope-based request where there is room.",
+           "id": "Pahami rentangnya; satu permintaan tenang berbasis cakupan peran kalau memang ada ruang."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "calendar",
+           "en": "Set the date",
+           "id": "Tentukan tanggalnya",
+           "d": {
+            "en": "From your nomination date, work backwards.",
+            "id": "Dari tanggal nominasimu, hitung mundur."
+           }
+          },
+          {
+           "icon": "question",
+           "en": "Script the ask",
+           "id": "Susun naskah permintaannya",
+           "d": {
+            "en": "Write the booking message, then the four moves in your own words.",
+            "id": "Tulis pesan untuk menjadwalkannya, lalu empat langkahnya dengan kata-katamu sendiri."
+           }
+          },
+          {
+           "icon": "pen",
+           "en": "Prepare the four responses",
+           "id": "Siapkan empat tanggapan",
+           "d": {
+            "en": "Write one response for each answer.",
+            "id": "Tulis satu tanggapan untuk tiap jawaban."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -28960,6 +32418,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "The month after a denial is one of the most sampled moments of your early career",
          "id": "Bulan sesudah penolakan termasuk momen yang paling terekam di awal kariermu"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -29291,11 +32753,177 @@ window.MT_LMS['the-route'] = {
           "en": "the most sampled moments",
           "id": "momen yang paling terekam"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "The night of the announcement → the protocol",
+          "id": "Malam pengumuman → protokolnya"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "At 23.00 one writes to her manager: “Bu, saya sangat kecewa. Saya merasa kontribusi saya selama ini tidak dihargai, padahal saya yang merancang prosesnya. Saya perlu memikirkan ulang masa depan saya di sini.” The next morning she tells three colleagues what she wrote.",
+           "id": "Pukul 23.00, yang pertama menulis ke atasannya: “Bu, saya sangat kecewa. Saya merasa kontribusi saya selama ini tidak dihargai, padahal saya yang merancang prosesnya. Saya perlu memikirkan ulang masa depan saya di sini.” Besok paginya dia menceritakan isi pesan itu kepada tiga rekan."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "The other congratulates the promoted colleague that morning, writes her thoughts in her notebook, and on day three sends: “Bu, boleh saya minta dua puluh menit minggu depan? Saya ingin memahami keputusan kemarin supaya persiapan saya untuk putaran berikutnya tepat.”",
+           "id": "Yang kedua memberi selamat kepada rekan yang dipromosikan pagi itu, menuliskan pikirannya di buku catatan, dan di hari ketiga mengirim: “Bu, boleh saya minta dua puluh menit minggu depan? Saya ingin memahami keputusan kemarin supaya persiapan saya untuk putaran berikutnya tepat.”"
+          }
+         ],
+         "em": {
+          "en": "the protocol",
+          "id": "protokolnya"
+         },
+         "sub": {
+          "en": "Two analysts are passed over in the same round.",
+          "id": "Dua analis sama-sama terlewat di putaran yang sama."
+         },
+         "band": {
+          "en": "Both are disappointed; both may even be right that their work was undervalued. Only the second will find out why, keep her manager willing to advocate, and make her next decision (to stay or to leave) with facts.",
+          "id": "Keduanya kecewa. Bisa jadi keduanya juga benar bahwa pekerjaan mereka kurang dihargai. Hanya yang kedua yang akan tahu alasannya, menjaga atasannya tetap mau memperjuangkannya, dan mengambil keputusan berikutnya (bertahan atau pergi) berdasarkan fakta."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Deciding on the night",
+            "id": "Memutuskan di malam itu juga"
+           },
+           "en": "48 hours; then a written mini-gate within weeks.",
+           "id": "48 jam dulu; lalu gerbang mini tertulis dalam beberapa minggu."
+          },
+          {
+           "l": {
+            "en": "Commenting on the person promoted",
+            "id": "Mengomentari orang yang dipromosikan"
+           },
+           "en": "Congratulate sincerely and visibly; support them.",
+           "id": "Beri selamat dengan tulus dan terlihat; dukung dia."
+          },
+          {
+           "l": {
+            "en": "Reopening the decision",
+            "id": "Membuka kembali keputusannya"
+           },
+           "en": "Diagnose: what was said, missing, and would change it.",
+           "id": "Diagnosis: apa yang dibahas, apa yang kurang, apa yang akan mengubahnya."
+          },
+          {
+           "l": {
+            "en": "One plan for every verdict",
+            "id": "Satu rencana untuk semua putusan"
+           },
+           "en": "Weak file, not yet ready and structural need different plans.",
+           "id": "Berkas lemah, belum siap, dan struktural butuh rencana yang berbeda."
+          },
+          {
+           "l": {
+            "en": "Visible withdrawal",
+            "id": "Menarik diri secara terlihat"
+           },
+           "en": "The month after is a sampled moment; deliver and make the plan visible.",
+           "id": "Bulan sesudahnya adalah momen yang terekam; tetap berkinerja dan tunjukkan rencanamu."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "clock",
+           "en": "Write your 48-hour plan now",
+           "id": "Tulis rencana 48 jammu sekarang",
+           "d": {
+            "en": "Before you ever need it, write what you will do in the first 48 hours after a disappointing promotion decision.",
+            "id": "Sebelum kamu membutuhkannya, tulis apa yang akan kamu lakukan dalam 48 jam pertama setelah keputusan promosi yang mengecewakan."
+           }
+          },
+          {
+           "icon": "chat",
+           "en": "Script the diagnostic conversation",
+           "id": "Susun naskah percakapan diagnosis",
+           "d": {
+            "en": "Write the booking message and your three questions (what was said, what was missing, what would change it) in your own register.",
+            "id": "Tulis pesan untuk meminta waktu dan tiga pertanyaanmu (apa yang dibahas, apa yang kurang, apa yang akan mengubahnya) dengan gaya bahasamu sendiri."
+           }
+          },
+          {
+           "icon": "pen",
+           "en": "Plan for each verdict",
+           "id": "Siapkan rencana untuk tiap putusan",
+           "d": {
+            "en": "For your own next promotion, write one line for each verdict.",
+            "id": "Untuk promosimu berikutnya, tulis satu baris untuk tiap putusan."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -30149,6 +33777,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Then build your own Promotion Case File: claim, evidence, gaps, the one-page brief",
          "id": "Lalu susun Berkas Kasus Promosimu sendiri: klaim, bukti, celah, ringkasan satu halaman"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -30282,6 +33914,67 @@ window.MT_LMS['the-route'] = {
           "en": "your own Promotion Case File",
           "id": "Berkas Kasus Promosimu sendiri"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Hiding facts the committee already knows",
+            "id": "Menyembunyikan fakta yang sudah diketahui komite"
+           },
+           "en": "Explain them first, as evidence of what you did.",
+           "id": "Jelaskan lebih dulu, sebagai bukti apa yang kamu lakukan."
+          },
+          {
+           "l": {
+            "en": "Blaming a predecessor",
+            "id": "Menyalahkan pendahulu"
+           },
+           "en": "Let the dates carry it; describe your actions.",
+           "id": "Biarkan tanggalnya yang bicara; ceritakan tindakanmu."
+          },
+          {
+           "l": {
+            "en": "Current-level evidence as the headline",
+            "id": "Bukti level sekarang dijadikan sorotan utama"
+           },
+           "en": "Lead with the next level’s expectations.",
+           "id": "Mulai dari harapan level berikutnya."
+          },
+          {
+           "l": {
+            "en": "No plan for “no”",
+            "id": "Tidak punya rencana untuk jawaban “tidak”"
+           },
+           "en": "Two slots for five: prepare the structural response and the 48 hours.",
+           "id": "Dua kursi untuk lima orang: siapkan tanggapan untuk putusan struktural dan rencana 48 jam."
+          }
+         ]
         }
        ],
        "product": {
@@ -31530,6 +35223,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Sponsorship bets on proven work in the open; the “orang dalam” shortcut bypasses the process",
          "id": "Sponsorship bertaruh pada pekerjaan yang sudah terbukti secara terbuka; jalan pintas “orang dalam” melompati prosesnya"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -31866,11 +35563,169 @@ window.MT_LMS['the-route'] = {
           "en": "bypasses the process",
           "id": "melompati prosesnya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Asking for a sponsor → making ambition known",
+          "id": "Meminta sponsor → menyampaikan ambisi"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Pak, saya ingin sekali pindah ke unit digital. Boleh Bapak bantu rekomendasikan saya? Saya siap belajar apa saja.”",
+           "id": "“Pak, saya ingin sekali pindah ke unit digital. Boleh Bapak bantu rekomendasikan saya? Saya siap belajar apa saja.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Pak, terima kasih atas paparannya. Saya analis senior di pusat kredit Semarang. Saya yang membangun laporan portofolio pertanian dengan SQL. Kalau suatu saat unit digital butuh orang yang paham kredit cabang dan data, saya tertarik. Boleh saya kirim ringkasan satu halaman laporan itu?”",
+           "id": "“Pak, terima kasih atas paparannya. Saya analis senior di pusat kredit Semarang. Saya yang membangun laporan portofolio pertanian dengan SQL. Kalau suatu saat unit digital butuh orang yang paham kredit cabang dan data, saya tertarik. Boleh saya kirim ringkasan satu halaman laporan itu?”"
+          }
+         ],
+         "em": {
+          "en": "making ambition known",
+          "id": "menyampaikan ambisi"
+         },
+         "sub": {
+          "en": "After a regional meeting, Nadia has two minutes with Pak Arya, the director who leads the digital-lending programme.",
+          "id": "Selesai rapat wilayah, Nadia punya waktu dua menit bersama Pak Arya, direktur yang memimpin program kredit digital."
+         },
+         "band": {
+          "en": "The first asks a stranger to spend credibility with nothing to bet on. The second offers proof, states the ambition plainly, links it to what his programme needs, and asks only for permission to send something small: the first step in proximity.",
+          "id": "Yang pertama meminta orang asing mempertaruhkan kredibilitasnya tanpa ada yang bisa dipertaruhkan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Collecting advice when you need advocacy",
+            "id": "Mengumpulkan nasihat padahal butuh pembelaan"
+           },
+           "en": "Diagnose: map problem or access problem?",
+           "id": "Diagnosis: masalah peta atau masalah akses?"
+          },
+          {
+           "l": {
+            "en": "Asking a stranger to sponsor you",
+            "id": "Meminta orang asing menjadi sponsormu"
+           },
+           "en": "Offer proof, state the ambition, ask for something small.",
+           "id": "Tawarkan bukti, sampaikan ambisi, minta sesuatu yang kecil."
+          },
+          {
+           "l": {
+            "en": "Expecting one person to be everything",
+            "id": "Berharap satu orang bisa menjadi segalanya"
+           },
+           "en": "Mentor, sponsor, coach and peers, usually different people.",
+           "id": "Mentor, sponsor, coach, dan rekan sebaya biasanya orang yang berbeda."
+          },
+          {
+           "l": {
+            "en": "Mistaking a shortcut for sponsorship",
+            "id": "Mengira jalan pintas adalah sponsorship"
+           },
+           "en": "Evidence, process, daylight, and a gracious decline.",
+           "id": "Bukti, proses, terang, lalu tolak dengan santun."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Diagnose your need",
+           "id": "Diagnosis kebutuhanmu",
+           "d": {
+            "en": "List your three biggest frustrations of the last six months.",
+            "id": "Tulis tiga frustrasi terbesarmu dalam enam bulan terakhir."
+           }
+          },
+          {
+           "icon": "target",
+           "en": "Map who you have",
+           "id": "Petakan siapa yang kamu punya",
+           "d": {
+            "en": "Write the names of the people who currently play each role for you (mentor, sponsor, coach, peer) and what they have actually given you in the last year.",
+            "id": "Tulis nama orang-orang yang saat ini menjalankan tiap peran untukmu (mentor, sponsor, coach, rekan sebaya) dan apa yang benar-benar sudah mereka berikan dalam setahun terakhir."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "The three tests",
+           "id": "Tiga tes",
+           "d": {
+            "en": "Recall any offer of “help” you have received or seen.",
+            "id": "Ingat-ingat tawaran “bantuan” yang pernah kamu terima atau lihat."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -32751,6 +36606,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Four boundaries keep mentoring clean, and a good ending keeps the door open",
          "id": "Empat batasan menjaga mentoring tetap bersih, dan akhir yang baik membiarkan pintunya tetap terbuka"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -33106,11 +36965,165 @@ window.MT_LMS['the-route'] = {
           "en": "keep mentoring clean",
           "id": "menjaga mentoring tetap bersih"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Be my mentor” → one question",
+          "id": "“Jadi mentor saya” → satu pertanyaan"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Selamat siang Mas, saya Nadia dari Semarang. Saya sangat terinspirasi dengan Mas dan ingin belajar banyak. Apakah Mas bersedia menjadi mentor saya? Terima kasih.”",
+           "id": "“Selamat siang Mas, saya Nadia dari Semarang. Saya sangat terinspirasi dengan Mas dan ingin belajar banyak. Apakah Mas bersedia menjadi mentor saya? Terima kasih.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Selamat siang Mas Fajar, saya Nadia, analis senior kredit UMKM Semarang. Kita satu kelompok di pelatihan analitik bulan Maret. Saya sedang mempertimbangkan apakah suatu saat cocok untuk unit digital, dan Mas yang paling tahu apa yang dibutuhkan tim model skor dari orang cabang. Boleh saya minta 30 menit via telepon, kapan pun Mas longgar bulan ini? Kalau sedang padat, sama sekali tidak apa-apa.”",
+           "id": "“Selamat siang Mas Fajar, saya Nadia, analis senior kredit UMKM Semarang. Kita satu kelompok di pelatihan analitik bulan Maret. Saya sedang mempertimbangkan apakah suatu saat cocok untuk unit digital, dan Mas yang paling tahu apa yang dibutuhkan tim model skor dari orang cabang. Boleh saya minta 30 menit via telepon, kapan pun Mas longgar bulan ini? Kalau sedang padat, sama sekali tidak apa-apa.”"
+          }
+         ],
+         "em": {
+          "en": "one question",
+          "id": "satu pertanyaan"
+         },
+         "sub": {
+          "en": "Nadia writes to Mas Fajar, a data lead in the Jakarta digital-lending unit she met once at a training.",
+          "id": "Nadia menulis kepada Mas Fajar, pemimpin data di unit kredit digital Jakarta yang pernah ia temui sekali di sebuah pelatihan."
+         },
+         "band": {
+          "en": "The first asks for an undefined commitment and flatters instead of explaining. The second gives the connection, why him, one precise question, a small size and an easy exit; he can say yes in ten seconds.",
+          "id": "Yang pertama meminta komitmen yang tidak jelas dan memuji alih-alih menjelaskan. Yang kedua menyebut koneksinya, alasan memilih dia, satu pertanyaan yang tepat, ukuran yang kecil, dan jalan keluar yang mudah, sehingga ia bisa menjawab ya dalam sepuluh detik."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Choosing the most senior name",
+            "id": "Memilih nama yang paling senior"
+           },
+           "en": "Choose for the gap: one or two steps ahead often helps most.",
+           "id": "Pilih berdasarkan celahnya: orang yang satu atau dua langkah di depan sering paling membantu."
+          },
+          {
+           "l": {
+            "en": "“Will you be my mentor?”",
+            "id": "“Maukah Anda menjadi mentor saya?”"
+           },
+           "en": "One question, thirty minutes, an easy exit.",
+           "id": "Satu pertanyaan, tiga puluh menit, jalan keluar yang mudah."
+          },
+          {
+           "l": {
+            "en": "Advice that disappears",
+            "id": "Nasihat yang lenyap begitu saja"
+           },
+           "en": "Close the loop: what you did and what happened.",
+           "id": "Kabari hasilnya: apa yang kamu lakukan dan apa yang terjadi."
+          },
+          {
+           "l": {
+            "en": "Bringing confidential data to a mentor",
+            "id": "Membawa data rahasia ke mentor"
+           },
+           "en": "Describe in general terms; use formal channels for data.",
+           "id": "Ceritakan secara umum; pakai jalur resmi untuk data."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Gap to person",
+           "id": "Dari celah ke orang",
+           "d": {
+            "en": "Write your most urgent mentoring gap in one precise phrase.",
+            "id": "Tulis celah mentoring yang paling mendesak dalam satu frasa yang tepat."
+           }
+          },
+          {
+           "icon": "question",
+           "en": "Write the ask",
+           "id": "Tulis permintaannya"
+          },
+          {
+           "icon": "doc",
+           "en": "The loop-closing note",
+           "id": "Pesan kabar tindak lanjut",
+           "d": {
+            "en": "Think of advice someone gave you in the last year that you acted on.",
+            "id": "Ingat satu nasihat yang diberikan seseorang setahun terakhir dan sudah kamu jalankan."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -34015,6 +38028,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Repay the bet early and visibly, and stay your own person",
          "id": "Balas taruhannya lebih awal dan secara terlihat, dan tetap menjadi dirimu sendiri"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -34313,11 +38330,165 @@ window.MT_LMS['the-route'] = {
           "en": "stay your own person",
           "id": "tetap menjadi dirimu sendiri"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Going around → bringing your manager with you",
+          "id": "Melangkahi → mengajak atasanmu ikut serta"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Nadia accepts by email to Pak Arya’s office the same afternoon and tells Bu Sinta the following week, when the work has already started.",
+           "id": "Nadia menerima lewat email ke kantor Pak Arya sore itu juga, lalu baru memberi tahu Bu Sinta minggu berikutnya, saat pekerjaannya sudah berjalan."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Nadia goes to Bu Sinta first: “Bu, kantor Pak Arya meminta saya membantu kajian data dua minggu. Saya ingin sekali, dan sudah saya hitung: memo mingguan tetap jalan, laporan pertanian saya serahkan ke Sekar dengan cek dari saya. Kalau Ibu setuju, boleh Ibu yang membalas ke kantor Pak Arya, atau saya tembuskan Ibu?”",
+           "id": "Nadia menemui Bu Sinta lebih dulu: “Bu, kantor Pak Arya meminta saya membantu kajian data dua minggu. Saya ingin sekali, dan sudah saya hitung: memo mingguan tetap jalan, laporan pertanian saya serahkan ke Sekar dengan cek dari saya. Kalau Ibu setuju, boleh Ibu yang membalas ke kantor Pak Arya, atau saya tembuskan Ibu?”"
+          }
+         ],
+         "em": {
+          "en": "bringing your manager with you",
+          "id": "mengajak atasanmu ikut serta"
+         },
+         "sub": {
+          "en": "Pak Arya’s office asks Nadia to join a two-week data review for the digital programme. Bu Sinta has not been told.",
+          "id": "Kantor Pak Arya meminta Nadia bergabung dalam kajian data dua minggu untuk program digital. Bu Sinta belum diberi tahu."
+         },
+         "band": {
+          "en": "The first may win the task and lose the manager, and a sponsor who hears that Bu Sinta was surprised will think twice. The second brings the opportunity, the workload plan and the credit to the manager, who can now say yes with pride.",
+          "id": "Yang pertama mungkin mendapat tugasnya tetapi kehilangan atasannya, dan sponsor yang mendengar Bu Sinta kaget akan berpikir dua kali. Yang kedua membawa kesempatan, rencana beban kerja, dan kreditnya kepada atasan, yang kini bisa mengiyakan dengan bangga."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Withdrawing from an empty account",
+            "id": "Menarik dari rekening yang kosong"
+           },
+           "en": "Deposits first: proof notes, small tests, their priorities.",
+           "id": "Menabung dulu: kabar bukti, tes kecil, prioritas mereka."
+          },
+          {
+           "l": {
+            "en": "Going over your manager’s head",
+            "id": "Melangkahi atasan"
+           },
+           "en": "Manager first, copied on proof notes, told of every window.",
+           "id": "Atasan lebih dulu, ditembuskan di kabar bukti, diberi tahu tentang setiap momen."
+          },
+          {
+           "l": {
+            "en": "A menu instead of a target",
+            "id": "Daftar pilihan alih-alih satu sasaran"
+           },
+           "en": "One target, one capability, one sentence.",
+           "id": "Satu sasaran, satu kapabilitas, satu kalimat."
+          },
+          {
+           "l": {
+            "en": "Reporting only at the end",
+            "id": "Baru melapor di akhir"
+           },
+           "en": "First measurable result in month one; bad news early.",
+           "id": "Hasil terukur pertama di bulan pertama; kabar buruk lebih awal."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "target",
+           "en": "Map the rooms",
+           "id": "Petakan ruangannya",
+           "d": {
+            "en": "List the rooms where decisions about your next two years will be made.",
+            "id": "Tulis ruangan-ruangan tempat keputusan tentang dua tahun ke depanmu akan dibuat."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Plan three deposits",
+           "id": "Rencanakan tiga tabungan"
+          },
+          {
+           "icon": "mic",
+           "en": "The one-sentence answer",
+           "id": "Jawaban satu kalimat",
+           "d": {
+            "en": "Write your answer to “What are you aiming for?”.",
+            "id": "Tulis jawabanmu untuk “Kamu mengincar apa?”."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -35163,6 +39334,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "When a real decision arrives, consult the board in five steps; then you decide",
          "id": "Saat keputusan nyata datang, berkonsultasilah dengan dewanmu dalam lima langkah; lalu kamu yang memutuskan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -35492,11 +39667,165 @@ window.MT_LMS['the-route'] = {
           "en": "then you decide",
           "id": "lalu kamu yang memutuskan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Menurut kamu gimana?” → a board consult",
+          "id": "“Menurut kamu gimana?” → konsultasi dewan"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "She sends the same message to seven people: “Kalau kamu jadi aku, pilih yang mana?” Five reply with opinions in different directions; she follows the most senior one.",
+           "id": "Ia mengirim pesan yang sama ke tujuh orang: “Kalau kamu jadi aku, pilih yang mana?” Lima orang membalas dengan pendapat yang saling berlawanan, dan ia mengikuti yang paling senior."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "She writes one paragraph framing the choice and her values (learning, family in Tegal, the data path), then asks three people three questions: Rina what she is not seeing, her peer Dewi which option “sounds like Nadia”, and Mas Anton, a reliable sceptic, for the strongest case against Jakarta. She decides, and tells all three why.",
+           "id": "Ia menulis satu paragraf yang membingkai pilihannya dan nilai-nilainya (belajar, keluarga di Tegal, jalur data), lalu bertanya kepada tiga orang dengan tiga pertanyaan: kepada Rina, apa yang belum ia lihat; kepada Dewi, rekan sebayanya, opsi mana yang “Nadia banget”; dan kepada Mas Anton, yang selalu skeptis, apa argumen terkuat melawan Jakarta. Ia memutuskan, lalu menjelaskan alasannya kepada ketiganya."
+          }
+         ],
+         "em": {
+          "en": "a board consult",
+          "id": "konsultasi dewan"
+         },
+         "sub": {
+          "en": "Nadia hears that a portfolio-lead role may open in Semarang at the same time as a possible taskforce seat in Jakarta. She wants advice.",
+          "id": "Nadia mendengar bahwa peran pemimpin portofolio mungkin akan dibuka di Semarang, berbarengan dengan kemungkinan kursi di gugus tugas di Jakarta. Ia ingin minta pendapat."
+         },
+         "band": {
+          "en": "The first collects votes and outsources the decision to rank. The second uses each person for what they can see, keeps ownership, and closes the loop.",
+          "id": "Yang pertama mengumpulkan suara dan menyerahkan keputusannya kepada jabatan. Yang kedua memakai tiap orang untuk apa yang bisa mereka lihat, tetap memegang keputusannya, dan mengabari hasilnya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "One patron in every seat",
+            "id": "Satu patron di setiap kursi"
+           },
+           "en": "Five to eight people, each for a role.",
+           "id": "Lima sampai delapan orang, masing-masing untuk satu peran."
+          },
+          {
+           "l": {
+            "en": "An echo chamber",
+            "id": "Ruang gema"
+           },
+           "en": "Outside, junior, other fields, and a challenger.",
+           "id": "Orang luar, orang junior, bidang lain, dan seorang penantang."
+          },
+          {
+           "l": {
+            "en": "Contacting the board only in a crisis",
+            "id": "Menghubungi dewan hanya saat krisis"
+           },
+           "en": "Quarterly touches; give before you ask.",
+           "id": "Sapaan kuartalan; memberi sebelum meminta."
+          },
+          {
+           "l": {
+            "en": "Collecting votes",
+            "id": "Mengumpulkan suara"
+           },
+           "en": "Frame, ask each a different question, decide, report back.",
+           "id": "Bingkai, beri tiap orang pertanyaan yang berbeda, putuskan, lalu kabari."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Fill the seats",
+           "id": "Isi kursinya"
+          },
+          {
+           "icon": "doc",
+           "en": "Run the audit",
+           "id": "Jalankan auditnya",
+           "d": {
+            "en": "Answer the six audit questions (inside/outside, up/across/down, other fields, backgrounds, honesty, dependence) for your board.",
+            "id": "Jawab enam pertanyaan audit (dalam/luar, atas/samping/bawah, bidang lain, latar belakang, kejujuran, ketergantungan) untuk dewanmu."
+           }
+          },
+          {
+           "icon": "target",
+           "en": "A board consult",
+           "id": "Konsultasi dewan",
+           "d": {
+            "en": "Take a real decision you face in the next six months.",
+            "id": "Ambil satu keputusan nyata yang akan kamu hadapi dalam enam bulan ke depan."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -36380,6 +40709,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Then build your own Inner Circle Blueprint: seats, audit, rhythm, and the first ask",
          "id": "Lalu susun Cetak Biru Lingkaran Dalam milikmu sendiri: kursi, audit, ritme, dan permintaan pertama"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -36504,6 +40837,67 @@ window.MT_LMS['the-route'] = {
           "en": "your own Inner Circle Blueprint",
           "id": "Cetak Biru Lingkaran Dalam milikmu sendiri"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Accepting the shortcut “to be safe”",
+            "id": "Menerima jalan pintas “buat jaga-jaga”"
+           },
+           "en": "Run the three tests; decline warmly and ask for advice instead.",
+           "id": "Jalankan tiga tes; tolak dengan hangat dan minta nasihat sebagai gantinya."
+          },
+          {
+           "l": {
+            "en": "Going to the director before the manager",
+            "id": "Menemui direktur sebelum atasan"
+           },
+           "en": "Bu Sinta nominates: solve her workload worry first.",
+           "id": "Bu Sinta yang menominasikan: selesaikan dulu kekhawatirannya soal beban kerja."
+          },
+          {
+           "l": {
+            "en": "Letting a moving mentor disappear",
+            "id": "Membiarkan mentor yang pindah menghilang"
+           },
+           "en": "Re-seat the relationship; do not end it by default.",
+           "id": "Pindahkan kursinya; jangan biarkan hubungannya berakhir begitu saja."
+          },
+          {
+           "l": {
+            "en": "Replacing one patron with another",
+            "id": "Mengganti satu patron dengan patron lain"
+           },
+           "en": "A board by seat, with a challenger and an outsider.",
+           "id": "Dewan per kursi, dengan seorang penantang dan seorang dari luar."
+          }
+         ]
         }
        ],
        "product": {
@@ -37767,6 +42161,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Make “now” and “in twelve months” equally concrete with a five-line ledger",
          "id": "Buat “sekarang” dan “dua belas bulan lagi” sama konkretnya dengan neraca lima baris"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -38123,11 +42521,169 @@ window.MT_LMS['the-route'] = {
           "en": "equally concrete",
           "id": "sama konkretnya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A mood → a readiness statement",
+          "id": "Suasana hati → pernyataan kesiapan"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Jujur, Kak, aku bosan. Teman-teman seangkatan sudah pada pindah ke fintech, gajinya jauh lebih besar. Kayaknya aku harus cepat-cepat keluar sebelum ketinggalan.”",
+           "id": "“Jujur, Kak, aku bosan. Teman-teman seangkatan sudah pada pindah ke fintech, gajinya jauh lebih besar. Kayaknya aku harus cepat-cepat keluar sebelum ketinggalan.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Aku sudah di puncak kurva peran ini: portofolio stabil, aku lebih banyak mengajar daripada belajar. Modal yang bisa dibawa: penilaian kredit UMKM, SQL, dan hasil satgas. Yang belum selesai: hasil restrukturisasi portofolio keluar empat bulan lagi, dan ikatan dinas sertifikasi habis lima bulan lagi. Jadi aku mau mulai menjajaki sekarang, tapi targetnya pindah sekitar enam bulan lagi; di dalam dulu, lalu di luar.”",
+           "id": "“Aku sudah di puncak kurva peran ini: portofolio stabil, aku lebih banyak mengajar daripada belajar. Modal yang bisa dibawa: penilaian kredit UMKM, SQL, dan hasil satgas. Yang belum selesai: hasil restrukturisasi portofolio keluar empat bulan lagi, dan ikatan dinas sertifikasi habis lima bulan lagi. Jadi aku mau mulai menjajaki sekarang, tapi targetnya pindah sekitar enam bulan lagi; di dalam dulu, lalu di luar.”"
+          }
+         ],
+         "em": {
+          "en": "a readiness statement",
+          "id": "pernyataan kesiapan"
+         },
+         "sub": {
+          "en": "Rina asks Nadia, a month after the taskforce ended, whether she is thinking of moving.",
+          "id": "Sebulan setelah gugus tugas selesai, Rina bertanya kepada Nadia apakah ia sedang berpikir untuk pindah."
+         },
+         "band": {
+          "en": "The first mixes a mood, a comparison and fear of missing out. The second locates her on the curve, names portable capital and unfinished business, and turns “when” into a plan, inside options first.",
+          "id": "Yang pertama mencampur suasana hati, perbandingan, dan takut ketinggalan. Yang kedua menempatkan dirinya di kurva, menyebut modal yang bisa dibawa dan urusan yang belum selesai, dan mengubah “kapan” menjadi rencana, dengan pilihan di dalam lebih dulu."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Moving on a bad month",
+            "id": "Pindah karena satu bulan yang buruk"
+           },
+           "en": "Separate push from mood; write the ledger first.",
+           "id": "Pisahkan dorongan dari suasana hati; tulis neracanya dulu."
+          },
+          {
+           "l": {
+            "en": "Leaving just before the result",
+            "id": "Pergi tepat sebelum hasilnya keluar"
+           },
+           "en": "Check the story line: what completes it, and when?",
+           "id": "Cek baris cerita: apa yang melengkapinya, dan kapan?"
+          },
+          {
+           "l": {
+            "en": "Staying years on a flat curve",
+            "id": "Bertahan bertahun-tahun di kurva yang datar"
+           },
+           "en": "Suspect status quo bias; restart the curve or plan a move.",
+           "id": "Curigai bias status quo; mulai ulang kurvanya atau rencanakan pindah."
+          },
+          {
+           "l": {
+            "en": "Ignoring the contract",
+            "id": "Mengabaikan kontrak"
+           },
+           "en": "Read bond, bonus and notice terms before any conversation.",
+           "id": "Baca syarat ikatan dinas, bonus, dan masa pemberitahuan sebelum percakapan apa pun."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "x",
+           "en": "The capital inventory",
+           "id": "Inventaris modal",
+           "d": {
+            "en": "Fill the five rows (skills, evidence, reputation, relationships, options) with what you have now.",
+            "id": "Isi kelima barisnya (keterampilan, bukti, reputasi, hubungan, pilihan) dengan apa yang kamu punya sekarang."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Locate yourself on the curve",
+           "id": "Temukan posisimu di kurva",
+           "d": {
+            "en": "Answer five questions with yes or no.",
+            "id": "Jawab lima pertanyaan dengan ya atau tidak."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "The ledger",
+           "id": "Neracanya",
+           "d": {
+            "en": "Write the five-line ledger (money, story, relationships, window, life) for moving now versus in twelve months.",
+            "id": "Tulis neraca lima baris (uang, cerita, hubungan, momen, hidup) untuk pindah sekarang dibanding dua belas bulan lagi."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -39057,6 +43613,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Set the weights before you see the number, separate gates from weights, then test with three conversations",
          "id": "Tetapkan bobot sebelum kamu melihat angkanya, pisahkan syarat mutlak dari bobot, lalu uji dengan tiga percakapan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -39379,11 +43939,169 @@ window.MT_LMS['the-route'] = {
           "en": "before you see the number",
           "id": "sebelum kamu melihat angkanya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Title and number → four lenses",
+          "id": "Jabatan dan angka → empat lensa"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Ambil! Jabatannya Head, gajinya naik 50%, kantornya keren di SCBD. Kapan lagi?”",
+           "id": "“Ambil! Jabatannya Head, gajinya naik 50%, kantornya keren di SCBD. Kapan lagi?”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Selamat dulu! Sebelum jawab: kerjamu seminggu seperti apa, dan kamu diukur dengan apa? Head itu membawahi berapa orang? Ke mana tiga orang terakhir yang pegang peran ini? Izinnya sudah lengkap? Kalau semua jawabannya bagus dan bobotmu sudah ditulis sebelum lihat angka, baru kita bicara gaji: total, bukan pokok.”",
+           "id": "“Selamat dulu! Sebelum jawab: kerjamu seminggu seperti apa, dan kamu diukur dengan apa? Head itu membawahi berapa orang? Ke mana tiga orang terakhir yang pegang peran ini? Izinnya sudah lengkap? Kalau semua jawabannya bagus dan bobotmu sudah ditulis sebelum lihat angka, baru kita bicara gaji: total, bukan pokok.”"
+          }
+         ],
+         "em": {
+          "en": "four lenses",
+          "id": "empat lensa"
+         },
+         "sub": {
+          "en": "Nadia’s friend asks what she thinks of an offer she received from a fast-growing lender.",
+          "id": "Seorang teman Nadia bertanya pendapatnya tentang tawaran dari sebuah perusahaan pembiayaan yang tumbuh cepat."
+         },
+         "band": {
+          "en": "The first judges by title, number and address. The second turns them into questions about the role, the seat’s history, the organisation’s licences and the weights, then the money.",
+          "id": "Yang pertama menilai dari jabatan, angka, dan alamat. Yang kedua mengubah semuanya menjadi pertanyaan tentang perannya, riwayat kursinya, izin organisasinya, dan bobotnya, baru kemudian soal uang."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Choosing the title",
+            "id": "Memilih jabatannya"
+           },
+           "en": "Describe the week and name the capital it adds.",
+           "id": "Gambarkan minggunya dan sebut modal yang ditambahkannya."
+          },
+          {
+           "l": {
+            "en": "Thirty minutes with the manager",
+            "id": "Tiga puluh menit bersama atasan"
+           },
+           "en": "Ask where their last reports went; backchannel ethically.",
+           "id": "Tanyakan ke mana anak buah terakhirnya pergi; cari tahu lewat jalur belakang secara etis."
+          },
+          {
+           "l": {
+            "en": "Never asking why the seat is empty",
+            "id": "Tidak pernah bertanya kenapa kursinya kosong"
+           },
+           "en": "Growth or replacement, and how many before you?",
+           "id": "Pertumbuhan atau penggantian, dan berapa orang sebelum kamu?"
+          },
+          {
+           "l": {
+            "en": "Letting the salary set the weights",
+            "id": "Membiarkan gaji menentukan bobot"
+           },
+           "en": "Gates and weights first; total compensation, not base.",
+           "id": "Syarat mutlak dan bobot lebih dulu; total kompensasi, bukan gaji pokok."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "clock",
+           "en": "Describe the week",
+           "id": "Gambarkan minggunya",
+           "d": {
+            "en": "For a role you are considering (or one you admire), write a typical week without using the title.",
+            "id": "Untuk peran yang sedang kamu pertimbangkan (atau yang kamu kagumi), tulis seminggu yang biasa tanpa menyebut jabatannya."
+           }
+          },
+          {
+           "icon": "question",
+           "en": "Five manager questions",
+           "id": "Lima pertanyaan untuk calon atasan",
+           "d": {
+            "en": "Write the five questions you would ask a future manager, in the words you would use, and one backchannel question for someone who has worked with them.",
+            "id": "Tulis lima pertanyaan yang akan kamu ajukan kepada calon atasan, dengan kata-kata yang akan kamu pakai, dan satu pertanyaan jalur belakang untuk orang yang pernah bekerja dengannya."
+           }
+          },
+          {
+           "icon": "calc",
+           "en": "Weights before the number",
+           "id": "Bobot sebelum angka",
+           "d": {
+            "en": "Write your gates and three to five weighted criteria now, before any offer.",
+            "id": "Tulis syarat mutlak dan tiga sampai lima kriteria berbobot sekarang, sebelum ada tawaran apa pun."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -40287,6 +45005,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Prepare as for an outside interview, then agree level, pay, release date and handover in writing",
          "id": "Bersiaplah seperti untuk wawancara di luar, lalu sepakati level, gaji, tanggal pelepasan, dan serah terima secara tertulis"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -40596,11 +45318,165 @@ window.MT_LMS['the-route'] = {
           "en": "in writing",
           "id": "secara tertulis"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“You already know me” → evidence they can verify",
+          "id": "“Bapak kan sudah kenal saya” → bukti yang bisa mereka periksa"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Bapak kan sudah kenal kerja saya dari satgas. Saya pekerja keras dan cepat belajar, dan saya sudah lama ingin ke unit ini.”",
+           "id": "“Bapak kan sudah kenal kerja saya dari satgas. Saya pekerja keras dan cepat belajar, dan saya sudah lama ingin ke unit ini.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Tiga hal yang relevan untuk tim Bapak. Di satgas, saya menemukan pola waktu panen yang terlewat model. Sekarang dipakai di versi kedua. Saya membangun laporan portofolio dengan SQL yang dipakai dua wilayah. Dan saya melatih 14 petugas cabang, jadi saya tahu cara menjelaskan model ke orang cabang. Soal kenapa meninggalkan unit yang sedang baik: kurva belajar saya di sana sudah datar, dan Bu Sinta sudah tahu dan mendukung.”",
+           "id": "“Tiga hal yang relevan untuk tim Bapak. Di satgas, saya menemukan pola waktu panen yang terlewat model. Sekarang dipakai di versi kedua. Saya membangun laporan portofolio dengan SQL yang dipakai dua wilayah. Dan saya melatih 14 petugas cabang, jadi saya tahu cara menjelaskan model ke orang cabang. Soal kenapa meninggalkan unit yang sedang baik: kurva belajar saya di sana sudah datar, dan Bu Sinta sudah tahu dan mendukung.”"
+          }
+         ],
+         "em": {
+          "en": "evidence they can verify",
+          "id": "bukti yang bisa mereka periksa"
+         },
+         "sub": {
+          "en": "In the internal interview for the digital unit, the hiring manager asks Nadia why she is the right person.",
+          "id": "Di wawancara internal untuk unit digital, manajer perekrut bertanya kepada Nadia kenapa dialah orang yang tepat."
+         },
+         "band": {
+          "en": "The first relies on being known and on adjectives. The second brings three verifiable results tied to the unit’s needs, and answers the obvious question, including that her manager is on side, before it is asked.",
+          "id": "Yang pertama mengandalkan sudah dikenal dan kata sifat. Yang kedua membawa tiga hasil yang bisa diperiksa dan terkait dengan kebutuhan unitnya, lalu menjawab pertanyaan yang pasti muncul, termasuk bahwa atasannya mendukung, sebelum ditanyakan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Looking only outside",
+            "id": "Hanya melihat ke luar"
+           },
+           "en": "Check every rung of the inside ladder first.",
+           "id": "Periksa dulu setiap anak tangga di dalam."
+          },
+          {
+           "l": {
+            "en": "Applying in secret",
+            "id": "Melamar diam-diam"
+           },
+           "en": "Tell your manager early, with a handover plan.",
+           "id": "Beri tahu atasanmu sejak awal, lengkap dengan rencana serah terima."
+          },
+          {
+           "l": {
+            "en": "Assuming being known is enough",
+            "id": "Mengira dikenal saja sudah cukup"
+           },
+           "en": "Prepare as for an outside interview, with verifiable evidence.",
+           "id": "Bersiaplah seperti untuk wawancara di luar, dengan bukti yang bisa diperiksa."
+          },
+          {
+           "l": {
+            "en": "Leaving the old unit badly",
+            "id": "Meninggalkan unit lama dengan buruk"
+           },
+           "en": "Written handover, an overlap, and a note after a month.",
+           "id": "Serah terima tertulis, masa tumpang tindih, dan kabar setelah sebulan."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "search",
+           "en": "Read the policy",
+           "id": "Baca kebijakannya",
+           "d": {
+            "en": "Find your organisation’s internal-move policy and fill the five provisions.",
+            "id": "Temukan kebijakan pindah internal di organisasimu dan isi kelima ketentuannya."
+           }
+          },
+          {
+           "icon": "target",
+           "en": "Map the inside options",
+           "id": "Petakan pilihan di dalam"
+          },
+          {
+           "icon": "users",
+           "en": "Script the manager conversation",
+           "id": "Susun naskah percakapan dengan atasan",
+           "d": {
+            "en": "Write the four parts (appreciation, direction, responsibility, request) in your own words.",
+            "id": "Tulis keempat bagiannya (penghargaan, arah, tanggung jawab, permintaan) dengan kata-katamu sendiri."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -41464,6 +46340,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "The last month is sampled; people remember how you left more vividly than what you did in the middle",
          "id": "Bulan terakhir akan terekam; orang lebih mengingat cara kamu pergi daripada apa yang kamu kerjakan di tengah-tengahnya"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -41801,11 +46681,169 @@ window.MT_LMS['the-route'] = {
           "en": "The last month is sampled",
           "id": "Bulan terakhir akan terekam"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "An email to HR → the manager first",
+          "id": "Email ke HR → atasan lebih dulu"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Friday, 17.45: she emails her resignation letter to HR with her manager in copy, and posts a farewell photo on Instagram the same evening.",
+           "id": "Jumat, 17.45: ia mengirim surat pengunduran diri lewat email ke HR dengan tembusan ke atasannya, lalu mengunggah foto perpisahan di Instagram malam itu juga."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Monday, 08.30, in her manager’s office: “Pak, terima kasih untuk empat tahun ini. Saya belajar banyak, terutama soal kepatuhan dokumen. Saya sudah menerima tawaran dari bank lain dan memutuskan untuk pindah. Hari terakhir yang saya usulkan tanggal 30 bulan depan, sesuai ketentuan. Ini surat resminya, dan ini draf rencana serah terima. Saya usulkan Rudi yang menggantikan laporan akhir bulan, dan saya latih mulai minggu ini.”",
+           "id": "Senin, 08.30, di ruang atasannya: “Pak, terima kasih untuk empat tahun ini. Saya belajar banyak, terutama soal kepatuhan dokumen. Saya sudah menerima tawaran dari bank lain dan memutuskan untuk pindah. Hari terakhir yang saya usulkan tanggal 30 bulan depan, sesuai ketentuan. Ini surat resminya, dan ini draf rencana serah terima. Saya usulkan Rudi yang menggantikan laporan akhir bulan, dan saya latih mulai minggu ini.”"
+          }
+         ],
+         "em": {
+          "en": "the manager first",
+          "id": "atasan lebih dulu"
+         },
+         "sub": {
+          "en": "Mbak Wulan, the Pati branch operations officer, has signed with another bank and must resign this week.",
+          "id": "Mbak Wulan, petugas operasional cabang Pati, sudah menandatangani kontrak dengan bank lain dan harus mengundurkan diri minggu ini."
+         },
+         "band": {
+          "en": "The first is formally complete and relationally careless: the manager learns from an inbox and a photo. The second gives thanks, a clear decision, a date within the notice rules, the letter and a named successor plan, so the manager can protect the branch.",
+          "id": "Yang pertama lengkap secara formal tetapi ceroboh secara hubungan: atasannya tahu dari kotak masuk dan sebuah foto."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Resigning on a verbal offer",
+            "id": "Mengundurkan diri karena tawaran lisan"
+           },
+           "en": "Sign, then resign, with conditions cleared.",
+           "id": "Tanda tangani dulu, baru mundur, dengan semua syarat sudah beres."
+          },
+          {
+           "l": {
+            "en": "The manager hears it second-hand",
+            "id": "Atasan mendengarnya dari orang lain"
+           },
+           "en": "Manager first, in person, with the letter and a plan.",
+           "id": "Atasan lebih dulu, bertatap muka, dengan surat dan rencananya."
+          },
+          {
+           "l": {
+            "en": "Accepting a counter-offer after signing",
+            "id": "Menerima tawaran balik setelah tanda tangan"
+           },
+           "en": "Decline with gratitude; the reasons in your ledger remain.",
+           "id": "Tolak dengan rasa terima kasih; alasan di neracamu tetap sama."
+          },
+          {
+           "l": {
+            "en": "Taking files “for reference”",
+            "id": "Membawa berkas “buat referensi”"
+           },
+           "en": "Data stays; take only your own notes on what you learned.",
+           "id": "Data ditinggal; bawa hanya catatanmu sendiri tentang apa yang kamu pelajari."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "check",
+           "en": "The discretion check",
+           "id": "Cek kerahasiaan",
+           "d": {
+            "en": "Review your profile, portfolio and recent posts as your manager would.",
+            "id": "Tinjau profil, portofolio, dan unggahan terbarumu seperti atasanmu akan melihatnya."
+           }
+          },
+          {
+           "icon": "clipboard",
+           "en": "Read a contract",
+           "id": "Baca sebuah kontrak",
+           "d": {
+            "en": "Take your current contract (or an offer) and find the five items.",
+            "id": "Ambil kontrakmu sekarang (atau sebuah tawaran) dan temukan lima halnya."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Practise the three moments",
+           "id": "Latih tiga momennya",
+           "d": {
+            "en": "Open the scenario coach below and play “Leaving well”.",
+            "id": "Buka scenario coach di bawah dan mainkan “Pergi dengan baik”."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -42648,6 +47686,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Then build your own Career Move Evaluation Framework: capital, curve, lenses, weights, gates",
          "id": "Lalu susun Kerangka Penilaian Langkah Karier milikmu sendiri: modal, kurva, lensa, bobot, syarat mutlak"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -42772,6 +47814,67 @@ window.MT_LMS['the-route'] = {
           "en": "your own Career Move Evaluation Framework",
           "id": "Kerangka Penilaian Langkah Karier milikmu sendiri"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Letting someone else’s deadline set your timing",
+            "id": "Membiarkan tenggat orang lain menentukan waktumu"
+           },
+           "en": "Write the ledger; propose a date that fits your notice and bond.",
+           "id": "Tulis neracanya; usulkan tanggal yang sesuai dengan masa pemberitahuan dan ikatan dinasmu."
+          },
+          {
+           "l": {
+            "en": "Comparing base salaries",
+            "id": "Membandingkan gaji pokok"
+           },
+           "en": "Total compensation: allowances, THR, bonus basis, benefits.",
+           "id": "Total kompensasi: tunjangan, THR, dasar bonus, manfaat lainnya."
+          },
+          {
+           "l": {
+            "en": "Applying inside before telling your manager",
+            "id": "Melamar ke dalam sebelum memberi tahu atasan"
+           },
+           "en": "Policy and trust both say: manager first.",
+           "id": "Kebijakan dan kepercayaan sama-sama bilang: atasan lebih dulu."
+          },
+          {
+           "l": {
+            "en": "Signing without reading",
+            "id": "Tanda tangan tanpa membaca"
+           },
+           "en": "Contract type, probation, non-compete, start date, conditions.",
+           "id": "Jenis kontrak, masa percobaan, larangan bersaing, tanggal mulai, syarat-syaratnya."
+          }
+         ]
         }
        ],
        "product": {
@@ -44120,6 +49223,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Know your number without being preoccupied by it; where you sit decides the usual next step",
          "id": "Ketahui angkamu tanpa terobsesi; posisimu menentukan langkah berikutnya yang lazim"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -44470,11 +49577,169 @@ window.MT_LMS['the-route'] = {
           "en": "where you sit",
           "id": "posisimu"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Base against base → total against total",
+          "id": "Gaji pokok dibanding gaji pokok → total dibanding total"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Nadia feels underpaid all week and starts browsing job sites that evening.",
+           "id": "Nadia merasa dibayar terlalu rendah sepanjang minggu dan malam itu juga mulai menelusuri situs lowongan kerja."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Nadia asks what is included. Her friend’s figure is base only, with no fixed allowances, a discretionary bonus and private insurance not included. Nadia annualises both packages (base, allowances, THR, bonus history, employer BPJS share, insurance) and finds the real difference is about eight per cent, for a role in a different sector and city. She notes it in her benchmark sheet and goes back to her week.",
+           "id": "Nadia bertanya apa saja yang termasuk dalam angka itu. Angka temannya hanya gaji pokok, tanpa tunjangan tetap, dengan bonus diskresioner, dan tanpa asuransi swasta. Nadia menghitung kedua paket untuk setahun (gaji pokok, tunjangan, THR, riwayat bonus, bagian BPJS dari pemberi kerja, asuransi) dan mendapati selisih sebenarnya sekitar delapan persen, untuk peran di sektor dan kota yang berbeda. Ia mencatatnya di lembar pembandingnya dan kembali menjalani minggunya."
+          }
+         ],
+         "em": {
+          "en": "total against total",
+          "id": "total dibanding total"
+         },
+         "sub": {
+          "en": "Nadia’s friend says her new job “pays 30% more” than Nadia’s.",
+          "id": "Seorang teman Nadia bilang pekerjaan barunya “bayarannya 30% lebih tinggi” daripada Nadia."
+         },
+         "band": {
+          "en": "The first compares one line with another and lets envy decide. The second compares yearly totals, notices sector and city differences, and turns an anecdote into a data point.",
+          "id": "Yang pertama membandingkan satu baris dengan baris lain dan membiarkan rasa iri yang memutuskan. Yang kedua membandingkan total setahun, memperhatikan perbedaan sektor dan kota, dan mengubah sebuah cerita menjadi satu titik data."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Comparing base with a package",
+            "id": "Membandingkan gaji pokok dengan sebuah paket"
+           },
+           "en": "Annual total against annual total.",
+           "id": "Total setahun dibanding total setahun."
+          },
+          {
+           "l": {
+            "en": "Never reading the payslip",
+            "id": "Tidak pernah membaca slip gaji"
+           },
+           "en": "Audit twice a year; raise errors in writing.",
+           "id": "Audit dua kali setahun; sampaikan kesalahan secara tertulis."
+          },
+          {
+           "l": {
+            "en": "Benchmarking from one anecdote",
+            "id": "Membandingkan dari satu cerita"
+           },
+           "en": "Three sources, same level, sector and city.",
+           "id": "Tiga sumber, level, sektor, dan kota yang sama."
+          },
+          {
+           "l": {
+            "en": "Ignoring inflation",
+            "id": "Mengabaikan inflasi"
+           },
+           "en": "Real raise = nominal raise − inflation, roughly.",
+           "id": "Kenaikan riil = kenaikan nominal − inflasi, kira-kira."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "Decode your payslip",
+           "id": "Bedah slip gajimu",
+           "d": {
+            "en": "Label every line of your last payslip.",
+            "id": "Beri label setiap baris di slip gaji terakhirmu."
+           }
+          },
+          {
+           "icon": "search",
+           "en": "Your annual total",
+           "id": "Total setahunmu",
+           "d": {
+            "en": "Calculate your total compensation for a year.",
+            "id": "Hitung total kompensasimu dalam setahun."
+           }
+          },
+          {
+           "icon": "list",
+           "en": "A three-source benchmark",
+           "id": "Pembanding dari tiga sumber",
+           "d": {
+            "en": "Find three sources for your level, sector and city.",
+            "id": "Temukan tiga sumber untuk level, sektor, dan kotamu."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -45366,6 +50631,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Never borrow at high cost for things that do not last; convert every offer into an annual figure first",
          "id": "Jangan pernah berutang dengan biaya tinggi untuk hal yang tidak bertahan lama; ubah setiap tawaran kredit ke angka tahunan dulu"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -45655,11 +50924,169 @@ window.MT_LMS['the-route'] = {
           "en": "things that do not last",
           "id": "hal yang tidak bertahan lama"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Saving what is left → spending what is left",
+          "id": "Menabung sisanya → membelanjakan sisanya"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Nanti kalau ada sisa di akhir bulan, aku tabung.” By the third month the kos, the commute and the team dinners have absorbed the allowance, and the savings account has not moved.",
+           "id": "“Nanti kalau ada sisa di akhir bulan, aku tabung.” Di bulan ketiga, kos, ongkos perjalanan, dan makan malam bersama tim sudah menghabiskan tunjangan itu, dan saldo tabungannya tidak bergerak."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Before her first Jakarta payday she sets two automatic transfers for the 26th: fifteen per cent to a savings account at another bank (emergency fund first), and a fixed amount to her mother for her father’s treatment. She commits half the location allowance to savings, uses the other half for a kos near the office, and reviews the numbers on the first Sunday of each month.",
+           "id": "Sebelum hari gajian pertamanya di Jakarta, ia memasang dua transfer otomatis untuk tanggal 26: lima belas persen ke rekening tabungan di bank lain (dana darurat lebih dulu), dan jumlah tetap untuk ibunya demi pengobatan ayahnya. Ia mengalokasikan separuh tunjangan lokasinya ke tabungan, memakai separuh lainnya untuk kos dekat kantor, dan meninjau angka-angkanya setiap Minggu pertama tiap bulan."
+          }
+         ],
+         "em": {
+          "en": "spending what is left",
+          "id": "membelanjakan sisanya"
+         },
+         "sub": {
+          "en": "Nadia moves to Jakarta. Her take-home rises with the location allowance, and so does her rent.",
+          "id": "Nadia pindah ke Jakarta. Gaji bersihnya naik karena tunjangan lokasi, dan begitu pula sewanya."
+         },
+         "band": {
+          "en": "The first relies on willpower against a city designed to spend. The second makes saving and family support the default, splits the raise before it arrives, and adds a monthly review.",
+          "id": "Yang pertama mengandalkan tekad melawan kota yang dirancang untuk berbelanja. Yang kedua menjadikan menabung dan membantu keluarga sebagai pilihan bawaan, membagi kenaikan gajinya sebelum uangnya datang, dan menambahkan tinjauan bulanan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Saving what is left",
+            "id": "Menabung dari sisa"
+           },
+           "en": "Automate the transfer on payday.",
+           "id": "Otomatiskan transfernya di hari gajian."
+          },
+          {
+           "l": {
+            "en": "Investing before an emergency fund",
+            "id": "Berinvestasi sebelum punya dana darurat"
+           },
+           "en": "Starter fund first; clear costly debt; then invest.",
+           "id": "Dana darurat awal dulu; lunasi utang mahal; baru berinvestasi."
+          },
+          {
+           "l": {
+            "en": "Turning raises into fixed costs",
+            "id": "Mengubah kenaikan gaji menjadi biaya tetap"
+           },
+           "en": "Commit half of every raise before you see it.",
+           "id": "Alokasikan separuh dari setiap kenaikan gaji sebelum kamu melihatnya."
+          },
+          {
+           "l": {
+            "en": "Borrowing to help family",
+            "id": "Berutang untuk membantu keluarga"
+           },
+           "en": "Help from the family line; never via costly loans.",
+           "id": "Bantu dari pos keluarga; jangan pernah lewat pinjaman mahal."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Set the default",
+           "id": "Pasang pilihan bawaannya",
+           "d": {
+            "en": "Choose a savings percentage you could keep in your worst month.",
+            "id": "Pilih persentase tabungan yang sanggup kamu pertahankan di bulan terburukmu."
+           }
+          },
+          {
+           "icon": "shield",
+           "en": "One month of truth",
+           "id": "Satu bulan kejujuran",
+           "d": {
+            "en": "Sort last month’s bank and e-wallet transactions into needs, wants, family and giving, savings and debt.",
+            "id": "Kelompokkan transaksi bank dan dompet digital bulan lalu menjadi kebutuhan, keinginan, keluarga dan berbagi, serta tabungan dan utang."
+           }
+          },
+          {
+           "icon": "pen",
+           "en": "The debt page and the family line",
+           "id": "Halaman utang dan pos keluarga",
+           "d": {
+            "en": "List any debts with real annual cost and due date, and choose avalanche or snowball.",
+            "id": "Tulis semua utangmu beserta biaya tahunan sebenarnya dan tanggal jatuh temponya, lalu pilih avalanche atau snowball."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -46523,6 +51950,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Is it legal, and is it logical? Five warning signs that end the conversation",
          "id": "Legal dan logis? Lima tanda bahaya yang mengakhiri pembicaraan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -46840,11 +52271,165 @@ window.MT_LMS['the-route'] = {
           "en": "legal, and is it logical?",
           "id": "Legal dan logis?"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A tip → a plan",
+          "id": "Bisikan → rencana"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "She moves half her savings into the stock that evening. It falls 30% in two weeks; she sells in a panic and decides investing “bukan buat aku”.",
+           "id": "Malam itu juga ia memindahkan separuh tabungannya ke saham itu. Dalam dua minggu harganya turun 30%; ia menjual karena panik dan menyimpulkan investasi “bukan buat aku”."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "She writes a one-page plan first: goals (a home down payment in five years; long-term capital), horizon for each, a monthly amount set to go out automatically the day after payday (part to a retail government bond for the down payment, part to a low-cost index fund for the long term), and one line: “Kalau pasar turun 20%, aku tidak menjual; aku tetap setor.” She tells her colleague she only buys what fits her plan.",
+           "id": "Ia menulis rencana satu halaman lebih dulu: tujuan (uang muka rumah dalam lima tahun; modal jangka panjang), jangka waktu untuk masing-masing, jumlah bulanan yang ditransfer otomatis sehari setelah gajian (sebagian ke obligasi negara ritel untuk uang muka, sebagian ke reksa dana indeks berbiaya rendah untuk jangka panjang), dan satu baris: “Kalau pasar turun 20%, aku tidak menjual; aku tetap setor.” Ia bilang kepada rekannya bahwa ia hanya membeli yang sesuai rencananya."
+          }
+         ],
+         "em": {
+          "en": "a plan",
+          "id": "rencana"
+         },
+         "sub": {
+          "en": "Nadia’s emergency fund is complete. A colleague tells her about a stock that “pasti naik minggu depan”.",
+          "id": "Dana darurat Nadia sudah lengkap. Seorang rekan kerja bercerita soal saham yang “pasti naik minggu depan”."
+         },
+         "band": {
+          "en": "The first concentrates, times the market on a tip, and learns the wrong lesson. The second matches instruments to horizons, diversifies, automates, and decides in advance what to do in a fall.",
+          "id": "Yang pertama menaruh semuanya di satu tempat, menebak waktu pasar berdasarkan bisikan, dan menarik pelajaran yang keliru. Yang kedua mencocokkan instrumen dengan jangka waktu, mendiversifikasi, mengotomatiskan, dan memutuskan sejak awal apa yang dilakukan saat pasar turun."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Investing the emergency fund",
+            "id": "Menginvestasikan dana darurat"
+           },
+           "en": "Foundations first; label every rupiah with a horizon.",
+           "id": "Fondasi dulu; beri label jangka waktu untuk setiap rupiah."
+          },
+          {
+           "l": {
+            "en": "Following tips",
+            "id": "Mengikuti bisikan"
+           },
+           "en": "A one-page plan: goals, horizon, allocation, monthly amount.",
+           "id": "Rencana satu halaman: tujuan, jangka waktu, alokasi, jumlah bulanan."
+          },
+          {
+           "l": {
+            "en": "Ignoring fees",
+            "id": "Mengabaikan biaya"
+           },
+           "en": "Check costs before past returns.",
+           "id": "Cek biaya sebelum imbal hasil masa lalu."
+          },
+          {
+           "l": {
+            "en": "“It’s legal, my friend is in it”",
+            "id": "“Ini legal kok, temanku ikut”"
+           },
+           "en": "Check the regulator’s lists and the logic of the return.",
+           "id": "Cek daftar regulator dan logika imbal hasilnya."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "check",
+           "en": "The foundation check",
+           "id": "Cek fondasinya"
+          },
+          {
+           "icon": "bulb",
+           "en": "Run the arithmetic",
+           "id": "Jalankan hitungannya",
+           "d": {
+            "en": "Open the money instrument below.",
+            "id": "Buka instrumen uang di bawah."
+           }
+          },
+          {
+           "icon": "shield",
+           "en": "The legal-and-logical check",
+           "id": "Cek legal dan logis",
+           "d": {
+            "en": "Take any investment offer you have seen recently (from a friend, an advertisement or social media).",
+            "id": "Ambil satu tawaran investasi yang baru-baru ini kamu lihat (dari teman, iklan, atau media sosial)."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -47797,6 +53382,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "One afternoon, one page, every year: five questions keep the whole system connected",
          "id": "Satu sore, satu halaman, setiap tahun: lima pertanyaan menjaga seluruh sistem tetap terhubung"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -48110,11 +53699,169 @@ window.MT_LMS['the-route'] = {
           "en": "One afternoon, one page, every year",
           "id": "Satu sore, satu halaman, setiap tahun"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Later” → a horizon map",
+          "id": "“Nanti saja” → peta cakrawala"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Soal uang nanti saja setelah nikah, yang penting acaranya lancar dulu.” They book a large venue on instalments and agree to “figure out” the home and family support later.",
+           "id": "“Soal uang nanti saja setelah nikah, yang penting acaranya lancar dulu.” Mereka memesan gedung besar dengan cicilan dan sepakat soal rumah dan bantuan untuk keluarga “dipikirkan nanti”."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "They spend a Sunday on one page: both incomes and debts, Nadia’s support for her father’s treatment and Bima’s for his younger sister’s tuition, the wedding budget, a home deposit in four years, and how they will manage money (separate accounts plus a shared one for shared costs). They choose a smaller reception that fits the budget and move the difference into the home-deposit fund.",
+           "id": "Mereka menghabiskan satu hari Minggu untuk satu halaman: penghasilan dan utang keduanya, bantuan Nadia untuk pengobatan ayahnya dan bantuan Bima untuk biaya kuliah adiknya, anggaran resepsi, uang muka rumah dalam empat tahun, dan cara mereka akan mengelola uang (rekening masing-masing ditambah satu rekening bersama untuk biaya bersama). Mereka memilih resepsi yang lebih kecil sesuai anggaran dan memindahkan selisihnya ke dana uang muka rumah."
+          }
+         ],
+         "em": {
+          "en": "a horizon map",
+          "id": "peta cakrawala"
+         },
+         "sub": {
+          "en": "Nadia and her fiancé Bima, a civil engineer in Jakarta, are planning to marry in eighteen months.",
+          "id": "Nadia dan tunangannya, Bima, seorang insinyur sipil di Jakarta, berencana menikah delapan belas bulan lagi."
+         },
+         "band": {
+          "en": "The first postpones the conversation until the commitments are already made. The second puts both families’ obligations on the table, sets a shared system, and lets a visible trade-off fund the next milestone.",
+          "id": "Yang pertama menunda percakapannya sampai komitmen sudah telanjur dibuat. Yang kedua meletakkan kewajiban kedua keluarga di atas meja, menyepakati sistem bersama, dan membiarkan satu pilihan yang terlihat jelas membiayai tonggak berikutnya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Big costs as surprises",
+            "id": "Biaya besar datang sebagai kejutan"
+           },
+           "en": "A horizon map with dates, costs and buckets.",
+           "id": "Peta cakrawala lengkap dengan tanggal, biaya, dan posnya."
+          },
+          {
+           "l": {
+            "en": "The money talk after the wedding",
+            "id": "Membicarakan uang setelah menikah"
+           },
+           "en": "One page together before commitments are made.",
+           "id": "Satu halaman bersama sebelum komitmen dibuat."
+          },
+          {
+           "l": {
+            "en": "Protection after the shock",
+            "id": "Perlindungan setelah guncangan datang"
+           },
+           "en": "Health, dependants and records checked every year.",
+           "id": "Kesehatan, tanggungan, dan catatan dicek setiap tahun."
+          },
+          {
+           "l": {
+            "en": "A goalpost that never stops moving",
+            "id": "Tiang gawang yang tidak pernah berhenti bergeser"
+           },
+           "en": "Decide what is enough; review once a year.",
+           "id": "Putuskan apa yang cukup; tinjau setahun sekali."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "target",
+           "en": "Your horizon map",
+           "id": "Peta cakrawalamu",
+           "d": {
+            "en": "List your expected milestones at 1, 5, 10 and 20+ years.",
+            "id": "Tulis tonggak yang kamu perkirakan dalam 1, 5, 10, dan 20+ tahun."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "A net-worth statement",
+           "id": "Laporan kekayaan bersih",
+           "d": {
+            "en": "Write everything you own and everything you owe, with today’s values, including your JHT balance.",
+            "id": "Tulis semua yang kamu miliki dan semua yang kamu utang, dengan nilai hari ini, termasuk saldo JHT-mu."
+           }
+          },
+          {
+           "icon": "chat",
+           "en": "One money conversation",
+           "id": "Satu percakapan soal uang",
+           "d": {
+            "en": "Choose one person whose finances are tied to yours.",
+            "id": "Pilih satu orang yang keuangannya terikat dengan keuanganmu."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -48962,6 +54709,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Then build your own Financial Foundation Plan: the transfer, the buckets, the shape, the protections",
          "id": "Lalu susun Rencana Fondasi Keuangan milikmu sendiri: transfernya, pos-posnya, bentuk anggarannya, perlindungannya"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -49095,6 +54846,67 @@ window.MT_LMS['the-route'] = {
           "en": "your own Financial Foundation Plan",
           "id": "Rencana Fondasi Keuangan milikmu sendiri"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Treating income as the problem",
+            "id": "Menganggap penghasilan sebagai masalahnya"
+           },
+           "en": "Find the fixed costs and the missing default transfer.",
+           "id": "Temukan biaya tetapnya dan transfer bawaan yang belum ada."
+          },
+          {
+           "l": {
+            "en": "Investing before the foundations",
+            "id": "Berinvestasi sebelum fondasinya siap"
+           },
+           "en": "Emergency fund and costly debt first.",
+           "id": "Dana darurat dan utang mahal lebih dulu."
+          },
+          {
+           "l": {
+            "en": "Waiting to see if a scheme pays",
+            "id": "Menunggu apakah sebuah skema membayar"
+           },
+           "en": "Legal and logical; ask for the money back in writing.",
+           "id": "Legal dan logis; minta uangnya dikembalikan secara tertulis."
+          },
+          {
+           "l": {
+            "en": "Cutting family support in a spreadsheet",
+            "id": "Memangkas bantuan keluarga di lembar hitung"
+           },
+           "en": "Plan it, share it, discuss it.",
+           "id": "Rencanakan, bagikan, bicarakan."
+          }
+         ]
         }
        ],
        "product": {
@@ -50349,6 +56161,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Presence is clear content in courteous form, not dominance, volume or false certainty",
          "id": "Kehadiran adalah isi yang jelas dalam bentuk yang santun, bukan dominasi, suara keras, atau kepastian palsu"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -50672,11 +56488,169 @@ window.MT_LMS['the-route'] = {
           "en": "clear content in courteous form",
           "id": "isi yang jelas dalam bentuk yang santun"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Background first → answer first",
+          "id": "Latar belakang dulu → jawaban dulu"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Selamat pagi, Bapak-Ibu. Mohon maaf sebelumnya. Jadi, bulan lalu kami mulai menarik data dari tiga wilayah, lalu ada kendala di format data Kudus, sehingga kami perlu membersihkan manual, dan kemudian…” At minute three she has not yet said the pilot is late or what she needs.",
+           "id": "“Selamat pagi, Bapak-Ibu. Mohon maaf sebelumnya. Jadi, bulan lalu kami mulai menarik data dari tiga wilayah, lalu ada kendala di format data Kudus, sehingga kami perlu membersihkan manual, dan kemudian…” Di menit ketiga ia belum juga menyebut bahwa pilotnya terlambat atau apa yang ia butuhkan."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Selamat pagi, Pak. Intinya: pilot skor UMKM mundur tiga minggu, dan saya butuh satu keputusan hari ini. Dua penyebab: format data Kudus tidak standar, dan satu analis sakit dua minggu. Usulan saya: kita jalankan dulu di dua wilayah sesuai jadwal, Kudus menyusul. Risikonya sampel lebih kecil di bulan pertama. Mohon persetujuan Bapak untuk opsi itu.”",
+           "id": "“Selamat pagi, Pak. Intinya: pilot skor UMKM mundur tiga minggu, dan saya butuh satu keputusan hari ini. Dua penyebab: format data Kudus tidak standar, dan satu analis sakit dua minggu. Usulan saya: kita jalankan dulu di dua wilayah sesuai jadwal, Kudus menyusul. Risikonya sampel lebih kecil di bulan pertama. Mohon persetujuan Bapak untuk opsi itu.”"
+          }
+         ],
+         "em": {
+          "en": "answer first",
+          "id": "jawaban dulu"
+         },
+         "sub": {
+          "en": "Nadia has three minutes in Pak Arya’s monthly meeting to update on the SME scoring pilot, which is behind schedule.",
+          "id": "Nadia punya waktu tiga menit di rapat bulanan Pak Arya untuk melaporkan pilot penilaian kredit UMKM, yang terlambat dari jadwal."
+         },
+         "band": {
+          "en": "The first apologises, narrates and never reaches the ask. The second states the bad news and the decision needed in the first sentence, gives two reasons, offers an option with its risk, and asks, respectfully and in under a minute.",
+          "id": "Yang pertama meminta maaf, bercerita, dan tidak pernah sampai ke permintaannya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Narrating chronologically",
+            "id": "Bercerita secara kronologis"
+           },
+           "en": "Point, three reasons, risk and ask, detail on request.",
+           "id": "Intinya, tiga alasan, risiko dan permintaan, rincian kalau diminta."
+          },
+          {
+           "l": {
+            "en": "Ground-level detail for directors",
+            "id": "Rincian permukaan tanah untuk direktur"
+           },
+           "en": "Decision, risk, money, one or two numbers.",
+           "id": "Keputusan, risiko, uang, satu atau dua angka."
+          },
+          {
+           "l": {
+            "en": "Guessing under pressure",
+            "id": "Menebak saat ditekan"
+           },
+           "en": "“I don’t know yet; I’ll confirm by…” Then do it.",
+           "id": "“Saya belum tahu; saya pastikan paling lambat…” Lalu tepati."
+          },
+          {
+           "l": {
+            "en": "Apologetic build-ups",
+            "id": "Basa-basi penuh permintaan maaf"
+           },
+           "en": "A courteous greeting, then straight to the point.",
+           "id": "Salam yang sopan, lalu langsung ke intinya."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "mic",
+           "en": "Rewrite answer-first",
+           "id": "Tulis ulang dengan jawaban lebih dulu",
+           "d": {
+            "en": "Take your last update email or meeting report.",
+            "id": "Ambil email laporan atau laporan rapat terakhirmu."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Three altitudes",
+           "id": "Tiga ketinggian",
+           "d": {
+            "en": "Describe one current project in three versions.",
+            "id": "Gambarkan satu proyekmu sekarang dalam tiga versi."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "The challenge rehearsal",
+           "id": "Gladi menghadapi bantahan",
+           "d": {
+            "en": "Write the three hardest questions a senior person could ask about your work, and answer each with pause–acknowledge–answer–bridge.",
+            "id": "Tulis tiga pertanyaan tersulit yang bisa diajukan seorang senior tentang pekerjaanmu, lalu jawab masing-masing dengan jeda–akui–jawab–kembalikan."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -51481,6 +57455,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Coach with GROW, ask before telling, and make “I don’t understand yet” safe",
          "id": "Lakukan coaching dengan GROW, bertanya sebelum memberi tahu, dan buat “aku belum paham” terasa aman"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -51804,11 +57782,169 @@ window.MT_LMS['the-route'] = {
           "en": "make “I don’t understand yet” safe",
           "id": "buat “aku belum paham” terasa aman"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Taking the monkey → keeping it with them",
+          "id": "Mengambil monyetnya → membiarkannya di tangan mereka"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Oh, sini, biar aku cek.” Nadia spends the evening reconciling it herself. Next week Putri brings three more mismatches.",
+           "id": "“Oh, sini, biar aku cek.” Nadia menghabiskan malamnya mencocokkan data itu sendiri. Minggu berikutnya, Putri datang membawa tiga ketidakcocokan lagi."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Bagus kamu menemukannya. Apa yang sudah kamu cek? … Oke, menurutmu kemungkinan penyebabnya apa, dan apa rekomendasimu? … Masuk akal. Coba cek periode tanggalnya dulu. Itu penyebab paling umum. Kabari aku jam empat dengan temuanmu, dan kalau sudah ketemu polanya, tulis satu baris di daftar periksa kita.”",
+           "id": "“Bagus kamu menemukannya. Apa yang sudah kamu cek? … Oke, menurutmu kemungkinan penyebabnya apa, dan apa rekomendasimu? … Masuk akal. Coba cek periode tanggalnya dulu. Itu penyebab paling umum. Kabari aku jam empat dengan temuanmu, dan kalau sudah ketemu polanya, tulis satu baris di daftar periksa kita.”"
+          }
+         ],
+         "em": {
+          "en": "keeping it with them",
+          "id": "membiarkannya di tangan mereka"
+         },
+         "sub": {
+          "en": "Putri, a new junior analyst in Nadia’s unit, comes to her desk: “Kak, data dua cabang tidak cocok dengan laporan regional. Gimana ya?”",
+          "id": "Putri, analis junior baru di unit Nadia, datang ke mejanya: “Kak, data dua cabang tidak cocok dengan laporan regional. Gimana ya?”"
+         },
+         "band": {
+          "en": "The first rescues, takes the monkey and teaches Putri to bring problems. The second thanks her, asks for her reality and recommendation, gives one hint, sets a check-in, and turns the lesson into a checklist line others can use.",
+          "id": "Jawaban pertama langsung menyelamatkan, mengambil monyetnya, dan mengajari Putri untuk menyerahkan masalah."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Rescuing",
+            "id": "Langsung menyelamatkan"
+           },
+           "en": "“Apa rekomendasimu?” and a hint, not a fix.",
+           "id": "“Apa rekomendasimu?” dan satu petunjuk, bukan perbaikan."
+          },
+          {
+           "l": {
+            "en": "Lecturing or abandoning",
+            "id": "Berceramah atau membiarkan"
+           },
+           "en": "Explain, show, try, debrief.",
+           "id": "Jelaskan, tunjukkan, coba, tinjau."
+          },
+          {
+           "l": {
+            "en": "Delegating without a level",
+            "id": "Mendelegasikan tanpa tingkat"
+           },
+           "en": "Outcome, limits, check-in, initiative level.",
+           "id": "Hasil, batasan, waktu pengecekan, tingkat inisiatif."
+          },
+          {
+           "l": {
+            "en": "Believing “siap”",
+            "id": "Percaya begitu saja pada “siap”"
+           },
+           "en": "Ask them to explain the plan back, kindly.",
+           "id": "Minta ia menjelaskan ulang rencananya, dengan ramah."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Your diminisher habit",
+           "id": "Kebiasaan pengecilmu",
+           "d": {
+            "en": "Think of the last time you helped a colleague.",
+            "id": "Ingat lagi saat terakhir kamu membantu rekan kerja."
+           }
+          },
+          {
+           "icon": "pen",
+           "en": "Plan a teaching sequence",
+           "id": "Rancang urutan mengajar",
+           "d": {
+            "en": "Choose one skill you could teach a newcomer.",
+            "id": "Pilih satu keterampilan yang bisa kamu ajarkan kepada pendatang baru."
+           }
+          },
+          {
+           "icon": "steps",
+           "en": "Delegate with a level",
+           "id": "Delegasikan dengan tingkat",
+           "d": {
+            "en": "Take one task you could hand over.",
+            "id": "Ambil satu tugas yang bisa kamu serahkan."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -52662,6 +58798,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Standards that do not depend on who is watching: hold the line with an alternative, not a lecture",
          "id": "Standar yang tidak bergantung pada siapa yang melihat: jaga garis dengan alternatif, bukan ceramah"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -52970,11 +59110,169 @@ window.MT_LMS['the-route'] = {
           "en": "with an alternative, not a lecture",
           "id": "dengan alternatif, bukan ceramah"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Explaining it away → owning it",
+          "id": "Berdalih → mengakui"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Datanya dari cabang memang sering tidak rapi, Mas, dan Putri yang menarik datanya. Tapi secara umum kesimpulannya tetap sama kok.”",
+           "id": "“Datanya dari cabang memang sering tidak rapi, Mas, dan Putri yang menarik datanya. Tapi secara umum kesimpulannya tetap sama kok.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Kesalahannya di saya, Mas; saya menyetujui laporan tanpa mengecek periode data Kudus. Angka yang benar 18%, bukan 25%; kesimpulannya tetap, tapi selisihnya mengecil. Revisinya sudah saya kirim, dan mulai minggu ini ada satu langkah cek periode sebelum laporan keluar.”",
+           "id": "“Kesalahannya di saya, Mas; saya menyetujui laporan tanpa mengecek periode data Kudus. Angka yang benar 18%, bukan 25%; kesimpulannya tetap, tapi selisihnya mengecil. Revisinya sudah saya kirim, dan mulai minggu ini ada satu langkah cek periode sebelum laporan keluar.”"
+          }
+         ],
+         "em": {
+          "en": "owning it",
+          "id": "mengakui"
+         },
+         "sub": {
+          "en": "A figure in Nadia’s pilot report to Pak Arya’s team turns out to be wrong. The team lead asks what happened.",
+          "id": "Sebuah angka di laporan pilot Nadia untuk tim Pak Arya ternyata salah. Ketua tim bertanya apa yang terjadi."
+         },
+         "band": {
+          "en": "The first blames the branches and a junior in front of a senior, and minimises.",
+          "id": "Jawaban pertama menyalahkan cabang dan seorang junior di depan orang senior, lalu mengecilkan masalahnya. Jawaban kedua mengakui persetujuan yang ia berikan, menyebut angka yang benar beserta dampaknya, memastikan perbaikannya, dan meningkatkan prosesnya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Investing only in credibility",
+            "id": "Hanya berinvestasi pada kredibilitas"
+           },
+           "en": "Reliability, intimacy, and lower self-orientation.",
+           "id": "Keandalan, keakraban, dan orientasi diri yang lebih rendah."
+          },
+          {
+           "l": {
+            "en": "Leading only from the front",
+            "id": "Hanya memimpin dari depan"
+           },
+           "en": "Build energy in the middle; support from behind.",
+           "id": "Bangun semangat di tengah; dukung dari belakang."
+          },
+          {
+           "l": {
+            "en": "Explaining mistakes away",
+            "id": "Berdalih atas kesalahan"
+           },
+           "en": "Mistake, your part, fix, process, first.",
+           "id": "Kesalahan, bagianmu, perbaikan, proses, dan lebih dulu."
+          },
+          {
+           "l": {
+            "en": "Standards that bend with the crowd",
+            "id": "Standar yang ikut arus orang banyak"
+           },
+           "en": "Hold the line with an alternative, not a lecture.",
+           "id": "Jaga garis dengan alternatif, bukan ceramah."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "shield",
+           "en": "Your trust equation",
+           "id": "Persamaan kepercayaanmu",
+           "d": {
+            "en": "Score yourself 1–5 on credibility, reliability and intimacy, and on self-orientation (5 = very self-focused).",
+            "id": "Beri dirimu nilai 1–5 untuk kredibilitas, keandalan, dan keakraban, juga untuk orientasi diri (5 = sangat terpusat pada diri sendiri)."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Three positions this week",
+           "id": "Tiga posisi minggu ini",
+           "d": {
+            "en": "Plan one act for each position this week.",
+            "id": "Rencanakan satu tindakan untuk setiap posisi minggu ini."
+           }
+          },
+          {
+           "icon": "person",
+           "en": "Your ownership sentence",
+           "id": "Kalimat pengakuanmu",
+           "d": {
+            "en": "Recall a recent mistake.",
+            "id": "Ingat satu kesalahan yang baru terjadi."
+           }
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -53808,6 +60106,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "From career to stewardship: leave the work, the people and your capabilities better than you found them",
          "id": "Dari karier ke merawat: tinggalkan pekerjaan, orang-orangnya, dan kemampuanmu dalam keadaan lebih baik daripada saat kamu menemukannya"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -54116,11 +60418,165 @@ window.MT_LMS['the-route'] = {
           "en": "better than you found them",
           "id": "lebih baik daripada saat kamu menemukannya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Bukan tugas saya” → owning the outcome",
+          "id": "“Bukan tugas saya” → memiliki hasilnya"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "She mentions it at lunch (“Cabang-cabang itu memang susah diajari”) and returns to her own backlog, since branch training belongs to another unit.",
+           "id": "Ia menyinggungnya saat makan siang (“Cabang-cabang itu memang susah diajari”) lalu kembali ke tumpukan pekerjaannya sendiri, karena pelatihan cabang adalah urusan unit lain."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "She checks the pattern in two weeks of data (about a third of “medium” files were rejected without review), then writes to the training unit’s lead, copying Bu Indah: “Di luar tugas saya, tapi saya perhatikan… Usulan: satu halaman panduan membaca skor dan sesi 30 menit di rapat cabang bulan depan. Saya bisa menyiapkan drafnya kalau Bapak setuju.”",
+           "id": "Ia mengecek polanya di data dua minggu (sekitar sepertiga berkas “sedang” ditolak tanpa ditinjau), lalu menulis kepada kepala unit pelatihan dengan tembusan ke Bu Indah: “Di luar tugas saya, tapi saya perhatikan… Usulan: satu halaman panduan membaca skor dan sesi 30 menit di rapat cabang bulan depan. Saya bisa menyiapkan drafnya kalau Bapak setuju.”"
+          }
+         ],
+         "em": {
+          "en": "owning the outcome",
+          "id": "memiliki hasilnya"
+         },
+         "sub": {
+          "en": "Nadia notices that branch officers are misreading the new SME score: many treat a “medium” score as an automatic rejection, which is not what the model intends.",
+          "id": "Nadia memperhatikan bahwa petugas cabang salah membaca skor UMKM yang baru. Banyak yang menganggap skor “sedang” sebagai penolakan otomatis, padahal bukan itu maksud modelnya."
+         },
+         "band": {
+          "en": "The first complains and stays in her box. The second checks the evidence, respects the other unit’s ownership, proposes a systemic fix and offers help: owning the outcome without overstepping.",
+          "id": "Respons pertama mengeluh dan tetap di dalam kotaknya. Respons kedua mengecek buktinya, menghormati kepemilikan unit lain, mengusulkan perbaikan sistem, dan menawarkan bantuan. Itulah memiliki hasil tanpa melangkahi siapa pun."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Staying inside the task",
+            "id": "Tetap terkurung di dalam tugas"
+           },
+           "en": "Ask what it is for; close the loop on the outcome.",
+           "id": "Tanyakan untuk apa tugas itu, lalu tuntaskan sampai ke hasilnya."
+          },
+          {
+           "l": {
+            "en": "Heroics instead of fixes",
+            "id": "Aksi kepahlawanan alih-alih perbaikan"
+           },
+           "en": "Third time, fix the system, with a proposal and numbers.",
+           "id": "Ketiga kalinya, perbaiki sistemnya, dengan usulan dan angka."
+          },
+          {
+           "l": {
+            "en": "Treating every decision the same",
+            "id": "Memperlakukan semua keputusan dengan cara yang sama"
+           },
+           "en": "Two-way doors fast; one-way doors with care.",
+           "id": "Pintu dua arah dengan cepat; pintu satu arah dengan hati-hati."
+          },
+          {
+           "l": {
+            "en": "A Career Kit that is never reviewed",
+            "id": "Perangkat Karier yang tidak pernah ditinjau"
+           },
+           "en": "A yearly stewardship review, in the calendar.",
+           "id": "Tinjauan tahunan, tercatat di kalender."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "The outcome upgrade",
+           "id": "Naikkan ke tingkat hasil",
+           "d": {
+            "en": "Take a task on your list this week.",
+            "id": "Ambil satu tugas di daftarmu minggu ini."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "The third-time problem",
+           "id": "Masalah yang ketiga kalinya",
+           "d": {
+            "en": "Name one problem you have fixed at least three times.",
+            "id": "Sebutkan satu masalah yang sudah kamu perbaiki setidaknya tiga kali."
+           }
+          },
+          {
+           "icon": "target",
+           "en": "The stewardship review",
+           "id": "Tinjauan tahunan"
+          }
+         ]
         }
        ],
        "product": {
         "en": "The Route",
         "id": "The Route"
+       },
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
        }
       },
       "kicker": {
@@ -54948,6 +61404,10 @@ window.MT_LMS['the-route'] = {
         {
          "en": "Then build your own Leadership Presence Portfolio, the ninth and final Career Kit item",
          "id": "Lalu susun Portofolio Kehadiran Kepemimpinanmu sendiri, isi kesembilan sekaligus terakhir Perangkat Karier"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -55081,6 +61541,67 @@ window.MT_LMS['the-route'] = {
           "en": "the ninth and final Career Kit item",
           "id": "isi kesembilan sekaligus terakhir"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Background first in the briefing",
+            "id": "Membuka paparan dengan latar belakang"
+           },
+           "en": "Recommendation in the first sentence; two numbers.",
+           "id": "Rekomendasi di kalimat pertama, dengan dua angka."
+          },
+          {
+           "l": {
+            "en": "Fixing the team’s work yourself",
+            "id": "Memperbaiki sendiri pekerjaan tim"
+           },
+           "en": "Teach, delegate with a level, fix the system.",
+           "id": "Ajarkan, delegasikan dengan tingkat yang jelas, perbaiki sistemnya."
+          },
+          {
+           "l": {
+            "en": "Letting wrong credit stand",
+            "id": "Membiarkan pujian salah alamat"
+           },
+           "en": "Correct it in writing and in public, promptly.",
+           "id": "Luruskan secara tertulis dan di depan umum, secepatnya."
+          },
+          {
+           "l": {
+            "en": "Different stories for different people",
+            "id": "Cerita berbeda untuk orang yang berbeda"
+           },
+           "en": "The same recommendation to the sales head and the director.",
+           "id": "Rekomendasi yang sama untuk kepala penjualan dan untuk direktur."
+          }
+         ]
         }
        ],
        "product": {

@@ -1,0 +1,70 @@
+<!doctype html>
+<!-- The Pack · Module 1 "How Hiring Actually Works" · module film.
+     Nadia has sent 87 applications and treats hiring as a lottery. The film moves her to the
+     employer's chair, shows the two ladders, finds the leak in her search and ends on a weekly
+     system. Written from lessons 1.1 to 1.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 1 · Hiring is not a lottery</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-1-not-a-lottery', look: 'pack', module: 1, title: ['Hiring is not a lottery', 'Rekrutmen bukan undian'], stops: 6, poster: 7.0 });
+
+/* 1 · eighty-seven applications, two replies: it feels like a lottery, so she buys more tickets */
+beat(1, 0.2, 11.0, [[0.5, 'Nadia sent *87* applications.', 'Nadia mengirim *87* lamaran.'], [4.4, '*Two* replies.', '*Dua* balasan.'], [7.4, '~so she sends more.', '~jadi ia kirim lagi.']],
+  [['Nadia graduated in August. By November she has sent eighty-seven applications.', 'Nadia lulus bulan Agustus. Sampai November, ia sudah mengirim delapan puluh tujuh lamaran.'],
+   ['Two replies. Both say no.', 'Hanya dua yang dibalas. Dua-duanya menolak.'],
+   ['It feels like a lottery, so she buys more tickets.', 'Rasanya seperti undian, jadi ia membeli lebih banyak tiket.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.15);
+num(40, -170, '87', 1.3, 116); tag(40, -72, ['APPLICATIONS SENT', 'LAMARAN TERKIRIM'], 2.5, -1, 19);
+arr(150, -170, 300, -170, 3.9);
+num(390, -170, '2', 4.4, 116); tag(390, -72, ['REPLIES', 'BALASAN'], 5.0, 2, 19);
+pic(110, 80, 'dice', 7.3, 128, -5); pic(250, 96, 'coupon', 7.7, 112, 6); note(430, 90, ['a lottery?', 'undian?'], 8.3, 46, -4);
+
+/* 2 · the employer's chair: paid for the team's output, a vacancy costs time, a wrong hire costs more */
+beat(2, 11.0, 23.0, [[0.5, 'Now sit on the *other side.*', 'Kini duduk di *sisi seberang.*'], [4.6, 'A wrong hire is costly.', 'Salah rekrut itu mahal.'], [8.2, 'They want *low risk,* fast.', 'Yang dicari: *minim risiko.*']],
+  [['Now sit in the hiring manager’s chair. She is paid for what her team delivers, not for hiring.', 'Sekarang duduklah di kursi manajer perekrut. Ia dinilai dari hasil kerja timnya, bukan dari merekrut.'],
+   ['An empty desk costs her time. A wrong hire costs her months.', 'Meja kosong menyita waktunya. Salah rekrut bisa merugikannya berbulan-bulan.'],
+   ['So she is not looking for the best person in the country. She wants someone good enough, low risk, found quickly.', 'Jadi ia tidak mencari orang terbaik se-Indonesia. Ia mencari yang cukup baik, minim risiko, dan cepat ditemukan.']]);
+who(-420, 40, 'b', ['THE HIRING MANAGER', 'MANAJER PEREKRUT'], 0.5, 1.15);
+row([{ ic: 'people', label: ['HER TEAM’S OUTPUT', 'HASIL KERJA TIM'] }, { ic: 'hourglass', label: ['AN EMPTY DESK', 'MEJA KOSONG'] }, { ic: 'warn', label: ['A WRONG HIRE', 'SALAH REKRUT'] }], -150, 1.4, { step: 2.3, x0: -110, x1: 560 });
+chips(225, 120, [['GOOD ENOUGH', 'CUKUP BAIK'], ['LOW RISK', 'MINIM RISIKO'], ['FOUND FAST', 'CEPAT DITEMUKAN']], 8.4, { size: 24, step: 0.8 });
+
+/* 3 · the two ladders: employers hire in almost the opposite order to the one graduates search in */
+beat(3, 23.0, 36.0, [[0.5, 'Employers hire in *this order.*', 'Begini urutan *perusahaan.*'], [7.6, 'Most of us start at *rung 4.*', 'Kita mulai dari *anak tangga 4.*'], [10.4, '~the upper rungs are open.', '~yang di atas tetap terbuka.']],
+  [['Because of that risk, employers prefer to fill a role in a certain order.', 'Karena risiko itu, perusahaan punya urutan pilihan saat mengisi posisi.'],
+   ['First, someone whose work they have seen. Then someone a trusted colleague vouches for. Then a stranger who arrives with proof.', 'Pertama, orang yang hasil kerjanya sudah mereka lihat. Lalu orang yang dijamin rekan tepercaya. Lalu orang asing yang datang membawa bukti.'],
+   ['Only last, a posting and a pile of CVs. Most graduates start exactly there.', 'Baru yang terakhir: lowongan terbuka dan tumpukan CV. Kebanyakan lulusan baru justru mulai dari sana.'],
+   ['Earning a place on the upper rungs is not nepotism. It is open to you.', 'Naik ke anak tangga atas bukan nepotisme. Jalan itu terbuka untukmu.']]);
+list(-120, -220, [['SOMEONE WHOSE WORK THEY HAVE SEEN', 'ORANG YANG KERJANYA SUDAH TERLIHAT'], ['SOMEONE A TRUSTED COLLEAGUE VOUCHES FOR', 'ORANG YANG DIJAMIN REKAN TEPERCAYA'], ['A STRANGER WHO ARRIVES WITH PROOF', 'ORANG ASING YANG MEMBAWA BUKTI'], ['A POSTING AND A PILE OF CVS', 'LOWONGAN TERBUKA DAN TUMPUKAN CV']], 1.2, { gap: 88, step: 1.5, maxW: 650 });
+who(-430, 44, 'c', 'NADIA', 7.4, 0.9); arr(-330, 44, -164, 44, 8.0, 30); ring(-120, 44, 48, 44, 8.6);
+note(250, 130, ['more evidence of how you work, rung by rung', 'makin ke atas, makin banyak bukti cara kerjamu'], 10.4, 30, -2);
+
+/* 4 · a search is a pipe with three joints; measure each before pouring more in at the top */
+beat(4, 36.0, 48.0, [[0.5, 'A search has *three joints.*', 'Pencarian punya *tiga sambungan.*'], [5.0, 'Measure each one.', 'Ukur satu per satu.'], [8.0, 'Hers leaks at the *paper gate.*', 'Bocornya di *gerbang berkas.*']],
+  [['A job search is a pipe with three joints: finding openings, getting past the documents, performing in the room.', 'Mencari kerja itu seperti pipa dengan tiga sambungan: menemukan lowongan, lolos seleksi berkas, dan tampil di ruang wawancara.'],
+   ['Each joint can leak on its own, and each leak has a different fix.', 'Tiap sambungan bisa bocor sendiri-sendiri, dan tiap kebocoran butuh perbaikan yang berbeda.'],
+   ['Eighty-seven in, two replies out. Nadia’s search leaks at the paper gate. Sending more will not fix that.', 'Delapan puluh tujuh masuk, dua balasan keluar. Pencarian Nadia bocor di gerbang berkas. Mengirim lebih banyak tidak akan memperbaikinya.']]);
+row([{ ic: 'binoculars', label: ['OPENINGS', 'LOWONGAN'] }, { ic: 'cv', label: ['PAPER', 'BERKAS'] }, { ic: 'table', label: ['THE ROOM', 'WAWANCARA'] }], -150, 1.2, { step: 1.3, x0: -110, x1: 560, size: 124 });
+arr(52, -150, 164, -150, 2.2, 0, 0.4); arr(276, -150, 388, -150, 3.5, 0, 0.4);
+num(-10, 96, '87', 5.2, 62); arr(60, 96, 160, 96, 6.2, 0, 0.4); num(225, 96, '2', 6.6, 62); arr(275, 96, 385, 96, 7.4, 0, 0.4); num(445, 96, '0', 7.8, 62);
+ring(225, -150, 86, 84, 8.2); tag(225, 12, ['THE LEAK', 'DI SINI BOCORNYA'], 8.8, -2, 19, INK);
+
+/* 5 · the three points where effort changes the outcome */
+beat(5, 48.0, 59.0, [[0.5, 'You have real influence', 'Pengaruhmu nyata'], [1.6, 'at *three points.*', 'di *tiga titik.*'], [8.0, '~the rest is waiting.', '~sisanya menunggu.']],
+  [['Along the whole line, your effort changes the outcome at only three points.', 'Di sepanjang proses, usahamu hanya mengubah hasil di tiga titik.'],
+   ['Before you apply: conversations that make you known. At the paper gate: documents tailored to this role. After each conversation: follow-through.', 'Sebelum melamar: percakapan yang membuatmu dikenal. Di gerbang berkas: dokumen yang disesuaikan untuk posisi ini. Setelah tiap percakapan: tindak lanjut.'],
+   ['Silence in between is mostly about the channel, not about you.', 'Sunyi di antaranya biasanya soal jalurnya, bukan soal dirimu.']]);
+row([{ ic: 'bubble', label: ['BEFORE YOU APPLY', 'SEBELUM MELAMAR'], note: ['be known', 'dikenal dulu'] }, { ic: 'pencil', label: ['AT THE PAPER GATE', 'DI GERBANG BERKAS'], note: ['tailor it', 'sesuaikan'] }, { ic: 'calendar', label: ['AFTER EACH TALK', 'SETELAH BICARA'], note: ['follow through', 'tindak lanjuti'] }], -140, 2.2, { step: 1.9, x0: -130, x1: 580, size: 126 });
+who(-430, 40, 'c', 'NADIA', 0.6, 0.86);
+
+/* 6 · the weekly system: count what predicts an offer, not what is easy to count */
+beat(6, 59.0, 71.5, [[0.5, 'Count what *predicts* an offer.', 'Hitung yang *menentukan* hasil.'], [8.6, 'Review it every *Friday.*', 'Tinjau tiap *Jumat.*']],
+  [['So Nadia stops counting applications sent. She counts what comes before an offer.', 'Maka Nadia berhenti menghitung jumlah lamaran. Ia menghitung hal-hal yang mendahului tawaran kerja.'],
+   ['Five to ten tailored applications a week. Three to five messages to people. One or two real conversations.', 'Lima sampai sepuluh lamaran yang disesuaikan per minggu. Tiga sampai lima pesan kepada orang. Satu atau dua percakapan sungguhan.'],
+   ['One tracker, reviewed every Friday. A system, not a lottery.', 'Satu pelacak, ditinjau tiap Jumat. Sebuah sistem, bukan undian.']]);
+sheetList(40, -60, 520, ['THIS WEEK', 'MINGGU INI'], [{ t: ['Applications sent: 30', 'Lamaran terkirim: 30'], mark: 'no' }, { t: ['Tailored applications: 5 to 10', 'Lamaran disesuaikan: 5–10'], mark: 'ok' }, { t: ['Messages to people: 3 to 5', 'Pesan kepada orang: 3–5'], mark: 'ok' }, { t: ['Real conversations: 1 or 2', 'Percakapan sungguhan: 1–2'], mark: 'ok' }], 1.4, { step: 1.5, lh: 50 });
+pic(440, -150, 'calendar', 8.4, 130, 5); tag(440, -52, ['FRIDAY REVIEW', 'TINJAUAN JUMAT'], 9.0, 2, 19);
+who(-430, 40, 'c', 'NADIA', 0.6, 0.86);
+
+finale(71.5, ['Stop buying tickets. Run a', 'Berhenti beli tiket. Jalankan'], ['SYSTEM', 'SISTEM'], [['Stop buying tickets. Run a system.', 'Berhenti membeli tiket. Jalankan sistem.']]);
+fin();
+</script></body></html>

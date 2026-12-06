@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- The Pack · Module 8 "AI Application Tools" · module film.
+     Nadia asks an AI tool for a cover letter and gets a draft that is too good: it has invented
+     a team she never led. The film sets the rule (a stylist, never a ghostwriter), the seven-part
+     prompt with its guardrail, and verify, personalise, own. Written from lessons 8.1 to 8.4. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 8 · A stylist, never a ghostwriter</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-8-stylist-not-ghostwriter', look: 'pack', module: 8, title: ['A stylist, never a ghostwriter', 'Penata gaya, bukan penulis bayangan'], stops: 5, poster: 9.0 });
+
+/* 1 · the too-good draft: it reads beautifully, and one line is not true */
+beat(1, 0.2, 12.0, [[0.5, 'The draft is *too good.*', 'Drafnya *terlalu bagus.*'], [4.4, '“Led a team of twelve.”', '“Memimpin tim dua belas orang.”'], [8.0, '~she never did.', '~padahal tidak pernah.']],
+  [['Nadia pastes a job advertisement into an AI tool and asks for a cover letter.', 'Nadia menempelkan iklan lowongan ke sebuah alat AI dan meminta dibuatkan surat lamaran.'],
+   ['The draft is fluent and confident. One line says she led a team of twelve.', 'Drafnya lancar dan meyakinkan. Salah satu barisnya menyebut ia memimpin tim dua belas orang.'],
+   ['She never did. And an interviewer will ask about exactly that line.', 'Padahal ia tidak pernah melakukannya. Dan pewawancara justru akan menanyakan baris itu.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(0, -140, 'robot', 0.8, 150, -4); arr(92, -140, 168, -140, 1.8, 0, 0.4);
+paper(350, -130, 380, 190, 2.2, 2, undefined, kick(-164, -56, _(['THE DRAFT', 'DRAF']))); note(350, -112, ['“Passionate, results-driven…', '“Bersemangat, berorientasi hasil…'], 2.8, 25, -1); note(350, -70, ['led a team of twelve.”', 'memimpin tim dua belas orang.”'], 4.4, 26, -1);
+L(pth('M', 210, -76, 'L', 500, -80), T0 + 8.0, 0.5, 5); seal(350, 100, ['INVENTED', 'DIKARANG'], 8.6, -6, 30);
+
+/* 2 · the rule: AI polishes the true story you bring; it never adds a fact, and nothing confidential goes in */
+beat(2, 12.0, 23.0, [[0.5, 'A *stylist,*', '*Penata gaya,*'], [1.6, 'never a ghostwriter.', 'bukan penulis bayangan.'], [5.6, 'It *never adds a fact.*', 'AI *tak boleh menambah fakta.*'], [9.0, '~nothing confidential goes in.', '~data rahasia jangan masuk.']],
+  [['The rule is short. AI is a stylist, never a ghostwriter.', 'Aturannya singkat. AI adalah penata gaya, bukan penulis bayangan.'],
+   ['It can polish the true story you bring in. It must never invent one.', 'AI boleh memoles cerita benar yang kamu bawa. AI tidak boleh mengarang cerita.'],
+   ['And nothing confidential, yours or an employer’s, goes into a public tool.', 'Dan data rahasia, milikmu maupun milik perusahaan, jangan pernah dimasukkan ke alat publik.']]);
+versus(215, -110, { title: ['GHOSTWRITER', 'PENULIS BAYANGAN'], lines: [['invents, inflates,', 'mengarang, melebih-lebihkan,'], ['sounds like everyone', 'terdengar seperti semua orang']] }, { title: ['STYLIST', 'PENATA GAYA'], lines: [['your facts,', 'faktamu sendiri,'], ['said more clearly', 'disampaikan lebih jelas']] }, 0.9, { w: 350, gap: 400, lag: 2.8 });
+pic(110, 110, 'shield', 8.6, 116, -4); tag(320, 112, ['NOTHING CONFIDENTIAL', 'TANPA DATA RAHASIA'], 9.2, 1, 19);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · the seven-part prompt: role, source, task, constraints, structure, examples, guardrail */
+beat(3, 23.0, 35.5, [[0.5, 'A prompt in *seven parts.*', 'Prompt dalam *tujuh bagian.*'], [8.4, 'The seventh: the *guardrail.*', 'Yang ketujuh: *pagar pengaman.*']],
+  [['A vague prompt gets a ghostwriter. A seven-part prompt gets a stylist.', 'Prompt yang kabur menghasilkan penulis bayangan. Prompt tujuh bagian menghasilkan penata gaya.'],
+   ['Role. Your source material. The task. Constraints. The structure you want. An example of the style.', 'Peran. Bahan sumbermu. Tugasnya. Batasan. Struktur yang kamu mau. Contoh gayanya.'],
+   ['And the seventh part, the guardrail: use only the facts I gave you, and mark anything you are unsure of.', 'Dan bagian ketujuh, pagar pengaman: pakai hanya fakta yang kuberikan, dan tandai apa pun yang kamu ragukan.'],
+   ['The guardrail does not make the tool honest. It makes invention visible.', 'Pagar ini tidak membuat alatnya jujur. Pagar ini membuat karangan jadi terlihat.']]);
+chips(215, -180, [['1 ROLE', '1 PERAN'], ['2 SOURCE', '2 SUMBER'], ['3 TASK', '3 TUGAS'], ['4 CONSTRAINTS', '4 BATASAN'], ['5 STRUCTURE', '5 STRUKTUR'], ['6 EXAMPLE', '6 CONTOH']], 1.4, { size: 20, step: 0.9, maxW: 620, fills: [undefined] });
+tag(215, 10, ['7 GUARDRAIL', '7 PAGAR PENGAMAN'], 8.4, -2, 26, INK);
+note(215, 80, ['“use only the facts I gave you”', '“pakai hanya fakta dariku”'], 9.4, 34, -2); ring(215, 10, 170, 44, 10.2);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · verify, personalise, own */
+beat(4, 35.5, 47.5, [[0.5, 'Then three moves.', 'Lalu tiga langkah.'], [2.4, '*Verify.*', '*Periksa.*'], [5.2, '*Personalise.*', '*Jadikan milikmu.*'], [8.0, '*Own* every line.', '*Tanggung* tiap baris.']],
+  [['Whatever comes back, three moves before it touches a document.', 'Apa pun hasilnya, lakukan tiga langkah sebelum hasil itu masuk ke dokumen.'],
+   ['Verify every fact against your own material. Three minutes.', 'Periksa tiap fakta dengan bahanmu sendiri. Tiga menit.'],
+   ['Personalise it: verification removes what is false, personalising restores what is you.', 'Jadikan milikmu: memeriksa membuang yang salah, mempersonalisasi mengembalikan suaramu.'],
+   ['And own it. At interview you answer for every line.', 'Lalu tanggung isinya. Saat wawancara, kamulah yang menjawab untuk tiap baris.']]);
+row([{ ic: 'magnifier', label: ['VERIFY', 'PERIKSA'], note: ['every fact, at source', 'tiap fakta, ke sumbernya'] }, { ic: 'pencil', label: ['PERSONALISE', 'PERSONALISASI'], note: ['put yourself back in', 'kembalikan suaramu'] }, { ic: 'key', label: ['OWN IT', 'TANGGUNG'], note: ['answer for every line', 'siap ditanya tiap baris'] }], -130, 2.4, { step: 2.8, x0: -140, x1: 590, size: 140 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · research and rehearsal: briefs are leads, not facts; AI can play interviewer but cannot judge your presence */
+beat(5, 47.5, 59.0, [[0.5, 'It is also a *sparring partner.*', 'AI juga *teman berlatih.*'], [4.0, 'A brief is a lead,', 'Ringkasan itu petunjuk,'], [5.2, 'not a fact.', 'bukan fakta.'], [8.6, '~it cannot judge presence.', '~AI tak bisa menilai pembawaanmu.']],
+  [['Used this way, AI is also a research assistant and a sparring partner.', 'Dengan cara ini, AI juga bisa menjadi asisten riset dan teman berlatih.'],
+   ['A research brief about an employer is a list of leads. Verify each line at the source before you use it.', 'Ringkasan riset tentang perusahaan hanyalah daftar petunjuk. Periksa tiap barisnya ke sumber sebelum dipakai.'],
+   ['It can play the interviewer. It cannot judge how you come across, and it does not know how this employer interviews.', 'AI bisa berperan sebagai pewawancara. Tetapi AI tak bisa menilai pembawaanmu, dan tidak tahu cara perusahaan ini mewawancarai.']]);
+pic(-10, -140, 'binoculars', 0.8, 140, -4); tag(-10, -40, ['RESEARCH: LEADS', 'RISET: PETUNJUK'], 1.5, -1, 19);
+pic(215, -140, 'bubble', 4.2, 140, 3); tag(215, -40, ['REHEARSAL', 'LATIHAN'], 4.8, 1, 19);
+pic(440, -140, 'eye', 8.4, 140, -3); tag(440, -40, ['PRESENCE: A PERSON', 'PEMBAWAAN: MANUSIA'], 9.0, 2, 18, INK);
+note(215, 90, ['verify at the source, every time', 'selalu periksa ke sumbernya'], 5.8, 34, -2);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(59.0, ['A stylist, never a', 'Penata gaya, bukan'], ['GHOSTWRITER', 'PENGARANG'], [['Your facts, your voice, your answer at interview. A stylist, never a ghostwriter.', 'Faktamu, suaramu, jawabanmu saat wawancara. Penata gaya, bukan penulis bayangan.']]);
+fin();
+</script></body></html>

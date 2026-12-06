@@ -5,6 +5,7 @@
    columns, key takeaway). Run:  node scripts/route-decks/compose.js  (idempotent) */
 'use strict';
 require('../decks/engine.js')({
+  extend: true,
   key: 'the-route',
   registry: 'prototype/data/lms/the-route.js',
   dir: __dirname,

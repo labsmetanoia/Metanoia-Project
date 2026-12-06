@@ -4,6 +4,7 @@
    authored whole in decks/m01..m09.txt and m12.txt. Run:  node scripts/pack-decks/compose.js  (idempotent) */
 'use strict';
 require('../decks/engine.js')({
+  extend: true,
   key: 'the-pack',
   registry: 'prototype/data/lms/the-pack.js',
   dir: __dirname,

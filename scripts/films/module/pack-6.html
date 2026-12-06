@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- The Pack · Module 6 "Cover Letters & Application Writing" · module film.
+     One candidate, two letters: a four-paragraph English letter and a formal Indonesian
+     application letter, built from the same facts. Written from lessons 6.1 to 6.4; the story,
+     the people and the employers are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 6 · What the CV cannot say</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-6-what-the-cv-cannot-say', look: 'pack', module: 6, title: ['What the CV cannot say', 'Yang tak bisa dikatakan CV'], stops: 5, poster: 20.5 });
+
+/* 1 · a letter is read first, or not at all: so always write one, keep it short, and put nothing essential only there */
+beat(1, 0.2, 11.5, [[0.5, 'A letter is read *first,*', 'Surat dibaca *paling awal,*'], [2.4, 'or not at all.', 'atau tidak sama sekali.'], [6.4, 'So: write one. *Short.*', 'Jadi: tetap tulis. *Singkat.*']],
+  [['Some recruiters start with the letter. Others never open it. You cannot know which one you have.', 'Ada perekrut yang membaca surat lebih dulu. Ada juga yang tidak pernah membukanya. Kamu tak bisa tahu yang mana.'],
+   ['So always write one, keep it short, and never put anything essential only in the letter.', 'Maka selalu tulis surat, buat singkat, dan jangan menaruh hal penting hanya di dalam surat.'],
+   ['The CV still matters more. Tailor it first, then write the letter from the same angle.', 'CV tetap yang paling penting. Sesuaikan CV dulu, baru tulis surat dari sudut yang sama.']]);
+who(-420, 40, 'b', ['THE RECRUITER', 'SANG PEREKRUT'], 0.5, 1.05);
+pic(215, -150, 'mail', 0.9, 170, -3);
+arr(120, -80, 20, 20, 2.0, 20, 0.5); arr(310, -80, 410, 20, 2.6, -20, 0.5);
+tag(0, 60, ['READ FIRST', 'DIBACA PERTAMA'], 2.6, -2, 21); tag(430, 60, ['NEVER OPENED', 'TAK PERNAH DIBUKA'], 3.2, 2, 21, INK);
+chips(215, 140, [['ALWAYS WRITE ONE', 'SELALU TULIS'], ['KEEP IT SHORT', 'BUAT SINGKAT']], 6.6, { size: 20, step: 0.9 });
+
+/* 2 · three jobs the letter does that the CV cannot */
+beat(2, 11.5, 22.5, [[0.5, 'A letter has *three jobs.*', 'Surat punya *tiga tugas.*'], [8.6, '~the CV can do none of them.', '~CV tak bisa mengerjakannya.']],
+  [['A letter does three jobs the CV cannot.', 'Surat mengerjakan tiga hal yang tidak bisa dilakukan CV.'],
+   ['Why this role, at this organisation. What you bring to it. And why now.', 'Mengapa posisi ini, di organisasi ini. Apa yang kamu bawa. Dan mengapa sekarang.'],
+   ['It is also a writing sample. They are reading how you think.', 'Surat juga menjadi contoh tulisanmu. Mereka sedang membaca cara berpikirmu.']]);
+list(-90, -190, [{ label: ['WHY THIS ROLE, HERE', 'MENGAPA POSISI INI, DI SINI'] }, { label: ['WHAT YOU BRING', 'APA YANG KAMU BAWA'] }, { label: ['WHY NOW', 'MENGAPA SEKARANG'] }], 1.6, { gap: 90, step: 2.0, maxW: 560 });
+pic(420, 80, 'pencil', 7.6, 120, 6); note(250, 100, ['a writing sample', 'contoh tulisanmu'], 8.2, 34, -3);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · the four-paragraph English letter */
+beat(3, 22.5, 35.0, [[0.5, 'In English: *four paragraphs.*', 'Bahasa Inggris: *empat paragraf.*'], [10.0, 'One page. A named reader.', 'Satu halaman. Pembaca bernama.']],
+  [['For an English-language role: four paragraphs, to a named reader.', 'Untuk posisi berbahasa Inggris: empat paragraf, ditujukan kepada pembaca yang disebut namanya.'],
+   ['Open with fit or a connection, never with an apology. Then one highlight, told as a short story.', 'Buka dengan kecocokan atau koneksi, jangan dengan permintaan maaf. Lalu satu sorotan, dikisahkan sebagai cerita pendek.'],
+   ['Then two specific things about them that you have checked. Then a close that looks forward.', 'Lalu dua hal spesifik tentang mereka yang sudah kamu periksa. Lalu penutup yang memandang ke depan.']]);
+sheetList(60, -60, 540, ['DEAR MS. RAHMA,', 'DEAR MS. RAHMA,'], [{ t: ['1 · Fit or connection, never a deficit', '1 · Kecocokan atau koneksi, bukan kekurangan'] }, { t: ['2 · One highlight, as a story', '2 · Satu sorotan, sebagai cerita'] }, { t: ['3 · Two verified specifics about them', '3 · Dua hal spesifik tentang mereka'] }, { t: ['4 · A close that looks forward', '4 · Penutup yang memandang ke depan'] }], 1.2, { step: 2.0, lh: 54 });
+pic(470, -170, 'doc', 9.6, 110, 5, 4); tag(470, -86, ['ONE PAGE', 'SATU HALAMAN'], 10.2, 2, 19);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · the formal Indonesian application letter: fixed order, and an attachments list that doubles as a completeness check */
+beat(4, 35.0, 47.5, [[0.5, 'In Indonesian: the', 'Bahasa Indonesia:'], [1.4, '*formal letter.*', '*surat lamaran resmi.*'], [5.2, 'A fixed order.', 'Urutannya baku.'], [9.4, '~the attachments list checks you.', '~daftar lampiran jadi pengecekmu.']],
+  [['For an Indonesian-language advertisement, a state-owned enterprise or a bank, the format changes.', 'Untuk iklan berbahasa Indonesia, BUMN, atau bank, formatnya berbeda.'],
+   ['The formal application letter has its parts in a fixed order: place and date, attachments, subject, addressee, and so on to the signature.', 'Surat lamaran resmi punya urutan baku: tempat dan tanggal, lampiran, perihal, alamat tujuan, dan seterusnya sampai tanda tangan.'],
+   ['Its list of attachments doubles as your completeness check.', 'Daftar lampirannya sekaligus menjadi alat cek kelengkapan berkasmu.']]);
+sheetList(40, -60, 470, ['SURAT LAMARAN KERJA', 'SURAT LAMARAN KERJA'], [{ t: ['Place and date', 'Tempat dan tanggal'] }, { t: ['Attachments · Subject', 'Lampiran · Perihal'] }, { t: ['To: the named addressee', 'Yth. penerima yang dituju'] }, { t: ['Body, with evidence', 'Isi, dengan bukti'] }, { t: ['Signature', 'Tanda tangan'] }], 1.2, { step: 1.2, lh: 46, size: 23 });
+pic(440, -110, 'clipboard', 8.8, 130, 5, 3); tag(440, -16, ['ATTACHMENTS = CHECKLIST', 'LAMPIRAN = DAFTAR CEK'], 9.4, 2, 18);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · the upgrade: keep the register, replace the claims with evidence */
+beat(5, 47.5, 59.5, [[0.5, 'Keep the *register.*', 'Pertahankan *ragam bahasanya.*'], [3.2, 'Replace the claims', 'Ganti klaimnya'], [4.4, 'with *evidence.*', 'dengan *bukti.*']],
+  [['Most formal letters are correct and empty: hard-working, honest, able to work in a team.', 'Kebanyakan surat resmi itu benar tetapi kosong: pekerja keras, jujur, mampu bekerja dalam tim.'],
+   ['Keep the polite register. Replace each claim with something you actually did.', 'Pertahankan ragam bahasa yang santun. Ganti tiap klaim dengan sesuatu yang benar-benar kamu kerjakan.'],
+   ['Two employers, two formats, and exactly the same facts.', 'Dua perusahaan, dua format, dan fakta yang persis sama.']]);
+versus(215, -100, { title: ['A CLAIM', 'KLAIM'], lines: [['“I am hard-working', '“Saya pekerja keras'], ['and honest.”', 'dan jujur.”']] }, { title: ['EVIDENCE', 'BUKTI'], lines: [['“As treasurer I closed', '“Sebagai bendahara, saya'], ['the books with no', 'menutup buku kas tanpa'], ['discrepancy.”', 'selisih.”']] }, 0.9, { w: 360, gap: 410, lag: 3.4 });
+chips(215, 130, [['SAME FACTS', 'FAKTA YANG SAMA'], ['TWO FORMATS', 'DUA FORMAT']], 8.6, { size: 21, step: 0.9 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(59.5, ['Same facts. The right', 'Fakta sama. Pilih'], ['FORMAT', 'FORMAT'], [['Same facts. The right format for the reader.', 'Fakta yang sama. Format yang tepat untuk pembacanya.']]);
+fin();
+</script></body></html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- The Route · Module 6 "Mentors, Sponsors, and Your Inner Circle" · module film.
+     A mentor talks with Nadia; a sponsor talks about her in rooms she is not in. The film shows
+     how each is found honestly, why the shortcut is refused, and the board of five to eight.
+     Written from lessons 6.1 to 6.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Route 6 · With you, and about you</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'route-6-with-you-about-you', look: 'route', module: 6, title: ['With you, and about you', 'Bersamamu, dan tentangmu'], stops: 6, poster: 9.0 });
+
+/* 1 · a mentor talks with you; a sponsor talks about you */
+beat(1, 0.2, 11.0, [[0.5, 'A mentor talks *with* you.', 'Mentor bicara *denganmu.*'], [4.6, 'A sponsor talks *about* you,', 'Sponsor bicara *tentangmu,*'], [6.2, 'in rooms you are not in.', 'di ruangan tanpa dirimu.']],
+  [['Careers are carried by a small circle of people. Two of them are often confused.', 'Karier ditopang oleh lingkaran kecil orang. Dua di antaranya sering tertukar.'],
+   ['A mentor talks with you. They give time and judgement.', 'Mentor berbicara denganmu. Mereka memberi waktu dan pertimbangan.'],
+   ['A sponsor talks about you, in rooms you are not in. They spend their own credibility.', 'Sponsor berbicara tentangmu, di ruangan yang tidak kamu hadiri. Mereka mempertaruhkan kredibilitasnya sendiri.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.0);
+who(30, -120, 'a', ['A MENTOR', 'MENTOR'], 0.9, 0.9); bubble(40, 70, ['with you', 'denganmu'], 2.0, 26, -2);
+who(420, -120, 'b', ['A SPONSOR', 'SPONSOR'], 4.6, 0.9); pic(260, -120, 'door', 5.4, 110, 0); bubble(400, 70, ['about you', 'tentangmu'], 6.2, 26, 2);
+
+/* 2 · a mentor is asked small: one question, thirty minutes, easy to refuse; the mentee owns the relationship */
+beat(2, 11.0, 22.5, [[0.5, 'Ask a mentor *small.*', 'Minta mentor hal *kecil.*'], [2.8, 'One question. 30 minutes.', 'Satu pertanyaan. 30 menit.'], [8.6, '~you run the relationship.', '~kamulah yang mengelolanya.']],
+  [['A mentor you can ask for, directly and politely. Choose one for the gap you have named, not the most senior name you know.', 'Mentor bisa kamu minta secara langsung dan sopan. Pilih sesuai kekurangan yang sudah kamu kenali, bukan nama paling senior yang kamu tahu.'],
+   ['Ask small: one question, thirty minutes, easy to refuse.', 'Mintalah hal kecil: satu pertanyaan, tiga puluh menit, mudah ditolak.'],
+   ['And she owns the relationship: an agenda sent ahead, a real decision in the room, and the loop closed afterwards.', 'Dan Nadia yang mengelola hubungan itu: agenda dikirim lebih dulu, ada keputusan nyata yang dibahas, dan hasilnya dikabarkan sesudahnya.']]);
+rise(-80, 50, [['AGENDA AHEAD', 'AGENDA DI AWAL'], ['A REAL DECISION', 'KEPUTUSAN NYATA'], ['CLOSE THE LOOP', 'KABARI HASILNYA']], 5.8, { sw: 200, sh: 60, step: 1.2 });
+chips(160, -230, [['ONE QUESTION', 'SATU PERTANYAAN'], ['30 MINUTES', '30 MENIT'], ['EASY TO REFUSE', 'MUDAH DITOLAK']], 2.8, { size: 19, step: 0.7, maxW: 700 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 3 · a sponsor cannot be asked for: deposits before withdrawals */
+beat(3, 22.5, 34.0, [[0.5, 'A sponsor cannot be *asked.*', 'Sponsor tak bisa *diminta.*'], [3.4, '*Deposits* come first.', '*Setoran* lebih dulu.'], [8.4, '~most people withdraw from empty.', '~banyak yang menarik dari saldo kosong.']],
+  [['A sponsor is different. You cannot ask someone to spend their credibility on you.', 'Sponsor berbeda. Kamu tidak bisa meminta seseorang mempertaruhkan kredibilitasnya untukmu.'],
+   ['It is earned by deposits: work delivered where they can see it, problems taken off their desk, promises kept.', 'Hal itu diperoleh lewat setoran: pekerjaan tuntas yang terlihat oleh mereka, masalah yang kamu ambil alih dari meja mereka, janji yang ditepati.'],
+   ['Most people try to withdraw from an empty account.', 'Kebanyakan orang mencoba menarik dari rekening yang masih kosong.']]);
+pic(-10, -140, 'wallet', 0.9, 160, -4);
+list(170, -200, [{ label: ['WORK THEY HAVE SEEN', 'KERJA YANG MEREKA LIHAT'], mark: 'ok' }, { label: ['A PROBLEM TAKEN OFF THEIR DESK', 'MASALAH YANG KAMU AMBIL ALIH'], mark: 'ok' }, { label: ['PROMISES KEPT', 'JANJI YANG DITEPATI'], mark: 'ok' }], 3.4, { gap: 78, step: 1.2, maxW: 370, size: 18 });
+tag(215, 80, ['DEPOSITS BEFORE WITHDRAWALS', 'SETOR DULU, BARU TARIK'], 7.6, -1, 20, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · the shortcut: sponsorship bets on proven work in the open; the insider shortcut bypasses the process */
+beat(4, 34.0, 45.5, [[0.5, 'Then a *shortcut* is offered.', 'Lalu ada tawaran *jalan pintas.*'], [4.0, 'She declines, gracefully.', 'Ia menolak dengan santun.'], [8.4, '~in the open, or not at all.', '~terbuka, atau tidak sama sekali.']],
+  [['One day a message arrives: I know someone inside, I can get your name on the list.', 'Suatu hari datang sebuah pesan: aku kenal orang dalam, namamu bisa kumasukkan ke daftar.'],
+   ['That is not sponsorship. Sponsorship bets on proven work, in the open, and leaves the process intact.', 'Itu bukan sponsor. Sponsor bertaruh pada hasil kerja yang terbukti, secara terbuka, dan prosesnya tetap utuh.'],
+   ['The shortcut bypasses the process. She thanks him, and declines.', 'Jalan pintas melompati proses. Nadia berterima kasih, lalu menolak.']]);
+versus(215, -100, { title: ['THE SHORTCUT', 'JALAN PINTAS'], lines: [['“I know someone', '“Aku kenal'], ['inside.”', 'orang dalam.”']] }, { title: ['SPONSORSHIP', 'SPONSOR'], lines: [['proven work,', 'kerja yang terbukti,'], ['in the open,', 'secara terbuka,'], ['process intact', 'proses tetap utuh']] }, 0.9, { w: 340, gap: 390, lag: 3.8 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · a personal board of five to eight people, each chosen for a role */
+beat(5, 45.5, 57.0, [[0.5, 'A *board* of five to eight.', '*Dewan pribadi:* 5–8 orang.'], [3.0, 'Each chosen for a role,', 'Dipilih karena perannya,'], [4.4, 'not for affection.', 'bukan karena kedekatan.']],
+  [['Beyond those two, she composes a personal board. Five to eight people.', 'Selain keduanya, ia menyusun dewan pribadi. Lima sampai delapan orang.'],
+   ['Each is chosen for a role: a mentor, a sponsor, a peer who tells the truth, a challenger, someone outside her field.', 'Masing-masing dipilih karena perannya: mentor, sponsor, rekan yang berkata jujur, penantang, dan seseorang dari luar bidangnya.'],
+   ['Circles drift toward comfort. So once a year she audits hers for sameness and for empty seats.', 'Lingkaran cenderung bergeser ke arah yang nyaman. Maka setahun sekali ia memeriksa: adakah yang terlalu serupa, adakah kursi yang kosong.']]);
+(function () { var seats = [['MENTOR', 'MENTOR', 'a'], ['SPONSOR', 'SPONSOR', 'b'], ['TRUTH-TELLER', 'SI JUJUR', 'c'], ['CHALLENGER', 'PENANTANG', true], ['OUTSIDER', 'ORANG LUAR', false]], k;
+  for (k = 0; k < 5; k++) { PR(-60 + k * 140, -140, seats[k][2], 0.62, T0 + 0.9 + k * 0.5, [-3, 2, -2, 3, -1][k]); tag(-60 + k * 140, -62 + (k % 2 ? 40 : 0), [seats[k][0], seats[k][1]], 1.2 + k * 0.5, [1, -1, 1, -1, 1][k], 16); }
+  B(215, 90, 110, 80, CARD, T0 + 7.6, '?', 0, 44, 'tile'); tag(400, 94, ['AN EMPTY SEAT?', 'ADA KURSI KOSONG?'], 8.2, 2, 19, INK); })();
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · keep it alive on a rhythm; give before you ask; then you decide */
+beat(6, 57.0, 68.5, [[0.5, 'Keep it *alive.*', 'Jaga agar tetap *hidup.*'], [2.6, 'Give before you ask.', 'Memberi sebelum meminta.'], [7.6, 'They advise. *You* decide.', 'Mereka menasihati. *Kamu* memutuskan.']],
+  [['A board she contacts only in a crisis is a list of people she once knew.', 'Dewan yang hanya dihubungi saat krisis hanyalah daftar orang yang pernah ia kenal.'],
+   ['So she keeps it alive on a rhythm: a short note, an article, a thank-you with a result. She gives before she asks.', 'Maka ia menjaganya secara berkala: pesan singkat, artikel, ucapan terima kasih disertai hasil. Ia memberi sebelum meminta.'],
+   ['And when a real decision comes, she consults them, and then she decides.', 'Dan saat keputusan penting tiba, ia meminta pandangan mereka, lalu memutuskannya sendiri.']]);
+row([{ ic: 'mail', label: ['A SHORT NOTE', 'PESAN SINGKAT'] }, { ic: 'book', label: ['SOMETHING USEFUL', 'SESUATU YANG BERGUNA'] }, { ic: 'heart', label: ['THANKS, WITH A RESULT', 'TERIMA KASIH + HASIL'] }], -130, 2.4, { step: 1.2, x0: -140, x1: 560, size: 130 });
+seal(215, 120, ['YOU DECIDE', 'KAMU YANG MEMUTUSKAN'], 7.6, -4, 26);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(68.5, ['Give before you', 'Memberi sebelum'], ['ASK', 'MEMINTA'], [['Mentors, sponsors, truth-tellers. Give before you ask.', 'Mentor, sponsor, dan orang yang berkata jujur. Memberi sebelum meminta.']]);
+fin();
+</script></body></html>

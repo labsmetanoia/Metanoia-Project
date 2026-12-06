@@ -1,0 +1,61 @@
+<!doctype html>
+<!-- The Pack · Module 4 "Passing the ATS & Administrative Gate" · module film.
+     Nadia believes a robot rejected her. The film shows what the software does, the three
+     failures she controls (unreadable, uncovered, incomplete) and the pre-flight check.
+     Written from lessons 4.1 to 4.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 4 · The machine sorts, a person decides</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-4-machine-sorts', look: 'pack', module: 4, title: ['The machine sorts, a person decides', 'Mesin menyortir, manusia memutuskan'], stops: 5, poster: 8.5 });
+
+/* 1 · the myth: a robot rejected me. The software organises; a person, and a few knockout questions, decide */
+beat(1, 0.2, 12.0, [[0.5, '“A robot rejected me.”', '“Aku ditolak robot.”'], [4.0, 'The machine *organises.*', 'Mesin hanya *mengatur.*'], [7.0, 'A *person* decides.', 'Yang memutuskan *manusia.*']],
+  [['Nadia is sure a robot threw her application away.', 'Nadia yakin lamarannya dibuang oleh robot.'],
+   ['It did not. The software stores, sorts and searches. A recruiter sets the filters and makes the decision.', 'Bukan begitu. Perangkat lunaknya hanya menyimpan, menyortir, dan mencari. Perekrutlah yang memasang filter dan mengambil keputusan.'],
+   ['Most so-called robot rejections are a knockout question, or a document the system could not read.', 'Sebagian besar “penolakan robot” sebenarnya soal pertanyaan penggugur, atau dokumen yang tidak terbaca sistem.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(40, -130, 'robot', 1.0, 170, -4); no(40, -130, 3.4, 54);
+arr(140, -130, 280, -130, 4.4, 0, 0.4);
+who(400, -130, 'b', ['THE RECRUITER', 'SANG PEREKRUT'], 6.8, 1.0);
+chips(215, 110, [['STORES', 'MENYIMPAN'], ['SORTS', 'MENYORTIR'], ['SEARCHES', 'MENCARI']], 4.2, { size: 21, step: 0.6 });
+
+/* 2 · three failures you control, and the four words that prevent them */
+beat(2, 12.0, 23.0, [[0.5, 'Three failures', 'Tiga kegagalan'], [1.6, 'are *yours to prevent.*', 'yang *bisa kamu cegah.*'], [8.4, '~none is about ability.', '~tak satu pun soal kemampuan.']],
+  [['Three failures at this gate are yours to prevent.', 'Di gerbang ini ada tiga kegagalan yang bisa kamu cegah sendiri.'],
+   ['A CV the software cannot read. A requirement your CV never mentions. A missing or mismatched document.', 'CV yang tidak terbaca perangkat lunak. Syarat yang tidak pernah disebut di CV. Dokumen yang kurang atau tidak cocok.'],
+   ['None of them is about your ability. That makes them the cheapest rejections to fix.', 'Tak satu pun menyangkut kemampuanmu. Karena itu, inilah penolakan yang paling murah untuk diperbaiki.']]);
+row([{ ic: 'tangle', label: ['UNREADABLE', 'TIDAK TERBACA'], note: ['the file', 'berkasnya'] }, { ic: 'hole', label: ['UNCOVERED', 'TIDAK TERCAKUP'], note: ['a must-have', 'syarat wajib'] }, { ic: 'puzzle', label: ['INCOMPLETE', 'TIDAK LENGKAP'], note: ['a document', 'dokumennya'] }], -130, 2.4, { step: 1.9, x0: -140, x1: 590, size: 140 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · readable: plain layout, the portal's file rule, and the plain-text test */
+beat(3, 23.0, 34.5, [[0.5, 'One: *readable.*', 'Satu: *terbaca.*'], [3.0, 'Plain beats pretty.', 'Sederhana lebih aman.'], [8.4, 'Paste it as plain text.', 'Tempel sebagai teks polos.']],
+  [['One: make it readable. A two-column design with icons can come out as scrambled text.', 'Satu: buat agar terbaca. Desain dua kolom penuh ikon bisa terbaca sebagai teks acak-acakan.'],
+   ['One column, standard headings, and the file type the portal asks for.', 'Satu kolom, judul bagian yang baku, dan jenis berkas sesuai permintaan portal.'],
+   ['The test takes a minute: paste your CV into a plain text box. If it still reads in order, the software can read it too.', 'Ujinya cuma semenit: tempel CV-mu ke kotak teks polos. Kalau urutannya masih terbaca, perangkat lunak pun bisa membacanya.']]);
+versus(215, -110, { title: ['PRETTY', 'CANTIK'], lines: [['two columns, icons,', 'dua kolom, ikon,'], ['text inside pictures', 'teks di dalam gambar']] }, { title: ['PARSE-SAFE', 'AMAN DIBACA'], lines: [['one column,', 'satu kolom,'], ['standard headings', 'judul bagian baku']] }, 0.9, { w: 330, gap: 390, lag: 2.6 });
+pic(110, 110, 'clipboard', 8.2, 120, -4); tag(310, 112, ['THE PLAIN-TEXT TEST', 'UJI TEKS POLOS'], 8.8, 1, 20);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · covered: every must-have appears once, in the advertisement's words, inside a true sentence of evidence */
+beat(4, 34.5, 46.5, [[0.5, 'Two: *covered.*', 'Dua: *tercakup.*'], [3.2, 'Their exact words,', 'Kata-kata mereka persis,'], [5.0, 'inside a *true* sentence.', 'dalam kalimat yang *benar.*'], [9.4, '~never a hidden list.', '~jangan daftar tersembunyi.']],
+  [['Two: cover the requirements. A recruiter searches for the words in the advertisement.', 'Dua: cakup semua syaratnya. Perekrut mencari dengan kata-kata yang ada di iklan.'],
+   ['So every must-have appears at least once, in their exact form, inside a true sentence of evidence.', 'Maka tiap syarat wajib harus muncul setidaknya sekali, persis seperti di iklan, di dalam kalimat bukti yang benar.'],
+   ['A keyword without evidence is not covered. And a hidden list of keywords is a lie someone will find.', 'Kata kunci tanpa bukti belum terhitung tercakup. Dan daftar kata kunci tersembunyi adalah kebohongan yang pasti ketahuan.']]);
+paper(20, -130, 330, 150, 0.8, -2, undefined, kick(-140, -36, _(['THE ADVERTISEMENT', 'IKLAN LOWONGAN']))); write(20, -100, ['“data reconciliation”', '“rekonsiliasi data”'], 1.6, 27, 'serif');
+arr(200, -130, 262, -130, 3.0, 0, 0.4);
+paper(430, -130, 300, 170, 3.4, 2, undefined, kick(-124, -46, _(['YOUR CV', 'CV-MU']))); note(430, -118, ['“Did the daily data', '“Mengerjakan rekonsiliasi'], 4.0, 25, -1); note(430, -84, ['reconciliation for', 'data harian untuk'], 4.4, 25, -1); note(430, -50, ['three branches.”', 'tiga cabang.”'], 4.8, 25, -1); ok(540, -160, 5.6, 16);
+chips(215, 110, [['EXACT WORDS', 'KATA YANG PERSIS'], ['TRUE SENTENCE', 'KALIMAT YANG BENAR'], ['REAL EVIDENCE', 'BUKTI NYATA']], 6.2, { size: 20, step: 0.9, maxW: 760 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · complete and consistent: the administrative screen and a pre-flight of a few minutes */
+beat(5, 46.5, 59.0, [[0.5, 'Three: *complete.*', 'Tiga: *lengkap.*'], [2.6, 'And consistent.', 'Dan konsisten.'], [9.0, 'A *pre-flight,* every time.', '*Cek akhir,* setiap kali.']],
+  [['Three: complete and consistent. Administrative screening removes more people than any other stage.', 'Tiga: lengkap dan konsisten. Seleksi administrasi menggugurkan lebih banyak orang daripada tahap mana pun.'],
+   ['A missing transcript. A file over the size limit. A name spelt one way on the form and another on the certificate.', 'Transkrip yang tertinggal. Berkas melebihi batas ukuran. Nama yang ditulis berbeda antara formulir dan ijazah.'],
+   ['So before every submission, a pre-flight check. A few minutes that save the whole application.', 'Maka sebelum mengirim, selalu lakukan cek akhir. Beberapa menit yang menyelamatkan seluruh lamaran.']]);
+sheetList(60, -70, 520, ['PRE-FLIGHT', 'CEK AKHIR'], [{ t: ['Every document, in the right format', 'Semua dokumen, format yang benar'], mark: 'ok' }, { t: ['File sizes under the limit', 'Ukuran berkas di bawah batas'], mark: 'ok' }, { t: ['Names and dates match everywhere', 'Nama dan tanggal sama di semua berkas'], mark: 'ok' }, { t: ['The form says what the CV says', 'Isi formulir sama dengan CV'], mark: 'ok' }], 2.6, { step: 1.5, lh: 50 });
+pic(460, -150, 'plane', 8.8, 130, -6); tag(460, -52, ['3 TO 10 MINUTES', '3–10 MENIT'], 9.4, 2, 19);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(59.0, ['The cheapest rejection to', 'Penolakan yang paling mudah'], ['PREVENT', 'DICEGAH'], [['Readable, covered, complete. The cheapest rejection to prevent.', 'Terbaca, tercakup, lengkap. Inilah penolakan yang paling mudah dicegah.']]);
+fin();
+</script></body></html>

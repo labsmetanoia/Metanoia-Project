@@ -39,6 +39,27 @@ MEL = [[(0, 74), (1.5, 72), (2, 69), (3.5, 67)], [(0.5, 65), (2, 67), (2.5, 69)]
 CH2 = [(34, [62, 65, 69, 72]), (33, [61, 64, 67, 72]), (38, [65, 69, 72, 76]), (43, [65, 69, 71, 76])]
 WALK2 = [[34, 41, 38, 36], [33, 40, 37, 35], [38, 45, 41, 40], [43, 50, 47, 45]]
 MEL2 = [[(0, 77), (1, 74), (2.5, 72)], [(0.5, 73), (2, 76), (3.5, 73)], [(0, 74), (1.5, 72), (2, 69), (3, 65)], [(1, 67), (2.5, 71), (3.5, 74)]]
+# ── a different band for each product's module films: audio.py <cues> <out> <key> <bpm> <style> ──
+STYLE = sys.argv[5] if len(sys.argv) > 5 else 'map'
+def _walks(ch): return [[r, r + 7, r + 12, r + 5] for r, _ in ch]
+if STYLE == 'kit':      # The Pack: bright and brisk, I-vi-ii-V with a busy rim
+    CH = [(36, [64, 67, 71, 74]), (33, [64, 67, 69, 72]), (38, [65, 69, 72, 76]), (43, [65, 67, 71, 74])]
+    CH2 = [(41, [65, 69, 72, 76]), (43, [67, 71, 74, 77]), (40, [64, 67, 71, 74]), (33, [64, 67, 69, 72])]
+    MEL = [[(0, 76), (1, 79), (2.5, 76), (3, 74)], [(0.5, 72), (2, 76), (3.5, 72)], [(0, 77), (1.5, 74), (2, 72), (3, 69)], [(1, 71), (2.5, 74), (3.5, 79)]]
+    MEL2 = [[(0, 81), (1.5, 77), (3, 76)], [(0.5, 79), (2, 74), (2.5, 71)], [(0, 76), (1, 79), (2.5, 83)], [(1, 81), (2, 76), (3.5, 72)]]
+    WALK, WALK2, SW = _walks(CH), _walks(CH2), .58
+elif STYLE == 'room':   # The Rope: slower and warmer, minor, brushes and bass, no backbeat
+    CH = [(33, [64, 67, 71, 72]), (29, [64, 65, 69, 72]), (38, [65, 69, 72, 76]), (28, [64, 68, 71, 74])]
+    CH2 = [(38, [65, 69, 72, 76]), (31, [65, 67, 71, 74]), (36, [64, 67, 71, 74]), (28, [62, 64, 68, 71])]
+    MEL = [[(0, 72), (2, 71), (3.5, 69)], [(1, 69), (2.5, 65)], [(0, 69), (1.5, 72), (3, 74)], [(1, 71), (2.5, 68)]]
+    MEL2 = [[(0, 74), (2, 72), (3, 69)], [(0.5, 71), (2.5, 67)], [(0, 67), (1.5, 71), (3, 72)], [(1, 68), (3, 64)]]
+    WALK, WALK2, SW = _walks(CH), _walks(CH2), .66
+elif STYLE == 'ascent':  # The Route: open and rising, straight eighths, an arpeggio that climbs
+    CH = [(29, [65, 69, 72, 76]), (31, [67, 71, 74, 76]), (33, [64, 67, 69, 72]), (36, [64, 67, 71, 72])]
+    CH2 = [(38, [65, 69, 72, 74]), (40, [64, 67, 71, 74]), (41, [65, 69, 72, 76]), (43, [67, 71, 74, 79])]
+    MEL = [[(0, 72), (2, 76), (3, 77)], [(0, 79), (2.5, 76)], [(0, 76), (1, 72), (3, 76)], [(0, 79), (2, 83)]]
+    MEL2 = [[(0, 72), (2, 76), (3, 79)], [(0, 77), (2.5, 74)], [(0, 76), (1.5, 79), (3, 81)], [(0, 79), (2, 84)]]
+    WALK, WALK2, SW = _walks(CH), _walks(CH2), .5
 def at(bar, beat):  # swing the off-beats
     whole = int(beat); frac = beat - whole
     return bar * BAR + (whole + (SW if abs(frac - .5) < 1e-6 else frac)) * B
@@ -51,17 +72,24 @@ for b in range(bars):
     for e in range(8):
         beat = e / 2; acc = 1.0 if beat in (1, 3) else (.55 if e % 2 == 0 else .35)
         if b >= 1 or e % 2 == 0: put(music, at(b, beat), hat(acc), .10 * (.6 if hush else 1), .25)
-    if b >= 2 and not hush:
+    if b >= 2 and not hush and STYLE == 'room':
+        put(music, at(b, 0), kick(), .2)
+    elif b >= 2 and not hush:
         put(music, at(b, 0), kick(), .34); put(music, at(b, 2), kick(), .26)
         put(music, at(b, 1), rim(), .13, -.2); put(music, at(b, 3), rim(), .15, -.2)
+        if STYLE == 'kit':
+            put(music, at(b, 2.5), rim(), .08, .3); put(music, at(b, 3.5), rim(), .07, .3)
+    if b >= 1 and STYLE == 'ascent':
+        for e in range(8): put(music, at(b, e / 2), pluck(tones[[0, 1, 2, 3, 2, 3, 1, 2][e]] + (12 if e >= 4 else 0), .45), .05 if not hush else .035, .2 - .05 * e)
     if b >= 2:
         for hit, dur in ((1.5, 1.4), (3, .9)) if b % 2 == 0 else ((0.5, 1.2), (2.5, 1.3)):
             for k, m in enumerate(tones): put(music, at(b, hit) + k * .006, keys(m, B * dur * 1.6), .055 if not hush else .04, -.3 + .2 * k)
     if b >= 4 and b % 4 != 3 or hush:
         for beat, m in mel: put(music, at(b, beat), pluck(m + 12, .6), .11, .35)
 end = info['seconds'] - 2.6
-for k, m in enumerate([50, 57, 65, 69, 72, 76]): put(music, end + k * .03, keys(m, 3.0), .09, -.3 + .12 * k)
-put(music, end, bass(38, 2.6), .34)
+LAST = {'kit': (36, [48, 55, 64, 67, 71, 74]), 'room': (33, [45, 52, 60, 64, 67, 71]), 'ascent': (29, [53, 60, 65, 69, 72, 76])}.get(STYLE, (38, [50, 57, 65, 69, 72, 76]))
+for k, m in enumerate(LAST[1]): put(music, end + k * .03, keys(m, 3.0), .09, -.3 + .12 * k)
+put(music, end, bass(LAST[0], 2.6), .34)
 # ── sound effects ──
 def paper(d=.35): n = noise(d); x = hp(lp(n, 5), 40); e = np.sin(np.pi * np.linspace(0, 1, len(x))) ** 1.5; return x * e
 def whoosh(d=1.0):

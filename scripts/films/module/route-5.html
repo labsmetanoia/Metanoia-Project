@@ -1,0 +1,67 @@
+<!doctype html>
+<!-- The Route · Module 5 "The Promotion Game" · module film.
+     Nadia thinks promotion is a verdict on her. The film opens the machinery: a small group, a
+     file, a calendar, a budget; the three yeses; the evidence file; the ask; and the answer.
+     Written from lessons 5.1 to 5.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Route 5 · Your file will be in the room</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'route-5-your-file-in-the-room', look: 'route', module: 5, title: ['Your file will be in the room', 'Berkasmu yang masuk ruangan'], stops: 6, poster: 9.5 });
+
+/* 1 · a promotion is decided by a small group, from a file, on a calendar, within a budget, without you */
+beat(1, 0.2, 11.0, [[0.5, 'A decision about you,', 'Keputusan tentang dirimu,'], [1.8, 'made *without you.*', 'diambil *tanpa dirimu.*'], [7.6, '~your file will be there.', '~yang hadir: berkasmu.']],
+  [['A promotion feels like a verdict on a person. It is not.', 'Promosi terasa seperti vonis atas seseorang. Padahal bukan.'],
+   ['It is a decision made by a small group, on a calendar, within a budget, from a file.', 'Promosi adalah keputusan sekelompok kecil orang, sesuai kalender, dalam batas anggaran, berdasarkan sebuah berkas.'],
+   ['Nadia will not be in the room. Her file will be, and so will the person carrying it.', 'Nadia tidak akan ada di ruangan itu. Berkasnya yang akan hadir, bersama orang yang membawanya.']]);
+row([{ ic: 'people', label: ['A SMALL GROUP', 'KELOMPOK KECIL'] }, { ic: 'calendar', label: ['A CALENDAR', 'KALENDER'] }, { ic: 'coin', label: ['A BUDGET', 'ANGGARAN'] }, { ic: 'doc', label: ['A FILE', 'BERKAS'], arg: 4 }], -140, 2.6, { step: 0.9, x0: -150, x1: 560, size: 124 });
+ring(470, -140, 80, 80, 7.6); note(250, 110, ['the only part of you in the room', 'satu-satunya bagian dirimu di ruangan'], 8.4, 32, -2);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+
+/* 2 · three separate yeses: the manager, the room, the slot */
+beat(2, 11.0, 22.5, [[0.5, '*Three* separate yeses.', '*Tiga* persetujuan terpisah.'], [9.2, '~each depends on different things.', '~tiap “ya” bergantung hal berbeda.']],
+  [['A promotion needs three separate yeses.', 'Promosi butuh tiga persetujuan yang terpisah.'],
+   ['Her manager must want it enough to spend his credibility. The room must accept the case against other candidates. And a slot must exist.', 'Atasannya harus cukup menginginkannya sampai mau mempertaruhkan kredibilitasnya. Forum penilai harus menerima kasusnya dibanding kandidat lain. Dan harus ada formasi yang tersedia.'],
+   ['Many managers assume that people who never ask are not interested.', 'Banyak atasan menganggap orang yang tak pernah bertanya berarti tidak berminat.']]);
+row([{ ic: 'people', label: ['YOUR MANAGER', 'ATASANMU'], note: ['wants it, says it', 'mau, dan menyatakannya'], arg: 1 }, { ic: 'table', label: ['THE ROOM', 'FORUM PENILAI'], note: ['accepts the file', 'menerima berkasnya'] }, { ic: 'key', label: ['THE SLOT', 'FORMASI'], note: ['a place and a budget', 'tempat dan anggaran'] }], -130, 1.8, { step: 2.2, x0: -140, x1: 560, size: 140 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · read the formal rules from the documents, before planning */
+beat(3, 22.5, 33.5, [[0.5, 'Read the *rules* first.', 'Baca *aturannya* dulu.'], [3.0, 'From HR’s documents,', 'Dari dokumen HR,'], [4.4, 'not from corridor talk.', 'bukan dari obrolan lorong.']],
+  [['Before she plans anything, she reads the formal rules, from HR’s documents and not from corridor talk.', 'Sebelum merencanakan apa pun, ia membaca aturan resminya, dari dokumen HR dan bukan dari obrolan di lorong.'],
+   ['The grade above hers. The minimum time in her current grade. When nominations open and when files close.', 'Golongan di atasnya. Masa kerja minimum di golongannya sekarang. Kapan nominasi dibuka dan kapan berkas ditutup.'],
+   ['The rules decide whether this cycle is even possible. The evidence decides whether she wins it.', 'Aturan menentukan apakah siklus ini mungkin. Bukti menentukan apakah ia mendapatkannya.']]);
+sheetList(60, -60, 500, ['THE FORMAL RULES', 'ATURAN RESMI'], [{ t: ['Grade and level', 'Golongan dan jenjang'] }, { t: ['Time in grade: 24 months', 'Masa kerja di golongan: 24 bulan'] }, { t: ['Window: files close in February', 'Jadwal: berkas ditutup Februari'] }, { t: ['Thresholds: rating, assessment', 'Ambang: nilai, asesmen'] }], 0.9, { step: 1.5, lh: 52 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · the case: "already doing the job"; evidence entries linked to the next level; gaps named by her */
+beat(4, 33.5, 45.5, [[0.5, 'The safest yes:', '“Ya” yang paling aman:'], [1.8, '*already doing the job.*', '*sudah menjalankan perannya.*'], [9.0, '~name your gaps yourself.', '~akui sendiri kekuranganmu.']],
+  [['The safest yes in a promotion room is: this person is already doing the job.', '“Ya” yang paling aman di forum promosi adalah: orang ini sudah menjalankan peran itu.'],
+   ['So she builds the file over quarters. Six to ten entries, each linked to something expected at the next level.', 'Maka ia menyusun berkasnya dari kuartal ke kuartal. Enam sampai sepuluh catatan, masing-masing terkait dengan tuntutan di jenjang berikutnya.'],
+   ['And she names her own gaps, with a plan and a date, before someone else names them in the room.', 'Dan ia menyebutkan sendiri kekurangannya, lengkap dengan rencana dan tanggal, sebelum orang lain menyebutkannya di ruangan.']]);
+num(-10, -150, '8', 2.4, 100); tag(-10, -62, ['EVIDENCE ENTRIES', 'CATATAN BUKTI'], 3.0, -1, 18);
+arr(80, -150, 170, -150, 3.8, 0, 0.4);
+pic(280, -150, 'stairs', 4.2, 150, 3); tag(300, -52, ['THE NEXT LEVEL’S EXPECTATIONS', 'TUNTUTAN JENJANG BERIKUTNYA'], 4.8, 1, 16);
+pic(20, 100, 'hole', 8.6, 100, -4); tag(300, 104, ['MY GAP · MY PLAN · A DATE', 'KEKURANGAN · RENCANA · TANGGAL'], 9.2, 1, 18, INK, 420);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · timing and the ask: a quarter before nominations close, in four moves */
+beat(5, 45.5, 57.0, [[0.5, 'Then *ask.* On time.', 'Lalu *sampaikan.* Tepat waktu.'], [2.8, 'A quarter before', 'Satu kuartal sebelum'], [4.0, 'nominations close.', 'nominasi ditutup.']],
+  [['Then she asks, a quarter before nominations close, in a calm month, after a visible success.', 'Lalu ia menyampaikannya, satu kuartal sebelum nominasi ditutup, di bulan yang tenang, setelah satu keberhasilan yang terlihat.'],
+   ['Four moves. State the aim. Walk through the one page. Ask what would make him comfortable putting her forward. Agree the next step.', 'Empat langkah. Sampaikan tujuannya. Jelaskan isi satu halaman itu. Tanyakan apa yang membuat atasan yakin mengajukannya. Sepakati langkah berikutnya.'],
+   ['Saying that she wants to be considered is not arrogance. It is information her manager needs.', 'Mengatakan bahwa ia ingin dipertimbangkan bukanlah kesombongan. Itu informasi yang dibutuhkan atasannya.']]);
+rise(-110, 60, [['STATE THE AIM', 'SAMPAIKAN TUJUAN'], ['WALK THE PAGE', 'JELASKAN BERKAS'], ['ASK WHAT IT TAKES', 'TANYA SYARATNYA'], ['AGREE NEXT STEP', 'SEPAKATI LANGKAH']], 4.6, { sw: 176, sh: 56, step: 1.3 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · a delay or a no: forty-eight hours of nothing, then one calm conversation; the month after is sampled */
+beat(6, 57.0, 69.0, [[0.5, 'And if the answer is *no?*', 'Kalau jawabannya *belum?*'], [3.0, '48 hours: send nothing.', '48 jam: jangan kirim apa pun.'], [6.4, 'Then one calm talk.', 'Lalu satu obrolan tenang.'], [9.6, '~the next month is watched.', '~bulan berikutnya dipantau.']],
+  [['And if the answer is not yet? For forty-eight hours she makes no decisions and sends nothing she cannot unsend.', 'Dan kalau jawabannya belum? Selama empat puluh delapan jam, ia tidak memutuskan apa pun dan tidak mengirim apa pun yang tak bisa ditarik kembali.'],
+   ['Then one calm conversation, to understand and not to reopen. What was missing? What would change it?', 'Lalu satu percakapan tenang, untuk memahami dan bukan untuk menggugat. Apa yang kurang? Apa yang bisa mengubahnya?'],
+   ['The month after a denial is one of the most watched moments of an early career.', 'Bulan setelah penolakan adalah salah satu masa yang paling diperhatikan di awal karier.']]);
+num(-10, -150, '48', 3.0, 100); tag(-10, -62, ['HOURS OF NOTHING', 'JAM TANPA KEPUTUSAN'], 3.6, -1, 18);
+bubble(320, -160, ['“What was missing?”', '“Apa yang masih kurang?”'], 6.4, 25, 2); bubble(330, -70, ['“What would change it?”', '“Apa yang bisa mengubahnya?”'], 7.4, 25, -2);
+pic(120, 100, 'eye', 9.4, 100, -3); tag(320, 104, ['THE MONTH AFTER', 'BULAN SETELAHNYA'], 10.0, 1, 19, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+finale(69.0, ['Start the file', 'Mulai susun berkasnya'], ['EARLY', 'SEKARANG'], [['You will not be in the room. Your file will. Start the file early.', 'Kamu tidak akan ada di ruangan itu. Berkasmu yang hadir. Mulailah menyusunnya sekarang.']]);
+fin();
+</script></body></html>

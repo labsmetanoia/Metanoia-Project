@@ -15,6 +15,7 @@
      bg         module photo per module number
      mood       per-module photo rotation when nothing in a slide's words matches a theme
      product    { en, id } name for the footer
+     extend     true: add a worked example, the mistakes and fixes, and the drills from the lesson's own fields
 
    Authored inputs
      story/*.json    action titles per slide: { "1.1": { s: [ { t:{en,id}, lay?, lbl?, items?, src?, take?, cap? } ] } }
@@ -315,21 +316,88 @@ module.exports = function run(cfg) {
     return out;
   }
 
+  /* extend: true: after the authored slides, the deck goes on with the lesson's own practice material, so a
+     Read-first deck runs idea → worked example → mistakes and fixes → drills. Each added slide carries its
+     own title (h) and is drawn from fields the lesson already has; nothing is written here but the frame. */
+  const NUM = { en: ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight'], id: ['', 'Satu', 'Dua', 'Tiga', 'Empat', 'Lima', 'Enam', 'Tujuh', 'Delapan'] };
+  const plain = s => String(s || '').replace(/<span class="ev[^"]*">.*?<\/span>/g, '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/\s+([;,.])/g, '$1').replace(/\s{2,}/g, ' ').trim();
+  const pp = p => ({ en: plain(p.en), id: plain(p.id || p.en) });
+  const lead2 = (t, max) => { const ss = t.split(/(?<=[.!?])\s+/).filter(x => !/^(Fictional|Fiktif|Fiksi)\b/.test(x)); let out = ''; for (const x of ss) { if (out && (out + ' ' + x).length > max) break; out = out ? out + ' ' + x : x; } return out; };
+  let added = { example: 0, fixes: 0, practice: 0 };
+  function extras(l) {
+    const out = [];
+    const cmp = (l.compare || []).filter(c => c.weak && c.strong);
+    if (cmp.length) {
+      const size = c => Math.max(plain(c.strong.en).length, plain(c.strong.id || '').length, plain(c.weak.en).length, plain(c.weak.id || '').length);
+      const c = cmp.find(x => size(x) <= 700) || cmp.slice().sort((x, y) => size(x) - size(y))[0];
+      if (size(c) <= 980) {
+        const t = c.tag ? pp(c.tag) : { en: 'The same answer, weak and strong', id: 'Jawaban yang sama, versi lemah dan kuat' };
+        const sp = { kind: 'body', auto: 'example', h: { en: 'Worked example', id: 'Contoh nyata' }, t, layout: 'example',
+          items: [Object.assign({ l: { en: 'Weak', id: 'Lemah' } }, pp(c.weak)), Object.assign({ l: { en: 'Strong', id: 'Kuat' } }, pp(c.strong))] };
+        const ae = /→\s*(.+)$/.exec(t.en), ai = /→\s*(.+)$/.exec(t.id);
+        if (ae) { sp.em = { en: ae[1] }; if (ai) sp.em.id = ai[1]; }
+        if (c.q) sp.sub = pp(c.q);
+        if (c.why) { const w = pp(c.why); sp.band = { en: lead2(w.en, 260), id: lead2(w.id, 280) }; }
+        out.push(sp); added.example++;
+      }
+    }
+    const mis = ((l.mistakes && (l.mistakes.items || l.mistakes)) || []).filter(x => x && x.h && x.fix);
+    if (mis.length >= 2 && mis.length <= 7) {
+      const n = mis.length;
+      out.push({ kind: 'body', auto: 'fixes', h: { en: 'Common mistakes', id: 'Kesalahan umum' },
+        t: { en: NUM.en[n] + ' common mistakes, and the fix for each', id: NUM.id[n] + ' kesalahan umum, dan cara memperbaikinya' },
+        em: { en: 'the fix for each', id: 'cara memperbaikinya' }, layout: 'fixes',
+        heads: [{ en: 'The mistake', id: 'Kesalahannya' }, { en: 'The fix', id: 'Perbaikannya' }],
+        items: mis.map(x => Object.assign({ l: pp(x.h) }, pp(x.fix))) });
+      added.fixes++;
+    }
+    const DR = /^(?:Drill|Latihan)\s+\d+\s*[·:]\s*/;
+    const st = l.steps || [];
+    if (st.length >= 2 && st.length <= 7 && st.every(x => x.h && DR.test(x.h.en))) {
+      const n = st.length, heads = st.map(x => { const h = pp(x.h); return { en: h.en.replace(DR, ''), id: h.id.replace(DR, '') }; });
+      /* under each drill's name, the first sentence of its instruction, when it is short in both languages */
+      const first = t => { const f = plain(t).split(/(?<=[.!?:])\s+/)[0] || ''; return f.replace(/:$/, '.'); };
+      st.forEach((x, i) => { if (!x.body) return; const en = first(x.body.en), id = first(x.body.id || x.body.en); if (en.length >= 24 && en.length <= 170 && id.length <= 190) heads[i].d = { en, id }; });
+      const icons = iconsFor(heads.map(x => x.en), null, new Set());
+      const deb = st.every(x => x.debrief);
+      out.push({ kind: 'body', auto: 'practice', h: { en: 'Practice', id: 'Latihan' },
+        t: { en: NUM.en[n] + ' drills turn this lesson into practice', id: NUM.id[n] + ' latihan untuk mempraktikkan pelajaran ini' },
+        em: { en: NUM.en[n] + ' drills', id: NUM.id[n] + ' latihan' },
+        sub: deb ? { en: 'They come after the reading below. Each drill ends with a debrief, so you can check your own work.', id: 'Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri.' }
+                 : { en: 'They come after the reading below. Do them before you move to the next lesson.', id: 'Latihannya ada setelah bacaan di bawah. Kerjakan sebelum pindah ke pelajaran berikutnya.' },
+        layout: n <= 5 ? 'flow' : 'grid', items: heads.map((x, i) => Object.assign({ icon: icons[i] }, x)) });
+      added.practice++;
+    }
+    return out;
+  }
+  function storyLine(ex) {
+    const en = [], id = [];
+    ex.forEach(x => { if (x.auto === 'example') { en.push('a worked example'); id.push('contoh nyata'); } if (x.auto === 'fixes') { en.push('the common mistakes'); id.push('kesalahan umum'); } if (x.auto === 'practice') { en.push('the drills'); id.push('latihannya'); } });
+    const join = (a, and) => a.length < 2 ? a[0] : a.length === 2 ? a.join(' ' + and + ' ') : a.slice(0, -1).join(', ') + ', ' + and + ' ' + a[a.length - 1];
+    return { en: 'Then: ' + join(en, 'and'), id: 'Lalu: ' + join(id, 'dan') };
+  }
+
   C.modules.forEach((m, mi) => {
     m.lessons.forEach((l) => {
       const rf = l.readFirst; if (!rf || !rf.slides) return;
       const st = STORY[l.n] || { s: [] };
       const ctx = { deckUsed: {}, mod: mi + 1 };
       const specs = rf.slides.map((sl, k) => { slides++; return spec(sl, st.s[k], ENRICH[l.n + '#' + k], ctx); });
-      const story = rf.slides.map((sl, k) => specs[k].t || sl.h);
+      const extra = cfg.extend ? extras(l) : [];
+      const story = rf.slides.map((sl, k) => specs[k].t || sl.h).concat(extra.length ? [storyLine(extra)] : []);
       const takes = rf.slides.map((sl, k) => ({ h: sl.h, p: specs[k].band || specs[k].take || specs[k].t || pair(sl.points[0]) }));
       const compose = {
         bg: '../../assets/' + BG[mi + 1],
         module: { en: 'Module ' + (mi + 1) + ' · ' + m.title.en, id: 'Modul ' + (mi + 1) + ' · ' + (m.title.id || m.title.en) },
         lesson: { n: l.n, title: { en: l.title.en, id: l.title.id || l.title.en } },
-        story, takes, slides: specs
+        story, takes, slides: specs.concat(extra)
       };
       if (cfg.product) compose.product = cfg.product;
+      /* the kicker counts the slides, so it follows the longer deck */
+      if (extra.length && rf.kicker && /\d+ slides?$/.test(rf.kicker.en)) {
+        const n = rf.slides.length + extra.length;
+        compose.kicker = { en: rf.kicker.en.replace(/\d+( slides?)$/, n + '$1'), id: (rf.kicker.id || '').replace(/\d+( slide)$/, n + '$1') || rf.kicker.en };
+      }
       const anchorTitle = JSON.stringify(rf.title.en);
       const i0 = src.indexOf('"readFirst": {', src.indexOf('"n": ' + JSON.stringify(l.n)) >= 0 ? src.indexOf('"n": ' + JSON.stringify(l.n)) : 0);
       if (i0 < 0) throw new Error('no readFirst for ' + l.n);
@@ -342,5 +410,6 @@ module.exports = function run(cfg) {
     });
   });
   fs.writeFileSync(P, src);
+  if (cfg.extend) console.log(cfg.key, 'added slides', JSON.stringify(added));
   console.log(cfg.key, 'decks', decks, 'slides', slides, 'titled', titled, 'authored', authored, 'emphasised', emd, 'described', described, 'labelled', labelled, 'banded', banded, 'layouts', JSON.stringify(layouts));
 };

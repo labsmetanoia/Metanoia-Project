@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- The Route · Module 8 "Early Career Financial Intelligence" · module film.
+     Money is the quiet partner of every career decision. The film follows Nadia's first proper
+     look at her payslip to a system: a transfer set once, named buckets, a firewall on raises,
+     and the order of investing. General education, not personal financial advice; the lessons
+     mark figures and rules for verification. Written from lessons 8.1 to 8.4. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Route 8 · Savings buy choices</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'route-8-savings-buy-choices', look: 'route', module: 8, title: ['Savings buy choices', 'Tabungan memberi pilihan'], stops: 6, poster: 32.5 });
+
+/* 1 · money is the quiet partner of every career decision */
+beat(1, 0.2, 10.5, [[0.5, 'Money is the *quiet partner*', 'Uang adalah *mitra senyap*'], [1.9, 'of every career decision.', 'di tiap keputusan karier.'], [7.0, '~savings let you say no.', '~tabungan membuatmu bisa menolak.']],
+  [['Every career decision in this course has had a quiet partner. Money.', 'Setiap keputusan karier di kursus ini punya mitra yang senyap. Uang.'],
+   ['Savings are what let her decline a bad offer, take a better one, support her family, and survive a hard year.', 'Tabunganlah yang membuatnya bisa menolak tawaran buruk, mengambil yang lebih baik, membantu keluarga, dan bertahan di tahun yang berat.'],
+   ['Without them, the decision gates she designed are not really hers.', 'Tanpa tabungan, gerbang keputusan yang ia rancang tidak sepenuhnya miliknya.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(30, -140, 'wallet', 0.8, 160, -4);
+list(210, -200, [{ label: ['DECLINE A BAD OFFER', 'MENOLAK TAWARAN BURUK'] }, { label: ['TAKE A BETTER ONE', 'MENGAMBIL YANG LEBIH BAIK'] }, { label: ['SURVIVE A HARD YEAR', 'BERTAHAN DI TAHUN BERAT'] }], 3.6, { gap: 78, step: 1.0, maxW: 330, size: 18 });
+
+/* 2 · total compensation: the payslip and the contract side by side; compare yearly totals */
+beat(2, 10.5, 22.0, [[0.5, 'Open the *payslip.*', 'Buka *slip gajimu.*'], [3.0, 'Your work is paid in', 'Kerjamu dibayar dengan'], [4.2, 'several currencies.', 'beberapa bentuk.'], [8.4, 'Compare *yearly* totals.', 'Bandingkan total *tahunan.*']],
+  [['She starts by opening her payslip and her contract side by side. For the first time.', 'Ia mulai dengan membuka slip gaji dan kontraknya berdampingan. Untuk pertama kalinya.'],
+   ['Her work is paid in several currencies: base pay, allowances, the holiday allowance, bonus, and what the employer contributes on her behalf.', 'Pekerjaannya dibayar dalam beberapa bentuk: gaji pokok, tunjangan, THR, bonus, dan iuran yang ditanggung perusahaan untuknya.'],
+   ['To benchmark, she compares yearly totals, like for like, from three sources.', 'Untuk membandingkan, ia memakai total tahunan, untuk posisi yang setara, dari tiga sumber.']]);
+sheetList(40, -70, 460, ['THE PAYSLIP, PER YEAR', 'SLIP GAJI, PER TAHUN'], [{ t: ['Base pay × 12', 'Gaji pokok × 12'] }, { t: ['Allowances', 'Tunjangan'] }, { t: ['Holiday allowance, bonus', 'THR, bonus'] }, { t: ['Employer contributions', 'Iuran dari perusahaan'] }], 2.8, { step: 0.9, lh: 50 });
+num(440, -140, '3', 8.2, 80); tag(440, -64, ['SOURCES', 'SUMBER'], 8.8, 2, 19);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · saving as the default: set the transfer once; buckets with names */
+beat(3, 22.0, 34.0, [[0.5, 'Make saving the *default.*', 'Jadikan menabung *otomatis.*'], [3.0, 'One transfer, set once.', 'Satu transfer, atur sekali.'], [6.0, 'Buckets with *names.*', 'Pos-pos yang *bernama.*']],
+  [['People save far more when saving is the default and not a decision they make every month.', 'Orang menabung jauh lebih banyak saat menabung berjalan otomatis, bukan keputusan yang diulang tiap bulan.'],
+   ['So she sets one transfer, once, for the day after payday.', 'Maka ia mengatur satu transfer, sekali saja, untuk sehari setelah gajian.'],
+   ['Into buckets with names. The emergency fund first. Then goals. Then long-term capital. And a line for family, written down.', 'Masuk ke pos-pos yang bernama. Dana darurat lebih dulu. Lalu tujuan. Lalu modal jangka panjang. Dan satu pos untuk keluarga, tertulis.']]);
+pic(-20, -150, 'calendar', 2.8, 130, -4, '26'); tag(-20, -60, ['THE DAY AFTER PAYDAY', 'SEHARI SETELAH GAJIAN'], 3.4, -1, 17);
+arr(60, -150, 130, -150, 4.6, 0, 0.4);
+rise(200, 40, [{ label: ['EMERGENCY', 'DARURAT'], note: ['first', 'lebih dulu'] }, { label: ['GOALS', 'TUJUAN'], note: ['then', 'lalu'] }, { label: ['LONG-TERM', 'JANGKA PANJANG'], note: ['last', 'terakhir'] }], 6.0, { sw: 150, sh: 54, step: 1.1 });
+tag(120, 150, ['AND A LINE FOR FAMILY', 'DAN SATU POS UNTUK KELUARGA'], 9.6, -1, 18, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · firewall every raise; never borrow at high cost for things that do not last */
+beat(4, 34.0, 45.5, [[0.5, '*Firewall* every raise.', '*Amankan* tiap kenaikan gaji.'], [4.4, 'Convert every offer', 'Ubah tiap tawaran'], [5.6, 'to an *annual* figure.', 'ke angka *tahunan.*'], [8.8, '~then decide.', '~baru putuskan.']],
+  [['Two rules protect the system. First, firewall every raise: decide where it goes before she sees it.', 'Dua aturan menjaga sistem ini. Pertama, amankan tiap kenaikan gaji: putuskan ke mana perginya sebelum uangnya terlihat.'],
+   ['Second, never borrow at high cost for things that do not last.', 'Kedua, jangan pernah berutang dengan bunga tinggi untuk barang yang tidak tahan lama.'],
+   ['Any instalment offer, any pay-later button, she converts into an annual figure first. The number usually ends the conversation.', 'Tiap tawaran cicilan, tiap tombol bayar nanti, ia ubah dulu ke angka tahunan. Biasanya angka itu sudah cukup untuk mengakhiri pertimbangan.']]);
+row([{ ic: 'shield', label: ['FIREWALL THE RAISE', 'AMANKAN KENAIKAN'], note: ['decide before you see it', 'putuskan sebelum terlihat'] }, { ic: 'gauge', label: ['ANNUALISE THE COST', 'HITUNG BIAYA SETAHUN'], note: ['before you say yes', 'sebelum bilang ya'] }], -120, 0.9, { step: 3.6, x0: -100, x1: 540, size: 150 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · investing is the third bucket; four principles; and two questions for any offer */
+beat(5, 45.5, 57.5, [[0.5, 'Investing comes *third.*', 'Investasi itu urutan *ketiga.*'], [3.0, 'Four principles.', 'Empat prinsip.'], [8.6, 'Is it *legal?* Is it *logical?*', '*Legal?* Dan *logis?*']],
+  [['Investing is the third bucket, not the first. The foundations come before anything whose value can fall.', 'Investasi adalah pos ketiga, bukan yang pertama. Fondasi harus beres sebelum menyentuh apa pun yang nilainya bisa turun.'],
+   ['Four principles survive every market: a long horizon, diversification, low cost, and consistency.', 'Empat prinsip yang bertahan di kondisi pasar apa pun: jangka panjang, diversifikasi, biaya rendah, dan konsistensi.'],
+   ['And for any offer that sounds exciting, two questions. Is it legal? Is it logical?', 'Dan untuk tawaran apa pun yang terdengar menggiurkan, dua pertanyaan. Apakah legal? Apakah logis?']]);
+chips(215, -170, [['HORIZON', 'JANGKA PANJANG'], ['DIVERSIFICATION', 'DIVERSIFIKASI'], ['LOW COST', 'BIAYA RENDAH'], ['CONSISTENCY', 'KONSISTENSI']], 3.0, { size: 20, step: 0.8, maxW: 560 });
+row([{ n: '?', label: ['IS IT LEGAL?', 'APAKAH LEGAL?'] }, { n: '?', label: ['IS IT LOGICAL?', 'APAKAH LOGIS?'] }], 40, 8.4, { step: 0.9, x0: -40, x1: 470, size: 90 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · one afternoon, one page, every year */
+beat(6, 57.5, 68.5, [[0.5, 'One afternoon. One page.', 'Satu sore. Satu halaman.'], [3.0, '*Every year.*', '*Setiap tahun.*'], [7.6, '~numbers first, then conversations.', '~angka dulu, baru obrolan.']],
+  [['The whole system fits on one page, and it takes one afternoon a year to review.', 'Seluruh sistem ini muat di satu halaman, dan cukup satu sore setahun untuk meninjaunya.'],
+   ['What will one, five and ten years ask for? Housing, marriage, family support: numbers first, then conversations.', 'Apa yang akan dituntut satu, lima, dan sepuluh tahun ke depan? Rumah, pernikahan, membantu keluarga: angka dulu, baru obrolan.'],
+   ['Not to be rich quickly. To keep her choices her own.', 'Bukan agar cepat kaya, melainkan agar pilihannya tetap miliknya sendiri.']]);
+pic(-10, -130, 'doc', 0.8, 170, -3, 5); tag(-10, -20, ['ONE PAGE A YEAR', 'SATU HALAMAN SETAHUN'], 1.6, -1, 18);
+rise(190, 0, [['1 YEAR', '1 TAHUN'], ['5 YEARS', '5 TAHUN'], ['10 YEARS', '10 TAHUN'], ['20+', '20+']], 3.2, { sw: 104, sh: 46, step: 0.8 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+finale(68.5, ['Savings buy you', 'Tabungan memberimu'], ['CHOICES', 'PILIHAN'], [['A transfer set once, buckets with names. Savings buy you choices.', 'Satu transfer yang diatur sekali, pos-pos yang bernama. Tabungan memberimu pilihan.']]);
+fin();
+</script></body></html>

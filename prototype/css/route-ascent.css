@@ -1,0 +1,190 @@
+/* The Route · the-ascent theme for the Read-first slide decks.
+   Loaded only on The Route, after lms.css. It re-skins the composed slides (the .sc canvas drawn by
+   the lesson player) as a climb at first light: a dawn sky over contour lines, slate ink, a copper
+   accent, a ridge along the foot of the sheet and steps that rise from left to right.
+   Markup is untouched, so every deck keeps its structure. */
+.lms-ss .ss-comp{background:#C9D2DA}
+.lms-ss .ss-comp .sc{background:#F4EEE5;color:#1C2A37;--g:#B4512A;--g2:#1C2A37;--hair:rgba(28,42,55,.24);--ink:#1C2A37;--mut:rgba(28,42,55,.78);--cu:#B4512A;--cu2:#F3DFD2;--slate:#1C2A37}
+.lms-ss .ss-comp .sc *{color:inherit!important;text-shadow:none!important}
+/* the sheet: dawn from pale blue down to warm sand, contour lines across it, a ridge at the foot */
+.lms-ss .ss-comp .sc .sc-bg,.lms-ss .ss-comp .sc.sc-body-slide .sc-bg{opacity:0}
+.lms-ss .ss-comp .sc .sc-veil,.lms-ss .ss-comp .sc.sc-body-slide .sc-veil,.lms-ss .ss-comp .sc.sc-cover .sc-veil,.lms-ss .ss-comp .sc.sc-close .sc-veil{
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 190' preserveAspectRatio='none'%3E%3Cpath d='M0 190V120l150-62 110 50 170-98 130 84 120-46 160 72 140-96 150 78 130-52 160 66 180-58v132Z' fill='%231C2A37' fill-opacity='.07'/%3E%3Cpath d='M0 190v-44l210-52 150 40 190-74 170 62 150-34 190 58 170-70 190 52 180-36v98Z' fill='%231C2A37' fill-opacity='.09'/%3E%3C/svg%3E") left bottom/100% 190px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'%3E%3Cg fill='none' stroke='%23B4512A' stroke-opacity='.13' stroke-width='1.3'%3E%3Cpath d='M-20 80C120 20 220 130 380 70S640 10 820 90'/%3E%3Cpath d='M-20 130C130 70 230 180 390 120S650 60 820 140'/%3E%3Cpath d='M-20 185C140 130 250 235 400 175S660 115 820 195'/%3E%3Cpath d='M-20 250C150 200 260 300 420 240S670 185 820 260'/%3E%3Cpath d='M-20 320C160 275 280 370 440 310S680 255 820 330'/%3E%3Cpath d='M-20 395C170 350 300 440 460 385S690 330 820 400'/%3E%3Cellipse cx='610' cy='215' rx='92' ry='38'/%3E%3Cellipse cx='610' cy='215' rx='54' ry='20'/%3E%3Cellipse cx='170' cy='352' rx='70' ry='26'/%3E%3C/g%3E%3C/svg%3E") 0 0/1600px 900px,
+    linear-gradient(180deg,#E2EAF0 0,#EEEDEA 38%,#F6ECE0 74%,#F8E6D4 100%)}
+/* cover and close: the module photograph in the upper right, like a view from the ridge */
+.lms-ss .ss-comp .sc.sc-cover .sc-bg,.lms-ss .ss-comp .sc.sc-close .sc-bg{opacity:.5;filter:saturate(.85) contrast(1.02) brightness(1.08);transform:none;z-index:1;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 50%,#000 92%),linear-gradient(180deg,transparent 0,transparent 12%,#000 26%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,transparent 50%,#000 92%),linear-gradient(180deg,transparent 0,transparent 12%,#000 26%);mask-composite:intersect}
+.lms-ss .ss-comp .sc.sc-cover>*:not(.sc-bg):not(.sc-veil),.lms-ss .ss-comp .sc.sc-close>*:not(.sc-bg):not(.sc-veil){z-index:2}
+/* tracker: waypoints */
+.lms-ss .ss-comp .sc .sc-top{border-bottom:1px solid rgba(28,42,55,.3)}
+.lms-ss .ss-comp .sc .sc-top .sc-mod{color:var(--slate)!important;letter-spacing:.24em}
+.lms-ss .ss-comp .sc .sc-top .sc-mod::before{content:"";display:inline-block;border:7px solid transparent;border-bottom:12px solid var(--cu);border-top:0;margin-right:12px;vertical-align:0}
+.lms-ss .ss-comp .sc .sc-pos,.lms-ss .ss-comp .sc .sc-pos b,.lms-ss .ss-comp .sc .sc-pos em{color:rgba(28,42,55,.76)!important}
+.lms-ss .ss-comp .sc .sc-prog{gap:9px;align-items:center}
+.lms-ss .ss-comp .sc .sc-prog s{width:9px;height:9px;border-radius:50%;background:rgba(28,42,55,.2)}.lms-ss .ss-comp .sc .sc-prog s.on{background:var(--cu)}
+.lms-ss .ss-comp .sc .sc-foot{border-top:1px solid rgba(28,42,55,.24);color:rgba(28,42,55,.66)!important}
+.lms-ss .ss-comp .sc .sc-foot .sc-pg{color:var(--cu)!important}
+/* headings */
+.lms-ss .ss-comp .sc .sc-tag{color:var(--cu)!important;letter-spacing:.3em}
+.lms-ss .ss-comp .sc .sc-tag::before{content:"";display:inline-block;border:6px solid transparent;border-bottom:10px solid var(--cu);border-top:0;margin-right:10px}
+.lms-ss .ss-comp .sc .sc-h1{font-size:46px;line-height:1.14;margin-top:10px}
+.lms-ss .ss-comp .sc .sc-h1.long{font-size:40px}.lms-ss .ss-comp .sc .sc-h1.xlong{font-size:34px}
+.lms-ss .ss-comp .sc .sc-h1 em,.lms-ss .ss-comp .sc .sc-strip-h em{font-style:italic;color:var(--cu)!important}
+.lms-ss .ss-comp .sc .sc-sub{font-size:21px;color:rgba(28,42,55,.82)!important;max-width:1320px}
+.lms-ss .ss-comp .sc .sc-n{color:var(--cu)!important;font-size:14px;letter-spacing:.2em}
+.lms-ss .ss-comp .sc .sc-n::before{content:"▲ ";font-size:10px;letter-spacing:0;vertical-align:1px}
+.lms-ss .ss-comp .sc .sc-ic{background:#fff;border:1.6px solid var(--cu);color:var(--cu)!important}
+.lms-ss .ss-comp .sc .sc-ic svg{color:var(--cu)!important}
+/* cards: white camps on the slope */
+.lms-ss .ss-comp .sc .sc-card,.lms-ss .ss-comp .sc .sc-cmp,.lms-ss .ss-comp .sc .sc-col,.lms-ss .ss-comp .sc .sc-strip,.lms-ss .ss-comp .sc .sc-journey{background:rgba(255,255,255,.94);border:1px solid rgba(28,42,55,.16);border-radius:14px;box-shadow:0 14px 30px rgba(60,40,20,.12)}
+.lms-ss .ss-comp .sc .sc-cards{gap:20px}
+.lms-ss .ss-comp .sc .sc-card.nopic{background:rgba(255,255,255,.94)}
+.lms-ss .ss-comp .sc .sc-card.nopic::after{background:radial-gradient(circle,rgba(180,81,42,.16),rgba(180,81,42,0) 68%)}
+.lms-ss .ss-comp .sc .sc-card.nopic .sc-wm{color:var(--cu)!important;opacity:.1}.lms-ss .ss-comp .sc .sc-card.nopic .sc-wm svg{color:var(--cu)!important}
+.lms-ss .ss-comp .sc .sc-card.nopic .sc-ic{background:#fff;border-color:var(--cu)}
+.lms-ss .ss-comp .sc .sc-cards .sc-card.nopic h4,.lms-ss .ss-comp .sc .sc-cards .sc-card.nopic p{max-width:94%}
+.lms-ss .ss-comp .sc .sc-card h4{font-size:26px}
+.lms-ss .ss-comp .sc .sc-card p{font-size:17px;line-height:1.42;color:rgba(28,42,55,.8)!important}
+.lms-ss .ss-comp .sc .sc-pic img{filter:saturate(.92) contrast(1.02)}
+.lms-ss .ss-comp .sc .sc-card .sc-pic::after{background:linear-gradient(90deg,#fff 0,rgba(255,255,255,.92) 16%,rgba(255,255,255,.3) 56%,rgba(255,255,255,0) 100%)}
+.lms-ss .ss-comp .sc .sc-cards.tall .sc-card .sc-pic::after,.lms-ss .ss-comp .sc .sc-cmp .sc-pic.top::after{background:linear-gradient(180deg,rgba(255,255,255,0) 60%,#fff 100%)}
+/* photo cards in one row: the view on top, the words below at full width */
+.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic){flex-direction:column}
+.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic) .sc-pic{position:relative;width:100%;height:42%;flex:none}
+.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic) .sc-pic::after{background:linear-gradient(180deg,rgba(255,255,255,0) 62%,rgba(255,255,255,.96) 100%)}
+.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic) .sc-card-in{flex:1 1 auto;padding:6px 24px 20px;gap:8px;margin-top:-26px}
+.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic) h4,.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic) p{max-width:none}
+.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic) h4{font-size:27px}.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic) p{font-size:17.5px}
+.lms-ss .ss-comp .sc .sc-cards.rows1.n5 .sc-card:not(.nopic) h4{font-size:23px}.lms-ss .ss-comp .sc .sc-cards.rows1.n5 .sc-card:not(.nopic) p{font-size:15.5px}
+.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic) .sc-n{order:-1}
+.lms-ss .ss-comp .sc .sc-cards.rows1 .sc-card:not(.nopic) .sc-ic{box-shadow:0 0 0 4px #fff}
+/* two rows and more: the view on the right, no icon */
+.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card:not(.nopic) .sc-ic,.lms-ss .ss-comp .sc .sc-cards.rows3 .sc-card:not(.nopic) .sc-ic{display:none}
+.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card:not(.nopic) .sc-pic,.lms-ss .ss-comp .sc .sc-cards.rows3 .sc-card:not(.nopic) .sc-pic{width:48%}
+.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card:not(.nopic) h4,.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card:not(.nopic) p,.lms-ss .ss-comp .sc .sc-cards.rows3 .sc-card:not(.nopic) h4,.lms-ss .ss-comp .sc .sc-cards.rows3 .sc-card:not(.nopic) p{max-width:56%}
+.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card:not(.nopic) h4{font-size:23px}.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card:not(.nopic) p{font-size:15px;line-height:1.36}
+.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card:not(.nopic) .sc-card-in{padding:16px 22px;gap:7px}
+.lms-ss .ss-comp .sc .sc-pic.panel{border:1px solid rgba(28,42,55,.2);border-radius:14px;background:#fff;box-shadow:0 16px 34px rgba(60,40,20,.16)}
+.lms-ss .ss-comp .sc .sc-pic.panel::after{background:linear-gradient(180deg,rgba(28,42,55,0) 55%,rgba(28,42,55,.4) 100%)}
+.lms-ss .ss-comp .sc .sc-pic.panel::before{background:var(--cu);height:5px;width:56px}
+.lms-ss .ss-comp .sc .sc-pic .sc-note{color:#fff!important}
+/* flow: steps that climb from left to right; the last one is the summit */
+.lms-ss .ss-comp .sc .sc-flow,.lms-ss .ss-comp .sc .sc-flow.n6,.lms-ss .ss-comp .sc .sc-flow.n7,.lms-ss .ss-comp .sc .sc-flow.nodesc{max-height:none;margin:0;gap:14px;align-items:flex-end}
+.lms-ss .ss-comp .sc .sc-step,.lms-ss .ss-comp .sc .sc-step:first-child,.lms-ss .ss-comp .sc .sc-step:last-child{clip-path:none;margin-right:0;background:rgba(255,255,255,.95);border:1px solid rgba(28,42,55,.16);border-top:6px solid var(--cu);border-radius:4px 4px 12px 12px;padding:22px 26px 24px;gap:11px;box-shadow:0 14px 30px rgba(60,40,20,.12);justify-content:flex-start;height:100%}
+.lms-ss .ss-comp .sc .sc-flow.n3 .sc-step:nth-child(1){height:74%}.lms-ss .ss-comp .sc .sc-flow.n3 .sc-step:nth-child(2){height:87%}
+.lms-ss .ss-comp .sc .sc-flow.n4 .sc-step:nth-child(1){height:70%}.lms-ss .ss-comp .sc .sc-flow.n4 .sc-step:nth-child(2){height:80%}.lms-ss .ss-comp .sc .sc-flow.n4 .sc-step:nth-child(3){height:90%}
+.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step:nth-child(1){height:68%}.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step:nth-child(2){height:76%}.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step:nth-child(3){height:84%}.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step:nth-child(4){height:92%}
+.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step:nth-child(1){height:70%}.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step:nth-child(2){height:76%}.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step:nth-child(3){height:82%}.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step:nth-child(4){height:88%}.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step:nth-child(5){height:94%}
+.lms-ss .ss-comp .sc .sc-flow .sc-step:last-child{height:100%;background:var(--slate);border-color:var(--slate);border-top-color:#E9B45A}
+.lms-ss .ss-comp .sc .sc-step:last-child b,.lms-ss .ss-comp .sc .sc-step:last-child p{color:#fff!important}
+.lms-ss .ss-comp .sc .sc-step:last-child .sc-n{color:#F1C06E!important}
+.lms-ss .ss-comp .sc .sc-step:last-child .sc-ic{background:#E9B45A;border-color:#E9B45A}.lms-ss .ss-comp .sc .sc-step:last-child .sc-ic svg{color:var(--slate)!important}
+.lms-ss .ss-comp .sc .sc-step .sc-ic{width:52px;height:52px}.lms-ss .ss-comp .sc .sc-step .sc-ic svg{width:26px;height:26px}
+.lms-ss .ss-comp .sc .sc-step b{font-size:29px;margin-top:6px}.lms-ss .ss-comp .sc .sc-step p{font-size:19px;line-height:1.42;color:rgba(28,42,55,.82)!important}
+.lms-ss .ss-comp .sc .sc-flow.n3 .sc-step{padding:26px 32px 28px}.lms-ss .ss-comp .sc .sc-flow.n3 .sc-step b{font-size:34px}.lms-ss .ss-comp .sc .sc-flow.n3 .sc-step p{font-size:22px}
+.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step{padding:18px 20px 20px}.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step b{font-size:23px}.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step p{font-size:16px}
+.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step{padding:16px 16px 18px}.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step b{font-size:20px}.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step p{font-size:14.5px}
+.lms-ss .ss-comp .sc .sc-flow.n5 .sc-step .sc-ic,.lms-ss .ss-comp .sc .sc-flow.n6 .sc-step .sc-ic{width:42px;height:42px}
+/* list: waypoints on a line */
+.lms-ss .ss-comp .sc .sc-list{position:relative}
+.lms-ss .ss-comp .sc .sc-row{border-top:1px dashed rgba(28,42,55,.3);padding:22px 0}
+.lms-ss .ss-comp .sc .sc-row i{color:var(--cu)!important;font-style:italic}
+.lms-ss .ss-comp .sc .sc-row p{color:var(--slate)!important;font-size:23px}.lms-ss .ss-comp .sc .sc-row .sc-lb{font-size:27px}.lms-ss .ss-comp .sc .sc-row .sc-lb+p{color:rgba(28,42,55,.8)!important;font-size:19px}
+.lms-ss .ss-comp .sc .sc-list.n4 .sc-row{padding:16px 0}.lms-ss .ss-comp .sc .sc-list.n5 .sc-row{padding:12px 0}
+/* columns: two camps; the second is the higher one */
+.lms-ss .ss-comp .sc .sc-cols{gap:24px}
+.lms-ss .ss-comp .sc .sc-col{padding:0 0 12px;overflow:hidden}
+.lms-ss .ss-comp .sc .sc-col-h{background:var(--cu2);padding:18px 24px;border-bottom:0;margin-bottom:0}
+.lms-ss .ss-comp .sc .sc-col:nth-child(2) .sc-col-h{background:var(--slate)}
+.lms-ss .ss-comp .sc .sc-col:nth-child(2) .sc-col-h b,.lms-ss .ss-comp .sc .sc-col:nth-child(2) .sc-col-h p{color:#fff!important}
+.lms-ss .ss-comp .sc .sc-col:nth-child(2) .sc-col-h .sc-ic{background:#E9B45A;border-color:#E9B45A}.lms-ss .ss-comp .sc .sc-col:nth-child(2) .sc-col-h .sc-ic svg{color:var(--slate)!important}
+.lms-ss .ss-comp .sc .sc-col-h b{font-size:26px;letter-spacing:.02em}
+.lms-ss .ss-comp .sc .sc-col-h p{color:rgba(28,42,55,.74)!important;font-size:13px}
+.lms-ss .ss-comp .sc .sc-col ul{padding:4px 24px 0}
+.lms-ss .ss-comp .sc .sc-col li{border-top:1px solid rgba(28,42,55,.14);font-size:18.5px;padding:10px 0}
+.lms-ss .ss-comp .sc.has-band .sc-split.cols .sc-col li{font-size:17.5px;padding:8px 0}
+/* compare, bars, statement */
+.lms-ss .ss-comp .sc .sc-cmp.a .sc-pic.top::before{background:var(--cu);height:6px}.lms-ss .ss-comp .sc .sc-cmp.b .sc-pic.top::before{background:var(--slate);height:6px}
+.lms-ss .ss-comp .sc .sc-vs{background:var(--slate);border-color:var(--slate);color:#fff!important}
+.lms-ss .ss-comp .sc .sc-bar-t{background:rgba(28,42,55,.1)}.lms-ss .ss-comp .sc .sc-bar-t span{background:linear-gradient(90deg,#D98958,var(--cu))}
+.lms-ss .ss-comp .sc .sc-bar em{color:var(--cu)!important}
+.lms-ss .ss-comp .sc .sc-statement p{border-left:5px solid var(--cu)}
+.lms-ss .ss-comp .sc .sc-q{background:#fff;border-color:var(--cu)}.lms-ss .ss-comp .sc .sc-q svg{color:var(--cu)!important}
+/* the key takeaway: a slate marker with a sunrise edge */
+.lms-ss .ss-comp .sc .sc-band{background:var(--slate);border:0;border-radius:12px;padding:15px 24px;margin-top:20px;box-shadow:inset 0 -4px 0 #E9B45A}
+.lms-ss .ss-comp .sc .sc-band p{color:#fff!important;font-size:20.5px}.lms-ss .ss-comp .sc .sc-band b{color:#F1C06E!important}
+.lms-ss .ss-comp .sc .sc-band .sc-ic{background:#E9B45A;border-color:#E9B45A}.lms-ss .ss-comp .sc .sc-band .sc-ic svg{color:var(--slate)!important}
+.lms-ss .ss-comp .sc .sc-cap{border-left-color:var(--cu)}
+.lms-ss .ss-comp .sc .sc-strip-cell,.lms-ss .ss-comp .sc .sc-strip-h{border-color:rgba(28,42,55,.18)}
+/* cover: the storyline as a route card */
+.lms-ss .ss-comp .sc .sc-ct{font-size:66px}
+.lms-ss .ss-comp .sc .sc-lede{color:rgba(28,42,55,.84)!important;font-size:23px}
+.lms-ss .ss-comp .sc .sc-cv-r{background:rgba(255,255,255,.95);border:1px solid rgba(28,42,55,.16);border-radius:14px;box-shadow:0 18px 40px rgba(60,40,20,.18);padding:30px 34px 32px;position:relative}
+.lms-ss .ss-comp .sc .sc-story{position:relative;gap:0}
+.lms-ss .ss-comp .sc .sc-story::before{content:"";position:absolute;left:15px;top:14px;bottom:22px;border-left:2px dashed rgba(180,81,42,.5)}
+.lms-ss .ss-comp .sc .sc-story li{color:var(--slate)!important;font-size:19.5px;padding:9px 0;align-items:start;position:relative}
+.lms-ss .ss-comp .sc .sc-story li i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#fff;border:2px solid var(--cu);color:var(--cu)!important;font-size:14px;font-family:Inter,sans-serif;font-weight:800;position:relative;z-index:1}
+.lms-ss .ss-comp .sc .sc-story li:last-child i{background:var(--cu);color:#fff!important}
+/* close */
+.lms-ss .ss-comp .sc.sc-close .sc-cl{right:auto;width:1100px}
+.lms-ss .ss-comp .sc .sc-takes{gap:14px 18px}
+.lms-ss .ss-comp .sc .sc-takes li{border-top:0;padding:16px 20px;background:rgba(255,255,255,.95);border:1px solid rgba(28,42,55,.16);border-radius:12px;box-shadow:0 10px 24px rgba(60,40,20,.1)}
+.lms-ss .ss-comp .sc .sc-takes li i{color:var(--cu)!important;font-style:italic}
+.lms-ss .ss-comp .sc .sc-takes li b{color:var(--cu)!important}
+.lms-ss .ss-comp .sc .sc-takes li span{color:var(--slate)!important;font-size:19.5px}
+.lms-ss .ss-comp .sc .sc-cl .sc-ct{margin-bottom:26px;font-size:52px}
+.lms-ss .ss-comp .sc .sc-next{color:rgba(28,42,55,.8)!important;margin-top:26px}.lms-ss .ss-comp .sc .sc-next b{color:var(--cu)!important}
+/* thumbnails */
+.lms-vitem .vi-comp{background:#F4EEE5}
+.lms-vitem .vi-comp img{filter:saturate(.85) brightness(1.1);opacity:.6}
+.lms-vitem .vi-comp b{color:#1C2A37;text-shadow:none;font-weight:700;z-index:1}
+.lms-vitem .vi-comp::before{background:#B4512A;height:4px;width:26px}
+.lms-vitem .vi-comp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(244,238,229,.15),rgba(244,238,229,.94) 62%)}
+/* exhibits in the light lesson theme take the ascent colours: copper lines on warm sand */
+:root[data-theme="light"] .lmsp.lmsp{--x-ink:#1C2A37;--x-ink2:rgba(28,42,55,.84);--x-ink3:rgba(28,42,55,.68);--x-gold:#A5471F;--x-gold2:#A5471F;--x-dot:#B4512A;
+  --x-line:rgba(180,81,42,.22);--x-line2:rgba(180,81,42,.46);--x-hair:rgba(28,42,55,.09);
+  --x-frame:linear-gradient(155deg,#FFFEFC 0%,#FBF3EA 58%,#F5E6D7 100%);--x-wash:rgba(180,81,42,.06);
+  --x-tier:linear-gradient(100deg,#F6E2D3 0%,#FFFFFF 42%,#FFFFFF 100%);--x-med:radial-gradient(circle at 50% 32%,#FFFFFF,#F3DCCB 82%);--x-glow:rgba(180,81,42,.2)}
+/* the glow and the watermark stay inside their card, so the fit pass measures only the words */
+.lms-ss .ss-comp .sc .sc-card.nopic::after{right:0;bottom:0;width:180px;height:180px;border-radius:0;background:radial-gradient(circle at 100% 100%,rgba(180,81,42,.16),rgba(180,81,42,0) 70%)}
+.lms-ss .ss-comp .sc .sc-card.nopic .sc-wm{right:10px;bottom:8px;line-height:0;transform:none}
+.lms-ss .ss-comp .sc .sc-card.nopic .sc-wm svg{width:120px;height:120px}
+.lms-ss .ss-comp .sc .sc-cards.rows2 .sc-card.nopic .sc-wm svg,.lms-ss .ss-comp .sc .sc-cards.rows3 .sc-card.nopic .sc-wm svg,.lms-ss .ss-comp .sc .sc-cards.n8 .sc-card.nopic .sc-wm svg{width:78px;height:78px}
+/* the fit pass: when a body would overflow, the player marks the slide tight, then tighter; the theme's own sizes step down with it */
+.lms-ss .ss-comp .sc.tight .sc-card h4{font-size:23px!important}.lms-ss .ss-comp .sc.tight .sc-card p{font-size:15.5px!important;line-height:1.34!important}
+.lms-ss .ss-comp .sc.tight .sc-card-in{padding:14px 18px!important;gap:6px!important}
+.lms-ss .ss-comp .sc.tight .sc-step b{font-size:24px!important}.lms-ss .ss-comp .sc.tight .sc-step p{font-size:16.5px!important;line-height:1.34!important}
+.lms-ss .ss-comp .sc.tight .sc-step{padding-top:20px!important;padding-bottom:18px!important;gap:9px!important}
+.lms-ss .ss-comp .sc.tight .sc-step .sc-ic{width:44px!important;height:44px!important}
+.lms-ss .ss-comp .sc.tight .sc-col li{font-size:16px!important;padding:6px 0!important}.lms-ss .ss-comp .sc.tight .sc-col-h{padding:12px 20px!important}.lms-ss .ss-comp .sc.tight .sc-col-h b{font-size:22px!important}
+.lms-ss .ss-comp .sc.tight .sc-row{padding-top:10px!important;padding-bottom:10px!important}.lms-ss .ss-comp .sc.tight .sc-row p{font-size:19px!important}.lms-ss .ss-comp .sc.tight .sc-row .sc-lb{font-size:22px!important}.lms-ss .ss-comp .sc.tight .sc-row .sc-lb+p{font-size:16px!important}
+.lms-ss .ss-comp .sc.tight .sc-band{padding:10px 20px!important;margin-top:12px!important}.lms-ss .ss-comp .sc.tight .sc-band p{font-size:17px!important}
+.lms-ss .ss-comp .sc.tight .sc-cmp p{font-size:19px!important}.lms-ss .ss-comp .sc.tight .sc-cmp .sc-lb{font-size:27px!important}.lms-ss .ss-comp .sc.tight .sc-statement p{font-size:36px!important}
+.lms-ss .ss-comp .sc.tighter .sc-card h4{font-size:19.5px!important}.lms-ss .ss-comp .sc.tighter .sc-card p{font-size:13.5px!important;line-height:1.3!important}
+.lms-ss .ss-comp .sc.tighter .sc-card-in{padding:11px 15px!important;gap:4px!important}
+.lms-ss .ss-comp .sc.tighter .sc-card .sc-ic,.lms-ss .ss-comp .sc.tighter .sc-step .sc-ic{width:36px!important;height:36px!important}
+.lms-ss .ss-comp .sc.tighter .sc-card .sc-ic svg,.lms-ss .ss-comp .sc.tighter .sc-step .sc-ic svg{width:18px!important;height:18px!important}
+.lms-ss .ss-comp .sc.tighter .sc-step b{font-size:20.5px!important;margin-top:2px!important}.lms-ss .ss-comp .sc.tighter .sc-step p{font-size:14.5px!important;line-height:1.3!important}
+.lms-ss .ss-comp .sc.tighter .sc-step{padding-top:14px!important;padding-bottom:12px!important;gap:6px!important}
+.lms-ss .ss-comp .sc.tighter .sc-col li{font-size:14px!important;padding:4px 0!important;gap:10px!important}.lms-ss .ss-comp .sc.tighter .sc-col li .sc-ic{width:30px!important;height:30px!important}
+.lms-ss .ss-comp .sc.tighter .sc-col-h{padding:9px 16px!important}.lms-ss .ss-comp .sc.tighter .sc-col-h b{font-size:19px!important}.lms-ss .ss-comp .sc.tighter .sc-col-h .sc-ic.big{width:44px!important;height:44px!important}
+.lms-ss .ss-comp .sc.tighter .sc-row{padding-top:6px!important;padding-bottom:6px!important}.lms-ss .ss-comp .sc.tighter .sc-row p{font-size:17px!important}.lms-ss .ss-comp .sc.tighter .sc-row .sc-lb{font-size:19.5px!important}.lms-ss .ss-comp .sc.tighter .sc-row .sc-lb+p{font-size:14.5px!important}
+.lms-ss .ss-comp .sc.tighter .sc-row i{font-size:30px!important}.lms-ss .ss-comp .sc.tighter .sc-row .sc-ic{width:36px!important;height:36px!important}
+.lms-ss .ss-comp .sc.tighter .sc-band{padding:8px 18px!important;margin-top:10px!important}.lms-ss .ss-comp .sc.tighter .sc-band p{font-size:15.5px!important}.lms-ss .ss-comp .sc.tighter .sc-band .sc-ic{width:38px!important;height:38px!important}
+.lms-ss .ss-comp .sc.tighter .sc-cmp p{font-size:17px!important}.lms-ss .ss-comp .sc.tighter .sc-cmp .sc-lb{font-size:24px!important}.lms-ss .ss-comp .sc.tighter .sc-statement p{font-size:30px!important}
+.lms-ss .ss-comp .sc.tighter .sc-h1{font-size:36px!important}.lms-ss .ss-comp .sc.tighter .sc-sub{font-size:18px!important}
+/* long storylines step down a size so the card stays inside the sheet */
+.lms-ss .ss-comp .sc .sc-story:has(li:nth-child(5)) li{font-size:17px;padding:6px 0;line-height:1.34}
+/* worked example: the weak draft faded, the strong one under a copper rule; mistakes and fixes as waypoints on one card */
+.lms-ss .ss-comp .sc .sc-exc{background:rgba(255,255,255,.94);border:1px solid rgba(28,42,55,.16);border-radius:14px;box-shadow:0 14px 30px rgba(60,40,20,.12)}
+.lms-ss .ss-comp .sc .sc-exc.no{background:rgba(255,255,255,.58)}.lms-ss .ss-comp .sc .sc-exc.no p{color:rgba(28,42,55,.74)!important}
+.lms-ss .ss-comp .sc .sc-exl{color:rgba(28,42,55,.68)!important}
+.lms-ss .ss-comp .sc .sc-exc.ok{box-shadow:inset 0 6px 0 var(--cu),0 14px 30px rgba(60,40,20,.12)}
+.lms-ss .ss-comp .sc .sc-exc.ok .sc-exl,.lms-ss .ss-comp .sc .sc-exc.ok .sc-exl i{color:var(--cu)!important}
+.lms-ss .ss-comp .sc .sc-fixes{background:rgba(255,255,255,.94);border:1px solid rgba(28,42,55,.16);border-radius:14px;box-shadow:0 14px 30px rgba(60,40,20,.12);padding:16px 32px;flex:0 1 auto;margin:auto 0}
+.lms-ss .ss-comp .sc .sc-fix{border-top:1px dashed rgba(28,42,55,.3)}.lms-ss .ss-comp .sc .sc-fix.hd{border-top:0;border-bottom:1.5px solid var(--slate)}.lms-ss .ss-comp .sc .sc-fix.hd+.sc-fix{border-top:0}
+.lms-ss .ss-comp .sc .sc-fix.hd b{color:rgba(28,42,55,.7)!important}
+.lms-ss .ss-comp .sc .sc-fix i,.lms-ss .ss-comp .sc .sc-fx-a{color:var(--cu)!important}.lms-ss .ss-comp .sc .sc-fix i{font-style:italic}
+.lms-ss .ss-comp .sc .sc-fix p.no{color:rgba(28,42,55,.72)!important}
