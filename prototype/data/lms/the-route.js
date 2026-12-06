@@ -28276,7 +28276,7 @@ window.MT_LMS['the-route'] = {
       },
       {
        "en": "Name the three yeses (manager, room, slot) and what each depends on.",
-       "id": "Menyebutkan tiga “ya” (atasan, ruangan, kursi) dan apa yang menentukan masing-masing."
+       "id": "Menyebutkan tiga “ya” (atasan, peserta rapat, posisi) dan apa yang menentukan masing-masing."
       },
       {
        "en": "Find the formal rules in your own organisation: grades, time-in-grade, windows, assessments.",
@@ -29364,7 +29364,7 @@ window.MT_LMS['the-route'] = {
        },
        "body": {
         "en": "For your next level, rate each yes (manager, room, slot) as strong, uncertain or weak, with the evidence for your rating and the one move that would strengthen the weakest.",
-        "id": "Untuk level berikutnya, nilai setiap “ya” (atasan, ruangan, kursi) sebagai kuat, belum pasti, atau lemah, beserta bukti penilaianmu dan satu langkah yang bisa memperkuat yang paling lemah."
+        "id": "Untuk level berikutnya, nilai setiap “ya” (atasan, peserta rapat, posisi) sebagai kuat, belum pasti, atau lemah, beserta bukti penilaianmu dan satu langkah yang bisa memperkuat yang paling lemah."
        },
        "debrief": {
         "en": "If yes one is weak, nothing else matters yet: start with your manager. If yes three is weak, plan for the next cycle, and prepare as seriously as if it were this one.",
@@ -29520,7 +29520,7 @@ window.MT_LMS['the-route'] = {
        "options": [
         {
          "en": "The room picks randomly",
-         "id": "Ruangan memilih secara acak"
+         "id": "Peserta rapat memilih secara acak"
         },
         {
          "en": "The one with the file usually wins",
@@ -29538,7 +29538,7 @@ window.MT_LMS['the-route'] = {
        "correct": 1,
        "why": {
         "en": "The room can only decide on what is in front of it.",
-        "id": "Ruangan hanya bisa memutuskan berdasarkan apa yang ada di depannya."
+        "id": "Peserta rapat hanya bisa memutuskan berdasarkan apa yang ada di depannya."
        }
       },
       {
@@ -30936,7 +30936,7 @@ window.MT_LMS['the-route'] = {
        "correct": 1,
        "why": {
         "en": "Cautious rooms prefer to confirm a level already reached.",
-        "id": "Ruangan yang berhati-hati lebih suka mengesahkan level yang sudah dicapai."
+        "id": "Peserta rapat yang berhati-hati lebih suka mengesahkan level yang sudah dicapai."
        }
       },
       {
@@ -38749,7 +38749,7 @@ window.MT_LMS['the-route'] = {
         "cols": [
          {
           "en": "Room",
-          "id": "Ruangan"
+          "id": "Peserta rapat"
          },
          {
           "en": "What is decided",

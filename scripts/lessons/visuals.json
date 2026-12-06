@@ -1,0 +1,603 @@
+{
+ "_readme": "Hand-made visuals for the reading sections of The Pack and The Rope that were long, unbroken prose (scripts/lessons/addvisuals.js inserts them; run it again and nothing changes). Each entry adds a stats, funnel, flow or table block, in both languages, built only from facts the section already states.",
+ "items": [
+  {
+   "slug": "the-pack",
+   "lesson": "1.1",
+   "h": "The two ladders",
+   "field": "table",
+   "value": {
+    "cols": [
+     {
+      "en": "Rung",
+      "id": "Urutan"
+     },
+     {
+      "en": "Job seekers search",
+      "id": "Pencari kerja mencari"
+     },
+     {
+      "en": "Employers hire",
+      "id": "Perusahaan merekrut"
+     }
+    ],
+    "rowHead": true,
+    "rows": [
+     [
+      {
+       "en": "1",
+       "id": "1"
+      },
+      {
+       "en": "Send CVs and answer postings",
+       "id": "Kirim CV dan lamar lowongan"
+      },
+      {
+       "en": "Someone already inside: employee, intern, contractor, volunteer",
+       "id": "Orang yang sudah di dalam: karyawan, anak magang, kontraktor, relawan"
+      }
+     ],
+     [
+      {
+       "en": "2",
+       "id": "2"
+      },
+      {
+       "en": "Agencies",
+       "id": "Agen penyalur"
+      },
+      {
+       "en": "Someone a trusted colleague vouches for",
+       "id": "Orang yang direkomendasikan rekan yang dipercaya"
+      }
+     ],
+     [
+      {
+       "en": "3",
+       "id": "3"
+      },
+      {
+       "en": "Ask friends and contacts",
+       "id": "Bertanya ke teman dan kenalan"
+      },
+      {
+       "en": "A stranger who arrives with proof of work",
+       "id": "Orang baru yang datang membawa bukti kerja"
+      }
+     ],
+     [
+      {
+       "en": "4",
+       "id": "4"
+      },
+      {
+       "en": "Turn up with evidence, or temporary work",
+       "id": "Datang membawa bukti, atau kerja sementara"
+      },
+      {
+       "en": "Postings and unsolicited CVs",
+       "id": "Lowongan dan CV yang dikirim tanpa diminta"
+      }
+     ]
+    ],
+    "caption": {
+     "en": "The two ladders run in almost opposite directions (Bolles, ch. 2). Each rung up the employer’s ladder gives them more evidence of how you work.",
+     "id": "Kedua tangga ini berjalan hampir berlawanan arah (Bolles, bab 2). Setiap anak tangga ke atas di tangga perusahaan memberi mereka lebih banyak bukti tentang caramu bekerja."
+    }
+   }
+  },
+  {
+   "slug": "the-rope",
+   "lesson": "1.1",
+   "h": "Two directions of evaluation",
+   "field": "flow",
+   "value": {
+    "title": {
+     "en": "Your side of the evaluation: four questions",
+     "id": "Penilaian dari sisimu: empat pertanyaan"
+    },
+    "items": [
+     {
+      "h": {
+       "en": "Do I want this work?",
+       "id": "Apakah aku menginginkan pekerjaan ini?"
+      },
+      "sub": {
+       "en": "The tasks of a normal week",
+       "id": "Isi tugas di minggu yang biasa"
+      }
+     },
+     {
+      "h": {
+       "en": "Will I learn here?",
+       "id": "Apakah aku akan belajar di sini?"
+      },
+      "sub": {
+       "en": "Who teaches, and how feedback is given",
+       "id": "Siapa yang mengajari, dan bagaimana masukan diberikan"
+      }
+     },
+     {
+      "h": {
+       "en": "Can I trust these people?",
+       "id": "Bisakah aku memercayai orang-orang ini?"
+      },
+      "sub": {
+       "en": "How you were invited, how long you waited, whether they read your CV",
+       "id": "Cara kamu diundang, berapa lama kamu menunggu, apakah CV-mu dibaca"
+      }
+     },
+     {
+      "h": {
+       "en": "Is the offer fair?",
+       "id": "Apakah tawarannya adil?"
+      },
+      "sub": {
+       "en": "Decided in Module 10, with the offer in front of you",
+       "id": "Diputuskan di Modul 10, saat tawarannya sudah di tangan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slug": "the-rope",
+   "lesson": "5.1",
+   "h": "Answer length",
+   "field": "stats",
+   "value": [
+    {
+     "v": "20–45 s",
+     "l": {
+      "en": "Most HR answers",
+      "id": "Kebanyakan jawaban HR"
+     }
+    },
+    {
+     "v": {
+      "en": "10 s",
+      "id": "10 dtk"
+     },
+     "l": {
+      "en": "Factual answers: start date, location",
+      "id": "Jawaban faktual: tanggal mulai, lokasi"
+     }
+    },
+    {
+     "v": {
+      "en": "60 s",
+      "id": "60 dtk"
+     },
+     "l": {
+      "en": "The opening, the one exception",
+      "id": "Pembukaan, satu-satunya pengecualian"
+     }
+    },
+    {
+     "v": {
+      "en": "8 of 15 min",
+      "id": "8 dari 15 mnt"
+     },
+     "l": {
+      "en": "Your share of a phone screen",
+      "id": "Jatah bicaramu di seleksi telepon"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "the-rope",
+   "lesson": "5.3",
+   "h": "Anchoring: the reason to research, not to inflate",
+   "field": "table",
+   "value": {
+    "cols": [
+     {
+      "en": "Your answer",
+      "id": "Jawabanmu"
+     },
+     {
+      "en": "Effect on the anchor",
+      "id": "Efek pada patokan"
+     },
+     {
+      "en": "Result",
+      "id": "Akibatnya"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "A researched, defensible range",
+       "id": "Rentang yang sudah diriset dan bisa dipertanggungjawabkan"
+      },
+      {
+       "en": "HR sees where it came from and adjusts from it",
+       "id": "HR melihat asal angkanya dan menyesuaikan dari situ"
+      },
+      {
+       "en": "A good anchor",
+       "id": "Patokan yang baik"
+      }
+     ],
+     [
+      {
+       "en": "An inflated number",
+       "id": "Angka yang dibesar-besarkan"
+      },
+      {
+       "en": "HR knows the band; you either did not research or are testing them",
+       "id": "HR tahu rentangnya; kamu terlihat tidak meriset atau sedang menguji mereka"
+      },
+      {
+       "en": "Credibility drops",
+       "id": "Kepercayaan turun"
+      }
+     ],
+     [
+      {
+       "en": "“Terserah”",
+       "id": "“Terserah”"
+      },
+      {
+       "en": "The anchor goes to HR, who names the bottom of the band",
+       "id": "Patokan diambil HR, yang menyebut batas bawah rentang"
+      },
+      {
+       "en": "Costly",
+       "id": "Merugikan"
+      }
+     ],
+     [
+      {
+       "en": "A fixed package, acknowledged",
+       "id": "Paket tetap, dan kamu menyebutnya"
+      },
+      {
+       "en": "There is nothing to anchor",
+       "id": "Tidak ada yang perlu dipatok"
+      },
+      {
+       "en": "Safe",
+       "id": "Aman"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "the-rope",
+   "lesson": "6.4",
+   "h": "Mental maths tips",
+   "field": "table",
+   "value": {
+    "cols": [
+     {
+      "en": "Instead of holding",
+      "id": "Daripada mengingat"
+     },
+     {
+      "en": "Say",
+      "id": "Ucapkan"
+     },
+     {
+      "en": "The trick",
+      "id": "Caranya"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "Rp 4.500.000",
+       "id": "Rp 4.500.000"
+      },
+      {
+       "en": "“4,5 juta”",
+       "id": "“4,5 juta”"
+      },
+      {
+       "en": "Thousands and millions",
+       "id": "Ribuan dan jutaan"
+      }
+     ],
+     [
+      {
+       "en": "68.4 million households",
+       "id": "68,4 juta rumah tangga"
+      },
+      {
+       "en": "“sekitar 70 juta”",
+       "id": "“sekitar 70 juta”"
+      },
+      {
+       "en": "One significant figure",
+       "id": "Satu angka penting"
+      }
+     ],
+     [
+      {
+       "en": "12.5%",
+       "id": "12,5%"
+      },
+      {
+       "en": "“seperdelapan”",
+       "id": "“seperdelapan”"
+      },
+      {
+       "en": "Percentages as fractions",
+       "id": "Persen menjadi pecahan"
+      }
+     ],
+     [
+      {
+       "en": "11 sponsors × Rp 7.7 million",
+       "id": "11 sponsor × Rp 7,7 juta"
+      },
+      {
+       "en": "“sebelas kali kira-kira 8 juta, sekitar 85 juta”",
+       "id": "“sebelas kali kira-kira 8 juta, sekitar 85 juta”"
+      },
+      {
+       "en": "Round, then say which way",
+       "id": "Bulatkan, lalu sebut arahnya"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "the-rope",
+   "lesson": "6.5",
+   "h": "The follow-up Q&A: what they are really asking",
+   "field": "table",
+   "value": {
+    "cols": [
+     {
+      "en": "The question",
+      "id": "Pertanyaannya"
+     },
+     {
+      "en": "What it tests",
+      "id": "Yang diuji"
+     },
+     {
+      "en": "The right shape",
+      "id": "Bentuk jawaban yang tepat"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "“Kenapa kamu asumsikan…?”",
+       "id": "“Kenapa kamu asumsikan…?”"
+      },
+      {
+       "en": "Judgement",
+       "id": "Cara menimbang"
+      },
+      {
+       "en": "The assumption, the alternative, why you chose, what changes if wrong",
+       "id": "Asumsinya, pilihan lain, alasan memilih, apa yang berubah kalau salah"
+      }
+     ],
+     [
+      {
+       "en": "“Kenapa bukan …?”",
+       "id": "“Kenapa bukan …?”"
+      },
+      {
+       "en": "The rejected alternative",
+       "id": "Pilihan yang ditolak"
+      },
+      {
+       "en": "You considered it, the one reason it lost, when it would win",
+       "id": "Kamu sudah mempertimbangkannya, satu alasan kalahnya, kapan ia akan menang"
+      }
+     ],
+     [
+      {
+       "en": "“Kalau kami lakukan ini, apa yang berubah?”",
+       "id": "“Kalau kami lakukan ini, apa yang berubah?”"
+      },
+      {
+       "en": "Implementation",
+       "id": "Pelaksanaan"
+      },
+      {
+       "en": "The first week, the first metric, the owner",
+       "id": "Minggu pertama, angka pertama yang dipantau, penanggung jawabnya"
+      }
+     ],
+     [
+      {
+       "en": "“Berapa lama ini?”",
+       "id": "“Berapa lama ini?”"
+      },
+      {
+       "en": "The time-box",
+       "id": "Batas waktu"
+      },
+      {
+       "en": "The honest hours, from the assumptions page",
+       "id": "Jam kerja yang jujur, dari halaman asumsi"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "the-rope",
+   "lesson": "7.2",
+   "h": "Quieter candidates: three high-value interventions",
+   "field": "flow",
+   "value": {
+    "title": {
+     "en": "Three planned contributions, under two minutes of airtime",
+     "id": "Tiga kontribusi terencana, kurang dari dua menit bicara"
+    },
+    "items": [
+     {
+      "h": {
+       "en": "Minute 2 · Structure",
+       "id": "Menit ke-2 · Struktur"
+      },
+      "sub": {
+       "en": "The opening question, rehearsed until automatic",
+       "id": "Pertanyaan pembuka, dilatih sampai otomatis"
+      }
+     },
+     {
+      "h": {
+       "en": "Mid-discussion · One analysis",
+       "id": "Tengah diskusi · Satu analisis"
+      },
+      "sub": {
+       "en": "A number from your notes, tied to one option",
+       "id": "Satu angka dari catatanmu, dikaitkan dengan satu pilihan"
+      }
+     },
+     {
+      "h": {
+       "en": "Minus 5 · One summary",
+       "id": "Lima menit terakhir · Satu rangkuman"
+      },
+      "sub": {
+       "en": "Or visible support for whoever summarises, with one improvement",
+       "id": "Atau dukungan terlihat untuk yang merangkum, ditambah satu perbaikan"
+      }
+     },
+     {
+      "h": {
+       "en": "Any time · One invitation",
+       "id": "Kapan saja · Satu ajakan"
+      },
+      "sub": {
+       "en": "To a silent member: one sentence, scores Collaboration",
+       "id": "Untuk anggota yang diam: satu kalimat, menambah nilai Kolaborasi"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "slug": "the-rope",
+   "lesson": "7.2",
+   "h": "Local dynamics: seniority, open disagreement, musyawarah",
+   "field": "table",
+   "value": {
+    "cols": [
+     {
+      "en": "Dynamic",
+      "id": "Kebiasaan"
+     },
+     {
+      "en": "What assessors see",
+      "id": "Yang dilihat penilai"
+     },
+     {
+      "en": "The move",
+      "id": "Langkahnya"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "Seniority deference",
+       "id": "Sungkan pada senior"
+      },
+      {
+       "en": "The group drifts toward one voice without testing it",
+       "id": "Kelompok mengikuti satu suara tanpa mengujinya"
+      },
+      {
+       "en": "“Saya melihatnya agak berbeda, Mas, karena di brief…”",
+       "id": "“Saya melihatnya agak berbeda, Mas, karena di brief…”"
+      }
+     ],
+     [
+      {
+       "en": "Reluctance to disagree openly",
+       "id": "Enggan berbeda pendapat terang-terangan"
+      },
+      {
+       "en": "Silence or a vague “mungkin bisa dipertimbangkan…”, which cannot be scored",
+       "id": "Diam, atau “mungkin bisa dipertimbangkan…” yang samar dan tidak bisa dinilai"
+      },
+      {
+       "en": "Name the point, give the reason, offer the alternative as a question",
+       "id": "Sebut poinnya, beri alasan, tawarkan alternatif sebagai pertanyaan"
+      }
+     ],
+     [
+      {
+       "en": "Musyawarah",
+       "id": "Musyawarah"
+      },
+      {
+       "en": "A warm discussion that ends with no choice",
+       "id": "Diskusi yang hangat tetapi berakhir tanpa keputusan"
+      },
+      {
+       "en": "“Kita sudah sepakat A dan B; untuk C, bagaimana kalau kita putuskan sekarang?”",
+       "id": "“Kita sudah sepakat A dan B; untuk C, bagaimana kalau kita putuskan sekarang?”"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "the-rope",
+   "lesson": "8.4",
+   "h": "The thank-you message, within twenty-four hours",
+   "field": "flow",
+   "value": {
+    "title": {
+     "en": "Four sentences, sent within 24 hours",
+     "id": "Empat kalimat, dikirim dalam 24 jam"
+    },
+    "items": [
+     {
+      "h": {
+       "en": "Specific thanks",
+       "id": "Terima kasih yang spesifik"
+      },
+      "sub": {
+       "en": "One moment from the conversation",
+       "id": "Satu momen dari percakapan"
+      }
+     },
+     {
+      "h": {
+       "en": "One addition",
+       "id": "Satu tambahan"
+      },
+      "sub": {
+       "en": "A missed point, a corrected fact, or a promised answer",
+       "id": "Poin yang terlewat, fakta yang dikoreksi, atau jawaban yang dijanjikan"
+      }
+     },
+     {
+      "h": {
+       "en": "One line of interest",
+       "id": "Satu kalimat minat"
+      },
+      "sub": {
+       "en": "Signal, not flattery",
+       "id": "Sinyal, bukan sanjungan"
+      }
+     },
+     {
+      "h": {
+       "en": "The next step, as they stated it",
+       "id": "Langkah berikutnya, seperti yang mereka sebutkan"
+      },
+      "sub": {
+       "en": "One message to the chair or HR, not one per panellist",
+       "id": "Satu pesan ke ketua panel atau HR, bukan satu per anggota panel"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

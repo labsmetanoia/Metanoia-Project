@@ -279,6 +279,85 @@ window.MT_LMS['the-pack'] = {
         "en": "Richard Bolles set out a simple but powerful comparison that later authors keep returning to <i>(Bolles, What Color Is Your Parachute?, ch. 2)</i>. Job seekers prefer to search in roughly this order: send CVs and answer postings first; then agencies; then ask friends and contacts; and only reluctantly, turn up with evidence of work or find a way in through temporary work. Employers prefer almost the exact reverse. Their first choice is someone already inside. An employee, intern, contractor or volunteer whose work they have seen. Next, someone a trusted colleague vouches for. Next, a stranger who arrives with proof of what they can do. Only near the bottom do they turn to postings and unsolicited CVs. The logic is not snobbery; it is risk. Each rung up the employer’s ladder gives them more evidence about how you will actually work. Dalton reports an illustrative figure from one large organisation where roughly twelve hires came through internal referral for every one from online postings <span class=\"ev ev-dated\">Dated</span>. A single-organisation figure; use it as an illustration, not a universal ratio <i>(Dalton, introduction)</i>. Verma reports a similar pattern among Indian employers, with employee referral the largest single channel <span class=\"ev ev-dated\">Dated</span>, a consultancy survey, indicative only <i>(Verma, Job Search Secrets, ch. 3)</i>. The exact numbers vary; the direction does not.",
         "id": "Richard Bolles membuat perbandingan sederhana tetapi tajam, yang terus dikutip penulis-penulis sesudahnya <i>(Bolles, What Color Is Your Parachute?, bab 2)</i>. Pencari kerja biasanya bergerak dengan urutan begini: kirim CV dan jawab iklan lowongan lebih dulu; lalu lewat agen penyalur; lalu bertanya ke teman dan kenalan; dan baru dengan setengah hati datang membawa bukti kerja atau masuk lewat pekerjaan sementara. Perusahaan justru menyukai urutan yang hampir persis sebaliknya. Pilihan pertama mereka adalah orang yang sudah ada di dalam: karyawan, anak magang, pekerja kontrak, atau relawan yang hasil kerjanya sudah mereka lihat. Berikutnya, orang yang dijamin oleh rekan yang mereka percaya. Berikutnya lagi, orang asing yang datang membawa bukti kemampuan. Baru di bagian paling bawah mereka menoleh ke iklan lowongan dan CV yang datang tanpa diminta. Ini bukan soal gengsi, melainkan soal risiko. Setiap anak tangga di tangga perusahaan memberi mereka lebih banyak bukti tentang cara kerjamu yang sesungguhnya. Dalton mengutip angka dari satu organisasi besar: kira-kira dua belas orang direkrut lewat rekomendasi internal untuk setiap satu orang yang masuk lewat lowongan daring <span class=\"ev ev-dated\">Lawas</span>. Itu angka satu organisasi; pakai sebagai gambaran, bukan rasio umum <i>(Dalton, pendahuluan)</i>. Verma menemukan pola serupa di perusahaan-perusahaan India: rekomendasi karyawan adalah saluran terbesar <span class=\"ev ev-dated\">Lawas</span>, dari survei sebuah konsultan, sekadar indikasi <i>(Verma, Job Search Secrets, bab 3)</i>. Angkanya bisa beda-beda; arahnya tidak."
        },
+       "table": {
+        "cols": [
+         {
+          "en": "Rung",
+          "id": "Urutan"
+         },
+         {
+          "en": "Job seekers search",
+          "id": "Pencari kerja mencari"
+         },
+         {
+          "en": "Employers hire",
+          "id": "Perusahaan merekrut"
+         }
+        ],
+        "rowHead": true,
+        "rows": [
+         [
+          {
+           "en": "1",
+           "id": "1"
+          },
+          {
+           "en": "Send CVs and answer postings",
+           "id": "Kirim CV dan lamar lowongan"
+          },
+          {
+           "en": "Someone already inside: employee, intern, contractor, volunteer",
+           "id": "Orang yang sudah di dalam: karyawan, anak magang, kontraktor, relawan"
+          }
+         ],
+         [
+          {
+           "en": "2",
+           "id": "2"
+          },
+          {
+           "en": "Agencies",
+           "id": "Agen penyalur"
+          },
+          {
+           "en": "Someone a trusted colleague vouches for",
+           "id": "Orang yang direkomendasikan rekan yang dipercaya"
+          }
+         ],
+         [
+          {
+           "en": "3",
+           "id": "3"
+          },
+          {
+           "en": "Ask friends and contacts",
+           "id": "Bertanya ke teman dan kenalan"
+          },
+          {
+           "en": "A stranger who arrives with proof of work",
+           "id": "Orang baru yang datang membawa bukti kerja"
+          }
+         ],
+         [
+          {
+           "en": "4",
+           "id": "4"
+          },
+          {
+           "en": "Turn up with evidence, or temporary work",
+           "id": "Datang membawa bukti, atau kerja sementara"
+          },
+          {
+           "en": "Postings and unsolicited CVs",
+           "id": "Lowongan dan CV yang dikirim tanpa diminta"
+          }
+         ]
+        ],
+        "caption": {
+         "en": "The two ladders run in almost opposite directions (Bolles, ch. 2). Each rung up the employer’s ladder gives them more evidence of how you work.",
+         "id": "Kedua tangga ini berjalan hampir berlawanan arah (Bolles, bab 2). Setiap anak tangga ke atas di tangga perusahaan memberi mereka lebih banyak bukti tentang caramu bekerja."
+        }
+       },
        "key": {
         "en": "Job seekers search in almost the opposite order to the one employers prefer to hire in.",
         "id": "Pencari kerja bergerak dengan urutan yang hampir berkebalikan dari urutan yang disukai perusahaan saat merekrut."
@@ -81193,9 +81272,51 @@ window.MT_LMS['the-pack'] = {
         "id": "Sepuluh kaidah"
        },
        "body": {
-        "en": "1 <b>Standard spelling</b>: risiko, analisis, apotek, praktik, nasihat, izin, sistem, kualitas, aktivitas, Februari, antre, jadwal, zaman, silakan, sekadar, telanjur. 2 <b>“di”</b>: separate before a place (di antara, di atas), joined as a passive prefix (diadakan, diparkir); if “ke” or “dari” could replace it, it is a preposition. 3 <b>Capitals</b>: geographical names (Selat Sunda, Danau Toba) yes; names of kinds derived from places (pisang ambon, jeruk bali) no; kinship terms only in direct address. 4 <b>Comma</b> before tetapi, melainkan, sedangkan; after a subordinate clause that opens the sentence; none after “bahwa”. 5 <b>Compound words</b>: separate (tanggung jawab); joined when both a prefix and a suffix enclose them (pertanggungjawaban); only the affixed part joins otherwise (bertanggung jawab). 6 <b>Abbreviations</b>: two-letter common abbreviations take a full stop after each letter (a.n., u.b., s.d., d.a.); titles are abbreviated with stops (Dr., M.Si., S.E.) and separated from the name by a comma. 7 <b>Numbers</b>: one or two words are written in words (dua belas) except in listed series (250 peserta dari 12 provinsi); never a numeral at the start of a sentence. 8 <b>Colon</b> only after a complete statement that introduces a list; not when the list completes the statement. 9 <b>Effective sentences</b>: no preposition before the subject (not “Bagi seluruh pegawai harus …”), no redundancy (hadirin is already plural), parallel forms in a series. 10 <b>Affix meanings</b>: ke-an can mean a state (keadilan), a place (kecamatan), being affected (kehujanan), or excess (kebesaran); paraphrase to tell them apart.",
-        "id": "1 <b>Ejaan baku</b>: risiko, analisis, apotek, praktik, nasihat, izin, sistem, kualitas, aktivitas, Februari, antre, jadwal, zaman, silakan, sekadar, telanjur. 2 <b>“di”</b>: ditulis terpisah sebelum keterangan tempat (di antara, di atas), ditulis serangkai sebagai awalan pasif (diadakan, diparkir); kalau bisa diganti “ke” atau “dari”, berarti itu kata depan. 3 <b>Huruf kapital</b>: dipakai untuk nama geografis (Selat Sunda, Danau Toba), tetapi tidak untuk nama jenis yang berasal dari nama tempat (pisang ambon, jeruk bali); kata kekerabatan berhuruf kapital hanya kalau dipakai sebagai sapaan. 4 <b>Koma</b>: dipakai sebelum tetapi, melainkan, dan sedangkan; sesudah anak kalimat yang mendahului induk kalimat; tidak dipakai sesudah “bahwa”. 5 <b>Gabungan kata</b>: ditulis terpisah (tanggung jawab); ditulis serangkai kalau mendapat awalan dan akhiran sekaligus (pertanggungjawaban); kalau hanya mendapat awalan atau akhiran, hanya bagian yang berimbuhan yang disambung (bertanggung jawab). 6 <b>Singkatan</b>: singkatan umum dua huruf diberi titik di setiap hurufnya (a.n., u.b., s.d., d.a.); gelar disingkat dengan titik (Dr., M.Si., S.E.), dan gelar di belakang nama dipisahkan dengan koma. 7 <b>Bilangan</b>: yang bisa ditulis dengan satu atau dua kata ditulis dengan huruf (dua belas), kecuali dalam perincian (250 peserta dari 12 provinsi); kalimat tidak boleh diawali angka. 8 <b>Titik dua</b>: hanya dipakai sesudah pernyataan lengkap yang diikuti perincian; tidak dipakai kalau perincian itu justru melengkapi pernyataannya. 9 <b>Kalimat efektif</b>: tidak ada kata depan sebelum subjek (bukan “Bagi seluruh pegawai harus …”), tidak ada kata mubazir (hadirin sudah bermakna jamak), dan bentuknya sejajar dalam perincian. 10 <b>Makna imbuhan</b>: ke-an bisa bermakna keadaan (keadilan), tempat (kecamatan), terkena sesuatu (kehujanan), atau terlalu (kebesaran); ubah ke kalimat lain untuk membedakannya."
+        "en": "Ten rules decide most spelling and grammar items. Read them once a day in the last week.",
+        "id": "Sepuluh aturan ini menentukan sebagian besar soal ejaan dan tata bahasa. Baca sekali sehari di minggu terakhir."
        },
+       "bullets": [
+        {
+         "en": "<b>Standard spelling</b>: risiko, analisis, apotek, praktik, nasihat, izin, sistem, kualitas, aktivitas, Februari, antre, jadwal, zaman, silakan, sekadar, telanjur.",
+         "id": "<b>Ejaan baku</b>: risiko, analisis, apotek, praktik, nasihat, izin, sistem, kualitas, aktivitas, Februari, antre, jadwal, zaman, silakan, sekadar, telanjur."
+        },
+        {
+         "en": "<b>“di”</b>: separate before a place (di antara, di atas), joined as a passive prefix (diadakan, diparkir); if “ke” or “dari” could replace it, it is a preposition.",
+         "id": "<b>“di”</b>: ditulis terpisah sebelum keterangan tempat (di antara, di atas), ditulis serangkai sebagai awalan pasif (diadakan, diparkir); kalau bisa diganti “ke” atau “dari”, berarti itu kata depan."
+        },
+        {
+         "en": "<b>Capitals</b>: geographical names (Selat Sunda, Danau Toba) yes; names of kinds derived from places (pisang ambon, jeruk bali) no; kinship terms only in direct address.",
+         "id": "<b>Huruf kapital</b>: dipakai untuk nama geografis (Selat Sunda, Danau Toba), tetapi tidak untuk nama jenis yang berasal dari nama tempat (pisang ambon, jeruk bali); kata kekerabatan berhuruf kapital hanya kalau dipakai sebagai sapaan."
+        },
+        {
+         "en": "<b>Comma</b> before tetapi, melainkan, sedangkan; after a subordinate clause that opens the sentence; none after “bahwa”.",
+         "id": "<b>Koma</b>: dipakai sebelum tetapi, melainkan, dan sedangkan; sesudah anak kalimat yang mendahului induk kalimat; tidak dipakai sesudah “bahwa”."
+        },
+        {
+         "en": "<b>Compound words</b>: separate (tanggung jawab); joined when both a prefix and a suffix enclose them (pertanggungjawaban); only the affixed part joins otherwise (bertanggung jawab).",
+         "id": "<b>Gabungan kata</b>: ditulis terpisah (tanggung jawab); ditulis serangkai kalau mendapat awalan dan akhiran sekaligus (pertanggungjawaban); kalau hanya mendapat awalan atau akhiran, hanya bagian yang berimbuhan yang disambung (bertanggung jawab)."
+        },
+        {
+         "en": "<b>Abbreviations</b>: two-letter common abbreviations take a full stop after each letter (a.n., u.b., s.d., d.a.); titles are abbreviated with stops (Dr., M.Si., S.E.) and separated from the name by a comma.",
+         "id": "<b>Singkatan</b>: singkatan umum dua huruf diberi titik di setiap hurufnya (a.n., u.b., s.d., d.a.); gelar disingkat dengan titik (Dr., M.Si., S.E.), dan gelar di belakang nama dipisahkan dengan koma."
+        },
+        {
+         "en": "<b>Numbers</b>: one or two words are written in words (dua belas) except in listed series (250 peserta dari 12 provinsi); never a numeral at the start of a sentence.",
+         "id": "<b>Bilangan</b>: yang bisa ditulis dengan satu atau dua kata ditulis dengan huruf (dua belas), kecuali dalam perincian (250 peserta dari 12 provinsi); kalimat tidak boleh diawali angka."
+        },
+        {
+         "en": "<b>Colon</b> only after a complete statement that introduces a list; not when the list completes the statement.",
+         "id": "<b>Titik dua</b>: hanya dipakai sesudah pernyataan lengkap yang diikuti perincian; tidak dipakai kalau perincian itu justru melengkapi pernyataannya."
+        },
+        {
+         "en": "<b>Effective sentences</b>: no preposition before the subject (not “Bagi seluruh pegawai harus …”), no redundancy (hadirin is already plural), parallel forms in a series.",
+         "id": "<b>Kalimat efektif</b>: tidak ada kata depan sebelum subjek (bukan “Bagi seluruh pegawai harus …”), tidak ada kata mubazir (hadirin sudah bermakna jamak), dan bentuknya sejajar dalam perincian."
+        },
+        {
+         "en": "<b>Affix meanings</b>: ke-an can mean a state (keadilan), a place (kecamatan), being affected (kehujanan), or excess (kebesaran); paraphrase to tell them apart.",
+         "id": "<b>Makna imbuhan</b>: ke-an bisa bermakna keadaan (keadilan), tempat (kecamatan), terkena sesuatu (kehujanan), atau terlalu (kebesaran); ubah ke kalimat lain untuk membedakannya."
+        }
+       ],
        "key": {
         "en": "Ten spelling rules cover most language items; four of them come up most often.",
         "id": "Sepuluh kaidah ejaan mencakup sebagian besar soal bahasa; empat di antaranya paling sering muncul."

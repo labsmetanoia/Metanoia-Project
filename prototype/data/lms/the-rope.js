@@ -797,6 +797,54 @@ window.MT_LMS['the-rope'] = {
        "body": {
         "en": "The interview is also the only chance you have to see inside the organisation before committing. Bolles argues the candidate should arrive with their own questions about the work, the team and what success looks like, because the decision to accept is as consequential as the decision to hire <i>(Bolles, What Color Is Your Parachute?, interview chapter)</i>. You are deciding: <i>Do I want this work? Will I learn here? Can I trust these people? Is the offer fair?</i> This is not only good for you. Candidates who ask sharp, informed questions look more serious to the employer, and Module 8 builds a question ladder for every stage. Two practical habits follow. First, take notes on what you learn, not only on what you were asked; the tracker in the Interview Kit has a column for it. Second, treat every stage as data about the culture: how you were invited, how long you waited, whether the interviewer had read your CV. Noticing is allowed; deciding in the room is not; the decision belongs to Module 10, with the offer in front of you.",
         "id": "Wawancara juga satu-satunya kesempatanmu melihat isi organisasi sebelum mengikatkan diri. Bolles berpendapat kandidat harus datang membawa pertanyaannya sendiri tentang pekerjaan, tim, dan seperti apa keberhasilan di sana, karena keputusan menerima tawaran sama pentingnya dengan keputusan merekrut <i>(Bolles, What Color Is Your Parachute?, bab wawancara)</i>. Kamu sedang memutuskan: <i>Apakah saya mau pekerjaan ini? Apakah saya akan berkembang di sini? Bisakah saya memercayai orang-orang ini? Apakah tawarannya adil?</i> Ini bukan cuma baik untukmu. Kandidat yang bertanya tajam dan berbekal riset terlihat lebih serius di mata perusahaan, dan Modul 8 menyiapkan tangga pertanyaan untuk setiap tahap. Dari sini lahir dua kebiasaan praktis. Pertama, catat apa yang kamu pelajari, bukan hanya apa yang ditanyakan; pelacak di Perangkat Wawancara punya kolom khusus untuk itu. Kedua, anggap setiap tahap sebagai petunjuk tentang budaya perusahaan: cara kamu diundang, berapa lama kamu menunggu, apakah pewawancara sudah membaca CV-mu. Boleh memperhatikan, tetapi jangan memutuskan di dalam ruangan. Keputusan itu tempatnya di Modul 10, saat tawaran sudah ada di depanmu."
+       },
+       "flow": {
+        "title": {
+         "en": "Your side of the evaluation: four questions",
+         "id": "Penilaian dari sisimu: empat pertanyaan"
+        },
+        "items": [
+         {
+          "h": {
+           "en": "Do I want this work?",
+           "id": "Apakah aku menginginkan pekerjaan ini?"
+          },
+          "sub": {
+           "en": "The tasks of a normal week",
+           "id": "Isi tugas di minggu yang biasa"
+          }
+         },
+         {
+          "h": {
+           "en": "Will I learn here?",
+           "id": "Apakah aku akan belajar di sini?"
+          },
+          "sub": {
+           "en": "Who teaches, and how feedback is given",
+           "id": "Siapa yang mengajari, dan bagaimana masukan diberikan"
+          }
+         },
+         {
+          "h": {
+           "en": "Can I trust these people?",
+           "id": "Bisakah aku memercayai orang-orang ini?"
+          },
+          "sub": {
+           "en": "How you were invited, how long you waited, whether they read your CV",
+           "id": "Cara kamu diundang, berapa lama kamu menunggu, apakah CV-mu dibaca"
+          }
+         },
+         {
+          "h": {
+           "en": "Is the offer fair?",
+           "id": "Apakah tawarannya adil?"
+          },
+          "sub": {
+           "en": "Decided in Module 10, with the offer in front of you",
+           "id": "Diputuskan di Modul 10, saat tawarannya sudah di tangan"
+          }
+         }
+        ]
        }
       },
       {
@@ -27605,7 +27653,46 @@ window.MT_LMS['the-rope'] = {
        "body": {
         "en": "HR questions usually deserve shorter answers than competency questions, twenty to forty-five seconds, and ten for the factual ones. This is not because HR is less important but because the screen is short, the list is long, and length is itself being scored under “communication”: a long answer to a simple question (“kapan bisa mulai?”) suggests poor judgement about what the listener needs, and a candidate who takes ninety seconds on the start date has told HR something about their future emails. The opening is the exception at sixty. The rest follow the table above. A practical test: in a fifteen-minute phone screen, ten questions leave eight minutes of talking for you and the rest for HR’s own explanations and your question at the end. If your ten answers total twelve minutes, HR will cut the last three questions, and the ones cut are usually the eligibility questions HR most needed answered, which is then held against you at the debrief. Short is not curt: “Bisa mulai awal Agustus, Bu, setelah graduation tanggal dua; tidak ada komitmen lain setelah itu” is twelve seconds and complete.",
         "id": "Pertanyaan HR biasanya cukup dijawab lebih singkat daripada pertanyaan kompetensi, yaitu dua puluh sampai empat puluh lima detik, dan sepuluh detik untuk pertanyaan faktual. Bukan karena HR kurang penting, melainkan karena waktunya pendek, daftarnya panjang, dan panjang jawaban itu sendiri ikut dinilai di bawah “komunikasi”. Jawaban panjang untuk pertanyaan sederhana (“kapan bisa mulai?”) menandakan kamu kurang bisa menimbang apa yang dibutuhkan pendengar, dan kandidat yang butuh sembilan puluh detik untuk menyebut tanggal mulai sudah memberi tahu HR seperti apa email-emailnya nanti. Pembukaan adalah pengecualian, enam puluh detik. Sisanya mengikuti tabel di atas. Ada uji praktisnya: dalam seleksi telepon lima belas menit, sepuluh pertanyaan menyisakan delapan menit bicara untukmu, dan sisanya untuk penjelasan HR dan satu pertanyaanmu di akhir. Kalau total sepuluh jawabanmu dua belas menit, HR akan memangkas tiga pertanyaan terakhir. Yang terpangkas biasanya justru pertanyaan kelayakan yang paling perlu dijawab, dan itu akan memberatkanmu di rapat evaluasi. Singkat bukan berarti ketus: “Bisa mulai awal Agustus, Bu, setelah wisuda tanggal dua; tidak ada komitmen lain setelah itu” hanya dua belas detik dan sudah lengkap."
-       }
+       },
+       "stats": [
+        {
+         "v": "20–45 s",
+         "l": {
+          "en": "Most HR answers",
+          "id": "Kebanyakan jawaban HR"
+         }
+        },
+        {
+         "v": {
+          "en": "10 s",
+          "id": "10 dtk"
+         },
+         "l": {
+          "en": "Factual answers: start date, location",
+          "id": "Jawaban faktual: tanggal mulai, lokasi"
+         }
+        },
+        {
+         "v": {
+          "en": "60 s",
+          "id": "60 dtk"
+         },
+         "l": {
+          "en": "The opening, the one exception",
+          "id": "Pembukaan, satu-satunya pengecualian"
+         }
+        },
+        {
+         "v": {
+          "en": "8 of 15 min",
+          "id": "8 dari 15 mnt"
+         },
+         "l": {
+          "en": "Your share of a phone screen",
+          "id": "Jatah bicaramu di seleksi telepon"
+         }
+        }
+       ]
       },
       {
        "icon": "eye",
@@ -30257,6 +30344,80 @@ window.MT_LMS['the-rope'] = {
        "body": {
         "en": "Research on negotiation shows that the first number named tends to anchor the discussion that follows: later figures are adjusted from it rather than built from scratch <span class=\"ev ev-contested\">Contested for magnitude; direction robust, Appendix C of the blueprint</span>. Candidates hear this and draw the wrong conclusion: name a high number first. The right conclusion is the opposite: a researched, defensible range anchors well, because HR can see where it came from and adjusts from it; an inflated one damages credibility, because HR knows the band and now knows you either did not research or are testing them. The anchor effect is why the “terserah” answer is costly (it hands the anchor to HR, who will name the bottom of the band) and why the fixed-package answer is safe: there is nothing to anchor, and you have shown you know it. If you have done the research, name the range; if you have not, ask for theirs and anchor nothing. The magnitude of the effect is debated in the literature; the direction is not, and it is enough to act on.",
         "id": "Riset tentang negosiasi menunjukkan bahwa angka pertama yang disebut cenderung menjadi jangkar bagi pembicaraan sesudahnya: angka-angka berikutnya disesuaikan dari angka itu, bukan disusun dari nol <span class=\"ev ev-contested\">Besarnya efek masih diperdebatkan; arahnya kuat, Lampiran C cetak biru kursus</span>. Banyak kandidat mendengar ini lalu menarik kesimpulan yang salah: sebut angka tinggi lebih dulu. Kesimpulan yang benar justru sebaliknya. Rentang hasil riset yang bisa dipertanggungjawabkan menjadi jangkar yang baik, karena HR bisa melihat asalnya lalu menyesuaikan dari situ. Angka yang digelembungkan merusak kepercayaan, karena HR tahu rentangnya dan sekarang tahu kamu tidak riset atau sedang menguji mereka. Efek jangkar inilah yang membuat jawaban “terserah” mahal (jawaban itu menyerahkan jangkarnya kepada HR, yang akan menyebut batas bawah rentang mereka), dan yang membuat jawaban untuk program berpaket tetap aman: tidak ada yang perlu dijangkarkan, dan kamu sudah menunjukkan bahwa kamu tahu. Kalau sudah riset, sebut rentangnya; kalau belum, minta rentang dari mereka dan jangan pasang jangkar apa pun. Besarnya efek ini masih diperdebatkan dalam kepustakaan; arahnya tidak, dan itu sudah cukup untuk dijadikan pegangan."
+       },
+       "table": {
+        "cols": [
+         {
+          "en": "Your answer",
+          "id": "Jawabanmu"
+         },
+         {
+          "en": "Effect on the anchor",
+          "id": "Efek pada patokan"
+         },
+         {
+          "en": "Result",
+          "id": "Akibatnya"
+         }
+        ],
+        "rows": [
+         [
+          {
+           "en": "A researched, defensible range",
+           "id": "Rentang yang sudah diriset dan bisa dipertanggungjawabkan"
+          },
+          {
+           "en": "HR sees where it came from and adjusts from it",
+           "id": "HR melihat asal angkanya dan menyesuaikan dari situ"
+          },
+          {
+           "en": "A good anchor",
+           "id": "Patokan yang baik"
+          }
+         ],
+         [
+          {
+           "en": "An inflated number",
+           "id": "Angka yang dibesar-besarkan"
+          },
+          {
+           "en": "HR knows the band; you either did not research or are testing them",
+           "id": "HR tahu rentangnya; kamu terlihat tidak meriset atau sedang menguji mereka"
+          },
+          {
+           "en": "Credibility drops",
+           "id": "Kepercayaan turun"
+          }
+         ],
+         [
+          {
+           "en": "“Terserah”",
+           "id": "“Terserah”"
+          },
+          {
+           "en": "The anchor goes to HR, who names the bottom of the band",
+           "id": "Patokan diambil HR, yang menyebut batas bawah rentang"
+          },
+          {
+           "en": "Costly",
+           "id": "Merugikan"
+          }
+         ],
+         [
+          {
+           "en": "A fixed package, acknowledged",
+           "id": "Paket tetap, dan kamu menyebutnya"
+          },
+          {
+           "en": "There is nothing to anchor",
+           "id": "Tidak ada yang perlu dipatok"
+          },
+          {
+           "en": "Safe",
+           "id": "Aman"
+          }
+         ]
+        ]
        }
       },
       {
@@ -38532,6 +38693,80 @@ window.MT_LMS['the-rope'] = {
        "body": {
         "en": "Work in <b>thousands and millions</b>, never in full digits: Rp 4.500.000 is “4,5 juta”, and 280.000.000 people is “280 juta”. Round to <b>one significant figure</b> before multiplying and say so: 68.4 million households becomes “sekitar 70 juta”, 11 sponsors at Rp 7.7 million each becomes “sebelas kali kira-kira 8 juta, sekitar 85 juta”. Convert <b>percentages to fractions</b> you can hold: 25% is a quarter, 33% a third, 12.5% an eighth, 7.5% is three-quarters of a tenth. For a percentage change, compute the difference in points first, then apply it to the base. For a ratio, divide the rounded numbers and say the unit of the result (“per cangkir”, “per hari”). Write the running product; do not hold four numbers in your head while talking. And when you round, round in the direction that makes the arithmetic easy and say which direction you rounded, so the sanity check can correct for it (“saya bulatkan ke atas, jadi hasilnya sedikit kebesaran”). None of this is hard; all of it fails under adrenaline unless practised aloud, which is what the five drills below are for.",
         "id": "Hitung dalam <b>ribuan dan jutaan</b>, jangan pernah dengan semua digitnya: Rp 4.500.000 adalah “4,5 juta”, dan 280.000.000 penduduk adalah “280 juta”. Bulatkan ke <b>satu angka penting</b> sebelum mengalikan, dan katakan bahwa kamu membulatkan: 68,4 juta rumah tangga menjadi “sekitar 70 juta”, 11 sponsor masing-masing Rp 7,7 juta menjadi “sebelas kali kira-kira 8 juta, sekitar 85 juta”. Ubah <b>persentase menjadi pecahan</b> yang mudah dipegang: 25% itu seperempat, 33% sepertiga, 12,5% seperdelapan, 7,5% itu tiga perempat dari sepersepuluh. Untuk perubahan persentase, hitung dulu selisih poinnya, baru terapkan ke dasarnya. Untuk sebuah rasio, bagi angka yang sudah dibulatkan lalu sebutkan satuan hasilnya (“per cangkir”, “per hari”). Tulis hasil perkalian berjalannya; jangan menahan empat angka di kepala sambil bicara. Saat membulatkan, bulatkan ke arah yang memudahkan hitungan dan sebutkan arahnya, supaya uji kewajaran bisa memperhitungkannya (“saya bulatkan ke atas, jadi hasilnya sedikit kebesaran”). Tidak ada yang sulit di sini, tetapi semuanya akan berantakan saat adrenalin tinggi kalau tidak dilatih dengan suara keras, dan untuk itulah latihan-latihan di bawah ini."
+       },
+       "table": {
+        "cols": [
+         {
+          "en": "Instead of holding",
+          "id": "Daripada mengingat"
+         },
+         {
+          "en": "Say",
+          "id": "Ucapkan"
+         },
+         {
+          "en": "The trick",
+          "id": "Caranya"
+         }
+        ],
+        "rows": [
+         [
+          {
+           "en": "Rp 4.500.000",
+           "id": "Rp 4.500.000"
+          },
+          {
+           "en": "“4,5 juta”",
+           "id": "“4,5 juta”"
+          },
+          {
+           "en": "Thousands and millions",
+           "id": "Ribuan dan jutaan"
+          }
+         ],
+         [
+          {
+           "en": "68.4 million households",
+           "id": "68,4 juta rumah tangga"
+          },
+          {
+           "en": "“sekitar 70 juta”",
+           "id": "“sekitar 70 juta”"
+          },
+          {
+           "en": "One significant figure",
+           "id": "Satu angka penting"
+          }
+         ],
+         [
+          {
+           "en": "12.5%",
+           "id": "12,5%"
+          },
+          {
+           "en": "“seperdelapan”",
+           "id": "“seperdelapan”"
+          },
+          {
+           "en": "Percentages as fractions",
+           "id": "Persen menjadi pecahan"
+          }
+         ],
+         [
+          {
+           "en": "11 sponsors × Rp 7.7 million",
+           "id": "11 sponsor × Rp 7,7 juta"
+          },
+          {
+           "en": "“sebelas kali kira-kira 8 juta, sekitar 85 juta”",
+           "id": "“sebelas kali kira-kira 8 juta, sekitar 85 juta”"
+          },
+          {
+           "en": "Round, then say which way",
+           "id": "Bulatkan, lalu sebut arahnya"
+          }
+         ]
+        ]
        }
       },
       {
@@ -40023,6 +40258,80 @@ window.MT_LMS['the-rope'] = {
        "body": {
         "en": "The ten minutes are the price of admission; the twenty minutes after are the interview. Questions come in four families, and each has a right shape. <b>“Kenapa kamu asumsikan…?”</b> is a probe on judgement: name the assumption, the alternative you considered, why you chose, and what would change if it were wrong. Never “karena datanya tidak ada”. <b>“Kenapa bukan …?”</b> is the rejected alternative: say you considered it, give the one reason it lost, and concede the case where it would win. <b>“Kalau kami lakukan ini, apa yang berubah?”</b> is implementation: the first week, the first metric to watch, the person who would own it. And <b>“Berapa lama ini?”</b> is the time-box: the honest hours, and the assumptions page has them. Sometimes a question reveals a real error (a wrong denominator, a double-counted segment). Take it in one sentence (“Betul. Saya pakai total pendaftar, seharusnya yang sampai tahap unggah”), give the corrected direction if you can (“berarti angkanya lebih tinggi, bukan lebih rendah, jadi rekomendasinya tetap”), and move on. Interviewers report that the candidates they remember are not the ones with the cleanest deck but the ones who took a correction without collapsing and without arguing; Lesson 6.1 called it the “corrected” test, and this is where it is run. Close with one question of your own about what they would have done with the same data; it is the most useful thing you can learn in the room.",
         "id": "Sepuluh menit presentasi hanyalah tiket masuk; dua puluh menit sesudahnya itulah wawancaranya. Pertanyaannya terbagi dalam empat kelompok, dan masing-masing punya bentuk jawaban yang tepat. <b>“Kenapa kamu asumsikan…?”</b> adalah pertanyaan lanjutan soal pertimbangan: sebutkan asumsinya, alternatif yang kamu pertimbangkan, kenapa kamu memilihnya, dan apa yang berubah kalau asumsi itu keliru. Jangan pernah menjawab “karena datanya tidak ada”. <b>“Kenapa bukan …?”</b> soal alternatif yang kamu tolak: katakan kamu sudah mempertimbangkannya, berikan satu alasan kenapa alternatif itu kalah, dan akui situasi ketika alternatif itu justru menang. <b>“Kalau kami lakukan ini, apa yang berubah?”</b> soal pelaksanaan: minggu pertama, metrik pertama yang perlu diawasi, dan siapa yang akan memegangnya. Lalu <b>“Berapa lama ini?”</b> soal batas waktu: jumlah jam yang jujur, dan halaman asumsi memuatnya. Kadang sebuah pertanyaan membongkar kesalahan sungguhan (penyebut yang salah, segmen yang terhitung dua kali). Terima dalam satu kalimat (“Betul. Saya pakai total pendaftar, seharusnya yang sampai tahap unggah”), sebutkan arah koreksinya kalau bisa (“berarti angkanya lebih tinggi, bukan lebih rendah, jadi rekomendasinya tetap”), lalu lanjutkan. Para pewawancara bercerita bahwa kandidat yang mereka ingat bukanlah yang deknya paling rapi, melainkan yang menerima koreksi tanpa runtuh dan tanpa membantah; Pelajaran 6.1 menyebutnya ujian “dikoreksi”, dan di sinilah ujian itu dijalankan. Tutup dengan satu pertanyaanmu sendiri tentang apa yang akan mereka lakukan dengan data yang sama; itulah hal paling berguna yang bisa kamu pelajari di ruangan itu."
+       },
+       "table": {
+        "cols": [
+         {
+          "en": "The question",
+          "id": "Pertanyaannya"
+         },
+         {
+          "en": "What it tests",
+          "id": "Yang diuji"
+         },
+         {
+          "en": "The right shape",
+          "id": "Bentuk jawaban yang tepat"
+         }
+        ],
+        "rows": [
+         [
+          {
+           "en": "“Kenapa kamu asumsikan…?”",
+           "id": "“Kenapa kamu asumsikan…?”"
+          },
+          {
+           "en": "Judgement",
+           "id": "Cara menimbang"
+          },
+          {
+           "en": "The assumption, the alternative, why you chose, what changes if wrong",
+           "id": "Asumsinya, pilihan lain, alasan memilih, apa yang berubah kalau salah"
+          }
+         ],
+         [
+          {
+           "en": "“Kenapa bukan …?”",
+           "id": "“Kenapa bukan …?”"
+          },
+          {
+           "en": "The rejected alternative",
+           "id": "Pilihan yang ditolak"
+          },
+          {
+           "en": "You considered it, the one reason it lost, when it would win",
+           "id": "Kamu sudah mempertimbangkannya, satu alasan kalahnya, kapan ia akan menang"
+          }
+         ],
+         [
+          {
+           "en": "“Kalau kami lakukan ini, apa yang berubah?”",
+           "id": "“Kalau kami lakukan ini, apa yang berubah?”"
+          },
+          {
+           "en": "Implementation",
+           "id": "Pelaksanaan"
+          },
+          {
+           "en": "The first week, the first metric, the owner",
+           "id": "Minggu pertama, angka pertama yang dipantau, penanggung jawabnya"
+          }
+         ],
+         [
+          {
+           "en": "“Berapa lama ini?”",
+           "id": "“Berapa lama ini?”"
+          },
+          {
+           "en": "The time-box",
+           "id": "Batas waktu"
+          },
+          {
+           "en": "The honest hours, from the assumptions page",
+           "id": "Jam kerja yang jujur, dari halaman asumsi"
+          }
+         ]
+        ]
        }
       }
      ],
@@ -44397,6 +44706,54 @@ window.MT_LMS['the-rope'] = {
        "body": {
         "en": "If you find group settings draining, do not try to become loud for a day; plan. Three interventions, decided before the room, cover three scorecard dimensions and are worth more than twenty minutes of talk. <b>One, structure early:</b> the opening question in minute two, rehearsed until it is automatic, because the first contribution is the hardest and the structure move is the easiest to deliver from a script. <b>Two, one analysis:</b> a number from column one of your notes, brought in when the options are on the table and tied to one of them (“di brief, opsi tiga yang paling langsung mengenai penyebabnya, halaman dua”). <b>Three, one summary:</b> at minus five, from column three, or visible support for whoever summarises with one improvement. Add an invitation if the group has a silent member. It costs one sentence and scores Collaboration at 4. That is four quality events across structure, evidence, inclusion and synthesis, delivered in under two minutes of airtime, and the assessors’ sheet has no column for how you felt while waiting. Quality over frequency: the quiet candidate with four planned events outscores the fluent one with none. What quiet candidates must not do is wait. The plan exists so that the first contribution happens at minute two whether or not you feel ready.",
         "id": "Kalau suasana kelompok membuatmu cepat lelah, jangan mencoba berubah jadi lantang selama sehari. Rencanakan saja. Tiga kontribusi yang diputuskan sebelum masuk ruangan sudah mencakup tiga dimensi lembar penilaian, dan nilainya lebih besar daripada dua puluh menit bicara. <b>Satu, menyusun alur sejak awal:</b> pertanyaan pembuka di menit kedua, dilatih sampai otomatis, karena kontribusi pertama adalah yang paling sulit, dan langkah menyusun alur paling mudah disampaikan dari naskah. <b>Dua, satu analisis:</b> satu angka dari kolom pertama catatanmu, disampaikan begitu opsi-opsinya dibahas, dan dikaitkan dengan salah satunya (“di brief, opsi tiga yang paling langsung mengenai penyebabnya, halaman dua”). <b>Tiga, satu rangkuman:</b> lima menit sebelum selesai, dari kolom ketiga, atau dukungan terbuka pada siapa pun yang merangkum, ditambah satu penyempurnaan. Tambahkan satu ajakan kalau ada anggota yang diam. Cukup satu kalimat, dan nilainya 4 di Kolaborasi. Hasilnya empat kontribusi bermutu, mencakup alur, bukti, ajakan, dan rangkuman, dalam waktu bicara kurang dari dua menit, dan lembar penilai tidak punya kolom untuk perasaanmu saat menunggu. Mutu lebih penting daripada frekuensi: kandidat pendiam dengan empat kontribusi terencana mengungguli kandidat yang lancar bicara tanpa satu pun kontribusi bermutu. Yang tidak boleh dilakukan kandidat pendiam adalah menunggu. Rencana itu ada supaya kontribusi pertama terjadi di menit kedua, entah kamu merasa siap atau belum."
+       },
+       "flow": {
+        "title": {
+         "en": "Three planned contributions, under two minutes of airtime",
+         "id": "Tiga kontribusi terencana, kurang dari dua menit bicara"
+        },
+        "items": [
+         {
+          "h": {
+           "en": "Minute 2 · Structure",
+           "id": "Menit ke-2 · Struktur"
+          },
+          "sub": {
+           "en": "The opening question, rehearsed until automatic",
+           "id": "Pertanyaan pembuka, dilatih sampai otomatis"
+          }
+         },
+         {
+          "h": {
+           "en": "Mid-discussion · One analysis",
+           "id": "Tengah diskusi · Satu analisis"
+          },
+          "sub": {
+           "en": "A number from your notes, tied to one option",
+           "id": "Satu angka dari catatanmu, dikaitkan dengan satu pilihan"
+          }
+         },
+         {
+          "h": {
+           "en": "Minus 5 · One summary",
+           "id": "Lima menit terakhir · Satu rangkuman"
+          },
+          "sub": {
+           "en": "Or visible support for whoever summarises, with one improvement",
+           "id": "Atau dukungan terlihat untuk yang merangkum, ditambah satu perbaikan"
+          }
+         },
+         {
+          "h": {
+           "en": "Any time · One invitation",
+           "id": "Kapan saja · Satu ajakan"
+          },
+          "sub": {
+           "en": "To a silent member: one sentence, scores Collaboration",
+           "id": "Untuk anggota yang diam: satu kalimat, menambah nilai Kolaborasi"
+          }
+         }
+        ]
        }
       },
       {
@@ -44419,6 +44776,66 @@ window.MT_LMS['the-rope'] = {
        "body": {
         "en": "Three dynamics shape how the moves land in an Indonesian room, and the phrase bank is built for them. <b>Seniority deference:</b> a candidate who is older, or who has worked, or who simply speaks first with authority, will often be deferred to, and the group may drift toward their view without testing it. The respectful-disagreement phrase exists for this, “Saya melihatnya agak berbeda, Mas, karena di brief…”, a reason and a question, addressed with the honorific, which lets the group test the view without anyone losing face. <b>Reluctance to disagree openly:</b> many candidates will signal disagreement by silence or by a vague “mungkin bisa dipertimbangkan juga…”, which assessors cannot score. Make disagreement explicit and kind: name the point, give the reason, offer the alternative as a question. <b>Musyawarah:</b> consensus is valued, and a group that reaches a decision everyone can live with is scored well, but consensus is not the same as never deciding. The failure mode assessors see most in Indonesian groups is a warm, respectful discussion that ends at minute thirty with four half-agreed ideas and no choice. The Summariser and Timekeeper roles exist to prevent it: “Kita sudah sepakat A dan B; untuk C, bagaimana kalau kita catat sebagai syarat dan putuskan sekarang?” Consensus honoured, decision reached. The current Rope’s endgame protocol is retained: at minus five, someone must switch the group from exploring to concluding, and the person who lands the plane is remembered by name <span class=\"ev ev-contested\">Course guidance; group norms vary by employer and region</span>.",
         "id": "Ada tiga dinamika yang memengaruhi bagaimana langkah-langkah itu diterima di ruangan Indonesia, dan kumpulan frasanya disusun untuk menghadapinya. <b>Sungkan pada yang senior:</b> kandidat yang lebih tua, yang sudah pernah bekerja, atau yang sekadar bicara pertama dengan nada berwibawa sering kali diikuti begitu saja, dan kelompok bisa terbawa ke pandangannya tanpa mengujinya. Frasa berbeda pendapat dengan sopan dibuat untuk situasi ini: “Saya melihatnya agak berbeda, Mas, karena di brief…”. Ada alasan dan pertanyaan, disampaikan dengan sapaan hormat, sehingga kelompok bisa menguji pandangan itu tanpa ada yang kehilangan muka. <b>Segan berbeda pendapat secara terbuka:</b> banyak kandidat menunjukkan ketidaksetujuan dengan diam atau dengan kalimat samar seperti “mungkin bisa dipertimbangkan juga…”, yang tidak bisa dinilai. Nyatakan ketidaksetujuanmu dengan jelas dan ramah: sebut poinnya, beri alasannya, tawarkan alternatifnya dalam bentuk pertanyaan. <b>Musyawarah:</b> kesepakatan bersama itu dihargai, dan kelompok yang mencapai keputusan yang bisa diterima semua orang akan dinilai baik. Namun, mufakat bukan berarti tidak pernah memutuskan. Kegagalan yang paling sering dilihat penilai di kelompok Indonesia adalah diskusi yang hangat dan sopan, tetapi berakhir di menit ketiga puluh dengan empat gagasan setengah disepakati dan tanpa pilihan. Peran Perangkum dan Penjaga waktu ada untuk mencegahnya: “Kita sudah sepakat A dan B; untuk C, bagaimana kalau kita catat sebagai syarat dan putuskan sekarang?” Mufakat tetap dihormati, keputusan tetap tercapai. Protokol penutup dari The Rope versi sebelumnya tetap dipakai: lima menit sebelum selesai, harus ada yang mengajak kelompok beralih dari menjajaki ke menyimpulkan, dan orang yang membawa diskusi sampai selesai itulah yang diingat namanya <span class=\"ev ev-contested\">Panduan kursus; norma kelompok berbeda di tiap perusahaan dan daerah</span>."
+       },
+       "table": {
+        "cols": [
+         {
+          "en": "Dynamic",
+          "id": "Kebiasaan"
+         },
+         {
+          "en": "What assessors see",
+          "id": "Yang dilihat penilai"
+         },
+         {
+          "en": "The move",
+          "id": "Langkahnya"
+         }
+        ],
+        "rows": [
+         [
+          {
+           "en": "Seniority deference",
+           "id": "Sungkan pada senior"
+          },
+          {
+           "en": "The group drifts toward one voice without testing it",
+           "id": "Kelompok mengikuti satu suara tanpa mengujinya"
+          },
+          {
+           "en": "“Saya melihatnya agak berbeda, Mas, karena di brief…”",
+           "id": "“Saya melihatnya agak berbeda, Mas, karena di brief…”"
+          }
+         ],
+         [
+          {
+           "en": "Reluctance to disagree openly",
+           "id": "Enggan berbeda pendapat terang-terangan"
+          },
+          {
+           "en": "Silence or a vague “mungkin bisa dipertimbangkan…”, which cannot be scored",
+           "id": "Diam, atau “mungkin bisa dipertimbangkan…” yang samar dan tidak bisa dinilai"
+          },
+          {
+           "en": "Name the point, give the reason, offer the alternative as a question",
+           "id": "Sebut poinnya, beri alasan, tawarkan alternatif sebagai pertanyaan"
+          }
+         ],
+         [
+          {
+           "en": "Musyawarah",
+           "id": "Musyawarah"
+          },
+          {
+           "en": "A warm discussion that ends with no choice",
+           "id": "Diskusi yang hangat tetapi berakhir tanpa keputusan"
+          },
+          {
+           "en": "“Kita sudah sepakat A dan B; untuk C, bagaimana kalau kita putuskan sekarang?”",
+           "id": "“Kita sudah sepakat A dan B; untuk C, bagaimana kalau kita putuskan sekarang?”"
+          }
+         ]
+        ]
        }
       }
      ],
@@ -52250,6 +52667,54 @@ window.MT_LMS['the-rope'] = {
        "body": {
         "en": "The thank-you is the last thing on the file before the decision, and The Pack’s rule from Lesson 9.2 governs it: within twenty-four hours, four sentences: <b>specific thanks</b> referencing one moment from the conversation; <b>one addition</b> (a point you did not get to, a correction of a fact, or the answer you promised); <b>one line of interest</b>; and <b>the next step as they stated it</b>. Signal, not flattery: “sangat terhormat”, “saya sangat berharap”, and a second summary of your qualifications are cut. The <b>channel</b> follows the recruiter’s: email is the default and the safe choice for a panel; if the recruiter has run the whole process on WhatsApp, a short WhatsApp message to the recruiter is appropriate. Never to a panellist directly unless they gave you their number for that purpose. Subject line for email: “Terima kasih, wawancara [posisi], [tanggal]”. Register: Yth. and the honorific; Bahasa Indonesia unless the interview was in English. Length: readable on a phone without scrolling. For a panel, one message to the chair or to the HR partner who coordinated, mentioning the panel, not four separate messages, which read as a campaign. Send it the same evening or the next morning; a thank-you on day three is a reminder that you forgot. The templates in the resources card are the course’s own, in both languages.",
         "id": "Pesan terima kasih adalah hal terakhir yang masuk berkasmu sebelum keputusan diambil, dan aturan dari The Pack di Pelajaran 9.2 berlaku di sini: dalam dua puluh empat jam, empat kalimat. Isinya <b>terima kasih yang spesifik</b> dengan menyebut satu momen dari percakapan; <b>satu tambahan</b> (poin yang belum sempat kamu sampaikan, koreksi atas sebuah fakta, atau jawaban yang kamu janjikan); <b>satu kalimat minat</b>; dan <b>langkah berikutnya seperti yang mereka sebutkan</b>. Sinyal, bukan sanjungan: buang “sangat terhormat”, “saya sangat berharap”, dan rangkuman kedua kualifikasimu. <b>Salurannya</b> mengikuti rekruter. Email adalah pilihan bawaan dan paling aman untuk panel. Kalau rekruter menjalankan seluruh proses lewat WhatsApp, pesan WhatsApp singkat kepada rekruter juga pantas. Jangan pernah mengirim langsung ke anggota panel, kecuali mereka memberikan nomornya untuk keperluan itu. Subjek email: “Terima kasih, wawancara [posisi], [tanggal]”. Gaya bahasa: Yth. dan sapaan hormat; bahasa Indonesia, kecuali wawancaranya dalam bahasa Inggris. Panjang: bisa dibaca di ponsel tanpa menggulir. Untuk panel, kirim satu pesan kepada ketua panel atau mitra HR yang mengoordinasi, dengan menyebut panelnya. Empat pesan terpisah terbaca seperti kampanye. Kirim di malam yang sama atau keesokan paginya; pesan terima kasih di hari ketiga justru mengingatkan bahwa kamu sempat lupa. Templat di kartu sumber buatan kursus sendiri, dalam dua bahasa."
+       },
+       "flow": {
+        "title": {
+         "en": "Four sentences, sent within 24 hours",
+         "id": "Empat kalimat, dikirim dalam 24 jam"
+        },
+        "items": [
+         {
+          "h": {
+           "en": "Specific thanks",
+           "id": "Terima kasih yang spesifik"
+          },
+          "sub": {
+           "en": "One moment from the conversation",
+           "id": "Satu momen dari percakapan"
+          }
+         },
+         {
+          "h": {
+           "en": "One addition",
+           "id": "Satu tambahan"
+          },
+          "sub": {
+           "en": "A missed point, a corrected fact, or a promised answer",
+           "id": "Poin yang terlewat, fakta yang dikoreksi, atau jawaban yang dijanjikan"
+          }
+         },
+         {
+          "h": {
+           "en": "One line of interest",
+           "id": "Satu kalimat minat"
+          },
+          "sub": {
+           "en": "Signal, not flattery",
+           "id": "Sinyal, bukan sanjungan"
+          }
+         },
+         {
+          "h": {
+           "en": "The next step, as they stated it",
+           "id": "Langkah berikutnya, seperti yang mereka sebutkan"
+          },
+          "sub": {
+           "en": "One message to the chair or HR, not one per panellist",
+           "id": "Satu pesan ke ketua panel atau HR, bukan satu per anggota panel"
+          }
+         }
+        ]
        }
       },
       {
