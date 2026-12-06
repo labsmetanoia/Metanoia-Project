@@ -1,0 +1,299 @@
+﻿key,file,priority,text,context
+greet,greet.mp4,1,Terima kasih sudah meluangkan waktu. Mari kita mulai.,"Opening line, said once at the start"
+q:greet,q-greet.mp4,1,Sebelum kita mulai: apa kabar hari ini? Semuanya lancar sampai di sini?,"Warm-up, straight after the opening line"
+bridge:good:1,bridge-good-1.mp4,1,"Terima kasih, itu jelas.",After a strong answer
+bridge:good:2,bridge-good-2.mp4,1,Baik: itu membantu.,After a strong answer
+bridge:thin:1,bridge-thin-1.mp4,1,Baik. Kita lanjut.,After a thin answer
+bridge:thin:2,bridge-thin-2.mp4,1,Dicatat: mungkin kita kembali ke situ.,After a thin answer
+bridge:any:1,bridge-any-1.mp4,1,Terima kasih.,"Neutral, between questions"
+bridge:any:2,bridge-any-2.mp4,1,"Baik, dicatat.","Neutral, between questions"
+bridge:any:3,bridge-any-3.mp4,1,Terima kasih atas jawabannya.,"Neutral, between questions"
+q:hr01,q-hr01.mp4,1,Ceritakan tentang dirimu.,Bank Officer Development Programme
+q:mot_why_programme,q-mot_why_programme.mp4,1,Mengapa program ini dan bukan posisi staf biasa?,Bank Officer Development Programme
+q:mot_how_we_make_money,q-mot_how_we_make_money.mp4,1,Apa yang Anda ketahui tentang cara kami menghasilkan uang?,Bank Officer Development Programme
+q:sit_cash_difference,q-sit_cash_difference.mp4,1,Anda menemukan selisih kas Rp500.000 saat penutupan dan sif Anda berakhir 10 menit lagi. Apa yang Anda lakukan?,Bank Officer Development Programme
+q:beh_trusted_money,q-beh_trusted_money.mp4,1,Ceritakan saat Anda dipercaya memegang uang atau informasi sensitif.,Bank Officer Development Programme
+q:sit_vendor_gift,q-sit_vendor_gift.mp4,1,Vendor memberi Anda hadiah setelah Anda menyetujui tagihannya. Apa yang Anda lakukan?,Bank Officer Development Programme
+q:sit_sop_conflict,q-sit_sop_conflict.mp4,1,"Di minggu kedua, atasan memberi instruksi yang bertentangan dengan SOP tertulis. Apa yang Anda lakukan?",Bank Officer Development Programme
+q:beh_frustrated_customer,q-beh_frustrated_customer.mp4,1,Ceritakan saat Anda membantu pelanggan atau pengguna yang frustrasi.,Bank Officer Development Programme
+q:sit_public_complaint,q-sit_public_complaint.mp4,1,Seorang pelanggan mengunggah keluhan tentang tim Anda secara publik di media sosial. Apa yang pertama Anda lakukan?,Bank Officer Development Programme
+q:elig_placement,q-elig_placement.mp4,1,Apakah Anda bersedia ditempatkan di mana saja di negeri ini selama dua tahun pertama?,Bank Officer Development Programme
+q:sit_far_placement,q-sit_far_placement.mp4,1,Anda ditempatkan di cabang jauh dari rumah dan tim berbicara bahasa daerah yang tidak Anda kuasai. Bagaimana Anda beradaptasi di bulan pertama?,Bank Officer Development Programme
+q:val_grown_by_end,q-val_grown_by_end.mp4,1,Bagaimana Anda ingin bertumbuh di akhir program ini?,Bank Officer Development Programme
+q:close_any_questions,q-close_any_questions.mp4,1,Apakah Anda punya pertanyaan untuk kami?,Bank Officer Development Programme
+q:bh21,q-bh21.mp4,1,"Pencapaian apa yang paling kamu banggakan, dan mengapa itu?",Management Trainee · Competency Interview
+q:beh_member_no_contribution,q-beh_member_no_contribution.mp4,1,Ceritakan tugas kelompok di mana satu anggota tidak berkontribusi.,Management Trainee · Competency Interview
+q:beh_problem_solving,q-beh_problem_solving.mp4,1,Ceritakan saat Anda memecahkan masalah yang sulit.,Management Trainee · Competency Interview
+q:beh_plan_fell_apart,q-beh_plan_fell_apart.mp4,1,Ceritakan saat rencana yang Anda buat berantakan di menit terakhir.,Management Trainee · Competency Interview
+q:beh_goal_missed,q-beh_goal_missed.mp4,1,Ceritakan target yang Anda tetapkan untuk diri sendiri dan tidak tercapai.,Management Trainee · Competency Interview
+q:dc06,q-dc06.mp4,1,Kamu belum punya pengalaman formal di peran seperti ini. Apa yang kamu bawa sebagai gantinya?,Management Trainee · Competency Interview
+q:diff_ipk_threshold,q-diff_ipk_threshold.mp4,1,IPK Anda di bawah ambang batas kami yang biasa. Mengapa kami tetap harus mempertimbangkan Anda?,Management Trainee · Competency Interview
+q:hr04,q-hr04.mp4,1,"Mengapa peran ini, secara spesifik?",HR Phone Screen · 15 Minutes
+q:hr11,q-hr11.mp4,1,Apa yang kamu ketahui tentang perusahaan kami?,HR Phone Screen · 15 Minutes
+q:hr05,q-hr05.mp4,1,Mengapa kamu meninggalkan pekerjaanmu sekarang?,HR Phone Screen · 15 Minutes
+q:elig_salary_gross,q-elig_salary_gross.mp4,1,"Berapa rentang gaji yang Anda harapkan, dan apakah itu gaji kotor atau take-home?",HR Phone Screen · 15 Minutes
+q:elig_start_date,q-elig_start_date.mp4,1,Kapan Anda bisa mulai? Apakah ada komitmen dalam tiga bulan ke depan?,HR Phone Screen · 15 Minutes
+q:elig_other_processes,q-elig_other_processes.mp4,1,Apakah Anda sedang mengikuti proses rekrutmen lain saat ini?,HR Phone Screen · 15 Minutes
+q:au_why,q-au_why.mp4,1,"Mengapa audit, padahal banyak teman sekelasmu menginginkan keuangan korporat?",Audit & Assurance Associate · Technical & Competency
+q:au_inventory,q-au_inventory.mp4,1,"Bagaimana kamu menguji apakah persediaan di neraca klien benar-benar ada, dan nilainya sesuai yang mereka klaim?",Audit & Assurance Associate · Technical & Competency
+q:au_cutoff,q-au_cutoff.mp4,1,Manajer keuangan klien ramah dan ingin cepat selesai. Kamu menemukan faktur bertanggal setelah akhir tahun yang dicatat sebagai penjualan tahun ini. Apa yang kamu lakukan?,Audit & Assurance Associate · Technical & Competency
+q:bh02,q-bh02.mp4,1,Ceritakan konflik dengan rekan kerja dan bagaimana akhirnya.,Audit & Assurance Associate · Technical & Competency
+q:beh_repetitive_task,q-beh_repetitive_task.mp4,1,Ceritakan tugas paling berulang yang pernah Anda kerjakan. Bagaimana Anda menjaga kualitasnya?,Audit & Assurance Associate · Technical & Competency
+q:bf_queue,q-bf_queue.mp4,1,"Antrean panjang, sistem lambat, dan seorang nasabah mulai meninggikan suara kepadamu. Apa yang kamu katakan pertama kali?",Bank Frontliner · Teller & Customer Service
+q:bf_need,q-bf_need.mp4,1,"Seorang nasabah datang hanya untuk memperbarui alamat. Bagaimana kamu mengenali apakah produk lain bisa membantunya, tanpa memaksa?",Bank Frontliner · Teller & Customer Service
+q:mr_doctor,q-mr_doctor.mp4,1,Seorang dokter yang sibuk memberimu dua menit di antara pasien. Bagaimana kamu memanfaatkannya?,Medical Representative · Pharmaceutical Sales
+q:mr_ethics,q-mr_ethics.mp4,1,Seorang dokter mengisyaratkan akan meresepkan lebih banyak produkmu jika perusahaanmu mensponsori liburan keluarganya. Bagaimana kamu menanggapinya?,Medical Representative · Pharmaceutical Sales
+q:mr_territory,q-mr_territory.mp4,1,Ada 120 dokter di wilayahmu. Bagaimana kamu merencanakan kunjungan setiap bulan?,Medical Representative · Pharmaceutical Sales
+q:bh09,q-bh09.mp4,1,Ceritakan mempelajari hal sulit dengan cepat karena tuntutan pekerjaan.,Medical Representative · Pharmaceutical Sales
+q:ta_hard,q-ta_hard.mp4,1,Kami butuh sepuluh data engineer dalam dua bulan dan pasarnya ketat. Apa rencanamu?,Talent Acquisition Specialist · Recruiting
+q:ta_fair,q-ta_fair.mp4,1,Bagaimana kamu memastikan wawancara terstruktur menilai setiap kandidat dengan adil?,Talent Acquisition Specialist · Recruiting
+q:ta_funnel,q-ta_funnel.mp4,1,"Untuk merekrut 10 orang: 80% tawaran diterima, kamu membuat satu tawaran untuk setiap 4 wawancara, dan 25% kandidat yang disaring sampai ke wawancara. Berapa kandidat yang harus kamu saring?",Talent Acquisition Specialist · Recruiting
+q:beh_learning_new_tool,q-beh_learning_new_tool.mp4,1,Ceritakan saat Anda harus menguasai alat atau sistem baru dalam kurang dari seminggu.,Internship Interview · Any Function
+q:self_taught_six_months,q-self_taught_six_months.mp4,1,Apa yang Anda pelajari sendiri dalam enam bulan terakhir?,Internship Interview · Any Function
+q:in_contribute,q-in_contribute.mp4,1,Kamu akan bersama kami selama tiga bulan. Kontribusi apa yang ingin kamu berikan di akhir masa magang?,Internship Interview · Any Function
+q:in_balance,q-in_balance.mp4,1,Bagaimana kamu menyeimbangkan magang ini dengan kuliahmu?,Internship Interview · Any Function
+q:close_qs,q-close_qs.mp4,1,Itu saja dari saya. Apakah ada yang ingin kamu tanyakan kepada kami?,"The candidate’s questions, near the end"
+farewell,farewell.mp4,1,Terima kasih: itu saja dari saya. Kami akan menghubungi Anda tentang langkah berikutnya.,"Closing line, said once at the end"
+q:cf_cv,q-cf_cv.mp4,2,"Jelaskan CV-mu dalam dua menit, dan katakan mengapa konsultan.",Management Consulting · Fit Interview
+q:cf_why_firm,q-cf_why_firm.mp4,2,Mengapa {company|firma kami} dan bukan firma lain yang sedang kamu lamar?,Management Consulting · Fit Interview
+q:cf_lead,q-cf_lead.mp4,2,Ceritakan saat kamu memimpin tim melewati sesuatu yang sulit. Apa yang kamu lakukan secara pribadi?,Management Consulting · Fit Interview
+q:cf_impact,q-cf_impact.mp4,2,Ceritakan pencapaian saat dampak pribadimu paling besar. Bagaimana kamu tahu itu karena kamu?,Management Consulting · Fit Interview
+q:cf_influence,q-cf_influence.mp4,2,Ceritakan saat kamu harus mengubah pikiran orang yang lebih senior yang tidak setuju denganmu.,Management Consulting · Fit Interview
+q:cf_fail,q-cf_fail.mp4,2,"Ceritakan saat kamu gagal. Apa tepatnya yang salah, dan apa yang kamu lakukan berbeda sekarang?",Management Consulting · Fit Interview
+q:cf_team,q-cf_team.mp4,2,Ceritakan saat seseorang di timmu tidak menjalankan bagiannya. Apa yang kamu lakukan?,Management Consulting · Fit Interview
+q:bh20,q-bh20.mp4,2,Ceritakan saat diminta melakukan sesuatu yang menurutmu keliru.,Management Consulting · Fit Interview
+q:cf_presence,q-cf_presence.mp4,2,CFO klien kami menganggap rekomendasimu naif dan mengatakannya di depan tim. Kamu punya dua menit dengannya. Mulai.,Management Consulting · Fit Interview
+brief:profit,brief-profit.mp4,2,"Klien kita, Arunika Coffee, mengelola 120 gerai kopi di Jawa. Pendapatan naik dari Rp 400 miliar pada 2023 menjadi Rp 480 miliar pada 2025, tetapi laba operasional turun dari Rp 60 miliar menjadi Rp 36 miliar. CEO ingin tahu penyebabnya, dan apa yang harus dilakukan.",Case brief · Management Consulting · Case Interview
+brief:entry,brief-entry.mp4,2,"Klien kita, VoltRide, mengoperasikan stasiun tukar baterai motor listrik di Jakarta. Mereka mempertimbangkan masuk ke sebuah kota berpenduduk 2,5 juta jiwa di Jawa pada 2028. Haruskah mereka masuk, dan seberapa besar jaringannya?",Case brief · Management Consulting · Case Interview
+brief:ops,brief-ops.mp4,2,"Klien kita, sebuah rumah sakit swasta di Bandung, kehilangan pasien rawat jalan ke pesaing. Pasien mengeluh satu kunjungan menghabiskan hampir sepanjang pagi. Direktur meminta kita memangkas total waktu tunggu dan merebut kembali pasiennya.",Case brief · Management Consulting · Case Interview
+q:se_project,q-se_project.mp4,2,Ceritakan proyek paling menantang secara teknis yang pernah kamu kerjakan. Bagian mana yang milikmu?,Software Engineer · Behavioural & Collaboration
+q:se_incident,q-se_incident.mp4,2,Ceritakan bug atau insiden produksi yang pernah kamu tangani. Bagaimana kamu menemukan penyebabnya?,Software Engineer · Behavioural & Collaboration
+q:se_review,q-se_review.mp4,2,"Ceritakan code review ketika kamu sangat tidak setuju dengan reviewer, atau sebaliknya. Bagaimana penyelesaiannya?",Software Engineer · Behavioural & Collaboration
+q:tc05,q-tc05.mp4,2,Ceritakan trade-off antara kecepatan dan kualitas yang pernah kamu ambil. Bagaimana kamu memilih?,Software Engineer · Behavioural & Collaboration
+q:tc03,q-tc03.mp4,2,"Ceritakan momen kamu harus berkata ""saya tidak tahu"" di depan orang yang mengharapkanmu tahu.",Software Engineer · Behavioural & Collaboration
+q:bh08,q-bh08.mp4,2,Beri contoh saat kamu melampaui deskripsi pekerjaanmu.,Software Engineer · Behavioural & Collaboration
+q:tc01,q-tc01.mp4,2,Jelaskan hal paling kompleks yang pernah kamu bangun atau jalankan kepada orang di luar bidangmu.,Software Engineer · Behavioural & Collaboration
+q:sd_reqs,q-sd_reqs.mp4,2,Mari merancang penyingkat URL. Sebelum menggambar apa pun: kebutuhan apa yang akan kamu konfirmasi dengan saya?,Software Engineer · System Design (spoken)
+q:sd_arch,q-sd_arch.mp4,2,"Gambarkan arsitektur tingkat tinggi secara lisan. Komponen apa saja, dan bagaimana permintaan redirect mengalir melewatinya?",Software Engineer · System Design (spoken)
+q:sd_scale,q-sd_scale.mp4,2,"Trafik naik menjadi 50.000 redirect per detik saat puncak. Apa yang rusak lebih dulu, dan apa yang kamu ubah?",Software Engineer · System Design (spoken)
+q:sd_storage,q-sd_storage.mp4,2,"Setiap tautan yang disimpan memakan sekitar 500 byte. Kami memperkirakan 100 juta tautan baru per tahun dan menyimpannya lima tahun. Berapa penyimpanannya, dalam gigabyte?",Software Engineer · System Design (spoken)
+q:sd_trade,q-sd_trade.mp4,2,"Trade-off apa saja yang kamu buat dalam desain ini, dan mana yang akan kamu tinjau ulang lebih dulu?",Software Engineer · System Design (spoken)
+q:sd_notify,q-sd_notify.mp4,2,"Masalah baru, dua menit: rancang sistem notifikasi untuk aplikasi ojek daring, push, SMS, dan email.",Software Engineer · System Design (spoken)
+q:pm_love,q-pm_love.mp4,2,"Ceritakan produk yang kamu sukai. Untuk siapa produk itu, dan satu hal apa yang akan kamu ubah?",Product Management · Product Sense & Execution
+q:pm_design,q-pm_design.mp4,2,Rancang fitur yang membantu pengguna baru dompet digital menyelesaikan isi saldo pertamanya.,Product Management · Product Sense & Execution
+q:pm_drop,q-pm_drop.mp4,2,Pengguna aktif harian aplikasi pesan-antar makanan kami turun 8% minggu lalu. Jelaskan cara kamu menyelidikinya.,Product Management · Product Sense & Execution
+q:pm_north,q-pm_north.mp4,2,"Apa north-star metric yang tepat untuk platform belajar daring, dan metrik guardrail apa yang akan kamu pantau?",Product Management · Product Sense & Execution
+q:pm_prior,q-pm_prior.mp4,2,"Sales, layanan pelanggan, dan CEO masing-masing menginginkan fitur berbeda di sprint ini. Kapasitasmu hanya satu. Bagaimana kamu memutuskan, dan bagaimana kamu memberi tahu dua lainnya?",Product Management · Product Sense & Execution
+q:pm_stake,q-pm_stake.mp4,2,Ceritakan saat merilis sesuatu bersama engineer dan desainer ketika kalian berbeda pendapat soal cakupan.,Product Management · Product Sense & Execution
+q:bh10,q-bh10.mp4,2,Ceritakan keputusan berbasis data yang tidak disetujui orang lain.,Product Management · Product Sense & Execution
+q:da_e2e,q-da_e2e.mp4,2,"Jelaskan analisis yang pernah kamu lakukan dari awal sampai akhir: pertanyaannya, datanya, metodenya, dan keputusan yang diubahnya.",Data & Analytics · Analytical Interview
+q:da_causal,q-da_causal.mp4,2,"Jelaskan perbedaan korelasi dan kausalitas, dengan contoh dari pekerjaan atau studimu.",Data & Analytics · Analytical Interview
+q:da_uplift,q-da_uplift.mp4,2,"Lihat eksibitnya. Berapa kenaikan relatif konversi varian B dibanding varian A, dalam persen?",Data & Analytics · Analytical Interview
+q:da_ship,q-da_ship.mp4,2,Apakah kamu akan merilis varian B? Apa lagi yang perlu kamu ketahui sebelum memutuskan?,Data & Analytics · Analytical Interview
+q:da_churn,q-da_churn.mp4,2,Churn pelanggan bulanan kami naik dari 3% menjadi 5% dalam satu kuartal. Bagaimana kamu mencari tahu penyebabnya?,Data & Analytics · Analytical Interview
+q:ib_why,q-ib_why.mp4,2,Mengapa investment banking: dan mengapa sekarang?,Investment Banking & Corporate Finance
+q:bh04,q-bh04.mp4,2,Ceritakan menuntaskan pekerjaan di bawah tenggat yang terasa mustahil.,Investment Banking & Corporate Finance
+q:ib_3st,q-ib_3st.mp4,2,Jelaskan tiga laporan keuangan dan bagaimana ketiganya saling terhubung.,Investment Banking & Corporate Finance
+q:ib_dcf,q-ib_dcf.mp4,2,Jelaskan valuasi discounted cash flow.,Investment Banking & Corporate Finance
+q:ib_ev,q-ib_ev.mp4,2,"Menggunakan eksibit: berapa nilai ekuitas tersirat perusahaan target, dalam miliar Rp?",Investment Banking & Corporate Finance
+q:tech_fin_cash,q-tech_fin_cash.mp4,2,Keuangan: mengapa perusahaan yang untung bisa kehabisan kas?,Investment Banking & Corporate Finance
+q:ib_pitch,q-ib_pitch.mp4,2,"Presentasikan satu perusahaan yang kamu ikuti. Apa alasan investasinya, dan apa risiko utamanya?",Investment Banking & Corporate Finance
+q:mk_campaign,q-mk_campaign.mp4,2,"Ceritakan kampanye atau konten yang pernah kamu rencanakan atau jalankan: audiensnya, pesannya, hasilnya.",Marketing & Brand · Campaign Interview
+q:tech_mkt_campaign,q-tech_mkt_campaign.mp4,2,Pemasaran: bagaimana Anda menilai apakah kampanye Instagram benar-benar berhasil?,Marketing & Brand · Campaign Interview
+q:mk_genz,q-mk_genz.mp4,2,Sebuah merek camilan lokal ingin memenangkan Gen Z di Surabaya dengan Rp 500 juta selama tiga bulan. Uraikan rencanamu.,Marketing & Brand · Campaign Interview
+q:mk_cac,q-mk_cac.mp4,2,"Dari eksibit: berapa biaya akuisisi pelanggan kampanye media sosial berbayar, dalam rupiah per pelanggan baru?",Marketing & Brand · Campaign Interview
+q:sp_intro,q-sp_intro.mp4,2,Silakan perkenalkan diri dan ceritakan mengapa Anda mendaftar beasiswa ini.,Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_why_prog,q-sp_why_prog.mp4,2,Mengapa program dan universitas ini? Mengapa tidak kuliah di Indonesia?,Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_research,q-sp_research.mp4,2,"Apa fokus studi Anda, dan masalah apa di Indonesia yang dijawabnya?",Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_contrib_past,q-sp_contrib_past.mp4,2,Ceritakan kontribusi Anda bagi masyarakat sejauh ini; sesuatu yang Anda mulai atau pimpin.,Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_contrib_future,q-sp_contrib_future.mp4,2,Bagaimana tepatnya Anda akan berkontribusi untuk Indonesia setelah lulus? Jelaskan spesifik untuk lima tahun pertama.,Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_struggle,q-sp_struggle.mp4,2,Apa yang akan Anda lakukan jika kesulitan akademik atau sulit beradaptasi di luar negeri?,Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_return,q-sp_return.mp4,2,Beasiswa ini meminta Anda kembali dan mengabdi di Indonesia. Bagaimana Anda memandang komitmen itu?,Indonesia · Scholarship Panel · Master’s Abroad
+q:cl01,q-cl01.mp4,2,Sebelum selesai: adakah hal yang kamu harap saya tanyakan?,Indonesia · Scholarship Panel · Master’s Abroad
+q:soe_why,q-soe_why.mp4,2,Mengapa Anda ingin berkarier di BUMN dan bukan di sektor swasta?,Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:soe_amanah,q-soe_amanah.mp4,2,Ceritakan saat Anda dipercaya memegang sesuatu yang penting dan menjaga kepercayaan itu saat sulit. (Amanah),Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:soe_kolab,q-soe_kolab.mp4,2,Ceritakan saat Anda berkolaborasi lintas tim atau organisasi untuk menghasilkan sesuatu. (Kolaboratif),Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:soe_adaptif,q-soe_adaptif.mp4,2,Ceritakan saat Anda harus cepat beradaptasi dengan perubahan besar. (Adaptif),Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:soe_hardest,q-soe_hardest.mp4,2,"Dari enam nilai AKHLAK, mana yang paling sulit bagi Anda, dan apa yang Anda lakukan terhadapnya?",Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:hr02,q-hr02.mp4,2,Jelaskan perjalanan CV-mu.,MBA & Master’s Admissions Interview
+q:mba_whynow,q-mba_whynow.mp4,2,"Mengapa MBA, dan mengapa sekarang?",MBA & Master’s Admissions Interview
+q:mba_goals,q-mba_goals.mp4,2,Apa tujuan jangka pendek dan jangka panjangmu setelah program?,MBA & Master’s Admissions Interview
+q:mba_school,q-mba_school.mp4,2,Mengapa {company|sekolah kami}? Dan apa yang akan kamu berikan untuk teman sekelasmu?,MBA & Master’s Admissions Interview
+q:bh01,q-bh01.mp4,2,Ceritakan saat kamu memimpin sesuatu tanpa otoritas formal.,MBA & Master’s Admissions Interview
+q:ld07,q-ld07.mp4,2,Ceritakan mengembangkan seseorang yang kemudian dipromosikan.,MBA & Master’s Admissions Interview
+q:bh03,q-bh03.mp4,2,Ceritakan sebuah kegagalan. Apa yang kamu pelajari?,MBA & Master’s Admissions Interview
+q:cl04,q-cl04.mp4,2,"Bagaimana atasan terakhirmu menggambarkan dirimu, dengan kata-kata mereka?",MBA & Master’s Admissions Interview
+q:hr16,q-hr16.mp4,2,Apa pertanyaanmu untuk kami?,MBA & Master’s Admissions Interview
+q:sr_built,q-sr_built.mp4,2,"Dalam dua menit: apa yang sudah kamu bangun sepanjang kariermu, dan apa yang ingin kamu bangun berikutnya?",Senior Leader · Final Round
+q:sr_100,q-sr_100.mp4,2,Pasar kami bergeser dari luring ke digital lebih cepat daripada organisasi kami. Seperti apa 100 hari pertamamu?,Senior Leader · Final Round
+q:ld02,q-ld02.mp4,2,"Pernah membangun tim dari nol, atau memperbaiki tim yang rusak? Ceritakan.",Senior Leader · Final Round
+q:ld05,q-ld05.mp4,2,Ceritakan memimpin perubahan yang ditolak aktif oleh orang-orang.,Senior Leader · Final Round
+q:ld08,q-ld08.mp4,2,Ceritakan keputusan tersulitmu dengan data tidak lengkap. Apakah kamu akan mengambilnya lagi?,Senior Leader · Final Round
+q:ld04,q-ld04.mp4,2,Jelaskan mengelola anggota tim yang terus-menerus berkinerja rendah.,Senior Leader · Final Round
+q:bh16,q-bh16.mp4,2,Ceritakan keputusan tidak populer yang kamu ambil. Bagaimana kamu menjalankannya?,Senior Leader · Final Round
+q:sr_pnl,q-sr_pnl.mp4,2,Ceritakan hasil yang kamu capai yang menggerakkan satu baris di laporan laba rugi. Ukur dengan angka.,Senior Leader · Final Round
+q:sr_weak,q-sr_weak.mp4,2,"Menurut dewan, rekan setingkat, dan timmu, apa kelemahan terbesarmu menurut masing-masing?",Senior Leader · Final Round
+q:cl05,q-cl05.mp4,2,Apa yang kamu butuhkan dari kami di bulan pertama agar berhasil?,Senior Leader · Final Round
+q:cs_portfolio,q-cs_portfolio.mp4,2,Grup kami memiliki bisnis semen yang tumbuh 2% per tahun dan bisnis logistik yang tumbuh 15% per tahun tetapi masih merugi. Direksi bertanya mana yang layak mendapat Rp 500 miliar berikutnya. Bagaimana kamu menyusun jawabannya?,Corporate Strategy · In-house Strategy Interview
+q:cs_ebitda,q-cs_ebitda.mp4,2,"Unit logistik memiliki pendapatan Rp 800 miliar dan margin EBITDA −5%. Jika pendapatan tumbuh 15% per tahun dan margin membaik 3 poin persentase per tahun, berapa EBITDA pada tahun ke-2, dalam miliar rupiah?",Corporate Strategy · In-house Strategy Interview
+q:cs_lift,q-cs_lift.mp4,2,CEO punya dua menit di lift. Sampaikan rekomendasimu.,Corporate Strategy · In-house Strategy Interview
+q:sc_clarify,q-sc_clarify.mp4,2,"Diberikan daftar transaksi, kembalikan ID pelanggan pertama yang muncul dua kali. Sebelum menulis apa pun, apa yang akan kamu tanyakan?","Software Engineer · Coding Round, Thinking Aloud"
+q:sc_approach,q-sc_approach.mp4,2,Jelaskan pendekatanmu beserta kompleksitas waktu dan ruangnya.,"Software Engineer · Coding Round, Thinking Aloud"
+q:tech_it_decision,q-tech_it_decision.mp4,2,IT: jelaskan satu keputusan teknis dalam proyek akhir Anda dan satu alternatif yang Anda tolak.,"Software Engineer · Coding Round, Thinking Aloud"
+q:sc_test,q-sc_test.mp4,2,Bagaimana kamu menguji fungsimu?,"Software Engineer · Coding Round, Thinking Aloud"
+q:sc_debug,q-sc_debug.mp4,2,Kodemu lulus semua tes di lokal tetapi gagal di produksi untuk sekitar satu dari seribu permintaan. Bagaimana kamu mencari tahu penyebabnya?,"Software Engineer · Coding Round, Thinking Aloud"
+q:em_incident,q-em_incident.mp4,2,Gangguan besar menimpa pelanggan semalam dan penyebabnya perubahan dari timmu. Jelaskan 48 jam berikutnya.,Engineering Manager · Hiring Manager Round
+q:em_debt,q-em_debt.mp4,2,Tim produk ingin tiga fitur baru kuartal ini; engineer-mu bilang kodenya perlu ditulis ulang dulu. Bagaimana kamu memutuskan?,Engineering Manager · Hiring Manager Round
+q:ld06,q-ld06.mp4,2,Bagaimana kamu melindungi kerja strategis saat setiap hari muncul masalah mendesak baru?,Engineering Manager · Hiring Manager Round
+q:bh17,q-bh17.mp4,2,Ceritakan saat tidak sepakat dengan atasanmu. Apa yang kamu lakukan?,Engineering Manager · Hiring Manager Round
+q:ds_accuracy,q-ds_accuracy.mp4,2,Kamu membuat model churn dengan akurasi 95%. Mengapa angka itu bisa hampir tidak berarti?,Data Scientist · Modelling & Experimentation
+q:ds_base,q-ds_base.mp4,2,"Hanya 4% pelanggan yang churn. Model yang memprediksi “tidak churn” untuk semua orang punya akurasi berapa, dalam persen?",Data Scientist · Modelling & Experimentation
+q:ds_clicks,q-ds_clicks.mp4,2,Fitur rekomendasi baru menaikkan klik 8% tetapi pendapatan tidak bergerak. Apa yang kamu selidiki?,Data Scientist · Modelling & Experimentation
+q:ds_explain,q-ds_explain.mp4,2,"Jelaskan kepada direktur penjualan, tanpa jargon, apa yang dilakukan model churn-mu dan bagaimana timnya sebaiknya memakainya.",Data Scientist · Modelling & Experimentation
+q:ux_walk,q-ux_walk.mp4,2,"Jelaskan satu proyek di portofoliomu: masalahnya, peranmu, dan bagaimana kamu tahu itu berhasil.",Product Designer · Portfolio Review
+q:ux_research,q-ux_research.mp4,2,Kamu punya satu minggu dan tanpa anggaran riset. Bagaimana kamu mengetahui kebutuhan pengguna?,Product Designer · Portfolio Review
+q:ux_scope,q-ux_scope.mp4,2,"Tim engineering bilang desainmu butuh tiga sprint, bukan satu. Apa yang kamu lakukan?",Product Designer · Portfolio Review
+q:bh05,q-bh05.mp4,2,Ceritakan saat meyakinkan orang yang skeptis terhadap idemu.,Product Designer · Portfolio Review
+q:psr_strategy,q-psr_strategy.mp4,2,"Ke mana kamu akan membawa produk kami dalam dua tahun ke depan, dan apa yang akan kamu hentikan?",Senior Product Manager · Strategy & Leadership
+q:psr_prioritise,q-psr_prioritise.mp4,2,"Tiga pemangku kepentingan senior masing-masing bilang proyeknya adalah prioritas utama perusahaan. Bagaimana kamu memutuskan, dan bagaimana kamu menyampaikannya kepada dua yang kalah?",Senior Product Manager · Strategy & Leadership
+q:ca_5c,q-ca_5c.mp4,2,Bagaimana kamu menilai apakah sebuah distributor kecil layak mendapat pinjaman modal kerja Rp 2 miliar?,Credit Analyst · SME & Corporate Banking
+q:ca_dscr,q-ca_dscr.mp4,2,"Arus kas tahunan peminjam yang tersedia untuk membayar utang adalah Rp 1,2 miliar; pokok ditambah bunga per tahun Rp 800 juta. Berapa debt service coverage ratio-nya?",Credit Analyst · SME & Corporate Banking
+q:ca_push,q-ca_push.mp4,2,Relationship manager ingin pinjaman ini disetujui paling lambat Jumat; analisismu mengatakan arus kasnya terlalu tipis. Bagaimana kamu menanganinya?,Credit Analyst · SME & Corporate Banking
+q:fp_variance,q-fp_variance.mp4,2,"Penjualan 10% di bawah anggaran, tetapi laba kotor hanya 2% di bawahnya. Apa yang bisa menjelaskannya, dan apa yang akan kamu periksa?",FP&A / Financial Analyst · Hiring Manager Round
+q:fp_pct,q-fp_pct.mp4,2,Pendapatan yang dianggarkan Rp 50 miliar dan realisasinya Rp 46 miliar. Berapa persen realisasi di bawah anggaran?,FP&A / Financial Analyst · Hiring Manager Round
+q:fp_forecast,q-fp_forecast.mp4,2,Bagaimana kamu menyusun rolling forecast untuk bisnis yang baru kamu masuki bulan lalu?,FP&A / Financial Analyst · Hiring Manager Round
+q:bh07,q-bh07.mp4,2,Ceritakan pemangku kepentingan atau klien tersulitmu.,FP&A / Financial Analyst · Hiring Manager Round
+q:cfo_capital,q-cfo_capital.mp4,2,Kita punya kas bebas Rp 300 miliar. CEO ingin akuisisi; beberapa anggota direksi ingin dividen. Apa rekomendasimu?,Finance Director / CFO · Board Panel
+q:cfo_restate,q-cfo_restate.mp4,2,Di bulan pertamamu kamu menemukan praktik pengakuan pendapatan yang sudah lama berlangsung dan melebih-lebihkan hasil. Apa yang kamu lakukan?,Finance Director / CFO · Board Panel
+q:val_industry_trend,q-val_industry_trend.mp4,2,"Tren apa di industri kami yang mengkhawatirkan Anda, dan apa yang akan Anda lakukan?",Finance Director / CFO · Board Panel
+q:rc_aml,q-rc_aml.mp4,2,Seorang nasabah lama tiba-tiba menerima banyak transfer kecil dari rekening yang tidak berkaitan dan memindahkan uangnya keluar di hari yang sama. Apa yang kamu lakukan?,Risk & Compliance Officer · AML and Controls
+q:rc_business,q-rc_business.mp4,2,Tim penjualan bilang pengendalian pembukaan rekening yang baru memperlambat proses dan membuat nasabah pergi. Bagaimana kamu menanggapinya?,Risk & Compliance Officer · AML and Controls
+q:rc_reg,q-rc_reg.mp4,2,Sebuah regulasi baru terbit. Bagaimana kamu menerapkannya dalam praktik di bank?,Risk & Compliance Officer · AML and Controls
+q:dm_funnel,q-dm_funnel.mp4,2,Iklan kami mendapat banyak klik tetapi sedikit pembelian. Di mana kamu mencari penyebabnya?,Digital Marketing · Performance & Growth
+q:dm_roas,q-dm_roas.mp4,2,Kami menghabiskan Rp 20 juta untuk iklan dan menghasilkan pendapatan Rp 90 juta. Berapa ROAS-nya?,Digital Marketing · Performance & Growth
+q:dm_budget,q-dm_budget.mp4,2,Kamu punya Rp 50 juta untuk satu bulan guna meluncurkan produk perawatan kulit kepada mahasiswa. Bagaimana kamu membaginya?,Digital Marketing · Performance & Growth
+q:sb_sell,q-sb_sell.mp4,2,"Jual ini kepada saya: perangkat lunak HR kami, kepada pemilik pabrik dengan 800 pekerja yang masih mengelola penggajian dengan spreadsheet. Mulailah dengan pertanyaan pertamamu.","B2B Sales · Account Executive, with Role-Play"
+q:sb_price,q-sb_price.mp4,2,“Harga kalian 30% lebih mahal dari pesaing.” Tanggapi saya sebagai pembeli.,"B2B Sales · Account Executive, with Role-Play"
+q:sb_quarter,q-sb_quarter.mp4,2,Kamu baru mencapai 60% target kuartal dengan sisa tiga minggu. Apa yang kamu lakukan?,"B2B Sales · Account Executive, with Role-Play"
+q:cl06,q-cl06.mp4,2,Rangkum dalam dua kalimat mengapa kamu orang yang tepat.,"B2B Sales · Account Executive, with Role-Play"
+q:kam_listing,q-kam_listing.mp4,2,Jaringan minimarket nasional ingin biaya listing lebih besar dan dukungan promosi tambahan tahun depan. Bagaimana kamu mempersiapkan negosiasinya?,Key Account Manager · FMCG Modern Trade
+q:kam_promo,q-kam_promo.mp4,2,"Sebuah promosi berbiaya Rp 60 juta dan menambah 8.000 unit dengan laba kotor Rp 9.000 per unit. Berapa imbal hasil bersih promosi itu, dalam juta rupiah?",Key Account Manager · FMCG Modern Trade
+q:sit_ramadan_stockout,q-sit_ramadan_stockout.mp4,2,"Selama Ramadan, permintaan sebuah produk berlipat dua dan stok hampir habis di dua wilayah. Apa yang pertama Anda periksa?",Key Account Manager · FMCG Modern Trade
+q:hg_dismiss,q-hg_dismiss.mp4,2,"Seorang manajer lini memintamu memberhentikan seorang karyawan “paling lambat akhir pekan ini” karena kinerja buruk, tanpa dokumentasi. Apa yang kamu lakukan?",HR Generalist / HR Business Partner
+q:hg_turnover,q-hg_turnover.mp4,2,"Turnover di satu cabang penjualan dua kali lipat rata-rata perusahaan. Bagaimana kamu mencari tahu penyebabnya, dan apa yang akan kamu lakukan?",HR Generalist / HR Business Partner
+q:tech_hr_training,q-tech_hr_training.mp4,2,HR: bagaimana Anda mengukur apakah sebuah program pelatihan bermanfaat?,HR Generalist / HR Business Partner
+q:hg_value,q-hg_value.mp4,2,Bagaimana kamu menunjukkan kepada bisnis bahwa HR memberi nilai lebih dari administrasi? Beri contoh.,HR Generalist / HR Business Partner
+q:hd_strategy,q-hd_strategy.mp4,2,Kami berencana tumbuh dua kali lipat dalam tiga tahun. Seperti apa strategi SDM-nya?,HR Director / CHRO · Executive Panel
+q:hd_reduce,q-hd_reduce.mp4,2,Kita harus mengurangi jumlah karyawan sebesar 10%. Bagaimana kamu memimpinnya?,HR Director / CHRO · Executive Panel
+q:val_change_company,q-val_change_company.mp4,2,"Apa yang akan Anda ubah dari perusahaan kami jika bisa, dan mengapa?",HR Director / CHRO · Executive Panel
+q:sc_forecast,q-sc_forecast.mp4,2,Bagaimana kamu meramal permintaan untuk rasa mi instan baru yang belum punya riwayat penjualan?,Supply Chain & Operations Analyst
+q:sc_rop,q-sc_rop.mp4,2,"Permintaan harian rata-rata 400 karton, lead time pemasok 5 hari, dan stok pengaman 600 karton. Berapa titik pemesanan ulangnya, dalam karton?",Supply Chain & Operations Analyst
+q:case_late_deliveries,q-case_late_deliveries.mp4,2,Keterlambatan pengiriman sebuah perusahaan logistik berlipat dua setelah musim hujan mulai. Apa yang akan Anda lakukan?,Supply Chain & Operations Analyst
+q:tech_ops_bottleneck,q-tech_ops_bottleneck.mp4,2,Operasi: bagaimana Anda menemukan titik hambat dalam proses yang belum pernah Anda lihat?,Supply Chain & Operations Analyst
+q:pl_nearmiss,q-pl_nearmiss.mp4,2,Terjadi nyaris celaka di shift malam dan supervisornya tidak melaporkannya. Kamu mendengarnya dari seorang operator. Apa yang kamu lakukan?,Operations / Plant Manager · Hiring Manager Round
+q:pl_output,q-pl_output.mp4,2,Output sebuah lini sudah 15% di bawah rencana selama tiga bulan. Jelaskan bagaimana kamu memperbaikinya.,Operations / Plant Manager · Hiring Manager Round
+q:pl_oee,q-pl_oee.mp4,2,"Sebuah lini berjalan dengan availability 90%, performance 80%, dan quality 95%. Berapa OEE-nya, dalam persen?",Operations / Plant Manager · Hiring Manager Round
+q:st10,q-st10.mp4,2,"Kamu mewarisi proyek yang terlambat, melebihi anggaran, dan patah semangat. Dua minggu pertamamu?",Project Manager · Delivery & Stakeholders
+q:st05,q-st05.mp4,2,"Klien menuntut sesuatu di luar lingkup yang disepakati, hari ini juga. Bagaimana responmu?",Project Manager · Delivery & Stakeholders
+q:pj_risk,q-pj_risk.mp4,2,Bagaimana kamu membuat daftar risiko yang benar-benar dipakai orang?,Project Manager · Delivery & Stakeholders
+q:pj_green,q-pj_green.mp4,2,"Proyekmu berwarna hijau di dasbor, tetapi diam-diam kamu menilai statusnya kuning. Komite pengarah rapat besok. Apa yang kamu lakukan?",Project Manager · Delivery & Stakeholders
+q:bh11,q-bh11.mp4,2,Ceritakan mengelola beberapa komitmen penting sekaligus.,Project Manager · Delivery & Stakeholders
+q:ge_project,q-ge_project.mp4,2,Jelaskan keputusan teknis utama dalam tugas akhirmu kepada manajer lapangan yang hanya punya tiga menit.,"Graduate Engineer · Mining, Energy & Manufacturing"
+q:ge_lockout,q-ge_lockout.mp4,2,"Di lokasi kerja, seorang operator berpengalaman melewatkan prosedur lock-out untuk menghemat waktu. Kamu graduate baru. Apa yang kamu lakukan?","Graduate Engineer · Mining, Energy & Manufacturing"
+q:rg_why,q-rg_why.mp4,2,"Mengapa memilih pelayanan publik di lembaga regulator, padahal sektor swasta bisa membayar lebih tinggi?",Central Bank & Financial Regulator · Graduate Programme Panel
+q:rg_inflation,q-rg_inflation.mp4,2,Inflasi naik di atas target sementara pertumbuhan melambat. Trade-off apa yang dihadapi bank sentral?,Central Bank & Financial Regulator · Graduate Programme Panel
+q:rg_lending,q-rg_lending.mp4,2,Sebuah aplikasi pinjaman daring populer mengenakan biaya sangat tinggi dan penagihnya mengintimidasi peminjam. Apa yang sebaiknya dilakukan regulator keuangan?,Central Bank & Financial Regulator · Graduate Programme Panel
+q:val_right_thing_cost,q-val_right_thing_cost.mp4,2,Ceritakan saat Anda melakukan hal yang benar meski merugikan Anda.,Central Bank & Financial Regulator · Graduate Programme Panel
+q:su_repeat,q-su_repeat.mp4,2,Tugas pertamamu: “cari tahu mengapa tingkat pesanan ulang kami turun”. Tidak ada yang memegang datanya. Apa yang kamu lakukan minggu ini?,Start-up · Founder’s Office & Generalist
+q:su_speed,q-su_speed.mp4,2,Kamu bisa merilis sesuatu yang kasar dalam dua hari atau yang rapi dalam dua minggu. Bagaimana kamu memilih?,Start-up · Founder’s Office & Generalist
+q:beh_not_my_job,q-beh_not_my_job.mp4,2,Ceritakan saat Anda mengambil tanggung jawab atas sesuatu yang awalnya bukan tugas Anda.,Start-up · Founder’s Office & Generalist
+q:fm_peers,q-fm_peers.mp4,2,"Kamu baru dipromosikan untuk memimpin orang-orang yang pekan lalu masih rekan sejawatmu, dan salah satunya juga melamar posisi itu. Apa yang kamu lakukan dalam dua minggu pertama?",First-time People Manager · Leadership Competency
+q:fm_feedback,q-fm_feedback.mp4,2,Sampaikan kata-kata persis yang akan kamu gunakan untuk memberi tahu anggota tim bahwa laporannya sering terlambat.,First-time People Manager · Leadership Competency
+q:ld03,q-ld03.mp4,2,Ceritakan mendelegasikan pekerjaan yang justru paling kamu kuasai.,First-time People Manager · Leadership Competency
+q:gm_turn,q-gm_turn.mp4,2,Unit bisnismu sudah merugi dua tahun. Direksi memberimu dua belas bulan. Apa yang kamu lakukan?,General Manager / Business Unit Head · Executive Round
+q:gm_forecast,q-gm_forecast.mp4,2,Direksi menilai proyeksimu terlalu optimistis. Bagaimana kamu menanggapinya di dalam ruangan?,General Manager / Business Unit Head · Executive Round
+q:hr03,q-hr03.mp4,3,Mengapa kamu ingin bekerja di perusahaan ini?,Question bank · hr
+q:hr06,q-hr06.mp4,3,Berapa ekspektasi gajimu?,Question bank · hr
+q:hr07,q-hr07.mp4,3,Apa kekuatan terbesarmu?,Question bank · hr
+q:hr08,q-hr08.mp4,3,Apa kelemahan terbesarmu?,Question bank · hr
+q:hr09,q-hr09.mp4,3,Di mana kamu melihat dirimu lima tahun lagi?,Question bank · hr
+q:hr10,q-hr10.mp4,3,Mengapa kami harus merekrutmu?,Question bank · hr
+q:hr12,q-hr12.mp4,3,"Kapan kamu bisa mulai, dan berapa lama masa pemberitahuanmu?",Question bank · hr
+q:hr13,q-hr13.mp4,3,Apakah kamu sedang berproses di tempat lain?,Question bank · hr
+q:hr14,q-hr14.mp4,3,Apa yang memotivasimu memberikan kerja terbaik?,Question bank · hr
+q:hr15,q-hr15.mp4,3,Bagaimana kamu menghadapi kritik atas pekerjaanmu?,Question bank · hr
+q:bh06,q-bh06.mp4,3,Ceritakan mengerjakan sesuatu yang tujuannya terus berubah.,Question bank · behavioral
+q:bh12,q-bh12.mp4,3,Ceritakan kesalahan yang kamu buat dan cara menanganinya.,Question bank · behavioral
+q:bh13,q-bh13.mp4,3,Ceritakan proses yang kamu perbaiki. Apa yang berubah karenamu?,Question bank · behavioral
+q:bh14,q-bh14.mp4,3,Ceritakan bekerja erat dengan orang yang sangat berbeda darimu.,Question bank · behavioral
+q:bh15,q-bh15.mp4,3,Ceritakan umpan balik terberat yang pernah kamu terima.,Question bank · behavioral
+q:bh18,q-bh18.mp4,3,Ceritakan membangkitkan tim yang semangatnya sudah habis.,Question bank · behavioral
+q:bh19,q-bh19.mp4,3,Ceritakan mencapai hasil dengan sumber daya lebih sedikit dari rencana.,Question bank · behavioral
+q:bh22,q-bh22.mp4,3,Ceritakan target yang kamu tetapkan dan tidak tercapai.,Question bank · behavioral
+q:st01,q-st01.mp4,3,"Jika kami merekrutmu, seperti apa 90 hari pertamamu?",Question bank · situational
+q:st02,q-st02.mp4,3,Dua tenggat jatuh di hari yang sama dan tidak mungkin keduanya terpenuhi. Apa yang kamu lakukan?,Question bank · situational
+q:st03,q-st03.mp4,3,Rekan satu proyekmu jelas berkinerja di bawah standar. Jelaskan responmu.,Question bank · situational
+q:st04,q-st04.mp4,3,Menurutmu rencana atasanmu akan gagal. Apa yang benar-benar kamu katakan dan lakukan?,Question bank · situational
+q:st06,q-st06.mp4,3,Kamu menemukan kesalahan besar pada pekerjaan yang sudah diserahkan. Sekarang bagaimana?,Question bank · situational
+q:st07,q-st07.mp4,3,Keputusan harus diambil hari ini dan informasimu hanya setengah dari yang kamu mau. Bagaimana kamu memutuskan?,Question bank · situational
+q:st08,q-st08.mp4,3,Timmu menolak alat atau proses baru yang kamu yakini. Apa yang kamu lakukan?,Question bank · situational
+q:st09,q-st09.mp4,3,Idemu ditolak. Apa langkah berikutnya?,Question bank · situational
+q:ld01,q-ld01.mp4,3,Bagaimana gaya kepemimpinanmu? Beri contoh nyatanya.,Question bank · leadership
+q:tc02,q-tc02.mp4,3,"Sebelum menyelesaikan masalah teknis, apa yang kamu lakukan lebih dulu? Jelaskan lewat contoh nyata.",Question bank · technical
+q:tc04,q-tc04.mp4,3,Bagaimana kamu memverifikasi pekerjaanmu sebelum orang lain melihatnya?,Question bank · technical
+q:tc06,q-tc06.mp4,3,Bagaimana kamu menjaga keterampilanmu tetap mutakhir? Beri contoh konkret terbaru.,Question bank · technical
+q:tc07,q-tc07.mp4,3,Kamu menghadapi masalah pada sistem yang belum pernah kamu sentuh. Jelaskan satu jam pertamamu.,Question bank · technical
+q:tc08,q-tc08.mp4,3,Sebutkan keputusan teknis masa lalu yang akan kamu ambil berbeda hari ini. Apa yang berubah?,Question bank · technical
+q:cs01,q-cs01.mp4,3,Estimasi: berapa cangkir kopi diminum kota ini per hari? Berpikirlah sambil bersuara.,Question bank · case
+q:cs02,q-cs02.mp4,3,Metrik utama turun 20% bulan ini. Bagaimana kamu menyelidikinya?,Question bank · case
+q:cs03,q-cs03.mp4,3,Haruskah kami meluncurkan produk di kota baru? Susun cara kamu memutuskan.,Question bank · case
+q:cs04,q-cs04.mp4,3,"Tiga proyek, satu tim, kuartal ini. Bagaimana kamu memilih?",Question bank · case
+q:cs05,q-cs05.mp4,3,"Pesaing baru memangkas harga 30%. Apa opsi kita, dan apa rekomendasimu?",Question bank · case
+q:cs06,q-cs06.mp4,3,Rancang eksperimen sederhana untuk menguji apakah sebuah idemu berhasil.,Question bank · case
+q:dc01,q-dc01.mp4,3,Saya melihat jeda di CV-mu. Apa yang terjadi selama itu?,Question bank · difficult
+q:dc02,q-dc02.mp4,3,Kamu belum pernah bekerja di industri ini. Mengapa itu tidak perlu kami khawatirkan?,Question bank · difficult
+q:dc03,q-dc03.mp4,3,Kamu tampak terlalu berkualifikasi untuk posisi ini. Mengapa menginginkannya?,Question bank · difficult
+q:dc04,q-dc04.mp4,3,Kamu sering berpindah kerja. Mengapa kami harus percaya kamu akan bertahan?,Question bank · difficult
+q:dc05,q-dc05.mp4,3,Nilaimu di bawah yang biasa kami lihat. Apa yang terjadi?,Question bank · difficult
+q:dc07,q-dc07.mp4,3,"Ini perubahan karier besar. Mengapa sekarang, dan mengapa arah ini?",Question bank · difficult
+q:dc08,q-dc08.mp4,3,"Mengapa kamu meninggalkan perusahaan terakhirmu, saya dengar ada PHK?",Question bank · difficult
+q:dc09,q-dc09.mp4,3,Kamu lama rehat dari dunia kerja. Siapkah kembali dengan ritme seperti ini?,Question bank · difficult
+q:dc10,q-dc10.mp4,3,Saya dengar proyek terakhirmu tidak berhasil. Jelaskan apa yang terjadi.,Question bank · difficult
+q:dc11,q-dc11.mp4,3,Kamu sudah cukup lama mencari kerja. Menurutmu kenapa?,Question bank · difficult
+q:dc12,q-dc12.mp4,3,"Sebagian besar tim ini lebih senior darimu, atau lebih junior. Bagaimana kamu menyikapinya?",Question bank · difficult
+q:dc13,q-dc13.mp4,3,Apakah kamu diberhentikan dari posisi itu? Bagaimana ceritanya?,Question bank · difficult
+q:dc14,q-dc14.mp4,3,Peran ini biasanya meminta latar pendidikan yang berbeda dari milikmu. Yakinkan saya itu tidak masalah.,Question bank · difficult
+q:dc15,q-dc15.mp4,3,Gaji peran ini jauh di atas gajimu sekarang. Mengapa kamu layak untuk lompatan itu?,Question bank · difficult
+q:dc16,q-dc16.mp4,3,Kamu punya satu menit. Yakinkan saya.,Question bank · difficult
+q:cl02,q-cl02.mp4,3,Adakah hal tentang peran ini yang membuatmu ragu?,Question bank · closing
+q:cl03,q-cl03.mp4,3,"Jika kamu mendapat tawaran ini dan satu dari proses lainmu, bagaimana kamu memutuskan?",Question bank · closing
+q:beh_noticed_mistake,q-beh_noticed_mistake.mp4,3,Ceritakan saat Anda melihat kesalahan yang dibuat orang lain. Apa yang Anda lakukan?,Question bank · behavioral
+q:beh_persuaded_senior,q-beh_persuaded_senior.mp4,3,Ceritakan saat Anda meyakinkan orang yang lebih senior dari Anda.,Question bank · behavioral
+q:beh_unfair_criticism,q-beh_unfair_criticism.mp4,3,Ceritakan saat Anda menerima kritik yang menurut Anda tidak adil.,Question bank · behavioral
+q:beh_improved_process,q-beh_improved_process.mp4,3,"Ceritakan saat Anda memperbaiki cara sesuatu dikerjakan, sekecil apa pun.",Question bank · behavioral
+q:beh_two_urgent_tasks,q-beh_two_urgent_tasks.mp4,3,Ceritakan saat Anda harus memilih antara dua tugas mendesak.,Question bank · behavioral
+q:beh_very_different_person,q-beh_very_different_person.mp4,3,Ceritakan saat Anda bekerja dengan orang yang sangat berbeda dari Anda.,Question bank · behavioral
+q:beh_said_no,q-beh_said_no.mp4,3,Ceritakan saat Anda harus menolak sebuah permintaan.,Question bank · behavioral
+q:beh_deadline_01,q-beh_deadline_01.mp4,3,Ceritakan saat Anda harus mengejar tenggat yang ketat.,Question bank · behavioral
+q:sit_senior_hands_work,q-sit_senior_hands_work.mp4,3,Seorang rekan senior terus menyerahkan pekerjaannya kepada Anda. Bagaimana Anda menanganinya?,Question bank · situational
+q:sit_conflicting_deadlines,q-sit_conflicting_deadlines.mp4,3,Dua pemangku kepentingan memberi Anda tenggat yang bertentangan untuk laporan yang sama. Apa yang Anda lakukan?,Question bank · situational
+q:mot_leave_first_year,q-mot_leave_first_year.mp4,3,Apa yang akan membuat Anda meninggalkan pekerjaan di tahun pertama?,Question bank · hr
+q:self_hardest_part,q-self_hardest_part.mp4,3,Bagian mana dari peran ini yang menurut Anda paling sulit?,Question bank · hr
+q:self_good_manager,q-self_good_manager.mp4,3,"Menurut pengalaman Anda, apa yang dilakukan manajer yang baik?",Question bank · hr
+q:self_supervisor_improve,q-self_supervisor_improve.mp4,3,"Jika kami menelepon supervisor magang Anda, apa yang menurutnya harus Anda perbaiki?",Question bank · hr
+q:elig_service_bond,q-elig_service_bond.mp4,3,"Program ini memiliki ikatan dinas. Sudahkah Anda membacanya, dan apakah ada pertanyaan?",Question bank · hr
+q:diff_ten_months,q-diff_ten_months.mp4,3,Anda lulus sepuluh bulan lalu. Apa yang Anda lakukan selama itu?,Question bank · difficult
+q:diff_engineering_sales,q-diff_engineering_sales.mp4,3,Anda kuliah teknik. Mengapa melamar posisi penjualan?,Question bank · difficult
+q:diff_left_internship,q-diff_left_internship.mp4,3,Anda meninggalkan magang sebelum selesai. Apa yang terjadi?,Question bank · difficult
+q:diff_applied_before,q-diff_applied_before.mp4,3,Anda pernah melamar ke sini dan tidak diterima. Apa yang berubah?,Question bank · difficult
+q:diff_overqualified,q-diff_overqualified.mp4,3,Anda tampak terlalu berkualifikasi untuk posisi ini. Tidakkah Anda akan bosan?,Question bank · difficult
+q:tech_fin_reconcile,q-tech_fin_reconcile.mp4,3,Keuangan: jelaskan bagaimana Anda merekonsiliasi rekening koran dengan buku besar.,Question bank · technical
+q:tech_thesis_customer,q-tech_thesis_customer.mp4,3,"Jelaskan skripsi Anda kepada saya seolah saya pelanggan, dalam satu menit.",Question bank · technical
+q:case_ojek_estimate,q-case_ojek_estimate.mp4,3,Perkirakan berapa ojek yang beroperasi di kota berpenduduk 2 juta orang.,Question bank · case
+q:case_branch_accounts_drop,q-case_branch_accounts_drop.mp4,3,Pembukaan rekening baru di satu cabang turun 30% dalam tiga bulan. Bagaimana Anda menyelidikinya?,Question bank · case
+q:case_coffee_expand,q-case_coffee_expand.mp4,3,Haruskah jaringan kopi regional membuka di kota baru atau menambah gerai di kota asalnya?,Question bank · case
+q:stress_not_convinced,q-stress_not_convinced.mp4,3,Saya tidak yakin dengan contoh itu. Beri saya yang lebih baik.,Question bank · difficult
+q:stress_30_seconds,q-stress_30_seconds.mp4,3,Anda punya 30 detik: mengapa Anda dan bukan kandidat sebelumnya?,Question bank · difficult
+q:stress_hoped_not_asked,q-stress_hoped_not_asked.mp4,3,Pertanyaan apa yang Anda harap tidak kami tanyakan?,Question bank · difficult
+q:stress_defend_least,q-stress_defend_least.mp4,3,Apa hal di CV Anda yang paling sulit Anda pertahankan jika ditanya mendalam?,Question bank · difficult
+q:hr_why_hire,q-hr_why_hire.mp4,3,Mengapa kami harus merekrut Anda?,Question bank · hr

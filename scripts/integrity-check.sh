@@ -126,6 +126,9 @@ if ! node scripts/check-home-i18n.js; then FAIL=1; fi
 echo "── 17. lesson media still loads after the production build moves it to the media host (scripts/check-media-refs.py)"
 if ! python3 scripts/check-media-refs.py; then FAIL=1; fi
 
+echo "── 18. Interview Specialist: path count and the interviewer recording scripts are current (scripts/rope/recording-kit.js --check)"
+if node scripts/rope/recording-kit.js --check > /tmp/rope-kit.txt 2>&1; then echo "   current"; else tail -3 /tmp/rope-kit.txt; echo "   ✗ run node scripts/rope/recording-kit.js"; FAIL=1; fi
+
 echo "── 14. size budgets: pages and scripts under their limits (scripts/budgets.json)"
 if python3 scripts/check-budgets.py; then :; else echo "   ✗ a budget was exceeded"; FAIL=1; fi
 

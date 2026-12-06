@@ -47,7 +47,7 @@
   };
 
   window.MT_ROPE_PATHS = {
-    meta: { version: 1, updated: '2026-10' },
+    meta: { version: 1, updated: '2026-12', total: 43 },   /* total includes data/rope/paths-more.js, loaded on demand; checked by scripts/rope/recording-kit.js --check */
 
     cats: [
       { id: 'all', name: P('All interviews', 'Semua wawancara'), icon: 'grid' },

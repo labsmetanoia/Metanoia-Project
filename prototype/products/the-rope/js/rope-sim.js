@@ -93,7 +93,9 @@
   function bridgeFor(id, last) {
     var b = (BRIDGES[id] || BRIDGES.hr)[lang()] || BRIDGES.hr.en;
     var k = !last || last.limited ? 'any' : (last.level >= 3 || last.trigger === 'good_depth') ? 'good' : (last.trigger === 'too_short' || last.trigger === 'generic' || last.level <= 1) ? 'thin' : 'any';
-    var arr = b[k] || b.any; return arr[Math.floor(Math.random() * arr.length)];
+    var arr = b[k] || b.any, i = Math.floor(Math.random() * arr.length);
+    bridgeFor.key = 'bridge:' + (b[k] ? k : 'any') + ':' + (i + 1);   /* the clip that says this line, when footage exists */
+    return arr[i];
   }
 
   /* ─── composed question space (graph-driven, counted honestly) ─── */
@@ -902,10 +904,25 @@
     });
   }
 
+  /* data/rope/paths-more.js extends the catalogue; it is fetched the first time the Specialist opens */
+  var moreState = 0;
+  function withMore(fn) {
+    if (!SP || SP.more || moreState === 2) return fn();
+    var wait = function () { fn(); };
+    if (moreState === 1) { (withMore.q = withMore.q || []).push(wait); return; }
+    moreState = 1; withMore.q = [wait];
+    body.innerHTML = '<div class="rsim-in"><p class="rsim-note">' + T('Opening the interview library…', 'Membuka pustaka wawancara…') + '</p></div>';
+    var sc = document.createElement('script'); sc.src = '../../data/rope/paths-more.js';
+    var done = function () { moreState = SP.more ? 3 : 2; var q = withMore.q; withMore.q = []; q.forEach(function (f) { f(); }); };
+    sc.onload = done; sc.onerror = done; document.head.appendChild(sc);
+  }
   function open(mode, qid, opts) {
     build();
     root.classList.add('open');
     document.body.classList.add('lms-lock');
+    withMore(function () { openScreen(mode, qid, opts); });
+  }
+  function openScreen(mode, qid, opts) {
     if (mode === 'fasttrack') renderFastTrack();
     else if (mode === 'setup') renderSetup();
     else if (mode === 'history') renderHistory();
@@ -1557,8 +1574,10 @@
   function ic(name, cls) { return '<svg class="' + (cls || 'rsx-ic') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (SVGI[name] || '') + '</svg>'; }
   var KIND = {
     fit: { en: 'Fit', id: 'Fit' }, 'case': { en: 'Case', id: 'Kasus' }, technical: { en: 'Technical', id: 'Teknis' },
-    behavioural: { en: 'Behavioural', id: 'Perilaku' }, panel: { en: 'Panel', id: 'Panel' }, screen: { en: 'Screen', id: 'Seleksi' }
+    behavioural: { en: 'Behavioural', id: 'Perilaku' }, panel: { en: 'Panel', id: 'Panel' }, screen: { en: 'Screen', id: 'Seleksi' },
+    competency: { en: 'Competency', id: 'Kompetensi' }, manager: { en: 'Hiring manager', id: 'Hiring manager' }
   };
+  var LVL_NAME = { entry: { en: 'Entry', id: 'Pemula' }, mid: { en: 'Experienced', id: 'Berpengalaman' }, senior: { en: 'Senior', id: 'Senior' }, exec: { en: 'Executive', id: 'Eksekutif' } };
   function pathMinutes(p) { return (SP ? SP.durations : []).map(function (d) { return d.mins; }); }
   function pathHist(id) { return history().filter(function (h) { return h.pathId === id; }); }
   function imgSrc(p) { return '../../' + p.img; }
@@ -1641,6 +1660,22 @@
       chips.appendChild(b);
     });
     cat.appendChild(chips);
+    /* seniority and format (data/rope/paths-more.js) */
+    var curLvl = 'all', curFmt = 'all';
+    function fmtOf(p) { var k = [p.kind].concat(p.fmts || []); return (SP.formats || []).filter(function (f) { return f.id !== 'all' && f.kinds && f.kinds.some(function (x) { return k.indexOf(x) >= 0; }); }).map(function (f) { return f.id; }); }
+    if (SP && SP.seniority) {
+      var fr = el('div', 'rsx-filt');
+      [['lvl', SP.seniority, T('Level', 'Level')], ['fmt', SP.formats || [], T('Format', 'Format')]].forEach(function (g) {
+        var grp = el('div', 'rsx-fg'); grp.appendChild(el('span', 'rsx-fl', esc(g[2])));
+        g[1].forEach(function (o) {
+          var b = el('button', 'rsx-fb' + (o.id === 'all' ? ' on' : ''), esc(L(o.name))); b.type = 'button'; b.dataset.v = o.id; b.setAttribute('aria-pressed', o.id === 'all' ? 'true' : 'false');
+          b.addEventListener('click', function () { if (g[0] === 'lvl') curLvl = o.id; else curFmt = o.id; grp.querySelectorAll('.rsx-fb').forEach(function (x) { var on = x.dataset.v === o.id; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); }); draw(); });
+          grp.appendChild(b);
+        });
+        fr.appendChild(grp);
+      });
+      cat.appendChild(fr);
+    }
     var grid = el('div', 'rsx-grid');
     cat.appendChild(grid);
     var empty = el('p', 'rsx-empty', T('No path matches that search yet. Try a broader word, or build your own session below.', 'Belum ada jalur yang cocok. Coba kata yang lebih umum, atau buat sesimu sendiri di bawah.'));
@@ -1650,12 +1685,14 @@
       var q = sIn.value.trim().toLowerCase();
       var list = specPaths().filter(function (p) {
         if (cur !== 'all' && p.cat !== cur) return false;
+        if (curLvl !== 'all' && p.lvl !== curLvl) return false;
+        if (curFmt !== 'all' && fmtOf(p).indexOf(curFmt) < 0) return false;
         if (!q) return true;
-        return (L(p.title) + ' ' + L(p.short) + ' ' + p.title.en + ' ' + p.short.en + ' ' + p.cat + ' ' + L(KIND[p.kind] || {})).toLowerCase().indexOf(q) !== -1;
+        return (L(p.title) + ' ' + L(p.short) + ' ' + p.title.en + ' ' + p.short.en + ' ' + p.cat + ' ' + L(KIND[p.kind] || {}) + ' ' + L(LVL_NAME[p.lvl] || {})).toLowerCase().indexOf(q) !== -1;
       });
       list.forEach(function (p) { grid.appendChild(pathCard(p)); });
       empty.style.display = list.length ? 'none' : '';
-      if (cur === 'all' && !q) {
+      if (cur === 'all' && !q && curLvl === 'all' && curFmt === 'all') {
         grid.appendChild(toolCard('plus', T('Build your own session', 'Buat sesimu sendiri'), T('Any role from the career graph, any stage, your own question mix and difficult situations.', 'Peran apa pun dari peta karier, tahap apa pun, campuran pertanyaan dan situasi sulitmu sendiri.'), function () { renderSetup(); }));
         grid.appendChild(toolCard('bolt', T('Interview tomorrow? Fast-Track', 'Wawancara besok? Jalur Cepat'), T('Six priorities for tonight and a four-question sprint against your job description.', 'Enam prioritas untuk malam ini dan sprint empat pertanyaan dari deskripsi pekerjaanmu.'), renderFastTrack));
       }
@@ -1681,8 +1718,8 @@
 
     var integ = document.createElement('details'); integ.className = 'rsim-card rsx-integ';
     integ.innerHTML = '<summary>' + T('How scoring works, and interview integrity', 'Cara penilaian bekerja, dan integritas wawancara') + '</summary><div class="rsim-integrity" style="margin-top:12px">' +
-      T('The interviewer is a simulation, an animated portrait with a synthetic voice, labelled on screen, that asks, listens and follows up based on what you actually said. Scores come from a transparent rubric computed in this browser: structure, evidence, the elements each question looks for, exact checks on numeric answers, and delivery. They are a practice readout, not a prediction of any hiring decision. Paths simulate common interview formats and are not affiliated with any employer, firm or scholarship body; case clients and exhibits are fictional. Your voice, video and CV never leave this browser; text transcripts of your last twelve sessions are kept here so you can review them, and you can delete them on the progress page. Metanoia deliberately offers no assistance during real interviews.',
-        'Pewawancara adalah simulasi, potret beranimasi dengan suara sintetis, diberi label di layar, yang bertanya, mendengar, dan mengejar berdasarkan jawabanmu yang sebenarnya. Skor berasal dari rubrik transparan yang dihitung di peramban ini: struktur, bukti, elemen yang dicari tiap pertanyaan, pemeriksaan tepat atas jawaban angka, dan penyampaian. Skor adalah hasil latihan, bukan prediksi keputusan rekrutmen mana pun. Jalur menyimulasikan format wawancara umum dan tidak berafiliasi dengan pemberi kerja, firma, atau lembaga beasiswa mana pun; klien dan eksibit kasus bersifat fiktif. Suara, video, dan CV-mu tidak pernah meninggalkan peramban ini; transkrip teks dari dua belas sesi terakhirmu disimpan di sini agar bisa kamu tinjau, dan bisa kamu hapus di halaman perkembangan. Metanoia sengaja tidak menyediakan bantuan apa pun selama wawancara sungguhan.') + '</div>';
+      T('The interviewer is a simulation, labelled on screen: a photograph with a synthetic voice, or recorded video of a real interviewer for the lines that have been filmed. It asks, listens and follows up based on what you actually said. Scores come from a transparent rubric computed in this browser: structure, evidence, the elements each question looks for, exact checks on numeric answers, and delivery. They are a practice readout, not a prediction of any hiring decision. Paths simulate common interview formats and are not affiliated with any employer, firm or scholarship body; case clients and exhibits are fictional. Your voice, video and CV never leave this browser; text transcripts of your last twelve sessions are kept here so you can review them, and you can delete them on the progress page. Metanoia deliberately offers no assistance during real interviews.',
+        'Pewawancara adalah simulasi yang diberi label di layar: foto dengan suara sintetis, atau video rekaman pewawancara sungguhan untuk kalimat yang sudah direkam. Ia bertanya, mendengar, dan mengejar berdasarkan jawabanmu yang sebenarnya. Skor berasal dari rubrik transparan yang dihitung di peramban ini: struktur, bukti, elemen yang dicari tiap pertanyaan, pemeriksaan tepat atas jawaban angka, dan penyampaian. Skor adalah hasil latihan, bukan prediksi keputusan rekrutmen mana pun. Jalur menyimulasikan format wawancara umum dan tidak berafiliasi dengan pemberi kerja, firma, atau lembaga beasiswa mana pun; klien dan eksibit kasus bersifat fiktif. Suara, video, dan CV-mu tidak pernah meninggalkan peramban ini; transkrip teks dari dua belas sesi terakhirmu disimpan di sini agar bisa kamu tinjau, dan bisa kamu hapus di halaman perkembangan. Metanoia sengaja tidak menyediakan bantuan apa pun selama wawancara sungguhan.') + '</div>';
     w.appendChild(integ);
   }
   function sparkEl(vals) {
@@ -1700,7 +1737,7 @@
     b.innerHTML = '<span class="cd-img"><img src="' + imgSrc(p) + '" alt="" loading="lazy" decoding="async" style="object-position:' + (p.pos || '50% 50%') + '"><span class="cd-kind">' + esc(L(KIND[p.kind] || {})) + '</span>' +
       (ph.length ? '<span class="cd-done">' + ic('check') + T('Practised ', 'Dilatih ') + ph.length + '× · ' + T('best ', 'terbaik ') + best + '</span>' : '') + '</span>' +
       '<span class="cd-body"><b>' + esc(L(p.title)) + '</b><span class="cd-desc">' + esc(L(p.short)) + '</span>' +
-      '<span class="cd-meta"><span>' + ic('clock') + mins[0] + '–' + mins[mins.length - 1] + ' ' + T('min', 'mnt') + '</span><span>' + ic('user') + esc(L(p.personaTitle || {}).split(' · ')[0]) + '</span></span></span>';
+      '<span class="cd-meta"><span>' + ic('clock') + mins[0] + '–' + mins[mins.length - 1] + ' ' + T('min', 'mnt') + '</span><span>' + ic('user') + esc(L(p.personaTitle || {}).split(' · ')[0]) + '</span>' + (p.lvl && LVL_NAME[p.lvl] ? '<span class="cd-lvl">' + esc(L(LVL_NAME[p.lvl])) + '</span>' : '') + '</span></span>';
     b.addEventListener('click', function () { renderPath(p.id); });
     return b;
   }
@@ -2258,6 +2295,14 @@
   '.rsx-chip:hover{border-color:var(--gold-border-hover)}' +
   '.rsx-chip.on{background:linear-gradient(135deg,#8B6914,#C9A84C,#F0D878);color:#10131B;border-color:transparent}' +
   '.rsx-chip.on em{color:rgba(16,19,27,.65)}' +
+  '.rsx-filt{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 16px}' +
+  '.rsx-fg{display:flex;flex-wrap:wrap;align-items:center;gap:6px}' +
+  '.rsx-fl{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint);margin-right:4px}' +
+  '.rsx-fb{border:1px solid var(--gold-border);background:none;color:var(--text-sub);border-radius:999px;padding:5px 11px;font:inherit;font-size:12px;font-weight:600;cursor:pointer}' +
+  '.rsx-fb:hover{border-color:var(--gold-border-hover);color:var(--text)}' +
+  '.rsx-fb.on{border-color:var(--gold);color:var(--gold);background:rgba(201,168,76,.1)}' +
+  '.rsx-fb:focus-visible{outline:2px solid var(--gold);outline-offset:2px}' +
+  '.rsx-card .cd-meta .cd-lvl{border:1px solid var(--gold-border);border-radius:999px;padding:1px 8px;color:var(--text-sub);font-weight:700}' +
   '.rsx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}' +
   '.rsx-card{display:flex;flex-direction:column;text-align:left;border:1px solid var(--gold-border);border-radius:16px;overflow:hidden;background:var(--glass-bg);cursor:pointer;padding:0;font:inherit;color:var(--text);transition:transform .25s cubic-bezier(.22,1,.36,1),border-color .25s,box-shadow .25s}' +
   '.rsx-card:hover{transform:translateY(-3px);border-color:var(--gold-border-hover);box-shadow:0 18px 40px rgba(0,0,0,.28)}' +
@@ -3011,15 +3056,19 @@
     var caseBrief = (!followup && q.step === 'clarify' && q.caseId && SP && SP.cases[q.caseId]) ? L(SP.cases[q.caseId].brief) + ' ' : '';
     var joining = !s.greeted && !followup && !state.drill;
     var bridge = (!followup && s.idx > 0 && !state.drill && s.greeted && s.cfg.format !== 'one_way') ? bridgeFor(per.id, s.lastA) + ' ' : '';
-    var spoken = (!s.greeted ? L(per.greet) + ' ' : '') + bridge + caseBrief + qText;
+    var greetT = !s.greeted ? L(per.greet) : '', bridgeKey = bridge ? bridgeFor.key : null;
+    var spoken = (greetT ? greetT + ' ' : '') + bridge + caseBrief + qText;
     s.greeted = true;
-    var clipKey = followup ? null : (q.phase === 'greet' ? 'greet' : q.phase === 'close' ? 'close' : 'q:' + q.id);
+    var clipKey = followup ? null : 'q:' + q.id;
+    /* recorded footage: each part of the line is its own clip, and any part without footage is read by the voice */
+    var segs = [[greetT, 'greet'], [bridge.trim(), bridgeKey], [caseBrief.trim(), q.caseId ? 'brief:' + q.caseId : null], [qText, clipKey]].filter(function (x) { return x[0]; });
     var armed = false;
     function armClock() { if (armed) return; armed = true; if (!state.t0) state.t0 = Date.now(); }
     state.t0 = null;
     function deliver() {
       if (!document.body.contains(stage) || !V) { armClock(); return; }
-      V.say(spoken, { clip: clipKey, rate: per.rate, pitch: per.pitch }).then(armClock);
+      if (V.mode === 'clips') segs.reduce(function (pr, sg) { return pr.then(function () { return V.say(sg[0], { clip: sg[1], rate: per.rate, pitch: per.pitch }); }); }, Promise.resolve()).then(armClock);
+      else V.say(spoken, { clip: clipKey, rate: per.rate, pitch: per.pitch }).then(armClock);
       /* belt and braces: the clock starts even if the line never reports its end */
       setTimeout(armClock, Math.min(2200 + spoken.length * 75, caseBrief ? 30000 : 16000));
     }
@@ -3367,6 +3416,18 @@
     function avg(k) { return Math.round(live.reduce(function (t, a) { return t + a.analysis[k]; }, 0) / live.length); }
     return { content: avg('content'), structure: avg('structure'), comm: avg('comm') };
   }
+  /* ═══ POST-INTERVIEW ANALYSIS: js/rope-report.js, fetched when the first report opens ═══ */
+  var reportApi = null, reportWait = null;
+  function withReport(fn) {
+    if (reportApi) return fn(reportApi);
+    if (!reportWait) reportWait = new Promise(function (res) {
+      var sc = document.createElement('script'); sc.src = 'js/rope-report.js';
+      sc.onload = function () { res(window.MT_ROPE_REPORT ? window.MT_ROPE_REPORT.init({ T: T, L: L, esc: esc, el: el, lang: lang, close: close, LESSON_RECO: LESSON_RECO, SITU_RE: SITU_RE, TASK_RE: TASK_RE, ACTION_RE: ACTION_RE, RESULT_RE: RESULT_RE, LEARN_RE: LEARN_RE }) : null); };
+      sc.onerror = function () { reportWait = null; res(null); };
+      document.head.appendChild(sc);
+    });
+    reportWait.then(function (api) { if (api) { reportApi = api; fn(api); } });
+  }
   function renderDebrief(revisit) {
     stopMedia();
     var s = state.session;
@@ -3401,6 +3462,8 @@
     paneT.appendChild(el('p', 'rsim-note', T('Every question, follow-up and answer from this session, with times from the start. Kept on this device so you can review it on the progress page.', 'Setiap pertanyaan, pertanyaan lanjutan, dan jawaban dari sesi ini, dengan waktu sejak awal. Disimpan di perangkat ini agar bisa kamu tinjau di halaman perkembangan.')));
     paneT.appendChild(transcriptEl(txR, s.startedAt));
 
+    var anHold = el('div'); w.appendChild(anHold);
+    withReport(function (R) { if (anHold.parentNode) anHold.parentNode.replaceChild(R.card(s, live, sc), anHold); });
     var head = el('div', 'rsim-card');
     head.appendChild(el('div', 'rsim-kick', T('Answer rubric: content, structure, communication', 'Rubrik jawaban: isi, struktur, komunikasi')));
     head.appendChild(el('p', 'rsim-sub', T('The three readings behind every dimension score, averaged over your main answers, with the change since your previous session.', 'Tiga pembacaan di balik setiap skor dimensi, dirata-ratakan dari jawaban utamamu, dengan perubahan sejak sesi sebelumnya.')));
@@ -3532,6 +3595,7 @@
       a.fb.weaknesses.forEach(function (t) { fb.appendChild(el('p', 'w', '<span class="lbl">' + T('Weakness', 'Kelemahan') + '</span>' + esc(t))); });
       a.fb.changes.forEach(function (t) { fb.appendChild(el('p', 'c', '<span class="lbl">' + T('What to change', 'Yang perlu diubah') + '</span>' + esc(t))); });
       c.appendChild(fb);
+      if (!a.followup && !a.skipped && !a.warm) { (function (a2, hold) { c.appendChild(hold); withReport(function (R) { var stA = R.stronger(a2, (s.qs || []).filter(function (q) { return q.id === a2.qid; })[0] || null); if (stA && hold.parentNode) hold.parentNode.replaceChild(R.strongerEl(stA), hold); }); })(a, el('div')); }
       if (a.solution) {
         var sol = document.createElement('details'); sol.className = 'rsx-sol';
         sol.innerHTML = '<summary>' + T('Worked solution', 'Penyelesaian') + '</summary><p>' + esc(a.solution) + '</p>';
@@ -3739,5 +3803,5 @@
     if (e.detail && e.detail.tool === 'simulator') open(e.detail.mode || 'home', e.detail.qid || null, e.detail.tryit ? Object.assign({}, e.detail.tryit, { lesson: e.detail.lesson || null }) : null);
   });
 
-  window.MT_ROPE_SIM = { open: open, close: close, stats: bankStats, paths: function () { return specPaths().length; }, _analyse: analyseAnswer, _num: bestNum, _video: function () { return state.vi || null; }, _bridge: bridgeFor, _phases: framePhases, _seat: seatLine, _quote: quoteOf };
+  window.MT_ROPE_SIM = { open: open, close: close, stats: bankStats, paths: function () { return SP && !SP.more && SP.meta && SP.meta.total ? SP.meta.total : specPaths().length; }, _analyse: analyseAnswer, _num: bestNum, _video: function () { return state.vi || null; }, _bridge: bridgeFor, _phases: framePhases, _seat: seatLine, _quote: quoteOf };
 })();

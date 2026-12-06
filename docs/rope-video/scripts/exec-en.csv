@@ -1,0 +1,299 @@
+﻿key,file,priority,text,context
+greet,greet.mp4,1,You have my attention for thirty minutes. Make them count.,"Opening line, said once at the start"
+q:greet,q-greet.mp4,1,Before we start: how are you doing today? Did you find everything all right?,"Warm-up, straight after the opening line"
+bridge:good:1,bridge-good-1.mp4,1,Fine.,After a strong answer
+bridge:good:2,bridge-good-2.mp4,1,Good.,After a strong answer
+bridge:thin:1,bridge-thin-1.mp4,1,Hm.,After a thin answer
+bridge:thin:2,bridge-thin-2.mp4,1,Let’s move on.,After a thin answer
+bridge:any:1,bridge-any-1.mp4,1,Okay.,"Neutral, between questions"
+bridge:any:2,bridge-any-2.mp4,1,Fine.,"Neutral, between questions"
+bridge:any:3,bridge-any-3.mp4,1,Next.,"Neutral, between questions"
+brief:profit,brief-profit.mp4,1,"Our client, Arunika Coffee, runs 120 coffee outlets across Java. Revenue grew from Rp 400 billion in 2023 to Rp 480 billion in 2025, yet operating profit fell from Rp 60 billion to Rp 36 billion. The CEO wants to know why, and what to do about it.",Case brief · Management Consulting · Case Interview
+brief:entry,brief-entry.mp4,1,"Our client, VoltRide, runs battery-swap stations for electric motorbikes in Jakarta. They are considering entering a city of 2.5 million people in Java by 2028. Should they, and how big should the network be?",Case brief · Management Consulting · Case Interview
+brief:ops,brief-ops.mp4,1,"Our client, a private hospital in Bandung, is losing outpatients to a competitor. Patients complain that a visit takes most of the morning. The director asks us to cut total waiting time and win the patients back.",Case brief · Management Consulting · Case Interview
+q:ib_why,q-ib_why.mp4,1,Why investment banking: and why now?,Investment Banking & Corporate Finance
+q:bh04,q-bh04.mp4,1,Describe delivering under a deadline that felt impossible.,Investment Banking & Corporate Finance
+q:ib_3st,q-ib_3st.mp4,1,Walk me through the three financial statements and how they link.,Investment Banking & Corporate Finance
+q:ib_dcf,q-ib_dcf.mp4,1,Walk me through a discounted cash flow valuation.,Investment Banking & Corporate Finance
+q:ib_ev,q-ib_ev.mp4,1,"Using the exhibit: what is the implied equity value of the target, in Rp billion?",Investment Banking & Corporate Finance
+q:tech_fin_cash,q-tech_fin_cash.mp4,1,Finance: why can a profitable company run out of cash?,Investment Banking & Corporate Finance
+q:ib_pitch,q-ib_pitch.mp4,1,"Pitch me a company you follow. What is the investment case, and what is the main risk?",Investment Banking & Corporate Finance
+q:close_any_questions,q-close_any_questions.mp4,1,Do you have any questions for us?,Investment Banking & Corporate Finance
+q:sp_intro,q-sp_intro.mp4,1,Please introduce yourself and tell us why you are applying for this scholarship.,Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_why_prog,q-sp_why_prog.mp4,1,Why this programme and this university? Why not study in Indonesia?,Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_research,q-sp_research.mp4,1,"What will you focus on in your studies, and which problem in Indonesia does it address?",Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_contrib_past,q-sp_contrib_past.mp4,1,"Tell us about your contribution to society so far, something you started or led.",Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_contrib_future,q-sp_contrib_future.mp4,1,How exactly will you contribute to Indonesia after you graduate? Be specific about the first five years.,Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_struggle,q-sp_struggle.mp4,1,What will you do if you struggle academically or find it hard to adapt abroad?,Indonesia · Scholarship Panel · Master’s Abroad
+q:sp_return,q-sp_return.mp4,1,This scholarship asks you to return and serve in Indonesia. How do you see that commitment?,Indonesia · Scholarship Panel · Master’s Abroad
+q:cl01,q-cl01.mp4,1,Before we finish: is there anything you wish I had asked you?,Indonesia · Scholarship Panel · Master’s Abroad
+q:hr02,q-hr02.mp4,1,Walk me through your CV.,MBA & Master’s Admissions Interview
+q:mba_whynow,q-mba_whynow.mp4,1,"Why an MBA, and why now?",MBA & Master’s Admissions Interview
+q:mba_goals,q-mba_goals.mp4,1,What are your short-term and long-term goals after the programme?,MBA & Master’s Admissions Interview
+q:mba_school,q-mba_school.mp4,1,Why {company|our school}? And what will you contribute to your classmates?,MBA & Master’s Admissions Interview
+q:bh01,q-bh01.mp4,1,Tell me about a time you led something without formal authority.,MBA & Master’s Admissions Interview
+q:ld07,q-ld07.mp4,1,Tell me about developing someone who then got promoted.,MBA & Master’s Admissions Interview
+q:bh03,q-bh03.mp4,1,Tell me about a failure. What did you learn?,MBA & Master’s Admissions Interview
+q:cl04,q-cl04.mp4,1,"How would your last manager describe you, in their words?",MBA & Master’s Admissions Interview
+q:hr16,q-hr16.mp4,1,What questions do you have for us?,MBA & Master’s Admissions Interview
+q:sr_built,q-sr_built.mp4,1,"In two minutes: what have you built over your career, and what do you want to build next?",Senior Leader · Final Round
+q:sr_100,q-sr_100.mp4,1,Our market is moving from offline to digital faster than our organisation is. What would your first 100 days look like?,Senior Leader · Final Round
+q:ld02,q-ld02.mp4,1,"Have you built a team from scratch, or fixed a broken one? Tell me about it.",Senior Leader · Final Round
+q:ld05,q-ld05.mp4,1,Tell me about leading a change that people actively resisted.,Senior Leader · Final Round
+q:ld08,q-ld08.mp4,1,Describe your hardest call with incomplete data. Would you make it again?,Senior Leader · Final Round
+q:ld04,q-ld04.mp4,1,Walk me through managing a persistently underperforming team member.,Senior Leader · Final Round
+q:bh16,q-bh16.mp4,1,Describe a decision you made that was unpopular. How did you carry it?,Senior Leader · Final Round
+q:sr_pnl,q-sr_pnl.mp4,1,Tell me about a result you delivered that moved a line on the P&L. Quantify it.,Senior Leader · Final Round
+q:sr_weak,q-sr_weak.mp4,1,"What would your board, your peers and your team each say is your biggest weakness?",Senior Leader · Final Round
+q:cl05,q-cl05.mp4,1,What would you need from us in your first month to succeed?,Senior Leader · Final Round
+q:hr04,q-hr04.mp4,1,"Why this role, specifically?",Corporate Strategy · In-house Strategy Interview
+q:cs_portfolio,q-cs_portfolio.mp4,1,Our group owns a cement business growing 2% a year and a logistics business growing 15% a year but still losing money. The board asks which deserves the next Rp 500 billion. How would you structure the answer?,Corporate Strategy · In-house Strategy Interview
+q:cs_ebitda,q-cs_ebitda.mp4,1,"The logistics unit has revenue of Rp 800 billion and an EBITDA margin of −5%. If revenue grows 15% a year and the margin improves by 3 percentage points a year, what is EBITDA in year 2, in Rp billion?",Corporate Strategy · In-house Strategy Interview
+q:cs_lift,q-cs_lift.mp4,1,The CEO has two minutes in the lift. Give me your recommendation.,Corporate Strategy · In-house Strategy Interview
+q:psr_strategy,q-psr_strategy.mp4,1,"Where would you take our product in the next two years, and what would you stop doing?",Senior Product Manager · Strategy & Leadership
+q:psr_prioritise,q-psr_prioritise.mp4,1,"Three senior stakeholders each say their project is the company’s top priority. How do you decide, and how do you tell the two who lose?",Senior Product Manager · Strategy & Leadership
+q:bh10,q-bh10.mp4,1,Describe a decision you made based on data that others disagreed with.,Senior Product Manager · Strategy & Leadership
+q:cfo_capital,q-cfo_capital.mp4,1,We have Rp 300 billion of free cash. The CEO wants an acquisition; several board members want a dividend. What is your recommendation?,Finance Director / CFO · Board Panel
+q:cfo_restate,q-cfo_restate.mp4,1,In your first month you discover a long-running revenue recognition practice that overstates results. What do you do?,Finance Director / CFO · Board Panel
+q:val_industry_trend,q-val_industry_trend.mp4,1,"What trend in our industry worries you, and what would you do about it?",Finance Director / CFO · Board Panel
+q:hd_strategy,q-hd_strategy.mp4,1,We plan to double in size in three years. What does the people strategy look like?,HR Director / CHRO · Executive Panel
+q:hd_reduce,q-hd_reduce.mp4,1,We have to reduce headcount by 10%. How do you lead it?,HR Director / CHRO · Executive Panel
+q:val_change_company,q-val_change_company.mp4,1,"What would you change about our company if you could, and why?",HR Director / CHRO · Executive Panel
+q:hr01,q-hr01.mp4,1,Tell me about yourself.,Central Bank & Financial Regulator · Graduate Programme Panel
+q:rg_why,q-rg_why.mp4,1,"Why public service at a regulator, when the private sector may pay more?",Central Bank & Financial Regulator · Graduate Programme Panel
+q:rg_inflation,q-rg_inflation.mp4,1,Inflation rises above target while growth is slowing. What trade-offs does a central bank face?,Central Bank & Financial Regulator · Graduate Programme Panel
+q:rg_lending,q-rg_lending.mp4,1,A popular online lending app charges very high fees and its collectors harass borrowers. What should a financial regulator do?,Central Bank & Financial Regulator · Graduate Programme Panel
+q:val_right_thing_cost,q-val_right_thing_cost.mp4,1,Tell me about a time you did the right thing when it cost you something.,Central Bank & Financial Regulator · Graduate Programme Panel
+q:elig_placement,q-elig_placement.mp4,1,Are you willing to be placed anywhere in the country for the first two years?,Central Bank & Financial Regulator · Graduate Programme Panel
+q:su_repeat,q-su_repeat.mp4,1,Your first task: “find out why our repeat-order rate fell”. Nobody owns the data. What do you do this week?,Start-up · Founder’s Office & Generalist
+q:su_speed,q-su_speed.mp4,1,You can ship something rough in two days or polished in two weeks. How do you choose?,Start-up · Founder’s Office & Generalist
+q:beh_not_my_job,q-beh_not_my_job.mp4,1,Describe a time you took responsibility for something that wasn’t originally your job.,Start-up · Founder’s Office & Generalist
+q:bh08,q-bh08.mp4,1,Give me an example of going beyond your job description.,Start-up · Founder’s Office & Generalist
+q:gm_turn,q-gm_turn.mp4,1,Your business unit has lost money for two years. The board gives you twelve months. What do you do?,General Manager / Business Unit Head · Executive Round
+q:gm_forecast,q-gm_forecast.mp4,1,The board challenges your forecast as too optimistic. How do you respond in the room?,General Manager / Business Unit Head · Executive Round
+q:close_qs,q-close_qs.mp4,1,That is all from my side. Do you have any questions for us?,"The candidate’s questions, near the end"
+farewell,farewell.mp4,1,We are done. You will hear from the team.,"Closing line, said once at the end"
+q:cf_cv,q-cf_cv.mp4,2,"Walk me through your CV in two minutes, and tell me why consulting.",Management Consulting · Fit Interview
+q:cf_why_firm,q-cf_why_firm.mp4,2,Why {company|our firm} rather than the other firms you are speaking to?,Management Consulting · Fit Interview
+q:cf_lead,q-cf_lead.mp4,2,Tell me about a time you led a team through something difficult. What did you personally do?,Management Consulting · Fit Interview
+q:cf_impact,q-cf_impact.mp4,2,Describe the achievement where your personal impact was greatest. How do you know it was you?,Management Consulting · Fit Interview
+q:cf_influence,q-cf_influence.mp4,2,Tell me about a time you had to change the mind of someone more senior who disagreed with you.,Management Consulting · Fit Interview
+q:cf_fail,q-cf_fail.mp4,2,"Tell me about a time you failed. What exactly went wrong, and what do you do differently now?",Management Consulting · Fit Interview
+q:cf_team,q-cf_team.mp4,2,Tell me about a time someone in your team was not pulling their weight. What did you do?,Management Consulting · Fit Interview
+q:bh20,q-bh20.mp4,2,Tell me about a time you were asked to do something you thought was wrong.,Management Consulting · Fit Interview
+q:cf_presence,q-cf_presence.mp4,2,Our client’s CFO thinks your recommendation is naive and says so in front of the team. You have two minutes with them. Go.,Management Consulting · Fit Interview
+q:se_project,q-se_project.mp4,2,Tell me about the most technically challenging project you have worked on. What part was yours?,Software Engineer · Behavioural & Collaboration
+q:se_incident,q-se_incident.mp4,2,Tell me about a bug or production incident you were involved in. How did you find the cause?,Software Engineer · Behavioural & Collaboration
+q:se_review,q-se_review.mp4,2,"Describe a code review where you strongly disagreed with the reviewer, or they with you. How was it resolved?",Software Engineer · Behavioural & Collaboration
+q:tc05,q-tc05.mp4,2,Tell me about a trade-off you made between speed and quality. How did you choose?,Software Engineer · Behavioural & Collaboration
+q:beh_learning_new_tool,q-beh_learning_new_tool.mp4,2,Tell me about a time you had to learn a new tool or system in less than a week.,Software Engineer · Behavioural & Collaboration
+q:tc03,q-tc03.mp4,2,"Tell me about a moment you had to say ""I don’t know"" in front of people who expected you to know.",Software Engineer · Behavioural & Collaboration
+q:tc01,q-tc01.mp4,2,Explain the most complex thing you have built or run to someone outside your field.,Software Engineer · Behavioural & Collaboration
+q:sd_reqs,q-sd_reqs.mp4,2,Let’s design a URL shortener. Before any boxes: which requirements would you confirm with me?,Software Engineer · System Design (spoken)
+q:sd_arch,q-sd_arch.mp4,2,"Sketch the high-level architecture out loud. Which components, and how does a redirect request flow through them?",Software Engineer · System Design (spoken)
+q:sd_scale,q-sd_scale.mp4,2,"Traffic grows to 50,000 redirects per second at peak. What breaks first, and what do you change?",Software Engineer · System Design (spoken)
+q:sd_storage,q-sd_storage.mp4,2,"Each stored link takes about 500 bytes. We expect 100 million new links a year and keep them for five years. How much storage is that, in gigabytes?",Software Engineer · System Design (spoken)
+q:sd_trade,q-sd_trade.mp4,2,"Which trade-offs did you make in this design, and which one would you revisit first?",Software Engineer · System Design (spoken)
+q:sd_notify,q-sd_notify.mp4,2,"New problem, two minutes: design the notification system for a ride-hailing app, push, SMS and email.",Software Engineer · System Design (spoken)
+q:pm_love,q-pm_love.mp4,2,"Tell me about a product you love. Who is it for, and what one thing would you change?",Product Management · Product Sense & Execution
+q:pm_design,q-pm_design.mp4,2,Design a feature that helps first-time users of a digital wallet complete their first top-up.,Product Management · Product Sense & Execution
+q:pm_drop,q-pm_drop.mp4,2,Daily active users of our food-delivery app dropped 8% last week. Walk me through how you investigate.,Product Management · Product Sense & Execution
+q:pm_north,q-pm_north.mp4,2,"What should the north-star metric of an online learning platform be, and which guardrail metrics would you watch?",Product Management · Product Sense & Execution
+q:pm_prior,q-pm_prior.mp4,2,"Sales, customer support and the CEO each want a different feature this sprint. You have capacity for one. How do you decide, and how do you tell the other two?",Product Management · Product Sense & Execution
+q:pm_stake,q-pm_stake.mp4,2,Tell me about shipping something with engineers and designers when you disagreed about the scope.,Product Management · Product Sense & Execution
+q:da_e2e,q-da_e2e.mp4,2,"Walk me through an analysis you did end to end: the question, the data, the method, and the decision it changed.",Data & Analytics · Analytical Interview
+q:da_causal,q-da_causal.mp4,2,"Explain the difference between correlation and causation, with an example from your work or studies.",Data & Analytics · Analytical Interview
+q:da_uplift,q-da_uplift.mp4,2,"Look at the exhibit. What is the relative uplift in conversion of variant B over variant A, in percent?",Data & Analytics · Analytical Interview
+q:da_ship,q-da_ship.mp4,2,Would you ship variant B? What else would you need to know before deciding?,Data & Analytics · Analytical Interview
+q:da_churn,q-da_churn.mp4,2,Our monthly subscriber churn rose from 3% to 5% in one quarter. How would you find out why?,Data & Analytics · Analytical Interview
+q:mot_why_programme,q-mot_why_programme.mp4,2,Why this programme rather than a regular staff position?,Bank Officer Development Programme
+q:mot_how_we_make_money,q-mot_how_we_make_money.mp4,2,What do you know about how we make money?,Bank Officer Development Programme
+q:sit_cash_difference,q-sit_cash_difference.mp4,2,"You find a Rp500,000 cash difference at closing and your shift ends in 10 minutes. What do you do?",Bank Officer Development Programme
+q:beh_trusted_money,q-beh_trusted_money.mp4,2,Tell me about a time you were trusted with money or sensitive information.,Bank Officer Development Programme
+q:sit_vendor_gift,q-sit_vendor_gift.mp4,2,A vendor offers you a gift after you approve their invoice. What do you do?,Bank Officer Development Programme
+q:sit_sop_conflict,q-sit_sop_conflict.mp4,2,"On your second week, your supervisor gives you an instruction that contradicts the written SOP. What do you do?",Bank Officer Development Programme
+q:beh_frustrated_customer,q-beh_frustrated_customer.mp4,2,Describe a time you helped a customer or user who was frustrated.,Bank Officer Development Programme
+q:sit_public_complaint,q-sit_public_complaint.mp4,2,A customer posts a complaint about your team publicly on social media. What do you do first?,Bank Officer Development Programme
+q:sit_far_placement,q-sit_far_placement.mp4,2,You’re placed in a branch far from home and the team speaks a regional language you don’t know. How do you settle in during the first month?,Bank Officer Development Programme
+q:val_grown_by_end,q-val_grown_by_end.mp4,2,How do you want to have grown by the end of this programme?,Bank Officer Development Programme
+q:mk_campaign,q-mk_campaign.mp4,2,"Tell me about a campaign or piece of content you planned or ran: the audience, the message, the result.",Marketing & Brand · Campaign Interview
+q:tech_mkt_campaign,q-tech_mkt_campaign.mp4,2,Marketing: how would you judge whether an Instagram campaign actually worked?,Marketing & Brand · Campaign Interview
+q:mk_genz,q-mk_genz.mp4,2,A local snack brand wants to win Gen Z in Surabaya with Rp 500 million over three months. Outline your plan.,Marketing & Brand · Campaign Interview
+q:mk_cac,q-mk_cac.mp4,2,"From the exhibit: what was the customer acquisition cost of the paid social campaign, in rupiah per new customer?",Marketing & Brand · Campaign Interview
+q:bh21,q-bh21.mp4,2,"What achievement are you most proud of, and why that one?",Management Trainee · Competency Interview
+q:beh_member_no_contribution,q-beh_member_no_contribution.mp4,2,Describe a group assignment where one member didn’t contribute.,Management Trainee · Competency Interview
+q:beh_problem_solving,q-beh_problem_solving.mp4,2,Tell me about a time you solved a difficult problem.,Management Trainee · Competency Interview
+q:beh_plan_fell_apart,q-beh_plan_fell_apart.mp4,2,Describe a time a plan you made fell apart at the last minute.,Management Trainee · Competency Interview
+q:beh_goal_missed,q-beh_goal_missed.mp4,2,Tell me about a goal you set for yourself and missed.,Management Trainee · Competency Interview
+q:dc06,q-dc06.mp4,2,You have no formal experience in this kind of role. What do you bring instead?,Management Trainee · Competency Interview
+q:diff_ipk_threshold,q-diff_ipk_threshold.mp4,2,Your GPA is below our usual threshold. Why should we still consider you?,Management Trainee · Competency Interview
+q:hr11,q-hr11.mp4,2,What do you know about our company?,HR Phone Screen · 15 Minutes
+q:hr05,q-hr05.mp4,2,Why are you leaving your current job?,HR Phone Screen · 15 Minutes
+q:elig_salary_gross,q-elig_salary_gross.mp4,2,"What salary range are you expecting, and is that gross or take-home?",HR Phone Screen · 15 Minutes
+q:elig_start_date,q-elig_start_date.mp4,2,When could you start? Do you have any commitments in the next three months?,HR Phone Screen · 15 Minutes
+q:elig_other_processes,q-elig_other_processes.mp4,2,Are you in other recruitment processes right now?,HR Phone Screen · 15 Minutes
+q:soe_why,q-soe_why.mp4,2,Why do you want to build a career in a state-owned enterprise rather than the private sector?,Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:soe_amanah,q-soe_amanah.mp4,2,Tell us about a time you were trusted with something important and kept that trust when it was hard. (Amanah),Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:soe_kolab,q-soe_kolab.mp4,2,Tell us about a time you collaborated across teams or organisations to deliver something. (Kolaboratif),Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:soe_adaptif,q-soe_adaptif.mp4,2,Describe a time you had to adapt quickly to a big change. (Adaptif),Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:soe_hardest,q-soe_hardest.mp4,2,"Which of the six AKHLAK values is hardest for you, and what do you do about it?",Indonesia · State-Owned Enterprise (BUMN) · Values Interview
+q:sc_clarify,q-sc_clarify.mp4,2,"Given a list of transactions, return the first customer ID that appears twice. Before you write anything, what do you ask me?","Software Engineer · Coding Round, Thinking Aloud"
+q:sc_approach,q-sc_approach.mp4,2,Talk me through your approach and its time and space complexity.,"Software Engineer · Coding Round, Thinking Aloud"
+q:tech_it_decision,q-tech_it_decision.mp4,2,IT: explain a technical decision in your final project and one alternative you rejected.,"Software Engineer · Coding Round, Thinking Aloud"
+q:sc_test,q-sc_test.mp4,2,How would you test your function?,"Software Engineer · Coding Round, Thinking Aloud"
+q:sc_debug,q-sc_debug.mp4,2,Your code passes every test locally but fails in production for about one request in a thousand. How do you find out why?,"Software Engineer · Coding Round, Thinking Aloud"
+q:em_incident,q-em_incident.mp4,2,A major outage hit customers last night and a change from your team caused it. Walk me through the next 48 hours.,Engineering Manager · Hiring Manager Round
+q:em_debt,q-em_debt.mp4,2,Product wants three new features this quarter; your engineers say the codebase needs a rewrite first. How do you decide?,Engineering Manager · Hiring Manager Round
+q:ld06,q-ld06.mp4,2,How do you protect strategic work when every day brings a new fire?,Engineering Manager · Hiring Manager Round
+q:bh17,q-bh17.mp4,2,Tell me about disagreeing with your manager. What did you do?,Engineering Manager · Hiring Manager Round
+q:ds_accuracy,q-ds_accuracy.mp4,2,You built a churn model with 95% accuracy. Why might that number mean very little?,Data Scientist · Modelling & Experimentation
+q:ds_base,q-ds_base.mp4,2,"Only 4% of customers churn. A model that predicts “no churn” for everyone has what accuracy, in percent?",Data Scientist · Modelling & Experimentation
+q:ds_clicks,q-ds_clicks.mp4,2,A new recommendation feature lifted clicks by 8% but revenue did not move. What do you investigate?,Data Scientist · Modelling & Experimentation
+q:ds_explain,q-ds_explain.mp4,2,"Explain to a sales director, without jargon, what your churn model does and how their team should use it.",Data Scientist · Modelling & Experimentation
+q:ux_walk,q-ux_walk.mp4,2,"Walk me through one project in your portfolio: the problem, your role and how you knew it worked.",Product Designer · Portfolio Review
+q:ux_research,q-ux_research.mp4,2,You have one week and no research budget. How do you learn what users need?,Product Designer · Portfolio Review
+q:ux_scope,q-ux_scope.mp4,2,Engineering says your design will take three sprints instead of one. What do you do?,Product Designer · Portfolio Review
+q:bh05,q-bh05.mp4,2,Tell me about persuading someone skeptical of your idea.,Product Designer · Portfolio Review
+q:au_why,q-au_why.mp4,2,"Why audit, when many of your classmates want corporate finance?",Audit & Assurance Associate · Technical & Competency
+q:au_inventory,q-au_inventory.mp4,2,"How would you test whether the inventory on a client’s balance sheet really exists, and is worth what they say?",Audit & Assurance Associate · Technical & Competency
+q:au_cutoff,q-au_cutoff.mp4,2,The client’s finance manager is friendly and keen to finish quickly. You find invoices dated after year-end booked as this year’s sales. What do you do?,Audit & Assurance Associate · Technical & Competency
+q:bh02,q-bh02.mp4,2,Describe a conflict you had with a colleague and how it ended.,Audit & Assurance Associate · Technical & Competency
+q:beh_repetitive_task,q-beh_repetitive_task.mp4,2,Tell me about the most repetitive task you’ve done. How did you keep the quality up?,Audit & Assurance Associate · Technical & Competency
+q:ca_5c,q-ca_5c.mp4,2,How do you assess whether a small distributor should get a Rp 2 billion working-capital loan?,Credit Analyst · SME & Corporate Banking
+q:ca_dscr,q-ca_dscr.mp4,2,A borrower’s annual cash flow available for debt service is Rp 1.2 billion; annual principal plus interest is Rp 800 million. What is the debt service coverage ratio?,Credit Analyst · SME & Corporate Banking
+q:ca_push,q-ca_push.mp4,2,The relationship manager wants this loan approved by Friday; your analysis says the cash flow is too thin. How do you handle it?,Credit Analyst · SME & Corporate Banking
+q:fp_variance,q-fp_variance.mp4,2,"Sales came in 10% below budget, but gross profit only 2% below. What could explain that, and what would you check?",FP&A / Financial Analyst · Hiring Manager Round
+q:fp_pct,q-fp_pct.mp4,2,Budgeted revenue was Rp 50 billion and actual revenue Rp 46 billion. By what percentage did actual fall short of budget?,FP&A / Financial Analyst · Hiring Manager Round
+q:fp_forecast,q-fp_forecast.mp4,2,How would you build a rolling forecast for a business you joined last month?,FP&A / Financial Analyst · Hiring Manager Round
+q:bh07,q-bh07.mp4,2,Tell me about your most difficult stakeholder or client.,FP&A / Financial Analyst · Hiring Manager Round
+q:rc_aml,q-rc_aml.mp4,2,A long-standing customer suddenly receives many small transfers from unrelated accounts and moves the money out the same day. What do you do?,Risk & Compliance Officer · AML and Controls
+q:rc_business,q-rc_business.mp4,2,Sales says your new onboarding control slows account opening and loses customers. How do you respond?,Risk & Compliance Officer · AML and Controls
+q:rc_reg,q-rc_reg.mp4,2,A new regulation comes out. How do you turn it into practice in the bank?,Risk & Compliance Officer · AML and Controls
+q:bf_queue,q-bf_queue.mp4,2,"The queue is long, the system is slow and a customer starts raising their voice at you. What do you say first?",Bank Frontliner · Teller & Customer Service
+q:bf_need,q-bf_need.mp4,2,"A customer comes in only to update their address. How would you notice whether another product could help them, without pushing?",Bank Frontliner · Teller & Customer Service
+q:dm_funnel,q-dm_funnel.mp4,2,Our ads get many clicks but few purchases. Where do you look?,Digital Marketing · Performance & Growth
+q:dm_roas,q-dm_roas.mp4,2,We spent Rp 20 million on ads and they generated Rp 90 million in revenue. What is the ROAS?,Digital Marketing · Performance & Growth
+q:dm_budget,q-dm_budget.mp4,2,You have Rp 50 million for one month to launch a skincare product to university students. How do you split it?,Digital Marketing · Performance & Growth
+q:sb_sell,q-sb_sell.mp4,2,"Sell me this: our HR software, to a factory owner with 800 workers who still runs payroll on spreadsheets. Start with your first questions.","B2B Sales · Account Executive, with Role-Play"
+q:sb_price,q-sb_price.mp4,2,“Your price is 30% higher than your competitor’s.” Respond to me as the buyer.,"B2B Sales · Account Executive, with Role-Play"
+q:sb_quarter,q-sb_quarter.mp4,2,You are at 60% of your quarterly target with three weeks left. What do you do?,"B2B Sales · Account Executive, with Role-Play"
+q:cl06,q-cl06.mp4,2,Summarise in two sentences why you are the right hire.,"B2B Sales · Account Executive, with Role-Play"
+q:kam_listing,q-kam_listing.mp4,2,A national minimarket chain wants a bigger listing fee and extra promotion support next year. How do you prepare for that negotiation?,Key Account Manager · FMCG Modern Trade
+q:kam_promo,q-kam_promo.mp4,2,"A promotion costs Rp 60 million and adds 8,000 units at Rp 9,000 gross profit each. What is the promotion’s net return, in Rp million?",Key Account Manager · FMCG Modern Trade
+q:sit_ramadan_stockout,q-sit_ramadan_stockout.mp4,2,"During Ramadan, demand for a product doubles and stock is running out in two regions. What do you check first?",Key Account Manager · FMCG Modern Trade
+q:mr_doctor,q-mr_doctor.mp4,2,A busy doctor gives you two minutes between patients. How do you use them?,Medical Representative · Pharmaceutical Sales
+q:mr_ethics,q-mr_ethics.mp4,2,A doctor hints that they would prescribe more of your product if your company sponsored a family holiday. How do you respond?,Medical Representative · Pharmaceutical Sales
+q:mr_territory,q-mr_territory.mp4,2,You have 120 doctors in your territory. How would you plan your visits each month?,Medical Representative · Pharmaceutical Sales
+q:bh09,q-bh09.mp4,2,"Tell me about learning something difficult, fast, because the work demanded it.",Medical Representative · Pharmaceutical Sales
+q:hg_dismiss,q-hg_dismiss.mp4,2,"A line manager asks you to dismiss an employee “by the end of the week” for poor performance, with no documentation. What do you do?",HR Generalist / HR Business Partner
+q:hg_turnover,q-hg_turnover.mp4,2,"Turnover in one sales branch is double the company average. How do you find out why, and what would you do?",HR Generalist / HR Business Partner
+q:tech_hr_training,q-tech_hr_training.mp4,2,HR: how would you measure whether a training programme was useful?,HR Generalist / HR Business Partner
+q:hg_value,q-hg_value.mp4,2,How do you show the business that HR adds value beyond administration? Give me an example.,HR Generalist / HR Business Partner
+q:ta_hard,q-ta_hard.mp4,2,We need ten data engineers in two months and the market is tight. What is your plan?,Talent Acquisition Specialist · Recruiting
+q:ta_fair,q-ta_fair.mp4,2,How do you make sure a structured interview judges every candidate fairly?,Talent Acquisition Specialist · Recruiting
+q:ta_funnel,q-ta_funnel.mp4,2,"To hire 10 people: 80% of offers are accepted, you make one offer for every 4 interviews, and 25% of screened candidates reach interview. How many candidates must you screen?",Talent Acquisition Specialist · Recruiting
+q:sc_forecast,q-sc_forecast.mp4,2,How would you forecast demand for a new instant-noodle flavour that has no sales history?,Supply Chain & Operations Analyst
+q:sc_rop,q-sc_rop.mp4,2,"Average daily demand is 400 cartons, supplier lead time is 5 days and safety stock is 600 cartons. What is the reorder point, in cartons?",Supply Chain & Operations Analyst
+q:case_late_deliveries,q-case_late_deliveries.mp4,2,A delivery company’s late deliveries doubled after the rainy season started. What would you do?,Supply Chain & Operations Analyst
+q:tech_ops_bottleneck,q-tech_ops_bottleneck.mp4,2,Operations: how would you find the bottleneck in a process you’ve never seen?,Supply Chain & Operations Analyst
+q:pl_nearmiss,q-pl_nearmiss.mp4,2,A near-miss happened on the night shift and the supervisor did not report it. You heard from an operator. What do you do?,Operations / Plant Manager · Hiring Manager Round
+q:pl_output,q-pl_output.mp4,2,A line’s output has been 15% below plan for three months. Walk me through how you would fix it.,Operations / Plant Manager · Hiring Manager Round
+q:pl_oee,q-pl_oee.mp4,2,"A line runs at 90% availability, 80% performance and 95% quality. What is its OEE, in percent?",Operations / Plant Manager · Hiring Manager Round
+q:st10,q-st10.mp4,2,"You inherit a project that is late, over budget, and demoralised. First two weeks?",Project Manager · Delivery & Stakeholders
+q:st05,q-st05.mp4,2,"A client demands something outside the agreed scope, today. How do you respond?",Project Manager · Delivery & Stakeholders
+q:pj_risk,q-pj_risk.mp4,2,How do you build a risk register that people actually use?,Project Manager · Delivery & Stakeholders
+q:pj_green,q-pj_green.mp4,2,"Your project is green on the dashboard, but privately you think it is amber. The steering committee meets tomorrow. What do you do?",Project Manager · Delivery & Stakeholders
+q:bh11,q-bh11.mp4,2,Tell me about juggling several important commitments at once.,Project Manager · Delivery & Stakeholders
+q:ge_project,q-ge_project.mp4,2,Explain the main technical decision in your final-year project to a site manager who has three minutes.,"Graduate Engineer · Mining, Energy & Manufacturing"
+q:ge_lockout,q-ge_lockout.mp4,2,"On site, an experienced operator skips the lock-out procedure to save time. You are the new graduate. What do you do?","Graduate Engineer · Mining, Energy & Manufacturing"
+q:self_taught_six_months,q-self_taught_six_months.mp4,2,What have you taught yourself in the last six months?,Internship Interview · Any Function
+q:in_contribute,q-in_contribute.mp4,2,You will be with us for three months. What do you want to have contributed by the end?,Internship Interview · Any Function
+q:in_balance,q-in_balance.mp4,2,How will you balance this internship with your classes?,Internship Interview · Any Function
+q:fm_peers,q-fm_peers.mp4,2,"You have just been promoted to manage people who were your peers last week, and one of them also applied for the job. What do you do in your first two weeks?",First-time People Manager · Leadership Competency
+q:fm_feedback,q-fm_feedback.mp4,2,Give me the exact words you would use to tell a team member that their reports are often late.,First-time People Manager · Leadership Competency
+q:ld03,q-ld03.mp4,2,Tell me about delegating something you were personally best at.,First-time People Manager · Leadership Competency
+q:hr03,q-hr03.mp4,3,Why do you want to work at this company?,Question bank · hr
+q:hr06,q-hr06.mp4,3,What are your salary expectations?,Question bank · hr
+q:hr07,q-hr07.mp4,3,What is your greatest strength?,Question bank · hr
+q:hr08,q-hr08.mp4,3,What is your greatest weakness?,Question bank · hr
+q:hr09,q-hr09.mp4,3,Where do you see yourself in five years?,Question bank · hr
+q:hr10,q-hr10.mp4,3,Why should we hire you?,Question bank · hr
+q:hr12,q-hr12.mp4,3,"When can you start, and what is your notice period?",Question bank · hr
+q:hr13,q-hr13.mp4,3,Are you interviewing anywhere else?,Question bank · hr
+q:hr14,q-hr14.mp4,3,What motivates you to do your best work?,Question bank · hr
+q:hr15,q-hr15.mp4,3,How do you handle criticism of your work?,Question bank · hr
+q:bh06,q-bh06.mp4,3,Describe working on something where the goal kept changing.,Question bank · behavioral
+q:bh12,q-bh12.mp4,3,Tell me about a mistake you made and how you handled it.,Question bank · behavioral
+q:bh13,q-bh13.mp4,3,Describe a process you improved. What changed because of you?,Question bank · behavioral
+q:bh14,q-bh14.mp4,3,Tell me about working closely with someone very different from you.,Question bank · behavioral
+q:bh15,q-bh15.mp4,3,Tell me about the hardest feedback you have ever received.,Question bank · behavioral
+q:bh18,q-bh18.mp4,3,Tell me about lifting a team whose morale was gone.,Question bank · behavioral
+q:bh19,q-bh19.mp4,3,Describe delivering a result with fewer resources than the plan assumed.,Question bank · behavioral
+q:bh22,q-bh22.mp4,3,Tell me about a goal you set and missed.,Question bank · behavioral
+q:st01,q-st01.mp4,3,"If we hired you, what would your first 90 days look like?",Question bank · situational
+q:st02,q-st02.mp4,3,Two deadlines land on the same day and you cannot meet both. What do you do?,Question bank · situational
+q:st03,q-st03.mp4,3,A teammate on your project is clearly underdelivering. Walk me through your response.,Question bank · situational
+q:st04,q-st04.mp4,3,You think your manager’s plan will fail. What do you actually say and do?,Question bank · situational
+q:st06,q-st06.mp4,3,You discover a significant error in work you already delivered. What now?,Question bank · situational
+q:st07,q-st07.mp4,3,A decision is due today and you have half the information you want. How do you decide?,Question bank · situational
+q:st08,q-st08.mp4,3,Your team resists a new tool or process you believe in. What do you do?,Question bank · situational
+q:st09,q-st09.mp4,3,You pitch an idea and it is rejected. What is your next move?,Question bank · situational
+q:ld01,q-ld01.mp4,3,How would you describe your leadership style? Give me an example of it in action.,Question bank · leadership
+q:tc02,q-tc02.mp4,3,"Before solving a technical problem, what do you do first? Walk me through it on a real example.",Question bank · technical
+q:tc04,q-tc04.mp4,3,How do you verify your own work before anyone else sees it?,Question bank · technical
+q:tc06,q-tc06.mp4,3,How do you keep your skills current? Give me the latest concrete example.,Question bank · technical
+q:tc07,q-tc07.mp4,3,You face a problem in a system you have never touched. Describe your first hour.,Question bank · technical
+q:tc08,q-tc08.mp4,3,Name a past technical decision you would make differently today. What changed?,Question bank · technical
+q:cs01,q-cs01.mp4,3,Estimate: how many cups of coffee does this city drink per day? Think aloud.,Question bank · case
+q:cs02,q-cs02.mp4,3,A key metric dropped 20% this month. How do you investigate?,Question bank · case
+q:cs03,q-cs03.mp4,3,Should we launch our product in a new city? Structure how you would decide.,Question bank · case
+q:cs04,q-cs04.mp4,3,"Three projects, one team, this quarter. How do you choose what to do?",Question bank · case
+q:cs05,q-cs05.mp4,3,"A competitor just cut prices by 30%. What are our options, and your recommendation?",Question bank · case
+q:cs06,q-cs06.mp4,3,Design a simple experiment to test whether an idea of yours works.,Question bank · case
+q:dc01,q-dc01.mp4,3,I see a gap in your CV. What happened during that time?,Question bank · difficult
+q:dc02,q-dc02.mp4,3,You have never worked in this industry. Why should that not worry us?,Question bank · difficult
+q:dc03,q-dc03.mp4,3,You seem overqualified for this position. Why do you want it?,Question bank · difficult
+q:dc04,q-dc04.mp4,3,You have changed jobs often. Why should we believe you will stay?,Question bank · difficult
+q:dc05,q-dc05.mp4,3,Your grades are below what we usually see. What happened?,Question bank · difficult
+q:dc07,q-dc07.mp4,3,"This is a big career change. Why now, and why this direction?",Question bank · difficult
+q:dc08,q-dc08.mp4,3,Why did you leave your last company; I understand there were layoffs?,Question bank · difficult
+q:dc09,q-dc09.mp4,3,You took a long break from work. Are you ready to come back at this pace?,Question bank · difficult
+q:dc10,q-dc10.mp4,3,I heard your last project did not succeed. Walk me through what happened.,Question bank · difficult
+q:dc11,q-dc11.mp4,3,You have been searching for a while now. Why do you think that is?,Question bank · difficult
+q:dc12,q-dc12.mp4,3,"Most of this team is senior to you, or junior to you. How will you handle that?",Question bank · difficult
+q:dc13,q-dc13.mp4,3,Were you let go from that position? What is the story?,Question bank · difficult
+q:dc14,q-dc14.mp4,3,This role usually asks for a different degree than yours. Convince me it does not matter.,Question bank · difficult
+q:dc15,q-dc15.mp4,3,This role pays well above your current salary. Why are you worth the jump?,Question bank · difficult
+q:dc16,q-dc16.mp4,3,You have one minute. Convince me.,Question bank · difficult
+q:cl02,q-cl02.mp4,3,Is there anything about this role that concerns you?,Question bank · closing
+q:cl03,q-cl03.mp4,3,"If you got this offer and one from your other process, how would you decide?",Question bank · closing
+q:beh_noticed_mistake,q-beh_noticed_mistake.mp4,3,Tell me about a time you noticed a mistake someone else had made. What did you do?,Question bank · behavioral
+q:beh_persuaded_senior,q-beh_persuaded_senior.mp4,3,Describe a time you persuaded someone more senior than you.,Question bank · behavioral
+q:beh_unfair_criticism,q-beh_unfair_criticism.mp4,3,Tell me about a time you received criticism you thought was unfair.,Question bank · behavioral
+q:beh_improved_process,q-beh_improved_process.mp4,3,"Describe a time you improved how something was done, even slightly.",Question bank · behavioral
+q:beh_two_urgent_tasks,q-beh_two_urgent_tasks.mp4,3,Tell me about a time you had to choose between two urgent tasks.,Question bank · behavioral
+q:beh_very_different_person,q-beh_very_different_person.mp4,3,Describe a time you worked with someone very different from you.,Question bank · behavioral
+q:beh_said_no,q-beh_said_no.mp4,3,Tell me about a time you had to say no to a request.,Question bank · behavioral
+q:beh_deadline_01,q-beh_deadline_01.mp4,3,Tell me about a time you had to meet a tight deadline.,Question bank · behavioral
+q:sit_senior_hands_work,q-sit_senior_hands_work.mp4,3,A senior colleague keeps handing you their work. How do you handle it?,Question bank · situational
+q:sit_conflicting_deadlines,q-sit_conflicting_deadlines.mp4,3,Two stakeholders give you conflicting deadlines for the same report. What do you do?,Question bank · situational
+q:mot_leave_first_year,q-mot_leave_first_year.mp4,3,What would make you leave a job in your first year?,Question bank · hr
+q:self_hardest_part,q-self_hardest_part.mp4,3,Which part of this role do you expect to find hardest?,Question bank · hr
+q:self_good_manager,q-self_good_manager.mp4,3,"What does a good manager do, in your experience?",Question bank · hr
+q:self_supervisor_improve,q-self_supervisor_improve.mp4,3,"If we called your internship supervisor, what would they say you should improve?",Question bank · hr
+q:elig_service_bond,q-elig_service_bond.mp4,3,"This programme has a service agreement. Have you read it, and do you have questions?",Question bank · hr
+q:diff_ten_months,q-diff_ten_months.mp4,3,You graduated ten months ago. What have you been doing?,Question bank · difficult
+q:diff_engineering_sales,q-diff_engineering_sales.mp4,3,You studied engineering. Why are you applying for a sales role?,Question bank · difficult
+q:diff_left_internship,q-diff_left_internship.mp4,3,You left your internship before it ended. What happened?,Question bank · difficult
+q:diff_applied_before,q-diff_applied_before.mp4,3,You’ve applied here before and weren’t accepted. What’s changed?,Question bank · difficult
+q:diff_overqualified,q-diff_overqualified.mp4,3,You seem overqualified for this role. Won’t you be bored?,Question bank · difficult
+q:tech_fin_reconcile,q-tech_fin_reconcile.mp4,3,Finance: walk me through how you would reconcile a bank statement with the ledger.,Question bank · technical
+q:tech_thesis_customer,q-tech_thesis_customer.mp4,3,"Explain your thesis to me as if I’m a customer, in one minute.",Question bank · technical
+q:case_ojek_estimate,q-case_ojek_estimate.mp4,3,Estimate how many motorbike taxis operate in a city of 2 million people.,Question bank · case
+q:case_branch_accounts_drop,q-case_branch_accounts_drop.mp4,3,A branch’s new-account openings dropped 30% in three months. How would you investigate?,Question bank · case
+q:case_coffee_expand,q-case_coffee_expand.mp4,3,Should a regional coffee chain open in a new city or add outlets in its home city?,Question bank · case
+q:stress_not_convinced,q-stress_not_convinced.mp4,3,I’m not convinced by that example. Give me a better one.,Question bank · difficult
+q:stress_30_seconds,q-stress_30_seconds.mp4,3,You have 30 seconds: why you and not the previous candidate?,Question bank · difficult
+q:stress_hoped_not_asked,q-stress_hoped_not_asked.mp4,3,What’s a question you hoped we wouldn’t ask?,Question bank · difficult
+q:stress_defend_least,q-stress_defend_least.mp4,3,What’s something on your CV you’d defend least under close questioning?,Question bank · difficult
+q:hr_why_hire,q-hr_why_hire.mp4,3,Why should we hire you?,Question bank · hr
