@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Pack · Lesson 5.5 "Case Assignment: Nadia's Profile Makeover" · lesson film.
+     Sets up the case: the profile the recruiter could not find, next to the CV; make them agree, make the profile
+     findable, and connect with a note that asks for nothing. People and company are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 5.5 · The profile nobody found</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'pack-5-5-profile-nobody-found', look: 'pack', module: 5, lesson: '5.5', title: ['The profile nobody found', 'Profil yang tidak ditemukan'], who: 'RECRUITER',
+  beats: [
+    { cap: [['The recruiter', 'Perekrut'], ['*searched.*', 'sudah *mencari.*']],
+      say: [['A recruiter searched for operations trainees in Central Java. Nadia’s profile did not appear. Nothing about her was wrong. The words were not there.', 'Seorang perekrut mencari kandidat trainee operasional di Jawa Tengah. Profil Nadia tidak muncul. Tidak ada yang salah dengan dirinya. Kata-katanya saja yang tidak ada.'],
+            ['In this case you rebuild that profile, field by field.', 'Dalam kasus ini kamu membangun ulang profil itu, bagian demi bagian.']],
+      v: 'pics', pics: [{ ic: 'magnifier', label: ['“OPERATIONS TRAINEE”', '“TRAINEE OPERASIONAL”'] }, { ic: 'question', label: ['NO RESULT', 'TIDAK ADA HASIL'] }] },
+    { cap: [['Their words,', 'Kata-kata mereka,'], ['*your facts.*', '*faktamu.*']],
+      say: [['The words a recruiter types go in the headline, the job titles and the pinned skills.', 'Kata-kata yang diketik perekrut masuk ke headline, nama jabatan, dan keterampilan yang disematkan.'],
+            ['Every fact is the CV’s fact, and every title is one her supervisor would recognise.', 'Setiap fakta sama dengan fakta di CV, dan setiap nama jabatan pasti dikenali atasannya.']],
+      v: 'row', items: [{ ic: 'tag', label: ['HEADLINE', 'HEADLINE'] }, { ic: 'contract', label: ['TITLES', 'NAMA JABATAN'] }, { ic: 'star', label: ['PINNED SKILLS', 'KETERAMPILAN UTAMA'] }], whoName: 'NADIA' },
+    { cap: [['Connect now,', 'Terhubung sekarang,'], ['*ask later.*', '*minta nanti.*']],
+      say: [['Two connection notes finish the case. Each one asks for nothing, in the register the reader expects.', 'Dua catatan permintaan koneksi menutup kasus ini. Masing-masing tidak meminta apa pun, dengan gaya bahasa yang sesuai untuk pembacanya.'],
+            ['The ask, if any, comes two weeks later.', 'Kalau memang ada permintaan, itu datang dua minggu kemudian.']],
+      v: 'bubble', s: ['“Kak, I enjoyed your post on month-end close. I’d be glad to connect.”', '“Kak, saya suka tulisan Kakak soal tutup buku bulanan. Senang kalau bisa terhubung.”'], ic: 'network', whoName: 'NADIA' }
+  ],
+  end: { title: ['Findable and', 'Mudah ditemukan dan'], word: ['CONSISTENT', 'KONSISTEN'], say: [['Their search words in your headline, your CV’s facts in every field, and a note that asks for nothing.', 'Kata pencarian mereka di headline-mu, fakta CV-mu di setiap bagian, dan catatan yang tidak meminta apa pun.']] }
+});
+</script></body></html>

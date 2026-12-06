@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Pack · Lesson 4.2 "Parse-Safe Formatting" · lesson film.
+     A portal's "we extracted the following" page: Raka clicks Next and loses his GPA; Nadia reads it and fixes
+     it. Boring formats, the plain-text test and the portal preview. People and bank are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 4.2 · Read the preview</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'pack-4-2-read-the-preview', look: 'pack', module: 4, lesson: '4.2', title: ['Read the preview', 'Baca halaman pratinjaunya'], who: 'RAKA',
+  beats: [
+    { cap: [['“We extracted', '“Kami membaca'], ['*the following.*”', '*data berikut.*”']],
+      say: [['After the upload, the bank’s portal shows what its software read from the CV. Institution: blank. GPA: blank.', 'Setelah CV diunggah, portal bank menampilkan apa yang dibaca sistemnya dari CV. Universitas: kosong. IPK: kosong.'],
+            ['Raka clicks Next without reading. He fails the first filter for a missing GPA. His GPA is 3.45.', 'Raka langsung klik Lanjut tanpa membaca. Ia gugur di saringan pertama karena IPK-nya kosong. Padahal IPK-nya 3,45.']],
+      v: 'sheet', kicker: ['WE EXTRACTED THE FOLLOWING', 'KAMI MEMBACA DATA BERIKUT'], rows: [{ t: ['Institution: —', 'Universitas: —'], mark: 'no' }, { t: ['GPA: —', 'IPK: —'], mark: 'no' }, { t: ['Employer: “Kopi Tepian Magang”', 'Perusahaan: “Kopi Tepian Magang”'], mark: 'no' }] },
+    { cap: [['Beautiful design,', 'Desain yang cantik,'], ['*broken data.*', '*data yang berantakan.*']],
+      say: [['Columns, text boxes, icons and tables look good to people. Software reads them as scattered fragments.', 'Kolom, kotak teks, ikon, dan tabel terlihat bagus di mata manusia. Sistem membacanya sebagai potongan-potongan yang tercecer.'],
+            ['One column, standard headings, real text, dates in one format. Boring formats win.', 'Satu kolom, judul bagian yang standar, teks asli, tanggal dengan satu format. Format yang membosankan justru menang.']],
+      v: 'versus', a: { title: ['LOOKS GOOD', 'TERLIHAT BAGUS'], lines: [['two columns,', 'dua kolom,'], ['text boxes, icons', 'kotak teks, ikon']] }, b: { title: ['READS WELL', 'TERBACA BAIK'], lines: [['one column,', 'satu kolom,'], ['plain headings, real text', 'judul biasa, teks asli']] } },
+    { cap: [['Two tests', 'Dua uji'], ['*before you send.*', '*sebelum mengirim.*']],
+      say: [['Copy the whole CV into a plain-text file. If the order breaks or words vanish, the software will see the same.', 'Salin seluruh CV ke file teks biasa. Kalau urutannya kacau atau ada kata yang hilang, sistem juga akan melihat hal yang sama.'],
+            ['Then read the portal’s preview and fix every blank by hand. Nadia does. Raka did not.', 'Lalu baca pratinjau di portal dan isi setiap bagian yang kosong secara manual. Nadia melakukannya. Raka tidak.']],
+      v: 'pics', pics: [{ ic: 'doc', label: ['PLAIN-TEXT TEST', 'UJI TEKS BIASA'] }, { ic: 'screen', label: ['PORTAL PREVIEW', 'PRATINJAU PORTAL'] }], seal: ['READ BEFORE NEXT', 'BACA SEBELUM LANJUT'], whoName: 'NADIA' }
+  ],
+  end: { title: ['Boring formats', 'Format yang membosankan'], word: ['WIN', 'MENANG'], say: [['Follow the portal’s file instructions, test in plain text, and read the preview before you click Next.', 'Ikuti instruksi file dari portal, uji dengan teks biasa, dan baca pratinjaunya sebelum klik Lanjut.']] }
+});
+</script></body></html>

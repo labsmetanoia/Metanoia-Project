@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Rope · Lesson 4.5 "Case Assignment: Nadia's One-Way Video" · lesson film.
+     Sets up the case: five questions, thirty seconds to prepare, ninety to answer, one take; plan every move so
+     the timer never wins. People and company are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 4.5 · The timer is the interviewer</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'rope-4-5-the-timer', look: 'rope', module: 4, lesson: '4.5', title: ['The timer is the interviewer', 'Penghitung waktunya adalah pewawancara'], who: 'NADIA',
+  beats: [
+    { cap: [['Five questions,', 'Lima pertanyaan,'], ['*one take.*', '*sekali rekam.*']],
+      say: [['The video round gives Nadia five questions: thirty seconds to prepare each, ninety to answer, one take. No interviewer, no follow-up.', 'Tahap video memberi Nadia lima pertanyaan: tiga puluh detik untuk bersiap, sembilan puluh detik untuk menjawab, sekali rekam. Tanpa pewawancara, tanpa pertanyaan lanjutan.'],
+            ['The timer is the interviewer.', 'Penghitung waktunya adalah pewawancara.']],
+      v: 'list', items: [['INTRODUCE YOURSELF', 'PERKENALKAN DIRI'], ['WHY SUPPLY CHAIN?', 'KENAPA RANTAI PASOK?'], ['A PROBLEM, FEW RESOURCES', 'MASALAH, SUMBER DAYA TERBATAS'], ['YOUR WEAKNESS', 'KELEMAHANMU'], ['WHY US?', 'KENAPA KAMI?']] },
+    { cap: [['Plan every move', 'Rencanakan setiap langkah'], ['*against 90 seconds.*', '*dalam 90 detik.*']],
+      say: [['Build each answer from her Kit, then give every move a number of seconds. Predict the overrun from the structure, before recording.', 'Susun setiap jawaban dari Kit miliknya, lalu beri setiap langkah jatah detiknya. Perkirakan bagian yang akan kelewat waktu dari strukturnya, sebelum merekam.'],
+            ['The story answer is the one that usually runs long.', 'Jawaban berupa cerita biasanya yang paling sering kelewat waktu.']],
+      v: 'sheet', kicker: ['STORY ANSWER · 90 SECONDS', 'JAWABAN CERITA · 90 DETIK'], rows: [{ t: ['headline · 10s', 'judul · 10 dtk'] }, { t: ['situation + obstacle · 15s', 'situasi + hambatan · 15 dtk'] }, { t: ['action + why · 40s', 'aksi + alasan · 40 dtk'], mark: 'ok' }, { t: ['result + learning · 20s', 'hasil + pelajaran · 20 dtk'] }] },
+    { cap: [['Camera, light,', 'Kamera, cahaya,'], ['*the lens.*', '*lensa.*']],
+      say: [['Then the recording checklist: camera at eye level, light in front, eyes on the lens, five keywords on a card below it.', 'Lalu daftar periksa perekaman: kamera sejajar mata, cahaya dari depan, mata ke lensa, lima kata kunci di kartu di bawahnya.'],
+            ['Finally, record your own five, in one sitting, one take each.', 'Terakhir, rekam lima jawabanmu sendiri, sekali duduk, sekali rekam untuk masing-masing.']],
+      v: 'row', items: [{ ic: 'screen', label: ['EYE LEVEL', 'SEJAJAR MATA'] }, { ic: 'lamp', label: ['LIGHT IN FRONT', 'CAHAYA DI DEPAN'] }, { ic: 'eye', label: ['LOOK AT THE LENS', 'LIHAT LENSA'] }, { ic: 'tag', label: ['FIVE KEYWORDS', 'LIMA KATA KUNCI'] }], who: false }
+  ],
+  end: { title: ['Don’t let', 'Jangan biarkan'], word: ['THE TIMER WIN', 'WAKTU YANG MENANG'], say: [['Five answers from the Kit, every move timed, the overrun predicted, and a camera set up before the first take.', 'Lima jawaban dari Kit, setiap langkah diberi waktu, bagian yang kelewat sudah diperkirakan, dan kamera siap sebelum rekaman pertama.']] }
+});
+</script></body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Rope · Lesson 5.5 "Case Assignment: The Bank Sinar Nusantara HR Round" · lesson film.
+     Sets up the case: a fifteen-minute phone screen transcript, four answers that failed a check, a salary range
+     to build, and the follow-up email. People and bank are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 5.5 · Fifteen minutes on the phone</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'rope-5-5-phone-screen', look: 'rope', module: 5, lesson: '5.5', title: ['Fifteen minutes on the phone', 'Lima belas menit di telepon'], who: 'NADIA',
+  beats: [
+    { cap: [['Twelve questions,', 'Dua belas pertanyaan,'], ['*four failed.*', '*empat gagal.*']],
+      say: [['Before this module, Nadia took a fifteen-minute HR phone screen. The transcript is the case file.', 'Sebelum modul ini, Nadia mengikuti wawancara HR lewat telepon selama lima belas menit. Transkripnya menjadi berkas kasus.'],
+            ['She hesitated on placement, said “terserah” on salary, over-explained her internship, and never asked her question.', 'Ia ragu soal penempatan, menjawab “terserah” soal gaji, menjelaskan magangnya berlebihan, dan tidak pernah mengajukan pertanyaannya.']],
+      v: 'sheet', kicker: ['THE TRANSCRIPT', 'TRANSKRIPNYA'], rows: [{ t: ['placement: hesitated', 'penempatan: ragu-ragu'], mark: 'no' }, { t: ['salary: “terserah”', 'gaji: “terserah”'], mark: 'no' }, { t: ['internship: over-explained', 'magang: penjelasan berlebihan'], mark: 'no' }, { t: ['her question: never asked', 'pertanyaannya: tidak diajukan'], mark: 'no' }] },
+    { cap: [['Which check', 'Cek mana'], ['*did it fail?*', 'yang *gagal?*']],
+      say: [['Diagnose each weak answer against HR’s seven checks. Then rewrite it at the right length, decided in advance, consistent with the CV.', 'Diagnosis setiap jawaban yang lemah dengan tujuh cek HR. Lalu tulis ulang dengan panjang yang tepat, diputuskan sejak awal, dan konsisten dengan CV.'],
+            ['Build the salary range she did not have, from the survey data in the file.', 'Susun rentang gaji yang belum ia punya, dari data survei di berkas.']],
+      v: 'rise', items: [{ label: ['DIAGNOSE', 'DIAGNOSIS'] }, { label: ['REWRITE', 'TULIS ULANG'] }, { label: ['BUILD THE RANGE', 'SUSUN RENTANG'] }, { label: ['FOLLOW-UP EMAIL', 'EMAIL TINDAK LANJUT'] }], who: false },
+    { cap: [['Signal,', 'Sinyal,'], ['*not flattery.*', '*bukan sanjungan.*']],
+      say: [['Finish with the follow-up email she should have sent: one thing she learned, one fact that adds to her case, and thanks.', 'Akhiri dengan email tindak lanjut yang seharusnya ia kirim: satu hal yang ia pelajari, satu fakta yang memperkuat lamarannya, dan ucapan terima kasih.'],
+            ['Then write your own HR answer set.', 'Lalu tulis kumpulan jawaban HR milikmu sendiri.']],
+      v: 'versus', a: { title: ['FLATTERY', 'SANJUNGAN'], lines: [['“It was an honour', '“Merupakan kehormatan'], ['to speak with you”', 'berbicara dengan Ibu”']] }, b: { title: ['SIGNAL', 'SINYAL'], lines: [['“I checked the', '“Saya sudah cek'], ['placement list:', 'daftar penempatan:'], ['Makassar works for me”', 'Makassar tidak masalah”']] } }
+  ],
+  end: { title: ['Decide before', 'Putuskan sebelum'], word: ['THE CALL', 'TELEPONNYA'], say: [['Diagnose against the checks, decide placement and salary in advance, and follow up with signal, not flattery.', 'Diagnosis dengan daftar cek, putuskan penempatan dan gaji sejak awal, dan kirim tindak lanjut yang berisi sinyal, bukan sanjungan.']] }
+});
+</script></body></html>

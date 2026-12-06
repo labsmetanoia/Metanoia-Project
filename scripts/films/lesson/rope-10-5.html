@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- The Rope · Lesson 10.5 "Case Assignment: Nadia's Two Offers" · lesson film.
+     Sets up the case: a bank programme and a startup offer in one week; decode both, ask what the letters do not
+     say, negotiate where there is room, decide with the weights written first. People and companies are
+     invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 10.5 · Two offers, one week</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'rope-10-5-two-offers', look: 'rope', module: 10, lesson: '10.5', title: ['Two offers, one week', 'Dua tawaran, satu minggu'], who: 'NADIA',
+  beats: [
+    { cap: [['Two written', 'Dua tawaran'], ['*offers.*', '*tertulis.*']],
+      say: [['A bank programme: a fixed package, an open-ended contract with probation, a bond that decreases monthly, placement anywhere.', 'Program bank: paket tetap, kontrak tidak tertentu dengan masa percobaan, ikatan dinas yang berkurang setiap bulan, penempatan di mana saja.'],
+            ['A startup: a higher headline, a twelve-month fixed-term contract that mentions probation, a bonus “up to two months”, Jakarta.', 'Startup: angka gaji lebih tinggi, kontrak dua belas bulan yang menyebut masa percobaan, bonus “hingga dua bulan”, di Jakarta.']],
+      v: 'pair', a: { title: ['BANK PROGRAMME', 'PROGRAM BANK'], lines: [['fixed package,', 'paket tetap,'], ['PKWTT + probation,', 'PKWTT + percobaan,'], ['bond, decreasing', 'ikatan dinas, berkurang']] }, b: { title: ['STARTUP', 'STARTUP'], lines: [['higher headline,', 'gaji lebih tinggi,'], ['PKWT 12 months,', 'PKWT 12 bulan,'], ['bonus “up to 2 months”', 'bonus “hingga 2 bulan”']] } },
+    { cap: [['What the letters', 'Yang tidak'], ['*don’t say.*', '*ditulis surat.*']],
+      say: [['Decode both, then list what neither letter says: how the bonus is decided, what happens after twelve months, where placement could be.', 'Bedah keduanya, lalu tulis apa yang tidak disebut oleh kedua surat itu: bagaimana bonus diputuskan, apa yang terjadi setelah dua belas bulan, di mana penempatannya mungkin.'],
+            ['One clause is a red flag: probation in a fixed-term contract.', 'Ada satu klausul yang menjadi tanda bahaya: masa percobaan dalam kontrak waktu tertentu.']],
+      v: 'sheet', kicker: ['ASK BEFORE DECIDING', 'TANYAKAN SEBELUM MEMUTUSKAN'], rows: [{ t: ['how is the bonus decided?', 'bagaimana bonus diputuskan?'] }, { t: ['what happens after 12 months?', 'apa yang terjadi setelah 12 bulan?'] }, { t: ['probation in a PKWT?', 'masa percobaan di PKWT?'], mark: 'no' }] },
+    { cap: [['Weights first,', 'Bobot dulu,'], ['*then decide.*', '*lalu putuskan.*']],
+      say: [['Negotiate only where there is room, write the weights before the scores, run the sensitivity check, and decide.', 'Negosiasi hanya di tempat yang ada ruangnya, tulis bobot sebelum nilai, jalankan cek kepekaan, lalu putuskan.'],
+            ['Then draft the acceptance to one and the decline to the other.', 'Lalu susun surat penerimaan untuk yang satu dan surat penolakan untuk yang lain.']],
+      v: 'rise', items: [{ label: ['DECODE', 'BEDAH'] }, { label: ['ASK', 'TANYAKAN'] }, { label: ['NEGOTIATE?', 'NEGOSIASI?'] }, { label: ['WEIGH', 'TIMBANG'] }, { label: ['DECIDE', 'PUTUSKAN'] }], who: false }
+  ],
+  end: { title: ['Ask what is missing,', 'Tanyakan yang hilang,'], word: ['THEN DECIDE', 'LALU PUTUSKAN'], say: [['Decode both offers, ask what the letters leave out, negotiate where there is room, and decide with the weights written first.', 'Bedah kedua tawaran, tanyakan yang tidak ditulis, negosiasi di tempat yang ada ruangnya, dan putuskan dengan bobot yang sudah ditulis lebih dulu.']] }
+});
+</script></body></html>

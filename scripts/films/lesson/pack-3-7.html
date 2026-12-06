@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Pack · Lesson 3.7 "Case Assignment: Rebuild Nadia's CV" · lesson film.
+     Sets up the case: the old CV, the advertisement and the pantry; work the module in order and gate the
+     one-page result. The people and company are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 3.7 · Rebuild the CV</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'pack-3-7-rebuild-the-cv', look: 'pack', module: 3, lesson: '3.7', title: ['Rebuild the CV', 'Membangun ulang CV'], who: 'NADIA',
+  beats: [
+    { cap: [['Three tabs,', 'Tiga tab,'], ['*six weeks.*', '*enam minggu.*']],
+      say: [['A trainee programme opens in six weeks. The case file has three tabs: Nadia’s old CV, the advertisement, and her pantry of evidence.', 'Sebuah program trainee dibuka enam minggu lagi. Berkas kasusnya punya tiga tab: CV lama Nadia, iklan lowongannya, dan kumpulan buktinya.'],
+            ['Your job is to rebuild the CV for this one advertisement.', 'Tugasmu adalah membangun ulang CV untuk lowongan yang satu ini.']],
+      v: 'row', items: [{ ic: 'cv', label: ['THE OLD CV', 'CV LAMA'] }, { ic: 'screen', label: ['THE ADVERTISEMENT', 'IKLAN LOWONGAN'] }, { ic: 'book', label: ['THE PANTRY', 'KUMPULAN BUKTI'] }] },
+    { cap: [['Work', 'Kerjakan'], ['*in order.*', '*berurutan.*']],
+      say: [['Diagnose the old CV and name the rule each problem breaks. Then read the advertisement like a detective.', 'Diagnosis CV lamanya dan sebutkan aturan yang dilanggar oleh setiap masalah. Lalu baca iklannya seperti detektif.'],
+            ['Write the bullets from the pantry, make the local decisions, assemble one page, and run the quality gate.', 'Tulis butir-butirnya dari kumpulan bukti, buat keputusan lokal, susun satu halaman, lalu jalankan pemeriksaan kualitas.']],
+      v: 'rise', items: [{ label: ['DIAGNOSE', 'DIAGNOSIS'] }, { label: ['DETECT', 'SELIDIKI'] }, { label: ['WRITE', 'TULIS'] }, { label: ['DECIDE', 'PUTUSKAN'] }, { label: ['GATE', 'PERIKSA'] }], who: false },
+    { cap: [['Every line', 'Setiap baris'], ['*defensible.*', '*bisa dipertanggungjawabkan.*']],
+      say: [['A good answer names problems, not tastes. Every rewritten line comes from the pantry and could be defended for two minutes in an interview.', 'Jawaban yang baik menyebut masalah, bukan selera. Setiap baris baru berasal dari kumpulan bukti dan bisa dipertanggungjawabkan selama dua menit dalam wawancara.'],
+            ['Then take it into the CV Studio and finish it there.', 'Setelah itu bawa ke CV Studio dan selesaikan di sana.']],
+      v: 'versus', a: { title: ['A TASTE', 'SELERA'], lines: [['“the layout feels', '“tata letaknya terasa'], ['old-fashioned”', 'kuno”']] }, b: { title: ['A FINDING', 'TEMUAN'], lines: [['“no result in any', '“tidak ada hasil di'], ['bullet: rule 1”', 'butir mana pun: aturan 1”']] } }
+  ],
+  end: { title: ['From the pantry,', 'Dari kumpulan bukti,'], word: ['ONE PAGE', 'SATU HALAMAN'], say: [['Diagnose, detect, write, decide and gate. One honest page for one advertisement.', 'Diagnosis, selidiki, tulis, putuskan, dan periksa. Satu halaman yang jujur untuk satu lowongan.']] }
+});
+</script></body></html>

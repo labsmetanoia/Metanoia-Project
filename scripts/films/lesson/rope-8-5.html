@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Rope · Lesson 8.5 "Case Assignment: Bank Sinar's Regional Panel" · lesson film.
+     Sets up the case: three seats and a possible observer; predict each panellist's concern from their role,
+     answer in sixty seconds, ask each one thing, and close. People and bank are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 8.5 · Three seats</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'rope-8-5-three-seats', look: 'rope', module: 8, lesson: '8.5', title: ['Three seats', 'Tiga kursi'], who: 'NADIA',
+  beats: [
+    { cap: [['Thirty minutes,', 'Tiga puluh menit,'], ['*three seats.*', '*tiga kursi.*']],
+      say: [['The final panel has three people: the regional director, the head of the branch network, and the HR business partner. Someone from head office may observe.', 'Panel terakhir berisi tiga orang: direktur wilayah, kepala jaringan cabang, dan HR business partner. Seseorang dari kantor pusat mungkin ikut mengamati.'],
+            ['Each seat brings a different concern.', 'Setiap kursi membawa kekhawatiran yang berbeda.']],
+      v: 'row', items: [{ ic: 'flag', label: ['REGIONAL DIRECTOR', 'DIREKTUR WILAYAH'], note: ['will she grow?', 'bisa berkembang?'] }, { ic: 'building', label: ['BRANCH NETWORK', 'JARINGAN CABANG'], note: ['can she handle a branch?', 'sanggup di cabang?'] }, { ic: 'handshake', label: ['HR PARTNER', 'HR PARTNER'], note: ['will she stay the bond?', 'bertahan selama ikatan?'] }], who: false },
+    { cap: [['Sixty seconds', 'Enam puluh detik'], ['*per answer.*', '*per jawaban.*']],
+      say: [['Predict each panellist’s concern from their role and profile. Pick the story that answers it, cut to panel length: about sixty seconds.', 'Perkirakan kekhawatiran setiap panelis dari peran dan profilnya. Pilih cerita yang menjawabnya, dipersingkat untuk panel: sekitar enam puluh detik.'],
+            ['Answer to the person who asked, then include the others with your eyes.', 'Jawab ke orang yang bertanya, lalu libatkan yang lain lewat tatapan.']],
+      v: 'sheet', kicker: ['CONCERN → STORY', 'KEKHAWATIRAN → CERITA'], rows: [{ t: ['grow? → the sponsor story', 'berkembang? → cerita sponsor'] }, { t: ['branch? → the reconciliation story', 'cabang? → cerita rekonsiliasi'] }, { t: ['the bond? → placement, decided', 'ikatan dinas? → penempatan, sudah diputuskan'] }] },
+    { cap: [['One question', 'Satu pertanyaan'], ['*each, then close.*', '*masing-masing, lalu tutup.*']],
+      say: [['Prepare one question for each panellist, the kind only their seat can answer. Then close: thanks, fit, interest, next step.', 'Siapkan satu pertanyaan untuk setiap panelis, yang hanya bisa dijawab dari posisi mereka. Lalu tutup: terima kasih, kecocokan, minat, langkah berikutnya.'],
+            ['Then plan your own panel the same way.', 'Lalu rencanakan panelmu sendiri dengan cara yang sama.']],
+      v: 'rise', items: [{ label: ['PREDICT', 'PERKIRAKAN'] }, { label: ['ANSWER IN 60s', 'JAWAB 60 DETIK'] }, { label: ['ASK EACH ONE', 'TANYA TIAP ORANG'] }, { label: ['CLOSE', 'TUTUP'] }], who: false }
+  ],
+  end: { title: ['Three seats,', 'Tiga kursi,'], word: ['THREE CONCERNS', 'TIGA KEKHAWATIRAN'], say: [['Predict what each seat fears, answer it in sixty seconds, ask each person one thing, and close well.', 'Perkirakan apa yang dikhawatirkan setiap kursi, jawab dalam enam puluh detik, tanyakan satu hal kepada setiap orang, dan tutup dengan baik.']] }
+});
+</script></body></html>

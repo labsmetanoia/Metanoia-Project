@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- The Pack · Lesson 2.5 "Case Assignment: Nadia's Top Five" · lesson film.
+     Sets up the case: from twelve employers, an alumni sheet and her constraints, write a target sentence,
+     score and sort a Top 5, choose two contacts each, and lay out a follow-up calendar around a public holiday.
+     The people and companies are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 2.5 · Nadia's Top Five</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'pack-2-5-nadias-top-five', look: 'pack', module: 2, lesson: '2.5', title: ['Nadia’s Top Five', 'Lima Teratas Nadia'], who: 'NADIA',
+  beats: [
+    { cap: [['A target', 'Sasaran'], ['*before a list.*', '*sebelum daftar.*']],
+      say: [['Nadia knows twelve employers, has a shared alumni sheet, and her family prefers she stays in Central Java.', 'Nadia tahu dua belas perusahaan, punya lembar data alumni bersama, dan keluarganya ingin ia tetap di Jawa Tengah.'],
+            ['Start with one sentence: the kind of role, the kind of employer, and the place. Her family’s wish is an input, not a rule.', 'Mulailah dengan satu kalimat: jenis peran, jenis perusahaan, dan lokasinya. Keinginan keluarganya adalah bahan pertimbangan, bukan aturan.']],
+      v: 'bubble', s: ['“Operations roles at consumer or logistics firms, in Central Java or Jakarta.”', '“Peran operasional di perusahaan konsumer atau logistik, di Jawa Tengah atau Jakarta.”'], ic: 'target' },
+    { cap: [['Score', 'Beri skor'], ['*before you argue.*', '*sebelum berdebat.*']],
+      say: [['Advocacy comes from the alumni sheet. Motivation comes from her own preferences. Posting comes from the job column.', 'Skor pendukung diambil dari lembar alumni. Skor minat dari preferensinya sendiri. Skor lowongan dari kolom lowongan.'],
+            ['Sort, draw the line under row five, and move far-off application windows to the calendar.', 'Urutkan, tarik garis di bawah baris kelima, dan pindahkan jadwal pendaftaran yang masih jauh ke kalender.']],
+      v: 'sheet', kicker: ['12 EMPLOYERS → TOP 5', '12 PERUSAHAAN → LIMA TERATAS'], rows: [{ t: ['A · from the alumni sheet', 'A · dari lembar alumni'] }, { t: ['M · from her preferences', 'M · dari preferensinya'] }, { t: ['P · from the posting column', 'P · dari kolom lowongan'] }, { t: ['line under row 5', 'garis di bawah baris 5'], mark: 'ok' }] },
+    { cap: [['Two contacts,', 'Dua kontak,'], ['*two messages.*', '*dua pesan.*']],
+      say: [['For each employer pick two contacts by the five traits. Then write her two first messages, forty to eighty words each.', 'Untuk setiap perusahaan, pilih dua kontak berdasarkan lima ciri. Lalu tulis dua pesan pertamanya, masing-masing empat puluh sampai delapan puluh kata.'],
+            ['Each message says more about them than about her.', 'Setiap pesan lebih banyak membahas mereka daripada membahas Nadia.']],
+      v: 'row', items: [{ ic: 'people', label: ['TWO PER EMPLOYER', 'DUA PER PERUSAHAAN'] }, { ic: 'mail', label: ['40–80 WORDS', '40–80 KATA'] }, { ic: 'calendar', label: ['3B7 CALENDAR', 'KALENDER 3B7'], note: ['skip the holiday', 'lewati hari libur'] }] }
+  ],
+  end: { title: ['Score, sort,', 'Beri skor, urutkan,'], word: ['THEN WRITE', 'BARU MENULIS'], say: [['A target sentence, a scored Top 5, two people each, and a calendar that skips the holiday.', 'Satu kalimat sasaran, Lima Teratas yang sudah diberi skor, dua orang per perusahaan, dan kalender yang melewati hari libur.']] }
+});
+</script></body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The Pack · Lesson 12.3 "TPA Numerical" · lesson film.
+     Pace targets per sub-type, estimate first, series by difference tier, and P versus Q including "cannot be
+     determined". -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 12.3 · Estimate first</title></head><body>
+<script src="../talk/kit.js"></script><script src="../module/base.js"></script><script src="lesson.js"></script>
+<script>
+lfilm({ id: 'pack-12-3-estimate-first', look: 'pack', module: 12, lesson: '12.3', title: ['Estimate first', 'Perkirakan dulu'], who: 'RAKA',
+  beats: [
+    { cap: [['A pace for', 'Tempo untuk'], ['*each sub-type.*', '*tiap jenis soal.*']],
+      say: [['TPA numbers come fast. Each sub-type has its own target: forty seconds for arithmetic, forty-five for series, eighty for a story problem.', 'Soal numerik TPA datang beruntun. Setiap jenis soal punya target sendiri: empat puluh detik untuk aritmetika, empat puluh lima untuk deret, delapan puluh untuk soal cerita.'],
+            ['Know the target before you start, so you know when to move on.', 'Ketahui targetnya sebelum mulai, supaya kamu tahu kapan harus pindah ke soal berikutnya.']],
+      v: 'row', items: [{ n: '40', label: ['ARITHMETIC', 'ARITMETIKA'], note: ['seconds', 'detik'] }, { n: '45', label: ['SERIES', 'DERET'], note: ['seconds', 'detik'] }, { n: '40', label: ['COMPARISON', 'PERBANDINGAN'], note: ['seconds', 'detik'] }, { n: '80', label: ['STORY', 'SOAL CERITA'], note: ['seconds', 'detik'] }] },
+    { cap: [['Estimate,', 'Perkirakan,'], ['*then eliminate.*', '*lalu coret.*']],
+      say: [['Before computing, estimate. Twenty-four percent of 4,850 is a little under a quarter, so a little under 1,212.', 'Sebelum menghitung, perkirakan dulu. Dua puluh empat persen dari 4.850 itu sedikit di bawah seperempat, jadi sedikit di bawah 1.212.'],
+            ['Two options are already impossible. Often the estimate alone leaves only one.', 'Dua pilihan langsung tidak mungkin. Sering kali perkiraan saja sudah menyisakan satu jawaban.']],
+      v: 'sheet', kicker: ['24% OF 4.850 ≈ JUST UNDER 1.212', '24% DARI 4.850 ≈ SEDIKIT DI BAWAH 1.212'], rows: [{ t: ['A · 1.455', 'A · 1.455'], mark: 'no' }, { t: ['B · 1.164', 'B · 1.164'], mark: 'ok' }, { t: ['C · 970', 'C · 970'], mark: 'no' }] },
+    { cap: [['P versus Q:', 'P lawan Q:'], ['*sometimes neither.*', '*kadang tidak bisa ditentukan.*']],
+      say: [['In comparison items, test more than one value. If x can be positive or negative, the answer may change.', 'Pada soal perbandingan, coba lebih dari satu nilai. Kalau x bisa positif atau negatif, jawabannya bisa berubah.'],
+            ['When different allowed values give different answers, the answer is: cannot be determined.', 'Kalau nilai-nilai yang diperbolehkan memberi jawaban berbeda, jawabannya adalah: tidak dapat ditentukan.']],
+      v: 'pair', a: { title: ['x = 2', 'x = 2'], lines: [['P = x² = 4', 'P = x² = 4'], ['Q = 2x = 4', 'Q = 2x = 4'], ['P = Q', 'P = Q']] }, b: { title: ['x = 3', 'x = 3'], lines: [['P = 9', 'P = 9'], ['Q = 6', 'Q = 6'], ['P > Q', 'P > Q']] }, hand: ['→ cannot be determined', '→ tidak dapat ditentukan'] }
+  ],
+  end: { title: ['Estimate before', 'Perkirakan sebelum'], word: ['YOU COMPUTE', 'MENGHITUNG'], say: [['Know the pace per sub-type, estimate to eliminate, and test more than one value before you choose.', 'Ketahui tempo per jenis soal, perkirakan untuk mencoret, dan coba lebih dari satu nilai sebelum memilih.']] }
+});
+</script></body></html>
