@@ -195,7 +195,7 @@
     veil.querySelector('#mtcFine').textContent = privacy(status);
     var rm = veil.querySelector('#mtcRm'), b = rm.querySelector('button');
     rm.hidden = true;
-    if (status && status.engine === 'device') loadLocal().then(function (Lx) { if (Lx) Lx.cached().then(function (has) { if (!has) return; rm.hidden = false; b.textContent = T('Remove the AI model from this device (frees about 1 GB)', 'Hapus model AI dari perangkat ini (melegakan sekitar 1 GB)'); }); });
+    if (status && status.engine === 'device') loadLocal().then(function (Lx) { if (Lx) Lx.cached().then(function (has) { if (!has) return; rm.hidden = false; b.textContent = T('Remove the AI model from this device (frees about 1 GB)', 'Hapus model AI dari perangkat ini (mengosongkan ruang sekitar 1 GB)'); }); });
   }
   function setKind(k) {
     kind = k === 'cv' ? 'cv' : 'interview';
