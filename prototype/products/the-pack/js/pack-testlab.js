@@ -30,7 +30,7 @@
     return host;
   }
   function busy() { return !!(run && run.timer); }
-  function paint() { if (!host) return; host.innerHTML = ''; var s = state.screen; if (run && (s === 'run')) return paintRun(); if (s === 'report') return paintReport(state.report); if (s === 'kraepelin') return paintKraepelin(); if (s === 'mirror') return paintMirror(); if (s === 'plan') return paintPlan(); if (s === 'errorlog') return paintErrorLog(); if (s === 'drillpick') return paintDrillPick(); if (s === 'config') return paintConfig(); return paintHome(); }
+  function paint() { if (!host) return; host.innerHTML = ''; var s = state.screen; if (run && (s === 'run')) return paintRun(); if (s === 'report') return paintReport(state.report); if (s === 'kraepelin') return paintKraepelin(); if (s === 'mirror') return paintMirror(); if (s === 'plan') return paintPlan(); if (s === 'errorlog') return paintErrorLog(); if (s === 'drillpick') return paintDrillPick(); if (s === 'config') return paintConfig(); if (s === 'plus' && window.MT_TESTLAB_PLUS) return window.MT_TESTLAB_PLUS.paint(api()); return paintHome(); }
   function go(screen, extra) { state.screen = screen; Object.assign(state, extra || {}); paint(); try { shellRef && (shellRef.body.scrollTop = 0); } catch (e) {} try { window.MT_PACK_GYM && window.MT_PACK_GYM.tabs && window.MT_PACK_GYM.tabs(); } catch (e2) {} }
   function start(preset) {
     if (run) { stopTimer(); run = null; }
@@ -80,6 +80,15 @@
     return [{ icon: 'calendar', title: { en: 'Your exam', id: 'Ujianmu' }, text: examLine(ex) }];
   }
   function paintHome() {
+    if (!state.classic) {
+      if (window.MT_TESTLAB_PLUS && window.MT_TESTLAB_PLUS.home && state.plusReady) return window.MT_TESTLAB_PLUS.home(api());
+      if (state.plusReady !== false) {
+        host.appendChild(el('p', 'rp-muted', esc(T('Opening the Test Lab…', 'Membuka Test Lab…'))));
+        loadPlus().then(function (d) { state.plusReady = !!d; if (state.screen === 'home') paint(); });
+        return;
+      }
+    }
+    state.classic = false;   /* the dashboard is shown once per request; the catalogue is home */
     var map = C.weakness(), rec = C.nextSet();
     var hero = SH.hero({
       kicker: { en: 'Station 1 · Test Lab', id: 'Pos 1 · Test Lab' },
@@ -250,7 +259,7 @@
     }
     row.appendChild(SH.btn({ en: 'Abandon', id: 'Batalkan' }, { quiet: true, onClick: function () { if (confirm(T('Abandon this set? Nothing will be saved.', 'Batalkan set ini? Tidak ada yang disimpan.'))) abort(); } }));
     c.appendChild(row);
-    if (it.format === 'ranked5') c.appendChild(SH.note(esc(B(it.family === 'tkp' ? CFG.tkp_disclaimer : CFG.bumn.akhlak_disclaimer)) + ' ' + esc(B(CFG.review_panel)), 'scale'));
+    if (it.format === 'ranked5') c.appendChild(SH.note(esc(B(it.key_notice || (it.family === 'tkp' ? CFG.tkp_disclaimer : CFG.bumn.akhlak_disclaimer))) + ' ' + esc(B(CFG.review_panel)), 'scale'));
     c.appendChild(SH.note(esc(T('Keys: 1 to 5 or A to E choose · Enter next · F flag · ← → move', 'Tombol: 1 sampai 5 atau A sampai E memilih · Enter berikutnya · F tandai · ← → pindah')), 'info'));
     main.appendChild(c);
     host.appendChild(SH.stage(null, main));
@@ -334,9 +343,12 @@
   function explain(it, ans, t) {
     var x = it.explanation || {}, box = el('div', 'ts-expl' + (it.format === 'ranked5' ? (it.weights[ans] >= 4 ? '' : ' bad') : (ans === it.answer ? '' : ' bad')));
     var key = it.format === 'ranked5' ? T('Key: option ', 'Kunci: opsi ') + String.fromCharCode(65 + it.weights.indexOf(5)) + ' (5) · ' + T('your pick scored ', 'pilihanmu bernilai ') + it.weights[ans] : T('Key: ', 'Kunci: ') + String.fromCharCode(65 + it.answer) + (ans === it.answer ? ' ✓' : ' · ' + T('you chose ', 'kamu memilih ') + String.fromCharCode(65 + ans));
+    var full = window.MT_TESTLAB_PLUS && window.MT_TESTLAB_PLUS.why;
     var rows = [[T('Pattern or rule', 'Pola atau aturan'), x.pola], [T('Steps', 'Langkah'), x.langkah], [T('Trap', 'Jebakan'), x.jebakan], [T('Shortcut', 'Cara cepat'), x.cepat], [T('Alternative', 'Alternatif'), x.alt], ['Tag', x.tag]].filter(function (r) { return r[1]; });
-    box.innerHTML = '<b>' + esc(key) + '</b>' + rows.map(function (r) { return '<div class="tl-xrow"><span>' + esc(r[0]) + '</span>' + esc(r[1]) + '</div>'; }).join('') + (x.verify ? '<div class="tl-xrow tl-verify"><span>Verify</span>' + esc(x.verify) + '</div>' : '') + (t ? '<div class="tl-xrow"><span>' + esc(T('Time', 'Waktu')) + '</span>' + t + ' s · ' + esc(T('target', 'target')) + ' ' + it.time_target_s + ' s' + (t > it.time_target_s * CFG.pacing.skip_at_multiple ? ' · <b>' + esc(T('over time', 'melewati waktu')) + '</b>' : '') + '</div>' : '');
-    if (it.format === 'ranked5') { var lad = el('div', 'tl-ladder'); var order = it.options.map(function (o, k) { return k; }).sort(function (a, b) { return it.weights[b] - it.weights[a]; }); lad.innerHTML = order.map(function (k) { return '<div class="tl-lrow"><i>' + it.weights[k] + '</i><em>' + String.fromCharCode(65 + k) + '</em><span>' + esc(B(it.options[k])) + '</span></div>'; }).join(''); box.appendChild(lad); box.appendChild(el('div', 'tl-xrow tl-verify', '<span>' + esc(T('Notice', 'Catatan')) + '</span>' + esc(B(it.family === 'tkp' ? CFG.tkp_disclaimer : CFG.bumn.akhlak_disclaimer)) + ' ' + esc(B(CFG.review_panel)))); }
+    if (full) rows = rows.filter(function (r) { return r[1] === x.jebakan || r[1] === x.alt || (it.why && r[1] === x.pola); });   /* steps, shortcut and tag move into the full explanation */
+    box.innerHTML = '<b>' + esc(key) + '</b>' + rows.map(function (r) { return '<div class="tl-xrow"><span>' + esc(r[0]) + '</span>' + esc(B(r[1])) + '</div>'; }).join('') + (x.verify ? '<div class="tl-xrow tl-verify"><span>Verify</span>' + esc(B(x.verify)) + '</div>' : '') + (t ? '<div class="tl-xrow"><span>' + esc(T('Time', 'Waktu')) + '</span>' + t + ' s · ' + esc(T('target', 'target')) + ' ' + it.time_target_s + ' s' + (t > it.time_target_s * CFG.pacing.skip_at_multiple ? ' · <b>' + esc(T('over time', 'melewati waktu')) + '</b>' : '') + '</div>' : '');
+    if (full) box.insertBefore(full(it, ans), box.children[1] || null);
+    if (it.format === 'ranked5') { var lad = el('div', 'tl-ladder'); var order = it.options.map(function (o, k) { return k; }).sort(function (a, b) { return it.weights[b] - it.weights[a]; }); lad.innerHTML = order.map(function (k) { return '<div class="tl-lrow"><i>' + it.weights[k] + '</i><em>' + String.fromCharCode(65 + k) + '</em><span>' + esc(B(it.options[k])) + '</span></div>'; }).join(''); box.appendChild(lad); box.appendChild(el('div', 'tl-xrow tl-verify', '<span>' + esc(T('Notice', 'Catatan')) + '</span>' + esc(B(it.key_notice || (it.family === 'tkp' ? CFG.tkp_disclaimer : CFG.bumn.akhlak_disclaimer))) + ' ' + esc(B(CFG.review_panel)))); }
     /* learner tags */
     var ok = it.format === 'ranked5' ? it.weights[ans] === 5 : ans === it.answer;
     if (!ok) {
@@ -420,6 +432,24 @@
     main.appendChild(rv);
     main.appendChild(SH.btn({ en: 'Back to the Lab', id: 'Kembali ke Lab' }, { ghost: true, iconL: 'arrowL', onClick: function () { go('home'); } }));
     host.appendChild(SH.stage(null, main));
+  }
+  /* a set from the tracks (js/pack-testlab-plus.js): instant explanations, or timed with feedback at the end */
+  function startSet(o) {
+    if (!o.items || !o.items.length) return;
+    if (run) { stopTimer(); run = null; }
+    run = { id: C.uid(), preset: 'set', mode: o.timed ? 'timed' : 'drill', label: o.label, items: o.items.slice(), answers: {}, flags: {}, times: {}, i: 0, started: Date.now(), itemStart: Date.now(), timed: o.timed || null, left: o.timed || null, timer: null, feedback: o.feedback || 'instant', adaptive: false, sections: null, shown: {}, revealed: {} };
+    if (run.timed) startTimer();
+    go('run');
+  }
+  /* the tracks catalogue: loaded on first open; the dashboard below stays one click away */
+  var plusWait = null;
+  function loadPlus() {
+    if (window.MT_TESTLAB_PLUS) return window.MT_TESTLAB_PLUS.ready;
+    if (!plusWait) plusWait = new Promise(function (res) { var sc = document.createElement('script'); sc.src = 'js/pack-testlab-plus.js'; sc.onload = function () { res(window.MT_TESTLAB_PLUS ? window.MT_TESTLAB_PLUS.ready : null); }; sc.onerror = function () { res(null); }; document.head.appendChild(sc); }).then(function (r) { return r; });
+    return plusWait;
+  }
+  function api() {
+    return { host: host, state: state, label: LABEL, rec: C.nextSet(), go: go, preset: preset, presetLabel: presetLabel, startSet: startSet, classic: function () { go('home', { classic: true }); } };
   }
   function startCustom(set, label) {
     run = { id: C.uid(), preset: 'custom', mode: 'drill', label: label, items: set.items, answers: {}, flags: {}, times: {}, i: 0, started: Date.now(), itemStart: Date.now(), timed: null, left: null, timer: null, feedback: 'instant', adaptive: false, sections: null, shown: {}, revealed: {} };

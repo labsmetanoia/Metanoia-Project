@@ -94,3 +94,19 @@ Module 7 (eight lessons, ~395 min) keeps its original seven sections per lesson 
 - Change a number only in `config.js`, with the source and a new `verified_on`; the Lab, the lessons and the reports read it from there.
 - Before each recruitment cycle, work through V1 to V4 and V8 above and bump `version`.
 - The Playwright suite in the session scratchpad (`tl_test.js`) covers: clean load, promo counters, Lab home, instant-feedback drill, timed figural, SKD-110 submit and threshold report, BUMN-T1 part 1, Kraepelin, mirror, plan, error log, config, all 27 lessons with their tool panel, the 7.4 launch into the Lab, the `?tool=testlab` deep link in Indonesian and phone width (390 px) without horizontal overflow.
+
+## 9 · Tracks, new content and full explanations (December 2026)
+
+The Lab now opens on a **catalogue of tracks** (`prototype/products/the-pack/js/pack-testlab-plus.js`, loaded when the Lab opens; the dashboard above is one click away as "Progress & tools"). Nineteen tracks in seven categories: CPNS (SKD full simulation, TWK, TIU, TKP, SKB), management trainee (Personality, Work Interest and Work Culture Discovery; verbal, numerical, logical and abstract reasoning; industry packs for banking, FMCG, conglomerates, energy & automotive, technology), internship, central-bank graduate programmes (PCPM), financial-regulator graduate programmes (PCAM, formerly PCS), BUMN joint recruitment and psychotests. Each track page says what the assessment is publicly described as containing, with the format notice, and starts each part with the existing engine.
+
+**New content** (`prototype/data/pack/testlab-plus.js`, checked by `scripts/testlab/check-plus.js`, which is part of the integrity check): 50 items (30 industry: 20 data interpretation on fictional exhibits, 10 situational judgement; 8 central banking; 6 financial regulation; 6 SKB primer) and three self-discovery inventories (30 + 30 + 24 statements, Likert 1 to 5, reversed statements for a consistency reading). Every option of every new item has its own reason. The checker recomputes all 19 sums from the exhibit figures.
+
+**Full explanations for every item**: why the key is right, why the chosen option is wrong, the method and the concept. For new items the reasons are authored; for the 777 bank items they are derived from the ranking ladder (TKP, AKHLAK), from the numbers (off by one, decimal place, sign, a value from the stem, a different series pattern) and from the item's trap tags, with a concept note per sub-type.
+
+**Past questions.** The brief asked for previous-year questions "where available and appropriately sourced". Official and past papers are not published for reuse and leaked papers are neither lawful nor reliable, so none are included; the Lab says so on its home screen.
+
+| # | Value | Status | What validation looks like |
+|---|---|---|---|
+| V12 | PCPM and PCAM stage descriptions on the track pages | Publicly reported stages, worded as "publicly described as"; **verify each cycle** | Read the institution's recruitment announcement |
+| V13 | Facts in the knowledge sets (QRIS 2019; LPS deposit guarantee; OJK under UU 21/2011 and UU 4/2023; LAPS SJK; UU 25/2009; UU 20/2023; BerAKHLAK; Perpres 95/2018; UU 20/2001 Pasal 12B/12C; UU 27/2022) | Each item carries a `verify` note | Check each against the official site or JDIH |
+| V14 | Inventory scales and interpretations | Metanoia self-discovery inventories, labelled as not validated psychometric tests | None as an external claim; a psychologist's review is welcome before any wider claim |

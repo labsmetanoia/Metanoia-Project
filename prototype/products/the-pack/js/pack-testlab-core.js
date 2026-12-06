@@ -187,7 +187,7 @@
     var at = load('attempts', []), m = {};
     at.forEach(function (a) {
       (a.items || []).forEach(function (row) {
-        var it = byId[row.id]; if (!it) return;
+        var it = byId[row.id]; if (!it || it.bank === 'plus') return;   /* track items (js/pack-testlab-plus.js) are practised from their track */
         var k = it.family + '/' + it.subtype, e = m[k] = m[k] || { family: it.family, subtype: it.subtype, n: 0, ok: 0, times: [], target: it.time_target_s, last: 0 };
         if (row.ans == null) return;
         e.n++; if (row.ok) e.ok++; if (row.t) e.times.push(row.t); e.last = Math.max(e.last, a.ts || 0);
