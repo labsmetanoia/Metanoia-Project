@@ -20003,6 +20003,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Mengenali kesempatan selama wawancara untuk menyampaikan poin yang belum disebut, dan menjembataninya tanpa terdengar seperti politisi."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-4-sixty-seconds-en.mp4",
+        "id": "../../assets/lms/films/rope-4-sixty-seconds-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-4-sixty-seconds-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-4-sixty-seconds-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-4-sixty-seconds-en.vtt",
+        "id": "../../assets/lms/films/rope-4-sixty-seconds-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Sixty seconds",
+        "id": "Enam puluh detik"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Sixty seconds”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Enam puluh detik”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/visibility.jpg",
@@ -26528,6 +26561,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menjaga setiap jawaban tetap konsisten dengan CV dan formulir lamaran yang dipegang HR."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-5-short-true-consistent-en.mp4",
+        "id": "../../assets/lms/films/rope-5-short-true-consistent-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-5-short-true-consistent-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-5-short-true-consistent-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-5-short-true-consistent-en.vtt",
+        "id": "../../assets/lms/films/rope-5-short-true-consistent-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Short, true, consistent",
+        "id": "Singkat, jujur, konsisten"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Short, true, consistent”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Singkat, jujur, konsisten”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-people.jpg",
@@ -33492,6 +33558,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Mengajukan tiga pertanyaan yang sesuai tahapnya kepada user dan membaca jawabannya sebagai data."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-6-think-aloud-en.mp4",
+        "id": "../../assets/lms/films/rope-6-think-aloud-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-6-think-aloud-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-6-think-aloud-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-6-think-aloud-en.vtt",
+        "id": "../../assets/lms/films/rope-6-think-aloud-id.vtt"
+       },
+       "dur": {
+        "en": "1:17",
+        "id": "1:17"
+       },
+       "title": {
+        "en": "Think aloud",
+        "id": "Berpikir dengan lantang"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Think aloud”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Berpikir dengan lantang”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-room.jpg",
@@ -42017,6 +42116,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menolak tiga mitos dan menggantinya dengan target kontribusi bermutu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-7-the-best-teammate-en.mp4",
+        "id": "../../assets/lms/films/rope-7-the-best-teammate-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-7-the-best-teammate-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-7-the-best-teammate-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-7-the-best-teammate-en.vtt",
+        "id": "../../assets/lms/films/rope-7-the-best-teammate-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Not the winner, the best teammate",
+        "id": "Bukan pemenang, tapi rekan terbaik"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Not the winner, the best teammate”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Bukan pemenang, tapi rekan terbaik”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/rope-team.jpg",
@@ -47647,6 +47779,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menghadapi sinyal yang bertentangan dari panel tanpa memihak."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-8-think-in-years-en.mp4",
+        "id": "../../assets/lms/films/rope-8-think-in-years-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-8-think-in-years-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-8-think-in-years-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-8-think-in-years-en.vtt",
+        "id": "../../assets/lms/films/rope-8-think-in-years-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "People who think in years",
+        "id": "Orang yang berpikir tahunan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “People who think in years”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Orang yang berpikir tahunan”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/mp-stage-impact.jpg",
@@ -54091,6 +54256,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Memisahkan apa yang perlu dihafal dari apa yang jangan pernah dihafal."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-9-one-fix-at-a-time-en.mp4",
+        "id": "../../assets/lms/films/rope-9-one-fix-at-a-time-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-9-one-fix-at-a-time-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-9-one-fix-at-a-time-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-9-one-fix-at-a-time-en.vtt",
+        "id": "../../assets/lms/films/rope-9-one-fix-at-a-time-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "One fix at a time",
+        "id": "Satu perbaikan setiap kali"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “One fix at a time”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Satu perbaikan setiap kali”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/rope.jpg",
@@ -62249,6 +62447,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menilai faktor nonuang dengan sengaja dan memastikan setiap janji lisan masuk ke dokumen tertulis."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-10-until-it-is-written-en.mp4",
+        "id": "../../assets/lms/films/rope-10-until-it-is-written-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-10-until-it-is-written-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-10-until-it-is-written-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-10-until-it-is-written-en.vtt",
+        "id": "../../assets/lms/films/rope-10-until-it-is-written-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Nothing is final until it is written",
+        "id": "Belum final sebelum tertulis"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Nothing is final until it is written”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Belum final sebelum tertulis”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-handshake.jpg",
@@ -69039,6 +69270,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Membaca formulir evaluasi rotasi ODP atau MT sebelum rotasinya dimulai."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-11-first-ninety-days-en.mp4",
+        "id": "../../assets/lms/films/rope-11-first-ninety-days-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-11-first-ninety-days-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-11-first-ninety-days-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-11-first-ninety-days-en.vtt",
+        "id": "../../assets/lms/films/rope-11-first-ninety-days-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "The first ninety days",
+        "id": "Sembilan puluh hari pertama"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “The first ninety days”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Sembilan puluh hari pertama”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/fg-sprint-arrival.jpg",

@@ -42,7 +42,10 @@ def films():
 
 def seconds(path):
     r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path], capture_output=True, text=True)
-    return float(r.stdout.strip())
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return None  # a file that is still being written
 
 
 def clock(s):
@@ -64,7 +67,7 @@ def main():
     todo, regs, missing = [], {}, []
     for f in films():
         files = ['%s-%s%s' % (f['id'], lg, ext) for lg, _ in LANGS for ext in ('.mp4', '.vtt', '-poster.jpg')]
-        if not all(os.path.exists(os.path.join(FILMS, x)) for x in files):
+        if not all(os.path.exists(os.path.join(FILMS, x)) for x in files) or any(seconds(os.path.join(FILMS, x)) is None for x in files if x.endswith('.mp4')):
             missing.append(f['page'])
             continue
         todo.append(f)

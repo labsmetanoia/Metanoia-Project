@@ -76,6 +76,39 @@ window.MT_LMS['the-route'] = {
        "id": "Memulai tiga kebiasaan pembangun: pertanyaan Jumat, pertanyaan bulanan, dan cek imbal hasil tiap kuartal."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-1-rented-and-owned-en.mp4",
+        "id": "../../assets/lms/films/route-1-rented-and-owned-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-1-rented-and-owned-en-poster.jpg",
+        "id": "../../assets/lms/films/route-1-rented-and-owned-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-1-rented-and-owned-en.vtt",
+        "id": "../../assets/lms/films/route-1-rented-and-owned-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Rented and owned",
+        "id": "Disewa dan dimiliki"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Rented and owned”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Disewa dan dimiliki”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/m/02-prep.jpg",
@@ -7285,6 +7318,39 @@ window.MT_LMS['the-route'] = {
        "id": "Membedakan menyelaraskan diri dengan sebuah ukuran dari mengakalinya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-2-legible-not-loud-en.mp4",
+        "id": "../../assets/lms/films/route-2-legible-not-loud-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-2-legible-not-loud-en-poster.jpg",
+        "id": "../../assets/lms/films/route-2-legible-not-loud-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-2-legible-not-loud-en.vtt",
+        "id": "../../assets/lms/films/route-2-legible-not-loud-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Legible, not loud",
+        "id": "Terbaca, bukan lantang"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Legible, not loud”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Terbaca, bukan lantang”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/stage-execution.jpg",
@@ -14172,6 +14238,39 @@ window.MT_LMS['the-route'] = {
        "id": "Tidak setuju ke atas dengan sopan, dan menanggapi atasan yang sulit secara konstruktif."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-3-through-people-en.mp4",
+        "id": "../../assets/lms/films/route-3-through-people-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-3-through-people-en-poster.jpg",
+        "id": "../../assets/lms/films/route-3-through-people-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-3-through-people-en.vtt",
+        "id": "../../assets/lms/films/route-3-through-people-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Work travels through people",
+        "id": "Pekerjaan berjalan lewat orang"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Work travels through people”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Pekerjaan berjalan lewat orang”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/th-stakeholders.jpg",
@@ -21154,6 +21253,39 @@ window.MT_LMS['the-route'] = {
        "id": "Memulihkan reputasi setelah momen yang buruk lewat pengakuan dan pola yang terlihat."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-4-sampled-not-averaged-en.mp4",
+        "id": "../../assets/lms/films/route-4-sampled-not-averaged-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-4-sampled-not-averaged-en-poster.jpg",
+        "id": "../../assets/lms/films/route-4-sampled-not-averaged-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-4-sampled-not-averaged-en.vtt",
+        "id": "../../assets/lms/films/route-4-sampled-not-averaged-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:13"
+       },
+       "title": {
+        "en": "Sampled, not averaged",
+        "id": "Dicuplik, bukan dirata-rata"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Sampled, not averaged”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Dicuplik, bukan dirata-rata”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/visibility.jpg",
@@ -28169,6 +28301,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menjelaskan mengapa berkas, bukan kesan, yang memutuskan kasus-kasus yang nilainya tipis."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-5-your-file-in-the-room-en.mp4",
+        "id": "../../assets/lms/films/route-5-your-file-in-the-room-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-5-your-file-in-the-room-en-poster.jpg",
+        "id": "../../assets/lms/films/route-5-your-file-in-the-room-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-5-your-file-in-the-room-en.vtt",
+        "id": "../../assets/lms/films/route-5-your-file-in-the-room-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Your file will be in the room",
+        "id": "Berkasmu yang masuk ruangan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Your file will be in the room”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Berkasmu yang masuk ruangan”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/m/03-climb.jpg",
@@ -35193,6 +35358,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menarik garis antara sponsorship dan pilih kasih ala “orang dalam”."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-6-with-you-about-you-en.mp4",
+        "id": "../../assets/lms/films/route-6-with-you-about-you-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-6-with-you-about-you-en-poster.jpg",
+        "id": "../../assets/lms/films/route-6-with-you-about-you-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-6-with-you-about-you-en.vtt",
+        "id": "../../assets/lms/films/route-6-with-you-about-you-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "With you, and about you",
+        "id": "Bersamamu, dan tentangmu"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “With you, and about you”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Bersamamu, dan tentangmu”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/for-mentor.jpg",
@@ -42131,6 +42329,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menulis neraca pindah sekarang dibanding dua belas bulan lagi."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-7-a-reason-not-a-mood-en.mp4",
+        "id": "../../assets/lms/films/route-7-a-reason-not-a-mood-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-7-a-reason-not-a-mood-en-poster.jpg",
+        "id": "../../assets/lms/films/route-7-a-reason-not-a-mood-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-7-a-reason-not-a-mood-en.vtt",
+        "id": "../../assets/lms/films/route-7-a-reason-not-a-mood-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "A reason, not a mood",
+        "id": "Alasan, bukan suasana hati"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “A reason, not a mood”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Alasan, bukan suasana hati”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/m/06-horizon.jpg",
@@ -49193,6 +49424,39 @@ window.MT_LMS['the-route'] = {
        "id": "Mengukur selisih gaji dengan jujur dan memutuskan langkahnya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-8-savings-buy-choices-en.mp4",
+        "id": "../../assets/lms/films/route-8-savings-buy-choices-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-8-savings-buy-choices-en-poster.jpg",
+        "id": "../../assets/lms/films/route-8-savings-buy-choices-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-8-savings-buy-choices-en.vtt",
+        "id": "../../assets/lms/films/route-8-savings-buy-choices-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Savings buy choices",
+        "id": "Tabungan memberi pilihan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Savings buy choices”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Tabungan memberi pilihan”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/negotiation.jpg",
@@ -56131,6 +56395,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menulis ringkasan dan email yang ditindaklanjuti pembaca senior."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-9-lead-before-the-title-en.mp4",
+        "id": "../../assets/lms/films/route-9-lead-before-the-title-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-9-lead-before-the-title-en-poster.jpg",
+        "id": "../../assets/lms/films/route-9-lead-before-the-title-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-9-lead-before-the-title-en.vtt",
+        "id": "../../assets/lms/films/route-9-lead-before-the-title-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Lead before the title",
+        "id": "Memimpin sebelum ada jabatan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Lead before the title”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Memimpin sebelum ada jabatan”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/m/05-summit.jpg",

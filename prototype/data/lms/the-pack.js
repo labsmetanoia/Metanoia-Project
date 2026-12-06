@@ -67738,6 +67738,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengerjakan tes diagnostik campuran dan mencatat hasilnya sebagai isi Dossier pertama untuk modul ini."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-12-invitation-chooses-track-en.mp4",
+        "id": "../../assets/lms/films/pack-12-invitation-chooses-track-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-12-invitation-chooses-track-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-12-invitation-chooses-track-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-12-invitation-chooses-track-en.vtt",
+        "id": "../../assets/lms/films/pack-12-invitation-chooses-track-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "The invitation chooses the track",
+        "id": "Undangan menentukan jalurnya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “The invitation chooses the track”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Undangan menentukan jalurnya”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/gauntlet/gate-02-screening.jpg",
