@@ -603,7 +603,7 @@ body.lms-lock{overflow:hidden}
   .lms-vlist{display:flex;overflow-x:auto;gap:10px;padding:2px 2px 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
   .lms-vitem{flex:0 0 72%;scroll-snap-align:start}
 }
-@media(max-width:420px){
+@media(max-width:440px){
   .lms-vrow .vb-fwd-hide{display:none}
 }
 
@@ -1955,3 +1955,10 @@ html[lang="id"] .lms-after::before{content:"Intinya"}
 :root[data-theme="light"] .lms-pointer .lp-note{color:#6B6150}
 @media(max-width:640px){.lms-pointer{padding:22px 18px 20px}.lms-pointer .lp-cta{display:block;text-align:center}}
 
+/* voice-over narration (js/lms-narrate.js) */
+.lms-vrow .vb-nar{width:auto;padding:0 9px;gap:5px}
+.lms-vrow .vb-nar span{font-size:11px;font-weight:800;letter-spacing:.06em}
+.lms-vrow .vb-nar.on{color:var(--gold-bright,#F0D878)}
+.lms-vrow .vb-nar.on::after{content:'';position:absolute;left:10px;right:10px;bottom:5px;height:2px;border-radius:2px;background:var(--gold,#C9A84C)}
+.lms-vrow .vb-nar[disabled]{opacity:.45;cursor:not-allowed}
+@media (max-width:560px){.lms-vrow .vb-nar span{display:none}}
