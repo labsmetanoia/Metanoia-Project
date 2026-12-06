@@ -8,6 +8,8 @@
  *   MT_COACH.open({ kind: 'interview' | 'cv', question, text })   the dialog
  *   MT_COACH.attachDebrief(container, [{ q, a }], lang)            The Rope: a "review this answer" row per answer
  *   <button data-coach-open hidden>…</button>                      shown, and wired, only when the coach is available
+ *   MT_COACH.statusFor(product) → Promise<{ available, remaining, per_member }>   per product (the-pack, the-rope, the-route)
+ *   MT_COACH.request(kind, { question, text }) → Promise<{ ok, feedback } | { ok: false, message }>   for tools that draw the answer
  *
  * Nothing is drawn for a visitor who cannot use it: signed out, or before the owner has opened it to members.
  */
@@ -51,6 +53,36 @@
     '.mtc-row button{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(201,168,76,.55);background:transparent;color:#E9D28A;font:600 13px/1 inherit;cursor:pointer}[data-theme="light"] .mtc-row button{color:#7A5C12}' +
     '@media print{.mtc-veil{display:none!important}}';
   function css() { if (document.getElementById('mtcCss')) return; var st = document.createElement('style'); st.id = 'mtcCss'; st.textContent = CSS; document.head.appendChild(st); }
+
+  var statusBy = {};
+  /* availability per product: the newer kinds belong to The Pack (ats) or The Route (plan, win, ask) */
+  function statusFor(product) {
+    if (!product || product === 'the-rope') return getStatus();
+    if (statusBy[product]) return Promise.resolve(statusBy[product]);
+    return fetch('/api/coach?product=' + encodeURIComponent(product), { credentials: 'same-origin', headers: { accept: 'application/json' } })
+      .then(function (r) { return /json/.test(r.headers.get('content-type') || '') ? r.json() : { available: false }; })
+      .then(function (j) { statusBy[product] = j || { available: false }; return statusBy[product]; }, function () { statusBy[product] = { available: false }; return statusBy[product]; });
+  }
+  var PRODUCT_OF = { interview: 'the-rope', session: 'the-rope', cv: 'the-pack', ats: 'the-pack', plan: 'the-route', win: 'the-route', ask: 'the-route' };
+  /* one request for a tool that draws the answer itself: resolves { ok, feedback, remaining } or { ok: false, message } */
+  function request(kind, payload) {
+    payload = payload || {};
+    return fetch('/api/coach', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json', accept: 'application/json' },
+      body: JSON.stringify({ kind: kind, question: payload.question || '', text: payload.text || '', lang: isId() ? 'id' : 'en' }) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, j: j }; }); })
+      .then(function (r) {
+        if (r.status === 200 && r.j.feedback) {
+          var st = statusBy[PRODUCT_OF[kind]] || status; if (st && r.j.usage) st.remaining = r.j.usage.remaining;
+          return { ok: true, feedback: r.j.feedback, remaining: r.j.usage ? r.j.usage.remaining : null, per: r.j.usage ? r.j.usage.per_member : null };
+        }
+        return { ok: false, status: r.status, message: r.status === 401 ? T('Sign in again to use the AI coach.', 'Masuk lagi untuk memakai pelatih AI.')
+          : r.status === 429 && r.j.scope === 'member' ? T('You have used today\'s AI reviews. They come back tomorrow.', 'Jatah ulasan AI-mu hari ini sudah habis. Besok tersedia lagi.')
+          : r.status === 429 ? T('The AI coach has reached its limit for today. Try again tomorrow.', 'Pelatih AI sudah mencapai batasnya hari ini. Coba lagi besok.')
+          : r.status === 403 ? T('The AI coach is not open to members yet.', 'Pelatih AI belum dibuka untuk anggota.')
+          : r.status === 400 ? (r.j.field === 'question' ? T('Add the second document first (for example the job description).', 'Tambahkan dulu dokumen keduanya (misalnya deskripsi pekerjaan).') : T('That text is too short or too long for one review.', 'Teks itu terlalu pendek atau terlalu panjang untuk satu ulasan.'))
+          : T('The AI coach could not answer just now. Try again later.', 'Pelatih AI belum bisa menjawab saat ini. Coba lagi nanti.') };
+      }, function () { return { ok: false, message: T('We could not reach the server. Please try again.', 'Server belum bisa dijangkau. Coba lagi.') }; });
+  }
 
   function getStatus(force) {
     if (status && !force) return Promise.resolve(status);
@@ -177,6 +209,6 @@
     getStatus().then(function (st) { if (!st.available) return; els.forEach(function (el) { el.hidden = false; el.addEventListener('click', function (e) { e.preventDefault(); open({ kind: el.getAttribute('data-coach-open') || 'interview' }); }); }); });
   }
 
-  window.MT_COACH = { open: open, close: close, attachDebrief: attachDebrief, status: getStatus };
+  window.MT_COACH = { open: open, close: close, attachDebrief: attachDebrief, status: getStatus, statusFor: statusFor, request: request };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire); else wire();
 })();

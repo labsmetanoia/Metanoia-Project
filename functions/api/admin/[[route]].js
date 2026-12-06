@@ -36,7 +36,7 @@
  *   PATCH /api/admin/batches/:id { seats?, redeem_by?, note?, revoked?, withdraw_access? }
  *   GET   /api/admin/batches/:id/report[.csv]          the sponsor's aggregate report (withheld below the minimum cohort)
  *   GET   /api/admin/coach?days=14                     the AI coach: whether members can use it, calls and Neurons per day
- *   POST  /api/admin/coach/trial { kind, question?, text, lang }   one review, to judge the quality (counts against the budget)
+ *   POST  /api/admin/coach/trial { kind, question?, text, lang }   one review of any kind, to judge the quality (counts against the budget)
  *   POST  /api/admin/coach/mode  { mode: 'on' | 'off' }            opens the coach to members or closes it
  *   GET   /api/admin/content[.csv]?days=30             lessons: members who completed each one, where members stop, opens and quiz
  *                                                      answers in the window, sample-lesson funnel, certificates per product
@@ -507,7 +507,7 @@ export async function onRequestPost({ request, env, params }) {
   }
   if (parts[0] === 'coach' && parts[1] === 'trial' && parts.length === 2) {
     if (!coachConfigured(env)) return fail(503, 'coach not available');
-    const tb = (await readJson(request, 16 * 1024)) || {};
+    const tb = (await readJson(request, 48 * 1024)) || {};
     const v = coachValidate(String(tb.kind || ''), tb.question, tb.text);
     if (v.error) return fail(400, v.error, { field: v.field, min: v.min, max: v.max });
     const r = await coachReview(env, { userId: null, kind: tb.kind, lang: tb.lang === 'id' ? 'id' : 'en', question: v.question, text: v.text });
