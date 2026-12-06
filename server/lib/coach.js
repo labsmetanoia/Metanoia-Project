@@ -111,7 +111,7 @@ export async function review(env, { userId = null, kind, lang, question, text })
   const usageT = res && res.usage ? res.usage : null;
   const pt = usageT && usageT.prompt_tokens ? usageT.prompt_tokens : Math.round((text.length + String(question || '').length + 900) / 3.5);
   const ct = usageT && usageT.completion_tokens ? usageT.completion_tokens : (raw ? Math.round(String(typeof raw === 'string' ? raw : JSON.stringify(raw)).length / 3.5) : 0);
-  const feedback = ok ? parseFeedback(kind, raw, kind === 'cv' ? text : (question || '') + '\n' + text) : null;
+  const feedback = ok ? parseFeedback(kind, raw, text, question) : null;
   if (ok && !feedback) { ok = 0; failure = 'empty reply'; }
   /* a failed call still counts once against the member, at the reserve, so a broken model cannot be hammered */
   const neurons = ok ? neuronsFor(model, pt, ct) : RESERVE / 2;

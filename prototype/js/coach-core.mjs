@@ -165,14 +165,57 @@ function keepFigures(s, known) {
   if (!s) return s;
   return s.replace(/(?:Rp\s?|US\$|\$)?\d+(?:[.,]\d+)*(?:%|\s?(?:persen|percent|juta|million)\b)?/g, m => (known[(m.match(NUM) || [''])[0].replace(/[.,]/g, '')] ? m : '[number]'));
 }
+/* a suggested rewrite must reword what the member wrote, not add duties or results: when most of its content
+   words are not in the member's own text, it is dropped and only the advice is kept */
+const words = t => (String(t || '').toLowerCase().match(/[a-z\u00c0-\u024f]{4,}/g) || []);
+const stems = t => { const o = {}; words(t).forEach(w => { o[w.slice(0, 6)] = 1; }); return o; };
+function invents(rewrite, source) {
+  const have = stems(source);
+  const ws = words(String(rewrite || '').replace(/\[[^\]]*\]/g, ''));
+  if (ws.length < 4) return false;
+  return ws.filter(w => !have[w.slice(0, 6)]).length / ws.length > 0.5;
+}
+/* the ATS risk in particular: a CV rewrite that borrows the job's own terms claims experience the CV does not show */
+const names = t => { const o = {}; (String(t || '').match(/\b[A-Z][A-Za-z0-9+#]+\b/g) || []).forEach(w => { o[w.toLowerCase()] = 1; }); return o; };
+const tokens = t => { const o = {}; (String(t || '').toLowerCase().match(/[a-z0-9+#\u00c0-\u024f]+/g) || []).forEach(w => { o[w] = 1; }); return o; };
+function borrows(rewrite, cv, job) {
+  if (!job || !rewrite) return false;
+  const have = stems(cv), want = stems(job);
+  if (Object.keys(stems(rewrite)).filter(w => want[w] && !have[w]).length >= 2) return true;
+  /* one named tool or term from the job (Power BI, Tableau, SAP) that the CV never mentions is enough */
+  const cvTok = tokens(cv), jobNames = names(job), mine = tokens(rewrite);
+  return Object.keys(jobNames).some(w => mine[w] && !cvTok[w]);
+}
+/* evidence the model "quotes" has to be in the CV */
+function inCv(evidence, cv) {
+  const ws = words(evidence); if (!ws.length) return true;
+  const have = stems(cv);
+  return ws.filter(w => have[w.slice(0, 6)]).length / ws.length >= 0.5;
+}
+/* numbering the model adds ("[1] …", "1 Improved …") is not part of a sentence */
+const tidy = t => (typeof t === 'string' ? t.replace(/\[\d+\]\s*/g, '').replace(/^\s*\d+[.)]?\s+(?=[A-Za-z])/, '').trim() : t);
 const WEAK = /^\s*[-•*]?\s*(responsible for|in charge of|tasked with|duties included|helped (with|to)|bertanggung jawab|bertugas|membantu)/i;
-function guard(kind, f, source) {
-  if (!f || f.text || source == null) return f;
-  const known = figures(source);
-  if (typeof f.rewrite === 'string') f.rewrite = keepFigures(f.rewrite, known);
-  if (kind === 'win') { f.cv_bullet = keepFigures(f.cv_bullet, known); f.review_line = keepFigures(f.review_line, known); }
-  if (kind === 'session') f.answers.forEach(a => { a.better = keepFigures(a.better, known); });
-  if (kind === 'ats') f.issues.forEach(x => { x.rewrite = keepFigures(x.rewrite, known); });
+function guard(kind, f, text, question) {
+  if (!f || f.text || text == null) return f;
+  /* the member's own words: for a CV review the CV alone, otherwise the question or context and the text */
+  const source = kind === 'cv' || kind === 'ats' ? String(text) : (question || '') + '\n' + text;
+  const known = figures(source), fix = t => keepFigures(tidy(t), known);
+  if (typeof f.rewrite === 'string') f.rewrite = fix(f.rewrite);
+  if (kind === 'win') { f.cv_bullet = fix(f.cv_bullet); f.review_line = fix(f.review_line); }
+  if (kind === 'session') f.answers.forEach(a => { a.better = fix(a.better); });
+  if (kind === 'ats') {
+    f.issues.forEach(x => { x.rewrite = invents(x.rewrite, source) || borrows(x.rewrite, source, question) ? '' : fix(x.rewrite); });
+    /* the status has to agree with the evidence the model itself quoted */
+    f.requirements.forEach(r => {
+      if (r.evidence && !inCv(r.evidence, source)) r.evidence = '';
+      const none = !r.evidence || /^(none|empty|n\/a|-|tidak ada|kosong)$/i.test(r.evidence.trim());
+      if (none) r.evidence = '';
+      if (r.status === 'met' && none) r.status = 'partial';
+      if (r.status === 'missing' && !none) r.status = 'partial';
+      if (/^(none|no change|tidak ada|tidak perlu)/i.test(r.fix || '')) r.fix = '';
+    });
+  }
+  if (kind === 'session') f.answers.forEach(a => { if (invents(a.better, source)) a.better = ''; });
   if (kind === 'cv' && f.checks) {
     const t = String(source).trim();
     if (WEAK.test(t)) f.checks.action_verb = false;
@@ -182,9 +225,9 @@ function guard(kind, f, source) {
   return f;
 }
 
-/* `source` (optional) is the member's own text, question first: it lets the guards above check the reply */
-export function parseFeedback(kind, raw, source) {
-  return guard(kind, parseReply(kind, raw), source);
+/* `text` and `question` (optional) are what the member sent: with them the guards above check the reply */
+export function parseFeedback(kind, raw, text, question) {
+  return guard(kind, parseReply(kind, raw), text, question);
 }
 function parseReply(kind, raw) {
   if (typeof raw === 'string') raw = raw.replace(/<think>[\s\S]*?(<\/think>|$)/g, '').trim();
