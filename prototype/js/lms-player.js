@@ -23,7 +23,7 @@
   var REG = window.MT_LMS[slug];
   var DEMO = new URLSearchParams(location.search).get('demo') === 'true';
   var KEY = 'mt-lms:' + slug;
-  var SELF = (document.currentScript || {}).src || '';   /* where js/lms-extras.js lives (certificate button, sample-lesson banner) */
+  var SELF = (document.currentScript || {}).src || '';   /* lazy siblings (extras, events, narration) load from beside it */
 
   /* flat lesson list for prev/next across module boundaries */
   var FLAT = [];
@@ -360,6 +360,7 @@
     cc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 10.2a2.2 2.2 0 1 0 0 3.6M17 10.2a2.2 2.2 0 1 0 0 3.6"/></svg>',
     full: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
     unfull: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>',
+    voice: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.4"/><path d="M3.5 19.5c.6-3.3 2.8-5.2 5.5-5.2s4.9 1.9 5.5 5.2M16.5 6.5a4 4 0 010 5.5M19 4.2a7.3 7.3 0 010 10"/></svg>',
     vol: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
     mute: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z" fill="currentColor"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></svg>',
     next: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5.6v12.8a1 1 0 0 0 1.53.85l9.9-6.4a1 1 0 0 0 0-1.7l-9.9-6.4A1 1 0 0 0 6 5.6Z"/><rect x="18" y="5" width="2.4" height="14" rx="1"/></svg>',
@@ -429,8 +430,8 @@
     ctl.appendChild(seek);
     var row = el('div', 'lms-vrow');
     var bPlay = el('button', 'vb', ICO.play); bPlay.setAttribute('aria-label', 'Play');
-    var bBack = el('button', 'vb', ICO.back10); bBack.setAttribute('aria-label', 'Back 10 seconds');
-    var bFwd = el('button', 'vb', ICO.fwd10); bFwd.setAttribute('aria-label', 'Forward 10 seconds');
+    var bBack = el('button', 'vb vb-fwd-hide', ICO.back10); bBack.setAttribute('aria-label', 'Back 10 seconds');
+    var bFwd = el('button', 'vb vb-fwd-hide', ICO.fwd10); bFwd.setAttribute('aria-label', 'Forward 10 seconds');
     var time = el('span', 'lms-vtime', '<b>0:00</b> / 0:00');
     var bMute = el('button', 'vb vb-mute', ICO.vol); bMute.setAttribute('aria-label', 'Mute');
     var ccBox = el('div', 'lms-vcc');
@@ -445,11 +446,34 @@
       ccMenu.appendChild(b);
     });
     ccBox.appendChild(bCC); ccBox.appendChild(ccMenu);
+    /* voice-over for the music-only module films: js/lms-narrate.js, fetched on first use */
+    var bNar = el('button', 'vb vb-nar', ICO.voice + '<span data-en="Narration" data-id="Narasi">' + (lang() === 'id' ? 'Narasi' : 'Narration') + '</span>');
+    bNar.style.display = 'none';
+    var nar = null, narOn = true, narWait = null;
+    try { narOn = localStorage.getItem('mt-lms-narrate') !== 'off'; } catch (e) {}
+    function narratable(it) { return it && (it.narrate === true || (it.narrate !== false && /\/lms\/films\//.test(String(pick(it.src) || '')))); }
+    function narPaint(st) {
+      var ok = st ? st.supported && st.voice : true, a = narOn && ok;
+      bNar.classList.toggle('on', a); bNar.setAttribute('aria-pressed', '' + a); bNar.disabled = !ok;
+      bNar.title = ok ? (lang() === 'id' ? 'Narasi membacakan subtitel' : 'Reads the subtitles aloud') : (lang() === 'id' ? 'Tidak ada suara di perangkat ini' : 'No voice on this device');
+    }
+    function narEnsure() {
+      if (nar) return nar.reload();
+      if (narWait) return; narWait = 1;
+      var go = function () {
+        if (!window.MT_NARRATE) return;
+        nar = window.MT_NARRATE.attach({ video: v, captionsFor: function (lg) { var it = list[idx]; return narratable(it) && it.captions ? it.captions[lg] : null; }, lang: function () { return ccOn ? cueLang : lang(); }, onState: narPaint });
+        nar.setOn(narOn);
+      };
+      if (window.MT_NARRATE) return go();
+      var sc = document.createElement('script'); sc.src = SELF.replace(/lms-player\.js.*$/, 'lms-narrate.js'); sc.onload = go; document.head.appendChild(sc);
+    }
+    bNar.addEventListener('click', function () { narOn = !narOn; try { localStorage.setItem('mt-lms-narrate', narOn ? 'on' : 'off'); } catch (e) {} if (nar) nar.setOn(narOn); narPaint(null); });
     var bNext = el('button', 'vb vb-next', ICO.next); bNext.setAttribute('aria-label', 'Next video');
     var bFull = el('button', 'vb', ICO.full); bFull.setAttribute('aria-label', 'Fullscreen');
     row.appendChild(bPlay); row.appendChild(bBack); row.appendChild(bFwd); row.appendChild(time);
     var sp = el('span', 'lms-vsp'); row.appendChild(sp);
-    row.appendChild(bMute); row.appendChild(ccBox); row.appendChild(bNext); row.appendChild(bFull);
+    row.appendChild(bMute); row.appendChild(bNar); row.appendChild(ccBox); row.appendChild(bNext); row.appendChild(bFull);
     ctl.appendChild(row);
     stage.appendChild(ctl);
     wrap.appendChild(stage);
@@ -492,6 +516,7 @@
       bCC.classList.toggle('on', ccOn);
       ccMenu.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-cc') === (ccOn ? cueLang : 'off')); });
       loadCues();
+      if (nar) nar.reload();
       try { localStorage.setItem('mt-lms-cc', ccOn ? cueLang : 'off'); } catch (e) {}
     }
     function loadCues() {
@@ -566,13 +591,15 @@
       tl.setAttribute('data-id', '<i>' + (idx + 1) + '/' + list.length + '</i> ' + it.title.id);
       bNext.disabled = idx === list.length - 1;
       paintList(); loadCues(); setPlaying(false);
+      var nb = narratable(it); bNar.style.display = nb ? '' : 'none';
+      if (nb) { narPaint(null); narEnsure(); } else if (nar) nar.stop();
       time.innerHTML = '<b>0:00</b> / ' + (pick(it.dur) || '0:00');
       if (autoplay) v.play().catch(function () {});
     }
 
     /* events */
     v.addEventListener('play', function () { setPlaying(true); });
-    v.addEventListener('pause', function () { setPlaying(false); });
+    v.addEventListener('pause', function () { if (v.dataset.narrHold) return; setPlaying(false); });   /* narrator hold */
     v.addEventListener('waiting', function () { stage.classList.add('buffering'); });
     v.addEventListener('playing', function () { stage.classList.remove('buffering'); });
     v.addEventListener('canplay', function () { stage.classList.remove('buffering'); });
