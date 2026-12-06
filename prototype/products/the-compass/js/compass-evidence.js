@@ -5,7 +5,7 @@
  *
  *   point                 evidence (results)                          practice (recent activity)               learning (lessons)
  *   Career Intelligence   Map audit, a set destination               journal, goal milestones                  The Map
- *   Application Strength  ATS Check results, CV/letter/LinkedIn      ATS checks, tailored applications          The Pack (not M7)
+ *   Profile Strength      ATS Check results, CV/letter/LinkedIn      ATS checks, tailored applications          The Pack (not M7)
  *   Assessment Readiness  Test Lab accuracy (timed sets count 2x)    Test Lab sets, error log cleared           Pack M7, Map M3
  *   Interview Readiness   Rope simulation scores                     simulations, debriefs, real interviews     The Rope
  *   Network Capital       conversations held, referrals              outreach logged, people reached            Pack M2, Route M6, Map M5
@@ -117,7 +117,7 @@
   /* ─── the six points ─── */
   var NAMES = {
     careerIntelligence: P('Career Intelligence', 'Kecerdasan Karier'),
-    profileStrength: P('Application Strength', 'Kekuatan Lamaran'),
+    profileStrength: P('Profile Strength', 'Kekuatan Profil'),
     assessmentReadiness: P('Assessment Readiness', 'Kesiapan Tes'),
     interviewReadiness: P('Interview Readiness', 'Kesiapan Wawancara'),
     networkCapital: P('Network Capital', 'Modal Jaringan'),
@@ -166,7 +166,7 @@
         : { t: P('Write this week’s journal entry', 'Tulis jurnal minggu ini'), tab: 'discovery' },
       P('Set your destination or run the Map self-audit', 'Tetapkan tujuan atau kerjakan audit diri The Map'));
 
-    /* Application Strength */
+    /* Profile Strength */
     var docs = (st.cv ? 5 : 0) + (st.letter ? 3 : 0) + (st.linkedin ? 2 : 0);
     pts.profileStrength = point('profileStrength',
       { evidence: [(at.top != null ? at.top / 100 * 45 : 0) + docs, 55], practice: [cap(at.recent * 4, 12) + cap(tailored * 2, 8), 20], learning: [count('maverick', [1, 2, 3, 4, 5, 6, 8, 9]) / 8 * 25, 25] },
@@ -291,11 +291,11 @@
       { ic: 'M6 3h9l3 3v15H6zM9 12l2 2 4-4', name: P('ATS Check', 'Cek ATS'), prod: 'The Pack', href: '/products/the-pack/?tool=gym&mode=ats',
         v: t.ats.n ? Math.round(t.ats.top) + '%' : '–',
         s: t.ats.last ? P('Last: ' + t.ats.last.pct + '% match' + (t.ats.last.role ? ' for ' + t.ats.last.role : '') + ' · ' + fmtDate(t.ats.last.at), 'Terakhir: kecocokan ' + t.ats.last.pct + '%' + (t.ats.last.role ? ' untuk ' + t.ats.last.role : '') + ' · ' + fmtDate(t.ats.last.at)) : P('No checks yet. Paste your CV and one real job ad.', 'Belum ada pengecekan. Tempel CV-mu dan satu lowongan sungguhan.'),
-        feeds: P('Application Strength', 'Kekuatan Lamaran') },
+        feeds: P('Profile Strength', 'Kekuatan Profil') },
       { ic: 'M5 4h14v16H5zM8 8h8M8 12h8M8 16h4', name: P('Application Studio', 'Studio Lamaran'), prod: 'The Pack', href: '/products/the-pack/?tool=studio',
         v: [t.studio.cv, t.studio.letter, t.studio.linkedin].filter(Boolean).length + '/3',
         s: P([t.studio.cv ? 'CV' : '', t.studio.letter ? 'cover letter' : '', t.studio.linkedin ? 'LinkedIn' : ''].filter(Boolean).join(' · ') || 'CV, cover letter and LinkedIn drafts', [t.studio.cv ? 'CV' : '', t.studio.letter ? 'surat lamaran' : '', t.studio.linkedin ? 'LinkedIn' : ''].filter(Boolean).join(' · ') || 'Draf CV, surat lamaran, dan LinkedIn'),
-        feeds: P('Application Strength', 'Kekuatan Lamaran') },
+        feeds: P('Profile Strength', 'Kekuatan Profil') },
       { ic: 'M4 6h16M4 12h16M4 18h10', name: P('Application Tracker', 'Pelacak Lamaran'), prod: 'The Pack', href: '/products/the-pack/?tool=gym&mode=tracker',
         v: String(t.packApps),
         s: t.packApps ? P('Shown in your Course Plotter; stage changes made here are saved back to the tracker', 'Tampil di Perencana Rute; perubahan tahap di sini tersimpan kembali ke pelacak') : P('Applications you track in The Pack appear in your Course Plotter.', 'Lamaran yang kamu lacak di The Pack muncul di Perencana Rute.'),

@@ -72,7 +72,7 @@
   };
   var DIMS = [
     ['careerIntelligence', P('Career Intelligence', 'Kecerdasan Karier')],
-    ['profileStrength', P('Application Strength', 'Kekuatan Lamaran')],
+    ['profileStrength', P('Profile Strength', 'Kekuatan Profil')],
     ['assessmentReadiness', P('Assessment Readiness', 'Kesiapan Tes')],
     ['interviewReadiness', P('Interview Readiness', 'Kesiapan Wawancara')],
     ['networkCapital', P('Network Capital', 'Modal Jaringan')],
