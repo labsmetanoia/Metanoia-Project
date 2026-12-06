@@ -31670,6 +31670,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menangani soal gaji seputar promosi dengan tenang dan berdasarkan fakta."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-5-3-not-yet-because-en.mp4",
+        "id": "../../assets/lms/films/route-5-3-not-yet-because-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-5-3-not-yet-because-en-poster.jpg",
+        "id": "../../assets/lms/films/route-5-3-not-yet-because-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-5-3-not-yet-because-en.vtt",
+        "id": "../../assets/lms/films/route-5-3-not-yet-because-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "“Not yet, because…”",
+        "id": "“Belum, karena…”"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: ““Not yet, because…””. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: ““Belum, karena…””. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
@@ -33064,6 +33097,39 @@ window.MT_LMS['the-route'] = {
        "id": "Memakai bulan sesudahnya sebagai momen yang paling diingat, dan tahu kapan penolakan menjadi bahan gerbang keputusan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-5-4-month-after-en.mp4",
+        "id": "../../assets/lms/films/route-5-4-month-after-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-5-4-month-after-en-poster.jpg",
+        "id": "../../assets/lms/films/route-5-4-month-after-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-5-4-month-after-en.vtt",
+        "id": "../../assets/lms/films/route-5-4-month-after-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The month after",
+        "id": "Sebulan sesudahnya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The month after”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Sebulan sesudahnya”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
@@ -34430,6 +34496,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menyiapkan percakapannya, soal gaji, dan tanggapan untuk setiap jawaban."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-5-5-two-slots-en.mp4",
+        "id": "../../assets/lms/films/route-5-5-two-slots-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-5-5-two-slots-en-poster.jpg",
+        "id": "../../assets/lms/films/route-5-5-two-slots-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-5-5-two-slots-en.vtt",
+        "id": "../../assets/lms/films/route-5-5-two-slots-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:54"
+       },
+       "title": {
+        "en": "Two slots, five candidates",
+        "id": "Dua posisi, lima kandidat"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Two slots, five candidates”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Dua posisi, lima kandidat”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
@@ -37283,6 +37382,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menjaga mentoring tetap bersih (kerahasiaan, hadiah, perbedaan kuasa) dan mengakhirinya dengan baik."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-6-2-send-me-the-file-en.mp4",
+        "id": "../../assets/lms/films/route-6-2-send-me-the-file-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-6-2-send-me-the-file-en-poster.jpg",
+        "id": "../../assets/lms/films/route-6-2-send-me-the-file-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-6-2-send-me-the-file-en.vtt",
+        "id": "../../assets/lms/films/route-6-2-send-me-the-file-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "“Just send me the file”",
+        "id": "“Kirim saja file-nya”"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: ““Just send me the file””. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: ““Kirim saja file-nya””. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-conversations.jpg",
@@ -38704,6 +38836,39 @@ window.MT_LMS['the-route'] = {
        "id": "Membalas taruhan sponsor dengan bukti yang datang lebih awal, dan menjaga atasanmu tetap di pihakmu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-6-3-the-small-test-en.mp4",
+        "id": "../../assets/lms/films/route-6-3-the-small-test-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-6-3-the-small-test-en-poster.jpg",
+        "id": "../../assets/lms/films/route-6-3-the-small-test-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-6-3-the-small-test-en.vtt",
+        "id": "../../assets/lms/films/route-6-3-the-small-test-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "The small test",
+        "id": "Ujian kecil"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The small test”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Ujian kecil”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-conversations.jpg",
@@ -40010,6 +40175,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menjalankan konsultasi dewan untuk keputusan nyata, dan tetap memegang keputusannya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-6-4-echo-chamber-en.mp4",
+        "id": "../../assets/lms/films/route-6-4-echo-chamber-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-6-4-echo-chamber-en-poster.jpg",
+        "id": "../../assets/lms/films/route-6-4-echo-chamber-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-6-4-echo-chamber-en.vtt",
+        "id": "../../assets/lms/films/route-6-4-echo-chamber-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The echo chamber",
+        "id": "Ruang gema"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The echo chamber”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Ruang gema”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-conversations.jpg",
@@ -41393,6 +41591,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menyusun dan mengaudit dewan pribadi, lalu menjalankan konsultasi untuk keputusan nyata."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-6-5-two-endings-en.mp4",
+        "id": "../../assets/lms/films/route-6-5-two-endings-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-6-5-two-endings-en-poster.jpg",
+        "id": "../../assets/lms/films/route-6-5-two-endings-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-6-5-two-endings-en.vtt",
+        "id": "../../assets/lms/films/route-6-5-two-endings-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Two endings, one window",
+        "id": "Dua perpisahan, satu peluang"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Two endings, one window”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Dua perpisahan, satu peluang”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-conversations.jpg",
