@@ -53084,6 +53084,39 @@ window.MT_LMS['the-route'] = {
        "id": "Mengenali dan mengecek sebuah skema investasi sebelum merugikanmu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-8-3-first-fall-en.mp4",
+        "id": "../../assets/lms/films/route-8-3-first-fall-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-8-3-first-fall-en-poster.jpg",
+        "id": "../../assets/lms/films/route-8-3-first-fall-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-8-3-first-fall-en.vtt",
+        "id": "../../assets/lms/films/route-8-3-first-fall-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The first fall",
+        "id": "Penurunan pertama"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The first fall”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Penurunan pertama”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
@@ -54515,6 +54548,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menjalankan tinjauan keuangan tahunan, termasuk laporan kekayaan bersih yang sederhana."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-8-4-annual-afternoon-en.mp4",
+        "id": "../../assets/lms/films/route-8-4-annual-afternoon-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-8-4-annual-afternoon-en-poster.jpg",
+        "id": "../../assets/lms/films/route-8-4-annual-afternoon-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-8-4-annual-afternoon-en.vtt",
+        "id": "../../assets/lms/films/route-8-4-annual-afternoon-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "One afternoon a year",
+        "id": "Satu sore setiap tahun"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “One afternoon a year”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Satu sore setiap tahun”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
