@@ -336,6 +336,32 @@ function client() {
   r = await anon('POST', '/api/admin/coach/mode', { mode: 'off' }, A);
   ok(r.status === 200 && r.j.mode === 'off', 'the owner closes the coach again', r.j);
 
+  /* ── the on-device AI: the owner chooses off, admins only (the pilot) or every member; no text reaches the server ── */
+  r = await anon('POST', '/api/admin/coach/device', { mode: 'maybe' }, A);
+  ok(r.status === 400 && r.j.field === 'mode', 'the on-device mode is validated', r.j);
+  r = await m2('POST', '/api/admin/coach/device', { mode: 'members' });
+  ok(r.status === 401, 'a member cannot open the on-device AI', r.status);
+  r = await anon('POST', '/api/admin/coach/device', { mode: 'admins' }, A);
+  ok(r.status === 200 && r.j.mode === 'admins', 'the owner keeps the on-device AI to admins (the pilot)', r.j);
+  r = await anon('GET', '/api/admin/coach?days=3', undefined, A);
+  ok(r.status === 200 && r.j.device && r.j.device.configured === true && r.j.device.mode === 'admins', 'the admin page sees the on-device mode', r.j && r.j.device);
+  r = await m2('GET', '/api/coach?product=the-route');
+  ok(r.status === 200 && r.j.device === false, 'a member does not get the on-device AI during the admin pilot', r.j);
+  r = await anon('POST', '/api/admin/coach/device', { mode: 'members' }, A);
+  ok(r.status === 200 && r.j.mode === 'members', 'the owner opens the on-device AI to members', r.j);
+  r = await m2('GET', '/api/coach?product=the-route');
+  ok(r.status === 200 && r.j.device === true && r.j.available === false, 'a member now gets the on-device AI while the cloud coach stays closed', r.j);
+  r = await m2('GET', '/api/coach?product=the-pack');
+  ok(r.status === 200 && r.j.device === true, 'the on-device AI covers The Pack too', r.j);
+  r = await anon('GET', '/api/coach?product=the-route');
+  ok(r.status === 200 && r.j.device === false, 'a guest never gets the on-device AI', r.j);
+  r = await anon('POST', '/api/admin/coach/device', { mode: 'off' }, A);
+  r = await m2('GET', '/api/coach');
+  ok(r.status === 200 && r.j.device === false, 'switching the on-device AI off hides it', r.j);
+  r = await anon('GET', '/api/admin/audit?limit=30', undefined, A);
+  ok(r.status === 200 && r.j.audit.some(x => x.action === 'coach.device'), 'the on-device switch is in the audit trail', r.status);
+  await anon('POST', '/api/admin/coach/device', { mode: 'admins' }, A);
+
   /* ── certificates of completion ── */
   await m2('POST', '/api/account/update', { name: 'QA Graduate' });
   r = await anon('POST', '/api/certificates', { product: 'the-map' });

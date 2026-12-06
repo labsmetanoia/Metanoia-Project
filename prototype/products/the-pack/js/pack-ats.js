@@ -469,7 +469,7 @@
         });
       } });
       var rw = el('div', 'ts-row'); rw.appendChild(b); ab.appendChild(rw); ab.appendChild(e2); ab.appendChild(out);
-      ab.appendChild(el('p', 'rp-fine', esc(T('Written by an AI model and sometimes wrong: keep only what is true of you. Both documents are sent for this one review and are not stored on our servers.', 'Ditulis oleh model AI dan kadang keliru: simpan hanya yang benar tentang dirimu. Kedua dokumen dikirim untuk ulasan ini saja dan tidak disimpan di server kami.'))));
+      ab.appendChild(el('p', 'rp-fine', esc(x.C.privacy ? x.C.privacy(x.st, true) : T('Written by an AI model and sometimes wrong: keep only what is true of you. Both documents are sent for this one review and are not stored on our servers.', 'Ditulis oleh model AI dan kadang keliru: simpan hanya yang benar tentang dirimu. Kedua dokumen dikirim untuk ulasan ini saja dan tidak disimpan di server kami.'))));
     });
     wrap.appendChild(ai);
 

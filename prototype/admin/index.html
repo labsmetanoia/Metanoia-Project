@@ -474,19 +474,23 @@
     </details>
     <details class="access" id="coach">
       <summary><span class="thumb"><img src="/assets/opt/system-the-rope.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 13.8 9l5.7 1.8-5.7 1.8L12 18.2l-1.8-5.6L4.5 10.8 10.2 9 12 3.5Z"/><path d="M18.5 16.5v4M16.5 18.5h4"/></svg></span><span class="p-txt"><b>AI coach</b> <span class="muted" id="coSummary">trial it, then open it to members</span></span></summary>
-      <p class="muted" style="font-size:13px;margin:10px 0 6px" id="coState"></p>
+      <b style="font-size:13px;display:block;margin-top:10px">On-device AI (free)</b>
+      <p class="muted" style="font-size:12px;margin:2px 0 8px">Runs in each person's own browser with an open model (Qwen3 1.7B, Apache-2.0): no cost, no daily limit, and nothing they write is sent to us. It needs WebGPU (recent Chrome or Edge, Chrome on recent Android, Safari 26) and a one-time download of about 1 GB per device, which each person agrees to first. When it is open to someone, every AI feature uses it instead of the cloud coach.</p>
+      <div class="bar"><select id="coDevMode" aria-label="Who can use the on-device AI"><option value="off">Off</option><option value="admins">Admins only (pilot)</option><option value="members">Every member</option></select> <button class="ghost" id="coDevSave" disabled>Save</button> <span class="muted" id="coDevMsg"></span></div>
+      <b style="font-size:13px;display:block;margin-top:14px">Cloud coach (Cloudflare Workers AI)</b>
+      <p class="muted" style="font-size:13px;margin:4px 0 6px" id="coState"></p>
       <div class="bar"><button class="ghost" id="coToggle" disabled>…</button> <span class="muted" id="coMsg"></span></div>
       <div id="coUsage" style="margin:8px 0 14px"></div>
       <b style="font-size:13px">Try it before members do</b>
-      <p class="muted" style="font-size:12px;margin:2px 0 8px">Each trial is a real request to the model and counts against today's budget. Judge both languages.</p>
+      <p class="muted" style="font-size:12px;margin:2px 0 8px">"Run on this device" uses the on-device AI in this browser (free; the first run downloads the model). "Run on the cloud coach" is a real request to Cloudflare and counts against today's budget. Judge both languages.</p>
       <div class="bar">
-        <select id="coKind"><option value="interview">Interview answer</option><option value="cv">CV bullet</option></select>
+        <select id="coKind"><option value="interview">Interview answer</option><option value="cv">CV bullet</option><option value="ask">Ask AI (90-day plan)</option><option value="plan">90-day plan review</option><option value="win">Win Log entry</option><option value="ats">ATS deep review</option><option value="session">Practice interview</option></select>
         <select id="coLang"><option value="en">English</option><option value="id">Bahasa Indonesia</option></select>
         <button class="ghost" id="coSample">Fill a sample</button>
       </div>
-      <input type="text" id="coQ" placeholder="Interview question" style="width:100%;margin:6px 0">
+      <textarea id="coQ" class="notes" placeholder="Interview question" style="width:100%;min-height:40px;margin:6px 0"></textarea>
       <textarea id="coText" class="notes" placeholder="The answer or the CV bullet" style="width:100%;min-height:110px"></textarea>
-      <div class="bar"><button id="coRun">Run a trial review</button></div>
+      <div class="bar"><button id="coDev">Run on this device</button> <button class="ghost" id="coRun">Run on the cloud coach</button></div>
       <pre id="coOut" style="white-space:pre-wrap;font-size:13px;margin:8px 0 0"></pre>
     </details>
     <details class="access" id="reminders">
@@ -930,11 +934,20 @@
     'interview:en': ['Tell me about a time you worked under pressure.', 'In my final year I led a five-person team for a national business case competition. Two weeks before the deadline our analyst left, so I took over the financial model myself and split the remaining slides between the others. I set a short check-in every evening. We submitted on time and reached the final round.'],
     'interview:id': ['Ceritakan saat kamu harus bekerja di bawah tekanan.', 'Di tahun terakhir kuliah saya memimpin tim lima orang untuk lomba studi kasus bisnis tingkat nasional. Dua minggu sebelum tenggat, analis kami mundur, jadi saya mengambil alih model keuangannya dan membagi sisa slide ke anggota lain. Saya mengadakan rapat singkat setiap malam. Kami mengumpulkan tepat waktu dan masuk babak final.'],
     'cv:en': ['', 'Responsible for managing social media accounts for the student association'],
-    'cv:id': ['', 'Bertanggung jawab mengelola akun media sosial himpunan mahasiswa']
+    'cv:id': ['', 'Bertanggung jawab mengelola akun media sosial himpunan mahasiswa'],
+    'ask:en': ['Objective: own the monthly sales report end to end by day 90.\nDay 30: learn the data sources and shadow the current owner.\nDay 60: produce the report with my manager reviewing it.\nDay 90: produce it alone, with errors down from 6 a month to 1.', 'Is my objective too big for 90 days, and what should I do first?'],
+    'ask:id': ['Tujuan: memegang laporan penjualan bulanan dari awal sampai akhir di hari ke-90.\nHari 30: mempelajari sumber data dan mendampingi pemegang laporan saat ini.\nHari 60: menyusun laporan dengan atasan yang memeriksanya.\nHari 90: menyusunnya sendiri, dengan kesalahan turun dari 6 per bulan menjadi 1.', 'Apakah tujuanku terlalu besar untuk 90 hari, dan apa yang harus kulakukan lebih dulu?'],
+    'plan:en': ['', 'Objective: own the monthly sales report end to end by day 90. Key result 1: report errors per month from 6 to 1. Key result 2: the report is out by the 3rd working day. Milestones: day 30 learn the data sources; day 60 produce it with review; day 90 produce it alone.'],
+    'plan:id': ['', 'Tujuan: memegang laporan penjualan bulanan dari awal sampai akhir di hari ke-90. Hasil kunci 1: kesalahan laporan per bulan turun dari 6 menjadi 1. Hasil kunci 2: laporan terbit paling lambat hari kerja ke-3. Tonggak: hari 30 mempelajari sumber data; hari 60 menyusun dengan pemeriksaan; hari 90 menyusun sendiri.'],
+    'win:en': ['', 'Rebuilt the weekly stock report in a shared spreadsheet so the store managers stopped emailing me for numbers; prep time went down a lot and my manager now uses it in the Monday meeting.'],
+    'win:id': ['', 'Menyusun ulang laporan stok mingguan di spreadsheet bersama sehingga para kepala toko tidak lagi mengirim email meminta angka; waktu persiapan turun jauh dan atasanku sekarang memakainya di rapat Senin.']
   };
+  var CO_Q_LABEL = { interview: 'Interview question', cv: '', ask: 'The plan or log the question is about', plan: '', win: '', ats: 'The job description (at least 120 characters)', session: 'Interview name, e.g. HR screen' };
+  var CO_T_LABEL = { interview: 'The answer', cv: 'The CV bullet', ask: 'The question', plan: 'The 90-day plan', win: 'What you did, in your own words', ats: 'The CV (at least 300 characters)', session: 'Q1: … A1: … for each question' };
   function coFeedbackText(f) {
     if (!f) return '';
     if (f.text) return f.text;
+    if (!f.structure && !f.checks && !f.strengths && !f.improvements) return JSON.stringify(f, null, 2);
     var flags = f.structure || f.checks, o = [];
     if (flags) o.push(Object.keys(flags).map(function (k) { return (flags[k] ? '✓ ' : '○ ') + k; }).join('   '));
     if (f.strengths && f.strengths.length) o.push('WHAT WORKS\n' + f.strengths.map(function (x) { return '  - ' + x; }).join('\n'));
@@ -949,7 +962,10 @@
       var d = r.data; coMode = d.mode;
       $('coState').textContent = d.pending_migration ? 'Migration 0009 has not run yet.' : !d.configured ? 'The coach is not configured on this host (no AI binding, or COACH_ENABLED is false).'
         : 'Model ' + d.model + (d.mock ? ' (mock, no real model on this host)' : '') + ' · ' + d.per_member + ' reviews a member a day · today ' + d.today.neurons + ' of ' + d.today.budget + ' Neurons used (Cloudflare gives ' + d.free_allowance + ' free a day).';
-      $('coSummary').textContent = d.mode === 'on' ? 'open to members' : 'trial: admins only';
+      var dm = (d.device && d.device.mode) || 'off';
+      $('coSummary').textContent = 'on-device: ' + (dm === 'members' ? 'every member' : dm === 'admins' ? 'admins only (pilot)' : 'off') + ' · cloud: ' + (d.mode === 'on' ? 'open to members' : 'closed to members');
+      $('coDevMode').value = dm; $('coDevSave').disabled = !(d.device && d.device.configured);
+      if (d.device && !d.device.configured) $('coDevMsg').textContent = 'switched off on this host (DEVICE_AI_ENABLED is false)';
       $('coToggle').disabled = !d.configured || !!d.pending_migration;
       $('coToggle').textContent = d.mode === 'on' ? 'Close the coach to members' : 'Open the coach to members';
       $('coUsage').innerHTML = (d.days || []).length ? '<table><thead><tr><th>Day</th><th>Reviews</th><th>Members</th><th>Neurons</th><th>Failed</th></tr></thead><tbody>' + d.days.map(function (x) { return '<tr><td>' + esc(x.day) + '</td><td>' + x.calls + '</td><td>' + x.members + '</td><td>' + x.neurons + '</td><td>' + x.failed + '</td></tr>'; }).join('') + '</tbody></table>' : '<p class="muted" style="font-size:13px">No reviews yet.</p>';
@@ -960,8 +976,31 @@
     if (next === 'on' && !confirm('Open the AI coach to every signed-in member? Do this after you have judged trial reviews in both languages.')) return;
     api('POST', '/coach/mode', { mode: next }).then(function (r) { $('coMsg').textContent = r.ok ? (next === 'on' ? 'open to members' : 'closed to members') : ((r.data && r.data.error) || ('HTTP ' + r.status)); loadCoach(); });
   });
-  $('coSample').addEventListener('click', function () { var sm = CO_SAMPLES[$('coKind').value + ':' + $('coLang').value]; $('coQ').value = sm[0]; $('coText').value = sm[1]; });
-  $('coKind').addEventListener('change', function () { $('coQ').hidden = $('coKind').value === 'cv'; });
+  $('coSample').addEventListener('click', function () { var sm = CO_SAMPLES[$('coKind').value + ':' + $('coLang').value]; if (!sm) { $('coOut').textContent = 'No sample for this kind: paste a real one.'; return; } $('coQ').value = sm[0]; $('coText').value = sm[1]; });
+  $('coKind').addEventListener('change', function () { var k = $('coKind').value; $('coQ').hidden = !CO_Q_LABEL[k]; $('coQ').placeholder = CO_Q_LABEL[k] || ''; $('coText').placeholder = CO_T_LABEL[k]; $('coQ').value = ''; $('coText').value = ''; });
+  $('coDevSave').addEventListener('click', function () {
+    var m = $('coDevMode').value;
+    if (m === 'members' && !confirm('Open the on-device AI to every signed-in member? Each person is asked before the one-time download of about 1 GB.')) return;
+    api('POST', '/coach/device', { mode: m }).then(function (r) { $('coDevMsg').textContent = r.ok ? 'saved: ' + r.data.mode : ((r.data && r.data.error) || ('HTTP ' + r.status)); loadCoach(); });
+  });
+  function localAI() {
+    if (window.MT_LOCAL_AI) return Promise.resolve(window.MT_LOCAL_AI);
+    return new Promise(function (res) { var sc = document.createElement('script'); sc.src = '/js/mt-ai-local.js'; sc.onload = function () { res(window.MT_LOCAL_AI || null); }; sc.onerror = function () { res(null); }; document.head.appendChild(sc); });
+  }
+  $('coDev').addEventListener('click', function () {
+    var b = this; b.disabled = true; $('coOut').textContent = 'checking this device…';
+    localAI().then(function (Lx) {
+      if (!Lx) return { ok: false, message: 'the on-device engine did not load' };
+      return Lx.support().then(function (s) {
+        if (!s.ok) return { ok: false, message: Lx.message(s.code) };
+        $('coOut').textContent = 'running ' + s.model.name + ' (' + s.model.id + ') on this device…';
+        return Lx.run($('coKind').value, { question: $('coQ').value, text: $('coText').value, lang: $('coLang').value });
+      });
+    }).then(function (r) {
+      b.disabled = false;
+      $('coOut').textContent = r.ok ? coFeedbackText(r.feedback) + '\n\n(' + Math.round((r.ms || 0) / 100) / 10 + ' s on this device' + (r.trimmed ? ', input shortened to fit the model' : '') + ')' : 'No review: ' + (r.message || r.code);
+    });
+  });
   $('coRun').addEventListener('click', function () {
     $('coOut').textContent = 'asking the model…';
     api('POST', '/coach/trial', { kind: $('coKind').value, lang: $('coLang').value, question: $('coQ').value, text: $('coText').value }).then(function (r) {

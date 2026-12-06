@@ -229,7 +229,7 @@
         var row2 = el('div', 'ts-row'); row2.appendChild(ab); bodyEl.appendChild(row2);
       }
       bodyEl.appendChild(err); bodyEl.appendChild(out); bodyEl.appendChild(left);
-      bodyEl.appendChild(el('p', 'rp-fine', esc(T('Written by an AI model and sometimes wrong: check it against your situation. What you send is used for this one answer and not stored on our servers.', 'Ditulis oleh model AI dan kadang keliru: cocokkan dengan situasimu. Yang kamu kirim dipakai untuk jawaban ini saja dan tidak disimpan di server kami.'))));
+      bodyEl.appendChild(el('p', 'rp-fine', esc(r.C.privacy ? r.C.privacy(r.st, true) : T('Written by an AI model and sometimes wrong: check it against your situation. What you send is used for this one answer and not stored on our servers.', 'Ditulis oleh model AI dan kadang keliru: cocokkan dengan situasimu. Yang kamu kirim dipakai untuk jawaban ini saja dan tidak disimpan di server kami.'))));
     });
     return box;
   }
