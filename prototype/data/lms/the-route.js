@@ -61464,6 +61464,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menjalankan tinjauan tahunan atas Perangkat Kariermu dan menyusun rencana tahun depan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-9-4-pre-mortem-en.mp4",
+        "id": "../../assets/lms/films/route-9-4-pre-mortem-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-9-4-pre-mortem-en-poster.jpg",
+        "id": "../../assets/lms/films/route-9-4-pre-mortem-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-9-4-pre-mortem-en.vtt",
+        "id": "../../assets/lms/films/route-9-4-pre-mortem-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "The pre-mortem",
+        "id": "Pra-mortem"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The pre-mortem”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Pra-mortem”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-lead.jpg",
@@ -62769,6 +62802,39 @@ window.MT_LMS['the-route'] = {
        "id": "Berpikir seperti pemimpin: pre-mortem, perbaikan sistem, jenis keputusan, dan tinjauan tahunan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-9-5-first-team-en.mp4",
+        "id": "../../assets/lms/films/route-9-5-first-team-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-9-5-first-team-en-poster.jpg",
+        "id": "../../assets/lms/films/route-9-5-first-team-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-9-5-first-team-en.vtt",
+        "id": "../../assets/lms/films/route-9-5-first-team-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The first week",
+        "id": "Minggu pertama"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The first week”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Minggu pertama”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-lead.jpg",
