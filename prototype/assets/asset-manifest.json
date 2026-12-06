@@ -6748,51 +6748,51 @@
     },
     {
       "file": "assets/lms/the-map/difficult-conversations-en.vtt",
-      "bytes": 2370,
+      "bytes": 4008,
       "category": "own-artwork",
       "people": "no",
-      "source": "created in-repo (scripts: transcript of the owner-supplied video)",
-      "licence": "Written permission to publish, held by Metanoia Labs (stated by the owner on 2026-11-28)",
-      "licence_proof": "Owner's statement of 2026-11-28. The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "source": "English subtitles for difficult-conversations-animated.mp4, completed in-repo on 2026-12-06 from the recording supplied that day: speech recognised from the supplied audio in two passes of a Whisper model, compared word by word, checked against the earlier partial transcript and the course's own wording, and split into readable cues",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
       "model_release": "n/a",
       "status": "undocumented",
-      "notes": "English subtitles for The Map · Module 5 · 5.2 lesson film \"Potentially difficult\" (YouTube HvK8crO66Fg, supplied by Metanoia Labs on 2026-10-03), transcribed in-repo from the narration of the owner-supplied master (source-material/the-map/potentially-difficult-upload.mp4). The master's audio drops out after 1:52; cues cover the narration up to 1:54 and the final 72 s await a transcript. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission."
+      "notes": "The Map · Module 5 · 5.3 lesson film captions, now covering the whole film (the earlier file stopped where the first master lost its sound)."
     },
     {
       "file": "assets/lms/the-map/difficult-conversations-id.vtt",
-      "bytes": 2474,
+      "bytes": 3976,
       "category": "own-artwork",
       "people": "no",
-      "source": "created in-repo (scripts: transcript of the owner-supplied video)",
-      "licence": "Written permission to publish, held by Metanoia Labs (stated by the owner on 2026-11-28)",
-      "licence_proof": "Owner's statement of 2026-11-28. The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "source": "Bahasa Indonesia subtitles for difficult-conversations-animated.mp4, completed in-repo on 2026-12-06 from the recording supplied that day: speech recognised from the supplied audio in two passes of a Whisper model, compared word by word, checked against the earlier partial transcript and the course's own wording, and split into readable cues, and translated",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
       "model_release": "n/a",
       "status": "undocumented",
-      "notes": "Bahasa Indonesia subtitles translated in-repo from the English transcript of the Module 5 · 5.2 \"Potentially difficult\" film (YouTube HvK8crO66Fg). Cues cover the narration up to 1:54; the final 72 s await a transcript. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission."
+      "notes": "The Map · Module 5 · 5.3 lesson film captions, now covering the whole film (the earlier file stopped where the first master lost its sound)."
     },
     {
       "file": "assets/lms/the-map/emotional-flexibility-en.vtt",
-      "bytes": 4080,
+      "bytes": 5580,
       "category": "own-artwork",
       "people": "no",
-      "source": "created in-repo (scripts: transcript of the owner-supplied video)",
-      "licence": "Written permission to publish, held by Metanoia Labs (stated by the owner on 2026-11-28)",
-      "licence_proof": "Owner's statement of 2026-11-28. The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "source": "English subtitles for emotional-flexibility-animated.mp4, completed in-repo on 2026-12-06 from the recording supplied that day: speech recognised from the supplied audio in two passes of a Whisper model, compared word by word, checked against the earlier partial transcript and the course's own wording, and split into readable cues",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
       "model_release": "n/a",
       "status": "undocumented",
-      "notes": "English subtitles for The Map · Module 5 · 5.1 lesson film \"Emotional flexibility\" (YouTube _AZWXm4lkgA, supplied by Metanoia Labs on 2026-10-03), transcribed in-repo from the narration of the owner-supplied master (source-material/the-map/well-being-is-a-journey-upload.mp4). The master's audio drops out after 3:28; cues cover the narration up to 3:23 and the final 55 s await a transcript. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission."
+      "notes": "The Map · Module 5 · 5.1 lesson film captions, now covering the whole film (the earlier file stopped where the first master lost its sound)."
     },
     {
       "file": "assets/lms/the-map/emotional-flexibility-id.vtt",
-      "bytes": 4209,
+      "bytes": 5580,
       "category": "own-artwork",
       "people": "no",
-      "source": "created in-repo (scripts: transcript of the owner-supplied video)",
-      "licence": "Written permission to publish, held by Metanoia Labs (stated by the owner on 2026-11-28)",
-      "licence_proof": "Owner's statement of 2026-11-28. The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "source": "Bahasa Indonesia subtitles for emotional-flexibility-animated.mp4, completed in-repo on 2026-12-06 from the recording supplied that day: speech recognised from the supplied audio in two passes of a Whisper model, compared word by word, checked against the earlier partial transcript and the course's own wording, and split into readable cues, and translated",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
       "model_release": "n/a",
       "status": "undocumented",
-      "notes": "Bahasa Indonesia subtitles translated in-repo from the English transcript of the Module 5 · 5.1 \"Emotional flexibility\" film (YouTube _AZWXm4lkgA). Cues cover the narration up to 3:23; the final 55 s await a transcript. Reinstated on 2026-11-28 beside the newer material, on the owner's statement of permission."
+      "notes": "The Map · Module 5 · 5.1 lesson film captions, now covering the whole film (the earlier file stopped where the first master lost its sound)."
     },
     {
       "file": "assets/lms/the-map/hallmarks-of-great-problem-solving-en.vtt",
@@ -34309,6 +34309,54 @@
       "model_release": "n/a",
       "status": "documented",
       "notes": "The narration lines of the film with their times, Bahasa Indonesia. Written for this module."
+    },
+    {
+      "file": "assets/lms/the-map/emotional-flexibility-animated.mp4",
+      "bytes": 31758926,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-06 (scripts/films/talk/emotional-flexibility.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from the recorded film supplied by Metanoia Labs on 2026-12-06 (a narrated film on emotional flexibility; the recording itself is not filed in this repository). It replaces the embedded version of the same film in the lesson.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 5 · 5.1 lesson film \"Emotional flexibility: calm the brain, then choose\", illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voice and timing are the recording's. People are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Supplied by the owner on 2026-12-06 with the request to adapt it."
+    },
+    {
+      "file": "assets/lms/the-map/emotional-flexibility-animated-poster.jpg",
+      "bytes": 201448,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 2:46 of emotional-flexibility-animated.mp4, drawn in this repository on 2026-12-06.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 5 · 5.1 lesson film poster (illustrated version). No identifiable person."
+    },
+    {
+      "file": "assets/lms/the-map/difficult-conversations-animated.mp4",
+      "bytes": 19587297,
+      "category": "video",
+      "people": "no",
+      "source": "Picture drawn in this repository on 2026-12-06 (scripts/films/talk/difficult-conversations.html on scripts/films/talk/kit.js, rendered by scripts/films/talk/render.js). Sound copied without re-encoding from the recorded film supplied by Metanoia Labs on 2026-12-06 (a narrated film on difficult conversations; the recording itself is not filed in this repository). It replaces the embedded version of the same film in the lesson.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 5 · 5.3 lesson film \"Potentially difficult: open the door with AVEC\", illustrated version: the recorded talk with its picture replaced by drawn animation. Words, voice and timing are the recording's. People are drawn as plain paper figures with no likeness, and no publisher's mark is shown. Supplied by the owner on 2026-12-06 with the request to adapt it."
+    },
+    {
+      "file": "assets/lms/the-map/difficult-conversations-animated-poster.jpg",
+      "bytes": 186617,
+      "category": "graphic",
+      "people": "no",
+      "source": "Frame at 1:30 of difficult-conversations-animated.mp4, drawn in this repository on 2026-12-06.",
+      "licence": "Written permission to publish and to adapt, held by Metanoia Labs (adaptation right stated by the owner on 2026-12-05)",
+      "licence_proof": "Owner's statements of 2026-11-28 (publish) and 2026-12-05 (adapt). The permission document is held by Metanoia Labs and is not filed in this repository.",
+      "model_release": "n/a",
+      "status": "undocumented",
+      "notes": "The Map · Module 5 · 5.3 lesson film poster (illustrated version). No identifiable person."
     }
   ]
 }

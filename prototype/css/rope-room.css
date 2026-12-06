@@ -160,7 +160,8 @@
 .lms-ss .ss-comp .sc.tighter .sc-cmp p{font-size:17px!important}.lms-ss .ss-comp .sc.tighter .sc-cmp .sc-lb{font-size:24px!important}.lms-ss .ss-comp .sc.tighter .sc-statement p{font-size:30px!important}
 .lms-ss .ss-comp .sc.tighter .sc-h1{font-size:36px!important}.lms-ss .ss-comp .sc.tighter .sc-sub{font-size:18px!important}
 /* long storylines step down a size so the card stays inside the frame */
-.lms-ss .ss-comp .sc .sc-story:has(li:nth-child(6)) li{font-size:17px;padding:8px 0;line-height:1.34}
+.lms-ss .ss-comp .sc .sc-story:has(li:nth-child(5)) li{font-size:17.5px;padding:8px 0;line-height:1.34}.lms-ss .ss-comp .sc .sc-story:has(li:nth-child(5)) li i{font-size:23px}
+.lms-ss .ss-comp .sc .sc-story:has(li:nth-child(6)) li{font-size:16px;padding:6px 0;line-height:1.32}
 /* worked example: the weak answer in the dark, the strong one under the light; mistakes and fixes on one board */
 .lms-ss .ss-comp .sc .sc-exc{background:var(--stage);border:1px solid rgba(255,214,150,.2);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,236,205,.2),0 18px 36px rgba(0,0,0,.38)}
 .lms-ss .ss-comp .sc .sc-exc.no{background:rgba(24,19,14,.72)}.lms-ss .ss-comp .sc .sc-exc.no p{color:rgba(248,241,229,.72)}
