@@ -16,7 +16,7 @@
  * `model` is { id, url, lib, ctx }, chosen by js/mt-ai-local.js for this device.
  */
 import { MLCEngine, hasModelInCache, deleteModelAllInfoInCache } from '../assets/vendor/web-llm-0.2.89/web-llm.mjs';
-import { messages, parseFeedback, validate, schemaFor, fitForDevice, LIMITS } from './coach-core.mjs';
+import { messages, parseFeedback, validate, schemaFor, fitForDevice, DEVICE_TOKENS } from './coach-core.mjs';
 
 let engine = null, loaded = null, busy = false;
 
@@ -63,7 +63,7 @@ async function run(x) {
   try {
     const stream = await engine.chat.completions.create({
       messages: messages(x.kind, x.lang === 'id' ? 'id' : 'en', f.question, f.text),
-      max_tokens: (LIMITS[x.kind] || LIMITS.interview).tokens,
+      max_tokens: DEVICE_TOKENS[x.kind] || 600,
       temperature: 0.3,
       response_format: { type: 'json_object', schema: JSON.stringify(schemaFor(x.kind)) },
       extra_body: { enable_thinking: false },
