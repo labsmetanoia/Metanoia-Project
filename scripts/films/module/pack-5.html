@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- The Pack · Module 5 "LinkedIn & Professional Presence" · module film.
+     A recruiter types three words and Nadia's profile does not come up. The film makes her
+     findable, credible and consistent, then visible in fifteen minutes a day.
+     Written from lessons 5.1 to 5.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 5 · Be findable</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-5-be-findable', look: 'pack', module: 5, title: ['Be findable', 'Agar mudah ditemukan'], stops: 6, poster: 9.5 });
+
+/* 1 · LinkedIn is a search engine: you cannot be found for a word your profile does not contain */
+beat(1, 0.2, 11.0, [[0.5, 'A recruiter *searches.*', 'Perekrut *mencari.*'], [4.4, 'Nadia does not appear.', 'Nadia tidak muncul.'], [7.4, '~the word is not on her profile.', '~kata itu tak ada di profilnya.']],
+  [['A recruiter types three words: junior data analyst.', 'Seorang perekrut mengetik tiga kata: junior data analyst.'],
+   ['Nadia can do the job. Her profile does not appear.', 'Nadia sanggup mengerjakannya. Tetapi profilnya tidak muncul.'],
+   ['LinkedIn is a search engine. You cannot be found for a word your profile does not contain.', 'LinkedIn adalah mesin pencari. Kamu tidak akan ditemukan lewat kata yang tidak ada di profilmu.']]);
+who(-420, 40, 'b', ['THE RECRUITER', 'SANG PEREKRUT'], 0.5, 1.05);
+pic(-10, -150, 'magnifier', 0.9, 130, -5); paper(260, -150, 380, 84, 1.3, 1); write(260, -140, '“junior data analyst”', 1.8, 30, 'serif');
+who(120, 70, 'c', 'NADIA', 4.2, 0.9); bubble(400, 30, ['“Fresh graduate”', '“Fresh graduate”'], 4.8, 26, 2); no(400, 96, 6.4, 22);
+note(400, 150, ['her headline', 'headline miliknya'], 5.4, 28, -2);
+
+/* 2 · the headline is the most searchable line; the default wastes it */
+beat(2, 11.0, 22.5, [[0.5, 'The *headline* is searched', 'Yang paling dicari:'], [1.8, 'more than any line.', '*headline.*'], [8.6, '~the default wastes it.', '~versi bawaan menyia-nyiakannya.']],
+  [['The headline is the most searchable line she has, and the default wastes it.', 'Headline adalah baris yang paling sering dicari, dan versi bawaannya menyia-nyiakan itu.'],
+   ['So she names the role she is aiming for, the tools she can use, and what she studied.', 'Maka ia menuliskan peran yang dituju, alat yang dikuasai, dan bidang studinya.'],
+   ['All of it true. All of it words a recruiter actually types.', 'Semuanya benar. Semuanya kata yang memang diketik perekrut.']]);
+versus(215, -110, { title: ['THE DEFAULT', 'VERSI BAWAAN'], lines: [['“Student at', '“Mahasiswa di'], ['a university”', 'sebuah universitas”']] }, { title: ['SEARCHABLE', 'MUDAH DICARI'], lines: [['“Aspiring data analyst', '“Calon data analyst'], ['· SQL · Excel ·', '· SQL · Excel ·'], ['accounting graduate”', 'lulusan akuntansi”']] }, 0.9, { w: 350, gap: 400, lag: 3.6 });
+chips(215, 120, [['THE ROLE', 'PERAN'], ['THE TOOLS', 'ALAT'], ['THE DEGREE', 'BIDANG STUDI']], 6.8, { size: 21, step: 0.7 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · two passes: a scan of seconds decides whether she gets a longer look */
+beat(3, 22.5, 33.5, [[0.5, 'Then *two passes.*', 'Lalu *dua tahap.*'], [2.4, 'A scan of seconds,', 'Dipindai beberapa detik,'], [7.6, 'then a longer look.', 'baru dibaca lebih lama.']],
+  [['Being found is the first pass. The second is a scan of a few seconds.', 'Ditemukan baru tahap pertama. Tahap kedua adalah dipindai selama beberapa detik.'],
+   ['Photo, headline, and the first three lines of the About section.', 'Foto, headline, dan tiga baris pertama bagian About.'],
+   ['An approachable, well-lit photo. Hijab and batik are professional. Those three lines must earn the click.', 'Foto yang ramah dan terang. Hijab dan batik itu profesional. Tiga baris itu harus membuat orang mau membaca lanjutannya.']]);
+row([{ ic: 'frame', label: ['PHOTO', 'FOTO'], note: ['well lit, approachable', 'terang, ramah'] }, { ic: 'tag', label: ['HEADLINE', 'HEADLINE'], note: ['role, tools, degree', 'peran, alat, studi'] }, { ic: 'doc', label: ['ABOUT', 'ABOUT'], note: ['first three lines', 'tiga baris pertama'], arg: 3 }], -130, 2.4, { step: 1.6, x0: -140, x1: 590, size: 140 });
+who(-420, 40, 'b', ['THE RECRUITER', 'SANG PEREKRUT'], 0.6, 0.95);
+
+/* 4 · a thin history is presented, not padded; the facts match the CV exactly */
+beat(4, 33.5, 44.5, [[0.5, 'A thin history?', 'Riwayat masih tipis?'], [2.4, '*Present* it. Never pad it.', '*Tampilkan.* Jangan digelembungkan.'], [8.4, '~same facts as the CV.', '~faktanya sama dengan CV.']],
+  [['Her history is thin. She presents it; she does not pad it.', 'Riwayatnya memang masih tipis. Ia menampilkannya apa adanya, tanpa digelembungkan.'],
+   ['Titles are translated to the recognised English equivalent, and never inflated.', 'Nama jabatan diterjemahkan ke padanan bahasa Inggris yang umum dikenal, tanpa dilebih-lebihkan.'],
+   ['And every date and title matches the CV exactly, because this is where recruiters check whether the CV is real.', 'Tiap tanggal dan jabatan harus persis sama dengan CV, karena di sinilah perekrut mengecek kebenaran CV-mu.']]);
+list(-110, -200, [{ label: ['SEARCHABLE: THE RECOGNISED TITLE', 'MUDAH DICARI: JABATAN YANG DIKENAL'], mark: 'ok' }, { label: ['CREDIBLE: PRESENTED, NOT PADDED', 'KREDIBEL: APA ADANYA'], mark: 'ok' }, { label: ['CONSISTENT: MATCHES THE CV', 'KONSISTEN: SAMA DENGAN CV'], mark: 'ok' }], 2.4, { gap: 88, step: 2.0, maxW: 640 });
+pic(60, 110, 'cv', 8.2, 116, -4); pic(330, 110, 'screen', 8.5, 116, 4); write(195, 122, '=', 8.9, 70, 'tile');
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · visibility is a habit: fifteen minutes a day */
+beat(5, 44.5, 56.0, [[0.5, 'Then *15 minutes* a day.', 'Lalu *15 menit* sehari.'], [3.4, 'Three comments.', 'Tiga komentar.'], [5.6, 'One connection request.', 'Satu permintaan koneksi.'], [8.2, '~a post, if you have one.', '~unggahan, kalau memang ada.']],
+  [['A profile nobody sees does nothing. So, fifteen minutes a day.', 'Profil yang tidak dilihat siapa pun tidak ada gunanya. Maka sisihkan lima belas menit sehari.'],
+   ['Three thoughtful comments on posts in her field. One connection request, with a note.', 'Tiga komentar yang berisi di unggahan bidangnya. Satu permintaan koneksi, disertai catatan.'],
+   ['A post of her own is optional. A graduate starts on the comment rung, not at the top.', 'Unggahan sendiri sifatnya opsional. Lulusan baru cukup mulai dari berkomentar, bukan dari anak tangga teratas.']]);
+pic(-20, -140, 'stopwatch', 0.8, 160, -4, 45.4); num(-20, 10, '15', 1.2, 70); tag(-20, 76, ['MINUTES A DAY', 'MENIT SEHARI'], 1.8, -1, 19);
+list(200, -190, [{ label: ['THREE COMMENTS', 'TIGA KOMENTAR'] }, { label: ['ONE CONNECTION REQUEST', 'SATU PERMINTAAN KONEKSI'] }, { label: ['ONE POST, OPTIONAL', 'SATU UNGGAHAN, OPSIONAL'] }], 3.4, { gap: 86, step: 2.3, letters: ['3', '1', '+'] });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 6 · the sequence: follow, engage, connect with a note, add value, and only then ask */
+beat(6, 56.0, 68.0, [[0.5, 'And an *order.*', 'Dan ada *urutannya.*'], [8.4, 'The ask comes *last.*', 'Meminta itu *terakhir.*']],
+  [['With people she wants to reach, there is an order.', 'Untuk orang-orang yang ingin ia dekati, ada urutannya.'],
+   ['Follow. Engage with what they share. Connect with a note. Add something useful.', 'Ikuti. Tanggapi apa yang mereka bagikan. Ajukan koneksi dengan catatan. Beri sesuatu yang berguna.'],
+   ['Only then, ask. By that point she is no longer a stranger.', 'Barulah meminta. Pada saat itu, ia sudah bukan orang asing lagi.']]);
+rise(-120, 60, [['FOLLOW', 'IKUTI'], ['ENGAGE', 'TANGGAPI'], ['CONNECT', 'KONEKSI'], ['ADD VALUE', 'BERI NILAI'], ['ASK', 'MINTA']], 1.2, { sw: 152, sh: 52, step: 1.5 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.9);
+
+finale(68.0, ['Visibility is a', 'Terlihat itu soal'], ['HABIT', 'KEBIASAAN'], [['Findable, credible, consistent. And visibility is a habit.', 'Mudah ditemukan, kredibel, konsisten. Dan terlihat itu soal kebiasaan.']]);
+fin();
+</script></body></html>

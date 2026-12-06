@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- The Rope · Module 5 "The HR Interview" · module film.
+     The HR round looks for reasons not to move a candidate forward. The film prepares short,
+     true, consistent answers: the difficult question, salary, and personal questions.
+     Written from lessons 5.1 to 5.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 5 · Short, true, consistent</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-5-short-true-consistent', look: 'rope', module: 5, title: ['Short, true, consistent', 'Singkat, jujur, konsisten'], stops: 6, poster: 9.5 });
+
+/* 1 · the HR screen looks for reasons not to move you forward */
+beat(1, 0.2, 11.0, [[0.5, 'HR looks for a reason', 'HR mencari alasan'], [1.7, '*not* to move you on.', 'untuk *tidak* meloloskanmu.'], [7.4, '~give it none.', '~jangan beri satu pun.']],
+  [['The HR round is not about how good you are at the job.', 'Tahap HR bukan soal seberapa hebat kamu dalam pekerjaan itu.'],
+   ['It checks whether there is any reason not to move you forward: eligibility, reliability, motivation, communication, fit, and cost.', 'HR mengecek adakah alasan untuk tidak meloloskanmu: kelayakan, keandalan, motivasi, komunikasi, kecocokan, dan biaya.'],
+   ['Candidates who prepare only the technical content fail here.', 'Kandidat yang hanya menyiapkan materi teknis biasanya gugur di sini.']]);
+who(-420, 40, 'a', ['HR', 'HR'], 0.5, 1.05);
+chips(215, -170, [['ELIGIBILITY', 'KELAYAKAN'], ['RELIABILITY', 'KEANDALAN'], ['MOTIVATION', 'MOTIVASI'], ['COMMUNICATION', 'KOMUNIKASI'], ['FIT', 'KECOCOKAN'], ['COST', 'BIAYA']], 2.4, { size: 21, step: 0.6, maxW: 560 });
+pic(215, 40, 'clipboard', 0.9, 170, -3, 4); seal(430, 60, ['ANY REASON?', 'ADA ALASAN?'], 7.2, 6, 22);
+
+/* 2 · answers of twenty to forty-five seconds that match the CV and the form */
+beat(2, 11.0, 22.0, [[0.5, 'Answers: *20 to 45 seconds.*', 'Jawaban: *20–45 detik.*'], [4.6, 'Identical to the CV', 'Sama persis dengan CV'], [5.8, 'and the form.', 'dan formulir.']],
+  [['HR answers are short. Twenty to forty-five seconds each.', 'Jawaban untuk HR itu singkat. Dua puluh sampai empat puluh lima detik per jawaban.'],
+   ['And they must match the CV and the application form exactly, because HR is holding both.', 'Dan harus persis sama dengan CV serta formulir lamaran, karena HR memegang keduanya.'],
+   ['Placement anywhere? A service bond? Decide at home, and answer truthfully in fifteen seconds.', 'Bersedia ditempatkan di mana saja? Ikatan dinas? Putuskan di rumah, lalu jawab dengan jujur dalam lima belas detik.']]);
+pic(-10, -140, 'stopwatch', 0.8, 160, -4, 11.8); tag(-10, -36, ['20 TO 45 SECONDS', '20–45 DETIK'], 1.5, -1, 19);
+pic(250, -140, 'cv', 4.4, 130, -4); write(350, -124, '=', 5.0, 80, 'tile'); pic(450, -140, 'clipboard', 4.8, 130, 4, 4);
+tag(350, -36, ['THE SAME FACTS', 'FAKTA YANG SAMA'], 5.6, 1, 19, INK);
+chips(215, 100, [['PLACEMENT?', 'PENEMPATAN?'], ['A BOND?', 'IKATAN DINAS?'], ['DECIDE AT HOME', 'PUTUSKAN DI RUMAH']], 7.6, { size: 20, step: 0.8, maxW: 760 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · the difficult question: acknowledge in one sentence, account in two, then advance */
+beat(3, 22.0, 34.0, [[0.5, 'Your *difficult question.*', '*Pertanyaan sulitmu.*'], [3.0, 'Acknowledge. Account.', 'Akui. Jelaskan.'], [5.6, '*Advance.*', '*Lanjutkan.*'], [9.2, '~the advance is half the answer.', '~separuh jawaban: melangkah maju.']],
+  [['Everyone has one difficult question. For Nadia it is the six months after graduation.', 'Setiap orang punya satu pertanyaan sulit. Bagi Nadia, itu soal enam bulan setelah lulus.'],
+   ['Acknowledge it in one sentence. Account for it in two.', 'Akui dalam satu kalimat. Jelaskan dalam dua kalimat.'],
+   ['Then advance: what she did with the time and what she can do now. The advance is at least half the answer.', 'Lalu melangkah maju: apa yang ia kerjakan selama itu dan apa yang kini ia kuasai. Bagian ini minimal separuh jawaban.']]);
+rise(-70, 50, [{ label: ['ACKNOWLEDGE', 'AKUI'], note: ['one sentence', 'satu kalimat'] }, { label: ['ACCOUNT', 'JELASKAN'], note: ['two sentences', 'dua kalimat'] }, { label: ['ADVANCE', 'LANJUTKAN'], note: ['half the answer', 'separuh jawaban'] }], 2.6, { sw: 210, sh: 76, step: 1.6 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · four moves that make a gap bigger */
+beat(4, 34.0, 45.0, [[0.5, 'Four moves make it *bigger.*', 'Empat hal yang *memperbesarnya.*'], [8.6, 'Frame. *Never falsify.*', 'Bingkai. *Jangan memalsukan.*']],
+  [['Four moves turn a small gap into a large one.', 'Empat hal bisa mengubah celah kecil menjadi besar.'],
+   ['Lying about it. Over-explaining it. Blaming someone for it. Raising it before anyone asks.', 'Berbohong tentangnya. Menjelaskannya berlebihan. Menyalahkan orang lain. Mengungkitnya sebelum ditanya.'],
+   ['You may choose how to frame a fact. You may never change it.', 'Kamu boleh memilih cara membingkai sebuah fakta. Kamu tidak boleh mengubahnya.']]);
+row([{ ic: 'tangle', label: ['LYING', 'BERBOHONG'] }, { ic: 'megaphone', label: ['OVER-EXPLAINING', 'TERLALU PANJANG'] }, { ic: 'dart', label: ['BLAMING', 'MENYALAHKAN'] }, { ic: 'flag', label: ['RAISING IT', 'MENGUNGKIT'] }], -140, 1.6, { step: 1.3, x0: -150, x1: 590, size: 120 });
+seal(215, 120, ['FRAME · NEVER FALSIFY', 'BINGKAI · JANGAN PALSUKAN'], 8.6, -3, 22);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · salary: a range only after research, stated as gross monthly; structured programmes are usually fixed */
+beat(5, 45.0, 56.5, [[0.5, '“Expected salary?”', '“Gaji yang diharapkan?”'], [3.0, 'A *range,* after research.', '*Rentang,* setelah riset.'], [6.4, 'Gross, per month.', 'Bruto, per bulan.'], [9.0, '~negotiate after the offer.', '~negosiasi setelah tawaran.']],
+  [['Then the money question. The first number anchors everything, so research comes first.', 'Lalu pertanyaan soal gaji. Angka pertama menjadi jangkar, jadi riset harus lebih dulu.'],
+   ['She names a range, as gross monthly pay, with a reason. A structured programme usually has a fixed package.', 'Ia menyebut rentang, dalam gaji bruto per bulan, beserta alasannya. Program terstruktur biasanya punya paket tetap.'],
+   ['At this stage she only clarifies the terms. Negotiating comes after the offer.', 'Di tahap ini ia cukup memperjelas ketentuannya. Negosiasi dilakukan setelah ada tawaran.']]);
+pic(-10, -140, 'binoculars', 0.8, 140, -4); tag(-10, -40, ['RESEARCH FIRST', 'RISET DULU'], 1.5, -1, 19);
+arr(80, -140, 150, -140, 2.8, 0, 0.4);
+pic(250, -140, 'coin', 3.0, 140, 3); tag(250, 6, ['A RANGE, GROSS MONTHLY', 'RENTANG, BRUTO BULANAN'], 3.6, 1, 17);
+arr(340, -140, 410, -140, 8.6, 0, 0.4);
+pic(490, -140, 'handshake', 8.8, 130, -3); tag(480, -40, ['NEGOTIATE LATER', 'NEGOSIASI NANTI'], 9.4, 2, 17, INK);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 6 · personal questions: answer the concern behind them; three tiers, and your comfort chooses */
+beat(6, 56.5, 68.5, [[0.5, 'And *personal* questions.', 'Lalu pertanyaan *pribadi.*'], [3.0, 'Answer the concern.', 'Jawab kekhawatirannya.'], [8.6, '~your comfort picks the tier.', '~kenyamananmu penentunya.']],
+  [['In Indonesia, personal questions are common: marriage plans, family, religion.', 'Di Indonesia, pertanyaan pribadi itu lumrah: rencana menikah, keluarga, agama.'],
+   ['Behind most of them is a work concern: will you stay, can you travel. Answer that concern.', 'Di baliknya biasanya ada kekhawatiran soal pekerjaan: apakah kamu akan bertahan, bisakah kamu bepergian. Jawablah kekhawatiran itu.'],
+   ['There are three tiers: a brief answer and a redirect, the concern without the detail, or a polite decline. Your comfort chooses.', 'Ada tiga tingkat jawaban: jawab singkat lalu alihkan, jawab kekhawatirannya tanpa detail, atau menolak dengan santun. Kenyamananmu yang menentukan.']]);
+bubble(215, -200, ['“Are you planning to marry soon?”', '“Ada rencana menikah dalam waktu dekat?”'], 0.9, 23, -2);
+list(-80, -100, [{ label: ['BRIEF ANSWER, THEN REDIRECT', 'JAWAB SINGKAT, LALU ALIHKAN'] }, { label: ['THE CONCERN, NOT THE DETAIL', 'KEKHAWATIRANNYA, TANPA DETAIL'] }, { label: ['DECLINE, POLITELY', 'MENOLAK DENGAN SANTUN'] }], 3.6, { gap: 80, step: 1.6, maxW: 600 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+finale(68.5, ['Frame it. Never', 'Bingkai dengan baik. Jangan'], ['FALSIFY', 'MEMALSUKAN'], [['Short, true, and identical to the CV. Frame it; never falsify.', 'Singkat, jujur, dan sama persis dengan CV. Bingkai dengan baik; jangan memalsukan.']]);
+fin();
+</script></body></html>

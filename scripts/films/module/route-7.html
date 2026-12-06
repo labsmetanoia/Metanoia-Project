@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- The Route · Module 7 "The Second Move" · module film.
+     A bad week, a recruiter's deadline, a friend's new title: Nadia nearly decides her second
+     move on a mood. The film replaces the trigger with a method. Written from lessons 7.1 to
+     7.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Route 7 · A reason, not a mood</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'route-7-a-reason-not-a-mood', look: 'route', module: 7, title: ['A reason, not a mood', 'Alasan, bukan suasana hati'], stops: 6, poster: 21.0 });
+
+/* 1 · three triggers that decide most second moves */
+beat(1, 0.2, 10.5, [[0.5, 'Three *triggers.*', 'Tiga *pemicu.*'], [7.0, '~none of them is a reason.', '~tak satu pun layak jadi alasan.']],
+  [['Two years in, Nadia opens a job site at eleven at night.', 'Dua tahun bekerja, Nadia membuka situs lowongan pukul sebelas malam.'],
+   ['A bad week. A recruiter who wants an answer by Friday. A friend’s new title on her feed.', 'Minggu yang buruk. Perekrut yang minta jawaban sebelum Jumat. Jabatan baru seorang teman di linimasanya.'],
+   ['Most second moves are decided by one of these three. None of them is a reason.', 'Sebagian besar langkah kedua diputuskan oleh salah satu dari tiga hal itu. Tak satu pun layak disebut alasan.']]);
+row([{ ic: 'bolt', label: ['A BAD WEEK', 'MINGGU YANG BURUK'] }, { ic: 'phone', label: ['A RECRUITER’S DEADLINE', 'TENGGAT PEREKRUT'] }, { ic: 'trophy', label: ['A FRIEND’S TITLE', 'JABATAN TEMAN'] }], -130, 2.6, { step: 1.2, x0: -140, x1: 560, size: 136 });
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+
+/* 2 · every role has an S-curve; where you are on it sets the default */
+beat(2, 10.5, 22.5, [[0.5, 'Every role has a *curve.*', 'Tiap peran punya *kurva.*'], [3.0, 'Slow. Steep. Flat.', 'Lambat. Curam. Datar.'], [8.4, '~where are you on it?', '~kamu ada di bagian mana?']],
+  [['Every role has a learning curve shaped like an S.', 'Setiap peran punya kurva belajar berbentuk huruf S.'],
+   ['Slow at first. Then steep, when every month adds something. Then flat.', 'Awalnya lambat. Lalu curam, saat tiap bulan menambah sesuatu. Lalu mendatar.'],
+   ['Where she is on the curve sets the default. On the steep part, stay. On the flat part, look.', 'Posisinya di kurva itu menentukan sikap dasarnya. Di bagian curam, bertahan. Di bagian datar, mulai melihat-lihat.']]);
+L(pth('M', -80, 100, 'C', 120, 100, 150, -180, 300, -190, 'S', 480, -200, 540, -200), T0 + 0.9, 2.2, 7);
+tag(-20, 140, ['SLOW', 'LAMBAT'], 3.0, -1, 19); tag(180, -40, ['STEEP: STAY', 'CURAM: BERTAHAN'], 4.0, -3, 19, INK); tag(430, -250, ['FLAT: LOOK', 'DATAR: MELIHAT-LIHAT'], 5.2, 2, 19);
+GG(230, -110, pinD(), T0 + 8.4, 0); note(360, -100, ['Nadia, month 26', 'Nadia, bulan ke-26'], 9.0, 30, -3);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 3 · a plateau or a structural block is a reason; a bad month is a mood */
+beat(3, 22.5, 33.5, [[0.5, 'A plateau is a *reason.*', 'Mandek itu *alasan.*'], [3.4, 'A bad month is a *mood.*', 'Bulan buruk itu *suasana hati.*'], [8.0, '~write “now” and “in 12 months”.', '~tulis “sekarang” dan “12 bulan lagi”.']],
+  [['A plateau that has lasted two quarters is a reason. So is a structural block: no level above her, no budget, no work that builds her.', 'Mandek selama dua kuartal adalah alasan. Begitu juga hambatan struktural: tak ada jenjang di atasnya, tak ada anggaran, tak ada pekerjaan yang membuatnya berkembang.'],
+   ['A bad month is a mood.', 'Bulan yang buruk hanyalah suasana hati.'],
+   ['To tell them apart she writes five lines for “now” and five for “in twelve months”, equally concrete.', 'Untuk membedakannya, ia menulis lima baris untuk “sekarang” dan lima baris untuk “dua belas bulan lagi”, sama-sama konkret.']]);
+versus(215, -100, { title: ['A MOOD', 'SUASANA HATI'], lines: [['a bad month,', 'bulan yang buruk,'], ['a hard project', 'proyek yang berat']] }, { title: ['A REASON', 'ALASAN'], lines: [['two flat quarters,', 'dua kuartal mandek,'], ['no level above,', 'tak ada jenjang di atas,'], ['nothing new to learn', 'tak ada hal baru']] }, 0.9, { w: 340, gap: 390, lag: 2.8 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · four lenses on any option, including staying */
+beat(4, 33.5, 45.5, [[0.5, '*Four lenses,* on every option.', '*Empat lensa,* untuk tiap pilihan.'], [9.2, '~and staying is an option too.', '~bertahan juga pilihan.']],
+  [['Any option, including staying, goes through four lenses.', 'Pilihan apa pun, termasuk bertahan, dilihat lewat empat lensa.'],
+   ['The work: what does it build in her? The manager: where did their last three reports go?', 'Pekerjaannya: apa yang dibangunnya dalam diri Nadia? Atasannya: ke mana tiga anak buah terakhirnya melangkah?'],
+   ['The organisation: healthy in two years? The team: why is this seat empty? She sets the weights before she sees the salary.', 'Organisasinya: masih sehat dua tahun lagi? Timnya: mengapa kursi ini kosong? Ia menetapkan bobotnya sebelum melihat angka gaji.']]);
+row([{ ic: 'wrench', label: ['THE WORK', 'PEKERJAAN'] }, { ic: 'people', label: ['THE MANAGER', 'ATASAN'], arg: 1 }, { ic: 'building', label: ['THE ORGANISATION', 'ORGANISASI'] }, { ic: 'chair', label: ['THE TEAM', 'TIM'] }], -150, 1.6, { step: 1.5, x0: -150, x1: 560, size: 124 });
+list(-60, 40, [{ label: ['WHAT DOES IT BUILD IN ME?', 'APA YANG DIBANGUNNYA DALAM DIRIKU?'] }, { label: ['WHY IS THIS SEAT EMPTY?', 'MENGAPA KURSI INI KOSONG?'] }], 7.4, { gap: 70, step: 1.0, maxW: 560, size: 18, letters: ['?', '?'] });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · inside first: most of your capital comes with you */
+beat(5, 45.5, 56.5, [[0.5, '*Inside* first.', 'Lihat ke *dalam* dulu.'], [2.8, 'Your capital comes with you.', 'Modalmu ikut serta.'], [7.6, '~your manager hears it from you.', '~atasan tahu dari kamu.']],
+  [['She looks inside first. A move within the organisation keeps most of her capital: her reputation, her relationships, her record.', 'Ia melihat ke dalam dulu. Pindah di dalam organisasi mempertahankan sebagian besar modalnya: reputasi, relasi, dan rekam jejak.'],
+   ['It ranges from a taskforce to a new unit. Some roles are discussed long before they are posted.', 'Bentuknya beragam, dari satuan tugas sampai unit baru. Sebagian posisi sudah dibicarakan jauh sebelum diumumkan.'],
+   ['And her manager hears it from her, early, framed as growth, with a handover plan.', 'Dan atasannya mendengar hal itu langsung dari Nadia, sejak awal, sebagai upaya berkembang, lengkap dengan rencana serah terima.']]);
+pic(-10, -130, 'building', 0.8, 170, -3); arr(40, -170, 130, -200, 2.6, -20, 0.5); arr(40, -100, 130, -60, 3.0, 20, 0.5);
+tag(260, -205, ['A TASKFORCE', 'SATUAN TUGAS'], 3.0, 1, 19); tag(260, -60, ['ANOTHER UNIT', 'UNIT LAIN'], 3.4, -1, 19);
+chips(260, 70, [['REPUTATION', 'REPUTASI'], ['RELATIONSHIPS', 'RELASI'], ['RECORD', 'REKAM JEJAK']], 4.4, { size: 19, step: 0.6, maxW: 520 }); note(260, 150, ['all of it comes with you', 'semuanya ikut bersamamu'], 6.4, 30, -2);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · the external move: sign before you resign; your manager hears first; the last month is sampled */
+beat(6, 56.5, 68.5, [[0.5, 'If outside: *sign,*', 'Jika ke luar: *teken dulu,*'], [1.9, 'then resign.', 'baru pamit.'], [5.4, 'Your manager hears first.', 'Atasan yang pertama tahu.'], [8.8, '~the last month is remembered.', '~bulan terakhir paling diingat.']],
+  [['If the answer is outside, the order matters. Sign before you resign: a written offer, a contract she has read.', 'Kalau jawabannya di luar, urutannya penting. Tanda tangan dulu, baru mengundurkan diri: tawaran tertulis, kontrak yang sudah ia baca.'],
+   ['Her manager hears first, in person, from her, with a handover plan.', 'Atasannya yang pertama tahu, secara langsung, dari Nadia sendiri, lengkap dengan rencana serah terima.'],
+   ['And she works the last month properly. People remember how you left more vividly than what you did in the middle.', 'Dan ia tetap bekerja sungguh-sungguh di bulan terakhir. Orang lebih mengingat cara kamu pergi daripada apa yang kamu kerjakan di tengah jalan.']]);
+rise(-110, 60, [['SIGN', 'TEKEN'], ['TELL YOUR MANAGER', 'KABARI ATASAN'], ['HAND OVER', 'SERAH TERIMA'], ['LEAVE WELL', 'PAMIT DENGAN BAIK']], 0.9, { sw: 176, sh: 56, step: 1.8 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+finale(68.5, ['Move for a reason, not a', 'Pindah karena alasan, bukan'], ['MOOD', 'EMOSI'], [['Take stock, look inside first, sign before you resign. Move for a reason, not a mood.', 'Hitung modalmu, lihat ke dalam dulu, teken sebelum pamit. Pindahlah karena alasan, bukan karena emosi.']]);
+fin();
+</script></body></html>

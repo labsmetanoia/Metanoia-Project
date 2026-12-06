@@ -1,0 +1,70 @@
+<!doctype html>
+<!-- The Pack · Module 12 "Recruitment Test Lab: TPA, BUMN & SKD CPNS" · module film.
+     Two test invitations arrive and Raka wants to practise everything at once. The film routes
+     the invitation to its track, runs one diagnostic, and shows the five modes in order.
+     Written from lessons 12.1, 12.7, 12.8 and 12.11. Test figures follow the Lab's own config,
+     which the lessons say to verify each cycle. The story is invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 12 · The invitation chooses the track</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-12-invitation-chooses-track', look: 'pack', module: 12, title: ['The invitation chooses the track', 'Undangan menentukan jalurnya'], stops: 6, poster: 9.5 });
+
+/* 1 · two invitations, and the urge to practise everything */
+beat(1, 0.2, 10.5, [[0.5, '*Two* test invitations.', '*Dua* undangan tes.'], [3.6, 'Practise everything?', 'Latihan semuanya?'], [6.6, '~read the invitation first.', '~baca dulu undangannya.']],
+  [['Raka has two test invitations, seven weeks apart.', 'Raka menerima dua undangan tes, berjarak tujuh minggu.'],
+   ['His plan is to practise everything, every night.', 'Rencananya: berlatih semua jenis soal, setiap malam.'],
+   ['There is a better first step. Read the invitation. It names the track.', 'Ada langkah pertama yang lebih baik. Baca undangannya. Undangan itulah yang menyebut jalurnya.']]);
+who(-420, 40, 'b', 'RAKA', 0.5, 1.05);
+pic(40, -140, 'mail', 0.8, 140, -5); pic(180, -120, 'mail', 1.2, 140, 4);
+num(400, -150, '7', 2.0, 100); tag(400, -62, ['WEEKS APART', 'MINGGU JARAKNYA'], 2.6, 2, 19);
+pic(215, 90, 'magnifier', 6.4, 116, -4); tag(400, 94, ['READ IT FIRST', 'BACA DULU'], 7.0, 1, 20, INK);
+
+/* 2 · three tracks for three regimes */
+beat(2, 10.5, 22.5, [[0.5, '*Three tracks.*', '*Tiga jalur.*'], [9.4, '~the invitation chooses.', '~undangan yang menentukan.']],
+  [['Indonesian graduates meet three test regimes, so the Lab has three tracks.', 'Lulusan Indonesia menghadapi tiga jenis rezim tes, maka Lab ini punya tiga jalur.'],
+   ['The aptitude test, TPA, used by private employers and universities. The state-owned-enterprise joint recruitment. And the civil-service basic competency selection, the SKD.', 'Tes potensi akademik atau TPA, yang dipakai perusahaan swasta dan kampus. Rekrutmen bersama BUMN. Dan seleksi kompetensi dasar CPNS, atau SKD.'],
+   ['Your preference does not choose the track. Your invitation does.', 'Yang menentukan jalur bukan seleramu, melainkan undanganmu.']]);
+row([{ n: 'A', label: ['TPA', 'TPA'], note: ['private employers', 'swasta dan kampus'] }, { n: 'B', label: ['BUMN', 'BUMN'], note: ['TKD · AKHLAK · English', 'TKD · AKHLAK · Inggris'] }, { n: 'C', label: ['SKD CPNS', 'SKD CPNS'], note: ['TWK · TIU · TKP', 'TWK · TIU · TKP'] }], -130, 1.8, { step: 2.4, x0: -140, x1: 560, size: 120 });
+who(-420, 40, 'b', 'RAKA', 0.6, 0.95);
+
+/* 3 · one diagnostic, and a weakness map in red, amber and green */
+beat(3, 22.5, 34.0, [[0.5, '*One* diagnostic.', '*Satu* tes diagnostik.'], [3.0, 'A weakness map.', 'Peta kelemahan.'], [6.6, 'The *reddest* comes first.', 'Yang paling *merah* lebih dulu.']],
+  [['All three tracks start from the same place: one mixed diagnostic.', 'Ketiga jalur dimulai dari tempat yang sama: satu tes diagnostik campuran.'],
+   ['It returns a weakness map by sub-type: red, amber, green.', 'Hasilnya adalah peta kelemahan per subtipe soal: merah, kuning, hijau.'],
+   ['The next drill is always the reddest one. The invitation chooses the track; the diagnostic chooses the first week.', 'Latihan berikutnya selalu subtipe yang paling merah. Undangan memilih jalur; diagnostik memilih isi minggu pertama.']]);
+(function () { var m = [['VERBAL', 'VERBAL', 'url(#hatch2)'], ['NUMERICAL', 'NUMERIK', 'url(#dots)'], ['LOGICAL', 'LOGIKA', 'url(#dark)'], ['FIGURAL', 'FIGURAL', 'url(#hatch2)']], k;
+  for (k = 0; k < 4; k++) { B(-20 + k * 150, -140, 120, 100, m[k][2], T0 + 3.0 + k * 0.5, '', [2, -2, 1, -1][k]); tag(-20 + k * 150, -64, [m[k][0], m[k][1]], 3.2 + k * 0.5, [1, -1, 1, -1][k], 17); }
+  ring(280, -140, 84, 70, 6.6); tag(280, 10, ['THE REDDEST: DRILL THIS', 'PALING MERAH: LATIH INI'], 7.2, 2, 19, INK);
+  chips(215, 110, [['GREEN', 'HIJAU'], ['AMBER', 'KUNING'], ['RED', 'MERAH']], 4.6, { size: 18, step: 0.4, fills: [CARD, undefined, INK] }); })();
+who(-420, 40, 'b', 'RAKA', 0.6, 0.95);
+
+/* 4 · five modes in order: diagnose, drill, time, section, mock */
+beat(4, 34.0, 46.0, [[0.5, '*Five modes,* in order.', '*Lima mode,* berurutan.'], [9.2, 'Drills teach.', 'Latihan mengajari.'], [10.4, 'Mocks *measure.*', 'Simulasi *mengukur.*']],
+  [['The Lab has five modes, and the order is the method.', 'Lab ini punya lima mode, dan urutannya adalah metodenya.'],
+   ['Diagnose. Drill, untimed, until the method is yours. Then timed sets. Then a whole section. Then a mock.', 'Diagnosis. Latihan tanpa waktu, sampai metodenya kamu kuasai. Lalu set berwaktu. Lalu satu bagian utuh. Lalu simulasi.'],
+   ['Drills teach and mocks measure. A mock a night measures the same weakness seven times.', 'Latihan mengajari, simulasi mengukur. Simulasi tiap malam hanya mengukur kelemahan yang sama tujuh kali.']]);
+rise(-130, 70, [['DIAGNOSE', 'DIAGNOSIS'], ['DRILL', 'LATIHAN'], ['TIMED SET', 'SET BERWAKTU'], ['SECTION', 'SATU BAGIAN'], ['MOCK', 'SIMULASI']], 2.4, { sw: 146, sh: 52, step: 1.2 });
+who(-420, 60, 'b', 'RAKA', 0.6, 0.85);
+
+/* 5 · the scoring rule changes the strategy: thresholds per section, every blank is zero */
+beat(5, 46.0, 58.0, [[0.5, 'Know the *scoring rule.*', 'Pahami *aturan nilainya.*'], [3.4, 'A bar for *every* section.', 'Ambang untuk *tiap* bagian.'], [7.8, 'A blank scores zero.', 'Kosong bernilai nol.']],
+  [['Each regime scores differently, and the scoring rule changes the strategy.', 'Tiap rezim tes punya cara menilai yang berbeda, dan aturan nilai itu mengubah strateginya.'],
+   ['In the civil-service SKD there is a threshold for every section. A strong total with one section under its bar is a fail.', 'Di SKD CPNS, ada ambang batas untuk tiap bagian. Total yang tinggi dengan satu bagian di bawah ambang tetap berarti gugur.'],
+   ['And in the judgement sections every option scores something, so a blank is the only truly wrong answer.', 'Dan di bagian penilaian sikap, tiap pilihan punya nilai, sehingga jawaban kosong adalah satu-satunya jawaban yang benar-benar salah.']]);
+(function () { var hs = [140, 150, 70], labs = ['TWK', 'TIU', 'TKP'], k;
+  for (k = 0; k < 3; k++) { B(0 + k * 160, 60 - hs[k] / 2, 110, hs[k], k === 2 ? 'url(#hatch2)' : 'url(#dots)', T0 + 3.4 + k * 0.5, '', 0); tag(0 + k * 160, 96, labs[k], 3.6 + k * 0.5, [1, -1, 1][k], 18); }
+  L(pth('M', -90, -30, 'L', 420, -30), T0 + 5.4, 0.7, 5); tag(500, -30, ['THE BAR', 'AMBANG'], 6.0, 2, 18, INK); no(320, 20, 6.8, 26); })();
+tag(160, -200, ['SKD: ONE CLOCK, THREE SECTIONS', 'SKD: SATU WAKTU, TIGA BAGIAN'], 1.6, -1, 18);
+who(-420, 60, 'b', 'RAKA', 0.6, 0.85);
+
+/* 6 · the honest contract, and readiness as a list of tasks */
+beat(6, 58.0, 69.5, [[0.5, 'An *honest* lab.', 'Lab yang *jujur.*'], [3.0, 'Original practice items.', 'Soal latihan orisinal.'], [6.4, 'Readiness is a *checklist,*', 'Kesiapan itu *daftar cek,*'], [7.8, 'never a prediction.', 'bukan ramalan.']],
+  [['One more thing about this Lab. Every item is an original Metanoia practice item, labelled as such, never a leaked question.', 'Satu hal lagi tentang Lab ini. Setiap soal adalah soal latihan orisinal Metanoia, diberi label demikian, bukan soal bocoran.'],
+   ['Every number has a source and a date, and you verify it against the current announcement.', 'Setiap angka punya sumber dan tanggal, dan kamu mencocokkannya dengan pengumuman terbaru.'],
+   ['And readiness is a list of tasks you can verify. Nothing on it predicts a pass.', 'Dan kesiapan adalah daftar tugas yang bisa kamu periksa. Tak satu pun di dalamnya meramalkan kelulusan.']]);
+sheetList(60, -60, 520, ['READY?', 'SUDAH SIAP?'], [{ t: ['Facts checked in the announcement', 'Fakta dicek di pengumuman resmi'], mark: 'ok' }, { t: ['Device and route tested', 'Perangkat dan rute sudah diuji'], mark: 'ok' }, { t: ['Pacing rehearsed', 'Tempo sudah dilatih'], mark: 'ok' }, { t: ['Sleep arranged', 'Tidur sudah diatur'], mark: 'ok' }], 5.6, { step: 0.8, lh: 50 });
+who(-420, 40, 'b', 'RAKA', 0.6, 0.95);
+
+finale(69.5, ['The invitation chooses the', 'Undangan menentukan'], ['TRACK', 'JALURNYA'], [['The invitation chooses the track. The diagnostic chooses the first week.', 'Undangan menentukan jalurnya. Diagnostik menentukan minggu pertamanya.']]);
+fin();
+</script></body></html>

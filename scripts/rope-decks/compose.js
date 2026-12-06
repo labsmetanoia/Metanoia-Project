@@ -5,6 +5,7 @@
    labels, icons). Run:  node scripts/rope-decks/compose.js  (idempotent) */
 'use strict';
 require('../decks/engine.js')({
+  extend: true,
   key: 'the-rope',
   registry: 'prototype/data/lms/the-rope.js',
   dir: __dirname,

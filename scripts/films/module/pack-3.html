@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- The Pack · Module 3 "The CV Rebuild" · module film.
+     A recruiter skims Nadia's CV in seconds and finds duties, not proof. The film rebuilds it:
+     read the advertisement, fill the evidence pantry, write bullets that prove, count honestly,
+     keep one master and tailor a copy. Written from lessons 3.1 to 3.6; the story is invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 3 · From duties to proof</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-3-duties-to-proof', look: 'pack', module: 3, title: ['From duties to proof', 'Dari tugas menjadi bukti'], stops: 6, poster: 40.5 });
+
+/* 1 · a CV is a fit argument read in seconds, not a biography */
+beat(1, 0.2, 10.5, [[0.5, 'A recruiter *skims.*', 'Perekrut hanya *memindai.*'], [3.6, 'A CV is a *fit argument,*', 'CV adalah *argumen kecocokan,*'], [6.6, '~not a biography.', '~bukan biografi.']],
+  [['A recruiter gives Nadia’s CV a few seconds. That is a skim, not a read.', 'Perekrut hanya memberi CV Nadia beberapa detik. Itu memindai, bukan membaca.'],
+   ['So a CV is not the story of your life. It is an argument that you fit this job.', 'Jadi CV bukan kisah hidupmu. CV adalah argumen bahwa kamu cocok untuk pekerjaan ini.'],
+   ['Every line either raises the fit, or it goes.', 'Tiap baris harus memperkuat kecocokan itu. Kalau tidak, buang.']]);
+who(-420, 40, 'b', ['THE RECRUITER', 'SANG PEREKRUT'], 0.5, 1.1);
+pic(60, -140, 'cv', 0.9, 170, -4); pic(290, -150, 'stopwatch', 1.8, 140, 5, 2.0); tag(290, -52, ['A FEW SECONDS', 'BEBERAPA DETIK'], 2.5, 2, 20);
+chips(215, 90, [['RAISES THE FIT?', 'MEMPERKUAT KECOCOKAN?'], ['OR IT GOES', 'KALAU TIDAK, BUANG']], 6.8, { size: 21, step: 1.1 });
+
+/* 2 · become a job detective: what the advertisement asks for, and what it means */
+beat(2, 10.5, 21.5, [[0.5, 'Read the ad like a *detective.*', 'Baca iklannya seperti *detektif.*'], [5.4, '“Experience required”', '“Wajib berpengalaman”'], [7.6, '~means its benefits.', '~artinya: manfaatnya.']],
+  [['First, Nadia reads the advertisement like a detective. What do they ask for, and what do they mean?', 'Pertama, Nadia membaca iklan lowongan seperti detektif. Apa yang diminta, dan apa maksudnya?'],
+   ['“Experience required” rarely means years. It means the benefits of experience: someone who needs little hand-holding.', '“Wajib berpengalaman” jarang berarti hitungan tahun. Maksudnya manfaat dari pengalaman: orang yang tidak perlu terus dibimbing.'],
+   ['A graduate can supply most of those benefits, with evidence.', 'Lulusan baru bisa menunjukkan sebagian besar manfaat itu, asal ada buktinya.']]);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+pic(20, -130, 'doc', 0.8, 170, -3, 4); pic(150, -70, 'magnifier', 1.5, 130, 8);
+list(300, -200, [{ label: ['WHAT THEY ASK FOR', 'YANG MEREKA MINTA'] }, { label: ['WHAT THEY MEAN', 'YANG MEREKA MAKSUD'] }, { label: ['WORDS THAT RECUR', 'KATA YANG BERULANG'] }], 2.6, { gap: 84, step: 1.6 });
+note(250, 120, ['five ads, one table: the real requirements', 'lima iklan, satu tabel: syarat yang sebenarnya'], 8.4, 30, -2);
+
+/* 3 · the evidence pantry: study, work and organisations, community */
+beat(3, 21.5, 32.5, [[0.5, 'Fill the *evidence pantry.*', 'Isi *lumbung bukti.*'], [2.2, 'Three shelves.', 'Tiga rak.'], [8.0, '~you have more than you think.', '~isinya lebih banyak dari dugaanmu.']],
+  [['Before writing a word, she fills a pantry of evidence. Three shelves, thirty minutes each.', 'Sebelum menulis satu kata pun, ia mengisi lumbung bukti. Tiga rak, masing-masing tiga puluh menit.'],
+   ['Study. Work and organisations. Community.', 'Kuliah. Kerja dan organisasi. Kegiatan masyarakat.'],
+   ['The café shifts, the student-association books, the village workshop. For a graduate, they are weighed together.', 'Sif di kafe, pembukuan himpunan mahasiswa, pelatihan di desa. Bagi lulusan baru, semuanya ditimbang bersama.']]);
+row([{ ic: 'school', label: ['STUDY', 'KULIAH'], note: ['thesis, projects', 'skripsi, proyek'] }, { ic: 'people', label: ['WORK & ORGANISATIONS', 'KERJA & ORGANISASI'], note: ['café, treasurer', 'kafe, bendahara'] }, { ic: 'heart', label: ['COMMUNITY', 'MASYARAKAT'], note: ['village workshop', 'pelatihan desa'] }], -130, 2.2, { step: 1.8, x0: -140, x1: 590, size: 140 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · bullets that prove: duty against result, and the formula */
+beat(4, 32.5, 45.5, [[0.5, 'A duty proves *nothing.*', 'Tugas *tidak* membuktikan apa-apa.'], [5.0, 'A result does.', 'Hasil yang membuktikan.'], [9.0, '*Verb, what, scale, result.*', '*Kata kerja, apa, skala, hasil.*']],
+  [['Her old bullet names a duty. Anyone who held the role could write it.', 'Butir lamanya hanya menyebut tugas. Siapa pun yang pernah memegang peran itu bisa menulisnya.'],
+   ['The new one names what changed, and how big it was.', 'Butir barunya menyebut apa yang berubah, dan seberapa besar.'],
+   ['Strong verb, what, scale, result. One line a recruiter believes in seconds.', 'Kata kerja kuat, apa, skala, hasil. Satu baris yang dipercaya perekrut dalam hitungan detik.']]);
+versus(215, -110, { title: ['A DUTY', 'TUGAS'], lines: [['“Responsible for', '“Bertanggung jawab atas'], ['association finances.”', 'keuangan himpunan.”']] }, { title: ['A RESULT', 'HASIL'], lines: [['“Rebuilt the ledger;', '“Membenahi buku kas;'], ['the audit found zero', 'audit menemukan nol'], ['findings in 3 years.”', 'temuan dalam 3 tahun.”']] }, 0.9, { w: 350, gap: 400, lag: 4.2 });
+chips(215, 120, [['VERB', 'KATA KERJA'], ['WHAT', 'APA'], ['SCALE', 'SKALA'], ['RESULT', 'HASIL']], 9.0, { size: 22, step: 0.55 });
+
+/* 5 · numbers, honestly: scale, frequency, time or money can nearly always be counted; an invented number is fatal */
+beat(5, 45.5, 56.5, [[0.5, '“I have no numbers.”', '“Aku tidak punya angka.”'], [3.0, 'Almost never true.', 'Hampir selalu keliru.'], [8.2, '“About” is honest.', '“Sekitar” itu jujur.'], [9.4, '~invented is fatal.', '~mengarang itu fatal.']],
+  [['“I don’t have numbers” is almost never true.', '“Aku tidak punya angka” hampir selalu keliru.'],
+   ['Scale, frequency, time or money can nearly always be counted.', 'Skala, frekuensi, waktu, atau uang hampir selalu bisa dihitung.'],
+   ['Say “about” when you estimate. Never invent: an interviewer will ask how you measured it.', 'Pakai kata “sekitar” saat memperkirakan. Jangan pernah mengarang: pewawancara akan bertanya cara menghitungnya.']]);
+row([{ ic: 'people', label: ['SCALE', 'SKALA'], note: ['1,200 participants', '1.200 peserta'] }, { ic: 'loop', label: ['FREQUENCY', 'FREKUENSI'], note: ['every shift', 'tiap sif'] }, { ic: 'clock', label: ['TIME', 'WAKTU'], note: ['8 minutes to 5', '8 menit jadi 5'] }, { ic: 'coin', label: ['MONEY', 'UANG'], note: ['Rp 85 million', 'Rp 85 juta'] }], -140, 3.0, { step: 1.1, x0: -150, x1: 590, size: 124 });
+seal(215, 120, ['NEVER INVENT', 'JANGAN MENGARANG'], 9.4, -4, 28);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 6 · one master, many tailored copies: twenty minutes per application, two tests before sending */
+beat(6, 56.5, 68.0, [[0.5, 'One *master.* Never sent.', 'Satu *induk.* Tak pernah dikirim.'], [4.6, 'A tailored copy:', 'Salinan yang disesuaikan:'], [5.8, '*20 minutes.*', '*20 menit.*'], [8.6, '~then a stranger skims it.', '~lalu minta orang memindai.']],
+  [['Everything true and good goes into one master CV. The master is never sent.', 'Semua yang benar dan baik masuk ke satu CV induk. CV induk tidak pernah dikirim.'],
+   ['For each application she makes a copy and tailors it in twenty minutes.', 'Untuk tiap lamaran, ia membuat salinan dan menyesuaikannya dalam dua puluh menit.'],
+   ['Then two tests: a thirty-second skim by a stranger, and ten questions that must all be yes.', 'Lalu dua uji: dipindai orang lain selama tiga puluh detik, dan sepuluh pertanyaan yang semuanya harus terjawab ya.']]);
+pic(-20, -140, 'cv', 0.8, 170, -4); tag(-20, -30, ['THE MASTER', 'CV INDUK'], 1.4, -1, 20, INK);
+arr(84, -150, 196, -190, 4.4, -20, 0.4); arr(84, -130, 196, -90, 4.7, 20, 0.4);
+pic(280, -200, 'cv', 4.8, 112, 4); pic(280, -70, 'cv', 5.1, 112, -3); tag(430, -200, ['FOR THE BANK', 'UNTUK BANK'], 5.4, 2, 18); tag(450, -70, ['FOR THE START-UP', 'UNTUK START-UP'], 5.7, -2, 18);
+pic(120, 100, 'stopwatch', 5.8, 120, -4, 62.4); tag(260, 104, ['20 MINUTES', '20 MENIT'], 6.3, 2, 20);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(68.0, ['Evidence beats', 'Bukti mengalahkan'], ['ADJECTIVES', 'KATA SIFAT'], [['Evidence beats adjectives.', 'Bukti selalu mengalahkan kata sifat.']]);
+fin();
+</script></body></html>

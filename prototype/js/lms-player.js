@@ -830,6 +830,18 @@
       main = '<div class="sc-compare">' + items.slice(0, 2).map(function (x, i) {
         return '<div class="sc-cmp' + (i ? ' b' : ' a') + '">' + pic(x.img, 'top') + '<div class="sc-cmp-in"><span class="sc-ic">' + ico(x.icon) + '</span><b class="sc-lb">' + (x.l ? scEsc(T(x.l)) : n2(i)) + '</b><p>' + scEsc(scCap(T(x))) + '</p></div></div>';
       }).join('<span class="sc-vs">' + S.vs + '</span>') + '</div>';
+    } else if (layout === 'example') {
+      /* a worked example: the same case told twice, the weak version beside the strong one */
+      var exLen = Math.max.apply(null, items.slice(0, 2).map(function (x) { return T(x).length; }));
+      main = '<div class="sc-ex' + (exLen > 620 ? ' xl' : exLen > 420 ? ' lg' : exLen > 240 ? ' md' : '') + '">' + items.slice(0, 2).map(function (x, i) {
+        return '<div class="sc-exc ' + (i ? 'ok' : 'no') + '"><b class="sc-exl"><i>' + (i ? '✓' : '✕') + '</i>' + scEsc(T(x.l)) + '</b><p>' + scEsc(T(x)) + '</p></div>';
+      }).join('') + '</div>';
+    } else if (layout === 'fixes') {
+      /* mistakes and their fixes, one pair to a row */
+      var hd = spec.heads || [];
+      main = '<div class="sc-fixes n' + items.length + '">' + (hd.length === 2 ? '<div class="sc-fix hd"><i></i><b>' + scEsc(T(hd[0])) + '</b><span></span><b>' + scEsc(T(hd[1])) + '</b></div>' : '') + items.map(function (x, i) {
+        return '<div class="sc-fix"><i>' + n2(i) + '</i><p class="no">' + scEsc(T(x.l)) + '</p><span class="sc-fx-a" aria-hidden="true">→</span><p class="ok">' + scEsc(T(x)) + '</p></div>';
+      }).join('') + '</div>';
     } else if (layout === 'journey') {
       /* stations along a dashed path over the photo: a cubic curve from lower-left to upper-right, markers spaced evenly along it */
       var JW = 1456, JH = 520, n = items.length, pts = [];
@@ -878,7 +890,7 @@
     var b = sc.querySelector('.sc-body'); if (!b) return;
     var over = function () {
       if (b.scrollHeight > b.clientHeight + 2) return true;
-      var inner = sc.querySelectorAll('.sc-card,.sc-step,.sc-cmp,.sc-statement,.sc-list,.sc-bars,.sc-col,.sc-cols,.sc-strip-cell');
+      var inner = sc.querySelectorAll('.sc-card,.sc-step,.sc-cmp,.sc-statement,.sc-list,.sc-bars,.sc-col,.sc-cols,.sc-strip-cell,.sc-exc,.sc-fixes');
       for (var i = 0; i < inner.length; i++) if (inner[i].scrollHeight > inner[i].clientHeight + 2) return true;
       return false;
     };
@@ -1306,7 +1318,7 @@
       /* designed slides: the deck's words become a composed canvas in the slide player */
       var join = function (pts, L) { return pts.map(function (p) { return p[L] || p.en; }).join(' '); };
       renderMaterial(l, host, {
-        kicker: rf.kicker, title: rf.title, intro: rf.intro, compose: rf.compose,
+        kicker: rf.compose.kicker || rf.kicker, title: rf.title, intro: rf.intro, compose: rf.compose,
         slides: [{ title: rf.title, text: rf.intro || rf.title, spec: { kind: 'cover' } }]
           .concat(rf.slides.map(function (s, k) {
             var sp = rf.compose.slides[k] || {};
@@ -1319,6 +1331,16 @@
               return out.filter(Boolean).filter(function (t, i, a) { return a.indexOf(t) === i; }).join(' ');
             };
             return { title: s.h, text: { en: words('en'), id: words('id') }, points: s.points, spec: sp };
+          }))
+          /* slides the deck engine adds after the authored ones (worked example, mistakes and fixes, drills) carry their own title */
+          .concat(rf.compose.slides.slice(rf.slides.length).map(function (sp) {
+            var words = function (L) {
+              var T = function (p) { return p ? (p[L] || p.en || '') : ''; }, out = [T(sp.t), T(sp.sub)];
+              (sp.items || []).forEach(function (x) { out.push([T(x.l), T(x)].filter(Boolean).join(': ')); });
+              if (sp.band) out.push(T(sp.band));
+              return out.filter(Boolean).join(' ');
+            };
+            return { title: sp.h || sp.t, text: { en: words('en'), id: words('id') }, points: [], spec: sp };
           }))
           .concat([{ title: { en: 'What to carry forward', id: 'Yang perlu dibawa' }, text: { en: (rf.compose.takes || []).map(function (t) { return t.p.en; }).join(' '), id: (rf.compose.takes || []).map(function (t) { return t.p.id || t.p.en; }).join(' ') }, spec: { kind: 'close' } }])
       }, 'rf');
@@ -4078,7 +4100,9 @@
     if (l.videos && l.videos.length) vblocks.push({ legacy: true, videos: l.videos, placement: l.videosPlacement });
     (l.videoBlocks || []).forEach(function (b, i) { if (b && b.videos && b.videos.length) vblocks.push({ key: b.key || ('b' + (i + 1)), videos: b.videos, placement: b.placement, kicker: b.kicker, intro: b.intro, outro: b.outro }); });
     var vidsAfter = {}, vidsLead = [], vidsExhibit = [], vidsMistakes = [];   /* 'after-mistakes': films straight after the common-mistakes panel */   /* 'after-exhibit': films straight after the diagram, before the sections */   /* 'before-check': films before the knowledge check, ahead of any after-films decks */   /* 'last': films after every deck, the very last thing before the knowledge check */
+    var vidsOpen = [];   /* 'opening': a module film, ahead of the Read-first deck */
     vblocks.forEach(function (b) {
+      if (b.placement === 'opening') { vidsOpen.push(b); return; }
       if (b.placement === 'after-exhibit') { vidsExhibit.push(b); return; }
       if (b.placement === 'after-mistakes') { vidsMistakes.push(b); return; }
       var FILM_RANK = { 'before-check': 20, 'last': 40, 'closing': 60 };
@@ -4100,6 +4124,7 @@
       var n = ypm && decks.length ? Math.min(decks.length, ypm[1] ? +ypm[1] : decks.length) : 0;
       if (n) (filmsAfter[n] = filmsAfter[n] || []).push(y); else filmsLate.push(y);
     });
+    vidsOpen.forEach(function (b) { renderIntroVideos(l, innerEl, { block: b.legacy ? null : b, next: l.readFirst || decks.length ? 'material' : undefined }); });
     renderReadFirst(l, innerEl);   /* a text 'Read first' deck that frames the lesson (The Pack) */
     vidsLead.forEach(function (b) { renderIntroVideos(l, innerEl, b.legacy ? {} : { block: b }); });
     decks.forEach(function (m, k) {

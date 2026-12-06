@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- The Rope · Module 10 "Offer Evaluation and Negotiation" · module film.
+     The offer arrives and Nadia is about to say yes to the first figure she hears. The film
+     reads the offer, the contract type, the case for negotiating and the written acceptance.
+     Written from lessons 10.1 to 10.4. Figures are illustrations; the lessons say to verify
+     current rules. The story, the people and the employer are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 10 · Nothing is final until it is written</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-10-until-it-is-written', look: 'rope', module: 10, title: ['Nothing is final until it is written', 'Belum final sebelum tertulis'], stops: 6, poster: 8.5 });
+
+/* 1 · the offer: months of work become a number, and most graduates accept the first figure they hear */
+beat(1, 0.2, 10.5, [[0.5, 'The offer. By phone.', 'Tawarannya. Lewat telepon.'], [3.6, 'She almost says *yes.*', 'Ia nyaris menjawab *ya.*'], [7.0, '~ask for it in writing first.', '~minta tertulis dulu.']],
+  [['The call comes on a Thursday. They want her. There is a number.', 'Teleponnya datang hari Kamis. Mereka menginginkannya. Ada angka yang disebut.'],
+   ['After months of work, Nadia is about to say yes on the spot. Most graduates do.', 'Setelah berbulan-bulan berusaha, Nadia nyaris langsung menjawab ya. Kebanyakan lulusan baru begitu.'],
+   ['Instead she thanks them warmly, and asks for the offer in writing.', 'Namun ia memilih berterima kasih dengan hangat, lalu meminta tawarannya secara tertulis.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(40, -140, 'phone', 0.8, 150, -5); bubble(300, -170, ['“We’d like to offer you the role.”', '“Kami ingin menawarkan posisi ini.”'], 1.4, 23, 2);
+bubble(230, -40, ['“Thank you! May I have it in writing?”', '“Terima kasih! Boleh saya terima tertulis?”'], 7.0, 23, -2); ok(-40, -40, 8.4, 18);
+pic(430, 100, 'contract', 8.6, 120, 4);
+
+/* 2 · read the offer: take-home is gross minus contributions, tax and deductions; compare on annual value */
+beat(2, 10.5, 22.5, [[0.5, 'The headline is *gross.*', 'Angka utama itu *bruto.*'], [3.4, 'Take-home is less.', 'Yang diterima lebih kecil.'], [8.4, 'Compare the *annual* value.', 'Bandingkan nilai *tahunan.*']],
+  [['The headline figure is gross. What reaches her account is gross minus contributions, tax and deductions.', 'Angka utama adalah gaji bruto. Yang masuk ke rekeningnya adalah bruto dikurangi iuran, pajak, dan potongan.'],
+   ['It is always an estimate, and every regulatory figure is checked before she relies on it.', 'Itu selalu perkiraan, dan setiap angka aturan diperiksa dulu sebelum ia andalkan.'],
+   ['To compare two offers, she uses the value over a whole year: salary, the holiday allowance, bonus, benefits.', 'Untuk membandingkan dua tawaran, ia memakai nilai setahun penuh: gaji, THR, bonus, dan tunjangan.']]);
+sheetList(40, -70, 480, ['THE OFFER, READ PROPERLY', 'TAWARAN, DIBACA BENAR'], [{ t: ['Gross monthly pay', 'Gaji bruto bulanan'] }, { t: ['minus contributions and tax', 'dikurangi iuran dan pajak'] }, { t: ['= estimated take-home', '= perkiraan gaji bersih'] }, { t: ['Annual value, with allowances', 'Nilai tahunan, plus tunjangan'], mark: 'ok' }], 0.9, { step: 1.7, lh: 52 });
+pic(450, -140, 'coin', 8.2, 130, 4); tag(450, -44, ['PER YEAR', 'PER TAHUN'], 8.8, 2, 20, INK);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · the contract: fixed-term or permanent; probation belongs only to the permanent kind */
+beat(3, 22.5, 34.5, [[0.5, 'Which *contract?*', '*Kontrak* yang mana?'], [2.6, 'Fixed-term, or permanent.', 'Waktu tertentu, atau tetap.'], [8.0, 'Probation in a fixed-term', 'Masa percobaan di kontrak'], [9.2, 'contract is a *red flag.*', 'waktu tertentu: *waspada.*']],
+  [['Then the contract. Two kinds: a fixed-term contract, called PKWT, and a permanent one, PKWTT.', 'Lalu kontraknya. Ada dua jenis: kontrak waktu tertentu atau PKWT, dan kontrak tetap atau PKWTT.'],
+   ['Probation belongs only to the permanent kind, and for three months at most.', 'Masa percobaan hanya ada di kontrak tetap, dan paling lama tiga bulan.'],
+   ['Probation inside a fixed-term contract is a red flag. So is a service bond she has not read. Asking for a few working days to review is normal.', 'Masa percobaan di dalam kontrak waktu tertentu patut diwaspadai. Begitu juga ikatan dinas yang belum ia baca. Meminta beberapa hari kerja untuk menelaah itu wajar.']]);
+versus(215, -100, { title: ['PKWT · FIXED-TERM', 'PKWT · WAKTU TERTENTU'], lines: [['an end date,', 'ada tanggal berakhir,'], ['no probation', 'tanpa masa percobaan']] }, { title: ['PKWTT · PERMANENT', 'PKWTT · TETAP'], lines: [['no end date,', 'tanpa tanggal berakhir,'], ['probation: 3 months', 'masa percobaan: maksimal'], ['at most', '3 bulan']] }, 0.9, { w: 350, gap: 400, lag: 2.6 });
+pic(110, 120, 'warn', 8.0, 104, -4); tag(330, 124, ['VERIFY THE CURRENT RULES', 'PERIKSA ATURAN TERBARU'], 8.8, 1, 18, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · to negotiate or not: a fixed package is clarified, a band is negotiated; one page before any call */
+beat(4, 34.5, 46.0, [[0.5, 'Negotiate, or not?', 'Negosiasi, atau tidak?'], [2.6, 'Fixed pay: *clarify.*', 'Gaji tetap: *perjelas.*'], [5.0, 'A band: *one request.*', 'Rentang gaji: *satu permintaan.*'], [9.0, '~with a page of preparation.', '~siapkan satu halaman dulu.']],
+  [['Should she negotiate? It depends how they pay.', 'Perlukah ia bernegosiasi? Tergantung cara mereka menetapkan gaji.'],
+   ['A structured programme with a fixed package is clarified, not negotiated. A band can be negotiated, once.', 'Program terstruktur dengan paket tetap cukup diperjelas, bukan dinegosiasikan. Gaji yang berupa rentang bisa dinegosiasikan, satu kali.'],
+   ['Either way she prepares one page: her range, her walk-away point, two priorities, and her evidence.', 'Apa pun itu, ia menyiapkan satu halaman: rentang gajinya, batas bawahnya, dua prioritas, dan bukti pendukungnya.']]);
+row([{ ic: 'pillar', label: ['FIXED: CLARIFY', 'TETAP: PERJELAS'] }, { ic: 'scales', label: ['BAND: ASK ONCE', 'RENTANG: SEKALI'] }], -140, 2.4, { step: 2.4, x0: -130, x1: 270, size: 130 });
+sheetList(420, -90, 250, ['ONE PAGE', 'SATU HALAMAN'], [{ t: ['Range', 'Rentang'] }, { t: ['Walk-away', 'Batas bawah'] }, { t: ['Two priorities', 'Dua prioritas'] }, { t: ['Evidence', 'Bukti'] }], 7.0, { step: 0.6, lh: 44, size: 23 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · the conversation itself: thank, understand, one reasoned request, pause, alternatives, confirm in writing */
+beat(5, 46.0, 58.0, [[0.5, '*Six steps.* One round.', '*Enam langkah.* Satu putaran.'], [10.0, '~then let the silence sit.', '~lalu biarkan hening sejenak.']],
+  [['The conversation has six steps, and one or two rounds at most.', 'Percakapannya punya enam langkah, dan paling banyak satu atau dua putaran.'],
+   ['Thank them. Understand the package. Make one reasoned request. Then pause.', 'Ucapkan terima kasih. Pahami paketnya. Ajukan satu permintaan beralasan. Lalu diam sejenak.'],
+   ['If the answer is no, ask about alternatives. And whatever is agreed, confirm it in writing.', 'Kalau jawabannya tidak, tanyakan alternatifnya. Dan apa pun yang disepakati, konfirmasikan secara tertulis.']]);
+rise(-140, 80, [['THANK', 'TERIMA KASIH'], ['UNDERSTAND', 'PAHAMI'], ['ONE REQUEST', 'SATU PERMINTAAN'], ['PAUSE', 'JEDA'], ['ALTERNATIVES', 'ALTERNATIF'], ['IN WRITING', 'TERTULIS']], 1.2, { sw: 124, sh: 46, step: 1.3 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · deciding: accept in writing with every agreed term; decline promptly, gratefully and briefly */
+beat(6, 58.0, 69.5, [[0.5, 'Then *decide.*', 'Lalu *putuskan.*'], [2.6, 'Accept in writing.', 'Terima secara tertulis.'], [6.0, 'Decline: prompt, grateful.', 'Menolak: segera, santun.'], [9.0, '~you will meet them again.', '~kalian akan bertemu lagi.']],
+  [['Then she decides, with her own criteria weighted before she scores the options.', 'Lalu ia memutuskan, dengan kriterianya sendiri yang dibobot dulu sebelum menilai pilihan.'],
+   ['She accepts in writing, with every agreed term listed, and keeps a copy of everything.', 'Ia menerima secara tertulis, dengan semua ketentuan yang disepakati tercantum, dan menyimpan salinan semuanya.'],
+   ['The other offer she declines promptly, gratefully and briefly. She will meet those people again.', 'Tawaran yang lain ia tolak dengan segera, penuh terima kasih, dan singkat. Kelak ia akan bertemu orang-orang itu lagi.']]);
+pic(20, -130, 'contract', 2.4, 170, -4); ok(110, -190, 3.6, 22); tag(20, -22, ['ACCEPT IN WRITING', 'TERIMA TERTULIS'], 3.0, -1, 19);
+pic(400, -130, 'mail', 5.8, 150, 4); tag(400, -34, ['DECLINE GRACEFULLY', 'MENOLAK DENGAN SANTUN'], 6.4, 2, 18, INK);
+note(215, 110, ['never accept while planning to leave', 'jangan menerima sambil berniat pergi'], 9.0, 32, -2);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(69.5, ['Nothing is final until it is', 'Belum final sebelum'], ['WRITTEN', 'TERTULIS'], [['Read it, value it, and confirm it. Nothing is final until it is written.', 'Baca, hitung nilainya, lalu konfirmasikan. Belum final sebelum tertulis.']]);
+fin();
+</script></body></html>

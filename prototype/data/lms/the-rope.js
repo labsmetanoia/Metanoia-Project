@@ -86,6 +86,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Mengenali empat gaya pewawancara yang umum dan menyesuaikan diri dengan masing-masing."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-1-one-decision-en.mp4",
+        "id": "../../assets/lms/films/rope-1-one-decision-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-1-one-decision-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-1-one-decision-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-1-one-decision-en.vtt",
+        "id": "../../assets/lms/films/rope-1-one-decision-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "One decision, three questions",
+        "id": "Satu keputusan, tiga pertanyaan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “One decision, three questions”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Satu keputusan, tiga pertanyaan”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/fg-sprint-interview.jpg",
@@ -116,6 +149,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "You are deciding too, and sharp, informed questions make you look more serious",
          "id": "Kamu juga sedang memutuskan, dan pertanyaan tajam yang didukung riset membuatmu terlihat lebih serius"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -300,8 +337,162 @@ window.MT_LMS['the-rope'] = {
           "en": "sharp, informed questions",
           "id": "pertanyaan tajam yang didukung riset"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Why should we hire you?”",
+          "id": "“Kenapa kami harus merekrut Anda?”"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Saya orangnya pekerja keras, cepat belajar, dan bisa bekerja dalam tim. Saya yakin bisa berkontribusi untuk perusahaan ini.”",
+           "id": "“Saya orangnya pekerja keras, cepat belajar, dan bisa bekerja dalam tim. Saya yakin bisa berkontribusi untuk perusahaan ini.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Tiga alasan singkat. Pertama, peran ini banyak pekerjaan rekonsiliasi; saya sudah melakukannya selama internship di operasional bank, laporan harian untuk tiga cabang, dan selisih terminal yang berulang berhasil saya tandai sehingga koreksi manual berkurang sekitar 30 menit per hari. Kedua, saya terbiasa bekerja dengan target. Saya mengumpulkan sponsor Rp85 juta dari sebelas sponsor untuk kompetisi nasional dengan tim enam orang. Ketiga, saya ingin berkarier di operasional, bukan hanya mencari pekerjaan pertama; itu sebabnya saya melamar officer programme, bukan posisi frontliner.”",
+           "id": "“Ada tiga alasan singkat. Pertama, posisi ini banyak berisi pekerjaan rekonsiliasi, dan itu sudah saya kerjakan selama magang di operasional bank: laporan harian untuk tiga cabang. Selisih terminal yang terus berulang berhasil saya tandai, sehingga koreksi manual berkurang sekitar 30 menit per hari. Kedua, saya terbiasa bekerja dengan target. Bersama tim berenam, saya mengumpulkan dana Rp85 juta dari sebelas sponsor untuk kompetisi nasional. Ketiga, saya memang ingin berkarier di operasional, bukan sekadar mencari pekerjaan pertama. Karena itu saya melamar ODP, bukan posisi frontliner.”"
+          }
+         ],
+         "sub": {
+          "en": "The recruiter at Bank Sinar Nusantara’s officer programme screen asks Nadia, fifteen minutes in: “Kenapa kami harus merekrut Anda?”",
+          "id": "Lima belas menit setelah wawancara penyaringan ODP (Officer Development Program) Bank Sinar Nusantara dimulai, perekrut bertanya kepada Nadia: “Kenapa kami harus merekrut Anda?”"
+         },
+         "band": {
+          "en": "The weak answer is three claims, zero evidence, identical to every other candidate.",
+          "id": "Jawaban yang lemah berisi tiga klaim tanpa satu pun bukti, dan sama persis dengan jawaban kandidat lain."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Preparing “answers” instead of evidence",
+            "id": "Menyiapkan “jawaban”, bukan bukti"
+           },
+           "en": "Prepare ten real stories deeply (Module 2); answers follow from them.",
+           "id": "Siapkan sepuluh cerita nyata secara mendalam (Modul 2); jawabannya akan mengalir dari situ."
+          },
+          {
+           "l": {
+            "en": "Treating the interviewer as an opponent",
+            "id": "Menganggap pewawancara sebagai lawan"
+           },
+           "en": "They want you to be the answer; give them the evidence to justify saying yes.",
+           "id": "Mereka berharap kamulah jawabannya; berikan bukti supaya mereka punya alasan untuk berkata “ya”."
+          },
+          {
+           "l": {
+            "en": "Assuming the first five minutes decide everything",
+            "id": "Mengira lima menit pertama menentukan segalanya"
+           },
+           "en": "A nervous start is recoverable; a weak middle is not.",
+           "id": "Awal yang gugup masih bisa dipulihkan; bagian tengah yang lemah tidak."
+          },
+          {
+           "l": {
+            "en": "Not preparing questions of your own",
+            "id": "Tidak menyiapkan pertanyaan sendiri"
+           },
+           "en": "At least three per stage (Module 8).",
+           "id": "Paling sedikit tiga pertanyaan untuk setiap tahap (Modul 8)."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "The uncertainty audit",
+           "id": "Mendata keraguan perusahaan",
+           "d": {
+            "en": "Write down the three biggest uncertainties an employer would have about hiring you for your top target.",
+            "id": "Tulis tiga keraguan terbesar yang mungkin dimiliki perusahaan sebelum merekrut kamu untuk sasaran utamamu."
+           }
+          },
+          {
+           "icon": "question",
+           "en": "Classify ten questions",
+           "id": "Kelompokkan sepuluh pertanyaan",
+           "d": {
+            "en": "Sort these into Can do / Will do / Will fit (some fit more than one).",
+            "id": "Kelompokkan pertanyaan berikut ke Bisa / Mau / Cocok (sebagian masuk lebih dari satu)."
+           }
+          },
+          {
+           "icon": "chat",
+           "en": "Probe yourself",
+           "id": "Gali dirimu sendiri",
+           "d": {
+            "en": "Pick one achievement from your CV.",
+            "id": "Pilih satu pencapaian di CV-mu."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -1245,6 +1436,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Interviewers compare notes after you leave; one source of truth keeps your numbers identical in every room",
          "id": "Para pewawancara mencocokkan catatan setelah kamu pulang; satu catatan fakta menjaga angkamu tetap sama di setiap ruangan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -1487,8 +1682,162 @@ window.MT_LMS['the-rope'] = {
           "en": "one source of truth",
           "id": "satu catatan fakta"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Tell me about a time you solved a difficult problem.”",
+          "id": "“Ceritakan saat Anda memecahkan masalah yang sulit.”"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Score 2: “Waktu internship, ada masalah data yang tidak cocok. Kami tim mencari tahu penyebabnya dan akhirnya berhasil diselesaikan. Dari situ saya belajar pentingnya teliti.”",
+           "id": "Nilai 2: “Waktu magang, ada masalah data yang tidak cocok. Kami satu tim mencari tahu penyebabnya dan akhirnya berhasil diselesaikan. Dari situ saya belajar pentingnya teliti.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Score 4: “Di minggu ketiga internship di operasional cabang, laporan rekonsiliasi harian untuk tiga cabang selisih hampir setiap hari, dan tiap selisih makan waktu teller sekitar tiga puluh menit koreksi manual. Supervisor minta saya cari polanya. Saya ambil data tiga bulan dan kelompokkan per jenis transaksi, ternyata sebagian besar selisih berasal dari satu terminal yang pengaturannya berbeda. Saya usulkan perbaikan pengaturan dan checklist penutupan dengan satu langkah cek terminal, dan uji coba di satu shift dulu supaya tidak mengganggu operasional. Setelah perbaikan, koreksi manual berkurang sekitar tiga puluh menit per hari, dan checklist-nya masih dipakai tim cabang. Kalau mengulang, saya akan libatkan teller sejak awal; minggu pertama ada resistensi karena mereka merasa diawasi.”",
+           "id": "Nilai 4: “Di minggu ketiga magang di operasional cabang, laporan rekonsiliasi harian untuk tiga cabang hampir selalu selisih, dan setiap selisih menyita sekitar tiga puluh menit waktu teller untuk koreksi manual. Supervisor meminta saya mencari polanya. Saya mengambil data tiga bulan dan mengelompokkannya per jenis transaksi. Ternyata sebagian besar selisih berasal dari satu terminal yang pengaturannya berbeda. Saya mengusulkan perbaikan pengaturan dan checklist penutupan dengan satu langkah pengecekan terminal, lalu mengujinya di satu sif dulu supaya operasional tidak terganggu. Setelah diperbaiki, koreksi manual berkurang sekitar tiga puluh menit per hari, dan checklist-nya masih dipakai tim cabang sampai sekarang. Kalau diulang, saya akan melibatkan teller sejak awal, karena di minggu pertama mereka sempat menolak; mereka merasa diawasi.”"
+          }
+         ],
+         "sub": {
+          "en": "The same question, the same internship, two answers. Rate each against the anchor table before reading why.",
+          "id": "Pertanyaan yang sama, pengalaman magang yang sama, dua jawaban. Beri nilai masing-masing dengan tabel jangkar sebelum membaca penjelasannya."
+         },
+         "band": {
+          "en": "Specific time and place; owned (“saya ambil data… saya usulkan”); reasoned (“uji coba di satu shift dulu supaya…”); a result with honest scale (about thirty minutes a day, a checklist still in use); reflection with a real lesson.",
+          "id": "Waktu dan tempatnya spesifik; jelas milik sendiri (“saya mengambil data… saya mengusulkan”); beralasan (“mengujinya di satu sif dulu supaya…”); ada hasil dengan ukuran yang jujur (sekitar tiga puluh menit sehari, checklist yang masih dipakai); ada refleksi dengan pelajaran nyata."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Hypothetical answers to behavioural questions (“I would…”)",
+            "id": "Menjawab pertanyaan perilaku dengan berandai-andai (“Saya akan…”)"
+           },
+           "en": "A real situation, past tense, with your action; the anchor gives hypotheticals a 1.",
+           "id": "Ceritakan situasi nyata, dalam bentuk lampau, lengkap dengan tindakanmu; jangkar memberi nilai 1 untuk jawaban berandai-andai."
+          },
+          {
+           "l": {
+            "en": "Stopping at the action without a result",
+            "id": "Berhenti di tindakan tanpa menyebut hasil"
+           },
+           "en": "“Apa hasilnya?” is the next probe; answer it before it is asked.",
+           "id": "“Apa hasilnya?” adalah galian berikutnya; jawab sebelum ditanya."
+          },
+          {
+           "l": {
+            "en": "Forcing a number where none exists, or inventing one",
+            "id": "Memaksakan angka padahal tidak ada, atau mengarangnya"
+           },
+           "en": "An observable outcome is honest and scores; an invented figure fails the second probe and the debrief.",
+           "id": "Hasil yang bisa diamati itu jujur dan tetap dinilai; angka karangan akan tumbang di galian kedua dan di rapat evaluasi."
+          },
+          {
+           "l": {
+            "en": "Changing details between rounds",
+            "id": "Mengubah detail antarbabak"
+           },
+           "en": "One source of truth, the Story Bank, for every number, date and name.",
+           "id": "Satu sumber fakta, yaitu Bank Cerita, untuk setiap angka, tanggal, dan nama."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "Score three answers",
+           "id": "Nilai tiga jawaban",
+           "d": {
+            "en": "Three answers to “Tell me about working under pressure.” Rate each 1–4 with the anchor table and name the missing feature.",
+            "id": "Berikut tiga jawaban untuk “Ceritakan saat Anda bekerja di bawah tekanan.” Beri nilai 1–4 untuk masing-masing dengan tabel jangkar, lalu sebutkan ciri yang hilang."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Upgrade a 2 to a 4",
+           "id": "Naikkan nilai 2 menjadi 4",
+           "d": {
+            "en": "Take answer B and rewrite it with the five features, using only facts you can defend.",
+            "id": "Ambil jawaban B dan tulis ulang dengan kelima ciri, memakai fakta yang bisa kamu pertanggungjawabkan saja."
+           }
+          },
+          {
+           "icon": "mic",
+           "en": "Count your saya",
+           "id": "Hitung “saya”-mu",
+           "d": {
+            "en": "Record yourself telling one team story for 60–90 seconds.",
+            "id": "Rekam dirimu menceritakan satu cerita kerja tim selama 60–90 detik."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -2317,6 +2666,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Personal questions are common in Indonesia: address the concern behind them without over-sharing",
          "id": "Pertanyaan pribadi lazim di Indonesia; jawab kekhawatiran di baliknya tanpa bercerita berlebihan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -2646,8 +2999,162 @@ window.MT_LMS['the-rope'] = {
           "en": "without over-sharing",
           "id": "tanpa bercerita berlebihan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Di mana Anda lima tahun lagi?” (officer programme, bank)",
+          "id": "“Di mana Anda lima tahun lagi?” (ODP, bank)"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Saya ingin punya usaha sendiri.”, or, “Mungkin di posisi Bapak.”",
+           "id": "“Saya ingin punya usaha sendiri.”, atau, “Mungkin di posisi Bapak.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Saya ingin sudah menguasai operasional dan kredit dengan baik; idealnya sudah memegang tanggung jawab penuh atas satu unit atau portofolio. Program officer programme di sini memberi rotasi di tiga fungsi di tahun pertama, dan itu jalur yang saya cari. Yang paling ingin saya bangun adalah kemampuan membaca risiko nasabah, karena itu yang saya lihat paling membedakan orang operasional yang baik.”",
+           "id": "“Saya ingin sudah menguasai operasional dan kredit dengan baik, idealnya sudah memegang tanggung jawab penuh atas satu unit atau satu portofolio. Program ODP di sini memberi rotasi di tiga fungsi pada tahun pertama, dan jalur seperti itulah yang saya cari. Kemampuan yang paling ingin saya bangun adalah membaca risiko nasabah, karena menurut pengamatan saya, itulah yang paling membedakan orang operasional yang baik.”"
+          }
+         ],
+         "sub": {
+          "en": "The HR interviewer at Bank Sinar Nusantara asks the five-year question. The hidden concern is “will you stay, and are you realistic?”",
+          "id": "Pewawancara HR Bank Sinar Nusantara menanyakan soal lima tahun lagi. Kekhawatiran tersembunyinya: “Apakah kamu akan bertahan, dan apakah harapanmu realistis?”"
+         },
+         "band": {
+          "en": "The first weak answer signals leaving; the second is a cliché that can land as arrogant in a formal room.",
+          "id": "Jawaban lemah pertama memberi sinyal akan keluar; yang kedua klise dan di ruangan yang formal bisa terkesan sombong."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Answering a behavioural question hypothetically",
+            "id": "Menjawab pertanyaan perilaku dengan berandai-andai"
+           },
+           "en": "“Tell me about a time” wants the past tense and a real situation.",
+           "id": "“Ceritakan saat Anda…” meminta bentuk lampau dan situasi yang nyata."
+          },
+          {
+           "l": {
+            "en": "Answering a motivational question with a STAR story that never says why this company",
+            "id": "Menjawab pertanyaan motivasi dengan cerita STAR yang tidak pernah menyebut kenapa perusahaan ini"
+           },
+           "en": "REC: one researched fact, one experience, one contribution (Module 4).",
+           "id": "REC: satu fakta dari riset, satu pengalaman, satu kontribusi (Modul 4)."
+          },
+          {
+           "l": {
+            "en": "Rambling to fill silence",
+            "id": "Bicara bertele-tele untuk mengisi keheningan"
+           },
+           "en": "Wait, or hand the turn back in one sentence.",
+           "id": "Tunggu, atau kembalikan giliran bicara dengan satu kalimat."
+          },
+          {
+           "l": {
+            "en": "Bluffing on technical questions",
+            "id": "Menggertak di pertanyaan teknis"
+           },
+           "en": "What you know → reasoning aloud → how you would find out.",
+           "id": "Yang kamu tahu → bernalar dengan suara keras → cara kamu akan mencari tahu."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "list",
+           "en": "Type-spotting speed drill",
+           "id": "Kenali jenisnya secepat mungkin",
+           "d": {
+            "en": "Classify each in under eight seconds.",
+            "id": "Golongkan setiap pertanyaan dalam waktu kurang dari delapan detik."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Hidden-concern rewrite",
+           "id": "Tulis ulang dengan kekhawatiran tersembunyinya",
+           "d": {
+            "en": "For three questions on your own target list, the ones you least want to be asked, write the hidden concern in one line, then one sentence that addresses it truthfully.",
+            "id": "Pilih tiga pertanyaan dari daftar sasaranmu sendiri, yaitu pertanyaan yang paling tidak ingin kamu dengar."
+           }
+          },
+          {
+           "icon": "brain",
+           "en": "Silence drill",
+           "id": "Tahan dalam diam",
+           "d": {
+            "en": "Record one full answer to any behavioural question, then stay silent for six seconds after your last sentence.",
+            "id": "Rekam satu jawaban lengkap untuk pertanyaan perilaku apa pun, lalu diam selama enam detik setelah kalimat terakhirmu."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 8 slides",
+        "id": "Baca dulu · 8 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 5 slides",
@@ -3714,6 +4221,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Eight formats, one preparation habit; rehearse each one before it is the one you face",
          "id": "Delapan format, satu kebiasaan persiapan; latih setiap format sebelum kamu harus menghadapinya"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -3976,8 +4487,153 @@ window.MT_LMS['the-rope'] = {
           "en": "rehearse each one",
           "id": "latih setiap format"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Willing to be placed anywhere in the country?” The screen",
+          "id": "“Bersedia ditempatkan di seluruh Indonesia?” Tahap penyaringan"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Hmm… tergantung sih, Bu. Kalau bisa di Jawa. Tapi kalau memang harus, ya saya coba dulu, nanti lihat.”",
+           "id": "“Hmm… tergantung sih, Bu. Kalau bisa di Jawa. Tapi kalau memang harus, ya saya coba dulu, nanti lihat.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Bersedia, Bu. Saya sudah membaca ketentuan penempatan dua tahun pertama sebelum mendaftar, dan saya sudah membicarakannya dengan keluarga. Kalau boleh tahu, apakah penempatan pertama biasanya diumumkan sebelum atau sesudah penandatanganan kontrak?”",
+           "id": "“Bersedia, Bu. Saya sudah membaca ketentuan penempatan dua tahun pertama sebelum mendaftar, dan saya sudah membicarakannya dengan keluarga. Kalau boleh tahu, apakah penempatan pertama biasanya diumumkan sebelum atau sesudah penandatanganan kontrak?”"
+          }
+         ],
+         "sub": {
+          "en": "The Bank Sinar Nusantara recruiter, on a fifteen-minute call, asks the placement question. Nadia knows the officer programme places anywhere for the first two years.",
+          "id": "Lewat telepon lima belas menit, perekrut Bank Sinar Nusantara menanyakan soal penempatan. Nadia tahu peserta ODP bisa ditempatkan di mana saja selama dua tahun pertama."
+         },
+         "band": {
+          "en": "A screen tests eligibility, and the recruiter is listening for a clean yes or a clean no; “coba dulu, nanti lihat” is the profile of the trainee who resigns after placement, which is exactly the hidden concern.",
+          "id": "Tahap penyaringan menguji kelayakan, dan perekrut sedang menunggu “ya” yang jelas atau “tidak” yang jelas. Jawaban “coba dulu, nanti lihat” adalah ciri peserta yang mengundurkan diri setelah ditempatkan, dan itulah persis kekhawatiran tersembunyinya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Preparing only for the HR interview",
+            "id": "Hanya bersiap untuk wawancara HR"
+           },
+           "en": "Map every stage; the user round usually decides.",
+           "id": "Petakan semua tahapnya; babak user biasanya yang menentukan."
+          },
+          {
+           "l": {
+            "en": "Treating the psychologist interview as a performance",
+            "id": "Menganggap wawancara dengan psikolog sebagai panggung pertunjukan"
+           },
+           "en": "Honest and consistent with the tests you just sat.",
+           "id": "Jujur dan konsisten dengan tes yang baru saja kamu kerjakan."
+          },
+          {
+           "l": {
+            "en": "Not checking the interviewer’s role",
+            "id": "Tidak mencari tahu jabatan pewawancara"
+           },
+           "en": "Look them up; prepare for the person and their uncertainty.",
+           "id": "Cari tahu tentang mereka; bersiaplah untuk orangnya dan keraguannya."
+          },
+          {
+           "l": {
+            "en": "Ignoring eligibility questions until they are asked",
+            "id": "Mengabaikan pertanyaan soal kelayakan sampai benar-benar ditanya"
+           },
+           "en": "Truthful one-line answers on placement, bond, salary and start date before the screen.",
+           "id": "Siapkan jawaban jujur satu kalimat soal penempatan, ikatan dinas, gaji, dan tanggal mulai kerja sebelum tahap penyaringan."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Two drills turn this lesson into practice",
+          "id": "Dua latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Two drills",
+          "id": "Dua latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "doc",
+           "en": "Build your format map (Kit item)",
+           "id": "Susun peta formatmu (isi Perangkat)",
+           "d": {
+            "en": "For your Top 3 targets, fill one row per stage.",
+            "id": "Untuk tiga sasaran utamamu, isi satu baris untuk setiap tahap."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Invitation decoding",
+           "id": "Membaca undangan",
+           "d": {
+            "en": "Extract format, duration, interviewer and implied test from each.",
+            "id": "Dari setiap undangan berikut, temukan format, durasi, pewawancara, dan apa yang sebenarnya akan diuji."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 6 slides",
+        "id": "Baca dulu · 6 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 3 slides",
@@ -4928,6 +5584,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Step 5 is your own format map; compare it with Nadia’s plan, never copy it",
          "id": "Langkah 5 adalah peta formatmu sendiri; bandingkan dengan rencana Nadia, jangan menyalinnya"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -5027,6 +5687,67 @@ window.MT_LMS['the-rope'] = {
           "en": "never copy it",
           "id": "jangan menyalinnya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Mapping the generic track instead of the invitation",
+            "id": "Memetakan pola umum, bukan isi undangan"
+           },
+           "en": "The invitation names the stages; the table is only the pattern.",
+           "id": "Undangan menyebutkan tahap yang sebenarnya; tabel hanya memberi gambaran pola."
+          },
+          {
+           "l": {
+            "en": "Uncertainties that could be about any graduate",
+            "id": "Keraguan yang berlaku untuk lulusan mana saja"
+           },
+           "en": "Draw each one from a line in her profile.",
+           "id": "Ambil setiap keraguan dari satu baris di profil Nadia."
+          },
+          {
+           "l": {
+            "en": "A plan that prepares for all four equally",
+            "id": "Rencana yang membagi waktu rata untuk keempatnya"
+           },
+           "en": "Deadline first, reuse second; say what you leave out.",
+           "id": "Dahulukan tenggat, lalu persiapan yang berguna untuk lebih dari satu proses. Sebutkan apa yang kamu tunda."
+          },
+          {
+           "l": {
+            "en": "Questions the invitation already answered",
+            "id": "Menanyakan hal yang sudah dijelaskan di undangan"
+           },
+           "en": "Ask about the stage ahead, to the person who can answer.",
+           "id": "Tanyakan tentang tahap berikutnya, kepada orang yang bisa menjawabnya."
+          }
+         ]
         }
        ]
       },
@@ -6293,6 +7014,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Memilih sepuluh cerita yang mencakup kompetensi paling sering diuji oleh perusahaan sasaranmu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-2-ten-true-stories-en.mp4",
+        "id": "../../assets/lms/films/rope-2-ten-true-stories-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-2-ten-true-stories-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-2-ten-true-stories-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-2-ten-true-stories-en.vtt",
+        "id": "../../assets/lms/films/rope-2-ten-true-stories-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Ten true stories",
+        "id": "Sepuluh cerita nyata"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Ten true stories”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Sepuluh cerita nyata”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-writing.jpg",
@@ -6323,6 +7077,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Ten stories covering two or three slots each answer forty-plus questions",
          "id": "Sepuluh cerita yang masing-masing mengisi dua atau tiga slot bisa menjawab lebih dari empat puluh pertanyaan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -6620,8 +7378,166 @@ window.MT_LMS['the-rope'] = {
           "en": "forty-plus questions",
           "id": "lebih dari empat puluh pertanyaan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Raw material → story candidate",
+          "id": "Bahan mentah → calon cerita"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Saya ketua panitia seminar nasional di kampus. Acaranya besar, pesertanya dari banyak kampus, dan saya mengoordinasi semua divisi supaya acara berjalan lancar.”",
+           "id": "“Saya ketua panitia seminar nasional di kampus. Acaranya besar, pesertanya dari banyak kampus, dan saya mengoordinasi semua divisi supaya acara berjalan lancar.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Dua minggu sebelum seminar, pembicara utama membatalkan. Saya yang menghubungi tiga alternatif dan meyakinkan satu dosen tamu dari kampus lain dalam 48 jam. Saya kirim ringkasan satu halaman tentang audiens dan topiknya supaya beliau bisa memutuskan cepat. Seminar jalan sesuai jadwal dengan 300 peserta, dan panitia tahun berikutnya memakai daftar cadangan pembicara yang saya buat.”",
+           "id": "“Dua minggu sebelum seminar, pembicara utama membatalkan. Saya yang menghubungi tiga alternatif dan meyakinkan satu dosen tamu dari kampus lain dalam 48 jam. Saya kirim ringkasan satu halaman tentang audiens dan topiknya supaya beliau bisa memutuskan cepat. Seminar jalan sesuai jadwal dengan 300 peserta, dan panitia tahun berikutnya memakai daftar cadangan pembicara yang saya buat.”"
+          }
+         ],
+         "em": {
+          "en": "story candidate",
+          "id": "calon cerita"
+         },
+         "sub": {
+          "en": "The same line from Nadia’s CV, “Ketua panitia seminar nasional”, offered as an answer to “Tell me about a time you took initiative.”",
+          "id": "Baris yang sama dari CV Nadia, “Ketua panitia seminar nasional”, dipakai untuk menjawab “Ceritakan saat Anda mengambil inisiatif.”"
+         },
+         "band": {
+          "en": "The weak answer is a title with adjectives: no situation, no personal action, no result. A 1 on any anchor.",
+          "id": "Jawaban yang lemah hanyalah jabatan ditambah kata sifat: tidak ada situasi, tidak ada tindakan pribadi, tidak ada hasil. Di skala penilaian mana pun, nilainya 1."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Choosing by title size",
+            "id": "Memilih berdasarkan besarnya jabatan"
+           },
+           "en": "Choose by specific, owned, result; titles are context.",
+           "id": "Pilih yang spesifik, milikmu, dan ada hasilnya. Jabatan cukup menjadi latar."
+          },
+          {
+           "l": {
+            "en": "Ten stories from one organisation",
+            "id": "Sepuluh cerita dari satu organisasi"
+           },
+           "en": "Interviewers want range: no more than four from one setting.",
+           "id": "Pewawancara ingin melihat keragaman: maksimal empat cerita dari satu latar."
+          },
+          {
+           "l": {
+            "en": "Skipping failure stories",
+            "id": "Melewatkan cerita kegagalan"
+           },
+           "en": "A real, moderate setback with what you did next (Lesson 2.3).",
+           "id": "Siapkan satu kegagalan nyata berskala sedang dan apa yang kamu lakukan sesudahnya (Pelajaran 2.3)."
+          },
+          {
+           "l": {
+            "en": "Inventing or borrowing stories",
+            "id": "Mengarang atau meminjam cerita"
+           },
+           "en": "They collapse under probing and violate the honesty line; mine harder instead.",
+           "id": "Cerita seperti ini runtuh saat digali dan melanggar prinsip kejujuran. Lebih baik menggali lebih dalam."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Mine for 25",
+           "id": "Gali 25 cerita",
+           "d": {
+            "en": "Open your Evidence Pantry from The Pack (or your CV) and run the five prompts over every item, then over the experiences that are not on the CV.",
+            "id": "Buka Lemari Bukti dari The Pack (atau CV-mu), lalu ajukan lima pemancing untuk setiap butirnya."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "Filter",
+           "id": "Saring",
+           "d": {
+            "en": "Mark each candidate with three ticks or crosses.",
+            "id": "Beri setiap calon cerita tiga tanda centang atau silang."
+           }
+          },
+          {
+           "icon": "target",
+           "en": "Cover",
+           "id": "Petakan",
+           "d": {
+            "en": "Assign each survivor to every grid slot it can serve (most serve two or three).",
+            "id": "Masukkan setiap cerita yang lolos ke semua slot kisi yang bisa diisinya (kebanyakan bisa mengisi dua atau tiga)."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -7648,6 +8564,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "A learning is a specific behaviour change you have applied since, not a platitude",
          "id": "Pelajaran adalah perubahan perilaku spesifik yang sudah kamu terapkan, bukan kalimat klise"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -7953,8 +8873,162 @@ window.MT_LMS['the-rope'] = {
           "en": "not a platitude",
           "id": "bukan kalimat klise"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Ceritakan saat Anda menghadapi tenggat yang sangat ketat.”",
+          "id": "“Ceritakan saat Anda menghadapi tenggat yang sangat ketat.”"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Jadi waktu itu saya di HIMA, kami ada acara kompetisi nasional, pesertanya banyak, dari 30 kampus, dan acaranya sudah direncanakan dari 6 bulan sebelumnya, terus ternyata ada masalah dengan sponsor, lalu kami semua kerja keras dan akhirnya acaranya sukses. Saya belajar bahwa kerja tim itu penting.”",
+           "id": "“Jadi waktu itu saya di HIMA, kami ada acara kompetisi nasional, pesertanya banyak, dari 30 kampus, dan acaranya sudah direncanakan dari 6 bulan sebelumnya, terus ternyata ada masalah dengan sponsor, lalu kami semua kerja keras dan akhirnya acaranya sukses. Saya belajar bahwa kerja tim itu penting.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“[S] Tiga minggu sebelum kompetisi nasional kami, 1.200 peserta, sponsor utama mundur, dan kami kekurangan Rp25 juta dari target Rp85 juta. [T] Saya kepala sponsorship, jadi menutup kekurangan itu tanggung jawab saya. [O] Masalahnya, kebanyakan perusahaan sudah menutup anggaran CSR mereka. [A] Saya putuskan tidak mencari satu sponsor besar pengganti, karena itu terlalu lambat. Saya pecah jadi paket kecil Rp5–10 juta dan fokus ke UMKM dan alumni yang pernah ikut kompetisi. Mereka bisa memutuskan dalam hitungan hari, bukan minggu. Saya bagi tim enam orang jadi tiga pasang, masing-masing sepuluh kontak per hari, dan saya pegang tracker bersama supaya tidak ada yang dihubungi dua kali. [R] Dalam 16 hari kami menutup kekurangannya, total sebelas sponsor, Rp85 juta, dan acara jalan tanpa memotong hadiah. [L] Yang saya ubah sejak itu: saya selalu punya daftar cadangan sponsor sejak awal. Di acara berikutnya kami tidak pernah bergantung pada satu sponsor lagi.”",
+           "id": "“[S] Tiga minggu sebelum kompetisi nasional kami, 1.200 peserta, sponsor utama mundur, dan kami kekurangan Rp25 juta dari target Rp85 juta. [T] Saya kepala sponsorship, jadi menutup kekurangan itu tanggung jawab saya. [H] Masalahnya, kebanyakan perusahaan sudah menutup anggaran CSR mereka. [A] Saya putuskan tidak mencari satu sponsor besar pengganti, karena itu terlalu lambat. Saya pecah jadi paket kecil Rp5–10 juta dan fokus ke UMKM dan alumni yang pernah ikut kompetisi. Mereka bisa memutuskan dalam hitungan hari, bukan minggu. Saya bagi tim enam orang jadi tiga pasang, masing-masing sepuluh kontak per hari, dan saya pegang tracker bersama supaya tidak ada yang dihubungi dua kali. [R] Dalam 16 hari kami menutup kekurangannya, total sebelas sponsor, Rp85 juta, dan acara jalan tanpa memotong hadiah. [L] Yang saya ubah sejak itu: saya selalu punya daftar cadangan sponsor sejak awal. Di acara berikutnya kami tidak pernah bergantung pada satu sponsor lagi.”"
+          }
+         ],
+         "sub": {
+          "en": "The same sponsorship story from Nadia’s Core 10, told twice. Mark each sentence S/T/O/A/R/L as you read.",
+          "id": "Cerita sponsorship yang sama dari Core 10 Nadia, diceritakan dua kali. Sambil membaca, tandai setiap kalimat dengan S/T/H/A/R/L."
+         },
+         "band": {
+          "en": "The weak version is roughly seventy percent situation, zero percent personal action, and ends on a platitude. A 2 at best.",
+          "id": "Versi yang lemah kira-kira tujuh puluh persen berisi situasi, tidak ada tindakan pribadi sama sekali, dan ditutup dengan kalimat klise. Paling tinggi nilainya 2."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Memorising word for word",
+            "id": "Menghafal kata demi kata"
+           },
+           "en": "It sounds recited and breaks when interrupted; memorise facts and structure.",
+           "id": "Terdengar seperti membaca dan buyar saat disela. Hafalkan fakta dan strukturnya saja."
+          },
+          {
+           "l": {
+            "en": "Leaving out the obstacle",
+            "id": "Melewatkan hambatan"
+           },
+           "en": "One sentence: why it was not easy.",
+           "id": "Cukup satu kalimat: kenapa ini tidak mudah."
+          },
+          {
+           "l": {
+            "en": "“We” throughout",
+            "id": "“Kami” dari awal sampai akhir"
+           },
+           "en": "we → I → we; the A row in first person.",
+           "id": "Pakai pola kami → saya → kami; ceritakan baris A dengan “saya”."
+          },
+          {
+           "l": {
+            "en": "A learning that is a platitude",
+            "id": "Pelajaran yang klise"
+           },
+           "en": "A behaviour change and where you applied it since.",
+           "id": "Sebutkan perubahan perilaku dan di mana kamu sudah menerapkannya."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Rebalance",
+           "id": "Seimbangkan ulang",
+           "d": {
+            "en": "Take the weak example in the compare above.",
+            "id": "Ambil contoh yang lemah di perbandingan di atas."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "Write two of your Core 10 in STAR+L",
+           "id": "Tulis dua cerita Core 10 dengan STAR+L",
+           "d": {
+            "en": "Using the STAR+L card in the resources, write two stories from your coverage grid as six labelled rows, not as a paragraph.",
+            "id": "Pakai kartu STAR+L di bagian sumber."
+           }
+          },
+          {
+           "icon": "clock",
+           "en": "Say it in 90 seconds",
+           "id": "Ceritakan dalam 90 detik",
+           "d": {
+            "en": "Record one of the two stories in the simulator with the timer visible.",
+            "id": "Rekam salah satu dari dua cerita itu di simulator dengan pengatur waktu yang terlihat."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 8 slides",
+        "id": "Baca dulu · 8 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 5 slides",
@@ -8959,6 +10033,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "The same facts in every round and every company, interviewers compare notes",
          "id": "Fakta yang sama di setiap tahap dan setiap perusahaan, karena pewawancara saling mencocokkan catatan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -9198,8 +10276,162 @@ window.MT_LMS['the-rope'] = {
           "en": "interviewers compare notes",
           "id": "pewawancara saling mencocokkan catatan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Probe: “Kenapa Anda memecah sponsor jadi paket kecil?”",
+          "id": "Galian: “Kenapa Anda memecah sponsor jadi paket kecil?”"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Ya, karena itu ide terbaik saat itu.”",
+           "id": "“Ya, karena itu ide terbaik saat itu.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Ada dua opsi. Mencari satu sponsor besar pengganti, tapi dari pengalaman tahun sebelumnya, keputusan perusahaan besar butuh tiga sampai empat minggu, dan kami cuma punya tiga. Atau paket kecil ke UMKM dan alumni, yang bisa putus dalam beberapa hari tapi butuh lebih banyak kontak. Saya pilih yang kedua karena waktu adalah kendala utamanya, dan kami punya cukup orang untuk menghubungi banyak kontak.”",
+           "id": "“Ada dua opsi. Mencari satu sponsor besar pengganti, tapi dari pengalaman tahun sebelumnya, keputusan perusahaan besar butuh tiga sampai empat minggu, dan kami cuma punya tiga. Atau paket kecil ke UMKM dan alumni, yang bisa putus dalam beberapa hari tapi butuh lebih banyak kontak. Saya pilih yang kedua karena waktu adalah kendala utamanya, dan kami punya cukup orang untuk menghubungi banyak kontak.”"
+          }
+         ],
+         "sub": {
+          "en": "The Reasoning probe on Nadia’s sponsorship story, in the KilatPay user interview.",
+          "id": "Galian jenis Alasan untuk cerita sponsorship Nadia, di wawancara user KilatPay."
+         },
+         "band": {
+          "en": "The weak reply answers the words and not the probe; it tells the interviewer there was no reasoning, which drops a 3 to a 2.",
+          "id": "Jawaban yang lemah hanya menanggapi kata-katanya, bukan maksud galiannya. Pewawancara jadi menangkap bahwa tidak ada pertimbangan di balik keputusan itu, dan nilai 3 turun menjadi 2."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Repeating the original answer when probed",
+            "id": "Mengulang jawaban awal saat digali"
+           },
+           "en": "Each family has its own card row; answer the family, not the words.",
+           "id": "Setiap jenis galian punya baris sendiri di kartu. Jawab maksud galiannya, bukan sekadar kata-katanya."
+          },
+          {
+           "l": {
+            "en": "Becoming defensive",
+            "id": "Menjadi defensif"
+           },
+           "en": "A probe is interest, not doubt; add detail calmly.",
+           "id": "Galian adalah tanda pewawancara tertarik, bukan curiga. Tambahkan detail dengan tenang."
+          },
+          {
+           "l": {
+            "en": "New “facts” that contradict the first answer",
+            "id": "“Fakta” baru yang bertentangan dengan jawaban pertama"
+           },
+           "en": "One card, one set of numbers; “approx.” where uncertain.",
+           "id": "Satu kartu, satu set angka. Tulis “perkiraan” jika kamu tidak yakin."
+          },
+          {
+           "l": {
+            "en": "Failure stories that are secretly boasts",
+            "id": "Cerita kegagalan yang diam-diam pamer"
+           },
+           "en": "A real, moderate setback you contributed to, with what you changed.",
+           "id": "Pilih kegagalan nyata berskala sedang yang ikut kamu sebabkan, beserta apa yang kamu ubah."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "Build depth cards for three stories",
+           "id": "Buat kartu kedalaman untuk tiga cerita",
+           "d": {
+            "en": "Choose the three Core 10 stories most likely to be probed by your top target (usually the ones closest to the role).",
+            "id": "Pilih tiga cerita Core 10 yang paling mungkin digali oleh perusahaan sasaran utamamu (biasanya yang paling dekat dengan posisinya)."
+           }
+          },
+          {
+           "icon": "steps",
+           "en": "Probe ladder drill",
+           "id": "Latihan tangga galian",
+           "d": {
+            "en": "In the simulator, answer one behavioural question, then three follow-ups from different families.",
+            "id": "Di simulator, jawab satu pertanyaan perilaku, lalu tiga pertanyaan lanjutan dari jenis yang berbeda."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "Failure story workshop",
+           "id": "Bengkel cerita kegagalan",
+           "d": {
+            "en": "Draft your failure story in the four-part structure, what happened (owned), what you did immediately, what you changed, evidence it worked, in under 120 words.",
+            "id": "Tulis draf cerita kegagalanmu dengan susunan empat bagian."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -10030,6 +11262,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Prepare each story in both languages, and log who has heard which one",
          "id": "Siapkan setiap cerita dalam dua bahasa, dan catat siapa saja yang sudah mendengarnya"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -10178,8 +11414,162 @@ window.MT_LMS['the-rope'] = {
           "en": "log who has heard which one",
           "id": "catat siapa saja yang sudah mendengarnya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Sekarang coba dalam bahasa Inggris.”",
+          "id": "“Sekarang coba dalam bahasa Inggris.”"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Oh… okay. So, um, the story is… ada kompetisi, national competition, and the sponsor… the main sponsor, dia mundur, withdrew, so we… kami harus cari… we must find another sponsor, and it was very… sangat sulit, and finally… akhirnya berhasil.”",
+           "id": "“Oh… okay. So, um, the story is… ada kompetisi, national competition, and the sponsor… the main sponsor, dia mundur, withdrew, so we… kami harus cari… we must find another sponsor, and it was very… sangat sulit, and finally… akhirnya berhasil.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“…supaya tidak ada yang dihubungi dua kali. Of course. So the result: in sixteen days we closed the gap, eleven sponsors, 85 million rupiah in total, and the event ran without cutting prizes. What I changed afterwards is that I now keep a backup sponsor list from day one; at the next event we never depended on a single sponsor again.”",
+           "id": "“…supaya tidak ada yang dihubungi dua kali. Of course. So the result: in sixteen days we closed the gap, eleven sponsors, 85 million rupiah in total, and the event ran without cutting prizes. What I changed afterwards is that I now keep a backup sponsor list from day one; at the next event we never depended on a single sponsor again.”"
+          }
+         ],
+         "sub": {
+          "en": "Midway through her sponsorship story in Arunika’s user interview, the manager asks Nadia to continue in English.",
+          "id": "Di tengah cerita sponsorship-nya dalam wawancara user di Arunika, manajernya meminta Nadia melanjutkan dalam bahasa Inggris."
+         },
+         "band": {
+          "en": "The weak version restarts the story from the situation, translates word by word, and loses the structure in the grammar. The interviewer learns nothing new and hears the panic.",
+          "id": "Versi yang lemah mengulang cerita dari situasi, menerjemahkan kata per kata, dan strukturnya hilang karena sibuk dengan tata bahasa. Pewawancara tidak mendapat informasi baru dan malah menangkap kepanikannya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Telling the story identically for every question",
+            "id": "Menyampaikan cerita dengan cara yang persis sama untuk setiap pertanyaan"
+           },
+           "en": "Open with the part the question asks about; write the opening per slot on the card.",
+           "id": "Buka dengan bagian yang ditanyakan. Tulis kalimat pembuka untuk setiap slot di kartumu."
+          },
+          {
+           "l": {
+            "en": "Switching language badly mid-sentence",
+            "id": "Berganti bahasa dengan kacau di tengah kalimat"
+           },
+           "en": "Finish the sentence, switch, continue from the same point of the structure.",
+           "id": "Selesaikan kalimatnya, ganti bahasa, lalu lanjutkan dari titik yang sama dalam struktur."
+          },
+          {
+           "l": {
+            "en": "Using one story four times in one interview",
+            "id": "Memakai satu cerita empat kali dalam satu wawancara"
+           },
+           "en": "One story per question; no story more than twice; keep the “used with” log.",
+           "id": "Satu cerita untuk satu pertanyaan, maksimal dua kali. Isi terus catatan “sudah dipakai”."
+          },
+          {
+           "l": {
+            "en": "Only having the 90-second version",
+            "id": "Hanya punya versi 90 detik"
+           },
+           "en": "Prepare the 20-second headline and the 3-minute deep version too.",
+           "id": "Siapkan juga versi singkat 20 detik dan versi lengkap 3 menit."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "Three lengths",
+           "id": "Tiga versi panjang",
+           "d": {
+            "en": "Record one Core 10 story three times in the simulator.",
+            "id": "Rekam satu cerita Core 10 tiga kali di simulator."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Angle roulette",
+           "id": "Undian sudut",
+           "d": {
+            "en": "The simulator draws four competency questions; answer each with the same story, opening with the part that question asks about.",
+            "id": "Simulator mengundi empat pertanyaan kompetensi."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "Language switch",
+           "id": "Berganti bahasa",
+           "d": {
+            "en": "Start one story in Indonesian; halfway through, switch to English (or the reverse) and finish it.",
+            "id": "Mulai satu cerita dalam bahasa Indonesia."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 6 slides",
+        "id": "Baca dulu · 6 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 3 slides",
@@ -11016,6 +12406,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "The job description and the four values tell you which three stories will be probed hardest",
          "id": "Deskripsi pekerjaan dan empat nilai bank menunjukkan tiga cerita mana yang akan digali paling dalam"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -11102,6 +12496,67 @@ window.MT_LMS['the-rope'] = {
           "en": "probed hardest",
           "id": "digali paling dalam"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Choosing the ten most impressive instead of the ten that cover",
+            "id": "Memilih sepuluh yang paling mengesankan, bukan yang paling lengkap cakupannya"
+           },
+           "en": "Check the grid first; impressiveness is decided per question, not per bank.",
+           "id": "Periksa kisinya dulu. Mengesankan atau tidak ditentukan per pertanyaan, bukan per bank."
+          },
+          {
+           "l": {
+            "en": "Filling the failure slot with a strength in disguise",
+            "id": "Mengisi slot kegagalan dengan kelebihan terselubung"
+           },
+           "en": "A real, moderate setback with a learning; #13, not “I work too hard”.",
+           "id": "Pakai kegagalan nyata berskala sedang yang ada pelajarannya, seperti #13, bukan “saya terlalu keras bekerja”."
+          },
+          {
+           "l": {
+            "en": "Depth cards with invented precision",
+            "id": "Kartu kedalaman dengan angka yang dibuat-buat agar terlihat pasti"
+           },
+           "en": "Write “approx.” on the card and say “sekitar” in the room.",
+           "id": "Tulis “perkiraan” di kartu dan katakan “sekitar” saat wawancara."
+          },
+          {
+           "l": {
+            "en": "Keeping the customer-data story because it shows initiative",
+            "id": "Tetap membawa cerita data nasabah karena menunjukkan inisiatif"
+           },
+           "en": "What it shows first is what you carry out of a building. Use the process story.",
+           "id": "Yang pertama terlihat dari cerita itu adalah apa saja yang kamu bawa keluar dari kantor. Pakai cerita tentang proses."
+          }
+         ]
         }
        ]
       },
@@ -12503,6 +13958,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Membedakan syarat kelayakan dari kompetensi, dan kalimat nilai perusahaan dari kalimat soft skill."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-3-the-exam-paper-en.mp4",
+        "id": "../../assets/lms/films/rope-3-the-exam-paper-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-3-the-exam-paper-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-3-the-exam-paper-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-3-the-exam-paper-en.vtt",
+        "id": "../../assets/lms/films/rope-3-the-exam-paper-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "The posting is the exam paper",
+        "id": "Lowongan adalah kisi-kisi ujiannya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “The posting is the exam paper”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Lowongan adalah kisi-kisi ujiannya”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-board.jpg",
@@ -12533,6 +14021,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Your Pack keyword table is the first pass; The Pack read the posting for the CV, The Rope reads it for the questions",
          "id": "Tabel kata kunci dari The Pack adalah bahan awalnya; The Pack membaca lowongan untuk CV, The Rope membacanya untuk menebak pertanyaan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -12773,8 +14265,158 @@ window.MT_LMS['the-rope'] = {
           "en": "The Rope reads it for the questions",
           "id": "The Rope membacanya untuk menebak pertanyaan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Naive reading → decoded scorecard",
+          "id": "Membaca sekilas → lembar penilaian yang terbedah"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Mereka cari orang yang pekerja keras, teliti, bisa kerja tim, dan mau ditempatkan di mana saja. Jadi saya harus kelihatan rajin dan fleksibel.”",
+           "id": "“Mereka cari orang yang pekerja keras, teliti, bisa kerja tim, dan mau ditempatkan di mana saja. Jadi saya harus kelihatan rajin dan fleksibel.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Scorecard: detail and accuracy 30; ‘teliti’ appears three times and reconciliation is the first bullet; customer service 25, second bullet plus the Pelayanan value; coordination with Teller, CS and back-office 20, third bullet; analytical thinking 15, ‘laporan’ and compliance checks; learning through rotation 10. Eligibility, pass/fail: placement anywhere, two-year bond, GPA ≥ 3,00, TOEFL 500. Values line: Integritas and Kehati-hatian. Expect the honesty-cost and caught-an-error probes. Evidence: internship for accuracy, café for service, sponsorship for coordination; the gap is placement; I need a true sentence, not a story.”",
+           "id": "“Lembar penilaian: ketelitian 30, karena kata ‘teliti’ muncul tiga kali dan rekonsiliasi ada di poin pertama; layanan nasabah 25, poin kedua ditambah nilai Pelayanan; koordinasi dengan Teller, CS, dan back-office 20, poin ketiga; berpikir analitis 15, dari ‘laporan’ dan pemeriksaan kepatuhan; belajar lewat rotasi 10. Syarat kelayakan, lolos/tidak: bersedia ditempatkan di mana saja, ikatan dinas dua tahun, IPK ≥ 3,00, TOEFL 500. Nilai: Integritas dan Kehati-hatian, jadi siapkan pertanyaan soal kejujuran yang merugikan dan soal menemukan kesalahan. Bukti: magang untuk ketelitian, kafe untuk layanan, sponsorship untuk koordinasi. Kekurangannya soal penempatan, dan untuk itu saya butuh satu kalimat jujur, bukan cerita.”"
+          }
+         ],
+         "em": {
+          "en": "decoded scorecard",
+          "id": "lembar penilaian yang terbedah"
+         },
+         "sub": {
+          "en": "The same Bank Sinar Nusantara officer programme posting, read by two candidates the night before the user interview. “What are they looking for?”",
+          "id": "Lowongan ODP Bank Sinar Nusantara yang sama, dibaca dua kandidat pada malam sebelum wawancara user. “Apa yang sebenarnya mereka cari?”"
+         },
+         "band": {
+          "en": "The naive reading produces adjectives and a plan to “look” a certain way. Nothing to prepare.",
+          "id": "Membaca sekilas hanya menghasilkan kata sifat dan rencana untuk “terlihat” dengan cara tertentu. Tidak ada yang bisa disiapkan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Reading only the requirements",
+            "id": "Hanya membaca persyaratan"
+           },
+           "en": "The requirements are the screen; the responsibilities and values are the interview.",
+           "id": "Persyaratan hanyalah saringan; tanggung jawab dan nilai perusahaanlah isi wawancaranya."
+          },
+          {
+           "l": {
+            "en": "Treating “bersedia ditempatkan” as a competency",
+            "id": "Menganggap “bersedia ditempatkan” sebagai kompetensi"
+           },
+           "en": "It is eligibility: answered with a true sentence, never a story.",
+           "id": "Itu syarat kelayakan: dijawab dengan satu kalimat jujur, bukan cerita."
+          },
+          {
+           "l": {
+            "en": "Listing fifteen competencies",
+            "id": "Mendaftar lima belas kompetensi"
+           },
+           "en": "Weight to four to six; percentages force the choice.",
+           "id": "Beri bobot sampai tersisa empat sampai enam; persentase memaksamu memilih."
+          },
+          {
+           "l": {
+            "en": "Parroting the values",
+            "id": "Membeo nilai-nilai perusahaan"
+           },
+           "en": "Their word once, inside the evidence; never in the first sentence.",
+           "id": "Pakai kata mereka satu kali, di dalam buktinya, dan jangan di kalimat pertama."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "search",
+           "en": "Decode two postings",
+           "id": "Bedah dua lowongan"
+          },
+          {
+           "icon": "star",
+           "en": "Translate the values",
+           "id": "Terjemahkan nilai-nilainya"
+          },
+          {
+           "icon": "doc",
+           "en": "The evidence table",
+           "id": "Tabel bukti",
+           "d": {
+            "en": "For your top target, fill the three-column table for the top five requirements.",
+            "id": "Untuk sasaran utamamu, isi tabel tiga kolom untuk lima persyaratan teratas."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -13890,6 +15532,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Indonesian sources differ by company type; check what exists before planning the blocks",
          "id": "Sumber lokal berbeda menurut jenis perusahaan; cek dulu apa yang tersedia sebelum membagi sesi"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -14195,8 +15841,158 @@ window.MT_LMS['the-rope'] = {
           "en": "check what exists",
           "id": "cek dulu apa yang tersedia"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Recital → anchored answer",
+          "id": "Hafalan → jawaban yang berpijak pada riset"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Bank Sinar Nusantara adalah salah satu bank terbesar di Indonesia, berdiri sejak lama, punya banyak cabang di seluruh Indonesia, dan dikenal dengan pelayanannya yang baik. Saya ingin bergabung karena bank ini perusahaan yang bagus dan saya ingin berkembang bersama perusahaan.”",
+           "id": "“Bank Sinar Nusantara adalah salah satu bank terbesar di Indonesia, berdiri sejak lama, punya banyak cabang di seluruh Indonesia, dan dikenal dengan pelayanannya yang baik. Saya ingin bergabung karena bank ini perusahaan yang bagus dan saya ingin berkembang bersama perusahaan.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Saya lihat di laporan tahunan, fokus tahun ini perluasan kredit UMKM di luar Jawa. Itu salah satu alasan saya tertarik officer programme, karena penempatan di daerah justru bagian yang paling ingin saya pelajari. Waktu internship di cabang Semarang, pekerjaan yang paling saya nikmati adalah rekonsiliasi harian, dan officer programme jalur operasi adalah tempat itu dikerjakan.”",
+           "id": "“Saya lihat di laporan tahunan, fokus tahun ini perluasan kredit UMKM di luar Jawa. Itu salah satu alasan saya tertarik dengan ODP, karena penempatan di daerah justru bagian yang paling ingin saya pelajari. Waktu magang di cabang Semarang, pekerjaan yang paling saya nikmati adalah rekonsiliasi harian, dan ODP jalur operasional adalah tempat pekerjaan itu dilakukan.”"
+          }
+         ],
+         "em": {
+          "en": "anchored answer",
+          "id": "jawaban yang berpijak pada riset"
+         },
+         "sub": {
+          "en": "“Apa yang Anda ketahui tentang bank kami, dan kenapa officer programme?” Asked by HR in the phone screen, fifteen minutes total.",
+          "id": "“Apa yang Anda ketahui tentang bank kami, dan kenapa ODP?” Ditanyakan HR dalam wawancara telepon yang totalnya lima belas menit."
+         },
+         "band": {
+          "en": "The weak answer is true of a hundred banks and could have been written without opening a browser; its “why” is about the candidate’s growth, not the bank.",
+          "id": "Jawaban yang lemah berlaku untuk seratus bank lain dan bisa ditulis tanpa membuka peramban. Alasannya pun tentang perkembangan si kandidat, bukan tentang banknya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Reading the “About” page for ninety minutes",
+            "id": "Membaca halaman “Tentang Kami” selama sembilan puluh menit"
+           },
+           "en": "Six blocks, six outputs, a timer per block.",
+           "id": "Enam sesi, enam catatan, satu pengatur waktu untuk setiap sesi."
+          },
+          {
+           "l": {
+            "en": "Reciting the company profile",
+            "id": "Membacakan profil perusahaan"
+           },
+           "en": "One fact in “why us”, one in your question; the rest stays in your notes.",
+           "id": "Satu fakta di jawaban “kenapa kami”, satu di pertanyaanmu; sisanya cukup di catatan."
+          },
+          {
+           "l": {
+            "en": "Treating review sites as data",
+            "id": "Menganggap situs ulasan sebagai data"
+           },
+           "en": "Small, self-selected samples; ask the question they raise, never quote them.",
+           "id": "Penulisnya sedikit dan memilih sendiri untuk menulis. Ajukan pertanyaan yang muncul darinya, jangan mengutipnya."
+          },
+          {
+           "l": {
+            "en": "Messaging the interviewer on LinkedIn beforehand",
+            "id": "Mengirim pesan ke pewawancara di LinkedIn sebelum wawancara"
+           },
+           "en": "Look, do not connect; a message before the interview reads as pressure.",
+           "id": "Cukup lihat profilnya, jangan mengajak terhubung. Pesan sebelum wawancara terasa seperti menekan."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "The sprint, timed",
+           "id": "Riset kilat dengan pengatur waktu"
+          },
+          {
+           "icon": "doc",
+           "en": "Spend two facts",
+           "id": "Pakai dua fakta"
+          },
+          {
+           "icon": "target",
+           "en": "Read a review critically",
+           "id": "Membaca ulasan dengan kritis",
+           "d": {
+            "en": "Find three employee reviews of your target (or of any large employer).",
+            "id": "Cari tiga ulasan karyawan tentang perusahaan sasaranmu (atau tentang perusahaan besar mana pun)."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -15161,6 +16957,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "The top five predicted questions go into the simulator once; the day-before checklist takes ten minutes",
          "id": "Lima pertanyaan prediksi teratas dilatih sekali di simulator; daftar periksa sehari sebelumnya cukup sepuluh menit"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -15407,8 +17207,158 @@ window.MT_LMS['the-rope'] = {
           "en": "ten minutes",
           "id": "sepuluh menit"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Bluff → owned gap",
+          "id": "Menggertak → mengakui kekurangan"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Ya, pasti: di hampir semua proyek saya, saya yang mengelola orang, seperti mengoordinasi tim dan hal-hal seperti itu.”",
+           "id": "“Ya, pasti: di hampir semua proyek saya, saya yang mengelola orang, seperti mengoordinasi tim dan hal-hal seperti itu.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Mengelola orang secara langsung belum pernah; saya ingin jujur soal itu. Yang pernah saya lakukan adalah memimpin lewat pengaruh: di tim sponsorship enam orang saya yang menyusun rencana, menjalankan review mingguan, dan saat satu anggota menghilang dua minggu, saya yang menelepon dan membagi ulang pekerjaannya. Koordinasi harian dengan teller dan CS justru bagian yang paling ingin saya pelajari di rotasi, dan itu salah satu alasan saya memilih officer programme.”",
+           "id": "“Mengelola orang secara langsung belum pernah; saya ingin jujur soal itu. Yang pernah saya lakukan adalah memimpin lewat pengaruh: di tim sponsorship enam orang saya yang menyusun rencana, menjalankan review mingguan, dan saat satu anggota menghilang dua minggu, saya yang menelepon dan membagi ulang pekerjaannya. Koordinasi harian dengan teller dan CS justru bagian yang paling ingin saya pelajari di rotasi, dan itu salah satu alasan saya memilih ODP.”"
+          }
+         ],
+         "em": {
+          "en": "owned gap",
+          "id": "mengakui kekurangan"
+         },
+         "sub": {
+          "en": "A predicted question with no story arrives: “Peran ini butuh koordinasi langsung dengan tim teller dan CS setiap hari. Pernah mengelola orang?”",
+          "id": "Pertanyaan yang diprediksi tetapi tidak punya cerita akhirnya muncul: “Peran ini butuh koordinasi langsung dengan tim teller dan CS setiap hari. Pernah mengelola orang?”"
+         },
+         "band": {
+          "en": "The bluff dies at the first probe (“contohnya?”) and costs trust in every other answer. The owned gap names the limit in one sentence, supplies adjacent evidence with a specific action (#14), and turns the gap into motive for the programme.",
+          "id": "Gertakan runtuh di galian pertama (“contohnya?”) dan membuat pewawancara meragukan semua jawaban lainnya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Predicting wordings instead of competencies",
+            "id": "Menebak kata-kata, bukan kompetensinya"
+           },
+           "en": "Predict the line of the scorecard; the wording will vary and the story will still fit.",
+           "id": "Tebak baris di lembar penilaian. Kata-katanya akan berbeda, tetapi ceritanya tetap cocok."
+          },
+          {
+           "l": {
+            "en": "Skipping the difficult-case question",
+            "id": "Melewatkan pertanyaan sulit"
+           },
+           "en": "It is the one you most need to prepare; write it from your Lesson 1.1 uncertainty.",
+           "id": "Justru itu yang paling perlu kamu siapkan. Susun dari keraguan tentang dirimu di Pelajaran 1.1."
+          },
+          {
+           "l": {
+            "en": "Bluffing a gap",
+            "id": "Menggertak soal kekurangan"
+           },
+           "en": "Limit · adjacent evidence · plan · motive, written the night before.",
+           "id": "Batasnya · bukti terdekat · rencana · alasan, ditulis malam sebelumnya."
+          },
+          {
+           "l": {
+            "en": "Polishing until midnight",
+            "id": "Memoles jawaban sampai tengah malam"
+           },
+           "en": "One pass on five questions, the checklist, and the sleep time you decided.",
+           "id": "Lima pertanyaan masing-masing sekali, daftar periksa, lalu tidur di jam yang sudah kamu tentukan."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "target",
+           "en": "Predict twelve for your top target",
+           "id": "Tebak dua belas pertanyaan untuk sasaran utamamu"
+          },
+          {
+           "icon": "bulb",
+           "en": "Map and draw the matrix",
+           "id": "Petakan dan gambar matriksnya",
+           "d": {
+            "en": "For each competency question, write primary and backup stories from your Core 10; mark gaps as minable or real, with the one-line plan for each.",
+            "id": "Untuk setiap pertanyaan kompetensi, tulis cerita utama dan cadangan dari Core 10-mu."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "Rehearse five, then the checklist",
+           "id": "Latih lima pertanyaan, lalu daftar periksa"
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -16639,6 +18589,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Twelve questions in proportion, ten stories, two gaps; one to mine, one to own",
          "id": "Dua belas pertanyaan dengan proporsi yang tepat, sepuluh cerita, dua kekurangan: satu digali, satu diakui"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -16729,6 +18683,67 @@ window.MT_LMS['the-rope'] = {
           "en": "one to mine, one to own",
           "id": "satu digali, satu diakui"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Counting bullets instead of weighting cues",
+            "id": "Menghitung poin, bukan membaca petunjuk bobot"
+           },
+           "en": "Repetition across sources and the founder’s order beat the number of lines.",
+           "id": "Pengulangan di berbagai sumber dan urutan dari pendiri lebih menentukan daripada jumlah baris."
+          },
+          {
+           "l": {
+            "en": "Re-reading the take-home case for three days",
+            "id": "Membaca ulang studi kasus selama tiga hari"
+           },
+           "en": "The case is scored; Tuesday scores her. Decode, predict, map, rehearse five, sleep.",
+           "id": "Studi kasusnya sudah dinilai; hari Selasa yang dinilai adalah dirinya. Bedah, tebak, petakan, latih lima pertanyaan, lalu tidur."
+          },
+          {
+           "l": {
+            "en": "Bringing the bank’s stories to the startup",
+            "id": "Membawa cerita untuk bank ke startup"
+           },
+           "en": "Retire the integrity pair; promote the number-in-a-disagreement and the missing-data stories.",
+           "id": "Simpan dulu pasangan cerita integritas; naikkan cerita tentang angka dalam perdebatan dan cerita tentang data yang hilang."
+          },
+          {
+           "l": {
+            "en": "“Familiar with SQL”",
+            "id": "“Familiar dengan SQL”"
+           },
+           "en": "Module number, date, adjacent evidence, motive, never an adjective.",
+           "id": "Nomor modul, tanggal, bukti terdekat, alasan. Jangan pernah sekadar kata sifat."
+          }
+         ]
         }
        ]
       },
@@ -17988,6 +20003,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Mengenali kesempatan selama wawancara untuk menyampaikan poin yang belum disebut, dan menjembataninya tanpa terdengar seperti politisi."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-4-sixty-seconds-en.mp4",
+        "id": "../../assets/lms/films/rope-4-sixty-seconds-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-4-sixty-seconds-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-4-sixty-seconds-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-4-sixty-seconds-en.vtt",
+        "id": "../../assets/lms/films/rope-4-sixty-seconds-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Sixty seconds",
+        "id": "Enam puluh detik"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Sixty seconds”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Enam puluh detik”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/visibility.jpg",
@@ -18018,6 +20066,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Before “ada pertanyaan?”, tick the five; a missing point goes into the close",
          "id": "Sebelum “ada pertanyaan?”, centang kelima poinnya; poin yang terlewat dibawa ke penutup"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -18224,8 +20276,162 @@ window.MT_LMS['the-rope'] = {
           "en": "a missing point goes into the close",
           "id": "poin yang terlewat dibawa ke penutup"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Without → with a core message",
+          "id": "Tanpa → dengan pesan utama"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Komunikasi OK. Ada pengalaman organisasi (bendahara). Magang di bank. Jawaban cukup, tidak ada yang menonjol. Lanjut? Mungkin.” The candidate answered every question reasonably; nothing was repeated, nothing was named, nothing had a number beside it.",
+           "id": "“Komunikasi OK. Ada pengalaman organisasi (bendahara). Magang di bank. Jawaban cukup, tidak ada yang menonjol. Lanjut? Mungkin.” Kandidat ini menjawab setiap pertanyaan dengan wajar, tetapi tidak ada yang diulang, tidak ada yang disebut jelas, dan tidak ada angka di sampingnya."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Akurat dengan volume: rekonsiliasi 3 cabang, perbaikan terminal ~30 mnt/hari. Mencapai target bersama tim, Rp 85 jt / 11 sponsor, gap Rp 25 jt ditutup 16 hari. Memilih ops dengan sengaja (internship + KKN + minta rotasi). Dipercaya uang, audit HIMA bersih. Lanjut, ya.” Four of five points, each with evidence, each heard at least twice: once in the opening, once inside a story.",
+           "id": "“Akurat dengan volume: rekonsiliasi 3 cabang, perbaikan terminal ~30 mnt/hari. Mencapai target bersama tim, Rp 85 jt / 11 sponsor, gap Rp 25 jt ditutup 16 hari. Memilih ops dengan sengaja (magang + KKN + minta rotasi). Dipercaya uang, audit HIMA bersih. Lanjut, ya.” Empat dari lima poin, masing-masing dengan bukti, masing-masing terdengar setidaknya dua kali: sekali di pembuka, sekali di dalam cerita."
+          }
+         ],
+         "em": {
+          "en": "with a core message",
+          "id": "dengan pesan utama"
+         },
+         "sub": {
+          "en": "The same thirty-minute user interview, two candidates with similar CVs. What the interviewer’s notes say afterwards.",
+          "id": "Wawancara user tiga puluh menit yang sama, dua kandidat dengan CV yang mirip. Inilah isi catatan pewawancara sesudahnya."
+         },
+         "band": {
+          "en": "The interviews felt the same from inside the room.",
+          "id": "Dari dalam ruangan, kedua wawancara terasa sama. Bedanya sepenuhnya ada pada apa yang diulang dengan bukti. Kandidat kedua menentukan sejak awal apa yang seharusnya tertulis di catatan, lalu memastikan setiap baris itu terdengar."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Five adjectives instead of five points",
+            "id": "Lima kata sifat, bukan lima poin"
+           },
+           "en": "Claim plus evidence plus story number; “teliti” is a word, not a point.",
+           "id": "Klaim ditambah bukti ditambah nomor cerita; “teliti” hanyalah kata, bukan poin."
+          },
+          {
+           "l": {
+            "en": "Points not relevant to the role",
+            "id": "Poin yang tidak relevan dengan posisinya"
+           },
+           "en": "Each point sits on a scorecard line from Lesson 3.1.",
+           "id": "Setiap poin berada di satu baris lembar penilaian dari Pelajaran 3.1."
+          },
+          {
+           "l": {
+            "en": "Forcing every point into every answer",
+            "id": "Memaksakan semua poin ke setiap jawaban"
+           },
+           "en": "Answer fully; bridge once or twice; carry one into the close.",
+           "id": "Jawab sampai tuntas; jembatani satu atau dua kali; bawa satu poin ke penutup."
+          },
+          {
+           "l": {
+            "en": "Telling the story without naming the point",
+            "id": "Bercerita tanpa menyebut poinnya"
+           },
+           "en": "Say the claim the story proves; do not leave the inference to a tired interviewer.",
+           "id": "Ucapkan klaim yang dibuktikan ceritamu; jangan biarkan pewawancara yang sudah lelah menyimpulkannya sendiri."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "pen",
+           "en": "Draft your five",
+           "id": "Susun lima poinmu",
+           "d": {
+            "en": "From your Lesson 3.4 decode and your Core 10, write five points for your top target.",
+            "id": "Dari hasil bedah di Pelajaran 3.4 dan Core 10-mu, tulis lima poin untuk sasaran utamamu."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "Bridge practice",
+           "id": "Berlatih menjembatani"
+          },
+          {
+           "icon": "check",
+           "en": "The final check, rehearsed",
+           "id": "Berlatih cek terakhir",
+           "d": {
+            "en": "Replay your last simulator session (or Round 3) and, without looking at the transcript, list which of your five were delivered with evidence.",
+            "id": "Putar ulang sesi simulator terakhirmu (atau Putaran 3) dan, tanpa melihat transkrip, tulis poin mana saja yang tersampaikan dengan bukti."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -19058,6 +21264,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Memorise the structure and the facts, not the sentences, and keep the register polite",
          "id": "Hafalkan susunan dan faktanya, bukan kalimatnya, dan jaga gaya bahasa tetap sopan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -19337,8 +21547,166 @@ window.MT_LMS['the-rope'] = {
           "en": "not the sentences",
           "id": "bukan kalimatnya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Chronology → argument",
+          "id": "Kronologi → argumen"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Perkenalkan nama saya Nadia Putri, saya lahir di Semarang tahun 2003, anak kedua dari tiga bersaudara. Saya kuliah di jurusan Manajemen, GPA 3,38. Hobi saya membaca dan traveling. Saya orangnya disiplin, jujur, dan mudah bergaul. Saya aktif di organisasi HIMA sebagai bendahara dan juga pernah internship. Saya ingin bekerja di sini karena perusahaan ini bagus.”",
+           "id": "“Perkenalkan nama saya Nadia Putri, saya lahir di Semarang tahun 2003, anak kedua dari tiga bersaudara. Saya kuliah di jurusan Manajemen, IPK 3,38. Hobi saya membaca dan traveling. Saya orangnya disiplin, jujur, dan mudah bergaul. Saya aktif di organisasi HIMA sebagai bendahara dan juga pernah magang. Saya ingin bekerja di sini karena perusahaan ini bagus.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Perkenalkan, saya Nadia. Saya lulusan Manajemen dengan minat di operasional dan layanan perbankan. Dua hal yang ingin saya angkat: waktu internship di operasional cabang Bank Sinar, saya merekonsiliasi laporan harian tiga cabang dan menemukan selisih terminal yang berulang. Perbaikannya menghilangkan sekitar tiga puluh menit koreksi manual per hari. Dan sebagai kepala sponsorship kompetisi bisnis nasional, saya dan tim enam orang mengumpulkan Rp 85 juta dari sebelas sponsor, termasuk menutup kekurangan Rp 25 juta dalam enam belas hari. Kombinasi itu, akurat dengan volume, dan mencapai target bersama tim, yang membuat officer programme dengan rotasi operasional dan kreditnya menarik buat saya, apalagi dengan perluasan di luar Jawa. Mungkin Bapak ingin saya ceritakan salah satunya lebih detail?”",
+           "id": "“Perkenalkan, saya Nadia. Saya lulusan Manajemen dengan minat di operasional dan layanan perbankan. Dua hal yang ingin saya angkat: waktu magang di operasional cabang Bank Sinar, saya merekonsiliasi laporan harian tiga cabang dan menemukan selisih terminal yang berulang. Perbaikannya menghilangkan sekitar tiga puluh menit koreksi manual per hari. Dan sebagai kepala sponsorship kompetisi bisnis nasional, saya dan tim enam orang mengumpulkan Rp 85 juta dari sebelas sponsor, termasuk menutup kekurangan Rp 25 juta dalam enam belas hari. Kombinasi itu, akurat dengan volume tinggi dan mencapai target bersama tim, yang membuat ODP dengan rotasi operasional dan kreditnya menarik buat saya, apalagi dengan perluasan di luar Jawa. Mungkin Bapak ingin saya ceritakan salah satunya lebih detail?”"
+          }
+         ],
+         "em": {
+          "en": "argument",
+          "id": "argumen"
+         },
+         "sub": {
+          "en": "“Ceritakan tentang diri Anda.”, the first question of the Bank Sinar user interview.",
+          "id": "“Ceritakan tentang diri Anda.” Pertanyaan pertama di wawancara user Bank Sinar."
+         },
+         "band": {
+          "en": "The weak version is chronological and personal, birthplace, siblings, GPA, hobbies, three adjectives, a generic motive, and contains nothing the interviewer can score or ask about next.",
+          "id": "Versi yang lemah disusun secara kronologis dan sangat pribadi: tempat lahir, saudara, IPK, hobi, tiga kata sifat, dan alasan yang umum. Tidak ada satu pun yang bisa dinilai atau ditanyakan lebih lanjut oleh pewawancara."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Starting with birthplace and family",
+            "id": "Membuka dengan tempat lahir dan keluarga"
+           },
+           "en": "“Perkenalkan, saya…” then identity plus direction.",
+           "id": "“Perkenalkan, saya…”, lalu identitas ditambah arah."
+          },
+          {
+           "l": {
+            "en": "Chronology instead of relevance",
+            "id": "Kronologi, bukan relevansi"
+           },
+           "en": "Present, two proofs pointed at the role, future.",
+           "id": "Sekarang, dua bukti yang diarahkan ke posisinya, lalu Ke Depan."
+          },
+          {
+           "l": {
+            "en": "Over two minutes",
+            "id": "Lebih dari dua menit"
+           },
+           "en": "Headlines, not stories; the handover invites the detail.",
+           "id": "Versi singkat, bukan cerita lengkap; umpan baliknya yang mengundang detail."
+          },
+          {
+           "l": {
+            "en": "Recited delivery",
+            "id": "Terdengar seperti hafalan"
+           },
+           "en": "Memorise structure and facts; say it five ways.",
+           "id": "Hafalkan susunan dan faktanya; ucapkan dengan lima cara."
+          },
+          {
+           "l": {
+            "en": "No link to the role",
+            "id": "Tidak terhubung dengan posisinya"
+           },
+           "en": "One researched fact in the Future move.",
+           "id": "Satu fakta hasil riset di langkah Ke Depan."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "mic",
+           "en": "Build the opening",
+           "id": "Susun pembukamu",
+           "d": {
+            "en": "From your five-point card, choose the two points for the proofs and write the opening in both languages as a facts ledger, not a script.",
+            "id": "Dari kartu lima poinmu, pilih dua poin untuk bagian bukti, lalu tulis pembukamu dalam kedua bahasa sebagai catatan fakta, bukan naskah."
+           }
+          },
+          {
+           "icon": "list",
+           "en": "Five ways",
+           "id": "Lima cara"
+          },
+          {
+           "icon": "bulb",
+           "en": "Audience adaptation",
+           "id": "Menyesuaikan dengan pendengar"
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -20209,6 +22577,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "One real differentiator, prepared, and if you applied to the competitor too, say so",
          "id": "Satu pembeda nyata yang disiapkan, dan kalau kamu juga melamar ke kompetitornya, akui saja"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -20419,8 +22791,158 @@ window.MT_LMS['the-rope'] = {
           "en": "say so",
           "id": "akui saja"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Praise → REC",
+          "id": "Pujian → REC"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Karena perusahaan ini perusahaan besar dan terkenal, lingkungan kerjanya bagus, dan saya ingin berkembang. Saya suka tantangan dan saya yakin bisa belajar banyak di sini.”",
+           "id": "“Karena perusahaan ini perusahaan besar dan terkenal, lingkungan kerjanya bagus, dan saya ingin berkembang. Saya suka tantangan dan saya yakin bisa belajar banyak di sini.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Tiga hal. Pertama, dari laporan keberlanjutan tahun lalu, Arunika sedang menambah pusat distribusi di luar Jawa, MT supply chain di sini artinya ikut membangun jaringan itu, bukan hanya menjalankan yang sudah ada. Kedua, pengalaman saya paling kuat di operasional, rekonsiliasi saat internship, dan mengatur logistik kompetisi 1.200 peserta, dan saya menikmati pekerjaan yang ada angka dan tenggatnya. Ketiga, saya ingin belajar perencanaan permintaan, dan program ini punya rotasi di demand planning. Itu kombinasi yang belum saya lihat di program lain yang saya lamar.”",
+           "id": "“Tiga hal. Pertama, dari laporan keberlanjutan tahun lalu, Arunika sedang menambah pusat distribusi di luar Jawa, MT supply chain di sini artinya ikut membangun jaringan itu, bukan hanya menjalankan yang sudah ada. Kedua, pengalaman saya paling kuat di operasional, rekonsiliasi saat magang, dan mengatur logistik kompetisi 1.200 peserta, dan saya menikmati pekerjaan yang ada angka dan tenggatnya. Ketiga, saya ingin belajar perencanaan permintaan, dan program ini punya rotasi di demand planning. Itu kombinasi yang belum saya lihat di program lain yang saya lamar.”"
+          }
+         ],
+         "em": {
+          "en": "REC",
+          "id": "REC"
+         },
+         "sub": {
+          "en": "“Kenapa Arunika, dan kenapa MT supply chain?” The Arunika one-way video, ninety seconds.",
+          "id": "“Kenapa Arunika, dan kenapa MT supply chain?” Video satu arah Arunika, sembilan puluh detik."
+         },
+         "band": {
+          "en": "The weak answer is praise plus adjectives, true of any large company, and its motive is the candidate’s growth.",
+          "id": "Jawaban yang lemah berisi pujian dan kata sifat yang berlaku untuk perusahaan besar mana pun, dan alasannya tentang perkembangan si kandidat."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Praising the company",
+            "id": "Memuji perusahaan"
+           },
+           "en": "One verifiable fact that is not true of the competitor.",
+           "id": "Satu fakta yang bisa dicek dan tidak berlaku untuk kompetitornya."
+          },
+          {
+           "l": {
+            "en": "“Saya ingin belajar” as the whole contribution",
+            "id": "“Saya ingin belajar” sebagai satu-satunya kontribusi"
+           },
+           "en": "What you bring first, then what you want to learn.",
+           "id": "Apa yang kamu bawa lebih dulu, baru apa yang ingin kamu pelajari."
+          },
+          {
+           "l": {
+            "en": "Pretending you applied nowhere else",
+            "id": "Berpura-pura tidak melamar ke tempat lain"
+           },
+           "en": "Admit, then differentiate; HR compares notes.",
+           "id": "Akui, lalu tunjukkan pembedanya; HR saling mencocokkan catatan."
+          },
+          {
+           "l": {
+            "en": "Hiding the practical motive, or leading with it",
+            "id": "Menyembunyikan alasan praktis, atau malah mendahulukannya"
+           },
+           "en": "Work motives first; the practical one in one honest sentence if asked.",
+           "id": "Alasan pekerjaan dulu; alasan praktis dalam satu kalimat jujur kalau ditanya."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "pen",
+           "en": "Write REC for your Top 3",
+           "id": "Tulis REC untuk tiga sasaran utamamu",
+           "d": {
+            "en": "For each of your three targets, write the “why this company” answer in REC form using the research page from Lesson 3.2.",
+            "id": "Untuk setiap sasaranmu, tulis jawaban “kenapa perusahaan ini” dengan susunan REC berdasarkan halaman riset dari Pelajaran 3.2."
+           }
+          },
+          {
+           "icon": "chat",
+           "en": "The competitor probe",
+           "id": "Pertanyaan soal kompetitor"
+          },
+          {
+           "icon": "bulb",
+           "en": "Name the practical motive",
+           "id": "Sebutkan alasan praktismu"
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -21290,6 +23812,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Use feedback you actually received, including one developmental point; the interviewer may call them",
          "id": "Pakai masukan yang benar-benar pernah kamu terima, termasuk satu hal yang perlu diperbaiki; pewawancara bisa menelepon orangnya"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -21497,8 +24023,162 @@ window.MT_LMS['the-rope'] = {
           "en": "the interviewer may call them",
           "id": "pewawancara bisa menelepon orangnya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Cliché → five parts",
+          "id": "Klise → lima bagian"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Kelemahan saya perfeksionis, jadi kadang terlalu detail. Tapi justru itu yang membuat pekerjaan saya rapi.”",
+           "id": "“Kelemahan saya perfeksionis, jadi kadang terlalu detail. Tapi justru itu yang membuat pekerjaan saya rapi.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Saya cenderung terlambat minta bantuan. Waktu kepanitiaan, saya mengerjakan rekap keuangan sendiri sampai larut, padahal ada dua anggota yang bisa membantu. Laporannya jadi telat dua hari. Sekarang saya pakai aturan sederhana: kalau satu tugas sudah makan waktu dua kali lipat dari perkiraan, saya wajib diskusikan dengan orang lain. Di internship, saya pakai aturan itu. Waktu rekonsiliasi saya macet, saya tanya supervisor di hari yang sama, bukan tiga hari kemudian. Masih saya latih, terutama kalau saya merasa itu ‘tugas saya’.”",
+           "id": "“Saya cenderung terlambat minta bantuan. Waktu kepanitiaan, saya mengerjakan rekap keuangan sendiri sampai larut, padahal ada dua anggota yang bisa membantu. Laporannya jadi telat dua hari. Sekarang saya pakai aturan sederhana: kalau satu tugas sudah makan waktu dua kali lipat dari perkiraan, saya wajib diskusikan dengan orang lain. Waktu magang, saya pakai aturan itu. Waktu rekonsiliasi saya macet, saya tanya supervisor di hari yang sama, bukan tiga hari kemudian. Masih saya latih, terutama kalau saya merasa itu ‘tugas saya’.”"
+          }
+         ],
+         "em": {
+          "en": "five parts",
+          "id": "lima bagian"
+         },
+         "sub": {
+          "en": "“Apa kelemahan terbesar Anda?” The HR round.",
+          "id": "“Apa kelemahan terbesar Anda?” Wawancara HR."
+         },
+         "band": {
+          "en": "The weak answer is the cliché the interviewer has heard a thousand times, with the pivot that turns it into a boast; the sceptic’s probe follows and there is nothing behind it.",
+          "id": "Jawaban yang lemah adalah klise yang sudah ribuan kali didengar pewawancara, ditambah belokan yang mengubahnya menjadi pamer. Pertanyaan galian yang skeptis akan menyusul, dan tidak ada apa pun di baliknya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Three adjectives as a strength",
+            "id": "Tiga kata sifat sebagai kekuatan"
+           },
+           "en": "One claim, a twenty-second story with a number, one link to the role.",
+           "id": "Satu klaim, satu cerita dua puluh detik lengkap dengan angka, satu kaitan dengan posisinya."
+          },
+          {
+           "l": {
+            "en": "A fake weakness",
+            "id": "Kelemahan palsu"
+           },
+           "en": "Real, credible, not core; the sceptic’s probe follows a cliché immediately.",
+           "id": "Nyata, masuk akal, bukan syarat utama. Klise selalu langsung disusul pertanyaan galian yang skeptis."
+          },
+          {
+           "l": {
+            "en": "A System that is an intention",
+            "id": "Sistem yang hanya berupa niat"
+           },
+           "en": "A rule with a trigger, and a recent example where it held.",
+           "id": "Aturan dengan pemicu, ditambah contoh terbaru saat aturan itu kamu pegang."
+          },
+          {
+           "l": {
+            "en": "Retreating under the probe",
+            "id": "Mundur saat digali"
+           },
+           "en": "Hold the Name, add a consequence, restate the System.",
+           "id": "Pertahankan Nama-nya, tambahkan akibatnya, sebut ulang Sistem-nya."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "person",
+           "en": "Weakness workshop",
+           "id": "Bengkel jawaban kelemahan",
+           "d": {
+            "en": "Write your weakness answer for your top target in five labelled parts, in both languages.",
+            "id": "Tulis jawaban kelemahan untuk sasaran utamamu dalam lima bagian berlabel, dalam kedua bahasa."
+           }
+          },
+          {
+           "icon": "chat",
+           "en": "The sceptic’s probe",
+           "id": "Pertanyaan galian yang skeptis"
+          },
+          {
+           "icon": "question",
+           "en": "Ask for the feedback",
+           "id": "Minta masukan",
+           "d": {
+            "en": "Message one supervisor, lecturer or organisation senior you have actually worked with.",
+            "id": "Kirim pesan ke satu atasan, dosen, atau senior organisasi yang benar-benar pernah bekerja denganmu."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -22446,6 +25126,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Record your own five in one take each, compare timings, not wordings",
          "id": "Rekam lima jawabanmu sendiri, masing-masing sekali; bandingkan waktunya, bukan kata-katanya"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -22544,6 +25228,67 @@ window.MT_LMS['the-rope'] = {
           "en": "compare timings, not wordings",
           "id": "bandingkan waktunya, bukan kata-katanya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Planning every answer to ninety seconds",
+            "id": "Merencanakan setiap jawaban sampai sembilan puluh detik"
+           },
+           "en": "Ninety is the cap; plan a margin, and let the opening be sixty.",
+           "id": "Sembilan puluh detik adalah batas. Rencanakan cadangan waktu, dan biarkan pembuka cukup enam puluh detik."
+          },
+          {
+           "l": {
+            "en": "Ending the opening with a handover",
+            "id": "Menutup pembuka dengan umpan balik"
+           },
+           "en": "Nobody can answer it; end on the motive.",
+           "id": "Tidak ada yang bisa menjawabnya; tutup dengan alasanmu."
+          },
+          {
+           "l": {
+            "en": "Using the retake for wording",
+            "id": "Memakai kesempatan mengulang demi kata-kata"
+           },
+           "en": "Only for a cut ending or a wrong fact; the reviewer sees the count.",
+           "id": "Hanya untuk penutup yang terpotong atau fakta yang salah; penilai melihat berapa kali kamu mengulang."
+          },
+          {
+           "l": {
+            "en": "Reading from notes",
+            "id": "Membaca catatan"
+           },
+           "en": "Five keywords below the lens; reading is visible.",
+           "id": "Lima kata kunci di bawah lensa; membaca akan terlihat."
+          }
+         ]
         }
        ]
       },
@@ -23816,6 +26561,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menjaga setiap jawaban tetap konsisten dengan CV dan formulir lamaran yang dipegang HR."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-5-short-true-consistent-en.mp4",
+        "id": "../../assets/lms/films/rope-5-short-true-consistent-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-5-short-true-consistent-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-5-short-true-consistent-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-5-short-true-consistent-en.vtt",
+        "id": "../../assets/lms/films/rope-5-short-true-consistent-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Short, true, consistent",
+        "id": "Singkat, jujur, konsisten"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Short, true, consistent”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Singkat, jujur, konsisten”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-people.jpg",
@@ -23846,6 +26624,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "HR answers take twenty to forty-five seconds and must match your CV and your form",
          "id": "Jawaban HR cukup dua puluh sampai empat puluh lima detik dan harus cocok dengan CV dan formulirmu"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -24170,8 +26952,157 @@ window.MT_LMS['the-rope'] = {
           "en": "twenty to forty-five seconds",
           "id": "dua puluh sampai empat puluh lima detik"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Ends on failure → turns to the present",
+          "id": "Berakhir di kegagalan, menjadi diarahkan ke masa kini"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Sebenarnya dulu saya ingin masuk Kedokteran tapi tidak lolos, jadi saya ambil Manajemen.”",
+           "id": "“Sebenarnya dulu saya ingin masuk Kedokteran tapi tidak lolos, jadi saya ambil Manajemen.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Awalnya saya ingin Kedokteran dan tidak lolos. Di tahun pertama Manajemen saya justru menemukan bahwa saya suka bagian operasional, mengatur alur dan angka. Itu yang membuat saya ambil peminatan operasional dan internship di bank.”",
+           "id": "“Awalnya saya ingin Kedokteran dan tidak lolos. Di tahun pertama Manajemen saya justru menemukan bahwa saya suka bagian operasional, mengatur alur dan angka. Itu yang membuat saya ambil peminatan operasional dan magang di bank.”"
+          }
+         ],
+         "em": {
+          "en": "turns to the present"
+         },
+         "sub": {
+          "en": "“Kenapa memilih jurusan Manajemen?” Asked in the Bank Sinar phone screen.",
+          "id": "“Kenapa memilih jurusan Manajemen?” Ditanyakan dalam seleksi telepon Bank Sinar."
+         },
+         "band": {
+          "en": "The weak answer is honest and ends on a failure with no link forward; HR hears a candidate who is in the wrong major by accident and may be in this application by accident too.",
+          "id": "Jawaban lemah itu jujur, tetapi berakhir di kegagalan tanpa sambungan ke depan. HR mendengar kandidat yang salah jurusan karena kebetulan, dan mungkin melamar di sini pun karena kebetulan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Preparing stories and not the practical questions",
+            "id": "Menyiapkan cerita tetapi lupa pertanyaan praktis"
+           },
+           "en": "The screen is eligibility, availability, salary and consistency; the four sentences come first.",
+           "id": "Seleksi HR soal kelayakan, kesiapan mulai, gaji, dan konsistensi; empat kalimat itu disiapkan lebih dulu."
+          },
+          {
+           "l": {
+            "en": "A yes you will withdraw",
+            "id": "Bilang bersedia padahal akan mundur"
+           },
+           "en": "Decide at home; a respectful condition or a plain no is cheaper than resigning in month three.",
+           "id": "Putuskan di rumah; syarat yang disampaikan sopan atau penolakan yang terus terang lebih murah daripada mengundurkan diri di bulan ketiga."
+          },
+          {
+           "l": {
+            "en": "Ninety seconds on “kapan bisa mulai?”",
+            "id": "Sembilan puluh detik untuk “kapan bisa mulai?”"
+           },
+           "en": "Ten seconds: the date and any commitment.",
+           "id": "Sepuluh detik: tanggalnya dan komitmen yang ada."
+          },
+          {
+           "l": {
+            "en": "Relaxing into the warmth",
+            "id": "Terlena oleh keramahan"
+           },
+           "en": "Warm back, and every sentence on the record; no bitterness, no “terserah”.",
+           "id": "Balas dengan ramah, tetapi anggap setiap kalimat tercatat; tanpa kepahitan, tanpa “terserah”."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "users",
+           "en": "The HR set, timed",
+           "id": "Set HR, dengan pengatur waktu"
+          },
+          {
+           "icon": "target",
+           "en": "Decide the eligibility answers",
+           "id": "Putuskan jawaban kelayakanmu"
+          },
+          {
+           "icon": "check",
+           "en": "The consistency read",
+           "id": "Membaca konsistensi",
+           "d": {
+            "en": "Put your CV, your application form and your LinkedIn profile side by side.",
+            "id": "Taruh CV, formulir lamaran, dan profil LinkedIn-mu berdampingan."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -25221,6 +28152,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Frame, never falsify: The Rope does not teach concealment",
          "id": "Bingkai faktanya, jangan pernah memalsukannya; The Rope tidak mengajarkan cara menyembunyikan fakta"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -25506,8 +28441,161 @@ window.MT_LMS['the-rope'] = {
           "en": "The Rope does not teach concealment",
           "id": "The Rope tidak mengajarkan cara menyembunyikan fakta"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Blame → three parts",
+          "id": "Menyalahkan, menjadi tiga bagian"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Dosennya banyak yang pelit nilai, dan saya juga sibuk organisasi, jadi ya begitu. Tapi GPA kan tidak menentukan kemampuan.”",
+           "id": "“Dosennya banyak yang pelit nilai, dan saya juga sibuk organisasi, jadi ya begitu. Tapi IPK kan tidak menentukan kemampuan.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Betul, GPA saya 2,95. Di tiga semester awal saya kerja paruh waktu dan tidak mengatur waktu dengan baik. Itu tanggung jawab saya. Sejak semester lima saya ubah cara belajar; IP semester saya 3,4–3,6 sejak itu, dan nilai mata kuliah akuntansi dan operasional saya A. Di internship, supervisor mempercayakan rekonsiliasi harian ke saya di minggu kedua.”",
+           "id": "“Betul, IPK saya 2,95. Di tiga semester awal saya kerja paruh waktu dan tidak mengatur waktu dengan baik. Itu tanggung jawab saya. Sejak semester lima saya ubah cara belajar; IP semester saya 3,4–3,6 sejak itu, dan nilai mata kuliah akuntansi dan operasional saya A. Di magang, supervisor mempercayakan rekonsiliasi harian ke saya di minggu kedua.”"
+          }
+         ],
+         "em": {
+          "en": "three parts"
+         },
+         "sub": {
+          "en": "“GPA Anda di bawah syarat kami, kenapa?” The HR round, for a candidate with 2,95.",
+          "id": "“IPK Anda di bawah syarat kami, kenapa?” Babak HR, untuk kandidat dengan IPK 2,95."
+         },
+         "band": {
+          "en": "The weak answer blames (the lecturers), excuses (organisation), and argues with the premise (“GPA kan tidak menentukan”), three failures in two sentences, and no evidence of now.",
+          "id": "Jawaban yang lemah menyalahkan (para dosen), mencari alasan (organisasi), dan membantah premisnya (“IPK kan tidak menentukan”). Tiga kegagalan dalam dua kalimat, dan tanpa bukti keadaan sekarang."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Arguing with the premise",
+            "id": "Membantah premisnya"
+           },
+           "en": "Acknowledge the exact fact first; the argument is what Advance proves.",
+           "id": "Akui fakta yang tepat lebih dulu; bantahanmu dibuktikan oleh bagian Maju."
+          },
+          {
+           "l": {
+            "en": "Account longer than Advance",
+            "id": "Jelaskan lebih panjang dari Maju"
+           },
+           "en": "One or two owned sentences, then at least half the answer on now.",
+           "id": "Satu atau dua kalimat yang kamu akui, lalu setidaknya separuh jawaban untuk keadaanmu sekarang."
+          },
+          {
+           "l": {
+            "en": "A third party as the cause",
+            "id": "Menjadikan orang lain sebagai penyebab"
+           },
+           "en": "Own your part; the interviewer is scoring responsibility, not fairness.",
+           "id": "Akui bagianmu; pewawancara menilai tanggung jawab, bukan keadilan."
+          },
+          {
+           "l": {
+            "en": "A softer number or a stretched date",
+            "id": "Angka yang diperhalus atau tanggal yang diregangkan"
+           },
+           "en": "Frame, never falsify: everything is checkable.",
+           "id": "Bingkai faktanya, jangan pernah memalsukannya: semuanya bisa dicek."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "question",
+           "en": "Identify your difficult question(s)",
+           "id": "Temukan pertanyaan tersulitmu"
+          },
+          {
+           "icon": "coin",
+           "en": "Draft the three parts and test them",
+           "id": "Susun tiga bagiannya dan uji",
+           "d": {
+            "en": "Write the A-A-A answer for your top difficult question in both languages, with the seconds per part marked, then run the tryit below.",
+            "id": "Tulis jawaban Akui-Jelaskan-Maju untuk pertanyaan tersulitmu dalam dua bahasa, dengan detik untuk tiap bagian, lalu jalankan latihan di bawah."
+           }
+          },
+          {
+           "icon": "clock",
+           "en": "The twenty-second version",
+           "id": "Versi dua puluh detik",
+           "d": {
+            "en": "Compress the same answer to the current Rope’s form.",
+            "id": "Ringkas jawaban yang sama ke bentuk dari The Rope versi sebelumnya."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -26380,6 +29468,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Clarify the practical terms at HR stage; negotiate them after the offer",
          "id": "Klarifikasi syarat praktis di tahap HR; negosiasikan setelah tawaran kerja"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -26659,8 +29751,169 @@ window.MT_LMS['the-rope'] = {
           "en": "negotiate them after the offer",
           "id": "negosiasikan setelah tawaran kerja"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "“Terserah” → a researched range",
+          "id": "“Terserah”, menjadi rentang hasil riset"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Terserah perusahaan saja, Bu, yang penting saya bisa belajar.” Or: “Rp 15 juta.”",
+           "id": "“Terserah perusahaan saja, Bu, yang penting saya bisa belajar.” Atau: “Rp 15 juta.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Berdasarkan riset saya untuk posisi sejenis di Jakarta, survei tahunan dan dua lowongan yang mencantumkan kisaran, angkanya Rp 6,5 sampai 8 juta kotor per bulan. Tapi saya lebih ingin memahami total paketnya, tunjangan, THR, dan jalur kenaikannya, dan kesempatan belajar di tim ini.”",
+           "id": "“Berdasarkan riset saya untuk posisi sejenis di Jakarta, survei tahunan dan dua lowongan yang mencantumkan kisaran, angkanya Rp 6,5 sampai 8 juta kotor per bulan. Tapi saya lebih ingin memahami total paketnya, tunjangan, THR, dan jalur kenaikannya, dan kesempatan belajar di tim ini.”"
+          }
+         ],
+         "em": {
+          "en": "a researched range"
+         },
+         "sub": {
+          "en": "“Berapa ekspektasi gaji Anda?” Asked in the fifth minute of a phone screen for an operations associate role in Jakarta.",
+          "id": "“Berapa ekspektasi gaji Anda?” Ditanyakan di menit kelima seleksi telepon untuk posisi operations associate di Jakarta."
+         },
+         "band": {
+          "en": "“Terserah” signals no research and hands the anchor to HR, who will name the bottom of the band; “Rp 15 juta” for a role whose norm is six to eight, with no reason, screens the candidate out as unrealistic.",
+          "id": "“Terserah” menandakan tidak ada riset dan menyerahkan jangkarnya kepada HR, yang akan menyebut batas bawah rentang mereka. “Rp 15 juta” untuk posisi yang biasanya enam sampai delapan juta, tanpa alasan, membuat kandidat tersaring karena dianggap tidak realistis."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "“Terserah perusahaan”",
+            "id": "“Terserah perusahaan”"
+           },
+           "en": "It hands the anchor to HR; name a researched range or ask for theirs.",
+           "id": "Jawaban ini menyerahkan jangkarnya kepada HR; sebut rentang hasil riset atau minta rentang dari mereka."
+          },
+          {
+           "l": {
+            "en": "A number with no reason",
+            "id": "Angka tanpa alasan"
+           },
+           "en": "Sources and a city; the range is the overlap.",
+           "id": "Sumber dan kotanya; rentangnya adalah irisan sumber-sumber itu."
+          },
+          {
+           "l": {
+            "en": "Forgetting “kotor”",
+            "id": "Lupa menyebut “kotor”"
+           },
+           "en": "Say it; a gross range heard as take-home is an expensive misunderstanding at the offer.",
+           "id": "Ucapkan; rentang gaji kotor yang didengar sebagai gaji bersih adalah salah paham yang mahal saat tawaran kerja."
+          },
+          {
+           "l": {
+            "en": "Accepting or rejecting the low counter",
+            "id": "Menerima atau menolak tawaran balik yang rendah"
+           },
+           "en": "Ask about the total package; no offer exists yet.",
+           "id": "Tanyakan total paketnya; tawaran kerja belum ada."
+          },
+          {
+           "l": {
+            "en": "Inflating a previous salary",
+            "id": "Menaikkan angka gaji sebelumnya"
+           },
+           "en": "It is checkable; the check ends the process.",
+           "id": "Angka itu bisa dicek, dan pengecekannya mengakhiri prosesmu."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "The salary research sheet",
+           "id": "Lembar riset gaji",
+           "d": {
+            "en": "For your top target and its placement city, fill the sheet.",
+            "id": "Untuk perusahaan incaran utamamu dan kota penempatannya, isi lembar ini."
+           }
+          },
+          {
+           "icon": "chat",
+           "en": "The salary probe",
+           "id": "Galian soal gaji"
+          },
+          {
+           "icon": "list",
+           "en": "The practical five",
+           "id": "Lima pertanyaan praktis",
+           "d": {
+            "en": "Write your answers to the five practical questions (start date, placement, contract type, hours, bond) for your top target.",
+            "id": "Tulis jawabanmu untuk lima pertanyaan praktis (tanggal mulai, penempatan, jenis kontrak, jam kerja, ikatan dinas) untuk perusahaan incaran utamamu."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -27668,6 +30921,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "A meal is still an interview; order simply, follow the host, phone away",
          "id": "Makan bersama tetap sebuah wawancara; pesan yang sederhana, ikuti tuan rumah, simpan ponselmu"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -27899,8 +31156,169 @@ window.MT_LMS['the-rope'] = {
           "en": "still an interview",
           "id": "tetap sebuah wawancara"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Awkward → balanced",
+          "id": "Canggung, menjadi seimbang"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "A long explanation of the relationship, the two families’ views, and a possible wedding timing in two years, ending with a laugh and “tapi belum pasti, Bu.”",
+           "id": "Penjelasan panjang soal hubungannya, pandangan kedua keluarga, dan kemungkinan waktu menikah dua tahun lagi, diakhiri dengan tawa dan “tapi belum pasti, Bu.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Tier 1: “Belum, Bu. Untuk beberapa tahun ke depan fokus saya di pengembangan karier, dan penempatan di luar kota bukan masalah bagi saya.” Or Tier 2: “Kalau pertanyaannya soal komitmen dan ketersediaan, saya bisa pastikan saya siap dengan jadwal dan penempatan program ini.”",
+           "id": "Tingkat 1: “Belum, Bu. Untuk beberapa tahun ke depan fokus saya di pengembangan karier, dan penempatan di luar kota bukan masalah bagi saya.” Atau Tingkat 2: “Kalau pertanyaannya soal komitmen dan ketersediaan, saya bisa pastikan saya siap dengan jadwal dan penempatan program ini.”"
+          }
+         ],
+         "em": {
+          "en": "balanced"
+         },
+         "sub": {
+          "en": "“Kamu sudah punya pacar? Rencana menikah kapan?” Asked warmly, in the tenth minute of a screen.",
+          "id": "“Kamu sudah punya pacar? Rencana menikah kapan?” Ditanyakan dengan ramah, di menit kesepuluh seleksi HR."
+         },
+         "band": {
+          "en": "The awkward answer shares more than was asked, hands HR a timeline to worry about, and ends on uncertainty, the opposite of the commitment the question was checking.",
+          "id": "Jawaban yang canggung membagikan lebih banyak dari yang ditanyakan, memberi HR satu jadwal untuk dikhawatirkan, dan berakhir dengan ketidakpastian, kebalikan dari komitmen yang sebenarnya sedang diperiksa."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Answering the fact instead of the concern",
+            "id": "Menjawab faktanya, bukan kekhawatirannya"
+           },
+           "en": "Name the commitment; decide separately how much of the fact to share.",
+           "id": "Sebut komitmennya; putuskan terpisah seberapa banyak faktanya yang ingin dibagi."
+          },
+          {
+           "l": {
+            "en": "Over-sharing under a warm tone",
+            "id": "Berbagi berlebihan karena suasana yang hangat"
+           },
+           "en": "Fifteen seconds, any tier, ending on commitment.",
+           "id": "Lima belas detik, tingkat mana pun, ditutup dengan komitmen."
+          },
+          {
+           "l": {
+            "en": "A refusal instead of a decline",
+            "id": "Penolakan keras, bukan penolakan halus"
+           },
+           "en": "“Mohon maaf …” plus the commitment sentence; the room is kept.",
+           "id": "“Mohon maaf …” ditambah kalimat komitmen; suasananya tetap terjaga."
+          },
+          {
+           "l": {
+            "en": "Handing over a document or a fee on the spot",
+            "id": "Menyerahkan dokumen atau membayar saat itu juga"
+           },
+           "en": "Ask the basis and whether it is in writing; verify before signing.",
+           "id": "Tanyakan dasarnya dan apakah tercantum tertulis; pastikan sebelum menandatangani."
+          },
+          {
+           "l": {
+            "en": "Treating the lunch as lunch",
+            "id": "Menganggap makan siang sekadar makan siang"
+           },
+           "en": "It is an interview: simple order, manners with staff, a close with a next step.",
+           "id": "Itu wawancara: pesanan yang sederhana, sopan kepada pelayan, dan penutup dengan langkah berikutnya."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "Your two or three likely questions, three tiers each",
+           "id": "Dua atau tiga pertanyaan yang paling mungkin, masing-masing tiga tingkat",
+           "d": {
+            "en": "Write the two or three personal questions you think most likely for your top target and your situation.",
+            "id": "Tulis dua atau tiga pertanyaan pribadi yang menurutmu paling mungkin muncul untuk perusahaan incaran utamamu dan situasimu."
+           }
+          },
+          {
+           "icon": "question",
+           "en": "Sensitive-question mode (opt-in)",
+           "id": "Mode pertanyaan sensitif (opsional)",
+           "d": {
+            "en": "The blueprint specifies an opt-in simulator mode with a content notice.",
+            "id": "Cetak biru kursus merancang mode simulator opsional dengan pemberitahuan isi."
+           }
+          },
+          {
+           "icon": "list",
+           "en": "The red-flag list, updated",
+           "id": "Daftar tanda bahaya, diperbarui"
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -28747,6 +32165,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Each rewrite has a target length and a Kit item behind it; the salary range has sources and a floor",
          "id": "Setiap penulisan ulang punya target durasi dan isi Perangkat Wawancara di belakangnya; rentang gajinya punya sumber dan batas bawah"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -28833,6 +32255,67 @@ window.MT_LMS['the-rope'] = {
           "en": "sources and a floor",
           "id": "sumber dan batas bawah"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Marking the honest short answers as failures",
+            "id": "Menganggap jawaban yang jujur dan singkat sebagai kegagalan"
+           },
+           "en": "A5 and A10 passed; the checks reward short and true.",
+           "id": "J5 dan J10 lolos; pemeriksaannya menghargai jawaban yang singkat dan benar."
+          },
+          {
+           "l": {
+            "en": "A rewrite that is still undecided",
+            "id": "Penulisan ulang yang masih belum diputuskan"
+           },
+           "en": "“Bersedia” or “tidak”, with a specific condition if any, never “tergantung” alone.",
+           "id": "“Bersedia” atau “tidak”, dengan syarat yang spesifik kalau ada, jangan pernah hanya “tergantung”."
+          },
+          {
+           "l": {
+            "en": "A range that starts at the floor",
+            "id": "Rentang yang dimulai dari upah minimum"
+           },
+           "en": "The floor is the legal minimum, not your bottom; the sources set the range.",
+           "id": "Upah minimum adalah batas minimum menurut hukum, bukan batas bawahmu; sumber-sumbernya yang menentukan rentang."
+          },
+          {
+           "l": {
+            "en": "An apology instead of a correction",
+            "id": "Permintaan maaf, bukan koreksi"
+           },
+           "en": "“Satu tambahan: …”: the fact, fixed, in one sentence.",
+           "id": "“Satu tambahan: …”: faktanya, diperbaiki, dalam satu kalimat."
+          }
+         ]
         }
        ]
       },
@@ -30075,6 +33558,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Mengajukan tiga pertanyaan yang sesuai tahapnya kepada user dan membaca jawabannya sebagai data."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-6-think-aloud-en.mp4",
+        "id": "../../assets/lms/films/rope-6-think-aloud-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-6-think-aloud-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-6-think-aloud-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-6-think-aloud-en.vtt",
+        "id": "../../assets/lms/films/rope-6-think-aloud-id.vtt"
+       },
+       "dur": {
+        "en": "1:17",
+        "id": "1:17"
+       },
+       "title": {
+        "en": "Think aloud",
+        "id": "Berpikir dengan lantang"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Think aloud”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Berpikir dengan lantang”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-room.jpg",
@@ -30105,6 +33621,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Ask about the first ninety days, the team’s challenge and feedback; their hesitations are data",
          "id": "Tanyakan sembilan puluh hari pertama, tantangan tim, dan cara mereka memberi masukan; keraguan mereka adalah data"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -30401,8 +33921,157 @@ window.MT_LMS['the-rope'] = {
           "en": "their hesitations are data",
           "id": "keraguan mereka adalah data"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Polished and general → concrete and tool-level",
+          "id": "Mulus dan umum, menjadi konkret sampai ke tingkat alat"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Saya orangnya teliti, Pak. Saya selalu double-check pekerjaan saya sebelum diserahkan, dan kalau ada yang ragu saya tanya. Saya juga terbiasa bekerja dengan data waktu internship, jadi saya tahu pentingnya akurasi.”",
+           "id": "“Saya orangnya teliti, Pak. Saya selalu double-check pekerjaan saya sebelum diserahkan, dan kalau ada yang ragu saya tanya. Saya juga terbiasa bekerja dengan data waktu magang, jadi saya tahu pentingnya akurasi.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Waktu internship, laporan harian tiga cabang saya cocokkan dengan mutasi rekening pakai nomor terminal dan jam transaksi sebagai kunci. Tiga pemeriksaan berurutan: jumlah baris dulu, lalu total per terminal, baru selisih per transaksi. Karena kalau totalnya sudah cocok, selisih per transaksi biasanya nol dan saya hemat waktu. Selisih yang berulang saya catat dengan jam kejadiannya; dari situ ketahuan polanya di batas waktu serah terima. Sebelum diserahkan, saya bandingkan totalnya dengan angka sistem hari sebelumnya, kalau lompat lebih dari sekian persen, saya cek ulang sebelum lapor.”",
+           "id": "“Waktu magang, laporan harian tiga cabang saya cocokkan dengan mutasi rekening pakai nomor terminal dan jam transaksi sebagai kunci. Tiga pemeriksaan berurutan: jumlah baris dulu, lalu total per terminal, baru selisih per transaksi. Karena kalau totalnya sudah cocok, selisih per transaksi biasanya nol dan saya hemat waktu. Selisih yang berulang saya catat dengan jam kejadiannya; dari situ ketahuan polanya di batas waktu serah terima. Sebelum diserahkan, saya bandingkan totalnya dengan angka sistem hari sebelumnya, kalau lompat lebih dari sekian persen, saya cek ulang sebelum lapor.”"
+          }
+         ],
+         "em": {
+          "en": "concrete and tool-level"
+         },
+         "sub": {
+          "en": "“Bagaimana kamu memastikan tidak ada kesalahan di data yang kamu olah?” The Kepala Cabang, ten minutes in.",
+          "id": "“Bagaimana kamu memastikan tidak ada kesalahan di data yang kamu olah?” Kepala Cabang, di menit kesepuluh."
+         },
+         "band": {
+          "en": "The weak answer is adjectives and intentions, “teliti”, “double-check”, “pentingnya akurasi”, which any candidate can say and no manager can score.",
+          "id": "Jawaban yang lemah berisi kata sifat dan niat, yaitu “teliti”, “double-check”, “pentingnya akurasi”, yang bisa diucapkan kandidat mana pun dan tidak bisa dinilai atasan mana pun."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Staying in HR mode",
+            "id": "Tetap dalam mode HR"
+           },
+           "en": "Ninety seconds, the work’s vocabulary, the layer under the headline.",
+           "id": "Sembilan puluh detik, istilah pekerjaan itu, lapisan di bawah judul cerita."
+          },
+          {
+           "l": {
+            "en": "Adjectives for a work-sample question",
+            "id": "Kata sifat untuk pertanyaan contoh kerja"
+           },
+           "en": "Sources, steps in order, the check, the numbers.",
+           "id": "Sumber, langkah berurutan, pemeriksaannya, angkanya."
+          },
+          {
+           "l": {
+            "en": "Going vague at the third probe",
+            "id": "Menjadi samar di galian ketiga"
+           },
+           "en": "The depth card; “approx.” where honest; never “kurang lebih begitu”.",
+           "id": "Kartu Kedalaman; “kira-kira” kalau memang jujurnya begitu; jangan pernah “kurang lebih begitu”."
+          },
+          {
+           "l": {
+            "en": "Leaving without learning anything",
+            "id": "Pulang tanpa tahu apa-apa"
+           },
+           "en": "Two stage-specific questions; the hesitations are the data.",
+           "id": "Dua pertanyaan yang sesuai tahapnya; keraguan mereka itulah datanya."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "warn",
+           "en": "Map your Core 10 to the three fears",
+           "id": "Petakan Core 10-mu ke tiga ketakutan",
+           "d": {
+            "en": "For your top target, write the three fears in the manager’s own words for that job.",
+            "id": "Untuk perusahaan incaran utamamu, tulis tiga ketakutan itu dengan kata-kata seorang atasan untuk pekerjaan tersebut."
+           }
+          },
+          {
+           "icon": "users",
+           "en": "The user set, with probes",
+           "id": "Set user, lengkap dengan galian"
+          },
+          {
+           "icon": "coin",
+           "en": "Three questions for the user",
+           "id": "Tiga pertanyaan untuk user"
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -31283,6 +34952,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Sixty seconds of plain language on your thesis; think aloud and state assumptions in tests",
          "id": "Enam puluh detik dengan bahasa sederhana untuk skripsimu; saat tes, bernalarlah dengan suara keras dan sebutkan asumsimu"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -31585,8 +35258,165 @@ window.MT_LMS['the-rope'] = {
           "en": "think aloud and state assumptions",
           "id": "bernalarlah dengan suara keras dan sebutkan asumsimu"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Bluff → protocol",
+          "id": "Menggertak, menjadi protokol"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Accrual itu yang lebih akurat, Pak, karena mencatat semuanya, sedangkan cash basis hanya mencatat kas. Bank peduli karena bank butuh laporan yang akurat untuk regulasi dan untuk investor.”",
+           "id": "“Accrual itu yang lebih akurat, Pak, karena mencatat semuanya, sedangkan cash basis hanya mencatat kas. Bank peduli karena bank butuh laporan yang akurat untuk regulasi dan untuk investor.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Akrual mencatat pendapatan dan biaya saat terjadinya; basis kas saat uangnya pindah. Yang saya tahu kenapa bank peduli: bunga kredit yang sudah jatuh tempo tapi belum dibayar nasabah tetap tercatat sebagai pendapatan di akrual. Jadi laporan bisa kelihatan sehat sementara kasnya belum masuk, dan itu yang jadi perhatian saat menilai kredit macet. Bagian yang belum saya tahu persis adalah aturan kapan bank harus berhenti mengakui bunga itu; saya akan cek di ketentuan kualitas aset dan bandingkan dengan praktik di laporan keuangan bank ini.”",
+           "id": "“Akrual mencatat pendapatan dan biaya saat terjadinya; basis kas saat uangnya pindah. Yang saya tahu kenapa bank peduli: bunga kredit yang sudah jatuh tempo tapi belum dibayar nasabah tetap tercatat sebagai pendapatan di akrual. Jadi laporan bisa kelihatan sehat sementara kasnya belum masuk, dan itu yang jadi perhatian saat menilai kredit macet. Bagian yang belum saya tahu persis adalah aturan kapan bank harus berhenti mengakui bunga itu; saya akan cek di ketentuan kualitas aset dan bandingkan dengan praktik di laporan keuangan bank ini.”"
+          }
+         ],
+         "em": {
+          "en": "protocol"
+         },
+         "sub": {
+          "en": "“Apa bedanya accrual dan cash basis, dan kenapa bank peduli?” The Kepala Cabang, testing the accounting edge of a management graduate.",
+          "id": "“Apa bedanya accrual dan cash basis, dan kenapa bank peduli?” Kepala Cabang, menguji batas pengetahuan akuntansi seorang lulusan manajemen."
+         },
+         "band": {
+          "en": "The bluff says “lebih akurat” and “regulasi dan investor”, words that sound right and mean nothing, and the follow-up (“akurat bagaimana?”) ends it.",
+          "id": "Gertakan itu bilang “lebih akurat” dan “regulasi dan investor”, kata-kata yang terdengar benar tetapi tidak berarti apa-apa, dan satu pertanyaan lanjutan (“akurat bagaimana?”) langsung menghabisinya."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Bluffing at the edge",
+            "id": "Menggertak di batas pengetahuan"
+           },
+           "en": "What you know, reasoning aloud, what you would check; never invent.",
+           "id": "Yang kamu tahu, bernalar dengan suara keras, apa yang akan kamu cek; jangan pernah mengarang."
+          },
+          {
+           "l": {
+            "en": "A bare “saya tidak tahu”",
+            "id": "Hanya “saya tidak tahu”"
+           },
+           "en": "It reads as freezing; the protocol gives the manager something to score.",
+           "id": "Terbaca sebagai membeku; protokolnya memberi atasan sesuatu untuk dinilai."
+          },
+          {
+           "l": {
+            "en": "Textbook definitions without a limitation",
+            "id": "Definisi buku teks tanpa keterbatasan"
+           },
+           "en": "The fourth move proves you used it.",
+           "id": "Langkah keempat membuktikan kamu pernah memakainya."
+          },
+          {
+           "l": {
+            "en": "The thesis in its own vocabulary",
+            "id": "Menjelaskan skripsi dengan istilah skripsi"
+           },
+           "en": "Sixty seconds a customer could follow; the limitation said first.",
+           "id": "Enam puluh detik yang bisa diikuti pelanggan; keterbatasannya disebut lebih dulu."
+          },
+          {
+           "l": {
+            "en": "Silent work on a test",
+            "id": "Mengerjakan tes sambil diam"
+           },
+           "en": "Announce, narrate decisions, check aloud; buy silence explicitly.",
+           "id": "Umumkan, ceritakan keputusan, periksa sambil bicara; minta waktu diam secara terang-terangan."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "rocket",
+           "en": "Build the deep-dive five",
+           "id": "Susun lima topik pendalamanmu",
+           "d": {
+            "en": "From your field and your top target’s responsibilities layer, choose five technical topics.",
+            "id": "Dari bidangmu dan lapisan tanggung jawab di lowongan perusahaan incaran utamamu, pilih lima topik teknis."
+           }
+          },
+          {
+           "icon": "clock",
+           "en": "The thesis in sixty seconds, then the protocol",
+           "id": "Skripsi dalam enam puluh detik, lalu protokolnya"
+          },
+          {
+           "icon": "bulb",
+           "en": "A test on the spot, aloud",
+           "id": "Tes di tempat, dengan suara keras"
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -32454,6 +36284,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Indonesian realities belong in the structure as branches, not afterthoughts",
          "id": "Kenyataan di Indonesia masuk ke struktur sebagai cabang, bukan tambahan di akhir"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -32759,8 +36593,173 @@ window.MT_LMS['the-rope'] = {
           "en": "as branches, not afterthoughts",
           "id": "sebagai cabang, bukan tambahan di akhir"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Jumping to the answer → the protocol",
+          "id": "Langsung melompat ke jawaban, menjadi protokol"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Mungkin karena kompetitor, Pak. Sekarang banyak merek baru yang harganya lebih murah, jadi konsumen pindah. Saya sarankan kita turunkan harga atau bikin promo supaya penjualannya naik lagi.”",
+           "id": "“Mungkin karena kompetitor, Pak. Sekarang banyak merek baru yang harganya lebih murah, jadi konsumen pindah. Saya sarankan kita turunkan harga atau bikin promo supaya penjualannya naik lagi.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Boleh saya pastikan dulu: turun 20% itu unit atau nilai, dibanding dua kuartal sebelumnya, dan apakah periodenya termasuk Lebaran? … Baik. Saya lihat tiga kemungkinan: permintaan turun, pasokan tidak sampai ke rak, atau harga tidak bersaing di wilayah itu. Saya mulai dari pasokan, karena Bapak tadi menyebut distributor baru ditunjuk di kuartal yang sama. Boleh saya lihat fill rate dan lead time per wilayah? … Lead time naik dari enam ke tiga belas hari, lebih dari dua kali lipat, dan pesanan jadi jarang tapi besar. Jadi sejauh ini: barangnya ada, tapi tidak sampai tepat waktu. Sebelum ke harga, saya cek satu hal: apakah penjualan turun juga di wilayah yang distributornya tidak berubah?”",
+           "id": "“Boleh saya pastikan dulu: turun 20% itu unit atau nilai, dibanding dua kuartal sebelumnya, dan apakah periodenya termasuk Lebaran? … Baik. Saya lihat tiga kemungkinan: permintaan turun, pasokan tidak sampai ke rak, atau harga tidak bersaing di wilayah itu. Saya mulai dari pasokan, karena Bapak tadi menyebut distributor baru ditunjuk di kuartal yang sama. Boleh saya lihat fill rate dan lead time per wilayah? … Lead time naik dari enam ke tiga belas hari, lebih dari dua kali lipat, dan pesanan jadi jarang tapi besar. Jadi sejauh ini: barangnya ada, tapi tidak sampai tepat waktu. Sebelum ke harga, saya cek satu hal: apakah penjualan turun juga di wilayah yang distributornya tidak berubah?”"
+          }
+         ],
+         "em": {
+          "en": "the protocol"
+         },
+         "sub": {
+          "en": "“Penjualan salah satu produk kami turun 20% di Sulawesi dalam dua kuartal. Kenapa?” Arunika’s user interviewer, with data available on request.",
+          "id": "“Penjualan salah satu produk kami turun 20% di Sulawesi dalam dua kuartal. Kenapa?” Pewawancara user Arunika, dengan data yang tersedia kalau diminta."
+         },
+         "band": {
+          "en": "The weak answer guesses a cause, skips every step, and recommends a price cut for a problem that may be logistics. The interviewer has learned nothing about how the candidate thinks except that they do not.",
+          "id": "Jawaban yang lemah menebak penyebab, melewati semua langkah, dan merekomendasikan potong harga untuk masalah yang mungkin soal logistik. Pewawancara tidak tahu apa pun tentang cara kandidat berpikir, kecuali bahwa ia tidak berpikir."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Jumping to a cause",
+            "id": "Langsung menebak penyebab"
+           },
+           "en": "Clarify, then structure, then ask for the data that tests the branch.",
+           "id": "Klarifikasi, lalu susun struktur, lalu minta data yang menguji cabangnya."
+          },
+          {
+           "l": {
+            "en": "Reciting a named framework",
+            "id": "Membacakan kerangka yang sudah punya nama"
+           },
+           "en": "Root, split, prioritised branch, reason; from the case’s own words.",
+           "id": "Akar, pemisahan, cabang yang diprioritaskan, alasan; dari kata-kata kasus itu sendiri."
+          },
+          {
+           "l": {
+            "en": "Silent maths",
+            "id": "Menghitung diam-diam"
+           },
+           "en": "Announce, work, report; round aloud; say the “so what”.",
+           "id": "Umumkan, kerjakan, laporkan; ucapkan pembulatannya; sebutkan “jadi apa artinya”."
+          },
+          {
+           "l": {
+            "en": "Defending an error",
+            "id": "Membela kesalahan"
+           },
+           "en": "Pause, re-derive, correct or hold with reasoning.",
+           "id": "Berhenti sejenak, hitung ulang, perbaiki atau pertahankan dengan alasan."
+          },
+          {
+           "l": {
+            "en": "Forgetting Lebaran",
+            "id": "Lupa soal Lebaran"
+           },
+           "en": "Ask whether the period includes a seasonal peak before diagnosing a “drop”.",
+           "id": "Tanyakan apakah periodenya mencakup lonjakan musiman sebelum mendiagnosis sebuah “penurunan”."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "Protocol on paper, twice",
+           "id": "Protokol di atas kertas, dua kali",
+           "d": {
+            "en": "Take the two Pack practice cases from the resources card.",
+            "id": "Ambil dua kasus latihan The Pack dari kartu sumber."
+           }
+          },
+          {
+           "icon": "calc",
+           "en": "The simulator case",
+           "id": "Kasus di simulator",
+           "d": {
+            "en": "Run the tryit below (the branch whose new-account openings dropped 30% in three months) with the Hiring Manager.",
+            "id": "Jalankan latihan di bawah (cabang yang pembukaan rekening barunya turun 30% dalam tiga bulan) bersama Hiring Manager."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "Being wrong, on purpose",
+           "id": "Salah, dengan sengaja",
+           "d": {
+            "en": "Ask a friend to run one of the practice cases and to push back on one correct step and one incorrect step, without telling you which is which.",
+            "id": "Minta teman menjalankan salah satu kasus latihan dan membantah satu langkahmu yang benar dan satu yang salah, tanpa memberi tahu mana yang mana."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -33875,6 +37874,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Work in thousands and millions with one significant figure, and keep three dated anchors",
          "id": "Hitung dalam ribuan dan jutaan dengan satu angka penting, dan simpan tiga angka acuan yang bertanggal"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -34094,8 +38097,169 @@ window.MT_LMS['the-rope'] = {
           "en": "three dated anchors",
           "id": "tiga angka acuan yang bertanggal"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Unstructured guess → structured estimate",
+          "id": "Tebakan tanpa struktur, menjadi estimasi yang terstruktur"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Hmm… Bandung kan kota kopi, jadi pasti banyak. Mungkin… sejuta cangkir? Atau lima ratus ribu? Kira-kira segitu, Pak.”",
+           "id": "“Hmm… Bandung kan kota kopi, jadi pasti banyak. Mungkin… sejuta cangkir? Atau lima ratus ribu? Kira-kira segitu, Pak.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Boleh saya hitung dari bawah? Saya asumsikan kedai kopi susu di Bandung, dari gerobak sampai kafe, kira-kira tiga ribu; angka itu asumsi, saya tidak punya datanya. Rata-rata satu kedai menjual sekitar 60 cangkir sehari, kedai kecil 30, kafe 150, saya ambil tengahnya. Tiga ribu kali 60, 180 ribu cangkir sehari. Cek dari atas: penduduk metro Bandung kira-kira, angka yang perlu saya cek, sekitar 8 juta; kalau 180 ribu cangkir, itu satu cangkir per 45 orang per hari, atau kira-kira 2% penduduk minum kopi susu beli tiap hari. Masuk akal, mungkin agak rendah untuk kota kopi. Jadi jawaban saya 150–250 ribu, dan asumsi yang paling saya ragukan adalah jumlah kedainya.”",
+           "id": "“Boleh saya hitung dari bawah? Saya asumsikan kedai kopi susu di Bandung, dari gerobak sampai kafe, kira-kira tiga ribu; angka itu asumsi, saya tidak punya datanya. Rata-rata satu kedai menjual sekitar 60 cangkir sehari, kedai kecil 30, kafe 150, saya ambil tengahnya. Tiga ribu kali 60, 180 ribu cangkir sehari. Cek dari atas: penduduk metro Bandung kira-kira, angka yang perlu saya cek, sekitar 8 juta; kalau 180 ribu cangkir, itu satu cangkir per 45 orang per hari, atau kira-kira 2% penduduk minum kopi susu beli tiap hari. Masuk akal, mungkin agak rendah untuk kota kopi. Jadi jawaban saya 150–250 ribu, dan asumsi yang paling saya ragukan adalah jumlah kedainya.”"
+          }
+         ],
+         "em": {
+          "en": "structured estimate"
+         },
+         "sub": {
+          "en": "“Berapa cangkir kopi susu dijual per hari di Bandung?” Asked mid-case, with paper available.",
+          "id": "“Berapa cangkir kopi susu dijual per hari di Bandung?” Ditanyakan di tengah kasus, dengan kertas tersedia."
+         },
+         "band": {
+          "en": "The guess names two numbers a factor of two apart with no chain, nothing to audit, nothing to correct.",
+          "id": "Tebakan itu menyebut dua angka yang berbeda dua kali lipat tanpa rantai hitungan, sehingga tidak ada yang bisa diperiksa dan tidak ada yang bisa dikoreksi."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "A point estimate from nowhere",
+            "id": "Satu angka yang muncul entah dari mana"
+           },
+           "en": "A chain with flagged assumptions, a range, and a sanity check.",
+           "id": "Rantai hitungan dengan asumsi yang disebutkan, sebuah rentang, dan uji kewajaran."
+          },
+          {
+           "l": {
+            "en": "Narrating the chart",
+            "id": "Menceritakan isi grafik"
+           },
+           "en": "Units first, the one number, one sentence to the question.",
+           "id": "Satuan lebih dulu, satu angkanya, satu kalimat ke pertanyaannya."
+          },
+          {
+           "l": {
+            "en": "Percent of revenue read as percent of profit",
+            "id": "Persentase pendapatan dibaca sebagai persentase laba"
+           },
+           "en": "Say what every percentage is a percentage of.",
+           "id": "Sebutkan setiap persentase itu persentase dari apa."
+          },
+          {
+           "l": {
+            "en": "A stale anchor said with confidence",
+            "id": "Angka acuan usang yang diucapkan dengan yakin"
+           },
+           "en": "Verify, date, and say “kira-kira” every time.",
+           "id": "Pastikan, beri tanggal, dan ucapkan “kira-kira” setiap kali."
+          },
+          {
+           "l": {
+            "en": "Holding four numbers in your head",
+            "id": "Menahan empat angka di kepala"
+           },
+           "en": "Write the running product; round first, multiply second.",
+           "id": "Tulis hasil perkalian berjalannya; bulatkan dulu, kalikan kemudian."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "list",
+           "en": "Five sizings, aloud",
+           "id": "Lima estimasi, dengan suara keras",
+           "d": {
+            "en": "Estimate each of the five aloud, on paper, in under three minutes.",
+            "id": "Hitung kelimanya dengan suara keras, di atas kertas, masing-masing kurang dari tiga menit."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "Ten exhibits in thirty seconds each",
+           "id": "Sepuluh peraga, masing-masing tiga puluh detik",
+           "d": {
+            "en": "Take ten charts or small tables from any business publication or annual report.",
+            "id": "Ambil sepuluh grafik atau tabel kecil dari terbitan bisnis atau laporan tahunan mana pun."
+           }
+          },
+          {
+           "icon": "calc",
+           "en": "Break-even and the two effects, from Case A",
+           "id": "Titik impas dan dua efek, dari Kasus A"
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -35053,6 +39217,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Ten rehearsed minutes with the recommendation first, and every line your own and explainable",
          "id": "Sepuluh menit yang sudah dilatih dengan rekomendasi di awal, dan setiap baris milikmu sendiri dan bisa dijelaskan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -35254,8 +39422,181 @@ window.MT_LMS['the-rope'] = {
           "en": "every line your own and explainable",
           "id": "setiap baris milikmu sendiri dan bisa dijelaskan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "The journey → the answer",
+          "id": "Cerita perjalanan, menjadi jawabannya"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Selamat pagi. Jadi saya mulai dengan membuka datanya, ada sekitar dua belas ribu baris, lalu saya bersihkan dulu karena ada duplikat, terus saya coba lihat per kota, per jenis usaha, per hari… Nah, di slide dua ini saya tampilkan distribusi pendaftar per provinsi, bisa dilihat Jawa Barat paling banyak… lalu di slide tiga…” (the recommendation appears on slide eleven of fourteen, at minute nine).",
+           "id": "“Selamat pagi. Jadi saya mulai dengan membuka datanya, ada sekitar dua belas ribu baris, lalu saya bersihkan dulu karena ada duplikat, terus saya coba lihat per kota, per jenis usaha, per hari… Nah, di slide dua ini saya tampilkan distribusi pendaftar per provinsi, bisa dilihat Jawa Barat paling banyak… lalu di slide tiga…” (rekomendasi muncul di slide sebelas dari empat belas, di menit sembilan)."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Pertanyaannya, sebagaimana saya pahami: di bagian mana alur onboarding tim sebaiknya menghabiskan sprint berikutnya untuk menurunkan drop-off 38%. Rekomendasi saya: perbaiki langkah unggah dokumen dulu, karena tiga alasan. Satu, 61% dari semua yang keluar berhenti di langkah itu, jauh di atas langkah lain. Dua, drop-off di langkah itu tiga kali lebih tinggi di perangkat dengan layar kecil, yang menunjukkan masalah antarmuka, bukan merchant. Tiga, merchant yang lolos langkah itu aktif dalam dua hari, jadi perbaikan di sini langsung terasa di angka aktivasi. Risiko utamanya: data tidak memberi tahu kenapa mereka berhenti. Jadi saya sarankan sepuluh wawancara merchant sebelum sprint dimulai. Lima slide berikut mendukung tiga alasan itu; saya berhenti di menit sepuluh untuk pertanyaan.”",
+           "id": "“Pertanyaannya, sebagaimana saya pahami: di bagian mana alur onboarding tim sebaiknya menghabiskan sprint berikutnya untuk menurunkan drop-off 38%. Rekomendasi saya: perbaiki langkah unggah dokumen dulu, karena tiga alasan. Satu, 61% dari semua yang keluar berhenti di langkah itu, jauh di atas langkah lain. Dua, drop-off di langkah itu tiga kali lebih tinggi di perangkat dengan layar kecil, yang menunjukkan masalah antarmuka, bukan merchant. Tiga, merchant yang lolos langkah itu aktif dalam dua hari, jadi perbaikan di sini langsung terasa di angka aktivasi. Risiko utamanya: data tidak memberi tahu kenapa mereka berhenti. Jadi saya sarankan sepuluh wawancara merchant sebelum sprint dimulai. Lima slide berikut mendukung tiga alasan itu; saya berhenti di menit sepuluh untuk pertanyaan.”"
+          }
+         ],
+         "em": {
+          "en": "the answer"
+         },
+         "sub": {
+          "en": "The first minute of a take-home presentation on KilatPay’s merchant-onboarding drop-off (fictional brief: 38% of merchants who start registration never activate).",
+          "id": "Menit pertama presentasi take-home soal drop-off onboarding merchant di KilatPay (brief fiktif: 38% merchant yang mulai mendaftar tidak pernah aktif)."
+         },
+         "band": {
+          "en": "The weak opening narrates the journey (the row count, the cleaning, a provincial distribution that answers no question) and hides the recommendation until minute nine, by which time the manager has stopped listening or started interrupting.",
+          "id": "Pembukaan yang lemah menceritakan perjalanannya (jumlah baris, proses membersihkan data, sebaran per provinsi yang tidak menjawab pertanyaan apa pun) dan menyembunyikan rekomendasinya sampai menit kesembilan, saat atasan sudah berhenti mendengarkan atau mulai memotong."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Six common mistakes, and the fix for each",
+          "id": "Enam kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Answering a neighbouring question well",
+            "id": "Menjawab pertanyaan tetangganya dengan sangat baik"
+           },
+           "en": "The decision sentence first; one clarifying question in writing if needed.",
+           "id": "Kalimat keputusan lebih dulu; satu pertanyaan klarifikasi tertulis kalau perlu."
+          },
+          {
+           "l": {
+            "en": "Twenty hours on a four-hour task",
+            "id": "Dua puluh jam untuk tugas empat jam"
+           },
+           "en": "Take the implied effort literally; stop; write “with more time”.",
+           "id": "Ambil usaha yang tersirat secara harfiah; berhenti; tulis “dengan waktu lebih”."
+          },
+          {
+           "l": {
+            "en": "The recommendation on slide eleven",
+            "id": "Rekomendasi di slide sebelas"
+           },
+           "en": "Page one carries the whole answer; minute one says it.",
+           "id": "Halaman satu memuat seluruh jawabannya; menit pertama mengucapkannya."
+          },
+          {
+           "l": {
+            "en": "A twenty-five-minute presentation",
+            "id": "Presentasi dua puluh lima menit"
+           },
+           "en": "Ten minutes; the questions are where the score is.",
+           "id": "Sepuluh menit; di sesi pertanyaan itulah nilainya."
+          },
+          {
+           "l": {
+            "en": "“The tool did that part”",
+            "id": "“Bagian itu dibuat alatnya”"
+           },
+           "en": "Co-writer, not author; disclosed in a line; every line explainable.",
+           "id": "Rekan menulis, bukan penulis; disebutkan dalam satu baris; setiap baris bisa dijelaskan."
+          },
+          {
+           "l": {
+            "en": "Defending a number you no longer believe",
+            "id": "Membela angka yang sudah tidak kamu percayai"
+           },
+           "en": "Agree in one sentence, correct the direction, carry on.",
+           "id": "Akui dalam satu kalimat, sebutkan arah koreksinya, lalu lanjutkan."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "The KilatPay take-home, in a four-hour box",
+           "id": "Take-home KilatPay, dalam batas empat jam",
+           "d": {
+            "en": "The brief (fictional) is in the resources card.",
+            "id": "Brief-nya (fiktif) ada di kartu sumber."
+           }
+          },
+          {
+           "icon": "clock",
+           "en": "Ten minutes, twice, once interrupted",
+           "id": "Sepuluh menit, dua kali, sekali sambil dipotong",
+           "d": {
+            "en": "Present your Drill 1 deck aloud with a timer.",
+            "id": "Presentasikan dek dari Latihan 1 dengan suara keras dan pengatur waktu."
+           }
+          },
+          {
+           "icon": "mic",
+           "en": "Present and defend in the simulator",
+           "id": "Presentasi dan pertahankan di simulator",
+           "d": {
+            "en": "Run the tryit below with the Hiring Manager.",
+            "id": "Jalankan latihan di bawah bersama Hiring Manager."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -36254,6 +40595,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Step 5 ends with your case-protocol card; Round 6 is the user interview",
          "id": "Langkah 5 ditutup dengan kartu protokol kasusmu; Putaran 6 adalah wawancara user"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -36344,6 +40689,75 @@ window.MT_LMS['the-rope'] = {
           "en": "Round 6 is the user interview",
           "id": "Putaran 6 adalah wawancara user"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Opening the exhibits before the structure",
+            "id": "Membuka peraga sebelum menyusun struktur"
+           },
+           "en": "Clarify and structure from the opening sentence; ask for data by branch.",
+           "id": "Klarifikasi dan susun struktur dari kalimat pembukanya; minta data per cabang."
+          },
+          {
+           "l": {
+            "en": "“Lead time doubled” and stopping there",
+            "id": "Berhenti di “lead time naik dua kali lipat”"
+           },
+           "en": "Read the breakdown: the hub added eight days while transit got a day shorter; that is where the fix lives.",
+           "id": "Baca rinciannya: hub menambah delapan hari sementara transit turun sehari; di situlah perbaikannya."
+          },
+          {
+           "l": {
+            "en": "Missing the minimum-order rule",
+            "id": "Melewatkan aturan minimum pesanan"
+           },
+           "en": "Exhibit C is the second number: 38% of orders held a full cycle.",
+           "id": "Peraga C memuat angka kedua: 38% pesanan ditahan satu siklus penuh."
+          },
+          {
+           "l": {
+            "en": "A recommendation that only adds stock",
+            "id": "Rekomendasi yang hanya menambah stok"
+           },
+           "en": "Two levers: shorten the lead time and re-align the order rules; then re-set safety stock to what remains.",
+           "id": "Dua tuas: perpendek lead time dan selaraskan aturan pesanan; lalu atur ulang stok pengaman sesuai lead time yang tersisa."
+          },
+          {
+           "l": {
+            "en": "The trade-off left unsaid",
+            "id": "Untung-ruginya tidak disebut"
+           },
+           "en": "Weekly routes cost part of the 15% saving; say it and weigh it against lost sales.",
+           "id": "Rute mingguan mengorbankan sebagian penghematan 15%; sebutkan, lalu timbang dengan penjualan yang hilang."
+          }
+         ]
         }
        ]
       },
@@ -37702,6 +42116,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menolak tiga mitos dan menggantinya dengan target kontribusi bermutu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-7-the-best-teammate-en.mp4",
+        "id": "../../assets/lms/films/rope-7-the-best-teammate-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-7-the-best-teammate-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-7-the-best-teammate-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-7-the-best-teammate-en.vtt",
+        "id": "../../assets/lms/films/rope-7-the-best-teammate-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Not the winner, the best teammate",
+        "id": "Bukan pemenang, tapi rekan terbaik"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Not the winner, the best teammate”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Bukan pemenang, tapi rekan terbaik”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/rope-team.jpg",
@@ -37732,6 +42179,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Three myths lose points: talking most, needing the leader title, staying silent",
          "id": "Tiga mitos yang membuat nilaimu turun: bicara paling banyak, harus jadi pemimpin, diam saja"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -38019,8 +42470,170 @@ window.MT_LMS['the-rope'] = {
           "en": "talking most, needing the leader title, staying silent",
           "id": "bicara paling banyak, harus jadi pemimpin, diam saja"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Three transcript excerpts, one moment",
+          "id": "Tiga potongan transkrip, satu momen"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "The dominator: “Seperti yang sudah saya bilang tadi, dan saya ulangi lagi supaya jelas, opsi pertama itu yang paling masuk akal. Nggak perlu dibahas lagi. Kalau kita buang waktu di opsi lain, kita nggak akan selesai. Jadi saya usul kita langsung pilih opsi satu.” The silent member: (nods; writes; says nothing; will “wait for a good moment” until minute thirty).",
+           "id": "Si pendominasi: “Seperti yang sudah saya bilang tadi, dan saya ulangi lagi supaya jelas, opsi pertama itu yang paling masuk akal. Nggak perlu dibahas lagi. Kalau kita buang waktu di opsi lain, kita nggak akan selesai. Jadi saya usul kita langsung pilih opsi satu.” Si pendiam: (mengangguk; mencatat; tidak bicara; akan “menunggu momen yang pas” sampai menit ketiga puluh)."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "The strong contributor: “Menambahkan poin Mas Andi soal biaya, di brief, opsi satu memang paling murah, tapi opsi tiga yang paling langsung mengenai penyebabnya, kalau angka lead time di halaman dua kita percaya. Supaya adil, bagaimana kalau kita nilai keempatnya dengan dua kriteria itu, biaya dan dampak ke penyebab, lima menit saja? Dan Mbak Sari belum sempat berpendapat; Mbak sepertinya sudah baca peraganya, bagaimana menurut Mbak?”",
+           "id": "Kontributor yang kuat: “Menambahkan poin Mas Andi soal biaya, di brief, opsi satu memang paling murah, tapi opsi tiga yang paling langsung mengenai penyebabnya, kalau angka lead time di halaman dua kita percaya. Supaya adil, bagaimana kalau kita nilai keempatnya dengan dua kriteria itu, biaya dan dampak ke penyebab, lima menit saja? Dan Mbak Sari belum sempat berpendapat; Mbak sepertinya sudah baca peraganya, bagaimana menurut Mbak?”"
+          }
+         ],
+         "sub": {
+          "en": "Minute 11 of a thirty-minute FGD on which of four initiatives a company should fund. The group has two options half-agreed and one member, Sari, who has said nothing.",
+          "id": "Menit ke-11 dari FGD tiga puluh menit tentang program mana dari empat program yang sebaiknya didanai perusahaan. Kelompok sudah setengah sepakat soal dua opsi, dan ada satu anggota, Sari, yang belum bicara sama sekali."
+         },
+         "band": {
+          "en": "The dominator produces one contribution without a reason, two repeats, a dismissal of the group (“nggak perlu dibahas lagi”) and a proposal nobody adopts, low on Collaboration, Influence and Composure.",
+          "id": "Si pendominasi menghasilkan satu kontribusi tanpa alasan, dua pengulangan, sikap meremehkan kelompok (“nggak perlu dibahas lagi”), dan usulan yang tidak diterima siapa pun, sehingga nilainya rendah di Kolaborasi, Pengaruh, dan Ketenangan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Treating the case as the test",
+            "id": "Menganggap kasusnya sebagai ujian"
+           },
+           "en": "The topic is a prop; the scorecard is the test.",
+           "id": "Topiknya hanya alat peraga; lembar penilaian itulah ujiannya."
+          },
+          {
+           "l": {
+            "en": "Fighting for the floor",
+            "id": "Berebut kesempatan bicara"
+           },
+           "en": "The floor is cheap; order, inclusion and convergence are scarce.",
+           "id": "Kesempatan bicara itu murah; yang langka adalah keteraturan, ajakan, dan kesepakatan."
+          },
+          {
+           "l": {
+            "en": "Contesting whose structure wins",
+            "id": "Bersaing soal alur siapa yang dipakai"
+           },
+           "en": "Second the other proposal visibly and improve one detail.",
+           "id": "Dukung usulan orang lain secara terbuka dan sempurnakan satu detailnya."
+          },
+          {
+           "l": {
+            "en": "Waiting for a good moment",
+            "id": "Menunggu momen yang pas"
+           },
+           "en": "Scored as absent; plan the first contribution for minute two.",
+           "id": "Dinilai seperti tidak hadir; rencanakan kontribusi pertamamu di menit kedua."
+          },
+          {
+           "l": {
+            "en": "Building without a name",
+            "id": "Menyambung tanpa menyebut nama"
+           },
+           "en": "“Menambahkan poin Mas Andi…”; the assessor must see who you referenced.",
+           "id": "“Menambahkan poin Mas Andi…”; penilai harus bisa melihat siapa yang kamu rujuk."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "doc",
+           "en": "Score a transcript",
+           "id": "Nilai sebuah transkrip",
+           "d": {
+            "en": "Take the three excerpts in the compare above and score each speaker on all six dimensions of the scorecard, one to four, citing the anchor that justifies each score.",
+            "id": "Ambil tiga potongan di perbandingan di atas, lalu nilai setiap pembicara di keenam dimensi lembar penilaian, satu sampai empat, dengan menyebut jangkar yang mendasari setiap nilai."
+           }
+          },
+          {
+           "icon": "clock",
+           "en": "Name the format from the first two minutes",
+           "id": "Kenali formatnya dari dua menit pertama",
+           "d": {
+            "en": "For each of four openings, name the format and your first move.",
+            "id": "Untuk setiap pembukaan berikut, sebutkan formatnya dan langkah pertamamu."
+           }
+          },
+          {
+           "icon": "brain",
+           "en": "Composure under disagreement, in the simulator",
+           "id": "Tetap tenang saat berbeda pendapat, di simulator",
+           "d": {
+            "en": "The Composure dimension is the one you cannot fake on the day, so practise it alone first.",
+            "id": "Dimensi Ketenangan tidak bisa dipalsukan di hari-H, jadi latih dulu sendiri."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -38930,6 +43543,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Online, raise your hand and build by name; locally, disagree with a reason and still reach a decision",
          "id": "Saat daring, angkat tangan dan sambung poin dengan menyebut nama; dalam budaya setempat, berbeda pendapatlah dengan alasan dan pastikan keputusan tetap tercapai"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -39200,8 +43817,170 @@ window.MT_LMS['the-rope'] = {
           "en": "still reach a decision",
           "id": "keputusan tetap tercapai"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Heat → reason and question",
+          "id": "Emosi → alasan dan pertanyaan"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Itu nggak masuk akal; nggak bisa pemasaran dihapus begitu saja, itu cara perusahaan mati. Lagi pula, seperti yang saya bilang tadi…”",
+           "id": "“Itu nggak masuk akal; nggak bisa pemasaran dihapus begitu saja, itu cara perusahaan mati. Lagi pula, seperti yang saya bilang tadi…”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Menarik: itu membebaskan Rp 2 miliar. Yang saya khawatirkan, di brief 60% pelanggan baru datang dari kanal berbayar, jadi pemangkasan penuh berisiko ke pendapatan. Bagaimana kalau pemangkasan 50% untuk satu kuartal sebagai uji yang lebih aman? Mas Andi tadi mengangkat arus kas; apakah itu cukup menutup celahnya?”",
+           "id": "“Menarik: itu membebaskan Rp 2 miliar. Yang saya khawatirkan, di brief 60% pelanggan baru datang dari kanal berbayar, jadi pemangkasan penuh berisiko ke pendapatan. Bagaimana kalau pemangkasan 50% untuk satu kuartal sebagai uji yang lebih aman? Mas Andi tadi mengangkat arus kas; apakah itu cukup menutup celahnya?”"
+          }
+         ],
+         "em": {
+          "en": "reason and question",
+          "id": "alasan dan pertanyaan"
+         },
+         "sub": {
+          "en": "A member proposes cutting the marketing budget entirely (retained from the current Rope).",
+          "id": "Seorang anggota mengusulkan anggaran pemasaran dihapus seluruhnya (contoh dari The Rope versi sebelumnya)."
+         },
+         "band": {
+          "en": "The weak turn dismisses the idea with heat, offers no reason from the brief, and swings the floor back to the speaker’s own earlier point, anti-behaviour tallies under Composure and Collaboration.",
+          "id": "Giliran yang lemah menolak gagasan itu dengan emosi, tidak memberi alasan dari bahan kasus, dan menarik kembali perhatian ke poin si pembicara sendiri. Hasilnya, catatan perilaku negatif di Ketenangan dan Kolaborasi."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Playing all six roles",
+            "id": "Memainkan keenam peran sekaligus"
+           },
+           "en": "Own one or two; let the phrase bank supply the rest.",
+           "id": "Pegang satu atau dua; biarkan kumpulan frasa mengisi sisanya."
+          },
+          {
+           "l": {
+            "en": "A disagreement without a reason or a question",
+            "id": "Berbeda pendapat tanpa alasan atau pertanyaan"
+           },
+           "en": "“Saya melihatnya agak berbeda, karena …, bagaimana kalau …?”",
+           "id": "“Saya melihatnya agak berbeda, karena …, bagaimana kalau …?”"
+          },
+          {
+           "l": {
+            "en": "Signalling disagreement by silence",
+            "id": "Menunjukkan ketidaksetujuan dengan diam"
+           },
+           "en": "Assessors cannot score a hedge; make it explicit and kind.",
+           "id": "Penilai tidak bisa menilai keraguan; nyatakan dengan jelas dan ramah."
+          },
+          {
+           "l": {
+            "en": "A summary from memory",
+            "id": "Merangkum dari ingatan"
+           },
+           "en": "Column three, written as the discussion goes: agreed, open, condition.",
+           "id": "Kolom ketiga, ditulis sambil diskusi berjalan: disepakati, terbuka, syarat."
+          },
+          {
+           "l": {
+            "en": "Consensus that never decides",
+            "id": "Mufakat yang tidak pernah memutuskan"
+           },
+           "en": "At minus five, switch the group to concluding; note the open point as a condition.",
+           "id": "Lima menit sebelum selesai, ajak kelompok menyimpulkan; catat poin yang masih terbuka sebagai syarat."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "mic",
+           "en": "Twenty repetitions of each phrase",
+           "id": "Ulangi setiap frasa dua puluh kali"
+          },
+          {
+           "icon": "pen",
+           "en": "Your role plan",
+           "id": "Rencana peranmu",
+           "d": {
+            "en": "Write the first half of the Module 7 Kit item.",
+            "id": "Tulis separuh pertama isi Perangkat Wawancara di Modul 7."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "The moves as stories, in the simulator",
+           "id": "Langkah-langkahnya sebagai cerita, di simulator",
+           "d": {
+            "en": "Run the tryit below with the Hiring Manager.",
+            "id": "Jalankan fitur coba di bawah bersama persona Hiring Manager."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -40180,6 +44959,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Six to eight hours, four to six exercises, the same assessors; consistency beats one brilliant hour",
          "id": "Enam sampai delapan jam, empat sampai enam latihan, penilai yang sama; konsistensi mengalahkan satu jam yang cemerlang"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -40439,8 +45222,174 @@ window.MT_LMS['the-rope'] = {
           "en": "consistency beats one brilliant hour",
           "id": "konsistensi mengalahkan satu jam yang cemerlang"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Explaining → listening",
+          "id": "Menjelaskan → mendengarkan"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Mohon maaf, Bu, tapi sebenarnya sistem kami baru diperbarui minggu ini, jadi memang ada beberapa kendala di pengiriman, dan tim kami sudah bekerja keras. Kalau Ibu bisa tunjukkan struknya, nanti saya cek dulu di sistem, karena biasanya kalau pesanan salah itu dari pihak gudang, bukan dari kami di sini…”",
+           "id": "“Mohon maaf, Bu, tapi sebenarnya sistem kami baru diperbarui minggu ini, jadi memang ada beberapa kendala di pengiriman, dan tim kami sudah bekerja keras. Kalau Ibu bisa tunjukkan struknya, nanti saya cek dulu di sistem, karena biasanya kalau pesanan salah itu dari pihak gudang, bukan dari kami di sini…”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Mohon maaf, Bu: empat puluh menit itu lama, dan ini yang ketiga kali. Boleh saya dengar dulu apa yang terjadi hari ini?” … (listens; the actor escalates once; she does not interrupt) … “Jadi pesanan tanggal tiga, datang hari ini, isinya salah, dan dua kali sebelumnya juga terlambat. Yang paling penting untuk Ibu sekarang, barang yang benar hari ini, atau uangnya kembali?” … “Baik. Saya bisa pastikan barang yang benar sampai ke rumah Ibu sebelum jam lima sore ini, ongkos kami, dan saya sendiri yang menghubungi Ibu jam tiga untuk konfirmasi. Untuk dua kejadian sebelumnya, saya catat dan sampaikan ke kepala cabang hari ini. Apakah itu membantu?”",
+           "id": "“Mohon maaf, Bu: empat puluh menit itu lama, dan ini yang ketiga kali. Boleh saya dengar dulu apa yang terjadi hari ini?” … (mendengarkan; aktor mengeskalasi sekali; ia tidak menyela) … “Jadi pesanan tanggal tiga, datang hari ini, isinya salah, dan dua kali sebelumnya juga terlambat. Yang paling penting untuk Ibu sekarang, barang yang benar hari ini, atau uangnya kembali?” … “Baik. Saya bisa pastikan barang yang benar sampai ke rumah Ibu sebelum jam lima sore ini, ongkos kami, dan saya sendiri yang menghubungi Ibu jam tiga untuk konfirmasi. Untuk dua kejadian sebelumnya, saya catat dan sampaikan ke kepala cabang hari ini. Apakah itu membantu?”"
+          }
+         ],
+         "em": {
+          "en": "listening",
+          "id": "mendengarkan"
+         },
+         "sub": {
+          "en": "Role-play: a customer has waited forty minutes at the counter for an order that arrived wrong, and opens with “Ini sudah ketiga kalinya! Kalian ini bagaimana sih?”",
+          "id": "Role-play: seorang pelanggan sudah menunggu empat puluh menit di konter untuk pesanan yang ternyata salah, dan membuka dengan “Ini sudah ketiga kalinya! Kalian ini bagaimana sih?”"
+         },
+         "band": {
+          "en": "The weak response explains before listening, blames the system and the warehouse, asks for the receipt as a condition, and leaves the customer with nothing concrete. The actor’s script escalates.",
+          "id": "Respons yang lemah menjelaskan sebelum mendengarkan, menyalahkan sistem dan gudang, meminta struk sebagai syarat, dan membiarkan pelanggan pulang tanpa sesuatu yang konkret. Naskah aktornya pun membuatnya makin marah."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Answering item one before reading item twelve",
+            "id": "Menjawab butir pertama sebelum membaca butir kedua belas"
+           },
+           "en": "Skim everything first; the items are designed to interact.",
+           "id": "Baca sekilas semuanya dulu; butir-butirnya dirancang untuk saling terkait."
+          },
+          {
+           "l": {
+            "en": "Explaining before listening",
+            "id": "Menjelaskan sebelum mendengarkan"
+           },
+           "en": "“Boleh saya dengar dulu apa yang terjadi?” And let them finish.",
+           "id": "“Boleh saya dengar dulu apa yang terjadi?” Lalu biarkan mereka selesai bicara."
+          },
+          {
+           "l": {
+            "en": "Stepping out of role",
+            "id": "Keluar dari peran"
+           },
+           "en": "Stay in the scene; promise only what your brief allows.",
+           "id": "Tetap di dalam adegan; janjikan hanya yang diizinkan arahanmu."
+          },
+          {
+           "l": {
+            "en": "Skipping the rehearsal third",
+            "id": "Melewatkan sepertiga untuk latihan"
+           },
+           "en": "Once aloud with a watch; three questions answered on paper.",
+           "id": "Sekali keras-keras sambil melihat jam; tiga pertanyaan dijawab di atas kertas."
+          },
+          {
+           "l": {
+            "en": "Peaking in the morning",
+            "id": "Bersinar di pagi hari saja"
+           },
+           "en": "Eat, drink, reset between rooms; the wash-up rewards consistency.",
+           "id": "Makan, minum, atur ulang diri di antara ruangan; rapat penilai menghargai konsistensi."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "clock",
+           "en": "The twelve-item in-tray, thirty minutes",
+           "id": "In-tray dua belas butir, tiga puluh menit",
+           "d": {
+            "en": "The resources card holds a twelve-item in-tray (fictional.",
+            "id": "Kartu sumber berisi in-tray dua belas butir (fiktif."
+           }
+          },
+          {
+           "icon": "mic",
+           "en": "A presentation in twenty minutes",
+           "id": "Presentasi dalam dua puluh menit",
+           "d": {
+            "en": "Take the Arunika supply-chain case from Lesson 6.6 as the brief.",
+            "id": "Pakai kasus supply chain Arunika dari Pelajaran 6.6 sebagai arahannya."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "Role-play in the simulator",
+           "id": "Role-play di simulator",
+           "d": {
+            "en": "Run the tryit below with the HR persona as a stand-in for the actor.",
+            "id": "Jalankan fitur coba di bawah bersama persona HR sebagai pengganti aktor."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -41455,6 +46404,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Nadia’s next three turns must fit minute twelve, and each must name a person or a number",
          "id": "Tiga giliran Nadia berikutnya harus sesuai dengan menit kedua belas, dan masing-masing menyebut nama orang atau angka"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -41553,6 +46506,67 @@ window.MT_LMS['the-rope'] = {
           "en": "name a person or a number",
           "id": "menyebut nama orang atau angka"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Four common mistakes, and the fix for each",
+          "id": "Empat kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Scoring the person who was right",
+            "id": "Memberi nilai pada orang yang benar"
+           },
+           "en": "Behaviours against anchors; the answer is not on the sheet.",
+           "id": "Perilaku dinilai berdasarkan jangkar; jawabannya tidak ada di lembar penilaian."
+          },
+          {
+           "l": {
+            "en": "An intervention that takes a side",
+            "id": "Kontribusi yang memihak"
+           },
+           "en": "Turn both positions into criteria; offer them as a question.",
+           "id": "Ubah kedua posisi menjadi kriteria; tawarkan dalam bentuk pertanyaan."
+          },
+          {
+           "l": {
+            "en": "An invitation without a reason",
+            "id": "Ajakan tanpa alasan"
+           },
+           "en": "“Mbak tadi buka halaman empat…”; the reason makes the answer land.",
+           "id": "“Mbak tadi buka halaman empat…”; alasan itulah yang membuat jawabannya mengena."
+          },
+          {
+           "l": {
+            "en": "A summary without a condition",
+            "id": "Rangkuman tanpa syarat"
+           },
+           "en": "Agreed, open, condition: the condition is how the other side keeps face.",
+           "id": "Disepakati, terbuka, syarat: syarat itulah cara pihak lain tetap terhormat."
+          }
+         ]
         }
        ]
       },
@@ -42765,6 +47779,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menghadapi sinyal yang bertentangan dari panel tanpa memihak."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-8-think-in-years-en.mp4",
+        "id": "../../assets/lms/films/rope-8-think-in-years-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-8-think-in-years-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-8-think-in-years-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-8-think-in-years-en.vtt",
+        "id": "../../assets/lms/films/rope-8-think-in-years-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "People who think in years",
+        "id": "Orang yang berpikir tahunan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “People who think in years”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Orang yang berpikir tahunan”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/mp-stage-impact.jpg",
@@ -42795,6 +47842,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Answer the question, not the faces; never side with one panellist against another",
          "id": "Jawab pertanyaannya, bukan raut wajahnya; jangan pernah memihak satu anggota panel melawan yang lain"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -43042,8 +48093,170 @@ window.MT_LMS['the-rope'] = {
           "en": "Answer the question, not the faces",
           "id": "Jawab pertanyaannya, bukan raut wajahnya"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "To one person → to the panel",
+          "id": "Untuk satu orang → untuk seisi panel"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "(Eyes locked on the chair for ninety seconds.) “Terima kasih, Pak. Jadi begini, Pak, saya sebenarnya sudah lama ingin bekerja di bank, dan sejak semester lima saya sudah mulai mempersiapkan diri, ikut organisasi, internship, dan saya juga sudah bicara dengan orang tua, Pak, dan mereka mendukung, dan saya rasa saya orangnya mudah beradaptasi, Pak, jadi di mana pun saya ditempatkan saya yakin bisa, karena saya…” (the HR partner, who asked the same question in Round 5, writes; the observer notes the eyes never moved).",
+           "id": "(Mata terpaku pada ketua panel selama sembilan puluh detik.) “Terima kasih, Pak. Jadi begini, Pak, saya sebenarnya sudah lama ingin bekerja di bank, dan sejak semester lima saya sudah mulai mempersiapkan diri, ikut organisasi, magang, dan saya juga sudah bicara dengan orang tua, Pak, dan mereka mendukung, dan saya rasa saya orangnya mudah beradaptasi, Pak, jadi di mana pun saya ditempatkan saya yakin bisa, karena saya…” (mitra HR, yang menanyakan hal yang sama di Putaran 5, mencatat; pengamat mencatat bahwa matanya tidak pernah berpindah)."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "(To the chair:) “Dua hal, Pak. Pertama, keputusannya sudah dibuat di rumah, bukan di ruangan ini. Saya dan keluarga sudah membicarakan penempatan di luar Jawa, dan jawabannya bersedia.” (A phrase to the HR partner:) “. Sama seperti yang saya sampaikan ke Ibu di wawancara awal.” (To the technical lead:) “Kedua, buktinya: tiga bulan di cabang Semarang saya mengerjakan rekonsiliasi tiga cabang tanpa pengawasan sejak minggu ketiga, bekerja jauh dari tim inti bukan hal baru.” (A glance to the observer, then back to the chair:) “Dan yang ingin saya bangun di rotasi itu justru kemampuan bekerja mandiri di cabang kecil. Itu alasan saya memilih program ini, bukan posisi staf biasa. Itu jawaban saya, Pak.”",
+           "id": "(Kepada ketua panel:) “Dua hal, Pak. Pertama, keputusannya sudah dibuat di rumah, bukan di ruangan ini. Saya dan keluarga sudah membicarakan penempatan di luar Jawa, dan jawabannya bersedia.” (Satu frasa kepada mitra HR:) “Sama seperti yang saya sampaikan ke Ibu di wawancara awal.” (Kepada pewawancara teknis:) “Kedua, buktinya: tiga bulan di cabang Semarang saya mengerjakan rekonsiliasi tiga cabang tanpa pengawasan sejak minggu ketiga, jadi bekerja jauh dari tim inti bukan hal baru.” (Satu lirikan ke pengamat, lalu kembali ke ketua panel:) “Dan yang ingin saya bangun di rotasi itu justru kemampuan bekerja mandiri di cabang kecil. Itu alasan saya memilih program ini, bukan posisi staf biasa. Itu jawaban saya, Pak.”"
+          }
+         ],
+         "em": {
+          "en": "to the panel",
+          "id": "untuk seisi panel"
+         },
+         "sub": {
+          "en": "The chair asks “Apa yang membuat Anda yakin bisa bertahan dua tahun di penempatan luar Jawa?” With the technical lead, the HR partner and an observer listening.",
+          "id": "Ketua panel bertanya, “Apa yang membuat Anda yakin bisa bertahan dua tahun di penempatan luar Jawa?”, sementara pewawancara teknis, mitra HR, dan seorang pengamat ikut mendengarkan."
+         },
+         "band": {
+          "en": "The weak answer is ninety seconds of chronology delivered to one face, with the decision buried in a subordinate clause and “Pak” eleven times; the HR partner hears nothing that confirms Round 5, the technical lead hears no evidence, the observer records no eye contact.",
+          "id": "Jawaban yang lemah berisi kronologi selama sembilan puluh detik yang ditujukan ke satu wajah, dengan keputusannya terkubur di anak kalimat dan kata “Pak” diulang berkali-kali."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Answering only to the chair",
+            "id": "Hanya menjawab ke ketua panel"
+           },
+           "en": "Asker → others → asker; one phrase per seat; a glance to the observer.",
+           "id": "Penanya → yang lain → penanya; satu frasa untuk setiap kursi; satu lirikan ke pengamat."
+          },
+          {
+           "l": {
+            "en": "A ninety-second wind-up",
+            "id": "Pembukaan bertele-tele selama sembilan puluh detik"
+           },
+           "en": "Headline first; forty to sixty seconds; let them ask for depth.",
+           "id": "Inti lebih dulu; empat puluh sampai enam puluh detik; biarkan mereka yang meminta detailnya."
+          },
+          {
+           "l": {
+            "en": "A story with no currency",
+            "id": "Cerita tanpa mata uang"
+           },
+           "en": "Revenue, cost, risk or capability, in the senior denomination.",
+           "id": "Pendapatan, biaya, risiko, atau kemampuan, dalam bahasa yang dipakai orang senior."
+          },
+          {
+           "l": {
+            "en": "Refereeing the panel’s disagreement",
+            "id": "Menjadi wasit saat panel berbeda pendapat"
+           },
+           "en": "Acknowledge both; answer the question asked; never side.",
+           "id": "Akui keduanya; jawab pertanyaan yang diajukan; jangan pernah memihak."
+          },
+          {
+           "l": {
+            "en": "A name used wrongly",
+            "id": "Salah menyebut nama"
+           },
+           "en": "Write them with seat positions; the honorific alone if unsure.",
+           "id": "Catat lengkap dengan posisi duduknya; cukup sapaan hormat kalau ragu."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "users",
+           "en": "Ten headlines at panel length",
+           "id": "Sepuluh inti dengan panjang versi panel"
+          },
+          {
+           "icon": "coin",
+           "en": "Eyes across three chairs",
+           "id": "Arah mata di antara tiga kursi",
+           "d": {
+            "en": "Set three chairs (or three objects) in front of you as chair, technical, HR.",
+            "id": "Siapkan tiga kursi (atau tiga benda) di depanmu sebagai ketua panel, pewawancara teknis, dan HR."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "The senior room, in the simulator",
+           "id": "Ruang senior, di simulator",
+           "d": {
+            "en": "Run the tryit below with the Executive persona.",
+            "id": "Jalankan fitur coba di bawah bersama persona Executive."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -43888,6 +49101,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "When challenged, ask which part was unconvincing; defence escalates, collapse disqualifies, curiosity converts",
          "id": "Saat dibantah, tanyakan bagian mana yang kurang meyakinkan; membela diri memperkeruh suasana, menyerah menggugurkanmu, rasa ingin tahu mengubah keadaan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -44115,8 +49332,173 @@ window.MT_LMS['the-rope'] = {
           "en": "curiosity converts",
           "id": "rasa ingin tahu mengubah keadaan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Critical and arrogant → respectful and researched",
+          "id": "Kritis dan arogan, menjadi sopan dan berbekal riset"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Terus terang, Pak, aplikasi mobile bank ini ketinggalan dibanding bank digital. Fiturnya sedikit, tampilannya lama, dan anak muda tidak akan pakai. Seharusnya bank ini berinvestasi lebih serius di digital. Kalau tidak, dalam lima tahun cabang seperti ini akan ditinggalkan. Kalau saya di posisi manajemen, saya akan pindahkan anggaran cabang ke digital.”",
+           "id": "“Terus terang, Pak, aplikasi mobile bank ini ketinggalan dibanding bank digital. Fiturnya sedikit, tampilannya lama, dan anak muda tidak akan pakai. Seharusnya bank ini berinvestasi lebih serius di digital. Kalau tidak, dalam lima tahun cabang seperti ini akan ditinggalkan. Kalau saya di posisi manajemen, saya akan pindahkan anggaran cabang ke digital.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Satu hal kecil yang saya lihat sendiri, Pak: waktu saya buka rekening di cabang Tembalang bulan lalu, formulirnya empat halaman dan dua data, NIK dan alamat, diminta dua kali. Ada beberapa cara: formulirnya disingkat, atau bagian datanya diisi digital lebih dulu sebelum ke cabang, atau dipindah ke setelah rekening jadi. Saya akan coba yang kedua, karena antrean di jam makan siang yang paling terasa dan itu yang membuat orang seusia saya tidak kembali. Tapi itu pandangan dari luar; Bapak punya data yang tidak saya lihat, dan mungkin ada alasan kepatuhan kenapa datanya diminta dua kali.”",
+           "id": "“Satu hal kecil yang saya lihat sendiri, Pak: waktu saya buka rekening di cabang Tembalang bulan lalu, formulirnya empat halaman dan dua data, NIK dan alamat, diminta dua kali. Ada beberapa cara: formulirnya disingkat, atau bagian datanya diisi digital lebih dulu sebelum ke cabang, atau dipindah ke setelah rekening jadi. Saya akan coba yang kedua, karena antrean di jam makan siang yang paling terasa dan itu yang membuat orang seusia saya tidak kembali. Tapi itu pandangan dari luar; Bapak punya data yang tidak saya lihat, dan mungkin ada alasan kepatuhan kenapa datanya diminta dua kali.”"
+          }
+         ],
+         "em": {
+          "en": "respectful and researched"
+         },
+         "sub": {
+          "en": "The regional director asks: “Kalau Anda bisa memperbaiki satu hal di bank kami, apa itu?”",
+          "id": "Direktur wilayah bertanya: “Kalau Anda bisa memperbaiki satu hal di bank kami, apa itu?”"
+         },
+         "band": {
+          "en": "The weak answer delivers a verdict on the whole strategy from a headline everybody has read, predicts the panel’s own branches being abandoned, and ends by reallocating their budget from a position they have not offered, arrogant, unresearched, and about people in the room.",
+          "id": "Jawaban lemah menjatuhkan vonis atas seluruh strategi berdasarkan berita yang sudah dibaca semua orang, meramalkan cabang milik panel sendiri akan ditinggalkan, dan diakhiri dengan memindahkan anggaran mereka dari posisi yang bahkan belum ditawarkan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Opening with the value’s name",
+            "id": "Membuka dengan nama nilainya"
+           },
+           "en": "The story first; the value is the last line.",
+           "id": "Ceritanya dulu; nama nilai di kalimat terakhir."
+          },
+          {
+           "l": {
+            "en": "A values story that cost nothing",
+            "id": "Cerita nilai yang tanpa harga"
+           },
+           "en": "Values are proven by cost; find the uncomfortable week.",
+           "id": "Nilai dibuktikan lewat harga yang dibayar; cari minggu yang tidak nyaman itu."
+          },
+          {
+           "l": {
+            "en": "A verdict on their strategy",
+            "id": "Menjatuhkan vonis atas strategi mereka"
+           },
+           "en": "One observation you made, options, a small recommendation, humility.",
+           "id": "Satu pengamatanmu sendiri, beberapa pilihan, usulan kecil, kerendahan hati."
+          },
+          {
+           "l": {
+            "en": "A title as an ambition",
+            "id": "Menjadikan jabatan sebagai ambisi"
+           },
+           "en": "A capability arc and what year three of you is worth to them.",
+           "id": "Alur kemampuan, dan nilai dirimu di tahun ketiga bagi mereka."
+          },
+          {
+           "l": {
+            "en": "Defending or folding under “saya kurang yakin”",
+            "id": "Membela diri atau menyerah saat mendengar “saya kurang yakin”"
+           },
+           "en": "“Bagian mana yang kurang meyakinkan?” Then specific evidence, then check.",
+           "id": "“Bagian mana yang kurang meyakinkan?” Lalu bukti spesifik, lalu periksa."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "users",
+           "en": "The values map, at panel length",
+           "id": "Peta nilai, dalam versi panel",
+           "d": {
+            "en": "List your top target’s stated values (from Lesson 3.1).",
+            "id": "Tulis nilai-nilai perusahaan incaran utamamu (dari Pelajaran 3.1)."
+           }
+          },
+          {
+           "icon": "list",
+           "en": "One observation, four beats",
+           "id": "Satu pengamatan, empat ketukan",
+           "d": {
+            "en": "Use your target’s product or service as a customer this week.",
+            "id": "Minggu ini, pakai produk atau layanan perusahaan incaranmu sebagai pelanggan."
+           }
+          },
+          {
+           "icon": "chart",
+           "en": "Values, a change, a trend, and the push-back",
+           "id": "Nilai, perubahan, tren, lalu bantahan",
+           "d": {
+            "en": "Run the tryit below with the Executive persona.",
+            "id": "Jalankan latihan di bawah dengan persona Executive."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -45014,6 +50396,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Prepare three to five, ask two, and never ask what the website answers",
          "id": "Siapkan tiga sampai lima, ajukan dua, dan jangan pernah menanyakan hal yang sudah dijawab situs web"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -45221,8 +50607,169 @@ window.MT_LMS['the-rope'] = {
           "en": "never ask what the website answers",
           "id": "jangan pernah menanyakan hal yang sudah dijawab situs web"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Thrown away → the last scored answer",
+          "id": "Disia-siakan, menjadi jawaban terakhir yang dinilai"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Hmm… boleh saya tahu bank ini punya berapa cabang, Pak? Dan… untuk officer programme ini cutinya bagaimana, apakah sama dengan pegawai tetap? Oh, dan kira-kira saya lolos tidak, Pak?” (The chair answers the branch count, which is on the website; the HR partner writes; the observer writes.)",
+           "id": "“Hmm… boleh saya tahu bank ini punya berapa cabang, Pak? Dan… untuk program ODP ini cutinya bagaimana, apakah sama dengan pegawai tetap? Oh, dan kira-kira saya lolos tidak, Pak?” (Ketua panel menjawab jumlah cabang, yang sebenarnya ada di situs web. Mitra HR mencatat. Pengamat mencatat.)"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Dua, Pak. Dari laporan tahunan, prioritas dua tahun ke depan adalah penambahan cabang di luar Jawa, bagaimana angkatan officer programme ini diharapkan menyumbang ke situ, dan apa yang membedakan lulusan program yang tumbuh cepat di jaringan cabang?” (Ibu Ratna answers at length; Nadia writes one line.) “Terima kasih. Dan satu lagi, kalau boleh: apakah ada hal dari latar belakang saya yang menurut Bapak dan Ibu masih perlu saya jelaskan?” (Bapak Yusuf mentions the internship length. Forty-five seconds: acknowledge, account, advance.)",
+           "id": "“Dua, Pak. Dari laporan tahunan, prioritas dua tahun ke depan adalah penambahan cabang di luar Jawa. Bagaimana angkatan ODP ini diharapkan menyumbang ke situ, dan apa yang membedakan lulusan program yang tumbuh cepat di jaringan cabang?” (Ibu Ratna menjawab panjang; Nadia mencatat satu baris.) “Terima kasih. Dan satu lagi, kalau boleh: apakah ada hal dari latar belakang saya yang menurut Bapak dan Ibu masih perlu saya jelaskan?” (Pak Yusuf menyinggung masa magangnya yang singkat. Empat puluh lima detik: akui, jelaskan, maju.)"
+          }
+         ],
+         "em": {
+          "en": "the last scored answer"
+         },
+         "sub": {
+          "en": "The regional director, closing Bank Sinar’s panel: “Ada yang ingin Anda tanyakan?”",
+          "id": "Direktur wilayah, menutup panel Bank Sinar: “Ada yang ingin Anda tanyakan?”"
+         },
+         "band": {
+          "en": "The weak close asks something on the website, asks about leave in front of a regional director, and asks the unanswerable question. Three entries on the “don’t ask” list in one breath, recorded as no research, wrong priorities and pressure.",
+          "id": "Penutup yang lemah menanyakan hal yang ada di situs web, menanyakan cuti di depan direktur wilayah, dan mengajukan pertanyaan yang tidak bisa dijawab. Tiga isi daftar “jangan tanyakan” dalam satu tarikan napas, dicatat sebagai tanpa riset, prioritas keliru, dan desakan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "“Tidak ada, semuanya sudah jelas”",
+            "id": "“Tidak ada, semuanya sudah jelas”"
+           },
+           "en": "Recorded as no interest; ask the objection question or a genuine follow-up.",
+           "id": "Dicatat tidak berminat; ajukan pertanyaan keberatan atau pertanyaan lanjutan yang sungguhan."
+          },
+          {
+           "l": {
+            "en": "Reading a question they answered",
+            "id": "Membacakan pertanyaan yang sudah mereka jawab"
+           },
+           "en": "Cross off as they talk; adapt the survivor: “tadi Bapak menjelaskan …, yang ingin saya tanyakan …”.",
+           "id": "Coret selagi mereka bicara; sesuaikan yang tersisa: “tadi Bapak menjelaskan …, yang ingin saya tanyakan …”."
+          },
+          {
+           "l": {
+            "en": "Logistics to the executive",
+            "id": "Menanyakan urusan teknis ke eksekutif"
+           },
+           "en": "Direction to the panel; process to HR; leave to the offer stage.",
+           "id": "Soal arah ke panel; soal proses ke HR; soal cuti di tahap tawaran kerja."
+          },
+          {
+           "l": {
+            "en": "A paragraph before the question",
+            "id": "Satu paragraf sebelum pertanyaan"
+           },
+           "en": "One sentence, the research in a clause, then silence.",
+           "id": "Satu kalimat, riset dalam satu anak kalimat, lalu diam."
+          },
+          {
+           "l": {
+            "en": "“Apakah saya lolos?”",
+            "id": "“Apakah saya lolos?”"
+           },
+           "en": "“Apakah ada hal dari latar belakang saya yang masih perlu saya jelaskan?”",
+           "id": "“Apakah ada hal dari latar belakang saya yang masih perlu saya jelaskan?”"
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "steps",
+           "en": "Build your ladder",
+           "id": "Susun tanggamu"
+          },
+          {
+           "icon": "bulb",
+           "en": "Cross off and adapt",
+           "id": "Coret dan sesuaikan",
+           "d": {
+            "en": "Have a friend play the user and talk for five minutes about the role, deliberately answering two of your prepared questions.",
+            "id": "Minta teman berperan sebagai user dan bercerita selama lima menit tentang posisinya, sambil sengaja menjawab dua pertanyaan yang sudah kamu siapkan."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "The close, in the simulator",
+           "id": "Penutup, di simulator",
+           "d": {
+            "en": "Run the tryit below with the Executive persona.",
+            "id": "Jalankan latihan di bawah dengan persona Executive."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -46090,6 +51637,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Timeline plus three working days earns one polite follow-up: one, not three",
          "id": "Tenggat ditambah tiga hari kerja memberimu hak satu tindak lanjut yang sopan: satu, bukan tiga"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -46308,8 +51859,181 @@ window.MT_LMS['the-rope'] = {
           "en": "one, not three",
           "id": "satu, bukan tiga"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Generic → specific",
+          "id": "Umum, menjadi spesifik"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Yth. Bapak Yusuf, Terima kasih banyak atas kesempatan wawancara hari ini. Sungguh suatu kehormatan bagi saya dapat bertemu dengan Bapak dan Ibu sekalian. Saya sangat tertarik dengan Bank Sinar Nusantara yang merupakan bank yang besar dan terpercaya, dan saya sangat berharap dapat bergabung. Saya yakin dengan latar belakang pendidikan Manajemen, pengalaman organisasi sebagai bendahara, dan internship di perbankan, saya dapat memberikan kontribusi terbaik. Sekali lagi terima kasih, dan saya menantikan kabar baik dari Bapak. Hormat saya, Nadia Putri.”",
+           "id": "“Yth. Bapak Yusuf, Terima kasih banyak atas kesempatan wawancara hari ini. Sungguh suatu kehormatan bagi saya dapat bertemu dengan Bapak dan Ibu sekalian. Saya sangat tertarik dengan Bank Sinar Nusantara yang merupakan bank yang besar dan terpercaya, dan saya sangat berharap dapat bergabung. Saya yakin dengan latar belakang pendidikan Manajemen, pengalaman organisasi sebagai bendahara, dan magang di perbankan, saya dapat memberikan kontribusi terbaik. Sekali lagi terima kasih, dan saya menantikan kabar baik dari Bapak. Hormat saya, Nadia Putri.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Subjek: Terima kasih, wawancara panel officer programme, 4 Oktober. Yth. Bapak Yusuf, terima kasih atas waktu Bapak, Bapak Hendra dan Ibu Ratna hari ini, terutama penjelasan Ibu Ratna tentang bagaimana kesalahan di cabang berdampak ke nasabah. Satu tambahan untuk pertanyaan Ibu Ratna: contoh yang paling tepat dari saya adalah selisih yang saya temukan di minggu keempat internship dan saya laporkan sebelum masuk laporan bulanan; audit di akhir internship bersih. Rotasi cabang di luar Jawa adalah bagian program yang paling ingin saya jalani. Saya menantikan kabar dalam dua minggu sebagaimana Bapak sampaikan. Hormat saya, Nadia Putri.”",
+           "id": "“Subjek: Terima kasih, wawancara panel ODP, 4 Oktober. Yth. Bapak Yusuf, terima kasih atas waktu Bapak, Bapak Hendra, dan Ibu Ratna hari ini, terutama penjelasan Ibu Ratna tentang bagaimana kesalahan di cabang berdampak ke nasabah. Satu tambahan untuk pertanyaan Ibu Ratna: contoh yang paling tepat dari saya adalah selisih yang saya temukan di minggu keempat magang dan saya laporkan sebelum masuk laporan bulanan; audit di akhir magang bersih. Rotasi cabang di luar Jawa adalah bagian program yang paling ingin saya jalani. Saya menantikan kabar dalam dua minggu sebagaimana Bapak sampaikan. Hormat saya, Nadia Putri.”"
+          }
+         ],
+         "em": {
+          "en": "specific"
+         },
+         "sub": {
+          "en": "The thank-you email to Bank Sinar’s HR business partner, the evening after the regional panel.",
+          "id": "Email terima kasih kepada HR business partner Bank Sinar, malam setelah panel wilayah."
+         },
+         "band": {
+          "en": "The generic note could be sent to any bank after any interview: “kehormatan”, “besar dan terpercaya”, “sangat berharap”, a second summary of the CV, and a request for good news. Flattery and no signal, and the HR partner has read a hundred of them.",
+          "id": "Pesan yang umum bisa dikirim ke bank mana pun setelah wawancara apa pun: “kehormatan”, “besar dan terpercaya”, “sangat berharap”, rangkuman kedua isi CV, dan permintaan kabar baik. Penuh sanjungan tanpa sinyal, dan mitra HR sudah membaca ratusan pesan seperti itu."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Six common mistakes, and the fix for each",
+          "id": "Enam kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Rambling at the end",
+            "id": "Bertele-tele di akhir"
+           },
+           "en": "Four beats, rehearsed as a unit, under ninety seconds.",
+           "id": "Empat ketukan, dilatih sebagai satu kesatuan, kurang dari sembilan puluh detik."
+          },
+          {
+           "l": {
+            "en": "“Closing the deal”",
+            "id": "“Menutup transaksi”"
+           },
+           "en": "Respectful interest and the next-step question; no pressure moves.",
+           "id": "Minat yang sopan dan pertanyaan langkah berikutnya; tanpa jurus menekan."
+          },
+          {
+           "l": {
+            "en": "Debriefing that evening",
+            "id": "Baru mengevaluasi malam harinya"
+           },
+           "en": "Within an hour, before memory rewrites it.",
+           "id": "Dalam satu jam, sebelum ingatan mengubahnya."
+          },
+          {
+           "l": {
+            "en": "A thank-you any employer could receive",
+            "id": "Pesan terima kasih yang bisa diterima perusahaan mana pun"
+           },
+           "en": "One moment, one addition, one line of interest, the next step, four sentences.",
+           "id": "Satu momen, satu tambahan, satu kalimat minat, langkah berikutnya; empat kalimat."
+          },
+          {
+           "l": {
+            "en": "Three follow-ups",
+            "id": "Tiga kali tindak lanjut"
+           },
+           "en": "Timeline plus three working days, one message; then the next process.",
+           "id": "Tenggat ditambah tiga hari kerja, satu pesan; lalu lanjut ke proses berikutnya."
+          },
+          {
+           "l": {
+            "en": "Arguing a rejection",
+            "id": "Membantah penolakan"
+           },
+           "en": "Thanks, one feedback request, the lessons logged, the stories updated.",
+           "id": "Terima kasih, satu permintaan masukan, pelajaran dicatat, cerita diperbarui."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "flag",
+           "en": "The close, as a unit",
+           "id": "Penutup, sebagai satu kesatuan",
+           "d": {
+            "en": "Write your four-beat close for your top target in Indonesian.",
+            "id": "Tulis penutup empat ketukan untuk perusahaan incaran utamamu dalam bahasa Indonesia."
+           }
+          },
+          {
+           "icon": "chart",
+           "en": "Debrief your last interview, or Round 7",
+           "id": "Evaluasi wawancara terakhirmu, atau Putaran 7",
+           "d": {
+            "en": "Take your most recent real interview, or your Round 7 session history if you have not had one, and fill the debrief form from the resources card in twenty minutes.",
+            "id": "Ambil wawancara sungguhan terakhirmu, atau riwayat sesi Putaran 7 kalau kamu belum pernah wawancara, lalu isi formulir evaluasi dari kartu sumber dalam dua puluh menit."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "The last three minutes, in the simulator",
+           "id": "Tiga menit terakhir, di simulator",
+           "d": {
+            "en": "Run the tryit below with the Executive persona.",
+            "id": "Jalankan latihan di bawah dengan persona Executive."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -47158,6 +52882,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "One sixty-second story per concern, one question per seat, the close and thank-you as text",
          "id": "Satu cerita enam puluh detik untuk tiap kekhawatiran, satu pertanyaan untuk tiap kursi, penutup dan pesan terima kasih ditulis lengkap"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -47265,6 +52993,75 @@ window.MT_LMS['the-rope'] = {
           "en": "one question per seat",
           "id": "satu pertanyaan untuk tiap kursi"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "A concern that is a fact about the CV",
+            "id": "Kekhawatiran yang berupa fakta di CV"
+           },
+           "en": "A fear about the future, in the panellist’s words.",
+           "id": "Ketakutan tentang masa depan, dengan kata-kata si anggota panel."
+          },
+          {
+           "l": {
+            "en": "The campus story for the branch head",
+            "id": "Cerita kampus untuk kepala cabang"
+           },
+           "en": "Her profile says which stories she discounts; give her the internship.",
+           "id": "Profilnya memberi tahu cerita macam apa yang tidak ia percayai; beri dia cerita magang."
+          },
+          {
+           "l": {
+            "en": "A word’s drift from the Round 5 file",
+            "id": "Satu kata bergeser dari berkas Putaran 5"
+           },
+           "en": "HR scores consistency; the eligibility sentences are said as filed.",
+           "id": "HR menilai konsistensi; kalimat kelayakan diucapkan persis seperti di berkas."
+          },
+          {
+           "l": {
+            "en": "Questions on the wrong rung",
+            "id": "Pertanyaan di anak tangga yang salah"
+           },
+           "en": "Direction to the chair, the work to the line, the programme to HR.",
+           "id": "Soal arah ke ketua panel, soal pekerjaan ke atasan lini, soal program ke HR."
+          },
+          {
+           "l": {
+            "en": "A thank-you any bank could receive",
+            "id": "Pesan terima kasih yang bisa diterima bank mana pun"
+           },
+           "en": "Three names, one moment, the addition for Ibu Ratna, the next step as stated.",
+           "id": "Tiga nama, satu momen, bagian tambahan untuk Ibu Ratna, langkah berikutnya seperti yang disebutkan."
+          }
+         ]
         }
        ]
       },
@@ -48459,6 +54256,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Memisahkan apa yang perlu dihafal dari apa yang jangan pernah dihafal."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-9-one-fix-at-a-time-en.mp4",
+        "id": "../../assets/lms/films/rope-9-one-fix-at-a-time-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-9-one-fix-at-a-time-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-9-one-fix-at-a-time-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-9-one-fix-at-a-time-en.vtt",
+        "id": "../../assets/lms/films/rope-9-one-fix-at-a-time-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "One fix at a time",
+        "id": "Satu perbaikan setiap kali"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “One fix at a time”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Satu perbaikan setiap kali”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/rope.jpg",
@@ -48489,6 +54319,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Memorise facts and structure, never sentences; scripts do not survive probing",
          "id": "Hafalkan fakta dan struktur, jangan pernah kalimat; naskah tidak bertahan saat digali"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -48774,8 +54608,169 @@ window.MT_LMS['the-rope'] = {
           "en": "never sentences",
           "id": "jangan pernah kalimat"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Twelve read-throughs → five short sessions",
+          "id": "Dua belas kali membaca, menjadi lima sesi pendek"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Learner A, the night before: writes a full answer to “ceritakan saat target Anda meleset”, reads it aloud twelve times until it is smooth, times it once (1:50), sleeps at 01.30. In the room: the answer arrives word for word. Probe 1 (“lalu apa yang Anda lakukan pertama?”) is answered from the script. Probe 2 (“kenapa itu, bukan yang lain?”) enters from the side; there is no sentence for it; the answer becomes “ya… karena itu yang paling masuk akal saat itu”. Probe 3 is not asked.",
+           "id": "Peserta A, malam sebelumnya: menulis jawaban lengkap untuk “ceritakan saat target Anda meleset”, membacanya dengan suara keras dua belas kali sampai mulus, menghitung waktunya sekali (1:50), dan tidur pukul 01.30. Di ruangan, jawabannya keluar kata per kata. Galian 1 (“lalu apa yang Anda lakukan pertama?”) dijawab dari naskah. Galian 2 (“kenapa itu, bukan yang lain?”) masuk dari samping; tidak ada kalimat untuknya; jawabannya menjadi “ya… karena itu yang paling masuk akal saat itu”. Galian 3 tidak pernah ditanyakan."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Learner B, over six days: Day 1, target “the reason before the action”, three goal-missed questions, voice memo, one fix, one redo. Day 2, the same target, the same three, from the facts, a different phrasing each time. Day 4, target “a number in the first ten seconds”, video on, guidance light. Day 5, Level 4: Hiring Manager persona, shuffled, guidance off; the story appears from the side and holds. Day 6, one story aloud once, lightly. In the room: Probe 1 answered from the facts; Probe 2 (“kenapa itu?”) answered with the reason that was practised as a fact; Probe 3 (“apa yang akan Anda ubah?”) answered with the learning line. The interviewer’s note: “detail nyata; alasan jelas”.",
+           "id": "Peserta B, selama enam hari: Hari 1, target “alasan sebelum tindakan”, tiga pertanyaan soal target meleset, memo suara, satu perbaikan, satu kali ulang. Hari 2, target yang sama, tiga pertanyaan yang sama, dari faktanya, dengan susunan kata yang berbeda setiap kali. Hari 4, target “angka di sepuluh detik pertama”, video menyala, panduan ringan. Hari 5, Tingkat 4: persona Hiring Manager, urutan diacak, panduan mati; ceritanya muncul dari samping dan tetap utuh. Hari 6, satu cerita diucapkan sekali, ringan saja. Di ruangan: Galian 1 dijawab dari fakta; Galian 2 (“kenapa itu?”) dijawab dengan alasan yang sudah dilatih sebagai fakta; Galian 3 (“apa yang akan Anda ubah?”) dijawab dengan kalimat pelajarannya. Catatan pewawancara: “detail nyata; alasan jelas”."
+          }
+         ],
+         "em": {
+          "en": "five short sessions"
+         },
+         "sub": {
+          "en": "Two learners’ practice logs before a user round with three-level probes.",
+          "id": "Catatan latihan dua peserta sebelum babak user dengan galian tiga tingkat."
+         },
+         "band": {
+          "en": "Learner A built recitation: one path through one answer, smooth at Level 2 and gone at the second probe, on four hours of sleep.",
+          "id": "Peserta A membangun hafalan: satu jalan untuk satu jawaban, mulus di Tingkat 2 dan lenyap di galian kedua, dengan tidur empat jam."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Twenty read-throughs of one answer",
+            "id": "Dua puluh kali membaca satu jawaban"
+           },
+           "en": "Three to five repetitions with one change each.",
+           "id": "Tiga sampai lima pengulangan, masing-masing dengan satu perubahan."
+          },
+          {
+           "l": {
+            "en": "Everything the night before",
+            "id": "Semuanya di malam sebelum wawancara"
+           },
+           "en": "One, three, seven days; once lightly the day before.",
+           "id": "Satu, tiga, tujuh hari; sekali ringan sehari sebelumnya."
+          },
+          {
+           "l": {
+            "en": "Staying at Level 2 because it feels good",
+            "id": "Bertahan di Tingkat 2 karena rasanya enak"
+           },
+           "en": "Move up when three sessions stabilise; Level 4 is where scripts are found.",
+           "id": "Naik saat tiga sesi sudah stabil; Tingkat 4 adalah tempat naskah ketahuan."
+          },
+          {
+           "l": {
+            "en": "Memorising sentences",
+            "id": "Menghafal kalimat"
+           },
+           "en": "Facts, numbers, five points, questions; the story in five phrasings.",
+           "id": "Fakta, angka, lima poin, pertanyaan; ceritanya dengan lima susunan kata."
+          },
+          {
+           "l": {
+            "en": "A target that is a wish",
+            "id": "Target yang hanya berupa harapan"
+           },
+           "en": "A habit you can hear in one sentence of the transcript.",
+           "id": "Kebiasaan yang bisa kamu dengar dalam satu kalimat di transkrip."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "bulb",
+           "en": "The solo drill (retained)",
+           "id": "Latihan mandiri"
+          },
+          {
+           "icon": "refresh",
+           "en": "Your practice plan",
+           "id": "Rencana latihanmu",
+           "d": {
+            "en": "Write your plan for the next ten days.",
+            "id": "Tulis rencanamu untuk sepuluh hari ke depan."
+           }
+          },
+          {
+           "icon": "doc",
+           "en": "The focus drill, in the simulator",
+           "id": "Latihan fokus di simulator",
+           "d": {
+            "en": "Run the tryit below with one target chosen before you start.",
+            "id": "Jalankan latihan di bawah dengan satu target yang dipilih sebelum mulai."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -49760,6 +55755,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Trends over three or more sessions beat single scores, and note where the rules misread you",
          "id": "Tren dari tiga sesi atau lebih lebih bisa dipercaya daripada satu nilai, dan catat saat aturannya salah membaca"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -49983,8 +55982,165 @@ window.MT_LMS['the-rope'] = {
           "en": "beat single scores",
           "id": "lebih bisa dipercaya daripada satu nilai"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Chasing the score → fixing one thing",
+          "id": "Mengejar nilai, menjadi memperbaiki satu hal"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Learner A reads the overall number each session and tries to raise it. Adds a number to every answer, including the values question (“integritas. Saya sudah tiga kali…”); lengthens every answer until all five structure elements appear; inserts “karena” before every clause. Week two: content 71, structure 74, communication 58; average answer 2:40; the transcript reads like a form. In the mock user round: the interviewer says “singkat saja, apa yang Anda lakukan?” and the answer cannot be shortened, because it was built to hit elements, not to say something.",
+           "id": "Peserta A membaca angka totalnya di setiap sesi dan berusaha menaikkannya. Ia menambahkan angka di setiap jawaban, termasuk pertanyaan nilai (“integritas. Saya sudah tiga kali…”); memperpanjang setiap jawaban sampai kelima unsur struktur muncul; dan menyisipkan “karena” sebelum setiap anak kalimat. Di minggu kedua: isi 71, struktur 74, komunikasi 58; rata-rata jawaban 2:40; transkripnya terbaca seperti formulir. Di babak user latihan, pewawancara berkata “singkat saja, apa yang Anda lakukan?”, dan jawabannya tidak bisa dipersingkat, karena jawaban itu disusun untuk memenuhi unsur, bukan untuk menyampaikan sesuatu."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Learner B reads the evidence sentence first. Week one, one fix: “the reason before the first action”, the same three goal-missed questions, redo each time, logged. Week two, one fix: “the result in the last sentence, with its number”. Week two scores: content 63, structure 68, communication 66; average answer 1:20. In the mock user round: probe two (“kenapa itu?”) is answered because the reason is now where the story keeps it; the interviewer’s note reads “alasan jelas; bisa dipersingkat kalau diminta”.",
+           "id": "Peserta B membaca kalimat buktinya lebih dulu. Minggu pertama, satu perbaikan: “alasan sebelum tindakan pertama”, tiga pertanyaan target meleset yang sama, diulang setiap kali, dicatat. Minggu kedua, satu perbaikan: “hasil di kalimat terakhir, lengkap dengan angkanya”. Nilai di minggu kedua: isi 63, struktur 68, komunikasi 66; rata-rata jawaban 1:20. Di babak user latihan, galian kedua (“kenapa itu?”) terjawab, karena alasannya sekarang ada di tempat yang dijaga ceritanya. Catatan pewawancara berbunyi “alasan jelas; bisa dipersingkat kalau diminta”."
+          }
+         ],
+         "em": {
+          "en": "fixing one thing"
+         },
+         "sub": {
+          "en": "Two learners with the same Round 1 baseline (content 55, structure 60, communication 64), after two weeks.",
+          "id": "Dua peserta dengan titik awal Putaran 1 yang sama (isi 55, struktur 60, komunikasi 64), setelah dua minggu."
+         },
+         "band": {
+          "en": "Learner A’s numbers rose faster because the rules were being fed what they count; the answers got longer, less natural and impossible to cut, and communication fell: the score improved while the interview got worse.",
+          "id": "Nilai Peserta A naik lebih cepat karena aturannya disuapi hal-hal yang dihitungnya; jawabannya makin panjang, makin tidak luwes, dan tidak mungkin dipotong, sementara komunikasinya turun: nilainya membaik ketika wawancaranya memburuk."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Opening the overall score first",
+            "id": "Membuka nilai total lebih dulu"
+           },
+           "en": "Concern, evidence sentence, probe, fix, lesson; the number last.",
+           "id": "Kekhawatiran, kalimat bukti, galian, perbaikan, pelajaran; angkanya terakhir."
+          },
+          {
+           "l": {
+            "en": "Fixing all five things",
+            "id": "Memperbaiki kelima hal sekaligus"
+           },
+           "en": "One, chosen by gap to the round’s target; redo the same question.",
+           "id": "Satu saja, dipilih dari celah terhadap target babaknya; ulangi pertanyaan yang sama."
+          },
+          {
+           "l": {
+            "en": "Feeding the rules",
+            "id": "Menyuapi aturannya"
+           },
+           "en": "Numbers where they belong; length that the round allows; the score is a signal.",
+           "id": "Angka di tempat yang memang perlu; panjang yang diizinkan babaknya; nilai adalah sinyal."
+          },
+          {
+           "l": {
+            "en": "Reacting to one session",
+            "id": "Bereaksi pada satu sesi"
+           },
+           "en": "Three or more sessions against the Round 1 baseline, by format.",
+           "id": "Tiga sesi atau lebih dibandingkan titik awal Putaran 1, per format."
+          },
+          {
+           "l": {
+            "en": "Disagreeing with every low score",
+            "id": "Tidak setuju dengan setiap nilai rendah"
+           },
+           "en": "Rarely, with the rule named and the reason; excluded from the trend.",
+           "id": "Jarang-jarang saja, dengan aturan yang disebut dan alasannya; dikeluarkan dari tren."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "chart",
+           "en": "Read two debriefs the right way",
+           "id": "Baca dua evaluasi dengan cara yang benar",
+           "d": {
+            "en": "Open your two weakest past sessions in the history.",
+            "id": "Buka dua sesi terlemahmu di riwayat."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "The baseline table",
+           "id": "Tabel titik awal"
+          },
+          {
+           "icon": "refresh",
+           "en": "Redo, in the simulator",
+           "id": "Ulangi, di simulator"
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -50894,6 +57050,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Group discussions need a group: four or five friends, a brief, the scorecard, one observer",
          "id": "Diskusi kelompok butuh kelompok: empat atau lima teman, satu kasus, lembar penilaian, satu pengamat"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -51083,8 +57243,173 @@ window.MT_LMS['the-rope'] = {
           "en": "a group",
           "id": "butuh kelompok"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Opinion → evidence",
+          "id": "Dari pendapat ke bukti"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Sebenarnya sudah bagus banget sih. Kamu kelihatan tenang, ceritanya menarik. Cuma mungkin agak kurang percaya diri aja di tengah, dan mungkin bisa lebih terstruktur. Tapi overall oke kok, aku yakin kamu bakal lolos.”",
+           "id": "“Sebenarnya sudah bagus banget sih. Kamu kelihatan tenang, ceritanya menarik. Cuma mungkin agak kurang percaya diri aja di tengah, dan mungkin bisa lebih terstruktur. Tapi overall oke kok, aku yakin kamu bakal lolos.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Yang paling kuat: kamu menutup dengan angka, ‘Rp 25 juta, enam belas hari’, di 1:05. Pertahankan. Satu hal yang saya dengar: ‘saya’ pertama baru muncul di 0:40; sebelum itu semuanya ‘kami’ dan konteks. Di galian kedua, ‘kenapa enam orang?’ Jawabannya ‘ya, karena yang lain sibuk’, dan detailnya berhenti di situ. Coba ulang sekarang: mulai dari keputusanmu di kalimat kedua, dan siapkan alasan enam orang itu sebagai fakta.”",
+           "id": "“Yang paling kuat: kamu menutup dengan angka, ‘Rp 25 juta, enam belas hari’, di 1:05. Pertahankan. Satu hal yang saya dengar: ‘saya’ pertama baru muncul di 0:40; sebelum itu semuanya ‘kami’ dan konteks. Di galian kedua, ‘kenapa enam orang?’, jawabannya ‘ya, karena yang lain sibuk’, dan detailnya berhenti di situ. Coba ulang sekarang: mulai dari keputusanmu di kalimat kedua, dan siapkan alasan enam orang itu sebagai fakta.”"
+          }
+         ],
+         "em": {
+          "en": "evidence"
+         },
+         "sub": {
+          "en": "The observer’s feedback after a partner round in which the candidate answered “ceritakan saat target Anda meleset”.",
+          "id": "Masukan pengamat setelah babak berpasangan, ketika kandidat menjawab “ceritakan saat target Anda meleset”."
+         },
+         "band": {
+          "en": "The weak feedback is a sandwich around two opinions (“kurang percaya diri”, “bisa lebih terstruktur”) with a prediction of hiring nobody can make; the candidate leaves warm and unchanged.",
+          "id": "Masukan yang lemah adalah pujian yang membungkus dua pendapat (“kurang percaya diri”, “bisa lebih terstruktur”) plus ramalan lolos yang tidak bisa dibuat siapa pun. Kandidat pulang dengan hati senang dan tanpa perubahan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Two friends chatting about interviews",
+            "id": "Dua teman mengobrol soal wawancara"
+           },
+           "en": "Roles, a question card, a probe ladder, a clock, and character held.",
+           "id": "Peran, kartu pertanyaan, tangga galian, jam, dan peran yang dijaga sampai selesai."
+          },
+          {
+           "l": {
+            "en": "Coaching mid-interview",
+            "id": "Melatih di tengah wawancara"
+           },
+           "en": "The simulator never breaks character; neither does the interviewer.",
+           "id": "Simulator tidak pernah keluar dari peran; pewawancara juga tidak."
+          },
+          {
+           "l": {
+            "en": "Scoring the friend, not the transcript",
+            "id": "Menilai temannya, bukan transkripnya"
+           },
+           "en": "Quotes and timestamps, written during; every row filled.",
+           "id": "Kutipan dan menit, ditulis selama babak; setiap baris diisi."
+          },
+          {
+           "l": {
+            "en": "The compliment sandwich",
+            "id": "Kritik yang dibungkus pujian"
+           },
+           "en": "One strength quoted, one fix as a habit, from their words; then the retry.",
+           "id": "Satu kekuatan yang dikutip, satu perbaikan sebagai kebiasaan, dari kata-katanya; lalu ulangi."
+          },
+          {
+           "l": {
+            "en": "A kind mentor",
+            "id": "Mentor yang terlalu baik"
+           },
+           "en": "Ask for hard probing in the request; kindness is not what you came for.",
+           "id": "Minta digali keras sejak awal permintaan; kebaikan bukan yang kamu cari."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "doc",
+           "en": "The peer session kit",
+           "id": "Perlengkapan sesi dengan teman",
+           "d": {
+            "en": "Prepare a session for one partner.",
+            "id": "Siapkan sesi untuk satu teman."
+           }
+          },
+          {
+           "icon": "eye",
+           "en": "Observe and give the feedback",
+           "id": "Amati dan beri masukan",
+           "d": {
+            "en": "Take the observer seat for a friend, or score any recorded mock interview you can find.",
+            "id": "Duduklah di kursi pengamat untuk seorang teman, atau nilai rekaman wawancara tiruan apa pun yang bisa kamu temukan."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "Run the script solo first, in the simulator",
+           "id": "Jalankan naskahnya sendiri dulu, di simulator",
+           "d": {
+            "en": "Run the tryit below (the retained peer-mock question script as a solo session.",
+            "id": "Jalankan simulasi di bawah."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -52005,6 +58330,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Nerves are normal and less visible than you think; realistic practice is the most reliable remedy",
          "id": "Rasa gugup itu wajar dan tidak setampak yang kamu kira; latihan yang realistis adalah obat paling andal"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -52321,8 +58650,173 @@ window.MT_LMS['the-rope'] = {
           "en": "the most reliable remedy",
           "id": "obat paling andal"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Fighting the fillers → pausing instead",
+          "id": "Dari melawan kata pengisi ke memberi jeda"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Jadi eee waktu itu saya jadi bendahara HIMA dan eee kami punya target Rp 120 juta untuk acara dan jadi kayak dua minggu sebelum acara itu eee kami masih kurang Rp 25 juta gitu jadi saya eee langsung kumpulkan tim dan jadi kami bagi sebelas sponsor ke enam orang dan eee akhirnya kayak tertutup dalam enam belas hari gitu.” (38 s · ~185 wpm · 9 fillers. The candidate has been told to “stop saying eee” and is now thinking about that instead of the story)",
+           "id": "“Jadi eee waktu itu saya jadi bendahara HIMA dan eee kami punya target Rp 120 juta untuk acara dan jadi kayak dua minggu sebelum acara itu eee kami masih kurang Rp 25 juta gitu jadi saya eee langsung kumpulkan tim dan jadi kami bagi sebelas sponsor ke enam orang dan eee akhirnya kayak tertutup dalam enam belas hari gitu.” (38 dtk · ~185 kpm · 9 kata pengisi. Kandidat sudah disuruh “berhenti bilang eee”, dan sekarang ia memikirkan itu, bukan ceritanya)"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Sebagai bendahara HIMA, target kami Rp 120 juta untuk acara 400 peserta. [pause] Enam belas hari sebelum acara, kami masih kurang Rp 25 juta. [pause] Keputusan saya: buka angka sebenarnya ke tim di hari pertama, lalu bagi sebelas sponsor ke enam orang. [pause] Tertutup di hari keenam belas.” (34 s · ~140 wpm · 1 filler. The fix was not “stop saying eee” but “pause before the number, the decision and the result”)",
+           "id": "“Sebagai bendahara HIMA, target kami Rp 120 juta untuk acara 400 peserta. [jeda] Enam belas hari sebelum acara, kami masih kurang Rp 25 juta. [jeda] Keputusan saya: buka angka sebenarnya ke tim di hari pertama, lalu bagi sebelas sponsor ke enam orang. [jeda] Tertutup di hari keenam belas.” (34 dtk · ~140 kpm · 1 kata pengisi. Perbaikannya bukan “berhenti bilang eee”, tetapi “jeda sebelum angka, keputusan, dan hasil”)"
+          }
+         ],
+         "em": {
+          "en": "pausing instead"
+         },
+         "sub": {
+          "en": "Two takes of the same forty-second answer by a candidate whose debrief showed 178 words a minute and nine fillers.",
+          "id": "Dua rekaman jawaban empat puluh detik yang sama, dari kandidat yang evaluasinya menunjukkan 178 kata per menit dan sembilan kata pengisi."
+         },
+         "band": {
+          "en": "Telling a candidate to stop saying “eee” gives them a second thing to monitor while talking, and the fillers usually increase.",
+          "id": "Menyuruh kandidat berhenti bilang “eee” memberinya satu hal lagi untuk diawasi sambil bicara, dan kata pengisinya biasanya malah bertambah."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "“Slow down and stop saying eee”",
+            "id": "“Pelan-pelan dan berhenti bilang eee”"
+           },
+           "en": "A pause before the number, the decision and the result: one instruction fixes both.",
+           "id": "Jeda sebelum angka, keputusan, dan hasil: satu instruksi memperbaiki keduanya."
+          },
+          {
+           "l": {
+            "en": "Teaching “93% non-verbal”",
+            "id": "Mengajarkan “93% nonverbal”"
+           },
+           "en": "Evidence is scored; presence lets it be heard. Not taught as fact.",
+           "id": "Yang dinilai adalah bukti; sikap membuatnya bisa didengar. Tidak diajarkan sebagai fakta."
+          },
+          {
+           "l": {
+            "en": "Watching yourself for everything, every session",
+            "id": "Menonton diri sendiri untuk semua hal, setiap sesi"
+           },
+           "en": "One recording, one checklist item, once a week; the tool never scores your face.",
+           "id": "Satu rekaman, satu hal di daftar periksa, seminggu sekali; alat tidak pernah menilai wajahmu."
+          },
+          {
+           "l": {
+            "en": "Light behind you; camera on the lap",
+            "id": "Cahaya dari belakang; kamera di pangkuan"
+           },
+           "en": "The set-up checklist the day before; a thirty-second test recording.",
+           "id": "Daftar periksa persiapan sehari sebelumnya; rekaman uji coba tiga puluh detik."
+          },
+          {
+           "l": {
+            "en": "Power posing as preparation",
+            "id": "Power posing sebagai persiapan"
+           },
+           "en": "Realistic practice, reappraisal, slow breathing, a first sentence ready.",
+           "id": "Latihan yang realistis, memaknai ulang, napas pelan, kalimat pertama yang sudah siap."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "target",
+           "en": "Read your pace and set one target",
+           "id": "Baca tempomu dan tetapkan satu target",
+           "d": {
+            "en": "Open your last three session debriefs and write the words-per-minute and filler count for each.",
+            "id": "Buka evaluasi dari tiga sesi terakhirmu, lalu tulis kata per menit dan jumlah kata pengisi di masing-masing."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "The video set-up, rehearsed",
+           "id": "Gladi persiapan video",
+           "d": {
+            "en": "Set up your video interview position exactly as the checklist describes and record a thirty-second test.",
+            "id": "Atur posisi wawancara videomu persis seperti di daftar periksa, lalu rekam uji coba tiga puluh detik."
+           }
+          },
+          {
+           "icon": "eye",
+           "en": "Camera on, in the simulator",
+           "id": "Kamera menyala, di simulator",
+           "d": {
+            "en": "Run the tryit below in the one-way format with your camera on.",
+            "id": "Jalankan simulasi di bawah dalam format satu arah dengan kamera menyala."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -53259,6 +59753,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Arrive early, be courteous from the security desk on, and debrief within an hour",
          "id": "Datang lebih awal, sopan sejak meja satpam, dan evaluasi dalam satu jam"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -53461,8 +59959,173 @@ window.MT_LMS['the-rope'] = {
           "en": "from the security desk on",
           "id": "sopan sejak meja satpam"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "The last two nights → ten days",
+          "id": "Dari dua malam terakhir ke sepuluh hari"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Candidate A opens the invitation, feels ready, and does nothing for eight days. Night 2: reads the posting, writes answers to fifteen questions, reads them aloud until 01.00. Night 1: three simulator sessions back to back until 00.30, each worse than the last; the outfit is chosen at 07.00; the route is guessed; the transkrip copy is forgotten. In the room: the opening runs to ninety seconds because it was written the night before last; probe two on the main story finds nothing; the pace is 180 words a minute; the close is “semoga saya lolos, Pak”.",
+           "id": "Kandidat A membuka undangan, merasa sudah siap, dan tidak melakukan apa-apa selama delapan hari. Malam ke-2: membaca lowongan, menulis jawaban untuk lima belas pertanyaan, membacanya keras-keras sampai pukul 01.00. Malam ke-1: tiga sesi simulator berturut-turut sampai pukul 00.30, masing-masing lebih buruk dari sebelumnya. Pakaian baru dipilih pukul 07.00, rute ditebak, fotokopi transkrip ketinggalan. Di ruangan: pembukanya molor sampai sembilan puluh detik karena baru ditulis dua malam sebelumnya; galian kedua pada cerita utama tidak menemukan apa-apa; temponya 180 kata per menit; penutupnya “semoga saya lolos, Pak”."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Candidate B, days 10–8: the posting decoded, twelve questions predicted, a baseline session, weakest dimension: content, no numbers in results. Days 7–5: three stories at three lengths with the numbers on the Depth Cards; two sessions, fix “the result with its number”; a peer mock on day 5. Days 4–3: the user round with the Hiring Manager persona at realism 4, three-level probes, guidance off; the fix holds. Day 2: a mock with a friend, one strength, one fix. Day 1: the checklist done by 18.00, three stories aloud once, asleep by 22.30. In the room: the opening at sixty seconds; probe three on the main story answered from the facts; 140 words a minute; the four-beat close. Total practice time: about seven hours, spread over ten days.",
+           "id": "Kandidat B, hari 10–8: lowongan dibedah, dua belas pertanyaan diprediksi, satu sesi titik awal; dimensi terlemah: isi, tidak ada angka di hasil. Hari 7–5: tiga cerita dalam tiga panjang dengan angka di Kartu Kedalaman; dua sesi dengan perbaikan “hasil beserta angkanya”; wawancara tiruan dengan teman di hari 5. Hari 4–3: babak user dengan persona Hiring Manager di realisme 4, galian tiga tingkat, panduan mati; perbaikannya bertahan. Hari 2: wawancara tiruan dengan seorang teman, satu kekuatan, satu perbaikan. Hari 1: daftar periksa beres pukul 18.00, tiga cerita diucapkan sekali, tidur pukul 22.30. Di ruangan: pembuka enam puluh detik; galian ketiga pada cerita utama dijawab dari fakta; 140 kata per menit; penutup empat bagian. Total waktu latihan: sekitar tujuh jam, tersebar dalam sepuluh hari."
+          }
+         ],
+         "em": {
+          "en": "ten days"
+         },
+         "sub": {
+          "en": "Two candidates receive the same invitation to a user round, ten days out.",
+          "id": "Dua kandidat menerima undangan yang sama untuk babak user, sepuluh hari sebelumnya."
+         },
+         "band": {
+          "en": "Candidate A spent roughly the same number of hours as Candidate B, all of them in the last forty-eight, and arrived with recitation, a raised pace, four hours of sleep and a missing document.",
+          "id": "Jumlah jam yang dipakai Kandidat A kurang lebih sama dengan Kandidat B, tetapi semuanya di empat puluh delapan jam terakhir. Ia datang dengan hafalan, tempo yang naik, tidur empat jam, dan satu dokumen yang ketinggalan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Eight days of nothing, two nights of everything",
+            "id": "Delapan hari kosong, dua malam habis-habisan"
+           },
+           "en": "The sprint: heavy early, specific in the middle, human near the end, light at the last.",
+           "id": "Sprint: berat di awal, spesifik di tengah, bersama manusia menjelang akhir, ringan di ujung."
+          },
+          {
+           "l": {
+            "en": "A session the night before",
+            "id": "Sesi simulator di malam sebelumnya"
+           },
+           "en": "Three stories aloud once, the checklist, sleep; the night-before session is the one the sprint forbids.",
+           "id": "Tiga cerita diucapkan sekali, daftar periksa, tidur; sesi malam sebelumnya adalah satu-satunya sesi yang dilarang sprint."
+          },
+          {
+           "l": {
+            "en": "The original ijazah in the folder",
+            "id": "Ijazah asli di dalam map"
+           },
+           "en": "Copies for the interview; originals stay with you; the legal position is a verify point, not a custom.",
+           "id": "Fotokopi untuk wawancara; dokumen asli tetap di tanganmu; posisi hukumnya perlu diperiksa, bukan kebiasaan yang diterima."
+          },
+          {
+           "l": {
+            "en": "Thirty minutes early with the phone on the table",
+            "id": "Datang tiga puluh menit lebih awal dengan ponsel di meja"
+           },
+           "en": "Ten to fifteen; the phone silent in the bag; courteous to everyone.",
+           "id": "Sepuluh sampai lima belas menit; ponsel senyap di tas; sopan kepada semua orang."
+          },
+          {
+           "l": {
+            "en": "The debrief “later”",
+            "id": "Evaluasi “nanti saja”"
+           },
+           "en": "Within the hour, before you call anyone.",
+           "id": "Dalam satu jam, sebelum kamu menelepon siapa pun."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "clock",
+           "en": "Your sprint on a calendar",
+           "id": "Sprintmu di kalender",
+           "d": {
+            "en": "Take your next real interview date, or a date ten days from today as a rehearsal.",
+            "id": "Ambil tanggal wawancara sungguhanmu yang berikutnya, atau tanggal sepuluh hari dari sekarang sebagai gladi."
+           }
+          },
+          {
+           "icon": "check",
+           "en": "The checklist, run once for real",
+           "id": "Jalankan daftar periksa sekali dengan sungguhan",
+           "d": {
+            "en": "Run the day-before checklist today as if the interview were tomorrow.",
+            "id": "Jalankan daftar periksa hari sebelumnya hari ini, seolah wawancaranya besok."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "Day 1’s light read, in the simulator",
+           "id": "Bacaan ringan Hari 1, di simulator",
+           "d": {
+            "en": "Run the tryit below as the day-1 read-through it is meant to be.",
+            "id": "Jalankan simulasi di bawah sebagai bacaan ringan Hari 1 seperti tujuannya."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -54361,6 +61024,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "The simulation record and the improvement log are the Kit item; you check the criteria yourself",
          "id": "Catatan simulasi dan catatan perbaikan adalah isi Perangkat Wawancara; kriterianya kamu periksa sendiri"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -54447,6 +61114,75 @@ window.MT_LMS['the-rope'] = {
           "en": "you check the criteria yourself",
           "id": "kriterianya kamu periksa sendiri"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Guidance left on",
+            "id": "Panduan dibiarkan menyala"
+           },
+           "en": "Off from the first practice round; the scaffolding was eight modules ago.",
+           "id": "Matikan sejak babak latihan pertama; bantuan itu sudah delapan modul yang lalu."
+          },
+          {
+           "l": {
+            "en": "All four rounds in one afternoon",
+            "id": "Empat babak dalam satu sore"
+           },
+           "en": "One a day; the redo the day after; the final last.",
+           "id": "Satu babak sehari; pengulangan keesokan harinya; sesi akhir paling belakang."
+          },
+          {
+           "l": {
+            "en": "Fixes chosen from the overall score",
+            "id": "Perbaikan dipilih dari nilai keseluruhan"
+           },
+           "en": "From the evidence sentence, by gap to the round’s target; one per round.",
+           "id": "Dari kalimat bukti, berdasarkan celah terhadap target babaknya; satu per babak."
+          },
+          {
+           "l": {
+            "en": "A criterion claimed from one session",
+            "id": "Kriteria diklaim dari satu sesi"
+           },
+           "en": "Improvement is a trend over three or more sessions against the baseline.",
+           "id": "Peningkatan adalah tren dari tiga sesi atau lebih dibanding titik awal."
+          },
+          {
+           "l": {
+            "en": "A reflection of numbers",
+            "id": "Refleksi yang isinya angka saja"
+           },
+           "en": "Quoted evidence before and after; one thing that remains; dated actions.",
+           "id": "Bukti yang dikutip sebelum dan sesudah; satu hal yang tersisa; tindakan bertanggal."
+          }
+         ]
         }
        ]
       },
@@ -55711,6 +62447,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menilai faktor nonuang dengan sengaja dan memastikan setiap janji lisan masuk ke dokumen tertulis."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-10-until-it-is-written-en.mp4",
+        "id": "../../assets/lms/films/rope-10-until-it-is-written-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-10-until-it-is-written-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-10-until-it-is-written-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-10-until-it-is-written-en.vtt",
+        "id": "../../assets/lms/films/rope-10-until-it-is-written-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Nothing is final until it is written",
+        "id": "Belum final sebelum tertulis"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Nothing is final until it is written”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Belum final sebelum tertulis”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-handshake.jpg",
@@ -55741,6 +62510,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Six non-money factors count, and nothing is final until it is written",
          "id": "Enam faktor nonuang ikut dihitung, dan tidak ada yang final sampai tertulis"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -56025,8 +62798,169 @@ window.MT_LMS['the-rope'] = {
           "en": "nothing is final until it is written",
           "id": "tidak ada yang final sampai tertulis"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "By headline → by decoded value and conditions",
+          "id": "Dari angka utama ke nilai yang dibedah dan syarat-syaratnya"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“A lebih besar sejuta, jelas pilih A. Satu juta sebulan itu dua belas juta setahun.” Decided in the WhatsApp group in four minutes, before the contracts were read.",
+           "id": "“A lebih besar sejuta, jelas pilih A. Satu juta sebulan itu dua belas juta setahun.” Diputuskan di grup WhatsApp dalam empat menit, sebelum kontraknya dibaca."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Saya pecah dulu. Di A, Rp 2,4 juta dari 8 juta adalah tunjangan transport dan makan yang tergantung kehadiran. Tidak tetap, dan mungkin tidak masuk THR; kontraknya PKWT 12 bulan. Di B, 7 juta itu tetap, ditambah perumahan di kota penempatan dan asuransi swasta, dan kontraknya PKWTT. Kalau saya hitung tahunan dengan tunjangan tidak tetap diambil konservatif dan perumahan dinilai sebagai biaya yang tidak perlu saya bayar, B tidak kalah, dan B lebih aman. Selisihnya bukan dua belas juta; mungkin terbalik. Tarif BPJS dan pajaknya saya cek dulu sebelum menghitung take-home.”",
+           "id": "“Saya pecah dulu. Di A, Rp 2,4 juta dari 8 juta adalah tunjangan transport dan makan yang tergantung kehadiran. Tidak tetap, dan mungkin tidak masuk THR; kontraknya PKWT 12 bulan. Di B, 7 juta itu tetap, ditambah tempat tinggal di kota penempatan dan asuransi swasta, dan kontraknya PKWTT. Kalau saya hitung tahunan dengan tunjangan tidak tetap diambil hati-hati dan tempat tinggal dinilai sebagai biaya yang tidak perlu saya bayar, B tidak kalah, dan B lebih aman. Selisihnya bukan dua belas juta; bisa jadi malah terbalik. Tarif BPJS dan pajaknya saya cek dulu sebelum menghitung take-home.”"
+          }
+         ],
+         "em": {
+          "en": "by decoded value and conditions"
+         },
+         "sub": {
+          "en": "Two offers for a fresh graduate: Offer A, Rp 8 juta a month; Offer B, Rp 7 juta a month (fictional, from the blueprint’s compare).",
+          "id": "Dua tawaran untuk lulusan baru: Tawaran A, Rp 8 juta sebulan; Tawaran B, Rp 7 juta sebulan (fiktif, dari perbandingan di cetak biru kursus)."
+         },
+         "band": {
+          "en": "The headline comparison multiplies a difference that does not exist on the same basis: 30% of A’s figure is variable and possibly outside THR, and B carries housing, private insurance and a PKWTT that A lacks.",
+          "id": "Perbandingan angka utama melipatgandakan selisih yang sebenarnya tidak ada kalau dasarnya disamakan: 30% dari angka A bersifat tidak tetap dan mungkin tidak masuk THR, sementara B membawa tempat tinggal, asuransi swasta, dan PKWTT yang tidak dimiliki A."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Comparing headlines",
+            "id": "Membandingkan angka utama"
+           },
+           "en": "Components, one basis, annual value, conservative on the uncertain lines.",
+           "id": "Komponen, satu dasar, nilai tahunan, hati-hati pada baris yang belum pasti."
+          },
+          {
+           "l": {
+            "en": "Gross against someone’s take-home",
+            "id": "Gaji kotor dibandingkan dengan take-home orang lain"
+           },
+           "en": "Convert both to the same basis first; ask which “net” means.",
+           "id": "Ubah keduanya ke dasar yang sama dulu; tanyakan “bersih” yang dimaksud yang mana."
+          },
+          {
+           "l": {
+            "en": "Believing “up to”",
+            "id": "Percaya angka “hingga”"
+           },
+           "en": "Ask the last two years’ actual payout; count it conservatively.",
+           "id": "Tanyakan realisasi dua tahun terakhir; hitung dengan hati-hati."
+          },
+          {
+           "l": {
+            "en": "Rates from memory",
+            "id": "Tarif dari ingatan"
+           },
+           "en": "Verified against a current official source, dated, and the estimate labelled.",
+           "id": "Diperiksa ke sumber resmi terkini, diberi tanggal, dan perkiraannya diberi label."
+          },
+          {
+           "l": {
+            "en": "A verbal promise left verbal",
+            "id": "Janji lisan dibiarkan tetap lisan"
+           },
+           "en": "One administrative sentence: into the letter or a confirmation email.",
+           "id": "Satu kalimat administratif: masukkan ke surat penawaran atau email konfirmasi."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "search",
+           "en": "Decode a sample offer",
+           "id": "Bedah contoh surat penawaran",
+           "d": {
+            "en": "Take the fictional sample offer in the resources card and sort every line into the component table.",
+            "id": "Ambil contoh surat penawaran fiktif di kartu sumber, lalu masukkan setiap barisnya ke tabel komponen."
+           }
+          },
+          {
+           "icon": "bulb",
+           "en": "Two offers, one sheet",
+           "id": "Dua tawaran, satu lembar"
+          },
+          {
+           "icon": "coin",
+           "en": "The salary conversation, rehearsed",
+           "id": "Gladi percakapan soal gaji",
+           "d": {
+            "en": "Run the tryit below with the HR persona.",
+            "id": "Jalankan simulasi di bawah dengan persona HR."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -56972,6 +63906,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Six contract red flags, and two to five working days to review is a normal request",
          "id": "Enam tanda bahaya kontrak, dan meminta dua sampai lima hari kerja untuk mempelajarinya adalah permintaan yang wajar"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -57237,8 +64175,173 @@ window.MT_LMS['the-rope'] = {
           "en": "a normal request",
           "id": "permintaan yang wajar"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Skimming → the checklist",
+          "id": "Dari membaca sekilas ke daftar periksa"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Reads the first page (salary, start date), scrolls to the signature, signs that night. Month fourteen: wants to take a better offer, and discovers a flat Rp 48 juta bond triggered by resignation, a three-month probation clause inside what turns out to be a PKWT, and that the original ijazah she handed over “for verification” is held until the bond ends.",
+           "id": "Membaca halaman pertama (gaji, tanggal mulai), menggulir ke kolom tanda tangan, lalu tanda tangan malam itu juga. Bulan keempat belas: ia ingin menerima tawaran yang lebih baik, lalu baru tahu ada ikatan dinas Rp 48 juta yang tidak berkurang dan berlaku kalau mengundurkan diri, ada klausul masa percobaan tiga bulan di dalam kontrak yang ternyata PKWT, dan ijazah asli yang ia serahkan “untuk verifikasi” ditahan sampai ikatan dinasnya berakhir."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Replies the same day: “Terima kasih atas kontraknya. Boleh saya minta waktu sampai Jumat untuk mempelajarinya?” Reads with the checklist: finds the contract type (PKWT, twelve months), the probation clause inside it, the bond (Rp 48 juta, no decreasing schedule, triggered by resignation), and a line about “penyerahan ijazah asli”. Sends one polite email with four questions (the basis for probation in a PKWT, whether the bond decreases with service, what triggers it, and whether certified copies suffice) and waits for the answers in writing before deciding.",
+           "id": "Membalas di hari yang sama: “Terima kasih atas kontraknya. Boleh saya minta waktu sampai Jumat untuk mempelajarinya?” Membaca dengan daftar periksa dan menemukan jenis kontraknya (PKWT, dua belas bulan), klausul masa percobaan di dalamnya, ikatan dinasnya (Rp 48 juta, tanpa jadwal pengurangan, berlaku kalau mengundurkan diri), dan satu baris tentang “penyerahan ijazah asli”. Ia mengirim satu email sopan berisi empat pertanyaan (dasar masa percobaan di PKWT, apakah ikatan dinasnya berkurang sesuai masa kerja, apa pemicunya, dan apakah salinan yang dilegalisir sudah cukup), lalu menunggu jawabannya secara tertulis sebelum memutuskan."
+          }
+         ],
+         "em": {
+          "en": "the checklist"
+         },
+         "sub": {
+          "en": "A twelve-page contract arrives with the message “mohon ditandatangani dan dikirim kembali besok”.",
+          "id": "Kontrak dua belas halaman datang dengan pesan “mohon ditandatangani dan dikirim kembali besok”."
+         },
+         "band": {
+          "en": "The same contract, the same three planted issues. Skimming found them fourteen months too late, when each one had become expensive.",
+          "id": "Kontraknya sama, tiga masalah yang ditanam juga sama. Membaca sekilas menemukannya empat belas bulan terlambat, ketika masing-masing sudah jadi mahal."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Signing the night it arrives",
+            "id": "Tanda tangan di malam kontrak itu datang"
+           },
+           "en": "Two to five working days is a normal request; read with the checklist.",
+           "id": "Dua sampai lima hari kerja adalah permintaan yang wajar; baca dengan daftar periksa."
+          },
+          {
+           "l": {
+            "en": "Missing probation inside a PKWT",
+            "id": "Tidak melihat masa percobaan di dalam PKWT"
+           },
+           "en": "Probation belongs to PKWTT, ≤ 3 months; ask politely in writing.",
+           "id": "Masa percobaan hanya untuk PKWTT, ≤ 3 bulan; tanyakan dengan sopan secara tertulis."
+          },
+          {
+           "l": {
+            "en": "A bond read for its amount only",
+            "id": "Ikatan dinas yang dibaca jumlahnya saja"
+           },
+           "en": "Duration, amount, decreasing, triggers, separate agreement.",
+           "id": "Durasi, jumlah, berkurang atau tidak, pemicu, perjanjian terpisah."
+          },
+          {
+           "l": {
+            "en": "Handing over originals",
+            "id": "Menyerahkan dokumen asli"
+           },
+           "en": "Ask whether certified copies suffice; the legal status is a verify point.",
+           "id": "Tanyakan apakah salinan yang dilegalisir sudah cukup; status hukumnya perlu diperiksa."
+          },
+          {
+           "l": {
+            "en": "Arguing the law with a recruiter",
+            "id": "Berdebat soal hukum dengan rekruter"
+           },
+           "en": "Ask questions in one polite email; if worried, ask someone qualified.",
+           "id": "Ajukan pertanyaan dalam satu email yang sopan; kalau khawatir, tanyakan kepada orang yang berkompeten."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "The sample PKWT with three planted issues",
+           "id": "Contoh PKWT dengan tiga masalah yang ditanam",
+           "d": {
+            "en": "The resources card holds excerpts of a fictional twelve-month PKWT.",
+            "id": "Kartu sumber berisi kutipan dari PKWT dua belas bulan yang fiktif."
+           }
+          },
+          {
+           "icon": "clipboard",
+           "en": "The bond arithmetic",
+           "id": "Hitungan ikatan dinas",
+           "d": {
+            "en": "A fictional bond is Rp 48 juta for 24 months.",
+            "id": "Sebuah ikatan dinas fiktif bernilai Rp 48 juta untuk 24 bulan."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "Bond, placement, start, in the simulator",
+           "id": "Ikatan dinas, penempatan, tanggal mulai, di simulator",
+           "d": {
+            "en": "Run the tryit below with the HR persona.",
+            "id": "Jalankan simulasi di bawah dengan persona HR."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -58167,6 +65270,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Five things never to do in a first-job negotiation",
          "id": "Lima hal yang tidak boleh dilakukan saat menegosiasikan pekerjaan pertama"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -58468,8 +65575,173 @@ window.MT_LMS['the-rope'] = {
           "en": "never",
           "id": "tidak boleh dilakukan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Ultimatum → collaboration",
+          "id": "Dari ultimatum ke kolaborasi"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Saya minta Rp10 juta atau saya ambil tawaran lain.” A number with no basis, an inflated threat, and no way for the recruiter to say yes to part of it. The recruiter, who cannot approve Rp 10 juta, replies “Baik, silakan ambil tawaran yang lain”, and the candidate has lost the offer they preferred.",
+           "id": "“Saya minta Rp10 juta atau saya ambil tawaran lain.” Angka tanpa dasar, ancaman yang dibesar-besarkan, dan tidak ada celah bagi rekruter untuk menyetujui sebagian. Rekruter, yang tidak berwenang menyetujui Rp 10 juta, menjawab “Baik, silakan ambil tawaran yang lain”, dan kandidat kehilangan tawaran yang sebenarnya lebih ia sukai."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Terima kasih, saya sangat tertarik dengan posisi ini, terutama rotasi di tim operasional. Saya juga sudah menerima tawaran tertulis lain dengan gaji pokok Rp7,5 juta, tetapi saya lebih memilih di sini. Apakah ada ruang untuk gaji pokok di kisaran itu? Kalau pokok sudah tetap, apakah evaluasi gaji setelah enam bulan bisa dicantumkan di surat penawaran?” Then silence.",
+           "id": "“Terima kasih, saya sangat tertarik dengan posisi ini, terutama rotasi di tim operasional. Saya juga sudah menerima tawaran tertulis lain dengan gaji pokok Rp7,5 juta, tetapi saya lebih memilih di sini. Apakah ada ruang untuk gaji pokok di kisaran itu? Kalau gaji pokok sudah tetap, apakah evaluasi gaji setelah enam bulan bisa dicantumkan di surat penawaran?” Lalu diam."
+          }
+         ],
+         "em": {
+          "en": "collaboration"
+         },
+         "sub": {
+          "en": "A grade-band employer offers Rp 7 juta base. You hold a real written offer elsewhere at Rp 7,5 juta and prefer this one.",
+          "id": "Perusahaan dengan sistem golongan menawarkan gaji pokok Rp 7 juta. Kamu memegang tawaran tertulis yang nyata dari tempat lain sebesar Rp 7,5 juta, tetapi lebih memilih yang ini."
+         },
+         "band": {
+          "en": "The strong version is truthful, gives a reason the recruiter can take to the hiring manager, states a preference that makes the ask collaborative, and offers a second door.",
+          "id": "Versi yang kuat itu jujur, memberi alasan yang bisa dibawa rekruter ke hiring manager, menyatakan pilihan yang membuat permintaannya terasa kolaboratif, dan menyiapkan pintu kedua."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Negotiating a fixed programme’s base",
+            "id": "Menawar gaji pokok di program dengan gaji tetap"
+           },
+           "en": "Clarify placement, start date, relocation, bond terms instead.",
+           "id": "Klarifikasi penempatan, tanggal mulai, bantuan pindah, ketentuan ikatan dinas sebagai gantinya."
+          },
+          {
+           "l": {
+            "en": "A list of ten requests",
+            "id": "Daftar sepuluh permintaan"
+           },
+           "en": "Two priorities, one request, one alternative.",
+           "id": "Dua prioritas, satu permintaan, satu pilihan pengganti."
+          },
+          {
+           "l": {
+            "en": "Filling the silence with a discount",
+            "id": "Mengisi keheningan dengan menurunkan permintaan sendiri"
+           },
+           "en": "After the ask, stop. They speak next.",
+           "id": "Setelah meminta, berhenti. Giliran mereka bicara."
+          },
+          {
+           "l": {
+            "en": "Inventing or inflating an offer",
+            "id": "Mengarang atau membesar-besarkan tawaran"
+           },
+           "en": "Mention real offers as they are, with why you prefer this one.",
+           "id": "Sebutkan tawaran yang nyata apa adanya, beserta alasan kamu lebih memilih yang ini."
+          },
+          {
+           "l": {
+            "en": "A verbal yes left verbal",
+            "id": "“Ya” lisan dibiarkan tetap lisan"
+           },
+           "en": "Confirm in the revised letter or a confirmation email.",
+           "id": "Konfirmasi di surat revisi atau email konfirmasi."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "coin",
+           "en": "Name the pay style",
+           "id": "Sebutkan gaya penggajiannya",
+           "d": {
+            "en": "For each of three fictional offers, name the pay style and write the one sentence you would say.",
+            "id": "Untuk masing-masing dari tiga tawaran fiktif ini, sebutkan gaya penggajiannya dan tulis satu kalimat yang akan kamu ucapkan."
+           }
+          },
+          {
+           "icon": "question",
+           "en": "Fill the prep sheet and say the ask aloud",
+           "id": "Isi lembar persiapan dan ucapkan permintaannya",
+           "d": {
+            "en": "Fill the prep sheet in the resources card for an offer you hold or a fictional one.",
+            "id": "Isi lembar persiapan di kartu sumber untuk tawaran yang kamu pegang atau tawaran fiktif."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "The “budget is fixed” moment, in the simulator",
+           "id": "Saat “anggarannya sudah tetap”, di simulator",
+           "d": {
+            "en": "Run the tryit below with the HR persona.",
+            "id": "Jalankan simulasi di bawah dengan persona HR."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -59421,6 +66693,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Ask for an extension honestly; never accept while planning to leave",
          "id": "Minta perpanjangan waktu dengan jujur; jangan pernah menerima sambil berencana pergi"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -59573,8 +66849,169 @@ window.MT_LMS['the-rope'] = {
           "en": "never accept while planning to leave",
           "id": "jangan pernah menerima sambil berencana pergi"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "The silent week → the prompt decline",
+          "id": "Dari seminggu tanpa kabar ke penolakan yang cepat"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Waits, because declining feels awkward. On Friday the recruiter calls; the candidate says “masih mempertimbangkan”. The next Wednesday, a one-line email: “Maaf, saya tidak jadi.” The recruiter has lost nine days with her second candidate, who has since accepted elsewhere.",
+           "id": "Menunggu, karena menolak terasa canggung. Hari Jumat rekruternya menelepon, dan kandidat menjawab “masih mempertimbangkan”. Rabu berikutnya, email satu baris: “Maaf, saya tidak jadi.” Rekruternya kehilangan sembilan hari dengan kandidat keduanya, yang sementara itu sudah menerima tawaran di tempat lain."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Calls the recruiter on Monday afternoon, then sends: “Yth. Ibu Sari, terima kasih atas tawaran dan perhatian Ibu selama proses seleksi, termasuk mengatur dua wawancara tambahan. Setelah mempertimbangkan dengan saksama, saya memutuskan menerima tawaran lain yang lebih sesuai dengan prioritas saya saat ini. Semoga kita dapat bertemu kembali di kesempatan lain. Sukses selalu untuk tim.”",
+           "id": "Menelepon rekruternya Senin sore, lalu mengirim: “Yth. Ibu Sari, terima kasih atas tawaran dan perhatian Ibu selama proses seleksi, termasuk mengatur dua wawancara tambahan. Setelah mempertimbangkan dengan saksama, saya memutuskan menerima tawaran lain yang lebih sesuai dengan prioritas saya saat ini. Semoga kita dapat bertemu kembali di kesempatan lain. Sukses selalu untuk tim.”"
+          }
+         ],
+         "em": {
+          "en": "the prompt decline"
+         },
+         "sub": {
+          "en": "You have accepted Offer B on Monday. Offer A’s recruiter, who arranged two extra interviews for you, is waiting for your answer.",
+          "id": "Kamu sudah menerima Tawaran B hari Senin. Rekruter Tawaran A, yang sudah mengatur dua wawancara tambahan untukmu, masih menunggu jawabanmu."
+         },
+         "band": {
+          "en": "The decision was the same; the cost to the other side was not. The prompt decline gives the employer back its second candidate and leaves a recruiter who will remember you well, at the next company or when you apply again in three years.",
+          "id": "Keputusannya sama; ongkos bagi pihak lain tidak sama. Penolakan yang cepat mengembalikan kandidat kedua kepada perusahaan dan meninggalkan rekruter yang akan mengingatmu dengan baik, di perusahaan berikutnya atau saat kamu melamar lagi tiga tahun kemudian."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Setting weights after scoring",
+            "id": "Menetapkan bobot setelah menilai"
+           },
+           "en": "Weights first, then scores with evidence.",
+           "id": "Bobot dulu, baru nilai dengan bukti."
+          },
+          {
+           "l": {
+            "en": "Skipping the sensitivity check",
+            "id": "Melewatkan uji kepekaan"
+           },
+           "en": "Ask whether one point or Rp 500 ribu would flip it.",
+           "id": "Tanyakan apakah satu poin atau Rp 500 ribu bisa membaliknya."
+          },
+          {
+           "l": {
+            "en": "An acceptance that forgets agreed terms",
+            "id": "Email penerimaan yang lupa ketentuan yang disepakati"
+           },
+           "en": "Restate them; the email and letter must match.",
+           "id": "Sebut ulang; email dan suratnya harus cocok."
+          },
+          {
+           "l": {
+            "en": "The silent week before declining",
+            "id": "Seminggu tanpa kabar sebelum menolak"
+           },
+           "en": "Decline the day you accept elsewhere: call, then email.",
+           "id": "Tolak di hari yang sama saat kamu menerima tawaran lain: telepon, lalu email."
+          },
+          {
+           "l": {
+            "en": "Accepting while planning to leave",
+            "id": "Menerima sambil berencana pergi"
+           },
+           "en": "Ask for a short extension; decide before accepting.",
+           "id": "Minta perpanjangan waktu singkat; putuskan sebelum menerima."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "chart",
+           "en": "Weight before you score",
+           "id": "Beri bobot sebelum menilai",
+           "d": {
+            "en": "Before looking at any offer, write weights summing to 100 for learning, pay, location, security, team and path.",
+            "id": "Sebelum melihat tawaran mana pun, tulis bobot yang jumlahnya 100 untuk belajar, gaji, lokasi, keamanan, tim, dan jenjang."
+           }
+          },
+          {
+           "icon": "chat",
+           "en": "Two emails, EN and ID",
+           "id": "Dua email, EN dan ID"
+          },
+          {
+           "icon": "bulb",
+           "en": "The extension, aloud",
+           "id": "Meminta perpanjangan waktu, diucapkan",
+           "d": {
+            "en": "Run the tryit below with the HR persona.",
+            "id": "Jalankan simulasi di bawah dengan persona HR."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -60403,6 +67840,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Fixed pay is clarified, a band is negotiated once, and the matrix uses Nadia’s weights, not yours",
          "id": "Gaji tetap cukup diklarifikasi, rentang dinegosiasikan sekali, dan matriksnya memakai bobot Nadia, bukan bobotmu"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -60501,6 +67942,75 @@ window.MT_LMS['the-rope'] = {
           "en": "Nadia’s weights, not yours",
           "id": "bobot Nadia, bukan bobotmu"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Comparing headlines",
+            "id": "Membandingkan angka utama"
+           },
+           "en": "Annual value on the same basis, with costs, and estimates labelled.",
+           "id": "Nilai tahunan dengan dasar yang sama, termasuk biaya, dengan perkiraan diberi label."
+          },
+          {
+           "l": {
+            "en": "Counting “up to” as the bonus",
+            "id": "Menghitung “hingga” sebagai bonus"
+           },
+           "en": "No history, count zero; with history, half the average.",
+           "id": "Tanpa riwayat, hitung nol; ada riwayat, separuh rata-ratanya."
+          },
+          {
+           "l": {
+            "en": "Negotiating a fixed programme",
+            "id": "Menegosiasikan program dengan gaji tetap"
+           },
+           "en": "Clarify instead; the letter says the package is the same for all.",
+           "id": "Klarifikasi saja; suratnya menyebut paketnya sama untuk semua."
+          },
+          {
+           "l": {
+            "en": "Negotiating an offer you will decline",
+            "id": "Menegosiasikan tawaran yang akan kamu tolak"
+           },
+           "en": "Ask the questions, decide, and decline gracefully.",
+           "id": "Ajukan pertanyaannya, putuskan, lalu tolak dengan santun."
+          },
+          {
+           "l": {
+            "en": "Weights chosen after the scores",
+            "id": "Bobot dipilih setelah melihat nilai"
+           },
+           "en": "Nadia’s order first, then scores with evidence, then sensitivity.",
+           "id": "Urutan Nadia dulu, lalu nilai dengan bukti, lalu uji kepekaan."
+          }
+         ]
         }
        ]
       },
@@ -61760,6 +69270,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Membaca formulir evaluasi rotasi ODP atau MT sebelum rotasinya dimulai."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-11-first-ninety-days-en.mp4",
+        "id": "../../assets/lms/films/rope-11-first-ninety-days-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-11-first-ninety-days-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-11-first-ninety-days-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-11-first-ninety-days-en.vtt",
+        "id": "../../assets/lms/films/rope-11-first-ninety-days-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "The first ninety days",
+        "id": "Sembilan puluh hari pertama"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “The first ninety days”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Sembilan puluh hari pertama”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/fg-sprint-arrival.jpg",
@@ -61790,6 +69333,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Officer and MT programmes score probation on forms; ask to see yours in week one",
          "id": "Program ODP dan MT menilai masa percobaan dengan formulir; minta untuk melihat formulirmu di minggu pertama"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -61988,8 +69535,173 @@ window.MT_LMS['the-rope'] = {
           "en": "ask to see yours in week one",
           "id": "minta untuk melihat formulirmu di minggu pertama"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Output → evidence",
+          "id": "Dari hasil kerja ke bukti"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Works late every day, volunteers for everything, proposes a new reporting dashboard in week two. Has asked the same question about the verification step four times, missed one deadline without warning, and a senior teller has quietly told the manager that corrections “selalu dijawab dengan alasan”.",
+           "id": "Lembur setiap hari, menawarkan diri untuk semua hal, mengusulkan dasbor laporan baru di minggu kedua. Sudah empat kali menanyakan hal yang sama soal langkah verifikasi, sekali melewatkan tenggat tanpa kabar, dan seorang teller senior diam-diam bilang kepada atasan bahwa koreksi untuknya “selalu dijawab dengan alasan”."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Leaves on time most days. Asked for the criteria in week one and wrote them down; keeps a notebook of every process learned; warned at 11.00 that a report would be a day late and why; reported her own data-entry error on the morning she found it, with the fix already done. No new ideas yet; she said she would raise one after sixty days.",
+           "id": "Hampir setiap hari pulang tepat waktu. Menanyakan kriterianya di minggu pertama lalu mencatatnya; punya buku catatan untuk setiap proses yang dipelajari; pukul 11.00 sudah memberi kabar bahwa sebuah laporan akan terlambat sehari beserta alasannya; melaporkan kesalahan input datanya sendiri di pagi saat ia menemukannya, dengan perbaikan yang sudah dikerjakan. Belum ada gagasan baru; ia bilang akan menyampaikannya setelah enam puluh hari."
+          }
+         ],
+         "em": {
+          "en": "evidence"
+         },
+         "sub": {
+          "en": "Two new officers in the same cohort, week five. Their manager is asked by HR for an early read.",
+          "id": "Dua officer baru di angkatan yang sama, minggu kelima. HR meminta penilaian awal dari atasan mereka."
+         },
+         "band": {
+          "en": "The first officer is producing more activity and less evidence. Every item on the manager’s real list (reliability, learning speed, attitude, relationships, quality) reads against him, and none of it is about effort.",
+          "id": "Officer pertama menghasilkan lebih banyak kesibukan dan lebih sedikit bukti. Setiap butir di daftar atasan yang sebenarnya (bisa diandalkan, kecepatan belajar, sikap, hubungan kerja, mutu) justru melemahkannya, dan tidak satu pun soal kerja keras."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Assuming probation measures output",
+            "id": "Mengira masa percobaan mengukur hasil kerja"
+           },
+           "en": "It measures reliability, learning, attitude, relationships and quality, from small evidence.",
+           "id": "Yang diukur adalah keandalan, kecepatan belajar, sikap, hubungan kerja, dan mutu, dari bukti-bukti kecil."
+          },
+          {
+           "l": {
+            "en": "Never asking for the criteria",
+            "id": "Tidak pernah menanyakan kriterianya"
+           },
+           "en": "Four things in writing by the end of week one.",
+           "id": "Empat hal tertulis sebelum minggu pertama berakhir."
+          },
+          {
+           "l": {
+            "en": "Big ideas in week two",
+            "id": "Gagasan besar di minggu kedua"
+           },
+           "en": "Learn first; one improvement idea after about sixty days, carefully.",
+           "id": "Belajar dulu; satu usulan perbaikan setelah sekitar enam puluh hari, dengan hati-hati."
+          },
+          {
+           "l": {
+            "en": "The same question four times",
+            "id": "Pertanyaan yang sama empat kali"
+           },
+           "en": "Write each answer into your own notes the first time.",
+           "id": "Tulis setiap jawaban di catatanmu sendiri sejak pertama kali."
+          },
+          {
+           "l": {
+            "en": "Hiding a mistake until someone finds it",
+            "id": "Menyembunyikan kesalahan sampai ada yang menemukannya"
+           },
+           "en": "Report early, own it, fix it, prevent it (11.3).",
+           "id": "Laporkan lebih awal, akui, perbaiki, cegah (11.3)."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "list",
+           "en": "Four things in writing",
+           "id": "Empat hal yang tertulis",
+           "d": {
+            "en": "For a role you hold, expect or are applying for, write the four things you want in writing by the end of week one.",
+            "id": "Untuk posisi yang sedang kamu jalani, kamu harapkan, atau kamu lamar, tulis empat hal yang perlu tertulis sebelum minggu pertama berakhir."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Rewrite three questions",
+           "id": "Tulis ulang tiga pertanyaan",
+           "d": {
+            "en": "Rewrite these as good questions (before starting, showing what you tried, batched).",
+            "id": "Tulis ulang pertanyaan-pertanyaan ini menjadi pertanyaan yang baik (sebelum mulai, menunjukkan apa yang sudah dicoba, dikumpulkan dulu)."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "Learning and a mistake, in the simulator",
+           "id": "Belajar dan satu kesalahan, di simulator",
+           "d": {
+            "en": "Run the tryit below with the Hiring Manager persona.",
+            "id": "Jalankan simulasi di bawah dengan persona Hiring Manager."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -62836,6 +70548,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "One page your manager could tick, with checkpoints at days 14, 45 and 75",
          "id": "Satu halaman yang bisa dicentang atasanmu, dengan titik pemeriksaan di hari 14, 45, dan 75"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -62988,8 +70704,173 @@ window.MT_LMS['the-rope'] = {
           "en": "checkpoints at days 14, 45 and 75",
           "id": "titik pemeriksaan di hari 14, 45, dan 75"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "A vague plan → a specific one",
+          "id": "Dari rencana yang samar ke yang spesifik"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“30 hari: mempelajari sistem dan budaya perusahaan. 60 hari: berkontribusi aktif dan menunjukkan inisiatif. 90 hari: memberikan hasil terbaik dan lulus masa percobaan.” The supervisor nods, says “bagus”, and has nothing to check, agree with or correct.",
+           "id": "“30 hari: mempelajari sistem dan budaya perusahaan. 60 hari: berkontribusi aktif dan menunjukkan inisiatif. 90 hari: memberikan hasil terbaik dan lulus masa percobaan.” Supervisornya mengangguk, bilang “bagus”, dan tidak punya apa pun untuk dicek, disetujui, atau dikoreksi."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Dari percakapan kita minggu lalu, Bapak menyebut dua hal: laporan stok mingguan yang tepat waktu dan tidak perlu dikoreksi, dan memahami alur distribusi ke tiga gudang. Jadi: di hari 30, saya sudah mengunjungi ketiga gudang dan menyusun laporan stok sendiri dua kali dengan satu kali pemeriksaan Bapak; di hari 45, satu perbaikan kecil dari daftar yang saya catat, kalau Bapak setuju, format rekap retur; di hari 60, laporan stok mingguan sepenuhnya saya pegang. Mohon masukan kalau prioritasnya kurang tepat.”",
+           "id": "“Dari percakapan kita minggu lalu, Bapak menyebut dua hal: laporan stok mingguan yang tepat waktu dan tidak perlu dikoreksi, dan memahami alur distribusi ke tiga gudang. Jadi: di hari 30, saya sudah mengunjungi ketiga gudang dan menyusun laporan stok sendiri dua kali dengan satu kali pemeriksaan Bapak; di hari 45, satu perbaikan kecil dari daftar yang saya catat, kalau Bapak setuju, format rekap retur; di hari 60, laporan stok mingguan sepenuhnya saya pegang. Mohon masukan kalau prioritasnya kurang tepat.”"
+          }
+         ],
+         "em": {
+          "en": "a specific one"
+         },
+         "sub": {
+          "en": "A new MT shares her 30/60/90 plan with her supervisor on day 14.",
+          "id": "Seorang MT baru mengirim rencana 30/60/90 harinya ke supervisornya di hari ke-14."
+         },
+         "band": {
+          "en": "The specific plan starts from the supervisor’s own words, gives him three things he can check on three dates, proposes the first contribution as a question, and invites correction.",
+          "id": "Rencana yang spesifik berangkat dari kata-kata supervisornya sendiri, memberinya tiga hal yang bisa dicek di tiga tanggal, mengajukan kontribusi pertama sebagai pertanyaan, dan mengundang koreksi."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "No success-criteria conversation",
+            "id": "Tidak ada percakapan soal kriteria keberhasilan"
+           },
+           "en": "Week one, fifteen minutes, one question, the summary the same day.",
+           "id": "Minggu pertama, lima belas menit, satu pertanyaan, rangkuman di hari yang sama."
+          },
+          {
+           "l": {
+            "en": "A big idea in week two",
+            "id": "Gagasan besar di minggu kedua"
+           },
+           "en": "Learn first; one idea in month two, tested and validated.",
+           "id": "Belajar dulu; satu usulan di bulan kedua, sudah diuji dan disetujui."
+          },
+          {
+           "l": {
+            "en": "An idea that sounds like criticism",
+            "id": "Usulan yang terdengar seperti kritik"
+           },
+           "en": "A question, credit to the people doing it today, the senior asked first.",
+           "id": "Sebuah pertanyaan, penghargaan untuk orang yang mengerjakannya selama ini, senior ditanya lebih dulu."
+          },
+          {
+           "l": {
+            "en": "Started, not finished",
+            "id": "Dimulai, tapi tidak selesai"
+           },
+           "en": "Shipped, documented, communicated.",
+           "id": "Dipakai, didokumentasikan, dikabarkan."
+          },
+          {
+           "l": {
+            "en": "A plan nobody could check",
+            "id": "Rencana yang tidak bisa dicek siapa pun"
+           },
+           "en": "Verb, thing, date or number, and shared at day 14.",
+           "id": "Kata kerja, objek, tanggal atau angka, dan dikirim di hari ke-14."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "clock",
+           "en": "The week-one conversation, aloud",
+           "id": "Percakapan minggu pertama, diucapkan",
+           "d": {
+            "en": "Say aloud, in Indonesian, the request for fifteen minutes, the success-criteria question, and the follow-up.",
+            "id": "Ucapkan dalam bahasa Indonesia permintaan waktu lima belas menit, pertanyaan soal kriteria keberhasilan, dan pertanyaan lanjutannya."
+           }
+          },
+          {
+           "icon": "coin",
+           "en": "Test three candidates",
+           "id": "Uji tiga kandidat",
+           "d": {
+            "en": "Run these first-contribution candidates through the four criteria and pick one.",
+            "id": "Uji tiga kandidat kontribusi pertama ini dengan empat kriteria, lalu pilih satu."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "Improvement and priorities, in the simulator",
+           "id": "Perbaikan dan prioritas, di simulator",
+           "d": {
+            "en": "Run the tryit below with the Hiring Manager persona.",
+            "id": "Jalankan simulasi di bawah dengan persona Hiring Manager."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -63798,6 +71679,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Know the gratifikasi rules for your sector; decline politely or report",
          "id": "Ketahui aturan gratifikasi di sektormu; tolak dengan sopan atau laporkan"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -64047,8 +71932,169 @@ window.MT_LMS['the-rope'] = {
           "en": "decline politely or report",
           "id": "tolak dengan sopan atau laporkan"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Explaining → owning",
+          "id": "Dari memberi alasan ke mengakui"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "Quietly corrects the ones she can find, does not mention it, and on Friday the regional office flags two she missed. When the supervisor asks, she says: “Iya, Bu, tapi sistemnya memang membingungkan, dan waktu itu Mbak Rani juga bilang formatnya begitu.”",
+           "id": "Diam-diam membetulkan data yang bisa ia temukan, tidak bilang siapa-siapa, lalu hari Jumat kantor wilayah menandai dua data yang terlewat. Saat ditanya supervisornya, ia menjawab: “Iya, Bu, tapi sistemnya memang membingungkan, dan waktu itu Mbak Rani juga bilang formatnya begitu.”"
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "Asks for five minutes on Thursday morning: “Bu, saya salah memasukkan format tanggal untuk dua belas data nasabah hari Selasa. Sepuluh sudah saya koreksi; dua sisanya selesai sebelum jam 11, sebelum rekap Jumat. Mulai hari ini saya cek sepuluh data pertama sebelum melanjutkan input.” The supervisor asks one question, nods, and later adds the check to the unit’s checklist.",
+           "id": "Meminta waktu lima menit di Kamis pagi: “Bu, saya salah memasukkan format tanggal untuk dua belas data nasabah hari Selasa. Sepuluh sudah saya koreksi; dua sisanya selesai sebelum jam 11, sebelum rekap Jumat. Mulai hari ini saya cek sepuluh data pertama sebelum melanjutkan input.” Supervisornya mengajukan satu pertanyaan, mengangguk, dan belakangan menambahkan pengecekan itu ke daftar periksa unit."
+          }
+         ],
+         "em": {
+          "en": "owning"
+         },
+         "sub": {
+          "en": "A new officer finds on Thursday that she entered twelve customer dates in the wrong format on Tuesday. The weekly recap goes to the regional office on Friday.",
+          "id": "Seorang officer baru menyadari di hari Kamis bahwa ia salah memasukkan format tanggal dua belas data nasabah di hari Selasa. Rekap mingguan dikirim ke kantor wilayah hari Jumat."
+         },
+         "band": {
+          "en": "The mistake is identical. The first version adds three new problems to it (it was hidden, it travelled to the regional office, and a colleague was blamed) and removes all the evidence of learning.",
+          "id": "Kesalahannya sama persis. Versi pertama menambahkan tiga masalah baru (disembunyikan, sudah sampai ke kantor wilayah, dan menyalahkan rekan kerja) serta menghapus semua bukti bahwa ia belajar."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Forgetting support staff",
+            "id": "Melupakan staf pendukung"
+           },
+           "en": "Learn names, complete forms the first time, thank them.",
+           "id": "Hafalkan nama mereka, isi formulir dengan benar sejak pertama, ucapkan terima kasih."
+          },
+          {
+           "l": {
+            "en": "Going around the senior who ignores you",
+            "id": "Melangkahi senior yang mengabaikanmu"
+           },
+           "en": "Change the timing and the batch; help once; ask the manager later if needed.",
+           "id": "Ubah waktunya dan kumpulkan pertanyaanmu; bantu sekali; tanyakan ke atasan nanti kalau perlu."
+          },
+          {
+           "l": {
+            "en": "“Ada masukan, Bu?”",
+            "id": "“Ada masukan, Bu?”"
+           },
+           "en": "“Dari laporan minggu ini, satu hal apa yang bisa saya perbaiki?”",
+           "id": "“Dari laporan minggu ini, satu hal apa yang bisa saya perbaiki?”"
+          },
+          {
+           "l": {
+            "en": "A mistake fixed quietly",
+            "id": "Kesalahan yang dibetulkan diam-diam"
+           },
+           "en": "Report early, own, fix, prevent, before it travels.",
+           "id": "Laporkan lebih awal, akui, perbaiki, cegah, sebelum kesalahannya menyebar."
+          },
+          {
+           "l": {
+            "en": "Accepting a “small” gift after an approval",
+            "id": "Menerima hadiah “kecil” setelah persetujuan"
+           },
+           "en": "Decline politely or report the same day, per the rules and policy (verify).",
+           "id": "Tolak dengan sopan atau laporkan di hari yang sama, sesuai aturan dan kebijakan (periksa)."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "target",
+           "en": "Your map, and the two that decide",
+           "id": "Petamu, dan dua yang menentukan",
+           "d": {
+            "en": "For a role you hold or expect, draw the map.",
+            "id": "Untuk posisi yang sedang kamu jalani atau kamu harapkan, gambar petanya."
+           }
+          },
+          {
+           "icon": "search",
+           "en": "Report a mistake, aloud",
+           "id": "Laporkan kesalahan, diucapkan"
+          },
+          {
+           "icon": "users",
+           "en": "Cash, gifts and seniors, in the simulator",
+           "id": "Uang kas, hadiah, dan senior, di simulator",
+           "d": {
+            "en": "Run the tryit below with the Hiring Manager persona.",
+            "id": "Jalankan simulasi di bawah dengan persona Hiring Manager."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -64906,6 +72952,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Say so early if it is not going well; every entry is a future Story Bank story",
          "id": "Bicarakan lebih awal kalau tidak berjalan baik; setiap entri adalah cerita untuk Bank Ceritamu kelak"
+        },
+        {
+         "en": "Then: a worked example, the common mistakes, and the drills",
+         "id": "Lalu: contoh nyata, kesalahan umum, dan latihannya"
         }
        ],
        "takes": [
@@ -65138,8 +73188,173 @@ window.MT_LMS['the-rope'] = {
           "en": "Say so early",
           "id": "Bicarakan lebih awal"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "example",
+         "h": {
+          "en": "Worked example",
+          "id": "Contoh nyata"
+         },
+         "t": {
+          "en": "Memory → the log",
+          "id": "Dari ingatan ke catatan"
+         },
+         "layout": "example",
+         "items": [
+          {
+           "l": {
+            "en": "Weak",
+            "id": "Lemah"
+           },
+           "en": "“Alhamdulillah lancar, Bu. Saya sudah belajar banyak, timnya baik-baik, dan saya berusaha selalu memberikan yang terbaik.” Then, asked for an example, a long pause and a story from week one that the manager remembers differently.",
+           "id": "“Alhamdulillah lancar, Bu. Saya sudah belajar banyak, timnya baik-baik, dan saya berusaha selalu memberikan yang terbaik.” Lalu, saat diminta contoh, jeda yang panjang dan cerita dari minggu pertama yang diingat atasannya dengan cara berbeda."
+          },
+          {
+           "l": {
+            "en": "Strong",
+            "id": "Kuat"
+           },
+           "en": "“Terima kasih, Bu. Di minggu pertama Ibu menyebut dua hal: entri tanpa koreksi dan kas pagi sendiri. Entri: sejak minggu keenam tidak ada koreksi, setelah kesalahan format di minggu kedua yang saya laporkan dan sejak itu saya cek sepuluh data pertama. Kas pagi: saya pegang sendiri sejak minggu kesepuluh. Yang ingin saya kembangkan berikutnya adalah analisis kredit mikro; apakah itu sejalan dengan rotasi berikutnya?”",
+           "id": "“Terima kasih, Bu. Di minggu pertama Ibu menyebut dua hal: entri tanpa koreksi dan kas pagi sendiri. Entri: sejak minggu keenam tidak ada koreksi, setelah kesalahan format di minggu kedua yang saya laporkan dan sejak itu saya cek sepuluh data pertama. Kas pagi: saya pegang sendiri sejak minggu kesepuluh. Yang ingin saya kembangkan berikutnya adalah analisis kredit mikro; apakah itu sejalan dengan rotasi berikutnya?”"
+          }
+         ],
+         "em": {
+          "en": "the log"
+         },
+         "sub": {
+          "en": "Month three. The manager opens the review: “Jadi, bagaimana tiga bulan ini menurutmu?”",
+          "id": "Bulan ketiga. Atasan membuka evaluasi: “Jadi, bagaimana tiga bulan ini menurutmu?”"
+         },
+         "band": {
+          "en": "The strong answer measures three months against the manager’s own week-one words, cites dated evidence including the mistake and its prevention, and closes forward with a proposal. It could only be given by someone who wrote things down on Fridays.",
+          "id": "Jawaban yang kuat mengukur tiga bulan itu dengan kata-kata atasannya sendiri di minggu pertama, menyebut bukti bertanggal termasuk kesalahan dan pencegahannya, lalu ditutup dengan sebuah usulan untuk ke depan."
+         }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "Reconstructing three months from memory",
+            "id": "Menyusun ulang tiga bulan dari ingatan"
+           },
+           "en": "Ten minutes every Friday, dated, four fields.",
+           "id": "Sepuluh menit setiap Jumat, bertanggal, empat kolom."
+          },
+          {
+           "l": {
+            "en": "Leaving out the bad weeks",
+            "id": "Tidak mencatat minggu-minggu yang buruk"
+           },
+           "en": "They are the entries that show learning.",
+           "id": "Justru entri itulah yang menunjukkan bahwa kamu belajar."
+          },
+          {
+           "l": {
+            "en": "Waiting to be reviewed",
+            "id": "Menunggu dievaluasi"
+           },
+           "en": "A one-page self-review, shared two days ahead.",
+           "id": "Tinjauan diri satu halaman, dikirim dua hari sebelumnya."
+          },
+          {
+           "l": {
+            "en": "Defending in the room",
+            "id": "Membela diri di dalam ruangan"
+           },
+           "en": "One clarifying question, then a plan.",
+           "id": "Satu pertanyaan klarifikasi, lalu sebuah rencana."
+          },
+          {
+           "l": {
+            "en": "Finding out at week twelve",
+            "id": "Baru tahu di minggu kedua belas"
+           },
+           "en": "Ask for the early conversation at week six or seven, and agree a plan.",
+           "id": "Minta percakapan lebih awal di minggu keenam atau ketujuh, lalu sepakati sebuah rencana."
+          }
+         ]
+        },
+        {
+         "kind": "body",
+         "auto": "practice",
+         "h": {
+          "en": "Practice",
+          "id": "Latihan"
+         },
+         "t": {
+          "en": "Three drills turn this lesson into practice",
+          "id": "Tiga latihan untuk mempraktikkan pelajaran ini"
+         },
+         "em": {
+          "en": "Three drills",
+          "id": "Tiga latihan"
+         },
+         "sub": {
+          "en": "They come after the reading below. Each drill ends with a debrief, so you can check your own work.",
+          "id": "Latihannya ada setelah bacaan di bawah. Tiap latihan ditutup dengan pembahasan, jadi kamu bisa memeriksa hasil kerjamu sendiri."
+         },
+         "layout": "flow",
+         "items": [
+          {
+           "icon": "list",
+           "en": "Four entries",
+           "id": "Empat entri",
+           "d": {
+            "en": "Write four log entries from any recent month of work, study or organisation.",
+            "id": "Tulis empat entri catatan dari bulan mana pun belakangan ini, di pekerjaan, kuliah, atau organisasi."
+           }
+          },
+          {
+           "icon": "person",
+           "en": "The one-page self-review",
+           "id": "Tinjauan diri satu halaman",
+           "d": {
+            "en": "From your four entries, write the self-review.",
+            "id": "Dari empat entrimu, tulis tinjauan dirinya."
+           }
+          },
+          {
+           "icon": "refresh",
+           "en": "Improvement feedback, in the simulator",
+           "id": "Masukan perbaikan, di simulator",
+           "d": {
+            "en": "Run the tryit below with the Hiring Manager persona.",
+            "id": "Jalankan simulasi di bawah dengan persona Hiring Manager."
+           }
+          }
+         ]
         }
-       ]
+       ],
+       "kicker": {
+        "en": "Read first · 7 slides",
+        "id": "Baca dulu · 7 slide"
+       }
       },
       "kicker": {
        "en": "Read first · 4 slides",
@@ -65913,6 +74128,10 @@ window.MT_LMS['the-rope'] = {
         {
          "en": "Pak Joko is the influential peer; plan eight weeks, and log results rather than effort",
          "id": "Pak Joko adalah rekan yang berpengaruh; rencanakan delapan minggu, dan catat hasil, bukan usaha"
+        },
+        {
+         "en": "Then: the common mistakes",
+         "id": "Lalu: kesalahan umum"
         }
        ],
        "takes": [
@@ -66020,6 +74239,75 @@ window.MT_LMS['the-rope'] = {
           "en": "results rather than effort",
           "id": "catat hasil, bukan usaha"
          }
+        },
+        {
+         "kind": "body",
+         "auto": "fixes",
+         "h": {
+          "en": "Common mistakes",
+          "id": "Kesalahan umum"
+         },
+         "t": {
+          "en": "Five common mistakes, and the fix for each",
+          "id": "Lima kesalahan umum, dan cara memperbaikinya"
+         },
+         "em": {
+          "en": "the fix for each",
+          "id": "cara memperbaikinya"
+         },
+         "layout": "fixes",
+         "heads": [
+          {
+           "en": "The mistake",
+           "id": "Kesalahannya"
+          },
+          {
+           "en": "The fix",
+           "id": "Perbaikannya"
+          }
+         ],
+         "items": [
+          {
+           "l": {
+            "en": "A plan written on the train",
+            "id": "Rencana yang ditulis di kereta"
+           },
+           "en": "The supervisor’s words on top; a verb, a thing and a date on every line.",
+           "id": "Kata-kata supervisor di bagian atas; kata kerja, objek, dan tanggal di setiap baris."
+          },
+          {
+           "l": {
+            "en": "Fixing first, reporting later",
+            "id": "Membetulkan dulu, melapor belakangan"
+           },
+           "en": "Report before fixing, so the supervisor can decide who else needs to know.",
+           "id": "Laporkan sebelum membetulkan, supaya supervisor bisa memutuskan siapa lagi yang perlu tahu."
+          },
+          {
+           "l": {
+            "en": "“Sedikit masalah, tapi…”",
+            "id": "“Sedikit masalah, tapi…”"
+           },
+           "en": "Own it in one sentence; no minimising, no explanation of the system.",
+           "id": "Akui dalam satu kalimat; jangan mengecilkan, jangan menjelaskan sistemnya."
+          },
+          {
+           "l": {
+            "en": "Going around the senior",
+            "id": "Melangkahi senior"
+           },
+           "en": "Ask him first, credit him, give before you ask.",
+           "id": "Tanyakan kepadanya dulu, sebut namanya, berikan sesuatu sebelum meminta."
+          },
+          {
+           "l": {
+            "en": "A log of effort",
+            "id": "Catatan berisi usaha"
+           },
+           "en": "Results with numbers, feedback in people’s words, a learning line.",
+           "id": "Hasil dengan angka, masukan dengan kata-kata orangnya, satu kalimat pelajaran."
+          }
+         ]
         }
        ]
       },

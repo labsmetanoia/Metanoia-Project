@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- The Rope · Module 6 "The User, Technical and Case Interview" · module film.
+     The decisive round is with the future manager, and it goes to the edge of what Nadia
+     knows. The film gives the four-sentence explanation, the "I don't know" protocol and the
+     five steps of a case, all said aloud. Written from lessons 6.1 to 6.5; the story is invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 6 · Think aloud</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-6-think-aloud', look: 'rope', module: 6, title: ['Think aloud', 'Berpikir dengan lantang'], stops: 6, poster: 44.0 });
+
+/* 1 · the user interview: the future manager, usually the decisive round, where probing goes deepest */
+beat(1, 0.2, 11.0, [[0.5, 'The *deciding* round.', 'Tahap yang *menentukan.*'], [2.8, 'Your future manager.', 'Calon atasanmu.'], [7.4, '~concrete beats polished.', '~konkret mengalahkan polesan.']],
+  [['The user interview is with the person Nadia would actually work for. It is usually the round that decides.', 'Wawancara user dilakukan dengan orang yang kelak menjadi atasan Nadia. Biasanya inilah tahap yang menentukan.'],
+   ['He asks in the vocabulary of the work, and he follows up three levels down.', 'Ia bertanya dengan bahasa pekerjaan sehari-hari, dan menggali sampai tiga lapis.'],
+   ['Here, a concrete, tool-level answer beats a polished general one every time.', 'Di sini, jawaban konkret sampai ke level alat selalu mengalahkan jawaban umum yang dipoles.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+who(430, -120, 'b', ['YOUR FUTURE MANAGER', 'CALON ATASANMU'], 0.9, 1.0);
+bubble(120, -190, ['“Which formula did you use, exactly?”', '“Rumus apa persisnya yang kamu pakai?”'], 3.4, 23, -2);
+chips(160, 60, [['POLISHED', 'DIPOLES'], ['CONCRETE', 'KONKRET']], 7.2, { size: 23, step: 0.9, fills: [CARD, INK] }); no(60, 110, 8.2, 16); ok(250, 112, 8.6, 16);
+
+/* 2 · explain like a colleague: definition, why it matters, an example you used, a limitation */
+beat(2, 11.0, 23.0, [[0.5, 'Explain like a *colleague.*', 'Jelaskan seperti *rekan kerja.*'], [2.4, 'Four sentences.', 'Empat kalimat.'], [9.4, '~the fourth proves you used it.', '~yang keempat bukti kamu memakainya.']],
+  [['For a technical question, four sentences.', 'Untuk pertanyaan teknis, cukup empat kalimat.'],
+   ['What it is. Why it matters. An example where you used it. And where it stops working.', 'Apa itu. Mengapa penting. Contoh saat kamu memakainya. Dan kapan hal itu tidak lagi berlaku.'],
+   ['Anyone can recite a definition. The limitation is what shows you have actually used the thing.', 'Siapa pun bisa melafalkan definisi. Batasannyalah yang menunjukkan bahwa kamu sungguh pernah memakainya.']]);
+rise(-110, 70, [['DEFINITION', 'DEFINISI'], ['WHY IT MATTERS', 'MENGAPA PENTING'], ['AN EXAMPLE', 'CONTOH'], ['A LIMITATION', 'BATASANNYA']], 2.4, { sw: 176, sh: 62, step: 1.6 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 3 · at the edge of what you know: never a bluff, never a bare "I don't know" */
+beat(3, 23.0, 35.5, [[0.5, 'Then the *edge* of what', 'Lalu sampai di *batas*'], [1.7, 'you know.', 'pengetahuanmu.'], [4.0, 'No bluff. No freeze.', 'Jangan mengarang. Jangan diam.'], [9.6, '~fifteen seconds.', '~lima belas detik.']],
+  [['Every user round reaches the edge of what you know. It is designed to.', 'Setiap wawancara user pasti sampai ke batas pengetahuanmu. Memang begitu rancangannya.'],
+   ['A bluff collapses on one follow-up. Silence reads as freezing.', 'Jawaban asal akan runtuh dengan satu pertanyaan lanjutan. Diam terbaca sebagai panik.'],
+   ['So: say what you do know. Reason aloud. Say what you would check, and how. Fifteen seconds, and the edge becomes evidence.', 'Maka: sampaikan yang kamu tahu. Bernalarlah dengan lantang. Sebutkan apa yang akan kamu periksa, dan caranya. Lima belas detik, dan batas itu berubah menjadi bukti.']]);
+list(-100, -180, [{ label: ['WHAT I DO KNOW', 'YANG SAYA TAHU'], mark: 'ok' }, { label: ['MY REASONING, ALOUD', 'NALAR SAYA, DIUCAPKAN'], mark: 'ok' }, { label: ['WHAT I WOULD CHECK, AND HOW', 'YANG AKAN SAYA CEK, DAN CARANYA'], mark: 'ok' }], 5.0, { gap: 86, step: 1.5, maxW: 600 });
+chips(250, 110, [['A BLUFF', 'MENGARANG'], ['A BARE “I DON’T KNOW”', '“TIDAK TAHU” SAJA']], 2.6, { size: 19, step: 0.8, fills: [CARD] }); no(110, 150, 4.0, 14); no(390, 150, 4.3, 14);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · a case: five steps, said aloud; the recommendation before the reasons */
+beat(4, 35.5, 48.0, [[0.5, 'A *case:* five steps,', '*Kasus:* lima langkah,'], [1.7, 'said aloud.', 'diucapkan lantang.'], [10.0, '~a stumble, caught, still scores.', '~keliru lalu dikoreksi tetap bernilai.']],
+  [['A case puts a business problem on the table and watches you think. There is no right answer to recall.', 'Wawancara kasus meletakkan masalah bisnis di meja lalu mengamati cara berpikirmu. Tidak ada jawaban benar untuk diingat.'],
+   ['Five steps, in order, aloud. Clarify. Structure. Analyse. Answer. Sanity-check.', 'Lima langkah, berurutan, diucapkan lantang. Perjelas. Susun. Analisis. Jawab. Cek kewajaran.'],
+   ['It is scored the whole way through, so a stumble that you catch and correct often beats a clean run.', 'Penilaiannya berjalan sepanjang waktu, jadi kekeliruan yang kamu sadari dan koreksi sering lebih baik daripada jawaban mulus.']]);
+rise(-130, 70, [['CLARIFY', 'PERJELAS'], ['STRUCTURE', 'SUSUN'], ['ANALYSE', 'ANALISIS'], ['ANSWER', 'JAWAB'], ['SANITY-CHECK', 'CEK WAJAR']], 2.6, { sw: 146, sh: 52, step: 1.2 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · build the structure from the case's own words; a recited framework is the fastest fail */
+beat(5, 48.0, 59.5, [[0.5, 'Build the tree from', 'Susun pohonnya dari'], [1.6, 'the case’s *own words.*', '*kata-kata kasusnya.*'], [8.8, '~a recited framework fails fast.', '~kerangka hafalan cepat gagal.']],
+  [['The structure comes from the case’s own words, not from a framework you memorised.', 'Strukturnya diambil dari kata-kata kasus itu sendiri, bukan dari kerangka yang kamu hafalkan.'],
+   ['Delivery costs are rising? Then the branches are volume, cost per parcel, and the routes.', 'Biaya pengiriman naik? Maka cabangnya: jumlah kiriman, biaya per paket, dan rute.'],
+   ['Local realities belong in the tree as branches: islands, cash on delivery, Ramadan.', 'Kenyataan lokal masuk ke pohon sebagai cabang: antarpulau, bayar di tempat, Ramadan.']]);
+tree(-90, -100, _(['DELIVERY COST ↑', 'BIAYA KIRIM ↑']), [_(['VOLUME', 'JUMLAH KIRIMAN']), _(['COST PER PARCEL', 'BIAYA PER PAKET']), _(['ROUTES', 'RUTE'])], T0 + 2.2, { gap: 78, bw: 250, size: 17 });
+chips(215, 110, [['ISLANDS', 'ANTARPULAU'], ['CASH ON DELIVERY', 'BAYAR DI TEMPAT'], ['RAMADAN', 'RAMADAN']], 7.0, { size: 19, step: 0.6, maxW: 760 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · the take-home task: page one carries the question, the recommendation, three reasons and the main risk */
+beat(6, 59.5, 71.0, [[0.5, 'A take-home task?', 'Tugas dibawa pulang?'], [2.4, '*Page one* carries it.', '*Halaman pertama* isinya.'], [9.2, '~every line yours, explainable.', '~tiap baris milikmu, bisa dijelaskan.']],
+  [['And if they send a take-home task, find the decision first: who will do what differently?', 'Dan kalau diberi tugas untuk dikerjakan di rumah, temukan dulu keputusannya: siapa yang akan bertindak berbeda?'],
+   ['Page one carries the question, the recommendation, three reasons and the main risk. The support sits behind it.', 'Halaman pertama memuat pertanyaan, rekomendasi, tiga alasan, dan risiko utama. Pendukungnya diletakkan di belakang.'],
+   ['Every line your own, and every line something you can explain.', 'Setiap baris adalah buatanmu sendiri, dan setiap baris bisa kamu jelaskan.']]);
+sheetList(60, -60, 500, ['PAGE ONE', 'HALAMAN PERTAMA'], [{ t: ['The question', 'Pertanyaannya'] }, { t: ['The recommendation', 'Rekomendasinya'] }, { t: ['Three reasons', 'Tiga alasan'] }, { t: ['The main risk', 'Risiko utama'] }], 2.4, { step: 1.3, lh: 52 });
+pic(470, -150, 'doc', 8.6, 110, 5, 4); tag(460, -66, ['SUPPORT BEHIND', 'PENDUKUNG DI BELAKANG'], 9.2, 2, 17);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(71.0, ['At the edge, think', 'Di batas ilmumu, berpikir'], ['ALOUD', 'LANTANG'], [['Concrete answers, and at the edge of what you know, think aloud.', 'Jawaban yang konkret, dan di batas pengetahuanmu, berpikirlah dengan lantang.']]);
+fin();
+</script></body></html>

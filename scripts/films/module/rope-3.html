@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- The Rope · Module 3 "Decode the Role" · module film.
+     The job posting is the exam paper. Nadia reads it as a scoresheet, researches the
+     organisation in ninety minutes, predicts the questions and maps a story to each.
+     Written from lessons 3.1 to 3.3; the story, the people and the employer are invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 3 · The posting is the exam paper</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-3-the-exam-paper', look: 'rope', module: 3, title: ['The posting is the exam paper', 'Lowongan adalah kisi-kisi ujiannya'], stops: 6, poster: 30.0 });
+
+/* 1 · most of the scorecard is visible before the interview */
+beat(1, 0.2, 10.5, [[0.5, 'The posting is the', 'Iklan lowongan adalah'], [1.6, '*exam paper.*', '*kisi-kisi ujiannya.*'], [6.8, '~most people read it once.', '~kebanyakan hanya membacanya sekali.']],
+  [['Every role has a scorecard, and most of it is visible before the interview.', 'Setiap posisi punya kartu nilai, dan sebagian besar isinya sudah terlihat sebelum wawancara.'],
+   ['It is in the job posting. The posting is the exam paper.', 'Isinya ada di iklan lowongan. Iklan itu adalah kisi-kisi ujiannya.'],
+   ['Most candidates read it once and close the tab. Nadia reads it with four pens.', 'Kebanyakan kandidat membacanya sekali lalu menutup tab. Nadia membacanya dengan empat pena.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(150, -120, 'doc', 0.9, 230, -3, 5); tag(150, 28, ['THE JOB POSTING', 'IKLAN LOWONGAN'], 1.6, -1, 21);
+pic(420, -150, 'pencil', 7.0, 96, -8); pic(480, -100, 'pencil', 7.2, 96, 6); pic(420, -40, 'pencil', 7.4, 96, 14); pic(490, 10, 'pencil', 7.6, 96, -4);
+
+/* 2 · the verbs name the competency and set the altitude: support, own, drive */
+beat(2, 10.5, 22.0, [[0.5, 'The *verbs* set the level.', '*Kata kerja* menentukan level.'], [7.8, 'Listed first = weighted most.', 'Disebut pertama = paling berbobot.']],
+  [['First pen: the verbs. They name the competency and set the altitude.', 'Pena pertama: kata kerjanya. Kata kerja menamai kompetensinya dan menentukan ketinggiannya.'],
+   ['Support means help someone else’s work. Own means it is yours from start to finish. Drive means you move other people too.', '“Mendukung” berarti membantu pekerjaan orang lain. “Memegang” berarti tanggung jawabmu dari awal sampai akhir. “Menggerakkan” berarti kamu juga menggerakkan orang lain.'],
+   ['Whatever is listed first, repeated, or marked as required is weighted highest.', 'Apa pun yang disebut pertama, diulang, atau ditandai wajib, bobotnya paling tinggi.']]);
+rise(-60, 50, [['SUPPORT', 'MENDUKUNG'], ['OWN', 'MEMEGANG'], ['DRIVE', 'MENGGERAKKAN']], 1.4, { sw: 200, sh: 70, step: 1.8 });
+tag(330, 150, ['FIRST · REPEATED · REQUIRED', 'PERTAMA · DIULANG · WAJIB'], 7.8, -1, 19, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.9);
+
+/* 3 · from the posting, an estimated scorecard of four to six competencies */
+beat(3, 22.0, 33.0, [[0.5, 'Out comes a *scorecard.*', 'Hasilnya: *kartu nilai.*'], [2.6, 'Four to six lines.', 'Empat sampai enam baris.'], [8.4, '~an estimate, but a good one.', '~perkiraan, tapi cukup jitu.']],
+  [['What comes out is an estimate of the scorecard the interviewer will hold.', 'Hasilnya adalah perkiraan kartu nilai yang akan dipegang pewawancara.'],
+   ['Four to six competencies, in order of weight.', 'Empat sampai enam kompetensi, diurutkan menurut bobot.'],
+   ['It is an estimate. It is still far better than walking in blind.', 'Memang hanya perkiraan. Tetapi jauh lebih baik daripada masuk tanpa bekal.']]);
+sheetList(60, -60, 500, ['ESTIMATED SCORECARD', 'PERKIRAAN KARTU NILAI'], [{ t: ['1 · Analysis of data', '1 · Analisis data'] }, { t: ['2 · Accuracy under deadlines', '2 · Teliti di bawah tenggat'] }, { t: ['3 · Working with other teams', '3 · Kerja lintas tim'] }, { t: ['4 · Clear written reports', '4 · Laporan tertulis yang jelas'] }], 1.0, { step: 1.5, lh: 52 });
+seal(450, -170, ['WEIGHTED', 'BERBOBOT'], 6.6, 8, 22);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · research the organisation in ninety minutes, in timed blocks, and stop when the timer rings */
+beat(4, 33.0, 44.5, [[0.5, 'Research: *90 minutes.*', 'Riset: *90 menit.*'], [2.6, 'Timed blocks.', 'Dibagi per blok waktu.'], [6.6, 'One fact for “why us”.', 'Satu fakta: “mengapa kami”.'], [9.0, 'One fact for your question.', 'Satu fakta: pertanyaanmu.']],
+  [['Then the organisation. Ninety minutes, in six timed blocks. When the timer rings, move on.', 'Lalu organisasinya. Sembilan puluh menit, dibagi enam blok waktu. Saat timer berbunyi, pindah blok.'],
+   ['Their own pages, the annual report, their people, the news.', 'Halaman resmi mereka, laporan tahunan, orang-orangnya, dan pemberitaan.'],
+   ['One fact will anchor her answer to “why us”. One will power the question she asks at the end. The rest stays in her notes.', 'Satu fakta menjadi dasar jawabannya untuk “mengapa kami”. Satu lagi menjadi bahan pertanyaannya di akhir. Sisanya cukup di catatan.']]);
+pic(-20, -140, 'stopwatch', 0.8, 170, -4, 33.8); num(-20, 10, '90', 1.2, 70); tag(-20, 76, ['MINUTES', 'MENIT'], 1.8, -1, 19);
+row([{ ic: 'screen', label: ['THEIR PAGES', 'HALAMAN RESMI'] }, { ic: 'book', label: ['ANNUAL REPORT', 'LAPORAN TAHUNAN'] }, { ic: 'people', label: ['THEIR PEOPLE', 'ORANGNYA'], arg: 2 }, { ic: 'megaphone', label: ['THE NEWS', 'BERITA'] }], -150, 3.0, { step: 0.7, x0: 110, x1: 590, size: 96 });
+chips(350, 70, [['“WHY US”', '“MENGAPA KAMI”'], ['YOUR QUESTION', 'PERTANYAANMU']], 6.6, { size: 20, step: 2.4 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · predict ten to fifteen questions and map a primary story and a backup to each; an empty row is a gap to mine */
+beat(5, 44.5, 57.0, [[0.5, 'Predict *12 questions.*', 'Tebak *12 pertanyaan.*'], [3.0, 'Map a story to each.', 'Petakan cerita ke tiap soal.'], [8.8, 'An empty row is a *gap.*', 'Baris kosong berarti *celah.*']],
+  [['Now the hypothesis hour. From the scorecard she predicts ten to fifteen questions.', 'Sekarang saatnya menyusun hipotesis. Dari kartu nilai itu, ia menebak sepuluh sampai lima belas pertanyaan.'],
+   ['For each one, a primary story from her bank, and a backup.', 'Untuk tiap pertanyaan, satu cerita utama dari bank ceritanya, dan satu cadangan.'],
+   ['A question with no story is not a disaster. It is a gap she has found today, not in the room.', 'Pertanyaan tanpa cerita bukanlah bencana. Itu celah yang ia temukan hari ini, bukan di ruang wawancara.']]);
+(function () { var qs = [['DATA ANALYSIS', 'ANALISIS DATA'], ['A TIGHT DEADLINE', 'TENGGAT KETAT'], ['A DISAGREEMENT', 'BEDA PENDAPAT'], ['A MISTAKE YOU MADE', 'KESALAHANMU']], k, y;
+  tag(250, -230, ['PRIMARY', 'UTAMA'], 2.6, 0, 16, INK); tag(400, -230, ['BACKUP', 'CADANGAN'], 2.8, 0, 16, INK);
+  for (k = 0; k < 4; k++) { y = -170 + k * 72; tagL(-150, y, qs[k], 1.0 + k * 0.5, 0, 18, CARD, 320);
+    if (k < 3) { boxn(250, y, 'S' + [3, 7, 1][k], 3.2 + k * 0.9, GOLD, 70, 50, 26); boxn(400, y, 'S' + [5, 2, 9][k], 3.6 + k * 0.9, 'url(#hatch2)', 70, 50, 26); }
+    else { B(250, y, 70, 50, CARD, T0 + 6.2, '?', 0, 28, 'tile'); B(400, y, 70, 50, CARD, T0 + 6.4, '?', 0, 28, 'tile'); } }
+  ring(325, 46, 150, 44, 8.8); tag(325, 116, ['A GAP TO MINE', 'CELAH UNTUK DIGALI'], 9.6, -2, 20, INK); })();
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · the top five go into the simulator once; the day before, ten minutes */
+beat(6, 57.0, 68.0, [[0.5, 'Top five: *out loud,* once.', 'Lima teratas: *diucapkan,* sekali.'], [6.8, 'The day before:', 'Sehari sebelumnya:'], [7.9, 'ten minutes.', 'sepuluh menit.']],
+  [['The top five predicted questions she answers out loud, once, in the simulator.', 'Lima pertanyaan teratas ia jawab dengan suara lantang, sekali, di simulator.'],
+   ['Not to memorise sentences. To hear which stories still wobble.', 'Bukan untuk menghafal kalimat, melainkan untuk mendengar cerita mana yang masih goyah.'],
+   ['And the day before, a ten-minute checklist. She walks in knowing the paper.', 'Lalu sehari sebelumnya, daftar cek sepuluh menit. Ia masuk dengan sudah mengenal soalnya.']]);
+pic(20, -130, 'mic', 0.9, 170, -4); tag(20, -22, ['OUT LOUD, ONCE', 'DIUCAPKAN, SEKALI'], 1.6, -1, 20);
+num(240, -140, '5', 2.2, 90); tag(240, -56, ['TOP QUESTIONS', 'TERATAS'], 2.9, 1, 18);
+pic(470, -130, 'clipboard', 6.8, 140, 4, 3); tag(440, 0, ['THE DAY BEFORE: 10 MIN', 'H-1: 10 MENIT'], 7.5, 2, 18, INK);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(68.0, ['Map a story to every', 'Petakan cerita ke tiap'], ['QUESTION', 'PERTANYAAN'], [['Read the posting as a scoresheet. Predict the questions. Map the stories.', 'Baca iklan lowongan sebagai lembar nilai. Tebak pertanyaannya. Petakan ceritanya.']]);
+fin();
+</script></body></html>

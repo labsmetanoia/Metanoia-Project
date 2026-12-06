@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- The Rope · Module 8 "The Final and Panel Interview" · module film.
+     The final round is shorter than Nadia expects and judged by people who think in years.
+     The film covers the panel, the answer with a trajectory, a value she paid for, the question
+     for each seat and the close. Written from lessons 8.1 to 8.4; the story is invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 8 · People who think in years</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-8-think-in-years', look: 'rope', module: 8, title: ['People who think in years', 'Orang yang berpikir tahunan'], stops: 6, poster: 19.5 });
+
+/* 1 · the final round: short, and judged on values, potential, commitment and presence */
+beat(1, 0.2, 10.5, [[0.5, 'The final round is *short.*', 'Tahap final itu *singkat.*'], [3.6, 'They think in *years.*', 'Mereka berpikir *tahunan.*']],
+  [['The final round is shorter than Nadia expects. Twenty minutes, perhaps.', 'Tahap final ternyata lebih singkat dari dugaan Nadia. Mungkin hanya dua puluh menit.'],
+   ['The people across the table are senior, and they think in years, not in tasks.', 'Orang-orang di seberang meja adalah pimpinan senior, dan mereka berpikir dalam hitungan tahun, bukan tugas harian.'],
+   ['They are judging values, potential, commitment and presence.', 'Yang mereka nilai: nilai-nilai, potensi, komitmen, dan pembawaan.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(-10, -140, 'stopwatch', 0.8, 140, -4, 1.0); tag(-10, -40, ['20 MINUTES', '20 MENIT'], 1.5, -1, 20);
+pic(230, -140, 'telescope', 3.6, 150, 3); tag(230, -36, ['YEARS, NOT TASKS', 'TAHUN, BUKAN TUGAS'], 4.2, 1, 19, INK);
+chips(215, 100, [['VALUES', 'NILAI'], ['POTENTIAL', 'POTENSI'], ['COMMITMENT', 'KOMITMEN'], ['PRESENCE', 'PEMBAWAAN']], 6.2, { size: 21, step: 0.6, maxW: 760 });
+
+/* 2 · a panel: write the names down; start with the asker, include the others, return to the asker */
+beat(2, 10.5, 22.5, [[0.5, 'A *panel* of four.', '*Panel* empat orang.'], [2.6, 'Write their names down.', 'Catat nama mereka.'], [6.2, 'Start with the asker,', 'Mulai dari si penanya,'], [7.6, 'include the rest, *return.*', 'libatkan yang lain, *kembali.*']],
+  [['There are four of them. In the first minute she writes their names down.', 'Mereka berempat. Pada menit pertama, ia mencatat nama mereka.'],
+   ['Each one is listening for something different, so each one is answered.', 'Tiap orang menyimak hal yang berbeda, jadi tiap orang perlu mendapat jawabannya.'],
+   ['She starts with the person who asked, includes the others with her eyes, and returns to the asker to finish.', 'Ia mulai dari orang yang bertanya, melibatkan yang lain lewat tatapan, lalu kembali ke si penanya untuk menutup.']]);
+(function () { var xs = [-40, 130, 300, 470], k; for (k = 0; k < 4; k++) PR(xs[k], -130, ['b', 'a', true, 'c'][k], 0.8, T0 + 0.9 + k * 0.3, [-3, 2, -2, 3][k]);
+  tag(-40, -36, ['THE ASKER', 'PENANYA'], 6.2, -1, 18, INK);
+  A(-40, 20, 470, 20, T0 + 7.4, 0.9, -40); A(470, 60, -40, 60, T0 + 8.8, 0.9, -40); note(215, 120, ['out, and back to the asker', 'berkeliling, lalu kembali'], 9.4, 30, -2); })();
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 3 · answer in forty to sixty seconds, with a headline and a trajectory */
+beat(3, 22.5, 33.5, [[0.5, 'Answer in *40 to 60 seconds.*', 'Jawab dalam *40–60 detik.*'], [3.6, 'A headline,', 'Satu inti,'], [5.0, 'then a *trajectory.*', 'lalu *arah ke depan.*']],
+  [['With seniors, shorter is stronger. Forty to sixty seconds.', 'Di depan pimpinan senior, makin ringkas makin kuat. Empat puluh sampai enam puluh detik.'],
+   ['A headline first: the answer in one sentence.', 'Mulai dari intinya: jawaban dalam satu kalimat.'],
+   ['Then a trajectory: where that leads in two or three years. They are picturing you later, not now.', 'Lalu arah ke depan: ke mana hal itu membawamu dalam dua atau tiga tahun. Mereka membayangkan dirimu nanti, bukan sekarang.']]);
+num(-10, -130, '60', 0.8, 110); tag(-10, -30, ['SECONDS AT MOST', 'DETIK, MAKSIMAL'], 1.5, -1, 19);
+rise(170, 10, [['HEADLINE', 'INTI'], ['PROOF', 'BUKTI'], ['YEAR ONE', 'TAHUN 1'], ['YEAR THREE', 'TAHUN 3']], 3.4, { sw: 110, sh: 46, step: 0.9 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · values: one story for each stated value, where you paid something for it; name the value last */
+beat(4, 33.5, 45.5, [[0.5, 'For each of their *values:*', 'Untuk tiap *nilai* mereka:'], [2.6, 'a story where it *cost you.*', 'cerita saat kamu *berkorban.*'], [9.0, '~name the value last.', '~sebut nilainya di akhir.']],
+  [['They will ask about their values. Anyone can say “I value integrity”.', 'Mereka akan bertanya soal nilai-nilai perusahaan. Siapa pun bisa berkata “saya menjunjung integritas”.'],
+   ['So for each stated value she has one story where holding to it cost her something.', 'Maka untuk tiap nilai, ia punya satu cerita saat memegang nilai itu membuatnya harus berkorban.'],
+   ['She tells the story first, and names the value last.', 'Ia menceritakan kisahnya dulu, dan baru menyebut nilainya di akhir.']]);
+versus(215, -100, { title: ['A CLAIM', 'KLAIM'], lines: [['“I value integrity.”', '“Saya menjunjung integritas.”']] }, { title: ['A PRICE PAID', 'ADA HARGANYA'], lines: [['“I reported my own', '“Saya melaporkan sendiri'], ['counting error. It', 'salah hitung saya. Lembur'], ['cost me the weekend.”', 'sepanjang akhir pekan.”']] }, 0.9, { w: 360, gap: 400, lag: 3.0 });
+tag(215, 130, ['…THAT IS WHAT INTEGRITY MEANS TO ME', '…ITULAH INTEGRITAS BAGI SAYA'], 9.0, -1, 18, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · your questions are the last scored answer: match the question to the seat */
+beat(5, 45.5, 57.0, [[0.5, 'Your question is the', 'Pertanyaanmu adalah'], [1.7, '*last scored answer.*', '*jawaban terakhir* yang dinilai.'], [8.8, '~match it to the seat.', '~sesuaikan dengan kursinya.']],
+  [['Then: do you have any questions? Her question is the last answer they score.', 'Lalu: ada pertanyaan? Pertanyaannya adalah jawaban terakhir yang mereka nilai.'],
+   ['She matches it to the seat. Process for HR. The first ninety days for her future manager. Direction and strategy for the final panel.', 'Ia menyesuaikannya dengan lawan bicara. Proses untuk HR. Sembilan puluh hari pertama untuk calon atasan. Arah dan strategi untuk panel final.'],
+   ['One sentence, then silence. And never something the website answers.', 'Satu kalimat, lalu diam. Dan jangan pernah menanyakan hal yang sudah dijawab situs web.']]);
+list(-110, -190, [{ label: ['HR: THE PROCESS', 'HR: PROSESNYA'] }, { label: ['YOUR MANAGER: THE FIRST 90 DAYS', 'CALON ATASAN: 90 HARI PERTAMA'] }, { label: ['THE FINAL PANEL: STRATEGY', 'PANEL FINAL: STRATEGI'] }], 2.4, { gap: 86, step: 1.7, maxW: 620 });
+pic(120, 110, 'screen', 8.6, 110, -3); no(120, 110, 9.4, 44); tag(330, 114, ['NOT WHAT THE WEBSITE SAYS', 'BUKAN YANG ADA DI SITUS'], 9.6, 1, 18);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · the close, in under ninety seconds; then a debrief on paper within the hour and thanks within a day */
+beat(6, 57.0, 69.0, [[0.5, 'Then *close.* Under 90 seconds.', 'Lalu *tutup.* Di bawah 90 detik.'], [9.4, 'Debrief within the hour.', 'Catat dalam satu jam.']],
+  [['The close takes under ninety seconds.', 'Penutupnya kurang dari sembilan puluh detik.'],
+   ['Thanks. One sentence of fit. Clear interest. And the next step.', 'Terima kasih. Satu kalimat tentang kecocokan. Minat yang jelas. Dan langkah berikutnya.'],
+   ['Within the hour she writes down what was asked, because memory rewrites the interview by evening. Within a day, a short thank-you.', 'Dalam satu jam, ia mencatat apa saja yang ditanyakan, karena menjelang malam ingatan sudah mengubah isi wawancara. Dalam sehari, ucapan terima kasih singkat.']]);
+rise(-110, 50, [['THANKS', 'TERIMA KASIH'], ['ONE-LINE FIT', 'KALIMAT COCOK'], ['CLEAR INTEREST', 'MINAT YANG JELAS'], ['THE NEXT STEP', 'LANGKAH BERIKUT']], 1.4, { sw: 176, sh: 56, step: 1.5 });
+pic(430, 110, 'pencil', 9.2, 96, 6); tag(250, 150, ['WRITE IT DOWN WITHIN THE HOUR', 'CATAT DALAM SATU JAM'], 9.8, -1, 17, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+finale(69.0, ['Think in years. Close in', 'Pikir tahunan. Tutup dalam'], ['SECONDS', 'DETIK'], [['Think in years. Close in seconds.', 'Berpikirlah dalam hitungan tahun. Tutuplah dalam hitungan detik.']]);
+fin();
+</script></body></html>

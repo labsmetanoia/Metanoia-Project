@@ -1,0 +1,67 @@
+<!doctype html>
+<!-- The Rope · Module 4 "Your Opening and Core Message" · module film.
+     "Tell me about yourself." Nadia reads her CV aloud. The film rebuilds the answer: five
+     points of evidence, sixty seconds in three parts, a researched "why us", a real weakness.
+     Written from lessons 4.1 to 4.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 4 · Sixty seconds</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-4-sixty-seconds', look: 'rope', module: 4, title: ['Sixty seconds', 'Enam puluh detik'], stops: 6, poster: 32.0 });
+
+/* 1 · the question that opens every interview, and the usual answer: the CV, read aloud */
+beat(1, 0.2, 10.5, [[0.5, '“Tell me about yourself.”', '“Ceritakan tentang dirimu.”'], [4.6, 'Not your CV, read aloud.', 'Bukan membacakan CV.'], [7.4, '~they already have the CV.', '~CV-mu sudah mereka pegang.']],
+  [['Every interview opens with it. Tell me about yourself.', 'Setiap wawancara dibuka dengan ini. Ceritakan tentang dirimu.'],
+   ['Nadia starts with where she was born, then her school, then her university, year by year.', 'Nadia mulai dari tempat lahirnya, lalu sekolahnya, lalu kuliahnya, tahun demi tahun.'],
+   ['The interviewer already has the CV. The opening is not there to repeat it. It is there to argue it.', 'Pewawancara sudah memegang CV-nya. Pembuka bukan untuk mengulangnya, melainkan untuk memperkuatnya.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+who(480, -130, 'a', ['THE INTERVIEWER', 'PEWAWANCARA'], 0.8, 0.9);
+bubble(110, -190, ['“Tell me about yourself.”', '“Ceritakan tentang dirimu.”'], 1.0, 25, -2);
+bubble(90, -70, ['“I was born in 2003, then…”', '“Saya lahir tahun 2003, lalu…”'], 3.4, 24, 2); no(330, -70, 5.0, 22);
+pic(120, 90, 'cv', 7.2, 116, -4); tag(310, 96, ['ALREADY ON HER DESK', 'SUDAH ADA DI MEJANYA'], 7.8, 1, 19, INK);
+
+/* 2 · the five-point core message: specific evidence tied to the role, and a mix, not five skills */
+beat(2, 10.5, 22.5, [[0.5, 'Underneath: *five points.*', 'Dasarnya: *lima poin.*'], [2.8, 'Evidence, not adjectives.', 'Bukti, bukan kata sifat.'], [9.0, '~a mix, not five skills.', '~campuran, bukan lima skill.']],
+  [['Underneath every answer she gives runs a core message of five points.', 'Di balik setiap jawabannya, ada pesan utama yang terdiri dari lima poin.'],
+   ['A point is specific evidence tied to this role. An adjective is a word every candidate uses.', 'Sebuah poin adalah bukti spesifik yang terkait dengan posisi ini. Kata sifat hanyalah kata yang dipakai semua kandidat.'],
+   ['And a mix: skills, motivation, how she works, and one thing that is distinctively hers.', 'Dan isinya campuran: keahlian, motivasi, cara kerjanya, dan satu hal yang khas miliknya.']]);
+list(-110, -220, [{ label: ['SKILL: RECONCILED 3 BRANCHES’ DATA', 'SKILL: REKONSILIASI DATA 3 CABANG'] }, { label: ['SKILL: CLEAR WRITTEN REPORTS', 'SKILL: LAPORAN TERTULIS YANG JELAS'] }, { label: ['MOTIVATION: WHY FINANCE DATA', 'MOTIVASI: MENGAPA DATA KEUANGAN'] }, { label: ['WORKING STYLE: CHECKS TWICE', 'CARA KERJA: SELALU CEK ULANG'] }, { label: ['DISTINCTIVE: TAUGHT 18 SHOP OWNERS', 'KHAS: MELATIH 18 PEMILIK USAHA'] }], 1.4, { gap: 74, step: 1.5, maxW: 640, size: 19 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 3 · the sixty-second opening in three parts: ten of present, thirty-five of proof, fifteen of future and a handover */
+beat(3, 22.5, 34.5, [[0.5, '*Sixty seconds,* three parts.', '*Enam puluh detik,* tiga bagian.'], [9.4, '~then hand the turn back.', '~lalu kembalikan giliran bicara.']],
+  [['The opening itself is sixty seconds, in three parts.', 'Pembukanya sendiri berdurasi enam puluh detik, dalam tiga bagian.'],
+   ['Ten seconds of present: who she is now. Thirty-five of proof: two points from the five.', 'Sepuluh detik tentang masa kini: siapa dirinya sekarang. Tiga puluh lima detik bukti: dua poin dari lima tadi.'],
+   ['Fifteen of future: why this role. Then she hands the turn back.', 'Lima belas detik masa depan: mengapa posisi ini. Lalu ia mengembalikan giliran bicara.']]);
+(function () { var parts = [[10, ['PRESENT', 'KINI'], 'url(#hatch2)'], [35, ['PROOF', 'BUKTI'], 'url(#dots)'], [15, ['FUTURE', 'DEPAN'], 'url(#hatch2)']], x = -120, k, w;
+  for (k = 0; k < 3; k++) { w = parts[k][0] * 11; B(x + w / 2, -110, w - 8, 96, parts[k][2], T0 + 1.6 + k * 2.6, '', 0); num(x + w / 2, -112, String(parts[k][0]), 1.9 + k * 2.6, 52); tag(x + w / 2, -30, parts[k][1], 2.3 + k * 2.6, [1, -1, 1][k], 20, k === 1 ? INK : undefined); x += w; }
+  note(215, 60, ['seconds', 'detik'], 3.0, 40, -3); arr(430, 70, 540, 70, 9.4, 0, 0.5); tag(360, 130, ['“…WHICH IS WHY I APPLIED.”', '“…ITULAH ALASAN SAYA MELAMAR.”'], 9.8, -1, 18, CARD); })();
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · why us: research, experience, contribution, never praise */
+beat(4, 34.5, 46.0, [[0.5, '“Why us?”', '“Mengapa kami?”'], [2.4, 'Not praise.', 'Bukan pujian.'], [4.4, '*Research, experience,*', '*Riset, pengalaman,*'], [5.6, '*contribution.*', '*kontribusi.*']],
+  [['Why us? The weak answer is praise: you are a leading company.', 'Mengapa kami? Jawaban yang lemah berisi pujian: perusahaan Bapak-Ibu terkemuka.'],
+   ['The strong one has three parts. Something she found out about them. Something she has done that connects to it. What she would contribute.', 'Jawaban yang kuat punya tiga bagian. Sesuatu yang ia temukan tentang mereka. Sesuatu yang pernah ia kerjakan dan terkait dengan itu. Apa yang akan ia sumbangkan.'],
+   ['The same three parts, re-weighted, answer why this role, and why you.', 'Tiga bagian yang sama, dengan bobot berbeda, menjawab mengapa posisi ini dan mengapa kamu.']]);
+bubble(215, -210, ['“You are a leading company.”', '“Perusahaan ini terkemuka.”'], 1.0, 24, -2); no(470, -210, 2.6, 20);
+list(-60, -110, [{ label: ['RESEARCH: WHAT YOU FOUND', 'RISET: YANG KAMU TEMUKAN'] }, { label: ['EXPERIENCE: WHAT CONNECTS', 'PENGALAMAN: YANG TERKAIT'] }, { label: ['CONTRIBUTION: WHAT YOU ADD', 'KONTRIBUSI: YANG KAMU BAWA'] }], 4.2, { gap: 82, step: 1.6, maxW: 560, letters: ['R', 'E', 'C'] });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · the weakness answer: a real one, not a core requirement, and the system you built around it */
+beat(5, 46.0, 58.0, [[0.5, 'A *real* weakness.', 'Kelemahan yang *nyata.*'], [3.4, 'Not a core requirement.', 'Bukan syarat inti.'], [8.6, 'The *system* is what scores.', 'Yang dinilai: *sistemnya.*']],
+  [['And the weakness question. A fake weakness is spotted in a second.', 'Lalu pertanyaan soal kelemahan. Kelemahan palsu langsung ketahuan dalam sedetik.'],
+   ['She names a real one, that is credible, and not a core requirement of this job.', 'Ia menyebut kelemahan yang nyata, masuk akal, dan bukan syarat inti pekerjaan ini.'],
+   ['What scores is not the weakness. It is the system she built to manage it.', 'Yang dinilai bukan kelemahannya, melainkan sistem yang ia bangun untuk mengelolanya.']]);
+versus(215, -100, { title: ['FAKE', 'PALSU'], lines: [['“I am too much of', '“Saya terlalu'], ['a perfectionist.”', 'perfeksionis.”']] }, { title: ['REAL, WITH A SYSTEM', 'NYATA, ADA SISTEMNYA'], lines: [['“I used to underestimate', '“Dulu saya sering salah'], ['time. Now every task', 'menaksir waktu. Kini tiap'], ['has a block in my calendar.”', 'tugas punya blok di kalender.”']] }, 0.9, { w: 370, gap: 400, lag: 3.2 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · memorise the structure and the facts, never the sentences */
+beat(6, 58.0, 68.5, [[0.5, 'Memorise the *structure.*', 'Hafalkan *strukturnya.*'], [3.0, 'And the facts.', 'Dan faktanya.'], [5.6, '~never the sentences.', '~jangan kalimatnya.']],
+  [['One rule holds all of it together. Memorise the structure and the facts, never the sentences.', 'Ada satu aturan yang menyatukan semuanya. Hafalkan struktur dan faktanya, jangan kalimatnya.'],
+   ['Recited sentences break when someone interrupts. Facts do not.', 'Kalimat hafalan langsung buyar saat disela. Fakta tidak.'],
+   ['The same opening then works for HR, for her future manager, and for a panel.', 'Pembuka yang sama lalu bisa dipakai untuk HR, calon atasannya, maupun panel.']]);
+row([{ ic: 'pyramid', label: ['THE STRUCTURE', 'STRUKTUR'] }, { ic: 'clipboard', label: ['THE FACTS', 'FAKTA'], arg: 3 }, { ic: 'scissors', label: ['NOT THE SENTENCES', 'BUKAN KALIMATNYA'] }], -130, 0.9, { step: 2.3, x0: -140, x1: 590, size: 140 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(68.5, ['Memorise the facts, not the', 'Hafalkan faktanya, bukan'], ['SENTENCES', 'KALIMATNYA'], [['Five points, sixty seconds. Memorise the facts, not the sentences.', 'Lima poin, enam puluh detik. Hafalkan faktanya, bukan kalimatnya.']]);
+fin();
+</script></body></html>

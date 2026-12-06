@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- The Pack · Module 7 "Psychometric & Aptitude Test Practice" · module film.
+     Nadia has an online test in three weeks and believes you either have it or you don't. The
+     film shows the two kinds of test, what a cut-off means, and practice as a system.
+     Written from lessons 7.1 to 7.7; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Pack 7 · The gate you can train</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'pack-7-the-gate-you-can-train', look: 'pack', module: 7, title: ['The gate you can train', 'Gerbang yang bisa dilatih'], stops: 6, poster: 20.0 });
+
+/* 1 · an invitation to an online test; she thinks ability tests cannot be prepared for */
+beat(1, 0.2, 10.5, [[0.5, 'An online test. *3 weeks.*', 'Tes daring. *3 minggu lagi.*'], [4.6, '“You have it or you don’t.”', '“Bakat tak bisa dilatih.”'], [7.6, '~not true.', '~keliru.']],
+  [['The invitation arrives: an online test, in three weeks.', 'Undangannya datang: tes daring, tiga minggu lagi.'],
+   ['Nadia thinks these tests measure something you either have or you don’t.', 'Nadia mengira tes semacam ini mengukur sesuatu yang dimiliki atau tidak dimiliki sejak lahir.'],
+   ['In fact this is the most trainable gate in the whole process.', 'Padahal inilah gerbang yang paling bisa dilatih di seluruh proses seleksi.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(40, -140, 'mail', 0.9, 150, -4); pic(260, -140, 'calendar', 1.6, 150, 4, '21'); tag(260, -34, ['DAYS TO GO', 'HARI LAGI'], 2.2, 2, 20);
+bubble(250, 90, ['“You have it or you don’t.”', '“Punya bakat, atau tidak.”'], 4.6, 25, -2); no(480, 90, 7.6, 22);
+
+/* 2 · two kinds of test: ability tests have right answers and a clock; questionnaires have consistency checks */
+beat(2, 10.5, 21.5, [[0.5, '*Two kinds* of test.', '*Dua jenis* tes.'], [2.6, 'Right answers, and a clock.', 'Ada jawaban benar dan waktu.'], [6.6, 'No right answers:', 'Tanpa jawaban benar:'], [7.8, '*consistency* is checked.', 'yang dicek *konsistensi.*']],
+  [['There are two kinds of test, and they need different preparation.', 'Ada dua jenis tes, dan cara menyiapkannya berbeda.'],
+   ['Ability tests have right answers and a clock: numbers, words, patterns.', 'Tes kemampuan punya jawaban benar dan batas waktu: angka, kata, pola.'],
+   ['Personality questionnaires have no right answers. They check whether you describe the same person from start to finish.', 'Kuesioner kepribadian tidak punya jawaban benar. Yang dicek: apakah kamu menggambarkan orang yang sama dari awal sampai akhir.']]);
+row([{ ic: 'stopwatch', label: ['ABILITY', 'KEMAMPUAN'], note: ['right answers + a clock', 'jawaban benar + waktu'], arg: 11.5 }, { ic: 'mirror', label: ['PERSONALITY', 'KEPRIBADIAN'], note: ['be one person throughout', 'jadilah orang yang sama'] }], -120, 2.4, { step: 4.0, x0: -100, x1: 560, size: 160 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · you are compared, not marked: comfortably above the cut-off on every sub-test */
+beat(3, 21.5, 33.0, [[0.5, 'You are *compared,*', 'Kamu *dibandingkan,*'], [1.8, 'not marked.', 'bukan dinilai.'], [6.6, 'Clear the bar on', 'Lewati ambang di'], [7.8, '*every* sub-test.', '*setiap* subtes.']],
+  [['You are not marked out of a hundred. You are compared with everyone else, against a cut-off.', 'Kamu tidak dinilai dari seratus. Kamu dibandingkan dengan peserta lain, terhadap sebuah ambang batas.'],
+   ['The aim is not a brilliant average. It is to be comfortably above the bar on every sub-test.', 'Tujuannya bukan rata-rata yang cemerlang, melainkan aman di atas ambang pada setiap subtes.'],
+   ['One strong score cannot rescue one that falls below.', 'Satu nilai tinggi tidak bisa menyelamatkan satu nilai yang jatuh di bawah ambang.']]);
+(function () { var hs = [150, 118, 62, 136], labs = [['NUMERICAL', 'NUMERIK'], ['VERBAL', 'VERBAL'], ['FIGURAL', 'FIGURAL'], ['LOGICAL', 'LOGIKA']], k;
+  for (k = 0; k < 4; k++) { B(-40 + k * 150, 90 - hs[k] / 2, 96, hs[k], k === 2 ? 'url(#hatch2)' : 'url(#dots)', T0 + 2.4 + k * 0.6, '', 0); tag(-40 + k * 150, 126, labs[k], 2.6 + k * 0.6, [1, -1, 1, -1][k], 17); }
+  L(pth('M', -130, -4, 'L', 510, -4), T0 + 6.4, 0.8, 5); tag(470, -34, ['THE CUT-OFF', 'AMBANG BATAS'], 7.2, 2, 18, INK); ring(260, 62, 70, 56, 8.6); })();
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · familiarity is most of the gain: nerves, misread instructions and strange formats are all fixable */
+beat(4, 33.0, 44.0, [[0.5, '*Familiarity* is most', '*Terbiasa* itu sebagian'], [1.8, 'of the gain.', 'besar kuncinya.'], [8.8, '~all three are fixable.', '~ketiganya bisa diperbaiki.']],
+  [['Most of the gain from practice is familiarity.', 'Sebagian besar manfaat latihan adalah rasa terbiasa.'],
+   ['Nerves. Instructions misread in a hurry. A format you have never seen.', 'Gugup. Petunjuk yang salah dibaca karena terburu-buru. Format yang belum pernah kamu lihat.'],
+   ['Each of them costs marks, and each of them goes away with practice.', 'Masing-masing mengurangi nilai, dan masing-masing hilang dengan latihan.']]);
+row([{ ic: 'bolt', label: ['NERVES', 'GUGUP'] }, { ic: 'glasses', label: ['MISREAD INSTRUCTIONS', 'SALAH BACA PETUNJUK'] }, { ic: 'puzzle', label: ['A STRANGE FORMAT', 'FORMAT ASING'] }], -130, 2.6, { step: 1.8, x0: -140, x1: 590, size: 140 });
+seal(215, 120, ['FIXABLE', 'BISA DIPERBAIKI'], 8.8, -4, 30);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · pacing: divide the time by the items, set three checkpoints, and let the scoring rule decide the guessing rule */
+beat(5, 44.0, 55.5, [[0.5, 'Then *pace.*', 'Lalu atur *tempo.*'], [2.6, 'Time ÷ items.', 'Waktu ÷ jumlah soal.'], [5.4, 'Three checkpoints.', 'Tiga titik cek.'], [8.6, '~know the scoring rule first.', '~pahami dulu aturan nilainya.']],
+  [['On the day, pace decides more than talent.', 'Pada hari tes, tempo lebih menentukan daripada bakat.'],
+   ['Divide the time by the number of items. Set checkpoints at a quarter, half and three-quarters.', 'Bagi waktu dengan jumlah soal. Pasang titik cek di seperempat, setengah, dan tiga perempat.'],
+   ['And find out the scoring rule first, because it decides whether you should ever guess.', 'Dan cari tahu dulu aturan penilaiannya, sebab itulah yang menentukan apakah menebak itu boleh.']]);
+pic(-10, -130, 'clock', 0.8, 170, -3, 44.8);
+L(pth('M', 130, -130, 'L', 560, -130), T0 + 5.2, 0.9, 6);
+['¼', '½', '¾'].forEach(function (f, k) { boxn(238 + k * 108, -130, f, 5.6 + k * 0.6, k % 2 ? GOLD : INK, 62, 66, 36); });
+tag(130, -70, ['START', 'MULAI'], 5.0, -2, 17); tag(540, -70, ['END', 'SELESAI'], 7.4, 2, 17);
+chips(215, 100, [['SCORING RULE', 'ATURAN NILAI'], ['DECIDES', 'MENENTUKAN'], ['GUESSING RULE', 'ATURAN MENEBAK']], 8.6, { size: 20, step: 0.6, fills: [undefined, INK, undefined] });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 6 · practice is a system: three weeks, six short sessions a week, every miss tagged */
+beat(6, 55.5, 67.5, [[0.5, 'Practice is a *system.*', 'Latihan adalah *sistem.*'], [3.0, 'Six sessions a week.', 'Enam sesi per minggu.'], [6.6, 'Tag every miss.', 'Tandai tiap kesalahan.'], [9.4, '~the tags pick the drills.', '~tanda itu penentu latihan.']],
+  [['So Nadia does not cram. She runs a system for three weeks.', 'Maka Nadia tidak belajar kebut semalam. Ia menjalankan sistem selama tiga minggu.'],
+   ['Six sessions a week, twenty-five minutes each, always against a clock.', 'Enam sesi seminggu, masing-masing dua puluh lima menit, selalu dengan batas waktu.'],
+   ['Every miss gets a tag. The two commonest tags choose next week’s drills.', 'Tiap kesalahan diberi tanda. Dua tanda yang paling sering muncul menentukan latihan minggu berikutnya.']]);
+num(-30, -160, '3', 0.8, 100); tag(-30, -74, ['WEEKS', 'MINGGU'], 1.5, -1, 20);
+num(170, -160, '6', 3.0, 100); tag(170, -74, ['SESSIONS A WEEK', 'SESI PER MINGGU'], 3.6, 1, 18);
+num(410, -160, '25', 4.2, 100); tag(410, -74, ['MINUTES EACH', 'MENIT PER SESI'], 4.8, 2, 18);
+sheetList(215, 96, 500, ['ERROR LOG', 'CATATAN SALAH'], [{ t: ['Slip · Gap · Pace', 'Ceroboh · Belum paham · Tempo'] }], 6.6, { lh: 44, size: 25 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(67.5, ['The gate you can', 'Gerbang yang bisa'], ['TRAIN', 'DILATIH'], [['Not a verdict. A gate you can train for.', 'Bukan vonis. Ini gerbang yang bisa dilatih.']]);
+fin();
+</script></body></html>

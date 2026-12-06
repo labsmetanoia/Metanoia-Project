@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- The Route · Module 1 "Career Architecture" · module film.
+     The morning after probation, nobody is checking on Nadia any more. The film separates what
+     a job rents from what she owns, names the four assets, and gives the design: a destination
+     in three versions, milestones, decision gates and three small habits.
+     Written from lessons 1.1 to 1.4; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Route 1 · Rented and owned</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'route-1-rented-and-owned', look: 'route', module: 1, title: ['Rented and owned', 'Disewa dan dimiliki'], stops: 6, poster: 21.5 });
+
+/* 1 · the morning after probation: nobody is checking any more, and a career drifts unless it is designed */
+beat(1, 0.2, 10.5, [[0.5, 'Probation: *passed.*', 'Masa percobaan: *lulus.*'], [3.4, 'Nobody is checking now.', 'Kini tak ada yang memeriksa.'], [6.8, '~so a career drifts.', '~maka karier pun hanyut.']],
+  [['Nadia passed probation yesterday. This morning, nobody is checking on her any more.', 'Kemarin Nadia lulus masa percobaan. Pagi ini, tak ada lagi yang memeriksa perkembangannya.'],
+   ['No more forms, no more dates. Just the work, week after week.', 'Tak ada lagi formulir, tak ada lagi tenggat penilaian. Hanya pekerjaan, minggu demi minggu.'],
+   ['This is where a career starts to drift, unless she designs it.', 'Di sinilah karier mulai hanyut, kecuali ia merancangnya.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(40, -150, 'clipboard', 0.8, 150, -4, 4); seal(40, -36, ['PASSED', 'LULUS'], 1.4, -6, 26);
+pic(330, -130, 'boat', 6.6, 170, 4); tag(330, -22, ['DRIFT', 'HANYUT'], 7.2, 2, 21, INK);
+
+/* 2 · rented and owned: the company rents her time; what leaves with her is what she owns */
+beat(2, 10.5, 22.5, [[0.5, 'A job *rents* your time.', 'Kerja *menyewa* waktumu.'], [5.0, 'What leaves with you', 'Yang ikut pergi denganmu'], [6.2, 'is what you *own.*', 'itulah yang kamu *miliki.*']],
+  [['A job rents your time for the company’s goals. That is fair. It is what the salary pays for.', 'Pekerjaan menyewa waktumu untuk tujuan perusahaan. Itu wajar. Untuk itulah gaji dibayarkan.'],
+   ['But tasks closed and a good rating stay behind when you leave.', 'Tetapi tugas yang selesai dan penilaian yang baik akan tertinggal saat kamu pergi.'],
+   ['What leaves with you is what you own. The same year of work can leave you with a lot of it, or almost none.', 'Yang ikut pergi bersamamu adalah yang kamu miliki. Setahun bekerja bisa memberimu banyak, atau nyaris tidak ada.']]);
+versus(215, -110, { title: ['RENTED', 'DISEWA'], lines: [['tasks closed,', 'tugas yang selesai,'], ['a year’s rating,', 'penilaian setahun,'], ['their systems', 'sistem milik mereka']] }, { title: ['OWNED', 'DIMILIKI'], lines: [['skills with evidence,', 'keahlian yang terbukti,'], ['results with numbers,', 'hasil yang berangka,'], ['people who trust you', 'orang yang percaya padamu']] }, 0.9, { w: 350, gap: 400, lag: 4.2 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 3 · four assets compound, and each is built and lost differently */
+beat(3, 22.5, 33.5, [[0.5, '*Four assets* compound.', '*Empat aset* yang bertumbuh.'], [8.6, '~a skill nobody can see does not count.', '~skill yang tak terlihat tak terhitung.']],
+  [['Four assets compound over a career.', 'Ada empat aset yang terus bertumbuh sepanjang karier.'],
+   ['Skills you can show. Results you can count. Relationships that would vouch for you. A reputation that speaks when you are not in the room.', 'Keahlian yang bisa ditunjukkan. Hasil yang bisa dihitung. Relasi yang mau menjaminmu. Reputasi yang berbicara saat kamu tidak ada di ruangan.'],
+   ['For career purposes, a skill nobody can see is a skill you do not have.', 'Untuk urusan karier, keahlian yang tak terlihat siapa pun sama dengan tidak punya.']]);
+row([{ ic: 'wrench', label: ['SKILLS', 'KEAHLIAN'], note: ['with evidence', 'ada buktinya'] }, { ic: 'bars', label: ['RESULTS', 'HASIL'], note: ['with numbers', 'ada angkanya'] }, { ic: 'handshake', label: ['RELATIONSHIPS', 'RELASI'], note: ['with trust', 'saling percaya'] }, { ic: 'megaphone', label: ['REPUTATION', 'REPUTASI'], note: ['with witnesses', 'ada saksinya'] }], -140, 1.6, { step: 1.2, x0: -150, x1: 560, size: 124 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · a destination as a role family, in three versions, with a floor */
+beat(4, 33.5, 45.5, [[0.5, 'Now a *destination.*', 'Lalu sebuah *tujuan.*'], [2.6, 'A kind of work, not a title.', 'Jenis pekerjaan, bukan jabatan.'], [6.0, '*Three versions,*', '*Tiga versi,*'], [7.2, 'and a floor.', 'dan batas bawah.']],
+  [['So she designs. First, a destination three to five years out: a kind of work, not a job title.', 'Maka ia mulai merancang. Pertama, tujuan tiga sampai lima tahun ke depan: jenis pekerjaan, bukan nama jabatan.'],
+   ['She writes it in three researched versions, and adds a floor: the plan she could live with if all three fail.', 'Ia menuliskannya dalam tiga versi yang sudah diriset, lalu menambahkan batas bawah: rencana yang masih bisa ia terima kalau ketiganya gagal.'],
+   ['One bet is something you defend. Three versions are something you can test.', 'Satu taruhan hanya bisa kamu bela. Tiga versi bisa kamu uji.']]);
+pic(-10, -150, 'signpost', 2.4, 150, -4);
+list(170, -210, [{ label: ['RISK ANALYST AT A BANK', 'ANALIS RISIKO DI BANK'] }, { label: ['DATA ANALYST AT A FINTECH', 'ANALIS DATA DI FINTECH'] }, { label: ['FINANCE AT A FAMILY FIRM', 'KEUANGAN DI USAHA KELUARGA'] }], 5.6, { gap: 76, step: 0.8, maxW: 390, letters: ['A', 'B', 'C'], size: 18 });
+tag(330, 40, ['THE FLOOR: A PLAN YOU CAN LIVE WITH', 'BATAS BAWAH: RENCANA CADANGAN'], 8.6, -1, 16, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · milestones, decision gates and red lines */
+beat(5, 45.5, 57.5, [[0.5, 'A milestone: an *artefact,*', 'Tonggak: ada *bukti nyata,*'], [2.0, 'a date and a witness.', 'tanggal, dan saksi.'], [6.4, 'A *gate:* decide on purpose.', '*Gerbang:* putuskan ulang.'], [9.6, '~red lines, written calm.', '~garis merah, selagi tenang.']],
+  [['Then the route itself. A milestone has an artefact, a date and a witness. “Grow in my role” has none of them.', 'Lalu rutenya sendiri. Sebuah tonggak punya bukti nyata, tanggal, dan saksi. “Berkembang di posisi saya” tidak punya satu pun.'],
+   ['A decision gate is a date in the calendar when she re-decides on purpose, instead of on a bad week.', 'Gerbang keputusan adalah tanggal di kalender saat ia sengaja memutuskan ulang, bukan saat sedang mengalami minggu yang buruk.'],
+   ['And red lines are written now, while nothing is at stake.', 'Dan garis merah ditulis sekarang, saat belum ada yang dipertaruhkan.']]);
+row([{ ic: 'flag', label: ['MILESTONE', 'TONGGAK'], note: ['artefact, date, witness', 'bukti, tanggal, saksi'] }, { ic: 'gate', label: ['DECISION GATE', 'GERBANG KEPUTUSAN'], note: ['re-decide on purpose', 'putuskan ulang'] }, { ic: 'warn', label: ['RED LINE', 'GARIS MERAH'], note: ['written while calm', 'ditulis saat tenang'] }], -130, 0.8, { step: 3.6, x0: -140, x1: 560, size: 140 });
+who(-420, 70, 'c', 'NADIA', 0.6, 0.85);
+
+/* 6 · builders are not people with better plans; they have three better habits */
+beat(6, 57.5, 69.5, [[0.5, 'Not a better plan.', 'Bukan rencana yang lebih bagus.'], [2.4, '*Three habits.*', '*Tiga kebiasaan.*'], [9.6, '~ten minutes a week.', '~sepuluh menit seminggu.']],
+  [['People who build careers do not have better plans. They have three better habits.', 'Orang yang membangun karier tidak punya rencana yang lebih bagus. Mereka punya tiga kebiasaan yang lebih baik.'],
+   ['Every Friday: what did this week add that I keep? Every month: one specific question to her manager.', 'Setiap Jumat: apa yang minggu ini kutambahkan dan tetap jadi milikku? Setiap bulan: satu pertanyaan spesifik kepada atasan.'],
+   ['Every quarter: is this seat still paying into the four assets? Ten minutes a week.', 'Setiap kuartal: apakah posisi ini masih menambah keempat aset? Sepuluh menit seminggu.']]);
+list(-110, -190, [{ label: ['FRIDAY: “WHAT DID I KEEP?”', 'JUMAT: “APA YANG JADI MILIKKU?”'] }, { label: ['MONTHLY: ONE SPECIFIC ASK', 'BULANAN: SATU PERTANYAAN SPESIFIK'] }, { label: ['QUARTERLY: IS THIS SEAT PAYING?', 'KUARTALAN: MASIHKAH MENAMBAH ASET?'] }], 2.6, { gap: 86, step: 2.2, maxW: 620 });
+pic(430, 100, 'calendar', 9.4, 110, 4);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+finale(69.5, ['Tenure is not', 'Masa kerja bukanlah'], ['CAPITAL', 'MODAL'], [['Give your best to the company’s goals, and build what you own in the same hours. Tenure is not capital.', 'Berikan yang terbaik untuk tujuan perusahaan, dan bangun milikmu sendiri di jam yang sama. Masa kerja bukanlah modal.']]);
+fin();
+</script></body></html>

@@ -80,6 +80,38 @@ allows it. Never take a voice from another publisher's video.
 6. Use only fonts under open licences (Playfair Display, Caveat, Roboto Condensed, JetBrains Mono).
 7. Fill in `sources` in the spec: how the film was written. It is printed in the script file.
 
+## Module films (`module/`)
+
+The Pack, The Rope and The Route open every module with one original film of about seventy
+seconds. A module film is written from the module's own lessons, in both languages, and follows
+the rules for an original film above. It has no recorded voice: the narration runs as subtitles
+and the picture carries its own short caption lines.
+
+```
+node scripts/films/module/render.js scripts/films/module/pack-3.html            both languages
+node scripts/films/module/render.js scripts/films/module/pack-3.html --lang id --out /tmp/x --stills beats
+python3 scripts/films/module/wire.py                                             registry + asset manifest
+```
+
+- A page (`module/<product>-<module>.html`) is a short script on `talk/kit.js` and
+  `module/base.js`: `mfilm({ id, look, module, title, stops, poster })`, then one `beat(n, t0,
+  t1, captions, narration)` per stop with its pieces, then `finale(...)` and `fin()`. Every
+  text is a pair `[English, Indonesian]`.
+- `base.js` gives each product its own world, so the three sets do not look alike. `pack` is a
+  kit sheet (drafting grid, navy and cobalt, tags and registration marks). `rope` is a rehearsal
+  room (kraft paper, floorboards, light pools, a rope that sways from stop to stop). `route` is
+  an ascent at first light (a dawn sky, a slate flank, a route that climbs with each stop).
+  It also holds the helpers that lay out a stop (`row`, `list`, `sheetList`, `versus`, `rise`,
+  `chips`, `tag`, `who`, `pic`, `num`, `bubble`, `seal`) and clamps labels to the frame.
+- A caption line longer than the card is broken in two. Keep a caption card to five rows, and
+  keep pieces above the bottom fifth of the frame, where the subtitles are drawn.
+- `collage/audio.py` takes a fifth argument for the band: `kit` (The Pack, bright and busy),
+  `room` (The Rope, slower, minor, no backbeat), `ascent` (The Route, straight eighths with a
+  climbing figure). Without it the music is that of the lesson films.
+- `wire.py` sets each rendered film as the opening block of the first lesson of its module
+  (`videos` with `videosPlacement: "opening"`) and writes its rows in the asset manifest.
+  Running it again changes nothing.
+
 ## A recorded talk, redrawn (`talk/`)
 
 `talk/` is a different kind of film from the ones above: the picture is drawn here, but the

@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- The Rope · Module 9 "The Simulation Lab" · module film.
+     Nadia rehearses by repeating her answers in her head. The film shows deliberate practice:
+     one target, a timed answer, feedback, one change; spaced over days; and a light day before.
+     Written from lessons 9.1 to 9.5; the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 9 · One fix at a time</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-9-one-fix-at-a-time', look: 'rope', module: 9, title: ['One fix at a time', 'Satu perbaikan setiap kali'], stops: 6, poster: 20.0 });
+
+/* 1 · repeating answers in your head is not practice */
+beat(1, 0.2, 10.5, [[0.5, 'Twenty times, in her head.', 'Dua puluh kali, dalam hati.'], [4.0, 'That is *not* practice.', 'Itu *bukan* latihan.'], [7.2, '~it is reciting.', '~itu menghafal.']],
+  [['On the bus, Nadia runs her answers through her head. Twenty times.', 'Di bus, Nadia mengulang-ulang jawabannya dalam hati. Dua puluh kali.'],
+   ['It feels like practice. It is reciting, and a recited answer does not survive a follow-up.', 'Rasanya seperti latihan. Padahal itu menghafal, dan jawaban hafalan tidak bertahan saat digali.'],
+   ['Practice that works looks different.', 'Latihan yang berhasil bentuknya berbeda.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(60, -130, 'loop', 0.9, 170, -4); num(260, -140, '20', 1.6, 100); tag(260, -50, ['TIMES, SILENTLY', 'KALI, DALAM HATI'], 2.2, 2, 19);
+seal(215, 90, ['RECITING', 'MENGHAFAL'], 7.2, -5, 30);
+
+/* 2 · deliberate practice: one target, a timed answer aloud, feedback, one change, repeat; stop at three to five */
+beat(2, 10.5, 23.0, [[0.5, '*One* target.', '*Satu* sasaran.'], [2.8, 'A timed answer, aloud.', 'Jawab lantang, berwaktu.'], [5.4, 'Feedback. One change.', 'Umpan balik. Satu perubahan.'], [8.6, 'Repeat. Stop at five.', 'Ulangi. Berhenti di lima.']],
+  [['One target for the session. For example: put the result earlier.', 'Satu sasaran untuk tiap sesi. Misalnya: letakkan hasil lebih awal.'],
+   ['Then a timed answer, out loud. Feedback. One change. And the same question again.', 'Lalu jawab dengan lantang, pakai waktu. Umpan balik. Satu perubahan. Dan ulangi pertanyaan yang sama.'],
+   ['After three to five rounds, stop. More than that and you start memorising sentences.', 'Setelah tiga sampai lima putaran, berhenti. Lebih dari itu, kamu mulai menghafal kalimat.']]);
+row([{ ic: 'target', label: ['ONE TARGET', 'SASARAN'] }, { ic: 'mic', label: ['ALOUD, TIMED', 'LANTANG'] }, { ic: 'bars', label: ['FEEDBACK', 'UMPAN BALIK'] }, { ic: 'pencil', label: ['ONE CHANGE', 'UBAH SATU'] }], -140, 0.9, { step: 1.9, x0: -150, x1: 560, size: 124 });
+A(480, 20, -60, 20, T0 + 8.4, 1.0, -60); tag(220, 110, ['SAME QUESTION AGAIN · 3 TO 5 ROUNDS', 'PERTANYAAN YANG SAMA · 3–5 PUTARAN'], 9.0, -1, 18, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 3 · reading feedback: the evidence first, the number last; fix the lowest dimension with the biggest gap */
+beat(3, 23.0, 34.5, [[0.5, 'Read the *evidence* first.', 'Baca *buktinya* dulu.'], [2.8, 'The number last.', 'Angkanya belakangan.'], [6.6, 'Fix the *biggest gap.*', 'Perbaiki *celah terbesar.*']],
+  [['The simulator returns a report. Read the evidence first, and the number last.', 'Simulator memberikan laporan. Baca buktinya dulu, angkanya belakangan.'],
+   ['It measures structure, language, numbers and pace from the transcript. It does not judge your face or your ideas.', 'Simulator mengukur struktur, bahasa, angka, dan tempo dari transkrip. Ia tidak menilai wajah maupun gagasanmu.'],
+   ['Fix the lowest dimension with the biggest gap, one fix only, and redo the same question straight away.', 'Perbaiki dimensi terendah dengan celah terbesar, satu perbaikan saja, lalu langsung ulangi pertanyaan yang sama.']]);
+(function () { var d = [['STRUCTURE', 'STRUKTUR', 150], ['LANGUAGE', 'BAHASA', 120], ['NUMBERS', 'ANGKA', 48], ['PACE', 'TEMPO', 100]], k;
+  for (k = 0; k < 4; k++) { B(-20 + k * 150, 70 - d[k][2] / 2, 96, d[k][2], k === 2 ? 'url(#dots)' : 'url(#hatch2)', T0 + 3.4 + k * 0.5, '', 0); tag(-20 + k * 150, 108, [d[k][0], d[k][1]], 3.6 + k * 0.5, [1, -1, 1, -1][k], 17); }
+  ring(280, 46, 76, 64, 6.6); tag(280, -60, ['FIX THIS ONE', 'PERBAIKI YANG INI'], 7.2, 2, 19, INK); pic(-20, -170, 'doc', 0.8, 110, -4, 4); tag(140, -170, ['THE EVIDENCE FIRST', 'BUKTINYA DULU'], 1.4, 1, 18); })();
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · spacing beats cramming: one, three and seven days */
+beat(4, 34.5, 45.0, [[0.5, '*Spacing* beats cramming.', '*Diberi jeda* lebih baik.'], [3.0, 'Day 1. Day 3. Day 7.', 'Hari 1. Hari 3. Hari 7.'], [7.6, '~then once more before the day.', '~lalu sekali lagi menjelang hari-H.']],
+  [['Spacing beats cramming. One long evening the night before does very little.', 'Latihan berjeda mengalahkan sistem kebut. Satu malam panjang sehari sebelumnya hampir tak berguna.'],
+   ['The same story on day one, day three and day seven stays.', 'Cerita yang sama pada hari pertama, ketiga, dan ketujuh akan melekat.'],
+   ['And she moves up a level of realism only when her scores settle, not when she feels ready.', 'Dan ia baru naik ke tingkat yang lebih realistis saat nilainya stabil, bukan saat merasa siap.']]);
+pic(-10, -140, 'calendar', 3.0, 150, -4, '1'); pic(215, -140, 'calendar', 3.6, 150, 3, '3'); pic(440, -140, 'calendar', 4.2, 150, -3, '7');
+arr(76, -140, 128, -140, 3.4, 0, 0.3); arr(302, -140, 354, -140, 4.0, 0, 0.3);
+tag(215, -30, ['THE SAME STORY, THREE TIMES', 'CERITA YANG SAMA, TIGA KALI'], 5.0, -1, 19);
+note(215, 80, ['move up when the scores settle', 'naik tingkat saat nilai stabil'], 8.0, 34, -2);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 5 · delivery: pace, a pause before the key point, and the room set before the call */
+beat(5, 45.0, 57.0, [[0.5, 'Then *delivery.*', 'Lalu *penyampaian.*'], [2.6, '120 to 160 words a minute.', '120–160 kata per menit.'], [5.6, 'Pause before the point.', 'Jeda sebelum poin penting.'], [8.8, '~camera at eye level.', '~kamera sejajar mata.']],
+  [['Delivery is trainable too. About a hundred and twenty to a hundred and sixty words a minute.', 'Penyampaian juga bisa dilatih. Kira-kira seratus dua puluh sampai seratus enam puluh kata per menit.'],
+   ['A pause before the key point. Fewer fillers, not zero.', 'Beri jeda sebelum poin penting. Kurangi kata pengisi, tak perlu sampai nol.'],
+   ['For a video call: camera at eye level, light on your face, connection tested. And nerves show far less than you think.', 'Untuk panggilan video: kamera sejajar mata, cahaya ke arah wajah, koneksi sudah diuji. Dan gugup jauh kurang terlihat daripada yang kamu kira.']]);
+row([{ ic: 'gauge', label: ['PACE', 'TEMPO'], note: ['120 to 160 words', '120–160 kata'] }, { ic: 'hourglass', label: ['THE PAUSE', 'JEDA'], note: ['before the point', 'sebelum poin'] }, { ic: 'screen', label: ['THE SCREEN', 'LAYAR'], note: ['eye level, lit face', 'sejajar mata, terang'] }], -130, 2.4, { step: 3.0, x0: -140, x1: 590, size: 140 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 6 · the ten-day sprint and the day before: light, human, and early to bed */
+beat(6, 57.0, 68.5, [[0.5, 'Ten days. Then *the day before.*', 'Sepuluh hari. Lalu *H-1.*'], [5.6, 'Keep it *light.*', 'Buat *ringan.*'], [8.2, '~sleep is preparation.', '~tidur itu bagian persiapan.']],
+  [['With an interview ten days out, the sprint runs backwards from the date.', 'Kalau wawancara tinggal sepuluh hari, jadwal latihannya dihitung mundur dari tanggal itu.'],
+   ['Decode, research, predict. Refresh the stories. Rehearse the exact format.', 'Bedah posisinya, riset, tebak pertanyaan. Segarkan cerita. Latih format yang persis sama.'],
+   ['The day before is light. Sleep is preparation. Rehearsing your worries is not.', 'H-1 dibuat ringan. Tidur adalah persiapan. Mengulang-ulang kecemasan bukan persiapan.']]);
+rise(-120, 30, [{ label: ['DAYS 10–8', 'H-10 s.d. 8'], note: ['decode, research', 'bedah, riset'] }, { label: ['DAYS 7–3', 'H-7 s.d. 3'], note: ['rehearse', 'berlatih'] }, { label: ['DAY 2', 'H-2'], note: ['with people', 'bersama orang'] }, { label: ['DAY 1', 'H-1'], note: ['light', 'ringan'] }], 0.9, { sw: 170, sh: 50, step: 1.3 });
+pic(470, 120, 'moon', 8.0, 100, 5); tag(240, 160, ['SLEEP IS PREPARATION', 'TIDUR ADALAH PERSIAPAN'], 8.6, -1, 18, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+finale(68.5, ['One fix at a', 'Satu perbaikan setiap'], ['TIME', 'LATIHAN'], [['One target, one change, the same question again. One fix at a time.', 'Satu sasaran, satu perubahan, pertanyaan yang sama lagi. Satu perbaikan setiap latihan.']]);
+fin();
+</script></body></html>

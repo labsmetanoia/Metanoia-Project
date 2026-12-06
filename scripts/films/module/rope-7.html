@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- The Rope · Module 7 "Group Assessments and Assessment Centres" · module film.
+     Eight candidates, three silent assessors. Nadia expects a debate to win; the film shows
+     what is actually tallied and how a quiet candidate scores. Written from lessons 7.1 to 7.3;
+     the story and the people are invented for this film. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 7 · Not the winner, the best teammate</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-7-the-best-teammate', look: 'rope', module: 7, title: ['Not the winner, the best teammate', 'Bukan pemenang, tapi rekan terbaik'], stops: 6, poster: 8.0 });
+
+/* 1 · a leaderless group discussion: several candidates, a few silent assessors ticking behaviours */
+beat(1, 0.2, 11.0, [[0.5, 'Eight candidates.', 'Delapan kandidat.'], [2.4, 'Three *silent* assessors.', 'Tiga penilai yang *diam.*'], [6.6, 'They *tick behaviours.*', 'Mereka *mencentang perilaku.*']],
+  [['A group discussion. Eight candidates around one table, one problem, thirty minutes.', 'Sebuah diskusi kelompok. Delapan kandidat di satu meja, satu masalah, tiga puluh menit.'],
+   ['At the side, three assessors who never speak.', 'Di pinggir, ada tiga penilai yang tidak pernah bicara.'],
+   ['They are not judging who is right. They are ticking behaviours they can see.', 'Mereka tidak menilai siapa yang benar. Mereka mencentang perilaku yang terlihat.']]);
+pic(90, -110, 'table', 0.9, 270, 0, 4);
+who(500, -140, 'a', ['ASSESSOR', 'PENILAI'], 2.4, 0.8); pic(470, 60, 'clipboard', 6.4, 120, 5, 4); ok(540, 30, 7.4, 14);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.0);
+tag(90, 50, ['ONE PROBLEM · 30 MINUTES', 'SATU MASALAH · 30 MENIT'], 1.6, -1, 19);
+
+/* 2 · three myths that lose points */
+beat(2, 11.0, 22.5, [[0.5, 'Three *myths* lose points.', 'Tiga *mitos* yang merugikan.'], [9.0, '~it is not a debate to win.', '~ini bukan debat untuk dimenangkan.']],
+  [['Three beliefs lose points in this room.', 'Ada tiga anggapan yang justru membuat nilai berkurang di ruangan ini.'],
+   ['That the one who talks most wins. That you must grab the title of leader. That staying quiet is safe.', 'Bahwa yang paling banyak bicara pasti menang. Bahwa kamu harus merebut posisi pemimpin. Bahwa diam itu aman.'],
+   ['No evidence is not a neutral score. It is a low one.', 'Tidak ada bukti bukan berarti nilai netral, melainkan nilai rendah.']]);
+row([{ ic: 'megaphone', label: ['TALK THE MOST', 'PALING BANYAK BICARA'] }, { ic: 'flag', label: ['GRAB THE TITLE', 'MEREBUT JABATAN'] }, { ic: 'moon', label: ['STAY SILENT', 'DIAM SAJA'] }], -130, 1.6, { step: 2.0, x0: -140, x1: 590, size: 140 });
+no(-18, -130, 2.8, 50); no(225, -130, 4.8, 50); no(468, -130, 6.8, 50);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · what is tallied: moves an assessor can see, each naming a person or a number */
+beat(3, 22.5, 35.0, [[0.5, 'What gets a *tick:*', 'Yang dapat *centang:*'], [9.6, '~each names a person or a number.', '~tiap langkah menyebut orang atau angka.']],
+  [['What earns a tick is a move the assessor can see.', 'Yang mendapat centang adalah langkah yang bisa dilihat penilai.'],
+   ['Building on someone’s point, by name. Bringing a number from the brief. Summarising where the group has got to. Inviting the person who has not spoken.', 'Mengembangkan gagasan orang lain sambil menyebut namanya. Membawa angka dari berkas soal. Merangkum posisi kelompok. Mengajak orang yang belum bicara.'],
+   ['Every good move names a person or a number.', 'Setiap langkah yang baik selalu menyebut seseorang atau sebuah angka.']]);
+list(-110, -210, [{ label: ['“BUILDING ON DIMAS’S POINT…”', '“MENAMBAHKAN POIN DIMAS…”'], mark: 'ok' }, { label: ['“THE BRIEF SAYS 40%, SO…”', '“DI BERKAS TERTULIS 40%, JADI…”'], mark: 'ok' }, { label: ['“SO FAR WE AGREE ON TWO THINGS.”', '“SEJAUH INI KITA SEPAKAT DUA HAL.”'], mark: 'ok' }, { label: ['“SARI, WHAT DO YOU THINK?”', '“SARI, MENURUTMU BAGAIMANA?”'], mark: 'ok' }], 1.6, { gap: 80, step: 1.9, maxW: 640, size: 19 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · the quieter candidate plans three interventions */
+beat(4, 35.0, 45.5, [[0.5, 'Quiet by nature?', 'Pendiam?'], [2.2, 'Plan *three* interventions.', 'Rencanakan *tiga* kali bicara.'], [7.6, '~pick a role that fits you.', '~pilih peran yang cocok.']],
+  [['Nadia is not the loudest person in any room. She does not need to be.', 'Nadia bukan orang yang paling lantang di ruangan mana pun. Dan itu tidak perlu.'],
+   ['She plans three interventions: an early one, a summary in the middle, and one near the decision.', 'Ia merencanakan tiga kali bicara: satu di awal, satu rangkuman di tengah, dan satu menjelang keputusan.'],
+   ['And she picks a role that fits her: the one who keeps track of time and of what was agreed.', 'Lalu ia memilih peran yang cocok: orang yang menjaga waktu dan mencatat apa yang sudah disepakati.']]);
+num(-10, -140, '3', 2.2, 120); tag(-10, -36, ['PLANNED TURNS', 'GILIRAN TERENCANA'], 2.9, -1, 19);
+rise(170, 20, [['EARLY', 'AWAL'], ['MIDDLE: SUMMARY', 'TENGAH: RANGKUM'], ['NEAR THE DECISION', 'JELANG PUTUSAN']], 3.6, { sw: 150, sh: 56, step: 1.0 });
+pic(120, 120, 'clock', 7.4, 100, -4, 42.6); tag(300, 124, ['TIME AND AGREEMENTS', 'WAKTU DAN KESEPAKATAN'], 8.0, 1, 18, INK);
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · disagree with a reason, and still reach a decision */
+beat(5, 45.5, 56.5, [[0.5, 'Disagree *with a reason.*', 'Beda pendapat *dengan alasan.*'], [6.4, 'And still reach a decision.', 'Dan tetap capai keputusan.']],
+  [['She will disagree at some point. That is fine, if it comes with a reason.', 'Pada suatu titik, ia akan berbeda pendapat. Itu tidak apa-apa, asal disertai alasan.'],
+   ['Not “I don’t agree”. Rather: I see it differently, because the budget in the brief does not cover it.', 'Bukan “saya tidak setuju”. Melainkan: saya melihatnya berbeda, karena anggaran di berkas soal tidak cukup.'],
+   ['And the group must still reach a decision before the time runs out.', 'Dan kelompok tetap harus mencapai keputusan sebelum waktu habis.']]);
+who(-420, 40, 'c', 'NADIA', 0.6, 1.0);
+bubble(190, -180, ['“I don’t agree.”', '“Saya tidak setuju.”'], 1.2, 26, -2); no(400, -180, 2.6, 20);
+bubble(215, -70, ['“I see it differently, because…”', '“Saya melihatnya berbeda, karena…”'], 3.4, 25, 1); ok(500, -74, 5.0, 18);
+pic(120, 100, 'handshake', 6.2, 120, -3); tag(320, 104, ['A DECISION, ON TIME', 'KEPUTUSAN, TEPAT WAKTU'], 6.8, 1, 19, INK);
+
+/* 6 · the assessment centre: a long day, several exercises, the same assessors */
+beat(6, 56.5, 68.0, [[0.5, 'A whole *day* of this.', '*Seharian* seperti ini.'], [3.0, 'Four to six exercises.', 'Empat sampai enam latihan.'], [6.0, 'The same assessors.', 'Penilainya sama.'], [8.6, '~consistency wins.', '~yang menang: konsisten.']],
+  [['An assessment centre is a whole day of this: six to eight hours, four to six exercises.', 'Assessment center berarti seharian seperti ini: enam sampai delapan jam, empat sampai enam latihan.'],
+   ['An in-tray of linked items. A role-play where you listen first. A presentation with the answer first.', 'Kotak masuk berisi berkas yang saling terkait. Bermain peran yang dimulai dengan mendengar. Presentasi yang menaruh jawaban di depan.'],
+   ['The same assessors watch all of it. Consistency beats one brilliant hour.', 'Penilai yang sama mengamati semuanya. Konsistensi mengalahkan satu jam yang cemerlang.']]);
+row([{ ic: 'parcels', label: ['IN-TRAY', 'KOTAK MASUK'], note: ['spot the links', 'temukan kaitannya'] }, { ic: 'people', label: ['ROLE-PLAY', 'MAIN PERAN'], note: ['listen first', 'dengar dulu'], arg: 2 }, { ic: 'screen', label: ['PRESENTATION', 'PRESENTASI'], note: ['answer first', 'jawaban di depan'] }], -130, 3.0, { step: 1.0, x0: -140, x1: 590, size: 140 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(68.0, ['Not the winner. The best', 'Bukan pemenang. Tapi rekan'], ['TEAMMATE', 'TERBAIK'], [['They are not looking for the winner. They are looking for the best teammate.', 'Mereka tidak mencari pemenang. Mereka mencari rekan kerja terbaik.']]);
+fin();
+</script></body></html>

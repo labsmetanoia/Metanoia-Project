@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- The Rope · Module 2 "Your Story Bank" · module film.
+     Nadia's rehearsed answer breaks on the second follow-up. The film builds the alternative:
+     ten real stories, mined from ordinary places, told in six parts with the action carrying
+     the weight, ready for three probes and three lengths. Written from lessons 2.1 to 2.4. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Rope 2 · Ten true stories</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'rope-2-ten-true-stories', look: 'rope', module: 2, title: ['Ten true stories', 'Sepuluh cerita nyata'], stops: 6, poster: 41.5 });
+
+/* 1 · a rehearsed answer breaks on the second follow-up */
+beat(1, 0.2, 11.0, [[0.5, 'A rehearsed answer', 'Jawaban hafalan'], [1.7, '*breaks* on the second probe.', '*runtuh* di pertanyaan kedua.'], [7.6, '~a real story gets richer.', '~cerita nyata justru makin kaya.']],
+  [['Nadia gives her polished answer about teamwork. It sounds good.', 'Nadia memberikan jawaban yang sudah dipoles tentang kerja sama. Kedengarannya bagus.'],
+   ['Then the follow-up: and what exactly did you do? She has nothing more to say.', 'Lalu datang pertanyaan lanjutan: lalu, apa persisnya yang kamu kerjakan? Ia tak punya jawaban lagi.'],
+   ['A borrowed story gets vaguer when it is probed. A real one gets richer.', 'Cerita pinjaman makin kabur saat digali. Cerita nyata justru makin kaya.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+who(480, -120, 'a', ['THE INTERVIEWER', 'PEWAWANCARA'], 0.8, 0.95);
+bubble(80, -190, ['“Tell me about teamwork.”', '“Ceritakan soal kerja sama.”'], 1.4, 24, -2); ok(-110, -190, 2.6, 16);
+bubble(60, -80, ['“And what exactly did you do?”', '“Lalu, apa persisnya yang kamu kerjakan?”'], 4.2, 22, 1);
+note(120, 60, ['…', '…'], 6.0, 90, 0); tag(140, 130, ['NOTHING BEHIND IT', 'TAK ADA ISINYA'], 6.6, -2, 21, INK);
+
+/* 2 · mining: evidence hides in ordinary places; interviewers score the behaviour, not the title */
+beat(2, 11.0, 22.5, [[0.5, 'Evidence hides in', 'Bukti tersembunyi di'], [1.7, '*ordinary places.*', '*tempat yang biasa.*'], [8.6, '~behaviour, not the title.', '~perilaku, bukan jabatan.']],
+  [['So she starts again, with what really happened. Evidence hides in ordinary places.', 'Maka ia mulai lagi, dari apa yang sungguh terjadi. Bukti tersembunyi di tempat-tempat biasa.'],
+   ['A busy café shift. The student association’s accounts. The month her thesis data would not behave.', 'Sif kafe yang ramai. Pembukuan himpunan mahasiswa. Sebulan saat data skripsinya bermasalah.'],
+   ['Interviewers score the behaviour, not the size of the title. A kitchen holds the same situations as an internship.', 'Pewawancara menilai perilakunya, bukan besarnya jabatan. Dapur menyimpan situasi yang sama dengan tempat magang.']]);
+row([{ ic: 'pot', label: ['A CAFÉ SHIFT', 'SIF DI KAFE'], note: ['pressure, customers', 'tekanan, pelanggan'] }, { ic: 'coin', label: ['ASSOCIATION ACCOUNTS', 'KAS HIMPUNAN'], note: ['ownership, accuracy', 'tanggung jawab, teliti'] }, { ic: 'book', label: ['THE THESIS', 'SKRIPSI'], note: ['a problem solved', 'masalah terpecahkan'] }], -130, 2.6, { step: 1.9, x0: -140, x1: 590, size: 140 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 3 · ten, not thirty: ten stories that each cover two or three competencies answer forty-plus questions */
+beat(3, 22.5, 33.0, [[0.5, '*Ten* stories.', '*Sepuluh* cerita.'], [2.6, 'Not thirty.', 'Bukan tiga puluh.'], [5.6, 'They answer 40+ questions.', 'Menjawab 40+ pertanyaan.']],
+  [['She does not need thirty stories. She needs ten.', 'Ia tidak perlu tiga puluh cerita. Ia perlu sepuluh.'],
+   ['Each one is real, specific, and hers. Each one covers two or three competencies.', 'Tiap cerita nyata, spesifik, dan miliknya sendiri. Tiap cerita mencakup dua atau tiga kompetensi.'],
+   ['Ten stories like that answer more than forty questions.', 'Sepuluh cerita seperti itu menjawab lebih dari empat puluh pertanyaan.']]);
+num(-10, -130, '10', 0.8, 130); tag(-10, -20, ['TRUE STORIES', 'CERITA NYATA'], 1.6, -1, 21);
+arr(110, -130, 250, -130, 4.6, 0, 0.5);
+num(400, -130, '40+', 5.4, 110); tag(400, -20, ['QUESTIONS ANSWERED', 'PERTANYAAN TERJAWAB'], 6.2, 2, 20);
+chips(215, 110, [['REAL', 'NYATA'], ['SPECIFIC', 'SPESIFIK'], ['YOURS', 'MILIKMU']], 2.8, { size: 22, step: 0.7 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 4 · the six parts and their share of ninety seconds: the action, with its reasoning, takes nearly half */
+beat(4, 33.0, 45.5, [[0.5, 'Six parts.', 'Enam bagian.'], [1.8, 'The *action* takes', '*Tindakan* mengisi'], [3.0, 'nearly half.', 'hampir separuh.'], [9.6, '~most weak stories are 60% setting.', '~cerita lemah: 60% latar.']],
+  [['Each story has six parts: the situation, the task, the obstacle, the action, the result, and what she learned.', 'Tiap cerita punya enam bagian: situasi, tugas, hambatan, tindakan, hasil, dan pelajaran yang ia petik.'],
+   ['The proportions matter. Nearly half of the ninety seconds is what she did, and why she did it that way.', 'Proporsinya penting. Hampir separuh dari sembilan puluh detik berisi apa yang ia lakukan, dan alasannya.'],
+   ['Most weak stories are sixty per cent situation and none of her own action.', 'Kebanyakan cerita lemah berisi enam puluh persen situasi, tanpa tindakan pribadinya.']]);
+(function () { var parts = [['SITUATION', 'SITUASI', 10], ['TASK', 'TUGAS', 10], ['OBSTACLE', 'HAMBATAN', 10], ['ACTION + WHY', 'TINDAKAN + ALASAN', 45], ['RESULT', 'HASIL', 15], ['LEARNING', 'PELAJARAN', 10]], k, y;
+  for (k = 0; k < 6; k++) { y = -230 + k * 68; tagL(-150, y, [parts[k][0], parts[k][1]], 0.9 + k * 0.7, 0, 19, k === 3 ? INK : CARD, 250);
+    B(120 + parts[k][2] * 4.2, y, parts[k][2] * 8.4, 40, k === 3 ? 'url(#dots)' : 'url(#hatch2)', T0 + 1.2 + k * 0.7, '', 0); write(140 + parts[k][2] * 8.4, y + 9, parts[k][2] + '%', 1.5 + k * 0.7, 26, 'tile', 'start'); } })();
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · depth: prepare for the third follow-up */
+beat(5, 45.5, 57.0, [[0.5, 'Prepare for the', 'Siapkan diri untuk'], [1.6, '*third* follow-up.', 'pertanyaan lanjutan *ketiga.*'], [9.0, '~a memory check, not a script.', '~pengingat, bukan naskah.']],
+  [['Then she prepares each story for three levels of follow-up.', 'Lalu ia menyiapkan tiap cerita untuk tiga lapis pertanyaan lanjutan.'],
+   ['What exactly did you do? Why that way and not another? What would you do differently?', 'Apa persisnya yang kamu kerjakan? Mengapa cara itu, bukan cara lain? Apa yang akan kamu ubah?'],
+   ['Not a script. A card with the facts, so that the story is the same in every room.', 'Bukan naskah. Hanya kartu berisi fakta, agar ceritanya sama di ruangan mana pun.']]);
+list(-110, -200, [{ label: ['“WHAT EXACTLY DID YOU DO?”', '“APA PERSISNYA YANG KAMU KERJAKAN?”'] }, { label: ['“WHY THAT WAY?”', '“MENGAPA CARA ITU?”'] }, { label: ['“WHAT WOULD YOU CHANGE?”', '“APA YANG AKAN KAMU UBAH?”'] }], 2.4, { gap: 86, step: 1.8, maxW: 660 });
+pic(120, 110, 'clipboard', 8.6, 116, -4, 3); tag(330, 114, ['A DEPTH CARD: THE FACTS', 'KARTU FAKTA'], 9.2, 1, 19);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 6 · three lengths, one story; and the same facts in every room, because interviewers compare notes */
+beat(6, 57.0, 68.5, [[0.5, 'One story, *three lengths.*', 'Satu cerita, *tiga durasi.*'], [8.6, 'Same facts in every room.', 'Fakta sama di tiap ruangan.']],
+  [['Finally, every story lives at three lengths.', 'Terakhir, tiap cerita punya tiga versi durasi.'],
+   ['A twenty-second headline. A ninety-second standard. A three-minute deep version.', 'Versi inti dua puluh detik. Versi standar sembilan puluh detik. Versi mendalam tiga menit.'],
+   ['And the same facts in every round, because interviewers compare notes after you leave.', 'Dan fakta yang sama di tiap tahap, karena para pewawancara saling mencocokkan catatan setelah kamu pergi.']]);
+row([{ n: '20s', label: ['THE HEADLINE', 'VERSI INTI'] }, { n: '90s', label: ['THE STANDARD', 'VERSI STANDAR'] }, { n: '3m', label: ['THE DEEP VERSION', 'VERSI MENDALAM'] }], -130, 2.2, { step: 1.6, x0: -120, x1: 560, size: 120 });
+pic(60, 110, 'people', 8.4, 120, -3, 3); tag(340, 114, ['THEY COMPARE NOTES', 'MEREKA MENCOCOKKAN CATATAN'], 9.0, 1, 18, INK, 400);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(68.5, ['A real story gets richer when', 'Cerita nyata makin kaya saat'], ['PROBED', 'DIGALI'], [['Ten true stories. A real story gets richer when it is probed.', 'Sepuluh cerita nyata. Cerita nyata makin kaya saat digali.']]);
+fin();
+</script></body></html>

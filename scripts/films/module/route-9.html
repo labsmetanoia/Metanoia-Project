@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- The Route · Module 9 "Leadership Foundations" · module film.
+     Nadia's badge still says analyst. The film shows leadership practised before it is awarded:
+     the answer first, giving people the thinking, Ki Hajar Dewantara's three positions, credit
+     and ownership, and stewardship. Written from lessons 9.1 to 9.4; the story is invented. -->
+<html lang="en"><head><meta charset="utf-8"><title>The Route 9 · Lead before the title</title></head><body>
+<script src="../talk/kit.js"></script><script src="base.js"></script>
+<script>
+mfilm({ id: 'route-9-lead-before-the-title', look: 'route', module: 9, title: ['Lead before the title', 'Memimpin sebelum ada jabatan'], stops: 6, poster: 44.0 });
+
+/* 1 · leadership is practised long before it is awarded */
+beat(1, 0.2, 10.5, [[0.5, 'Her badge says *analyst.*', 'Tanda pengenalnya: *analis.*'], [3.6, 'Leadership is practised', 'Kepemimpinan dilatih'], [4.8, '*before* it is awarded.', '*sebelum* diberikan.']],
+  [['Nadia’s badge still says analyst. Nobody reports to her.', 'Tanda pengenal Nadia masih bertuliskan analis. Tak ada yang melapor kepadanya.'],
+   ['But leadership is practised long before it is awarded.', 'Namun kepemimpinan dilatih jauh sebelum ia diberikan.'],
+   ['The people who are given a team are usually the ones already acting like its leader.', 'Orang yang diberi tim biasanya adalah mereka yang sudah bersikap seperti pemimpinnya.']]);
+who(-420, 40, 'c', 'NADIA', 0.5, 1.05);
+pic(60, -130, 'tag', 0.8, 180, -4); tag(60, -20, ['ANALYST', 'ANALIS'], 1.4, -1, 21);
+arr(170, -130, 270, -130, 3.4, 0, 0.5);
+pic(400, -130, 'people', 3.8, 180, 3, 3); tag(400, -20, ['A TEAM, LATER', 'TIM, KELAK'], 4.6, 2, 20, INK);
+
+/* 2 · executive presence: the answer first, three reasons, detail on request */
+beat(2, 10.5, 22.0, [[0.5, 'Start with the *answer.*', 'Mulai dari *jawabannya.*'], [2.8, 'Then three reasons.', 'Lalu tiga alasan.'], [5.4, 'Detail on request.', 'Detail bila diminta.'], [8.6, '~presence is not volume.', '~wibawa bukan soal volume.']],
+  [['In front of senior people, she starts with the answer. Then three reasons. The detail waits until someone asks.', 'Di depan pimpinan senior, ia mulai dari jawabannya. Lalu tiga alasan. Detailnya menunggu sampai ada yang bertanya.'],
+   ['When she is challenged: pause, acknowledge, answer, and bridge back.', 'Saat disanggah: jeda, akui, jawab, lalu kembali ke pokok bahasan.'],
+   ['Presence is clear content in courteous form. It is not dominance, volume or false certainty.', 'Wibawa adalah isi yang jernih dalam bentuk yang santun. Bukan dominasi, suara keras, atau kepastian palsu.']]);
+(function () { B(215, -200, 420, 60, 'url(#dots)', T0 + 0.8, _(['THE ANSWER', 'JAWABANNYA']), 0, 22); [0, 1, 2].forEach(function (k) { B(75 + k * 140, -120, 128, 54, CARD, T0 + 2.8 + k * 0.5, _(['REASON ', 'ALASAN ']) + (k + 1), 0, 16); });
+  B(215, -44, 420, 46, 'url(#hatch2)', T0 + 5.4, _(['DETAIL, ON REQUEST', 'DETAIL, BILA DIMINTA']), 0, 16); })();
+chips(215, 90, [['PAUSE', 'JEDA'], ['ACKNOWLEDGE', 'AKUI'], ['ANSWER', 'JAWAB'], ['BRIDGE BACK', 'KEMBALI KE POKOK']], 6.6, { size: 19, step: 0.5, maxW: 760 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 3 · developing others: give people the thinking, not the answer */
+beat(3, 22.0, 33.5, [[0.5, 'Give people the *thinking,*', 'Beri orang *cara berpikir,*'], [2.0, 'not the answer.', 'bukan jawabannya.'], [8.4, '~ask before telling.', '~bertanya sebelum menjawab.']],
+  [['An intern brings her a broken spreadsheet. The fast thing is to fix it herself.', 'Seorang anak magang membawa lembar kerja yang kacau. Cara tercepat adalah memperbaikinya sendiri.'],
+   ['That would rescue him today and leave him no better tomorrow.', 'Itu menyelamatkannya hari ini, tetapi besok ia tidak lebih mampu.'],
+   ['So she asks before she tells. Explains the principle, shows one while thinking aloud, then lets him do the next one alone.', 'Maka ia bertanya sebelum memberi tahu. Menjelaskan prinsipnya, mencontohkan satu sambil berpikir lantang, lalu membiarkannya mengerjakan yang berikutnya sendiri.']]);
+versus(215, -110, { title: ['RESCUE', 'MENYELAMATKAN'], lines: [['“Give it to me,', '“Sini, biar'], ['I’ll fix it.”', 'saya perbaiki.”']] }, { title: ['MULTIPLY', 'MELIPATGANDAKAN'], lines: [['“What have you', '“Apa yang sudah'], ['tried? Show me', 'kamu coba? Tunjukkan'], ['the next one.”', 'yang berikutnya.”']] }, 0.9, { w: 340, gap: 390, lag: 3.2 });
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 4 · Ki Hajar Dewantara: leadership as three positions, not a rank */
+beat(4, 33.5, 46.5, [[0.5, 'Three *positions,* not a rank.', 'Tiga *posisi,* bukan pangkat.'], [10.4, '~Ki Hajar Dewantara.', '~Ki Hajar Dewantara.']],
+  [['Ki Hajar Dewantara described leadership as three positions, not as a rank.', 'Ki Hajar Dewantara menggambarkan kepemimpinan sebagai tiga posisi, bukan sebagai pangkat.'],
+   ['Ing ngarsa sung tuladha: in front, set the example. Ing madya mangun karsa: in the middle, build the will.', 'Ing ngarsa sung tuladha: di depan, memberi teladan. Ing madya mangun karsa: di tengah, membangun semangat.'],
+   ['Tut wuri handayani: from behind, give support. On any day, she can stand in one of the three.', 'Tut wuri handayani: di belakang, memberi dorongan. Pada hari apa pun, ia bisa berdiri di salah satu dari ketiganya.']]);
+(function () { var ps = [['ING NGARSA SUNG TULADHA', ['in front: set the example', 'di depan: memberi teladan'], 430], ['ING MADYA MANGUN KARSA', ['in the middle: build the will', 'di tengah: membangun semangat'], 215], ['TUT WURI HANDAYANI', ['from behind: give support', 'di belakang: memberi dorongan'], 0]], k;
+  L(pth('M', -80, -60, 'L', 520, -60), T0 + 0.9, 0.8, 4);
+  [0, 1, 2, 3, 4].forEach(function (j) { GG(0 + j * 107.5, -100, '<g transform="scale(.42)">' + bust(1, j === 0 || j === 2 || j === 4 ? false : undefined) + '</g>', T0 + 1.2 + j * 0.12, 0); });
+  for (k = 0; k < 3; k++) { GG(ps[k][2], -104, '<g transform="scale(.5)">' + bust(1, 'c') + '</g>', T0 + 2.6 + k * 2.6, 0); tag(ps[k][2] === 430 ? 400 : ps[k][2] === 0 ? 40 : 215, -200 + (k === 1 ? -44 : 0), ps[k][0], 2.9 + k * 2.6, [2, -1, -2][k], 15, k === 1 ? INK : undefined); note(ps[k][2] === 430 ? 400 : ps[k][2] === 0 ? 40 : 215, 20 + k * 44, ps[k][1], 3.3 + k * 2.6, 28, -2); } })();
+who(-420, 60, 'c', 'NADIA', 0.6, 0.85);
+
+/* 5 · two moments reveal character: give credit away, and own your mistakes first */
+beat(5, 46.5, 57.5, [[0.5, 'Two moments show *character.*', 'Dua momen penunjuk *karakter.*'], [3.4, 'Give the credit away.', 'Berikan pujiannya.'], [6.2, 'Own the mistake first.', 'Akui kesalahan lebih dulu.']],
+  [['Two moments reveal character faster than any others.', 'Dua momen menunjukkan karakter lebih cepat daripada momen lain.'],
+   ['When the work is praised, she gives the credit away, by name.', 'Saat hasil kerja dipuji, ia memberikan pujian itu kepada orangnya, dengan menyebut nama.'],
+   ['When something breaks, she owns it first. And her standards do not depend on who is watching.', 'Saat ada yang salah, ia yang lebih dulu mengakuinya. Dan standarnya tidak bergantung pada siapa yang sedang melihat.']]);
+row([{ ic: 'star', label: ['CREDIT: GIVEN AWAY', 'PUJIAN: DIBERIKAN'], note: ['“That was Dimas’s idea.”', '“Itu ide Dimas.”'] }, { ic: 'shield', label: ['MISTAKES: OWNED FIRST', 'KESALAHAN: DIAKUI DULU'], note: ['“That one was mine.”', '“Yang itu salah saya.”'] }], -120, 3.2, { step: 2.8, x0: -100, x1: 540, size: 150 });
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+/* 6 · stewardship: leave the work, the people and yourself better; the summit is a waypoint */
+beat(6, 57.5, 69.5, [[0.5, 'Leave it *better.*', 'Tinggalkan lebih *baik.*'], [2.6, 'The work. The people.', 'Pekerjaannya. Orang-orangnya.'], [5.0, 'Yourself.', 'Dirimu.'], [8.6, '~the summit is a waypoint.', '~puncak itu titik singgah.']],
+  [['The last shift is from career to stewardship.', 'Pergeseran terakhir adalah dari karier menuju kepengurusan.'],
+   ['Leave the work, the people and her own capabilities better than she found them.', 'Meninggalkan pekerjaan, orang-orang, dan kemampuan dirinya dalam keadaan lebih baik daripada saat ia temukan.'],
+   ['That is where The Route ends, and it is not an ending. The summit is a waypoint, not a destination.', 'Di situlah The Route berakhir, dan ini bukanlah akhir. Puncak hanyalah titik singgah, bukan tujuan.']]);
+row([{ ic: 'wrench', label: ['THE WORK', 'PEKERJAAN'] }, { ic: 'people', label: ['THE PEOPLE', 'ORANG-ORANG'], arg: 3 }, { ic: 'sprout', label: ['YOURSELF', 'DIRIMU'] }], -140, 2.4, { step: 1.2, x0: -140, x1: 560, size: 130 });
+pic(20, 100, 'mountain', 8.4, 116, -3); tag(300, 104, ['A WAYPOINT, NOT A DESTINATION', 'TITIK SINGGAH, BUKAN TUJUAN'], 9.0, 1, 17, INK, 420);
+who(-420, 40, 'c', 'NADIA', 0.6, 0.95);
+
+finale(69.5, ['Lead before the', 'Memimpin sebelum ada'], ['TITLE', 'JABATAN'], [['In front, in the middle, from behind. Lead before the title.', 'Di depan, di tengah, dan dari belakang. Memimpinlah sebelum ada jabatan.']]);
+fin();
+</script></body></html>
