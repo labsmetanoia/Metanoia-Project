@@ -65,7 +65,12 @@ belongs to Metanoia Labs.
 
 ## Voice
 
-The films carry no spoken narration. To add one, record each language reading the lines in
+The films carry no recorded voice. In the lesson player they are narrated instead: js/lms-narrate.js reads
+each subtitle aloud as it appears, with the member's own device voice, in the subtitle language, and keeps the
+picture in step (see the player). For that a film's registry entry needs `captions` (its `-en.vtt` and
+`-id.vtt`) beside `src` and `poster`; without them the player shows no subtitles and has nothing to read.
+
+To replace the device voice with a recorded one, record each language reading the lines in
 `<id>-script.md` and mix it over the music. Use only a voice Metanoia Labs owns or has licensed
 in writing for commercial use: a team member's own recording, or a synthetic voice whose licence
 allows it. Never take a voice from another publisher's video.
