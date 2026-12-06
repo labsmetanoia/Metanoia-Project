@@ -75,7 +75,7 @@ async function run(x) {
       if (d) { out += d; n++; }
       if (n - last >= 8) { last = n; self.postMessage({ t: 'tokens', rid: x.rid, n }); }
     }
-    const feedback = parseFeedback(x.kind, out);
+    const feedback = parseFeedback(x.kind, out, x.kind === 'cv' ? f.text : (f.question || '') + '\n' + f.text);
     if (!feedback) throw new Error('empty reply');
     self.postMessage({ t: 'done', rid: x.rid, feedback, trimmed: !!f.trimmed, ms: Date.now() - t0 });
   } catch (e) { fail(e, x.rid); }
