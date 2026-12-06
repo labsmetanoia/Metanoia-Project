@@ -28,8 +28,14 @@ The rule-based results (ATS match, rubric scores, Compass points) are always sho
   build, the rest the q4f32 build. The compiled model libraries are served from this site; only the weights come
   from Hugging Face (`huggingface.co/mlc-ai/…`), once per device, after the member agrees.
 - **Prompts:** the same instructions and reply checks as the cloud coach (`js/coach-core.mjs`, also imported by
-  `server/lib/coach.js`). On the device a JSON schema keeps the small model to the reply shape, and very long
-  documents (an ATS review above about 8,000 characters of CV) are shortened to fit its memory.
+  `server/lib/coach.js`). On the device a JSON schema keeps the small model to the reply shape: every text field
+  and list has a limit, so a reply cannot run on until it is cut off. Very long documents (an ATS review above
+  about 7,000 characters of CV) are shortened to fit the model's memory (6,144 tokens).
+- **Guards that do not trust the model** (both engines): a figure in a suggested rewrite that the member never
+  wrote becomes `[number]`; an ATS rewrite is dropped when it borrows terms or tools from the job description that
+  the CV does not show, or when most of its words are new; requirement evidence must be found in the CV and the
+  status must agree with it; the CV checks that can be measured (a number, the length, a weak opening such as
+  "Responsible for") are measured, not asked.
 - **Privacy:** the member's text never leaves the device. The server only answers whether the feature is open to
   this visitor (`GET /api/coach` → `device: true`).
 - **Storage:** the browser keeps the model in its cache (`webllm/…`), so later reviews start in seconds and work
@@ -70,8 +76,33 @@ in English or Indonesian, with samples for the interview, CV, Ask AI, plan and w
 - Upgrading: add a new versioned `assets/vendor/web-llm-x.y.z/` folder and update the paths in `js/mt-ai-worker.mjs`
   and `js/mt-ai-local.js`.
 
+## Quality, measured before the pilot
+
+The same model (Qwen3 1.7B) was run on the CPU with llama.cpp against the exact on-device prompts and schemas,
+for all seven kinds in English and Indonesian (14 cases), three rounds, changing the prompts and guards between
+rounds. What it showed:
+
+- **Good:** Ask AI, the Win Log (STAR shaping) and the practice-interview review give useful, specific replies in
+  both languages. The plan review finds real gaps and writes a sharper objective.
+- **Fixed by the schema limits:** in the first round Ask AI ran on into a list of 30+ steps until the reply was
+  cut off. With the limits every reply ends cleanly.
+- **Fixed by the guards:** the model invented figures ("increasing engagement by 20%", "50%") and, in the ATS
+  review, suggested CV wording that claimed duties from the job description the member never did. These now
+  become `[number]` or are dropped.
+- **Fixed by repeating the language at the end of the request:** Indonesian replies came back partly in English in
+  the first rounds; in the final round all seven Indonesian replies were wholly in Indonesian.
+- **Weaker, to judge in the pilot:** the interview-answer and CV-bullet reviews are generic in places, a CV rewrite
+  can stay close to the original, and the ATS summary can misjudge the single biggest fix. A larger model (Qwen3 4B, about 2.3 GB to download and 3.4 GB of
+  graphics memory) writes better but suits only stronger laptops; it can be added as an option if the pilot shows
+  the need.
+
 ## Tests
 
 - `scripts/qa/api.js`: the switch, the member and guest gates, the audit row.
-- The engine was run end to end with real Qwen3 weights in headless Chromium (WebGPU on SwiftShader), through
-  the site's Content-Security-Policy, in English and Indonesian.
+- In headless Chromium with software WebGPU (SwiftShader), through the site's Content-Security-Policy: the device
+  check, the consent dialog, the download of real Qwen3 weights, the model load and the writing indicator all ran.
+  Writing the answer itself needs a real graphics chip: on SwiftShader the GPU device is lost before the first
+  token, so generation was measured with llama.cpp instead (above). The first real-device run is the pilot itself.
+- The product pages with a stand-in engine (Route Ask AI and plan review, the coach dialog), in both languages:
+  requests go to the on-device engine, the privacy line and "Runs on this device" show, no page errors.
+- The XGrammar build inside WebLLM compiles all seven schemas, accepts valid replies and rejects over-long ones.

@@ -193,7 +193,11 @@ function inCv(evidence, cv) {
   return ws.filter(w => have[w.slice(0, 6)]).length / ws.length >= 0.5;
 }
 /* numbering the model adds ("[1] …", "1 Improved …") is not part of a sentence */
-const tidy = t => (typeof t === 'string' ? t.replace(/\[\d+\]\s*/g, '').replace(/^\s*\d+[.)]?\s+(?=[A-Za-z])/, '').trim() : t);
+const tidy = t => {
+  if (typeof t !== 'string') return t;
+  t = t.replace(/\[\d+\]\s*/g, '').replace(/^\s*\d+[.)]?\s+(?=[A-Za-z])/, '').trim();
+  return t.charAt(0).toUpperCase() + t.slice(1);
+};
 const WEAK = /^\s*[-•*]?\s*(responsible for|in charge of|tasked with|duties included|helped (with|to)|bertanggung jawab|bertugas|membantu)/i;
 function guard(kind, f, text, question) {
   if (!f || f.text || text == null) return f;
@@ -201,7 +205,10 @@ function guard(kind, f, text, question) {
   const source = kind === 'cv' || kind === 'ats' ? String(text) : (question || '') + '\n' + text;
   const known = figures(source), fix = t => keepFigures(tidy(t), known);
   if (typeof f.rewrite === 'string') f.rewrite = fix(f.rewrite);
-  if (kind === 'win') { f.cv_bullet = fix(f.cv_bullet); f.review_line = fix(f.review_line); }
+  if (kind === 'win') {
+    f.cv_bullet = fix(f.cv_bullet); f.review_line = fix(f.review_line); f.impact = keepFigures(f.impact, known);
+    ['situation', 'task', 'action', 'result'].forEach(k => { f.star[k] = keepFigures(f.star[k], known); });
+  }
   if (kind === 'session') f.answers.forEach(a => { a.better = fix(a.better); });
   if (kind === 'ats') {
     f.issues.forEach(x => { x.rewrite = invents(x.rewrite, source) || borrows(x.rewrite, source, question) ? '' : fix(x.rewrite); });
