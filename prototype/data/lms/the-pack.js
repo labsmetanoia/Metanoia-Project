@@ -33945,6 +33945,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengukur apakah profilmu bekerja."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-en.mp4",
+        "id": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-en.vtt",
+        "id": "../../assets/lms/films/pack-5-4-fifteen-minutes-a-day-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Fifteen minutes a day",
+        "id": "Lima belas menit sehari"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Fifteen minutes a day”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Lima belas menit sehari”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
@@ -35314,6 +35347,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menulis catatan koneksi dengan sapaan yang tepat dan melengkapi pengaturan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-5-5-profile-nobody-found-en.mp4",
+        "id": "../../assets/lms/films/pack-5-5-profile-nobody-found-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-5-5-profile-nobody-found-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-5-5-profile-nobody-found-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-5-5-profile-nobody-found-en.vtt",
+        "id": "../../assets/lms/films/pack-5-5-profile-nobody-found-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:54"
+       },
+       "title": {
+        "en": "The profile nobody found",
+        "id": "Profil yang tidak ditemukan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The profile nobody found”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Profil yang tidak ditemukan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-network-bust-magnifier-bridge-megaphone.svg",
@@ -38212,6 +38278,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menutup dengan langkah berikutnya yang jelas."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-6-2-four-paragraphs-en.mp4",
+        "id": "../../assets/lms/films/pack-6-2-four-paragraphs-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-6-2-four-paragraphs-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-6-2-four-paragraphs-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-6-2-four-paragraphs-en.vtt",
+        "id": "../../assets/lms/films/pack-6-2-four-paragraphs-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "Four paragraphs",
+        "id": "Empat paragraf"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Four paragraphs”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Empat paragraf”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
@@ -39512,6 +39611,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menambahkan bukti tanpa merusak ragam bahasa resmi."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-6-3-formal-format-en.mp4",
+        "id": "../../assets/lms/films/pack-6-3-formal-format-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-6-3-formal-format-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-6-3-formal-format-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-6-3-formal-format-en.vtt",
+        "id": "../../assets/lms/films/pack-6-3-formal-format-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "Formal format, modern content",
+        "id": "Format resmi, isi yang kekinian"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Formal format, modern content”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Format resmi, isi yang kekinian”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
@@ -40905,6 +41037,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengirim surat tanpa lowongan hanya kalau bisa berhasil: kepada orang yang namanya jelas, singkat, dan setelah sebuah obrolan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-6-4-every-field-en.mp4",
+        "id": "../../assets/lms/films/pack-6-4-every-field-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-6-4-every-field-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-6-4-every-field-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-6-4-every-field-en.vtt",
+        "id": "../../assets/lms/films/pack-6-4-every-field-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Every field is a work sample",
+        "id": "Setiap kolom adalah contoh kerja"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Every field is a work sample”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Setiap kolom adalah contoh kerja”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
@@ -42226,6 +42391,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Mengecek kedua surat dengan delapan kesalahan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-6-5-two-letters-en.mp4",
+        "id": "../../assets/lms/films/pack-6-5-two-letters-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-6-5-two-letters-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-6-5-two-letters-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-6-5-two-letters-en.vtt",
+        "id": "../../assets/lms/films/pack-6-5-two-letters-id.vtt"
+       },
+       "dur": {
+        "en": "0:40",
+        "id": "0:40"
+       },
+       "title": {
+        "en": "Two letters, one week",
+        "id": "Dua surat, satu minggu"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Two letters, one week”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Dua surat, satu minggu”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/gauntlet/gate-01-submission.jpg",
@@ -45294,6 +45492,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyelesaikan empat contoh soal dan menjelaskan setiap pengecohnya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-2-read-the-separator-en.mp4",
+        "id": "../../assets/lms/films/pack-7-2-read-the-separator-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-2-read-the-separator-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-2-read-the-separator-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-2-read-the-separator-en.vtt",
+        "id": "../../assets/lms/films/pack-7-2-read-the-separator-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Read the separator first",
+        "id": "Baca pemisah desimalnya dulu"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Read the separator first”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Baca pemisah desimalnya dulu”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
@@ -46775,6 +47006,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menebak jawabannya sebelum melihat pilihan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-3-three-procedures-en.mp4",
+        "id": "../../assets/lms/films/pack-7-3-three-procedures-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-3-three-procedures-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-3-three-procedures-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-3-three-procedures-en.vtt",
+        "id": "../../assets/lms/films/pack-7-3-three-procedures-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "Three families, three procedures",
+        "id": "Tiga jenis soal, tiga prosedur"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Three families, three procedures”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Tiga jenis soal, tiga prosedur”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
@@ -48256,6 +48520,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Membaca jaring-jaring kubus dan menyebut sisi yang berhadapan tanpa melipatnya di kepala."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-4-rotation-not-mirror-en.mp4",
+        "id": "../../assets/lms/films/pack-7-4-rotation-not-mirror-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-4-rotation-not-mirror-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-4-rotation-not-mirror-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-4-rotation-not-mirror-en.vtt",
+        "id": "../../assets/lms/films/pack-7-4-rotation-not-mirror-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "Rotation, not mirror",
+        "id": "Diputar, bukan dicerminkan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Rotation, not mirror”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Diputar, bukan dicerminkan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
@@ -49395,6 +49692,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Memilih respons paling efektif dan paling tidak efektif dalam tes penilaian situasional dengan saringan PTWS."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-5-profile-meets-interview-en.mp4",
+        "id": "../../assets/lms/films/pack-7-5-profile-meets-interview-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-5-profile-meets-interview-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-5-profile-meets-interview-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-5-profile-meets-interview-en.vtt",
+        "id": "../../assets/lms/films/pack-7-5-profile-meets-interview-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "The profile meets the interview",
+        "id": "Profil bertemu wawancara"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The profile meets the interview”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Profil bertemu wawancara”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
@@ -50582,6 +50912,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menyikapi tes menggambar dengan jujur: untuk apa tes itu dipakai, dan mengapa “tips” untuk mengakalinya justru jadi bumerang."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-6-paper-psikotes-en.mp4",
+        "id": "../../assets/lms/films/pack-7-6-paper-psikotes-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-6-paper-psikotes-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-6-paper-psikotes-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-6-paper-psikotes-en.vtt",
+        "id": "../../assets/lms/films/pack-7-6-paper-psikotes-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "The paper psikotes",
+        "id": "Psikotes kertas"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The paper psikotes”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Psikotes kertas”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
@@ -51672,6 +52035,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Menuntaskan daftar periksa hari tes dan mengelola rasa gugup."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-7-seconds-per-item-en.mp4",
+        "id": "../../assets/lms/films/pack-7-7-seconds-per-item-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-7-seconds-per-item-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-7-seconds-per-item-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-7-seconds-per-item-en.vtt",
+        "id": "../../assets/lms/films/pack-7-7-seconds-per-item-id.vtt"
+       },
+       "dur": {
+        "en": "1:15",
+        "id": "1:15"
+       },
+       "title": {
+        "en": "Seconds per item",
+        "id": "Detik per soal"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Seconds per item”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Detik per soal”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
@@ -53184,6 +53580,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Melengkapi daftar periksa hari tes dan memulai tes awalmu sendiri."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-7-8-three-weeks-en.mp4",
+        "id": "../../assets/lms/films/pack-7-8-three-weeks-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-7-8-three-weeks-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-7-8-three-weeks-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-7-8-three-weeks-en.vtt",
+        "id": "../../assets/lms/films/pack-7-8-three-weeks-id.vtt"
+       },
+       "dur": {
+        "en": "0:53",
+        "id": "0:53"
+       },
+       "title": {
+        "en": "Three weeks to the test",
+        "id": "Tiga minggu menuju tes"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Three weeks to the test”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Tiga minggu menuju tes”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/pack/cover-stopwatch-clipboard-puzzle-wsheet-lamp.svg",
