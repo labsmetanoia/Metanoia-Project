@@ -30243,6 +30243,39 @@ window.MT_LMS['the-route'] = {
        "id": "Membekali pembelamu dengan ringkasan satu halaman yang bisa ia bawa ke ruangan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-5-2-seventy-one-entries-en.mp4",
+        "id": "../../assets/lms/films/route-5-2-seventy-one-entries-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-5-2-seventy-one-entries-en-poster.jpg",
+        "id": "../../assets/lms/films/route-5-2-seventy-one-entries-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-5-2-seventy-one-entries-en.vtt",
+        "id": "../../assets/lms/films/route-5-2-seventy-one-entries-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "71 entries, 12 next-level",
+        "id": "71 catatan, 12 setingkat di atas"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “71 entries, 12 next-level”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “71 catatan, 12 setingkat di atas”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-stairs-trophy-doc-calendar-handshake.svg",
@@ -55915,6 +55948,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menetapkan orientasi investasi dan peta cakrawala lengkap dengan perlindungannya."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-8-5-saving-nothing-en.mp4",
+        "id": "../../assets/lms/films/route-8-5-saving-nothing-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-8-5-saving-nothing-en-poster.jpg",
+        "id": "../../assets/lms/films/route-8-5-saving-nothing-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-8-5-saving-nothing-en.vtt",
+        "id": "../../assets/lms/films/route-8-5-saving-nothing-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "More than ever, saving nothing",
+        "id": "Gaji terbesar, tabungan nol"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “More than ever, saving nothing”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Gaji terbesar, tabungan nol”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/route/cover-wallet-coin-bars-calendar-shield.svg",
@@ -58684,6 +58750,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menjalankan percakapan coaching singkat dan membuat orang merasa aman untuk belum tahu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-9-2-memo-at-nine-en.mp4",
+        "id": "../../assets/lms/films/route-9-2-memo-at-nine-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-9-2-memo-at-nine-en-poster.jpg",
+        "id": "../../assets/lms/films/route-9-2-memo-at-nine-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-9-2-memo-at-nine-en.vtt",
+        "id": "../../assets/lms/films/route-9-2-memo-at-nine-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "The memo at nine at night",
+        "id": "Memo pukul sembilan malam"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The memo at nine at night”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Memo pukul sembilan malam”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-lead.jpg",
@@ -60025,6 +60124,39 @@ window.MT_LMS['the-route'] = {
        "id": "Menjaga standar di bawah tekanan dan menyampaikan kekhawatiran secara membangun."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/route-9-3-month-end-push-en.mp4",
+        "id": "../../assets/lms/films/route-9-3-month-end-push-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/route-9-3-month-end-push-en-poster.jpg",
+        "id": "../../assets/lms/films/route-9-3-month-end-push-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/route-9-3-month-end-push-en.vtt",
+        "id": "../../assets/lms/films/route-9-3-month-end-push-id.vtt"
+       },
+       "dur": {
+        "en": "0:55",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "The month-end push",
+        "id": "Dorongan di akhir bulan"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The month-end push”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Dorongan di akhir bulan”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-lead.jpg",
