@@ -33532,7 +33532,7 @@
     },
     {
       "file": "assets/lms/films/pack-1-not-a-lottery-en.mp4",
-      "bytes": 6598407,
+      "bytes": 6582919,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-1.html)",
@@ -33556,7 +33556,7 @@
     },
     {
       "file": "assets/lms/films/pack-1-not-a-lottery-id-poster.jpg",
-      "bytes": 333534,
+      "bytes": 333206,
       "category": "own-artwork",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-1.html)",
@@ -33568,7 +33568,7 @@
     },
     {
       "file": "assets/lms/films/pack-1-not-a-lottery-id.mp4",
-      "bytes": 6600093,
+      "bytes": 6605094,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-1.html)",
@@ -33604,7 +33604,7 @@
     },
     {
       "file": "assets/lms/films/pack-2-forty-names-en.mp4",
-      "bytes": 6505078,
+      "bytes": 6507537,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-2.html)",
@@ -33640,7 +33640,7 @@
     },
     {
       "file": "assets/lms/films/pack-2-forty-names-id.mp4",
-      "bytes": 6576260,
+      "bytes": 6587717,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-2.html)",
@@ -33664,7 +33664,7 @@
     },
     {
       "file": "assets/lms/films/pack-3-duties-to-proof-en-poster.jpg",
-      "bytes": 336187,
+      "bytes": 336153,
       "category": "own-artwork",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-3.html)",
@@ -33676,7 +33676,7 @@
     },
     {
       "file": "assets/lms/films/pack-3-duties-to-proof-en.mp4",
-      "bytes": 6420248,
+      "bytes": 6424056,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-3.html)",
@@ -33700,7 +33700,7 @@
     },
     {
       "file": "assets/lms/films/pack-3-duties-to-proof-id-poster.jpg",
-      "bytes": 341875,
+      "bytes": 342133,
       "category": "own-artwork",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-3.html)",
@@ -33712,7 +33712,7 @@
     },
     {
       "file": "assets/lms/films/pack-3-duties-to-proof-id.mp4",
-      "bytes": 6450174,
+      "bytes": 6422021,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-3.html)",
@@ -33748,7 +33748,7 @@
     },
     {
       "file": "assets/lms/films/pack-4-machine-sorts-en.mp4",
-      "bytes": 5482246,
+      "bytes": 5482217,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-4.html)",
@@ -33784,7 +33784,7 @@
     },
     {
       "file": "assets/lms/films/pack-4-machine-sorts-id.mp4",
-      "bytes": 5503636,
+      "bytes": 5516751,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-4.html)",
@@ -33820,7 +33820,7 @@
     },
     {
       "file": "assets/lms/films/pack-5-be-findable-en.mp4",
-      "bytes": 6382029,
+      "bytes": 6385340,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-5.html)",
@@ -33844,7 +33844,7 @@
     },
     {
       "file": "assets/lms/films/pack-5-be-findable-id-poster.jpg",
-      "bytes": 353411,
+      "bytes": 353588,
       "category": "own-artwork",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-5.html)",
@@ -33856,7 +33856,7 @@
     },
     {
       "file": "assets/lms/films/pack-5-be-findable-id.mp4",
-      "bytes": 6410049,
+      "bytes": 6423187,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-5.html)",
@@ -33892,7 +33892,7 @@
     },
     {
       "file": "assets/lms/films/pack-6-what-the-cv-cannot-say-en.mp4",
-      "bytes": 5396696,
+      "bytes": 5388475,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-6.html)",
@@ -33916,7 +33916,7 @@
     },
     {
       "file": "assets/lms/films/pack-6-what-the-cv-cannot-say-id-poster.jpg",
-      "bytes": 342801,
+      "bytes": 340686,
       "category": "own-artwork",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-6.html)",
@@ -33928,7 +33928,7 @@
     },
     {
       "file": "assets/lms/films/pack-6-what-the-cv-cannot-say-id.mp4",
-      "bytes": 5471554,
+      "bytes": 5456706,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-6.html)",
@@ -33964,7 +33964,7 @@
     },
     {
       "file": "assets/lms/films/pack-7-the-gate-you-can-train-en.mp4",
-      "bytes": 6108042,
+      "bytes": 6115770,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-7.html)",
@@ -34000,7 +34000,7 @@
     },
     {
       "file": "assets/lms/films/pack-7-the-gate-you-can-train-id.mp4",
-      "bytes": 6181792,
+      "bytes": 6185728,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-7.html)",
@@ -34036,7 +34036,7 @@
     },
     {
       "file": "assets/lms/films/pack-8-stylist-not-ghostwriter-en.mp4",
-      "bytes": 5448150,
+      "bytes": 5464552,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-8.html)",
@@ -34072,7 +34072,7 @@
     },
     {
       "file": "assets/lms/films/pack-8-stylist-not-ghostwriter-id.mp4",
-      "bytes": 5505364,
+      "bytes": 5492004,
       "category": "video",
       "people": "no",
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-8.html)",
@@ -35650,6 +35650,78 @@
       "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/route-9.html)",
       "licence": "Owned",
       "licence_proof": "n/a — written, drawn, scored and rendered for this project; see route-9-lead-before-the-title-script.md",
+      "model_release": "n/a",
+      "status": "documented",
+      "notes": "The narration lines of the film with their times, Bahasa Indonesia. Written for this module."
+    },
+    {
+      "file": "assets/lms/films/pack-9-a-work-sample-en-poster.jpg",
+      "bytes": 349620,
+      "category": "own-artwork",
+      "people": "no",
+      "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-9.html)",
+      "licence": "Owned",
+      "licence_proof": "n/a — written, drawn, scored and rendered for this project; see pack-9-a-work-sample-script.md",
+      "model_release": "n/a",
+      "status": "documented",
+      "notes": "The title frame of the module film, for the player, English. Drawn by scripts/films/talk/kit.js and scripts/films/module/base.js from shapes and open-licence fonts (Playfair Display, Caveat, Roboto Condensed, JetBrains Mono). No third-party script, footage, picture or sound."
+    },
+    {
+      "file": "assets/lms/films/pack-9-a-work-sample-en.mp4",
+      "bytes": 6327609,
+      "category": "video",
+      "people": "no",
+      "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-9.html)",
+      "licence": "Owned",
+      "licence_proof": "n/a — written, drawn, scored and rendered for this project; see pack-9-a-work-sample-script.md",
+      "model_release": "n/a",
+      "status": "documented",
+      "notes": "Module film, English, with music and sound effects. Drawn by scripts/films/talk/kit.js and scripts/films/module/base.js from shapes and open-licence fonts (Playfair Display, Caveat, Roboto Condensed, JetBrains Mono). Music and effects synthesised by scripts/films/collage/audio.py (no samples). No third-party script, footage, picture, voice or sound."
+    },
+    {
+      "file": "assets/lms/films/pack-9-a-work-sample-en.vtt",
+      "bytes": 2116,
+      "category": "own-artwork",
+      "people": "no",
+      "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-9.html)",
+      "licence": "Owned",
+      "licence_proof": "n/a — written, drawn, scored and rendered for this project; see pack-9-a-work-sample-script.md",
+      "model_release": "n/a",
+      "status": "documented",
+      "notes": "The narration lines of the film with their times, English. Written for this module."
+    },
+    {
+      "file": "assets/lms/films/pack-9-a-work-sample-id-poster.jpg",
+      "bytes": 347545,
+      "category": "own-artwork",
+      "people": "no",
+      "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-9.html)",
+      "licence": "Owned",
+      "licence_proof": "n/a — written, drawn, scored and rendered for this project; see pack-9-a-work-sample-script.md",
+      "model_release": "n/a",
+      "status": "documented",
+      "notes": "The title frame of the module film, for the player, Bahasa Indonesia. Drawn by scripts/films/talk/kit.js and scripts/films/module/base.js from shapes and open-licence fonts (Playfair Display, Caveat, Roboto Condensed, JetBrains Mono). No third-party script, footage, picture or sound."
+    },
+    {
+      "file": "assets/lms/films/pack-9-a-work-sample-id.mp4",
+      "bytes": 6331339,
+      "category": "video",
+      "people": "no",
+      "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-9.html)",
+      "licence": "Owned",
+      "licence_proof": "n/a — written, drawn, scored and rendered for this project; see pack-9-a-work-sample-script.md",
+      "model_release": "n/a",
+      "status": "documented",
+      "notes": "Module film, Bahasa Indonesia, with music and sound effects. Drawn by scripts/films/talk/kit.js and scripts/films/module/base.js from shapes and open-licence fonts (Playfair Display, Caveat, Roboto Condensed, JetBrains Mono). Music and effects synthesised by scripts/films/collage/audio.py (no samples). No third-party script, footage, picture, voice or sound."
+    },
+    {
+      "file": "assets/lms/films/pack-9-a-work-sample-id.vtt",
+      "bytes": 2337,
+      "category": "own-artwork",
+      "people": "no",
+      "source": "Metanoia Labs (created in-repo: scripts/films/module/render.js from scripts/films/module/pack-9.html)",
+      "licence": "Owned",
+      "licence_proof": "n/a — written, drawn, scored and rendered for this project; see pack-9-a-work-sample-script.md",
       "model_release": "n/a",
       "status": "documented",
       "notes": "The narration lines of the film with their times, Bahasa Indonesia. Written for this module."

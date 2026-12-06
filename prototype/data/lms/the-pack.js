@@ -60588,6 +60588,39 @@ window.MT_LMS['the-pack'] = {
        "id": "Memilih tingkat bahasa dan saluran yang tepat untuk pesan apa pun, dalam bahasa Indonesia maupun Inggris."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/pack-9-a-work-sample-en.mp4",
+        "id": "../../assets/lms/films/pack-9-a-work-sample-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/pack-9-a-work-sample-en-poster.jpg",
+        "id": "../../assets/lms/films/pack-9-a-work-sample-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/pack-9-a-work-sample-en.vtt",
+        "id": "../../assets/lms/films/pack-9-a-work-sample-id.vtt"
+       },
+       "dur": {
+        "en": "1:14",
+        "id": "1:14"
+       },
+       "title": {
+        "en": "Every interaction is a work sample",
+        "id": "Setiap interaksi adalah contoh kerja"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Module film",
+      "id": "Tonton dulu · Film modul"
+     },
+     "videosIntro": {
+      "en": "One short film opens this module: “Every interaction is a work sample”. It tells the idea the next lessons build on as one story, in about a minute. Watch it, then start the lesson below.",
+      "id": "Modul ini dibuka dengan satu film singkat: “Setiap interaksi adalah contoh kerja”. Film ini menceritakan gagasan utama modul dalam satu kisah, sekitar satu menit. Tonton dulu, lalu mulai pelajaran di bawah."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/gauntlet/gate-05-hr-interview.jpg",
