@@ -155,7 +155,26 @@ function note(dx, dy, s, dt, size, rot, anchor) { var p = at(NOW, dx, dy); retur
 function who(dx, dy, v, name, dt, sc, role) { sc = sc || 1; PR(dx, dy, v, sc, T0 + dt, -3); T(dx, dy + 118 * sc, _(name), T0 + dt + 0.4, -2, 18); if (role) H(dx, dy + 118 * sc + 40, _(role), T0 + dt + 0.8, 24, -2); }
 function pic(dx, dy, name, dt, size, rot, arg) { size = size || 124; return C(dx, dy, size, size, '<g transform="scale(' + (size / 150).toFixed(3) + ')">' + icon(name, arg) + '</g>', T0 + dt, rot); }
 function num(dx, dy, str, dt, size, gap) { return N(dx, dy, _(str), size || 84, T0 + dt, gap); }
-function bubble(dx, dy, s, dt, size, rot, fill) { s = _(s); size = size || 26; while (size > 18 && s.length * size * 0.5 + 44 > 620) size -= 1; return SP(dx, dy, s, T0 + dt, size, rot === undefined ? -2 : rot, fill); }
+/* a speech bubble; the type shrinks to keep one line near 620 wide, and a reply too long for one line even at
+   the smallest size (more than 72 letters, which would run off the frame or read as a thin strip) is set on two
+   lines at a larger size, split near the middle, after a comma or a full stop where there is one */
+var BUBBLE_ONE_LINE = 72;
+function bubbleSplit(s) {
+  var best = -1, score = 1e9, i, sc;
+  for (i = 1; i < s.length - 1; i++) if (s.charAt(i) === ' ') { sc = Math.abs(i - (s.length - i - 1)) - (/[,.;:?!]/.test(s.charAt(i - 1)) ? 9 : 0); if (sc < score) { score = sc; best = i; } }
+  return best < 0 ? null : [s.slice(0, best), s.slice(best + 1)];
+}
+function bubbleLong(s) { s = _(s); return s.length > BUBBLE_ONE_LINE && !!bubbleSplit(s); }
+function bubble(dx, dy, s, dt, size, rot, fill) {
+  s = _(s); size = size || 26; rot = rot === undefined ? -2 : rot;
+  while (size > 18 && s.length * size * 0.5 + 44 > 620) size -= 1;
+  var two = s.length > BUBBLE_ONE_LINE ? bubbleSplit(s) : null;
+  if (!two) return SP(dx, dy, s, T0 + dt, size, rot, fill);
+  var n = Math.max(two[0].length, two[1].length), z = 23; while (z > 18 && n * z * 0.5 + 44 > 620) z -= 1;
+  var w = n * z * 0.5 + 44, lh = Math.round(z * 1.3), h = z + lh + 34, p = at(NOW, dx, dy);
+  return pop(G(p[0], p[1], '<path d="M' + (-w / 2 + 12) + ' ' + (-h / 2) + 'h' + (w - 24) + 'a12 12 0 0 1 12 12v' + (h - 24) + 'a12 12 0 0 1 -12 12h' + (-(w - 70)) + 'l-22 22v-22h-24a12 12 0 0 1 -12 -12v' + (-(h - 24)) + 'a12 12 0 0 1 12 -12z" fill="' + (fill || CARD) + '"' + SK + '/>' +
+    tx(0, -lh / 2 + z * 0.34, two[0], z, 'serif') + tx(0, lh / 2 + z * 0.34, two[1], z, 'serif'), rot), T0 + dt);
+}
 /* a rubber stamp; the frame is measured for the spaced type and the stamp shrinks to stay inside 600 */
 function seal(dx, dy, s, dt, rot, size) {
   s = _(s); size = size || 30; while (size > 16 && s.length * size * 0.74 + 44 > 600) size -= 1; var w = s.length * size * 0.74 + 44, p = at(NOW, dx, dy);

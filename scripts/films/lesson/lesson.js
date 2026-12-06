@@ -49,8 +49,10 @@ function lfVisual(b, d) {
     if (b.ic) pic(440, -100, b.ic, 2.2, 140, 4);
   }
   else if (v === 'bubble') {
-    bubble(b.x === undefined ? 150 : b.x, -170, b.s, 0.9, 26, -2);
-    if (b.s2) bubble(b.x2 === undefined ? 230 : b.x2, -50, b.s2, Math.min(6, d * 0.45), 24, 2, CARD);
+    /* a two-line bubble is taller: the pair opens up a little so the tail of the first clears the second */
+    var tall = bubbleLong(b.s) || (b.s2 && bubbleLong(b.s2));
+    bubble(b.x === undefined ? 150 : b.x, tall ? -178 : -170, b.s, 0.9, 26, -2);
+    if (b.s2) bubble(b.x2 === undefined ? 230 : b.x2, tall ? -34 : -50, b.s2, Math.min(6, d * 0.45), 24, 2, CARD);
     if (b.ic) pic(470, 60, b.ic, 1.8, 120, 4);
     if (b.tag) tag(170, 110, b.tag, Math.min(8, d * 0.6), -1, 19, INK);
   }
