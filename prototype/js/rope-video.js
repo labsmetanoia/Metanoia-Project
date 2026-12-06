@@ -118,22 +118,34 @@
   }
 
   /* ─── clips provider: recorded footage of a real interviewer ─── */
-  function clipsProvider(V, o, clips) {
+  /* a clip is { src, text } for every language, or { en: { src, text }, id: { src, text } } per language;
+     an optional silent `idle` loop (the interviewer listening) plays between lines */
+  function clipsProvider(V, o, clips, idle) {
     var vid = el('video', 'rv-video'); vid.playsInline = true; vid.preload = 'auto'; vid.setAttribute('aria-hidden', 'true');
     V.el.insertBefore(vid, V.el.querySelector('.rv-grade'));
     var voice = voiceProvider(V, o), cur = null;
     function src(c) { return Array.isArray(c.src) ? c.src : [c.src]; }
+    function pick(key) { var c = key && clips[key]; if (c && !c.src) c = c[o.lang] || null; return c && c.src ? c : null; }
+    function load(list, loop) { vid.innerHTML = ''; list.forEach(function (u) { var s = el('source'); s.src = u; s.type = /\.webm(\?|$)/.test(u) ? 'video/webm' : 'video/mp4'; vid.appendChild(s); }); vid.loop = !!loop; vid.load(); }
+    function rest() {
+      if (!idle || !idle.src) return;
+      load(src(idle), true); vid.muted = true;
+      vid.onplaying = function () { V.el.classList.add('rv-playing'); }; vid.onended = null; vid.onerror = function () { V.el.classList.remove('rv-playing'); };
+      vid.play().catch(function () {});
+    }
+    rest();
     return {
       mode: 'clips',
+      has: function (key) { return !!pick(key); },
       say: function (text, opts) {
         opts = opts || {};
-        var c = opts.clip && clips[opts.clip];
+        var c = pick(opts.clip);
         if (!c) return voice.say(text, opts);                    /* no footage for this line: the voice reads it */
         return new Promise(function (resolve) {
           var finished = false, wc = null;
-          function end() { if (finished) return; finished = true; if (wc) wc.cancel(); V._talking(false); V.el.classList.remove('rv-playing'); V.cc.done(); setTimeout(function () { V.cc.clear(); }, 1800); resolve(); }
-          vid.innerHTML = ''; src(c).forEach(function (u) { var s = el('source'); s.src = u; s.type = /\.webm(\?|$)/.test(u) ? 'video/webm' : 'video/mp4'; vid.appendChild(s); });
-          vid.muted = !!V.muted; vid.load();
+          function end() { if (finished) return; finished = true; if (wc) wc.cancel(); V._talking(false); if (idle && idle.src) rest(); else V.el.classList.remove('rv-playing'); V.cc.done(); setTimeout(function () { V.cc.clear(); }, 1800); resolve(); }
+          load(src(c), false);
+          vid.muted = !!V.muted;
           V.cc.set(c.text || text);
           vid.onplaying = function () { V._talking(true); V.el.classList.add('rv-playing'); wc = wordClock(c.text || text, 1, function (i) { V.cc.at(i); V._pulse(); }, function () {}); };
           vid.onended = end; vid.onerror = function () { end(); };
@@ -252,7 +264,9 @@
         lp.connect().then(function () { done(lp); }).catch(function () { try { lp.destroy(); } catch (e) {} fallback(); });
       } else fallback();
       function fallback() {
-        if (pm.clips && Object.keys(pm.clips).length) done(clipsProvider(V, o, pm.clips));
+        var rec = (media.recorded || {})[o.persona.id] || {};
+        var clips = Object.assign({}, pm.clips || {}, rec.clips || {}), idle = rec.idle || pm.idle || null;
+        if (Object.keys(clips).length) done(clipsProvider(V, o, clips, idle));
         else done(voiceProvider(V, o));
       }
     });
@@ -262,7 +276,8 @@
   function describe(media, personaId, lang) {
     var pm = ((media || {}).personas || {})[personaId] || {};
     if (media && media.live && media.live.enabled) return T(lang, 'Live video interviewer', 'Pewawancara video langsung');
-    if (pm.clips && Object.keys(pm.clips).length) return T(lang, 'Recorded video interviewer', 'Pewawancara video rekaman');
+    var rc = ((media || {}).recorded || {})[personaId] || {};
+    if ((pm.clips && Object.keys(pm.clips).length) || (rc.clips && Object.keys(rc.clips).length)) return T(lang, 'Recorded video interviewer', 'Pewawancara video rekaman');
     return T(lang, 'Photo + voice interviewer', 'Pewawancara foto + suara');
   }
 
