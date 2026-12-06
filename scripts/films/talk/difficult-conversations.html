@@ -1,0 +1,114 @@
+<!doctype html>
+<!-- The Map 5.3 · "Potentially difficult: open the door with AVEC": the picture for the recorded
+     talk. Told as a corridor of doors on a brick wall: a closed door, the stories told in front
+     of it, the four letters that open it, and what waits on the other side. A key travels from
+     door to door.
+     Sound and subtitles are the recording's own; every stop sits at its subtitle cue. -->
+<html lang="en"><head><meta charset="utf-8"><title>Potentially difficult · animated picture</title></head><body>
+<script src="kit.js"></script>
+<script>
+film({ dur: 188.198, w: 6300, h: 3600, brand: 'THE MAP · LESSON 5.3', seed: 853 });
+bricks(190, 95);
+stops([[900, 700], [2400, 700], [3900, 700], [5400, 700], [5400, 1800], [3900, 1800], [2400, 1800], [900, 1800], [900, 2900]]);
+var n, k, a, b, c, p, q, ids;
+/* drawings this film needs and the kit does not have */
+function door(open, s) {
+  var o = '<g transform="scale(' + (s || 1) + ')"><rect x="-70" y="-116" width="140" height="232" fill="' + CARD + '"' + SK + '/>';
+  if (open) o += '<rect x="-58" y="-104" width="116" height="220" fill="url(#dots)"' + SK + '/><path d="M-58 -104 L-106 -84 V136 L-58 116Z" fill="url(#hatch2)"' + SK + '/><circle cx="-94" cy="22" r="5" fill="' + INK + '"/>';
+  else o += '<rect x="-58" y="-104" width="116" height="220" fill="url(#hatch2)"' + SK + '/><rect x="-44" y="-90" width="88" height="84" fill="none"' + SK + '/><rect x="-44" y="10" width="88" height="92" fill="none"' + SK + '/><circle cx="40" cy="8" r="6" fill="' + INK + '"/>';
+  return o + '</g>';
+}
+function battery() { return '<rect x="-52" y="-30" width="96" height="60" rx="7" fill="' + CARD + '"' + SK + '/><rect x="44" y="-11" width="11" height="22" fill="' + INK + '"/><rect x="-43" y="-21" width="18" height="42" fill="url(#dots)"' + SK + '/>'; }
+function lock() { return '<path d="M-17 -6 V-24 a17 17 0 0 1 34 0 V-6" fill="none" stroke="' + INK + '" stroke-width="6" stroke-linecap="round"/><rect x="-28" y="-6" width="56" height="46" rx="5" fill="url(#dots)"' + SK + '/><circle cy="14" r="6" fill="' + INK + '"/>'; }
+for (n = 1; n <= 9; n++) beacon(n, S[n][0] - 530, S[n][1] + 330, function (f) { return '<rect x="-52" y="-84" width="104" height="168" fill="' + CARD + '" stroke="' + INK + '" stroke-width="4"/><rect x="-40" y="-72" width="80" height="156" fill="' + f + '" stroke="' + INK + '" stroke-width="4"/><circle cx="26" cy="6" r="6" fill="' + INK + '"/>'; }, [-5, 4, -4, 5, -5, 4, -4, 5, -4][n - 1]);
+trail('<g transform="scale(.7) rotate(-20)">' + IC.key() + '</g>', function (n) { return [S[n][0] - 330, S[n][1] + 240]; });
+[['THE  DOORSTEP', 2], ['STORIES', 3], ['STILL  SHUT', 4], ['BE  CURIOUS', 5], ['THREE  DOORS', 6], ['A  SHORTCUT', 7], ['LOOK  BACK', 8], ['WALK  THROUGH', 9]].forEach(function (l) { place(l[0], S[l[1]][0] + 160, S[l[1]][1] - 316); });
+
+/* 1 · a difficult conversation can build your interpersonal skills: what if it did not drain you, and you used it to cultivate strong relationships (0:01 – 0:17) */
+cam(-1, S[1][0] + 20, S[1][1] + 10, 1.07, 0); arrive(1, 0.2, 16.5);
+card('01', 1.0, 17.0, [[1.5, 'A difficult conversation'], [3.6, 'builds your *skills.*'], [8.3, 'Not a drain:'], [12.5, 'it can build *relationships.*']]);
+PR(-420, 60, false, 0.95, 1.5, -3); PR(-250, 60, 'b', 0.95, 2.0, 3); T(-335, 174, 'A DIFFICULT CONVERSATION', 2.6, -2, 15);
+T(60, 130, 'INTERPERSONAL SKILLS', 4.0, -1, 17, GOLD);
+SP(120, -210, '“Yes, hear me out.”', 6.5, 24, -2);
+GG(120, -40, '<g transform="scale(1.2)">' + battery() + '</g>', 8.4, -3); T(120, 40, 'DRAINED', 9.6, -2, 18); X(196, -92, 10.4, 20);
+A(220, -40, 300, -40, 12.3, 0.4, 0);
+C(420, -40, 170, 130, '<g transform="scale(1.05)">' + IC.people(2, 1) + '</g>', 12.6, 3); T(410, 50, 'STRONG RELATIONSHIPS', 14.0, 2, 15);
+
+/* 2 · facing it feels like standing at a doorstep: a closed door, fear of the other side, paralysed; or ready but dreading it, with a fixed mindset (0:17 – 0:43) */
+arrive(2, 17.1, 25.5);
+card('02', 17.3, 42.9, [[17.4, 'At a *doorstep.*'], [22.5, 'A closed door. Fear.'], [27.7, 'Paralysed,'], [33.3, 'or ready, but dreading it.']]);
+PR(-400, 60, false, 1.0, 17.4, -3); T(-400, 174, 'YOU', 18.0, -2, 18);
+GG(40, -30, door(false, 1.2), 19.8, -1); T(40, 152, 'A CLOSED DOOR', 22.6, -1, 18);
+H(340, -210, 'what is on the other side?', 25.6, 27, -3);
+T(250, -110, 'PARALYSED', 27.8, -2, 19); T(330, -44, 'READY, BUT DREADING IT', 33.4, 2, 16);
+C(220, 80, 100, 110, lock(), 37.6, -4); T(410, 56, 'A FIXED MINDSET', 38.0, -2, 17); H(416, 108, '“nothing good can come of it”', 39.8, 22, -2);
+
+/* 3 · either way we make up stories: about the other person, whose traits we blame for our unease; or about ourselves, a ruined relationship, a bad reputation (0:43 – 1:02) */
+arrive(3, 43.0, 19);
+card('03', 43.1, 62.5, [[43.2, 'We make up *stories.*'], [44.6, 'About the other person.'], [52.6, 'Or about ourselves.']]);
+PR(-400, 60, false, 1.0, 43.2, -3);
+SH(20, -40, 340, 210, '', 43.5, -2); T(20, -126, 'ABOUT THEM', 43.7, -2, 17, GOLD);
+PR(-80, -40, 'b', 0.6, 44.6, -3); H(90, -64, 'their traits', 46.9, 27, -2); H(90, -28, 'annoy me', 47.5, 27, -2); H(20, 34, '“they make me uneasy”', 49.8, 25, -2);
+SH(385, -30, 320, 220, '', 52.5, 2); T(385, -122, 'ABOUT ME', 52.7, 2, 17, GOLD);
+H(385, -62, '“this will ruin our', 54.7, 25, -2); H(385, -28, 'shaky relationship”', 55.5, 25, -2); H(385, 32, '“I’ll get a bad reputation”', 59.7, 23, -2);
+
+/* 4 · guilt or shame, a racing heart or nausea; or we rationalise: not a good time, too busy; all the while the door to a more resilient relationship remains shut (1:02 – 1:20) */
+arrive(4, 62.6, 17.5);
+card('04', 62.7, 80.5, [[62.8, 'Guilt. Shame.'], [65.6, 'A racing heart.'], [70.0, 'Or we *rationalise.*'], [76.0, 'The door stays *shut.*']]);
+PR(-400, 60, false, 1.0, 62.8, -3);
+T(-110, -70, 'GUILT', 63.2, -3, 19); T(10, -76, 'SHAME', 64.2, 2, 19);
+C(-60, 30, 120, 120, '<g transform="scale(.9)" data-fx="rock:5:0.5">' + IC.heart() + '</g>', 65.8, -3); T(-60, 116, 'A RACING HEART', 66.4, -2, 15); T(100, 84, 'NAUSEA', 68.2, 2, 16);
+SP(350, -200, '“It isn’t a good time.”', 72.5, 22, -2); SP(370, -124, '“I’m too busy for this.”', 73.9, 22, 2);
+C(500, -20, 96, 96, '<g transform="scale(.62)">' + IC.clock(72.4, 60) + '</g>', 72.4, 4);
+GG(290, 66, door(false, 0.68), 76.0, -1); T(430, 110, 'REMAINS SHUT', 78.6, -2, 18);
+H(120, 170, 'a more resilient relationship, behind it', 76.8, 21, -2);
+
+/* 5 · a tip: be curious; open the door with a resilient mindset and with attention, vulnerability, empathy and compassion; it is an opportunity for a stronger relationship (1:20 – 1:39) */
+arrive(5, 80.5, 18.5);
+card('05', 80.6, 99.2, [[80.7, 'A tip: *be curious.*'], [84.3, 'Open it with resilience'], [86.9, 'and *AVEC.*'], [91.0, '~an opportunity, in fact']]);
+C(-400, 60, 150, 150, '<g transform="scale(1.2)">' + IC.magnifier() + '</g>', 81.8, -3); T(-400, 156, 'BE CURIOUS', 82.2, -2, 18);
+GG(-70, -24, door(true, 1.12), 84.3, -1); T(-70, 150, 'A RESILIENT MINDSET', 84.9, -1, 15);
+[['A', 'ATTENTION', 86.9], ['V', 'VULNERABILITY', 87.7], ['E', 'EMPATHY', 88.6], ['C', 'COMPASSION', 89.3]].forEach(function (r, k) { B(150, -170 + k * 64, 50, 54, GOLD, r[2], r[0], [-4, 3, -3, 4][k], 32, 'tile'); T(190 + tapeW(r[1], 18) / 2, -170 + k * 64, r[1], r[2] + 0.25, k % 2 ? 1 : -1, 18); });
+T(330, 104, 'AN OPPORTUNITY', 91.2, -1, 19, GOLD); H(310, 152, 'a stronger, more meaningful relationship', 95.5, 23, -2);
+
+/* 6 · common examples: tough performance dialogues, feedback conversations, team discussions; it is tempting to leave those doors closed, or to burst through them with negative emotions (1:39 – 1:59) */
+arrive(6, 99.3, 19.5);
+card('06', 99.4, 118.9, [[99.5, 'Three common doors.'], [109.4, 'Tempting to leave closed,'], [113.5, 'or to *burst through.*']]);
+PR(-400, 60, false, 1.0, 99.5, -3);
+[[-50, 'PERFORMANCE DIALOGUES', 103.2, 96, 14], [180, 'FEEDBACK', 105.2, 128, 16], [410, 'TEAM DISCUSSIONS', 107.0, 96, 14]].forEach(function (r, k) { GG(r[0], -50, door(false, 0.82), r[2], [-2, 1, 2][k]); T(r[0], r[3], r[1], r[2] + 0.3, [-2, 1, 2][k], r[4]); });
+H(180, -214, 'leave them closed?', 109.6, 28, -2);
+GG(180, -50, '<g transform="scale(1.0)">' + IC.bolt() + '</g>', 113.8, 8); T(180, 168, 'WITH NEGATIVE EMOTIONS', 114.4, -1, 15);
+
+/* 7 · opened with curiosity and AVEC, it is a shortcut to your resilience, the other person's and the relationship: the four elements turn the emotional charge towards the positive (1:59 – 2:23) */
+arrive(7, 119.0, 24);
+card('07', 119.1, 143.5, [[119.2, 'Curiosity and *AVEC:*'], [123.0, 'a *shortcut* to resilience.'], [131.8, 'Four elements that turn'], [140.5, 'the charge *positive.*']]);
+GG(-390, 50, door(true, 0.9), 119.3, -1);
+A(-290, 30, -70, -76, 124.6, 0.4, 20); T(50, -80, 'YOUR RESILIENCE', 125.0, -2, 18, GOLD);
+A(-290, 44, -76, -10, 127.6, 0.4, 0); T(56, -10, 'THEIR RESILIENCE', 127.9, 1, 18);
+A(-290, 58, -70, 56, 129.3, 0.4, -20); T(62, 60, 'THE RELATIONSHIP', 129.6, -2, 18);
+['A', 'V', 'E', 'C'].forEach(function (l, k) { B(280 + k * 74, -160, 60, 66, GOLD, 131.9 + k * 0.15, l, [-4, 3, -3, 4][k], 40, 'tile'); }); T(390, -92, 'INTERPERSONAL RESILIENCE', 133.4, 1, 14);
+C(300, 40, 100, 110, '<g transform="scale(.8)">' + IC.bolt() + '</g>', 136.3, -4); T(300, 122, 'EMOTIONAL CHARGE', 136.8, -2, 14);
+A(362, 40, 420, 40, 140.2, 0.4, 0); C(486, 40, 100, 100, '<g transform="scale(.75)">' + IC.sun() + '</g>', 140.5, 4); T(480, 122, 'POSITIVE', 141.0, 2, 16, GOLD);
+
+/* 8 · look back: a challenging conversation that became a great learning experience, someone you now feel close to, a tough manager who became a mentor; you have already seen it (2:23 – 2:51) */
+arrive(8, 143.7, 27.5);
+card('08', 143.8, 171.5, [[143.9, 'Look back.'], [146.0, 'A hard talk that *taught* you?'], [149.8, 'Someone you now like?'], [154.8, 'A manager turned mentor?']]);
+PR(-400, 60, false, 1.0, 143.9, -3);
+C(-90, -110, 100, 100, '<g transform="scale(.7)">' + IC.book() + '</g>', 144.0, -3); T(140, -110, 'A GREAT LEARNING EXPERIENCE', 146.4, -1, 15);
+C(-90, 4, 100, 100, '<g transform="scale(.7)">' + IC.heart() + '</g>', 149.9, 3); T(120, 4, 'NOW CLOSE, ONCE DISLIKED', 151.2, 1, 15);
+C(-90, 118, 100, 100, '<g transform="scale(.7)">' + IC.compass() + '</g>', 154.8, -3); T(140, 118, 'A TOUGH MANAGER, NOW A MENTOR', 157.4, -1, 15);
+ST(430, -52, 'YOU HAVE SEEN IT', 165.3, -4, 17); H(430, 62, 'hard can turn into strong', 166.8, 22, -2);
+
+/* 9 · think of the benefits left untapped by avoiding these conversations, and the steps forward you could take; so walk through that door with resilience: what are you waiting for (2:52 – 3:07) */
+arrive(9, 171.9, 15.5);
+card('09', 172.0, 187.8, [[172.1, 'What are you leaving'], [174.4, '*untapped* by avoiding it?'], [183.0, 'Walk through that door.'], [186.5, '~what are you waiting for?']]);
+PR(-400, 60, false, 1.0, 172.1, -3);
+a = GG(280, -30, door(false, 1.22), 172.3, -1); out(a, 183.1, 0.35); GG(280, -30, door(true, 1.22), 182.9, -1);
+T(-30, -90, 'THE BENEFITS LEFT UNTAPPED', 174.6, -2, 15);
+C(-60, 40, 110, 110, '<g transform="scale(.8)">' + IC.ladder() + '</g>', 177.2, 3); T(-60, 126, 'MANY STEPS FORWARD', 178.4, 2, 15, GOLD);
+A(-300, 20, 130, -20, 183.3, 0.8, -40); H(460, -210, 'go ahead', 183.4, 32, -3);
+T(280, 160, 'WITH RESILIENCE', 184.6, -1, 18, GOLD);
+wide(186.9, 3150, 1800, 7400, 0.6);
+endcard(187.4, 'Open the door with', 'AVEC');
+done();
+</script></body></html>

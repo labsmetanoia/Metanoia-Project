@@ -23315,29 +23315,33 @@ window.MT_LMS['the-map'] = {
          }
         ]
        }
-      }
-     ],
-     "youtube": [
+      },
       {
-       "id": "_AZWXm4lkgA",
+       "key": "emotional-flexibility",
        "placement": "after-material:3",
-       "dur": "4:18",
        "kicker": {
         "en": "Original version · Lesson film",
         "id": "Versi awal · Film pelajaran"
-       },
-       "title": {
-        "en": "Emotional flexibility: calm the brain, then choose",
-        "id": "Kelenturan emosi: tenangkan otak, lalu memilih"
        },
        "intro": {
         "en": "The last slide asked you to watch the video. Here it is: why our Stone Age brain overreacts to everyday threats, what it feels like to be in the zone of learning, performance and enjoyment, and the practice of emotional flexibility that brings you back to it: awareness, acceptance, curiosity, then an active choice to address the feeling or let it go. Have a recent negative emotion in mind before you press play; the film asks you to work with it.",
         "id": "Slide terakhir memintamu menonton videonya. Inilah dia: kenapa otak \"zaman batu\" kita bereaksi berlebihan terhadap ancaman sehari-hari, seperti apa rasanya berada di zona belajar, berkinerja, dan menikmati, serta praktik kelenturan emosi yang membawamu kembali ke sana: sadari, terima, cari tahu dengan penasaran, lalu pilih secara aktif untuk menanggapi perasaan itu atau melepaskannya. Ingat satu emosi negatif yang baru kamu alami sebelum menekan tombol putar; film ini mengajakmu mengolahnya."
        },
-       "captions": {
-        "en": "../../assets/lms/the-map/emotional-flexibility-en.vtt",
-        "id": "../../assets/lms/the-map/emotional-flexibility-id.vtt"
-       },
+       "videos": [
+        {
+         "src": "../../assets/lms/the-map/emotional-flexibility-animated.mp4",
+         "poster": "../../assets/lms/the-map/emotional-flexibility-animated-poster.jpg",
+         "dur": "4:20",
+         "title": {
+          "en": "Emotional flexibility: calm the brain, then choose",
+          "id": "Kelenturan emosi: tenangkan otak, lalu memilih"
+         },
+         "captions": {
+          "en": "../../assets/lms/the-map/emotional-flexibility-en.vtt",
+          "id": "../../assets/lms/the-map/emotional-flexibility-id.vtt"
+         }
+        }
+       ],
        "outro": {
         "title": {
          "en": "Carry this into the exhibit",
@@ -29870,29 +29874,33 @@ window.MT_LMS['the-map'] = {
          }
         ]
        }
-      }
-     ],
-     "youtube": [
+      },
       {
-       "id": "HvK8crO66Fg",
+       "key": "difficult-conversations",
        "placement": "after-material:2",
-       "dur": "3:06",
        "kicker": {
         "en": "Original version · Lesson film",
         "id": "Versi awal · Film pelajaran"
-       },
-       "title": {
-        "en": "Potentially difficult: open the door with AVEC",
-        "id": "Berpotensi sulit: buka pintunya dengan AVEC"
        },
        "intro": {
         "en": "The slide asked you to watch the video. Here it is: the difficult conversation as a closed door, the stories we make up about the other person and about ourselves while we stand in front of it (the guilt, the racing heart, the “I'm too busy for this”), and the tip that opens it: be curious, and walk in with attention, vulnerability, empathy and compassion. Bring one conversation you have been putting off to mind before you press play.",
         "id": "Slide tadi memintamu menonton videonya. Inilah dia: percakapan sulit sebagai pintu yang tertutup, cerita-cerita yang kita karang tentang orang lain dan tentang diri sendiri saat berdiri di depannya (rasa bersalah, jantung yang berdebar, \"aku terlalu sibuk untuk ini\"), dan tips untuk membukanya: jadilah penasaran, lalu masuklah dengan perhatian, keterbukaan, empati, dan kepedulian. Ingat satu percakapan yang selama ini kamu tunda sebelum menekan tombol putar."
        },
-       "captions": {
-        "en": "../../assets/lms/the-map/difficult-conversations-en.vtt",
-        "id": "../../assets/lms/the-map/difficult-conversations-id.vtt"
-       },
+       "videos": [
+        {
+         "src": "../../assets/lms/the-map/difficult-conversations-animated.mp4",
+         "poster": "../../assets/lms/the-map/difficult-conversations-animated-poster.jpg",
+         "dur": "3:08",
+         "title": {
+          "en": "Potentially difficult: open the door with AVEC",
+          "id": "Berpotensi sulit: buka pintunya dengan AVEC"
+         },
+         "captions": {
+          "en": "../../assets/lms/the-map/difficult-conversations-en.vtt",
+          "id": "../../assets/lms/the-map/difficult-conversations-id.vtt"
+         }
+        }
+       ],
        "outro": {
         "title": {
          "en": "Carry this into the exhibit",
