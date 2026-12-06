@@ -71,6 +71,69 @@
     return out.sort(function (p, q) { return p.at - q.at; });
   }
 
+  /* ─── which interview to practise: The Rope's paths, matched on the role and the posting ───
+     [path id, English title, Indonesian title, keywords (both languages)]; the role counts three times the posting. */
+  var PATHS = [
+    ['graduate-mt', 'Management Trainee · competency interview', 'Management Trainee · wawancara kompetensi', 'management trainee|\\bmt\\b|graduate programme|graduate program|officer development|trainee|lulusan baru|fresh graduate'],
+    ['hr-screen', 'HR phone screen · 15 minutes', 'Seleksi telepon HR · 15 menit', 'phone screen|screening call|recruiter call|telepon|seleksi awal'],
+    ['internship', 'Internship interview', 'Wawancara magang', 'intern|internship|magang|kerja praktik'],
+    ['consulting-fit', 'Management consulting · fit', 'Konsultan manajemen · fit', 'consult|konsultan|advisory'],
+    ['consulting-case', 'Management consulting · case', 'Konsultan manajemen · kasus', 'case interview|consult|konsultan|problem solving|business analyst'],
+    ['strategy-corporate', 'Corporate strategy · in-house', 'Strategi korporat · internal', 'strategy|strategi|corporate development|business development analyst|transformation|transformasi|m&a'],
+    ['swe-coding', 'Software engineer · coding round', 'Software engineer · babak coding', 'software engineer|developer|programmer|backend|frontend|full.?stack|mobile developer|coding|java|python|golang|react'],
+    ['swe-behavioural', 'Software engineer · behavioural', 'Software engineer · perilaku', 'software engineer|developer|engineer.*software|agile|scrum'],
+    ['swe-design', 'Software engineer · system design', 'Software engineer · desain sistem', 'system design|architecture|arsitektur|scalab|microservice|distributed|senior engineer'],
+    ['eng-manager', 'Engineering manager', 'Engineering manager', 'engineering manager|tech lead|head of engineering|vp engineering'],
+    ['data-analyst', 'Data & analytics', 'Data & analitik', 'data analyst|analis data|business intelligence|\\bbi\\b|dashboard|sql|tableau|power bi|analytics'],
+    ['data-scientist', 'Data scientist', 'Data scientist', 'data scien|machine learning|\\bml\\b|model|statistic|statistik|a/b test|experiment'],
+    ['product-pm', 'Product management', 'Product management', 'product manager|product owner|\\bpm\\b|manajer produk|roadmap'],
+    ['pm-senior', 'Senior product manager', 'Senior product manager', 'senior product|head of product|group product|vp product|principal product'],
+    ['ux-designer', 'Product designer · portfolio', 'Product designer · portofolio', 'designer|ux|ui|user experience|figma|desain produk|portfolio'],
+    ['startup-generalist', 'Start-up · founder’s office', 'Start-up · founder’s office', 'start-?up|founder|generalist|chief of staff|business operations'],
+    ['finance-ib', 'Investment banking & corporate finance', 'Investment banking & corporate finance', 'investment bank|corporate finance|valuation|valuasi|m&a|capital market|pasar modal|equity research'],
+    ['bank-odp', 'Bank officer development programme', 'Officer development program bank', 'officer development|\\bodp\\b|\\bbank\\b|perbankan|banking'],
+    ['credit-analyst', 'Credit analyst', 'Analis kredit', 'credit|kredit|loan|pinjaman|underwrit|\\bsme\\b|umkm|relationship manager'],
+    ['audit-associate', 'Audit & assurance', 'Audit & assurance', 'audit|assurance|auditor|big ?4|kap\\b|akuntan publik'],
+    ['fpa-analyst', 'FP&A / financial analyst', 'FP&A / analis keuangan', 'fp&a|financial analyst|analis keuangan|budget|anggaran|forecast|controller|accounting|akuntansi|finance'],
+    ['cfo-final', 'Finance director / CFO', 'Direktur keuangan / CFO', 'cfo|finance director|direktur keuangan|head of finance|vp finance'],
+    ['risk-compliance', 'Risk & compliance', 'Risiko & kepatuhan', 'risk|risiko|compliance|kepatuhan|aml|anti money|kyc|fraud|internal control|governance'],
+    ['bank-frontliner', 'Bank frontliner · teller & CS', 'Frontliner bank · teller & CS', 'teller|frontliner|customer service|layanan nasabah|cs bank|funding officer'],
+    ['marketing-brand', 'Marketing & brand', 'Pemasaran & brand', 'brand|marketing|pemasaran|campaign|kampanye|communication|komunikasi'],
+    ['digital-marketing', 'Digital marketing · performance', 'Pemasaran digital · performance', 'digital marketing|performance marketing|growth|seo|sem|social media|media sosial|ads|iklan|content'],
+    ['sales-b2b', 'B2B sales · account executive', 'Penjualan B2B · account executive', 'sales|penjualan|account executive|business development|b2b|pipeline|target penjualan'],
+    ['kam-fmcg', 'Key account manager · FMCG', 'Key account manager · FMCG', 'key account|modern trade|fmcg|retail|distributor|trade marketing|consumer goods'],
+    ['medrep', 'Medical representative', 'Medical representative', 'medical rep|pharma|farmasi|medrep|detailer|doctor|dokter'],
+    ['hr-generalist', 'HR generalist / HRBP', 'HR generalist / HRBP', 'hr generalist|hrbp|human resources|sdm|personalia|employee relations|industrial relation|people partner'],
+    ['talent-acquisition', 'Talent acquisition', 'Talent acquisition', 'talent acquisition|recruit|rekrut|sourcing|headhunt'],
+    ['hr-director', 'HR director / CHRO', 'Direktur HR / CHRO', 'chro|hr director|head of hr|direktur sdm|vp people'],
+    ['supply-chain', 'Supply chain & operations', 'Rantai pasok & operasional', 'supply chain|rantai pasok|logistic|logistik|procurement|pengadaan|inventory|warehouse|gudang|demand planning|ppic'],
+    ['plant-manager', 'Operations / plant manager', 'Manajer operasional / pabrik', 'plant manager|operations manager|manajer pabrik|production manager|kepala produksi|factory'],
+    ['project-manager', 'Project manager', 'Project manager', 'project manager|manajer proyek|pmo|program manager|project management'],
+    ['graduate-engineer', 'Graduate engineer · mining, energy, manufacturing', 'Graduate engineer · tambang, energi, manufaktur', 'engineer|insinyur|teknik|mining|tambang|oil|gas|energy|energi|manufactur|plant|mechanical|electrical|civil'],
+    ['regulator-panel', 'Central bank & regulator panel', 'Panel bank sentral & regulator', 'bank indonesia|\\bojk\\b|pcpm|pcam|regulator|central bank|bank sentral|otoritas'],
+    ['soe-values', 'BUMN · values (AKHLAK)', 'BUMN · nilai (AKHLAK)', 'bumn|state-owned|\\bsoe\\b|persero|akhlak|rekrutmen bersama'],
+    ['scholarship-panel', 'Scholarship panel', 'Panel beasiswa', 'scholarship|beasiswa|lpdp|master|s2'],
+    ['mba-admissions', 'MBA & master’s admissions', 'Admisi MBA & S2', '\\bmba\\b|admission|admisi|business school'],
+    ['first-time-manager', 'First-time people manager', 'Manajer pertama kali', 'team lead|supervisor|team leader|people manager|koordinator|first.?line manager'],
+    ['gm-executive', 'General manager / business unit head', 'General manager / kepala unit bisnis', 'general manager|\\bgm\\b|business unit head|country manager|managing director|direktur utama'],
+    ['senior-final', 'Senior leader · final round', 'Pemimpin senior · babak final', 'director|direktur|vice president|\\bvp\\b|head of|chief']
+  ];
+  var RX = {}; PATHS.forEach(function (p) { RX[p[0]] = new RegExp(p[3], 'gi'); });
+  function suggest(x) {
+    var role = String(x.role || ''), jd = String(x.jd || '').slice(0, 6000), out = [];
+    PATHS.forEach(function (p) {
+      var re = RX[p[0]], hitsR = role.match(re) || [], hitsJ = jd.match(re) || [];
+      var score = hitsR.length * 3 + Math.min(hitsJ.length, 6) + (hitsR.length && (p[0] === 'graduate-mt' || p[0] === 'internship') ? 4 : 0);   /* a programme named in the role decides the format */
+      if (score) out.push({ id: p[0], title: lang() === 'id' ? p[2] : p[1], score: score, why: hitsR.concat(hitsJ).map(function (w) { return w.toLowerCase().trim(); }).filter(function (w, i, a) { return a.indexOf(w) === i; }).slice(0, 3) });
+    });
+    out.sort(function (a, b) { return b.score - a.score; });
+    /* the stage changes what comes first: a screen before the competency rounds */
+    if (x.stage === 'screening' || x.stage === 'applied') out.unshift({ id: 'hr-screen', title: T('HR phone screen · 15 minutes', 'Seleksi telepon HR · 15 menit'), score: 99, why: [T('your next step is the screen', 'langkah berikutnya adalah seleksi awal')] });
+    if (!out.length) out.push({ id: 'graduate-mt', title: T('Management Trainee · competency interview', 'Management Trainee · wawancara kompetensi'), score: 0, why: [T('a general competency round', 'babak kompetensi umum')] });
+    var seen = {}; return out.filter(function (o) { if (seen[o.id]) return false; seen[o.id] = 1; return true; }).slice(0, 3);
+  }
+  function ropeLink(id) { return '../the-rope/?tool=interview&path=' + encodeURIComponent(id); }
+
   var view = 'board', q = '', sortBy = 'applied', editing = null, prefill = null, host = null, rerender = null;
 
   function card(x) {
@@ -84,6 +147,10 @@
     if (x.fit) meta.push(T('fit ', 'cocok ') + x.fit);
     c.appendChild(el('small', null, esc(meta.join(' · '))));
     if (x.next && x.next.date && !CLOSED[x.stage]) c.appendChild(el('em', 'trk-next', esc(fmt(x.next.date) + ': ' + (x.next.what || ''))));
+    if (x.stage === 'screening' || x.stage === 'test' || x.stage === 'interview' || x.stage === 'final') {
+      var sg = suggest(x)[0], a = el('a', 'trk-prac', SH.ico('interview') + '<span>' + esc(T('Practise: ', 'Latihan: ') + sg.title) + '</span>');
+      a.href = ropeLink(sg.id); a.addEventListener('click', function (e) { e.stopPropagation(); }); c.appendChild(a);
+    }
     var act = el('div', 'trk-act');
     var i = rank(x.stage);
     if (i >= 0 && i < FLOW.length - 1) { var fwd = el('button', 'trk-mv', esc(T('→ ', '→ ') + L(stageOf(FLOW[i + 1])[1]))); fwd.type = 'button'; fwd.addEventListener('click', function (e) { e.stopPropagation(); setStage(x.id, FLOW[i + 1]); rerender(); }); act.appendChild(fwd); }
@@ -237,6 +304,16 @@
     /* what to prepare at this stage */
     var PREP = { saved: P('Before you apply: run the ATS check against this posting.', 'Sebelum melamar: jalankan cek ATS untuk lowongan ini.'), applied: P('Waiting: follow up once, 7 to 10 days after silence, politely (Module 9).', 'Menunggu: tindak lanjuti sekali, 7 sampai 10 hari setelah tidak ada kabar, dengan sopan (Modul 9).'), screening: P('Screening: prepare your eligibility facts and the ten HR questions (The Rope, Module 5).', 'Penyaringan: siapkan fakta kelayakan dan sepuluh pertanyaan HR (The Rope, Modul 5).'), test: P('Test: run the Test Lab diagnostic for this track and drill the reddest sub-type.', 'Tes: jalankan diagnostik Test Lab untuk jalur ini dan latih subtipe paling merah.'), interview: P('Interview: practise this exact format in The Rope’s Interview Specialist.', 'Wawancara: latih format yang sama persis di Interview Specialist milik The Rope.'), final: P('Final round: prepare a story for each company value and your questions for the panel (The Rope, Module 8).', 'Tahap akhir: siapkan cerita untuk tiap nilai perusahaan dan pertanyaanmu untuk panel (The Rope, Modul 8).'), offer: P('Offer: read the whole offer in writing before you answer (The Rope, Module 10).', 'Tawaran: baca seluruh tawaran secara tertulis sebelum menjawab (The Rope, Modul 10).') };
     if (!isNew && PREP[x.stage]) d.appendChild(SH.note(esc(L(PREP[x.stage])), 'target'));
+    if (!isNew && !CLOSED[x.stage]) {
+      var sgs = suggest(x), box = el('div', 'trk-sugg');
+      box.appendChild(el('h5', null, esc(T('Practise for this interview', 'Latihan untuk wawancara ini'))));
+      sgs.forEach(function (sg) {
+        var r = el('div', 'trk-sg'); r.innerHTML = SH.ico('interview') + '<div><b>' + esc(sg.title) + '</b><small>' + esc((sg.score && sg.score < 99 ? T('Matches: ', 'Cocok dengan: ') : '') + sg.why.join(', ')) + '</small></div>';
+        var a = el('a', 'ts-btn sm ghost', '<span>' + esc(T('Practise in The Rope', 'Latih di The Rope')) + '</span>'); a.href = ropeLink(sg.id); r.appendChild(a); box.appendChild(r);
+      });
+      if (!x.jd) box.appendChild(el('p', 'rp-muted', esc(T('Paste the job description above for a closer match.', 'Tempel deskripsi pekerjaan di atas agar kecocokannya lebih tepat.'))));
+      d.appendChild(box);
+    }
     return d;
   }
 
@@ -309,6 +386,7 @@
   window.MT_PACK_TRACKER = {
     view: viewFn,
     prefill: function (o) { prefill = { company: o.company || '', role: o.role || '', jd: o.jd || '', fit: o.fit || '', stage: 'saved', tier: 'match' }; editing = null; },
-    load: load
+    load: load,
+    suggest: suggest
   };
 })();

@@ -103,6 +103,8 @@
   '#packStudio textarea,#packStudio input[type=text]{width:100%;box-sizing:border-box;background:var(--bg-mid);border:1px solid var(--gold-border);border-radius:10px;color:var(--text);font-family:inherit;font-size:13px;line-height:1.6;padding:10px 12px}' +
   '#packStudio textarea{min-height:110px;resize:vertical}' +
   '#packStudio textarea:focus,#packStudio input:focus{outline:none;border-color:var(--gold)}' +
+  '#packStudio .ps-from{display:grid;gap:6px;margin:0 0 16px;padding:14px 16px;border-radius:12px;border:1px solid var(--gold-border-hover);background:rgba(201,168,76,.08)}' +
+  '#packStudio .ps-from b{color:var(--gold);font-size:13.5px}#packStudio .ps-from span{font-size:13px;line-height:1.55;color:var(--text-sub)}#packStudio .ps-from .ps-btn{justify-self:start;margin-top:4px}' +
   '#packStudio .ps-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}' +
   '@media(max-width:700px){#packStudio .ps-two{grid-template-columns:1fr}}' +
   '#packStudio .ps-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}' +
@@ -265,6 +267,18 @@
       T('Compose, lint, export', 'Susun, periksa, ekspor'),
       T('Build each section in the boxes; the preview assembles an ATS-clean single-column text CV as you go, and the lint applies Lesson 2.3’s rules. Copy the result into any template; the words are the product.',
         'Bangun tiap bagian di kotaknya; pratinjau merakit CV teks satu kolom yang ramah ATS, dan lint menerapkan aturan Pelajaran 2.3. Salin hasilnya ke templat mana pun, kata-katanya lah produknya.'));
+    if (C.fromAts) {
+      var fa = C.fromAts, bn = el('div', 'ps-from');
+      bn.innerHTML = '<b>' + esc(T('Drafted from your ATS check', 'Disusun dari cek ATS-mu')) + (fa.role ? ' · ' + esc(fa.role) : '') + (fa.company ? ' · ' + esc(fa.company) : '') + '</b><span>' +
+        esc(T(fa.rewrites + ' suggested rewrite(s) are in place and ' + fa.skills + ' confirmed skill(s) were added' + (fa.dropped ? '; personal data not needed on a CV was left out' : '') + '. Replace every [bracket] with your real facts and numbers, and keep only what is true.',
+          fa.rewrites + ' usulan tulisan ulang sudah dipasang dan ' + fa.skills + ' keahlian yang kamu konfirmasi ditambahkan' + (fa.dropped ? '; data pribadi yang tidak diperlukan di CV dihilangkan' : '') + '. Ganti setiap [kurung siku] dengan fakta dan angka nyatamu, dan simpan hanya yang benar.')) + '</span>';
+      if (s.cvPrev) {
+        var rb = el('button', 'ps-btn ghost', T('Restore my previous version', 'Pulihkan versi sebelumnya'));
+        rb.addEventListener('click', function () { if (!confirm(T('Replace this draft with your previous CV?', 'Ganti draf ini dengan CV sebelumnya?'))) return; s.cv = s.cvPrev; delete s.cvPrev; save(s); render(); });
+        bn.appendChild(rb);
+      }
+      c.appendChild(bn);
+    }
     var two = el('div', 'ps-two');
     var left = el('div'), right = el('div');
     var name = field(left, T('Name + contact line', 'Nama + baris kontak'), 'input', C.name,
@@ -302,6 +316,8 @@
     check(lint, cliches.length === 0, T('No filler clichés', 'Tanpa klise pengisi') + (cliches.length ? ': ' + esc(cliches.join(', ')) : ''));
     check(lint, text.length > 600 && text.length < 6500, T('Total length in the one-page text range', 'Panjang total dalam rentang teks satu halaman'));
     check(lint, (C.skills || '').split(',').filter(function (x) { return x.trim(); }).length >= 5, T('Five or more concrete skills listed', 'Lima keahlian konkret atau lebih terdaftar'));
+    var holes = (text.match(/\[[^\]\n]{2,80}\]/g) || []);
+    check(lint, !holes.length, T('No [placeholders] left to fill', 'Tidak ada [isian] yang tersisa') + (holes.length ? ': ' + holes.length + ' · ' + esc(holes[0]) : ''));
 
     var pv = card(w, T('ATS-clean preview', 'Pratinjau ramah ATS'), null, null);
     pv.appendChild(el('div', 'ps-prev', esc(text)));

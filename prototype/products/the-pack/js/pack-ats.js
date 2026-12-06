@@ -269,7 +269,7 @@
   var SAMPLE_JD = 'Management Trainee, Finance & Risk\nPT Arunika Consumer Goods (fictional)\n\nResponsibilities\n- Prepare monthly management reports and variance analysis\n- Support budgeting and forecasting cycles\n\nRequirements\n- Bachelor\'s degree in Finance, Accounting or Economics, minimum GPA 3.25\n- Strong Excel skills (pivot table, VLOOKUP); SQL or Power BI is a plus\n- Experience with reconciliation or financial analysis through internships\n- Clear written reports and stakeholder communication\n- Fluent English\n- Willing to be placed anywhere in Indonesia';
 
   /* ─── the view ─── */
-  var state = { cv: '', jd: '', role: '', company: '', cvFile: '', jdFile: '', res: null, ai: null, filter: 'all' };
+  var state = { cv: '', jd: '', role: '', company: '', cvFile: '', jdFile: '', res: null, ai: null, filter: 'all', pick: {}, kwAdd: {} };
   function loadCoach() { if (window.MT_COACH && window.MT_COACH.request) return Promise.resolve(window.MT_COACH); return new Promise(function (res) { var s = document.createElement('script'); s.src = '../../js/mt-coach.js'; s.onload = function () { res(window.MT_COACH || null); }; s.onerror = function () { res(null); }; document.head.appendChild(s); }); }
   var CAT = { match: [P('Fit to the job', 'Kecocokan dengan pekerjaan'), 'target'], keywords: [P('Keywords', 'Kata kunci'), 'search'], content: [P('Content', 'Isi'), 'pen'], ats: [P('Structure & ATS', 'Struktur & ATS'), 'doc'] };
   var SEV = { 3: [P('High', 'Tinggi'), 'hi'], 2: [P('Medium', 'Sedang'), 'mid'], 1: [P('Low', 'Rendah'), 'lo'] };
@@ -334,7 +334,7 @@
     row.appendChild(SH.btn(P('Analyse my CV', 'Analisis CV-ku'), { icon: 'arrow', onClick: function () {
       if (state.cv.trim().split(/\s+/).length < 40) { err.textContent = T('Add your full CV first (at least a few sections).', 'Tambahkan dulu CV lengkapmu (minimal beberapa bagian).'); return; }
       if (state.jd.trim().split(/\s+/).length < 25) { err.textContent = T('Paste the full job description, requirements included.', 'Tempel deskripsi pekerjaan lengkap, termasuk persyaratannya.'); return; }
-      err.textContent = ''; state.res = analyse(state.cv, state.jd, { role: state.role, company: state.company }); state.ai = null; state.filter = 'all';
+      err.textContent = ''; state.res = analyse(state.cv, state.jd, { role: state.role, company: state.company }); state.ai = null; state.filter = 'all'; state.pick = {}; state.kwAdd = {};
       var s = state.res.score, h = hist(); h.push({ at: Date.now(), role: state.role || state.res.jd.title, company: state.company, req: s.req, kw: s.kw, bullets: s.bullets, issues: state.res.issues.length }); saveHist(h);
       onTab(); setTimeout(function () { var r = shell.body.querySelector('[data-ats-res]'); if (r) r.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 80);
     } }));
@@ -393,8 +393,14 @@
     /* keywords */
     if (r.kw.length) {
       var kc = SH.card({ kick: P('Keywords', 'Kata kunci'), title: T(r.kw.filter(function (k) { return k.found; }).length + ' of ' + r.kw.length + ' terms from the posting are in your CV', r.kw.filter(function (k) { return k.found; }).length + ' dari ' + r.kw.length + ' istilah lowongan ada di CV-mu') });
-      var tg = el('div', 'ats-kw'); r.kw.forEach(function (k) { tg.appendChild(el('span', 'ats-k ' + (k.found ? 'ok' : 'no'), (k.found ? '✓ ' : '+ ') + esc(k.t))); });
-      kc.appendChild(tg); kc.appendChild(SH.note(esc(T('Add a missing term only where it is true: in the bullet where you used it, and once in Skills.', 'Tambahkan istilah yang belum ada hanya jika benar: di butir tempat kamu memakainya, dan sekali di Keahlian.')), 'info'));
+      var tg = el('div', 'ats-kw'); r.kw.forEach(function (k) {
+        if (k.found) { tg.appendChild(el('span', 'ats-k ok', '✓ ' + esc(k.t))); return; }
+        var b = el('button', 'ats-k no' + (state.kwAdd[k.t] ? ' add' : ''), (state.kwAdd[k.t] ? '✓ ' : '+ ') + esc(k.t)); b.type = 'button'; b.setAttribute('aria-pressed', state.kwAdd[k.t] ? 'true' : 'false');
+        b.title = T('I really have this skill: add it to Skills in the CV studio', 'Saya memang punya keahlian ini: tambahkan ke Keahlian di studio CV');
+        b.addEventListener('click', function () { state.kwAdd[k.t] = !state.kwAdd[k.t]; b.classList.toggle('add', !!state.kwAdd[k.t]); b.innerHTML = (state.kwAdd[k.t] ? '✓ ' : '+ ') + esc(k.t); b.setAttribute('aria-pressed', state.kwAdd[k.t] ? 'true' : 'false'); });
+        tg.appendChild(b);
+      });
+      kc.appendChild(tg); kc.appendChild(SH.note(esc(T('Tap a missing term only if you really have it: it goes into Skills when you rewrite the CV in the studio. Then add it to the bullet where you used it.', 'Ketuk istilah yang belum ada hanya jika kamu memang memilikinya: istilah itu masuk ke Keahlian saat kamu menulis ulang CV di studio. Lalu tambahkan ke butir tempat kamu memakainya.')), 'info'));
       wrap.appendChild(kc);
     }
 
@@ -417,6 +423,12 @@
         if (x.terms) g.innerHTML += '<dt>' + esc(T('Terms to consider', 'Istilah yang bisa dipertimbangkan')) + '</dt><dd>' + x.terms.map(function (t) { return '<span class="ats-k no">+ ' + esc(t) + '</span>'; }).join(' ') + '</dd>';
         if (x.rw) g.innerHTML += '<dt>' + esc(T('Suggested wording', 'Usulan kalimat')) + '</dt><dd class="ats-rw">' + esc(x.rw) + '</dd>';
         d.appendChild(g);
+        if (x.rw && x.line != null) {
+          if (state.pick[x.id] == null) state.pick[x.id] = x.cat === 'content' || x.cat === 'match';
+          var lb = el('label', 'ats-use'), cb = el('input'); cb.type = 'checkbox'; cb.checked = !!state.pick[x.id];
+          cb.addEventListener('change', function () { state.pick[x.id] = cb.checked; });
+          lb.appendChild(cb); lb.appendChild(el('span', null, esc(T('Use this rewrite in the CV studio', 'Pakai tulisan ulang ini di studio CV')))); d.appendChild(lb);
+        }
         if (x.line != null) { var jump = SH.btn(P('Show in my CV', 'Tunjukkan di CV-ku'), { ghost: true, sm: true, icon: 'eye', onClick: function () { var t = shell.body.querySelector('[data-cvl="' + x.line + '"]'); if (t) { t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.classList.add('flash'); setTimeout(function () { t.classList.remove('flash'); }, 1600); } } }); d.appendChild(jump); }
         list.appendChild(d);
       });
@@ -466,9 +478,48 @@
       var t = (state.role || r.jd.title) + '\n\n' + r.issues.map(function (x, i) { return (i + 1) + '. [' + L(SEV[x.sev][0]) + '] ' + L(x.what) + '\n   ' + T('Why: ', 'Mengapa: ') + L(x.why) + '\n   ' + T('Fix: ', 'Perbaikan: ') + L(x.how) + (x.rw ? '\n   ' + T('Wording: ', 'Kalimat: ') + x.rw : ''); }).join('\n\n');
       try { navigator.clipboard.writeText(t); } catch (er) {} var sp = e.currentTarget.querySelector('span'); var o = sp.textContent; sp.textContent = T('Copied', 'Tersalin'); setTimeout(function () { sp.textContent = o; }, 1400);
     } }));
-    act.appendChild(SH.btn(P('Track this application', 'Lacak lamaran ini'), { icon: 'arrow', onClick: function () { var pf = { company: state.company, role: state.role || r.jd.title, jd: state.jd.slice(0, 4000), fit: s.req[0] + '/' + s.req[2] }; if (window.MT_PACK_TRACKER) window.MT_PACK_TRACKER.prefill(pf); if (window.MT_PACK_GYM) window.MT_PACK_GYM.open('tracker', { prefill: pf }); } }));
+    act.appendChild(SH.btn(P('Rewrite my CV in the studio', 'Tulis ulang CV-ku di studio'), { icon: 'pen', onClick: function () { toStudio(r); } }));
+    act.appendChild(SH.btn(P('Track this application', 'Lacak lamaran ini'), { ghost: true, icon: 'arrow', onClick: function () { var pf = { company: state.company, role: state.role || r.jd.title, jd: state.jd.slice(0, 4000), fit: s.req[0] + '/' + s.req[2] }; if (window.MT_PACK_TRACKER) window.MT_PACK_TRACKER.prefill(pf); if (window.MT_PACK_GYM) window.MT_PACK_GYM.open('tracker', { prefill: pf }); } }));
     wrap.appendChild(act);
     return wrap;
+  }
+
+  /* ─── hand-off to the CV studio (js/pack-studio.js): the CV in its sections, with the rewrites the member
+     ticked put in place of the lines they fix and the missing skills they confirmed added to Skills ─── */
+  function studioDraft(r) {
+    var byLine = {}; r.issues.forEach(function (x) { if (x.rw && x.line != null && state.pick[x.id]) byLine[x.line] = x.rw; });
+    var part = { top: [], summary: [], exp: [], edu: [], skills: [], extra: [] }, used = 0, dropped = 0;
+    var where = { contact: 'top', top: 'top', summary: 'summary', experience: 'exp', projects: 'exp', org: 'exp', education: 'edu', skills: 'skills', certs: 'extra', awards: 'extra', languages: 'extra' };
+    var lastSec = null;
+    r.cv.lines.forEach(function (ln) {
+      var bucket = where[ln.sec] || 'exp';
+      if (ln.head) { if (bucket === 'exp' && part.exp.length) part.exp.push(''); if (bucket === 'exp' && ln.sec !== 'experience') part.exp.push(clean(ln.t).toUpperCase()); if (bucket === 'extra') part.extra.push(clean(ln.t)); lastSec = ln.sec; return; }
+      if (!ln.t) { if (bucket === 'exp' && part.exp.length && part.exp[part.exp.length - 1] !== '') part.exp.push(''); return; }
+      var t = ln.t;
+      if (PERSONAL.test(t) && (bucket === 'top' || ln.sec === 'top')) { dropped++; return; }   /* the check recommends removing personal data */
+      if (byLine[ln.i] != null) { t = (ln.bullet ? '• ' : '') + byLine[ln.i]; used++; }
+      part[bucket].push(t);
+    });
+    var sumIssue = r.issues.filter(function (x) { return x.sec === 'summary' && x.cat === 'ats' && x.rw; })[0];
+    var conditions = r.issues.filter(function (x) { return x.sec === 'summary' && x.cat === 'match' && x.rw; }).map(function (x) { return T('[if true] ', '[jika benar] ') + x.rw; });
+    var skills = part.skills.join(', ').replace(/\s*,\s*,/g, ',');
+    var add = Object.keys(state.kwAdd).filter(function (k) { return state.kwAdd[k]; }).map(function (k) {   /* in the posting's own spelling */
+      var m = new RegExp(k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').exec(state.jd || ''); return m ? m[0] : k;
+    });
+    if (add.length) skills = (skills ? skills + ', ' : '') + add.join(', ');
+    return {
+      name: part.top.join(' · '), summ: [part.summary.join(' ') || (sumIssue ? sumIssue.rw : '')].concat(conditions).filter(Boolean).join(' '), exp: part.exp.join('\n').replace(/\n{3,}/g, '\n\n').trim(),
+      edu: part.edu.concat(part.extra.length ? [''].concat(part.extra) : []).join('\n').trim(), skills: skills, done: true,
+      fromAts: { at: Date.now(), role: state.role || r.jd.title || '', company: state.company || '', rewrites: used, skills: add.length, dropped: dropped }
+    };
+  }
+  function toStudio(r) {
+    var st; try { st = JSON.parse(localStorage.getItem('mt_pack_studio') || '{}') || {}; } catch (e) { st = {}; }
+    if (st.cv && (st.cv.exp || st.cv.summ)) st.cvPrev = st.cv;   /* the studio offers to restore it */
+    st.cv = studioDraft(r);
+    try { localStorage.setItem('mt_pack_studio', JSON.stringify(st)); } catch (e) {}
+    if (window.MT_PACK_GYM && window.MT_PACK_GYM.close) window.MT_PACK_GYM.close();
+    if (window.MT_PACK_STUDIO) window.MT_PACK_STUDIO.open('cv');
   }
 
   function aiReport(f) {
@@ -490,5 +541,5 @@
     return d;
   }
 
-  window.MT_PACK_ATS = { view: view, analyse: analyse, parseCv: parseCv, parseJd: parseJd };
+  window.MT_PACK_ATS = { view: view, analyse: analyse, parseCv: parseCv, parseJd: parseJd, studioDraft: studioDraft };
 })();

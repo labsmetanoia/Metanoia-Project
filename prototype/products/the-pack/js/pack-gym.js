@@ -155,7 +155,7 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', syncPromo);
   else syncPromo();
 
-  window.MT_PACK_GYM = { open: open, stats: bankStats, tabs: function () { if (shell && shell.isOpen()) paintTabs(); } };
+  window.MT_PACK_GYM = { open: open, close: function () { if (shell && shell.isOpen()) close(); }, stats: bankStats, tabs: function () { if (shell && shell.isOpen()) paintTabs(); } };
 
   /* deep link from The Compass · Resources: ?tool=gym[&mode=…] opens the instrument on load */
   (function () {
