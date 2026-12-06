@@ -47647,6 +47647,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menyimpan rencana peran dan kartu in-tray milikmu sendiri sebagai isi Perangkat Wawancara di Modul 7."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-7-4-minute-twelve-en.mp4",
+        "id": "../../assets/lms/films/rope-7-4-minute-twelve-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-7-4-minute-twelve-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-7-4-minute-twelve-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-7-4-minute-twelve-en.vtt",
+        "id": "../../assets/lms/films/rope-7-4-minute-twelve-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "Minute twelve",
+        "id": "Menit kedua belas"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Minute twelve”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Menit kedua belas”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/bg/negotiation.jpg",
@@ -50335,6 +50368,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Memakai jurus tanya balik saat pewawancara senior ragu, lalu menjawab keberatannya dengan bukti."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-8-2-not-convinced-en.mp4",
+        "id": "../../assets/lms/films/rope-8-2-not-convinced-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-8-2-not-convinced-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-8-2-not-convinced-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-8-2-not-convinced-en.vtt",
+        "id": "../../assets/lms/films/rope-8-2-not-convinced-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "“I’m not convinced”",
+        "id": "“Saya kurang yakin”"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: ““I’m not convinced””. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: ““Saya kurang yakin””. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-board.jpg",
@@ -51628,6 +51694,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Mendengarkan jawabannya sebagai data untuk keputusanmu sendiri."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-8-3-last-scored-answer-en.mp4",
+        "id": "../../assets/lms/films/rope-8-3-last-scored-answer-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-8-3-last-scored-answer-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-8-3-last-scored-answer-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-8-3-last-scored-answer-en.vtt",
+        "id": "../../assets/lms/films/rope-8-3-last-scored-answer-id.vtt"
+       },
+       "dur": {
+        "en": "0:58",
+        "id": "0:58"
+       },
+       "title": {
+        "en": "The last scored answer",
+        "id": "Jawaban terakhir yang dinilai"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The last scored answer”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Jawaban terakhir yang dinilai”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-board.jpg",
@@ -52869,6 +52968,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menindaklanjuti satu kali pada waktu yang tepat, dan mengubah penolakan menjadi Bank Cerita yang lebih baik."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-8-4-cafe-downstairs-en.mp4",
+        "id": "../../assets/lms/films/rope-8-4-cafe-downstairs-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-8-4-cafe-downstairs-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-8-4-cafe-downstairs-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-8-4-cafe-downstairs-en.vtt",
+        "id": "../../assets/lms/films/rope-8-4-cafe-downstairs-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "The café downstairs",
+        "id": "Kafe di lantai bawah"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The café downstairs”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Kafe di lantai bawah”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-board.jpg",
@@ -54169,6 +54301,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Menulis penutup empat ketukan dan pesan terima kasih empat kalimat yang hanya cocok untuk panel ini."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-8-5-three-seats-en.mp4",
+        "id": "../../assets/lms/films/rope-8-5-three-seats-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-8-5-three-seats-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-8-5-three-seats-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-8-5-three-seats-en.vtt",
+        "id": "../../assets/lms/films/rope-8-5-three-seats-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "Three seats",
+        "id": "Tiga kursi"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Three seats”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Tiga kursi”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/pe/ed-board.jpg",
@@ -57032,6 +57197,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Membaca tren dari tiga sesi atau lebih, dan mengenali saat alatnya salah membacamu."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-9-2-one-fix-en.mp4",
+        "id": "../../assets/lms/films/rope-9-2-one-fix-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-9-2-one-fix-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-9-2-one-fix-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-9-2-one-fix-en.vtt",
+        "id": "../../assets/lms/films/rope-9-2-one-fix-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "One fix at a time",
+        "id": "Satu perbaikan setiap kali"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “One fix at a time”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Satu perbaikan setiap kali”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
@@ -58326,6 +58524,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Meminta satu wawancara user tiruan yang keras kepada mentor, dan membawa Perangkat Wawancaramu ke sana."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-9-3-probe-hard-en.mp4",
+        "id": "../../assets/lms/films/rope-9-3-probe-hard-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-9-3-probe-hard-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-9-3-probe-hard-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-9-3-probe-hard-en.vtt",
+        "id": "../../assets/lms/films/rope-9-3-probe-hard-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "Probe as hard as you can",
+        "id": "Gali sekeras mungkin"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “Probe as hard as you can”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Gali sekeras mungkin”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
@@ -59606,6 +59837,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Memakai teknik menghadapi gugup yang punya bukti, dan melewatkan yang tidak."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-9-4-one-item-only-en.mp4",
+        "id": "../../assets/lms/films/rope-9-4-one-item-only-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-9-4-one-item-only-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-9-4-one-item-only-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-9-4-one-item-only-en.vtt",
+        "id": "../../assets/lms/films/rope-9-4-one-item-only-id.vtt"
+       },
+       "dur": {
+        "en": "0:57",
+        "id": "0:57"
+       },
+       "title": {
+        "en": "One item only",
+        "id": "Satu hal saja"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “One item only”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Satu hal saja”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
@@ -61029,6 +61293,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Memadatkan sprint ketika undangan hanya memberimu tiga hari."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-9-5-day-before-en.mp4",
+        "id": "../../assets/lms/films/rope-9-5-day-before-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-9-5-day-before-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-9-5-day-before-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-9-5-day-before-en.vtt",
+        "id": "../../assets/lms/films/rope-9-5-day-before-id.vtt"
+       },
+       "dur": {
+        "en": "0:54",
+        "id": "0:55"
+       },
+       "title": {
+        "en": "The day before",
+        "id": "Sehari sebelumnya"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The day before”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Sehari sebelumnya”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
@@ -62308,6 +62605,39 @@ window.MT_LMS['the-rope'] = {
        "id": "Merefleksikan dengan jujur apa yang berubah, apa yang masih tersisa, dan apa yang akan kamu lakukan sebelum wawancara sungguhan."
       }
      ],
+     "videos": [
+      {
+       "src": {
+        "en": "../../assets/lms/films/rope-9-6-whole-sequence-en.mp4",
+        "id": "../../assets/lms/films/rope-9-6-whole-sequence-id.mp4"
+       },
+       "poster": {
+        "en": "../../assets/lms/films/rope-9-6-whole-sequence-en-poster.jpg",
+        "id": "../../assets/lms/films/rope-9-6-whole-sequence-id-poster.jpg"
+       },
+       "captions": {
+        "en": "../../assets/lms/films/rope-9-6-whole-sequence-en.vtt",
+        "id": "../../assets/lms/films/rope-9-6-whole-sequence-id.vtt"
+       },
+       "dur": {
+        "en": "0:56",
+        "id": "0:56"
+       },
+       "title": {
+        "en": "The whole sequence",
+        "id": "Seluruh rangkaian"
+       }
+      }
+     ],
+     "videosPlacement": "opening",
+     "videosKicker": {
+      "en": "Watch first · Lesson film",
+      "id": "Tonton dulu · Film pelajaran"
+     },
+     "videosIntro": {
+      "en": "A short film opens this lesson: “The whole sequence”. It shows the lesson’s main idea as one story, with a voice that reads the subtitles. Watch it, then work through the slides and the reading below.",
+      "id": "Pelajaran ini dibuka dengan film singkat: “Seluruh rangkaian”. Film ini menunjukkan gagasan utama pelajaran dalam satu kisah, dengan suara yang membacakan subtitelnya. Tonton dulu, lalu pelajari slide dan bacaan di bawahnya."
+     },
      "readFirst": {
       "compose": {
        "bg": "../../assets/lms/spots/rope/cover-mic-stopwatch-loop-bubble-target.svg",
