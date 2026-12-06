@@ -1,4 +1,4 @@
-WebLLM 0.2.89 (npm @mlc-ai/web-llm, https://github.com/mlc-ai/web-llm), Apache License 2.0 (LICENSE.txt).
+WebLLM 0.2.89 (npm @mlc-ai/web-llm, https://github.com/mlc-ai/web-llm), Apache License 2.0 (license.txt).
 web-llm.mjs is the package's lib/index.js, unchanged except for the source-map comment. It bundles
 Apache TVM web runtime, web-tokenizers and XGrammar (Apache License 2.0) and loglevel (MIT).
 

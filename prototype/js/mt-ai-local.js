@@ -28,8 +28,8 @@
   var VENDOR = new URL('../assets/vendor/web-llm-0.2.89/', BASE).href;
   /* two builds of the same model: q4f16 for graphics chips with 16-bit shaders, q4f32 for the rest */
   var MODELS = {
-    f16: { id: 'Qwen3-1.7B-q4f16_1-MLC', url: 'https://huggingface.co/mlc-ai/Qwen3-1.7B-q4f16_1-MLC', lib: VENDOR + 'Qwen3-1.7B-q4f16_1_cs1k-webgpu.wasm', ctx: 6144, mb: 984, name: 'Qwen3 1.7B' },
-    f32: { id: 'Qwen3-1.7B-q4f32_1-MLC', url: 'https://huggingface.co/mlc-ai/Qwen3-1.7B-q4f32_1-MLC', lib: VENDOR + 'Qwen3-1.7B-q4f32_1_cs1k-webgpu.wasm', ctx: 6144, mb: 984, name: 'Qwen3 1.7B' }
+    f16: { id: 'Qwen3-1.7B-q4f16_1-MLC', url: 'https://huggingface.co/mlc-ai/Qwen3-1.7B-q4f16_1-MLC', lib: VENDOR + 'qwen3-1.7b-q4f16_1_cs1k-webgpu.wasm', ctx: 6144, mb: 984, name: 'Qwen3 1.7B' },
+    f32: { id: 'Qwen3-1.7B-q4f32_1-MLC', url: 'https://huggingface.co/mlc-ai/Qwen3-1.7B-q4f32_1-MLC', lib: VENDOR + 'qwen3-1.7b-q4f32_1_cs1k-webgpu.wasm', ctx: 6144, mb: 984, name: 'Qwen3 1.7B' }
   };
   /* the QA runs point this at a local copy of the weights; members never set it */
   var override = function () { try { return window.MT_AI_MODEL_OVERRIDE || null; } catch (e) { return null; } };
