@@ -49,7 +49,7 @@ const T = {
     forw: 'Untuk', who: ['pelajar', 'lulusan baru', 'profesional muda', 'kamu.'], tag: 'Peta karier yang tidak pernah kamu terima.', cta: 'Mulai gratis', free: 'Basecamp gratis, selamanya' },
   en: { grad: 'You graduated.', worry: 'Dozens of applications. <em>Into silence.</em>', tired: 'You are not failing.', mark: 'You were never given <em>the map.</em>',
     call: ['Metanoia Labs', 'Career preparation, <em>as one expedition.</em>'], five: ['5', 'products, one system'], prep: ['The Map · The Pack', 'Know yourself. Build your CV.'],
-    tools: ['7', 'practice tools', ['ATS Checker', 'Interview Specialist', 'Test Lab']], climb: ['The Rope', 'Interview practice, through to the offer.'], films: ['186', 'lesson films, two languages'],
+    tools: ['7', 'practice tools', ['ATS Checker', 'Interview Specialist', 'Test Lab']], climb: ['The Rope', 'Interview practice, to the offer.'], films: ['186', 'lesson films, two languages'],
     split: ['Students', 'Graduates', 'Early professionals'], summit: ['The Route', 'Through <em>your first 90 days</em> at work.'], wall: 'Five products. <em>One map.</em>',
     forw: 'For', who: ['students', 'graduates', 'early professionals', 'you.'], tag: 'The career map you were never given.', cta: 'Start free', free: 'Basecamp is free, always' }
 };
