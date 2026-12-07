@@ -52,6 +52,9 @@ async function core() {
   const dense = '2019-2024 | Rp 1.250.000.000 | +62-812-3456-7890 | a.b_c@x-y.co.id | Q3/Q4 FY23: 17,4% → 23,9% (n=1.204)\n'.repeat(120);
   const d = C.fitForDevice('ats', 'Analyst role. '.repeat(40), dense, 6144);
   ok(d.fits && d.trimmed && d.text.length < 7000, 'a text dense with figures, which costs far more tokens, is shortened further', { len: d.text.length });
+  const g = C.parseFeedback('ats', JSON.stringify({ summary: 'Fair.', requirements: [{ req: 'SQL', status: 'met', evidence: 'SQL and Excel', fix: '' }], issues: [{ section: 'Experience', quote: 'Built a Tableau dashboard', problem: 'thin', why: 'x', fix: 'y', rewrite: 'Built a Tableau dashboard.' }], missing_keywords: ['Tableau', 'SQL', 'Looker', 'on-time delivery'], strengths: [] }), cv, 'SQL, Looker');
+  ok(g.missing_keywords.join() === 'Looker' && g.issues[0].rewrite === '', 'a keyword the CV has is not listed as missing, and the CV\'s own line is not offered as a rewrite', g);
+  ok(C.schemaFor('ats').properties.requirements.minItems === 3, 'an ATS review holds at least three requirements', null);
   ok(C.tokenEstimate('Responsible for the weekly on-time delivery report') >= 9 && C.tokenEstimate('1.250.000') === 9, 'the token estimate errs on the high side', null);
 }
 

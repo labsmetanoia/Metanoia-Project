@@ -133,7 +133,7 @@ const en = values => ({ type: 'string', enum: values });
 const SCHEMAS = {
   interview: obj({ structure: obj({ situation: B, task: B, action: B, result: B }), strengths: arr(S(200), 2, 1), improvements: arr(S(220), 3, 1), rewrite: S(320) }),
   cv: obj({ checks: obj({ action_verb: B, specific: B, measurable: B, concise: B }), strengths: arr(S(200), 2), improvements: arr(S(220), 3, 1), rewrite: S(240) }),
-  ats: obj({ summary: S(400), requirements: arr(obj({ req: S(120), status: en(['met', 'partial', 'missing']), evidence: S(160), fix: S(200) }), 6, 1),
+  ats: obj({ summary: S(400), requirements: arr(obj({ req: S(120), status: en(['met', 'partial', 'missing']), evidence: S(160), fix: S(200) }), 6, 3),
     issues: arr(obj({ section: S(40), quote: S(140), problem: S(200), why: S(200), fix: S(200), rewrite: S(260) }), 4, 1), missing_keywords: arr(S(40), 10), strengths: arr(S(180), 3) }),
   session: obj({ overall: S(420), strengths: arr(S(180), 3, 1), gaps: arr(obj({ area: en(['clarity', 'relevance', 'structure', 'evidence', 'delivery']), detail: S(200) }), 4),
     answers: arr(obj({ n: { type: 'integer' }, verdict: en(['strong', 'adequate', 'weak']), note: S(160), better: S(260) }), 8), next_steps: arr(S(160), 3, 1) }),
@@ -213,6 +213,9 @@ function borrows(rewrite, cv, job) {
   const cvTok = tokens(cv), jobNames = names(job), mine = tokens(rewrite);
   return Object.keys(jobNames).some(w => mine[w] && !cvTok[w]);
 }
+/* a "rewrite" that is the CV's own line, unchanged, is not a rewrite */
+const flat = t => String(t || '').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]+/g, ' ').trim();
+function copied(rewrite, cv) { const r = flat(rewrite); return r.length > 12 && flat(cv).indexOf(r) !== -1; }
 /* evidence the model "quotes" has to be in the CV */
 function inCv(evidence, cv) {
   const ws = words(evidence); if (!ws.length) return true;
@@ -238,7 +241,10 @@ function guard(kind, f, text, question) {
   }
   if (kind === 'session') f.answers.forEach(a => { a.better = fix(a.better); });
   if (kind === 'ats') {
-    f.issues.forEach(x => { x.rewrite = invents(x.rewrite, source) || borrows(x.rewrite, source, question) ? '' : fix(x.rewrite); });
+    f.issues.forEach(x => { x.rewrite = invents(x.rewrite, source) || borrows(x.rewrite, source, question) || copied(x.rewrite, source) ? '' : fix(x.rewrite); });
+    /* a term the CV already has is not a missing keyword, whatever the model says */
+    const cvTok = tokens(source);
+    f.missing_keywords = f.missing_keywords.filter(k => { const ws = Object.keys(tokens(k)).filter(w => w.length > 1); return ws.length && !ws.every(w => cvTok[w]); });
     /* the status has to agree with the evidence the model itself quoted */
     f.requirements.forEach(r => {
       if (r.evidence && !inCv(r.evidence, source)) r.evidence = '';

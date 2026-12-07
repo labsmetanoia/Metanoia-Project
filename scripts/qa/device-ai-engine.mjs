@@ -71,10 +71,10 @@ if (!probe) { console.error('No Vulkan adapter. Install mesa-vulkan-drivers.'); 
 globalThis.GPUAdapter = probe.constructor;   /* so the worker can watch the device, as it does in a browser */
 
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
-const inbox = []; let wake = null;
+const inbox = []; let wake = null, shown = 0;
 self.postMessage = m => {
   if (m.t === 'progress') return;
-  if (m.t === 'tokens') { if (m.n === 1 || m.n % 80 === 0) log('  written:', m.n); return; }
+  if (m.t === 'tokens') { if (m.n === 1 || m.n - shown >= 80) { shown = m.n; log('  written:', m.n); } return; }
   inbox.push(m); if (wake) { const w = wake; wake = null; w(); }
 };
 const next = () => (inbox.length ? Promise.resolve(inbox.shift()) : new Promise(r => { wake = () => r(inbox.shift()); }));
