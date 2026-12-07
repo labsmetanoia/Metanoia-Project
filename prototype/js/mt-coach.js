@@ -34,9 +34,16 @@
   /* the server says which engine this visitor may use; the device engine wins when both are open, because it is free */
   function norm(j) {
     j = j || {};
-    if (j.device) return { available: true, engine: 'device', signed_in: true, remaining: null, per_member: null };
+    if (j.device) return { available: true, engine: 'device', signed_in: true, remaining: null, per_member: null, pilot: !!j.device_pilot };
     if (j.available && j.trial === false) { j.engine = 'cloud'; return j; }
     return { available: false, signed_in: j.signed_in };
+  }
+  /* what a member should know about a review from the device: the text was shortened to fit, or the reply ran out of room */
+  function note(r) {
+    var n = [];
+    if (r.trimmed) n.push(T('Your text is longer than the AI on this device can read at once, so only its first part was reviewed.', 'Teksmu lebih panjang dari yang bisa dibaca AI di perangkat ini sekaligus, jadi hanya bagian awalnya yang diulas.'));
+    if (r.cut) n.push(T('The review reached its length limit, so its last points may be missing.', 'Ulasan mencapai batas panjangnya, jadi poin-poin terakhirnya mungkin tidak ada.'));
+    return n.join(' ');
   }
   function loadLocal() {
     if (window.MT_LOCAL_AI) return Promise.resolve(window.MT_LOCAL_AI);
@@ -97,7 +104,9 @@
     return statusFor(PRODUCT_OF[kind]).then(function (st) {
       if (st && st.engine === 'device') return loadLocal().then(function (Lx) {
         if (!Lx) return { ok: false, message: T('The on-device AI could not start. Reload the page and try again.', 'AI di perangkat belum bisa dimulai. Muat ulang halaman lalu coba lagi.') };
-        return Lx.run(kind, payload).then(function (r) { return r.ok ? { ok: true, feedback: r.feedback, remaining: null, per: null, engine: 'device', trimmed: r.trimmed } : r; });
+        /* while the on-device AI is open to admins only, a failure also shows its technical reason */
+        var p = {}; for (var k in payload) p[k] = payload[k]; p.detail = !!st.pilot;
+        return Lx.run(kind, p).then(function (r) { return r.ok ? { ok: true, feedback: r.feedback, remaining: null, per: null, engine: 'device', trimmed: r.trimmed, cut: r.cut, note: note(r) } : r; });
       });
       return cloud(kind, payload);
     });
@@ -178,7 +187,7 @@
       request(kind, { question: q, text: text }).then(function (r) {
         go.disabled = false; go.textContent = label;
         if (r.ok) {
-          out.innerHTML = feedbackHtml(r.feedback); out.hidden = false;
+          out.innerHTML = feedbackHtml(r.feedback) + (r.note ? '<p style="font-size:12.5px;opacity:.75">' + esc(r.note) + '</p>' : ''); out.hidden = false;
           left();
           if (kind === 'interview' && q) remember(q, r.feedback);
           if (onResult) try { onResult(q, r.feedback); } catch (e2) {}

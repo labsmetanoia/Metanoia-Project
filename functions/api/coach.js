@@ -28,16 +28,16 @@ async function gate(request, env, product) {
   const covered = !!(await accessFor(env, user)).products[product || 'the-rope'];
   const dmode = deviceConfigured(env) ? await deviceMode(env) : 'off';
   return { user, mode, open: coachConfigured(env) && covered && (mode === 'on' || user.role === 'admin'),
-    device: covered && (dmode === 'members' || (dmode === 'admins' && user.role === 'admin')) };
+    device: covered && (dmode === 'members' || (dmode === 'admins' && user.role === 'admin')), pilot: dmode === 'admins' };
 }
 
 export async function onRequestGet({ request, env }) {
   if (!env.DB) return json({ ok: true, available: false });
   const asked = new URL(request.url).searchParams.get('product');
   const g = await gate(request, env, Object.values(PRODUCT_OF).includes(asked) ? asked : 'the-rope');
-  if (!g.user || !g.open) return json({ ok: true, available: false, signed_in: !!g.user, device: !!(g.user && g.device) });
+  if (!g.user || !g.open) return json({ ok: true, available: false, signed_in: !!g.user, device: !!(g.user && g.device), device_pilot: !!(g.user && g.device && g.pilot) });
   const u = await usage(env, g.user.id);
-  return json({ ok: true, available: !u.pending_migration && u.budget_left > 0, trial: g.mode !== 'on', remaining: u.remaining, per_member: perMember(env), device: !!g.device });
+  return json({ ok: true, available: !u.pending_migration && u.budget_left > 0, trial: g.mode !== 'on', remaining: u.remaining, per_member: perMember(env), device: !!g.device, device_pilot: !!(g.device && g.pilot) });
 }
 
 export async function onRequestPost({ request, env }) {

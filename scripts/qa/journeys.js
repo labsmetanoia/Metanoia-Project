@@ -221,6 +221,8 @@ const head = (u) => new Promise(r => { http.get(B + u, res => { r(res.statusCode
     check(!r.nof && r.open && (r.found || r.rows), 'Compass: a new application can be added and is stored (' + JSON.stringify(r).slice(0, 120) + ')');
     check(p.errs.length === 0, 'Compass: no page errors ' + JSON.stringify(p.errs).slice(0, 200));
     await p.close();
+    /* the on-device AI's handling of a failing graphics chip, model or reply, with a simulated engine */
+    await require('./device-ai.js').run(br, B, check);
   }
   await br.close();
   console.log('RESULT ' + (fail ? 'some failed' : 'all passed') + ' (' + pass + ' pass, ' + fail + ' fail)');
