@@ -344,8 +344,29 @@
     if (window.MT_NARRATE) return Promise.resolve(window.MT_NARRATE);
     return new Promise(function (res) { var sc = document.createElement('script'); sc.src = NAR_SRC; sc.onload = function () { res(window.MT_NARRATE || null); }; sc.onerror = function () { res(null); }; document.head.appendChild(sc); });
   }
+  /* The browser's own full screen shows the film alone, without what the page draws over it. So the same lines are
+     also given to the film as a text track, switched on only while the film itself is full screen (the full-screen
+     button of the player, a double click, or the iPhone's player). Built from the lines already read, not from a
+     file, so the film still needs no cross-origin policy. */
+  function fullscreenTrack(v, cc) {
+    var tt = null, Cue = window.VTTCue || window.TextTrackCue;
+    try { tt = v.addTextTrack('subtitles', T('Subtitles', 'Subtitel'), lang()); tt.mode = 'hidden'; } catch (e) { tt = null; }
+    if (!tt || !Cue) return function () {};
+    var show = function (on) { try { tt.mode = on ? 'showing' : 'hidden'; } catch (e) {} };
+    var onFs = function () {
+      if (!v.isConnected) { document.removeEventListener('fullscreenchange', onFs); document.removeEventListener('webkitfullscreenchange', onFs); return; }
+      show((document.fullscreenElement || document.webkitFullscreenElement) === v);
+    };
+    document.addEventListener('fullscreenchange', onFs); document.addEventListener('webkitfullscreenchange', onFs);
+    v.addEventListener('webkitbeginfullscreen', function () { show(true); });
+    v.addEventListener('webkitendfullscreen', function () { show(false); });
+    /* a member who turns the browser's captions on from its own menu gets those, not two sets of lines */
+    if (v.textTracks && v.textTracks.addEventListener) v.textTracks.addEventListener('change', function () { cc.classList.toggle('off', tt.mode === 'showing'); });
+    return function (cues) { cues.forEach(function (c) { try { var q = new Cue(c.start, c.end, c.text); try { q.size = 84; } catch (e) {} tt.addCue(q); } catch (e) {} }); };
+  }
   function subtitles(v, wrap, url) {
     var cc = el('div', 'mv-cc'); cc.setAttribute('aria-hidden', 'true'); wrap.appendChild(cc);
+    var fsCues = fullscreenTrack(v, cc);
     var nb = el('button', 'mv-nar', NAR_ICO + '<span>' + esc(T('Narration', 'Narasi')) + '</span>'); nb.type = 'button';
     wrap.appendChild(nb);
     var on = true; try { on = localStorage.getItem('mt-lms-narrate') !== 'off'; } catch (e) {}
@@ -358,7 +379,7 @@
     paint(null);
     narrator().then(function (M) {
       if (!M) { nb.hidden = true; return; }
-      fetch(url).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { cues = M.parse(t); draw(); }).catch(function () {});
+      fetch(url).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { cues = M.parse(t); draw(); fsCues(cues); }).catch(function () {});
       if (!v.isConnected) return;
       N = M.attach({ video: v, captionsFor: function () { return url; }, lang: lang, onState: paint });
       N.setOn(on);

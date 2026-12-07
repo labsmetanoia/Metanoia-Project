@@ -69,12 +69,18 @@ Items 1, 8, 10 and 11 are older than this day's work and were found by the wider
 
 ## Left open, on purpose
 
-- **Nothing here is merged.** The branch holds this day's films, the Compass changes, the on-device AI pilot and
-  these fixes. The live site still has defect 1 until the branch is merged.
 - **On-device AI on a real graphics chip.** Loading is verified; writing an answer cannot be run without a GPU.
   The admin pilot is the first real run (docs/22).
 - **Lessons without a film.** By design: The Pack 10.x and 11.x point to The Rope. Not yet made: 19 lessons of The
   Map (assignments, the interactive lessons of Module 5, Module 6).
 - **Earlier-version Map decks and recorded-talk subtitles in Indonesian.** Reviewed: natural, in the house voice;
   the recorded talks address the viewer as "Anda", which is usual for subtitles. Optional polish, not a defect.
-- **Subtitles in the browser's own full screen on the Compass film card.** Held until this checkpoint was done.
+
+## After the checkpoint
+
+- **Merged and deployed** on 6 December (pull request 544); defect 1 is fixed on the live site.
+- **Subtitles in the browser's own full screen (7 December).** The Compass film card draws its subtitles on the
+  page, and the browser's full screen shows the film alone, so they disappeared there. The same lines now also go
+  to the film as a text track that is on only while the film itself is full screen. The lesson film player does
+  the same for the iPhone, which can put only the film, not the player, in full screen. Tested in Chromium in both
+  languages; the iPhone path is tested by its events only, not on a phone.
