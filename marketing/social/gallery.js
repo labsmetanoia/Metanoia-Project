@@ -49,7 +49,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
 nav a{font:700 .82rem/1 var(--label);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);padding:10px 14px}
 nav a:hover,nav a:focus-visible{border-color:var(--gold);outline:none}
 section{display:flex;flex-direction:column;gap:18px}
-.look{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:26px;align-items:start}.look img{width:100%;height:auto;border:1px solid var(--line)}
+.look{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:26px;align-items:start}.look img{width:100%;height:auto;border:1px solid var(--line)}.look a{color:var(--gold)}
 @media (max-width:820px){.look{grid-template-columns:minmax(0,1fr)}}
 .steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px;max-width:70ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
@@ -81,7 +81,7 @@ button:hover{filter:brightness(1.08)}button:focus-visible{outline:2px solid var(
   <header class="top">
     <span class="kick">Metanoia Labs · social kit · month one</span>
     <h1>Four weeks of posts, in the order they go out</h1>
-    <p class="lead">Instagram in Indonesian, LinkedIn in English. Every post opens on a picture: a chart, a mock-up or a collage, in the site's own navy, gold and paper, and written from a lesson. Copy the caption, save the files, post.</p>
+    <p class="lead">Instagram in Indonesian, LinkedIn in English. Every post is built from the Metanoia Labs Social Design System: paper collage in navy, gold and paper, written from a lesson. Copy the caption, save the files, post.</p>
     <p class="facts" id="facts"></p>
     <nav aria-label="Sections"><a href="#look">The look</a><a href="#setup">Set-up</a><a href="#profile">Profile</a><a href="#week-0">First post</a><a href="#week-1">Week 1</a><a href="#week-2">Week 2</a><a href="#week-3">Week 3</a><a href="#week-4">Week 4</a></nav>
   </header>
@@ -89,13 +89,13 @@ button:hover{filter:brightness(1.08)}button:focus-visible{outline:2px solid var(
   <section id="look">
     <span class="kick">The look</span>
     <h2>The profile after four weeks</h2>
-    <div class="look"><img id="gridimg" alt="The Instagram profile grid after four weeks: seventeen covers in navy, gold and paper" loading="lazy">
+    <div class="look"><img id="gridimg" alt="The Instagram profile grid after four weeks: seventeen covers on paper, navy and gold grounds" loading="lazy">
       <ul class="steps">
-        <li><b>A picture first.</b> Each cover shows the thing the lesson is about: a ranked applicant list, a CV with one line rewritten, a 60-second clock, a scoresheet, a route up the mountain.</li>
-        <li><b>Two looks, alternating.</b> Night navy and warm paper take turns from post to post, so the grid reads as one set.</li>
-        <li><b>Collage from your own pictures.</b> Hands, the compass, the climbers and the mountain are cut from the site's photographs and artwork; the photographs are set in monochrome on a gold disc.</li>
-        <li><b>One frame.</b> Series mark top-left, slide count top-right, the site address and the source lesson along the bottom.</li>
-        <li><b>The site's own type.</b> Playfair Display headlines with one phrase in gold italic, Roboto Condensed labels, Inter text, Caveat for a note by hand.</li>
+        <li><b>Paper on a desk.</b> Torn black-and-white photographs, torn sheets of gold, white notes that carry the exhibit, tape, a paper clip and one cut-out object.</li>
+        <li><b>Two families.</b> Collage (the picture on top, the headline under it) for claims and single figures; Structured (the headline on top, cards and tables under it) for Before → After.</li>
+        <li><b>Three grounds.</b> Paper, navy and gold take turns, so the grid reads as one set.</li>
+        <li><b>One frame.</b> The lockup top-left, the series and its number top-right, the address and the post's code along the bottom.</li>
+        <li><b>The rules.</b> Everything here follows the Metanoia Labs Social Design System: <a href="https://claude.ai/artifact/VySqgWPWnBdFkHM6awmLvu">open it</a>.</li>
       </ul></div>
   </section>
 
