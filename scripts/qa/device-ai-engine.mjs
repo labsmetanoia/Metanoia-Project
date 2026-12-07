@@ -6,6 +6,7 @@
  * and under one to write on four cores, so a CV bullet takes a few minutes and a whole CV against a job
  * description the better part of an hour. It is a manual run for changes to the engine, not part of CI.
  * (Headless Chromium's own software GPU cannot do this: its device is lost before the first token.)
+ * One run at a time: each holds about 4 GB of memory.
  *
  * Once per machine:
  *   apt-get install -y mesa-vulkan-drivers libvulkan1          # the software Vulkan driver (lavapipe)
