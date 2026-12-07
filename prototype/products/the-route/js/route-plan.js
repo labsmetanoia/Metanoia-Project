@@ -212,6 +212,7 @@
             rb.disabled = false;
             if (!res.ok) { out.innerHTML = ''; err.textContent = res.message; return; }
             paintLeft(res.remaining, res.per); out.innerHTML = ''; out.appendChild(o.renderReview(res.feedback));
+            if (res.note) out.appendChild(el('p', 'rp-muted', esc(res.note)));
           });
         } });
         var row = el('div', 'ts-row'); row.appendChild(rb); bodyEl.appendChild(row);
@@ -234,6 +235,7 @@
             d.appendChild(el('p', null, esc(f.answer || f.text || '')));
             if (f.actions && f.actions.length) { d.appendChild(el('h5', null, esc(T('Next actions', 'Langkah berikutnya')))); var ul = el('ul'); f.actions.forEach(function (a) { ul.appendChild(el('li', null, esc(a))); }); d.appendChild(ul); }
             out.appendChild(d);
+            if (res.note) out.appendChild(el('p', 'rp-muted', esc(res.note)));
           });
         } });
         var row2 = el('div', 'ts-row'); row2.appendChild(ab); bodyEl.appendChild(row2);

@@ -466,6 +466,7 @@
           b.disabled = false; out.innerHTML = '';
           if (!res.ok) { e2.textContent = res.message; return; }
           state.ai = res.feedback; out.appendChild(aiReport(res.feedback));
+          if (res.note) out.appendChild(el('p', 'rp-muted', esc(res.note)));
         });
       } });
       var rw = el('div', 'ts-row'); rw.appendChild(b); ab.appendChild(rw); ab.appendChild(e2); ab.appendChild(out);

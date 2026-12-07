@@ -519,14 +519,28 @@
       if (nar) nar.reload();
       try { localStorage.setItem('mt-lms-cc', ccOn ? cueLang : 'off'); } catch (e) {}
     }
+    /* iPhone: only the film itself can go full screen (see bFull), and its player does not show what the page
+       draws. The lines also go to the film as a text track, on only while it is in the phone's player. */
+    var natTT = null, natOn = false;
+    function natCues() {
+      try {
+        if (!natTT) natTT = v.addTextTrack('subtitles', 'Subtitles');
+        natTT.mode = 'hidden';
+        while (natTT.cues.length) natTT.removeCue(natTT.cues[0]);
+        cues.forEach(function (c) { natTT.addCue(new VTTCue(c.start, c.end, c.text)); });
+        if (natOn && ccOn && cues.length) natTT.mode = 'showing';
+      } catch (e) {}
+    }
+    v.addEventListener('webkitbeginfullscreen', function () { natOn = true; natCues(); });
+    v.addEventListener('webkitendfullscreen', function () { natOn = false; natCues(); });
     function loadCues() {
-      cues = []; cap.textContent = ''; cap.classList.remove('show');
+      cues = []; cap.textContent = ''; cap.classList.remove('show'); if (natTT) natCues();
       var it = list[idx];
       if (!ccOn || !it.captions || !it.captions[cueLang]) return;
       var want = it.captions[cueLang];
       fetch(want).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
         if (list[idx] !== it || !ccOn || it.captions[cueLang] !== want) return;
-        cues = parseVtt(t); drawCue();
+        cues = parseVtt(t); drawCue(); if (natTT) natCues();
       }).catch(function () {});
     }
     var lastCue = null;

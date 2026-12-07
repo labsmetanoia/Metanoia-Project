@@ -85,6 +85,20 @@ export const DEVICE_CONTEXT = 6144;
 const DEVICE_TRIM = { ats: { text: 7000, question: 3000 }, session: { text: 7000 }, plan: { text: 4500 }, ask: { question: 3500 } };
 /* the longest reply on the device: enough for every field at its schema limit, inside the context window */
 export const DEVICE_TOKENS = { interview: 600, cv: 500, ats: 2200, session: 2000, plan: 1000, win: 800, ask: 700 };
+/* a device that runs with a smaller memory (see js/mt-ai-local.js) gets a shorter longest reply */
+export const deviceTokens = (kind, ctx) => Math.min(DEVICE_TOKENS[kind] || 600, Math.floor((ctx || DEVICE_CONTEXT) * 0.37));
+/* a cautious count of what a text costs the model in tokens: measured against the model's own tokenizer it is never
+   under, on English, Indonesian, figures, capitals and addresses (about 1.0 to 1.5 times the real count) */
+const LETTER = /[A-Za-z\u00c0-\u024f]/;
+export function tokenEstimate(s) {
+  let n = 0;
+  (String(s || '').match(/[A-Za-z\u00c0-\u024f]+|\d|[^\sA-Za-z\u00c0-\u024f\d]|\n/g) || []).forEach(w => {
+    if (!LETTER.test(w[0])) { n += 1; return; }
+    const plain = w === w.toLowerCase() || w.slice(1) === w.slice(1).toLowerCase();
+    n += w.length <= 4 ? 1 : Math.ceil(w.length / (plain ? 4 : 2.5));
+  });
+  return n;
+}
 /* long documents are cut at a line break near the limit, with a marker, so the reply still fits */
 const cut = (s, n) => {
   s = String(s || '');
@@ -92,9 +106,22 @@ const cut = (s, n) => {
   const at = s.lastIndexOf('\n', n);
   return s.slice(0, at > n * 0.8 ? at : n) + '\n[…]';
 };
-export function fitForDevice(kind, question, text) {
+/* What the device is given: each document cut to its limit, then shortened further until the request and the
+   longest reply fit the model's memory (`ctx` tokens). `fits` is false only when even the shortest form does not. */
+export function fitForDevice(kind, question, text, ctx) {
   const t = DEVICE_TRIM[kind] || {};
-  return { question: cut(question, t.question), text: cut(text, t.text), trimmed: (t.text && String(text || '').length > t.text) || (t.question && String(question || '').length > t.question) || false };
+  let q = cut(question, t.question), x = cut(text, t.text);
+  let trimmed = (t.text && String(text || '').length > t.text) || (t.question && String(question || '').length > t.question) || false;
+  const room = (ctx || DEVICE_CONTEXT) - deviceTokens(kind, ctx) - 96;
+  const cost = () => build(kind, 'id', q, x).reduce((sum, m) => sum + tokenEstimate(m.content) + 8, 0) + tokenEstimate(LAST.id);
+  for (let i = 0; i < 16 && cost() > room; i++) {
+    if (q.length > x.length && q.length > 300) q = cut(q, Math.floor(q.length * 0.8));
+    else if (x.length > 300) x = cut(x, Math.floor(x.length * 0.8));
+    else if (q.length > 300) q = cut(q, Math.floor(q.length * 0.8));
+    else break;
+    trimmed = true;
+  }
+  return { question: q, text: x, trimmed, fits: cost() <= room };
 }
 
 /* every string and list is bounded, so a small model cannot run on until the reply is cut off */
@@ -106,7 +133,7 @@ const en = values => ({ type: 'string', enum: values });
 const SCHEMAS = {
   interview: obj({ structure: obj({ situation: B, task: B, action: B, result: B }), strengths: arr(S(200), 2, 1), improvements: arr(S(220), 3, 1), rewrite: S(320) }),
   cv: obj({ checks: obj({ action_verb: B, specific: B, measurable: B, concise: B }), strengths: arr(S(200), 2), improvements: arr(S(220), 3, 1), rewrite: S(240) }),
-  ats: obj({ summary: S(400), requirements: arr(obj({ req: S(120), status: en(['met', 'partial', 'missing']), evidence: S(160), fix: S(200) }), 6, 1),
+  ats: obj({ summary: S(400), requirements: arr(obj({ req: S(120), status: en(['met', 'partial', 'missing']), evidence: S(160), fix: S(200) }), 6, 3),
     issues: arr(obj({ section: S(40), quote: S(140), problem: S(200), why: S(200), fix: S(200), rewrite: S(260) }), 4, 1), missing_keywords: arr(S(40), 10), strengths: arr(S(180), 3) }),
   session: obj({ overall: S(420), strengths: arr(S(180), 3, 1), gaps: arr(obj({ area: en(['clarity', 'relevance', 'structure', 'evidence', 'delivery']), detail: S(200) }), 4),
     answers: arr(obj({ n: { type: 'integer' }, verdict: en(['strong', 'adequate', 'weak']), note: S(160), better: S(260) }), 8), next_steps: arr(S(160), 3, 1) }),
@@ -186,6 +213,9 @@ function borrows(rewrite, cv, job) {
   const cvTok = tokens(cv), jobNames = names(job), mine = tokens(rewrite);
   return Object.keys(jobNames).some(w => mine[w] && !cvTok[w]);
 }
+/* a "rewrite" that is the CV's own line, unchanged, is not a rewrite */
+const flat = t => String(t || '').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]+/g, ' ').trim();
+function copied(rewrite, cv) { const r = flat(rewrite); return r.length > 12 && flat(cv).indexOf(r) !== -1; }
 /* evidence the model "quotes" has to be in the CV */
 function inCv(evidence, cv) {
   const ws = words(evidence); if (!ws.length) return true;
@@ -211,7 +241,10 @@ function guard(kind, f, text, question) {
   }
   if (kind === 'session') f.answers.forEach(a => { a.better = fix(a.better); });
   if (kind === 'ats') {
-    f.issues.forEach(x => { x.rewrite = invents(x.rewrite, source) || borrows(x.rewrite, source, question) ? '' : fix(x.rewrite); });
+    f.issues.forEach(x => { x.rewrite = invents(x.rewrite, source) || borrows(x.rewrite, source, question) || copied(x.rewrite, source) ? '' : fix(x.rewrite); });
+    /* a term the CV already has is not a missing keyword, whatever the model says */
+    const cvTok = tokens(source);
+    f.missing_keywords = f.missing_keywords.filter(k => { const ws = Object.keys(tokens(k)).filter(w => w.length > 1); return ws.length && !ws.every(w => cvTok[w]); });
     /* the status has to agree with the evidence the model itself quoted */
     f.requirements.forEach(r => {
       if (r.evidence && !inCv(r.evidence, source)) r.evidence = '';
@@ -236,17 +269,43 @@ function guard(kind, f, text, question) {
 export function parseFeedback(kind, raw, text, question) {
   return guard(kind, parseReply(kind, raw), text, question);
 }
+/* A reply that stopped at its length limit is JSON cut off mid-way. What was complete is kept: the text up to the
+   last finished value, with the open lists and objects closed. */
+function repair(raw) {
+  const a = raw.indexOf('{'); if (a === -1) return null;
+  const open = []; let inStr = false, esc = false, isValue = false, last = '', safe = -1, closers = '';
+  const mark = i => { safe = i; closers = open.slice().reverse().join(''); };
+  for (let i = a; i < raw.length; i++) {
+    const c = raw[i];
+    if (inStr) {
+      if (esc) esc = false; else if (c === '\\') esc = true;
+      else if (c === '"') { inStr = false; last = '"'; if (isValue) mark(i + 1); }
+      continue;
+    }
+    if (c === '"') { inStr = true; isValue = last === ':' || open[open.length - 1] === ']'; continue; }
+    if (c === '{' || c === '[') open.push(c === '{' ? '}' : ']');
+    else if (c === '}' || c === ']') { open.pop(); if (!open.length) return null; mark(i + 1); }
+    else if (c === ',') mark(i);
+    else if (/[0-9a-z]/.test(c) && !/[0-9a-z.\-]/.test(raw[i + 1] || '') && raw[i + 1] !== undefined) mark(i + 1);
+    if (!/\s/.test(c)) last = c;
+  }
+  if (safe <= a) return null;
+  try { return JSON.parse(raw.slice(a, safe) + closers); } catch (e) { return null; }
+}
 function parseReply(kind, raw) {
   if (typeof raw === 'string') raw = raw.replace(/<think>[\s\S]*?(<\/think>|$)/g, '').trim();
   let obj = raw && typeof raw === 'object' ? raw : null;
   if (!obj && typeof raw === 'string') {
     const a = raw.indexOf('{'), b = raw.lastIndexOf('}');
     if (a !== -1 && b > a) { try { obj = JSON.parse(raw.slice(a, b + 1)); } catch (e) { obj = null; } }
+    if (!obj) obj = repair(raw);
   }
+  /* JSON that could not be read is not shown to the member as text */
+  const prose = typeof raw === 'string' && !/^\s*[{[]/.test(raw) ? raw : '';
   if (PRODUCT_OF[kind] && kind !== 'interview' && kind !== 'cv') {
     const f = obj ? parseRich(kind, obj) : null;
     if (f) return f;
-    const t = str(typeof raw === 'string' ? raw : '', 1400);
+    const t = str(prose, 1400);
     return t ? { text: t } : null;
   }
   if (obj && (Array.isArray(obj.strengths) || Array.isArray(obj.improvements) || typeof obj.rewrite === 'string')) {
@@ -255,7 +314,7 @@ function parseReply(kind, raw) {
     else f.structure = flags(obj.structure, ['situation', 'task', 'action', 'result']);
     if (f.strengths.length || f.improvements.length || f.rewrite) return f;
   }
-  const text = str(typeof raw === 'string' ? raw : '', 900);
+  const text = str(prose, 900);
   return text ? { text } : null;
 }
 

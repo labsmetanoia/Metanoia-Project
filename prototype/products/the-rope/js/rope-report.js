@@ -213,6 +213,7 @@
             lst(T('Gaps', 'Kekurangan'), f.gaps, function (g) { return '<b>' + esc(g.area || '') + '</b> · ' + esc(g.detail || ''); });
             lst(T('Answer by answer', 'Jawaban demi jawaban'), f.answers, function (v) { return '<b>' + T('Q', 'P') + esc(String(v.n || '')) + ' · ' + esc(v.verdict || '') + '</b> · ' + esc(v.note || '') + (v.better ? '<br><span class="rsx-better">' + esc(T('Stronger: ', 'Lebih kuat: ') + v.better) + '</span>' : ''); });
             lst(T('Next steps', 'Langkah berikutnya'), f.next_steps, esc);
+            if (r.note) out.appendChild(el('p', 'rsim-note', esc(r.note)));
           });
         });
         ai.appendChild(btn); ai.appendChild(err); ai.appendChild(out);

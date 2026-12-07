@@ -81,7 +81,7 @@ function client() {
   ok(r.status === 401 || (r.status === 200 && r.j.user === null), 'the revoked device is signed out', r.status);
 
   /* ── an ADMIN_EMAILS address registered with a password is not an admin until the address is proven ── */
-  const adm = client();
+  const adm = client(); let adminSession = null;   /* the proven admin's own session, for checks that need a signed-in admin */
   if (process.env.D1_SQLITE) { sql('DELETE FROM sessions WHERE user_id IN (SELECT id FROM users WHERE email = ?)', [ADMIN_EMAIL]); sql('DELETE FROM users WHERE email = ?', [ADMIN_EMAIL]); }
   r = await adm('POST', '/api/auth/register', { name: 'Not Yet Admin', email: ADMIN_EMAIL, password: pw, terms: true });
   if (r.status === 201) {
@@ -118,6 +118,7 @@ function client() {
     const realAdmin = client();
     r = await realAdmin('POST', '/api/auth/magic/consume', { token: raw2 });
     ok(r.status === 200 && r.j.user.role === 'admin', 'a proven ADMIN_EMAILS address is an admin', r.j && r.j.user);
+    adminSession = realAdmin;
     r = await realAdmin('GET', '/api/admin/stats');
     ok(r.status === 200 && r.j.actor === ADMIN_EMAIL, 'the proven admin reads the admin API by session', r.status);
     r = await adm('GET', '/api/auth/me');
@@ -347,10 +348,14 @@ function client() {
   ok(r.status === 200 && r.j.device && r.j.device.configured === true && r.j.device.mode === 'admins', 'the admin page sees the on-device mode', r.j && r.j.device);
   r = await m2('GET', '/api/coach?product=the-route');
   ok(r.status === 200 && r.j.device === false, 'a member does not get the on-device AI during the admin pilot', r.j);
+  if (adminSession) {
+    r = await adminSession('GET', '/api/coach?product=the-pack');
+    ok(r.status === 200 && r.j.device === true && r.j.device_pilot === true, 'during the pilot a signed-in admin gets the on-device AI, marked as a pilot (failures then show their technical reason)', r.j);
+  }
   r = await anon('POST', '/api/admin/coach/device', { mode: 'members' }, A);
   ok(r.status === 200 && r.j.mode === 'members', 'the owner opens the on-device AI to members', r.j);
   r = await m2('GET', '/api/coach?product=the-route');
-  ok(r.status === 200 && r.j.device === true && r.j.available === false, 'a member now gets the on-device AI while the cloud coach stays closed', r.j);
+  ok(r.status === 200 && r.j.device === true && r.j.available === false && r.j.device_pilot === false, 'a member now gets the on-device AI while the cloud coach stays closed', r.j);
   r = await m2('GET', '/api/coach?product=the-pack');
   ok(r.status === 200 && r.j.device === true, 'the on-device AI covers The Pack too', r.j);
   r = await anon('GET', '/api/coach?product=the-route');

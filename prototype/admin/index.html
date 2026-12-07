@@ -992,9 +992,9 @@
     localAI().then(function (Lx) {
       if (!Lx) return { ok: false, message: 'the on-device engine did not load' };
       return Lx.support().then(function (s) {
-        if (!s.ok) return { ok: false, message: Lx.message(s.code) };
+        if (!s.ok) return { ok: false, message: Lx.message(s.code) + (s.message ? ' [' + s.message + ']' : '') };
         $('coOut').textContent = 'running ' + s.model.name + ' (' + s.model.id + ') on this device…';
-        return Lx.run($('coKind').value, { question: $('coQ').value, text: $('coText').value, lang: $('coLang').value });
+        return Lx.run($('coKind').value, { question: $('coQ').value, text: $('coText').value, lang: $('coLang').value, detail: true });
       });
     }).then(function (r) {
       b.disabled = false;
