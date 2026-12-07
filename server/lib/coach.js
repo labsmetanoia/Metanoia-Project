@@ -58,6 +58,9 @@ export async function setCoachMode(env, mode, by) {
 
 /* ── the switch for the on-device engine: off, admins only (the pilot) or every member ── */
 export const DEVICE_MODES = ['off', 'admins', 'members'];
+/* Kinds the on-device AI gives to admins only, whatever the switch says: the ATS deep review, whose small model
+   misreads a full-length CV (docs/22, "Quality on a full-length CV"). Empty this list to open them with the rest. */
+export const DEVICE_ADMIN_KINDS = ['ats'];
 export const deviceConfigured = env => env.DEVICE_AI_ENABLED !== 'false' && !!env.DB;
 export async function deviceMode(env) {
   try { const r = await env.DB.prepare("SELECT value FROM site_settings WHERE key = 'device_ai_mode'").first(); return r && DEVICE_MODES.includes(r.value) ? r.value : 'admins'; } catch (e) { return 'off'; }

@@ -345,7 +345,7 @@ function client() {
   r = await anon('POST', '/api/admin/coach/device', { mode: 'admins' }, A);
   ok(r.status === 200 && r.j.mode === 'admins', 'the owner keeps the on-device AI to admins (the pilot)', r.j);
   r = await anon('GET', '/api/admin/coach?days=3', undefined, A);
-  ok(r.status === 200 && r.j.device && r.j.device.configured === true && r.j.device.mode === 'admins', 'the admin page sees the on-device mode', r.j && r.j.device);
+  ok(r.status === 200 && r.j.device && r.j.device.configured === true && r.j.device.mode === 'admins' && (r.j.device.admin_only || []).join() === 'ats', 'the admin page sees the on-device mode and which feature stays with admins', r.j && r.j.device);
   r = await m2('GET', '/api/coach?product=the-route');
   ok(r.status === 200 && r.j.device === false, 'a member does not get the on-device AI during the admin pilot', r.j);
   if (adminSession) {
@@ -356,6 +356,8 @@ function client() {
   ok(r.status === 200 && r.j.mode === 'members', 'the owner opens the on-device AI to members', r.j);
   r = await m2('GET', '/api/coach?product=the-route');
   ok(r.status === 200 && r.j.device === true && r.j.available === false && r.j.device_pilot === false, 'a member now gets the on-device AI while the cloud coach stays closed', r.j);
+  ok(Array.isArray(r.j.device_closed) && r.j.device_closed.join() === 'ats', 'for a member the ATS deep review stays closed on the device', r.j);
+  if (adminSession) { const ra = await adminSession('GET', '/api/coach?product=the-pack'); ok(ra.status === 200 && ra.j.device === true && Array.isArray(ra.j.device_closed) && ra.j.device_closed.length === 0, 'an admin keeps every on-device feature, the ATS deep review included', ra.j); }
   r = await m2('GET', '/api/coach?product=the-pack');
   ok(r.status === 200 && r.j.device === true, 'the on-device AI covers The Pack too', r.j);
   r = await anon('GET', '/api/coach?product=the-route');

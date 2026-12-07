@@ -58,6 +58,19 @@ async function core() {
   ok(C.tokenEstimate('Responsible for the weekly on-time delivery report') >= 9 && C.tokenEstimate('1.250.000') === 9, 'the token estimate errs on the high side', null);
 }
 
+/* js/mt-coach.js: a feature the device keeps for admins (the ATS deep review) is closed to a member while the others stay open */
+async function gating(br) {
+  const see = async (answer, ask) => { const ctx = await br.newContext(); await ctx.route('**/api/coach**', r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(answer) }));
+    const p = await ctx.newPage(); await p.goto(B + '/help.html', { waitUntil: 'domcontentloaded' }); await p.addScriptTag({ url: B + '/js/mt-coach.js' });
+    const r = await p.evaluate(async () => ({ pack: await MT_COACH.statusFor('the-pack'), ats: await MT_COACH.statusFor('the-pack', 'ats'), cv: await MT_COACH.statusFor('the-pack', 'cv') })); if (ask) r.ask = await p.evaluate(() => MT_COACH.request('ats', { question: 'x'.repeat(200), text: 'y'.repeat(400) })); await ctx.close(); return r; };
+  let r = await see({ ok: true, available: false, signed_in: true, device: true, device_pilot: false, device_closed: ['ats'] }, true);
+  ok(r.pack.available && r.pack.engine === 'device' && r.cv.available && r.cv.engine === 'device' && r.ats.available === false && r.ats.signed_in === true && r.ask.ok === false && /not open to members/.test(r.ask.message), 'a member has the device for the other features, not for the ATS deep review', r);
+  r = await see({ ok: true, available: true, trial: false, remaining: 4, per_member: 6, device: true, device_closed: ['ats'] });
+  ok(r.cv.engine === 'device' && r.ats.available && r.ats.engine === 'cloud', 'if the cloud coach is open, it answers the feature the device keeps closed', r);
+  r = await see({ ok: true, available: false, signed_in: true, device: true, device_pilot: true, device_closed: [] });
+  ok(r.ats.available && r.ats.engine === 'device' && r.ats.pilot === true, 'an admin has the ATS deep review on the device', r.ats);
+}
+
 async function all(br, base, check) {
   if (base) B = base; if (check) ok = (c, name, extra) => check(!!c, 'On-device AI: ' + name + (c ? '' : ' → ' + JSON.stringify(extra).slice(0, 300)));
   const FB = { strengths: ['a'], improvements: ['b'], rewrite: 'c', checks: {} };
@@ -82,6 +95,7 @@ async function all(br, base, check) {
   await scenario(br, 'Stop: stops, says so, and the next request works', { plan: [{ tokens: 1, hangAfterTokens: true }, { done: FB }] }, async (p, n) => { const pr = run(p); await p.waitForSelector('.mtl-pill button'); await p.waitForTimeout(100); await p.click('.mtl-pill button'); const r = await Promise.race([pr, new Promise(res => setTimeout(() => res({ timeout: true }), 20000))]); const r2 = await run(p); ok(r.code === 'stopped' && r2.ok, n, { r, r2 }); });
   await scenario(br, 'a load that hangs is ended and reported', { waits: [3000, 3000, 500], loadPlan: [{ t: 'progress', p: 0.3, phase: 'prepare' }], plan: [] }, async (p, n) => { const r = await run(p), s = await state(p); ok(!r.ok && r.code === 'stalled' && /while loading/.test(r.detail) && !(await p.locator('.mtl-veil').count()), n, { r, s }); });
   await scenario(br, 'Indonesian messages', { ls: {}, plan: [{ error: { code: 'long', message: 'x' } }] }, async (p, n) => { await p.evaluate(() => { document.documentElement.lang = 'id'; }); const r = await run(p); ok(/terlalu panjang/.test(r.message), n, r); });
+  await gating(br);
 }
 module.exports = { run: all };
 if (require.main === module) (async () => {
