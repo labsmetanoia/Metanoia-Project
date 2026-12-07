@@ -475,8 +475,8 @@
     <details class="access" id="coach">
       <summary><span class="thumb"><img src="/assets/opt/system-the-rope.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 13.8 9l5.7 1.8-5.7 1.8L12 18.2l-1.8-5.6L4.5 10.8 10.2 9 12 3.5Z"/><path d="M18.5 16.5v4M16.5 18.5h4"/></svg></span><span class="p-txt"><b>AI coach</b> <span class="muted" id="coSummary">trial it, then open it to members</span></span></summary>
       <b style="font-size:13px;display:block;margin-top:10px">On-device AI (free)</b>
-      <p class="muted" style="font-size:12px;margin:2px 0 8px">Runs in each person's own browser with an open model (Qwen3 1.7B, Apache-2.0): no cost, no daily limit, and nothing they write is sent to us. It needs WebGPU (recent Chrome or Edge, Chrome on recent Android, Safari 26) and a one-time download of about 1 GB per device, which each person agrees to first. When it is open to someone, every AI feature uses it instead of the cloud coach.</p>
-      <div class="bar"><select id="coDevMode" aria-label="Who can use the on-device AI"><option value="off">Off</option><option value="admins">Admins only (pilot)</option><option value="members">Every member</option></select> <button class="ghost" id="coDevSave" disabled>Save</button> <span class="muted" id="coDevMsg"></span></div>
+      <p class="muted" style="font-size:12px;margin:2px 0 8px">Runs in each person's own browser with an open model (Qwen3 1.7B, Apache-2.0): no cost, no daily limit, and nothing they write is sent to us. It needs WebGPU (recent Chrome or Edge, Chrome on recent Android, Safari 26) and a one-time download of about 1 GB per device, which each person agrees to first. When it is open to someone, every AI feature uses it instead of the cloud coach. <b>The ATS deep review stays with admins in every setting</b>: on a full-length CV the small model misreads it, so members get the other six features (CV bullet, interview answer, whole interview, plan review, Win Log, Ask AI) and the rule-based ATS reading.</p>
+      <div class="bar"><select id="coDevMode" aria-label="Who can use the on-device AI"><option value="off">Off</option><option value="admins">Admins only (pilot)</option><option value="members">Every member (ATS deep review: admins only)</option></select> <button class="ghost" id="coDevSave" disabled>Save</button> <span class="muted" id="coDevMsg"></span></div>
       <b style="font-size:13px;display:block;margin-top:14px">Cloud coach (Cloudflare Workers AI)</b>
       <p class="muted" style="font-size:13px;margin:4px 0 6px" id="coState"></p>
       <div class="bar"><button class="ghost" id="coToggle" disabled>…</button> <span class="muted" id="coMsg"></span></div>
@@ -963,7 +963,7 @@
       $('coState').textContent = d.pending_migration ? 'Migration 0009 has not run yet.' : !d.configured ? 'The coach is not configured on this host (no AI binding, or COACH_ENABLED is false).'
         : 'Model ' + d.model + (d.mock ? ' (mock, no real model on this host)' : '') + ' · ' + d.per_member + ' reviews a member a day · today ' + d.today.neurons + ' of ' + d.today.budget + ' Neurons used (Cloudflare gives ' + d.free_allowance + ' free a day).';
       var dm = (d.device && d.device.mode) || 'off';
-      $('coSummary').textContent = 'on-device: ' + (dm === 'members' ? 'every member' : dm === 'admins' ? 'admins only (pilot)' : 'off') + ' · cloud: ' + (d.mode === 'on' ? 'open to members' : 'closed to members');
+      $('coSummary').textContent = 'on-device: ' + (dm === 'members' ? 'every member, ATS deep review admins only' : dm === 'admins' ? 'admins only (pilot)' : 'off') + ' · cloud: ' + (d.mode === 'on' ? 'open to members' : 'closed to members');
       $('coDevMode').value = dm; $('coDevSave').disabled = !(d.device && d.device.configured);
       if (d.device && !d.device.configured) $('coDevMsg').textContent = 'switched off on this host (DEVICE_AI_ENABLED is false)';
       $('coToggle').disabled = !d.configured || !!d.pending_migration;
@@ -980,7 +980,7 @@
   $('coKind').addEventListener('change', function () { var k = $('coKind').value; $('coQ').hidden = !CO_Q_LABEL[k]; $('coQ').placeholder = CO_Q_LABEL[k] || ''; $('coText').placeholder = CO_T_LABEL[k]; $('coQ').value = ''; $('coText').value = ''; });
   $('coDevSave').addEventListener('click', function () {
     var m = $('coDevMode').value;
-    if (m === 'members' && !confirm('Open the on-device AI to every signed-in member? Each person is asked before the one-time download of about 1 GB.')) return;
+    if (m === 'members' && !confirm('Open the on-device AI to every signed-in member? They get six features; the ATS deep review stays with admins. Each person is asked before the one-time download of about 1 GB.')) return;
     api('POST', '/coach/device', { mode: m }).then(function (r) { $('coDevMsg').textContent = r.ok ? 'saved: ' + r.data.mode : ((r.data && r.data.error) || ('HTTP ' + r.status)); loadCoach(); });
   });
   function localAI() {

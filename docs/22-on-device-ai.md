@@ -89,7 +89,12 @@ Admin page → Learning & Coach → AI coach → **On-device AI (free)**:
 
 - **Off:** nobody.
 - **Admins only (pilot):** the default. Signed-in admins see the AI features in every product.
-- **Every member:** every signed-in member whose access covers the product.
+- **Every member:** every signed-in member whose access covers the product gets six of the seven features. The
+  ATS deep review stays with admins in every setting (see "Quality on a full-length CV"): a member sees the
+  rule-based ATS reading and a line saying the AI review is not open to members yet. The list of features kept
+  for admins is `DEVICE_ADMIN_KINDS` in `server/lib/coach.js`; the server sends it to the page as
+  `device_closed`, and emptying it opens the ATS deep review with the rest. If the cloud coach is ever opened to
+  members, it answers a feature the device keeps closed.
 
 Every change is in the audit trail (`coach.device`). `DEVICE_AI_ENABLED = "false"` in the environment switches it
 off everywhere without a database change.
@@ -162,13 +167,14 @@ What was changed: a keyword the CV already contains is removed from "missing key
 CV's own text is dropped; evidence that is not in the CV is removed (it already was); the reply must hold at
 least three requirements. Rules cannot repair the model's judgement.
 
-**Consequence.** Keep the switch at "Admins only" while the ATS deep review is in this state, and read it
-critically in the pilot. The short features (CV bullet, interview answer, Ask AI, Win Log, plan review) were
-judged usable on the CPU (below) and are not affected by text length in the same way. Ways forward for the ATS
-review, in order of effort: keep it for admins while the other six open to members; show only what can be
-checked by rule; ask the model about one requirement at a time with the CV lines that mention it, which suits a
-small model; or offer the larger Qwen3 4B to devices that can hold it (about 2.3 GB to download, 3.4 GB of
-graphics memory). The rule-based ATS reading above it on the page does not depend on any of this.
+**Consequence.** The ATS deep review is kept for admins whatever the switch says (8 December), so the switch can
+go to "Every member" for the other six. Read the ATS review critically in the pilot. Of the other six, five work
+on short texts and were judged usable on the CPU (below). The whole practice interview review also reads a long
+text and has not been judged on a full-length transcript with the device build: watch it first once members
+have it. Ways forward for the ATS review beyond keeping it with admins, in order of effort: show only what can
+be checked by rule; ask the model about one requirement at a time with the CV lines that mention it, which
+suits a small model; or offer the larger Qwen3 4B to devices that can hold it (about 2.3 GB to download, 3.4 GB
+of graphics memory). The rule-based ATS reading above it on the page does not depend on any of this.
 
 ## What went wrong on 7 December
 
@@ -213,7 +219,8 @@ the only test of real chips, which is what "Admins only" is for.
 
 ## Tests
 
-- `scripts/qa/api.js`: the switch, the member and guest gates, the pilot marker, the audit row.
+- `scripts/qa/api.js`: the switch, the member and guest gates, the pilot marker, the feature kept for admins, the
+  audit row.
 - `scripts/qa/device-ai.js` (also part of `journeys.js`, so it runs in CI): with a simulated engine, every row of
   "When something goes wrong" in a real browser page, the reply repair at every cut point, and the fitting of
   long texts.

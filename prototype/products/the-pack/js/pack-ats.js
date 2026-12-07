@@ -455,7 +455,7 @@
     ai.innerHTML = '<div class="rp-ai-h">' + SH.ico('sparkles') + '<div><b>' + esc(T('AI deep review', 'Ulasan mendalam AI')) + '</b><span class="rp-beta">AI</span><p>' + esc(T('A recruiter-style model reads both documents and returns each requirement with your evidence, the issues in order of importance, and rewrites that use only your facts.', 'Model bergaya perekrut membaca kedua dokumen dan mengembalikan tiap persyaratan beserta buktimu, masalah sesuai urutan kepentingan, dan tulisan ulang yang hanya memakai faktamu.')) + '</p></div></div>';
     var ab = el('div', 'rp-ai-b'); ai.appendChild(ab);
     ab.appendChild(el('p', 'rp-muted', esc(T('Checking whether the AI coach is open to you…', 'Memeriksa apakah pelatih AI terbuka untukmu…'))));
-    loadCoach().then(function (C) { return C ? C.statusFor('the-pack').then(function (st) { return { C: C, st: st }; }) : { st: { available: false } }; }).then(function (x) {
+    loadCoach().then(function (C) { return C ? C.statusFor('the-pack', 'ats').then(function (st) { return { C: C, st: st }; }) : { st: { available: false } }; }).then(function (x) {
       ab.innerHTML = '';
       if (!x.st.available) { ab.appendChild(el('p', 'rp-muted', esc(x.st.signed_in === false || !x.C ? T('Sign in to ask for the AI deep review. The reading above works without it.', 'Masuk untuk meminta ulasan mendalam AI. Pembacaan di atas tetap berjalan tanpanya.') : T('The AI coach is not open to members yet. The reading above works without it.', 'Pelatih AI belum dibuka untuk anggota. Pembacaan di atas tetap berjalan tanpanya.')))); return; }
       var out = el('div', 'rp-ai-out'), e2 = el('p', 'rp-err');

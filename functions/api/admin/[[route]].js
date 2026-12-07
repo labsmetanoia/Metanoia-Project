@@ -70,7 +70,7 @@ import { runReminders, perRun } from '../../../server/lib/reminders.js';
 import { runLifecycle, lifecyclePreview, lifecycleBudget, LIFECYCLE_DAILY_CAP, LIFECYCLE_MONTHLY_CAP } from '../../../server/lib/lifecycle.js';
 import { LEAD_KINDS as KINDS, LEAD_STATUSES as STATUSES, CLOSED_STATUSES, jakartaDay, leadRow as row, cleanLeadPatch, createManualLead, pipelineSummary, readTemplates, saveTemplates, resetTemplates, convertMentor } from '../../../server/lib/leads.js';
 import { SLUG as PROFILE_SLUG, listProfiles, hideProfile } from '../../../server/lib/profile.js';
-import { coachConfigured, coachMode, setCoachMode, deviceConfigured, deviceMode, setDeviceMode, validate as coachValidate, review as coachReview, report as coachReport } from '../../../server/lib/coach.js';
+import { coachConfigured, coachMode, setCoachMode, deviceConfigured, deviceMode, setDeviceMode, DEVICE_ADMIN_KINDS, validate as coachValidate, review as coachReview, report as coachReport } from '../../../server/lib/coach.js';
 import { PRODUCTS, PLANS, accessMode, readLaunch, betaEndsAt, listEntitlements, resolveAccess, grantEntitlement, revokeEntitlement, grantFounding } from '../../../server/lib/entitlements.js';
 
 const FB_STATUSES = ['new', 'reviewing', 'planned', 'done', 'declined'];
@@ -312,7 +312,7 @@ export async function onRequestGet({ request, env, params }) {
 
   if (route === 'coach') {
     const days = Math.min(60, Math.max(1, parseInt(url.searchParams.get('days') || '14', 10) || 14));
-    return json({ ok: true, configured: coachConfigured(env), binding: !!env.AI, mock: env.COACH_MOCK === '1', mode: await coachMode(env), device: { configured: deviceConfigured(env), mode: deviceConfigured(env) ? await deviceMode(env) : 'off' }, ...(await coachReport(env, days)) });
+    return json({ ok: true, configured: coachConfigured(env), binding: !!env.AI, mock: env.COACH_MOCK === '1', mode: await coachMode(env), device: { configured: deviceConfigured(env), mode: deviceConfigured(env) ? await deviceMode(env) : 'off', admin_only: DEVICE_ADMIN_KINDS }, ...(await coachReport(env, days)) });
   }
 
   if (route === 'trends') {

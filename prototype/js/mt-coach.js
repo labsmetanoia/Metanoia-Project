@@ -14,7 +14,8 @@
  *   MT_COACH.open({ kind: 'interview' | 'cv', question, text })   the dialog
  *   MT_COACH.attachDebrief(container, [{ q, a }], lang)            The Rope: a "review this answer" row per answer
  *   <button data-coach-open hidden>…</button>                      shown, and wired, only when the coach is available
- *   MT_COACH.statusFor(product) → Promise<{ available, engine, remaining, per_member }>   per product (the-pack, the-rope, the-route)
+ *   MT_COACH.statusFor(product, kind?) → Promise<{ available, engine, remaining, per_member }>   per product (the-pack, the-rope,
+ *                                             the-route); with a kind, for that feature (the ATS deep review can be closed alone)
  *   MT_COACH.privacy(st, many) → string                                       the line on where the text goes, for this engine
  *   MT_COACH.request(kind, { question, text }) → Promise<{ ok, feedback } | { ok: false, message }>   for tools that draw the answer
  *
@@ -34,8 +35,11 @@
   /* the server says which engine this visitor may use; the device engine wins when both are open, because it is free */
   function norm(j) {
     j = j || {};
-    if (j.device) return { available: true, engine: 'device', signed_in: true, remaining: null, per_member: null, pilot: !!j.device_pilot };
-    if (j.available && j.trial === false) { j.engine = 'cloud'; return j; }
+    var cloud = j.available && j.trial === false;
+    /* `closed`: kinds the device does not give this visitor (kept for admins); for those the cloud coach answers if it is open */
+    if (j.device) return { available: true, engine: 'device', signed_in: true, remaining: null, per_member: null, pilot: !!j.device_pilot, closed: j.device_closed || [],
+      cloud: cloud ? { available: true, engine: 'cloud', signed_in: true, trial: false, remaining: j.remaining, per_member: j.per_member } : null };
+    if (cloud) { j.engine = 'cloud'; return j; }
     return { available: false, signed_in: j.signed_in };
   }
   /* what a member should know about a review from the device: the text was shortened to fit, or the reply ran out of room */
@@ -90,7 +94,9 @@
 
   var statusBy = {};
   /* availability per product: the newer kinds belong to The Pack (ats) or The Route (plan, win, ask) */
-  function statusFor(product) {
+  function forKind(st, kind) { return kind && st && st.engine === 'device' && (st.closed || []).indexOf(kind) >= 0 ? (st.cloud || { available: false, signed_in: true }) : st; }
+  function statusFor(product, kind) {
+    if (kind) return statusFor(product).then(function (st) { return forKind(st, kind); });
     if (!product || product === 'the-rope') return getStatus();
     if (statusBy[product]) return Promise.resolve(statusBy[product]);
     return fetch('/api/coach?product=' + encodeURIComponent(product), { credentials: 'same-origin', headers: { accept: 'application/json' } })
@@ -101,7 +107,10 @@
   /* one request for a tool that draws the answer itself: resolves { ok, feedback, remaining } or { ok: false, message } */
   function request(kind, payload) {
     payload = payload || {};
-    return statusFor(PRODUCT_OF[kind]).then(function (st) {
+    return statusFor(PRODUCT_OF[kind]).then(function (base) {
+      var st = forKind(base, kind);
+      /* a feature the device keeps for admins, with no cloud coach to answer instead */
+      if (st !== base && !st.available) return { ok: false, message: T('This AI review is not open to members yet.', 'Ulasan AI ini belum dibuka untuk anggota.') };
       if (st && st.engine === 'device') return loadLocal().then(function (Lx) {
         if (!Lx) return { ok: false, message: T('The on-device AI could not start. Reload the page and try again.', 'AI di perangkat belum bisa dimulai. Muat ulang halaman lalu coba lagi.') };
         /* while the on-device AI is open to admins only, a failure also shows its technical reason */
