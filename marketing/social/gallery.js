@@ -22,7 +22,7 @@ const copy = {
   liAbout: 'Most of what decides a job search is rarely taught: how a CV is actually read, how an interview answer is scored, how a role is filled before it is ever posted.\n\nMetanoia Labs is career preparation for students, graduates and early professionals. Five products, one system:\n\nThe Map: know yourself and how you work\nThe Pack: CV, ATS, LinkedIn, letters, tests\nThe Rope: interview practice, through to the offer\nThe Route: the first 90 days and after\nThe Compass: your readiness, read from evidence\n\nLessons in English and Bahasa Indonesia, with short films, practice tools and worked examples.\n\nBasecamp is free, always. A membership pass opens the five products, paid once, with no automatic renewal.\n\nmetanoialabs.net',
   liLink: 'https://metanoialabs.net/?utm_source=linkedin&utm_medium=social&utm_campaign=page'
 };
-const data = JSON.stringify({ items, profile: man.profile, copy }).replace(/</g, '\\u003c');
+const data = JSON.stringify({ items, profile: man.profile, copy, preview: man.preview || null }).replace(/</g, '\\u003c');
 
 const html = `<title>Metanoia Social Kit</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -49,6 +49,8 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
 nav a{font:700 .82rem/1 var(--label);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);padding:10px 14px}
 nav a:hover,nav a:focus-visible{border-color:var(--gold);outline:none}
 section{display:flex;flex-direction:column;gap:18px}
+.look{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:26px;align-items:start}.look img{width:100%;height:auto;border:1px solid var(--line)}
+@media (max-width:820px){.look{grid-template-columns:minmax(0,1fr)}}
 .steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px;max-width:70ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
 .asset{display:flex;flex-direction:column;gap:8px;min-width:0}
@@ -79,10 +81,23 @@ button:hover{filter:brightness(1.08)}button:focus-visible{outline:2px solid var(
   <header class="top">
     <span class="kick">Metanoia Labs · social kit · month one</span>
     <h1>Four weeks of posts, in the order they go out</h1>
-    <p class="lead">Instagram in Indonesian, LinkedIn in English. Every post is drawn in the site's own design system and written from a lesson. Copy the caption, save the files, post.</p>
+    <p class="lead">Instagram in Indonesian, LinkedIn in English. Every post opens on a picture: a chart, a mock-up or a collage, in the site's own navy, gold and paper, and written from a lesson. Copy the caption, save the files, post.</p>
     <p class="facts" id="facts"></p>
-    <nav aria-label="Sections"><a href="#setup">Set-up</a><a href="#profile">Profile</a><a href="#week-0">First post</a><a href="#week-1">Week 1</a><a href="#week-2">Week 2</a><a href="#week-3">Week 3</a><a href="#week-4">Week 4</a></nav>
+    <nav aria-label="Sections"><a href="#look">The look</a><a href="#setup">Set-up</a><a href="#profile">Profile</a><a href="#week-0">First post</a><a href="#week-1">Week 1</a><a href="#week-2">Week 2</a><a href="#week-3">Week 3</a><a href="#week-4">Week 4</a></nav>
   </header>
+
+  <section id="look">
+    <span class="kick">The look</span>
+    <h2>The profile after four weeks</h2>
+    <div class="look"><img id="gridimg" alt="The Instagram profile grid after four weeks: seventeen covers in navy, gold and paper" loading="lazy">
+      <ul class="steps">
+        <li><b>A picture first.</b> Each cover shows the thing the lesson is about: a ranked applicant list, a CV with one line rewritten, a 60-second clock, a scoresheet, a route up the mountain.</li>
+        <li><b>Two looks, alternating.</b> Night navy and warm paper take turns from post to post, so the grid reads as one set.</li>
+        <li><b>Collage from your own pictures.</b> Hands, the compass, the climbers and the mountain are cut from the site's photographs and artwork; the photographs are set in monochrome on a gold disc.</li>
+        <li><b>One frame.</b> Series mark top-left, slide count top-right, the site address and the source lesson along the bottom.</li>
+        <li><b>The site's own type.</b> Playfair Display headlines with one phrase in gold italic, Roboto Condensed labels, Inter text, Caveat for a note by hand.</li>
+      </ul></div>
+  </section>
 
   <section id="setup">
     <span class="kick">Set-up</span>
@@ -141,6 +156,8 @@ button:hover{filter:brightness(1.08)}button:focus-visible{outline:2px solid var(
     };
   }
 
+  var gi = document.getElementById('gridimg'); if (D.preview) gi.src = D.preview.file; else document.getElementById('look').hidden = true;
+
   /* profile */
   var assets = document.getElementById('assets');
   D.profile.forEach(function (a) {
@@ -198,5 +215,6 @@ const files = [];
 man.posts.forEach(p => { p.files.forEach(f => files.push(`${p.dir}/${f}`)); if (p.pdf) files.push(`${p.dir}/${p.pdf}`); });
 man.reels.forEach(r => { files.push(r.video, r.cover); });
 man.profile.forEach(a => files.push(a.file));
+if (man.preview) files.push(man.preview.file);
 fs.writeFileSync(path.join(OUT, 'files.json'), JSON.stringify(files));
 console.log('index.html', (html.length / 1024).toFixed(0) + ' KB,', files.length, 'files beside it,', (files.reduce((s, f) => s + fs.statSync(path.join(OUT, f)).size, 0) / 1048576).toFixed(0) + ' MB');

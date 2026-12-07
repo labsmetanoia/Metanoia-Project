@@ -1,7 +1,7 @@
 /* Renders the social kit into marketing/social/out/ (not committed: run this to rebuild it).
  *
  *   node marketing/social/build.js                 everything
- *   node marketing/social/build.js posts           the carousels only   (also: profile, reels)
+ *   node marketing/social/build.js posts           the carousels only   (also: profile, reels, preview)
  *   node marketing/social/build.js posts t1-ats    one post
  *   ALL_PNG=1 …                                    also writes every LinkedIn slide as a picture (the document post needs only the PDF)
  *
@@ -12,6 +12,7 @@
  * out/linkedin/<week>-<series>-<slug>/<slug>.pdf + 01.png + post.txt  the same slides in English, as a document post
  * out/reels/<week>-<film>.mp4 + cover.png + caption.txt             1080 × 1920
  * out/profile/…                                                     avatars, LinkedIn banner, highlight covers
+ * out/preview/instagram-grid.png                                    how the Instagram profile looks after four weeks
  * out/manifest.json                                                 everything above, for the gallery page
  */
 const fs = require('fs');
@@ -36,7 +37,7 @@ async function carousels(br) {
     const wk = p.week ? 'w' + p.week : 'w0';
     for (const [lang, channel] of [['id', 'instagram'], ['en', 'linkedin']]) {
       const slides = p.slides[lang], name = `${wk}-${p.series}-${p.slug}`, dir = mk(path.join(OUT, channel, name));
-      const html = K.page(slides.map((s, i) => K.slide(s, { series: M.SERIES[p.series][lang], no: p.no, i: i + 1, n: slides.length, lang, seed: n * 13 + 5, swipe: lang === 'id' ? 'Geser' : 'Swipe' })));
+      const html = K.page(slides.map((s, i) => K.slide(s, { series: M.SERIES[p.series][lang], no: p.no, i: i + 1, n: slides.length, lang, seed: n * 13 + 5, theme: p.look, closing: p.closing, source: p.source })));
       await page.setContent(html, { waitUntil: 'load' }); await page.evaluate(() => document.fonts.ready);
       const els = await page.$$('.slide'); const files = [];
       for (const [i, el] of els.entries()) {
@@ -75,8 +76,8 @@ async function profile(br) {
   await shot('avatar-1080.png', 1080, 1080, 1, K.topo(3, 1080, 1080, K.C.gold, 0.12) + mark(700), '', 'Instagram profile picture. The mark sits inside the circle Instagram crops to.');
   await shot('avatar-400.png', 400, 400, 1, mark(270), '', 'LinkedIn page logo.');
   await shot('linkedin-banner-1128x191.png', 1128, 191, 2,
-    K.topo(11, 1128, 191, K.C.gold, 0.2) + `<div class="b"><div class="l">${K.lockup(54)}</div><div class="r"><b>The map you were never given.</b><span>Career preparation for students, graduates and early professionals · metanoialabs.net</span></div></div>`,
-    `.b{position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;gap:46px;padding:0 54px 0 300px}.lock{display:flex;align-items:center;gap:14px}.lbar{width:1.5px;height:44px;background:currentColor;opacity:.3}.wm{display:flex;flex-direction:column;align-items:flex-end}.mark{font:700 25px/1 'Roboto Condensed';letter-spacing:.3em;text-transform:uppercase;margin-right:-.3em}.labs{font:700 12px/1 'Roboto Condensed';letter-spacing:.5em;text-transform:uppercase;margin-top:7px;margin-right:-.5em;color:${K.C.gold}}.r{display:flex;flex-direction:column;gap:9px;text-align:right}.r b{font:700 33px/1.1 'Playfair Display',serif;white-space:nowrap;color:${K.C.paper}}.r span{font:400 17px/1.2 'Roboto Condensed';letter-spacing:.05em;color:${K.C.mutedD}}`,
+    K.topo(11, 1128, 191, K.C.gold, 0.16) + `<div class="mt im-mountain"></div><div class="b"><div class="l">${K.lockup(54)}</div><div class="r"><b>The map you were <em>never given.</em></b><span>Career preparation for students, graduates and early professionals · metanoialabs.net</span></div></div>`,
+    `${K.ART_CSS}.mt{position:absolute;right:-90px;bottom:-40px;width:600px;height:225px;background-position:center;background-size:contain;background-repeat:no-repeat;opacity:.95;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}.b{position:absolute;inset:0;display:flex;align-items:center;gap:44px;padding:0 0 0 300px}.lock{display:flex;align-items:center;gap:14px}.lbar{width:1.5px;height:44px;background:currentColor;opacity:.3}.wm{display:flex;flex-direction:column;align-items:flex-end}.mark{font:700 25px/1 'Roboto Condensed';letter-spacing:.3em;text-transform:uppercase;margin-right:-.3em}.labs{font:700 12px/1 'Roboto Condensed';letter-spacing:.5em;text-transform:uppercase;margin-top:7px;margin-right:-.5em;color:${K.C.gold}}.r{display:flex;flex-direction:column;gap:9px}.r b{font:700 31px/1.1 'Playfair Display',serif;white-space:nowrap;color:${K.C.paper}}.r em{font-style:italic;font-weight:600;color:${K.C.bright}}.r span{font:400 15.5px/1.2 'Roboto Condensed';letter-spacing:.05em;color:${K.C.mutedD};max-width:330px}`,
     'LinkedIn page cover, at twice the size LinkedIn asks for. The left 300 px stay clear for the logo that overlaps the cover.');
   for (const [key, id, en] of [['start', 'Mulai', 'Start'], ['cv', 'CV & ATS', 'CV & ATS'], ['room', 'Wawancara', 'Interviews'], ['films', 'Satu Menit', 'One Minute'], ['free', 'Gratis', 'Free']]) {
     await shot(`highlight-${key}.png`, 1080, 1920, 1,
@@ -103,12 +104,18 @@ function captionFont() {
 async function reels(br) {
   const dir = mk(path.join(OUT, 'reels')), fonts = captionFont(), list = [];
   const ctx = await br.newContext({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 }); const page = await ctx.newPage();
-  const frame = (r, poster) => `<!doctype html><html><head><meta charset="utf-8"><style>${K.FONT_CSS}*{box-sizing:border-box;margin:0;padding:0}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:radial-gradient(120% 70% at 85% 0%,#16233B 0%,${K.C.navy} 46%,${K.C.deep} 100%);color:${K.C.paper}}.topo{position:absolute;inset:0}
-    .tag{position:absolute;left:70px;top:258px;background:${K.C.gold};color:#14100A;font:700 27px/1 'Roboto Condensed';letter-spacing:.16em;text-transform:uppercase;padding:14px 19px 13px;transform:rotate(-1.2deg)}
-    h1{position:absolute;left:70px;right:70px;top:340px;height:230px;display:flex;align-items:flex-end;font:700 62px/1.1 'Playfair Display',serif}h1 em{font-style:normal;color:${K.C.bright}}
-    .v{position:absolute;left:0;top:612px;width:1080px;height:608px;background:#000 center/cover no-repeat;box-shadow:0 0 0 3px ${K.C.gold}}
-    .foot{position:absolute;left:70px;right:70px;top:1560px;display:flex;justify-content:space-between;align-items:center}.lock{display:flex;align-items:center;gap:15px}.lbar{width:1.5px;height:46px;background:currentColor;opacity:.3}.wm{display:flex;flex-direction:column;align-items:flex-end}.mark{font:700 27px/1 'Roboto Condensed';letter-spacing:.3em;text-transform:uppercase;margin-right:-.3em}.labs{font:700 12.5px/1 'Roboto Condensed';letter-spacing:.5em;text-transform:uppercase;margin-top:7px;margin-right:-.5em;color:${K.C.gold}}.src{font:500 24px/1 'Roboto Condensed';letter-spacing:.08em;color:${K.C.mutedD}}
-    </style></head><body>${K.topo(r.week * 9, 1080, 1920, K.C.gold, 0.14)}<span class="tag">${K.esc(M.SERIES.minute.id)} · ${K.esc(r.source)}</span><h1><span>${K.md(r.title.id)}</span></h1><div class="v"${poster ? ` style="background-image:url(data:image/jpeg;base64,${poster})"` : ''}></div><div class="foot">${K.lockup(58)}<span class="src">metanoialabs.net</span></div></body></html>`;
+  const frame = (r, poster) => `<!doctype html><html><head><meta charset="utf-8"><style>${K.FONT_CSS}*{box-sizing:border-box;margin:0;padding:0}body{width:1080px;height:1920px;overflow:hidden;position:relative;color:${K.C.paper};
+      background:radial-gradient(70% 36% at 88% 2%,rgba(60,88,150,.42) 0%,rgba(60,88,150,0) 70%),radial-gradient(70% 30% at 0% 100%,rgba(201,168,76,.16) 0%,rgba(201,168,76,0) 70%),linear-gradient(180deg,#0D1528 0%,${K.C.navy} 45%,#070C18 100%)}
+    body::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:54px 54px}
+    .topo{position:absolute;inset:0}
+    .ser{position:absolute;left:70px;top:250px;display:flex;align-items:center;gap:14px;font:500 34px/1 'Roboto Condensed',sans-serif}.ser .sb{font-weight:300}.ser i{width:2px;height:32px;background:currentColor;opacity:.35}.ser .sn{font-weight:700;color:${K.C.bright}}
+    .lesson{position:absolute;right:70px;top:258px;font:600 24px/1 'Roboto Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:${K.C.mutedD}}
+    h1{position:absolute;left:70px;right:70px;top:330px;height:240px;display:flex;align-items:flex-end;font:700 76px/1.08 'Playfair Display',serif;letter-spacing:-.012em}h1 em{font-style:italic;font-weight:600;color:${K.C.bright}}
+    .v{position:absolute;left:0;top:612px;width:1080px;height:608px;background:#000 center/cover no-repeat;box-shadow:0 -4px 0 ${K.C.gold},0 4px 0 ${K.C.gold},0 40px 80px rgba(0,0,0,.5)}
+    .play{position:absolute;left:470px;top:1150px;width:140px;height:140px;border-radius:50%;background:linear-gradient(135deg,${K.C.bright},${K.C.gold} 55%,#A8842E);display:flex;align-items:center;justify-content:center;padding-left:8px;box-shadow:0 0 0 12px rgba(11,17,32,.85),0 24px 50px rgba(0,0,0,.5)}
+    .under{position:absolute;left:0;right:0;top:1330px;text-align:center}.under b{display:block;font:600 italic 58px/1.1 'Playfair Display',serif;color:${K.C.bright}}.under span{display:block;margin-top:16px;font:600 26px/1 'Roboto Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:${K.C.mutedD}}
+    .foot{position:absolute;left:70px;right:70px;top:1570px;display:flex;justify-content:space-between;align-items:center;font:700 25px/1 'Roboto Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase}.foot span:last-child{color:${K.C.bright}}
+    </style></head><body>${K.topo(r.week * 9, 1080, 1920, K.C.gold, 0.1)}<div class="ser">${K.glyph(50)}<span class="sb">Metanoia</span><i></i><span class="sn">${K.esc(M.SERIES.minute.id)}</span></div><span class="lesson">${K.esc(r.source)}</span><h1><span>${K.md(r.title.id)}</span></h1><div class="v"${poster ? ` style="background-image:url(data:image/jpeg;base64,${poster})"` : ''}></div>${poster ? `<div class="play"><svg width="64" height="64" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#14100A"/></svg></div><div class="under"><b>Tonton satu menit</b><span>Film pelajaran · teks Indonesia</span></div>` : ''}<div class="foot"><span>metanoialabs.net</span><span>Basecamp gratis</span></div></body></html>`;
   for (const r of M.reels) {
     if (only && r.id !== only) continue;
     const base = path.join(FILMS, r.film + '-id'), name = `w${r.week}-${r.film}`, bg = path.join(dir, name + '-frame.png'), cover = path.join(dir, name + '-cover.png'), out = path.join(dir, name + '.mp4'), sub = path.join(dir, name + '.ass');
@@ -126,6 +133,22 @@ async function reels(br) {
   await ctx.close(); return list;
 }
 
+/* ── the Instagram profile grid after four weeks: the pinned post first, then newest first ── */
+async function preview(br, man) {
+  const dir = mk(path.join(OUT, 'preview')), order = { trail: 0, ba: 1, room: 2 }, ig = man.posts.filter(p => p.channel === 'instagram'), seq = [];
+  for (const w of [1, 2, 3, 4]) {
+    ig.filter(p => p.week === w).sort((a, b) => order[a.series] - order[b.series]).forEach(p => seq.push({ src: `${p.dir}/01.png` }));
+    const r = man.reels.find(x => x.week === w); if (r) seq.push({ src: r.cover, reel: true });
+  }
+  const tiles = ig.filter(p => p.week === 0).map(p => ({ src: `${p.dir}/01.png` })).concat(seq.reverse());
+  const uri = f => `data:image/png;base64,${fs.readFileSync(path.join(OUT, f)).toString('base64')}`;
+  const ctx = await br.newContext({ viewport: { width: 1080, height: 800 }, deviceScaleFactor: 1 }); const page = await ctx.newPage();
+  await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>*{box-sizing:border-box;margin:0}body{width:1080px;background:#fff;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}div{aspect-ratio:4/5;background:center/cover no-repeat}div.reel{background-size:100% auto;background-position:center 46%}</style></head><body>${tiles.map(t => `<div class="${t.reel ? 'reel' : ''}" style="background-image:url(${uri(t.src)})"></div>`).join('')}</body></html>`, { waitUntil: 'load' });
+  await page.screenshot({ path: path.join(dir, 'instagram-grid.png'), fullPage: true }); await ctx.close();
+  console.log('preview', tiles.length, 'tiles');
+  return { file: 'preview/instagram-grid.png', tiles: tiles.length };
+}
+
 (async () => {
   mk(OUT);
   const br = await chromium.launch({ executablePath: process.env.CHROME || (fs.existsSync('/opt/pw-browsers/chromium') ? '/opt/pw-browsers/chromium' : undefined) });
@@ -133,6 +156,7 @@ async function reels(br) {
   if (what === 'all' || what === 'posts') { const l = await carousels(br); man.posts = only ? (man.posts || []).filter(x => x.id !== only).concat(l) : l; }
   if (what === 'all' || what === 'profile') man.profile = await profile(br);
   if (what === 'all' || what === 'reels') { const l = await reels(br); man.reels = only ? (man.reels || []).filter(x => x.id !== only).concat(l) : l; }
+  if ((what === 'all' || what === 'preview') && man.posts && man.reels) man.preview = await preview(br, man);
   man.calendar = M.calendar; man.series = M.SERIES;
   fs.writeFileSync(mf, JSON.stringify(man, null, 1));
   await br.close();
