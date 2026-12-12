@@ -318,6 +318,10 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
   .chapter{font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:14px}
   .content h2{font-family:var(--serif);font-weight:600;letter-spacing:.002em;
       font-size:clamp(1.85rem,4.4vw,3.25rem);margin-top:14px;max-width:17em;line-height:1.14}
+  .pgap{display:block;height:.7em}   /* a paragraph break inside one translated string */
+  /* the Indonesian ledes of the storm and the sunrise are two paragraphs: the full width of the card row keeps the cards on the first screen */
+  html[lang="id"] body:not(.m) #climb .lede,html[lang="id"] body:not(.m) #summit .lede{max-width:58em;font-size:clamp(.9rem,1.2vw,1.02rem);line-height:1.58;margin-top:14px;text-wrap:pretty}
+  html[lang="id"] body:not(.m) #climb .lede .pgap,html[lang="id"] body:not(.m) #summit .lede .pgap{height:.5em}
   .content .lede{font-size:clamp(1rem,1.5vw,1.16rem);color:var(--muted);max-width:33.5em;margin-top:20px;
       line-height:1.72;letter-spacing:.004em}
   .content .lede:empty{display:none;margin:0}
@@ -363,8 +367,9 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
   .boot .brand .labs{animation:labsIn .9s ease 1s both,labsGlow 5s ease-in-out 2s infinite}
   #call h1{font-size:clamp(2.2rem,min(5.3vw,7.2vh),4.6rem);text-transform:uppercase;letter-spacing:-.015em;line-height:1.06;font-weight:800;text-shadow:0 2px 26px rgba(5,10,18,.45)}
   #call h1 em{font-style:normal;color:var(--accent-text)}
-  /* the Indonesian subhead is longer: a wider measure keeps it to three lines on a desktop */
-  html[lang="id"] body:not(.m) #call .sub{max-width:35em}
+  /* the Indonesian subhead is two paragraphs: a wider measure and a smaller size keep the hero to one screen */
+  html[lang="id"] body:not(.m) #call .sub{max-width:48em;font-size:clamp(.84rem,min(1.1vw,2vh),1rem);line-height:1.56;margin-top:clamp(8px,1.6vh,16px)}
+  html[lang="id"] body:not(.m) #call .sub .pgap{height:.45em}
   #call .whisper{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.05rem,2vw,1.4rem);color:var(--muted);margin-bottom:20px;letter-spacing:.01em;text-wrap:balance;max-width:30em}
   #call .sub{font-size:clamp(1rem,min(1.6vw,1.9vh),1.28rem);color:color-mix(in srgb,var(--text) 88%,transparent);max-width:29em;margin-top:24px;line-height:1.65;letter-spacing:.004em;text-shadow:0 1px 16px rgba(5,10,18,.5)}
   .cta{display:inline-flex;align-items:center;gap:12px;margin-top:32px;text-decoration:none;font-weight:600;font-size:15.5px;
@@ -2589,7 +2594,7 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'hint':"Gulir untuk mengikuti ekspedisinya",
       'hero.whisper':"Di balik kabut itu, ada dirimu yang sudah sampai di puncak.",
       'hero.l1':"Masa depanmu",'hero.l2':"tak semestinya",'hero.l3':"ditempuh <em>sendiri.</em>",
-      'hero.sub':"Persiapan karier untuk mahasiswa, lulusan baru, dan profesional di seluruh dunia: arah, lamaran, wawancara, dan langkah berikutnya, dalam satu sistem.",
+      'hero.sub':"Platform Pengembangan Karier Terintegrasi untuk mahasiswa, fresh graduates, dan professionals yang membantu setiap individu mempersiapkan perjalanan karier secara lebih terarah.<span class='pgap'></span>Melalui satu platform, pengguna dapat mengenali potensi dan kekuatan diri (self-discovery) untuk menentukan arah karier, mempersiapkan dokumen lamaran kerja, berlatih menghadapi proses wawancara, hingga menyusun career development plan untuk mencapai tujuan profesional jangka panjang.",
       'hero.cta':'Mulai Pendakian','hero.cta2':'Kerjakan Career Map · 15 menit',
       'nav.cta':'Kerjakan Career Map','nav.cta2':"Kerjakan Career Map Gratis →",
       'climb.cta':'Temukan titik awalmu: gratis, 15 menit',
@@ -2614,7 +2619,7 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'prep.c5s':'Navigasi Berkelanjutan',
       'climb.ch':"Bab II · Cuaca memburuk",'climb.eye':'Pendakian',
       'climb.h2':'Dua ratus lamaran, tanpa satu pun jawaban. Inilah badainya.',
-      'climb.lede':"Ditolak. Tidak dikabari. Keraguan yang terdengar seperti suaramu sendiri. Di titik inilah kebanyakan pendaki berbalik arah, bukan karena lemah, melainkan karena mendaki sendirian. Kamu tidak akan sendirian.",
+      'climb.lede':"Ditolak. Di-ghosting. Keraguan mulai muncul, bahkan suara dalam dirimu sendiri mulai mempertanyakan apakah kamu mampu melanjutkan perjalanan ini. Di titik inilah banyak orang memilih untuk berhenti dan kehilangan motivasi. Bukan karena mereka tidak cukup kuat, tetapi karena mereka merasa harus menghadapi semuanya sendirian.<span class='pgap'></span>Bersama Metanoia Labs, kamu tidak harus melewati perjalanan ini sendirian. Kami hadir untuk mendampingi, membangun kembali kepercayaan dirimu, dan membantumu melangkah lebih dekat menuju karier yang kamu impikan.",
       'climb.c1k':'Pelatih Wawancara','climb.c1h':"Pemandu di setiap tanjakan",
       'climb.h2a':'Dua ratus lamaran, tanpa satu pun jawaban.','climb.h2b':'Inilah badainya.',
       'climb.s4':'Matahari terbit','climb.s5':"Pegunungan di kejauhan",
@@ -2626,8 +2631,8 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'climb.c3p':"Program untuk bangkit setelah ditolak dan latihan kepercayaan diri. Badai memang bagian dari rute, dan tak ada nilai yang turun saat cuaca memburuk.",
       'climb.voice':"“Kamu tidak gagal. <em>Selama ini kamu hanya mendaki tanpa tim.</em>”",
       'base.ch':"Bab III · Malam tiba, api unggun menyala",'base.eye':'Basecamp',
-      'base.h2':"Setiap kisah pendakian pertama kali diceritakan di sekeliling api unggun.",
-      'base.h2a':"Setiap kisah pendakian pertama kali diceritakan",'base.h2b':'di sekeliling api unggun.',
+      'base.h2':"Setiap kisah pendakian pertama kali diceritakan di basecamp.",
+      'base.h2a':"Setiap kisah pendakian pertama kali diceritakan",'base.h2b':'di basecamp.',
       'base.ph':'Yang terjadi di sini',
       'base.p1':"Membangun kepercayaan & jejaring",'base.p2':"Belajar dari kisah nyata",
       'base.p1d':"Orang sungguhan. Obrolan sungguhan. Hubungan yang bertahan lama.",
@@ -2651,7 +2656,7 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'base.n2':'Dicari: pemandu','base.n2d':"Pernah sampai di puncak? Di sekeliling api unggun ini selalu ada tempat untuk satu suara lagi.",
       'base.n3':"Gratis untuk memulai",'base.n3d':"Basecamp gratis, selamanya, begitu juga pelajaran pertama setiap produk.",
       'summit.ch':'Bab IV · Matahari terbit','summit.h2':'Kapan kamu bisa mulai?',
-      'summit.lede':"Empat kata, dan langit pun berubah. Karyamu sudah berbicara sebelum orang bertanya dari mana asalmu. Wawancaranya sudah pernah kamu latih. Tawaran kerjanya kamu negosiasikan seperti orang yang berpengalaman, karena bersama kami, kamu memang sudah pernah menjalaninya.",
+      'summit.lede':"Jadilah kandidat yang membiarkan kualitas dan hasil karyamu berbicara lebih dulu, bahkan sebelum orang lain bertanya tentang dirimu. Bangun kepercayaan diri melalui interview skills yang telah kamu latih dan asah bersama kami.<span class='pgap'></span>Hadapi negosiasi job offer dengan percaya diri, layaknya seorang profesional berpengalaman. Karena bersama Metanoia Labs, kamu tidak hanya mempelajari teorinya, tetapi juga mendapatkan pengalaman dan simulasi yang membuatmu lebih siap menghadapi situasi nyata.",
       'summit.s1':"Kesiapan saat di puncak",'summit.s2':"Tawaran kerja di tangan",'summit.s3':"Hari mendaki",'summit.s4':'Yang berubah',
       'summit.voice':"“Sejak awal, tujuannya bukan pemandangan dari puncak. <em>Lihatlah dirimu yang terbentuk sepanjang pendakian.</em>”",
       'summit.eye':'Puncak',
@@ -2697,14 +2702,14 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'mpt.n3':"Aku ingin jadi lebih baik",'mpt.n3d':"Keterampilan, komunikasi, kebiasaan, dan AI di dunia kerja.",
       'mpt.n4':"Aku ingin memahami pasar kerja",'mpt.n4d':"Industri, perusahaan, dan pasar kerja, dibahas apa adanya.",
       'page.back':'← Kembali ke Basecamp',
-      'hero.sub@m':"Persiapan karier untuk mahasiswa, lulusan baru, dan profesional di seluruh dunia, dalam satu sistem.",
+      'hero.sub@m':"Platform Pengembangan Karier Terintegrasi untuk mahasiswa, fresh graduates, dan professionals yang membantu setiap individu mempersiapkan perjalanan karier secara lebih terarah.",
       'prep.lede@m':"Ranselmu terisi: asesmen yang menunjukkan titik awalmu yang sebenarnya, lalu rute khusus menuju posisi incaranmu.",
       'prep.g1p@m':"Kenali dirimu dulu: pemahaman diri yang diubah menjadi arah.",
       'prep.g2p@m':"CV, ATS, psikotes, simulasi wawancara.",
       'prep.g3p@m':"Pengalaman yang membuatmu menonjol, dibangun dengan sengaja.",
       'prep.g4p@m':"Arah karier dirancang, tahun pertama dikuasai, langkah kedua direncanakan.",
       'prep.g5p@m':"Pantau kesiapanmu dari semester ke semester.",
-      'climb.lede@m':"Ditolak. Tidak dikabari. Ragu. Di sinilah banyak pendaki berbalik arah, karena mendaki sendirian. Kamu tidak.",
+      'climb.lede@m':"Ditolak. Di-ghosting. Keraguan mulai muncul. Di titik inilah banyak orang memilih untuk berhenti, karena merasa harus menghadapi semuanya sendirian. Bersama Metanoia Labs, kamu tidak harus melewati perjalanan ini sendirian.",
       'climb.c1p@m':"Latihan wawancara dengan umpan balik malam ini juga. Ada pula pelatih AI, masih beta, untuk anggota.",
       'climb.c2p@m':"Simulasi wawancara bersama rekan setahap, dipertemukan langsung oleh tim kami untuk saat ini.",
       'climb.c3p@m':'Badai memang bagian dari rute. Kami melatihmu menghadapinya.',
@@ -2712,7 +2717,7 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'base.c1p@m':"Kelompok kecil di satu rute; dibuka bersama angkatan penuh pertama.",
       'base.c2p@m':"Lompatan karier yang sama denganmu, cukup satu perkenalan; diatur langsung oleh tim untuk saat ini.",
       'base.c3p@m':"Setiap yang sampai di puncak kembali sebagai pemandu.",
-      'summit.lede@m':"Karyamu berbicara sebelum nama kampusmu. Wawancara sudah dilatih. Tawaran kerja dinegosiasikan dengan percaya diri.",
+      'summit.lede@m':"Biarkan kualitas dan hasil karyamu berbicara lebih dulu. Interview skills sudah kamu latih bersama kami. Hadapi negosiasi job offer dengan percaya diri.",
       'hor.lede@m':"Karier kini berupa deretan pegunungan, bukan satu gunung. Metanoia tetap menjaga talimu, dan suatu hari nanti kamu yang memegang peta untuk orang lain.",
       'contact.lede@m':"Pendaki, mentor, kampus, atau perusahaan: tim kami terbuka untuk semua.",
       'disc.eye':'Jelajahi · satu pencarian untuk seluruh ekosistem','disc.eye@m':'Jelajahi','disc.h1':"Apa yang sedang",'disc.h2':"kamu cari?",'disc.sub':"Ceritakan kepada mesin pencari kami apa yang kamu cari dan apa yang kamu minati. Kami bantu menemukan materi, peluang, dan pengalaman yang pas untuk mendukung perkembanganmu.",
