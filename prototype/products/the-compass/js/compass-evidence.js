@@ -108,7 +108,7 @@
   function habits() {
     var hs = arr(J('compass_habits', [])), due = 0, done = 0;
     for (var i = 1; i <= 28; i++) {
-      var d = new Date(Date.now() - i * DAY), ds = d.toISOString().slice(0, 10), wd = d.getDay();
+      var d = new Date(Date.now() - i * DAY), ds = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2), wd = d.getDay();   /* the member's own calendar day, as the ticks are keyed */
       hs.forEach(function (h) { if (!h || (h.created && h.created > ds)) return; if (arr(h.days).length && h.days.indexOf(wd) < 0) return; due++; if (h.log && h.log[ds]) done++; });
     }
     return { n: hs.length, rate: due ? done / due : null };
