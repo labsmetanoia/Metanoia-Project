@@ -1127,7 +1127,9 @@
      (data/rope/paths.js), a customise step, CV-aware personalisation, a case
      engine with exhibits and exact numeric checks, a dimension report with a
      full transcript, and a progress dashboard. Everything is computed in this
-     browser; transcripts are kept in this browser only and can be deleted. */
+     browser; voice, video and the CV stay in it. Practice history and text
+     transcripts are kept in mt_rope_ keys, which js/mt-progress.js mirrors to
+     a signed-in member's account, and can be deleted. */
   var SP = window.MT_ROPE_PATHS || null;
   var LS_TX = 'mt_rope_sim_transcripts';
   var LS_SPEC = 'mt_rope_spec_cfg';
@@ -1718,8 +1720,8 @@
 
     var integ = document.createElement('details'); integ.className = 'rsim-card rsx-integ';
     integ.innerHTML = '<summary>' + T('How scoring works, and interview integrity', 'Cara penilaian bekerja, dan integritas wawancara') + '</summary><div class="rsim-integrity" style="margin-top:12px">' +
-      T('The interviewer is a simulation, labelled on screen: a photograph with a synthetic voice, or recorded video of a real interviewer for the lines that have been filmed. It asks, listens and follows up based on what you actually said. Scores come from a transparent rubric computed in this browser: structure, evidence, the elements each question looks for, exact checks on numeric answers, and delivery. They are a practice readout, not a prediction of any hiring decision. Paths simulate common interview formats and are not affiliated with any employer, firm or scholarship body; case clients and exhibits are fictional. Your voice, video and CV never leave this browser; text transcripts of your last twelve sessions are kept here so you can review them, and you can delete them on the progress page. Metanoia deliberately offers no assistance during real interviews.',
-        'Pewawancara adalah simulasi yang diberi label di layar: foto dengan suara sintetis, atau video rekaman pewawancara sungguhan untuk kalimat yang sudah direkam. Ia bertanya, mendengar, dan mengejar berdasarkan jawabanmu yang sebenarnya. Skor berasal dari rubrik transparan yang dihitung di peramban ini: struktur, bukti, elemen yang dicari tiap pertanyaan, pemeriksaan tepat atas jawaban angka, dan penyampaian. Skor adalah hasil latihan, bukan prediksi keputusan rekrutmen mana pun. Jalur menyimulasikan format wawancara umum dan tidak berafiliasi dengan pemberi kerja, firma, atau lembaga beasiswa mana pun; klien dan eksibit kasus bersifat fiktif. Suara, video, dan CV-mu tidak pernah meninggalkan peramban ini; transkrip teks dari dua belas sesi terakhirmu disimpan di sini agar bisa kamu tinjau, dan bisa kamu hapus di halaman perkembangan. Metanoia sengaja tidak menyediakan bantuan apa pun selama wawancara sungguhan.') + '</div>';
+      T('The interviewer is a simulation, labelled on screen: a photograph with a synthetic voice, or recorded video of a real interviewer for the lines that have been filmed. It asks, listens and follows up based on what you actually said. Scores come from a transparent rubric computed in this browser: structure, evidence, the elements each question looks for, exact checks on numeric answers, and delivery. They are a practice readout, not a prediction of any hiring decision. Paths simulate common interview formats and are not affiliated with any employer, firm or scholarship body; case clients and exhibits are fictional. Your voice, video and CV never leave this browser. Your practice history and the text transcripts of your last twelve sessions are kept on this device and, when you are signed in, saved with your account, so you can review them; you can delete them on the progress page. Metanoia deliberately offers no assistance during real interviews.',
+        'Pewawancara adalah simulasi yang diberi label di layar: foto dengan suara sintetis, atau video rekaman pewawancara sungguhan untuk kalimat yang sudah direkam. Ia bertanya, mendengar, dan mengejar berdasarkan jawabanmu yang sebenarnya. Skor berasal dari rubrik transparan yang dihitung di peramban ini: struktur, bukti, elemen yang dicari tiap pertanyaan, pemeriksaan tepat atas jawaban angka, dan penyampaian. Skor adalah hasil latihan, bukan prediksi keputusan rekrutmen mana pun. Jalur menyimulasikan format wawancara umum dan tidak berafiliasi dengan pemberi kerja, firma, atau lembaga beasiswa mana pun; klien dan eksibit kasus bersifat fiktif. Suara, video, dan CV-mu tidak pernah meninggalkan peramban ini. Riwayat latihan dan transkrip teks dari dua belas sesi terakhirmu tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun, agar bisa kamu tinjau; kamu bisa menghapusnya di halaman perkembangan. Metanoia sengaja tidak menyediakan bantuan apa pun selama wawancara sungguhan.') + '</div>';
     w.appendChild(integ);
   }
   function sparkEl(vals) {
@@ -1922,7 +1924,7 @@
       startPathSession(c2);
     });
     cz.appendChild(start);
-    cz.appendChild(el('p', 'rsim-note', T('Everything runs in this browser. Recordings are discarded when you close; text transcripts stay on this device.', 'Semua berjalan di peramban ini. Rekaman dibuang saat ditutup; transkrip teks tetap di perangkat ini.')));
+    cz.appendChild(el('p', 'rsim-note', T('Everything runs in this browser. Recordings are discarded when you close; text transcripts are kept on this device and, when you are signed in, saved with your account.', 'Semua berjalan di peramban ini. Rekaman dibuang saat ditutup; transkrip teks tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun.')));
     right.appendChild(cz);
 
     function drawFlow() {
@@ -2141,10 +2143,10 @@
     });
     rc.appendChild(list);
     if (h.some(function (x) { return x.presence != null; })) rc.appendChild(el('p', 'rsim-note', '*' + T('Presence is self-reviewed against your own recordings.', 'Kehadiran ditinjau sendiri dari rekamanmu.')));
-    var del = el('button', 'rsx-link rsx-del', T('Delete my practice history and transcripts from this device', 'Hapus riwayat latihan dan transkripku dari perangkat ini'));
+    var del = el('button', 'rsx-link rsx-del', T('Delete my practice history and transcripts', 'Hapus riwayat latihan dan transkripku'));
     del.type = 'button';
     del.addEventListener('click', function () {
-      if (!window.confirm(T('Delete all practice history and transcripts stored in this browser? This cannot be undone.', 'Hapus semua riwayat latihan dan transkrip yang tersimpan di peramban ini? Tindakan ini tidak bisa dibatalkan.'))) return;
+      if (!window.confirm(T('Delete all practice history and transcripts from this device and, when you are signed in, from your account? This cannot be undone.', 'Hapus semua riwayat latihan dan transkrip dari perangkat ini dan, saat kamu masuk ke akunmu, juga dari akun? Tindakan ini tidak bisa dibatalkan.'))) return;
       try { localStorage.removeItem(LS_HIST); localStorage.removeItem(LS_TX); } catch (e) {}
       renderHistory();
     });
@@ -3459,7 +3461,7 @@
     w0.appendChild(tabs); w0.appendChild(paneO); w0.appendChild(paneA); w0.appendChild(paneT);
     var w = paneO;
     var txR = transcriptTurns(s);
-    paneT.appendChild(el('p', 'rsim-note', T('Every question, follow-up and answer from this session, with times from the start. Kept on this device so you can review it on the progress page.', 'Setiap pertanyaan, pertanyaan lanjutan, dan jawaban dari sesi ini, dengan waktu sejak awal. Disimpan di perangkat ini agar bisa kamu tinjau di halaman perkembangan.')));
+    paneT.appendChild(el('p', 'rsim-note', T('Every question, follow-up and answer from this session, with times from the start. It is kept on this device and, when you are signed in, saved with your account, so you can review it on the progress page.', 'Setiap pertanyaan, pertanyaan lanjutan, dan jawaban dari sesi ini, dengan waktu sejak awal. Transkrip ini tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun, agar bisa kamu tinjau di halaman perkembangan.')));
     paneT.appendChild(transcriptEl(txR, s.startedAt));
 
     var anHold = el('div'); w.appendChild(anHold);

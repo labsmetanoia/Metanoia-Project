@@ -18,9 +18,13 @@
  *   today     — a panel on Bearing that gathers what is due today across
  *               habits, milestones, applications and the journal.
  *
- * Honesty contract: everything is stored in this browser (or in memory
- * in demo mode) through the page's getLS/setLS. Reminders fire only
- * while a Compass tab is open — there is no server and no push.
+ * Honesty contract: everything is read and written through the page's
+ * getLS/setLS: this browser's storage (in memory in demo mode), which
+ * js/mt-progress.js mirrors to the account of a signed-in member. The
+ * nudges and browser notifications here fire only while a Compass tab
+ * is open. The morning push is separate (js/mt-reminders.js): for
+ * members who turned it on, server/lib/reminders.js reads compass_habits
+ * from the account copy.
  * Rendered with js/tool-shell.js primitives (page mode).
  */
 (function () {
@@ -135,7 +139,7 @@
     var j = load(K.journal, []);
     host.appendChild(pageHero({ img: '../../assets/bg/map.jpg', pos: 'center 40%', kicker: { en: 'Personal exploration · Self-discovery', id: 'Penjelajahan diri · Kenali dirimu' },
       title: { en: ['Know yourself,', 'then choose'], id: ['Kenali dirimu,', 'lalu memilih'] },
-      sub: { en: 'Your Personal Audit mirrored back, a weekly reflection prompt, and the instruments that deepen the picture. Everything stays in this browser.', id: 'Audit Pribadimu dipantulkan kembali, satu pertanyaan refleksi mingguan, dan instrumen yang memperdalam gambarannya. Semua tetap di peramban ini.' },
+      sub: { en: 'Your Personal Audit mirrored back, a weekly reflection prompt, and the instruments that deepen the picture. Everything here is kept on this device and, when you are signed in, saved with your account.', id: 'Audit Pribadimu dipantulkan kembali, satu pertanyaan refleksi mingguan, dan instrumen yang memperdalam gambarannya. Semuanya tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun.' },
       stats: '<b>' + j.length + '</b> ' + esc(T('journal entries', 'entri jurnal')) }));
 
     /* profile */
@@ -238,7 +242,7 @@
     var doneToday = dueToday.filter(function (h) { return h.log && h.log[td]; }).length;
     host.appendChild(pageHero({ img: '../../assets/bg/journey-start.jpg', pos: 'center 45%', kicker: { en: 'Habits & reminders', id: 'Kebiasaan & pengingat' },
       title: { en: ['Small daily moves,', 'compounding'], id: ['Langkah kecil harian,', 'yang berlipat'] },
-      sub: { en: 'Schedule the habits the courses teach, tick them off daily, and let The Compass nudge you. Reminders fire while a Compass tab is open, nothing leaves this browser.', id: 'Jadwalkan kebiasaan yang diajarkan kursus, centang setiap hari, dan biarkan The Compass mengingatkanmu. Pengingat berjalan selagi tab Compass terbuka; tidak ada yang keluar dari peramban ini.' },
+      sub: { en: 'Schedule the habits the courses teach, tick them off daily, and let The Compass nudge you. Your habits are kept on this device and, when you are signed in, saved with your account. In-app nudges appear while a Compass tab is open, and a morning reminder is sent if you turned it on.', id: 'Jadwalkan kebiasaan yang diajarkan kursus, centang setiap hari, dan biarkan The Compass mengingatkanmu. Kebiasaanmu tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun. Dorongan di dalam aplikasi muncul selagi tab Compass terbuka, dan pengingat pagi dikirim kalau kamu mengaktifkannya.' },
       stats: '<b>' + doneToday + '/' + dueToday.length + '</b> ' + esc(T('done today', 'selesai hari ini')) + ' · <b>' + st.streak + '</b> ' + esc(T('day streak', 'hari beruntun')) + ' · <b>' + st.pct + '%</b> ' + esc(T('last 30 days', '30 hari terakhir')) }));
 
     /* today */
@@ -286,7 +290,7 @@
     var rc = SH.cta({ icon: 'bell', title: on ? { en: 'Browser reminders are on', id: 'Pengingat peramban aktif' } : { en: 'Turn on browser reminders', id: 'Aktifkan pengingat peramban' },
       text: perm === 'unsupported' ? { en: 'This browser does not support notifications. In-app nudges still appear on Bearing and here.', id: 'Peramban ini tidak mendukung notifikasi. Dorongan di dalam aplikasi tetap tampil di Bearing dan di sini.' }
         : perm === 'denied' ? { en: 'Notifications are blocked for this site in your browser settings. In-app nudges still appear on Bearing and here.', id: 'Notifikasi diblokir untuk situs ini di pengaturan peramban. Dorongan di dalam aplikasi tetap tampil di Bearing dan di sini.' }
-        : { en: 'At each habit’s reminder time, a notification appears, only while The Compass is open in a tab. There is no server and no push; your habits never leave this browser.', id: 'Pada jam pengingat tiap kebiasaan, notifikasi muncul, hanya selagi The Compass terbuka di sebuah tab. Tidak ada server dan tidak ada push; kebiasaanmu tidak pernah keluar dari peramban ini.' },
+        : { en: 'At each habit’s reminder time, a notification appears, only while The Compass is open in a tab. For the mornings it is closed, turn on the morning reminder under Calendar and reminders in the Course Plotter: one notification names the habits due that day. Your habits are kept on this device and, when you are signed in, saved with your account, and the morning reminder reads them from there.', id: 'Pada jam pengingat tiap kebiasaan, notifikasi muncul, hanya selagi The Compass terbuka di sebuah tab. Untuk pagi saat Compass tertutup, aktifkan pengingat pagi lewat Kalender dan pengingat di Perencana Rute: satu notifikasi menyebutkan kebiasaan yang dijadwalkan hari itu. Kebiasaanmu tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun, dan dari sanalah pengingat pagi membacanya.' },
       actions: perm === 'unsupported' || perm === 'denied' ? [] : [SH.btn(on ? { en: 'Turn off', id: 'Nonaktifkan' } : { en: 'Enable reminders', id: 'Aktifkan pengingat' }, { ghost: on, icon: on ? null : 'bell', onClick: function () {
         if (on) { save(K.notify, 'off'); renderHabits(host); return; }
         Notification.requestPermission().then(function (p) { if (p === 'granted') { save(K.notify, 'on'); scheduleReminders(); } renderHabits(host); });

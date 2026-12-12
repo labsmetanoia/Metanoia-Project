@@ -3,8 +3,9 @@
  * --------------------------
  * Data, storage, sampling, scoring, the weakness map, the recommendation rule and the
  * figural renderer. The UI lives in pack-testlab.js. Everything runs on the device; the
- * bank is window.MT_TESTLAB (built by scripts/testlab/build.js) and nothing leaves the
- * browser. Honesty contract: every item is a labelled Metanoia practice item; every count,
+ * bank is window.MT_TESTLAB (built by scripts/testlab/build.js). Results are kept in the
+ * tl_ keys, which js/mt-progress.js mirrors to a signed-in member's account; a guest's
+ * stay in the browser. Honesty contract: every item is a labelled Metanoia practice item; every count,
  * time, score rule and threshold is read from the versioned config and shown with its source.
  */
 (function () {

@@ -15,8 +15,10 @@
  * With the AI coach open to the member, a deeper review (kind 'ats') reads both documents.
  *
  * Honesty contract: a transparent lint, not a prediction of any employer's system; counts are
- * counts ("7 of 11 requirements evidenced"), not invented percentages. Nothing is uploaded unless
- * the member asks for the AI review. History: localStorage 'mt_pack_ats' (last 12 checks).
+ * counts ("7 of 11 requirements evidenced"), not invented percentages. The CV and the posting are
+ * not uploaded unless the member asks for the AI review. History: localStorage 'mt_pack_ats'
+ * (last 12 checks: role, company and counts, no CV text), mirrored to a signed-in member's
+ * account by js/mt-progress.js.
  */
 (function () {
   'use strict';
@@ -309,7 +311,7 @@
       kicker: P('Station 2 · ATS check', 'Pos 2 · Cek ATS'),
       title: { en: ['Your CV, read for', 'this job'], id: ['CV-mu, dibaca untuk', 'pekerjaan ini'] },
       sub: P('Every requirement of the posting matched to the line of your CV that proves it, the keywords you are missing, the bullets that need work, and anything that could break an applicant tracking system. Each finding says what, why, where and how to fix it.', 'Setiap persyaratan lowongan dicocokkan dengan baris CV yang membuktikannya, kata kunci yang belum ada, butir yang perlu diperbaiki, dan apa pun yang bisa mengganggu sistem pelacak pelamar. Tiap temuan menjelaskan apa, mengapa, di mana, dan cara memperbaikinya.'),
-      chip: P('Runs on this device. Nothing is uploaded unless you ask for the AI review.', 'Berjalan di perangkat ini. Tidak ada yang diunggah kecuali kamu meminta ulasan AI.'), chipIcon: 'lock',
+      chip: P('Runs on this device. Your CV is not uploaded unless you ask for the AI review.', 'Berjalan di perangkat ini. CV-mu tidak diunggah kecuali kamu meminta ulasan AI.'), chipIcon: 'lock',
       side: [{ icon: 'target', title: P('For the best reading', 'Agar pembacaannya akurat'), list: [P('Paste the full posting, requirements included', 'Tempel lowongan lengkap, termasuk persyaratannya'), P('Use the CV you would actually send', 'Pakai CV yang benar-benar akan kamu kirim'), P('Check one posting at a time', 'Periksa satu lowongan setiap kali'), P('Re-run after each round of edits', 'Jalankan ulang setelah setiap putaran perbaikan')] }],
       quote: P('Same you. Higher chances.', 'Dirimu yang sama. Peluang yang lebih besar.')
     });
