@@ -1,0 +1,60 @@
+/* Shared by the audience pages (student, fresh graduate, early and mature professional, enterprise, mentors,
+   Mind Palace, About): the two-sentence hero headline, and the motion layer that js/site-polish.js drives.
+   Loaded last in <head>, so it sits over each page's own styles. */
+
+/* ── Hero headline: two sentences, each a block that wraps by itself ──
+   The headline is set in the reader's system display face, whose width differs from one computer to the
+   next, so the lines are balanced by the browser and never forced. */
+.hero-headline .hl{display:block;text-wrap:balance}
+.hero-headline em.hl{margin-top:.12em}
+@media(min-width:761px){
+  /* Indonesian sentences run longer: a smaller size keeps each to two lines (three at most) */
+  html[lang="id"] .hero-content .hero-headline{font-size:clamp(1.8rem,3.5vw,2.9rem);line-height:1.09}
+  html[lang="id"] .hero-content .hero-sub{max-width:36em}
+}
+@media(min-width:761px) and (max-height:950px){
+  html[lang="id"] .hero-content .hero-headline{font-size:clamp(1.7rem,3.3vw,2.75rem)}
+}
+
+/* ── Motion layer (driven by js/site-polish.js) ──
+   Everything here is opt-in: the script adds .sp to <html> only when the browser can observe scrolling and the
+   reader has not asked for reduced motion. Without .sp the page is exactly as it was. Each animation runs once,
+   uses only transform, opacity and clip-path, and leaves the element in its own resting style when it ends. */
+@keyframes spRise{from{opacity:0;transform:translate3d(0,26px,0)}to{opacity:1;transform:none}}
+@keyframes spLine{from{opacity:0;transform:translate3d(0,.55em,0);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(-.2em -1em -.3em -1em)}}
+@keyframes spWipe{from{opacity:0;transform:translate3d(0,18px,0);clip-path:inset(0 0 100% 0)}60%{opacity:1}to{opacity:1;transform:none;clip-path:inset(-.3em -2em -.4em -2em)}}
+@keyframes spIgnite{0%{opacity:.25;filter:brightness(.7)}55%{opacity:1;filter:brightness(1.35)}100%{opacity:1;filter:none}}
+@keyframes spSettle{from{transform:scale(1.07)}to{transform:scale(1)}}
+@keyframes spDraw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* 1 · the hero arrives in reading order: label, headline line by line, text, buttons */
+html.sp .sp-hero>*,html.sp .sp-hero .hl{animation:spRise .95s cubic-bezier(.2,.72,.2,1) backwards;animation-delay:calc(.12s + var(--sp-i,0)*.13s)}
+html.sp .sp-hero .hero-headline,html.sp .sp-hero h1.sp-lines{animation:none}
+html.sp .sp-hero .hl{animation-name:spLine;animation-duration:1.05s}
+html.sp .sp-hero .chapter-line{transform-origin:left center;animation:spDraw .9s cubic-bezier(.2,.72,.2,1) .25s backwards}
+html.sp .sp-hero .chapter-line:last-child{transform-origin:right center}
+/* …and gives way as the reader scrolls on (wide screens only; --sp-p runs 0 → 1 over the hero's height) */
+@media(min-width:761px){html.sp .sp-hero{opacity:calc(1 - var(--sp-p,0)*1.15);transform:translate3d(0,calc(var(--sp-p,0)*-46px),0);will-change:opacity,transform}}
+
+/* 2 · a hairline of gold under the top edge shows how far down the page the reader is */
+.sp-progress{position:fixed;left:0;top:0;height:2px;width:100%;z-index:2147483000;pointer-events:none;transform-origin:left center;transform:scaleX(var(--sp-read,0));
+  background:linear-gradient(90deg,#8B6914,#C9A84C 55%,#F0D878);box-shadow:0 0 12px rgba(240,216,120,.55);opacity:0;transition:opacity .4s ease}
+html.sp .sp-progress{opacity:1}
+
+/* 3 · headings wipe up from their baseline, then the highlighted phrase lights */
+html.sp .sp-h:not(.sp-in){opacity:0}
+html.sp .sp-h.sp-in{animation:spWipe .9s cubic-bezier(.2,.72,.2,1) backwards}
+html.sp .sp-h.sp-in em{animation:spIgnite 1.25s ease .45s backwards}
+
+/* 4 · cards in a row arrive one after another, in reading order */
+html.sp .sp-grid:not(.sp-in)>.sp-kid{opacity:0}
+html.sp .sp-grid.sp-in>.sp-kid{animation:spRise .8s cubic-bezier(.2,.72,.2,1) backwards;animation-delay:calc(var(--sp-i,0)*85ms)}
+
+/* 5 · pictures settle into their frames */
+html.sp .sp-img.sp-in{animation:spSettle 1.7s cubic-bezier(.2,.7,.2,1) backwards}
+
+@media(max-width:760px){
+  @keyframes spRise{from{opacity:0;transform:translate3d(0,16px,0)}to{opacity:1;transform:none}}
+  html.sp .sp-grid.sp-in>.sp-kid{animation-delay:calc(var(--sp-i,0)*60ms)}
+}
+@media print{html.sp .sp-h,html.sp .sp-grid>.sp-kid{opacity:1 !important;animation:none !important}.sp-progress{display:none}}
