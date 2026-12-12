@@ -32,8 +32,10 @@
   var DAY = 86400000;
   function lang() { return C.lang(); }
   function T(en, id) { return lang() === 'id' ? id : en; }
-  function today() { return new Date().toISOString().slice(0, 10); }
-  function iso(ms) { return new Date(ms).toISOString().slice(0, 10); }
+  /* calendar days are the member's own: a tick at six in the morning in Jakarta belongs to that day,
+     which is also how The Trail (products/the-map) and the morning reminder count it */
+  function iso(ms) { var d = new Date(ms), m = d.getMonth() + 1, n = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (n < 10 ? '0' : '') + n; }
+  function today() { return iso(Date.now()); }
   function daysUntil(d) { return Math.ceil((new Date(d + 'T23:59:59').getTime() - Date.now()) / DAY); }
   function load(k, def) { try { var v = C.getLS(k, null); return v == null ? def : JSON.parse(v); } catch (e) { return def; } }
   function save(k, v) { C.setLS(k, JSON.stringify(v)); if (C.onChange) { try { C.onChange(); } catch (e) {} } }
@@ -80,6 +82,7 @@
     { key: 'horizon', name: 'The Route', num: '04', href: '/products/the-route/', icon: 'compass', total: 9, sub: { en: 'Career architecture, performance, visibility, promotion, finance', id: 'Arsitektur karier, performa, visibilitas, promosi, finansial' } }
   ];
   var TOOLS = [
+    { icon: 'mountain', name: { en: 'The Trail · daily practice', id: 'The Trail · latihan harian' }, prod: 'The Map', href: '/products/the-map/?tool=trail', sub: { en: 'One small action from each lesson, ticked daily and reviewed weekly', id: 'Satu tindakan kecil dari tiap pelajaran, dicentang harian dan ditinjau mingguan' } },
     { icon: 'heart', name: { en: 'Personal Audit', id: 'Audit Pribadi' }, prod: 'The Map', href: '/products/the-map/?tool=audit', sub: { en: 'Values, energy, strengths, habits, mission', id: 'Nilai, energi, kekuatan, kebiasaan, misi' } },
     { icon: 'globe', name: { en: 'The Range · company explorer', id: 'The Range · penjelajah perusahaan' }, prod: 'The Map', href: '/products/the-map/#range', sub: { en: 'Companies, roles and fit, career exploration', id: 'Perusahaan, peran, dan kecocokan, eksplorasi karier' } },
     { icon: 'target', name: { en: 'Aptitude drills', id: 'Latihan tes bakat' }, prod: 'The Pack', href: '/products/the-pack/?tool=gym&mode=drill', sub: { en: 'Numerical, verbal, logical: timed or untimed', id: 'Numerik, verbal, logika: berbatas waktu atau tidak' } },

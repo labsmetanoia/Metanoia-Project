@@ -4230,6 +4230,8 @@
       tk.appendChild(takeawayTiles(l.takeaways));
       innerEl.appendChild(tk);
     }
+    /* a place for the product's own panel: The Map's Trail lists the practice this lesson trains */
+    try { document.dispatchEvent(new CustomEvent('mt:lms-lesson', { detail: { slug: slug, lesson: l, host: innerEl } })); } catch (e) {}
     renderJourney(l, innerEl);
 
     var prev = root.querySelector('.lms-prev');
