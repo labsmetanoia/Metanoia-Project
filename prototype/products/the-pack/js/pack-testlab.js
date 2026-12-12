@@ -528,7 +528,7 @@
     var saved = C.load('mirror', {});
     var pairs = window.MT_TESTLAB.mirror || [];
     var c = SH.card({ kick: { en: 'Consistency mirror', id: 'Cermin konsistensi' }, title: { en: 'Twelve statements, two framings each', id: 'Dua belas pernyataan, dua bingkai masing-masing' } });
-    c.appendChild(el('p', 'ts-p', esc(T('Rate each statement 1 (not like me) to 5 (very like me). The mirror then shows where your answers to a pair disagree. Nothing leaves this device.', 'Nilai tiap pernyataan 1 (tidak seperti saya) sampai 5 (sangat seperti saya). Cermin lalu menunjukkan di mana jawabanmu untuk satu pasangan tidak sepakat. Tidak ada yang keluar dari perangkat ini.'))));
+    c.appendChild(el('p', 'ts-p', esc(T('Rate each statement 1 (not like me) to 5 (very like me). The mirror then shows where your answers to a pair disagree. Your answers are saved on this device and with your account.', 'Nilai tiap pernyataan 1 (tidak seperti saya) sampai 5 (sangat seperti saya). Cermin lalu menunjukkan di mana jawabanmu untuk satu pasangan tidak sepakat. Jawabanmu tersimpan di perangkat ini dan di akunmu.'))));
     var order = state.mirrorOrder || (state.mirrorOrder = C.shuffle(pairs.map(function (p, i) { return { i: i, k: 'a' }; }).concat(pairs.map(function (p, i) { return { i: i, k: 'b' }; }))));
     order.forEach(function (o, n) {
       var p = pairs[o.i], key = o.i + o.k;

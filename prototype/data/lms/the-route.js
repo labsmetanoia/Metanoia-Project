@@ -56930,8 +56930,8 @@ window.MT_LMS['the-route'] = {
            "id": "Bagian A: audit kompensasi dan arsitektur tabungan"
           },
           "help": {
-           "en": "Use your real numbers where you are comfortable; round them, or use percentages, if you prefer. Nothing leaves this device.",
-           "id": "Pakai angka aslimu sejauh kamu nyaman; bulatkan, atau pakai persentase kalau lebih suka. Tidak ada yang keluar dari perangkat ini."
+           "en": "Use your real numbers where you are comfortable; round them, or use percentages, if you prefer. Your answers are saved on this device and with your account.",
+           "id": "Pakai angka aslimu sejauh kamu nyaman; bulatkan, atau pakai persentase kalau lebih suka. Jawabanmu tersimpan di perangkat ini dan di akunmu."
           },
           "placeholder": {
            "en": "Annual total: … (components …) · payslip check: … · benchmark: … · real raise: …\nTransfer: …% on … → emergency (target …, months …) · goals … · long-term … · family line …\nTHR/bonus split: … · Debt plan: …",
