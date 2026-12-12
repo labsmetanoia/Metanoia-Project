@@ -447,38 +447,6 @@ window.MT_ASSESS['the-map'] = {
      "id": "Pola pikir berada di antara dirimu dan kenyataan yang terus berubah. Situasi yang sama, kalau dilihat lewat saringan yang membatasi (“tugas ini bakal membosankan”) atau saringan yang memberdayakan (“ini kesempatan membangun keterampilan”), menghasilkan perilaku yang jauh berbeda. Contoh sebelum dan sesudah di slide itu menunjukkan persis hal tersebut."
     },
     "set": "original"
-   },
-   {
-    "type": "scen",
-    "lesson": "1.3",
-    "q": {
-     "en": "Original version · Before a group presentation you catch yourself thinking “I can't speak in public.” Using the APR technique from the films and the Practising APR slides, what is the right sequence?",
-     "id": "Versi awal · Sebelum presentasi kelompok, kamu memergoki dirimu berpikir “aku tidak bisa bicara di depan umum.” Dengan teknik APR dari film dan slide Mempraktikkan APR, urutan mana yang tepat?"
-    },
-    "opts": [
-     {
-      "en": "Avoid, Postpone, Rehearse: ask to present next week instead",
-      "id": "Avoid, Postpone, Rehearse: minta presentasi minggu depan saja"
-     },
-     {
-      "en": "Awareness, Pause, Reframe: notice the limiting thought, take a breath, and rewrite it with a method: “I haven't rehearsed a talk more than once yet”",
-      "id": "Awareness, Pause, Reframe: sadari pikiran yang membatasi, tarik napas, lalu tulis ulang dengan menyisipkan cara: “aku belum pernah gladi presentasi lebih dari sekali”"
-     },
-     {
-      "en": "Accept, Persist, Repeat: push through and say it anyway",
-      "id": "Accept, Persist, Repeat: paksakan saja dan tetap bicara"
-     },
-     {
-      "en": "Analyse, Plan, Report: write a page about why you feel this way",
-      "id": "Analyse, Plan, Report: tulis satu halaman tentang kenapa kamu merasa begitu"
-     }
-    ],
-    "correct": 1,
-    "expl": {
-     "en": "APR is Awareness–Pause–Reframe. The reframe is not positive thinking; it is accurate thinking: “untrained” is a different state from “unable”, and the rewritten sentence contains a to-do item instead of a verdict.",
-     "id": "APR adalah Awareness–Pause–Reframe. Membingkai ulang bukan berpikir positif, melainkan berpikir akurat: “belum terlatih” adalah keadaan yang berbeda dari “tidak mampu”, dan kalimat yang ditulis ulang berisi tugas yang bisa dikerjakan, bukan vonis."
-    },
-    "set": "original"
    }
   ],
   "reflect": {
@@ -550,8 +518,8 @@ window.MT_ASSESS['the-map'] = {
      "id": "Mendahulukan yang Penting daripada yang Mendesak"
     },
     "sub": {
-     "en": "The urgent × important matrix, the weekly preview, and the graceful no. Plus questions on the original version's slides and films.",
-     "id": "Matriks mendesak × penting, tinjauan mingguan, dan menolak dengan santun. Ditambah soal tentang slide dan film versi awal."
+     "en": "The urgent × important matrix, the weekly preview, and the graceful no.",
+     "id": "Matriks mendesak × penting, tinjauan mingguan, dan menolak dengan santun."
     }
    }
   ],
@@ -1147,44 +1115,12 @@ window.MT_ASSESS['the-map'] = {
      "id": "Misi menyebut kontribusi, bukan jabatan. Pelajaran itu menyiapkanmu lewat tiga renungan: hidupmu secara utuh (masa lalu, masa kini, masa depan); sifat-sifat orang yang paling besar pengaruhnya padamu; serta kekuatan, tantangan, dan hal yang paling kamu gemari."
     },
     "set": "original"
-   },
-   {
-    "type": "scen",
-    "lesson": "2.4",
-    "q": {
-     "en": "Original version · You promised your family tonight's dinner. As you leave, a colleague asks for help organising next month's team-building, and your boss messages about an unhappy client. Using The Moment of Choice, which reading is right?",
-     "id": "Versi awal · Kamu sudah berjanji hadir di makan malam keluarga malam ini. Saat kamu hendak pulang, seorang rekan minta bantuan mengatur acara team building bulan depan, dan atasanmu mengirim pesan soal klien yang tidak puas. Menurut Saat Harus Memilih, bacaan mana yang tepat?"
-    },
-    "opts": [
-     {
-      "en": "Everything is urgent: cancel dinner and handle both requests tonight",
-      "id": "Semuanya mendesak: batalkan makan malam dan urus kedua permintaan malam ini"
-     },
-     {
-      "en": "Dinner is the Big Rock; the team-building request is a Quadrant III distraction that can wait; the client issue may be Quadrant I: address it thoughtfully with a draft and a plan for tomorrow, and still get home",
-      "id": "Makan malam adalah Batu Besarnya. Permintaan team building adalah gangguan Kuadran III yang bisa menunggu. Masalah klien mungkin Kuadran I: tangani dengan cermat lewat draf dan rencana untuk besok, lalu tetap pulang"
-     },
-     {
-      "en": "The colleague comes first because he asked first",
-      "id": "Rekan itu didahulukan karena ia yang meminta lebih dulu"
-     },
-     {
-      "en": "Ignore all messages until tomorrow morning",
-      "id": "Abaikan semua pesan sampai besok pagi"
-     }
-    ],
-    "correct": 1,
-    "expl": {
-     "en": "Staying true means protecting what matters most even when unexpected demands arise. The slide's course of action: communicate proactively with the colleague, and handle the client issue thoughtfully without disregarding the Big Rock.",
-     "id": "Tetap setia berarti mendahulukan hal yang paling penting, bahkan saat tuntutan mendadak muncul. Langkah yang disarankan slide itu: sampaikan dengan proaktif kepada rekanmu, dan tangani masalah klien dengan cermat tanpa mengabaikan Batu Besarmu."
-    },
-    "set": "original"
    }
   ],
   "reflect": {
    "prompt": {
-    "en": "Two prompts are available. Choose one and answer it in the box below.\n\nCurrent version · Write your Module 2 design page in four parts. (1) One paradigm you hold about work that produces your least effective recurring behaviour, and what the long-run data says about it. (2) Three reactive sentences from your own vocabulary, each translated into ownership language. (3) Your mission sentence (contribution, not titles) and your 3-year outcome with its four properties (domain, level, evidence artefact, protected constraint), then one target for this semester derived from it. (4) The two or three important-not-urgent blocks you will put in next week's calendar before anything else, and the graceful no you will use to protect one of them.\n\nOriginal version · Write your Module 2 design page in four parts. (1) One paradigm you hold about work that produces your least effective recurring behaviour, and what the long-run data says about it. (2) Three reactive sentences from your own vocabulary, each translated into ownership language. (3) Your mission sentence (contribution, not titles) and your 3-year outcome with its four properties (domain, level, evidence artefact, protected constraint), then one target for this semester derived from it. (4) The two or three Big Rocks you will put in next week's calendar before anything else, and the graceful no you will use to protect one of them.",
-    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis halaman rancangan Modul 2 dalam empat bagian. (1) Satu paradigma tentang kerja yang kamu pegang dan menghasilkan perilaku berulangmu yang paling tidak efektif, serta apa kata data jangka panjang tentangnya. (2) Tiga kalimat reaktif dari kosakatamu sendiri, masing-masing diterjemahkan ke bahasa orang yang bertanggung jawab. (3) Kalimat misimu (kontribusi, bukan jabatan) dan target 3 tahunmu beserta empat unsurnya (ranah, level, artefak bukti, batas yang dijaga), lalu satu sasaran untuk semester ini yang diturunkan dari situ. (4) Dua atau tiga blok penting-tapi-tidak-mendesak yang akan kamu masukkan ke kalender minggu depan sebelum hal lain, dan cara menolak dengan santun yang akan kamu pakai untuk menjaga salah satunya.\n\nVersi awal · Tulis halaman rancangan Modul 2 dalam empat bagian. (1) Satu paradigma tentang kerja yang kamu pegang dan menghasilkan perilaku berulangmu yang paling tidak efektif, serta apa kata data jangka panjang tentangnya. (2) Tiga kalimat reaktif dari kosakatamu sendiri, masing-masing diterjemahkan ke bahasa orang yang bertanggung jawab. (3) Kalimat misimu (kontribusi, bukan jabatan) dan target 3 tahunmu beserta empat unsurnya (ranah, level, artefak bukti, batas yang dijaga), lalu satu sasaran untuk semester ini yang diturunkan dari situ. (4) Dua atau tiga Batu Besar yang akan kamu masukkan ke kalender minggu depan sebelum hal lain, dan cara menolak dengan santun yang akan kamu pakai untuk menjaga salah satunya."
+    "en": "Write your Module 2 design page in four parts. (1) One paradigm you hold about work that produces your least effective recurring behaviour, and what the long-run data says about it. (2) Three reactive sentences from your own vocabulary, each translated into ownership language. (3) Your mission sentence (contribution, not titles) and your 3-year outcome with its four properties (domain, level, evidence artefact, protected constraint), then one target for this semester derived from it. (4) The two or three important-not-urgent blocks you will put in next week's calendar before anything else, and the graceful no you will use to protect one of them.",
+    "id": "Tulis halaman rancangan Modul 2 dalam empat bagian. (1) Satu paradigma tentang kerja yang kamu pegang dan menghasilkan perilaku berulangmu yang paling tidak efektif, serta apa kata data jangka panjang tentangnya. (2) Tiga kalimat reaktif dari kosakatamu sendiri, masing-masing diterjemahkan ke bahasa orang yang bertanggung jawab. (3) Kalimat misimu (kontribusi, bukan jabatan) dan target 3 tahunmu beserta empat unsurnya (ranah, level, artefak bukti, batas yang dijaga), lalu satu sasaran untuk semester ini yang diturunkan dari situ. (4) Dua atau tiga blok penting-tapi-tidak-mendesak yang akan kamu masukkan ke kalender minggu depan sebelum hal lain, dan cara menolak dengan santun yang akan kamu pakai untuk menjaga salah satunya."
    },
    "guide": [
     {
@@ -1202,10 +1138,6 @@ window.MT_ASSESS['the-map'] = {
     {
      "en": "The blocks go in the calendar with a day and a time.",
      "id": "Bloknya masuk ke kalender lengkap dengan hari dan jamnya."
-    },
-    {
-     "en": "Original version · Big Rocks go in the calendar with a day and a time.",
-     "id": "Versi awal · Batu Besar masuk ke kalender lengkap dengan hari dan jamnya."
     }
    ],
    "min": 120
@@ -1254,8 +1186,8 @@ window.MT_ASSESS['the-map'] = {
      "id": "Tugas Kasus: Analisis Pemecahan Masalah"
     },
     "sub": {
-     "en": "The Sagara case: a SMART problem question, an issue tree with no gaps and no overlaps, and two sub-issues prioritised by impact and feasibility. Plus questions on the original version's slides and films.",
-     "id": "Kasus Sagara: pertanyaan masalah yang SMART, pohon isu tanpa celah dan tanpa tumpang tindih, dan dua sub-isu yang diprioritaskan menurut dampak dan kelayakan. Ditambah soal tentang slide dan film versi awal."
+     "en": "The Sagara case: a SMART problem question, an issue tree with no gaps and no overlaps, and two sub-issues prioritised by impact and feasibility.",
+     "id": "Kasus Sagara: pertanyaan masalah yang SMART, pohon isu tanpa celah dan tanpa tumpang tindih, dan dua sub-isu yang diprioritaskan menurut dampak dan kelayakan."
     }
    }
   ],
@@ -1948,38 +1880,6 @@ window.MT_ASSESS['the-map'] = {
    },
    {
     "type": "scen",
-    "lesson": "3.1",
-    "q": {
-     "en": "Original version · A committee member says: “Our fundraising night flopped. Next year we’ll just work twice as hard on the same plan.” Which character is this, and what is missing?",
-     "id": "Versi awal · Seorang anggota panitia berkata, \"Malam penggalangan dana kita gagal. Tahun depan kita kerja dua kali lebih keras saja dengan rencana yang sama.\" Tokoh mana ini, dan apa yang kurang?"
-    },
-    "opts": [
-     {
-      "en": "The Critic: a better plan from someone else",
-      "id": "Si Pengkritik: rencana yang lebih baik dari orang lain"
-     },
-     {
-      "en": "The Sigher: the will to try again",
-      "id": "Si Pengeluh: kemauan untuk mencoba lagi"
-     },
-     {
-      "en": "The Go-Getter: a diagnosis of why it flopped before choosing what to change",
-      "id": "Si Tancap Gas: diagnosis kenapa acaranya gagal sebelum memilih apa yang perlu diubah"
-     },
-     {
-      "en": "The Dreamer: a bigger idea",
-      "id": "Si Pemimpi: ide yang lebih besar"
-     }
-    ],
-    "correct": 2,
-    "expl": {
-     "en": "More effort in the same direction is the Go-Getter’s signature. Steps 1 to 3 (understand the situation, find the root cause, plan) are skipped entirely; the loop closes on the outcome, not on effort.",
-     "id": "Usaha lebih keras ke arah yang sama adalah ciri khas Si Tancap Gas. Langkah 1 sampai 3 (pahami situasinya, temukan akar masalahnya, susun rencana) dilewati sama sekali; siklus ini ditutup oleh hasil, bukan oleh usaha."
-    },
-    "set": "original"
-   },
-   {
-    "type": "scen",
     "lesson": "3.2",
     "q": {
      "en": "Original version · The DentMerc team agrees to answer: “Should DentMerc enter the well-established Southeast Asian toothbrush market with the Click*Brush?” Tested against SMART, what is the biggest weakness?",
@@ -2071,38 +1971,6 @@ window.MT_ASSESS['the-map'] = {
     "expl": {
      "en": "Confirmation bias filters new evidence until only what agrees survives; groupthink amplifies it. The film’s most effective counter is a challenger session (contrived at first, but a powerful check on blind spots), and the slides add the key assumption check and competing hypotheses with evidence for each.",
      "id": "Bias konfirmasi menyaring bukti baru sampai hanya yang sependapat yang tersisa, dan pemikiran kelompok memperkuatnya. Penangkal paling efektif dari film tadi adalah sesi penantang (awalnya terasa dibuat-buat, tetapi ampuh untuk memeriksa titik buta), dan slide-slidenya menambahkan pengecekan asumsi kunci serta analisis hipotesis-hipotesis pesaing dengan bukti untuk masing-masing."
-    },
-    "set": "original"
-   },
-   {
-    "type": "scen",
-    "lesson": "3.2",
-    "q": {
-     "en": "Original version · A yes/no tree for a campus band shows 500 students → 150 aware → 15 have attended → 12 keep coming. Where is the bottleneck?",
-     "id": "Versi awal · Pohon ya/tidak untuk sebuah band kampus menunjukkan 500 mahasiswa → 150 tahu → 15 pernah datang → 12 terus datang. Di mana titik macetnya?"
-    },
-    "opts": [
-     {
-      "en": "Awareness: only 30% know the band",
-      "id": "Kesadaran: hanya 30% yang tahu band ini"
-     },
-     {
-      "en": "Retention: three people stopped coming",
-      "id": "Retensi: tiga orang berhenti datang"
-     },
-     {
-      "en": "Trial: 90% of those aware have never attended",
-      "id": "Percobaan: 90% dari yang tahu belum pernah datang"
-     },
-     {
-      "en": "There is no bottleneck; the band just needs more time",
-      "id": "Tidak ada titik macet; band ini hanya butuh waktu lebih lama"
-     }
-    ],
-    "correct": 2,
-    "expl": {
-     "en": "Read the funnel for the largest proportional drop: 150 → 15 is a 90% loss, while 15 → 12 is only 20%. Interviews therefore go to non-attendees, and a retention fix would be wasted. Numbers tell you where; conversations tell you why.",
-     "id": "Baca funnel-nya untuk mencari penurunan proporsional terbesar: 150 → 15 berarti kehilangan 90%, sedangkan 15 → 12 hanya 20%. Karena itu wawancara diarahkan ke mereka yang belum pernah datang, dan perbaikan retensi akan sia-sia. Angka memberi tahu di mana; percakapan memberi tahu kenapa."
     },
     "set": "original"
    },
@@ -2233,108 +2101,12 @@ window.MT_ASSESS['the-map'] = {
      "id": "Ringkasan mengulang fakta dalam bentuk pendek; sintesis menyatakan apa arti fakta-fakta itu bersama-sama dan menyiapkan tindakannya. Aturan yang sama mengubah hasil analisis menjadi \"lalu kenapa\", lalu menjadi rekomendasi yang sesuai bagi organisasi dan bisa dijalankan (penanggung jawab, dukungan, jadwal)."
     },
     "set": "original"
-   },
-   {
-    "type": "scen",
-    "lesson": "3.3",
-    "q": {
-     "en": "Original version · Savings Rp 1,500,000; you save Rp 170,000 a month; the goal is a Rp 5,000,000 laptop in six months without borrowing. What is the gap?",
-     "id": "Versi awal · Tabunganmu Rp 1.500.000; kamu menabung Rp 170.000 per bulan; tujuanmu laptop seharga Rp 5.000.000 dalam enam bulan tanpa berutang. Berapa kesenjangannya?"
-    },
-    "opts": [
-     {
-      "en": "Rp 3,500,000",
-      "id": "Rp 3.500.000"
-     },
-     {
-      "en": "Rp 1,020,000",
-      "id": "Rp 1.020.000"
-     },
-     {
-      "en": "Rp 2,480,000",
-      "id": "Rp 2.480.000"
-     },
-     {
-      "en": "Rp 5,000,000",
-      "id": "Rp 5.000.000"
-     }
-    ],
-    "correct": 2,
-    "expl": {
-     "en": "Do-nothing forecast: Rp 1,500,000 + 6 × Rp 170,000 = Rp 2,520,000. Gap: Rp 5,000,000 − Rp 2,520,000 = Rp 2,480,000. The number sets the size of the change needed, and tells you whether one lever is enough or three are required.",
-     "id": "Perkiraan kalau tidak ada yang berubah: Rp 1.500.000 + 6 × Rp 170.000 = Rp 2.520.000. Kesenjangan: Rp 5.000.000 − Rp 2.520.000 = Rp 2.480.000. Angka ini menentukan seberapa besar perubahan yang dibutuhkan, dan memberi tahu apakah satu tuas sudah cukup atau perlu tiga."
-    },
-    "set": "original"
-   },
-   {
-    "type": "scen",
-    "lesson": "3.4",
-    "q": {
-     "en": "Original version · The Mayor writes: rush-hour commutes average 60 minutes; we want 30; we have five years; we cannot solve every issue. Which problem statement is SMART?",
-     "id": "Versi awal · Wali Kota menulis: rata-rata waktu perjalanan di jam sibuk 60 menit; kami ingin 30; kami punya waktu lima tahun; kami tidak bisa menyelesaikan semua isu. Pernyataan masalah mana yang SMART?"
-    },
-    "opts": [
-     {
-      "en": "“Hustleton has too much traffic and citizens are frustrated.”",
-      "id": "\"Hustleton terlalu macet dan warganya frustrasi.\""
-     },
-     {
-      "en": "“How can Hustleton City reduce the average rush-hour commute from 60 to 30 minutes within five years, by acting on the few issues that contribute most to congestion?”",
-      "id": "\"Bagaimana Hustleton City bisa menurunkan rata-rata waktu perjalanan di jam sibuk dari 60 menjadi 30 menit dalam lima tahun, dengan menangani sedikit isu yang paling besar andilnya terhadap kemacetan?\""
-     },
-     {
-      "en": "“Build a new metro line before the next election.”",
-      "id": "\"Bangun jalur metro baru sebelum pemilu berikutnya.\""
-     },
-     {
-      "en": "“How can we make people stop driving?”",
-      "id": "\"Bagaimana caranya supaya orang berhenti menyetir?\""
-     }
-    ],
-    "correct": 1,
-    "expl": {
-     "en": "Specific (rush-hour commutes in Hustleton), measurable (60 to 30 minutes), actionable (the issues that contribute most), relevant (the Mayor’s brief) and time-bound (five years). The first is a complaint, the third a solution, the fourth is neither measurable nor time-bound, and everything downstream inherits the statement’s precision or its vagueness.",
-     "id": "Spesifik (perjalanan jam sibuk di Hustleton), terukur (60 menjadi 30 menit), bisa ditindaklanjuti (isu yang paling besar andilnya), relevan (sesuai arahan Wali Kota), dan berbatas waktu (lima tahun). Pilihan pertama adalah keluhan, yang ketiga adalah solusi, yang keempat tidak terukur dan tidak berbatas waktu, dan semua langkah sesudahnya mewarisi ketajaman atau kesamaran pernyataan masalahnya."
-    },
-    "set": "original"
-   },
-   {
-    "type": "scen",
-    "lesson": "3.4",
-    "q": {
-     "en": "Original version · Hustleton’s data: public transport fell from 55% to 20% of trips since 2021 while personal vehicles rose from 30% to 55%; the Tube is reliable but crowded, buses are cheap but confusing, taxis cost $25. An adviser proposes first-level issues: “road capacity”, “public transport”, “other”. What should you change before prioritising?",
-     "id": "Versi awal · Data Hustleton: porsi angkutan umum turun dari 55% menjadi 20% perjalanan sejak 2021, sementara kendaraan pribadi naik dari 30% menjadi 55%; Tube bisa diandalkan tetapi padat, bus murah tetapi membingungkan, taksi $25. Seorang penasihat mengusulkan isu tingkat pertama: \"kapasitas jalan\", \"angkutan umum\", \"lainnya\". Apa yang perlu kamu ubah sebelum memprioritaskan?"
-    },
-    "opts": [
-     {
-      "en": "Nothing: three branches is the right number",
-      "id": "Tidak ada: tiga cabang adalah jumlah yang tepat"
-     },
-     {
-      "en": "Replace the “other” bucket: an issue tree needs MECE branches, for example the demand for car trips, the capacity of the road network, and the attractiveness of the alternatives; then let the modal-shift data point to where the impact is likely",
-      "id": "Ganti keranjang \"lainnya\": pohon isu butuh cabang yang MECE, misalnya permintaan perjalanan dengan mobil, kapasitas jaringan jalan, dan daya tarik alternatifnya; lalu biarkan data peralihan moda menunjukkan di mana dampaknya kemungkinan paling besar"
-     },
-     {
-      "en": "Drop public transport: the Mayor asked about traffic, not buses",
-      "id": "Hapus angkutan umum: Wali Kota bertanya soal lalu lintas, bukan bus"
-     },
-     {
-      "en": "Skip the tree and recommend congestion charging now",
-      "id": "Lewati pohonnya dan langsung rekomendasikan tarif kemacetan"
-     }
-    ],
-    "correct": 1,
-    "expl": {
-     "en": "“Other” means the cut has not been found yet. A first draft shows the overlaps and gaps; the second is the one you keep. With clean branches, the 35-point fall in public-transport share tells you where to look first, and prioritising still means saying no to four sub-issues and defending the two you keep.",
-     "id": "\"Lainnya\" berarti potongan yang tepat belum ditemukan. Draf pertama memperlihatkan tumpang tindih dan celahnya; draf kedualah yang kamu pertahankan. Dengan cabang yang bersih, turunnya porsi angkutan umum sebesar 35 poin memberi tahu di mana harus mulai mencari, dan memprioritaskan tetap berarti berkata tidak pada empat sub-isu dan mempertahankan dua yang kamu pilih."
-    },
-    "set": "original"
    }
   ],
   "reflect": {
    "prompt": {
-    "en": "Two prompts are available. Choose one and answer it in the box below.\n\nCurrent version · Write your Module 3 problem-solving brief on one real challenge you face now (academic, personal or professional), in four parts. (1) Define: the problem as a gap (current state, desired state, obstacle), and as one sharp question with a number and a date. (2) Structure: a two-level logic tree with no gaps and no overlaps, and the branch you believe is the bottleneck. (3) Diagnose and plan: your hypothesis with a number in it, the one analysis that would settle it and the result that would prove you wrong; then two actions sorted by impact and ease, each with an owner and a date. (4) Check: one assumption you will test, and one person who has done this before whom you will ask before you commit. If the challenge is a goal rather than something broken, write the goal with what, by when and conditions, and add the gap arithmetic from 3.3.\n\nOriginal version · Write your Module 3 problem-solving brief on one real challenge you face now (academic, personal or professional), in four parts. (1) Define: a SMART problem question, plus the Problem Statement Worksheet in five lines (context, stakeholders, constraints, scope, criteria for success). (2) Structure and prioritise: a two-level issue tree with no overlaps and no gaps, and the two sub-issues you would analyse first, with their impact and feasibility. (3) Plan: one work-plan row for each of the two (hypothesis, analysis, source of insight, end product, timing, owner) and the result that would kill the hypothesis. (4) Recommend and check: the synthesis (“so what”) you expect to write, the recommendation stated as actionable and appropriate (owner, buy-in, timeline), and one debiasing check (a pre-mortem or a challenger session) you will run before committing. If the challenge is a goal rather than something broken, add the gap arithmetic from 3.3.",
-    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis ringkasan pemecahan masalah Modul 3 untuk satu tantangan nyata yang sedang kamu hadapi (akademik, pribadi, atau profesional) dalam empat bagian. (1) Rumuskan: masalahnya sebagai kesenjangan (kondisi sekarang, kondisi yang diinginkan, hambatan), dan sebagai satu pertanyaan tajam yang punya angka dan tanggal. (2) Susun: pohon logika dua tingkat tanpa celah dan tanpa tumpang tindih, serta cabang yang kamu yakini sebagai titik macetnya. (3) Diagnosis dan rencana: hipotesismu dengan angka di dalamnya, satu analisis yang bisa memastikannya dan hasil yang akan membuktikan kamu keliru; lalu dua tindakan yang dipilah menurut dampak dan kemudahan, masing-masing dengan penanggung jawab dan tanggal. (4) Cek: satu asumsi yang akan kamu uji, dan satu orang yang sudah pernah menjalaninya yang akan kamu tanyai sebelum berkomitmen. Jika tantangannya berupa tujuan, bukan sesuatu yang rusak, tulis tujuannya dengan apa, kapan, dan syarat, lalu tambahkan hitungan kesenjangan dari 3.3.\n\nVersi awal · Tulis ringkasan pemecahan masalah Modul 3 tentang satu tantangan nyata yang sedang kamu hadapi (akademik, pribadi, atau profesional) dalam empat bagian. (1) Definisikan: pertanyaan masalah yang SMART, ditambah Lembar Kerja Pernyataan Masalah dalam lima baris (konteks, pemangku kepentingan, batasan, cakupan, kriteria keberhasilan). (2) Susun struktur dan prioritaskan: pohon isu dua tingkat tanpa tumpang tindih dan tanpa celah, serta dua sub-isu yang akan kamu analisis lebih dulu, lengkap dengan dampak dan kelayakannya. (3) Rencanakan: satu baris rencana kerja untuk masing-masing dari keduanya (hipotesis, analisis, sumber insight, hasil akhir, waktu, penanggung jawab) dan hasil yang akan membantah hipotesisnya. (4) Rekomendasikan dan periksa: sintesis (\"lalu kenapa\") yang kamu perkirakan akan kamu tulis, rekomendasi yang dirumuskan agar bisa dijalankan dan sesuai (penanggung jawab, dukungan, jadwal), dan satu pengecekan untuk mengurangi bias (pre-mortem atau sesi penantang) yang akan kamu jalankan sebelum memutuskan. Kalau tantangannya berupa tujuan dan bukan sesuatu yang rusak, tambahkan hitungan kesenjangan dari 3.3."
+    "en": "Write your Module 3 problem-solving brief on one real challenge you face now (academic, personal or professional), in four parts. (1) Define: the problem as a gap (current state, desired state, obstacle), and as one sharp question with a number and a date. (2) Structure: a two-level logic tree with no gaps and no overlaps, and the branch you believe is the bottleneck. (3) Diagnose and plan: your hypothesis with a number in it, the one analysis that would settle it and the result that would prove you wrong; then two actions sorted by impact and ease, each with an owner and a date. (4) Check: one assumption you will test, and one person who has done this before whom you will ask before you commit. If the challenge is a goal rather than something broken, write the goal with what, by when and conditions, and add the gap arithmetic from 3.3.",
+    "id": "Tulis ringkasan pemecahan masalah Modul 3 untuk satu tantangan nyata yang sedang kamu hadapi (akademik, pribadi, atau profesional) dalam empat bagian. (1) Rumuskan: masalahnya sebagai kesenjangan (kondisi sekarang, kondisi yang diinginkan, hambatan), dan sebagai satu pertanyaan tajam yang punya angka dan tanggal. (2) Susun: pohon logika dua tingkat tanpa celah dan tanpa tumpang tindih, serta cabang yang kamu yakini sebagai titik macetnya. (3) Diagnosis dan rencana: hipotesismu dengan angka di dalamnya, satu analisis yang bisa memastikannya dan hasil yang akan membuktikan kamu keliru; lalu dua tindakan yang dipilah menurut dampak dan kemudahan, masing-masing dengan penanggung jawab dan tanggal. (4) Cek: satu asumsi yang akan kamu uji, dan satu orang yang sudah pernah menjalaninya yang akan kamu tanyai sebelum berkomitmen. Jika tantangannya berupa tujuan, bukan sesuatu yang rusak, tulis tujuannya dengan apa, kapan, dan syarat, lalu tambahkan hitungan kesenjangan dari 3.3."
    },
    "guide": [
     {
@@ -2352,22 +2124,6 @@ window.MT_ASSESS['the-map'] = {
     {
      "en": "The check is scheduled, not hoped for: it names the person and the day.",
      "id": "Pengecekannya dijadwalkan, bukan sekadar diharapkan: ada nama orangnya dan harinya."
-    },
-    {
-     "en": "Original version · The problem question passes all five SMART tests, and the desired state is a number with a date, not a feeling.",
-     "id": "Versi awal · Pertanyaan masalahnya lolos kelima uji SMART, dan keadaan yang diinginkan berupa angka dengan tanggal, bukan perasaan."
-    },
-    {
-     "en": "Original version · The first level of the tree is MECE (no “other” bucket), and every branch could be handed to a different person.",
-     "id": "Versi awal · Tingkat pertama pohonnya MECE (tanpa keranjang \"lainnya\"), dan setiap cabang bisa diserahkan kepada orang yang berbeda."
-    },
-    {
-     "en": "Original version · Each work-plan row names the evidence that would change your mind, and has an owner and a date.",
-     "id": "Versi awal · Setiap baris rencana kerja menyebutkan bukti yang akan mengubah pikiranmu, serta punya penanggung jawab dan tanggal."
-    },
-    {
-     "en": "Original version · The recommendation names who owns it, whose buy-in it needs and by when; the debiasing check is scheduled, not hoped for.",
-     "id": "Versi awal · Rekomendasinya menyebutkan siapa penanggung jawabnya, dukungan siapa yang dibutuhkan, dan kapan; pengecekan biasnya sudah dijadwalkan, bukan sekadar diharapkan."
     }
    ],
    "min": 150
@@ -3205,38 +2961,6 @@ window.MT_ASSESS['the-map'] = {
     "set": "original"
    },
    {
-    "type": "know",
-    "lesson": "4.3",
-    "q": {
-     "en": "Original version · Which of these is an insight rather than data or information?",
-     "id": "Versi awal · Mana yang merupakan insight, bukan data atau informasi?"
-    },
-    "opts": [
-     {
-      "en": "Store visits: 1,250; online sales: 320",
-      "id": "Kunjungan toko: 1.250; penjualan online: 320"
-     },
-     {
-      "en": "A chart of monthly store visits, January to May",
-      "id": "Grafik kunjungan toko bulanan, Januari sampai Mei"
-     },
-     {
-      "en": "A customer journey map revealing new and unexpected pain points to address",
-      "id": "Peta perjalanan pelanggan yang mengungkap titik masalah baru dan tidak terduga yang perlu ditangani"
-     },
-     {
-      "en": "The workplan and its current status",
-      "id": "Rencana kerja dan status terkininya"
-     }
-    ],
-    "correct": 2,
-    "expl": {
-     "en": "Data is raw; information is prepared data with context; an insight is relevant to the audience and not obvious. It takes reflection and a “so what”, and earns its way into the shared fact base. A workplan is neither.",
-     "id": "Data itu mentah; informasi adalah data yang sudah diolah dan diberi konteks; insight relevan bagi audiens dan tidak terlihat sekilas. Insight butuh perenungan dan \"lalu kenapa\", dan layak masuk ke basis fakta bersama. Rencana kerja bukan keduanya."
-    },
-    "set": "original"
-   },
-   {
     "type": "scen",
     "lesson": "4.3",
     "q": {
@@ -3333,38 +3057,6 @@ window.MT_ASSESS['the-map'] = {
     "set": "original"
    },
    {
-    "type": "scen",
-    "lesson": "4.3",
-    "q": {
-     "en": "Original version · Jarrah built his storyline for the Budget Committee. Now he presents the same yoga-studio idea to his peers. What should change?",
-     "id": "Versi awal · Jarrah menyusun alur ceritanya untuk Komite Anggaran. Sekarang ia mempresentasikan ide studio yoga yang sama kepada rekan-rekan sejawatnya. Apa yang sebaiknya berubah?"
-    },
-    "opts": [
-     {
-      "en": "The facts: peers need different numbers",
-      "id": "Faktanya: rekan sejawat butuh angka yang berbeda"
-     },
-     {
-      "en": "Nothing: a good storyline works for any audience",
-      "id": "Tidak ada: alur cerita yang baik berlaku untuk audiens mana pun"
-     },
-     {
-      "en": "The opening and the emphasis: appeal to his peers’ values and their vision of the ideal MODA workplace, after fact-finding about what they actually care about",
-      "id": "Pembuka dan penekanannya: sentuh nilai-nilai rekan-rekannya dan gambaran mereka tentang tempat kerja MODA yang ideal, setelah menggali apa yang benar-benar mereka pedulikan"
-     },
-     {
-      "en": "Skip the storyline and tell a personal story instead",
-      "id": "Lewati alur ceritanya dan ceritakan kisah pribadi saja"
-     }
-    ],
-    "correct": 2,
-    "expl": {
-     "en": "The facts stay the same; the storyline adapts to the audience. Storylining (the ordered key points and evidence) comes first; storytelling (how you hook and inspire) is the different art layered on top, and it needs empathy work beforehand.",
-     "id": "Faktanya tetap sama; alur ceritanya menyesuaikan audiens. Menyusun alur cerita (poin-poin kunci dan bukti yang berurutan) datang lebih dulu; bercerita (cara memikat dan menginspirasi) adalah seni lain yang ditambahkan di atasnya, dan seni itu butuh kerja empati lebih dulu."
-    },
-    "set": "original"
-   },
-   {
     "type": "know",
     "lesson": "4.4",
     "q": {
@@ -3393,38 +3085,6 @@ window.MT_ASSESS['the-map'] = {
     "expl": {
      "en": "Pitch, pace, volume and pause are the music of the voice; the same words mean different things with the stress moved. His exercise: read your last presentation as if to a child, record it, play it back, and turn the dial up a notch.",
      "id": "Tinggi nada, tempo, volume, dan jeda adalah musik dalam suara; kata-kata yang sama bermakna lain kalau tekanannya dipindah. Latihannya: bacakan presentasi terakhirmu seolah-olah untuk anak kecil, rekam, putar ulang, lalu naikkan intensitasnya satu tingkat."
-    },
-    "set": "original"
-   },
-   {
-    "type": "scen",
-    "lesson": "4.4",
-    "q": {
-     "en": "Original version · You are about to deliver the key message of a proposal on a video call. Which set of adjustments does the module recommend?",
-     "id": "Versi awal · Kamu akan menyampaikan pesan kunci sebuah proposal lewat rapat daring. Penyesuaian mana yang disarankan modul ini?"
-    },
-    "opts": [
-     {
-      "en": "Look at the faces on screen, gesture broadly to add energy, keep self-view on to monitor yourself",
-      "id": "Tatap wajah-wajah di layar, gerakkan tangan lebar-lebar untuk menambah energi, biarkan tampilan dirimu menyala untuk memantau diri"
-     },
-     {
-      "en": "Look straight into the lens and picture the people behind it, keep your hands level with your body, camera at eye level, self-view off, room lit and background quiet",
-      "id": "Tatap langsung ke lensa dan bayangkan orang-orang di baliknya, jaga tangan tetap sejajar dengan tubuh, kamera sejajar mata, tampilan diri dimatikan, ruangan terang dan latar tenang"
-     },
-     {
-      "en": "Turn the camera off so people focus on the slides",
-      "id": "Matikan kamera supaya orang fokus pada slide"
-     },
-     {
-      "en": "Read the message from notes below the camera",
-      "id": "Bacakan pesannya dari catatan di bawah kamera"
-     }
-    ],
-    "correct": 1,
-    "expl": {
-     "en": "The camera changes the weights: eye contact works strangely on screen, so the lens gets the key message; a small frame makes big gestures look like giant hands; a camera too high or too low makes you look small or self-important; self-view steals the attention that belongs to the audience. The fundamentals (audience, purpose, empathy) do not change.",
-     "id": "Kamera mengubah bobotnya: kontak mata terasa aneh di layar, jadi lensalah yang mendapat pesan kuncimu; bingkai yang kecil membuat gerak tangan besar terlihat seperti tangan raksasa; kamera yang terlalu tinggi atau terlalu rendah membuatmu terlihat kecil atau angkuh; tampilan diri mencuri perhatian yang seharusnya untuk audiens. Dasarnya (audiens, tujuan, empati) tidak berubah."
     },
     "set": "original"
    },
@@ -3495,8 +3155,8 @@ window.MT_ASSESS['the-map'] = {
   ],
   "reflect": {
    "prompt": {
-    "en": "Two prompts are available. Choose one and answer it in the box below.\n\nCurrent version · Write a communication plan for one real interaction you will have in the next two weeks (a meeting you lead, a presentation, or a difficult conversation), in four parts. (1) The reader: who it is for, what they must decide or do, and what they already know. (2) The message: your answer in one sentence, then two or three reasons that do not overlap, each with its evidence. (3) The hard moment: the interruption or disagreement you expect, and the one-sentence reply you will give. (4) Delivery: the setting (one-to-one, small meeting, large room or video call), your two-minute grounding routine, and the two adjustments to your presence and voice you will make for that room.\n\nOriginal version · Write a communication plan for one real interaction you will have in the next two weeks (a meeting you lead, a presentation, or a difficult conversation), in four parts. (1) Empathy: answer the four key questions for the other person or the room: how they feel and what is on their mind; what they care about and already know; what is at stake for them; and what that makes possible. (2) Purpose: one sentence in three parts (what is realistically achievable, your goal, their goal). (3) Insight: your governing thought, two or three key lines that are each a synthesis (a “so what”, not a summary), and the storyline in five lines (introduction, key question, recommendation, supporting arguments, conclusion). (4) Conversation and delivery: an open–narrow–close plan with minutes per phase, the setting (one-to-one, small meeting, large room or video call) and the two adjustments to your presence and voice you will make for it, including the word that will carry your key message.",
-    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis rencana komunikasi untuk satu interaksi nyata yang akan kamu jalani dalam dua minggu ke depan (rapat yang kamu pimpin, presentasi, atau percakapan yang sulit) dalam empat bagian. (1) Pembaca: untuk siapa, apa yang harus mereka putuskan atau lakukan, dan apa yang sudah mereka tahu. (2) Pesan: jawabanmu dalam satu kalimat, lalu dua atau tiga alasan yang tidak tumpang tindih, masing-masing dengan buktinya. (3) Momen sulit: interupsi atau ketidaksetujuan yang kamu perkirakan, dan jawaban satu kalimat yang akan kamu berikan. (4) Penyampaian: situasinya (empat mata, rapat kecil, ruangan besar, atau rapat daring), rutinitas dua menit untuk memantapkan diri, dan dua penyesuaian pembawaan serta suaramu untuk ruangan itu.\n\nVersi awal · Tulis rencana komunikasi untuk satu interaksi nyata yang akan kamu jalani dalam dua minggu ke depan (rapat yang kamu pimpin, presentasi, atau percakapan yang sulit) dalam empat bagian. (1) Empathy: jawab empat pertanyaan kunci tentang orang lain atau ruangannya: bagaimana perasaan mereka dan apa yang sedang mereka pikirkan; apa yang mereka pedulikan dan sudah mereka ketahui; apa yang dipertaruhkan bagi mereka; dan apa yang dimungkinkan oleh semua itu. (2) Purpose: satu kalimat dalam tiga bagian (apa yang realistis bisa dicapai, tujuanmu, tujuan mereka). (3) Insight: gagasan utamamu, dua atau tiga garis kunci yang masing-masing berupa sintesis (\"lalu kenapa\", bukan ringkasan), dan alur cerita dalam lima baris (pembuka, pertanyaan kunci, rekomendasi, argumen pendukung, penutup). (4) Conversation dan penyampaian: rencana open–narrow–close dengan jumlah menit per fase, situasinya (empat mata, rapat kecil, ruangan besar, atau rapat daring), dan dua penyesuaian pembawaan dan suaramu untuk situasi itu, termasuk kata yang akan membawa pesan kuncimu."
+    "en": "Write a communication plan for one real interaction you will have in the next two weeks (a meeting you lead, a presentation, or a difficult conversation), in four parts. (1) The reader: who it is for, what they must decide or do, and what they already know. (2) The message: your answer in one sentence, then two or three reasons that do not overlap, each with its evidence. (3) The hard moment: the interruption or disagreement you expect, and the one-sentence reply you will give. (4) Delivery: the setting (one-to-one, small meeting, large room or video call), your two-minute grounding routine, and the two adjustments to your presence and voice you will make for that room.",
+    "id": "Tulis rencana komunikasi untuk satu interaksi nyata yang akan kamu jalani dalam dua minggu ke depan (rapat yang kamu pimpin, presentasi, atau percakapan yang sulit) dalam empat bagian. (1) Pembaca: untuk siapa, apa yang harus mereka putuskan atau lakukan, dan apa yang sudah mereka tahu. (2) Pesan: jawabanmu dalam satu kalimat, lalu dua atau tiga alasan yang tidak tumpang tindih, masing-masing dengan buktinya. (3) Momen sulit: interupsi atau ketidaksetujuan yang kamu perkirakan, dan jawaban satu kalimat yang akan kamu berikan. (4) Penyampaian: situasinya (empat mata, rapat kecil, ruangan besar, atau rapat daring), rutinitas dua menit untuk memantapkan diri, dan dua penyesuaian pembawaan serta suaramu untuk ruangan itu."
    },
    "guide": [
     {
@@ -3514,22 +3174,6 @@ window.MT_ASSESS['the-map'] = {
     {
      "en": "The delivery adjustments fit the room, not someone else's style.",
      "id": "Penyesuaian penyampaiannya cocok dengan ruangannya, bukan dengan gaya orang lain."
-    },
-    {
-     "en": "Original version · The empathy answers are about them, with no assumptions you could have checked by asking.",
-     "id": "Versi awal · Jawaban empatinya tentang mereka, tanpa asumsi yang sebenarnya bisa kamu pastikan dengan bertanya."
-    },
-    {
-     "en": "Original version · The purpose fits the time you actually have, and includes what they want to leave with.",
-     "id": "Versi awal · Tujuannya sesuai dengan waktu yang benar-benar kamu punya, dan mencakup apa yang ingin mereka bawa pulang."
-    },
-    {
-     "en": "Original version · Every key line states what its facts mean together; the governing thought answers the question you were asked.",
-     "id": "Versi awal · Setiap garis kunci menyatakan apa arti fakta-faktanya bersama-sama; gagasan utamanya menjawab pertanyaan yang diajukan kepadamu."
-    },
-    {
-     "en": "Original version · The open–narrow–close plan has minutes, the close restates what will be agreed, and the delivery adjustments fit the room, not someone else’s style.",
-     "id": "Versi awal · Rencana open–narrow–close-nya punya jumlah menit, penutupnya menegaskan kembali apa yang akan disepakati, dan penyesuaian penyampaiannya cocok dengan ruangannya, bukan dengan gaya orang lain."
     }
    ],
    "min": 150
@@ -4231,8 +3875,8 @@ window.MT_ASSESS['the-map'] = {
   ],
   "reflect": {
    "prompt": {
-    "en": "Two prompts are available. Choose one and answer it in the box below.\n\nCurrent version · Write your Module 5 reflection in three parts. (1) Which energy system in your ring is weakest right now, and what is your floor commitment for it? (2) Name one relationship you will invest in this month and which of the four elements you will practise. (3) Which task in your target role is most exposed to AI, and what is your skill bet in response? Keep each part concrete: a number, a name, a date.\n\nOriginal version · Write your Module 5 reflection in three parts. (1) Which energy system in your ring is weakest right now, and what is your floor commitment for it? (2) Name one relationship you will invest in this month and the AVEC element you will practise. (3) Which task in your target role is most exposed to AI, and what is your skill bet in response? Keep each part concrete: a number, a name, a date.",
-    "id": "Tersedia dua pilihan soal refleksi. Pilih satu, lalu jawab di kotak di bawah.\n\nVersi baru · Tulis refleksi Modul 5 dalam tiga bagian. (1) Sistem energi mana di lingkaranmu yang paling lemah saat ini, dan apa komitmen batas minimummu untuknya? (2) Sebutkan satu relasi yang akan kamu rawat bulan ini dan unsur mana dari keempatnya yang akan kamu latih. (3) Tugas mana dalam peran incaranmu yang paling terpapar AI, dan keterampilan apa yang kamu pertaruhkan sebagai jawabannya? Buat setiap bagian konkret: satu angka, satu nama, satu tanggal.\n\nVersi awal · Tulis refleksi Modul 5 dalam tiga bagian. (1) Sistem energi mana di lingkaranmu yang paling lemah saat ini, dan apa komitmen batas minimummu untuknya? (2) Sebutkan satu relasi yang akan kamu rawat bulan ini dan unsur AVEC yang akan kamu latih. (3) Tugas mana dalam peran incaranmu yang paling terpapar AI, dan keterampilan apa yang kamu pertaruhkan sebagai jawabannya? Buat setiap bagian konkret: satu angka, satu nama, satu tanggal."
+    "en": "Write your Module 5 reflection in three parts. (1) Which energy system in your ring is weakest right now, and what is your floor commitment for it? (2) Name one relationship you will invest in this month and which of the four elements you will practise. (3) Which task in your target role is most exposed to AI, and what is your skill bet in response? Keep each part concrete: a number, a name, a date.",
+    "id": "Tulis refleksi Modul 5 dalam tiga bagian. (1) Sistem energi mana di lingkaranmu yang paling lemah saat ini, dan apa komitmen batas minimummu untuknya? (2) Sebutkan satu relasi yang akan kamu rawat bulan ini dan unsur mana dari keempatnya yang akan kamu latih. (3) Tugas mana dalam peran incaranmu yang paling terpapar AI, dan keterampilan apa yang kamu pertaruhkan sebagai jawabannya? Buat setiap bagian konkret: satu angka, satu nama, satu tanggal."
    },
    "guide": [
     {
