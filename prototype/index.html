@@ -1212,6 +1212,11 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
   body.m .exp .wp .lbl{font-size:9px;letter-spacing:.12em}
   body.m .exp .wp[aria-current="true"] .lbl{max-width:82px}
   body.m #call h1 br{display:none}
+  /* Indonesian: the last line, “ditempuh sendirian.”, stays on one line on the narrowest phones */
+  html[lang="id"] body.m #call h1{font-size:min(2.2rem,calc((100vw - 46px) / 9.3))}
+  /* …and the longer Indonesian subhead is set a step smaller, so the buttons end where the English ones do */
+  html[lang="id"] body.m #call .sub{font-size:.84rem;line-height:1.5;margin-top:12px}
+  html[lang="id"] body.m #call .cta{margin-top:20px}
   @media(max-width:480px){.logo .wm,.logo .lbar{display:none}}
   body.m .cform{padding:18px}
   body.m .voice{font-size:1.15rem}
@@ -2593,7 +2598,7 @@ body.m .exp{bottom:max(12px,env(safe-area-inset-bottom))}
       'prep.f1':'Arah','prep.f2':'Lamaran','prep.f3':'Wawancara','prep.f4':'Selanjutnya',
       'hint':"Gulir untuk mengikuti ekspedisinya",
       'hero.whisper':"Di balik kabut itu, ada dirimu yang sudah sampai di puncak.",
-      'hero.l1':"Masa depanmu",'hero.l2':"tak semestinya",'hero.l3':"ditempuh <em>sendiri.</em>",
+      'hero.l1':"Masa depanmu",'hero.l2':"tak semestinya",'hero.l3':"ditempuh <em>sendirian.</em>",
       'hero.sub':"Platform Pengembangan Karier Terintegrasi untuk mahasiswa, fresh graduates, dan professionals yang membantu setiap individu mempersiapkan perjalanan karier secara lebih terarah.<span class='pgap'></span>Melalui satu platform, pengguna dapat mengenali potensi dan kekuatan diri (self-discovery) untuk menentukan arah karier, mempersiapkan dokumen lamaran kerja, berlatih menghadapi proses wawancara, hingga menyusun career development plan untuk mencapai tujuan profesional jangka panjang.",
       'hero.cta':'Mulai Pendakian','hero.cta2':'Kerjakan Career Map · 15 menit',
       'nav.cta':'Kerjakan Career Map','nav.cta2':"Kerjakan Career Map Gratis →",
