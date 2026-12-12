@@ -68255,23 +68255,6 @@ window.MT_LMS['the-pack'] = {
        }
       }
      },
-     "scenario": {
-      "icon": "compass",
-      "title": {
-       "en": "What The Rope changes",
-       "id": "Apa yang diubah The Rope"
-      },
-      "body": [
-       {
-        "en": "The paper gate is behind you. Everything in The Pack optimised signals read by machines and strangers at speed. The remaining stations, group assessments, case interviews, HR (human resources) and user interviews, final panels, are conversations: prepared for, practised, and judged live. A human, with time, probes not whether your keywords match but whether your stories are true, your thinking holds under follow-ups, and your presence belongs in their team. The Rope trains them the way The Pack trained the funnel: system, drills, debriefs, repetition.",
-        "id": "Gerbang dokumen sudah kamu lewati. Semua yang ada di The Pack mengasah sinyal yang dibaca mesin dan orang asing dengan cepat. Tahap-tahap berikutnya, yaitu asesmen kelompok, wawancara studi kasus, wawancara HR (human resources, sumber daya manusia) dan user, sampai panel akhir, adalah percakapan: disiapkan, dilatih, dan dinilai secara langsung. Seorang manusia, dengan waktu yang cukup, tidak lagi menguji apakah kata kuncimu cocok, melainkan apakah ceritamu benar, apakah cara berpikirmu bertahan saat dicecar pertanyaan lanjutan, dan apakah kehadiranmu cocok di timnya. The Rope melatih semua itu dengan cara yang sama seperti The Pack melatih tahap penyaringan: sistem, latihan, pembahasan, pengulangan."
-       },
-       {
-        "en": "The stories you built in Module 3 and the research habits from Module 2 go with you. The CV seeds the stories, the advertisement analyses seed the answers, and the tracker tells you which interviews are coming. Different rope, same climber, better equipped than the one who started this course.",
-        "id": "Cerita yang kamu bangun di Modul 3 dan kebiasaan riset dari Modul 2 ikut bersamamu. CV menjadi bibit cerita, analisis iklan lowongan menjadi bibit jawaban, dan pelacak memberi tahu wawancara mana yang akan datang. Tali yang berbeda, pendaki yang sama, dengan bekal yang jauh lebih lengkap daripada saat memulai kursus ini."
-       }
-      ]
-     },
      "mistakes": {
       "items": [
        {
