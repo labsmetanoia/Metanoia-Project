@@ -517,7 +517,7 @@
       var mb = SH.btn({ en: 'Show more (' + (list.length - state.shown) + ')', id: 'Tampilkan lagi (' + (list.length - state.shown) + ')' }, { ghost: true, iconL: 'plus', onClick: function () { state.shown += 12; render(host); } });
       var mw = el('div', 'mv-morewrap'); mw.appendChild(mb); host.appendChild(mw);
     }
-    host.appendChild(SH.priv({ en: 'About this library', id: 'Tentang pustaka ini' }, { en: 'Quotations are attributed to the published work they come from. Stories are illustrative composites, not real people. Films are Metanoia lesson films with EN/ID subtitles. Your saves and reflections stay in this browser; reflections are added to your Discovery journal.', id: 'Kutipan dicantumkan bersama karya terbitan asalnya. Kisah adalah gabungan ilustratif, bukan orang sungguhan. Film adalah film pelajaran Metanoia dengan subtitel EN/ID. Simpanan dan refleksimu tetap di browser ini; refleksi ditambahkan ke jurnal Penjelajahanmu.' }));
+    host.appendChild(SH.priv({ en: 'About this library', id: 'Tentang pustaka ini' }, { en: 'Quotations are attributed to the published work they come from. Stories are illustrative composites, not real people. Films are Metanoia lesson films with EN/ID subtitles. Your saves and reflections are kept on this device and, when you are signed in, saved with your account; reflections are added to your Discovery journal.', id: 'Kutipan dicantumkan bersama karya terbitan asalnya. Kisah adalah gabungan ilustratif, bukan orang sungguhan. Film adalah film pelajaran Metanoia dengan subtitel EN/ID. Simpanan dan refleksimu tersimpan di perangkat ini dan, saat kamu masuk, di akunmu; refleksi ditambahkan ke jurnal Penjelajahanmu.' }));
   }
 
   function renderMini(slot) {

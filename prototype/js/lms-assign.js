@@ -328,8 +328,8 @@
       row.appendChild(rv);
     }
     left.appendChild(row);
-    left.appendChild(el('p', 'ra-note', T('Scores are computed on this device from your answers and stored only in this browser.',
-      'Skor dihitung di perangkat ini dari jawabanmu dan tersimpan hanya di peramban ini.')));
+    left.appendChild(el('p', 'ra-note', T('Scores are computed on this device from your answers and saved on this device and with your account.',
+      'Skor dihitung di perangkat ini dari jawabanmu dan tersimpan di perangkat ini dan di akunmu.')));
     hero.appendChild(left);
     var right = el('div', 'ra-cover');
     right.appendChild(el('h4', null, T('What this assessment covers', 'Yang dicakup asesmen ini')));

@@ -146,27 +146,32 @@
 :root{
   --bg-base:#050A12; --bg-dark:#080E1A; --bg-panel:#101C2E;
   --gold:#C9A84C; --gold-bright:#F0D878; --gold-deep:#8B6914;
-  --gold-border:rgba(180,140,60,0.16); --gold-border-hover:rgba(201,168,76,0.38); --gold-glow:rgba(201,168,76,0.12);
-  --glass-bg:rgba(8,14,26,0.70); --glass-blur:blur(20px);
-  --text:#FFFFFF; --text-sub:rgba(255,255,255,0.82); --text-muted:rgba(255,255,255,0.55); --text-faint:rgba(255,255,255,.50);
+  --gold-border:rgba(180,140,60,0.18); --gold-border-hover:rgba(201,168,76,0.46); --gold-glow:rgba(201,168,76,0.14);
+  --glass-bg:rgba(9,15,27,0.66); --glass-blur:blur(18px);
+  --text:#F5EFE6; --text-sub:rgba(245,239,230,0.82); --text-muted:rgba(245,239,230,0.62); --text-faint:rgba(245,239,230,.46);
   --font-sans:'Roboto Condensed','Roboto Condensed Fallback','Inter','Inter Fallback',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --text-xs:0.6875rem; --text-sm:0.75rem; --text-base:0.875rem; --text-md:1rem; --text-lg:1.125rem; --text-2xl:1.5rem;
-  --space-2:0.5rem; --space-3:0.75rem; --space-4:1rem; --space-5:1.25rem; --space-6:1.5rem; --space-8:2rem; --space-16:4rem;
-  --radius-md:8px; --radius-lg:12px; --radius-xl:16px; --radius-full:9999px;
+  --font-read:'Inter','Inter Fallback',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --font-serif:'Playfair Display','Playfair Display Fallback',Georgia,serif;
+  --grad:linear-gradient(135deg,#8B6914 0%,#C9A84C 46%,#F0D878 100%);
+  --text-xs:0.6875rem; --text-sm:0.75rem; --text-base:0.875rem;
+  --space-2:0.5rem; --space-4:1rem; --space-6:1.5rem;
+  --radius-md:8px; --radius-full:9999px;
   --glow-gold-sm:0 0 12px rgba(201,168,76,0.15);
   --focus-ring:0 0 0 2px var(--bg-base),0 0 0 4px var(--gold);
-  --t-micro:150ms ease; --t-feature:400ms ease;
+  --t-micro:150ms ease;
   color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{font-size:16px;scroll-behavior:smooth}
 body{font-family:var(--font-sans);font-size:var(--text-base);color:var(--text);line-height:1.5;min-height:100vh;
-  -webkit-font-smoothing:antialiased;
-  background:radial-gradient(ellipse 80% 40% at 50% -5%, rgba(201,168,76,0.06) 0%, transparent 60%),var(--bg-base)}
-a{text-decoration:none} button{font-family:var(--font-sans);cursor:pointer} svg{display:inline-block;vertical-align:middle}
+  -webkit-font-smoothing:antialiased;background:var(--bg-base)}
+a{text-decoration:none;color:inherit} button{font-family:inherit;cursor:pointer} svg{display:inline-block;vertical-align:middle}
 h1,h2,h3{font-weight:inherit;margin:0}
+:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px;border-radius:6px}
+
+/* top bar (unchanged) */
 .topbar{position:fixed;top:0;left:0;right:0;height:56px;z-index:100;display:flex;align-items:center;justify-content:space-between;
-  padding:0 var(--space-6);background:rgba(8,14,26,0.96);border-bottom:1px solid var(--gold-border);
+  padding:0 var(--space-6);background:rgba(8,14,26,0.92);border-bottom:1px solid var(--gold-border);
   backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
 .tb-left{display:flex;align-items:center;gap:var(--space-4)}
 .tb-wordmark{font-size:var(--text-base);font-weight:700;color:var(--gold);letter-spacing:0.04em;display:inline-flex;align-items:center;gap:var(--space-2)}
@@ -177,54 +182,221 @@ h1,h2,h3{font-weight:inherit;margin:0}
 .lang-btn{padding:4px 10px;font-size:var(--text-xs);font-weight:600;letter-spacing:0.04em;border:none;background:transparent;color:var(--text-muted);transition:all var(--t-micro)}
 .lang-btn.active{background:var(--gold);color:var(--bg-base)}
 .shell{padding-top:56px;min-height:100vh}
-.content{max-width:880px;margin:0 auto;padding:var(--space-8) var(--space-6) var(--space-16)}
-.page-title{font-size:var(--text-2xl);font-weight:700;letter-spacing:-0.03em;margin-bottom:var(--space-2)}
-.page-sub{font-size:var(--text-base);color:var(--text-muted);margin-bottom:var(--space-6)}
-.search-wrap{position:relative;max-width:520px;margin-bottom:var(--space-8)}
-.search{width:100%;padding:12px var(--space-4) 12px 44px;background:rgba(8,14,26,0.60);border:1px solid var(--gold-border);
-  border-radius:var(--radius-full);color:var(--text);font-family:var(--font-sans);font-size:var(--text-base);outline:none;transition:border-color var(--t-micro)}
-.search:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-glow)}
-.search::placeholder{color:var(--text-faint)}
-.search-icon{position:absolute;left:var(--space-4);top:50%;transform:translateY(-50%);color:var(--text-faint);width:18px;height:18px}
-.sec-title{font-size:var(--text-lg);font-weight:600;margin:var(--space-8) 0 var(--space-4)}
-.faq{border:1px solid var(--gold-border);border-radius:var(--radius-lg);background:var(--glass-bg);
-  backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);margin-bottom:var(--space-3);overflow:hidden;
-  transition:border-color var(--t-micro)}
-.faq:hover{border-color:var(--gold-border-hover)}
-.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);
-  padding:var(--space-4) var(--space-5);background:none;border:0;color:var(--text);font-size:var(--text-base);font-weight:600;text-align:left}
-.faq-q svg{width:16px;height:16px;color:var(--text-muted);transition:transform 250ms ease;flex-shrink:0}
-.faq.open .faq-q svg{transform:rotate(180deg)}
-.faq-a{max-height:0;overflow:hidden;transition:max-height 350ms ease}
-.faq-a div{padding:0 var(--space-5) var(--space-5);font-size:var(--text-sm);color:var(--text-muted);line-height:1.625}
-.faq.open .faq-a{max-height:400px}
-.support{margin-top:var(--space-8);padding:var(--space-8);border:1px solid var(--gold-border-hover);border-radius:var(--radius-xl);
-  background:linear-gradient(135deg, rgba(201,168,76,0.09) 0%, rgba(8,14,26,0.70) 100%);box-shadow:var(--glow-gold-sm);
-  display:flex;align-items:center;justify-content:space-between;gap:var(--space-6);flex-wrap:wrap}
-.support h2{font-size:var(--text-lg);font-weight:700;margin-bottom:var(--space-2)}
-.support p{font-size:var(--text-sm);color:var(--text-muted);max-width:420px;line-height:1.625}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);font-weight:600;font-size:var(--text-base);
-  line-height:1;border-radius:var(--radius-md);border:1px solid transparent;padding:10px var(--space-6);text-decoration:none;
-  white-space:nowrap;transition:all var(--t-micro);outline:none}
-.btn:focus-visible{box-shadow:var(--focus-ring)}
-.btn-primary{background:linear-gradient(135deg,var(--gold) 0%,var(--gold-deep) 100%);color:var(--bg-base)}
-.btn-primary:hover{background:linear-gradient(135deg,var(--gold-bright) 0%,var(--gold) 100%);box-shadow:var(--glow-gold-sm);transform:translateY(-1px)}
-.privacy-block{margin-top:var(--space-8);padding:var(--space-6);border:1px solid var(--gold-border);border-radius:var(--radius-xl);
-  background:var(--glass-bg);font-size:var(--text-sm);color:var(--text-muted);line-height:1.625}
-.privacy-block h2{font-size:var(--text-lg);font-weight:600;color:var(--text);margin-bottom:var(--space-3)}
-.anim{animation:fadeIn var(--t-feature) ease both}
-@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:0.01ms !important;transition-duration:0.01ms !important}}
-@media (prefers-contrast: more){:root{--gold-border:rgba(201,168,76,0.45);--gold-border-hover:rgba(201,168,76,0.85);--text-muted:rgba(255,255,255,0.75);--text-faint:rgba(255,255,255,0.50)}}
-@media (max-width:768px){.content{padding:var(--space-6) var(--space-4)}.support{flex-direction:column;align-items:flex-start}}
 
-/* mobile topbar: keep the language toggle on-screen, ellipsize the crumb */
-@media(max-width:640px){
+/* shared pieces */
+.hc{display:block;position:relative;overflow:hidden;overflow:clip;
+  background:radial-gradient(ellipse 70% 520px at 86% 780px,rgba(201,168,76,.08),transparent 70%),radial-gradient(ellipse 60% 520px at 6% 1250px,rgba(60,110,190,.09),transparent 70%),
+    radial-gradient(ellipse 70% 600px at 90% calc(100% - 700px),rgba(60,110,190,.08),transparent 70%),radial-gradient(ellipse 60% 500px at 10% calc(100% - 300px),rgba(201,168,76,.07),transparent 70%),#060B14}
+/* the answers sit on the system's FAQ ground: pure black between two gold hairlines (css/site-ui.css) */
+.hc-band{margin-top:76px;padding:72px 0 80px;background:#000;border-top:1px solid rgba(201,168,76,.16);border-bottom:1px solid rgba(201,168,76,.16);scroll-margin-top:56px}
+.hc-wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.hc-sec{padding-top:76px}
+.hc-kick{font-size:11.5px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.hc-h2{font-family:var(--font-read);font-size:clamp(1.55rem,2.5vw,2.05rem);font-weight:800;letter-spacing:-.02em;line-height:1.14;color:var(--text);text-wrap:balance}
+.hc-lead{font-family:var(--font-read);font-size:15px;line-height:1.7;color:var(--text-sub);max-width:60ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);font-weight:700;font-size:var(--text-base);
+  line-height:1;border-radius:var(--radius-full);border:1px solid transparent;padding:13px 24px;white-space:nowrap;transition:all var(--t-micro)}
+.btn-primary{background:var(--grad);color:#10131B;box-shadow:0 10px 26px rgba(201,168,76,.28)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 14px 32px rgba(201,168,76,.38)}
+
+/* ── hero ── */
+.hc-hero{position:relative;isolation:isolate;border-bottom:1px solid var(--gold-border)}
+.hc-hero-bg{position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(5,10,18,.96) 0%,rgba(5,10,18,.86) 32%,rgba(5,10,18,.3) 62%,rgba(5,10,18,.18) 100%),
+  linear-gradient(180deg,rgba(5,10,18,.3) 0%,rgba(5,10,18,0) 30%,rgba(5,10,18,0) 62%,var(--bg-base) 100%),
+  url('assets/bg/rope-team.jpg') 70% 34%/cover no-repeat}
+.hc-hero-in{padding-top:82px;padding-bottom:70px}
+.hc-h1{font-family:var(--font-read);font-size:clamp(2.2rem,4.9vw,3.7rem);font-weight:800;letter-spacing:-.03em;line-height:1.04;max-width:13.5em;text-wrap:balance}
+.hc-h1 span{color:var(--gold-bright)}
+.hc-sub{font-family:var(--font-read);font-size:clamp(1rem,1.4vw,1.14rem);line-height:1.6;color:var(--text-sub);margin:18px 0 30px;max-width:40ch}
+.hc-search{position:relative;max-width:640px;display:flex;align-items:center}
+.hc-search>svg{position:absolute;left:22px;width:21px;height:21px;color:var(--gold);pointer-events:none}
+.hc-search input{width:100%;height:62px;padding:0 96px 0 58px;border-radius:var(--radius-full);border:1px solid var(--gold-border-hover);
+  background:rgba(8,14,26,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--text);
+  font-family:var(--font-read);font-size:16.5px;outline:none;box-shadow:0 22px 50px rgba(0,0,0,.42);transition:border-color var(--t-micro),box-shadow var(--t-micro);appearance:none;-webkit-appearance:none}
+.hc-search input::-webkit-search-cancel-button{display:none}
+.hc-search input::placeholder{color:var(--text-faint)}
+.hc-search input:focus{border-color:var(--gold-bright);box-shadow:0 22px 50px rgba(0,0,0,.42),0 0 0 4px var(--gold-glow)}
+.hc-search kbd{position:absolute;right:20px;font:700 12px/1 var(--font-read);color:var(--text-muted);border:1px solid var(--gold-border-hover);border-radius:7px;padding:6px 9px;pointer-events:none}
+.hc-clear{position:absolute;right:16px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:var(--text);font-size:20px;line-height:1}
+.hc-clear:hover{background:rgba(201,168,76,.24)}
+.hc-clear:not([hidden])+kbd{display:none}
+.hc-pop{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:20px;max-width:760px}
+.hc-pop b{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--text-muted);margin-right:4px}
+.hc-pop a{font-family:var(--font-read);font-size:13px;font-weight:600;color:var(--text-sub);border:1px solid var(--gold-border);border-radius:var(--radius-full);padding:7px 14px;background:rgba(8,14,26,.5);transition:border-color var(--t-micro),color var(--t-micro),background var(--t-micro)}
+.hc-pop a:hover{border-color:var(--gold-border-hover);color:var(--gold-bright);background:rgba(201,168,76,.08)}
+
+/* ── topics ── */
+.hc-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.hc-topic{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);grid-template-rows:1fr auto;gap:6px 16px;align-items:start;padding:22px 22px 20px;border-radius:18px;
+  border:1px solid var(--gold-border);background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.hc-topic:hover{transform:translateY(-3px);border-color:var(--gold-border-hover);box-shadow:0 22px 46px rgba(0,0,0,.4)}
+.hc-ti{grid-row:1;width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--gold-bright);
+  background:rgba(201,168,76,.1);border:1px solid var(--gold-border-hover)}
+.hc-ti svg{width:25px;height:25px}
+.hc-tt b{display:block;font-family:var(--font-read);font-size:16.5px;font-weight:800;line-height:1.25;color:var(--text)}
+.hc-tt span{display:block;font-family:var(--font-read);font-size:13.5px;line-height:1.55;color:var(--text-muted);margin-top:4px}
+.hc-tn{grid-column:2;grid-row:2;align-self:end;display:flex;align-items:center;justify-content:space-between;margin-top:10px;color:var(--gold)}
+.hc-tn em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.hc-tn svg{width:17px;height:17px;transition:transform .22s ease}
+.hc-topic:hover .hc-tn svg{transform:translateX(4px)}
+
+/* ── three steps ── */
+.hc-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border:1px solid var(--gold-border);border-radius:20px;
+  background:linear-gradient(135deg,rgba(201,168,76,.07),rgba(9,15,27,.66) 55%);overflow:hidden}
+.hc-step{position:relative;padding:28px 28px 26px;display:flex;flex-direction:column;gap:8px}
+.hc-step+.hc-step{border-left:1px solid var(--gold-border)}
+.hc-sn{font-family:var(--font-serif);font-style:italic;font-size:2.3rem;line-height:1;color:var(--gold-bright);margin-bottom:6px}
+.hc-step h3{font-family:var(--font-read);font-size:17px;font-weight:800;color:var(--text)}
+.hc-step p{font-family:var(--font-read);font-size:14px;line-height:1.6;color:var(--text-muted);flex:1}
+.hc-step a{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-size:13px;font-weight:800;letter-spacing:.04em;color:var(--gold-bright)}
+.hc-step a svg{width:16px;height:16px;transition:transform .2s ease}
+.hc-step a:hover svg{transform:translateX(4px)}
+
+/* ── answers ── */
+.hc-ahead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.hc-all{border:1px solid var(--gold-border-hover);background:none;color:var(--gold-bright);border-radius:var(--radius-full);padding:9px 18px;font-size:12.5px;font-weight:800;letter-spacing:.06em;transition:background var(--t-micro)}
+.hc-all:hover{background:rgba(201,168,76,.1)}
+.hc-count{font-family:var(--font-read);font-size:14px;color:var(--text-sub);margin-top:16px}
+.hc-count b{color:var(--gold-bright)}
+.hc-cols{display:grid;grid-template-columns:232px minmax(0,1fr);gap:44px;margin-top:28px;align-items:start}
+.hc-rail{position:sticky;top:84px;display:flex;flex-direction:column;gap:2px;padding:10px;border:1px solid rgba(201,168,76,.2);border-radius:16px;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}
+.hc-rail a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 12px;border-radius:10px;font-size:14px;font-weight:700;color:var(--text-muted);transition:background var(--t-micro),color var(--t-micro)}
+.hc-rail a i{font-style:normal;font-size:11px;font-weight:800;min-width:24px;text-align:center;padding:3px 0;border-radius:999px;background:rgba(255,255,255,.06);color:var(--text-muted)}
+.hc-rail a:hover{color:var(--text);background:rgba(255,255,255,.04)}
+.hc-rail a.on{color:var(--gold-bright);background:rgba(201,168,76,.12)}
+.hc-rail a.on i{background:var(--grad);color:#10131B}
+.hc-rail a[hidden]{display:none}
+.hc-list{min-width:0;display:flex;flex-direction:column;gap:34px}
+.hc-group{scroll-margin-top:84px}
+.hc-group[hidden]{display:none}
+.hc-gh{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.hc-gi{width:40px;height:40px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;color:var(--gold-bright);background:rgba(201,168,76,.1);border:1px solid var(--gold-border-hover)}
+.hc-gi svg{width:20px;height:20px}
+.hc-gh h3{font-family:var(--font-read);font-size:1.16rem;font-weight:800;color:var(--text);letter-spacing:-.01em}
+.hc-gh p{font-family:var(--font-read);font-size:13.5px;color:var(--text-muted);margin-top:1px}
+.faq{position:relative;border:1px solid rgba(201,168,76,.2);border-radius:14px;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.015));margin-top:10px;overflow:hidden;scroll-margin-top:92px;
+  transition:border-color .2s ease,background .2s ease,box-shadow .2s ease}
+.faq::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--grad);transform:scaleY(0);transform-origin:top;transition:transform .3s ease}
+.faq:hover{border-color:var(--gold-border-hover)}
+.faq.open{border-color:var(--gold-border-hover);background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.025));box-shadow:0 12px 36px rgba(0,0,0,.5)}
+.faq.open::before{transform:scaleY(1)}
+.faq[hidden]{display:none}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 22px;background:none;border:0;color:var(--text);
+  font-family:var(--font-read);font-size:16px;font-weight:700;line-height:1.4;text-align:left}
+.faq-q:focus-visible{outline-offset:-3px;border-radius:14px}
+.faq-ic{position:relative;flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--gold-border-hover);transition:background .2s ease,border-color .2s ease,transform .3s ease}
+.faq-ic::before,.faq-ic::after{content:'';position:absolute;left:50%;top:50%;width:12px;height:1.8px;border-radius:2px;background:var(--gold-bright);transform:translate(-50%,-50%);transition:transform .3s ease,background .2s ease}
+.faq-ic::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq.open .faq-ic{background:var(--grad);border-color:transparent;transform:rotate(180deg)}
+.faq.open .faq-ic::before,.faq.open .faq-ic::after{background:#10131B}
+.faq.open .faq-ic::after{transform:translate(-50%,-50%) rotate(0deg)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .34s ease}
+.faq.open .faq-a{grid-template-rows:1fr}
+.faq-in{overflow:hidden;min-height:0;visibility:hidden;transition:visibility 0s .34s}
+.faq.open .faq-in{visibility:visible;transition-delay:0s}
+.faq-tx{padding:0 62px 22px 22px;font-family:var(--font-read);font-size:15px;line-height:1.72;color:var(--text-sub);max-width:76ch}
+.faq-tx a,.hc-lead a{color:var(--gold-bright);text-decoration:underline;text-decoration-color:rgba(240,216,120,.45);text-underline-offset:3px}
+.faq-tx a:hover{text-decoration-color:var(--gold-bright)}
+.faq.hit{animation:hcHit 1.6s ease}
+@keyframes hcHit{0%,40%{box-shadow:0 0 0 3px var(--gold-glow),0 18px 40px rgba(0,0,0,.32);border-color:var(--gold-bright)}100%{box-shadow:0 18px 40px rgba(0,0,0,.32)}}
+.hc-none{border:1px dashed var(--gold-border-hover);border-radius:16px;padding:34px 28px;text-align:center}
+.hc-none[hidden]{display:none}
+.hc-none b{display:block;font-family:var(--font-read);font-size:1.15rem;font-weight:800}
+.hc-none p{font-family:var(--font-read);font-size:14.5px;color:var(--text-muted);margin:8px 0 20px}
+
+/* ── products ── */
+.hc-prods{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:28px}
+.hc-prod{position:relative;display:flex;flex-direction:column;gap:4px;padding:22px 20px 20px;border-radius:18px;border:1px solid var(--gold-border);background:var(--glass-bg);
+  backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.hc-prod:hover{transform:translateY(-3px);border-color:var(--gold-border-hover);box-shadow:0 22px 46px rgba(0,0,0,.4)}
+.hc-pi{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#10131B;background:var(--grad);margin-bottom:12px}
+.hc-pi svg{width:22px;height:22px}
+.hc-pk{font-size:10.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.hc-prod b{font-family:var(--font-read);font-size:17px;font-weight:800;color:var(--text)}
+.hc-prod p{font-family:var(--font-read);font-size:13.5px;line-height:1.55;color:var(--text-muted);margin-top:4px;flex:1}
+.hc-prod>svg{width:17px;height:17px;color:var(--gold);margin-top:12px;transition:transform .22s ease}
+.hc-prod:hover>svg{transform:translateX(4px)}
+
+/* ── privacy ── */
+.hc-privacy{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center;padding:40px;border-radius:24px;border:1px solid var(--gold-border);
+  background:linear-gradient(160deg,rgba(16,28,46,.82),rgba(8,14,26,.72));scroll-margin-top:84px}
+.hc-links{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:22px}
+.hc-links a{font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--gold-bright);border:1px solid var(--gold-border-hover);border-radius:var(--radius-full);padding:8px 15px;transition:background var(--t-micro)}
+.hc-links a:hover{background:rgba(201,168,76,.1)}
+.hc-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.hc-fact{padding:20px;border-radius:16px;border:1px solid var(--gold-border);background:rgba(5,10,18,.5)}
+.hc-fact span{display:flex;width:38px;height:38px;border-radius:10px;align-items:center;justify-content:center;color:var(--gold-bright);background:rgba(201,168,76,.1);border:1px solid var(--gold-border-hover);margin-bottom:12px}
+.hc-fact span svg{width:19px;height:19px}
+.hc-fact b{display:block;font-family:var(--font-read);font-size:15px;font-weight:800;color:var(--text);line-height:1.3}
+.hc-fact p{font-family:var(--font-read);font-size:13.5px;line-height:1.6;color:var(--text-muted);margin-top:6px}
+
+/* ── contact ── */
+#contact{padding-bottom:96px}
+.hc-contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center;padding:40px;border-radius:24px;border:1px solid var(--gold-border-hover);
+  background:linear-gradient(135deg,rgba(201,168,76,.13) 0%,rgba(8,14,26,.76) 62%);box-shadow:var(--glow-gold-sm)}
+.hc-cways{display:flex;flex-direction:column;gap:12px}
+.hc-way{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:16px;align-items:center;width:100%;text-align:left;padding:18px 20px;border-radius:16px;
+  border:1px solid var(--gold-border);background:rgba(5,10,18,.55);color:var(--text);transition:border-color .2s ease,transform .2s ease,background .2s ease}
+.hc-way:hover{border-color:var(--gold-border-hover);transform:translateX(3px);background:rgba(5,10,18,.72)}
+.hc-way>span{width:48px;height:48px;border-radius:13px;display:flex;align-items:center;justify-content:center;color:#10131B;background:var(--grad)}
+.hc-way>span svg{width:23px;height:23px}
+.hc-way b{display:block;font-family:var(--font-read);font-size:16px;font-weight:800}
+.hc-way em{display:block;font-style:normal;font-family:var(--font-read);font-size:13.5px;color:var(--text-muted);margin-top:2px;line-height:1.5}
+.hc-way>svg{width:18px;height:18px;color:var(--gold)}
+
+/* entrance */
+.hc-hero-in>*{animation:hcUp .6s ease both}
+.hc-hero-in>*:nth-child(2){animation-delay:.06s}.hc-hero-in>*:nth-child(3){animation-delay:.12s}.hc-hero-in>*:nth-child(4){animation-delay:.18s}.hc-hero-in>*:nth-child(5){animation-delay:.24s}
+@keyframes hcUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hc-rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.hc-rv.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:0.01ms !important;transition-duration:0.01ms !important}.hc-rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media (prefers-contrast: more){:root{--gold-border:rgba(201,168,76,0.5);--gold-border-hover:rgba(201,168,76,0.9);--text-muted:rgba(255,255,255,0.8)}}
+
+@media (max-width:1080px){
+  .hc-prods{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hc-cols{grid-template-columns:1fr;gap:20px}
+  .hc-rail{position:static;flex-direction:row;overflow-x:auto;scrollbar-width:none;padding:6px;border-radius:999px;gap:4px}
+  .hc-rail::-webkit-scrollbar{display:none}
+  .hc-rail a{white-space:nowrap;border-radius:999px;padding:9px 14px;font-size:13px}
+  .hc-privacy,.hc-contact{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:860px){
+  .hc-topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hc-steps{grid-template-columns:1fr}
+  .hc-step+.hc-step{border-left:0;border-top:1px solid var(--gold-border)}
+}
+@media (max-width:640px){
   .topbar{padding:0 12px;gap:8px}
   .tb-left{gap:8px;min-width:0;flex:1 1 auto}
   .tb-wordmark span{white-space:nowrap}
   .tb-crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
   .lang-toggle{flex:none}
+  .hc-wrap{padding:0 16px}
+  .hc-sec{padding-top:54px}
+  .hc-band{margin-top:54px;padding:48px 0 56px}
+  .hc-hero-bg{background:linear-gradient(180deg,rgba(5,10,18,.82) 0%,rgba(5,10,18,.9) 60%,var(--bg-base) 100%),url('assets/bg/rope-team.jpg') 60% 30%/cover no-repeat}
+  .hc-hero-in{padding-top:48px;padding-bottom:44px}
+  .hc-search input{height:54px;font-size:16px;padding:0 54px 0 50px}
+  .hc-search>svg{left:18px}
+  .hc-search kbd{display:none}
+  .hc-pop b{width:100%}
+  .hc-topics{grid-template-columns:1fr;gap:12px}
+  .hc-topic{padding:18px 16px 16px;grid-template-columns:46px minmax(0,1fr)}
+  .hc-ti{width:46px;height:46px}
+  .hc-prods{grid-template-columns:1fr 1fr;gap:12px}
+  .hc-prod{padding:18px 16px}
+  .hc-prod:last-child{grid-column:1 / -1}
+  .faq-q{padding:16px 16px;font-size:15px;gap:12px}
+  .faq-tx{padding:0 16px 18px;font-size:14.5px}
+  .hc-privacy,.hc-contact{padding:24px 18px;border-radius:20px}
+  .hc-facts{grid-template-columns:1fr}
+  .hc-way{grid-template-columns:42px minmax(0,1fr) auto;gap:12px;padding:14px}
+  .hc-way>span{width:42px;height:42px}
+  #contact{padding-bottom:64px}
 }
 </style>
 
@@ -250,43 +422,180 @@ h1,h2,h3{font-weight:inherit;margin:0}
   </div>
 </header>
 
-<div class="shell"><main class="content anim" role="main">
-  <h1 class="page-title" data-en="Help Centre" data-id="Pusat Bantuan">Help Centre</h1>
-  <p class="page-sub" data-en="Answers, guides, and a team that climbs with you." data-id="Jawaban, panduan, dan tim yang mendaki bersamamu.">Answers, guides, and a team that climbs with you.</p>
-
-  <div class="search-wrap">
-    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-    <input type="text" class="search" id="search" placeholder="Search for help…" aria-label="Search FAQs">
-  </div>
-
-  <h2 class="sec-title" data-en="Frequently Asked Questions" data-id="Pertanyaan yang Sering Diajukan">Frequently Asked Questions</h2>
-  <div id="faq-list">
-    <div class="faq"><button class="faq-q"><span data-en="What is The Compass?" data-id="Apa itu The Compass?">What is The Compass?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="faq-a"><div data-en="The Compass is the career navigation system at the centre of the Metanoia platform. It reads everything you do across all products, every module completed, every application logged, every interview debriefed, and converts that into a Career Bearing (0–100) and a single highest-leverage next action, your True North." data-id="The Compass adalah sistem navigasi karier di pusat platform Metanoia. Ia membaca semua yang kamu lakukan di seluruh produk, setiap modul selesai, setiap lamaran tercatat, setiap wawancara di-debrief, dan mengubahnya menjadi Career Bearing (0–100) serta satu tindakan berdaya ungkit tertinggi, True North-mu.">The Compass is the career navigation system at the centre of the Metanoia platform. It reads everything you do across all products, every module completed, every application logged, every interview debriefed, and converts that into a Career Bearing (0–100) and a single highest-leverage next action, your True North.</div></div></div>
-    <div class="faq"><button class="faq-q"><span data-en="How is my Career Bearing calculated?" data-id="Bagaimana Career Bearing saya dihitung?">How is my Career Bearing calculated?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="faq-a"><div data-en="Your Bearing is the average of the Compass Points you have measured so far, out of six: Career Intelligence (The Map and your self-audit), Profile Strength (ATS checks, CV and application work in The Pack), Assessment Readiness (your Test Lab results), Interview Readiness (interview simulations in The Rope and real interviews), Network Capital (the conversations and referrals you log), and Career Mindset (The Route, your habits and how you work through setbacks). Each point counts results first, then recent practice, then lessons completed. A point you have not tried yet shows as not measured, never as zero, and your Bearing appears once three points are measured." data-id="Bearing-mu adalah rata-rata Titik Kompas yang sudah terukur, dari enam titik: Kecerdasan Karier (The Map dan audit dirimu), Kekuatan Profil (cek ATS, CV, dan lamaran di The Pack), Kesiapan Tes (hasil Test Lab-mu), Kesiapan Wawancara (simulasi wawancara di The Rope dan wawancara nyata), Modal Jaringan (percakapan dan referensi yang kamu catat), dan Pola Pikir Karier (The Route, kebiasaanmu, dan caramu mengolah kegagalan). Setiap titik dihitung terutama dari hasil, lalu latihan terbaru, lalu pelajaran yang selesai. Titik yang belum pernah kamu coba ditandai belum terukur, bukan nol, dan Bearing-mu muncul setelah tiga titik terukur.">Your Bearing is the average of the Compass Points you have measured so far, out of six: Career Intelligence (The Map and your self-audit), Profile Strength (ATS checks, CV and application work in The Pack), Assessment Readiness (your Test Lab results), Interview Readiness (interview simulations in The Rope and real interviews), Network Capital (the conversations and referrals you log), and Career Mindset (The Route, your habits and how you work through setbacks). Each point counts results first, then recent practice, then lessons completed. A point you have not tried yet shows as not measured, never as zero, and your Bearing appears once three points are measured.</div></div></div>
-    <div class="faq"><button class="faq-q"><span data-en="Is Metanoia Labs free to use?" data-id="Apakah Metanoia Labs gratis digunakan?">Is Metanoia Labs free to use?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="faq-a"><div data-commercial="free-answer" data-en="Basecamp is free, always: the full Career Map assessment, your readiness score across five dimensions, the complete Gauntlet guide, your 90-day route outline, and community access. The first lesson of every product is free too. Beyond that, the products open with a membership pass, paid once by QRIS with no automatic renewal. Members who joined during the beta keep free access until paid membership starts and for a period after it, and are told by e-mail first. Passes and prices are on our <a href=&quot;/pricing&quot;>pricing page</a>." data-id="Basecamp gratis, selamanya: asesmen Career Map lengkap, skor kesiapanmu di lima dimensi, panduan Gauntlet lengkap, kerangka rute 90 harimu, dan akses komunitas. Pelajaran pertama setiap produk juga gratis. Di luar itu, produk terbuka dengan paket keanggotaan, dibayar sekali lewat QRIS tanpa perpanjangan otomatis. Anggota yang bergabung saat beta tetap mendapat akses gratis sampai keanggotaan berbayar dimulai dan selama beberapa waktu setelahnya, dan diberi tahu lewat email lebih dulu. Paket dan harganya ada di <a href=&quot;/pricing&quot;>halaman harga</a> kami.">Basecamp is free, always: the full Career Map assessment, your readiness score across five dimensions, the complete Gauntlet guide, your 90-day route outline, and community access. The first lesson of every product is free too. Beyond that, the products open with a membership pass, paid once by QRIS with no automatic renewal. Members who joined during the beta keep free access until paid membership starts and for a period after it, and are told by e-mail first. Passes and prices are on our <a href="/pricing">pricing page</a>.</div></div></div>
-    <div class="faq"><button class="faq-q"><span data-en="Is Metanoia only for people in Indonesia?" data-id="Apakah Metanoia hanya untuk yang berada di Indonesia?">Is Metanoia only for people in Indonesia?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="faq-a"><div data-en="No. The core of every product (direction, applications, interviews, your next move) is built on methods that hold in any job market, and the whole platform runs in English and Bahasa Indonesia. Some parts are local on purpose and say so: the Indonesia tracks for recruitment tests in The Pack, and The Range, a company directory that covers employers in Indonesia today. Passes are priced in Indonesian rupiah." data-id="Tidak. Inti setiap produk (arah, lamaran, wawancara, langkah berikutnya) dibangun dari metode yang berlaku di pasar kerja mana pun, dan seluruh platform tersedia dalam bahasa Inggris dan bahasa Indonesia. Beberapa bagian memang dibuat khusus untuk satu pasar dan diberi keterangan: jalur tes rekrutmen Indonesia di The Pack, dan The Range, direktori perusahaan yang saat ini memuat pemberi kerja di Indonesia. Harga paket dalam rupiah.">No. The core of every product (direction, applications, interviews, your next move) is built on methods that hold in any job market, and the whole platform runs in English and Bahasa Indonesia. Some parts are local on purpose and say so: the Indonesia tracks for recruitment tests in The Pack, and The Range, a company directory that covers employers in Indonesia today. Passes are priced in Indonesian rupiah.</div></div></div>
-    <div class="faq"><button class="faq-q"><span data-en="What happens to my data if my subscription lapses?" data-id="Apa yang terjadi pada data saya jika langganan berakhir?">What happens to my data if my subscription lapses?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="faq-a"><div data-en="Nothing is deleted: ever. Your routes, waypoints, debriefs, and Career Bearing are retained in full. When you reactivate, your compass is exactly where you left it." data-id="Tidak ada yang dihapus; tidak pernah. Rute, waypoint, debrief, dan Career Bearing-mu tersimpan utuh. Saat kamu mengaktifkan kembali, kompasmu tepat di tempat terakhirmu.">Nothing is deleted: ever. Your routes, waypoints, debriefs, and Career Bearing are retained in full. When you reactivate, your compass is exactly where you left it.</div></div></div>
-    <div class="faq"><button class="faq-q"><span data-en="How do I retake the calibration?" data-id="Bagaimana cara mengulang kalibrasi?">How do I retake the calibration?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="faq-a"><div data-en="Go to Settings → Career Target and choose Recalibrate the Compass. The five questions run again and update your career target and stage, which tune the Navigator's advice. Your Compass Points do not change: they come only from what you do in the products." data-id="Buka Pengaturan → Target Karier lalu pilih Kalibrasi Ulang Kompas. Lima pertanyaannya dijalankan lagi dan memperbarui target serta tahap kariermu, yang dipakai Navigator untuk menyesuaikan sarannya. Titik Kompasmu tidak berubah: nilainya hanya berasal dari apa yang kamu kerjakan di produk.">Go to Settings → Career Target and choose Recalibrate the Compass. The five questions run again and update your career target and stage, which tune the Navigator's advice. Your Compass Points do not change: they come only from what you do in the products.</div></div></div>
-  </div>
-
-  <div class="privacy-block" id="privacy">
-    <h2 data-en="Privacy &amp; Data" data-id="Privasi &amp; Data">Privacy &amp; Data</h2>
-    <p data-en="Your data is stored securely and never sold to third parties. We use your career profile data only to personalise your experience on the platform. Compass tracker data lives in your browser's local storage and is preserved indefinitely, including through subscription lapses. You can export or delete your data at any time from Settings → Privacy &amp; Data. We are building Metanoia to comply with the data-protection laws that apply to our members, starting with Indonesia&#39;s Personal Data Protection Law (UU 27/2022). Our <a href='legal/privacy'>privacy notice</a> explains what we collect, why, and how to exercise your rights." data-id="Datamu disimpan dengan aman dan tidak pernah dijual ke pihak ketiga. Kami menggunakan data profil kariermu hanya untuk mempersonalisasi pengalamanmu di platform. Data pelacak Compass tersimpan di penyimpanan lokal perambanmu dan dipertahankan tanpa batas waktu. Termasuk saat langganan berakhir. Kamu dapat mengekspor atau menghapus datamu kapan saja melalui Pengaturan → Privasi &amp; Data. Kami membangun Metanoia untuk mematuhi undang-undang pelindungan data yang berlaku bagi anggota kami, dimulai dari Undang-Undang Pelindungan Data Pribadi Indonesia (UU 27/2022). <a href='legal/privacy'>Pemberitahuan privasi</a> kami menjelaskan apa yang kami kumpulkan, mengapa, dan bagaimana menggunakan hak-hakmu.">Your data is stored securely and never sold to third parties. We use your career profile data only to personalise your experience on the platform. Compass tracker data lives in your browser's local storage and is preserved indefinitely, including through subscription lapses. You can export or delete your data at any time from Settings → Privacy &amp; Data. We are building Metanoia to comply with the data-protection laws that apply to our members, starting with Indonesia's Personal Data Protection Law (UU 27/2022). Our <a href='legal/privacy'>privacy notice</a> explains what we collect, why, and how to exercise your rights.</p>
-  </div>
-
-  <div class="support">
-    <div>
-      <h2 data-en="Need additional support?" data-id="Butuh bantuan tambahan?">Need additional support?</h2>
-      <p data-en="The Metanoia Team is here to help with any questions or challenges. We typically respond within one business day." data-id="Tim Metanoia siap membantu setiap pertanyaan atau kendala. Kami biasanya merespons dalam satu hari kerja.">The Metanoia Team is here to help with any questions or challenges. We typically respond within one business day.</p>
+<div class="shell"><main class="hc" role="main">
+  <section class="hc-hero">
+    <div class="hc-hero-bg" aria-hidden="true"></div>
+    <div class="hc-wrap hc-hero-in">
+      <p class="hc-kick" data-en="Help Centre" data-id="Pusat Bantuan">Help Centre</p>
+      <h1 class="hc-h1" data-en="How can we help <span>you climb?</span>" data-id="Apa yang bisa kami bantu <span>dalam pendakianmu?</span>">How can we help <span>you climb?</span></h1>
+      <p class="hc-sub" data-en="Answers, guides, and a team that climbs with you." data-id="Jawaban, panduan, dan tim yang mendaki bersamamu.">Answers, guides, and a team that climbs with you.</p>
+      <div class="hc-search" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3"/></svg>
+        <input type="search" id="search" placeholder="Search for help…" aria-label="Search the answers" autocomplete="off" spellcheck="false">
+        <button type="button" id="searchClear" class="hc-clear" aria-label="Clear the search" hidden>×</button>
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+      <p class="hc-pop"><b data-en="Often asked" data-id="Sering ditanyakan">Often asked</b><a href="#faq-begin" data-en="Where should I start?" data-id="Dari mana saya mulai?">Where should I start?</a><a href="#faq-bearing" data-en="How my Bearing is calculated" data-id="Cara Bearing dihitung">How my Bearing is calculated</a><a href="#faq-pay" data-en="How a pass works" data-id="Cara kerja paket">How a pass works</a><a href="#faq-where" data-en="Where my data is stored" data-id="Di mana data disimpan">Where my data is stored</a></p>
     </div>
-    <a href="mailto:hello@metanoialabs.net" class="btn btn-primary" data-en="Email the Team →" data-id="Email Tim Kami →">Email the Team →</a>
-  </div>
+  </section>
+
+  <section class="hc-wrap hc-sec" id="topics" aria-labelledby="h-topics">
+    <p class="hc-kick" data-en="Browse by topic" data-id="Telusuri per topik">Browse by topic</p>
+    <h2 class="hc-h2" id="h-topics" data-en="Six places to look" data-id="Enam tempat untuk mencari">Six places to look</h2>
+    <div class="hc-topics">
+    <a class="hc-topic" href="#topic-start" data-topic="start"><span class="hc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><span class="hc-tt"><b data-en="Getting started" data-id="Mulai dari sini">Getting started</b><span data-en="What Metanoia is and where to begin." data-id="Apa itu Metanoia dan dari mana memulainya.">What Metanoia is and where to begin.</span></span><span class="hc-tn"><em data-en="4 answers" data-id="4 jawaban">4 answers</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="hc-topic" href="#topic-learn" data-topic="learn"><span class="hc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5ZM4 20.5A2.5 2.5 0 0 0 6.5 18H20"/></svg></span><span class="hc-tt"><b data-en="Learning and practice" data-id="Belajar dan berlatih">Learning and practice</b><span data-en="Lessons, assessments, certificates and The Trail." data-id="Pelajaran, asesmen, sertifikat, dan The Trail.">Lessons, assessments, certificates and The Trail.</span></span><span class="hc-tn"><em data-en="5 answers" data-id="5 jawaban">5 answers</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="hc-topic" href="#topic-compass" data-topic="compass"><span class="hc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.2 5.3-5.3 2.2 2.2-5.3 5.3-2.2Z"/></svg></span><span class="hc-tt"><b data-en="The Compass" data-id="The Compass">The Compass</b><span data-en="Your Career Bearing, calibration and reminders." data-id="Career Bearing, kalibrasi, dan pengingat.">Your Career Bearing, calibration and reminders.</span></span><span class="hc-tn"><em data-en="4 answers" data-id="4 jawaban">4 answers</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="hc-topic" href="#topic-pass" data-topic="pass"><span class="hc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M3 10h18M7 14.5h4"/></svg></span><span class="hc-tt"><b data-en="Membership and payment" data-id="Keanggotaan dan pembayaran">Membership and payment</b><span data-en="What is free, what a pass is and how it is paid." data-id="Apa yang gratis, apa itu paket, dan cara membayarnya.">What is free, what a pass is and how it is paid.</span></span><span class="hc-tn"><em data-en="3 answers" data-id="3 jawaban">3 answers</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="hc-topic" href="#topic-account" data-topic="account"><span class="hc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.7-3.6 3.6-5.5 7-5.5s6.3 1.9 7 5.5"/></svg></span><span class="hc-tt"><b data-en="Account and sign-in" data-id="Akun dan masuk">Account and sign-in</b><span data-en="Signing in, passwords and your other devices." data-id="Cara masuk, kata sandi, dan perangkatmu yang lain.">Signing in, passwords and your other devices.</span></span><span class="hc-tn"><em data-en="3 answers" data-id="3 jawaban">3 answers</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="hc-topic" href="#topic-privacy" data-topic="privacy"><span class="hc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3M12 15v2"/></svg></span><span class="hc-tt"><b data-en="Privacy and data" data-id="Privasi dan data">Privacy and data</b><span data-en="Where your data lives and how to take it with you." data-id="Di mana datamu disimpan dan cara membawanya.">Where your data lives and how to take it with you.</span></span><span class="hc-tn"><em data-en="4 answers" data-id="4 jawaban">4 answers</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+  </section>
+
+  <section class="hc-wrap hc-sec" id="start" aria-labelledby="h-start">
+    <p class="hc-kick" data-en="New here" data-id="Baru di sini">New here</p>
+    <h2 class="hc-h2" id="h-start" data-en="Three steps to your first lesson" data-id="Tiga langkah menuju pelajaran pertamamu">Three steps to your first lesson</h2>
+    <div class="hc-steps">
+    <div class="hc-step"><span class="hc-sn">01</span><h3 data-en="Take the free Career Map" data-id="Kerjakan Career Map gratis">Take the free Career Map</h3><p data-en="Fifteen minutes and 25 questions give you a readiness score and a route outline." data-id="Lima belas menit dan 25 pertanyaan memberimu skor kesiapan dan kerangka rute.">Fifteen minutes and 25 questions give you a readiness score and a route outline.</p><a href="career-map-assessment"><span data-en="Start the Career Map" data-id="Mulai Career Map">Start the Career Map</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="hc-step"><span class="hc-sn">02</span><h3 data-en="Open your portal" data-id="Buka portalmu">Open your portal</h3><p data-en="One page with your products, where you left off, and what to do next." data-id="Satu halaman berisi produkmu, posisi terakhirmu, dan langkah berikutnya.">One page with your products, where you left off, and what to do next.</p><a href="portal"><span data-en="Go to the portal" data-id="Ke portal">Go to the portal</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="hc-step"><span class="hc-sn">03</span><h3 data-en="Begin with The Map" data-id="Mulai dari The Map">Begin with The Map</h3><p data-en="The first lesson is free. Then keep one small practice going on The Trail." data-id="Pelajaran pertamanya gratis. Setelah itu, jaga satu latihan kecil di The Trail.">The first lesson is free. Then keep one small practice going on The Trail.</p><a href="products/the-map/"><span data-en="Open The Map" data-id="Buka The Map">Open The Map</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="hc-band" id="answers" aria-labelledby="h-answers"><div class="hc-wrap">
+    <div class="hc-ahead">
+      <div>
+        <p class="hc-kick" data-en="Answers" data-id="Jawaban">Answers</p>
+        <h2 class="hc-h2" id="h-answers" data-en="Frequently asked questions" data-id="Pertanyaan yang sering diajukan">Frequently asked questions</h2>
+      </div>
+      <button type="button" class="hc-all" id="expandAll" data-en="Open all" data-id="Buka semua">Open all</button>
+    </div>
+    <p class="hc-count" id="hcCount" role="status" aria-live="polite" hidden></p>
+    <div class="hc-cols">
+      <nav class="hc-rail" aria-label="Topics">
+        <a href="#topic-start" data-rail="start"><span data-en="Getting started" data-id="Mulai dari sini">Getting started</span><i>4</i></a>
+        <a href="#topic-learn" data-rail="learn"><span data-en="Learning and practice" data-id="Belajar dan berlatih">Learning and practice</span><i>5</i></a>
+        <a href="#topic-compass" data-rail="compass"><span data-en="The Compass" data-id="The Compass">The Compass</span><i>4</i></a>
+        <a href="#topic-pass" data-rail="pass"><span data-en="Membership and payment" data-id="Keanggotaan dan pembayaran">Membership and payment</span><i>3</i></a>
+        <a href="#topic-account" data-rail="account"><span data-en="Account and sign-in" data-id="Akun dan masuk">Account and sign-in</span><i>3</i></a>
+        <a href="#topic-privacy" data-rail="privacy"><span data-en="Privacy and data" data-id="Privasi dan data">Privacy and data</span><i>4</i></a>
+      </nav>
+      <div class="hc-list" id="hcList">
+    <section class="hc-group" id="topic-start" data-cat="start" aria-labelledby="gh-start">
+      <header class="hc-gh"><span class="hc-gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><div><h3 data-en="Getting started" data-id="Mulai dari sini" id="gh-start">Getting started</h3><p data-en="What Metanoia is and where to begin." data-id="Apa itu Metanoia dan dari mana memulainya.">What Metanoia is and where to begin.</p></div></header>
+      <div class="faq" id="faq-what" data-cat="start"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-what-a"><span data-en="What is Metanoia Labs?" data-id="Apa itu Metanoia Labs?">What is Metanoia Labs?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-what-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="A career platform in five products. The Map helps you choose a direction, The Pack gets your applications ready, The Rope prepares you for interviews, and The Route covers what comes after the offer. The Compass reads your work across all four and tells you the one thing most worth doing next. Everything runs in English and Bahasa Indonesia." data-id="Platform karier yang terdiri atas lima produk. The Map membantumu memilih arah, The Pack menyiapkan lamaranmu, The Rope menyiapkanmu untuk wawancara, dan The Route membahas apa yang terjadi setelah tawaran kerja. The Compass membaca pekerjaanmu di keempatnya dan memberi tahu satu hal yang paling layak kamu kerjakan berikutnya. Semuanya tersedia dalam bahasa Inggris dan bahasa Indonesia.">A career platform in five products. The Map helps you choose a direction, The Pack gets your applications ready, The Rope prepares you for interviews, and The Route covers what comes after the offer. The Compass reads your work across all four and tells you the one thing most worth doing next. Everything runs in English and Bahasa Indonesia.</div></div></div></div>
+      <div class="faq" id="faq-begin" data-cat="start"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-begin-a"><span data-en="Where should I start?" data-id="Dari mana sebaiknya saya mulai?">Where should I start?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-begin-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="With the free &lt;a href=&quot;career-map-assessment&quot;&gt;Career Map&lt;/a&gt;: about 15 minutes, 25 questions, and you leave with a readiness score across five dimensions and a route outline. Then open your &lt;a href=&quot;portal&quot;&gt;portal&lt;/a&gt; and begin The Map. The first lesson of every product is free." data-id="Dari &lt;a href=&quot;career-map-assessment&quot;&gt;Career Map&lt;/a&gt; yang gratis: sekitar 15 menit, 25 pertanyaan, dan kamu mendapat skor kesiapan di lima dimensi beserta kerangka rute. Setelah itu buka &lt;a href=&quot;portal&quot;&gt;portal&lt;/a&gt;-mu dan mulai The Map. Pelajaran pertama setiap produk gratis.">With the free <a href="career-map-assessment">Career Map</a>: about 15 minutes, 25 questions, and you leave with a readiness score across five dimensions and a route outline. Then open your <a href="portal">portal</a> and begin The Map. The first lesson of every product is free.</div></div></div></div>
+      <div class="faq" id="faq-indonesia" data-cat="start"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-indonesia-a"><span data-en="Is Metanoia only for people in Indonesia?" data-id="Apakah Metanoia hanya untuk yang berada di Indonesia?">Is Metanoia only for people in Indonesia?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-indonesia-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="No. The core of every product (direction, applications, interviews, your next move) is built on methods that hold in any job market, and the whole platform runs in English and Bahasa Indonesia. Some parts are local on purpose and say so: the Indonesia tracks for recruitment tests in The Pack, and The Range, a company directory that covers employers in Indonesia today. Passes are priced in Indonesian rupiah." data-id="Tidak. Inti setiap produk (arah, lamaran, wawancara, langkah berikutnya) dibangun dari metode yang berlaku di pasar kerja mana pun, dan seluruh platform tersedia dalam bahasa Inggris dan bahasa Indonesia. Beberapa bagian memang dibuat khusus untuk satu pasar dan diberi keterangan: jalur tes rekrutmen Indonesia di The Pack, dan The Range, direktori perusahaan yang saat ini memuat pemberi kerja di Indonesia. Harga paket dalam rupiah.">No. The core of every product (direction, applications, interviews, your next move) is built on methods that hold in any job market, and the whole platform runs in English and Bahasa Indonesia. Some parts are local on purpose and say so: the Indonesia tracks for recruitment tests in The Pack, and The Range, a company directory that covers employers in Indonesia today. Passes are priced in Indonesian rupiah.</div></div></div></div>
+      <div class="faq" id="faq-guarantee" data-cat="start"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-guarantee-a"><span data-en="Do you guarantee a job?" data-id="Apakah kalian menjamin pekerjaan?">Do you guarantee a job?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-guarantee-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="No, and we would encourage you to be careful with anyone who does. We build your readiness; hiring decisions belong to employers. What we do promise is honesty: about what is available today, and about results once we have them." data-id="Tidak, dan kami menyarankanmu berhati-hati terhadap siapa pun yang menjanjikannya. Kami membangun kesiapanmu; keputusan merekrut ada di tangan perusahaan. Yang kami janjikan adalah kejujuran: tentang apa yang tersedia hari ini, dan tentang hasil begitu datanya ada.">No, and we would encourage you to be careful with anyone who does. We build your readiness; hiring decisions belong to employers. What we do promise is honesty: about what is available today, and about results once we have them.</div></div></div></div>
+    </section>
+    <section class="hc-group" id="topic-learn" data-cat="learn" aria-labelledby="gh-learn">
+      <header class="hc-gh"><span class="hc-gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5ZM4 20.5A2.5 2.5 0 0 0 6.5 18H20"/></svg></span><div><h3 data-en="Learning and practice" data-id="Belajar dan berlatih" id="gh-learn">Learning and practice</h3><p data-en="Lessons, assessments, certificates and The Trail." data-id="Pelajaran, asesmen, sertifikat, dan The Trail.">Lessons, assessments, certificates and The Trail.</p></div></header>
+      <div class="faq" id="faq-unlock" data-cat="learn"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-unlock-a"><span data-en="How do lessons open?" data-id="Bagaimana pelajaran terbuka?">How do lessons open?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-unlock-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Inside a product, lessons open in order: finish one and the next unlocks. The first lesson of every product is free for everyone. The rest open with your membership access." data-id="Di dalam sebuah produk, pelajaran terbuka berurutan: selesaikan satu, dan pelajaran berikutnya terbuka. Pelajaran pertama setiap produk gratis untuk semua orang. Sisanya terbuka dengan akses keanggotaanmu.">Inside a product, lessons open in order: finish one and the next unlocks. The first lesson of every product is free for everyone. The rest open with your membership access.</div></div></div></div>
+      <div class="faq" id="faq-grading" data-cat="learn"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-grading-a"><span data-en="Who grades my assessments?" data-id="Siapa yang menilai asesmen saya?">Who grades my assessments?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-grading-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Nobody behind a curtain. Multiple-choice scores are worked out on your device from your answers, and every question shows its explanation. Written reflections are yours: they are never machine-graded, and each closes with a rubric you use to review your own work." data-id="Tidak ada penilai di balik layar. Skor pilihan ganda dihitung di perangkatmu dari jawabanmu, dan setiap soal menampilkan penjelasannya. Refleksi tertulis sepenuhnya milikmu: tidak pernah dinilai oleh mesin, dan masing-masing ditutup dengan rubrik untuk menilai pekerjaanmu sendiri.">Nobody behind a curtain. Multiple-choice scores are worked out on your device from your answers, and every question shows its explanation. Written reflections are yours: they are never machine-graded, and each closes with a rubric you use to review your own work.</div></div></div></div>
+      <div class="faq" id="faq-certificate" data-cat="learn"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-certificate-a"><span data-en="Do I get a certificate?" data-id="Apakah saya mendapat sertifikat?">Do I get a certificate?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-certificate-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Yes. When every core lesson of a product is done, a certificate of completion opens on that product’s page, with a reference anyone can check through its link. It records the lessons you completed on Metanoia Labs. It is not an accredited academic or professional qualification." data-id="Ya. Setelah semua pelajaran inti sebuah produk selesai, sertifikat penyelesaian terbuka di halaman produk itu, lengkap dengan nomor referensi yang bisa dicek siapa pun lewat tautannya. Sertifikat ini mencatat pelajaran yang kamu selesaikan di Metanoia Labs. Sertifikat ini bukan kualifikasi akademik atau profesional yang terakreditasi.">Yes. When every core lesson of a product is done, a certificate of completion opens on that product’s page, with a reference anyone can check through its link. It records the lessons you completed on Metanoia Labs. It is not an accredited academic or professional qualification.</div></div></div></div>
+      <div class="faq" id="faq-trail" data-cat="learn"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-trail-a"><span data-en="What is The Trail?" data-id="Apa itu The Trail?">What is The Trail?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-trail-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="The daily practice tool inside The Map. It takes one idea from a lesson and turns it into a small action you repeat: you choose up to three practices, tie each to a cue you already have, tick it each day (a small version counts), and review the week. Open it from The Map’s home, or from the “Put it into practice” panel at the end of a lesson." data-id="Alat latihan harian di dalam The Map. The Trail mengambil satu gagasan dari sebuah pelajaran dan mengubahnya menjadi tindakan kecil yang kamu ulang: pilih paling banyak tiga latihan, kaitkan masing-masing dengan pemicu yang sudah ada dalam harimu, centang setiap hari (versi kecil tetap dihitung), lalu tinjau setiap minggu. Buka dari beranda The Map, atau dari panel “Jadikan latihan” di akhir pelajaran.">The daily practice tool inside The Map. It takes one idea from a lesson and turns it into a small action you repeat: you choose up to three practices, tie each to a cue you already have, tick it each day (a small version counts), and review the week. Open it from The Map’s home, or from the “Put it into practice” panel at the end of a lesson.</div></div></div></div>
+      <div class="faq" id="faq-phone" data-cat="learn"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-phone-a"><span data-en="Can I use Metanoia on my phone?" data-id="Bisakah Metanoia dipakai di ponsel?">Can I use Metanoia on my phone?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-phone-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Yes. Every page works in a phone browser, and your progress is the same on every device you sign in on. Where your browser allows it, an “Install app” button appears and adds Metanoia to your home screen." data-id="Bisa. Semua halaman berjalan di browser ponsel, dan kemajuanmu sama di setiap perangkat tempat kamu masuk. Kalau browser-mu mendukung, tombol “Pasang aplikasi” akan muncul dan menambahkan Metanoia ke layar utamamu.">Yes. Every page works in a phone browser, and your progress is the same on every device you sign in on. Where your browser allows it, an “Install app” button appears and adds Metanoia to your home screen.</div></div></div></div>
+    </section>
+    <section class="hc-group" id="topic-compass" data-cat="compass" aria-labelledby="gh-compass">
+      <header class="hc-gh"><span class="hc-gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.2 5.3-5.3 2.2 2.2-5.3 5.3-2.2Z"/></svg></span><div><h3 data-en="The Compass" data-id="The Compass" id="gh-compass">The Compass</h3><p data-en="Your Career Bearing, calibration and reminders." data-id="Career Bearing, kalibrasi, dan pengingat.">Your Career Bearing, calibration and reminders.</p></div></header>
+      <div class="faq" id="faq-compass" data-cat="compass"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-compass-a"><span data-en="What is The Compass?" data-id="Apa itu The Compass?">What is The Compass?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-compass-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="The Compass is the career navigation system at the centre of the Metanoia platform. It reads everything you do across all products, every module completed, every application logged, every interview debriefed, and converts that into a Career Bearing (0–100) and a single highest-leverage next action, your True North." data-id="The Compass adalah sistem navigasi karier di pusat platform Metanoia. Ia membaca semua yang kamu lakukan di seluruh produk, setiap modul selesai, setiap lamaran tercatat, setiap wawancara di-debrief, dan mengubahnya menjadi Career Bearing (0–100) serta satu tindakan berdaya ungkit tertinggi, True North-mu.">The Compass is the career navigation system at the centre of the Metanoia platform. It reads everything you do across all products, every module completed, every application logged, every interview debriefed, and converts that into a Career Bearing (0–100) and a single highest-leverage next action, your True North.</div></div></div></div>
+      <div class="faq" id="faq-bearing" data-cat="compass"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-bearing-a"><span data-en="How is my Career Bearing calculated?" data-id="Bagaimana Career Bearing saya dihitung?">How is my Career Bearing calculated?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-bearing-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Your Bearing is the average of the Compass Points you have measured so far, out of six: Career Intelligence (The Map and your self-audit), Profile Strength (ATS checks, CV and application work in The Pack), Assessment Readiness (your Test Lab results), Interview Readiness (interview simulations in The Rope and real interviews), Network Capital (the conversations and referrals you log), and Career Mindset (The Route, your habits and how you work through setbacks). Each point counts results first, then recent practice, then lessons completed. A point you have not tried yet shows as not measured, never as zero, and your Bearing appears once three points are measured." data-id="Bearing-mu adalah rata-rata Titik Kompas yang sudah terukur, dari enam titik: Kecerdasan Karier (The Map dan audit dirimu), Kekuatan Profil (cek ATS, CV, dan lamaran di The Pack), Kesiapan Tes (hasil Test Lab-mu), Kesiapan Wawancara (simulasi wawancara di The Rope dan wawancara nyata), Modal Jaringan (percakapan dan referensi yang kamu catat), dan Pola Pikir Karier (The Route, kebiasaanmu, dan caramu mengolah kegagalan). Setiap titik dihitung terutama dari hasil, lalu latihan terbaru, lalu pelajaran yang selesai. Titik yang belum pernah kamu coba ditandai belum terukur, bukan nol, dan Bearing-mu muncul setelah tiga titik terukur.">Your Bearing is the average of the Compass Points you have measured so far, out of six: Career Intelligence (The Map and your self-audit), Profile Strength (ATS checks, CV and application work in The Pack), Assessment Readiness (your Test Lab results), Interview Readiness (interview simulations in The Rope and real interviews), Network Capital (the conversations and referrals you log), and Career Mindset (The Route, your habits and how you work through setbacks). Each point counts results first, then recent practice, then lessons completed. A point you have not tried yet shows as not measured, never as zero, and your Bearing appears once three points are measured.</div></div></div></div>
+      <div class="faq" id="faq-recalibrate" data-cat="compass"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-recalibrate-a"><span data-en="How do I retake the calibration?" data-id="Bagaimana cara mengulang kalibrasi?">How do I retake the calibration?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-recalibrate-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Go to &lt;a href=&quot;settings&quot;&gt;Settings&lt;/a&gt; → Career Target and choose Recalibrate the Compass. The five questions run again and update your career target and stage, which tune the Navigator’s advice. Your Compass Points do not change: they come only from what you do in the products." data-id="Buka &lt;a href=&quot;settings&quot;&gt;Pengaturan&lt;/a&gt; → Target Karier lalu pilih Kalibrasi Ulang Kompas. Lima pertanyaannya dijalankan lagi dan memperbarui target serta tahap kariermu, yang dipakai Navigator untuk menyesuaikan sarannya. Titik Kompasmu tidak berubah: nilainya hanya berasal dari apa yang kamu kerjakan di produk.">Go to <a href="settings">Settings</a> → Career Target and choose Recalibrate the Compass. The five questions run again and update your career target and stage, which tune the Navigator’s advice. Your Compass Points do not change: they come only from what you do in the products.</div></div></div></div>
+      <div class="faq" id="faq-reminders" data-cat="compass"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-reminders-a"><span data-en="How do reminders work?" data-id="Bagaimana cara kerja pengingat?">How do reminders work?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-reminders-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Three ways, none of them e-mail. A calendar file adds your deadlines, next steps and goal dates to your calendar app. A private calendar address lets that app keep itself up to date. And a notification on this device arrives on the mornings something is due, including the habits you asked to be reminded of. Open “Calendar and reminders” in The Compass (Course Plotter) or in &lt;a href=&quot;settings&quot;&gt;Settings&lt;/a&gt;." data-id="Ada tiga cara, dan tidak satu pun lewat e-mail. Berkas kalender menambahkan tenggat, langkah berikutnya, dan tanggal targetmu ke aplikasi kalender. Alamat kalender pribadi membuat aplikasi itu memperbarui dirinya sendiri. Lalu ada notifikasi di perangkat ini, yang datang pada pagi hari ketika ada yang jatuh tempo, termasuk kebiasaan yang kamu minta diingatkan. Buka “Kalender dan pengingat” di The Compass (Perencana Rute) atau di &lt;a href=&quot;settings&quot;&gt;Pengaturan&lt;/a&gt;.">Three ways, none of them e-mail. A calendar file adds your deadlines, next steps and goal dates to your calendar app. A private calendar address lets that app keep itself up to date. And a notification on this device arrives on the mornings something is due, including the habits you asked to be reminded of. Open “Calendar and reminders” in The Compass (Course Plotter) or in <a href="settings">Settings</a>.</div></div></div></div>
+    </section>
+    <section class="hc-group" id="topic-pass" data-cat="pass" aria-labelledby="gh-pass">
+      <header class="hc-gh"><span class="hc-gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M3 10h18M7 14.5h4"/></svg></span><div><h3 data-en="Membership and payment" data-id="Keanggotaan dan pembayaran" id="gh-pass">Membership and payment</h3><p data-en="What is free, what a pass is and how it is paid." data-id="Apa yang gratis, apa itu paket, dan cara membayarnya.">What is free, what a pass is and how it is paid.</p></div></header>
+      <div class="faq" id="faq-free" data-cat="pass"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-free-a"><span data-en="Is Metanoia Labs free to use?" data-id="Apakah Metanoia Labs gratis digunakan?">Is Metanoia Labs free to use?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-free-a" role="region"><div class="faq-in"><div class="faq-tx" data-commercial="free-answer" data-en="Basecamp is free, always: the full Career Map assessment, your readiness score across five dimensions, the complete Gauntlet guide, your 90-day route outline, and community access. The first lesson of every product is free too. Beyond that, the products open with a membership pass, paid once by QRIS with no automatic renewal. Members who joined during the beta keep free access until paid membership starts and for a period after it, and are told by e-mail first. Passes and prices are on our &lt;a href=&quot;/pricing&quot;&gt;pricing page&lt;/a&gt;." data-id="Basecamp gratis, selamanya: asesmen Career Map lengkap, skor kesiapanmu di lima dimensi, panduan Gauntlet lengkap, kerangka rute 90 harimu, dan akses komunitas. Pelajaran pertama setiap produk juga gratis. Di luar itu, produk terbuka dengan paket keanggotaan, dibayar sekali lewat QRIS tanpa perpanjangan otomatis. Anggota yang bergabung saat beta tetap mendapat akses gratis sampai keanggotaan berbayar dimulai dan selama beberapa waktu setelahnya, dan diberi tahu lewat email lebih dulu. Paket dan harganya ada di &lt;a href=&quot;/pricing&quot;&gt;halaman harga&lt;/a&gt; kami.">Basecamp is free, always: the full Career Map assessment, your readiness score across five dimensions, the complete Gauntlet guide, your 90-day route outline, and community access. The first lesson of every product is free too. Beyond that, the products open with a membership pass, paid once by QRIS with no automatic renewal. Members who joined during the beta keep free access until paid membership starts and for a period after it, and are told by e-mail first. Passes and prices are on our <a href="/pricing">pricing page</a>.</div></div></div></div>
+      <div class="faq" id="faq-pay" data-cat="pass"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-pay-a"><span data-en="How does a pass work?" data-id="Bagaimana cara kerja paket?">How does a pass work?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-pay-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="A pass opens the products for the number of days you choose. You pay once; it never renews and never charges you again, so buying another pass is a decision you make each time. An account needs no card. Payment is handled by Midtrans, and the ways to pay are shown at checkout. Your orders and receipts are under &lt;a href=&quot;purchases&quot;&gt;Purchases&lt;/a&gt;." data-id="Paket membuka semua produk selama jumlah hari yang kamu pilih. Kamu membayar sekali; paket tidak pernah diperpanjang sendiri dan tidak pernah menagihmu lagi, jadi membeli paket berikutnya selalu keputusanmu sendiri. Membuat akun tidak memerlukan kartu. Pembayaran ditangani oleh Midtrans, dan pilihan cara bayarnya ditampilkan saat checkout. Pesanan dan kuitansimu ada di &lt;a href=&quot;purchases&quot;&gt;Pembelian&lt;/a&gt;.">A pass opens the products for the number of days you choose. You pay once; it never renews and never charges you again, so buying another pass is a decision you make each time. An account needs no card. Payment is handled by Midtrans, and the ways to pay are shown at checkout. Your orders and receipts are under <a href="purchases">Purchases</a>.</div></div></div></div>
+      <div class="faq" id="faq-beta" data-cat="pass"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-beta-a"><span data-en="What happens to my access when paid membership starts?" data-id="Apa yang terjadi pada akses saya saat keanggotaan berbayar dimulai?">What happens to my access when paid membership starts?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-beta-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="If your account already exists on that day, you keep full access for a period of free days after it, and you are told the dates by e-mail beforehand. After that, a product opens with a pass. The free tier (Career Map, your score, the Gauntlet) stays free regardless, and so does the first lesson of every product. Nothing converts to paid silently: a pass is something you choose to buy." data-id="Kalau akunmu sudah ada pada hari itu, kamu tetap mendapat akses penuh selama sejumlah hari gratis setelahnya, dan tanggalnya diberitahukan lewat e-mail lebih dulu. Setelah itu, produk terbuka dengan paket. Bagian gratis (Career Map, skormu, Gauntlet) tetap gratis, begitu juga pelajaran pertama setiap produk. Tidak ada yang berubah menjadi berbayar secara diam-diam: paket adalah sesuatu yang kamu pilih untuk dibeli.">If your account already exists on that day, you keep full access for a period of free days after it, and you are told the dates by e-mail beforehand. After that, a product opens with a pass. The free tier (Career Map, your score, the Gauntlet) stays free regardless, and so does the first lesson of every product. Nothing converts to paid silently: a pass is something you choose to buy.</div></div></div></div>
+    </section>
+    <section class="hc-group" id="topic-account" data-cat="account" aria-labelledby="gh-account">
+      <header class="hc-gh"><span class="hc-gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.7-3.6 3.6-5.5 7-5.5s6.3 1.9 7 5.5"/></svg></span><div><h3 data-en="Account and sign-in" data-id="Akun dan masuk" id="gh-account">Account and sign-in</h3><p data-en="Signing in, passwords and your other devices." data-id="Cara masuk, kata sandi, dan perangkatmu yang lain.">Signing in, passwords and your other devices.</p></div></header>
+      <div class="faq" id="faq-signin" data-cat="account"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-signin-a"><span data-en="How do I sign in?" data-id="Bagaimana cara masuk?">How do I sign in?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-signin-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Two ways, on the &lt;a href=&quot;login&quot;&gt;sign-in page&lt;/a&gt;. Ask for a sign-in link and we e-mail you a one-time link, with no password needed. Or use a password if you set one. Sign-in with Google is not available yet." data-id="Ada dua cara, di &lt;a href=&quot;login&quot;&gt;halaman masuk&lt;/a&gt;. Minta tautan masuk, dan kami mengirim tautan sekali pakai ke e-mailmu, tanpa kata sandi. Atau pakai kata sandi kalau kamu sudah membuatnya. Masuk dengan Google belum tersedia.">Two ways, on the <a href="login">sign-in page</a>. Ask for a sign-in link and we e-mail you a one-time link, with no password needed. Or use a password if you set one. Sign-in with Google is not available yet.</div></div></div></div>
+      <div class="faq" id="faq-password" data-cat="account"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-password-a"><span data-en="I forgot my password" data-id="Saya lupa kata sandi">I forgot my password</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-password-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="On the sign-in page choose “Use a password”, then “Forgot password?”. Enter your e-mail and we send a link to set a new one. You can also skip the password altogether and ask for a sign-in link." data-id="Di halaman masuk pilih “Pakai kata sandi”, lalu “Lupa kata sandi?”. Masukkan e-mailmu dan kami mengirim tautan untuk membuat kata sandi baru. Kamu juga bisa melewati kata sandi sama sekali dan meminta tautan masuk.">On the sign-in page choose “Use a password”, then “Forgot password?”. Enter your e-mail and we send a link to set a new one. You can also skip the password altogether and ask for a sign-in link.</div></div></div></div>
+      <div class="faq" id="faq-devices" data-cat="account"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-devices-a"><span data-en="Does my progress follow me to another device?" data-id="Apakah kemajuan saya ikut ke perangkat lain?">Does my progress follow me to another device?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-devices-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Yes, once you are signed in. Lesson progress and certificates, Test Lab assessments, The Compass, your Career Map result, and your simulations, practices and notes from every product are saved with your account. Theme, language and cookie choices stay with each device. &lt;a href=&quot;settings&quot;&gt;Settings&lt;/a&gt; shows when your account was last in step." data-id="Ya, setelah kamu masuk. Kemajuan pelajaran dan sertifikat, asesmen Test Lab, The Compass, hasil Career Map-mu, serta simulasi, latihan, dan catatanmu dari setiap produk tersimpan di akunmu. Tema, bahasa, dan pilihan cookie tetap di masing-masing perangkat. &lt;a href=&quot;settings&quot;&gt;Pengaturan&lt;/a&gt; menunjukkan kapan akunmu terakhir diselaraskan.">Yes, once you are signed in. Lesson progress and certificates, Test Lab assessments, The Compass, your Career Map result, and your simulations, practices and notes from every product are saved with your account. Theme, language and cookie choices stay with each device. <a href="settings">Settings</a> shows when your account was last in step.</div></div></div></div>
+    </section>
+    <section class="hc-group" id="topic-privacy" data-cat="privacy" aria-labelledby="gh-privacy">
+      <header class="hc-gh"><span class="hc-gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3M12 15v2"/></svg></span><div><h3 data-en="Privacy and data" data-id="Privasi dan data" id="gh-privacy">Privacy and data</h3><p data-en="Where your data lives and how to take it with you." data-id="Di mana datamu disimpan dan cara membawanya.">Where your data lives and how to take it with you.</p></div></header>
+      <div class="faq" id="faq-where" data-cat="privacy"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-where-a"><span data-en="Where is my data stored?" data-id="Di mana data saya disimpan?">Where is my data stored?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-where-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="What you do in the products is kept on your device and, when you are signed in, saved with your account so it follows you to your other devices. Without an account it stays in your browser. Card, wallet and bank details are handled by Midtrans and never reach us." data-id="Apa yang kamu kerjakan di produk tersimpan di perangkatmu dan, saat kamu masuk, ikut tersimpan di akunmu supaya bisa dibuka di perangkatmu yang lain. Tanpa akun, datanya tetap di browser-mu. Data kartu, dompet digital, dan rekening bank ditangani oleh Midtrans dan tidak pernah sampai ke kami.">What you do in the products is kept on your device and, when you are signed in, saved with your account so it follows you to your other devices. Without an account it stays in your browser. Card, wallet and bank details are handled by Midtrans and never reach us.</div></div></div></div>
+      <div class="faq" id="faq-lapse" data-cat="privacy"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-lapse-a"><span data-en="What happens to my data when my pass ends?" data-id="Apa yang terjadi pada data saya saat paket berakhir?">What happens to my data when my pass ends?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-lapse-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="Nothing is deleted when a pass ends. Your routes, waypoints, debriefs and Career Bearing are kept in full, and when you take another pass your compass is exactly where you left it. Your data goes only when you delete it, or your account." data-id="Tidak ada yang dihapus saat paket berakhir. Rute, waypoint, debrief, dan Career Bearing-mu tersimpan utuh, dan saat kamu mengambil paket berikutnya, kompasmu tepat di tempat terakhirmu. Datamu hanya hilang kalau kamu sendiri yang menghapusnya, atau menghapus akunmu.">Nothing is deleted when a pass ends. Your routes, waypoints, debriefs and Career Bearing are kept in full, and when you take another pass your compass is exactly where you left it. Your data goes only when you delete it, or your account.</div></div></div></div>
+      <div class="faq" id="faq-export" data-cat="privacy"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-export-a"><span data-en="How do I export or delete my data?" data-id="Bagaimana cara mengekspor atau menghapus data saya?">How do I export or delete my data?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-export-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="In &lt;a href=&quot;settings&quot;&gt;Settings&lt;/a&gt; → Privacy &amp;amp; Data you can export your data, clear it from this browser, or delete your account. Account and profile data is removed within 7 days of deleting the account. A payment order is kept without your name, because the law requires the accounts to be kept." data-id="Di &lt;a href=&quot;settings&quot;&gt;Pengaturan&lt;/a&gt; → Privasi &amp;amp; Data kamu bisa mengekspor datamu, menghapusnya dari browser ini, atau menghapus akunmu. Data akun dan profil dihapus dalam 7 hari setelah akun dihapus. Catatan pesanan pembayaran tetap disimpan tanpa namamu, karena pembukuannya wajib disimpan menurut hukum.">In <a href="settings">Settings</a> → Privacy &amp; Data you can export your data, clear it from this browser, or delete your account. Account and profile data is removed within 7 days of deleting the account. A payment order is kept without your name, because the law requires the accounts to be kept.</div></div></div></div>
+      <div class="faq" id="faq-employers" data-cat="privacy"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-employers-a"><span data-en="Do employers see my scores?" data-id="Apakah perusahaan melihat skor saya?">Do employers see my scores?</span><i class="faq-ic" aria-hidden="true"></i></button>
+        <div class="faq-a" id="faq-employers-a" role="region"><div class="faq-in"><div class="faq-tx" data-en="No. We never sell your data, and we never give an employer an individual’s scores. Anything shared beyond you is aggregate and anonymised." data-id="Tidak. Kami tidak pernah menjual datamu, dan tidak pernah memberikan skor perorangan kepada perusahaan. Apa pun yang dibagikan di luar dirimu berbentuk agregat dan anonim.">No. We never sell your data, and we never give an employer an individual’s scores. Anything shared beyond you is aggregate and anonymised.</div></div></div></div>
+    </section>
+        <div class="hc-none" id="hcNone" hidden>
+          <b data-en="Nothing matches that yet" data-id="Belum ada yang cocok">Nothing matches that yet</b>
+          <p data-en="Try a shorter word, or write to us and a person will answer." data-id="Coba kata yang lebih pendek, atau tulis kepada kami dan seseorang akan menjawab.">Try a shorter word, or write to us and a person will answer.</p>
+          <a href="mailto:hello@metanoialabs.net" class="btn btn-primary" data-en="Email the team →" data-id="Email tim kami →">Email the team →</a>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="hc-wrap hc-sec" id="products" aria-labelledby="h-products">
+    <p class="hc-kick" data-en="Find your way around" data-id="Kenali tempatnya">Find your way around</p>
+    <h2 class="hc-h2" id="h-products" data-en="Which product, and when" data-id="Produk yang mana, dan kapan">Which product, and when</h2>
+    <div class="hc-prods">
+    <a class="hc-prod" href="products/the-map/"><span class="hc-pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2V6ZM9 4v14M15 6v14"/></svg></span><span class="hc-pk"><span data-en="Direction" data-id="Arah">Direction</span></span><b>The Map</b><p data-en="When you are not sure what you want, or what you are good at." data-id="Saat kamu belum yakin apa yang kamu inginkan, atau apa keunggulanmu.">When you are not sure what you want, or what you are good at.</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="hc-prod" href="products/the-pack/"><span class="hc-pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M3 12h18"/></svg></span><span class="hc-pk"><span data-en="Application" data-id="Lamaran">Application</span></span><b>The Pack</b><p data-en="When you need a CV that passes screening and tests you can finish." data-id="Saat kamu butuh CV yang lolos seleksi dan tes yang bisa kamu selesaikan.">When you need a CV that passes screening and tests you can finish.</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="hc-prod" href="products/the-rope/"><span class="hc-pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11v8H8l-4 3V5ZM15 9h5v8h-3l-3 2.5V17"/></svg></span><span class="hc-pk"><span data-en="Interview" data-id="Wawancara">Interview</span></span><b>The Rope</b><p data-en="When an interview is coming and you want to rehearse it first." data-id="Saat wawancara sudah dekat dan kamu ingin berlatih lebih dulu.">When an interview is coming and you want to rehearse it first.</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="hc-prod" href="products/the-route/"><span class="hc-pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg></span><span class="hc-pk"><span data-en="What’s next" data-id="Selanjutnya">What’s next</span></span><b>The Route</b><p data-en="When you have the job and want to grow in it on purpose." data-id="Saat kamu sudah bekerja dan ingin bertumbuh dengan terarah.">When you have the job and want to grow in it on purpose.</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="hc-prod" href="products/the-compass/"><span class="hc-pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.2 5.3-5.3 2.2 2.2-5.3 5.3-2.2Z"/></svg></span><span class="hc-pk"><span data-en="Navigation" data-id="Navigasi">Navigation</span></span><b>The Compass</b><p data-en="When you want to know what to do next, and whether it is working." data-id="Saat kamu ingin tahu apa langkah berikutnya, dan apakah hasilnya terlihat.">When you want to know what to do next, and whether it is working.</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <section class="hc-wrap hc-sec" aria-labelledby="h-privacy">
+    <div class="hc-privacy" id="privacy">
+      <div class="hc-ph">
+        <p class="hc-kick" data-en="Privacy &amp; Data" data-id="Privasi &amp; Data">Privacy &amp; Data</p>
+        <h2 class="hc-h2" id="h-privacy" data-en="Your data stays yours" data-id="Datamu tetap milikmu">Your data stays yours</h2>
+        <p class="hc-lead" data-en="We use your career profile only to personalise your experience on the platform. We are building Metanoia to comply with the data-protection laws that apply to our members, starting with Indonesia&#39;s Personal Data Protection Law (UU 27/2022)." data-id="Kami memakai profil kariermu hanya untuk menyesuaikan pengalamanmu di platform. Kami membangun Metanoia agar mematuhi undang-undang pelindungan data yang berlaku bagi anggota kami, dimulai dari Undang-Undang Pelindungan Data Pribadi Indonesia (UU 27/2022).">We use your career profile only to personalise your experience on the platform. We are building Metanoia to comply with the data-protection laws that apply to our members, starting with Indonesia's Personal Data Protection Law (UU 27/2022).</p>
+        <p class="hc-links"><a href="legal/privacy" data-en="Privacy notice" data-id="Pemberitahuan privasi">Privacy notice</a><a href="legal/data-dignity" data-en="Data Dignity" data-id="Martabat Data">Data Dignity</a><a href="settings" data-en="Settings → Privacy &amp; Data" data-id="Pengaturan → Privasi &amp; Data">Settings → Privacy &amp; Data</a></p>
+      </div>
+      <div class="hc-facts">
+      <div class="hc-fact"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9.5 12 2 2 3.5-4"/></svg></span><b data-en="Never sold" data-id="Tidak pernah dijual">Never sold</b><p data-en="Your data is never sold, and an employer never receives an individual’s scores." data-id="Datamu tidak pernah dijual, dan perusahaan tidak pernah menerima skor perorangan.">Your data is never sold, and an employer never receives an individual’s scores.</p></div>
+      <div class="hc-fact"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="10" rx="1.5"/><path d="M2 19h20M4 15h16"/></svg></span><b data-en="On your device and in your account" data-id="Di perangkatmu dan di akunmu">On your device and in your account</b><p data-en="Your work is kept on your device and, when you are signed in, saved with your account. It stays when a pass ends." data-id="Pekerjaanmu tersimpan di perangkatmu dan, saat kamu masuk, di akunmu. Semuanya tetap ada saat paket berakhir.">Your work is kept on your device and, when you are signed in, saved with your account. It stays when a pass ends.</p></div>
+      <div class="hc-fact"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span><b data-en="Yours to take or remove" data-id="Milikmu untuk dibawa atau dihapus">Yours to take or remove</b><p data-en="Export or delete it at any time from Settings → Privacy &amp;amp; Data." data-id="Ekspor atau hapus kapan saja dari Pengaturan → Privasi &amp;amp; Data.">Export or delete it at any time from Settings → Privacy &amp; Data.</p></div>
+      <div class="hc-fact"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M7 9h.01M17 15h.01"/></svg></span><b data-en="Payments stay with Midtrans" data-id="Pembayaran ditangani Midtrans">Payments stay with Midtrans</b><p data-en="Card, wallet and bank details are handled by Midtrans and never reach us." data-id="Data kartu, dompet digital, dan rekening bank ditangani Midtrans dan tidak pernah sampai ke kami.">Card, wallet and bank details are handled by Midtrans and never reach us.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hc-wrap hc-sec" id="contact" aria-labelledby="h-contact">
+    <div class="hc-contact">
+      <div class="hc-cmain">
+        <p class="hc-kick" data-en="Still stuck" data-id="Masih buntu">Still stuck</p>
+        <h2 class="hc-h2" id="h-contact" data-en="Talk to a person" data-id="Bicara dengan orang sungguhan">Talk to a person</h2>
+        <p class="hc-lead" data-en="The Metanoia Team is here to help with any questions or challenges. We typically respond within one business day." data-id="Tim Metanoia siap membantu setiap pertanyaan atau kendala. Kami biasanya merespons dalam satu hari kerja.">The Metanoia Team is here to help with any questions or challenges. We typically respond within one business day.</p>
+      </div>
+      <div class="hc-cways">
+        <a class="hc-way" href="mailto:hello@metanoialabs.net"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span><div><b data-en="Email the team" data-id="Email tim kami">Email the team</b><em>hello@metanoialabs.net</em></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <button class="hc-way" type="button" id="fbOpen"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/></svg></span><div><b data-en="Send feedback" data-id="Kirim masukan">Send feedback</b><em data-en="Tell us what is unclear or broken on any page" data-id="Beri tahu kami apa yang kurang jelas atau bermasalah di halaman mana pun">Tell us what is unclear or broken on any page</em></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </section>
 </main></div>
 
 <script>
@@ -294,26 +603,116 @@ h1,h2,h3{font-weight:inherit;margin:0}
 'use strict';
 let lang = 'en';
 try { const l = localStorage.getItem('mtLang') || sessionStorage.getItem('metanoia_lang'); if (l === 'id' || l === 'en') lang = l; } catch (e) {}
+const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
+const T = (en, id) => (lang === 'id' ? id : en);
+const search = $('#search'), clearBtn = $('#searchClear'), countEl = $('#hcCount'), noneEl = $('#hcNone'), allBtn = $('#expandAll');
+const faqs = $$('#hcList .faq'), groups = $$('#hcList .hc-group'), rail = $$('.hc-rail a');
+
+/* ── language ── */
 window.setLanguage = function (l) {
   if (l !== 'en' && l !== 'id') return;
   lang = l;
   try { localStorage.setItem('mtLang', l); sessionStorage.setItem('metanoia_lang', l); } catch (e) {}
-  document.getElementById('lang-en').classList.toggle('active', l === 'en');
-  document.getElementById('lang-id').classList.toggle('active', l === 'id');
-  document.querySelectorAll('[data-en]').forEach(el => {
-    el.innerHTML = l === 'id' ? (el.dataset.id || el.dataset.en) : el.dataset.en;
-  });
+  $('#lang-en').classList.toggle('active', l === 'en');
+  $('#lang-id').classList.toggle('active', l === 'id');
+  $$('[data-en]').forEach(el => { el.innerHTML = l === 'id' ? (el.dataset.id || el.dataset.en) : el.dataset.en; });
   document.documentElement.lang = l;
-  document.getElementById('search').placeholder = l === 'id' ? 'Cari bantuan…' : 'Search for help…';
+  search.placeholder = T('Search for help…', 'Cari bantuan…');
+  search.setAttribute('aria-label', T('Search the answers', 'Cari jawaban'));
+  clearBtn.setAttribute('aria-label', T('Clear the search', 'Hapus pencarian'));
+  paintAll(); filter();
 };
-document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
-document.getElementById('search').addEventListener('input', e => {
-  const v = e.target.value.toLowerCase();
-  document.querySelectorAll('#faq-list .faq').forEach(f => {
-    f.style.display = f.textContent.toLowerCase().includes(v) ? '' : 'none';
-  });
+
+/* ── accordion ── */
+function setOpen(f, on) {
+  f.classList.toggle('open', on);
+  $('.faq-q', f).setAttribute('aria-expanded', on ? 'true' : 'false');
+}
+function paintAll() {
+  const shown = faqs.filter(f => !f.hidden), allOpen = shown.length > 0 && shown.every(f => f.classList.contains('open'));
+  allBtn.textContent = allOpen ? T('Close all', 'Tutup semua') : T('Open all', 'Buka semua');
+  allBtn.dataset.state = allOpen ? 'open' : 'closed';
+}
+faqs.forEach(f => $('.faq-q', f).addEventListener('click', () => { setOpen(f, !f.classList.contains('open')); paintAll(); }));
+allBtn.addEventListener('click', () => {
+  const open = allBtn.dataset.state !== 'open';
+  faqs.forEach(f => { if (!f.hidden) setOpen(f, open); });
+  paintAll();
 });
-if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setLanguage(lang); }); else setLanguage(lang);
+
+/* ── search: every word must appear in the question or the answer ── */
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
+function filter() {
+  const q = norm(search.value), words = q ? q.split(' ') : [];
+  let n = 0;
+  faqs.forEach(f => {
+    const txt = norm(f.textContent), hit = words.every(w => txt.indexOf(w) > -1);
+    f.hidden = !hit; if (hit) n++;
+  });
+  groups.forEach(g => { g.hidden = !$$('.faq', g).some(f => !f.hidden); });
+  rail.forEach(a => { const g = $('#topic-' + a.dataset.rail); a.hidden = !g || g.hidden; });
+  clearBtn.hidden = !q;
+  noneEl.hidden = n > 0;
+  countEl.hidden = !q;
+  if (q) {
+    const safe = search.value.trim().replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+    countEl.innerHTML = n
+      ? T('<b>' + n + '</b> ' + (n === 1 ? 'answer' : 'answers') + ' for “' + safe + '”', '<b>' + n + '</b> jawaban untuk “' + safe + '”')
+      : T('No answers for “' + safe + '”', 'Tidak ada jawaban untuk “' + safe + '”');
+    /* a short list opens itself, so the answer is on screen without another tap */
+    if (n > 0 && n <= 3) faqs.forEach(f => { if (!f.hidden) setOpen(f, true); });
+  }
+  paintAll();
+}
+search.addEventListener('input', filter);
+search.addEventListener('keydown', e => { if (e.key === 'Enter' && search.value.trim()) $('#answers').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+clearBtn.addEventListener('click', () => { search.value = ''; filter(); search.focus(); });
+document.addEventListener('keydown', e => {
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '');
+  if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey) { e.preventDefault(); search.focus(); }
+  if (e.key === 'Escape' && document.activeElement === search && search.value) { search.value = ''; filter(); }
+});
+
+/* ── links to one answer or one topic (#faq-…, #topic-…), from this page or from outside ── */
+function go(hash, smooth) {
+  const el = hash && hash.length > 1 ? document.getElementById(decodeURIComponent(hash.slice(1))) : null;
+  if (!el) return false;
+  if (el.classList.contains('faq') || el.classList.contains('hc-group')) {
+    if (search.value) { search.value = ''; filter(); }
+    if (el.classList.contains('faq')) { setOpen(el, true); paintAll(); el.classList.remove('hit'); void el.offsetWidth; el.classList.add('hit'); }
+  }
+  el.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: el.classList.contains('faq') ? 'center' : 'start' });
+  return true;
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const h = a.getAttribute('href');
+  if (go(h, true)) { e.preventDefault(); try { history.replaceState(null, '', h); } catch (x) {} }
+});
+window.addEventListener('hashchange', () => go(location.hash, true));
+
+/* ── the rail follows the topic on screen ── */
+if ('IntersectionObserver' in window) {
+  const spy = new IntersectionObserver(es => {
+    es.forEach(en => { if (en.isIntersecting) rail.forEach(a => a.classList.toggle('on', a.dataset.rail === en.target.dataset.cat)); });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+  groups.forEach(g => spy.observe(g));
+  const rv = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); rv.unobserve(en.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+  $$('.hc-sec, .hc-band').forEach(s => { if (s.getBoundingClientRect().top > innerHeight * 0.9) { s.classList.add('hc-rv'); rv.observe(s); } });
+  /* nothing may stay hidden if the observer never fires */
+  const sweep = () => $$('.hc-rv:not(.in)').forEach(s => { if (s.getBoundingClientRect().top < innerHeight) s.classList.add('in'); });
+  setTimeout(sweep, 1500); window.addEventListener('scroll', sweep, { passive: true });
+}
+
+/* ── feedback ── */
+$('#fbOpen').addEventListener('click', () => {
+  if (window.MT_FEEDBACK && MT_FEEDBACK.open) MT_FEEDBACK.open();
+  else location.href = 'mailto:hello@metanoialabs.net';
+});
+
+function start() { setLanguage(lang); if (location.hash) setTimeout(() => go(location.hash, false), 60); }
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 </script>
 

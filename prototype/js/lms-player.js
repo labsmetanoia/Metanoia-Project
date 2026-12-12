@@ -2286,7 +2286,7 @@
     dl.addEventListener('click', function () { var blob = new Blob([planText(t.sections, d)], { type: 'text/plain;charset=utf-8' }); var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = slug + '-module-5-plan.txt'; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 800); });
     act.appendChild(cp); act.appendChild(dl); act.appendChild(saved);
     body.appendChild(act);
-    var lk = el('p', 'cs-local'); lk.appendChild(el('span', null, CASE_ICO.lock)); lk.appendChild(bi('span', null, t.local || { en: 'Saved on this device only; nothing is uploaded. This is a reflection tool, not a medical or psychological assessment.', id: 'Hanya tersimpan di perangkat ini; tidak ada yang diunggah. Ini alat refleksi, bukan asesmen medis atau psikologis.' }));
+    var lk = el('p', 'cs-local'); lk.appendChild(el('span', null, CASE_ICO.lock)); lk.appendChild(bi('span', null, t.local || { en: 'Saved on this device and with your account. This is a reflection tool, not a medical or psychological assessment.', id: 'Tersimpan di perangkat ini dan di akunmu. Ini alat refleksi, bukan asesmen medis atau psikologis.' }));
     body.appendChild(lk);
     box.appendChild(body);
     host.appendChild(box);
@@ -3770,7 +3770,7 @@
       var cp = bi('button', 'lms-nav-btn', SB.copy || { en: 'Copy my answers', id: 'Salin jawabanku' }); cp.type = 'button'; var cpm = el('span', 'cs-nav-msg');
       cp.addEventListener('click', function () { var t = summaryText(); var ok2 = function () { cpm.textContent = T(SB.copied || { en: 'Copied.', id: 'Tersalin.' }); }; if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok2, ok2); else ok2(); });
       row.appendChild(cp); row.appendChild(cpm); act.appendChild(row);
-      act.appendChild(bi('p', 'cs-local', SB.local || { en: 'Everything you write here stays on this device. Nothing is uploaded.', id: 'Semua yang kamu tulis di sini tetap di perangkat ini. Tidak ada yang diunggah.' }));
+      act.appendChild(bi('p', 'cs-local', SB.local || { en: 'Everything you write here is saved on this device and with your account.', id: 'Semua yang kamu tulis di sini tersimpan di perangkat ini dan di akunmu.' }));
       var rs = el('details', 'cs-reset'); rs.appendChild(bi('summary', null, SB.reset || { en: 'Start this case again', id: 'Mulai ulang kasus ini' })); var rsb = el('div'); rsb.appendChild(bi('p', null, SB.resetConfirm || { en: 'This clears every answer and the submission on this device.', id: 'Ini menghapus semua jawaban dan pengumpulan di perangkat ini.' }));
       var rby = bi('button', 'lms-nav-btn danger', { en: 'Yes, clear everything', id: 'Ya, hapus semuanya' }); rby.type = 'button';
       rby.addEventListener('click', function () { try { localStorage.removeItem(caseKey(l)); } catch (e) {} var p2 = progress(); if (p2[l.n]) { delete p2[l.n]; saveProgress(p2); } openLesson(current); });
@@ -3832,7 +3832,7 @@
     hd.appendChild(el('span', 'lk-ico', iconSvg('briefcase', 20)));
     var ht = el('div');
     ht.appendChild(bi('h3', null, kit.title || { en: 'Resource kit', id: 'Perangkat sumber daya' }));
-    ht.appendChild(bi('p', 'lk-lead', kit.lead || { en: 'Working documents for this lesson; copy them, tick them off, or save them as text. Everything stays on your device.', id: 'Dokumen kerja untuk pelajaran ini; salin, centang, atau simpan sebagai teks. Semuanya tetap di perangkatmu.' }));
+    ht.appendChild(bi('p', 'lk-lead', kit.lead || { en: 'Working documents for this lesson; copy them, tick them off, or save them as text. Everything is saved on your device and with your account.', id: 'Dokumen kerja untuk pelajaran ini; salin, centang, atau simpan sebagai teks. Semuanya tersimpan di perangkatmu dan di akunmu.' }));
     hd.appendChild(ht);
     box.appendChild(hd);
     var st = kitRead();
