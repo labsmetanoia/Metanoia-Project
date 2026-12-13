@@ -1,0 +1,297 @@
+{
+  "id": "map-7-2-six-traps",
+  "lesson": "7.2",
+  "seed": 172,
+  "title": {
+    "en": "*Six traps*: where your own judgement slips",
+    "id": "*Enam jebakan*: saat penilaianmu sendiri keliru"
+  },
+  "places": {
+    "start": {
+      "en": "A first number",
+      "id": "Angka pertama"
+    },
+    "goal": {
+      "en": "Your own number",
+      "id": "Angkamu sendiri"
+    },
+    "sea": {
+      "en": "Shortcuts",
+      "id": "Jalan pintas"
+    },
+    "dot": {
+      "en": "Thursday, 10 a.m.",
+      "id": "Kamis, 10.00"
+    }
+  },
+  "figs": [
+    {
+      "kind": "title",
+      "vtt": {
+        "en": "Six traps: where your own judgement slips.",
+        "id": "Enam jebakan: saat penilaianmu sendiri keliru."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "chat",
+      "label": {
+        "en": "Tuesday",
+        "id": "Selasa"
+      },
+      "note": {
+        "en": "“juniors there start at 5 million.”",
+        "id": "“junior di sana mulai dari 5 juta.”"
+      },
+      "card": {
+        "en": "A friend mentions *a number*.",
+        "id": "Seorang teman menyebut *sebuah angka*."
+      },
+      "vtt": {
+        "en": "On Tuesday a friend tells Arga that juniors at the company start at five million rupiah.",
+        "id": "Hari Selasa, seorang teman bilang kepada Arga bahwa junior di perusahaan itu mulai dari lima juta rupiah."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "5.5",
+        "id": "5,5"
+      },
+      "unit": {
+        "en": "million now feels bold",
+        "id": "juta kini terasa sudah berani"
+      },
+      "note": {
+        "en": "one friend. one sentence.",
+        "id": "satu teman. satu kalimat."
+      },
+      "card": {
+        "en": "By Thursday it is *his range*.",
+        "id": "Hari Kamis, angka itu sudah menjadi *kisarannya*."
+      },
+      "vtt": {
+        "en": "By Thursday, when the recruiter asks for his expectation, five and a half million feels bold. One friend, one sentence, and it has become his range.",
+        "id": "Hari Kamis, saat perekrut menanyakan ekspektasinya, lima setengah juta terasa sudah berani. Satu teman, satu kalimat, dan angka itu sudah menjadi kisarannya."
+      }
+    },
+    {
+      "kind": "pair",
+      "sign": "→",
+      "a": {
+        "label": {
+          "en": "The first number",
+          "id": "Angka pertama"
+        },
+        "sub": {
+          "en": "sets the range",
+          "id": "menentukan kisaran"
+        }
+      },
+      "b": {
+        "label": {
+          "en": "Your own number",
+          "id": "Angkamu sendiri"
+        },
+        "sub": {
+          "en": "written before theirs",
+          "id": "ditulis sebelum angka mereka"
+        }
+      },
+      "card": {
+        "en": "The *countermove*:",
+        "id": "*Penangkalnya*:"
+      },
+      "vtt": {
+        "en": "The first number you hear sets the range, even when it is random. The countermove is to write your own number before you hear theirs.",
+        "id": "Angka pertama yang kamu dengar menentukan kisarannya, bahkan saat angka itu asal-asalan. Penangkalnya: tulis angkamu sendiri sebelum mendengar angka mereka."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "laptop",
+      "label": {
+        "en": "Twenty minutes of research",
+        "id": "Riset dua puluh menit"
+      },
+      "note": {
+        "en": "two guides. three job posts. one senior.",
+        "id": "dua panduan. tiga lowongan. satu senior."
+      },
+      "card": {
+        "en": "He looks it up *before the call*.",
+        "id": "Ia mencari tahu *sebelum telepon*."
+      },
+      "vtt": {
+        "en": "Before the call he spends twenty minutes on his own research: two salary guides, three job posts, one message to a senior.",
+        "id": "Sebelum telepon, ia meluangkan dua puluh menit untuk riset sendiri: dua panduan gaji, tiga lowongan, dan satu pesan ke seorang senior."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "6.5",
+        "id": "6,5"
+      },
+      "unit": {
+        "en": "to 8 million: the real range",
+        "id": "sampai 8 juta: kisaran sebenarnya"
+      },
+      "note": {
+        "en": "written down, with the reason.",
+        "id": "dicatat, lengkap dengan alasannya."
+      },
+      "card": {
+        "en": "The range that *comes back*:",
+        "id": "Kisaran yang *ia temukan*:"
+      },
+      "vtt": {
+        "en": "The range that comes back is six and a half to eight million. He writes his number down, with the reason.",
+        "id": "Kisaran yang ia temukan: enam setengah sampai delapan juta. Ia mencatat angkanya, lengkap dengan alasannya."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "book",
+      "label": {
+        "en": "A course he stopped opening",
+        "id": "Kursus yang tidak lagi ia buka"
+      },
+      "note": {
+        "en": "eight months paid. four to go.",
+        "id": "delapan bulan sudah dibayar. sisa empat."
+      },
+      "card": {
+        "en": "A second trap is *quieter*.",
+        "id": "Jebakan kedua lebih *halus*."
+      },
+      "vtt": {
+        "en": "A second trap is quieter. Arga has paid for eight months of a course he stopped opening. The renewal is due on Friday.",
+        "id": "Jebakan kedua lebih halus. Arga sudah membayar delapan bulan untuk kursus yang tidak lagi ia buka. Perpanjangannya jatuh tempo hari Jumat."
+      }
+    },
+    {
+      "kind": "strike",
+      "label": {
+        "en": "The sentence",
+        "id": "Kalimatnya"
+      },
+      "old": {
+        "en": "I’ve come too far to stop.",
+        "id": "sudah sejauh ini, sayang kalau berhenti."
+      },
+      "new": [
+        {
+          "en": "would I start this",
+          "id": "apakah aku akan memulainya"
+        },
+        {
+          "en": "today?",
+          "id": "hari ini?"
+        }
+      ],
+      "card": {
+        "en": "He hears *the sentence*.",
+        "id": "Ia mendengar *kalimatnya sendiri*."
+      },
+      "vtt": {
+        "en": "He hears the sentence: I have come too far to stop. And he replaces it with a question. Knowing what I know now, would I start this today?",
+        "id": "Ia mendengar kalimatnya sendiri: sudah sejauh ini, sayang kalau berhenti. Lalu ia menggantinya dengan pertanyaan. Dengan yang kuketahui sekarang, apakah aku akan memulainya hari ini?"
+      }
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "t": {
+            "en": "“See? I knew it.”",
+            "id": "“Tuh, kan? Sudah kuduga.”"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "“Compared with what they said…”",
+            "id": "“Dibanding yang mereka sebut…”"
+          },
+          "hi": true
+        },
+        {
+          "t": {
+            "en": "“I know someone who…”",
+            "id": "“Aku kenal orang yang…”"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "“I’ve come too far to stop.”",
+            "id": "“Sudah sejauh ini, sayang.”"
+          },
+          "hi": true
+        },
+        {
+          "t": {
+            "en": "“Everyone is doing it.”",
+            "id": "“Semua orang melakukannya.”"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "“Two weeks is plenty.”",
+            "id": "“Dua minggu pasti cukup.”"
+          },
+          "hi": false
+        }
+      ],
+      "card": {
+        "en": "Six traps. You can *hear* each one.",
+        "id": "Enam jebakan. Semuanya bisa *didengar*."
+      },
+      "vtt": {
+        "en": "There are six such traps, and each has a sentence it speaks in. Learn the sentences and you have an early warning.",
+        "id": "Ada enam jebakan seperti ini, dan masing-masing punya kalimat khas. Hafalkan kalimatnya, dan kamu punya peringatan dini."
+      }
+    },
+    {
+      "kind": "quote",
+      "text": {
+        "en": "You cannot see a trap. You can hear its",
+        "id": "Jebakan tidak terlihat, tetapi terdengar dari"
+      },
+      "tiles": {
+        "en": "SENTENCE.",
+        "id": "KALIMATNYA."
+      },
+      "note": {
+        "en": "then ask its question.",
+        "id": "lalu ajukan pertanyaannya."
+      },
+      "vtt": {
+        "en": "You cannot see a trap from the inside. You can hear its sentence, and answer it with a question.",
+        "id": "Jebakan tidak terlihat dari dalam. Tetapi kalimatnya terdengar, dan kamu bisa menjawabnya dengan sebuah pertanyaan."
+      }
+    },
+    {
+      "kind": "turn",
+      "text": {
+        "en": "Your turn: find the *sentence* you say most.",
+        "id": "Giliranmu: temukan *kalimat* yang paling sering kamu ucapkan."
+      },
+      "stamp": {
+        "en": "Name your trap",
+        "id": "Kenali jebakanmu"
+      },
+      "vtt": {
+        "en": "Now it is your turn. Find the sentence you say most, and write its question beside it.",
+        "id": "Sekarang giliranmu. Temukan kalimat yang paling sering kamu ucapkan, lalu tulis pertanyaan penangkalnya di sebelahnya."
+      }
+    }
+  ],
+  "sources": "Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.",
+  "product": {
+    "en": "The Map",
+    "id": "The Map"
+  }
+}

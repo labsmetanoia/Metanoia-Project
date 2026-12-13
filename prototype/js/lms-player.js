@@ -140,7 +140,8 @@
     if (window.MT_SAMPLE) return i === 0;   /* a guest reading the sample: the first lesson only */
     if (DEMO) return true;
     if (FLAT[i] && FLAT[i].m.bonus) return true;   /* a bonus module: every lesson opens on its own, in any order */
-    for (var k = 0; k < i; k++) if (!isDone(FLAT[k].l.n)) return false;
+    /* every earlier core lesson must be done; a bonus module that sits between two core modules is never a gate */
+    for (var k = 0; k < i; k++) if (!FLAT[k].m.bonus && !isDone(FLAT[k].l.n)) return false;
     return true;
   }
   /* The certificate button (every core lesson done) and the sample banner (a guest on ?sample=1) are in

@@ -1,0 +1,263 @@
+{
+  "id": "map-7-3-stand-by-it",
+  "lesson": "7.3",
+  "seed": 173,
+  "title": {
+    "en": "*Stand by it*: a decision made properly and written down",
+    "id": "*Pegang keputusanmu*: keputusan yang diambil dengan benar dan dicatat"
+  },
+  "places": {
+    "start": {
+      "en": "Two offers",
+      "id": "Dua tawaran"
+    },
+    "goal": {
+      "en": "Five lines",
+      "id": "Lima baris"
+    },
+    "sea": {
+      "en": "Second thoughts",
+      "id": "Keraguan"
+    },
+    "dot": {
+      "en": "Friday, 4 p.m.",
+      "id": "Jumat, 16.00"
+    }
+  },
+  "figs": [
+    {
+      "kind": "title",
+      "vtt": {
+        "en": "Stand by it: a decision made properly and written down.",
+        "id": "Pegang keputusanmu: keputusan yang diambil dengan benar dan dicatat."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "phone",
+      "label": {
+        "en": "Friday, 4 p.m.",
+        "id": "Jumat, 16.00"
+      },
+      "note": {
+        "en": "“we need your answer today.”",
+        "id": "“kami perlu jawaban hari ini.”"
+      },
+      "card": {
+        "en": "An offer, and a *deadline*.",
+        "id": "Sebuah tawaran, dan sebuah *tenggat*."
+      },
+      "vtt": {
+        "en": "Friday, four in the afternoon. A recruiter calls Bima with an offer and says: we need your answer today.",
+        "id": "Jumat, pukul empat sore. Seorang perekrut menelepon Bima dengan tawaran kerja dan berkata: kami perlu jawaban hari ini."
+      }
+    },
+    {
+      "kind": "pair",
+      "sign": "≠",
+      "a": {
+        "label": {
+          "en": "Easy to undo",
+          "id": "Mudah dibatalkan"
+        },
+        "sub": {
+          "en": "decide today, adjust",
+          "id": "putuskan hari ini, sesuaikan"
+        }
+      },
+      "b": {
+        "label": {
+          "en": "Hard to undo",
+          "id": "Sulit dibatalkan"
+        },
+        "sub": {
+          "en": "slow down",
+          "id": "melambat"
+        }
+      },
+      "card": {
+        "en": "First, *size it*.",
+        "id": "Pertama, *takar dulu*."
+      },
+      "vtt": {
+        "en": "First, size the decision. Most choices are easy to undo: decide today and adjust. A first job is hard to undo: slow down.",
+        "id": "Pertama, takar keputusannya. Kebanyakan pilihan mudah dibatalkan: putuskan hari ini, lalu sesuaikan. Pekerjaan pertama sulit dibatalkan: melambatlah."
+      }
+    },
+    {
+      "kind": "strike",
+      "label": {
+        "en": "His reply",
+        "id": "Jawabannya"
+      },
+      "old": {
+        "en": "yes, I accept!",
+        "id": "baik, saya terima!"
+      },
+      "new": [
+        {
+          "en": "may I confirm",
+          "id": "boleh saya konfirmasi"
+        },
+        {
+          "en": "by Wednesday noon?",
+          "id": "paling lambat Rabu siang?"
+        }
+      ],
+      "card": {
+        "en": "He asks for *time*.",
+        "id": "Ia meminta *waktu*."
+      },
+      "vtt": {
+        "en": "So he asks for time, with a date. May I confirm by Wednesday at noon? The recruiter agrees.",
+        "id": "Jadi ia meminta waktu, dengan tanggal yang jelas. Boleh saya konfirmasi paling lambat Rabu pukul dua belas siang? Perekrutnya setuju."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "7.4",
+        "id": "7,4"
+      },
+      "unit": {
+        "en": "against 7.2: almost level",
+        "id": "banding 7,2: hampir seimbang"
+      },
+      "note": {
+        "en": "two good offers.",
+        "id": "dua tawaran yang sama baiknya."
+      },
+      "card": {
+        "en": "His table ends *in a tie*.",
+        "id": "Tabelnya berakhir *seimbang*."
+      },
+      "vtt": {
+        "en": "His weighted table ends seven point four against seven point two. Two good offers, almost level.",
+        "id": "Tabel kriteria berbobotnya berakhir tujuh koma empat banding tujuh koma dua. Dua tawaran yang sama baiknya, hampir seimbang."
+      }
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "t": {
+            "en": "Which one fits what I value?",
+            "id": "Mana yang sesuai dengan hal yang kuanggap penting?"
+          },
+          "hi": true
+        },
+        {
+          "t": {
+            "en": "Which would I regret not trying, a year from now?",
+            "id": "Mana yang akan kusesali setahun lagi kalau tidak kucoba?"
+          },
+          "hi": true
+        }
+      ],
+      "card": {
+        "en": "A tie is settled by *you*.",
+        "id": "Pilihan yang seimbang diputus oleh *dirimu*."
+      },
+      "vtt": {
+        "en": "A tie is settled by you. Which one fits what I value? And which would I regret not trying, a year from now?",
+        "id": "Pilihan yang seimbang diputus oleh dirimu sendiri. Mana yang sesuai dengan hal yang kuanggap penting? Dan mana yang akan kusesali setahun lagi kalau tidak kucoba?"
+      }
+    },
+    {
+      "kind": "steps",
+      "items": [
+        {
+          "en": "What I decided",
+          "id": "Apa yang kuputuskan"
+        },
+        {
+          "en": "The options I had",
+          "id": "Pilihan yang tersedia"
+        },
+        {
+          "en": "Known and unknown",
+          "id": "Yang diketahui dan belum"
+        },
+        {
+          "en": "Why this one",
+          "id": "Kenapa yang ini"
+        },
+        {
+          "en": "Review date",
+          "id": "Tanggal tinjauan"
+        }
+      ],
+      "note": {
+        "en": "ten minutes. before the outcome.",
+        "id": "sepuluh menit. sebelum hasilnya diketahui."
+      },
+      "card": {
+        "en": "He writes *five lines*.",
+        "id": "Ia menulis *lima baris*."
+      },
+      "vtt": {
+        "en": "Then he writes five lines, before he knows how it turns out. What I decided. The options. What I knew and did not know. Why. And the date I will review it.",
+        "id": "Lalu ia menulis lima baris, sebelum tahu hasilnya. Apa yang kuputuskan. Pilihan yang tersedia. Yang kuketahui dan yang belum. Alasannya. Dan tanggal aku akan meninjaunya."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "calendar",
+      "label": {
+        "en": "15 July",
+        "id": "15 Juli"
+      },
+      "note": {
+        "en": "process first. outcome second.",
+        "id": "proses dulu. baru hasilnya."
+      },
+      "card": {
+        "en": "And sets a *review date*.",
+        "id": "Dan menetapkan *tanggal tinjauan*."
+      },
+      "vtt": {
+        "en": "He sets a review date, the fifteenth of July. On that day he will judge how the decision was made first, and how it turned out second.",
+        "id": "Ia menetapkan tanggal tinjauan, lima belas Juli. Pada hari itu, ia akan menilai lebih dulu cara keputusan itu diambil, baru kemudian hasilnya."
+      }
+    },
+    {
+      "kind": "quote",
+      "text": {
+        "en": "Doubt at 2 a.m. is not new",
+        "id": "Keraguan pukul dua pagi bukan"
+      },
+      "tiles": {
+        "en": "INFORMATION.",
+        "id": "INFORMASI BARU."
+      },
+      "note": {
+        "en": "keep to the review date.",
+        "id": "pegang tanggal tinjauannya."
+      },
+      "vtt": {
+        "en": "Until then he stands by it. Doubt at two in the morning is not new information.",
+        "id": "Sebelum hari itu, ia memegang keputusannya. Keraguan pukul dua pagi bukanlah informasi baru."
+      }
+    },
+    {
+      "kind": "turn",
+      "text": {
+        "en": "Your turn: write *five lines* for one decision.",
+        "id": "Giliranmu: tulis *lima baris* untuk satu keputusan."
+      },
+      "stamp": {
+        "en": "Decision record",
+        "id": "Catatan keputusan"
+      },
+      "vtt": {
+        "en": "Now it is your turn. Write five lines for one decision you face, and set its review date.",
+        "id": "Sekarang giliranmu. Tulis lima baris untuk satu keputusan yang sedang kamu hadapi, lalu tetapkan tanggal tinjauannya."
+      }
+    }
+  ],
+  "sources": "Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.",
+  "product": {
+    "en": "The Map",
+    "id": "The Map"
+  }
+}

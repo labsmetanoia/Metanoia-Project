@@ -141,7 +141,7 @@
     var count = function (prod, list) { return list.reduce(function (t, i) { return t + md(prod, i); }, 0); };
     var tl = testLab(), at = ats(), st = studio(), rp = rope(), pp = people(), au = audit(), ro = routePlan(), hb = habits(), pk = packApps();
     var nav = J('compass_nav_profile', null), goals = arr(J('compass_goals', [])), journal = arr(J('compass_journal', []));
-    var map = A.modulesDone('aladin_progress', 6), pack = A.modulesDone('maverick_progress', 9), ropeM = A.modulesDone('nexus_progress', 11), route = A.modulesDone('horizon_progress', 9);
+    var map = A.modulesDone('aladin_progress', 8), pack = A.modulesDone('maverick_progress', 9), ropeM = A.modulesDone('nexus_progress', 11), route = A.modulesDone('horizon_progress', 9);
     var dest = !!((nav && (nav.target || nav.objective)) || ro.goal || goals.length);
     var debriefs = apps.reduce(function (n, a) { return n + arr(a.interviewDebriefs).length; }, 0);
     var rejDeb = apps.filter(function (a) { return a.rejectionDebrief; }).length;
@@ -156,13 +156,13 @@
     /* Career Intelligence */
     var ciE = cap(au.values * 4, 12) + cap(au.energy * 2.5, 10) + cap(au.strengths * 4, 12) + (au.mission ? 11 : 0) + (dest ? 10 : 0);
     pts.careerIntelligence = point('careerIntelligence',
-      { evidence: [ciE, 55], practice: [cap(journal.filter(function (j) { return ago(j.date) <= 60; }).length * 4, 12) + cap(msDone * 2, 8), 20], learning: [map / 6 * 25, 25] },
+      { evidence: [ciE, 55], practice: [cap(journal.filter(function (j) { return ago(j.date) <= 60; }).length * 4, 12) + cap(msDone * 2, 8), 20], learning: [map / 8 * 25, 25] },
       [au.values || au.strengths || au.energy ? P('Map audit: ' + au.values + ' values, ' + au.strengths + ' strengths, ' + au.energy + ' activities rated' + (au.mission ? ', mission written' : ''), 'Audit The Map: ' + au.values + ' nilai, ' + au.strengths + ' kekuatan, ' + au.energy + ' aktivitas dinilai' + (au.mission ? ', misi ditulis' : '')) : null,
        dest ? P('Destination set', 'Tujuan sudah ditetapkan') : null,
-       P('The Map: ' + map + '/6 modules', 'The Map: ' + map + '/6 modul')],
+       P('The Map: ' + map + '/8 modules', 'The Map: ' + map + '/8 modul')],
       !au.values && !au.strengths ? { t: P('Run the Map self-audit (15 min)', 'Kerjakan audit diri The Map (15 menit)'), href: '/products/the-map/?tool=audit' }
         : !dest ? { t: P('Set your destination (5 min)', 'Tetapkan tujuanmu (5 menit)'), tab: 'navigator' }
-        : map < 6 ? { t: P('Finish The Map Module ' + (map + 1), 'Selesaikan The Map Modul ' + (map + 1)), href: '/products/the-map/?context=compass' }
+        : map < 8 ? { t: P('Finish The Map Module ' + (map + 1), 'Selesaikan The Map Modul ' + (map + 1)), href: '/products/the-map/?context=compass' }
         : { t: P('Write this week’s journal entry', 'Tulis jurnal minggu ini'), tab: 'discovery' },
       P('Set your destination or run the Map self-audit', 'Tetapkan tujuan atau kerjakan audit diri The Map'));
 

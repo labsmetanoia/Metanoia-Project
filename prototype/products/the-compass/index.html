@@ -2054,14 +2054,16 @@ function getLevel(score) {
 
 /* ─── PRODUCTS (Progress tab + completion map) ─── */
 const PRODUCTS = [
-  { key: 'aladin', badge: '01 · The Map', nameEn: 'The Map', nameId: 'The Map', file: '/products/the-map/', total: 6, pts: 100,
+  { key: 'aladin', badge: '01 · The Map', nameEn: 'The Map', nameId: 'The Map', file: '/products/the-map/', total: 8, pts: 100,
     modules: [
       { en: 'Self-Awareness and Personal Audit', idn: 'Kesadaran Diri dan Audit Pribadi', skills: [['Self-Awareness', 'Kesadaran Diri']] },
       { en: 'Self-Leadership Foundations', idn: 'Fondasi Kepemimpinan Diri', skills: [['Self-Leadership', 'Kepemimpinan Diri']] },
-      { en: 'Structured Problem Solving', idn: 'Pemecahan Masalah Terstruktur', skills: [['Critical Thinking', 'Berpikir Kritis']] },
+      { en: 'Structured Problem Solving', idn: 'Pemecahan Masalah Terstruktur', skills: [['Problem Solving', 'Pemecahan Masalah']] },
       { en: 'Communication for Impact', idn: 'Komunikasi yang Berdampak', skills: [['Communication', 'Komunikasi']] },
       { en: 'Relationships, Well-Being & Digital Capability', idn: 'Relasi, Kesejahteraan & Kecakapan Digital', skills: [['Digital Capability', 'Kecakapan Digital']] },
-      { en: 'Virtual Job Simulations & Career Preparation', idn: 'Simulasi Kerja Virtual & Persiapan Karier', skills: [['Job Simulation', 'Simulasi Kerja']] }
+      { en: 'Virtual Job Simulations & Career Preparation', idn: 'Simulasi Kerja Virtual & Persiapan Karier', skills: [['Job Simulation', 'Simulasi Kerja']] },
+      { en: 'Judgement and Self-Discipline', idn: 'Penilaian yang Jernih dan Disiplin Diri', skills: [['Critical Thinking & Decisions', 'Berpikir Kritis & Keputusan']] },
+      { en: 'Money Skills for Your First Income', idn: 'Mengelola Uang Sejak Penghasilan Pertama', skills: [['Financial Literacy', 'Literasi Keuangan']] }
     ] },
   { key: 'maverick', badge: '02 · The Pack', nameEn: 'The Pack', nameId: 'The Pack', file: '/products/the-pack/', total: 9, pts: 100,
     modules: [
@@ -2107,7 +2109,7 @@ const PRODUCTS = [
 const BADGES = [
   { id: 'a1', cat: 'The Map',   icon: '🪞', en: 'Self-Aware',        idn: 'Sadar Diri',          cEn: 'Complete The Map Module 1', cId: 'Selesaikan Modul 1 The Map', check: c => c.aladinDone >= 1 },
   { id: 'a3', cat: 'The Map',   icon: '🧠', en: 'The Thinker',       idn: 'Sang Pemikir',        cEn: 'Complete The Map Module 3', cId: 'Selesaikan Modul 3 The Map', check: c => c.aladinDone >= 3 },
-  { id: 'ac', cat: 'The Map',   icon: '🗺️', en: 'The Map Complete',  idn: 'The Map Selesai',     cEn: 'All 6 modules done', cId: 'Semua 6 modul selesai', check: c => c.aladinDone >= 6 },
+  { id: 'ac', cat: 'The Map',   icon: '🗺️', en: 'The Map Complete',  idn: 'The Map Selesai',     cEn: 'All 8 modules done', cId: 'Semua 8 modul selesai', check: c => c.aladinDone >= 8 },
   { id: 'm2', cat: 'The Pack', icon: '📄', en: 'CV Builder',        idn: 'Penyusun CV',        cEn: 'Complete The Pack Module 3', cId: 'Selesaikan The Pack Modul 3', check: c => c.mavDone >= 3 },
   { id: 'm6', cat: 'The Pack', icon: '🤖', en: 'ATS Cleared',       idn: 'Lolos ATS',           cEn: 'Complete The Pack Module 4', cId: 'Selesaikan The Pack Modul 4', check: c => c.mavDone >= 4 },
   { id: 'm7', cat: 'The Pack', icon: '📊', en: 'Test Ready',        idn: 'Siap Tes',            cEn: 'Complete The Pack Module 7', cId: 'Selesaikan The Pack Modul 7', check: c => c.mavDone >= 7 },
@@ -2144,7 +2146,7 @@ function badgeCtx() {
     if (age >= 0 && age < 4) weeks[age]++;
   });
   return {
-    aladinDone: modulesDone('aladin_progress', 6), mavDone: modulesDone('maverick_progress', 9), nexusDone: modulesDone('nexus_progress', 11), horizonDone: modulesDone('horizon_progress', 9),
+    aladinDone: modulesDone('aladin_progress', 8), mavDone: modulesDone('maverick_progress', 9), nexusDone: modulesDone('nexus_progress', 11), horizonDone: modulesDone('horizon_progress', 9),
     total: apps.length,
     maxStage: apps.reduce((m, a) => Math.max(m, a.stage), 0),
     offers: apps.filter(a => a.status === 'offer' || a.stage >= 12).length,
