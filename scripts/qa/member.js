@@ -107,6 +107,30 @@ const openPanel = async (pg, id) => {
     check(/tl_plan/.test(syncd) && /\\"exam\\"|"exam"/.test(syncd) && syncd.indexOf('bumn') > 0, 'the exam date reaches the account, where the morning run reads it', syncd.slice(0, 160));
   }
 
+  /* ── The Trail on The Map: a practice from a lesson goes on the trail, is ticked, and reaches the account ── */
+  {
+    const before = errors.length;
+    await p.goto(B + '/products/the-map/?tool=trail&mode=practices&practice=sleep-window', { waitUntil: 'load' });
+    await p.waitForSelector('#mapTrail.open .tr-design', { timeout: 12000 }).catch(() => {});
+    await p.locator('#mapTrail .tr-design .ts-btn').first().click().catch(() => {}); await p.waitForTimeout(500);   /* Put it on my trail */
+    await p.locator('#mapTrail .tr-card .ts-btn').first().click().catch(() => {}); await p.waitForTimeout(400);      /* Done */
+    const tr = await p.evaluate(() => {
+      const d = new Date(), z = n => (n < 10 ? '0' : '') + n, day = d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate());
+      let hs = []; try { hs = JSON.parse(localStorage.getItem('compass_habits') || '[]'); } catch (e) {}
+      const h = hs.filter(x => x && x.src === 'map')[0] || {}, b = document.querySelector('#mapTrail .ts-body');
+      return { n: hs.filter(x => x && x.src === 'map').length, key: h.key, tick: h.log && h.log[day], kept: !!document.querySelector('#mapTrail .tr-card.kept'), over: b ? b.scrollWidth > b.clientWidth + 1 : true };
+    });
+    check(tr.n === 1 && tr.key === 'map:sleep-window' && tr.tick === 2 && tr.kept && !tr.over && errors.length === before, 'a member puts a practice on The Trail and ticks it', { tr, errs: errors.slice(before) });
+    await shot(p, '04c-trail');
+    await p.click('#mapTrail .ts-close').catch(() => {}); await p.waitForTimeout(400);
+    const card = await p.evaluate(() => ((document.querySelector('[data-trail-status]') || {}).textContent || ''));
+    check(/1 of 1 kept/.test(card), 'the home card of The Map shows today on the trail', card);
+    await p.evaluate(async () => { if (window.MT_PROGRESS && MT_PROGRESS.flush) await MT_PROGRESS.flush(); else if (window.MT_PROGRESS && MT_PROGRESS.push) await MT_PROGRESS.push(); });
+    await p.waitForTimeout(5500);
+    const syncd = await p.evaluate(async () => { const r = await fetch('/api/progress', { credentials: 'same-origin' }); return JSON.stringify(await r.json().catch(() => null)); });
+    check(/map:sleep-window/.test(syncd) && /mt_map_trail/.test(syncd), 'the practice and the trail reach the account', syncd.slice(0, 160));
+  }
+
   /* ── a second device signs in with the password and receives the progress ── */
   const ctx2 = await br.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
   const q = await ctx2.newPage(); watch(q, 'phone');
@@ -126,6 +150,8 @@ const openPanel = async (pg, id) => {
   await q.waitForTimeout(3000);
   const got = await q.evaluate(() => localStorage.getItem('mt-lms-qa-marker'));
   check(!!got, 'the second device receives what the first one saved', got);
+  const gotTrail = await q.evaluate(() => localStorage.getItem('compass_habits') || '');
+  check(/map:sleep-window/.test(gotTrail), 'the second device receives the practice on The Trail', gotTrail.slice(0, 120));
 
   /* ── settings ── */
   await p.goto(B + '/settings', { waitUntil: 'load' }); await p.waitForTimeout(1800);

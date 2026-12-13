@@ -44,6 +44,11 @@ The brief's key principle is enforced structurally:
 - **Everything on-device.** CV text, drill history, plans, wins, audits — localStorage only; uploads are parsed in the browser by the shared extractor.
 - **All counts computed.** Question totals, set counts, attempt counts, assignment counts — computed from data at runtime, never hard-coded claims.
 
+> **December 2026:** The Map's flagship tool is now **The Trail** (daily practice), with the Personal
+> Audit as its baseline. See `docs/24-the-trail.md`. The statement below that everything stays
+> on-device predates account sync: a signed-in member's tool data is mirrored to their account by
+> `js/mt-progress.js`.
+
 ## 4. Follow-ups (not in this build)
 
 - Grow the aptitude bank (target ≥ 30 per family) and add per-industry case libraries to the Map's simulations.

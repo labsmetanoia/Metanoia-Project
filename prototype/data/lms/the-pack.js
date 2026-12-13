@@ -6392,8 +6392,8 @@ window.MT_LMS['the-pack'] = {
         "id": "Tersalin ke papan klip."
        },
        "local": {
-        "en": "Everything you write here stays on this device. Nothing is uploaded.",
-        "id": "Semua yang kamu tulis di sini tersimpan di perangkat ini saja. Tidak ada yang diunggah."
+        "en": "Everything you write here is saved on this device and with your account.",
+        "id": "Semua yang kamu tulis di sini tersimpan di perangkat ini dan di akunmu."
        },
        "reset": {
         "en": "Start this case again",

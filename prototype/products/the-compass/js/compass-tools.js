@@ -18,13 +18,10 @@
  *   today     — a panel on Bearing that gathers what is due today across
  *               habits, milestones, applications and the journal.
  *
- * Honesty contract: everything is read and written through the page's
- * getLS/setLS: this browser's storage (in memory in demo mode), which
- * js/mt-progress.js mirrors to the account of a signed-in member. The
- * nudges and browser notifications here fire only while a Compass tab
- * is open. The morning push is separate (js/mt-reminders.js): for
- * members who turned it on, server/lib/reminders.js reads compass_habits
- * from the account copy.
+ * Honesty contract: everything is stored in this browser (or in memory
+ * in demo mode) through the page's getLS/setLS. Reminders fire only
+ * while a Compass tab is open. A signed-in member's habits are mirrored to the account
+ * (js/mt-progress.js), where the morning reminder (server/lib/reminders.js) reads them.
  * Rendered with js/tool-shell.js primitives (page mode).
  */
 (function () {
@@ -36,8 +33,10 @@
   var DAY = 86400000;
   function lang() { return C.lang(); }
   function T(en, id) { return lang() === 'id' ? id : en; }
-  function today() { return new Date().toISOString().slice(0, 10); }
-  function iso(ms) { return new Date(ms).toISOString().slice(0, 10); }
+  /* calendar days are the member's own: a tick at six in the morning in Jakarta belongs to that day,
+     which is also how The Trail (products/the-map) and the morning reminder count it */
+  function iso(ms) { var d = new Date(ms), m = d.getMonth() + 1, n = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (n < 10 ? '0' : '') + n; }
+  function today() { return iso(Date.now()); }
   function daysUntil(d) { return Math.ceil((new Date(d + 'T23:59:59').getTime() - Date.now()) / DAY); }
   function load(k, def) { try { var v = C.getLS(k, null); return v == null ? def : JSON.parse(v); } catch (e) { return def; } }
   function save(k, v) { C.setLS(k, JSON.stringify(v)); if (C.onChange) { try { C.onChange(); } catch (e) {} } }
@@ -84,6 +83,7 @@
     { key: 'horizon', name: 'The Route', num: '04', href: '/products/the-route/', icon: 'compass', total: 9, sub: { en: 'Career architecture, performance, visibility, promotion, finance', id: 'Arsitektur karier, performa, visibilitas, promosi, finansial' } }
   ];
   var TOOLS = [
+    { icon: 'mountain', name: { en: 'The Trail · daily practice', id: 'The Trail · latihan harian' }, prod: 'The Map', href: '/products/the-map/?tool=trail', sub: { en: 'One small action from each lesson, ticked daily and reviewed weekly', id: 'Satu tindakan kecil dari tiap pelajaran, dicentang harian dan ditinjau mingguan' } },
     { icon: 'heart', name: { en: 'Personal Audit', id: 'Audit Pribadi' }, prod: 'The Map', href: '/products/the-map/?tool=audit', sub: { en: 'Values, energy, strengths, habits, mission', id: 'Nilai, energi, kekuatan, kebiasaan, misi' } },
     { icon: 'globe', name: { en: 'The Range · company explorer', id: 'The Range · penjelajah perusahaan' }, prod: 'The Map', href: '/products/the-map/#range', sub: { en: 'Companies, roles and fit, career exploration', id: 'Perusahaan, peran, dan kecocokan, eksplorasi karier' } },
     { icon: 'target', name: { en: 'Aptitude drills', id: 'Latihan tes bakat' }, prod: 'The Pack', href: '/products/the-pack/?tool=gym&mode=drill', sub: { en: 'Numerical, verbal, logical: timed or untimed', id: 'Numerik, verbal, logika: berbatas waktu atau tidak' } },
@@ -139,7 +139,7 @@
     var j = load(K.journal, []);
     host.appendChild(pageHero({ img: '../../assets/bg/map.jpg', pos: 'center 40%', kicker: { en: 'Personal exploration · Self-discovery', id: 'Penjelajahan diri · Kenali dirimu' },
       title: { en: ['Know yourself,', 'then choose'], id: ['Kenali dirimu,', 'lalu memilih'] },
-      sub: { en: 'Your Personal Audit mirrored back, a weekly reflection prompt, and the instruments that deepen the picture. Everything here is kept on this device and, when you are signed in, saved with your account.', id: 'Audit Pribadimu dipantulkan kembali, satu pertanyaan refleksi mingguan, dan instrumen yang memperdalam gambarannya. Semuanya tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun.' },
+      sub: { en: 'Your Personal Audit mirrored back, a weekly reflection prompt, and the instruments that deepen the picture. Everything here is kept on this device and, when you are signed in, saved with your account.', id: 'Audit Pribadimu dipantulkan kembali, satu pertanyaan refleksi mingguan, dan instrumen yang memperdalam gambarannya. Semuanya tersimpan di perangkat ini dan, saat kamu masuk, di akunmu.' },
       stats: '<b>' + j.length + '</b> ' + esc(T('journal entries', 'entri jurnal')) }));
 
     /* profile */
@@ -242,7 +242,7 @@
     var doneToday = dueToday.filter(function (h) { return h.log && h.log[td]; }).length;
     host.appendChild(pageHero({ img: '../../assets/bg/journey-start.jpg', pos: 'center 45%', kicker: { en: 'Habits & reminders', id: 'Kebiasaan & pengingat' },
       title: { en: ['Small daily moves,', 'compounding'], id: ['Langkah kecil harian,', 'yang berlipat'] },
-      sub: { en: 'Schedule the habits the courses teach, tick them off daily, and let The Compass nudge you. Your habits are kept on this device and, when you are signed in, saved with your account. In-app nudges appear while a Compass tab is open, and a morning reminder is sent if you turned it on.', id: 'Jadwalkan kebiasaan yang diajarkan kursus, centang setiap hari, dan biarkan The Compass mengingatkanmu. Kebiasaanmu tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun. Dorongan di dalam aplikasi muncul selagi tab Compass terbuka, dan pengingat pagi dikirim kalau kamu mengaktifkannya.' },
+      sub: { en: 'Schedule the habits the courses teach, tick them off daily, and let The Compass nudge you. Your habits are kept on this device and, when you are signed in, saved with your account.', id: 'Jadwalkan kebiasaan yang diajarkan kursus, centang setiap hari, dan biarkan The Compass mengingatkanmu. Kebiasaanmu tersimpan di perangkat ini dan, saat kamu masuk, di akunmu.' },
       stats: '<b>' + doneToday + '/' + dueToday.length + '</b> ' + esc(T('done today', 'selesai hari ini')) + ' · <b>' + st.streak + '</b> ' + esc(T('day streak', 'hari beruntun')) + ' · <b>' + st.pct + '%</b> ' + esc(T('last 30 days', '30 hari terakhir')) }));
 
     /* today */
@@ -290,7 +290,7 @@
     var rc = SH.cta({ icon: 'bell', title: on ? { en: 'Browser reminders are on', id: 'Pengingat peramban aktif' } : { en: 'Turn on browser reminders', id: 'Aktifkan pengingat peramban' },
       text: perm === 'unsupported' ? { en: 'This browser does not support notifications. In-app nudges still appear on Bearing and here.', id: 'Peramban ini tidak mendukung notifikasi. Dorongan di dalam aplikasi tetap tampil di Bearing dan di sini.' }
         : perm === 'denied' ? { en: 'Notifications are blocked for this site in your browser settings. In-app nudges still appear on Bearing and here.', id: 'Notifikasi diblokir untuk situs ini di pengaturan peramban. Dorongan di dalam aplikasi tetap tampil di Bearing dan di sini.' }
-        : { en: 'At each habit’s reminder time, a notification appears, only while The Compass is open in a tab. For the mornings it is closed, turn on the morning reminder under Calendar and reminders in the Course Plotter: one notification names the habits due that day. Your habits are kept on this device and, when you are signed in, saved with your account, and the morning reminder reads them from there.', id: 'Pada jam pengingat tiap kebiasaan, notifikasi muncul, hanya selagi The Compass terbuka di sebuah tab. Untuk pagi saat Compass tertutup, aktifkan pengingat pagi lewat Kalender dan pengingat di Perencana Rute: satu notifikasi menyebutkan kebiasaan yang dijadwalkan hari itu. Kebiasaanmu tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun, dan dari sanalah pengingat pagi membacanya.' },
+        : { en: 'At each habit’s reminder time a notification appears while The Compass is open in a tab. For a reminder when it is closed, turn on the morning notification under Calendar and reminders, in Course Plotter or in Settings.', id: 'Pada jam pengingat tiap kebiasaan, notifikasi muncul selagi The Compass terbuka di sebuah tab. Untuk pengingat saat Compass tertutup, aktifkan notifikasi pagi di Kalender dan pengingat, di Perencana Rute atau di Pengaturan.' },
       actions: perm === 'unsupported' || perm === 'denied' ? [] : [SH.btn(on ? { en: 'Turn off', id: 'Nonaktifkan' } : { en: 'Enable reminders', id: 'Aktifkan pengingat' }, { ghost: on, icon: on ? null : 'bell', onClick: function () {
         if (on) { save(K.notify, 'off'); renderHabits(host); return; }
         Notification.requestPermission().then(function (p) { if (p === 'granted') { save(K.notify, 'on'); scheduleReminders(); } renderHabits(host); });
@@ -523,7 +523,7 @@
     host.appendChild(cc);
 
     host.appendChild(section({ en: 'Your data, exported', id: 'Datamu, diekspor' }));
-    var ex = SH.card({ kick: { en: 'Downloads', id: 'Unduhan' }, title: { en: 'Take your own records with you', id: 'Bawa catatanmu sendiri' }, text: T('Plain files generated on this device from what you have logged. Nothing is sent anywhere.', 'Berkas polos yang dibuat di perangkat ini dari apa yang kamu catat. Tidak ada yang dikirim ke mana pun.') });
+    var ex = SH.card({ kick: { en: 'Downloads', id: 'Unduhan' }, title: { en: 'Take your own records with you', id: 'Bawa catatanmu sendiri' }, text: T('Plain files generated on this device from what you have logged.', 'Berkas polos yang dibuat di perangkat ini dari apa yang kamu catat.') });
     var er = el('div', 'ts-row');
     er.appendChild(SH.btn({ en: 'Applications (CSV)', id: 'Lamaran (CSV)' }, { ghost: true, sm: true, iconL: 'doc', onClick: function () {
       var apps = C.getApplications();

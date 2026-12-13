@@ -28,7 +28,7 @@
   var PREFIXES = [
     'mt-lms',                 /* lesson progress, plans, kits, case files, slide and video positions, completion certificates */
     'mt_assess:',             /* Test Lab assessments */
-    'mt_map_audit', 'mt-range-', 'mt_range_route', 'mt-lookout-identity',   /* The Map */
+    'mt_map_audit', 'mt_map_trail', 'mt-range-', 'mt_range_route', 'mt-lookout-identity',   /* The Map: audit, The Trail (its ticks live in compass_habits), The Range */
     'mt_pack_',               /* The Pack: gym, applications, studio */
     'mt_route_',              /* The Route: field work, plan */
     'mt_rope_', 'mt-rope-',   /* The Rope: simulations, configuration, guide */

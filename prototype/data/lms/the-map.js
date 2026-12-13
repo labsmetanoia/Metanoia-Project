@@ -13796,8 +13796,8 @@ window.MT_LMS['the-map'] = {
         "id": "Ini akan menghapus delapan jawaban yang tersimpan di perangkat ini. Mulai lagi?"
        },
        "local": {
-        "en": "Answers are saved on this device only; nothing is uploaded.",
-        "id": "Jawaban hanya tersimpan di perangkat ini; tidak ada yang diunggah."
+        "en": "Answers are saved on this device and with your account.",
+        "id": "Jawaban tersimpan di perangkat ini dan di akunmu."
        }
       }
      },
@@ -15065,8 +15065,8 @@ window.MT_LMS['the-map'] = {
         "id": "Ini akan menghapus delapan jawaban yang tersimpan di perangkat ini. Mulai lagi?"
        },
        "local": {
-        "en": "Answers are saved on this device only; nothing is uploaded.",
-        "id": "Jawaban hanya tersimpan di perangkat ini; tidak ada yang diunggah."
+        "en": "Answers are saved on this device and with your account.",
+        "id": "Jawaban tersimpan di perangkat ini dan di akunmu."
        }
       },
       "review": {
@@ -21083,8 +21083,8 @@ window.MT_LMS['the-map'] = {
        "id": "Perlengkapan · 5.1"
       },
       "lead": {
-       "en": "Working cards for this lesson. Copy them, tick them off, or save them as text. Everything stays on your device.",
-       "id": "Kartu kerja untuk pelajaran ini. Salin, centang, atau simpan sebagai teks. Semuanya tersimpan di perangkatmu."
+       "en": "Working cards for this lesson. Copy them, tick them off, or save them as text. Everything is saved on your device and with your account.",
+       "id": "Kartu kerja untuk pelajaran ini. Salin, centang, atau simpan sebagai teks. Semuanya tersimpan di perangkatmu dan di akunmu."
       },
       "items": [
        {
@@ -23314,8 +23314,8 @@ window.MT_LMS['the-map'] = {
        "id": "Daftar Pendinginan + Kompas Nilai: Rencana bagian 3"
       },
       "body": {
-       "en": "Build your 2/10/30-minute menu, sort your stressors and values, and set up a weekly Flex Check. Private to this device, and part of the Sustainable Performance Plan you'll finish in 5.8.",
-       "id": "Susun daftar 2/10/30 menitmu, pilah pemicu stres dan nilai-nilaimu, lalu siapkan Cek Kelenturan mingguan. Semuanya tersimpan hanya di perangkat ini, dan menjadi bagian dari Rencana Kinerja Berkelanjutan yang akan kamu selesaikan di Pelajaran 5.8."
+       "en": "Build your 2/10/30-minute menu, sort your stressors and values, and set up a weekly Flex Check. Saved on this device and with your account, and part of the Sustainable Performance Plan you'll finish in 5.8.",
+       "id": "Susun daftar 2/10/30 menitmu, pilah pemicu stres dan nilai-nilaimu, lalu siapkan Cek Kelenturan mingguan. Semuanya tersimpan di perangkat ini dan di akunmu, dan menjadi bagian dari Rencana Kinerja Berkelanjutan yang akan kamu selesaikan di Pelajaran 5.8."
       },
       "sections": [
        {
@@ -23435,8 +23435,8 @@ window.MT_LMS['the-map'] = {
        "id": "Perlengkapan · 5.2"
       },
       "lead": {
-       "en": "Cards for pressure days. Copy them to your phone or save as text; everything stays on your device.",
-       "id": "Kartu untuk hari-hari penuh tekanan. Salin ke ponselmu atau simpan sebagai teks; semuanya tersimpan di perangkatmu."
+       "en": "Cards for pressure days. Copy them to your phone or save as text; everything is saved on your device and with your account.",
+       "id": "Kartu untuk hari-hari penuh tekanan. Salin ke ponselmu atau simpan sebagai teks; semuanya tersimpan di perangkatmu dan di akunmu."
       },
       "items": [
        {
@@ -26330,8 +26330,8 @@ window.MT_LMS['the-map'] = {
        "id": "Perlengkapan · 5.3"
       },
       "lead": {
-       "en": "Scripts and cards for the conversations in this lesson. Everything stays on your device.",
-       "id": "Contoh kalimat dan kartu untuk percakapan di pelajaran ini. Semuanya tersimpan di perangkatmu."
+       "en": "Scripts and cards for the conversations in this lesson. Everything is saved on your device and with your account.",
+       "id": "Contoh kalimat dan kartu untuk percakapan di pelajaran ini. Semuanya tersimpan di perangkatmu dan di akunmu."
       },
       "items": [
        {
@@ -28708,8 +28708,8 @@ window.MT_LMS['the-map'] = {
        "id": "Perlengkapan · 5.4"
       },
       "lead": {
-       "en": "Cards for meetings, group chats and hard conversations. Everything stays on your device.",
-       "id": "Kartu untuk rapat, grup chat, dan percakapan sulit. Semuanya tersimpan di perangkatmu."
+       "en": "Cards for meetings, group chats and hard conversations. Everything is saved on your device and with your account.",
+       "id": "Kartu untuk rapat, grup chat, dan percakapan sulit. Semuanya tersimpan di perangkatmu dan di akunmu."
       },
       "items": [
        {
@@ -31081,8 +31081,8 @@ window.MT_LMS['the-map'] = {
        "id": "Perlengkapan · 5.5"
       },
       "lead": {
-       "en": "Worksheets for the drills. Everything stays on your device.",
-       "id": "Lembar kerja untuk latihan-latihannya. Semuanya tersimpan di perangkatmu."
+       "en": "Worksheets for the drills. Everything is saved on your device and with your account.",
+       "id": "Lembar kerja untuk latihan-latihannya. Semuanya tersimpan di perangkatmu dan di akunmu."
       },
       "items": [
        {
@@ -33512,8 +33512,8 @@ window.MT_LMS['the-map'] = {
        "id": "Perlengkapan · 5.6"
       },
       "lead": {
-       "en": "Cards, templates and scripts. Everything stays on your device; nothing here calls an AI.",
-       "id": "Kartu, templat, dan contoh kalimat. Semuanya tersimpan di perangkatmu; tidak ada yang memanggil AI di sini."
+       "en": "Cards, templates and scripts. Everything is saved on your device and with your account; nothing here calls an AI.",
+       "id": "Kartu, templat, dan contoh kalimat. Semuanya tersimpan di perangkatmu dan di akunmu; tidak ada yang memanggil AI di sini."
       },
       "items": [
        {
@@ -36477,8 +36477,8 @@ window.MT_LMS['the-map'] = {
        "id": "Perlengkapan · 5.7"
       },
       "lead": {
-       "en": "Cards for the review, the blocks and the safety setup. Everything stays on your device.",
-       "id": "Kartu untuk tinjauan, blok fokus, dan pengaturan keamanan. Semuanya tersimpan di perangkatmu."
+       "en": "Cards for the review, the blocks and the safety setup. Everything is saved on your device and with your account.",
+       "id": "Kartu untuk tinjauan, blok fokus, dan pengaturan keamanan. Semuanya tersimpan di perangkatmu dan di akunmu."
       },
       "items": [
        {
@@ -37304,8 +37304,8 @@ window.MT_LMS['the-map'] = {
       "id": "Di akhir pelajaran ini, kamu sudah mendiagnosis tanda-tanda energi dan stres berdasarkan bukti, merencanakan percakapan untuk memperbaiki hubungan dan sebuah perbedaan pendapat dengan senior, memilah tugas-tugas sebuah pekerjaan berdasarkan seberapa besar pengaruh AI lengkap dengan aturan penggunaan yang bertanggung jawab, menulis rencana 30 hari yang bisa dijalankan Raka, dan menyimpan tiga komitmen terukur milikmu sendiri."
      },
      "overview": {
-      "en": "You'll advise Raka, a data and operations trainee in his first 100 days, then turn the same analysis on yourself. Everything you learned in Module 5 meets one realistic situation: a falling battery, a clash with a senior, a supervisor you've never really talked to, and an AI tool with no written policy yet. Your answers stay on this device. The model notes open after you submit.",
-      "id": "Kamu akan memberi saran kepada Raka, seorang trainee data dan operasional di 100 hari pertamanya, lalu menerapkan analisis yang sama pada dirimu sendiri. Semua yang kamu pelajari di Modul 5 dipakai dalam satu situasi yang realistis: energi yang terus turun, bentrok dengan senior, atasan yang belum pernah benar-benar ia ajak bicara, dan aplikasi AI yang belum punya kebijakan tertulis. Jawabanmu tersimpan di perangkat ini. Catatan contoh jawaban terbuka setelah kamu mengirimkan jawabanmu."
+      "en": "You'll advise Raka, a data and operations trainee in his first 100 days, then turn the same analysis on yourself. Everything you learned in Module 5 meets one realistic situation: a falling battery, a clash with a senior, a supervisor you've never really talked to, and an AI tool with no written policy yet. Your answers are saved on this device and with your account. The model notes open after you submit.",
+      "id": "Kamu akan memberi saran kepada Raka, seorang trainee data dan operasional di 100 hari pertamanya, lalu menerapkan analisis yang sama pada dirimu sendiri. Semua yang kamu pelajari di Modul 5 dipakai dalam satu situasi yang realistis: energi yang terus turun, bentrok dengan senior, atasan yang belum pernah benar-benar ia ajak bicara, dan aplikasi AI yang belum punya kebijakan tertulis. Jawabanmu tersimpan di perangkat ini dan di akunmu. Catatan contoh jawaban terbuka setelah kamu mengirimkan jawabanmu."
      },
      "objectives": [
       {
@@ -38531,8 +38531,8 @@ window.MT_LMS['the-map'] = {
         "id": "Kirim"
        },
        "lead": {
-        "en": "Read every answer once more. Submitting locks your answers on this device and reveals the model notes. Nothing is uploaded.",
-        "id": "Baca setiap jawaban sekali lagi. Setelah dikirim, jawabanmu terkunci di perangkat ini dan catatan contoh jawabannya terbuka. Tidak ada yang diunggah."
+        "en": "Read every answer once more. Submitting locks your answers and reveals the model notes.",
+        "id": "Baca setiap jawaban sekali lagi. Setelah dikirim, jawabanmu terkunci dan catatan contoh jawabannya terbuka."
        },
        "button": {
         "en": "Submit the case",
@@ -38547,8 +38547,8 @@ window.MT_LMS['the-map'] = {
         "id": "Jawabanmu sudah terkunci di perangkat ini. Baca catatan contoh jawaban di bawah, bandingkan dengan yang kamu tulis, lalu selesaikan Rencana Kinerja Berkelanjutanmu di bawahnya."
        },
        "local": {
-        "en": "Everything you write here stays on this device. Nothing is uploaded.",
-        "id": "Semua yang kamu tulis di sini tersimpan di perangkat ini. Tidak ada yang diunggah."
+        "en": "Everything you write here is saved on this device and with your account.",
+        "id": "Semua yang kamu tulis di sini tersimpan di perangkat ini dan di akunmu."
        }
       }
      },

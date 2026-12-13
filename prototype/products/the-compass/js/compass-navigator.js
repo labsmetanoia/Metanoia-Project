@@ -18,9 +18,8 @@
  * not a chatbot and it makes no predictions about hiring outcomes.
  *
  * Honesty contract: all reads and writes go through the page's getLS/setLS
- * (in-memory in demo mode). The engine runs in the browser and sends nothing
- * itself; its compass_ keys are mirrored to a signed-in member's account by
- * js/mt-progress.js like the rest of The Compass.
+ * (in-memory in demo mode). The rules run in the browser; the entries themselves are mirrored to a
+ * signed-in member's account by js/mt-progress.js, like the rest of The Compass.
  * Rendered with js/tool-shell.js primitives.
  */
 (function () {
@@ -870,7 +869,7 @@
       g.appendChild(b);
     });
     w.appendChild(g);
-    w.appendChild(SH.priv({ en: 'How the Navigator works', id: 'Cara kerja Navigator' }, { en: 'A transparent rules engine that runs on this device over your own Compass entries. Each recommendation shows the evidence it came from. It does not predict hiring outcomes. Your entries are kept on this device and, when you are signed in, saved with your account.', id: 'Mesin aturan yang transparan, berjalan di perangkat ini atas catatan Compass-mu sendiri. Setiap rekomendasi menunjukkan bukti asalnya. Ia tidak memprediksi hasil rekrutmen. Catatanmu tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun.' }));
+    w.appendChild(SH.priv({ en: 'How the Navigator works', id: 'Cara kerja Navigator' }, { en: 'A transparent rules engine that runs on this device over your own Compass entries. Each recommendation shows the evidence it came from. It does not predict hiring outcomes. The recommendations are worked out on this device; the entries they read are saved with your account when you are signed in.', id: 'Mesin aturan yang transparan, berjalan di perangkat ini atas catatan Compass-mu sendiri. Setiap rekomendasi menunjukkan bukti asalnya. Ia tidak memprediksi hasil rekrutmen. Rekomendasinya dihitung di perangkat ini; catatan yang dibacanya ikut tersimpan di akunmu saat kamu masuk.' }));
     return w;
   }
 

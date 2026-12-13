@@ -9,7 +9,11 @@
  * Honesty contract: everything here is self-reported and computed
  * on-device. No psychometric claims are made — the report mirrors the
  * user's own answers back as a working map, and says so.
- * Storage: localStorage 'mt_map_audit'.
+ * The audit is the baseline of The Trail (js/map-trail.js): its habit
+ * ratings choose a member's first daily practice, and each day's ratings
+ * are kept (s.hist) so a later rating can be read against the first.
+ * Storage: localStorage 'mt_map_audit' (mirrored to the account of a
+ * signed-in member by js/mt-progress.js).
  * Skin: js/tool-shell.js + css/tool-shell.css (shared with the other instruments).
  */
 (function () {
@@ -56,19 +60,28 @@
     ['detail', 'Careful detail work', 'Pekerjaan detail yang butuh ketelitian', 'eye'],
     ['improvise', 'Improvising under pressure', 'Berimprovisasi di bawah tekanan', 'zap']
   ];
+  /* in lesson order; the keys are stable (a member's ratings and The Trail's practices refer to them) */
   var HABITS = [
     ['recovery', 'After a setback I run a deliberate recovery routine instead of avoiding or spiralling.',
       'Setelah mengalami kegagalan, aku sengaja menjalankan rutinitas pemulihan, bukan menghindar atau makin terpuruk.', '1.1', 'refresh'],
+    ['learning', 'I study on a time budget I defend, and I check my progress against a number every week.',
+      'Aku belajar dengan jatah waktu yang kujaga, dan setiap minggu mengecek kemajuanku dengan angka.', '1.2', 'book'],
     ['proactive', 'I respond to problems with "what can I do?" rather than "who is to blame?".',
       'Aku menanggapi masalah dengan bertanya "apa yang bisa kulakukan?", bukan "siapa yang salah?".', '2.2', 'zap'],
     ['mission', 'I have a written direction (mission and 3-year outcome) that guides my choices.',
       'Aku punya arah yang tertulis (misi dan target 3 tahun) yang memandu pilihan-pilihanku.', '2.3', 'compass'],
     ['priority', 'I schedule important-but-not-urgent work before my week fills up.',
       'Aku menjadwalkan pekerjaan yang penting tapi tidak mendesak sebelum mingguku keburu penuh.', '2.4', 'calendar'],
-    ['capture', 'Every task and promise I make lands in one trusted system, not my memory.',
-      'Setiap tugas dan janji yang kubuat masuk ke satu sistem yang kupercaya, bukan hanya kuingat-ingat.', '5.7', 'list'],
+    ['structure', 'Before I start solving a problem, I write it down as one clear question.',
+      'Sebelum mulai memecahkan masalah, aku menuliskannya sebagai satu pertanyaan yang jelas.', '3.1', 'puzzle'],
+    ['pointfirst', 'In messages and answers that matter, I put the point first and check that it landed.',
+      'Dalam pesan dan jawaban yang penting, aku menyampaikan intinya lebih dulu dan mengecek apakah sudah dipahami.', '4.1', 'send'],
     ['energy', 'I defend a sleep window and move most days, even in busy weeks.',
-      'Aku menjaga jam tidurku dan bergerak hampir setiap hari, bahkan di minggu yang sibuk.', '5.1', 'battery']
+      'Aku menjaga jam tidurku dan bergerak hampir setiap hari, bahkan di minggu yang sibuk.', '5.1', 'battery'],
+    ['listen', 'I give people my full attention, and I restate their view before I give my own.',
+      'Aku memberi perhatian penuh kepada lawan bicara, dan mengulang pendapatnya sebelum menyampaikan pendapatku.', '5.4', 'handshake'],
+    ['capture', 'Every task and promise I make lands in one trusted system, not my memory.',
+      'Setiap tugas dan janji yang kubuat masuk ke satu sistem yang kupercaya, bukan hanya kuingat-ingat.', '5.7', 'list']
   ];
   var MODULE_RECO = {
     recovery: ['1', 'Self-Awareness and Personal Audit', 'Kesadaran Diri dan Audit Pribadi'],
@@ -76,8 +89,34 @@
     mission: ['2', 'Self-Leadership Foundations', 'Fondasi Kepemimpinan Diri'],
     priority: ['2', 'Self-Leadership Foundations', 'Fondasi Kepemimpinan Diri'],
     capture: ['5', 'Relationships, Well-Being, and Digital Capability', 'Relasi, Kesejahteraan, dan Kecakapan Digital'],
-    energy: ['5', 'Relationships, Well-Being, and Digital Capability', 'Relasi, Kesejahteraan, dan Kecakapan Digital']
+    energy: ['5', 'Relationships, Well-Being, and Digital Capability', 'Relasi, Kesejahteraan, dan Kecakapan Digital'],
+    learning: ['1', 'Self-Awareness and Personal Audit', 'Kesadaran Diri dan Audit Pribadi'],
+    structure: ['3', 'Structured Problem Solving', 'Pemecahan Masalah Terstruktur'],
+    pointfirst: ['4', 'Communication for Impact', 'Komunikasi yang Berdampak'],
+    listen: ['5', 'Relationships, Well-Being, and Digital Capability', 'Relasi, Kesejahteraan, dan Kecakapan Digital']
   };
+  var NUM = { en: ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'], id: ['nol', 'satu', 'dua', 'tiga', 'empat', 'lima', 'enam', 'tujuh', 'delapan', 'sembilan', 'sepuluh', 'sebelas', 'dua belas'] };
+  function numWord(n) { return (NUM[lang()] || NUM.en)[n] || String(n); }
+  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+
+  /* each day's ratings are kept, so a later rating can be read against the first one */
+  function dayOf(ms) { var d = new Date(ms); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  function stampRating(s) {
+    var now = Date.now(), snap = {}, hist = Array.isArray(s.hist) ? s.hist : [];
+    Object.keys(s.habits || {}).forEach(function (k) { snap[k] = s.habits[k]; });
+    var last = hist[hist.length - 1];
+    if (last && dayOf(last.at) === dayOf(now)) last.habits = snap; else hist.push({ at: now, habits: snap });
+    if (hist.length > 13) hist = [hist[0]].concat(hist.slice(-12));
+    s.hist = hist; s.ratedAt = now;
+  }
+  /* ratings made before the history existed become its first entry */
+  (function seedHist() {
+    var s = store();
+    if (s.hist || !Object.keys(s.habits || {}).length) return;
+    var snap = {}; Object.keys(s.habits).forEach(function (k) { snap[k] = s.habits[k]; });
+    s.hist = [{ at: s.updatedAt || Date.now(), habits: snap }]; s.ratedAt = s.updatedAt || Date.now();
+    try { localStorage.setItem(LS, JSON.stringify(s)); } catch (e) {}
+  })();
   var STEPS = [
     ['values', 'Values', 'Nilai'],
     ['energy', 'Energy', 'Energi'],
@@ -88,7 +127,7 @@
   ];
   var SIGN = [{ en: 'A clearer you', id: 'Lebih mengenal diri' }, { en: 'A brighter tomorrow', id: 'Esok yang lebih cerah' }];
 
-  var shell = null, stepIdx = 0;
+  var shell = null, stepIdx = 0, onCloseOnce = null;
 
   function build() {
     if (shell) return;
@@ -119,12 +158,13 @@
     opts = opts || {};
     var acts = [];
     if (stepIdx > 0) acts.push(SH.btn({ en: 'Back', id: 'Kembali' }, { ghost: true, iconL: 'arrowL', onClick: function () { stepIdx--; render(); } }));
+    if (onCloseOnce) acts.push(SH.btn({ en: 'Back to The Trail', id: 'Kembali ke The Trail' }, { ghost: true, onClick: close }));
     acts.push(SH.btn(opts.next || { en: 'Continue', id: 'Lanjut' }, { icon: 'arrow', onClick: function () { stepIdx++; render(); } }));
     var nextStep = STEPS[stepIdx + 1];
     main.appendChild(SH.cta({
       icon: opts.icon || 'sparkles',
       title: opts.title || T('Step ' + (stepIdx + 1) + ' of 5', 'Langkah ' + (stepIdx + 1) + ' dari 5'),
-      text: opts.text || (nextStep ? T('Next: ' + nextStep[1] + '. Your answers are saved on this device as you go.', 'Berikutnya: ' + nextStep[2] + '. Jawabanmu langsung tersimpan di perangkat ini selagi kamu mengisi.') : ''),
+      text: opts.text || (nextStep ? T('Next: ' + nextStep[1] + '. Your answers are saved as you go.', 'Berikutnya: ' + nextStep[2] + '. Jawabanmu langsung tersimpan selagi kamu mengisi.') : ''),
       actions: acts
     }));
   }
@@ -239,20 +279,22 @@
       kicker: { en: 'Step 4 · Habit baseline', id: 'Langkah 4 · Titik awal kebiasaan' },
       title: { en: ['The systems behind', 'the person'], id: ['Sistem di balik', 'orangnya'] },
       sub: { en: 'Rate how true each statement has been over the last month (1 = rarely, 5 = consistently).', id: 'Beri nilai seberapa sesuai setiap pernyataan dengan dirimu selama sebulan terakhir (1 = jarang, 5 = konsisten).' },
-      chip: { en: 'This is your baseline, not your verdict; each habit maps to the module that trains it.', id: 'Ini titik awalmu, bukan vonis. Setiap kebiasaan terhubung ke modul yang melatihnya.' },
+      chip: { en: 'This is your baseline, not your verdict. Each habit maps to the lesson that trains it and to a daily practice on The Trail.', id: 'Ini titik awalmu, bukan vonis. Setiap kebiasaan terhubung ke pelajaran yang melatihnya dan ke satu latihan harian di The Trail.' },
       chipIcon: 'refresh',
       tagline: [{ en: 'Habits are the', id: 'Kebiasaan adalah' }, { en: 'architecture of a day.', id: 'kerangka sebuah hari.' }],
       quote: { en: 'You do not rise to the level of your goals. You fall to the level of your systems. (James Clear, Atomic Habits)', id: 'Kamu tidak naik setinggi tujuanmu. Kamu jatuh ke tingkat sistemmu. (James Clear, Atomic Habits)' },
       sign: SIGN
     });
     var main = el('div', 'ts-main');
-    main.appendChild(SH.hd({ en: 'Six habits', id: 'Enam kebiasaan' }, { en: 'Rate the last month', id: 'Nilai sebulan terakhir' }, done + ' / ' + HABITS.length + ' ' + T('rated', 'dinilai')));
+    main.appendChild(SH.hd(cap(numWord(HABITS.length)) + ' ' + T('habits', 'kebiasaan'), { en: 'Rate the last month', id: 'Nilai sebulan terakhir' }, done + ' / ' + HABITS.length + ' ' + T('rated', 'dinilai')));
     HABITS.forEach(function (h, i) {
       main.appendChild(SH.item({ num: i + 1, icon: h[4], title: T('Lesson ' + h[3], 'Pelajaran ' + h[3]), text: esc(T(h[1], h[2])), on: !!s.habits[h[0]],
         ctl: SH.scale({ value: s.habits[h[0]], lo: { en: 'Rarely', id: 'Jarang' }, hi: { en: 'Consistently', id: 'Konsisten' },
-          onPick: function (k) { var s2 = store(); s2.habits = s2.habits || {}; s2.habits[h[0]] = k; save(s2); render(); } }) }));
+          onPick: function (k) { var s2 = store(); s2.habits = s2.habits || {}; s2.habits[h[0]] = k; stampRating(s2); save(s2); render(); } }) }));
     });
-    navStrip(main, { icon: 'refresh', title: done < HABITS.length ? T('Rate all six to continue', 'Beri nilai keenamnya untuk melanjutkan') : T('Baseline set', 'Titik awal sudah terisi') });
+    var hOpts = { icon: 'refresh', title: done < HABITS.length ? T('Rate all ' + numWord(HABITS.length) + ' to continue', 'Beri nilai semua (' + HABITS.length + ') untuk melanjutkan') : T('Baseline set', 'Titik awal sudah terisi') };
+    if (done >= HABITS.length) hOpts.text = { en: 'Your lowest rating is where The Trail suggests you start. Rate again in four weeks to see what has moved.', id: 'Nilai terendahmu adalah titik mulai yang disarankan The Trail. Nilai ulang empat minggu lagi untuk melihat apa yang berubah.' };
+    navStrip(main, hOpts);
     return SH.stage(hero, main);
   }
 
@@ -283,7 +325,7 @@
       main.appendChild(SH.item({ num: i + 1, icon: f[1], title: f[2], text: esc(SH.txt(f[3])), on: !!s.mission[f[0]], stack: true, ctl: ta }));
     });
     navStrip(main, { icon: 'doc', next: { en: 'Build my report', id: 'Susun laporanku' }, title: { en: 'Ready for your report', id: 'Siap untuk laporanmu' },
-      text: { en: 'The report mirrors your own answers back as a working map. It is computed on this device and stored only in this browser.', id: 'Laporannya merangkum jawabanmu sendiri menjadi peta kerja. Semuanya dihitung di perangkat ini dan hanya tersimpan di browser ini.' } });
+      text: { en: 'The report mirrors your own answers back as a working map. It is computed on this device; when you are signed in it is saved with your account.', id: 'Laporannya merangkum jawabanmu sendiri menjadi peta kerja. Semuanya dihitung di perangkat ini; saat kamu masuk ke akunmu, hasilnya ikut tersimpan di akun.' } });
     return SH.stage(hero, main);
   }
 
@@ -293,7 +335,7 @@
       kicker: { en: 'Your Personal Audit', id: 'Audit Pribadimu' },
       title: { en: ['A working map,', 'in your own words'], id: ['Peta kerja,', 'dalam kata-katamu sendiri'] },
       sub: { en: 'Everything below mirrors your own answers back. It is a map to act on and revise, not a psychometric verdict.', id: 'Semua yang ada di bawah ini berasal dari jawabanmu sendiri. Ini peta untuk ditindaklanjuti dan direvisi, bukan vonis tes psikologi.' },
-      chip: { en: 'Computed on this device, stored only in this browser.', id: 'Dihitung di perangkat ini, tersimpan hanya di browser ini.' },
+      chip: { en: 'Computed on this device. Saved with your account when you are signed in.', id: 'Dihitung di perangkat ini. Ikut tersimpan di akunmu saat kamu masuk.' },
       chipIcon: 'lock',
       tagline: [{ en: 'Read it, act on it,', id: 'Baca, jalankan,' }, { en: 'revise it.', id: 'lalu revisi.' }],
       art: { img: '../../assets/bg/map.jpg', pos: '50% 40%', nodes: [
@@ -351,6 +393,10 @@
       ch.appendChild(SH.note('<b>' + esc(T('Weakest habit:', 'Kebiasaan terlemah:')) + '</b> ' + esc(T('it maps to Module ' + reco[0] + ' (' + reco[1] + '), and Lesson ' + weakest.h[3] + ' trains it directly.', 'kebiasaan ini terkait dengan Modul ' + reco[0] + ' (' + reco[2] + '), dan Pelajaran ' + weakest.h[3] + ' melatihnya secara langsung.')), 'target'));
     }
     main.appendChild(ch);
+    if (weakest && window.MT_MAP_TRAIL) main.appendChild(SH.cta({ icon: 'mountain',
+      title: { en: 'Turn the rating into a practice', id: 'Ubah nilai itu menjadi latihan' },
+      text: { en: 'A rating does not change by being read. The Trail has a small daily practice for your weakest habit, with a cue and a version for hard days.', id: 'Sebuah nilai tidak berubah hanya karena dibaca. The Trail punya latihan harian kecil untuk kebiasaan terlemahmu, lengkap dengan pemicu dan versi untuk hari yang berat.' },
+      actions: [SH.btn({ en: 'Open The Trail', id: 'Buka The Trail' }, { icon: 'arrow', onClick: function () { onCloseOnce = null; close(); window.MT_MAP_TRAIL.open('baseline'); } })] }));
 
     /* mission */
     var cm = SH.card({ kick: { en: 'Direction', id: 'Arah' }, title: { en: 'Mission, outcome, intention', id: 'Misi, hasil akhir, niat belajar' } });
@@ -366,7 +412,7 @@
     var cn = SH.card({ kick: { en: 'Next moves', id: 'Langkah berikutnya' }, title: { en: 'Three things to do with this map', id: 'Tiga hal yang bisa kamu lakukan dengan peta ini' }, cls: 'gold' });
     [[T('Test your energy map against reality: run two industry tracks in Module 6.', 'Uji peta energimu di dunia nyata: kerjakan dua jalur industri di Modul 6.')],
      [T('Turn your direction into a learning intention: Lesson 1.2 shows you how to write one you will actually keep.', 'Ubah arahmu menjadi niat belajar: Pelajaran 1.2 menunjukkan cara menulis niat yang benar-benar akan kamu jalani.')],
-     [T('Revisit this audit after finishing the module; the delta is your progress.', 'Buka lagi audit ini setelah modulnya selesai. Selisihnya adalah kemajuanmu.')]
+     [T('Rate your habits again in four weeks; The Trail shows the first rating next to the latest.', 'Nilai ulang kebiasaanmu empat minggu lagi; The Trail menampilkan nilai pertama di samping nilai terbaru.')]
     ].forEach(function (x, i) { var li = el('div', 'ts-li'); li.appendChild(el('span', 'ts-num gold', String(i + 1))); li.appendChild(el('span', null, esc(x[0]))); cn.appendChild(li); });
     main.appendChild(cn);
 
@@ -396,17 +442,23 @@
     shell.body.appendChild(key === 'values' ? rValues() : key === 'energy' ? rEnergy() : key === 'strengths' ? rStrengths() : key === 'habits' ? rHabits() : key === 'mission' ? rMission() : rReport());
   }
 
-  function open(mode) {
+  /* mode: 'home' | 'report' | a step name ('values', 'energy', 'strengths', 'habits', 'mission').
+     opts.onClose runs once when the audit closes (The Trail uses it to come back). */
+  function open(mode, opts) {
     build();
-    var s = store();
+    var s = store(), at = -1;
+    STEPS.forEach(function (sp, i) { if (sp[0] === mode) at = i; });
+    onCloseOnce = opts && typeof opts.onClose === 'function' ? opts.onClose : null;
     /* returning users with a complete audit land on the report */
-    stepIdx = (mode === 'report' || (stepDone('habits', s) && stepDone('values', s))) ? 5 : 0;
+    stepIdx = at > -1 ? at : (mode === 'report' || (Object.keys(s.habits || {}).length >= 6 && stepDone('values', s))) ? 5 : 0;
     shell.open();
     render();
   }
   function close() {
     if (shell) shell.close();
     syncPromo();
+    var cb = onCloseOnce; onCloseOnce = null;
+    if (cb) cb();
   }
 
   /* home-card status line */
@@ -419,8 +471,8 @@
     if (Object.keys(s.habits || {}).length) parts.push(T('habit baseline set', 'titik awal kebiasaan terisi'));
     if (s.mission && s.mission.text) parts.push(T('mission written', 'misi tertulis'));
     n.textContent = parts.length
-      ? T('Your audit so far: ', 'Auditmu sejauh ini: ') + parts.join(' · ')
-      : T('No audit yet: the first run takes about 15 minutes.', 'Belum ada audit: pengisian pertama butuh sekitar 15 menit.');
+      ? T('Your baseline so far: ', 'Titik awalmu sejauh ini: ') + parts.join(' · ')
+      : T('No baseline yet: the Personal Audit takes about 15 minutes.', 'Belum ada titik awal: Audit Pribadi butuh sekitar 15 menit.');
   }
 
   /* launchers */
@@ -454,7 +506,7 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', syncPromo);
   else syncPromo();
 
-  window.MT_MAP_AUDIT = { open: open, sync: syncPromo };
+  window.MT_MAP_AUDIT = { open: open, sync: syncPromo, habits: HABITS };
 
   /* deep link from The Compass · Resources: ?tool=audit[&mode=…] opens the instrument on load */
   (function () {
