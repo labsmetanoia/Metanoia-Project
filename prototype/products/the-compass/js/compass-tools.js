@@ -242,7 +242,7 @@
     var doneToday = dueToday.filter(function (h) { return h.log && h.log[td]; }).length;
     host.appendChild(pageHero({ img: '../../assets/bg/journey-start.jpg', pos: 'center 45%', kicker: { en: 'Habits & reminders', id: 'Kebiasaan & pengingat' },
       title: { en: ['Small daily moves,', 'compounding'], id: ['Langkah kecil harian,', 'yang berlipat'] },
-      sub: { en: 'Schedule the habits the courses teach, tick them off daily, and let The Compass nudge you. Your habits are kept on this device and, when you are signed in, saved with your account.', id: 'Jadwalkan kebiasaan yang diajarkan kursus, centang setiap hari, dan biarkan The Compass mengingatkanmu. Kebiasaanmu tersimpan di perangkat ini dan, saat kamu masuk, di akunmu.' },
+      sub: { en: 'Schedule the habits the courses teach, tick them off daily, and let The Compass nudge you. Your habits are kept on this device and, when you are signed in, saved with your account. In-app nudges appear while a Compass tab is open, and a morning notification is sent if you turned it on.', id: 'Jadwalkan kebiasaan yang diajarkan kursus, centang setiap hari, dan biarkan The Compass mengingatkanmu. Kebiasaanmu tersimpan di perangkat ini dan, saat kamu masuk, di akunmu. Dorongan di dalam aplikasi muncul selagi tab Compass terbuka, dan notifikasi pagi dikirim kalau kamu mengaktifkannya.' },
       stats: '<b>' + doneToday + '/' + dueToday.length + '</b> ' + esc(T('done today', 'selesai hari ini')) + ' · <b>' + st.streak + '</b> ' + esc(T('day streak', 'hari beruntun')) + ' · <b>' + st.pct + '%</b> ' + esc(T('last 30 days', '30 hari terakhir')) }));
 
     /* today */
