@@ -13,6 +13,7 @@
  * The report is counts per lesson. It is for the admin page only; the k-anonymous daily rows the Worker
  * writes to agg_daily (workers/aggregate) are what anything outward-facing may use.
  */
+import { lessonKeySql } from './map-order.js';
 export const CONTENT_PRODUCTS = { 'the-map': 'The Map', 'the-pack': 'The Pack', 'the-rope': 'The Rope', 'the-route': 'The Route' };
 export const MIN_ANSWERS = 5;      // a quiz question is ranked only once this many members have answered it
 
@@ -66,9 +67,10 @@ export async function contentReport(env, { days = 30, manifests = {}, now = new 
     if (!mf) { p.unavailable = 'the lesson list could not be read'; continue; }
     const path = '$.keys."mt-lms:' + slug + '"';
     const done = {};
-    for (const r of (await rows(env.DB.prepare(`SELECT je.key AS lesson, COUNT(*) AS n FROM ${LESSONS_OF} WHERE je.type = 'true' GROUP BY je.key`).bind(path))) || []) done[r.lesson] = r.n;
+    const key = lessonKeySql(slug, 'CASE WHEN json_valid(t.doc) THEN t.doc END');   /* The Map: a record not yet renumbered is counted under today's numbers */
+    for (const r of (await rows(env.DB.prepare(`SELECT ${key} AS lesson, COUNT(*) AS n FROM ${LESSONS_OF} WHERE je.type = 'true' GROUP BY 1`).bind(path))) || []) done[r.lesson] = r.n;
     /* how many core lessons each member has finished, as a histogram: started is one or more, finished is all */
-    const hist = await rows(env.DB.prepare(`SELECT c, COUNT(*) AS members FROM (SELECT t.user_id, COUNT(*) AS c FROM ${LESSONS_OF} WHERE je.type = 'true' AND je.key IN (SELECT value FROM json_each(?2)) GROUP BY t.user_id) GROUP BY c`)
+    const hist = await rows(env.DB.prepare(`SELECT c, COUNT(*) AS members FROM (SELECT t.user_id, COUNT(*) AS c FROM ${LESSONS_OF} WHERE je.type = 'true' AND ${key} IN (SELECT value FROM json_each(?2)) GROUP BY t.user_id) GROUP BY c`)
       .bind(path, JSON.stringify(mf.lessons))) || [];
     for (const h of hist) { p.started += h.members; if (h.c >= mf.lessons.length) p.finished += h.members; }
     const ev = (name, n) => { const e = lessonEv.find(x => x.name === name && x.pillar === slug && String(x.lesson) === n); return e ? e.subjects : 0; };

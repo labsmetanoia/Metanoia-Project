@@ -211,7 +211,7 @@
       kicker: { en: 'Step 2 · Energy', id: 'Langkah 2 · Energi' },
       title: { en: ['What fills you,', 'what empties you?'], id: ['Apa yang mengisimu,', 'apa yang mengurasmu?'] },
       sub: { en: 'For each activity, mark whether it usually energises you, drains you, or neither. Answer from remembered experience, not from what sounds impressive.', id: 'Untuk setiap aktivitas, tandai apakah biasanya aktivitas itu memberimu energi, menguras energimu, atau biasa saja. Jawab berdasarkan pengalaman yang kamu ingat, bukan yang terdengar keren.' },
-      chip: { en: 'Direction rule from Module 6: prefer paths where the daily work sits in your “energises” column.', id: 'Aturan arah dari Modul 6: utamakan jalur yang pekerjaan hariannya ada di kolom “memberi energi”.' },
+      chip: { en: 'Direction rule from Module 8: prefer paths where the daily work sits in your “energises” column.', id: 'Aturan arah dari Modul 8: utamakan jalur yang pekerjaan hariannya ada di kolom “memberi energi”.' },
       chipIcon: 'battery',
       tagline: [{ en: 'Energy is the honest', id: 'Energi adalah penanda' }, { en: 'reader of fit.', id: 'kecocokan yang paling jujur.' }],
       quote: { en: 'The work that fills you is the work you can sustain.', id: 'Pekerjaan yang mengisi energimu adalah pekerjaan yang bisa kamu jalani lama.' },
@@ -364,7 +364,7 @@
     var d = el('div'); d.appendChild(el('div', 'ts-kick', esc(T('Drains you', 'Mengurasmu'))));
     (drains.length ? drains : [T('nothing marked yet', 'belum ada yang ditandai')]).forEach(function (x) { var li = el('div', 'ts-li drain'); li.appendChild(SH.svg('battery')); li.appendChild(el('span', null, esc(x))); d.appendChild(li); });
     two.appendChild(g); two.appendChild(d); ce.appendChild(two);
-    ce.appendChild(SH.note(esc(T('Direction rule from Module 6: prefer paths where the daily work sits in your left column. Test this against the industry simulations.', 'Aturan arah dari Modul 6: utamakan jalur yang pekerjaan hariannya ada di kolom kirimu. Uji aturan ini lewat simulasi industri.')), 'compass'));
+    ce.appendChild(SH.note(esc(T('Direction rule from Module 8: prefer paths where the daily work sits in your left column. Test this against the industry simulations.', 'Aturan arah dari Modul 8: utamakan jalur yang pekerjaan hariannya ada di kolom kirimu. Uji aturan ini lewat simulasi industri.')), 'compass'));
     main.appendChild(ce);
 
     /* strengths */
@@ -410,7 +410,7 @@
 
     /* next moves */
     var cn = SH.card({ kick: { en: 'Next moves', id: 'Langkah berikutnya' }, title: { en: 'Three things to do with this map', id: 'Tiga hal yang bisa kamu lakukan dengan peta ini' }, cls: 'gold' });
-    [[T('Test your energy map against reality: run two industry tracks in Module 6.', 'Uji peta energimu di dunia nyata: kerjakan dua jalur industri di Modul 6.')],
+    [[T('Test your energy map against reality: run two industry tracks in Module 8.', 'Uji peta energimu di dunia nyata: kerjakan dua jalur industri di Modul 8.')],
      [T('Turn your direction into a learning intention: Lesson 1.2 shows you how to write one you will actually keep.', 'Ubah arahmu menjadi niat belajar: Pelajaran 1.2 menunjukkan cara menulis niat yang benar-benar akan kamu jalani.')],
      [T('Rate your habits again in four weeks; The Trail shows the first rating next to the latest.', 'Nilai ulang kebiasaanmu empat minggu lagi; The Trail menampilkan nilai pertama di samping nilai terbaru.')]
     ].forEach(function (x, i) { var li = el('div', 'ts-li'); li.appendChild(el('span', 'ts-num gold', String(i + 1))); li.appendChild(el('span', null, esc(x[0]))); cn.appendChild(li); });

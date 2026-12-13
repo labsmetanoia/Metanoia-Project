@@ -1,4 +1,4 @@
-/* Helpers for the life-skills modules of The Map (modules 7 and 8; docs/26-the-map-life-skills.md).
+/* Helpers for the life-skills modules of The Map (modules 6 and 7; docs/26-the-map-life-skills.md).
    A lesson file exports one lesson object in the registry's own shape (prototype/data/lms/README.md);
    these helpers only shorten the writing. Nothing here is read by the site. */
 'use strict';

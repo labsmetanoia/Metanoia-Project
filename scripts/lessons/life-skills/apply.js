@@ -1,12 +1,13 @@
-/* Writes the life-skills modules (7 and 8) into The Map: the lesson registry, the module assessments.
-   Idempotent: modules 7 and 8 are replaced whole each run; nothing else in either file changes.
+/* Writes the life-skills modules (6 and 7) into The Map: the lesson registry, the module assessments.
+   Idempotent: modules 6 and 7 are replaced whole each run; nothing else in either file changes. (They were first
+   published as 7 and 8, after the bonus module; the bonus module, Virtual Job Simulations, is now Module 8.)
 
      node scripts/lessons/life-skills/apply.js          writes
      node scripts/lessons/life-skills/apply.js --check  exits 1 if the files are not up to date
 
-   The authored source is this folder: modules.js (module titles), 7-1.js … 8-3.js (one lesson each),
-   assess.js (the module assessments). Films are rendered from scripts/films/collage/specs/the-map-7-*.json
-   and the-map-8-*.json; a lesson names its film and length, and this script refuses a film that is missing
+   The authored source is this folder: modules.js (module titles), 6-1.js … 7-3.js (one lesson each),
+   assess.js (the module assessments). Films are rendered from scripts/films/collage/specs/the-map-6-*.json
+   and the-map-7-*.json; a lesson names its film and length, and this script refuses a film that is missing
    (--no-films writes the lessons before the films exist). Each film file also gets its row in the asset
    licence manifest, in the words the other lesson films of The Map use. */
 'use strict';
@@ -79,7 +80,9 @@ function manifestRows() {
       licence: 'Owned', licence_proof: `n/a — written, drawn, scored and rendered for this project; see ${id}-script.md`, model_release: 'n/a', status: 'documented', notes };
   }).sort((x, y) => x.file < y.file ? -1 : 1);
   const mine = new Set(rows.map(r => r.file));
-  const rest = man.assets.filter(r => !mine.has(r.file));
+  /* a row for a film of these modules whose file is gone (a film renamed with its lesson) goes with the file */
+  const gone = r => /^assets\/lms\/films\/map-[6-9]-\d/.test(r.file) && !fs.existsSync(path.join(ROOT, 'prototype', r.file));
+  const rest = man.assets.filter(r => !mine.has(r.file) && !gone(r));
   let at = -1; rest.forEach((r, i) => { if (/^assets\/lms\/films\/map-/.test(r.file)) at = i; });
   man.assets = rest.slice(0, at + 1).concat(rows, rest.slice(at + 1));
   const out = JSON.stringify(man, null, 2) + '\n';

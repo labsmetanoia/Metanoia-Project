@@ -27,8 +27,16 @@
   function lang() { try { return localStorage.getItem('mtLang') === 'id' ? 'id' : 'en'; } catch (e) { return 'en'; } }
   function T(en, id) { return lang() === 'id' ? id : en; }
   function B(pair) { return pair ? (pair[lang()] || pair.en) : ''; }
-  function store() { try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { return {}; } }
-  function save(s) { try { localStorage.setItem(LS, JSON.stringify(s)); } catch (e) {} }
+  /* The Map's Modules 6, 7 and 8 changed places (js/lms-player.js, applyOrder): a store without the "_order" mark
+     holds the old numbers and is read through the new ones; every save carries the mark */
+  var MAPO = CFG.slug === 'the-map', MOVED = { '6': '8', '7': '6', '8': '7' };
+  function store() {
+    var s; try { s = JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch (e) { s = {}; }
+    if (MAPO && !s._order) { var q = {}; Object.keys(s).forEach(function (k) { q[MOVED[k] || k] = s[k]; }); s = q; }
+    delete s._order;
+    return s;
+  }
+  function save(s) { try { if (MAPO) s._order = 2; localStorage.setItem(LS, JSON.stringify(s)); } catch (e) {} }
   function el(tag, cls, html) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;

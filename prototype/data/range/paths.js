@@ -41,7 +41,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Computer-science or engineering degree, but portfolios and take-home tests matter more at most employers.', 'Gelar ilmu komputer atau teknik, tetapi portofolio dan tes take-home lebih penting di sebagian besar perusahaan.'), L('Bootcamps and self-taught routes with shipped projects on GitHub.', 'Bootcamp dan jalur otodidak dengan proyek yang sudah dirilis di GitHub.'), L('Internships that convert: the most common door at platforms.', 'Magang yang berlanjut menjadi karyawan, pintu paling umum di platform.')],
       routes_out: [{ fn: 'product', why: L('Engineers who like the “why” more than the “how”.', 'Engineer yang lebih menyukai “mengapa” daripada “bagaimana”.') }, { fn: 'data', why: L('Via data engineering and analytics infrastructure.', 'Lewat data engineering dan infrastruktur analitik.') }, { fn: 'strategy', why: L('Technology consulting and solution architecture.', 'Konsultansi teknologi dan arsitektur solusi.') }],
       skills: ['programming', 'debugging', 'systems-thinking', 'communication', 'security-basics'],
-      adjacent: ['data', 'product', 'design'], track: '6.9',
+      adjacent: ['data', 'product', 'design'], track: '8.9',
       demand: L('Hired in every industry, not only technology; the bar has risen but the door is the most portable on The Map.', 'Direkrut di setiap industri, bukan hanya teknologi; standarnya naik, tetapi pintunya paling portabel di The Map.')
     },
     data: {
@@ -55,7 +55,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Any quantitative degree plus SQL and one of Python or R, now assumed rather than a differentiator.', 'Gelar kuantitatif apa pun plus SQL dan salah satu dari Python atau R; kini dianggap wajib, bukan pembeda.'), L('Graduate programmes at platforms, banks and consultancies.', 'Program lulusan baru di platform, bank, dan konsultan.'), L('Sideways from finance, operations or marketing with demonstrated analysis work.', 'Pindah dari keuangan, operasi, atau pemasaran dengan karya analisis yang terbukti.')],
       routes_out: [{ fn: 'product', why: L('Analysts who start proposing what to build.', 'Analis yang mulai mengusulkan apa yang harus dibangun.') }, { fn: 'strategy', why: L('Analytics consulting and corporate strategy.', 'Konsultansi analitik dan strategi korporat.') }, { fn: 'engineering', why: L('Through data engineering.', 'Lewat data engineering.') }],
       skills: ['sql-excel', 'statistics', 'data-storytelling', 'problem-structuring', 'communication'],
-      adjacent: ['engineering', 'product', 'finance', 'marketing'], track: '6.8',
+      adjacent: ['engineering', 'product', 'finance', 'marketing'], track: '8.8',
       demand: L('Demand grew with the platforms and spread to banks, FMCG and BUMNs building data offices; judgement about what a number means is the differentiator.', 'Permintaan tumbuh seiring platform dan menyebar ke bank, FMCG, dan BUMN yang membangun kantor data; penilaian tentang arti sebuah angka adalah pembedanya.')
     },
     product: {
@@ -69,7 +69,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Rarely a first job: most enter from engineering, data, design, consulting or operations.', 'Jarang menjadi pekerjaan pertama: kebanyakan masuk dari rekayasa, data, desain, konsultansi, atau operasi.'), L('APM programmes at larger platforms, few seats, heavy competition.', 'Program APM di platform besar, kursinya sedikit, persaingannya berat.'), L('Product analyst or product-operations roles as the side door.', 'Peran product analyst atau product operations sebagai pintu samping.')],
       routes_out: [{ fn: 'strategy', why: L('Product strategy and founding companies.', 'Strategi produk dan mendirikan perusahaan.') }, { fn: 'marketing', why: L('Growth product overlaps with growth marketing.', 'Produk growth bersinggungan dengan growth marketing.') }],
       skills: ['communication', 'prioritisation', 'user-empathy', 'sql-excel', 'experimentation'],
-      adjacent: ['engineering', 'data', 'design', 'marketing'], track: '6.7',
+      adjacent: ['engineering', 'data', 'design', 'marketing'], track: '8.7',
       demand: L('Fewer seats than engineering or data and rarely entry-level; the realistic route is an adjacent function first.', 'Kursinya lebih sedikit daripada rekayasa atau data dan jarang untuk level awal; jalur realistisnya adalah fungsi yang berdekatan lebih dulu.')
     },
     design: {
@@ -83,7 +83,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('A portfolio of real or realistic work matters more than the degree.', 'Portofolio karya nyata atau realistis lebih penting daripada gelarnya.'), L('Agencies and studios as the training ground before in-house product teams.', 'Agensi dan studio sebagai tempat berlatih sebelum tim produk internal.'), L('Design bootcamps plus freelance projects.', 'Bootcamp desain plus proyek lepas.')],
       routes_out: [{ fn: 'product', why: L('Designers who want to own the outcome, not only the interface.', 'Desainer yang ingin memegang hasilnya, bukan hanya antarmukanya.') }, { fn: 'marketing', why: L('Brand and content design.', 'Desain merek dan konten.') }],
       skills: ['design-tools', 'user-research', 'visual-craft', 'communication', 'user-empathy'],
-      adjacent: ['product', 'marketing', 'engineering'], track: '6.7',
+      adjacent: ['product', 'marketing', 'engineering'], track: '8.7',
       demand: L('Concentrated in platforms, fintechs, agencies and the digital arms of banks and telcos.', 'Terkonsentrasi di platform, fintech, agensi, dan divisi digital bank dan telko.')
     },
     marketing: {
@@ -97,7 +97,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Management-trainee programmes at FMCG companies, the classic brand route.', 'Program management trainee di perusahaan FMCG, jalur merek klasik.'), L('Agencies for craft, then in-house for ownership.', 'Agensi untuk keahlian, lalu in-house untuk kepemilikan.'), L('Growth roles at platforms for people who like numbers as much as words.', 'Peran growth di platform bagi yang menyukai angka sebanyak kata.')],
       routes_out: [{ fn: 'commercial', why: L('Trade marketing and key accounts.', 'Trade marketing dan key account.') }, { fn: 'product', why: L('Growth marketing into growth product.', 'Growth marketing ke produk growth.') }, { fn: 'strategy', why: L('Brand strategy and general management.', 'Strategi merek dan manajemen umum.') }],
       skills: ['copywriting', 'channel-analytics', 'experimentation', 'consumer-insight', 'communication'],
-      adjacent: ['commercial', 'product', 'design', 'data'], track: '6.10',
+      adjacent: ['commercial', 'product', 'design', 'data'], track: '8.10',
       demand: L('Every company with something to sell hires here; performance and content skills are in shortest supply.', 'Setiap perusahaan yang punya sesuatu untuk dijual merekrut di sini; keterampilan performa dan konten paling langka.')
     },
     finance: {
@@ -111,7 +111,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Accounting, finance or economics degree; professional credentials (CPA, CA, ACCA, CFA) are the currency of promotion.', 'Gelar akuntansi, keuangan, atau ekonomi; sertifikasi profesi (CPA, CA, ACCA, CFA) adalah mata uang promosi.'), L('Two to three years in audit, then in-house at a client, the most underrated route.', 'Dua-tiga tahun di audit, lalu ke dalam perusahaan klien, jalur yang paling diremehkan.'), L('Bank officer-development programmes.', 'Program officer development bank.')],
       routes_out: [{ fn: 'strategy', why: L('Corporate development and strategy.', 'Corporate development dan strategi.') }, { fn: 'data', why: L('FP&A into analytics.', 'FP&A ke analitik.') }, { fn: 'risk', why: L('Audit into risk and compliance.', 'Audit ke risiko dan kepatuhan.') }],
       skills: ['financial-modelling', 'accounting', 'reporting', 'valuation', 'sql-excel'],
-      adjacent: ['risk', 'strategy', 'data', 'commercial'], track: '6.2',
+      adjacent: ['risk', 'strategy', 'data', 'commercial'], track: '8.2',
       demand: L('The largest graduate intakes are in audit and banking; in-house finance hires steadily in every industry.', 'Rekrutmen lulusan baru terbesar ada di audit dan perbankan; keuangan internal merekrut stabil di setiap industri.')
     },
     operations: {
@@ -125,7 +125,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Industrial engineering, business or any degree via a management-trainee rotation.', 'Teknik industri, bisnis, atau gelar apa pun lewat rotasi management trainee.'), L('Platform operations (fleet, fulfilment, merchant ops) as the fastest-growing door.', 'Operasi platform (armada, pemenuhan pesanan, operasi merchant) sebagai pintu yang tumbuh paling cepat.'), L('Certifications (APICS / ASCM) valued for progression.', 'Sertifikasi (APICS / ASCM) dihargai untuk kenaikan jenjang.')],
       routes_out: [{ fn: 'strategy', why: L('The strongest route into general management.', 'Jalur terkuat ke manajemen umum.') }, { fn: 'product', why: L('Operations people who start fixing the tools.', 'Orang operasi yang mulai memperbaiki alatnya.') }, { fn: 'commercial', why: L('Procurement into commercial and key accounts.', 'Pengadaan ke komersial dan key account.') }],
       skills: ['planning', 'coordination', 'process-design', 'supplier-management', 'sql-excel'],
-      adjacent: ['commercial', 'finance', 'data', 'product'], track: '6.11',
+      adjacent: ['commercial', 'finance', 'data', 'product'], track: '8.11',
       demand: L('The largest hidden job market: every manufacturer, retailer, logistics firm, platform and hospital runs on it.', 'Pasar kerja tersembunyi terbesar: setiap pabrikan, peritel, perusahaan logistik, platform, dan rumah sakit berjalan di atasnya.')
     },
     commercial: {
@@ -139,7 +139,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Any degree; the interview tests listening, resilience and arithmetic more than the transcript.', 'Gelar apa pun; wawancaranya menguji mendengar, ketahanan, dan hitung-hitungan lebih dari transkrip.'), L('Bank and FMCG trainee programmes with sales rotations.', 'Program trainee bank dan FMCG dengan rotasi penjualan.'), L('Inside sales and business development at B2B software as a modern entry.', 'Inside sales dan business development di perangkat lunak B2B sebagai pintu masuk modern.')],
       routes_out: [{ fn: 'marketing', why: L('Trade marketing and category management.', 'Trade marketing dan manajemen kategori.') }, { fn: 'strategy', why: L('Commercial strategy and general management.', 'Strategi komersial dan manajemen umum.') }, { fn: 'operations', why: L('Channel operations and distribution.', 'Operasi kanal dan distribusi.') }],
       skills: ['negotiation', 'pipeline-discipline', 'resilience', 'commercial-judgement', 'communication'],
-      adjacent: ['marketing', 'operations', 'finance', 'people'], track: '6.10',
+      adjacent: ['marketing', 'operations', 'finance', 'people'], track: '8.10',
       demand: L('Always hiring; the fastest route to owning a number, and the one most people underrate.', 'Selalu merekrut; jalur tercepat untuk memegang sebuah angka, dan yang paling sering diremehkan orang.')
     },
     people: {
@@ -167,7 +167,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Audit at the Big Four and mid-tier firms, the largest single graduate door in professional services.', 'Audit di Big Four dan firma menengah, pintu lulusan baru tunggal terbesar di jasa profesional.'), L('Bank trainee programmes with risk rotations.', 'Program trainee bank dengan rotasi risiko.'), L('Law or economics degrees into compliance.', 'Gelar hukum atau ekonomi ke kepatuhan.')],
       routes_out: [{ fn: 'finance', why: L('Audit into in-house finance.', 'Audit ke keuangan internal.') }, { fn: 'strategy', why: L('Risk advisory and consulting.', 'Advisory risiko dan konsultansi.') }, { fn: 'data', why: L('Model risk and fraud analytics.', 'Risiko model dan analitik fraud.') }],
       skills: ['evidence-testing', 'regulation-literacy', 'structured-writing', 'independence', 'accounting'],
-      adjacent: ['finance', 'data', 'strategy'], track: '6.2',
+      adjacent: ['finance', 'data', 'strategy'], track: '8.2',
       demand: L('Regulated industries never stop hiring here; the busy season is the trade-off to feel before signing up.', 'Industri teregulasi tidak pernah berhenti merekrut di sini; musim sibuk adalah kompromi yang perlu dirasakan sebelum mendaftar.')
     },
     strategy: {
@@ -181,7 +181,7 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Strong academics plus case-interview preparation at strategy firms; broader intakes at Big Four and technology consulting.', 'Akademik kuat plus persiapan wawancara kasus di firma strategi; rekrutmen lebih luas di Big Four dan konsultansi teknologi.'), L('Internships that convert, and MBA hiring at the top firms.', 'Magang yang berlanjut, dan rekrutmen MBA di firma-firma teratas.'), L('In-house strategy teams at conglomerates, BUMNs and platforms; often after two years elsewhere.', 'Tim strategi internal di konglomerat, BUMN, dan platform; sering setelah dua tahun di tempat lain.')],
       routes_out: [{ fn: 'product', why: L('Consultants into product and operations at platforms.', 'Konsultan ke produk dan operasi di platform.') }, { fn: 'finance', why: L('Private equity and corporate development.', 'Private equity dan corporate development.') }, { fn: 'operations', why: L('General management routes.', 'Jalur manajemen umum.') }],
       skills: ['problem-structuring', 'slide-craft', 'market-sizing', 'communication', 'financial-modelling'],
-      adjacent: ['finance', 'data', 'product', 'operations'], track: '6.4',
+      adjacent: ['finance', 'data', 'product', 'operations'], track: '8.4',
       demand: L('Small intakes at strategy firms, larger at the Big Four and technology consultancies; the exit routes are the real prize.', 'Rekrutmen kecil di firma strategi, lebih besar di Big Four dan konsultansi teknologi; jalur keluarnya adalah hadiah sebenarnya.')
     },
     trainee: {
@@ -195,50 +195,50 @@ window.MT_RANGE_PATHS = (function () {
       routes_in: [L('Fresh graduates with strong academics and leadership signals; age and GPA caps are common and published.', 'Lulusan baru dengan akademik kuat dan sinyal kepemimpinan; batas usia dan IPK lazim dan dipublikasikan.'), L('Group case, panel interview and medical are typical stages, The Rope drills them.', 'Kasus kelompok, wawancara panel, dan tes kesehatan adalah tahap yang umum, The Rope melatihnya.'), L('BUMN joint recruitment (FHCI) for state-owned programmes.', 'Rekrutmen bersama BUMN (FHCI) untuk program milik negara.')],
       routes_out: [{ fn: 'commercial', why: L('The most common first placement.', 'Penempatan pertama yang paling umum.') }, { fn: 'operations', why: L('Plant, supply and branch roles.', 'Peran pabrik, pasokan, dan cabang.') }, { fn: 'finance', why: L('Finance and risk placements at banks.', 'Penempatan keuangan dan risiko di bank.') }],
       skills: ['learning-agility', 'adaptability', 'leadership-signals', 'communication', 'problem-structuring'],
-      adjacent: ['commercial', 'operations', 'finance', 'marketing'], track: '6.6',
+      adjacent: ['commercial', 'operations', 'finance', 'marketing'], track: '8.6',
       demand: L('Concentrated in banks, FMCG, conglomerates and BUMNs; the front door for generalists who want breadth before depth.', 'Terkonsentrasi di bank, FMCG, konglomerat, dan BUMN; pintu depan bagi generalis yang ingin keluasan sebelum kedalaman.')
     }
   };
 
   /* ── per-industry relationships (editorial) ── */
   var INDUSTRIES = {
-    'tech-ecommerce': { core: ['engineering', 'data', 'product'], common: ['design', 'marketing', 'operations', 'commercial'], track: '6.7', related: ['financial-services', 'media-gaming', 'telecom'],
+    'tech-ecommerce': { core: ['engineering', 'data', 'product'], common: ['design', 'marketing', 'operations', 'commercial'], track: '8.7', related: ['financial-services', 'media-gaming', 'telecom'],
       routes: L('Internships that convert, graduate programmes at the large platforms, and direct applications with a portfolio or take-home test. Roles are hired by scope, not fixed grades.', 'Magang yang berlanjut, program lulusan baru di platform besar, dan lamaran langsung dengan portofolio atau tes take-home. Peran direkrut berdasarkan lingkup, bukan jenjang tetap.'),
       moves: ['programming', 'sql-excel', 'experimentation', 'user-empathy'],
       note: L('Hiring follows funding cycles: intakes swing year to year, and the same skills are now hired by banks, telcos and conglomerates building their own technology.', 'Rekrutmen mengikuti siklus pendanaan: jumlahnya berayun dari tahun ke tahun, dan keterampilan yang sama kini direkrut bank, telko, dan konglomerat yang membangun teknologinya sendiri.') },
-    'financial-services': { core: ['finance', 'risk', 'commercial', 'trainee'], common: ['data', 'engineering', 'product', 'operations'], track: '6.3', related: ['professional-services', 'tech-ecommerce'],
+    'financial-services': { core: ['finance', 'risk', 'commercial', 'trainee'], common: ['data', 'engineering', 'product', 'operations'], track: '8.3', related: ['professional-services', 'tech-ecommerce'],
       routes: L('Officer-development and management-trainee programmes at banks; analyst intakes at investment banks, asset managers and insurers; engineering and data hires at fintechs and digital banks.', 'Program officer development dan management trainee di bank; rekrutmen analis di bank investasi, manajer aset, dan asuransi; rekrutmen rekayasa dan data di fintech dan bank digital.'),
       moves: ['financial-modelling', 'regulation-literacy', 'sql-excel', 'negotiation'],
       note: L('Several careers share one lobby: judging one counterparty deeply (credit, deals), designing for millions (retail, product) or keeping the system safe (risk, compliance). Age and GPA caps are common on trainee routes.', 'Beberapa karier berbagi satu lobi: menilai satu pihak secara mendalam (kredit, transaksi), merancang untuk jutaan orang (ritel, produk), atau menjaga sistem tetap aman (risiko, kepatuhan). Batas usia dan IPK lazim di jalur trainee.') },
-    'fmcg-consumer': { core: ['marketing', 'commercial', 'operations', 'trainee'], common: ['finance', 'data', 'people'], track: '6.6', related: ['healthcare-pharma', 'tech-ecommerce', 'media-gaming'],
+    'fmcg-consumer': { core: ['marketing', 'commercial', 'operations', 'trainee'], common: ['finance', 'data', 'people'], track: '8.6', related: ['healthcare-pharma', 'tech-ecommerce', 'media-gaming'],
       routes: L('Management-trainee programmes with rotations across brand, sales and supply chain; direct sales and supply roles; agency experience for marketing.', 'Program management trainee dengan rotasi lintas merek, penjualan, dan rantai pasok; peran penjualan dan pasokan langsung; pengalaman agensi untuk pemasaran.'),
       moves: ['consumer-insight', 'negotiation', 'planning', 'commercial-judgement'],
       note: L('Marketing, sales and supply chain run as one machine; the pace never drops and a share point lost this month is on your desk on Monday. Both modern and traditional trade matter in Indonesia.', 'Pemasaran, penjualan, dan rantai pasok berjalan sebagai satu mesin; temponya tidak pernah turun dan satu poin pangsa yang hilang bulan ini ada di mejamu hari Senin. Modern trade dan traditional trade sama-sama penting di Indonesia.') },
-    'professional-services': { core: ['strategy', 'risk', 'finance', 'data'], common: ['people', 'commercial', 'engineering'], track: '6.4', related: ['financial-services', 'tech-ecommerce', 'energy-industrials'],
+    'professional-services': { core: ['strategy', 'risk', 'finance', 'data'], common: ['people', 'commercial', 'engineering'], track: '8.4', related: ['financial-services', 'tech-ecommerce', 'energy-industrials'],
       routes: L('Audit is the largest single graduate door; strategy firms hire few and test case interviews hard; technology and management consulting sit in between. Two years here opens doors everywhere.', 'Audit adalah pintu lulusan baru tunggal terbesar; firma strategi merekrut sedikit dan menguji wawancara kasus dengan keras; konsultansi teknologi dan manajemen ada di antaranya. Dua tahun di sini membuka pintu di mana-mana.'),
       moves: ['problem-structuring', 'evidence-testing', 'slide-craft', 'accounting'],
       note: L('The firms sell judgement by the hour and differ mainly in what kind; the busy season and the ‘up or out’ clock are the trade-offs. Exit routes into corporate strategy, finance and product are well trodden.', 'Firma-firma ini menjual penilaian per jam dan berbeda terutama pada jenisnya; musim sibuk dan jam ‘naik atau keluar’ adalah kompromi. Jalur keluar ke strategi korporat, keuangan, dan produk sudah lazim.') },
-    'energy-industrials': { core: ['operations', 'engineering', 'finance', 'trainee'], common: ['commercial', 'strategy', 'people', 'data'], track: '6.11', related: ['professional-services', 'fmcg-consumer'],
+    'energy-industrials': { core: ['operations', 'engineering', 'finance', 'trainee'], common: ['commercial', 'strategy', 'people', 'data'], track: '8.11', related: ['professional-services', 'fmcg-consumer'],
       routes: L('Engineering and management-trainee programmes at conglomerates, BUMNs and manufacturers; BUMN joint recruitment for state-owned groups; operations and procurement hires at logistics firms.', 'Program rekayasa dan management trainee di konglomerat, BUMN, dan pabrikan; rekrutmen bersama BUMN untuk grup milik negara; rekrutmen operasi dan pengadaan di perusahaan logistik.'),
       moves: ['planning', 'process-design', 'supplier-management', 'financial-modelling'],
       note: L('The largest hidden job market on The Map: heavy operations, long careers and a strong route into general management, because operations people understand how the whole business works.', 'Pasar kerja tersembunyi terbesar di The Map: operasi berat, karier panjang, dan jalur kuat ke manajemen umum, karena orang operasi memahami cara seluruh bisnis bekerja.') },
-    'property-construction': { core: ['engineering', 'operations', 'commercial', 'finance'], common: ['marketing', 'strategy', 'people', 'data'], track: '6.11', related: ['energy-industrials', 'financial-services', 'professional-services'],
+    'property-construction': { core: ['engineering', 'operations', 'commercial', 'finance'], common: ['marketing', 'strategy', 'people', 'data'], track: '8.11', related: ['energy-industrials', 'financial-services', 'professional-services'],
       routes: L('Civil and MEP engineering intakes at contractors, many through the BUMN joint cycle; sales, marketing and project roles at developers around launches; finance and estate-management roles as townships and malls open.', 'Rekrutmen rekayasa sipil dan MEP di kontraktor, banyak lewat siklus bersama BUMN; peran penjualan, pemasaran, dan proyek di pengembang di sekitar peluncuran; peran keuangan dan pengelolaan kawasan saat kota mandiri dan mal dibuka.'),
       moves: ['planning', 'negotiation', 'financial-modelling', 'process-design'],
       note: L('Project-driven and cyclical: hiring follows land, financing and infrastructure programmes, site postings come early, and the sales side pays largely on commission. Operations people here learn to run a city block.', 'Berbasis proyek dan siklis: rekrutmen mengikuti lahan, pembiayaan, dan program infrastruktur, penempatan lokasi datang lebih awal, dan sisi penjualan sebagian besar dibayar lewat komisi. Orang operasi di sini belajar mengelola satu blok kota.') },
-    'healthcare-pharma': { core: ['operations', 'marketing', 'commercial'], common: ['finance', 'data', 'people', 'trainee'], track: '6.6', related: ['fmcg-consumer', 'professional-services'],
+    'healthcare-pharma': { core: ['operations', 'marketing', 'commercial'], common: ['finance', 'data', 'people', 'trainee'], track: '8.6', related: ['fmcg-consumer', 'professional-services'],
       routes: L('Management-trainee and medical-representative routes at pharmaceutical companies; operations and quality roles at manufacturers and hospital groups; data roles growing in both.', 'Jalur management trainee dan medical representative di perusahaan farmasi; peran operasi dan mutu di pabrikan dan grup rumah sakit; peran data tumbuh di keduanya.'),
       moves: ['regulation-literacy', 'planning', 'consumer-insight', 'communication'],
       note: L('Regulated products where quality and evidence decide: the work rewards precision, and commercial roles carry a compliance spine that FMCG does not.', 'Produk teregulasi tempat mutu dan bukti yang menentukan: pekerjaannya menghargai presisi, dan peran komersial membawa tulang punggung kepatuhan yang tidak dimiliki FMCG.') },
-    'telecom': { core: ['engineering', 'data', 'marketing', 'trainee'], common: ['commercial', 'operations', 'product', 'finance'], track: '6.7', related: ['tech-ecommerce', 'media-gaming'],
+    'telecom': { core: ['engineering', 'data', 'marketing', 'trainee'], common: ['commercial', 'operations', 'product', 'finance'], track: '8.7', related: ['tech-ecommerce', 'media-gaming'],
       routes: L('Graduate and trainee programmes at the operators; network and digital-services engineering; data and marketing roles built on mass consumer bases.', 'Program lulusan baru dan trainee di operator; rekayasa jaringan dan layanan digital; peran data dan pemasaran yang dibangun di atas basis konsumen massal.'),
       moves: ['programming', 'sql-excel', 'channel-analytics', 'planning'],
       note: L('Large, stable employers with mass-market data and the digital arms of a technology company; progression is structured and slower than at platforms.', 'Perusahaan besar dan stabil dengan data pasar massal dan divisi digital layaknya perusahaan teknologi; kenaikan jenjangnya terstruktur dan lebih lambat daripada di platform.') },
-    'media-gaming': { core: ['marketing', 'design', 'engineering'], common: ['commercial', 'product', 'data', 'strategy'], track: '6.10', related: ['tech-ecommerce', 'fmcg-consumer', 'telecom'],
+    'media-gaming': { core: ['marketing', 'design', 'engineering'], common: ['commercial', 'product', 'data', 'strategy'], track: '8.10', related: ['tech-ecommerce', 'fmcg-consumer', 'telecom'],
       routes: L('Agencies and studios as the training ground; portfolios over transcripts; engineering and product hires at games and streaming companies.', 'Agensi dan studio sebagai tempat berlatih; portofolio di atas transkrip; rekrutmen rekayasa dan produk di perusahaan gim dan streaming.'),
       moves: ['copywriting', 'visual-craft', 'channel-analytics', 'programming'],
       note: L('Attention and craft decide; the work is visible and the hours are project-shaped. Agency years are the classic route into in-house brand and content roles everywhere else.', 'Perhatian dan keahlian yang menentukan; pekerjaannya terlihat dan jam kerjanya mengikuti proyek. Tahun-tahun di agensi adalah jalur klasik ke peran merek dan konten internal di mana pun.') },
-    'travel-hospitality': { core: ['operations', 'commercial', 'marketing'], common: ['engineering', 'product', 'data', 'finance'], track: '6.11', related: ['tech-ecommerce', 'fmcg-consumer'],
+    'travel-hospitality': { core: ['operations', 'commercial', 'marketing'], common: ['engineering', 'product', 'data', 'finance'], track: '8.11', related: ['tech-ecommerce', 'fmcg-consumer'],
       routes: L('Hotel management-trainee programmes; airline operations and engineering intakes; product, engineering and data roles at online travel platforms.', 'Program management trainee hotel; rekrutmen operasi dan rekayasa maskapai; peran produk, rekayasa, dan data di platform perjalanan daring.'),
       moves: ['coordination', 'planning', 'negotiation', 'experimentation'],
       note: L('Operations-heavy businesses built on service standards; demand swings with travel cycles, and the platforms hire like technology companies while the operators hire like industrials.', 'Bisnis padat operasi yang dibangun di atas standar layanan; permintaan berayun mengikuti siklus perjalanan, dan platformnya merekrut seperti perusahaan teknologi sementara operatornya merekrut seperti industri.') },
@@ -264,7 +264,7 @@ window.MT_RANGE_PATHS = (function () {
     { re: /\b(hr\b|human resource|recruit|talent|people team|sdm|rekrut|talenta)/i, tags: ['people', 'teaching'], fns: ['people'], attrs: { people_facing: 80 } },
     { re: /\b(risk|compliance|control|fraud|regulat|risiko|kepatuhan|regulasi)/i, tags: ['protecting', 'order'], fns: ['risk'], attrs: { detail_oriented: 80, structured: 75 } },
     { re: /\b(trainee|graduate program|management program|rotation|odp\b|rotasi)/i, tags: ['business', 'people'], fns: ['trainee'] },
-    { re: /\b(law|legal|lawyer|contract|hukum|pengacara|kontrak)/i, tags: ['protecting', 'order'], fns: ['risk'], attrs: { detail_oriented: 85 }, note: L('Law itself is not a Range direction yet; the closest mapped functions are risk, compliance and assurance; Module 6 track 6.5 simulates legal work directly.', 'Hukum sendiri belum menjadi arah di The Range, fungsi terdekat yang terpetakan adalah risiko, kepatuhan, dan asurans; jalur 6.5 di Modul 6 mensimulasikan pekerjaan hukum secara langsung.') },
+    { re: /\b(law|legal|lawyer|contract|hukum|pengacara|kontrak)/i, tags: ['protecting', 'order'], fns: ['risk'], attrs: { detail_oriented: 85 }, note: L('Law itself is not a Range direction yet; the closest mapped functions are risk, compliance and assurance; Module 8 track 8.5 simulates legal work directly.', 'Hukum sendiri belum menjadi arah di The Range, fungsi terdekat yang terpetakan adalah risiko, kepatuhan, dan asurans; jalur 8.5 di Modul 8 mensimulasikan pekerjaan hukum secara langsung.') },
     { re: /\b(teach|educat|learning|training|mentor|mengajar|pendidikan|pelatihan)/i, tags: ['teaching', 'people'], inds: ['education'] },
     { re: /\b(health|medical|pharma|hospital|kesehatan|medis|farmasi|rumah sakit)/i, inds: ['healthcare-pharma'] },
     { re: /\b(start.?up|tech compan|e-?commerce|platform|marketplace|gojek|grab|shopee|tokopedia|teknologi)/i, tags: ['technology'], inds: ['tech-ecommerce'] },

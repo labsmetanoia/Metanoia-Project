@@ -1,75 +1,121 @@
 {
-  "id": "map-7-1-question-it",
+  "id": "map-7-1-know-your-numbers",
   "lesson": "7.1",
-  "seed": 171,
+  "seed": 181,
   "title": {
-    "en": "*Question it*: a claim, its reasons and its evidence",
-    "id": "*Uji dulu*: klaim, alasan, dan buktinya"
+    "en": "*Know your numbers*: a first salary and a plan that holds",
+    "id": "*Kenali angkamu*: gaji pertama dan rencana yang bertahan"
   },
   "places": {
     "start": {
-      "en": "A forwarded message",
-      "id": "Pesan terusan"
+      "en": "An offer letter",
+      "id": "Surat penawaran"
     },
     "goal": {
-      "en": "A checked source",
-      "id": "Sumber yang sudah diperiksa"
+      "en": "A plan that runs itself",
+      "id": "Rencana yang berjalan sendiri"
     },
     "sea": {
-      "en": "Claims",
-      "id": "Klaim"
+      "en": "Small taps",
+      "id": "Ketukan kecil"
     },
     "dot": {
-      "en": "Tuesday, 7:12 p.m.",
-      "id": "Selasa, 19.12"
+      "en": "The 25th",
+      "id": "Tanggal 25"
     }
   },
   "figs": [
     {
       "kind": "title",
       "vtt": {
-        "en": "Question it: a claim, its reasons and its evidence.",
-        "id": "Uji dulu: klaim, alasan, dan buktinya."
+        "en": "Know your numbers: a first salary and a plan that holds.",
+        "id": "Kenali angkamu: gaji pertama dan rencana yang bertahan."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "7.2",
+        "id": "7,2"
+      },
+      "unit": {
+        "en": "million in the offer letter",
+        "id": "juta di surat penawaran"
+      },
+      "note": {
+        "en": "gross pay.",
+        "id": "gaji kotor."
+      },
+      "card": {
+        "en": "Tari’s letter said *one number*.",
+        "id": "Surat Tari menyebut *satu angka*."
+      },
+      "vtt": {
+        "en": "Tari’s offer letter said seven point two million rupiah a month. That is gross pay.",
+        "id": "Surat penawaran Tari menyebut tujuh koma dua juta rupiah sebulan. Itu gaji kotor."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "6.5",
+        "id": "6,5"
+      },
+      "unit": {
+        "en": "million in her account",
+        "id": "juta di rekeningnya"
+      },
+      "note": {
+        "en": "after tax and contributions.",
+        "id": "setelah pajak dan iuran."
+      },
+      "card": {
+        "en": "Her account showed *another*.",
+        "id": "Rekeningnya menunjukkan *angka lain*."
+      },
+      "vtt": {
+        "en": "Her account showed six point five million, after tax and contributions. That is take-home pay, and every plan starts from it.",
+        "id": "Rekeningnya menunjukkan enam koma lima juta, setelah pajak dan iuran. Itu gaji bersih, dan semua rencana berangkat dari angka ini."
       }
     },
     {
       "kind": "event",
       "icon": "phone",
       "label": {
-        "en": "The family group",
-        "id": "Grup keluarga"
+        "en": "Two weeks of records",
+        "id": "Catatan dua minggu"
       },
       "note": {
-        "en": "500 jobs. no test.",
-        "id": "500 lowongan. tanpa tes."
+        "en": "coffee. delivery. late rides.",
+        "id": "kopi. pesan-antar. ojek karena kesiangan."
       },
       "card": {
-        "en": "A message arrives in the *family group*.",
-        "id": "Sebuah pesan masuk ke *grup keluarga*."
+        "en": "She writes down *every payment*.",
+        "id": "Ia mencatat *setiap pembayaran*."
       },
       "vtt": {
-        "en": "Tuesday evening. A message arrives in Nadia’s family group. A well-known company is opening five hundred jobs for fresh graduates, with no test.",
-        "id": "Selasa malam. Sebuah pesan masuk ke grup keluarga Nadia. Sebuah perusahaan ternama membuka lima ratus lowongan untuk fresh graduate, tanpa tes."
+        "en": "Her first month ended with almost nothing. So for two weeks she writes down every payment, on the day she makes it.",
+        "id": "Bulan pertamanya berakhir hampir tanpa sisa. Maka selama dua minggu, ia mencatat setiap pembayaran pada hari ia membayarnya."
       }
     },
     {
       "kind": "number",
-      "tiles": "250",
+      "tiles": "620",
       "unit": {
-        "en": "thousand rupiah to hold a place",
-        "id": "ribu rupiah untuk mengamankan satu tempat"
+        "en": "thousand in fourteen days",
+        "id": "ribu dalam empat belas hari"
       },
       "note": {
-        "en": "three cousins say thank you.",
-        "id": "tiga sepupu sudah berterima kasih."
+        "en": "small. daily. paid with a tap.",
+        "id": "kecil. harian. sekali ketuk."
       },
       "card": {
-        "en": "It asks for a *fee*.",
-        "id": "Pesan itu meminta *biaya*."
+        "en": "The surprise is *small things*.",
+        "id": "Yang mengejutkan justru *hal kecil*."
       },
       "vtt": {
-        "en": "It asks for an administration fee of two hundred and fifty thousand rupiah. Three cousins have already said thank you.",
-        "id": "Pesan itu meminta biaya administrasi dua ratus lima puluh ribu rupiah. Tiga sepupu Nadia sudah mengucapkan terima kasih."
+        "en": "The surprise is not the rent. It is three small things, daily, paid with a tap: six hundred and twenty thousand in fourteen days.",
+        "id": "Yang mengejutkan bukan biaya kos, melainkan tiga hal kecil yang harian dan dibayar dengan sekali ketuk: enam ratus dua puluh ribu dalam empat belas hari."
       }
     },
     {
@@ -77,181 +123,123 @@
       "items": [
         {
           "t": {
-            "en": "Claim · what am I asked to believe?",
-            "id": "Klaim · aku diminta percaya apa?"
+            "en": "Needs · 55%",
+            "id": "Kebutuhan · 55%"
           },
           "hi": false
         },
         {
           "t": {
-            "en": "Reason · why should I?",
-            "id": "Alasan · kenapa aku harus percaya?"
+            "en": "Giving · 8%",
+            "id": "Pemberian · 8%"
           },
           "hi": false
         },
         {
           "t": {
-            "en": "Evidence · how do they know?",
-            "id": "Bukti · dari mana mereka tahu?"
+            "en": "Future · 20%",
+            "id": "Masa depan · 20%"
           },
           "hi": true
+        },
+        {
+          "t": {
+            "en": "Wants · 17%",
+            "id": "Keinginan · 17%"
+          },
+          "hi": false
         }
       ],
       "card": {
-        "en": "Every argument has *three parts*.",
-        "id": "Setiap argumen punya *tiga bagian*."
+        "en": "Every rupiah gets *a job*.",
+        "id": "Setiap rupiah diberi *tugas*."
       },
       "vtt": {
-        "en": "Every argument has three parts: the claim, the reason, and the evidence. This message has a claim and no evidence at all.",
-        "id": "Setiap argumen punya tiga bagian: klaim, alasan, dan bukti. Pesan ini punya klaim, tetapi tidak punya bukti sama sekali."
-      }
-    },
-    {
-      "kind": "pair",
-      "sign": "→",
-      "a": {
-        "label": {
-          "en": "Read it again",
-          "id": "Membaca ulang"
-        },
-        "sub": {
-          "en": "it is built to survive that",
-          "id": "pesannya dirancang untuk lolos"
-        }
-      },
-      "b": {
-        "label": {
-          "en": "Leave it",
-          "id": "Tinggalkan"
-        },
-        "sub": {
-          "en": "open a new tab",
-          "id": "buka tab baru"
-        }
-      },
-      "card": {
-        "en": "She does *not* read it again.",
-        "id": "Nadia *tidak* membaca ulang."
-      },
-      "vtt": {
-        "en": "Nadia does not read it again. A well-made false message is built to survive careful reading. She leaves it and opens a new tab.",
-        "id": "Nadia tidak membaca ulang pesannya. Pesan palsu yang dibuat dengan baik memang dirancang supaya lolos dari pembacaan yang teliti. Ia meninggalkan pesan itu dan membuka tab baru."
-      }
-    },
-    {
-      "kind": "steps",
-      "items": [
-        {
-          "en": "Who is behind it?",
-          "id": "Siapa di baliknya?"
-        },
-        {
-          "en": "How would they know?",
-          "id": "Dari mana mereka tahu?"
-        },
-        {
-          "en": "What do they gain?",
-          "id": "Apa untungnya bagi mereka?"
-        },
-        {
-          "en": "What do others say?",
-          "id": "Apa kata sumber lain?"
-        }
-      ],
-      "note": {
-        "en": "two minutes.",
-        "id": "dua menit."
-      },
-      "card": {
-        "en": "The *source check*:",
-        "id": "*Periksa sumber*:"
-      },
-      "vtt": {
-        "en": "Four questions, two minutes. Who is behind it? How would they know? What do they gain? What do other sources say?",
-        "id": "Empat pertanyaan, dua menit. Siapa di baliknya? Dari mana mereka tahu? Apa untungnya bagi mereka? Apa kata sumber lain?"
-      }
-    },
-    {
-      "kind": "event",
-      "icon": "laptop",
-      "label": {
-        "en": "The company’s own careers page",
-        "id": "Halaman karier resmi perusahaan"
-      },
-      "note": {
-        "en": "no such opening. never charges applicants.",
-        "id": "lowongannya tidak ada. tidak pernah memungut biaya."
-      },
-      "card": {
-        "en": "The answer is *outside* the message.",
-        "id": "Jawabannya ada di *luar* pesan itu."
-      },
-      "vtt": {
-        "en": "On the company’s own careers page there is no such opening, and a notice that it never charges applicants. The answer was outside the message.",
-        "id": "Di halaman karier resmi perusahaan itu, lowongan tersebut tidak ada. Di sana justru tertulis bahwa perusahaan tidak pernah memungut biaya dari pelamar. Jawabannya ada di luar pesan itu."
+        "en": "So she gives every rupiah a job, in four parts: needs, giving, future and wants. They add up to her take-home pay.",
+        "id": "Maka ia memberi setiap rupiah tugas, dalam empat bagian: kebutuhan, pemberian, masa depan, dan keinginan. Jumlahnya sama dengan gaji bersihnya."
       }
     },
     {
       "kind": "strike",
       "label": {
-        "en": "Her reply",
-        "id": "Balasannya"
+        "en": "Saving",
+        "id": "Menabung"
       },
       "old": {
-        "en": "thank you, auntie! sending my data",
-        "id": "terima kasih, tante! aku kirim datanya"
+        "en": "whatever is left on the 30th",
+        "id": "dari sisa uang tanggal 30"
       },
       "new": [
         {
-          "en": "I checked the official site.",
-          "id": "aku sudah cek situs resminya."
+          "en": "on the 25th, by itself,",
+          "id": "setiap tanggal 25, otomatis,"
         },
         {
-          "en": "this opening does not exist.",
-          "id": "lowongan ini tidak ada."
+          "en": "to a separate account.",
+          "id": "ke rekening terpisah."
         }
       ],
       "card": {
-        "en": "She replies, *kindly*.",
-        "id": "Ia membalas dengan *sopan*."
+        "en": "The future part moves *on payday*.",
+        "id": "Bagian masa depan pindah *pada hari gajian*."
       },
       "vtt": {
-        "en": "She replies in the group, kindly. I checked the official site. This opening does not exist. Nobody in the family pays the fee.",
-        "id": "Ia membalas di grup dengan sopan. Aku sudah cek situs resminya. Lowongan ini tidak ada. Tidak ada anggota keluarga yang membayar biaya itu."
+        "en": "And she stops saving what is left. On the twenty-fifth, the future part moves by itself to a separate account.",
+        "id": "Ia juga berhenti menabung dari sisa. Setiap tanggal dua puluh lima, bagian masa depan pindah sendiri ke rekening terpisah."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": "275",
+      "unit": {
+        "en": "thousand a week for wants",
+        "id": "ribu seminggu untuk keinginan"
+      },
+      "note": {
+        "en": "the one number she watches.",
+        "id": "satu angka yang ia pantau."
+      },
+      "card": {
+        "en": "The rest is a *weekly allowance*.",
+        "id": "Sisanya menjadi *jatah mingguan*."
+      },
+      "vtt": {
+        "en": "What remains becomes a weekly allowance. Two hundred and seventy-five thousand a week is the one number she watches.",
+        "id": "Sisanya menjadi jatah mingguan. Dua ratus tujuh puluh lima ribu seminggu adalah satu angka yang ia pantau."
       }
     },
     {
       "kind": "quote",
       "text": {
-        "en": "Confidence is not",
-        "id": "Yakin belum tentu"
+        "en": "A transfer that happens by itself needs no",
+        "id": "Transfer yang berjalan sendiri tidak butuh"
       },
       "tiles": {
-        "en": "EVIDENCE.",
-        "id": "TERBUKTI."
+        "en": "DISCIPLINE.",
+        "id": "DISIPLIN."
       },
       "note": {
-        "en": "ask how they know.",
-        "id": "tanyakan dari mana mereka tahu."
+        "en": "decide once, on payday.",
+        "id": "putuskan sekali, saat gajian."
       },
       "vtt": {
-        "en": "Confidence tells you about the speaker. Evidence tells you about the claim.",
-        "id": "Keyakinan menunjukkan sikap pembicaranya. Bukti menunjukkan benar tidaknya klaim."
+        "en": "A transfer that happens by itself needs no discipline.",
+        "id": "Transfer yang berjalan sendiri tidak membutuhkan disiplin."
       }
     },
     {
       "kind": "turn",
       "text": {
-        "en": "Your turn: check the *last message* you forwarded.",
-        "id": "Giliranmu: periksa *pesan terakhir* yang kamu teruskan."
+        "en": "Your turn: start a *two-week record* today.",
+        "id": "Giliranmu: mulai *catatan dua minggu* hari ini."
       },
       "stamp": {
-        "en": "Two-minute source check",
-        "id": "Periksa sumber dua menit"
+        "en": "Two honest weeks",
+        "id": "Dua minggu yang jujur"
       },
       "vtt": {
-        "en": "Now it is your turn. Run the two-minute source check on the last message you forwarded.",
-        "id": "Sekarang giliranmu. Periksa sumber pesan terakhir yang kamu teruskan, dalam dua menit."
+        "en": "Now it is your turn. Start a two-week record today, with today’s payments.",
+        "id": "Sekarang giliranmu. Mulai catatan dua minggu hari ini, dengan pembayaran hari ini."
       }
     }
   ],
