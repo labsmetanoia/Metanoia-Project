@@ -1551,19 +1551,30 @@ function getLearningStreak() {
   } catch (e) { return 0; }
 }
 
+/* The lesson player (js/lms-player.js) keeps a per-product summary in localStorage:
+   mt-lms-mods:<slug>, module number → true. Earlier course pages wrote
+   module_<i>_complete flags under <key>. A module counts when either says so. */
+const LMS_SLUG = { aladin: 'the-map', maverick: 'the-pack', nexus: 'the-rope', horizon: 'the-route' };
 function getModulesDone(key, total) {
   if (isDemo) return FIXTURE.progress[key] || 0;
-  /* platform convention: course pages write progress to sessionStorage;
-     localStorage checked as a spec-compatible fallback */
-  let raw = null;
-  try { raw = sessionStorage.getItem(key) || localStorage.getItem(key); } catch (e) {}
+  let mods = {}, p = {};
   try {
-    const p = JSON.parse(raw || '{}');
-    let done = 0;
-    for (let i = 1; i <= total; i++) if (p['module_' + i + '_complete'] === true) done++;
-    if (done === 0) done = Object.values(p).filter(v => v === true).length;
-    return Math.min(done, total);
-  } catch (e) { return 0; }
+    const m = JSON.parse(localStorage.getItem('mt-lms-mods:' + LMS_SLUG[key.replace('_progress', '')]) || '{}');
+    if (m && typeof m === 'object') mods = m;
+  } catch (e) {}
+  try {
+    const q = JSON.parse(sessionStorage.getItem(key) || localStorage.getItem(key) || '{}');
+    if (q && typeof q === 'object') p = q;
+  } catch (e) {}
+  let done = 0, flagged = 0;
+  for (let i = 1; i <= total; i++) {
+    const old = p['module_' + i + '_complete'] === true;
+    if (old) flagged++;
+    if (old || mods[i]) done++;
+  }
+  /* an earlier record without module_<i>_complete flags: count its true values */
+  if (flagged === 0) done = Math.max(done, Object.values(p).filter(v => v === true).length);
+  return Math.min(done, total);
 }
 
 function getLevel(score) {
@@ -1657,7 +1668,7 @@ const PRODUCTS = [
   { id: 'nexus', number: '03', name: 'The Rope', tagline: 'Interview Readiness',
     description: { en: 'Perform inside the room. Competency frameworks, STAR stories, and offer strategy.',
                    id: 'Tampil di dalam ruangan. Kerangka kompetensi, cerita STAR, dan strategi penawaran.' },
-    file: '/products/the-rope/', storageKey: 'nexus_progress', totalModules: 9,
+    file: '/products/the-rope/', storageKey: 'nexus_progress', totalModules: 11,
     compassPoint: 'Interview Readiness', accent: '#B08E36' },
   { id: 'horizon', number: '04', name: 'The Route', tagline: 'Career Mindset',
     description: { en: 'Plan the long game. Career architecture, workplace performance, and your second move.',
