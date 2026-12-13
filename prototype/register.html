@@ -362,6 +362,7 @@ button[data-lang],#langEn,#langId{display:inline-flex;align-items:center;gap:7px
         </form>
       </div>
 
+      <p id="refNote" hidden style="margin:0 0 14px;padding:11px 14px;border:1px solid rgba(201,168,76,.45);border-radius:10px;font-size:13.5px;line-height:1.5" data-en="You were invited by a member. Every product opens to you for 7 days, free, once your e-mail address is confirmed." data-id="Kamu diundang oleh seorang anggota. Semua produk terbuka untukmu selama 7 hari, gratis, setelah alamat emailmu dikonfirmasi.">You were invited by a member. Every product opens to you for 7 days, free, once your e-mail address is confirmed.</p>
       <form id="regForm" novalidate>
         <input class="auth-input" type="text" id="firstName" placeholder="First name" data-ph-en="First name" data-ph-id="Nama depan" autocomplete="given-name" required>
         <input class="auth-input" type="email" id="email" placeholder="Email address" data-ph-en="Email address" data-ph-id="Alamat email" autocomplete="email" required>
@@ -615,6 +616,18 @@ document.querySelectorAll('.pw-toggle').forEach(function (btn) {
     input.focus({ preventScroll: true });
   });
 });
+</script>
+<script>
+/* a member's invitation (?ref=CODE, docs/25-growth.md): kept in this browser for 14 days so the free week can open once the
+   account exists and its address is confirmed (js/mt-events.js hands it to the server), and said plainly above the form */
+(function () {
+  try {
+    var c = String(new URLSearchParams(location.search).get('ref') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (c.length === 8) localStorage.setItem('mt-ref', JSON.stringify({ v: c, at: Date.now() }));
+    var k = JSON.parse(localStorage.getItem('mt-ref') || 'null');
+    if (k && k.v && Date.now() - k.at < 14 * 86400000) document.getElementById('refNote').hidden = false;
+  } catch (e) {}
+})();
 </script>
 <script src="js/mob-footer.js" defer></script>
 <script src="js/mt-access.js" defer></script>

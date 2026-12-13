@@ -20,6 +20,7 @@ import { json, fail, readJson, sameOrigin, rateLimit, clientIp, isEmail, normEma
   hashPassword, verifyPassword, randomToken, sha256, newId, nowIso, configured, accountsMode, isAdminEmail, verifyTurnstile,
   safeNext, isFounding } from '../../../server/lib/http.js';
 import { getUser, createSession, destroySession, publicUser, findOrCreateByEmail, listSessions, revokeSession, issueToken, consumeToken } from '../../../server/lib/auth.js';
+import { completeReferral } from '../../../server/lib/growth.js';
 import { accessFor, grantFree } from '../../../server/lib/entitlements.js';
 import { mailVerify, mailReset, mailMagic } from '../../../server/lib/mail.js';
 import { PROVIDERS, oauthConfigured, startUrl, readState, clearStateCookie, fetchProfile } from '../../../server/lib/oauth.js';
@@ -93,6 +94,7 @@ export async function onRequestGet({ request, env, params }) {
     const site = env.SITE_URL || new URL(request.url).origin;
     if (!row || !row.user_id) return Response.redirect(site + '/login?verified=0', 302);
     await env.DB.prepare('UPDATE users SET email_verified_at = ?, updated_at = ? WHERE id = ?').bind(nowIso(), nowIso(), row.user_id).run();
+    await completeReferral(env, row.user_id);   /* an invitation that waited for a confirmed address opens its week (docs/25) */
     /* the admin role follows a proven address: an ADMIN_EMAILS account is promoted here, never at password registration */
     const vu = await env.DB.prepare('SELECT email, role FROM users WHERE id = ?').bind(row.user_id).first();
     if (vu && vu.role !== 'admin' && isAdminEmail(env, vu.email)) await env.DB.prepare('UPDATE users SET role = ? WHERE id = ?').bind('admin', row.user_id).run();
@@ -223,6 +225,7 @@ export async function onRequestPost({ request, env, params }) {
     if (!row || !row.user_id) return fail(400, 'link invalid or expired');
     /* the reset link reached the mailbox, so it also proves the address */
     await env.DB.prepare('UPDATE users SET pw_hash = ?, updated_at = ?, email_verified_at = COALESCE(email_verified_at, ?) WHERE id = ?').bind(await hashPassword(password), nowIso(), nowIso(), row.user_id).run();
+    await completeReferral(env, row.user_id);
     await env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(row.user_id).run();
     return json({ ok: true });
   }

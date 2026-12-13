@@ -375,6 +375,19 @@
       <div class="bar fn-ctl"><select id="fnDays" aria-label="Period"><option value="7">last 7 days</option><option value="30" selected>last 30 days</option><option value="90">last 90 days</option><option value="365">last year</option></select><button class="ghost" id="fnLoad">Refresh</button></div>
       <div id="fnRows"></div>
     </details>
+    <details class="access" id="sources">
+      <summary><span class="thumb"><img src="/assets/opt/system-the-route.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span class="p-txt"><b>Tagged links</b> <span class="muted small" id="srcSummary"></span></span></summary>
+      <p class="muted" style="font-size:12px;margin:10px 0 8px">Give every post, message and partner its own link by adding <code>?src=a-short-tag</code> to a page address. The visitor's browser keeps the tag for 30 days. This table then shows, per tag, who visited, who took the Career Map, who opened an account and who paid. A tag names a link, never a person.</p>
+      <div class="bar">
+        <select id="srcPage" aria-label="Page the link opens"><option value="/career-map-assessment">Career Map assessment</option><option value="/">Home page</option><option value="/pages/fresh-graduate">Fresh Graduate page</option><option value="/pages/student">Student page</option><option value="/pricing">Pricing</option><option value="/products/the-rope/?sample=1">The Rope, free first lesson</option><option value="/products/the-pack/?sample=1">The Pack, free first lesson</option><option value="/register">Create an account</option></select>
+        <input type="text" id="srcTag" placeholder="Tag, e.g. ig-ats-reel" maxlength="40" style="min-width:180px">
+        <input type="text" id="srcOut" readonly aria-label="Tagged link" style="min-width:300px;flex:1">
+        <button class="ghost" id="srcCopy">Copy link</button>
+        <span class="small muted" id="srcMsg"></span>
+      </div>
+      <div class="bar" style="margin-top:10px"><select id="srcDays" aria-label="Period"><option value="7">last 7 days</option><option value="30" selected>last 30 days</option><option value="90">last 90 days</option><option value="365">last year</option></select><button class="ghost" id="srcLoad">Refresh</button></div>
+      <div id="srcRows"></div>
+    </details>
     <details class="access" id="access">
       <summary><span class="thumb"><img src="/assets/opt/nav-compass.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14.8c1.7.6 2.7 2 3 4.2"/></svg></span><span class="p-txt"><b>Access</b> <span class="muted small" id="acSummary"></span></span></summary>
       <div class="bar" style="margin-top:10px">
@@ -558,6 +571,12 @@
         <button id="lcRun">Send this morning's batch now</button>
         <span class="muted" id="lcMsg"></span>
       </div>
+      <div class="bar" style="margin-top:10px" id="lcFollow">
+        <b style="font-size:13px">Follow-ups after the Career Map</b>
+        <span class="small muted" id="lcFollowState"></span>
+        <button class="ghost" id="lcFollowBtn" disabled>…</button>
+      </div>
+      <p class="muted" style="font-size:12px;margin:6px 0 0">Two more messages to people who asked for e-mail about their Career Map result and hold no pass: the free first lesson for their weakest dimension after five days, and the all-access pass after nine. Read both below before turning them on. They follow the same daily cap and one-click stop as the other messages.</p>
       <div id="lcRows" style="margin-top:8px"></div>
     </details>
     <details class="access" id="digest">
@@ -802,6 +821,40 @@
   $('fnLoad').addEventListener('click', loadFunnel);
   $('fnDays').addEventListener('change', loadFunnel);
   $('funnel').addEventListener('toggle', function () { if ($('funnel').open && !$('fnRows').innerHTML) loadFunnel(); });
+  /* ── tagged links: what each ?src= tag brought in the chosen window, and a builder for the links (docs/25-growth.md) ── */
+  var srcSite = location.origin;
+  function srcTag(v) { v = String(v || '').trim().toLowerCase().replace(/[^a-z0-9_-]+/g, '-').replace(/^[-_]+|[-_]+$/g, '').slice(0, 40).replace(/[-_]+$/, ''); return /^[a-z0-9][a-z0-9_-]{0,39}$/.test(v) ? v : ''; }
+  function srcBuild() { var t = srcTag($('srcTag').value), pg = $('srcPage').value; $('srcOut').value = t ? srcSite + pg + (pg.indexOf('?') < 0 ? '?' : '&') + 'src=' + t : ''; $('srcMsg').textContent = $('srcTag').value && !t ? 'letters, digits, - and _ only' : ''; }
+  function loadSources() {
+    api('GET', '/sources?days=' + $('srcDays').value).then(function (r) {
+      if (!r.ok) { $('srcRows').innerHTML = '<div class="err">' + esc((r.data && r.data.error) || ('HTTP ' + r.status)) + '</div>'; return; }
+      var d = r.data, tags = d.tags || [], rupiah = function (n) { return 'Rp ' + String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
+      if (d.site) { srcSite = d.site; srcBuild(); }
+      if (d.pending_migration) { $('srcSummary').textContent = 'waiting for the database update'; $('srcRows').innerHTML = '<div class="small muted">The database has not been updated for tagged links yet (migration 0017). It runs by itself after a merge.</div>'; return; }
+      var paid = tags.reduce(function (n, x) { return n + x.orders; }, 0);
+      $('srcSummary').textContent = tags.length + (tags.length === 1 ? ' tag' : ' tags') + ' · ' + paid + ' paid ' + (paid === 1 ? 'order' : 'orders') + ' from tagged links in ' + d.days + ' days';
+      var line = function (x, name) { return '<tr><td>' + name + '</td><td>' + num(x.visitors) + '</td><td>' + num(x.started) + '</td><td>' + num(x.completed) + '</td><td>' + num(x.accounts) + '</td><td><b>' + num(x.orders) + '</b></td><td>' + rupiah(x.revenue) + '</td></tr>'; };
+      var w = d.second_week || {}, f = d.referrals || {};
+      $('srcRows').innerHTML = '<table><thead><tr><th>Tag</th><th>Visitors</th><th>Career Map started</th><th>Completed</th><th>Accounts</th><th>Paid orders</th><th>Revenue</th></tr></thead><tbody>' +
+        (tags.length ? tags.map(function (x) { return line(x, '<code>' + esc(x.tag) + '</code>'); }).join('') : '<tr><td colspan="7" class="small muted">No tagged link has been used in this period yet.</td></tr>') +
+        (d.untagged ? line(d.untagged, '<span class="muted">no tag</span>') : '') + '</tbody></table>' +
+        '<div class="small muted" style="margin-top:6px">Visitors, starts and completions count browsers. Accounts keep the tag they arrived with in their first week. An order keeps the tag in the browser when it was made, so one buyer can appear under a different tag than the one that first brought them.</div>' +
+        '<div class="stats" style="margin-top:12px">' +
+          '<div class="stat"><b>' + (w.joined ? Math.round(100 * w.active / w.joined) + '%' : 'n/a') + '</b><span>still active a week after joining (' + num(w.active || 0) + ' of ' + num(w.joined || 0) + ' who joined in the period ending a week ago)</span></div>' +
+          '<div class="stat"><b>' + num(f.joined_window || 0) + '</b><span>joined by a member\'s invitation in the period (' + num(f.joined || 0) + ' all time, ' + num(f.paid || 0) + ' went on to pay)</span></div>' +
+          '<div class="stat"><b>' + num(f.inviters || 0) + '</b><span>members whose invitation was used (' + num(f.codes || 0) + ' have a code; ' + (f.free_days || 7) + ' free days each, at most ' + (f.cap || 25) + ' friends per member)</span></div></div>';
+    });
+  }
+  $('srcLoad').addEventListener('click', loadSources);
+  $('srcDays').addEventListener('change', loadSources);
+  $('srcTag').addEventListener('input', srcBuild);
+  $('srcPage').addEventListener('change', srcBuild);
+  $('srcCopy').addEventListener('click', function () {
+    var v = $('srcOut').value; if (!v) { $('srcMsg').textContent = 'type a tag first'; return; }
+    var done = function () { $('srcMsg').textContent = 'copied'; setTimeout(function () { $('srcMsg').textContent = ''; }, 2000); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(v).then(done, function () { $('srcOut').select(); }); else { $('srcOut').select(); try { document.execCommand('copy'); done(); } catch (e) {} }
+  });
+  $('sources').addEventListener('toggle', function () { if ($('sources').open && !$('srcRows').innerHTML) loadSources(); });
 
   /* ── access: founding list, a member's grants, manual grants and revokes ── */
   var acUserId = null;
@@ -1143,14 +1196,15 @@
   $('errors').addEventListener('toggle', function () { if ($('errors').open) loadErrors(); });
 
   /* ── automatic member e-mails (server/lib/lifecycle.js): counts, previews, run now ── */
-  var LC_NAMES = { welcome: 'Welcome', day7: 'First week', exam: 'Exam countdown', weakest: 'Career Map follow-up', weekly: 'Weekly summary' };
+  var LC_NAMES = { welcome: 'Welcome', day7: 'First week', exam: 'Exam countdown', weakest: 'Career Map follow-up', lesson: 'Free lesson follow-up', offer: 'Pass offer follow-up', weekly: 'Weekly summary' };
+  var LC_KINDS = ['welcome', 'day7', 'exam', 'weakest', 'lesson', 'offer', 'weekly'], lcFollowOn = false;
   function loadLifecycle() {
     api('GET', '/lifecycle?locale=' + $('lcLocale').value).then(function (r) {
       if (!r.ok) { $('lcMsg').textContent = (r.data && r.data.error) || ('HTTP ' + r.status); return; }
       var d = r.data, c = d.counts || {}, stat = function (v, label) { return '<div class="stat"><b>' + esc(v) + '</b><span>' + esc(label) + '</span></div>'; };
       var total = Object.keys(c).reduce(function (n, k) { return n + c[k]; }, 0);
       $('lcSummary').textContent = (d.mail ? '' : 'mail is not configured on this host · ') + total + ' sent in the last 30 days';
-      $('lcStats').innerHTML = ['welcome', 'day7', 'exam', 'weakest', 'weekly'].map(function (k) { return stat(c[k] || 0, LC_NAMES[k] + ' · 30 days'); }).join('') +
+      $('lcStats').innerHTML = LC_KINDS.map(function (k) { return stat(c[k] || 0, LC_NAMES[k] + ' · 30 days'); }).join('') +
         (d.budget ? stat(d.budget.left + ' / ' + d.caps.day, 'left today') : '');
       var p = d.preview || {}, one = function (title, when, m, open) {
         return '<details class="lc-msg"' + (open ? ' open' : '') + ' style="margin:8px 0;border:1px solid var(--line, rgba(201,168,76,.25));border-radius:10px;padding:8px 12px"><summary style="cursor:pointer"><b>' + esc(title) + '</b> <span class="muted" style="font-size:12px">' + esc(when) + '</span></summary>' +
@@ -1160,6 +1214,11 @@
       if (p.welcome) html += one('Welcome', p.welcome.when, p.welcome, true);
       if (p.day7) html += one('First week', p.day7.when, p.day7);
       (p.exam || []).forEach(function (m) { html += one('Exam countdown', m.when, m); });
+      if (p.lesson) html += one('Follow-up 1: free lesson', p.lesson.when, p.lesson);
+      if (p.offer) html += one('Follow-up 2: the pass', p.offer.when, p.offer);
+      var fu = d.followup || {}; lcFollowOn = !!fu.on;
+      $('lcFollowState').textContent = (fu.on ? 'On' : 'Off') + (fu.updated_at ? ' since ' + String(fu.updated_at).slice(0, 10) : '') + (fu.on && !fu.passes_on_sale ? ' · the pass offer waits until passes are on sale' : '');
+      $('lcFollowBtn').textContent = fu.on ? 'Turn the follow-ups off' : 'Turn the follow-ups on'; $('lcFollowBtn').disabled = false;
       $('lcRows').innerHTML = html;
       $('lcRun').disabled = !d.mail;
     });
@@ -1168,7 +1227,7 @@
     $('lcMsg').textContent = dry ? 'counting…' : 'sending…';
     api('POST', '/lifecycle/run', { dry: dry }).then(function (r) {
       var u = (r.data && r.data.run) || {};
-      var parts = ['welcome', 'day7', 'exam', 'weakest', 'weekly'].map(function (k) { return (u[k] || 0) + ' ' + LC_NAMES[k].toLowerCase(); }).join(' · ');
+      var parts = LC_KINDS.map(function (k) { return (u[k] || 0) + ' ' + LC_NAMES[k].toLowerCase(); }).join(' · ');
       $('lcMsg').textContent = !r.ok ? ((r.data && r.data.error) || ('HTTP ' + r.status)) : u.error ? 'not sent: ' + u.error : (dry ? 'would send: ' : 'sent: ') + parts;
       if (!dry) loadLifecycle();
     });
@@ -1177,6 +1236,11 @@
   $('lcRun').addEventListener('click', function () { if (window.confirm('Send this morning\'s member e-mails now? Each goes only once, so the 07:30 run will skip them.')) runLifecycle(false); });
   $('lcLocale').addEventListener('change', loadLifecycle);
   $('lifecycle').addEventListener('toggle', function () { if ($('lifecycle').open) loadLifecycle(); });
+  $('lcFollowBtn').addEventListener('click', function () {
+    if (!lcFollowOn && !confirm('Turn on the two follow-up e-mails? They go to people who asked for e-mail about their Career Map result and hold no pass, from the next morning run.')) return;
+    $('lcFollowBtn').disabled = true;
+    api('POST', '/lifecycle/followup', { on: !lcFollowOn }).then(function (r) { if (!r.ok) $('lcMsg').textContent = (r.data && r.data.error) || ('HTTP ' + r.status); loadLifecycle(); });
+  });
 
   /* ── the owner's weekly summary: preview and send now ── */
   function loadDigest() {

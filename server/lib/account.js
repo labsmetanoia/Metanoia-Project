@@ -22,13 +22,17 @@ export async function exportAccount(env, user) {
   const out = { ok: true, exported_at: nowIso(), format: 'metanoia-account-export/2' };
   out.user = { id: user.id, email: user.email, name: user.name, role: user.role, audience: user.audience || null, locale: user.locale, founding: !!user.founding,
     email_verified_at: user.email_verified_at || null, marketing_opt_in: !!user.marketing_opt_in, unsubscribed_at: user.unsubscribed_at || null,
-    deletion_requested_at: user.deletion_requested_at || null, created_at: user.created_at, last_login_at: user.last_login_at || null, consent: parse(user.consent_json, {}) };
+    deletion_requested_at: user.deletion_requested_at || null, created_at: user.created_at, last_login_at: user.last_login_at || null, consent: parse(user.consent_json, {}),
+    arrived_by: user.src || null };
   const q = async (sql, args, map) => { try { const r = await env.DB.prepare(sql).bind(...args).all(); return (r.results || []).map(map); } catch (e) { return []; } };
   out.identities = await q('SELECT provider, email, created_at FROM identities WHERE user_id = ?', [user.id], r => ({ provider: r.provider, email: r.email, created_at: r.created_at }));
   out.entitlements = await q('SELECT product, plan, source, starts_at, ends_at, status, note, created_at FROM entitlements WHERE user_id = ? ORDER BY created_at', [user.id], r => ({ ...r }));
   out.sessions = await q('SELECT created_at, expires_at, user_agent FROM sessions WHERE user_id = ? ORDER BY created_at', [user.id], r => ({ created_at: r.created_at, expires_at: r.expires_at, user_agent: r.user_agent || null }));
   out.certificates = await q('SELECT id, product, name, lessons, issued_at, revoked_at FROM certificates WHERE user_id = ?', [user.id], r => ({ ...r }));
   out.orders = await q('SELECT id, plan_id, product, days, amount, currency, status, method, created_at, paid_at FROM orders WHERE user_id = ? ORDER BY created_at', [user.id], r => ({ ...r }));
+  /* the member's own invitation code and how often it was used; and the invitation this account joined with, if any */
+  out.invitation = await q('SELECT r.code, r.created_at, (SELECT COUNT(*) FROM referral_uses x WHERE x.referral_id = r.id AND x.entitlement_id IS NOT NULL) AS used FROM referrals r WHERE r.user_id = ?', [user.id], r => ({ ...r }));
+  out.invited_with = await q('SELECT created_at FROM referral_uses WHERE user_id = ?', [user.id], r => ({ joined_at: r.created_at }));
   out.access_codes = await q('SELECT b.label, b.sponsor, b.product, x.redeemed_at FROM access_redemptions x JOIN access_batches b ON b.id = x.batch_id WHERE x.user_id = ?', [user.id], r => ({ ...r }));
   /* reminders: which devices have them on (the address of the push service only, not the keys) and whether a calendar feed is on */
   out.reminder_devices = await q('SELECT endpoint, locale, created_at FROM push_subscriptions WHERE user_id = ?', [user.id], r => ({ push_service: (() => { try { return new URL(r.endpoint).hostname; } catch (e) { return ''; } })(), locale: r.locale, created_at: r.created_at }));
@@ -78,6 +82,9 @@ export async function purgeDeletions(env, { now = new Date(), dryRun = false } =
       /* on its own, so a database that has not run migration 0008 yet still purges the account */
       await env.DB.prepare('DELETE FROM certificates WHERE user_id = ?').bind(u.id).run().catch(() => {});
       await env.DB.prepare('DELETE FROM access_redemptions WHERE user_id = ?').bind(u.id).run().catch(() => {});
+      /* the member's invitation code, the friends' rows under it (their free weeks stay), and the row of the invitation this account used */
+      await env.DB.prepare('DELETE FROM referral_uses WHERE user_id = ? OR referral_id IN (SELECT id FROM referrals WHERE user_id = ?)').bind(u.id, u.id).run().catch(() => {});
+      await env.DB.prepare('DELETE FROM referrals WHERE user_id = ?').bind(u.id).run().catch(() => {});
       /* orders stay for the books, without the person: amounts and dates only (migration 0015) */
       await env.DB.prepare("UPDATE orders SET user_id = NULL, pay_url = NULL WHERE user_id = ?").bind(u.id).run().catch(() => {});
       await env.DB.prepare("DELETE FROM orders WHERE user_id IS NULL AND status != 'paid' AND status != 'refunded'").run().catch(() => {});

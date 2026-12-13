@@ -236,7 +236,7 @@ const openPanel = async (pg, id) => {
     await ad.selectOption('#fbRows select.fbst', 'reviewing'); await ad.waitForTimeout(800);
     await openPanel(ad, 'lifecycle'); await ad.waitForSelector('#lcRows details', { timeout: 8000 }).catch(() => {});
     a = await ad.evaluate(() => ({ rows: document.querySelectorAll('#lcRows details').length, text: document.getElementById('lcRows').innerText, stats: document.querySelectorAll('#lcStats .stat').length }));
-    check(a.rows === 7 && /Welcome to Metanoia Labs/.test(a.text) && a.stats >= 5, 'the admin reads every automatic member e-mail on the Messages page', { rows: a.rows, stats: a.stats });
+    check(a.rows === 9 && /Welcome to Metanoia Labs/.test(a.text) && /Follow-up 1: free lesson/.test(a.text) && /Follow-up 2: the pass/.test(a.text) && a.stats >= 7, 'the admin reads every automatic member e-mail on the Messages page, the two follow-ups included', { rows: a.rows, stats: a.stats });
     await ad.click('#lcDry'); await ad.waitForFunction(() => /would send/.test(document.getElementById('lcMsg').textContent), null, { timeout: 8000 }).catch(() => {});
     check(/would send: \d+ welcome/.test(await ad.textContent('#lcMsg')), 'a dry run from the admin page counts without sending', await ad.textContent('#lcMsg'));
     await openPanel(ad, 'audit'); await ad.waitForTimeout(1200);

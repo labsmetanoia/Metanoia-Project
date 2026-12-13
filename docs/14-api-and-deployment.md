@@ -12,6 +12,7 @@ The static site (`prototype/`) now ships with a small server layer under `functi
 | `functions/api/auth/[[route]].js` | register, login, logout, me, request-reset, reset, verify, resend-verify; magic/request and magic/consume (one-time sign-in links, 15 minutes); sessions list and revoke; oauth/:provider/start and callback (Google, LinkedIn via `server/lib/oauth.js`) |
 | `functions/api/leads/[[route]].js` | mentor applications, enterprise inquiries, newsletter (double opt-in), waitlist (login and register pages while accounts are closed; needs `migrations/0002_leads_kinds.sql`) |
 | `functions/api/events.js` | first-party product events (pseudonymous) |
+| `functions/api/growth/[[route]].js` | tagged links and invitations: `POST /api/growth/arrive` (the link tag and the invitation code a new member arrived with), `GET /api/growth/referral` (the member's own code); see `docs/25-growth.md` and `migrations/0017_growth.sql` |
 | `functions/api/results/[[route]].js` | Career Map "e-mail me my report": stores a `results` lead with scores and answers, sends the summary with a signed 90-day link; `GET /api/results/:id?sig=` rebuilds the report on the assessment page |
 | `functions/api/progress/[[route]].js` | per-user progress namespaces |
 | `functions/api/account/[[route]].js` | export, delete, update (data-subject rights) |

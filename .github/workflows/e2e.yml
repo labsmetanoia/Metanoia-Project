@@ -2,6 +2,7 @@ name: End-to-end tests
 
 # Runs the site with its real API (Pages Functions) and a local D1 database, then drives it:
 #   scripts/qa/api.js       every API route, access control, the account-takeover guards
+#   scripts/qa/growth.js    tagged links, invitations, the follow-up e-mails (docs/25-growth.md)
 #   scripts/qa/member.js    a signed-in member in a browser: register, products, progress on a second
 #                           device, settings, feedback, error reports, the admin page, the PDF export
 #   scripts/qa/crawl.js     every page on desktop, tablet and phone (STRICT: any error fails the run)
@@ -62,6 +63,10 @@ jobs:
         run: |
           python3 scripts/qa/reset-limits.py
           node scripts/qa/billing.js
+      - name: Tagged links, invitations and follow-up e-mails
+        run: |
+          python3 scripts/qa/reset-limits.py
+          node scripts/qa/growth.js
       - name: Member journey
         run: |
           python3 scripts/qa/reset-limits.py

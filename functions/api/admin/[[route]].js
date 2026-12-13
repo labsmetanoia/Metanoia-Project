@@ -18,6 +18,8 @@
  *   GET   /api/admin/users?q=&founding=1&limit=       members (founding=1: the founding list)
  *   GET   /api/admin/users.csv?q=&founding=1          the same as CSV
  *   GET   /api/admin/funnel?days=30                   visitors → assessment → result → account → verified → active → grant
+ *   GET   /api/admin/sources?days=30                  tagged links: visitors, assessments, accounts, paid orders and revenue per tag;
+ *                                                      members still active a week after joining; referral codes (docs/25-growth.md)
  *   GET   /api/admin/entitlements?user=<id|email>     a member's grants and the access they resolve to
  *   POST  /api/admin/entitlements                     { user, product, plan, ends_at?, note? }   grant
  *   POST  /api/admin/entitlements/founding            { product?, plan?, ends_at?, note? }       one grant per founding member
@@ -49,6 +51,7 @@
  *   POST  /api/admin/notice { on, en, id, href?, link_en?, link_id?, until? }   sets it; `until` is the last day (Jakarta time)
  *   GET   /api/admin/lifecycle[?locale=id]             automatic member e-mails: 30-day counts, today's budget, each message with sample values
  *   POST  /api/admin/lifecycle/run { dry? }            this morning's welcome, exam countdown, follow-up, first-week and weekly mail now
+ *   POST  /api/admin/lifecycle/followup { on }         turns the two follow-ups to people who finished the Career Map without a pass on or off
  *   GET   /api/admin/letters                           letters with progress, who would receive one today, today's mail budget
  *   POST  /api/admin/letters { subject_en, subject_id, body_en, body_id, audience?, show_in_portal? }   a new draft
  *   PATCH /api/admin/letters/:id { … }                 edits a draft
@@ -72,6 +75,8 @@ import { LEAD_KINDS as KINDS, LEAD_STATUSES as STATUSES, CLOSED_STATUSES, jakart
 import { SLUG as PROFILE_SLUG, listProfiles, hideProfile } from '../../../server/lib/profile.js';
 import { coachConfigured, coachMode, setCoachMode, deviceConfigured, deviceMode, setDeviceMode, DEVICE_ADMIN_KINDS, validate as coachValidate, review as coachReview, report as coachReport } from '../../../server/lib/coach.js';
 import { PRODUCTS, PLANS, accessMode, readLaunch, betaEndsAt, listEntitlements, resolveAccess, grantEntitlement, revokeEntitlement, grantFounding } from '../../../server/lib/entitlements.js';
+import { sourcesReport, secondWeek, referralReport, readFollowup, saveFollowup } from '../../../server/lib/growth.js';
+import { readBilling, provider as payProvider } from '../../../server/lib/billing.js';
 
 const FB_STATUSES = ['new', 'reviewing', 'planned', 'done', 'declined'];
 const FB_KINDS = ['bug', 'idea', 'content', 'praise', 'other'];
@@ -216,6 +221,11 @@ export async function onRequestGet({ request, env, params }) {
     return json({ ok: true, days, since, steps, totals });
   }
 
+  if (route === 'sources') {
+    const days = Math.min(365, Math.max(1, parseInt(url.searchParams.get('days') || '30', 10) || 30));
+    return json({ ok: true, ...(await sourcesReport(env, { days })), second_week: await secondWeek(env, { days }), referrals: await referralReport(env, { days }), site: (env.SITE_URL || url.origin).replace(/\/$/, '') });
+  }
+
   if (route === 'entitlements') {
     const u = await findUser(env, url.searchParams.get('user') || '');
     if (!u) return fail(404, 'no such member');
@@ -297,12 +307,16 @@ export async function onRequestGet({ request, env, params }) {
     const site = (env.SITE_URL || url.origin).replace(/\/$/, '');
     let counts = {}, budget = null;
     try {
-      const rs = await env.DB.prepare("SELECT kind, COUNT(*) AS n FROM mail_log WHERE class = 'lifecycle' AND status = 'sent' AND kind IN ('welcome', 'exam', 'weakest', 'day7', 'weekly') AND created_at > datetime('now', '-30 days') GROUP BY kind").all();
+      const rs = await env.DB.prepare("SELECT kind, COUNT(*) AS n FROM mail_log WHERE class = 'lifecycle' AND status = 'sent' AND kind IN ('welcome', 'exam', 'weakest', 'lesson', 'offer', 'day7', 'weekly') AND created_at > datetime('now', '-30 days') GROUP BY kind").all();
       for (const r of rs.results || []) counts[r.kind] = r.n;
       budget = await lifecycleBudget(env);
     } catch (e) { /* before migration 0004 */ }
     const locale = url.searchParams.get('locale') === 'id' ? 'id' : 'en';
-    return json({ ok: true, mail: !!env.RESEND_API_KEY, counts, budget, caps: { day: LIFECYCLE_DAILY_CAP, month: LIFECYCLE_MONTHLY_CAP }, preview: lifecyclePreview(site, locale) });
+    /* the follow-ups quote the pass they offer: the 90-day all-access pass when it is on sale, else the first all-access pass that is */
+    let pass, onSale = false;
+    try { const b = await readBilling(env); pass = b.plans.find(x => x.id === 'all-90' && x.active) || b.plans.find(x => x.product === 'all' && x.active); onSale = !!(b.open && payProvider(env) && pass); } catch (e) {}
+    return json({ ok: true, mail: !!env.RESEND_API_KEY, counts, budget, caps: { day: LIFECYCLE_DAILY_CAP, month: LIFECYCLE_MONTHLY_CAP }, preview: lifecyclePreview(site, locale, pass || undefined),
+      followup: { ...(await readFollowup(env)), passes_on_sale: onSale } });
   }
   if (route === 'letters') {
     try {
@@ -443,13 +457,22 @@ export async function onRequestPost({ request, env, params }) {
     await audit(env, g.actor, tb.reset === true ? 'lead_templates.reset' : 'lead_templates.save', null, { templates: st.templates.length });
     return json({ ok: true, templates: st.templates, custom: st.custom });
   }
+  if (parts[0] === 'lifecycle' && parts[1] === 'followup' && parts.length === 2) {
+    /* the two follow-ups to people who finished the Career Map and hold no pass (docs/25): off until the owner has read the wording */
+    const body = (await readJson(request)) || {};
+    if (typeof body.on !== 'boolean') return fail(400, 'on must be true or false', { field: 'on' });
+    let f;
+    try { f = await saveFollowup(env, body.on, g.actor); } catch (e) { return fail(503, 'settings not available'); }   /* before migration 0009 */
+    await audit(env, g.actor, 'lifecycle.followup', null, { on: f.on });
+    return json({ ok: true, followup: f });
+  }
   if (parts[0] === 'lifecycle' && parts[1] === 'run' && parts.length === 2) {
     /* this morning's automatic e-mails now instead of at the Worker's 00:30 UTC run; the same caps and send-once rules hold.
        { dry: true } counts what would go without sending. */
     const body = (await readJson(request)) || {};
     const site = (env.SITE_URL || new URL(request.url).origin).replace(/\/$/, '');
     const rr = await runLifecycle(env, { site, dryRun: body.dry === true }).catch(e => ({ error: String(e && e.message || e).slice(0, 160) }));
-    await audit(env, g.actor, 'lifecycle.run', null, { dry: body.dry === true, welcome: rr.welcome || 0, exam: rr.exam || 0, weakest: rr.weakest || 0, day7: rr.day7 || 0, weekly: rr.weekly || 0, error: rr.error || null });
+    await audit(env, g.actor, 'lifecycle.run', null, { dry: body.dry === true, welcome: rr.welcome || 0, exam: rr.exam || 0, weakest: rr.weakest || 0, lesson: rr.lesson || 0, offer: rr.offer || 0, day7: rr.day7 || 0, weekly: rr.weekly || 0, error: rr.error || null });
     return json({ ok: true, run: rr });
   }
   if (parts[0] === 'reminders' && parts[1] === 'run' && parts.length === 2) {
