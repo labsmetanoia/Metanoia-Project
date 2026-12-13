@@ -23,7 +23,7 @@ The product now covers the full arc **Understand → Prepare → Practice → Pe
 
 - **No fabricated numbers.** Every count in the UI (questions, roles, industries, case paths) is computed from the data layer at runtime. The historical "1,000+ jobs across 200+ fields" ambition is preserved as an ambition for the graph to grow into — it is not displayed as a claim anywhere, and must not be until the database supports it.
 - **No pseudo-science.** The debrief is a transparent rule-based reading of the candidate's transcript (STAR markers, metrics, fillers, length, pace, lead time to first action). We do **not** fake emotion detection or body-language scores from pixels. Presence is handled honestly: the candidate replays their own recording against a guided self-review, which is also better pedagogy.
-- **Everything on-device.** Voice, video and CV text never leave the browser; recordings are discarded when the simulator closes; history lives in localStorage.
+- **Nothing reaches Metanoia.** Recordings, video and CV text are never sent to Metanoia; recordings are discarded when the simulator closes. Two limits on "on-device" that the interface states plainly: the live transcript uses the browser's speech recognition (Web Speech API), which in some browsers sends the audio to the browser vendor's speech service; and practice history and text transcripts live in localStorage, which `js/mt-progress.js` mirrors to a signed-in member's account.
 
 ## 3. Competitive positioning
 
