@@ -4,6 +4,7 @@
  */
 import { parseCookies, sha256, randomToken, cookie, nowIso, timingSafeEqual, newId } from './http.js';
 import { grantFree } from './entitlements.js';
+import { completeReferral } from './growth.js';
 
 export const COOKIE = 'mt_session';
 export const SESSION_DAYS = 30;
@@ -46,6 +47,7 @@ export async function findOrCreateByEmail(env, { email, name, locale = 'en', met
   args.push(u.id);
   await env.DB.prepare(`UPDATE users SET ${sets.join(', ')} WHERE id = ?`).bind(...args).run();
   if (claimed) await env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(u.id).run();
+  if (verified && !u.email_verified_at) await completeReferral(env, u.id);   /* an invitation that waited for a confirmed address (docs/25) */
   u = await env.DB.prepare('SELECT * FROM users WHERE id = ?').bind(u.id).first();
   return { user: u, created: false, claimed };
 }

@@ -1647,7 +1647,7 @@ const PRODUCTS = [
   { id: 'aladin', number: '01', name: 'The Map', tagline: 'Career Intelligence',
     description: { en: 'Know yourself before you navigate. Strengths, values, and career foundations.',
                    id: 'Kenali dirimu sebelum bernavigasi. Kekuatan, nilai, dan fondasi karier.' },
-    file: '/products/the-map/', storageKey: 'aladin_progress', totalModules: 6,
+    file: '/products/the-map/', storageKey: 'aladin_progress', totalModules: 8,
     compassPoint: 'Career Intelligence', accent: '#F0D878' },
   { id: 'maverick', number: '02', name: 'The Pack', tagline: 'Profile Strength',
     description: { en: 'Build the tools to be seen. CV, LinkedIn, applications, and a clear strategy.',
@@ -2162,5 +2162,18 @@ maybeOnboard();
 <script src="js/mt-install.js" defer></script>
 <script src="js/mt-coach.js" defer></script>
 <script src="js/mt-access.js" defer></script>
+<script>
+/* The portal is the first page after sign-up. Once it is idle it loads js/mt-events.js like every other page (js/mob-footer.js
+   does this elsewhere): one page view, and the hand-over of the link tag and the invitation a new member arrived with
+   (docs/25-growth.md). Nothing is sent when analytics is declined, except the invitation the member asked for. */
+window.addEventListener('load', function () {
+  setTimeout(function () {
+    if (window.MT && window.MT.track) return;
+    var cfg = document.createElement('script'); cfg.src = 'data/analytics.js';
+    cfg.onload = cfg.onerror = function () { var ev = document.createElement('script'); ev.src = 'js/mt-events.js'; document.head.appendChild(ev); };
+    document.head.appendChild(cfg);
+  }, 600);
+});
+</script>
 </body>
 </html>

@@ -35,6 +35,7 @@ import { newId, nowIso, timingSafeEqual } from './http.js';
 import { PRODUCTS, grantEntitlement, revokeEntitlement, accessMode } from './entitlements.js';
 import { sendMail } from './mail.js';
 import { fakeMidtrans } from './billing-fake.js';
+import { referralOf, referralLink, REFERRAL_DAYS } from './growth.js';
 
 export const SETTINGS_KEY = 'billing';
 export const PERIODS = [30, 90, 365];
@@ -318,7 +319,7 @@ const day = (iso, loc) => new Date(iso).toLocaleDateString(loc === 'id' ? 'id-ID
 const MAIL = {
   en: {
     receiptS: o => `Payment received: ${planName(o, 'en')}`,
-    receipt: (name, o, until, url) => `Hello ${name || 'there'},\n\nWe have received your payment. Thank you.\n\nPass: ${planName(o, 'en')}\nAmount: ${rupiah(o.amount)}\nOrder: ${o.id}\nAccess until: ${until}\n\nYour access is already open. Your passes and receipts are here:\n${url}\n\nMetanoia Labs`,
+    receipt: (name, o, until, url, start, invite) => `Hello ${name || 'there'},\n\nWe have received your payment. Thank you.\n\nPass: ${planName(o, 'en')}\nAmount: ${rupiah(o.amount)}\nOrder: ${o.id}\nAccess until: ${until}\n\nYour access is already open. A good first ten minutes:\n1. ${o.product === 'all' ? 'Open your portal and finish one lesson of the product your Career Map points at' : 'Open ' + PRODUCT_NAMES[o.product].en + ' and finish one lesson'}:\n${start}\n2. Decide when your next session is, and put it in your calendar.\n3. Come back tomorrow. Short and regular works better than long and rare.\n\nYour passes and receipts are here:\n${url}\n\nIf a pass is not what you hoped, tell us within 14 days at hello@metanoialabs.net with the order number and we refund it in full.${invite ? `\n\nKnow someone preparing for the same climb? Your invitation opens every product to them for ${REFERRAL_DAYS} days, free:\n${invite}` : ''}\n\nMetanoia Labs`,
     endingS: n => (n <= 1 ? 'Your pass ends tomorrow' : `Your pass ends in ${n} days`),
     ending: (name, what, until, url) => `Hello ${name || 'there'},\n\nYour pass for ${what} ends on ${until}. After that day the lessons close until you renew. Your progress stays saved.\n\nRenewing before it ends adds the new days after the old ones, so nothing is lost:\n${url}\n\nMetanoia Labs`,
     noticeS: 'Metanoia Labs moves to paid membership',
@@ -328,7 +329,7 @@ const MAIL = {
   },
   id: {
     receiptS: o => `Pembayaran diterima: ${planName(o, 'id')}`,
-    receipt: (name, o, until, url) => `Halo ${name || ''},\n\nPembayaranmu sudah kami terima. Terima kasih.\n\nPaket: ${planName(o, 'id')}\nJumlah: ${rupiah(o.amount)}\nNomor pesanan: ${o.id}\nAkses sampai: ${until}\n\nAksesmu sudah terbuka. Paket dan kuitansimu ada di sini:\n${url}\n\nMetanoia Labs`,
+    receipt: (name, o, until, url, start, invite) => `Halo ${name || ''},\n\nPembayaranmu sudah kami terima. Terima kasih.\n\nPaket: ${planName(o, 'id')}\nJumlah: ${rupiah(o.amount)}\nNomor pesanan: ${o.id}\nAkses sampai: ${until}\n\nAksesmu sudah terbuka. Sepuluh menit pertama yang baik:\n1. ${o.product === 'all' ? 'Buka portalmu dan selesaikan satu pelajaran dari produk yang ditunjuk Career Map-mu' : 'Buka ' + PRODUCT_NAMES[o.product].id + ' dan selesaikan satu pelajaran'}:\n${start}\n2. Tentukan kapan sesi berikutnya, lalu catat di kalendermu.\n3. Kembali lagi besok. Singkat tapi rutin lebih berhasil daripada lama tapi jarang.\n\nPaket dan kuitansimu ada di sini:\n${url}\n\nJika paket tidak sesuai harapanmu, beri tahu kami dalam 14 hari di hello@metanoialabs.net dengan nomor pesanan, dan dananya kami kembalikan penuh.${invite ? `\n\nKenal seseorang yang sedang menyiapkan pendakian yang sama? Undanganmu membuka semua produk untuknya selama ${REFERRAL_DAYS} hari, gratis:\n${invite}` : ''}\n\nMetanoia Labs`,
     endingS: n => (n <= 1 ? 'Paketmu berakhir besok' : `Paketmu berakhir ${n} hari lagi`),
     ending: (name, what, until, url) => `Halo ${name || ''},\n\nPaketmu untuk ${what} berakhir pada ${until}. Setelah hari itu pelajaran tertutup sampai kamu memperpanjang. Progresmu tetap tersimpan.\n\nMemperpanjang sebelum berakhir menambahkan hari baru setelah hari yang lama, jadi tidak ada yang hilang:\n${url}\n\nMetanoia Labs`,
     noticeS: 'Metanoia Labs beralih ke keanggotaan berbayar',
@@ -340,10 +341,14 @@ const MAIL = {
 const tx = loc => MAIL[loc === 'id' ? 'id' : 'en'];
 
 async function receipt(env, order, ent, site) {
-  const u = await env.DB.prepare('SELECT email, name, locale FROM users WHERE id = ?').bind(order.user_id).first();
+  const u = await env.DB.prepare('SELECT * FROM users WHERE id = ?').bind(order.user_id).first();
   if (!u) return;
-  const L = tx(u.locale);
-  await sendMail(env, { to: u.email, kind: 'receipt', ref: order.id, subject: L.receiptS(order), text: L.receipt(u.name, order, day(ent.ends_at, u.locale), (site || env.SITE_URL || '') + '/purchases') });
+  const L = tx(u.locale), base = (site || env.SITE_URL || '').replace(/\/$/, '');
+  /* where the first session starts, and the member's invitation (docs/25); the receipt goes out without it when there is none */
+  const start = base + (order.product === 'all' || !PRODUCT_NAMES[order.product] ? '/portal' : '/products/' + order.product + '/');
+  let invite = '';
+  try { const r = await referralOf(env, u); if (r) invite = referralLink(base, r.code); } catch (e) { /* before migration 0017 */ }
+  await sendMail(env, { to: u.email, kind: 'receipt', ref: order.id, subject: L.receiptS(order), text: L.receipt(u.name, order, day(ent.ends_at, u.locale), base + '/purchases', start, invite) });
 }
 
 /**

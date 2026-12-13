@@ -1,0 +1,251 @@
+{
+  "id": "map-8-1-know-your-numbers",
+  "lesson": "8.1",
+  "seed": 181,
+  "title": {
+    "en": "*Know your numbers*: a first salary and a plan that holds",
+    "id": "*Kenali angkamu*: gaji pertama dan rencana yang bertahan"
+  },
+  "places": {
+    "start": {
+      "en": "An offer letter",
+      "id": "Surat penawaran"
+    },
+    "goal": {
+      "en": "A plan that runs itself",
+      "id": "Rencana yang berjalan sendiri"
+    },
+    "sea": {
+      "en": "Small taps",
+      "id": "Ketukan kecil"
+    },
+    "dot": {
+      "en": "The 25th",
+      "id": "Tanggal 25"
+    }
+  },
+  "figs": [
+    {
+      "kind": "title",
+      "vtt": {
+        "en": "Know your numbers: a first salary and a plan that holds.",
+        "id": "Kenali angkamu: gaji pertama dan rencana yang bertahan."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "7.2",
+        "id": "7,2"
+      },
+      "unit": {
+        "en": "million in the offer letter",
+        "id": "juta di surat penawaran"
+      },
+      "note": {
+        "en": "gross pay.",
+        "id": "gaji kotor."
+      },
+      "card": {
+        "en": "Tari’s letter said *one number*.",
+        "id": "Surat Tari menyebut *satu angka*."
+      },
+      "vtt": {
+        "en": "Tari’s offer letter said seven point two million rupiah a month. That is gross pay.",
+        "id": "Surat penawaran Tari menyebut tujuh koma dua juta rupiah sebulan. Itu gaji kotor."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "6.5",
+        "id": "6,5"
+      },
+      "unit": {
+        "en": "million in her account",
+        "id": "juta di rekeningnya"
+      },
+      "note": {
+        "en": "after tax and contributions.",
+        "id": "setelah pajak dan iuran."
+      },
+      "card": {
+        "en": "Her account showed *another*.",
+        "id": "Rekeningnya menunjukkan *angka lain*."
+      },
+      "vtt": {
+        "en": "Her account showed six point five million, after tax and contributions. That is take-home pay, and every plan starts from it.",
+        "id": "Rekeningnya menunjukkan enam koma lima juta, setelah pajak dan iuran. Itu gaji bersih, dan semua rencana berangkat dari angka ini."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "phone",
+      "label": {
+        "en": "Two weeks of records",
+        "id": "Catatan dua minggu"
+      },
+      "note": {
+        "en": "coffee. delivery. late rides.",
+        "id": "kopi. pesan-antar. ojek karena kesiangan."
+      },
+      "card": {
+        "en": "She writes down *every payment*.",
+        "id": "Ia mencatat *setiap pembayaran*."
+      },
+      "vtt": {
+        "en": "Her first month ended with almost nothing. So for two weeks she writes down every payment, on the day she makes it.",
+        "id": "Bulan pertamanya berakhir hampir tanpa sisa. Maka selama dua minggu, ia mencatat setiap pembayaran pada hari ia membayarnya."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": "620",
+      "unit": {
+        "en": "thousand in fourteen days",
+        "id": "ribu dalam empat belas hari"
+      },
+      "note": {
+        "en": "small. daily. paid with a tap.",
+        "id": "kecil. harian. sekali ketuk."
+      },
+      "card": {
+        "en": "The surprise is *small things*.",
+        "id": "Yang mengejutkan justru *hal kecil*."
+      },
+      "vtt": {
+        "en": "The surprise is not the rent. It is three small things, daily, paid with a tap: six hundred and twenty thousand in fourteen days.",
+        "id": "Yang mengejutkan bukan biaya kos, melainkan tiga hal kecil yang harian dan dibayar dengan sekali ketuk: enam ratus dua puluh ribu dalam empat belas hari."
+      }
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "t": {
+            "en": "Needs · 55%",
+            "id": "Kebutuhan · 55%"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "Giving · 8%",
+            "id": "Pemberian · 8%"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "Future · 20%",
+            "id": "Masa depan · 20%"
+          },
+          "hi": true
+        },
+        {
+          "t": {
+            "en": "Wants · 17%",
+            "id": "Keinginan · 17%"
+          },
+          "hi": false
+        }
+      ],
+      "card": {
+        "en": "Every rupiah gets *a job*.",
+        "id": "Setiap rupiah diberi *tugas*."
+      },
+      "vtt": {
+        "en": "So she gives every rupiah a job, in four parts: needs, giving, future and wants. They add up to her take-home pay.",
+        "id": "Maka ia memberi setiap rupiah tugas, dalam empat bagian: kebutuhan, pemberian, masa depan, dan keinginan. Jumlahnya sama dengan gaji bersihnya."
+      }
+    },
+    {
+      "kind": "strike",
+      "label": {
+        "en": "Saving",
+        "id": "Menabung"
+      },
+      "old": {
+        "en": "whatever is left on the 30th",
+        "id": "dari sisa uang tanggal 30"
+      },
+      "new": [
+        {
+          "en": "on the 25th, by itself,",
+          "id": "setiap tanggal 25, otomatis,"
+        },
+        {
+          "en": "to a separate account.",
+          "id": "ke rekening terpisah."
+        }
+      ],
+      "card": {
+        "en": "The future part moves *on payday*.",
+        "id": "Bagian masa depan pindah *pada hari gajian*."
+      },
+      "vtt": {
+        "en": "And she stops saving what is left. On the twenty-fifth, the future part moves by itself to a separate account.",
+        "id": "Ia juga berhenti menabung dari sisa. Setiap tanggal dua puluh lima, bagian masa depan pindah sendiri ke rekening terpisah."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": "275",
+      "unit": {
+        "en": "thousand a week for wants",
+        "id": "ribu seminggu untuk keinginan"
+      },
+      "note": {
+        "en": "the one number she watches.",
+        "id": "satu angka yang ia pantau."
+      },
+      "card": {
+        "en": "The rest is a *weekly allowance*.",
+        "id": "Sisanya menjadi *jatah mingguan*."
+      },
+      "vtt": {
+        "en": "What remains becomes a weekly allowance. Two hundred and seventy-five thousand a week is the one number she watches.",
+        "id": "Sisanya menjadi jatah mingguan. Dua ratus tujuh puluh lima ribu seminggu adalah satu angka yang ia pantau."
+      }
+    },
+    {
+      "kind": "quote",
+      "text": {
+        "en": "A transfer that happens by itself needs no",
+        "id": "Transfer yang berjalan sendiri tidak butuh"
+      },
+      "tiles": {
+        "en": "DISCIPLINE.",
+        "id": "DISIPLIN."
+      },
+      "note": {
+        "en": "decide once, on payday.",
+        "id": "putuskan sekali, saat gajian."
+      },
+      "vtt": {
+        "en": "A transfer that happens by itself needs no discipline.",
+        "id": "Transfer yang berjalan sendiri tidak membutuhkan disiplin."
+      }
+    },
+    {
+      "kind": "turn",
+      "text": {
+        "en": "Your turn: start a *two-week record* today.",
+        "id": "Giliranmu: mulai *catatan dua minggu* hari ini."
+      },
+      "stamp": {
+        "en": "Two honest weeks",
+        "id": "Dua minggu yang jujur"
+      },
+      "vtt": {
+        "en": "Now it is your turn. Start a two-week record today, with today’s payments.",
+        "id": "Sekarang giliranmu. Mulai catatan dua minggu hari ini, dengan pembayaran hari ini."
+      }
+    }
+  ],
+  "sources": "Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.",
+  "product": {
+    "en": "The Map",
+    "id": "The Map"
+  }
+}

@@ -696,6 +696,7 @@ body{transition:background-color .5s ease,color .5s ease}
 :root[data-theme="light"] .chip--gold{background:rgba(139,105,20,.1)}
 </style>
 <style id="pricingPremiumCss">
+#passFacts a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 /* premium pass: wider measure, serif display, the summit photograph behind Basecamp, picture cards for the editions */
 .wrap{max-width:1280px}
 h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.4rem,5vw,3.9rem);letter-spacing:-.005em;line-height:1.08}
@@ -1450,10 +1451,26 @@ document.querySelectorAll('.faq-item').forEach(function (item) {
     Object.keys(NAME).forEach(function (k) {
       if (!per.some(function (x) { return of(k, x); })) return;
       h += '<tr style="border-top:1px solid rgba(128,128,128,.25)"><td style="padding:8px;font-weight:' + (k === 'all' ? 800 : 600) + '" data-en="' + NAME[k][0] + '" data-id="' + NAME[k][1] + '">' + NAME[k][id ? 1 : 0] + '</td>';
-      per.forEach(function (x) { var p = of(k, x); h += '<td style="text-align:right;padding:8px">' + (p ? rp(p.amount) : '–') + '</td>'; });
+      /* under each price: what it comes to per day, and what a longer pass saves against the 30-day one (docs/25) */
+      per.forEach(function (x) {
+        var p = of(k, x), b30 = of(k, 30), sv = p && b30 && x > 30 ? Math.round((1 - (p.amount / p.days) / (b30.amount / b30.days)) * 100) : 0, d = p ? rp(Math.round(p.amount / p.days)) : '';
+        var en = 'about ' + d + ' a day' + (sv > 0 ? ' · save ' + sv + '%' : ''), idn = 'sekitar ' + d + ' per hari' + (sv > 0 ? ' · hemat ' + sv + '%' : '');
+        h += '<td style="text-align:right;padding:8px">' + (p ? rp(p.amount) + '<small class="lp-day" style="display:block;font-size:11.5px;font-weight:500;opacity:.75;white-space:nowrap" data-en="' + en + '" data-id="' + idn + '">' + (id ? idn : en) + '</small>' : '–') + '</td>';
+      });
       h += '</tr>';
     });
     tb.innerHTML = h; box.appendChild(tb);
+    /* what a buyer wants to know before paying: who is paid, the refund, what happens when a pass ends, where to ask */
+    var facts = mk('div', 'display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px 22px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(128,128,128,.25);font-size:13px;line-height:1.5');
+    facts.id = 'passFacts';
+    [['Who you pay', 'Siapa yang kamu bayar', 'Metanoia Labs. You pay by QRIS on a Midtrans payment page, and we never see your bank or wallet details.', 'Metanoia Labs. Kamu membayar lewat QRIS di halaman pembayaran Midtrans, dan kami tidak pernah melihat data bank atau dompetmu.'],
+     ['Refund', 'Pengembalian dana', 'In full, if you ask within 14 days of buying. Write to <a href="mailto:hello@metanoialabs.net">hello@metanoialabs.net</a> with the order number.', 'Penuh, jika kamu memintanya dalam 14 hari sejak membeli. Tulis ke <a href="mailto:hello@metanoialabs.net">hello@metanoialabs.net</a> dengan nomor pesanan.'],
+     ['When a pass ends', 'Saat paket berakhir', 'The lessons close until you choose another pass. Your progress, results and certificates stay saved. Nothing renews or charges by itself.', 'Pelajaran tertutup sampai kamu memilih paket lagi. Progres, hasil, dan sertifikatmu tetap tersimpan. Tidak ada yang diperpanjang atau ditagih otomatis.'],
+     ['Questions', 'Pertanyaan', '<a href="mailto:hello@metanoialabs.net">hello@metanoialabs.net</a>, the <a href="legal/terms">Terms</a> and the <a href="legal/privacy">Privacy Policy</a>.', '<a href="mailto:hello@metanoialabs.net">hello@metanoialabs.net</a>, <a href="legal/terms">Ketentuan</a>, dan <a href="legal/privacy">Kebijakan Privasi</a>.']
+    ].forEach(function (f) {
+      var c = mk('div'); c.appendChild(t(mk('b', 'display:block;margin-bottom:2px'), f[0], f[1])); c.appendChild(t(mk('span', 'color:var(--muted)'), f[2], f[3])); facts.appendChild(c);
+    });
+    box.appendChild(facts);
     var a = t(mk('a', 'display:inline-block;margin-top:14px;font-weight:700;color:var(--gold-text,#C9A84C)'), 'Choose a pass →', 'Pilih paket →'); a.href = 'purchases'; box.appendChild(a);
     banner.parentNode.insertBefore(box, banner.nextSibling);
     /* passes are on sale: the cards show their prices and lead to them */

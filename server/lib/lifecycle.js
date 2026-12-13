@@ -13,7 +13,9 @@
  * Pages route /api/mail/unsubscribe handles the links.
  */
 import { hmacHex, timingSafeEqual, sha256, newId, nowIso } from './http.js';
-import { sendMailBatch, unsubHeaders, weakestText, weeklyText, welcomeText, day7Text, examText, longDay } from './mail.js';
+import { sendMailBatch, unsubHeaders, weakestText, lessonText, offerText, weeklyText, welcomeText, day7Text, examText, longDay } from './mail.js';
+import { readBilling, provider, rupiah } from './billing.js';
+import { readFollowup } from './growth.js';
 import { resolveAccess, readLaunch } from './entitlements.js';
 import { dayIn, addDays } from './reminders.js';
 
@@ -21,6 +23,8 @@ export const LIFECYCLE_DAILY_CAP = 60;
 export const LIFECYCLE_MONTHLY_CAP = 2400;
 export const WEAKEST_AFTER_HOURS = 48;       // the follow-up goes out two to five days after the result
 export const WEAKEST_UNTIL_HOURS = 120;
+export const LESSON_AFTER_HOURS = 120, LESSON_UNTIL_HOURS = 192;   // the free lesson, five to eight days after the result
+export const OFFER_AFTER_HOURS = 216, OFFER_UNTIL_HOURS = 312;     // the offer, nine to thirteen days after the result
 export const WEEKLY_EVERY_DAYS = 7;
 export const RESULT_DAYS = 90;
 export const WELCOME_WITHIN_DAYS = 3;           // a confirmed account gets the welcome at the next morning run; older accounts never do
@@ -38,10 +42,10 @@ export const EXAMS = {
 };
 
 export const DIMS = {
-  ci: { en: 'Career Intelligence', id: 'Kecerdasan Karier', product: 'The Map', path: '/products/the-map/' },
-  ps: { en: 'Profile Strength', id: 'Kekuatan Profil', product: 'The Pack', path: '/products/the-pack/' },
-  ir: { en: 'Interview Readiness', id: 'Kesiapan Wawancara', product: 'The Rope', path: '/products/the-rope/' },
-  nc: { en: 'Network Capital', id: 'Modal Jaringan', product: 'The Route', path: '/products/the-route/' },
+  ci: { en: 'Career Intelligence', id: 'Kecerdasan Karier', product: 'The Map', path: '/products/the-map/', sample: true },
+  ps: { en: 'Profile Strength', id: 'Kekuatan Profil', product: 'The Pack', path: '/products/the-pack/', sample: true },
+  ir: { en: 'Interview Readiness', id: 'Kesiapan Wawancara', product: 'The Rope', path: '/products/the-rope/', sample: true },
+  nc: { en: 'Network Capital', id: 'Modal Jaringan', product: 'The Route', path: '/products/the-route/', sample: true },
   cm: { en: 'Career Mindset', id: 'Pola Pikir Karier', product: 'The Compass', path: '/products/the-compass/' }
 };
 const PRODUCTS = { 'the-map': 'The Map', 'the-pack': 'The Pack', 'the-route': 'The Route', 'the-compass': 'The Compass', 'the-rope': 'The Rope' };
@@ -170,13 +174,15 @@ const MEMBER = "u.id, u.email, u.name, u.locale, u.role, u.founding, u.created_a
  *   1. welcome   every member whose address is confirmed, once, within three days of joining (an account message)
  *   2. exam      the countdown a member asked for in the Test Lab: 30, 14, 7, 3 and 1 day before the exam
  *   3. weakest   Career Map follow-up two to five days after the result (marketing consent)
+ *      lesson    the free first lesson for that dimension, five to eight days after the result   } only when the owner has turned
+ *      offer     the all-access pass, nine to thirteen days after the result                      } the follow-ups on (docs/25)
  *   4. day7      the first-week note, seven to ten days after joining (opted in); it takes the place of the first weekly
  *   5. weekly    the weekly summary for members who opted in
  * The day's messages leave in one provider call (sendMailBatch) after a fixed number of database reads, whatever the
  * number of members, so the run stays inside the free plan's limits on requests per invocation.
  */
 export async function runLifecycle(env, { now = new Date(), site, dryRun = false } = {}) {
-  const out = { budget: null, welcome: 0, exam: 0, weakest: 0, day7: 0, weekly: 0, skipped: { consent: 0, sent: 0, budget: 0, failed: 0, stopped: 0 } };
+  const out = { budget: null, welcome: 0, exam: 0, weakest: 0, lesson: 0, offer: 0, day7: 0, weekly: 0, followup: false, skipped: { consent: 0, sent: 0, budget: 0, failed: 0, stopped: 0, covered: 0 } };
   if (!env.DB || !env.SESSION_SECRET) return { ...out, error: 'not configured' };
   site = (site || env.SITE_URL || 'https://metanoialabs.net').replace(/\/$/, '');
   const budget = await lifecycleBudget(env, now);
@@ -187,8 +193,8 @@ export async function runLifecycle(env, { now = new Date(), site, dryRun = false
   const today = dayIn(now);
 
   /* everything sent in the last month that a rule below looks at: kind → ref → latest moment */
-  const sent = { welcome: new Map(), exam: new Map(), weakest: new Map(), day7: new Map(), weekly: new Map() };
-  const log = await env.DB.prepare("SELECT kind, ref, MAX(created_at) AS at FROM mail_log WHERE kind IN ('welcome', 'exam', 'weakest', 'day7', 'weekly') AND status = 'sent' AND created_at > ? GROUP BY kind, ref").bind(iso(40 * DAY)).all();
+  const sent = { welcome: new Map(), exam: new Map(), weakest: new Map(), lesson: new Map(), offer: new Map(), day7: new Map(), weekly: new Map() };
+  const log = await env.DB.prepare("SELECT kind, ref, MAX(created_at) AS at FROM mail_log WHERE kind IN ('welcome', 'exam', 'weakest', 'lesson', 'offer', 'day7', 'weekly') AND status = 'sent' AND created_at > ? GROUP BY kind, ref").bind(iso(40 * DAY)).all();
   for (const r of log.results || []) if (sent[r.kind] && r.ref) sent[r.kind].set(r.ref, r.at);
 
   /* entitlement rows of everyone who joined in the last ten days (welcome and first week), in one read */
@@ -243,6 +249,47 @@ export async function runLifecycle(env, { now = new Date(), site, dryRun = false
     take('weakest', { to: r.email, ref: r.id, headers: unsubHeaders(unsubscribe), ...weakestText(l, { name: r.name, dim: d[l], score: w.score, product: d.product, productUrl: site + d.path, resultUrl, total: p.total, band: p.band, unsubscribe }) });
   }
 
+  /* 3b. the two follow-ups for people who finished the Career Map and hold no pass: the free first lesson of the product
+     for their weakest dimension, then the all-access pass. Same consent and one-click stop as the mail above. They go only
+     when the owner has turned them on in the admin page; the offer also needs passes on sale. */
+  const follow = await readFollowup(env).catch(() => ({ on: false }));
+  out.followup = !!follow.on;
+  if (follow.on) {
+    const from = iso(OFFER_UNTIL_HOURS * 3600000), to = iso(LESSON_AFTER_HOURS * 3600000);
+    const later = await env.DB.prepare("SELECT id, email, name, payload_json, consent_json, locale, created_at FROM leads WHERE kind = 'results' AND unsubscribed_at IS NULL AND created_at >= ? AND created_at <= ? ORDER BY created_at DESC").bind(from, to).all();
+    /* addresses that already paid for a pass, or that a campus or an employer covers */
+    const covered = new Set();
+    try {
+      const cr = await env.DB.prepare("SELECT DISTINCT u.email FROM leads l JOIN users u ON u.email = l.email JOIN entitlements e ON e.user_id = u.id WHERE l.kind = 'results' AND l.created_at >= ? AND e.status = 'active' AND (e.source LIKE 'order:%' OR e.plan = 'enterprise') AND (e.ends_at IS NULL OR e.ends_at > ?)").bind(from, now.toISOString()).all();
+      for (const r of cr.results || []) covered.add(r.email);
+    } catch (e) { /* before migration 0005 */ }
+    let pass = null;
+    try { const b = await readBilling(env); if (b.open && provider(env)) pass = b.plans.find(p => p.id === 'all-90' && p.active) || b.plans.find(p => p.product === 'all' && p.active) || null; } catch (e) {}
+    const seen = new Set();
+    for (const r of later.results || []) {
+      const hours = (now.getTime() - Date.parse(r.created_at)) / 3600000;
+      const kind = hours >= LESSON_AFTER_HOURS && hours < LESSON_UNTIL_HOURS ? 'lesson' : hours >= OFFER_AFTER_HOURS && hours <= OFFER_UNTIL_HOURS ? 'offer' : null;
+      if (!kind || seen.has(r.email)) continue;   /* the newest result of an address speaks for it */
+      seen.add(r.email);
+      if (kind === 'offer' && !pass) continue;
+      if (!consentMarketing(r.consent_json)) { out.skipped.consent++; continue; }
+      if (sent[kind].has(r.id)) { out.skipped.sent++; continue; }
+      if (covered.has(r.email)) { out.skipped.covered++; continue; }
+      let p = {}; try { p = JSON.parse(r.payload_json || '{}'); } catch (e) {}
+      const l = loc(r.locale);
+      const resultUrl = `${site}/career-map-assessment?result=${r.id}&sig=${await resultsSignature(env, r.id)}`;
+      const unsubscribe = await unsubscribeUrl(env, site, 'lead', r.id);
+      if (kind === 'lesson') {
+        const w = weakest(p.dims);
+        if (!w) { out.skipped.failed++; continue; }
+        const d = DIMS[w.key];
+        take('lesson', { to: r.email, ref: r.id, headers: unsubHeaders(unsubscribe), ...lessonText(l, { name: r.name, dim: d[l], product: d.product, sample: !!d.sample, lessonUrl: site + d.path + (d.sample ? '?sample=1&src=mail-lesson' : '?src=mail-lesson'), resultUrl, unsubscribe }) });
+      } else {
+        take('offer', { to: r.email, ref: r.id, headers: unsubHeaders(unsubscribe), ...offerText(l, { name: r.name, score: p.total != null && p.band ? `${p.total}/100, ${p.band}` : '', price: rupiah(pass.amount), perDay: rupiah(pass.amount / pass.days), days: pass.days, pricingUrl: site + '/pricing?src=mail-offer', resultUrl, unsubscribe }) });
+      }
+    }
+  }
+
   /* 4. first week: members who opted in, seven to ten days after joining, before any weekly summary */
   const optedIn = "u.marketing_opt_in = 1 AND u.unsubscribed_at IS NULL AND u.email_verified_at IS NOT NULL AND u.deletion_requested_at IS NULL AND u.role != 'admin'";
   const week1 = await env.DB.prepare(`SELECT ${MEMBER} WHERE ${optedIn} AND u.created_at >= ? AND u.created_at <= ? ORDER BY u.created_at`).bind(iso(DAY7_UNTIL_DAYS * DAY), iso(DAY7_FROM_DAYS * DAY)).all();
@@ -271,7 +318,7 @@ export async function runLifecycle(env, { now = new Date(), site, dryRun = false
   /* one provider call for the day; a rejected call sends nothing and logs nothing, so tomorrow's run tries the same messages again */
   const r = await sendMailBatch(env, queue.map(({ kind, ...m }) => ({ ...m, kind })), { cls: 'lifecycle' });
   if (!r.sent) {
-    for (const k of ['welcome', 'exam', 'weakest', 'day7', 'weekly']) out[k] = 0;
+    for (const k of ['welcome', 'exam', 'weakest', 'lesson', 'offer', 'day7', 'weekly']) out[k] = 0;
     out.skipped.failed += queue.length; out.left = budget.left; out.error = r.reason || 'not sent';
   }
   if (r.mock) out.mock = true;
@@ -296,13 +343,15 @@ export async function unsubscribe(env, kind, id) {
 }
 
 /* the three onboarding messages with sample values, for the admin page */
-export function lifecyclePreview(site, locale = 'en') {
+export function lifecyclePreview(site, locale = 'en', pass = { amount: 249000, days: 90 }) {
   site = (site || 'https://metanoialabs.net').replace(/\/$/, '');
   const loc = locale === 'id' ? 'id' : 'en', L = links(site), stop = site + '/api/mail/unsubscribe?k=exam&id=…';
   const name = 'Rani';
   return {
     welcome: { when: 'Once, at the first morning run after the address is confirmed', ...welcomeText(loc, { name, access: { kind: 'sample', pricingUrl: site + '/pricing' }, ...L }) },
     day7: { when: 'Seven days after joining, to members who opted in; it replaces the first weekly summary', ...day7Text(loc, { name, products: ['The Pack'], focus: { name: DIMS.ir[loc], score: 7, product: DIMS.ir.product, url: site + DIMS.ir.path }, access: { kind: 'sample', pricingUrl: site + '/pricing' }, examSet: false, ...L, unsubscribe: site + '/api/mail/unsubscribe?k=user&id=…' }) },
+    lesson: { when: 'Five to eight days after a Career Map result, to people who asked for e-mail about it and hold no pass', ...lessonText(loc, { name, dim: DIMS.ir[loc], product: DIMS.ir.product, sample: true, lessonUrl: site + DIMS.ir.path + '?sample=1&src=mail-lesson', resultUrl: site + '/career-map-assessment?result=…', unsubscribe: site + '/api/mail/unsubscribe?k=lead&id=…' }) },
+    offer: { when: 'Nine to thirteen days after the result, to the same people, while passes are on sale', ...offerText(loc, { name, score: '62/100, Building', price: rupiah(pass.amount), perDay: rupiah(pass.amount / pass.days), days: pass.days, pricingUrl: site + '/pricing?src=mail-offer', resultUrl: site + '/career-map-assessment?result=…', unsubscribe: site + '/api/mail/unsubscribe?k=lead&id=…' }) },
     exam: EXAM_STEPS.map(step => ({ when: step + (step === 1 ? ' day' : ' days') + ' before the exam', ...examText(loc, { name, exam: EXAMS.skd[loc], official: true, date: longDay(addDays(dayIn(), step), loc), days: step, step, labUrl: L.labUrl, stop }) }))
   };
 }

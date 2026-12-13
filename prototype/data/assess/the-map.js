@@ -4211,5 +4211,793 @@ window.MT_ASSESS['the-map'] = {
    },
    "min": 25
   }
+ },
+ "7": {
+  "minutes": 16,
+  "blueprint": [
+   {
+    "lesson": "7.1",
+    "h": {
+     "en": "Critical Thinking: Claims, Reasons and Evidence",
+     "id": "Berpikir Kritis: Klaim, Alasan, dan Bukti"
+    },
+    "sub": {
+     "en": "Claim, reason, evidence and assumption; the evidence ladder; three rival explanations; the two-minute source check.",
+     "id": "Klaim, alasan, bukti, dan asumsi; tangga bukti; tiga penjelasan tandingan; periksa sumber dalam dua menit."
+    }
+   },
+   {
+    "lesson": "7.2",
+    "h": {
+     "en": "Thinking Traps: Where Your Own Judgement Slips",
+     "id": "Jebakan Berpikir: Saat Penilaianmu Sendiri Keliru"
+    },
+    "sub": {
+     "en": "Six traps and their sentences, the base rate, the “start today?” test, the pre-mortem.",
+     "id": "Enam jebakan dan kalimat khasnya, angka rata-rata, uji “kalau mulai hari ini?”, pra-mortem."
+    }
+   },
+   {
+    "lesson": "7.3",
+    "h": {
+     "en": "Decisions You Can Stand By",
+     "id": "Keputusan yang Bisa Kamu Pertanggungjawabkan"
+    },
+    "sub": {
+     "en": "Easy or hard to undo, the decision date, values and the regret test, the decision record, process and outcome.",
+     "id": "Mudah atau sulit dibatalkan, tanggal keputusan, nilai hidup dan uji penyesalan, catatan keputusan, proses dan hasil."
+    }
+   },
+   {
+    "lesson": "7.4",
+    "h": {
+     "en": "Self-Discipline: Following Through",
+     "id": "Disiplin Diri: Tetap Mengerjakan"
+    },
+    "sub": {
+     "en": "The if-then plan, the two-minute start, friction, putting things off, the restart rule.",
+     "id": "Rencana “kalau-maka”, mulai dua menit, hambatan, kebiasaan menunda, aturan kembali."
+    }
+   }
+  ],
+  "mcq": [
+   {
+    "type": "know",
+    "lesson": "7.1",
+    "q": {
+     "en": "In “sales fell because of the new page; they dropped the week it launched”, what is the unstated assumption?",
+     "id": "Dalam kalimat “penjualan turun karena halaman baru; angkanya turun pada minggu halaman itu diluncurkan”, apa asumsi yang tidak diucapkan?"
+    },
+    "opts": [
+     {
+      "en": "That sales fell",
+      "id": "Bahwa penjualan turun"
+     },
+     {
+      "en": "That nothing else changed that week",
+      "id": "Bahwa tidak ada hal lain yang berubah pada minggu itu"
+     },
+     {
+      "en": "That the page is new",
+      "id": "Bahwa halamannya baru"
+     },
+     {
+      "en": "That the report exists",
+      "id": "Bahwa laporannya ada"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "The reason supports the claim only if nothing else changed. That is the part to test first, with one question: what else changed that week?",
+     "id": "Alasan itu baru mendukung klaimnya kalau tidak ada hal lain yang berubah. Bagian itulah yang diuji lebih dulu, dengan satu pertanyaan: minggu itu, apa lagi yang berubah?"
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "7.1",
+    "q": {
+     "en": "A course page shows twelve glowing testimonials. On which rung of the evidence ladder does this stand, and what would move it up?",
+     "id": "Halaman sebuah kursus menampilkan dua belas testimoni yang memuji. Bukti ini berada di anak tangga mana, dan apa yang bisa menaikkannya?"
+    },
+    "opts": [
+     {
+      "en": "The top rung; nothing more is needed",
+      "id": "Anak tangga teratas; tidak perlu apa-apa lagi"
+     },
+     {
+      "en": "Chosen stories; a number with its base, such as how many of all participants finished and found work",
+      "id": "Cerita pilihan; angka dengan pembandingnya, misalnya berapa dari seluruh peserta yang lulus dan mendapat kerja"
+     },
+     {
+      "en": "One story; a longer testimonial",
+      "id": "Satu cerita; testimoni yang lebih panjang"
+     },
+     {
+      "en": "A fair comparison; more photos",
+      "id": "Perbandingan yang adil; lebih banyak foto"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "Testimonials are stories chosen by the teller. A figure for all participants, with its base, is the next rung.",
+     "id": "Testimoni adalah cerita yang dipilih oleh yang bercerita. Angka untuk seluruh peserta, lengkap dengan pembandingnya, adalah anak tangga berikutnya."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "7.1",
+    "q": {
+     "en": "A message asks you to forward a “government aid registration link” to ten contacts before midnight. What is the first move of the two-minute source check?",
+     "id": "Sebuah pesan memintamu meneruskan “tautan pendaftaran bantuan pemerintah” ke sepuluh kontak sebelum tengah malam. Apa langkah pertama dalam periksa sumber dua menit?"
+    },
+    "opts": [
+     {
+      "en": "Open the link to see if it looks official",
+      "id": "Membuka tautannya untuk melihat apakah tampak resmi"
+     },
+     {
+      "en": "Forward it, in case it is real",
+      "id": "Meneruskannya, siapa tahu benar"
+     },
+     {
+      "en": "Leave the message and look for the programme on the ministry’s own site",
+      "id": "Meninggalkan pesannya dan mencari program itu di situs resmi kementeriannya"
+     },
+     {
+      "en": "Ask the group whether it is real",
+      "id": "Bertanya di grup apakah ini benar"
+     }
+    ],
+    "correct": 2,
+    "expl": {
+     "en": "The check happens outside the message. A deadline of midnight and a request to forward are both pressure, which is a reason to slow down.",
+     "id": "Pemeriksaan dilakukan di luar pesan itu. Tenggat tengah malam dan permintaan untuk meneruskan sama-sama merupakan desakan, dan itu alasan untuk melambat."
+    }
+   },
+   {
+    "type": "know",
+    "lesson": "7.2",
+    "q": {
+     "en": "Which sentence is the sign of the “too much already spent” trap?",
+     "id": "Kalimat mana yang menjadi tanda jebakan “sayang, sudah telanjur”?"
+    },
+    "opts": [
+     {
+      "en": "“See? I knew it.”",
+      "id": "“Tuh, kan? Sudah kuduga.”"
+     },
+     {
+      "en": "“I’ve come too far to stop.”",
+      "id": "“Sudah sejauh ini, sayang kalau berhenti.”"
+     },
+     {
+      "en": "“Two weeks is plenty.”",
+      "id": "“Dua minggu pasti cukup.”"
+     },
+     {
+      "en": "“I know someone who…”",
+      "id": "“Aku kenal orang yang…”"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "Past cost is spent whichever way you choose. The countermove is “knowing what I know now, would I start this today?”.",
+     "id": "Biaya yang sudah keluar tidak akan kembali, apa pun pilihanmu. Penangkalnya: “dengan yang kuketahui sekarang, apakah aku akan memulainya hari ini?”."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "7.2",
+    "q": {
+     "en": "Dina plans to finish her thesis in three months. Most students in her department take seven. What does “base rate first” ask her to do?",
+     "id": "Dina berencana menyelesaikan skripsinya dalam tiga bulan. Kebanyakan mahasiswa di jurusannya butuh tujuh bulan. Apa yang diminta “angka rata-rata lebih dulu”?"
+    },
+    "opts": [
+     {
+      "en": "Ignore the others; she is more motivated",
+      "id": "Mengabaikan yang lain; ia lebih termotivasi"
+     },
+     {
+      "en": "Start from seven months and adjust only for what is truly different about her situation",
+      "id": "Berangkat dari tujuh bulan, lalu menyesuaikan hanya untuk hal yang memang berbeda pada situasinya"
+     },
+     {
+      "en": "Plan for fourteen months to be safe",
+      "id": "Merencanakan empat belas bulan supaya aman"
+     },
+     {
+      "en": "Stop planning",
+      "id": "Berhenti merencanakan"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "The usual figure is the starting point. If she cannot name a reason for being faster, she should plan for the usual number.",
+     "id": "Angka yang umum adalah titik awalnya. Kalau Dina tidak bisa menyebut alasan kenapa ia lebih cepat, ia perlu merencanakan berdasarkan angka umum."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "7.2",
+    "q": {
+     "en": "A team is about to launch a campus event. Which instruction runs a pre-mortem correctly?",
+     "id": "Sebuah tim akan mengadakan acara kampus. Arahan mana yang menjalankan pra-mortem dengan benar?"
+    },
+    "opts": [
+     {
+      "en": "“Does anyone see any risks?”",
+      "id": "“Ada yang melihat risikonya?”"
+     },
+     {
+      "en": "“It is the day after, and the event failed. Each of you write three reasons why.”",
+      "id": "“Anggap sekarang sehari setelah acara, dan acaranya gagal. Masing-masing tulis tiga penyebabnya.”"
+     },
+     {
+      "en": "“Let’s list what will go well.”",
+      "id": "“Ayo daftar apa saja yang akan berjalan lancar.”"
+     },
+     {
+      "en": "“We’ll review it afterwards.”",
+      "id": "“Nanti kita evaluasi setelahnya.”"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "Assuming the failure has happened turns people from defenders into explainers. The session counts only if it changes one thing in the plan.",
+     "id": "Menganggap kegagalan sudah terjadi mengubah orang dari pembela rencana menjadi pencari penyebab. Sesi ini baru berarti kalau mengubah satu hal dalam rencana."
+    }
+   },
+   {
+    "type": "know",
+    "lesson": "7.3",
+    "q": {
+     "en": "How should the time you give a decision be set?",
+     "id": "Bagaimana menentukan waktu yang layak diberikan untuk sebuah keputusan?"
+    },
+    "opts": [
+     {
+      "en": "By how important it feels",
+      "id": "Dari seberapa penting rasanya"
+     },
+     {
+      "en": "By how hard it would be to undo",
+      "id": "Dari seberapa sulit keputusan itu dibatalkan"
+     },
+     {
+      "en": "By how many people have an opinion",
+      "id": "Dari berapa banyak orang yang punya pendapat"
+     },
+     {
+      "en": "The same for all decisions",
+      "id": "Sama untuk semua keputusan"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "Easy-to-undo choices are decided fast and adjusted. Hard-to-undo ones get a date, criteria, a second opinion and a record.",
+     "id": "Pilihan yang mudah dibatalkan diputuskan dengan cepat lalu disesuaikan. Pilihan yang sulit dibatalkan diberi tanggal, kriteria, pendapat kedua, dan catatan."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "7.3",
+    "q": {
+     "en": "Two offers score almost the same on Lia’s weighted table. What does the lesson suggest next?",
+     "id": "Dua tawaran mendapat nilai yang hampir sama di tabel kriteria berbobot milik Lia. Apa saran pelajaran ini selanjutnya?"
+    },
+    "opts": [
+     {
+      "en": "Add criteria until one wins clearly",
+      "id": "Menambah kriteria sampai salah satu menang jelas"
+     },
+     {
+      "en": "Ask which fits the values she has ranked, and which she would regret not trying a year from now",
+      "id": "Bertanya mana yang sesuai dengan nilai hidup yang sudah ia urutkan, dan mana yang akan ia sesali setahun lagi kalau tidak dicoba"
+     },
+     {
+      "en": "Wait for a third offer",
+      "id": "Menunggu tawaran ketiga"
+     },
+     {
+      "en": "Let her parents choose",
+      "id": "Membiarkan orang tuanya yang memilih"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "A tie means both are acceptable and the rest is about her. Values and the one-year regret test settle it; if they do not, either choice is fine.",
+     "id": "Nilai yang seimbang berarti keduanya layak, dan sisanya menyangkut dirinya. Nilai hidup dan uji penyesalan satu tahun yang memutuskan; kalau belum juga, pilihan mana pun boleh."
+    }
+   },
+   {
+    "type": "know",
+    "lesson": "7.3",
+    "q": {
+     "en": "Why is a decision record written before the outcome is known?",
+     "id": "Kenapa catatan keputusan ditulis sebelum hasilnya diketahui?"
+    },
+    "opts": [
+     {
+      "en": "To prove you were right",
+      "id": "Untuk membuktikan bahwa kamu benar"
+     },
+     {
+      "en": "So the decision can later be judged by how it was made, apart from luck",
+      "id": "Supaya kelak keputusan itu bisa dinilai dari cara pengambilannya, terpisah dari faktor keberuntungan"
+     },
+     {
+      "en": "Because employers ask for it",
+      "id": "Karena diminta perusahaan"
+     },
+     {
+      "en": "To avoid ever changing your mind",
+      "id": "Supaya tidak pernah berubah pikiran"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "Good decisions can end badly and careless ones can get lucky. The record shows what you knew and why you chose, so the review is fair.",
+     "id": "Keputusan yang baik bisa berakhir buruk, dan keputusan yang asal bisa saja beruntung. Catatan itu memperlihatkan apa yang kamu ketahui dan kenapa kamu memilih, sehingga tinjauannya adil."
+    }
+   },
+   {
+    "type": "know",
+    "lesson": "7.4",
+    "q": {
+     "en": "What makes an if-then plan work?",
+     "id": "Apa yang membuat rencana “kalau-maka” efektif?"
+    },
+    "opts": [
+     {
+      "en": "A strong feeling of motivation when writing it",
+      "id": "Rasa termotivasi yang kuat saat menulisnya"
+     },
+     {
+      "en": "It ties the first small action to an event that already happens, so no decision is needed at the moment",
+      "id": "Rencana itu mengaitkan tindakan kecil pertama dengan kejadian yang memang sudah terjadi, sehingga tidak perlu memutuskan lagi saat itu"
+     },
+     {
+      "en": "It sets a very ambitious target",
+      "id": "Rencana itu menetapkan target yang sangat ambisius"
+     },
+     {
+      "en": "It is written every morning",
+      "id": "Rencana itu ditulis setiap pagi"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "The decision is made once, on a clear day. At the moment of starting there is nothing left to choose.",
+     "id": "Keputusannya dibuat satu kali, pada hari ketika pikiranmu jernih. Saat memulai, tidak ada lagi yang perlu dipilih."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "7.4",
+    "q": {
+     "en": "Reza wants to read for his exam each evening but ends up on his phone. Which change follows the lesson?",
+     "id": "Reza ingin belajar untuk ujiannya setiap malam, tetapi akhirnya bermain ponsel. Perubahan mana yang sesuai dengan pelajaran ini?"
+    },
+    "opts": [
+     {
+      "en": "Decide to try harder",
+      "id": "Bertekad untuk berusaha lebih keras"
+     },
+     {
+      "en": "Leave the book open on the desk and charge the phone in another room",
+      "id": "Membiarkan bukunya terbuka di meja dan mengisi daya ponsel di ruangan lain"
+     },
+     {
+      "en": "Study for four hours on Sunday instead",
+      "id": "Menggantinya dengan belajar empat jam pada hari Minggu"
+     },
+     {
+      "en": "Delete all his apps for good",
+      "id": "Menghapus semua aplikasinya untuk selamanya"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "It takes friction out of the work and puts it into the distraction. Nothing in it relies on willpower in the evening.",
+     "id": "Cara itu mengurangi hambatan untuk belajar dan menambah hambatan untuk gangguan. Tidak ada yang bergantung pada tekad di malam hari."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "7.4",
+    "q": {
+     "en": "After two weeks of daily practice, Wulan misses Thursday. What does the restart rule say about Friday?",
+     "id": "Setelah dua minggu berlatih setiap hari, Wulan absen pada hari Kamis. Apa kata aturan kembali tentang hari Jumat?"
+    },
+    "opts": [
+     {
+      "en": "Do double to make up",
+      "id": "Mengerjakan dua kali lipat untuk mengganti"
+     },
+     {
+      "en": "Do Friday’s session as planned, at the small size if needed, with no make-up",
+      "id": "Mengerjakan sesi hari Jumat sesuai rencana, dengan ukuran kecil kalau perlu, tanpa sesi pengganti"
+     },
+     {
+      "en": "Take the weekend off and restart on Monday",
+      "id": "Libur akhir pekan dan mulai lagi hari Senin"
+     },
+     {
+      "en": "Choose a different habit",
+      "id": "Memilih kebiasaan lain"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "One miss is an event; two in a row starts a different habit. The next slot at a size she will really do keeps the practice alive.",
+     "id": "Absen sekali itu kejadian biasa; dua kali berturut-turut memulai kebiasaan yang lain. Jadwal berikutnya dengan ukuran yang benar-benar ia kerjakan menjaga latihannya tetap hidup."
+    }
+   }
+  ],
+  "reflect": {
+   "prompt": {
+    "en": "Write your Module 7 page in four parts. (1) One claim you repeated recently without checking: take it apart into claim, reason, evidence and assumption, and say which rung of the evidence ladder it stands on. (2) The thinking trap you fall into most, the sentence it speaks in, and the countermove you will use. (3) A decision record, in five lines, for one hard-to-undo decision you face or recently made, with its review date. (4) One commitment as an if-then plan, with its two-minute start, one change to the room, and your restart rule.",
+    "id": "Tulis halaman Modul 7 milikmu dalam empat bagian. (1) Satu klaim yang baru-baru ini kamu teruskan tanpa diperiksa: urai menjadi klaim, alasan, bukti, dan asumsi, lalu sebutkan klaim itu berdiri di anak tangga bukti yang mana. (2) Jebakan berpikir yang paling sering kamu alami, kalimat khasnya, dan penangkal yang akan kamu pakai. (3) Catatan keputusan, dalam lima baris, untuk satu keputusan sulit dibatalkan yang sedang kamu hadapi atau baru kamu ambil, lengkap dengan tanggal tinjauannya. (4) Satu komitmen dalam bentuk rencana “kalau-maka”, dengan mulai dua menitnya, satu perubahan pada lingkunganmu, dan aturan kembalimu."
+   },
+   "guide": [
+    {
+     "en": "Part 1 should quote the claim as you said it and name the missing evidence honestly.",
+     "id": "Bagian 1 sebaiknya mengutip klaim itu persis seperti yang kamu ucapkan, dan menyebut dengan jujur bukti yang belum ada."
+    },
+    {
+     "en": "Part 2 should use a real choice from the last three months, not a general tendency.",
+     "id": "Bagian 2 sebaiknya memakai pilihan nyata dari tiga bulan terakhir, bukan kecenderungan umum."
+    },
+    {
+     "en": "Part 3 needs all five lines, including what you did not know.",
+     "id": "Bagian 3 perlu memuat kelima baris, termasuk hal yang belum kamu ketahui."
+    },
+    {
+     "en": "Part 4 should start from an event that already happens in your day, not a clock time.",
+     "id": "Bagian 4 sebaiknya berangkat dari kejadian yang memang sudah ada dalam harimu, bukan dari jam."
+    }
+   ],
+   "min": 120
+  }
+ },
+ "8": {
+  "minutes": 14,
+  "blueprint": [
+   {
+    "lesson": "8.1",
+    "h": {
+     "en": "Know Your Numbers",
+     "id": "Kenali Angkamu"
+    },
+    "sub": {
+     "en": "Gross and take-home pay, the two-week record, the four-part plan, saving on payday, three spending tests.",
+     "id": "Gaji kotor dan gaji bersih, catatan dua minggu, rencana empat bagian, menabung pada hari gajian, tiga uji belanja."
+    }
+   },
+   {
+    "lesson": "8.2",
+    "h": {
+     "en": "Save First",
+     "id": "Menabung Lebih Dulu"
+    },
+    "sub": {
+     "en": "The emergency fund, money matched to time, inflation and compounding, four rules before any product.",
+     "id": "Dana darurat, uang yang dicocokkan dengan waktu, inflasi dan bunga berbunga, empat aturan sebelum produk apa pun."
+    }
+   },
+   {
+    "lesson": "8.3",
+    "h": {
+     "en": "Borrow Carefully",
+     "id": "Berutang dengan Hati-Hati"
+    },
+    "sub": {
+     "en": "The total repaid, three questions and the ceiling, the order out of debt, five signs of a scam.",
+     "id": "Total yang dibayar, tiga pertanyaan dan batas atas, urutan keluar dari utang, lima tanda penipuan."
+    }
+   }
+  ],
+  "mcq": [
+   {
+    "type": "know",
+    "lesson": "8.1",
+    "q": {
+     "en": "Which of these should a monthly plan be built on?",
+     "id": "Rencana bulanan sebaiknya disusun berdasarkan yang mana?"
+    },
+    "opts": [
+     {
+      "en": "Gross pay in the offer letter",
+      "id": "Gaji kotor di surat penawaran"
+     },
+     {
+      "en": "Regular take-home pay, without bonus or overtime",
+      "id": "Gaji bersih yang rutin, tanpa bonus atau lembur"
+     },
+     {
+      "en": "Take-home pay plus the expected bonus",
+      "id": "Gaji bersih ditambah bonus yang diharapkan"
+     },
+     {
+      "en": "Last year’s spending",
+      "id": "Pengeluaran tahun lalu"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "Only what reliably reaches the account can be planned on. Irregular income goes to the future part when it arrives.",
+     "id": "Hanya jumlah yang pasti masuk ke rekening yang bisa direncanakan. Penghasilan tidak rutin masuk ke bagian masa depan saat diterima."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "8.1",
+    "q": {
+     "en": "Nisa’s take-home pay is Rp 5,000,000. Needs are Rp 2,900,000, giving Rp 400,000 and wants Rp 1,200,000. What is left for the future part, and what should she do with it on payday?",
+     "id": "Gaji bersih Nisa Rp 5.000.000. Kebutuhannya Rp 2.900.000, pemberian Rp 400.000, dan keinginan Rp 1.200.000. Berapa sisa untuk bagian masa depan, dan apa yang sebaiknya ia lakukan pada hari gajian?"
+    },
+    "opts": [
+     {
+      "en": "Rp 500,000; leave it in the spending account",
+      "id": "Rp 500.000; dibiarkan di rekening belanja"
+     },
+     {
+      "en": "Rp 500,000; move it automatically to a separate account",
+      "id": "Rp 500.000; dipindahkan otomatis ke rekening terpisah"
+     },
+     {
+      "en": "Rp 900,000; spend it at month end",
+      "id": "Rp 900.000; dibelanjakan di akhir bulan"
+     },
+     {
+      "en": "Nothing is left",
+      "id": "Tidak ada sisa"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "5,000,000 − 2,900,000 − 400,000 − 1,200,000 = 500,000, which is 10% of her pay. Moving it on payday is what makes it saving and not leftovers.",
+     "id": "5.000.000 − 2.900.000 − 400.000 − 1.200.000 = 500.000, yaitu 10% dari gajinya. Memindahkannya pada hari gajian itulah yang menjadikannya tabungan, bukan sisa."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "8.1",
+    "q": {
+     "en": "Fajar gets a raise of Rp 800,000 a month. What does the raise rule suggest?",
+     "id": "Gaji Fajar naik Rp 800.000 sebulan. Apa saran aturan kenaikan gaji?"
+    },
+    "opts": [
+     {
+      "en": "Upgrade his kos, since he can afford it now",
+      "id": "Pindah ke kos yang lebih bagus, karena sekarang ia mampu"
+     },
+     {
+      "en": "Send Rp 400,000 of it to the future part before his spending adjusts",
+      "id": "Mengirim Rp 400.000 dari kenaikan itu ke bagian masa depan sebelum pengeluarannya ikut naik"
+     },
+     {
+      "en": "Keep everything the same and ignore the raise",
+      "id": "Membiarkan semuanya tetap dan mengabaikan kenaikan itu"
+     },
+     {
+      "en": "Spend it all on wants for three months first",
+      "id": "Menghabiskannya untuk keinginan selama tiga bulan dulu"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "Half of every raise goes to the future. He still feels the other half, and his saving rate rises without effort.",
+     "id": "Separuh dari setiap kenaikan masuk ke masa depan. Fajar tetap menikmati separuh lainnya, dan porsi tabungannya naik tanpa usaha tambahan."
+    }
+   },
+   {
+    "type": "know",
+    "lesson": "8.2",
+    "q": {
+     "en": "What is an emergency fund sized on?",
+     "id": "Besar dana darurat dihitung dari apa?"
+    },
+    "opts": [
+     {
+      "en": "Three to six months of salary",
+      "id": "Gaji tiga sampai enam bulan"
+     },
+     {
+      "en": "Three to six months of essential costs",
+      "id": "Biaya pokok tiga sampai enam bulan"
+     },
+     {
+      "en": "The price of the most expensive thing you own",
+      "id": "Harga barang termahal yang kamu miliki"
+     },
+     {
+      "en": "Whatever is left each month",
+      "id": "Berapa pun sisa setiap bulan"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "It covers what you cannot stop paying: the needs and giving parts of the plan. One month is the first milestone.",
+     "id": "Dana ini menutup hal yang tidak bisa berhenti kamu bayar: bagian kebutuhan dan pemberian dalam rencanamu. Satu bulan adalah target pertamanya."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "8.2",
+    "q": {
+     "en": "Hana is saving Rp 9,000,000 for a certification exam in nine months. Where does this money belong?",
+     "id": "Hana menabung Rp 9.000.000 untuk ujian sertifikasi sembilan bulan lagi. Di mana sebaiknya uang ini disimpan?"
+    },
+    "opts": [
+     {
+      "en": "In shares, so it grows",
+      "id": "Di saham, supaya bertumbuh"
+     },
+     {
+      "en": "Somewhere safe and reachable, because she needs all of it on a known date",
+      "id": "Di tempat yang aman dan mudah dicairkan, karena ia membutuhkan seluruhnya pada tanggal yang sudah pasti"
+     },
+     {
+      "en": "Mixed with her emergency fund",
+      "id": "Digabung dengan dana daruratnya"
+     },
+     {
+      "en": "In a friend’s business",
+      "id": "Di usaha milik temannya"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "Within a year, what matters is that the full amount is there on the day. Rp 1,000,000 a month into a separate, safe place does it.",
+     "id": "Dalam waktu kurang dari setahun, yang penting adalah jumlahnya utuh pada hari dibutuhkan. Rp 1.000.000 sebulan ke tempat terpisah yang aman sudah cukup."
+    }
+   },
+   {
+    "type": "know",
+    "lesson": "8.2",
+    "q": {
+     "en": "Prices rise about 4% a year. What happens to Rp 100 million kept at no interest for ten years?",
+     "id": "Harga naik sekitar 4% setahun. Apa yang terjadi pada uang Rp 100 juta yang disimpan tanpa bunga selama sepuluh tahun?"
+    },
+    "opts": [
+     {
+      "en": "It is still Rp 100 million and buys the same",
+      "id": "Tetap Rp 100 juta dan daya belinya sama"
+     },
+     {
+      "en": "It is still Rp 100 million and buys about a third less",
+      "id": "Tetap Rp 100 juta, tetapi daya belinya turun sekitar sepertiga"
+     },
+     {
+      "en": "It becomes Rp 148 million",
+      "id": "Menjadi Rp 148 juta"
+     },
+     {
+      "en": "It becomes Rp 60 million",
+      "id": "Menjadi Rp 60 juta"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "The number does not change; what it buys does. What cost Rp 100 million now costs about Rp 148 million.",
+     "id": "Angkanya tidak berubah; yang berubah adalah daya belinya. Barang yang dulu Rp 100 juta kini berharga sekitar Rp 148 juta."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "8.3",
+    "q": {
+     "en": "A Rp 3,000,000 item is offered at “Rp 330,000 a month for 12 months”. What is the total repaid, and the extra cost?",
+     "id": "Barang seharga Rp 3.000.000 ditawarkan dengan “Rp 330.000 sebulan selama 12 bulan”. Berapa total yang dibayar, dan berapa biaya tambahannya?"
+    },
+    "opts": [
+     {
+      "en": "Rp 3,330,000; Rp 330,000 more",
+      "id": "Rp 3.330.000; lebih mahal Rp 330.000"
+     },
+     {
+      "en": "Rp 3,960,000; Rp 960,000 more (32%)",
+      "id": "Rp 3.960.000; lebih mahal Rp 960.000 (32%)"
+     },
+     {
+      "en": "Rp 3,000,000; nothing more",
+      "id": "Rp 3.000.000; tidak ada tambahan"
+     },
+     {
+      "en": "It cannot be worked out",
+      "id": "Tidak bisa dihitung"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "330,000 × 12 = 3,960,000. Deciding on that total, not on the monthly figure, is the first rule of borrowing.",
+     "id": "330.000 × 12 = 3.960.000. Memutuskan berdasarkan total itu, bukan angka bulanannya, adalah aturan pertama dalam berutang."
+    }
+   },
+   {
+    "type": "know",
+    "lesson": "8.3",
+    "q": {
+     "en": "What is the common ceiling for all instalments together?",
+     "id": "Berapa batas atas yang umum untuk jumlah semua cicilan?"
+    },
+    "opts": [
+     {
+      "en": "About 30% of take-home pay",
+      "id": "Sekitar 30% gaji bersih"
+     },
+     {
+      "en": "About 60% of take-home pay",
+      "id": "Sekitar 60% gaji bersih"
+     },
+     {
+      "en": "Whatever the lender approves",
+      "id": "Berapa pun yang disetujui pemberi pinjaman"
+     },
+     {
+      "en": "There is no ceiling if the rate is low",
+      "id": "Tidak ada batas kalau bunganya rendah"
+     }
+    ],
+    "correct": 0,
+    "expl": {
+     "en": "A lender’s approval measures their risk, not your comfort. Under about 30% leaves room for a bad month; lower is safer.",
+     "id": "Persetujuan pemberi pinjaman mengukur risiko mereka, bukan kenyamananmu. Di bawah sekitar 30% masih menyisakan ruang untuk bulan yang buruk; makin rendah makin aman."
+    }
+   },
+   {
+    "type": "scen",
+    "lesson": "8.3",
+    "q": {
+     "en": "A friend invites you to an “investment group”: 15% a month, guaranteed, first payouts already received, and a bonus for each person you bring. What is this?",
+     "id": "Seorang teman mengajakmu bergabung dengan “grup investasi”: 15% sebulan, dijamin, pembayaran pertama sudah diterima, dan ada bonus untuk setiap orang yang kamu ajak. Apa sebenarnya ini?"
+    },
+    "opts": [
+     {
+      "en": "A high-growth investment",
+      "id": "Investasi dengan pertumbuhan tinggi"
+     },
+     {
+      "en": "A scheme that pays earlier members with later members’ money",
+      "id": "Skema yang membayar anggota lama dengan uang anggota baru"
+     },
+     {
+      "en": "A bank product",
+      "id": "Produk bank"
+     },
+     {
+      "en": "A safe way to build an emergency fund",
+      "id": "Cara aman membangun dana darurat"
+     }
+    ],
+    "correct": 1,
+    "expl": {
+     "en": "A guaranteed high return, proof by early payouts and a reward for recruiting are the signs. The payouts last only while new money arrives.",
+     "id": "Imbal hasil tinggi yang dijamin, bukti berupa pembayaran awal, dan imbalan untuk merekrut adalah tandanya. Pembayaran itu hanya bertahan selama ada uang baru yang masuk."
+    }
+   }
+  ],
+  "reflect": {
+   "prompt": {
+    "en": "Write your Module 8 page in three parts. (1) Your four-part plan: your regular take-home pay (or allowance), the amount and share for needs, wants, future and giving, the date your saving moves, and your weekly allowance. (2) Your savings ladder: your essential monthly costs, the first milestone of your emergency fund with its date, and one goal with a name, an amount and a date. (3) One borrowing decision, real or likely: the total repaid, your answers to the three questions, and what you will do instead if the answer is no.",
+    "id": "Tulis halaman Modul 8 milikmu dalam tiga bagian. (1) Rencana empat bagianmu: gaji bersih rutin (atau uang sakumu), jumlah dan porsi untuk kebutuhan, keinginan, masa depan, dan pemberian, tanggal tabunganmu dipindahkan, serta jatah mingguanmu. (2) Tangga tabunganmu: biaya pokok bulananmu, target pertama dana daruratmu beserta tanggalnya, dan satu tujuan yang punya nama, jumlah, dan tanggal. (3) Satu keputusan berutang, yang nyata atau yang mungkin terjadi: total yang dibayar, jawabanmu atas tiga pertanyaan, dan apa yang akan kamu lakukan kalau jawabannya tidak."
+   },
+   "guide": [
+    {
+     "en": "Part 1 should add up exactly to your take-home pay.",
+     "id": "Jumlah di Bagian 1 sebaiknya persis sama dengan gaji bersihmu."
+    },
+    {
+     "en": "Part 2 should size the fund on essential costs, not on salary.",
+     "id": "Bagian 2 sebaiknya menghitung dana darurat dari biaya pokok, bukan dari gaji."
+    },
+    {
+     "en": "Part 3 should show the multiplication, not only the conclusion.",
+     "id": "Bagian 3 sebaiknya menunjukkan hitungannya, bukan hanya kesimpulannya."
+    }
+   ],
+   "min": 120
+  }
  }
 };

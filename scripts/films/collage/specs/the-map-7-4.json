@@ -1,0 +1,257 @@
+{
+  "id": "map-7-4-follow-through",
+  "lesson": "7.4",
+  "seed": 174,
+  "title": {
+    "en": "*Follow through*: a plan for the day you do not feel like it",
+    "id": "*Tetap mengerjakan*: rencana untuk hari ketika kamu sedang tidak ingin"
+  },
+  "places": {
+    "start": {
+      "en": "A tired evening",
+      "id": "Malam yang melelahkan"
+    },
+    "goal": {
+      "en": "A ticked day",
+      "id": "Hari yang tercentang"
+    },
+    "sea": {
+      "en": "Later",
+      "id": "Nanti saja"
+    },
+    "dot": {
+      "en": "Wednesday, 7:40 p.m.",
+      "id": "Rabu, 19.40"
+    }
+  },
+  "figs": [
+    {
+      "kind": "title",
+      "vtt": {
+        "en": "Follow through: a plan for the day you do not feel like it.",
+        "id": "Tetap mengerjakan: rencana untuk hari ketika kamu sedang tidak ingin."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "clock",
+      "label": {
+        "en": "Wednesday, 7:40 p.m.",
+        "id": "Rabu, 19.40"
+      },
+      "note": {
+        "en": "late. tired. a bad day.",
+        "id": "terlambat. lelah. hari yang buruk."
+      },
+      "card": {
+        "en": "Sinta gets home *late*.",
+        "id": "Sinta pulang *terlambat*."
+      },
+      "vtt": {
+        "en": "Wednesday, twenty to eight. Sinta gets home late after a bad day. Tonight is a study night for her certification.",
+        "id": "Rabu, pukul delapan kurang dua puluh. Sinta pulang terlambat setelah hari yang buruk. Malam ini jadwalnya belajar untuk sertifikasi."
+      }
+    },
+    {
+      "kind": "pair",
+      "sign": "→",
+      "a": {
+        "label": {
+          "en": "Wait to feel like it",
+          "id": "Menunggu sampai ingin"
+        },
+        "sub": {
+          "en": "kept on good days only",
+          "id": "hanya ditepati pada hari baik"
+        }
+      },
+      "b": {
+        "label": {
+          "en": "Decide in advance",
+          "id": "Putuskan lebih dulu"
+        },
+        "sub": {
+          "en": "kept on Wednesdays too",
+          "id": "ditepati juga pada hari Rabu"
+        }
+      },
+      "card": {
+        "en": "Two *plans*:",
+        "id": "Dua *rencana*:"
+      },
+      "vtt": {
+        "en": "A plan that waits for motivation is kept on good days only. A plan decided in advance is kept on Wednesdays too.",
+        "id": "Rencana yang menunggu motivasi hanya ditepati pada hari yang baik. Rencana yang sudah diputuskan lebih dulu ditepati juga pada hari Rabu."
+      }
+    },
+    {
+      "kind": "strike",
+      "label": {
+        "en": "Her plan",
+        "id": "Rencananya"
+      },
+      "old": {
+        "en": "study when I have time",
+        "id": "belajar kalau ada waktu"
+      },
+      "new": [
+        {
+          "en": "after dinner, Mon · Wed · Fri,",
+          "id": "setelah makan malam, Sen · Rab · Jum,"
+        },
+        {
+          "en": "open the practice set.",
+          "id": "buka latihan soal."
+        }
+      ],
+      "card": {
+        "en": "An *if-then* plan.",
+        "id": "Rencana *“kalau-maka”*."
+      },
+      "vtt": {
+        "en": "Hers is an if-then plan. When I finish dinner on Monday, Wednesday and Friday, I open the practice set at my desk.",
+        "id": "Rencana Sinta berbentuk kalau-maka. Setiap Senin, Rabu, dan Jumat, setelah makan malam, aku membuka latihan soal di meja belajarku."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "book",
+      "label": {
+        "en": "Already open on the desk",
+        "id": "Sudah terbuka di meja"
+      },
+      "note": {
+        "en": "phone charging in the kitchen.",
+        "id": "ponsel diisi daya di dapur."
+      },
+      "card": {
+        "en": "The room was set *this morning*.",
+        "id": "Ruangannya sudah disiapkan *sejak pagi*."
+      },
+      "vtt": {
+        "en": "The practice set is already open on the desk, and her phone is charging in the kitchen. The work is one step away. The distraction is five.",
+        "id": "Latihan soalnya sudah terbuka di meja, dan ponselnya sedang diisi daya di dapur. Pekerjaannya berjarak satu langkah. Gangguannya lima langkah."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": "2",
+      "unit": {
+        "en": "minutes: the whole commitment on a hard day",
+        "id": "menit: seluruh komitmen pada hari yang berat"
+      },
+      "note": {
+        "en": "question 1.",
+        "id": "soal nomor 1."
+      },
+      "card": {
+        "en": "She starts *small*.",
+        "id": "Ia mulai dari *yang kecil*."
+      },
+      "vtt": {
+        "en": "She starts small. Two minutes of question one. On a hard day, that is the whole commitment.",
+        "id": "Ia mulai dari yang kecil. Dua menit untuk soal nomor satu. Pada hari yang berat, itulah seluruh komitmennya."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": "3",
+      "unit": {
+        "en": "questions done. the day is ticked.",
+        "id": "soal selesai. hari itu dicentang."
+      },
+      "note": {
+        "en": "then she stops.",
+        "id": "lalu ia berhenti."
+      },
+      "card": {
+        "en": "Three questions *count*.",
+        "id": "Tiga soal sudah *terhitung*."
+      },
+      "vtt": {
+        "en": "She finishes three questions, ticks the day, and stops. Three questions kept the habit alive.",
+        "id": "Ia menyelesaikan tiga soal, mencentang hari itu, lalu berhenti. Tiga soal itu menjaga kebiasaannya tetap hidup."
+      }
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "t": {
+            "en": "One miss",
+            "id": "Absen sekali"
+          },
+          "ok": false
+        },
+        {
+          "t": {
+            "en": "The next slot",
+            "id": "Jadwal berikutnya"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "The small version",
+            "id": "Versi kecil"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "No make-up session",
+            "id": "Tanpa sesi pengganti"
+          },
+          "ok": true
+        }
+      ],
+      "card": {
+        "en": "After a miss, *restart fast*.",
+        "id": "Setelah absen, *cepat kembali*."
+      },
+      "vtt": {
+        "en": "And when she does miss a day, the rule is short. The next slot, the small version, no make-up session.",
+        "id": "Dan saat ia memang absen sehari, aturannya pendek. Jadwal berikutnya, versi kecil, tanpa sesi pengganti."
+      }
+    },
+    {
+      "kind": "quote",
+      "text": {
+        "en": "Do not ask more of your willpower. Ask",
+        "id": "Jangan menuntut lebih dari tekadmu."
+      },
+      "tiles": {
+        "en": "LESS.",
+        "id": "KURANGI."
+      },
+      "note": {
+        "en": "decide once. start small.",
+        "id": "putuskan sekali. mulai dari yang kecil."
+      },
+      "vtt": {
+        "en": "Do not ask more of your willpower. Ask less of it.",
+        "id": "Jangan menuntut lebih banyak dari tekadmu. Kurangi saja bebannya."
+      }
+    },
+    {
+      "kind": "turn",
+      "text": {
+        "en": "Your turn: write one *if-then plan* tonight.",
+        "id": "Giliranmu: tulis satu *rencana “kalau-maka”* malam ini."
+      },
+      "stamp": {
+        "en": "My two-minute start",
+        "id": "Mulai dua menitku"
+      },
+      "vtt": {
+        "en": "Now it is your turn. Write one if-then plan tonight, with its two-minute start.",
+        "id": "Sekarang giliranmu. Tulis satu rencana kalau-maka malam ini, lengkap dengan cara mulai dua menitnya."
+      }
+    }
+  ],
+  "sources": "Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.",
+  "product": {
+    "en": "The Map",
+    "id": "The Map"
+  }
+}

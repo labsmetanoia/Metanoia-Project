@@ -77,7 +77,7 @@
   var HABIT_ICONS = ['trophy', 'refresh', 'book', 'send', 'clock', 'zap', 'users', 'pen', 'heart', 'target', 'seed', 'mic'];
   var DOW = { en: ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'], id: ['Mg', 'Sn', 'Sl', 'Rb', 'Km', 'Jm', 'Sb'] };
   var PRODUCT_LINKS = [
-    { key: 'aladin', name: 'The Map', num: '01', href: '/products/the-map/', icon: 'map', total: 6, sub: { en: 'Self-awareness, self-leadership, problem solving, communication', id: 'Kesadaran diri, kepemimpinan diri, pemecahan masalah, komunikasi' } },
+    { key: 'aladin', name: 'The Map', num: '01', href: '/products/the-map/', icon: 'map', total: 8, sub: { en: 'Self-awareness, self-leadership, problem solving, communication, judgement, money skills', id: 'Kesadaran diri, kepemimpinan diri, pemecahan masalah, komunikasi, penilaian, mengelola uang' } },
     { key: 'maverick', name: 'The Pack', num: '02', href: '/products/the-pack/', icon: 'briefcase', total: 9, sub: { en: 'How hiring works, targets and referrals, CV and ATS, LinkedIn, aptitude tests', id: 'Cara kerja rekrutmen, target dan referensi, CV dan ATS, LinkedIn, tes bakat' } },
     { key: 'nexus', name: 'The Rope', num: '03', href: '/products/the-rope/', icon: 'interview', total: 11, sub: { en: 'Story bank, HR / technical / case / final interviews, simulation lab, negotiation', id: 'Bank cerita, wawancara HR / teknis / kasus / final, lab simulasi, negosiasi' } },
     { key: 'horizon', name: 'The Route', num: '04', href: '/products/the-route/', icon: 'compass', total: 9, sub: { en: 'Career architecture, performance, visibility, promotion, finance', id: 'Arsitektur karier, performa, visibilitas, promosi, finansial' } }

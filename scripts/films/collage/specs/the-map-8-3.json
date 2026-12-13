@@ -1,0 +1,272 @@
+{
+  "id": "map-8-3-borrow-carefully",
+  "lesson": "8.3",
+  "seed": 183,
+  "title": {
+    "en": "*Borrow carefully*: the price on the button",
+    "id": "*Berutang dengan hati-hati*: harga di balik tombol"
+  },
+  "places": {
+    "start": {
+      "en": "A “pay later” button",
+      "id": "Tombol “bayar nanti”"
+    },
+    "goal": {
+      "en": "A goal with a date",
+      "id": "Tujuan yang punya tanggal"
+    },
+    "sea": {
+      "en": "Small monthly numbers",
+      "id": "Angka bulanan yang kecil"
+    },
+    "dot": {
+      "en": "At the checkout",
+      "id": "Di halaman pembayaran"
+    }
+  },
+  "figs": [
+    {
+      "kind": "title",
+      "vtt": {
+        "en": "Borrow carefully: the price on the button.",
+        "id": "Berutang dengan hati-hati: harga di balik tombol."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "phone",
+      "label": {
+        "en": "A cracked screen",
+        "id": "Layar yang retak"
+      },
+      "note": {
+        "en": "a new one costs 4 million.",
+        "id": "yang baru harganya 4 juta."
+      },
+      "card": {
+        "en": "Tari wants a *new phone*.",
+        "id": "Tari ingin *ponsel baru*."
+      },
+      "vtt": {
+        "en": "Tari’s phone screen is cracked, but it works. A new model costs four million rupiah.",
+        "id": "Layar ponsel Tari retak, tetapi masih berfungsi. Model baru harganya empat juta rupiah."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": "437",
+      "unit": {
+        "en": "thousand a month: “pay later”",
+        "id": "ribu sebulan: “bayar nanti”"
+      },
+      "note": {
+        "en": "it would fit her weekly allowance.",
+        "id": "masih muat di jatah mingguannya."
+      },
+      "card": {
+        "en": "The button shows *one number*.",
+        "id": "Tombol itu menampilkan *satu angka*."
+      },
+      "vtt": {
+        "en": "At the checkout, a button offers pay later: only four hundred and thirty-seven thousand a month. It shows one number.",
+        "id": "Di halaman pembayaran, sebuah tombol menawarkan bayar nanti: hanya empat ratus tiga puluh tujuh ribu sebulan. Tombol itu menampilkan satu angka."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "5.2",
+        "id": "5,2"
+      },
+      "unit": {
+        "en": "million repaid over twelve months",
+        "id": "juta dibayar selama dua belas bulan"
+      },
+      "note": {
+        "en": "437 thousand × 12.",
+        "id": "437 ribu × 12."
+      },
+      "card": {
+        "en": "She *multiplies*.",
+        "id": "Ia *mengalikan*."
+      },
+      "vtt": {
+        "en": "She multiplies. Four hundred and thirty-seven thousand times twelve is more than five point two million.",
+        "id": "Ia mengalikan. Empat ratus tiga puluh tujuh ribu kali dua belas hasilnya lebih dari lima koma dua juta."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "1.2",
+        "id": "1,2"
+      },
+      "unit": {
+        "en": "million more than the cash price",
+        "id": "juta lebih mahal dari harga tunai"
+      },
+      "note": {
+        "en": "a true rate above 50% a year.",
+        "id": "bunga sebenarnya di atas 50% setahun."
+      },
+      "card": {
+        "en": "The *price* of paying later.",
+        "id": "*Harga* dari membayar nanti."
+      },
+      "vtt": {
+        "en": "That is one point two million more than the cash price, a true rate above fifty percent a year.",
+        "id": "Itu satu koma dua juta lebih mahal daripada harga tunai, dengan bunga sebenarnya di atas lima puluh persen setahun."
+      }
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "t": {
+            "en": "Still worth something at the last payment?",
+            "id": "Masih bernilai saat cicilan terakhir?"
+          },
+          "ok": false
+        },
+        {
+          "t": {
+            "en": "Cheaper than saving for it?",
+            "id": "Lebih murah daripada menabung?"
+          },
+          "ok": false
+        },
+        {
+          "t": {
+            "en": "Payable in a bad month?",
+            "id": "Tetap terbayar pada bulan yang buruk?"
+          },
+          "ok": false
+        }
+      ],
+      "card": {
+        "en": "Three questions before *any debt*.",
+        "id": "Tiga pertanyaan sebelum *berutang*."
+      },
+      "vtt": {
+        "en": "Three questions before any debt. Will it still be worth something at the last payment? Is it cheaper than saving? Can I pay in a bad month? Three times, no.",
+        "id": "Tiga pertanyaan sebelum berutang. Apakah barang ini masih bernilai saat cicilan terakhir? Apakah lebih murah daripada menabung? Apakah aku sanggup membayar pada bulan yang buruk? Tiga kali, jawabannya tidak."
+      }
+    },
+    {
+      "kind": "strike",
+      "label": {
+        "en": "Her choice",
+        "id": "Pilihannya"
+      },
+      "old": {
+        "en": "pay later",
+        "id": "bayar nanti"
+      },
+      "new": [
+        {
+          "en": "phone · 4 million · by August",
+          "id": "ponsel · 4 juta · sebelum Agustus"
+        },
+        {
+          "en": "500 thousand a month.",
+          "id": "500 ribu sebulan."
+        }
+      ],
+      "card": {
+        "en": "A debt becomes *a goal*.",
+        "id": "Utang berubah menjadi *tujuan*."
+      },
+      "vtt": {
+        "en": "So the debt becomes a goal with a date. Phone, four million, by August: five hundred thousand a month. She keeps the cracked one until then.",
+        "id": "Maka utang itu berubah menjadi tujuan yang punya tanggal. Ponsel, empat juta, sebelum Agustus: lima ratus ribu sebulan. Sampai saat itu, ia tetap memakai ponsel yang retak."
+      }
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "t": {
+            "en": "High return, guaranteed, no risk",
+            "id": "Imbal hasil tinggi, dijamin, tanpa risiko"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "Hurry: today only",
+            "id": "Desakan: hanya hari ini"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "Pay first to receive",
+            "id": "Bayar dulu supaya menerima"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "Asks for your OTP or PIN",
+            "id": "Meminta OTP atau PIN"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "No licence you can check",
+            "id": "Tidak ada izin yang bisa dicek"
+          },
+          "hi": false
+        }
+      ],
+      "card": {
+        "en": "Scams keep *five signs*.",
+        "id": "Penipuan punya *lima tanda*."
+      },
+      "vtt": {
+        "en": "Some offers are not loans or investments at all. Scams change their story and keep five signs. Two are enough to walk away.",
+        "id": "Sebagian tawaran sebenarnya bukan pinjaman atau investasi. Cerita penipuan berubah-ubah, tetapi lima tandanya tetap. Dua tanda sudah cukup untuk menolak."
+      }
+    },
+    {
+      "kind": "quote",
+      "text": {
+        "en": "Decide on the total, never on the",
+        "id": "Putuskan dari totalnya, bukan dari"
+      },
+      "tiles": {
+        "en": "INSTALMENT.",
+        "id": "CICILANNYA."
+      },
+      "note": {
+        "en": "ask for one number.",
+        "id": "minta satu angka."
+      },
+      "vtt": {
+        "en": "Decide on the total repaid, never on the monthly instalment.",
+        "id": "Putuskan berdasarkan total yang dibayar, bukan cicilan bulanannya."
+      }
+    },
+    {
+      "kind": "turn",
+      "text": {
+        "en": "Your turn: find the *total* on one instalment offer.",
+        "id": "Giliranmu: cari *totalnya* pada satu tawaran cicilan."
+      },
+      "stamp": {
+        "en": "The real price",
+        "id": "Harga sebenarnya"
+      },
+      "vtt": {
+        "en": "Now it is your turn. Find the total on one instalment offer, and compare it with the cash price.",
+        "id": "Sekarang giliranmu. Cari totalnya pada satu tawaran cicilan, lalu bandingkan dengan harga tunai."
+      }
+    }
+  ],
+  "sources": "Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.",
+  "product": {
+    "en": "The Map",
+    "id": "The Map"
+  }
+}

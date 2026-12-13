@@ -20,7 +20,7 @@ kept. The Personal Audit stays, as the Trail's starting point rather than a prod
 | Step | What the member does | Where |
 |---|---|---|
 | Baseline | Rates ten habit statements, one or two per module (the Personal Audit) | Baseline tab → the audit |
-| Choose | Picks a practice: suggested from the lowest rating, from finished lessons, or from the library of 29 | Practices tab, or the panel at the end of a lesson |
+| Choose | Picks a practice: suggested from the lowest rating, from finished lessons, or from the library of 36 | Practices tab, or the panel at the end of a lesson |
 | Design | Sets the cue ("After dinner, before I pick up my phone"), the small version, the days and a reminder time | The designer |
 | Practise | Ticks **Done** or **Did the small version** each scheduled day; writes one line on what helped or got in the way | Today tab |
 | Review | Once a week: sees the seven days, answers three questions, and decides for each practice to keep, shrink, grow or swap it | Review tab |
@@ -61,7 +61,7 @@ quotes that range and calls the stages markers, not promises.
 
 | File | Role |
 |---|---|
-| `prototype/data/map/trail.js` | The practice library (`window.MT_TRAIL_DATA`): 29 practices, bilingual |
+| `prototype/data/map/trail.js` | The practice library (`window.MT_TRAIL_DATA`): 36 practices, bilingual |
 | `prototype/products/the-map/js/map-trail.js` | The tool, on the shared tool shell. Loaded on demand |
 | `prototype/products/the-map/js/map-trail-boot.js` | Always loaded, small: launchers, the home card, the lesson panel, the deep link |
 | `prototype/products/the-map/trail.css` | Styles for the tool, the home card and the lesson panel |

@@ -2,7 +2,8 @@
  * Paid membership for members (server/lib/billing.js; docs/14 "Paid membership").
  *
  *   GET  /api/billing/plans              → { open, mode, launch_at, plans: [{ id, product, days, amount }] }   public
- *   POST /api/billing/checkout { plan }  → 201 { order, pay_url }     the member is sent to pay_url (Midtrans)
+ *   POST /api/billing/checkout { plan, src? }  → 201 { order, pay_url }   the member is sent to pay_url (Midtrans);
+ *        src is the tag of the link the browser arrived by, kept on the order (docs/25-growth.md)
  *   GET  /api/billing/orders             → the member's orders, newest first
  *   GET  /api/billing/orders/:id         → one order; while it is waiting, the provider is asked what became of it
  *   POST /api/billing/notify/midtrans    → the provider's signed notification; no session, the signature is the key
@@ -16,6 +17,7 @@ import { getUser } from '../../../server/lib/auth.js';
 import { accessFor, accessMode } from '../../../server/lib/entitlements.js';
 import { readBilling, provider, createCheckout, listOrders, getOrder, orderRow, syncOrder, handleNotification, signatureFor } from '../../../server/lib/billing.js';
 import { fakeSetStatus } from '../../../server/lib/billing-fake.js';
+import { cleanTag, setOrderSource } from '../../../server/lib/growth.js';
 
 const site = (request, env) => { const o = new URL(request.url).origin; return /^https?:\/\/(localhost|127\.0\.0\.1)/.test(o) ? o : (env.SITE_URL || o); };
 
@@ -70,6 +72,9 @@ export async function onRequestPost({ request, env, params }) {
   try { r = await createCheckout(env, user, String(body.plan || '').slice(0, 40), site(request, env)); }
   catch (e) { console.error('checkout', String(e && e.message || e).slice(0, 200)); return fail(503, 'payments are not configured'); }
   if (!r.ok) return fail(r.status, r.error, r.field ? { field: r.field } : {});
+  /* the tag of the link this browser arrived by, if any (docs/25): which post or message led to the order */
+  const tag = cleanTag(body.src);
+  if (tag) await setOrderSource(env, r.order.id, tag);
   const row = orderRow(r.order);
   return json({ ok: true, order: row, pay_url: row.pay_url }, r.status);
 }

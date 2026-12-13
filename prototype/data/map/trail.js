@@ -1,7 +1,7 @@
 /**
  * THE MAP · THE TRAIL: the practice library.
  * ------------------------------------------
- * One or two small, repeatable actions for each lesson of The Map: the lesson's principle, what to do,
+ * One or two small, repeatable actions for each lesson of The Map (modules 7 and 8 included): the lesson's principle, what to do,
  * the small version for a hard day, a cue to hang it on, and the sign that it is working.
  * Read by products/the-map/js/map-trail.js (the tool) and js/map-trail-boot.js (the panel inside lessons).
  *
@@ -24,7 +24,9 @@
       3: P('Problem solving', 'Pemecahan masalah'),
       4: P('Communication', 'Komunikasi'),
       5: P('Well-being, relationships, digital', 'Kesejahteraan, relasi, digital'),
-      6: P('Career preparation', 'Persiapan karier')
+      6: P('Career preparation', 'Persiapan karier'),
+      7: P('Judgement and self-discipline', 'Penilaian dan disiplin diri'),
+      8: P('Money skills', 'Mengelola uang')
     },
     practices: [
       /* ── Module 1 ── */
@@ -240,7 +242,60 @@
         act: P('Do one task from an industry track or an external simulation, then note in your simulation log how the work felt, not how well you did.', 'Kerjakan satu tugas dari jalur industri atau simulasi eksternal, lalu catat di log simulasimu bagaimana rasanya mengerjakan pekerjaan itu, bukan seberapa bagus hasilmu.'),
         tiny: P('Fifteen minutes on one task and one line in the log.', 'Lima belas menit untuk satu tugas dan satu baris di log.'),
         cue: P('On Saturday afternoon', 'Sabtu sore'),
-        sign: P('You can name two tracks that energised you and say why.', 'Kamu bisa menyebutkan dua jalur yang membuatmu bersemangat beserta alasannya.') }
+        sign: P('You can name two tracks that energised you and say why.', 'Kamu bisa menyebutkan dua jalur yang membuatmu bersemangat beserta alasannya.') },
+
+      /* ── Module 7 ── */
+      { key: 'source-check', lesson: '7.1', mod: 7, icon: 'eye', base: null, days: WD, time: '12:30', mins: 2,
+        name: P('Two-minute source check', 'Periksa sumber dua menit'),
+        idea: P('Confidence tells you about the speaker. Evidence tells you about the claim.', 'Keyakinan menunjukkan sikap pembicaranya. Bukti menunjukkan benar tidaknya klaim.'),
+        act: P('Pick one claim you met today that asks for money, data, a decision or a forward. Leave it, open a new tab, and answer four questions: who is behind it, how would they know, what do they gain, what do others say.', 'Pilih satu klaim hari ini yang meminta uang, data, keputusan, atau minta diteruskan. Tinggalkan pesannya, buka tab baru, lalu jawab empat pertanyaan: siapa di baliknya, dari mana mereka tahu, apa untungnya bagi mereka, dan apa kata sumber lain.'),
+        tiny: P('For one claim, ask only: how do they know?', 'Untuk satu klaim, cukup tanyakan: dari mana mereka tahu?'),
+        cue: P('After lunch, before I open my messages', 'Setelah makan siang, sebelum membuka pesan'),
+        sign: P('You check before you forward, and you can say which rung of the evidence ladder a claim stands on.', 'Kamu memeriksa sebelum meneruskan, dan bisa menyebut sebuah klaim berdiri di anak tangga bukti yang mana.') },
+      { key: 'trap-sentence', lesson: '7.2', mod: 7, icon: 'brain', base: null, days: WD, time: '18:00', mins: 3,
+        name: P('Catch the sentence', 'Kenali kalimat jebakan'),
+        idea: P('You cannot see a thinking trap, but you can hear the sentence it speaks in.', 'Jebakan berpikir tidak terlihat, tetapi kalimat khasnya terdengar.'),
+        act: P('Look back over the day for one of the six sentences in something you said or thought. Write it down as you said it, and write its question beside it.', 'Ingat kembali harimu dan cari satu dari enam kalimat jebakan dalam ucapan atau pikiranmu. Tulis persis seperti yang kamu ucapkan, lalu tulis pertanyaan penangkalnya di sebelahnya.'),
+        tiny: P('Name one sentence you caught today.', 'Sebut satu kalimat jebakan yang kamu sadari hari ini.'),
+        cue: P('When I close my laptop for the day', 'Saat menutup laptop di akhir hari'),
+        sign: P('You hear the sentence while you are still saying it.', 'Kamu mendengar kalimat itu saat masih mengucapkannya.') },
+      { key: 'decision-record', lesson: '7.3', mod: 7, icon: 'pen', base: null, days: [5], time: '16:30', mins: 10,
+        name: P('Decision record', 'Catatan keputusan'),
+        idea: P('Judge a decision by how it was made, not by how it turned out.', 'Nilai keputusan dari cara pengambilannya, bukan dari hasilnya.'),
+        act: P('Write five lines for the week’s one hard-to-undo decision: what you decided, the options, what you knew and did not know, why, and what you expect by a review date. If a review date falls this week, read that record first, then look at the result.', 'Tulis lima baris untuk satu keputusan sulit dibatalkan minggu ini: apa yang kamu putuskan, pilihannya, yang kamu ketahui dan belum, alasannya, serta harapanmu sampai tanggal tinjauan. Kalau ada tanggal tinjauan yang jatuh minggu ini, baca dulu catatannya, baru lihat hasilnya.'),
+        tiny: P('One line: what I decided this week, and why.', 'Satu baris: apa yang kuputuskan minggu ini, dan kenapa.'),
+        cue: P('On Friday afternoon, before I stop work', 'Jumat sore, sebelum selesai bekerja'),
+        sign: P('You can show the reasons for a choice you made a month ago.', 'Kamu bisa menunjukkan alasan sebuah pilihan yang kamu ambil sebulan lalu.') },
+      { key: 'two-minute-start', lesson: '7.4', mod: 7, icon: 'target', base: null, days: ALL, time: '19:00', mins: 2,
+        name: P('Two-minute start', 'Mulai dua menit'),
+        idea: P('Do not ask more of your willpower. Ask less of it.', 'Jangan menuntut lebih banyak dari tekadmu. Kurangi saja bebannya.'),
+        act: P('When your event happens, do the first physical action of your commitment for two minutes, in the place you set. Carry on if you want to; stop if you do not. Either way it counts.', 'Saat kejadian pemicumu tiba, kerjakan tindakan fisik pertama dari komitmenmu selama dua menit, di tempat yang sudah kamu tetapkan. Lanjutkan kalau mau; berhenti kalau tidak. Dua-duanya terhitung.'),
+        tiny: P('Open the file, the book or the shoes. That is all.', 'Buka berkasnya, bukunya, atau pakai sepatunya. Itu saja.'),
+        cue: P('When I finish dinner', 'Setelah selesai makan malam'),
+        sign: P('You start on the days you do not feel like it, and a miss is followed by the next slot.', 'Kamu tetap mulai pada hari ketika sedang tidak ingin, dan setelah absen kamu kembali pada jadwal berikutnya.') },
+
+      /* ── Module 8 ── */
+      { key: 'spending-record', lesson: '8.1', mod: 8, icon: 'list', base: null, days: ALL, time: '21:00', mins: 3,
+        name: P('Daily spending record', 'Catatan pengeluaran harian'),
+        idea: P('Measure before you plan. The surprise is small, daily and paid with a tap.', 'Ukur dulu sebelum menyusun rencana. Yang mengejutkan itu kecil, harian, dan dibayar dengan sekali ketuk.'),
+        act: P('Write down every payment you made today (amount and what for) and mark each as a need, a want, future or giving. Compare the week so far with your weekly allowance.', 'Catat setiap pembayaranmu hari ini (jumlah dan untuk apa), lalu tandai masing-masing sebagai kebutuhan, keinginan, masa depan, atau pemberian. Bandingkan pengeluaran minggu ini dengan jatah mingguanmu.'),
+        tiny: P('Write today’s total in one line.', 'Tulis total pengeluaran hari ini dalam satu baris.'),
+        cue: P('At 9 p.m., when my reminder rings', 'Pukul 21.00, saat pengingatku berbunyi'),
+        sign: P('You know this week’s number without opening your banking app.', 'Kamu tahu angka minggu ini tanpa membuka aplikasi bank.') },
+      { key: 'fund-check', lesson: '8.2', mod: 8, icon: 'shield', base: null, days: [6], time: '10:00', mins: 5,
+        name: P('Safety net check', 'Cek dana darurat'),
+        idea: P('An emergency fund buys you time, not returns.', 'Dana darurat memberimu waktu, bukan imbal hasil.'),
+        act: P('Look at the balance of your emergency fund, write the gap to your next milestone, and confirm that this month’s transfer has moved. If you used the fund, plan its refill before anything else.', 'Lihat saldo dana daruratmu, tulis kekurangannya menuju target berikutnya, dan pastikan transfer bulan ini sudah berjalan. Kalau dananya terpakai, rencanakan pengisian kembali sebelum hal lain.'),
+        tiny: P('Read the balance and say the next milestone out loud.', 'Baca saldonya dan sebutkan target berikutnya.'),
+        cue: P('On Saturday morning, with my first coffee', 'Sabtu pagi, sambil minum kopi pertama'),
+        sign: P('A surprise bill is paid the same day, without borrowing.', 'Tagihan tak terduga terbayar pada hari yang sama, tanpa berutang.') },
+      { key: 'total-first', lesson: '8.3', mod: 8, icon: 'clock', base: null, days: WD, time: '20:00', mins: 2,
+        name: P('Total before I tap', 'Hitung total sebelum membeli'),
+        idea: P('Decide on the total repaid, never on the monthly payment.', 'Putuskan berdasarkan total yang dibayar, bukan cicilan bulanannya.'),
+        act: P('For any instalment offer or unplanned purchase above your pause price today, write the total and wait one day. On a day with no such offer, tick that you bought nothing on credit.', 'Untuk setiap tawaran cicilan atau belanja tak terencana di atas batas jedamu hari ini, tulis totalnya dan tunggu satu hari. Kalau hari ini tidak ada tawaran seperti itu, centang bahwa kamu tidak membeli apa pun dengan utang.'),
+        tiny: P('Ask one question: what is the total?', 'Ajukan satu pertanyaan: berapa totalnya?'),
+        cue: P('Before I open a shopping app in the evening', 'Sebelum membuka aplikasi belanja pada malam hari'),
+        sign: P('You can state the total of every instalment you are paying.', 'Kamu bisa menyebut total dari setiap cicilan yang sedang kamu bayar.') }
     ]
   };
 })();
