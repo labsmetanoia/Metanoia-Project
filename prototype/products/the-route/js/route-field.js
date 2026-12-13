@@ -504,8 +504,8 @@
       grid.appendChild(box);
     });
     c.appendChild(grid);
-    c.appendChild(el('p', 'rf-note', T('Scripted scenarios with authored feedback; they teach the moves; your real organisation will improvise. Results stay in this browser.',
-      'Skenario terskrip dengan umpan balik yang ditulis; mereka mengajarkan langkah; organisasi nyatamu akan berimprovisasi. Hasil tinggal di peramban ini.')));
+    c.appendChild(el('p', 'rf-note', T('Scripted scenarios with authored feedback; they teach the moves; your real organisation will improvise. Results are kept on this device and, when you are signed in, saved with your account.',
+      'Skenario terskrip dengan umpan balik yang ditulis; mereka mengajarkan langkah; organisasi nyatamu akan berimprovisasi. Hasilnya tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun.')));
   }
 
   function coachRound(w) {

@@ -576,8 +576,8 @@
     back.addEventListener('click', function () { fgdRun = null; render(); });
     row.appendChild(again); row.appendChild(back);
     c.appendChild(row);
-    c.appendChild(el('p', 'ps-note', T('Choices and results stay in this browser. The scenario is authored; its feedback teaches the moves, not a verdict on you.',
-      'Pilihan dan hasil tinggal di peramban ini. Skenarionya ditulis; umpan baliknya mengajarkan langkah, bukan vonis atasmu.')));
+    c.appendChild(el('p', 'ps-note', T('Choices and results are kept on this device and, when you are signed in, saved with your account. The scenario is authored; its feedback teaches the moves, not a verdict on you.',
+      'Pilihan dan hasilmu tersimpan di perangkat ini dan, saat kamu masuk ke akunmu, ikut tersimpan di akun. Skenarionya ditulis; umpan baliknya mengajarkan langkah, bukan vonis atasmu.')));
   }
 
   /* ─── render / open / close ─── */
