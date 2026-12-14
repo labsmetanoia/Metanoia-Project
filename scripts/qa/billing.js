@@ -1,13 +1,15 @@
 /* End-to-end checks of paid membership (server/lib/billing.js) against a server that runs the Functions
-   with a D1 database and BILLING_MOCK=1 plus a MIDTRANS_SERVER_KEY in .dev.vars, so the Midtrans calls are
-   answered by server/lib/billing-fake.js. Run after `node scripts/qa/api.js`, or alone:
+   with a D1 database and BILLING_MOCK=1 plus MIDTRANS_SERVER_KEY, DUITKU_MERCHANT_CODE and DUITKU_API_KEY in
+   .dev.vars, so the gateway calls are answered by server/lib/billing-fake.js. Run after `node scripts/qa/api.js`, or alone:
 
      python3 scripts/qa/reset-limits.py && D1_SQLITE=<local .sqlite> node scripts/qa/billing.js
 
    Covers: prices and the checkout switch, an order and its payment page, the signed notification (wrong
    signature, wrong amount, replay), the pass a payment opens and a renewal stacking after it, the launch of
    paid access with the grace for existing members, admins, the lesson lock, a pass for one product, a
-   refund, an order settled by hand, and the daily mail run. It restores the settings it found. */
+   refund, an order settled by hand, and the daily mail run. Then the same path on Duitku: the gateway switch,
+   its payment page, its form callback (signature, amount, replay), its status check, expiry and a refund
+   recorded by hand. It restores the settings it found. */
 const B = process.env.BASE || 'http://localhost:8788';
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN || 'local-admin-token';
 const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'admin@example.test';
@@ -42,11 +44,11 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
   ok(r.status === 200 && r.j.settings && r.j.settings.plans.length === 18, 'the owner sees settings with eighteen passes', r.j && r.j.settings && r.j.settings.plans.length);
   if (!(r.j && r.j.provider)) { console.log('no payment provider on this server (set BILLING_MOCK=1 and MIDTRANS_SERVER_KEY in .dev.vars); billing checks skipped'); process.exit(0); }
   ok(r.j.provider.environment === 'test double', 'the stand-in provider is in use', r.j.provider);
-  const before = { open: r.j.settings.open, launch_at: r.j.settings.launch_at, grace_days: r.j.settings.grace_days, plans: r.j.settings.plans.map(p => ({ id: p.id, amount: p.amount, active: p.active })) };
+  const before = { open: r.j.settings.open, launch_at: r.j.settings.launch_at, grace_days: r.j.settings.grace_days, provider: r.j.settings.provider || 'auto', plans: r.j.settings.plans.map(p => ({ id: p.id, amount: p.amount, active: p.active })) };
   const restore = () => admin('POST', '/api/admin/billing', { launch_at: null }).then(() => admin('POST', '/api/admin/billing', before.launch_at ? before : { ...before, launch_at: null }));
   try {
     await admin('POST', '/api/admin/billing', { launch_at: null });
-    await admin('POST', '/api/admin/billing', { open: false, grace_days: 14, plans: [{ id: 'all-30', amount: 99000, active: true }, { id: 'the-map-30', amount: 39000, active: true }] });
+    await admin('POST', '/api/admin/billing', { open: false, grace_days: 14, provider: 'auto', plans: [{ id: 'all-30', amount: 99000, active: true }, { id: 'the-map-30', amount: 39000, active: true }] });
 
     /* ── the guard, prices, the switch ── */
     r = await anon('GET', '/api/admin/billing'); ok(r.status === 401, 'settings need an admin', r.status);
@@ -126,6 +128,86 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
     r = await Bm('POST', '/api/billing/checkout', { plan: 'the-map-30' }); const ob = r.j.order.id; ok(r.j.order.amount === 39000, 'a pass for one product', r.j.order);
     await anon('POST', '/api/billing/fake/pay', { order_id: ob });
     r = await Bm('GET', '/api/billing/orders/' + ob); ok(r.j.order.status === 'paid' && r.j.access && r.j.access.products['the-map'], 'reading the order settles it when the notification never came', r.j.order);
+
+    /* ── the same path on Duitku ── */
+    r = await admin('GET', '/api/admin/billing');
+    const dk = (r.j.providers || []).find(p => p.name === 'duitku');
+    ok(r.j.provider.name === 'midtrans' && r.j.settings.provider === 'auto' && dk && /\/api\/billing\/notify\/duitku$/.test(dk.notify_url), 'the owner sees both gateways, Midtrans in use on automatic', r.j.providers);
+    if (!(dk && dk.configured)) {
+      ok(!process.env.CI, 'the Duitku keys are set in this run (DUITKU_MERCHANT_CODE, DUITKU_API_KEY)', dk);
+      console.log('no Duitku keys on this server; Duitku checks skipped');
+    } else {
+      const form = (f) => fetch(B + '/api/billing/notify/duitku', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(f) })
+        .then(async x => ({ status: x.status, j: await x.json().catch(() => null) }));
+      const D = client();
+      r = await admin('POST', '/api/admin/billing', { provider: 'paypal' }); ok(r.status === 400 && r.j.field === 'provider', 'an unknown gateway is refused', r.j);
+      r = await D('POST', '/api/auth/register', { name: 'Bill Dewi Ayu Kusumawardhani', email: mail('d'), password: pw, terms: true, locale: 'id' }); ok(r.status === 201, 'member D registers', r.j);
+      r = await D('POST', '/api/billing/checkout', { plan: 'the-route-30' }); const om0 = r.j.order.id; ok(r.status === 201, 'an order opened on Midtrans before the switch', r.j);
+      r = await admin('POST', '/api/admin/billing', { provider: 'duitku' });
+      ok(r.status === 200 && r.j.settings.provider === 'duitku' && r.j.provider.name === 'duitku' && r.j.notify_url.endsWith('/api/billing/notify/duitku') && r.j.ready.provider, 'the owner switches new checkouts to Duitku', r.j && [r.j.settings && r.j.settings.provider, r.j.provider]);
+      r = await admin('GET', '/api/admin/audit?limit=5'); ok(r.j.audit && r.j.audit.some(a => a.action === 'billing.settings' && /"provider":"duitku"/.test(JSON.stringify(a))), 'the switch is in the audit trail', r.j.audit && r.j.audit.slice(0, 2));
+      r = await anon('GET', '/api/billing/plans'); ok(r.j.open === true && r.j.plans.length === 17, 'the passes stay on sale through the switch', r.j && r.j.plans.length);
+      r = await D('POST', '/api/billing/checkout', { plan: 'the-route-30' });
+      ok(r.status === 201 && r.j.order.id !== om0 && /order=mtn-/.test(r.j.pay_url || ''), 'the same pass after the switch opens a new order on Duitku, not the Midtrans one', r.j);
+      const d1 = r.j.order.id;
+      if (process.env.D1_SQLITE) {
+        ok(sqlGet('SELECT provider FROM orders WHERE id = ?', [d1]) === 'duitku' && /^DFAKE/.test(sqlGet('SELECT provider_ref FROM orders WHERE id = ?', [d1])), 'the order is kept with Duitku and its reference', sqlGet("SELECT provider || ' ' || COALESCE(provider_ref, '') FROM orders WHERE id = ?", [d1]));
+        ok(sqlGet('SELECT provider FROM orders WHERE id = ?', [om0]) === 'midtrans', 'the earlier order stays with Midtrans', om0);
+      }
+      r = await D('GET', '/api/billing/orders/' + d1); ok(r.status === 200 && r.j.order.status === 'pending', 'the Duitku order waits for payment (Duitku answers 01)', r.j.order);
+      /* the callback: a form, signed with MD5 */
+      r = await anon('POST', '/api/billing/fake/pay', { order_id: d1, sign_with_server_key: true }); const badForm = r.j.form;
+      ok(badForm && badForm.merchantOrderId === d1 && badForm.resultCode === '00', 'the stand-in gives the callback Duitku would send', badForm);
+      r = await form(badForm); ok(r.status === 403 && r.j.error === 'signature', 'a Duitku callback with a wrong signature is refused', r);
+      r = await form({ ...badForm, merchantCode: 'DX0000' }); ok(r.status === 403, 'and one from another merchant code', r.status);
+      r = await anon('POST', '/api/billing/fake/pay', { order_id: d1, status: 'pending' });   /* the stand-in stops reporting it paid */
+      r = await form({ hello: '1' }); ok(r.status === 400, 'a form that is not a callback is refused', r.status);
+      r = await form({ merchantCode: 'DX', amount: '1000', merchantOrderId: 'test-' + stamp, resultCode: '00', signature: 'c'.repeat(32) }); ok(r.status === 200 && r.j.ignored === true, 'a callback for an order that is not ours is acknowledged and nothing is done', r.j);
+      r = await fetch(B + '/api/billing/notify/duitku', { method: 'POST', headers: { 'content-type': 'text/plain' }, body: 'x' }).then(x => x.status); ok(r === 400, 'a body that is neither a form nor JSON is refused', r);
+      r = await D('GET', '/api/billing/orders/' + d1); ok(r.j.order.status === 'pending', 'the refused callbacks changed nothing', r.j.order);
+      r = await anon('POST', '/api/billing/fake/pay', { order_id: d1, status: 'pending' }); r = await form(r.j.form); ok(r.status === 200 && r.j.status === 'pending', 'a "waiting" callback leaves the order waiting', r.j);
+      /* a Midtrans notification cannot settle a Duitku order */
+      r = await anon('POST', '/api/billing/notify/midtrans', { order_id: d1, status_code: '200', gross_amount: '39000.00', transaction_status: 'settlement', signature_key: 'd'.repeat(128) }); ok(r.status === 200 && r.j.ignored === true, 'a Midtrans notification for a Duitku order is ignored', r.j);
+      r = await anon('POST', '/api/billing/fake/pay', { order_id: d1 }); const good = r.j.form;
+      r = await form(good); ok(r.status === 200 && r.j.status === 'paid', 'the signed Duitku callback settles the order', r.j);
+      r = await D('GET', '/api/auth/me'); let gd = r.j.access.grants.filter(g => g.plan === 'member');
+      ok(gd.length === 1 && gd[0].product === 'the-route' && gd[0].source === 'order:' + d1 && Math.abs(days(gd[0].ends_at) - 30) < 0.01, 'the payment opened a 30-day pass for The Route', gd);
+      r = await form(good); ok(r.status === 200 && r.j.status === 'paid', 'a repeated callback is acknowledged', r.j);
+      r = await D('GET', '/api/auth/me'); ok(r.j.access.grants.filter(g => g.plan === 'member').length === 1, 'and opens no second pass', r.j.access.grants);
+      r = await D('GET', '/api/billing/orders'); const row = r.j.orders.find(o => o.id === d1); ok(row && row.status === 'paid' && row.method === 'SP' && row.pay_url === null, "the order list shows it paid, with Duitku's method code", row);
+      r = await admin('GET', '/api/admin/billing'); ok(r.j.last_notification && r.j.last_notification.provider === 'duitku' && r.j.last_notification.order === d1 && r.j.trouble.refused_notifications_7d >= 1, 'the owner sees the last Duitku callback and the refused ones', [r.j.last_notification, r.j.trouble]);
+      /* JSON is read too, and the wrong amount opens nothing */
+      r = await D('POST', '/api/billing/checkout', { plan: 'the-pack-30' }); const d2 = r.j.order.id;
+      r = await anon('POST', '/api/billing/fake/pay', { order_id: d2, amount: 1000 }); r = await anon('POST', '/api/billing/notify/duitku', r.j.form);
+      ok(r.status === 200 && r.j.status === 'failed', 'a Duitku payment of the wrong amount opens nothing (a JSON callback is read as well)', r.j);
+      /* a status request refused: the signed callback decides */
+      r = await D('POST', '/api/billing/checkout', { plan: 'the-pack-30' }); const d3 = r.j.order.id;
+      r = await anon('POST', '/api/billing/fake/pay', { order_id: d3, forbid_status: true }); const fForm = r.j.form;
+      r = await D('GET', '/api/billing/orders/' + d3); ok(r.j.order.status === 'pending', 'when Duitku refuses the status request the order waits', r.j.order);
+      r = await form(fForm); ok(r.status === 200 && r.j.status === 'paid', 'and the signed callback settles it', r.j);
+      r = await admin('GET', '/api/admin/billing'); ok(r.j.trouble.status_denied_7d >= 2, 'the owner is told Duitku refused a status request', r.j.trouble);
+      /* no callback at all: the return page asks Duitku */
+      r = await D('POST', '/api/billing/checkout', { plan: 'the-rope-30' }); const d4 = r.j.order.id;
+      await anon('POST', '/api/billing/fake/pay', { order_id: d4 });
+      r = await D('GET', '/api/billing/orders/' + d4); ok(r.j.order.status === 'paid' && r.j.access && r.j.access.products['the-rope'], 'reading a Duitku order settles it when the callback never came', r.j.order);
+      /* cancelled on Duitku: the order waits until its window closes, then expires */
+      r = await D('POST', '/api/billing/checkout', { plan: 'the-compass-30' }); const d5 = r.j.order.id;
+      await anon('POST', '/api/billing/fake/pay', { order_id: d5, status: 'cancel' });
+      r = await D('GET', '/api/billing/orders/' + d5); ok(r.j.order.status === 'pending', 'a cancelled Duitku payment does not shut the member out while the window is open', r.j.order);
+      if (process.env.D1_SQLITE) {
+        sql('UPDATE orders SET expires_at = ? WHERE id = ?', [new Date(Date.now() - 60000).toISOString(), d5]);
+        r = await D('GET', '/api/billing/orders/' + d5); ok(r.j.order.status === 'expired', 'and expires once the window has closed', r.j.order);
+      }
+      /* a refund made in the Duitku dashboard, recorded by the owner */
+      r = await admin('POST', `/api/admin/billing/orders/${d2}/mark-refunded`, { note: 'x' }); ok(r.status === 409, 'only a paid order can be marked refunded', r.status);
+      r = await anon('POST', `/api/admin/billing/orders/${d1}/mark-refunded`, { note: 'x' }); ok(r.status === 401, 'recording a refund needs an admin', r.status);
+      r = await admin('POST', `/api/admin/billing/orders/${d1}/mark-refunded`, { note: 'refunded in the Duitku dashboard' }); ok(r.status === 200 && r.j.order.status === 'refunded' && r.j.changed, 'the owner records the refund', r.j);
+      r = await D('GET', '/api/auth/me'); gd = r.j.access.grants.filter(g => g.plan === 'member' && g.product === 'the-route'); ok(gd.length === 0, 'which withdraws the pass it bought', r.j.access.grants);
+      r = await admin('GET', '/api/admin/audit?limit=10'); ok(r.j.audit && r.j.audit.some(a => a.action === 'orders.mark-refunded'), 'and is in the audit trail', r.j.audit && r.j.audit.map(a => a.action).slice(0, 5));
+      /* the Midtrans order opened before the switch still settles on Midtrans */
+      r = await anon('POST', '/api/billing/fake/pay', { order_id: om0 }); r = await anon('POST', '/api/billing/notify/midtrans', r.j.notification); ok(r.status === 200 && r.j.status === 'paid', 'an order opened before the switch still settles on its own gateway', r.j);
+      r = await admin('POST', '/api/admin/billing', { provider: 'auto' }); ok(r.status === 200 && r.j.provider.name === 'midtrans', 'back to automatic: Midtrans again', r.j && r.j.provider);
+    }
 
     /* ── the launch: lessons need a pass, admins and the grace excepted ── */
     r = await anon('GET', LESSON('the-pack')); ok(r.status === 200, 'in beta mode a lesson is open as before', r.status);

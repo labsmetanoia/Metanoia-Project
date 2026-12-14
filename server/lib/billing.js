@@ -1,23 +1,29 @@
 /**
- * Paid membership: passes a member buys, paid through Midtrans (QRIS, GoPay, bank transfer), and the
- * access each payment opens. docs/14 "Paid membership" is the operating guide.
+ * Paid membership: passes a member buys, paid through a payment gateway (Midtrans or Duitku: QRIS, e-wallets,
+ * bank transfer), and the access each payment opens. docs/14 "Paid membership" is the operating guide.
  *
  *   plans      one all-access pass and one pass per product, each for 30, 90 or 365 days. QRIS cannot
  *              charge a member again by itself, so a pass is prepaid and ends; buying again before it
  *              ends adds the new days after the old ones. The owner edits prices in the admin page.
- *   checkout   the site creates an order and a Midtrans Snap payment page for it and sends the member
+ *   gateway    each gateway is a small adapter below: open a payment page, ask what became of an order,
+ *              verify its callback. Both turn the gateway's answer into one internal shape
+ *              { status: paid | pending | expired | failed | refunded, amount, ref, method }, and only that
+ *              shape reaches the grant. Which gateway new checkouts use is an admin setting (`provider`:
+ *              auto, midtrans or duitku); an order always stays with the gateway it was opened on.
+ *   checkout   the site creates an order and the gateway's payment page for it and sends the member
  *              there. No card or wallet detail ever touches this site.
- *   settlement Midtrans calls POST /api/billing/notify/midtrans. The call is accepted only when its
- *              signature matches (SHA-512 of order id, status code, amount and the Signature Secret
- *              Key), and the site then asks Midtrans itself for the order's status and acts on that
- *              answer; when Midtrans cannot be asked, the signed notification itself decides. A paid
- *              order writes one row to `entitlements` (source order:<id>), once, however many times
- *              the notification arrives. A refund withdraws that row.
+ *   settlement the gateway calls POST /api/billing/notify/<gateway>. The call is accepted only when its
+ *              signature matches (Midtrans: SHA-512 of order id, status code, amount and the Signature
+ *              Secret Key; Duitku: MD5 of merchant code, amount, order id and the API key), and the site
+ *              then asks the gateway itself for the order's status and acts on that answer; when the
+ *              gateway cannot be asked, the signed callback itself decides a payment. A paid order writes
+ *              one row to `entitlements` (source order:<id>), once, however many times the callback
+ *              arrives. A refund withdraws that row.
  *   launch     server/lib/entitlements.js: from `launch_at` every product needs a pass, except for
  *              admins, and accounts that existed before it keep `grace_days` of access.
  *
- * Settings are one row in site_settings (key 'billing'): { open, launch_at, grace_days, plans }.
- * Secrets (Pages, and never in the repository):
+ * Settings are one row in site_settings (key 'billing'): { open, launch_at, grace_days, provider, plans }.
+ * Secrets (Pages, and never in the repository). A gateway counts as configured when its keys are set.
  *   MIDTRANS_SERVER_KEY     calls the API. Needs Snap Checkout: Write (create the payment page) and
  *                           Core API: Read (read an order's status); nothing else.
  *   MIDTRANS_SIGNATURE_KEY  the account's Signature Secret Key (Settings → Access Keys). Since
@@ -27,14 +33,20 @@
  *   MIDTRANS_ENV            "sandbox" or "production". Says which Midtrans the keys belong to; when
  *                           absent it is read from the server key's prefix ("SB-" sandbox,
  *                           "Mid-server-" production), and an unrecognised key is treated as sandbox.
- * Optional var: MIDTRANS_PAYMENTS (comma-separated Snap method names to offer; empty = whatever the Midtrans
- * account has switched on). BILLING_MOCK=1 (local runs and the end-to-end workflow only) answers the
- * Midtrans calls from server/lib/billing-fake.js, so the whole path runs without a merchant account.
+ *   DUITKU_MERCHANT_CODE    the project's merchant code (Duitku dashboard → Project).
+ *   DUITKU_API_KEY          the project's API key; it signs every request and every callback.
+ *   DUITKU_ENV              "sandbox" or "production"; absent is treated as sandbox. Duitku sandbox and
+ *                           production projects have different codes and keys.
+ * Optional vars: MIDTRANS_PAYMENTS (comma-separated Snap method names to offer; empty = whatever the Midtrans
+ * account has switched on), DUITKU_PAYMENT_METHOD (one Duitku method code such as "SP" to skip Duitku's own
+ * method page; empty = the member chooses there). BILLING_MOCK=1 (local runs and the end-to-end workflow only)
+ * answers the gateway calls from server/lib/billing-fake.js, so the whole path runs without a merchant account.
  */
 import { newId, nowIso, timingSafeEqual } from './http.js';
 import { PRODUCTS, grantEntitlement, revokeEntitlement, accessMode } from './entitlements.js';
 import { sendMail } from './mail.js';
-import { fakeMidtrans } from './billing-fake.js';
+import { fakeMidtrans, fakeDuitku } from './billing-fake.js';
+import { md5Hex, sha256Hex, sha512Hex } from './hashes.js';
 import { referralOf, referralLink, REFERRAL_DAYS } from './growth.js';
 
 export const SETTINGS_KEY = 'billing';
@@ -42,6 +54,8 @@ export const PERIODS = [30, 90, 365];
 export const SCOPES = ['all', ...PRODUCTS];
 export const ORDER_STATUSES = ['pending', 'paid', 'expired', 'failed', 'refunded'];
 export const PAY_WINDOW_MIN = 60;
+export const PROVIDERS = ['midtrans', 'duitku'];
+export const PROVIDER_CHOICES = ['auto', ...PROVIDERS];
 const START_PRICES = { all: { 30: 99000, 90: 249000, 365: 799000 }, one: { 30: 39000, 90: 99000, 365: 319000 } };
 const MIN_AMOUNT = 1000, MAX_AMOUNT = 50000000;
 
@@ -66,7 +80,8 @@ export function normalise(v) {
     return { ...d, amount, active: typeof s.active === 'boolean' ? s.active : d.active };
   });
   const at = typeof v.launch_at === 'string' && !Number.isNaN(Date.parse(v.launch_at)) ? new Date(v.launch_at).toISOString() : null;
-  return { open: v.open === true, launch_at: at, grace_days: Number.isInteger(v.grace_days) ? Math.max(0, Math.min(90, v.grace_days)) : 14, plans };
+  return { open: v.open === true, launch_at: at, grace_days: Number.isInteger(v.grace_days) ? Math.max(0, Math.min(90, v.grace_days)) : 14,
+    provider: PROVIDER_CHOICES.includes(v.provider) ? v.provider : 'auto', plans };
 }
 
 export async function readBilling(env) {
@@ -76,11 +91,11 @@ export async function readBilling(env) {
   } catch (e) { return { ...normalise(null), updated_at: null, updated_by: null, pending_migration: true }; }
 }
 
-/* a patch from the admin page: { open?, launch_at?, grace_days?, plans?: [{ id, amount?, active? }] }.
+/* a patch from the admin page: { open?, launch_at?, grace_days?, provider?, plans?: [{ id, amount?, active? }] }.
    Returns { ok, settings } or { ok: false, error, field }. Nothing is written when anything is wrong. */
 export async function saveBilling(env, patch, by) {
   const cur = await readBilling(env);
-  const next = { open: cur.open, launch_at: cur.launch_at, grace_days: cur.grace_days, plans: cur.plans.map(p => ({ ...p })) };
+  const next = { open: cur.open, launch_at: cur.launch_at, grace_days: cur.grace_days, provider: cur.provider, plans: cur.plans.map(p => ({ ...p })) };
   patch = patch && typeof patch === 'object' ? patch : {};
   if ('open' in patch) { if (typeof patch.open !== 'boolean') return { ok: false, error: 'open must be true or false', field: 'open' }; next.open = patch.open; }
   if ('grace_days' in patch) {
@@ -91,6 +106,11 @@ export async function saveBilling(env, patch, by) {
     if (patch.launch_at === null || patch.launch_at === '') next.launch_at = null;
     else if (typeof patch.launch_at !== 'string' || Number.isNaN(Date.parse(patch.launch_at))) return { ok: false, error: 'launch must be a date and time', field: 'launch_at' };
     else next.launch_at = new Date(patch.launch_at).toISOString();
+  }
+  if ('provider' in patch) {
+    if (!PROVIDER_CHOICES.includes(patch.provider)) return { ok: false, error: 'the gateway must be one of ' + PROVIDER_CHOICES.join(', '), field: 'provider' };
+    if (patch.provider !== 'auto' && !providerByName(env, patch.provider)) return { ok: false, error: `the ${patch.provider} keys are not set on the site, so it cannot take payments`, field: 'provider' };
+    next.provider = patch.provider;
   }
   if ('plans' in patch) {
     if (!Array.isArray(patch.plans)) return { ok: false, error: 'plans must be a list', field: 'plans' };
@@ -114,18 +134,43 @@ export async function saveBilling(env, patch, by) {
   return { ok: true, settings: { ...next, updated_at: now, updated_by: by || 'admin' } };
 }
 
-/* ── Midtrans ── */
-export function provider(env) {
+/* ── gateways ── */
+function midtransProvider(env) {
   const key = (env && env.MIDTRANS_SERVER_KEY) || '';
   if (!key) return null;
   const said = String(env.MIDTRANS_ENV || '').trim().toLowerCase();
   const byPrefix = /^SB-/i.test(key) ? false : /^Mid-server-/i.test(key) ? true : null;
   const production = said === 'production' ? true : said === 'sandbox' ? false : byPrefix === true;
-  return { name: 'midtrans', key, production, fake: env.BILLING_MOCK === '1',
+  return { name: 'midtrans', label: 'Midtrans', key, production, fake: env.BILLING_MOCK === '1',
     sig: env.MIDTRANS_SIGNATURE_KEY || key, sigSet: !!env.MIDTRANS_SIGNATURE_KEY,
     envFrom: said === 'production' || said === 'sandbox' ? 'setting' : byPrefix === null ? 'guess' : 'prefix',
     snap: production ? 'https://app.midtrans.com' : 'https://app.sandbox.midtrans.com',
     api: production ? 'https://api.midtrans.com' : 'https://api.sandbox.midtrans.com' };
+}
+
+function duitkuProvider(env) {
+  const code = String((env && env.DUITKU_MERCHANT_CODE) || '').trim(), key = String((env && env.DUITKU_API_KEY) || '').trim();
+  if (!code || !key) return null;
+  const said = String(env.DUITKU_ENV || '').trim().toLowerCase(), production = said === 'production';
+  return { name: 'duitku', label: 'Duitku', code, key, production, fake: env.BILLING_MOCK === '1', sigSet: true,
+    envFrom: said === 'production' || said === 'sandbox' ? 'setting' : 'guess',
+    method: String(env.DUITKU_PAYMENT_METHOD || '').trim().slice(0, 4),
+    api: production ? 'https://api-prod.duitku.com' : 'https://api-sandbox.duitku.com' };
+}
+
+const MAKERS = { midtrans: midtransProvider, duitku: duitkuProvider };
+/* one gateway by name, when its keys are set (an order is always settled on the gateway it was opened on) */
+export const providerByName = (env, name) => (MAKERS[name] ? MAKERS[name](env) : null);
+export const configuredProviders = env => PROVIDERS.map(n => providerByName(env, n)).filter(Boolean);
+
+/* the gateway new checkouts use: the admin's choice when its keys are set; on "auto", a gateway with
+   production keys before one in sandbox, then the order of PROVIDERS. null when none is configured.
+   Called without settings it answers "can the site take payments at all". */
+export function provider(env, settings) {
+  const list = configuredProviders(env);
+  if (!list.length) return null;
+  const want = settings && settings.provider;
+  return list.find(p => p.name === want) || list.find(p => p.production && !p.fake) || list[0];
 }
 
 async function midtrans(env, pv, base, path, { method = 'GET', body } = {}) {
@@ -135,11 +180,18 @@ async function midtrans(env, pv, base, path, { method = 'GET', body } = {}) {
   return { status: r.status, json: j };
 }
 
-async function sha512Hex(text) {
-  const d = await crypto.subtle.digest('SHA-512', new TextEncoder().encode(text));
-  return Array.from(new Uint8Array(d)).map(b => b.toString(16).padStart(2, '0')).join('');
+/* Duitku POP: every call is a JSON POST; HTTP 400 and above is an error (the official library treats it so) */
+async function duitku(env, pv, path, body, headers = {}) {
+  if (pv.fake) return fakeDuitku(env, path, { body, headers });
+  const r = await fetch(pv.api + path, { method: 'POST', headers: { accept: 'application/json', 'content-type': 'application/json', ...headers }, body: JSON.stringify(body) });
+  let j = null; try { j = await r.json(); } catch (e) {}
+  return { status: r.status, json: j };
 }
+
 export const signatureFor = (pv, orderId, statusCode, grossAmount, key = pv.sig) => sha512Hex(String(orderId) + String(statusCode) + String(grossAmount) + key);
+/* Duitku: the callback's signature, and the status request's (the same MD5 without the amount) */
+export const duitkuCallbackSignature = (pv, amount, orderId, key = pv.key) => md5Hex(pv.code + String(amount) + String(orderId) + key);
+const duitkuStatusSignature = (pv, orderId) => md5Hex(pv.code + String(orderId) + pv.key);
 
 /* Midtrans transaction status → ours. A card "capture" counts only when the fraud check accepted it. */
 export function mapStatus(st) {
@@ -151,6 +203,21 @@ export function mapStatus(st) {
   if (t === 'refund' || t === 'partial_refund' || t === 'chargeback' || t === 'partial_chargeback') return 'refunded';
   return null;
 }
+const amountOf = v => Math.round(parseFloat(v));
+const clipped = (v, n) => (v == null || v === '' ? null : String(v).slice(0, n));
+export const fromMidtrans = st => ({ status: mapStatus(st), amount: amountOf(st.gross_amount), ref: clipped(st.transaction_id, 80), method: clipped(st.payment_type, 40) });
+
+/* Duitku statusCode → ours: "00" paid, "01" waiting. Anything else is cancelled or expired, and is only
+   taken as the end of the order once its payment window has closed, so a member still on the payment
+   page is never shut out early. Duitku has no refund status: a refund is recorded by hand. */
+export function fromDuitku(st, order, now = Date.now()) {
+  const code = String((st && st.statusCode) || '');
+  const status = code === '00' ? 'paid' : code === '01' ? 'pending' : code ? (Date.parse(order.expires_at) < now ? 'expired' : 'pending') : null;
+  return { status, amount: amountOf(st.amount), ref: clipped(st.reference, 80), method: clipped(st.paymentCode, 40) };
+}
+
+/* what a Duitku payment page may show: printable ASCII only, as its sanitiser does */
+const ascii = (v, n) => String(v || '').replace(/·/g, '-').normalize('NFKD').replace(/[^\x20-\x7E]/g, '').replace(/\s+/g, ' ').trim().slice(0, n);
 
 /* ── orders ── */
 export const orderRow = o => ({ id: o.id, plan_id: o.plan_id, product: o.product, days: o.days, amount: o.amount, currency: o.currency, status: o.status, method: o.method || null,
@@ -171,19 +238,33 @@ export async function listOrders(env, userId, limit = 30) {
 
 /* the member presses Pay: one order, one payment page. A second press for the same pass returns the same page. */
 export async function createCheckout(env, user, planId, site) {
-  const pv = provider(env), settings = await readBilling(env);
+  const settings = await readBilling(env), pv = provider(env, settings);
   if (!pv) return { ok: false, status: 503, error: 'payments are not configured' };
   if (!settings.open) return { ok: false, status: 409, error: 'the checkout is not open yet' };
   const plan = settings.plans.find(p => p.id === planId && p.active);
   if (!plan) return { ok: false, status: 400, error: 'that pass is not on sale', field: 'plan' };
   const now = Date.now();
-  const open = await env.DB.prepare("SELECT * FROM orders WHERE user_id = ? AND plan_id = ? AND amount = ? AND status = 'pending' AND expires_at > ? AND pay_url IS NOT NULL ORDER BY created_at DESC LIMIT 1")
-    .bind(user.id, plan.id, plan.amount, new Date(now + 5 * 60000).toISOString()).first();
+  const open = await env.DB.prepare("SELECT * FROM orders WHERE user_id = ? AND plan_id = ? AND amount = ? AND provider = ? AND status = 'pending' AND expires_at > ? AND pay_url IS NOT NULL ORDER BY created_at DESC LIMIT 1")
+    .bind(user.id, plan.id, plan.amount, pv.name, new Date(now + 5 * 60000).toISOString()).first();
   if (open) return { ok: true, status: 200, order: open, reused: true };
   const id = 'mtn-' + newId(), created = new Date(now).toISOString(), expires = new Date(now + PAY_WINDOW_MIN * 60000).toISOString();
   await env.DB.prepare("INSERT INTO orders (id, user_id, plan_id, product, days, amount, currency, status, provider, created_at, expires_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, 'IDR', 'pending', ?, ?, ?, ?)")
     .bind(id, user.id, plan.id, plan.product, plan.days, plan.amount, pv.name, created, expires, created).run();
   const loc = user.locale === 'id' ? 'id' : 'en';
+  let page;
+  try { page = pv.name === 'duitku' ? await duitkuPage(env, pv, user, plan, id, loc, site) : await midtransPage(env, pv, user, plan, id, loc, site); }
+  catch (e) { page = { url: null, http: 0, detail: String(e && e.message || e) }; }
+  if (!page.url) {
+    console.error(pv.name + ' payment page', page.http, String(page.detail || '').slice(0, 300));
+    await env.DB.prepare("UPDATE orders SET status = 'failed', note = ?, updated_at = ? WHERE id = ?").bind('payment page not created (' + page.http + ')', nowIso(), id).run();
+    return { ok: false, status: 502, error: 'the payment page could not be opened; nothing was charged' };
+  }
+  await env.DB.prepare('UPDATE orders SET pay_url = ?, provider_ref = COALESCE(?, provider_ref), updated_at = ? WHERE id = ?').bind(page.url.slice(0, 500), page.ref || null, nowIso(), id).run();
+  return { ok: true, status: 201, order: await getOrder(env, id), reused: false };
+}
+
+/* Midtrans Snap: the page comes back as redirect_url with HTTP 201 */
+async function midtransPage(env, pv, user, plan, id, loc, site) {
   const body = {
     transaction_details: { order_id: id, gross_amount: plan.amount },
     item_details: [{ id: plan.id, price: plan.amount, quantity: 1, name: ('Metanoia Labs · ' + planName(plan, loc)).slice(0, 50) }],
@@ -193,16 +274,30 @@ export async function createCheckout(env, user, planId, site) {
   };
   const methods = String(env.MIDTRANS_PAYMENTS || '').split(',').map(s => s.trim()).filter(Boolean);
   if (methods.length) body.enabled_payments = methods;
-  let r;
-  try { r = await midtrans(env, pv, pv.snap, '/snap/v1/transactions', { method: 'POST', body }); } catch (e) { r = { status: 0, json: null }; }
-  const url = r.json && typeof r.json.redirect_url === 'string' ? r.json.redirect_url : null;
-  if (r.status !== 201 || !url) {
-    console.error('midtrans snap', r.status, JSON.stringify(r.json || {}).slice(0, 300));
-    await env.DB.prepare("UPDATE orders SET status = 'failed', note = ?, updated_at = ? WHERE id = ?").bind('payment page not created (' + r.status + ')', nowIso(), id).run();
-    return { ok: false, status: 502, error: 'the payment page could not be opened; nothing was charged' };
-  }
-  await env.DB.prepare('UPDATE orders SET pay_url = ?, updated_at = ? WHERE id = ?').bind(url.slice(0, 500), nowIso(), id).run();
-  return { ok: true, status: 201, order: await getOrder(env, id), reused: false };
+  const r = await midtrans(env, pv, pv.snap, '/snap/v1/transactions', { method: 'POST', body });
+  const url = r.status === 201 && r.json && typeof r.json.redirect_url === 'string' ? r.json.redirect_url : null;
+  return { url, ref: null, http: r.status, detail: JSON.stringify(r.json || {}) };
+}
+
+/* Duitku POP createInvoice: signed in its headers (SHA-256 of merchant code, timestamp in ms and API key);
+   the page comes back as paymentUrl with statusCode "00". Without paymentMethod the member picks a method on
+   Duitku's page. Duitku adds ?merchantOrderId=…&resultCode=…&reference=… to the return address itself. */
+async function duitkuPage(env, pv, user, plan, id, loc, site) {
+  const name = ascii('Metanoia Labs · ' + planName(plan, loc), 50), who = ascii(user.name, 50);
+  const body = {
+    paymentAmount: plan.amount, merchantOrderId: id, productDetails: name, additionalParam: '', merchantUserInfo: '',
+    customerVaName: ascii(user.name, 20) || 'Metanoia Labs', email: user.email,
+    itemDetails: [{ name, price: plan.amount, quantity: 1 }],
+    customerDetail: { firstName: who || 'Member', email: user.email },
+    callbackUrl: site + '/api/billing/notify/duitku', returnUrl: site + '/purchases',
+    expiryPeriod: PAY_WINDOW_MIN
+  };
+  if (pv.method) body.paymentMethod = pv.method;
+  const ts = String(Date.now());
+  const r = await duitku(env, pv, '/api/merchant/createInvoice', body, { 'x-duitku-signature': await sha256Hex(pv.code + ts + pv.key), 'x-duitku-timestamp': ts, 'x-duitku-merchantcode': pv.code });
+  const j = r.json || {};
+  const url = r.status < 400 && String(j.statusCode) === '00' && typeof j.paymentUrl === 'string' && /^https?:\/\//.test(j.paymentUrl) ? j.paymentUrl : null;
+  return { url, ref: clipped(j.reference, 80), http: r.status, detail: JSON.stringify({ statusCode: j.statusCode, statusMessage: j.statusMessage, Message: j.Message }) };
 }
 
 /* where a new pass starts: after the member's latest paid pass for the same thing, so renewing early loses nothing */
@@ -212,11 +307,11 @@ async function stackFrom(env, userId, product, now) {
   return r && r.e ? r.e : now;
 }
 
-/* one provider status applied to one order; safe to call any number of times with the same status */
+/* one gateway status, in the internal shape { status, amount, ref, method }, applied to one order;
+   safe to call any number of times with the same status */
 export async function applyStatus(env, order, st, { site } = {}) {
-  const next = mapStatus(st);
+  const next = st && st.status, amount = st && st.amount;
   if (!next || next === 'pending') return { order, changed: false };
-  const amount = Math.round(parseFloat(st.gross_amount));
   const set = async (status, extra = {}) => {
     const cols = Object.keys(extra), now = nowIso();
     await env.DB.prepare(`UPDATE orders SET status = ?, updated_at = ?${cols.map(c => `, ${c} = ?`).join('')} WHERE id = ?`).bind(status, now, ...cols.map(c => extra[c]), order.id).run();
@@ -230,8 +325,8 @@ export async function applyStatus(env, order, st, { site } = {}) {
     }
     /* claim the order first: only the call that flips it to paid goes on to grant */
     const now = nowIso();
-    const claim = await env.DB.prepare("UPDATE orders SET status = 'paid', paid_at = ?, updated_at = ?, provider_ref = ?, method = ? WHERE id = ? AND status NOT IN ('paid', 'refunded')")
-      .bind(now, now, st.transaction_id ? String(st.transaction_id).slice(0, 80) : null, st.payment_type ? String(st.payment_type).slice(0, 40) : null, order.id).run();
+    const claim = await env.DB.prepare("UPDATE orders SET status = 'paid', paid_at = ?, updated_at = ?, provider_ref = COALESCE(?, provider_ref), method = COALESCE(?, method) WHERE id = ? AND status NOT IN ('paid', 'refunded')")
+      .bind(now, now, st.ref || null, st.method || null, order.id).run();
     if (!(claim.meta && claim.meta.changes)) return { order: await getOrder(env, order.id), changed: false };
     let ent = null;
     if (order.user_id) {
@@ -254,47 +349,61 @@ export async function applyStatus(env, order, st, { site } = {}) {
   return { order: await getOrder(env, order.id), changed: true };
 }
 
-/* ask the provider what became of an order, and apply it */
+/* ask the order's own gateway what became of it, and apply that. `asked` is true only when the gateway gave
+   a status, so the caller knows whether it has an answer. A refusal of the key (401, 403) is logged as
+   "http 4xx" for the owner's page. */
 export async function syncOrder(env, order, { site } = {}) {
-  const pv = provider(env);
-  if (!pv || order.provider !== pv.name) return { order, changed: false, asked: false };
+  const pv = providerByName(env, order.provider);
+  if (!pv) return { order, changed: false, asked: false };
   let r;
-  try { r = await midtrans(env, pv, pv.api, '/v2/' + encodeURIComponent(order.id) + '/status'); } catch (e) { return { order, changed: false, asked: false }; }
+  try {
+    r = pv.name === 'duitku'
+      ? await duitku(env, pv, '/api/merchant/transactionStatus', { merchantCode: pv.code, merchantOrderId: order.id, signature: duitkuStatusSignature(pv, order.id) })
+      : await midtrans(env, pv, pv.api, '/v2/' + encodeURIComponent(order.id) + '/status');
+  } catch (e) { return { order, changed: false, asked: false }; }
   const st = r.json;
-  /* no status to act on: 404 (the member has not chosen a method yet), or the key may not read statuses (401, 403).
-     `asked` is true only when Midtrans gave a status, so the caller knows whether it has an answer. */
-  if (!st || !st.transaction_status || String(st.order_id || order.id) !== order.id) {
-    if (r.status === 401 || r.status === 403) await logEvent(env, order.id, pv, 'status', 'http ' + r.status, false, { status_message: st && st.status_message });
+  const answered = pv.name === 'duitku'
+    ? r.status < 400 && st && typeof st.statusCode === 'string' && String(st.merchantOrderId || order.id) === order.id
+    : st && st.transaction_status && String(st.order_id || order.id) === order.id;   /* Midtrans 404: no method chosen yet */
+  if (!answered) {
+    if (r.status === 401 || r.status === 403) await logEvent(env, order.id, pv, 'status', 'http ' + r.status, false, { status_message: st && (st.status_message || st.statusMessage || st.Message) });
     return { order, changed: false, asked: false, http: r.status };
   }
+  if (pv.name === 'duitku') {
+    await logEvent(env, order.id, pv, 'status', 'statusCode ' + st.statusCode, true, { statusCode: st.statusCode, statusMessage: st.statusMessage, amount: st.amount, reference: st.reference });
+    return { ...(await applyStatus(env, order, fromDuitku(st, order), { site })), asked: true };
+  }
   await logEvent(env, order.id, pv, 'status', st.transaction_status, true, { status_code: st.status_code, transaction_status: st.transaction_status, gross_amount: st.gross_amount, payment_type: st.payment_type, transaction_id: st.transaction_id, fraud_status: st.fraud_status });
-  return { ...(await applyStatus(env, order, st, { site })), asked: true };
+  return { ...(await applyStatus(env, order, fromMidtrans(st), { site })), asked: true };
 }
 
-/* what became of the last notification, for the owner (one row in site_settings; no secret and no payment detail in it) */
+/* what became of the last callback from any gateway, for the owner (one row in site_settings; no secret and no payment detail in it) */
 const LAST_KEY = 'billing_last_notification';
-async function noteNotification(env, outcome, http, n) {
+async function noteNotification(env, gateway, outcome, http, n) {
   try {
-    const v = { at: nowIso(), outcome, http, order: n && typeof n.order_id === 'string' ? n.order_id.slice(0, 60) : null, status: n && typeof n.transaction_status === 'string' ? n.transaction_status.slice(0, 30) : null,
+    const order = n && (typeof n.order_id === 'string' ? n.order_id : typeof n.merchantOrderId === 'string' ? n.merchantOrderId : null);
+    const status = n && (typeof n.transaction_status === 'string' ? n.transaction_status : typeof n.resultCode === 'string' ? 'resultCode ' + n.resultCode : null);
+    const v = { at: nowIso(), provider: gateway, outcome, http, order: order ? order.slice(0, 60) : null, status: status ? status.slice(0, 30) : null,
       fields: n && typeof n === 'object' ? Object.keys(n).slice(0, 30) : null };
     await env.DB.prepare('INSERT INTO site_settings (key, value, updated_at, updated_by) VALUES (?, ?, ?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at, updated_by = excluded.updated_by')
-      .bind(LAST_KEY, JSON.stringify(v), v.at, 'midtrans').run();
+      .bind(LAST_KEY, JSON.stringify(v), v.at, gateway).run();
   } catch (e) { /* before migration 0009 */ }
 }
 export async function lastNotification(env) {
   try { const r = await env.DB.prepare('SELECT value FROM site_settings WHERE key = ?').bind(LAST_KEY).first(); return r ? JSON.parse(r.value) : null; } catch (e) { return null; }
 }
 
+const sameText = (a, b) => { const te = new TextEncoder(); return timingSafeEqual(te.encode(String(a)), te.encode(String(b).toLowerCase())); };
+
 /* POST /api/billing/notify/midtrans. Returns { status, body } for the route to send. */
 export async function handleNotification(env, n, { site } = {}) {
-  const pv = provider(env);
-  const done = async (outcome, status, body) => { await noteNotification(env, outcome, status, n); return { status, body }; };
+  const pv = providerByName(env, 'midtrans');
+  const done = async (outcome, status, body) => { await noteNotification(env, 'midtrans', outcome, status, n); return { status, body }; };
   if (!pv) return done('refused: the Midtrans keys are not set on the site, or the site was not redeployed after they were added', 503, { ok: false, error: 'payments are not configured' });
   if (!n || typeof n.order_id !== 'string' || typeof n.signature_key !== 'string' || n.status_code == null || n.gross_amount == null) return done('refused: not a payment notification (a field is missing)', 400, { ok: false, error: 'not a notification' });
-  const want = await signatureFor(pv, n.order_id, n.status_code, n.gross_amount), te = new TextEncoder();
-  const signed = timingSafeEqual(te.encode(want), te.encode(n.signature_key.toLowerCase()));
-  const order = await getOrder(env, n.order_id).catch(() => null);
-  /* not one of our orders (the dashboard's test button, or a stray call): acknowledged, nothing done, whatever its signature */
+  const signed = sameText(await signatureFor(pv, n.order_id, n.status_code, n.gross_amount), n.signature_key);
+  const found = await getOrder(env, n.order_id).catch(() => null), order = found && found.provider === pv.name ? found : null;
+  /* not one of our Midtrans orders (the dashboard's test button, or a stray call): acknowledged, nothing done, whatever its signature */
   if (!order) return done(signed ? 'received and verified; not one of our orders (a test), so nothing was done' : 'received; its signature did not match the Signature Secret Key and it is not one of our orders, so nothing was done', 200, { ok: true, ignored: true, verified: signed });
   if (!signed) {
     /* one of our orders with a signature that does not match: refused, and kept so the owner can see that the signature key is missing or wrong */
@@ -304,14 +413,47 @@ export async function handleNotification(env, n, { site } = {}) {
   await logEvent(env, order.id, pv, 'notification', n.transaction_status, true, { status_code: n.status_code, transaction_status: n.transaction_status, gross_amount: n.gross_amount, payment_type: n.payment_type, transaction_id: n.transaction_id, fraud_status: n.fraud_status });
   /* the provider's own answer decides; the signed notification is the fallback when no answer could be had */
   const asked = await syncOrder(env, order, { site });
-  const r = asked.asked ? asked : await applyStatus(env, order, n, { site });
+  const r = asked.asked ? asked : await applyStatus(env, order, fromMidtrans(n), { site });
+  return done('verified; the order is now ' + r.order.status, 200, { ok: true, order: r.order.id, status: r.order.status });
+}
+
+/* POST /api/billing/notify/duitku: Duitku's callback, a form with merchantCode, amount, merchantOrderId,
+   resultCode ("00" paid), paymentCode, reference and signature = MD5(merchantCode + amount + merchantOrderId + API key).
+   Same rules as Midtrans: verified, then the status Duitku itself gives decides. Without that answer only a
+   signed "00" settles the order; nothing else ends it, the daily run expires orders left waiting. */
+export async function handleDuitkuNotification(env, n, { site } = {}) {
+  const pv = providerByName(env, 'duitku');
+  const done = async (outcome, status, body) => { await noteNotification(env, 'duitku', outcome, status, n); return { status, body }; };
+  if (!pv) return done('refused: the Duitku keys are not set on the site, or the site was not redeployed after they were added', 503, { ok: false, error: 'payments are not configured' });
+  const str = k => typeof n[k] === 'string' || typeof n[k] === 'number';
+  if (!n || typeof n !== 'object' || !str('merchantCode') || !str('amount') || typeof n.merchantOrderId !== 'string' || typeof n.signature !== 'string') return done('refused: not a payment callback (a field is missing)', 400, { ok: false, error: 'not a notification' });
+  const signed = String(n.merchantCode) === pv.code && sameText(await duitkuCallbackSignature(pv, n.amount, n.merchantOrderId), n.signature);
+  const found = await getOrder(env, n.merchantOrderId).catch(() => null), order = found && found.provider === pv.name ? found : null;
+  if (!order) return done(signed ? 'received and verified; not one of our orders (a test), so nothing was done' : 'received; its signature did not match the merchant code and API key and it is not one of our orders, so nothing was done', 200, { ok: true, ignored: true, verified: signed });
+  if (!signed) {
+    await logEvent(env, order.id, pv, 'notification', 'bad signature', false, { resultCode: n.resultCode, merchant_code_matches: String(n.merchantCode) === pv.code });
+    return done('refused: the signature did not match the merchant code and API key', 403, { ok: false, error: 'signature' });
+  }
+  await logEvent(env, order.id, pv, 'notification', 'resultCode ' + String(n.resultCode || '').slice(0, 4), true, { resultCode: n.resultCode, amount: n.amount, paymentCode: n.paymentCode, reference: n.reference });
+  /* Duitku's status answer has no payment method: only the signed callback says how the member paid */
+  await env.DB.prepare('UPDATE orders SET method = COALESCE(?, method), provider_ref = COALESCE(provider_ref, ?) WHERE id = ?').bind(clipped(n.paymentCode, 40), clipped(n.reference, 80), order.id).run();
+  const asked = await syncOrder(env, order, { site });
+  const r = asked.asked ? asked : String(n.resultCode) === '00'
+    ? await applyStatus(env, order, { status: 'paid', amount: amountOf(n.amount), ref: clipped(n.reference, 80), method: clipped(n.paymentCode, 40) }, { site })
+    : { order };
   return done('verified; the order is now ' + r.order.status, 200, { ok: true, order: r.order.id, status: r.order.status });
 }
 
 /* the owner settles an order by hand (a transfer that arrived outside the provider); audited by the caller */
 export async function markPaid(env, order, { site, note } = {}) {
   await logEvent(env, order.id, null, 'manual', 'settlement', true, { note: note || null });
-  return applyStatus(env, order, { transaction_status: 'settlement', gross_amount: String(order.amount), payment_type: 'manual' }, { site });
+  return applyStatus(env, order, { status: 'paid', amount: order.amount, ref: null, method: 'manual' }, { site });
+}
+
+/* the owner records a refund made in the gateway's dashboard (Duitku reports none): the pass it bought is withdrawn */
+export async function markRefunded(env, order, { site, note } = {}) {
+  await logEvent(env, order.id, null, 'manual', 'refund', true, { note: note || null });
+  return applyStatus(env, order, { status: 'refunded' }, { site });
 }
 
 /* ── mail ── */
@@ -419,8 +561,9 @@ export async function runBilling(env, { now = new Date(), site, dryRun = false, 
 }
 
 /* ── the admin page ── */
+const envName = p => (p.fake ? 'test double' : p.production ? 'production' : 'sandbox');
 export async function billingReport(env, { days = 30 } = {}) {
-  const s = await readBilling(env), pv = provider(env), since = new Date(Date.now() - days * 86400000).toISOString();
+  const s = await readBilling(env), pv = provider(env, s), since = new Date(Date.now() - days * 86400000).toISOString();
   const q = async (sql, args = []) => { try { return (await env.DB.prepare(sql).bind(...args).first()) || {}; } catch (e) { return {}; } };
   const paid = await q("SELECT COUNT(*) AS n, COALESCE(SUM(amount), 0) AS total FROM orders WHERE status = 'paid' AND paid_at >= ?", [since]);
   const all = await q("SELECT COUNT(*) AS n, COALESCE(SUM(amount), 0) AS total FROM orders WHERE status = 'paid'");
@@ -434,12 +577,18 @@ export async function billingReport(env, { days = 30 } = {}) {
   const launched = accessMode(env, s, Date.now()) === 'entitlements';
   return {
     settings: s,
-    provider: pv ? { name: pv.name, environment: pv.fake ? 'test double' : pv.production ? 'production' : 'sandbox', environment_from: pv.envFrom } : null,
+    provider: pv ? { name: pv.name, label: pv.label, environment: envName(pv), environment_from: pv.envFrom } : null,
+    /* every gateway the site knows, configured or not, with the address its dashboard needs */
+    providers: PROVIDERS.map(name => {
+      const p = providerByName(env, name);
+      return { name, label: { midtrans: 'Midtrans', duitku: 'Duitku' }[name], configured: !!p, active: !!pv && pv.name === name, environment: p ? envName(p) : null, environment_from: p ? p.envFrom : null,
+        signature_key: !!p && p.sigSet, notify_url: (env.SITE_URL || '') + '/api/billing/notify/' + name };
+    }),
     trouble: { refused_notifications_7d: refused.n || 0, status_denied_7d: denied.n || 0 },
     last_notification: await lastNotification(env),
     mode: launched ? 'entitlements' : 'beta', forced_by_variable: env.ACCESS_MODE === 'entitlements',
     grace_ends_at: s.launch_at ? new Date(Date.parse(s.launch_at) + s.grace_days * 86400000).toISOString() : null,
-    notify_url: (env.SITE_URL || '') + '/api/billing/notify/midtrans',
+    notify_url: pv ? (env.SITE_URL || '') + '/api/billing/notify/' + pv.name : null,
     totals: { days, paid_orders: paid.n || 0, revenue: paid.total || 0, paid_orders_all: all.n || 0, revenue_all: all.total || 0, pending: pending.n || 0, paying_members: members.n || 0 },
     notice: { members: membersAll.n || 0, unsent: s.launch_at ? unsent.n || 0 : null, per_day: mailCap, days_needed: Math.ceil((membersAll.n || 0) / mailCap) },
     ready: { provider: !!pv, signature_key: !!pv && pv.sigSet, env_known: !!pv && pv.envFrom !== 'guess', live_keys: !!pv && pv.production && !pv.fake, checkout_open: s.open, mail: !!env.RESEND_API_KEY, launch_set: !!s.launch_at }

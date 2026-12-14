@@ -2,22 +2,36 @@
  * Paid membership for members (server/lib/billing.js; docs/14 "Paid membership").
  *
  *   GET  /api/billing/plans              → { open, mode, launch_at, plans: [{ id, product, days, amount }] }   public
- *   POST /api/billing/checkout { plan, src? }  → 201 { order, pay_url }   the member is sent to pay_url (Midtrans);
+ *   POST /api/billing/checkout { plan, src? }  → 201 { order, pay_url }   the member is sent to pay_url (the gateway's page);
  *        src is the tag of the link the browser arrived by, kept on the order (docs/25-growth.md)
  *   GET  /api/billing/orders             → the member's orders, newest first
  *   GET  /api/billing/orders/:id         → one order; while it is waiting, the provider is asked what became of it
- *   POST /api/billing/notify/midtrans    → the provider's signed notification; no session, the signature is the key
+ *   POST /api/billing/notify/midtrans    → Midtrans's signed notification (JSON); no session, the signature is the key
+ *   POST /api/billing/notify/duitku      → Duitku's signed callback (a form, or JSON); the same rules
  *
  * Only with BILLING_MOCK=1 (local runs and the end-to-end workflow):
  *   POST /api/billing/fake/pay { order_id, status?, amount?, forbid_status?, sign_with_server_key? }  → records what the stand-in provider will answer
- *        and returns the signed notification a real provider would send, for the test to deliver.
+ *        and returns the signed callback the order's gateway would send, for the test to deliver (for a Duitku
+ *        order, form fields; sign_with_server_key then signs with a wrong key).
  */
 import { json, fail, readJson, sameOrigin, rateLimit, clientIp } from '../../../server/lib/http.js';
 import { getUser } from '../../../server/lib/auth.js';
 import { accessFor, accessMode } from '../../../server/lib/entitlements.js';
-import { readBilling, provider, createCheckout, listOrders, getOrder, orderRow, syncOrder, handleNotification, signatureFor } from '../../../server/lib/billing.js';
+import { readBilling, provider, providerByName, createCheckout, listOrders, getOrder, orderRow, syncOrder, handleNotification, handleDuitkuNotification, signatureFor, duitkuCallbackSignature } from '../../../server/lib/billing.js';
 import { fakeSetStatus } from '../../../server/lib/billing-fake.js';
 import { cleanTag, setOrderSource } from '../../../server/lib/growth.js';
+
+/* a callback body: Duitku posts a form (application/x-www-form-urlencoded); JSON is read too. null when neither or too large. */
+async function readFields(request, limit = 16 * 1024) {
+  const ct = request.headers.get('content-type') || '';
+  if (/application\/json/i.test(ct)) return readJson(request, limit);
+  if (!/application\/x-www-form-urlencoded/i.test(ct)) return null;
+  const text = await request.text();
+  if (text.length > limit) return null;
+  const out = {};
+  for (const [k, v] of new URLSearchParams(text)) if (Object.keys(out).length < 40) out[k.slice(0, 60)] = v.slice(0, 500);
+  return out;
+}
 
 const site = (request, env) => { const o = new URL(request.url).origin; return /^https?:\/\/(localhost|127\.0\.0\.1)/.test(o) ? o : (env.SITE_URL || o); };
 
@@ -25,7 +39,7 @@ export async function onRequestGet({ request, env, params }) {
   if (!env.DB) return fail(503, 'not configured');
   const seg = params.route || [];
   if (seg.join('/') === 'plans') {
-    const s = await readBilling(env), pv = provider(env), on = s.open && !!pv;
+    const s = await readBilling(env), pv = provider(env, s), on = s.open && !!pv;
     return json({ ok: true, open: on, mode: accessMode(env, s), launch_at: s.launch_at, grace_days: s.grace_days,
       plans: on ? s.plans.filter(p => p.active).map(p => ({ id: p.id, product: p.product, days: p.days, amount: p.amount })) : [] });
   }
@@ -51,10 +65,23 @@ export async function onRequestPost({ request, env, params }) {
     return json(r.body, r.status);
   }
 
+  if (route === 'notify/duitku') {
+    if (!(await rateLimit(env, 'bill:n:' + clientIp(request), 600, 600))) return fail(429, 'slow down');
+    const r = await handleDuitkuNotification(env, await readFields(request), { site: site(request, env) });
+    return json(r.body, r.status);
+  }
+
   if (route === 'fake/pay') {
     if (env.BILLING_MOCK !== '1') return fail(404, 'unknown route');
-    const b = (await readJson(request)) || {}, o = await getOrder(env, b.order_id), pv = provider(env);
+    const b = (await readJson(request)) || {}, o = await getOrder(env, b.order_id), pv = o && providerByName(env, o.provider);
     if (!o || !pv) return fail(404, 'no such order');
+    if (pv.name === 'duitku') {
+      const status = typeof b.status === 'string' ? b.status : 'settlement', amount = String(Number.isInteger(b.amount) ? b.amount : o.amount);
+      await fakeSetStatus(env, o.id, status, amount, b.forbid_status === true);
+      return json({ ok: true, form: { merchantCode: pv.code, amount, merchantOrderId: o.id, productDetail: 'Metanoia Labs', additionalParam: '', paymentCode: 'SP',
+        resultCode: status === 'settlement' ? '00' : '01', merchantUserId: '', reference: 'DFAKE' + o.id.slice(-10).toUpperCase(), spUserHash: '',
+        signature: await duitkuCallbackSignature(pv, amount, o.id, b.sign_with_server_key === true ? 'wrong-' + pv.key : pv.key) } });
+    }
     const status = typeof b.status === 'string' ? b.status : 'settlement', amount = (Number.isInteger(b.amount) ? b.amount : o.amount) + '.00';
     await fakeSetStatus(env, o.id, status, amount, b.forbid_status === true);
     const code = status === 'pending' ? '201' : '200';
