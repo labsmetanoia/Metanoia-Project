@@ -591,9 +591,9 @@ a.acc-row:hover{border-color:var(--gold-border-hover);transform:translateY(-2px)
 (() => {
 'use strict';
 /* Membership: what the account opens (GET /api/auth/me), the passes on sale (GET /api/billing/plans), the
-   payment page (POST /api/billing/checkout sends the member to Midtrans) and the orders (GET /api/billing/orders).
+   payment page (POST /api/billing/checkout sends the member to the gateway, Midtrans or Duitku) and the orders (GET /api/billing/orders).
    Coming back from the payment page with ?order=<id>, the page asks until the order is settled.
-   The journey is three steps: choose a pass, pay with QRIS on the Midtrans page, access opens by itself. */
+   The journey is three steps: choose a pass, pay with QRIS on the gateway's page, access opens by itself. */
 const params = new URLSearchParams(window.location.search);
 const A = window.MT_API, AUTH = window.MT_AUTH;
 const PRODUCTS = ['the-map', 'the-pack', 'the-rope', 'the-route', 'the-compass'];
@@ -677,7 +677,7 @@ function toast(msg) {
 function steps(at, fail) {
   const S = [
     [L('Choose a pass', 'Pilih paket'), L('Everything, or one product', 'Semua produk, atau satu produk')],
-    [L('Pay with QRIS', 'Bayar dengan QRIS'), L('On the secure Midtrans page', 'Di halaman aman Midtrans')],
+    [L('Pay with QRIS', 'Bayar dengan QRIS'), L('On the secure page of our payment provider', 'Di halaman aman penyedia pembayaran kami')],
     [L('Access opens', 'Akses terbuka'), L('By itself, within seconds', 'Otomatis, dalam hitungan detik')]
   ];
   return '<ol class="steps" aria-label="' + L('How it works', 'Cara kerjanya') + '">' + S.map((s, i) => {
@@ -801,7 +801,7 @@ function renderPasses() {
       '<div class="s-total"><span>' + L('Total', 'Total') + '</span><b>' + rp(sel.amount) + '</b></div>' +
       '<p class="s-day">' + L('About ' + perDay(sel) + ' a day, paid once.', 'Sekitar ' + perDay(sel) + ' per hari, dibayar sekali.') + '</p>' +
       '<button class="btn btn-primary" data-buy="' + sel.id + '"' + (state.busy ? ' disabled' : '') + '>' + (state.busy || state.signedOut ? '' : ICON.qr) + payLabel + '</button>' +
-      '<p class="s-safe">' + ICON.lock + '<span>' + L('You pay on the secure Midtrans page. We never see your card or wallet.', 'Kamu membayar di halaman aman Midtrans. Kami tidak pernah melihat kartu atau dompetmu.') + '</span></p>' +
+      '<p class="s-safe">' + ICON.lock + '<span>' + L('You pay on the secure page of our payment provider. We never see your card or wallet.', 'Kamu membayar di halaman aman penyedia pembayaran kami. Kami tidak pernah melihat kartu atau dompetmu.') + '</span></p>' +
       '<p class="s-safe">' + ICON.back + '<span>' + L('Not what you hoped? Tell us within 14 days and we refund it in full. <a href="legal/terms">Terms</a>', 'Tidak sesuai harapan? Beri tahu kami dalam 14 hari dan dananya kami kembalikan penuh. <a href="legal/terms">Ketentuan</a>') + '</span></p>' +
       '<p class="s-safe">' + ICON.mail + '<span>' + L('You are paying Metanoia Labs. Questions: <a href="mailto:hello@metanoialabs.net">hello@metanoialabs.net</a>', 'Kamu membayar ke Metanoia Labs. Pertanyaan: <a href="mailto:hello@metanoialabs.net">hello@metanoialabs.net</a>') + '</span></p></div>';
   /* on a phone the total and the pay button stay in reach while the passes are on screen */
@@ -954,7 +954,8 @@ AUTH.ready.then(u => {
   state.user = u; state.signedOut = !u; state.access = AUTH.access; renderAccess(); renderPasses();
   if (!u) { renderOrders(); return; }
   loadOrders(); loadInvite();
-  const id = params.get('order');
+  /* Midtrans returns with ?order=, Duitku with ?merchantOrderId= (and resultCode, reference): either names our order */
+  const id = String(params.get('order') || params.get('merchantOrderId') || '').split('?')[0];
   if (id && /^[a-z0-9-]{8,80}$/i.test(id)) watchOrder(id, 0);
 });
 })();

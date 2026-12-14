@@ -433,11 +433,20 @@
         <div class="view-h"><p class="crumb">Console <i>/</i> <b>Payments</b></p><h2>Payments &amp; <em>Passes</em></h2><p>Passes, prices, the checkout, orders and the start of paid access.</p></div>
     <details class="access" id="billing">
       <summary><span class="thumb"><img src="/assets/opt/nav-mountain.webp" alt="" loading="lazy" decoding="async"></span><span class="p-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3 10h18M7 15h4"/></svg></span><span class="p-txt"><b>Paid membership</b> <span class="muted" id="blSummary">payments, prices and the launch</span></span></summary>
-      <p class="lead">Members buy a pass (everything, or one product) for 30, 90 or 365 days and pay through Midtrans by QRIS. A confirmed payment opens the pass by itself. A pass ends by itself and never charges again. Admin accounts never need one.</p>
+      <p class="lead">Members buy a pass (everything, or one product) for 30, 90 or 365 days and pay through the payment gateway (Midtrans or Duitku) by QRIS, e-wallet or bank transfer. A confirmed payment opens the pass by itself. A pass ends by itself and never charges again. Admin accounts never need one.</p>
       <div id="blHero"></div>
       <div class="sub">
         <h3>Readiness</h3>
         <div id="blReady" class="checks"></div>
+      </div>
+      <div class="sub">
+        <h3>Payment gateway</h3>
+        <p class="note">New checkouts open on the gateway chosen here; switching needs no deploy. An order already open stays with its own gateway until it is paid or expires, and both callback addresses keep working. Only a gateway whose keys are set on the site can be chosen. Automatic prefers a gateway with production keys.</p>
+        <div id="blGateways"></div>
+        <div class="bar fields">
+          <label class="fld">Gateway for new checkouts <select id="blProvider"><option value="auto">Automatic</option><option value="midtrans">Midtrans</option><option value="duitku">Duitku</option></select></label>
+          <button id="blSetProvider">Use this gateway</button> <span class="muted" id="blProvMsg" role="status"></span>
+        </div>
       </div>
       <div class="sub">
         <h3>Start of paid access</h3>
@@ -1271,20 +1280,20 @@
           : 'Every member can open every product. Set the start of paid access below to switch the membership lock on.') + '</p></div>' +
       '<div class="stats">' + tile(t.paid_orders, 'Paid, last ' + t.days + ' days', 'ticket') + tile(blRp(t.revenue), 'Revenue, last ' + t.days + ' days', 'card') + tile(t.paying_members, 'Members with a paid pass', 'people') + tile(t.pending, 'Waiting for payment', 'bell') + tile(t.paid_orders_all, 'Paid orders, all time', 'layers') + tile(blRp(t.revenue_all), 'Revenue, all time', 'chart') + '</div>';
     $('blSummary').textContent = (d.mode === 'entitlements' ? 'paid access is ON' : s.launch_at ? 'paid access starts ' + fmt(s.launch_at) : 'beta access') + ' · ' + t.paid_orders + ' paid in ' + t.days + ' days · ' + blRp(t.revenue);
+    var pv = d.provider, mt = pv && pv.name === 'midtrans', ENV = { midtrans: 'MIDTRANS_ENV', duitku: 'DUITKU_ENV' };
     $('blReady').innerHTML =
-      tick(r.provider, 'Midtrans server key is set', 'Midtrans server key is not set: add the secret MIDTRANS_SERVER_KEY to the Pages project') +
-      (r.provider ? tick(r.signature_key, 'Signature Secret Key is set (payment notifications can be verified)', 'Signature Secret Key is not set: add the secret MIDTRANS_SIGNATURE_KEY (Midtrans → Settings → Access Keys). Without it a payment is only confirmed when the member returns to the site') : '') +
-      (r.provider ? tick(r.env_known, 'Environment: ' + esc(d.provider.environment) + (d.provider.environment_from === 'setting' ? ' (from MIDTRANS_ENV)' : ' (read from the key)'), 'The key does not say which environment it belongs to, so it is treated as sandbox: add the secret MIDTRANS_ENV with the value sandbox or production') : '') +
-      (r.provider ? tick(r.live_keys, 'Production: real money', 'Sandbox or test: no real money moves yet') : '') +
-      (d.trouble && d.trouble.refused_notifications_7d ? '<div class="alert">' + d.trouble.refused_notifications_7d + ' payment notification(s) in the last 7 days failed the signature check. The secret MIDTRANS_SIGNATURE_KEY is missing, wrong, or from the other environment.</div>' : '') +
-      (d.trouble && d.trouble.status_denied_7d ? '<div class="alert">Midtrans refused ' + d.trouble.status_denied_7d + ' status request(s) in the last 7 days. The server key is wrong, from the other environment, or lacks the permission Core API: Read.</div>' : '') +
+      tick(r.provider, 'New checkouts go to ' + (pv ? esc(pv.label) : '') + ' (choose the gateway below)', 'No payment gateway is set up: add the Midtrans or the Duitku keys as Pages secrets (docs/14, Paid membership)') +
+      (mt ? tick(r.signature_key, 'Signature Secret Key is set (payment notifications can be verified)', 'Signature Secret Key is not set: add the secret MIDTRANS_SIGNATURE_KEY (Midtrans → Settings → Access Keys). Without it a payment is only confirmed when the member returns to the site') : '') +
+      (pv ? tick(r.env_known, 'Environment: ' + esc(pv.environment) + (pv.environment_from === 'setting' ? ' (from ' + ENV[pv.name] + ')' : ' (read from the key)'), 'The keys do not say which environment they belong to, so they are treated as sandbox: add the secret ' + ENV[pv.name] + ' with the value sandbox or production') : '') +
+      (pv ? tick(r.live_keys, 'Production: real money', 'Sandbox or test: no real money moves yet') : '') +
+      (d.trouble && d.trouble.refused_notifications_7d ? '<div class="alert">' + d.trouble.refused_notifications_7d + ' payment callback(s) in the last 7 days failed the signature check. The signing secret (MIDTRANS_SIGNATURE_KEY, or DUITKU_API_KEY with DUITKU_MERCHANT_CODE) is missing, wrong, or from the other environment.</div>' : '') +
+      (d.trouble && d.trouble.status_denied_7d ? '<div class="alert">The gateway refused ' + d.trouble.status_denied_7d + ' status request(s) in the last 7 days. Its keys are wrong or from the other environment (a Midtrans server key also needs the permission Core API: Read).</div>' : '') +
       tick(r.checkout_open, 'Checkout is open', 'Checkout is closed: members cannot buy yet') +
       tick(r.mail, 'E-mail is configured (receipts, notices, reminders)', 'E-mail is not configured: no receipts or notices will be sent') +
       tick(r.launch_set, 'Start of paid access: ' + esc(fmt(s.launch_at)) + (d.grace_ends_at ? ' · existing members free until ' + esc(fmt(d.grace_ends_at)) : ''), 'No start date: EVERY MEMBER STILL HAS OPEN ACCESS to every product. Set the start below to switch the membership lock on') +
       (r.launch_set && !r.checkout_open ? '<div class="alert">Paid access has a start date but the checkout is closed: members without access cannot buy a pass.</div>' : '') +
       (r.launch_set && r.checkout_open && r.provider && !r.live_keys ? '<div class="alert">The checkout is open with sandbox keys: a pass can be bought with pretend money.</div>' : '') +
-      '<dl class="facts"><div><dt>Notification URL</dt><dd><code>' + esc(d.notify_url) + '</code><br><span class="muted">Give this address to Midtrans: Settings → Payment → Notification URL</span></dd></div>' +
-      '<div><dt>Last notification from Midtrans</dt><dd>' + (d.last_notification ? esc(fmt(d.last_notification.at)) + ' · ' + esc(d.last_notification.outcome) + (d.last_notification.order ? ' · <code>' + esc(d.last_notification.order) + '</code>' : '') + ' · answered HTTP ' + esc(d.last_notification.http) : 'none has reached the site yet') + '</dd></div>' +
+      '<dl class="facts"><div><dt>Last payment callback</dt><dd>' + (d.last_notification ? esc(fmt(d.last_notification.at)) + ' · ' + esc(({ midtrans: 'Midtrans', duitku: 'Duitku' })[d.last_notification.provider || 'midtrans'] || '') + ' · ' + esc(d.last_notification.outcome) + (d.last_notification.order ? ' · <code>' + esc(d.last_notification.order) + '</code>' : '') + ' · answered HTTP ' + esc(d.last_notification.http) : 'none has reached the site yet') + '</dd></div>' +
       '<div><dt>Notice to members</dt><dd>' + n.members + ' members · the notice goes to ' + n.per_day + ' a day, so reaching everyone takes about ' + n.days_needed + ' day' + (n.days_needed === 1 ? '' : 's') + (n.unsent != null ? ' · ' + n.unsent + ' still to be told' : '') + '</dd></div></dl>' +
       (d.forced_by_variable ? '<div class="alert">ACCESS_MODE in wrangler.toml is "entitlements": paid access is on whatever date is set here.</div>' : '');
     var scopes = ['all', 'the-map', 'the-pack', 'the-rope', 'the-route', 'the-compass'], per = [30, 90, 365];
@@ -1292,6 +1301,14 @@
       return '<tr' + (k === 'all' ? ' class="lead-row"' : '') + '><td><b>' + (k === 'all' ? 'All access' : esc(k.replace(/-/g, ' ').replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); }))) + '</b>' + (k === 'all' ? '<br><span class="muted">every product</span>' : '') + '</td>' + per.map(function (x) { var p = s.plans.filter(function (q) { return q.id === k + '-' + x; })[0] || {};
         return '<td class="price"><span class="rp">Rp</span><input type="number" min="1000" step="1000" aria-label="' + k + ', ' + x + ' days, price in rupiah" data-plan="' + k + '-' + x + '" value="' + (p.amount || '') + '"> <label class="onsale"><input type="checkbox" data-on="' + k + '-' + x + '"' + (p.active ? ' checked' : '') + '> on sale</label></td>'; }).join('') + '</tr>';
     }).join('') + '</tbody></table>';
+    var WHERE = { midtrans: 'Midtrans dashboard → Settings → Payment → Notification URL', duitku: 'Duitku dashboard → Project → Callback URL (the site also sends it with each payment)' };
+    var SECRETS = { midtrans: 'MIDTRANS_SERVER_KEY and MIDTRANS_SIGNATURE_KEY', duitku: 'DUITKU_MERCHANT_CODE and DUITKU_API_KEY' };
+    $('blGateways').innerHTML = '<dl class="facts">' + (d.providers || []).map(function (g) {
+      return '<div><dt><b>' + esc(g.label) + '</b>' + (g.active ? ' <span class="pill paid">in use</span>' : '') + '</dt><dd>' + (g.configured ? 'Keys set · ' + esc(g.environment) : '<span class="muted">Keys not set: add the secrets ' + SECRETS[g.name] + '</span>') +
+        '<br>Callback address <code>' + esc(g.notify_url) + '</code><br><span class="muted">' + WHERE[g.name] + '</span></dd></div>';
+    }).join('') + '</dl>';
+    $('blProvider').value = s.provider || 'auto';
+    [].forEach.call($('blProvider').options, function (o) { var g = (d.providers || []).filter(function (x) { return x.name === o.value; })[0]; o.disabled = !!g && !g.configured; });
     $('blOpen').checked = !!s.open; $('blLaunch').value = blLocal(s.launch_at); $('blGrace').value = s.grace_days;
   }
   function blLoad() { api('GET', '/billing').then(function (r) { if (!r.ok) { $('blReady').innerHTML = '<p class="err">' + esc((r.data && r.data.error) || ('HTTP ' + r.status)) + '</p>'; return; } blRender(r.data); blOrders(); }); }
@@ -1300,10 +1317,11 @@
     var plans = [].map.call(document.querySelectorAll('#blPlans [data-plan]'), function (i) { return { id: i.dataset.plan, amount: parseInt(i.value, 10), active: document.querySelector('#blPlans [data-on="' + i.dataset.plan + '"]').checked }; });
     blPost({ open: $('blOpen').checked, plans: plans }, 'blMsg');
   });
+  $('blSetProvider').addEventListener('click', function () { blPost({ provider: $('blProvider').value }, 'blProvMsg'); });
   $('blSetLaunch').addEventListener('click', function () {
     var v = $('blLaunch').value; if (!v) { $('blLaunchMsg').textContent = 'choose a date and time first'; return; }
     var at = new Date(v), g = parseInt($('blGrace').value, 10);
-    var shut = !(blData && blData.settings.open) ? '\n\nThe checkout is CLOSED: from that moment a member without access cannot buy a pass until you open it.' : (blData.ready.live_keys ? '' : '\n\nThe Midtrans keys are SANDBOX keys: a pass can be bought with pretend money. Close the checkout until the production keys are in place.');
+    var shut = !(blData && blData.settings.open) ? '\n\nThe checkout is CLOSED: from that moment a member without access cannot buy a pass until you open it.' : (blData.ready.live_keys ? '' : '\n\nThe payment keys are SANDBOX keys: a pass can be bought with pretend money. Close the checkout until the production keys are in place.');
     if (!confirm('Paid access will start on ' + at.toLocaleString() + '.\n\nFrom then a product opens only with a pass. Members who already have an account keep everything for ' + g + ' more days. Admin accounts are not affected.' + shut + '\n\nSet this start?')) return;
     blPost({ launch_at: at.toISOString(), grace_days: g }, 'blLaunchMsg');
   });
@@ -1316,15 +1334,18 @@
       if (!r.ok) { $('blOrders').innerHTML = '<p class="err">' + esc((r.data && r.data.error) || ('HTTP ' + r.status)) + '</p>'; return; }
       var o = r.data.orders || [];
       $('blOrders').innerHTML = o.length ? '<table class="stack"><thead><tr><th>Order</th><th>Member</th><th>Pass</th><th>Amount</th><th>Status</th><th></th></tr></thead><tbody>' + o.map(function (x) {
-        var btn = x.status === 'paid' || x.status === 'refunded' ? '' : '<button class="ghost" data-bl-sync="' + esc(x.id) + '">Ask Midtrans</button> <button class="ghost" data-bl-paid="' + esc(x.id) + '">Mark paid</button>';
+        var GW = { midtrans: 'Midtrans', duitku: 'Duitku', manual: 'by hand' }, gw = GW[x.provider] || x.provider;
+        var btn = x.status === 'refunded' ? '' : x.status === 'paid' ? '<button class="ghost" data-bl-refund="' + esc(x.id) + '">Mark refunded</button>' : '<button class="ghost" data-bl-sync="' + esc(x.id) + '">Ask ' + esc(gw) + '</button> <button class="ghost" data-bl-paid="' + esc(x.id) + '">Mark paid</button>';
         return '<tr><td data-l="Order"><span><code>' + esc(x.id) + '</code><br><span class="muted">' + esc(fmt(x.paid_at || x.created_at)) + '</span></span></td><td data-l="Member">' + esc(x.email || '(account deleted)') + '</td><td data-l="Pass">' + esc(x.plan_id) + '</td><td class="num" data-l="Amount">' + blRp(x.amount) + '</td>' +
-          '<td data-l="Status"><span><span class="pill ' + esc(x.status) + '">' + esc(x.status) + '</span>' + (x.method ? '<br><span class="muted">' + esc(x.method) + '</span>' : '') + (x.note ? '<br><span class="muted">' + esc(x.note) + '</span>' : '') + '</span></td><td>' + btn + '</td></tr>';
-      }).join('') + '</tbody></table><p class="note">A refund is made in the Midtrans dashboard; the pass it bought is withdrawn here by itself when Midtrans reports it.</p>' : '<p class="empty">No orders match.</p>';
+          '<td data-l="Status"><span><span class="pill ' + esc(x.status) + '">' + esc(x.status) + '</span>' + '<br><span class="muted">' + esc(gw) + (x.method ? ' · ' + esc(x.method) : '') + '</span>' + (x.note ? '<br><span class="muted">' + esc(x.note) + '</span>' : '') + '</span></td><td>' + btn + '</td></tr>';
+      }).join('') + '</tbody></table><p class="note">A refund is made in the gateway\'s dashboard. Midtrans reports it and the pass it bought is withdrawn here by itself; for a Duitku refund, press Mark refunded on the order, which withdraws the pass.</p>' : '<p class="empty">No orders match.</p>';
     });
   }
   $('blFind').addEventListener('click', blOrders);
   $('blOrders').addEventListener('click', function (e) {
-    var t = e.target, id = t.dataset && (t.dataset.blSync || t.dataset.blPaid); if (!id) return;
+    var t = e.target, id = t.dataset && (t.dataset.blSync || t.dataset.blPaid || t.dataset.blRefund); if (!id) return;
+    if (t.dataset.blRefund) { var why = prompt('Mark this order as refunded? Do it only after the money has gone back to the member. The pass it bought is withdrawn now.\n\nNote for the record (for example the refund reference):'); if (why === null) return;
+      api('POST', '/billing/orders/' + id + '/mark-refunded', { note: why }).then(function () { blLoad(); }); return; }
     if (t.dataset.blPaid) { var note = prompt('Mark this order as paid by hand? Use it only for money you have seen arrive another way.\n\nNote for the record (for example the bank reference):'); if (note === null) return;
       api('POST', '/billing/orders/' + id + '/mark-paid', { note: note }).then(function () { blLoad(); }); }
     else api('POST', '/billing/orders/' + id + '/sync', {}).then(function () { blLoad(); });
