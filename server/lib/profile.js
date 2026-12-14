@@ -11,6 +11,7 @@
  */
 import { hmacHex, randomToken, nowIso } from './http.js';
 import { CONTENT_PRODUCTS, loadManifest } from './content.js';
+import { lessonRecord } from './map-order.js';
 
 export const SLUG = /^[A-Za-z0-9_-]{12,20}$/;
 const newSlug = () => randomToken(10);                       // 14 characters, about 80 bits
@@ -53,6 +54,7 @@ async function learning(env, userId, manifests) {
     slugs.forEach((s, i) => {
       const mf = manifests[s]; if (!mf) return;
       let doc = {}; try { doc = typeof r['p' + i] === 'string' ? JSON.parse(r['p' + i]) : (r['p' + i] || {}); } catch (e) { doc = {}; }
+      doc = lessonRecord(s, doc);
       const done = mf.lessons.filter(n => doc && doc[n]).length;
       if (done) out.push({ product: s, name: CONTENT_PRODUCTS[s], done, total: mf.lessons.length });
     });

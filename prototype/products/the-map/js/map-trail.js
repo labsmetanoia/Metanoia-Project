@@ -79,7 +79,14 @@
   }
   function audit() { var a = rd(AUD, {}); return a && typeof a === 'object' ? a : {}; }
   function baseline() { return (window.MT_MAP_AUDIT && window.MT_MAP_AUDIT.habits) || []; }   /* [key, en, id, lesson, icon] */
-  function lessonsDone() { var p = rd(LMS, {}); return p && typeof p === 'object' ? p : {}; }
+  function lessonsDone() {
+    var p = rd(LMS, {}); if (!p || typeof p !== 'object') return {};
+    if (p._order) return p;
+    /* a record without the "_order" mark still has the old module numbers (js/lms-player.js, applyOrder) */
+    var q = {}, mv = { '6': '8', '7': '6', '8': '7' };
+    Object.keys(p).forEach(function (k) { var m = /^([678])\.(\d+)$/.exec(k); q[m ? mv[m[1]] + '.' + m[2] : k] = p[k]; });
+    return q;
+  }
 
   /* ─── a practice on the trail: fields fall back to the library, so the text follows the page language ─── */
   function lib(h) { return BY[String(h.key || '').replace(/^map:/, '')] || null; }
@@ -88,6 +95,9 @@
   function hTiny(h) { return h.tiny ? tx(h.tiny) : (lib(h) ? tx(lib(h).tiny) : ''); }
   function hCue(h) { return h.cue ? tx(h.cue) : (lib(h) ? tx(lib(h).cue) : ''); }
   function hIcon(h) { return h.icon || (lib(h) ? lib(h).icon : 'target'); }
+  /* the lesson a practice belongs to: the library's number wins over the copy saved when the practice was adopted,
+     so a lesson that was renumbered keeps its link */
+  function hLesson(h) { return lib(h) ? lib(h).lesson : (h.lesson || ''); }
 
   /* ─── the numbers: all of them are counts of the member's own ticks ─── */
   function due(h, k) { return (!h.created || h.created <= k) && (h.days || []).indexOf(pd(k).getDay()) > -1; }
@@ -147,7 +157,7 @@
     if (!h) return;
     wr(HB, hs);
     var s = trail();
-    s.done.unshift({ key: h.key, name: h.name, icon: hIcon(h), lesson: h.lesson, from: h.created, to: today(), reps: reps(h), how: how, days: h.days, remind: h.remind, act: h.act, tiny: h.tiny, cue: h.cue, mins: h.mins, log: h.log || {} });
+    s.done.unshift({ key: h.key, name: h.name, icon: hIcon(h), lesson: hLesson(h), from: h.created, to: today(), reps: reps(h), how: how, days: h.days, remind: h.remind, act: h.act, tiny: h.tiny, cue: h.cue, mins: h.mins, log: h.log || {} });
     saveTrail(s);
   }
   function pickUp(i) {   /* bring a practice that was set down back on to the trail, with its ticks */
@@ -301,7 +311,7 @@
     var ic = el('div', 'ts-ico sm' + (v ? ' fill' : ' gold')); ic.innerHTML = SH.ico(v ? 'check' : hIcon(h)); head.appendChild(ic);
     var tt = el('div', 'tr-card-t');
     tt.appendChild(el('h4', null, esc(hName(h))));
-    tt.appendChild(el('div', 'tr-meta', lessonPill(h.lesson) + '<span class="ts-pill mute">' + esc(T('run ', 'beruntun ') + run(h)) + '</span>' + (h.mins ? '<span class="ts-pill mute">' + esc(h.mins + ' ' + T('min', 'mnt')) + '</span>' : '')));
+    tt.appendChild(el('div', 'tr-meta', lessonPill(hLesson(h)) + '<span class="ts-pill mute">' + esc(T('run ', 'beruntun ') + run(h)) + '</span>' + (h.mins ? '<span class="ts-pill mute">' + esc(h.mins + ' ' + T('min', 'mnt')) + '</span>' : '')));
     head.appendChild(tt);
     c.appendChild(head);
     var plan = el('div', 'tr-plan');
@@ -418,7 +428,7 @@
     var head = el('div', 'tr-card-h');
     var ic = el('div', 'ts-ico sm gold'); ic.innerHTML = SH.ico(hIcon(h)); head.appendChild(ic);
     var tt = el('div', 'tr-card-t'); tt.appendChild(el('h4', null, esc(hName(h))));
-    tt.appendChild(el('div', 'tr-meta', lessonPill(h.lesson) + '<span class="ts-pill mute">' + esc(daysText(h.days)) + '</span>' + (h.remind ? '<span class="ts-pill mute">' + esc(h.remind) + '</span>' : '') +
+    tt.appendChild(el('div', 'tr-meta', lessonPill(hLesson(h)) + '<span class="ts-pill mute">' + esc(daysText(h.days)) + '</span>' + (h.remind ? '<span class="ts-pill mute">' + esc(h.remind) + '</span>' : '') +
       (r28 != null ? '<span class="ts-pill' + (r28 >= 0.8 ? ' ok' : '') + '">' + Math.round(r28 * 100) + '% ' + esc(T('in 4 weeks', 'dalam 4 minggu')) + '</span>' : '')));
     head.appendChild(tt); c.appendChild(head);
     var plan = el('div', 'tr-plan');
@@ -430,7 +440,7 @@
     var act = el('div', 'tr-act');
     act.appendChild(SH.btn({ en: 'Change', id: 'Ubah' }, { ghost: true, sm: true, iconL: 'edit', onClick: function () { design = { id: h.id }; again(); } }));
     act.appendChild(SH.btn({ en: 'Add to calendar', id: 'Tambah ke kalender' }, { ghost: true, sm: true, iconL: 'calendar', onClick: function () { calendarFile(h); } }));
-    if (h.lesson) act.appendChild(SH.btn(T('Lesson ', 'Pelajaran ') + h.lesson, { ghost: true, sm: true, iconL: 'book', onClick: function () { openLesson(h.lesson); } }));
+    if (hLesson(h)) act.appendChild(SH.btn(T('Lesson ', 'Pelajaran ') + hLesson(h), { ghost: true, sm: true, iconL: 'book', onClick: function () { openLesson(hLesson(h)); } }));
     if (st.i === 5) act.appendChild(SH.btn({ en: 'Mark as established', id: 'Tandai sudah jadi kebiasaan' }, { sm: true, iconL: 'trophy', onClick: function () { setDown(h.id, 'established'); flash = T('Established. You keep doing it; it no longer needs a tick. There is room for a new practice.', 'Sudah jadi kebiasaan. Kamu tetap menjalankannya, hanya tidak perlu dicentang lagi. Ada tempat untuk latihan baru.'); again(); } }));
     act.appendChild(SH.btn({ en: 'Pause', id: 'Jeda' }, { quiet: true, sm: true, onClick: function () { setDown(h.id, 'paused'); flash = T('Paused. Its history is kept under “Set down”.', 'Dijeda. Riwayatnya tersimpan di “Sudah diletakkan”.'); again(); } }));
     c.appendChild(act);
@@ -744,7 +754,7 @@
     L.push('');
     hs.forEach(function (h) {
       var st = stage(h), r = rate(h, 28);
-      L.push('• ' + hName(h) + (h.lesson ? ' (' + T('Lesson ', 'Pelajaran ') + h.lesson + ')' : ''));
+      L.push('• ' + hName(h) + (hLesson(h) ? ' (' + T('Lesson ', 'Pelajaran ') + hLesson(h) + ')' : ''));
       L.push('  ' + T('Cue: ', 'Pemicu: ') + hCue(h));
       L.push('  ' + tx(st.name) + ', ' + plural(st.reps, T('time', 'kali'), T('times', 'kali')) + (r != null ? ', ' + Math.round(r * 100) + '% ' + T('in the last 4 weeks', 'dalam 4 minggu terakhir') : '') + ', ' + T('run ', 'beruntun ') + run(h));
     });

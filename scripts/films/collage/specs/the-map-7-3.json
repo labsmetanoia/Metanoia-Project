@@ -1,139 +1,121 @@
 {
-  "id": "map-7-3-stand-by-it",
+  "id": "map-7-3-borrow-carefully",
   "lesson": "7.3",
-  "seed": 173,
+  "seed": 183,
   "title": {
-    "en": "*Stand by it*: a decision made properly and written down",
-    "id": "*Pegang keputusanmu*: keputusan yang diambil dengan benar dan dicatat"
+    "en": "*Borrow carefully*: the price on the button",
+    "id": "*Berutang dengan hati-hati*: harga di balik tombol"
   },
   "places": {
     "start": {
-      "en": "Two offers",
-      "id": "Dua tawaran"
+      "en": "A “pay later” button",
+      "id": "Tombol “bayar nanti”"
     },
     "goal": {
-      "en": "Five lines",
-      "id": "Lima baris"
+      "en": "A goal with a date",
+      "id": "Tujuan yang punya tanggal"
     },
     "sea": {
-      "en": "Second thoughts",
-      "id": "Keraguan"
+      "en": "Small monthly numbers",
+      "id": "Angka bulanan yang kecil"
     },
     "dot": {
-      "en": "Friday, 4 p.m.",
-      "id": "Jumat, 16.00"
+      "en": "At the checkout",
+      "id": "Di halaman pembayaran"
     }
   },
   "figs": [
     {
       "kind": "title",
       "vtt": {
-        "en": "Stand by it: a decision made properly and written down.",
-        "id": "Pegang keputusanmu: keputusan yang diambil dengan benar dan dicatat."
+        "en": "Borrow carefully: the price on the button.",
+        "id": "Berutang dengan hati-hati: harga di balik tombol."
       }
     },
     {
       "kind": "event",
       "icon": "phone",
       "label": {
-        "en": "Friday, 4 p.m.",
-        "id": "Jumat, 16.00"
+        "en": "A cracked screen",
+        "id": "Layar yang retak"
       },
       "note": {
-        "en": "“we need your answer today.”",
-        "id": "“kami perlu jawaban hari ini.”"
+        "en": "a new one costs 4 million.",
+        "id": "yang baru harganya 4 juta."
       },
       "card": {
-        "en": "An offer, and a *deadline*.",
-        "id": "Sebuah tawaran, dan sebuah *tenggat*."
+        "en": "Tari wants a *new phone*.",
+        "id": "Tari ingin *ponsel baru*."
       },
       "vtt": {
-        "en": "Friday, four in the afternoon. A recruiter calls Bima with an offer and says: we need your answer today.",
-        "id": "Jumat, pukul empat sore. Seorang perekrut menelepon Bima dengan tawaran kerja dan berkata: kami perlu jawaban hari ini."
+        "en": "Tari’s phone screen is cracked, but it works. A new model costs four million rupiah.",
+        "id": "Layar ponsel Tari retak, tetapi masih berfungsi. Model baru harganya empat juta rupiah."
       }
     },
     {
-      "kind": "pair",
-      "sign": "≠",
-      "a": {
-        "label": {
-          "en": "Easy to undo",
-          "id": "Mudah dibatalkan"
-        },
-        "sub": {
-          "en": "decide today, adjust",
-          "id": "putuskan hari ini, sesuaikan"
-        }
+      "kind": "number",
+      "tiles": "437",
+      "unit": {
+        "en": "thousand a month: “pay later”",
+        "id": "ribu sebulan: “bayar nanti”"
       },
-      "b": {
-        "label": {
-          "en": "Hard to undo",
-          "id": "Sulit dibatalkan"
-        },
-        "sub": {
-          "en": "slow down",
-          "id": "melambat"
-        }
+      "note": {
+        "en": "it would fit her weekly allowance.",
+        "id": "masih muat di jatah mingguannya."
       },
       "card": {
-        "en": "First, *size it*.",
-        "id": "Pertama, *takar dulu*."
+        "en": "The button shows *one number*.",
+        "id": "Tombol itu menampilkan *satu angka*."
       },
       "vtt": {
-        "en": "First, size the decision. Most choices are easy to undo: decide today and adjust. A first job is hard to undo: slow down.",
-        "id": "Pertama, takar keputusannya. Kebanyakan pilihan mudah dibatalkan: putuskan hari ini, lalu sesuaikan. Pekerjaan pertama sulit dibatalkan: melambatlah."
-      }
-    },
-    {
-      "kind": "strike",
-      "label": {
-        "en": "His reply",
-        "id": "Jawabannya"
-      },
-      "old": {
-        "en": "yes, I accept!",
-        "id": "baik, saya terima!"
-      },
-      "new": [
-        {
-          "en": "may I confirm",
-          "id": "boleh saya konfirmasi"
-        },
-        {
-          "en": "by Wednesday noon?",
-          "id": "paling lambat Rabu siang?"
-        }
-      ],
-      "card": {
-        "en": "He asks for *time*.",
-        "id": "Ia meminta *waktu*."
-      },
-      "vtt": {
-        "en": "So he asks for time, with a date. May I confirm by Wednesday at noon? The recruiter agrees.",
-        "id": "Jadi ia meminta waktu, dengan tanggal yang jelas. Boleh saya konfirmasi paling lambat Rabu pukul dua belas siang? Perekrutnya setuju."
+        "en": "At the checkout, a button offers pay later: only four hundred and thirty-seven thousand a month. It shows one number.",
+        "id": "Di halaman pembayaran, sebuah tombol menawarkan bayar nanti: hanya empat ratus tiga puluh tujuh ribu sebulan. Tombol itu menampilkan satu angka."
       }
     },
     {
       "kind": "number",
       "tiles": {
-        "en": "7.4",
-        "id": "7,4"
+        "en": "5.2",
+        "id": "5,2"
       },
       "unit": {
-        "en": "against 7.2: almost level",
-        "id": "banding 7,2: hampir seimbang"
+        "en": "million repaid over twelve months",
+        "id": "juta dibayar selama dua belas bulan"
       },
       "note": {
-        "en": "two good offers.",
-        "id": "dua tawaran yang sama baiknya."
+        "en": "437 thousand × 12.",
+        "id": "437 ribu × 12."
       },
       "card": {
-        "en": "His table ends *in a tie*.",
-        "id": "Tabelnya berakhir *seimbang*."
+        "en": "She *multiplies*.",
+        "id": "Ia *mengalikan*."
       },
       "vtt": {
-        "en": "His weighted table ends seven point four against seven point two. Two good offers, almost level.",
-        "id": "Tabel kriteria berbobotnya berakhir tujuh koma empat banding tujuh koma dua. Dua tawaran yang sama baiknya, hampir seimbang."
+        "en": "She multiplies. Four hundred and thirty-seven thousand times twelve is more than five point two million.",
+        "id": "Ia mengalikan. Empat ratus tiga puluh tujuh ribu kali dua belas hasilnya lebih dari lima koma dua juta."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": {
+        "en": "1.2",
+        "id": "1,2"
+      },
+      "unit": {
+        "en": "million more than the cash price",
+        "id": "juta lebih mahal dari harga tunai"
+      },
+      "note": {
+        "en": "a true rate above 50% a year.",
+        "id": "bunga sebenarnya di atas 50% setahun."
+      },
+      "card": {
+        "en": "The *price* of paying later.",
+        "id": "*Harga* dari membayar nanti."
+      },
+      "vtt": {
+        "en": "That is one point two million more than the cash price, a true rate above fifty percent a year.",
+        "id": "Itu satu koma dua juta lebih mahal daripada harga tunai, dengan bunga sebenarnya di atas lima puluh persen setahun."
       }
     },
     {
@@ -141,117 +123,144 @@
       "items": [
         {
           "t": {
-            "en": "Which one fits what I value?",
-            "id": "Mana yang sesuai dengan hal yang kuanggap penting?"
+            "en": "Still worth something at the last payment?",
+            "id": "Masih bernilai saat cicilan terakhir?"
           },
-          "hi": true
+          "ok": false
         },
         {
           "t": {
-            "en": "Which would I regret not trying, a year from now?",
-            "id": "Mana yang akan kusesali setahun lagi kalau tidak kucoba?"
+            "en": "Cheaper than saving for it?",
+            "id": "Lebih murah daripada menabung?"
           },
-          "hi": true
+          "ok": false
+        },
+        {
+          "t": {
+            "en": "Payable in a bad month?",
+            "id": "Tetap terbayar pada bulan yang buruk?"
+          },
+          "ok": false
         }
       ],
       "card": {
-        "en": "A tie is settled by *you*.",
-        "id": "Pilihan yang seimbang diputus oleh *dirimu*."
+        "en": "Three questions before *any debt*.",
+        "id": "Tiga pertanyaan sebelum *berutang*."
       },
       "vtt": {
-        "en": "A tie is settled by you. Which one fits what I value? And which would I regret not trying, a year from now?",
-        "id": "Pilihan yang seimbang diputus oleh dirimu sendiri. Mana yang sesuai dengan hal yang kuanggap penting? Dan mana yang akan kusesali setahun lagi kalau tidak kucoba?"
+        "en": "Three questions before any debt. Will it still be worth something at the last payment? Is it cheaper than saving? Can I pay in a bad month? Three times, no.",
+        "id": "Tiga pertanyaan sebelum berutang. Apakah barang ini masih bernilai saat cicilan terakhir? Apakah lebih murah daripada menabung? Apakah aku sanggup membayar pada bulan yang buruk? Tiga kali, jawabannya tidak."
       }
     },
     {
-      "kind": "steps",
+      "kind": "strike",
+      "label": {
+        "en": "Her choice",
+        "id": "Pilihannya"
+      },
+      "old": {
+        "en": "pay later",
+        "id": "bayar nanti"
+      },
+      "new": [
+        {
+          "en": "phone · 4 million · by August",
+          "id": "ponsel · 4 juta · sebelum Agustus"
+        },
+        {
+          "en": "500 thousand a month.",
+          "id": "500 ribu sebulan."
+        }
+      ],
+      "card": {
+        "en": "A debt becomes *a goal*.",
+        "id": "Utang berubah menjadi *tujuan*."
+      },
+      "vtt": {
+        "en": "So the debt becomes a goal with a date. Phone, four million, by August: five hundred thousand a month. She keeps the cracked one until then.",
+        "id": "Maka utang itu berubah menjadi tujuan yang punya tanggal. Ponsel, empat juta, sebelum Agustus: lima ratus ribu sebulan. Sampai saat itu, ia tetap memakai ponsel yang retak."
+      }
+    },
+    {
+      "kind": "list",
       "items": [
         {
-          "en": "What I decided",
-          "id": "Apa yang kuputuskan"
+          "t": {
+            "en": "High return, guaranteed, no risk",
+            "id": "Imbal hasil tinggi, dijamin, tanpa risiko"
+          },
+          "hi": false
         },
         {
-          "en": "The options I had",
-          "id": "Pilihan yang tersedia"
+          "t": {
+            "en": "Hurry: today only",
+            "id": "Desakan: hanya hari ini"
+          },
+          "hi": false
         },
         {
-          "en": "Known and unknown",
-          "id": "Yang diketahui dan belum"
+          "t": {
+            "en": "Pay first to receive",
+            "id": "Bayar dulu supaya menerima"
+          },
+          "hi": false
         },
         {
-          "en": "Why this one",
-          "id": "Kenapa yang ini"
+          "t": {
+            "en": "Asks for your OTP or PIN",
+            "id": "Meminta OTP atau PIN"
+          },
+          "hi": false
         },
         {
-          "en": "Review date",
-          "id": "Tanggal tinjauan"
+          "t": {
+            "en": "No licence you can check",
+            "id": "Tidak ada izin yang bisa dicek"
+          },
+          "hi": false
         }
       ],
-      "note": {
-        "en": "ten minutes. before the outcome.",
-        "id": "sepuluh menit. sebelum hasilnya diketahui."
-      },
       "card": {
-        "en": "He writes *five lines*.",
-        "id": "Ia menulis *lima baris*."
+        "en": "Scams keep *five signs*.",
+        "id": "Penipuan punya *lima tanda*."
       },
       "vtt": {
-        "en": "Then he writes five lines, before he knows how it turns out. What I decided. The options. What I knew and did not know. Why. And the date I will review it.",
-        "id": "Lalu ia menulis lima baris, sebelum tahu hasilnya. Apa yang kuputuskan. Pilihan yang tersedia. Yang kuketahui dan yang belum. Alasannya. Dan tanggal aku akan meninjaunya."
-      }
-    },
-    {
-      "kind": "event",
-      "icon": "calendar",
-      "label": {
-        "en": "15 July",
-        "id": "15 Juli"
-      },
-      "note": {
-        "en": "process first. outcome second.",
-        "id": "proses dulu. baru hasilnya."
-      },
-      "card": {
-        "en": "And sets a *review date*.",
-        "id": "Dan menetapkan *tanggal tinjauan*."
-      },
-      "vtt": {
-        "en": "He sets a review date, the fifteenth of July. On that day he will judge how the decision was made first, and how it turned out second.",
-        "id": "Ia menetapkan tanggal tinjauan, lima belas Juli. Pada hari itu, ia akan menilai lebih dulu cara keputusan itu diambil, baru kemudian hasilnya."
+        "en": "Some offers are not loans or investments at all. Scams change their story and keep five signs. Two are enough to walk away.",
+        "id": "Sebagian tawaran sebenarnya bukan pinjaman atau investasi. Cerita penipuan berubah-ubah, tetapi lima tandanya tetap. Dua tanda sudah cukup untuk menolak."
       }
     },
     {
       "kind": "quote",
       "text": {
-        "en": "Doubt at 2 a.m. is not new",
-        "id": "Keraguan pukul dua pagi bukan"
+        "en": "Decide on the total, never on the",
+        "id": "Putuskan dari totalnya, bukan dari"
       },
       "tiles": {
-        "en": "INFORMATION.",
-        "id": "INFORMASI BARU."
+        "en": "INSTALMENT.",
+        "id": "CICILANNYA."
       },
       "note": {
-        "en": "keep to the review date.",
-        "id": "pegang tanggal tinjauannya."
+        "en": "ask for one number.",
+        "id": "minta satu angka."
       },
       "vtt": {
-        "en": "Until then he stands by it. Doubt at two in the morning is not new information.",
-        "id": "Sebelum hari itu, ia memegang keputusannya. Keraguan pukul dua pagi bukanlah informasi baru."
+        "en": "Decide on the total repaid, never on the monthly instalment.",
+        "id": "Putuskan berdasarkan total yang dibayar, bukan cicilan bulanannya."
       }
     },
     {
       "kind": "turn",
       "text": {
-        "en": "Your turn: write *five lines* for one decision.",
-        "id": "Giliranmu: tulis *lima baris* untuk satu keputusan."
+        "en": "Your turn: find the *total* on one instalment offer.",
+        "id": "Giliranmu: cari *totalnya* pada satu tawaran cicilan."
       },
       "stamp": {
-        "en": "Decision record",
-        "id": "Catatan keputusan"
+        "en": "The real price",
+        "id": "Harga sebenarnya"
       },
       "vtt": {
-        "en": "Now it is your turn. Write five lines for one decision you face, and set its review date.",
-        "id": "Sekarang giliranmu. Tulis lima baris untuk satu keputusan yang sedang kamu hadapi, lalu tetapkan tanggal tinjauannya."
+        "en": "Now it is your turn. Find the total on one instalment offer, and compare it with the cash price.",
+        "id": "Sekarang giliranmu. Cari totalnya pada satu tawaran cicilan, lalu bandingkan dengan harga tunai."
       }
     }
   ],

@@ -61,10 +61,70 @@
   function lang() {
     try { return localStorage.getItem('mtLang') === 'id' ? 'id' : 'en'; } catch (e) { return 'en'; }
   }
+  function rawProgress() {
+    try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  /* The Map's modules changed places: Judgement and Self-Discipline is Module 6 (it was 7), Money Skills is
+     Module 7 (it was 8) and the bonus module, Virtual Job Simulations, is Module 8 (it was 6). What a member
+     saved follows the lesson: completion, assessment scores, kit ticks, slide and film positions.
+     This is a swap, so renumbering twice would undo it. The lesson record and the assessment store therefore
+     carry their own mark, "_order": 2, written in the same value as the numbers it describes: js/mt-progress.js
+     syncs a value whole, so a record and its mark can never come from different devices. A record without the
+     mark is in the old order and is read through it (progress(), js/lms-assign.js, map-trail.js, and
+     server/lib/map-order.js on the server). Kit ticks and slide and film positions move once per browser, after
+     the first sync with the account (settleOrder), behind the flag in ORDER. */
+  var MAPO = slug === 'the-map', ORDER = MAPO ? KEY + ':order-2' : null, ORDER_MOD = { '6': '8', '7': '6', '8': '7' };
+  function orderN(n) { var m = /^([678])\.(\d+)$/.exec(String(n)); return m ? ORDER_MOD[m[1]] + '.' + m[2] : String(n); }
+  function orderKeys(o) { var q = {}; Object.keys(o).forEach(function (k) { q[orderN(k)] = o[k]; }); return q; }
+  function readJ(k) { try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return v && typeof v === 'object' ? v : null; } catch (e) { return null; } }
+  function unmarked(o, re) { return !!o && !o._order && Object.keys(o).some(function (k) { return re.test(k); }); }
+  function orderPending() {
+    if (!MAPO) return false;
+    try { if (!localStorage.getItem(ORDER)) return true; } catch (e) { return false; }
+    return unmarked(rawProgress(), /^[678]\./) || unmarked(readJ('mt_assess:' + slug), /^[678]$/);
+  }
   function progress() {
-    try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; }
+    var p = rawProgress();
+    if (MAPO && !p._order) p = orderKeys(p);
+    delete p._order;
+    return p;
+  }
+  function applyOrder() {
+    if (!orderPending()) return false;
+    var changed = false;
+    try {
+      var raw = rawProgress();
+      if (unmarked(raw, /^[678]\./)) { var q = orderKeys(raw); q._order = 2; writeProgress(q); changed = true; }
+      /* module assessments (js/lms-assign.js), keyed by module number */
+      var as = readJ('mt_assess:' + slug);
+      if (unmarked(as, /^[678]$/)) {
+        var aq = { _order: 2 }; Object.keys(as).forEach(function (id) { aq[ORDER_MOD[id] || id] = as[id]; });
+        localStorage.setItem('mt_assess:' + slug, JSON.stringify(aq)); changed = true;
+      }
+      if (!localStorage.getItem(ORDER)) {
+        /* kit ticks, "<lesson>:<card>:<line>" */
+        var kit = readJ('mt-lms-kit:' + slug);
+        if (kit) {
+          var kq = {}, kc = false;
+          Object.keys(kit).forEach(function (key) { var j = key.indexOf(':'), n = j < 0 ? key : key.slice(0, j), nn = orderN(n); if (nn !== n) kc = true; kq[nn + (j < 0 ? '' : key.slice(j))] = kit[key]; });
+          if (kc) { localStorage.setItem('mt-lms-kit:' + slug, JSON.stringify(kq)); changed = true; }
+        }
+        /* one key per lesson: slide and film positions, case files. Read them all, then remove, then write. */
+        var moves = [], re = new RegExp('^(mt-lms-(?:slides|vid|case):' + slug + ':)([678]\\.\\d+)(.*)$');
+        for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i), m = k && re.exec(k); if (m) moves.push({ from: k, to: m[1] + orderN(m[2]) + m[3], v: localStorage.getItem(k) }); }
+        moves.forEach(function (x) { localStorage.removeItem(x.from); });
+        moves.forEach(function (x) { localStorage.setItem(x.to, x.v); });
+        if (moves.length) changed = true;
+        localStorage.setItem(ORDER, '1');
+      }
+    } catch (e) {}
+    return changed;
   }
   function saveProgress(p) {
+    if (MAPO) { if (orderPending()) applyOrder(); p._order = 2; }   /* p comes from progress(): already in the new order */
+    writeProgress(p);
+  }
+  function writeProgress(p) {
     try {
       localStorage.setItem(KEY, JSON.stringify(p));
       /* per-module completion summary, consumed by The Compass dashboard */
@@ -83,9 +143,9 @@
     var flag = KEY + ':m7-testlab';
     try {
       if (localStorage.getItem(flag)) return;
-      var p = progress(), q = {}, changed = false, map = { '7.4': '7.5', '7.5': '7.7', '7.6': '7.8' };
+      var p = rawProgress(), q = {}, changed = false, map = { '7.4': '7.5', '7.5': '7.7', '7.6': '7.8' };
       Object.keys(p).forEach(function (k) { if (map[k]) { q[map[k]] = p[k]; changed = true; } else q[k] = p[k]; });
-      if (changed) saveProgress(q);
+      if (changed) writeProgress(q);
       localStorage.setItem(flag, '1');
     } catch (e) {}
   })();
@@ -98,11 +158,11 @@
     var flag = KEY + ':m5-renumbered';
     try {
       if (localStorage.getItem(flag)) return;
-      var p = progress(), changed = false;
+      var p = rawProgress(), changed = false;
       if (p['5.3']) { p['5.4'] = true; changed = true; }
       if (p['5.2']) { p['5.3'] = true; delete p['5.2']; changed = true; }
       else if (changed) delete p['5.3'];
-      if (changed) saveProgress(p);
+      if (changed) writeProgress(p);
       localStorage.setItem(flag, '1');
     } catch (e) {}
   })();
@@ -113,11 +173,33 @@
     var flag = KEY + ':m5-upgrade';
     try {
       if (localStorage.getItem(flag)) return;
-      var p = progress(), q = {}, changed = false, map = { '5.2': '5.3', '5.3': '5.5', '5.4': '5.7' };
+      var p = rawProgress(), q = {}, changed = false, map = { '5.2': '5.3', '5.3': '5.5', '5.4': '5.7' };
       Object.keys(p).forEach(function (k) { if (map[k]) { q[map[k]] = p[k]; changed = true; } else q[k] = p[k]; });
-      if (changed) saveProgress(q);
+      if (changed) writeProgress(q);
       localStorage.setItem(flag, '1');
     } catch (e) {}
+  })();
+  /* settleOrder: a guest renumbers at once; a signed-in member after the first sync with the account (eight
+     seconds at most), so what another device already renumbered arrives first. orderSettled is a promise while
+     that wait lasts; open() holds a lesson until it resolves, so its kit and slide positions are already moved. */
+  var orderSettled = null;
+  (function settleOrder() {
+    if (!orderPending()) return;
+    orderSettled = new Promise(function (resolve) {
+      var done = false, go = function () { if (!done) { done = true; resolve(); } };
+      var start = function () {
+        var A = window.MT_AUTH, P = window.MT_PROGRESS;
+        if (!A || !A.ready || !P || !P.ready) { go(); return; }
+        A.ready.then(function (u) { if (!u) go(); else P.ready.then(go, go); }, go);
+        setTimeout(go, 8000);
+      };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+    }).then(function () {
+      orderSettled = null;
+      if (!applyOrder()) return;
+      syncHostPage();
+      if (window.MT_ASSIGN && window.MT_ASSIGN.sync) window.MT_ASSIGN.sync();
+    });
   })();
   function isDone(n) { return !!progress()[n]; }
   function flatIndex(n) {
@@ -2471,12 +2553,12 @@
       var tk = F && F.tracks[s.track];
       box.appendChild(bi('h3', null, { en: 'Log this track · the three-question debrief', id: 'Catat jalur ini · pembahasan tiga pertanyaan' }));
       box.appendChild(bi('p', 'sl-lead', {
-        en: 'Before the impression fades: rate the track, add a line, save. The full log in lesson 6.13 ranks every track you have run and turns the top two into direction hypotheses.',
-        id: 'Sebelum kesannya memudar: beri nilai jalur ini, tambahkan satu kalimat, lalu simpan. Log lengkap di pelajaran 6.13 memeringkat setiap jalur yang sudah kamu jalankan dan menjadikan dua teratas sebagai hipotesis arah.'
+        en: 'Before the impression fades: rate the track, add a line, save. The full log in lesson 8.13 ranks every track you have run and turns the top two into direction hypotheses.',
+        id: 'Sebelum kesannya memudar: beri nilai jalur ini, tambahkan satu kalimat, lalu simpan. Log lengkap di pelajaran 8.13 memeringkat setiap jalur yang sudah kamu jalankan dan menjadikan dua teratas sebagai hipotesis arah.'
       }));
       var entry = d.tracks[s.track] || {};
       box.appendChild(simlogForm(entry, function (cur) { var dd = simlogRead(); dd.tracks = dd.tracks || {}; dd.tracks[s.track] = cur; simlogWrite(dd); }));
-      if (tk) { var jump = bi('button', 'sl-link', { en: 'Open the full simulation log (6.13) →', id: 'Buka log simulasi lengkap (6.13) →' }); jump.type = 'button'; jump.addEventListener('click', function () { if (window.MT_LMS_PLAYER) window.MT_LMS_PLAYER.open('6.13'); }); box.appendChild(jump); }
+      if (tk) { var jump = bi('button', 'sl-link', { en: 'Open the full simulation log (8.13) →', id: 'Buka log simulasi lengkap (8.13) →' }); jump.type = 'button'; jump.addEventListener('click', function () { if (window.MT_LMS_PLAYER) window.MT_LMS_PLAYER.open('8.13'); }); box.appendChild(jump); }
       host.appendChild(box);
       return;
     }
@@ -4435,6 +4517,7 @@
   var hostTheme = null;
   function savedTheme() { try { var t = localStorage.getItem('mt-theme'); return t === 'light' || t === 'dark' ? t : null; } catch (e) { return null; } }
   function open(i) {
+    if (orderSettled) { orderSettled.then(function () { open(i); }); return; }
     if (!root.classList.contains('open') && !savedTheme()) { hostTheme = document.documentElement.dataset.theme || 'dark'; document.documentElement.dataset.theme = 'light'; }
     root.classList.add('open');
     document.body.classList.add('lms-lock');

@@ -1,291 +1,240 @@
 {
-  "id": "map-7-2-six-traps",
+  "id": "map-7-2-save-first",
   "lesson": "7.2",
-  "seed": 172,
+  "seed": 182,
   "title": {
-    "en": "*Six traps*: where your own judgement slips",
-    "id": "*Enam jebakan*: saat penilaianmu sendiri keliru"
+    "en": "*Save first*: a safety net, then time",
+    "id": "*Menabung lebih dulu*: dana darurat, lalu waktu"
   },
   "places": {
     "start": {
-      "en": "A first number",
-      "id": "Angka pertama"
+      "en": "A broken laptop",
+      "id": "Laptop yang rusak"
     },
     "goal": {
-      "en": "Your own number",
-      "id": "Angkamu sendiri"
+      "en": "Only a bad week",
+      "id": "Sekadar minggu yang buruk"
     },
     "sea": {
-      "en": "Shortcuts",
-      "id": "Jalan pintas"
+      "en": "Surprises",
+      "id": "Kejutan"
     },
     "dot": {
-      "en": "Thursday, 10 a.m.",
-      "id": "Kamis, 10.00"
+      "en": "Month seven",
+      "id": "Bulan ketujuh"
     }
   },
   "figs": [
     {
       "kind": "title",
       "vtt": {
-        "en": "Six traps: where your own judgement slips.",
-        "id": "Enam jebakan: saat penilaianmu sendiri keliru."
-      }
-    },
-    {
-      "kind": "event",
-      "icon": "chat",
-      "label": {
-        "en": "Tuesday",
-        "id": "Selasa"
-      },
-      "note": {
-        "en": "“juniors there start at 5 million.”",
-        "id": "“junior di sana mulai dari 5 juta.”"
-      },
-      "card": {
-        "en": "A friend mentions *a number*.",
-        "id": "Seorang teman menyebut *sebuah angka*."
-      },
-      "vtt": {
-        "en": "On Tuesday a friend tells Arga that juniors at the company start at five million rupiah.",
-        "id": "Hari Selasa, seorang teman bilang kepada Arga bahwa junior di perusahaan itu mulai dari lima juta rupiah."
-      }
-    },
-    {
-      "kind": "number",
-      "tiles": {
-        "en": "5.5",
-        "id": "5,5"
-      },
-      "unit": {
-        "en": "million now feels bold",
-        "id": "juta kini terasa sudah berani"
-      },
-      "note": {
-        "en": "one friend. one sentence.",
-        "id": "satu teman. satu kalimat."
-      },
-      "card": {
-        "en": "By Thursday it is *his range*.",
-        "id": "Hari Kamis, angka itu sudah menjadi *kisarannya*."
-      },
-      "vtt": {
-        "en": "By Thursday, when the recruiter asks for his expectation, five and a half million feels bold. One friend, one sentence, and it has become his range.",
-        "id": "Hari Kamis, saat perekrut menanyakan ekspektasinya, lima setengah juta terasa sudah berani. Satu teman, satu kalimat, dan angka itu sudah menjadi kisarannya."
-      }
-    },
-    {
-      "kind": "pair",
-      "sign": "→",
-      "a": {
-        "label": {
-          "en": "The first number",
-          "id": "Angka pertama"
-        },
-        "sub": {
-          "en": "sets the range",
-          "id": "menentukan kisaran"
-        }
-      },
-      "b": {
-        "label": {
-          "en": "Your own number",
-          "id": "Angkamu sendiri"
-        },
-        "sub": {
-          "en": "written before theirs",
-          "id": "ditulis sebelum angka mereka"
-        }
-      },
-      "card": {
-        "en": "The *countermove*:",
-        "id": "*Penangkalnya*:"
-      },
-      "vtt": {
-        "en": "The first number you hear sets the range, even when it is random. The countermove is to write your own number before you hear theirs.",
-        "id": "Angka pertama yang kamu dengar menentukan kisarannya, bahkan saat angka itu asal-asalan. Penangkalnya: tulis angkamu sendiri sebelum mendengar angka mereka."
+        "en": "Save first: a safety net, then time.",
+        "id": "Menabung lebih dulu: dana darurat, lalu waktu."
       }
     },
     {
       "kind": "event",
       "icon": "laptop",
       "label": {
-        "en": "Twenty minutes of research",
-        "id": "Riset dua puluh menit"
+        "en": "Month seven",
+        "id": "Bulan ketujuh"
       },
       "note": {
-        "en": "two guides. three job posts. one senior.",
-        "id": "dua panduan. tiga lowongan. satu senior."
+        "en": "it will not charge.",
+        "id": "tidak bisa diisi daya."
       },
       "card": {
-        "en": "He looks it up *before the call*.",
-        "id": "Ia mencari tahu *sebelum telepon*."
+        "en": "Tari’s laptop *dies*.",
+        "id": "Laptop Tari *rusak*."
       },
       "vtt": {
-        "en": "Before the call he spends twenty minutes on his own research: two salary guides, three job posts, one message to a senior.",
-        "id": "Sebelum telepon, ia meluangkan dua puluh menit untuk riset sendiri: dua panduan gaji, tiga lowongan, dan satu pesan ke seorang senior."
+        "en": "In her seventh month of work, Tari’s laptop stops charging. She needs it for work on Monday.",
+        "id": "Pada bulan ketujuh bekerja, laptop Tari tidak bisa diisi daya. Ia membutuhkannya untuk bekerja hari Senin."
       }
     },
     {
       "kind": "number",
       "tiles": {
-        "en": "6.5",
-        "id": "6,5"
+        "en": "2.8",
+        "id": "2,8"
       },
       "unit": {
-        "en": "to 8 million: the real range",
-        "id": "sampai 8 juta: kisaran sebenarnya"
+        "en": "million to repair it",
+        "id": "juta untuk memperbaikinya"
       },
       "note": {
-        "en": "written down, with the reason.",
-        "id": "dicatat, lengkap dengan alasannya."
+        "en": "by Monday.",
+        "id": "sebelum Senin."
       },
       "card": {
-        "en": "The range that *comes back*:",
-        "id": "Kisaran yang *ia temukan*:"
+        "en": "The repair has *a price*.",
+        "id": "Perbaikannya ada *harganya*."
       },
       "vtt": {
-        "en": "The range that comes back is six and a half to eight million. He writes his number down, with the reason.",
-        "id": "Kisaran yang ia temukan: enam setengah sampai delapan juta. Ia mencatat angkanya, lengkap dengan alasannya."
+        "en": "The repair costs two point eight million rupiah.",
+        "id": "Biaya perbaikannya dua koma delapan juta rupiah."
       }
     },
     {
-      "kind": "event",
-      "icon": "book",
-      "label": {
-        "en": "A course he stopped opening",
-        "id": "Kursus yang tidak lagi ia buka"
+      "kind": "number",
+      "tiles": {
+        "en": "9.1",
+        "id": "9,1"
+      },
+      "unit": {
+        "en": "million in her emergency fund",
+        "id": "juta di dana daruratnya"
       },
       "note": {
-        "en": "eight months paid. four to go.",
-        "id": "delapan bulan sudah dibayar. sisa empat."
+        "en": "seven paydays of saving first.",
+        "id": "tujuh kali gajian, menabung lebih dulu."
       },
       "card": {
-        "en": "A second trap is *quieter*.",
-        "id": "Jebakan kedua lebih *halus*."
+        "en": "And she has *a fund*.",
+        "id": "Dan ia punya *dana darurat*."
       },
       "vtt": {
-        "en": "A second trap is quieter. Arga has paid for eight months of a course he stopped opening. The renewal is due on Friday.",
-        "id": "Jebakan kedua lebih halus. Arga sudah membayar delapan bulan untuk kursus yang tidak lagi ia buka. Perpanjangannya jatuh tempo hari Jumat."
+        "en": "And she has an emergency fund: nine point one million, from seven paydays of saving first. She pays the same afternoon.",
+        "id": "Dan ia punya dana darurat: sembilan koma satu juta, hasil tujuh kali gajian dengan menabung lebih dulu. Ia membayarnya sore itu juga."
       }
     },
     {
-      "kind": "strike",
-      "label": {
-        "en": "The sentence",
-        "id": "Kalimatnya"
-      },
-      "old": {
-        "en": "I’ve come too far to stop.",
-        "id": "sudah sejauh ini, sayang kalau berhenti."
-      },
-      "new": [
-        {
-          "en": "would I start this",
-          "id": "apakah aku akan memulainya"
+      "kind": "pair",
+      "sign": "≠",
+      "a": {
+        "label": {
+          "en": "Without a fund",
+          "id": "Tanpa dana darurat"
         },
-        {
-          "en": "today?",
-          "id": "hari ini?"
+        "sub": {
+          "en": "a bill becomes a loan",
+          "id": "tagihan berubah menjadi utang"
         }
-      ],
+      },
+      "b": {
+        "label": {
+          "en": "With a fund",
+          "id": "Dengan dana darurat"
+        },
+        "sub": {
+          "en": "a bad week, nothing more",
+          "id": "minggu yang buruk, tidak lebih"
+        }
+      },
       "card": {
-        "en": "He hears *the sentence*.",
-        "id": "Ia mendengar *kalimatnya sendiri*."
+        "en": "The fund buys *time*.",
+        "id": "Dana itu memberi *waktu*."
       },
       "vtt": {
-        "en": "He hears the sentence: I have come too far to stop. And he replaces it with a question. Knowing what I know now, would I start this today?",
-        "id": "Ia mendengar kalimatnya sendiri: sudah sejauh ini, sayang kalau berhenti. Lalu ia menggantinya dengan pertanyaan. Dengan yang kuketahui sekarang, apakah aku akan memulainya hari ini?"
+        "en": "Without a fund, a bill becomes a loan. With a fund, it is a bad week and nothing more. The fund buys time, not returns.",
+        "id": "Tanpa dana darurat, tagihan berubah menjadi utang. Dengan dana darurat, itu hanya minggu yang buruk, tidak lebih. Dana itu memberi waktu, bukan imbal hasil."
       }
     },
     {
-      "kind": "list",
+      "kind": "steps",
       "items": [
         {
-          "t": {
-            "en": "“See? I knew it.”",
-            "id": "“Tuh, kan? Sudah kuduga.”"
-          },
-          "hi": false
+          "en": "One month of essentials",
+          "id": "Biaya pokok satu bulan"
         },
         {
-          "t": {
-            "en": "“Compared with what they said…”",
-            "id": "“Dibanding yang mereka sebut…”"
-          },
-          "hi": true
+          "en": "Three to six months",
+          "id": "Tiga sampai enam bulan"
         },
         {
-          "t": {
-            "en": "“I know someone who…”",
-            "id": "“Aku kenal orang yang…”"
-          },
-          "hi": false
+          "en": "Goals with dates",
+          "id": "Tujuan yang punya tanggal"
         },
         {
-          "t": {
-            "en": "“I’ve come too far to stop.”",
-            "id": "“Sudah sejauh ini, sayang.”"
-          },
-          "hi": true
-        },
-        {
-          "t": {
-            "en": "“Everyone is doing it.”",
-            "id": "“Semua orang melakukannya.”"
-          },
-          "hi": false
-        },
-        {
-          "t": {
-            "en": "“Two weeks is plenty.”",
-            "id": "“Dua minggu pasti cukup.”"
-          },
-          "hi": false
+          "en": "Long-term money",
+          "id": "Uang jangka panjang"
         }
       ],
+      "note": {
+        "en": "in this order.",
+        "id": "dalam urutan ini."
+      },
       "card": {
-        "en": "Six traps. You can *hear* each one.",
-        "id": "Enam jebakan. Semuanya bisa *didengar*."
+        "en": "Savings have *an order*.",
+        "id": "Tabungan punya *urutan*."
       },
       "vtt": {
-        "en": "There are six such traps, and each has a sentence it speaks in. Learn the sentences and you have an early warning.",
-        "id": "Ada enam jebakan seperti ini, dan masing-masing punya kalimat khas. Hafalkan kalimatnya, dan kamu punya peringatan dini."
+        "en": "Savings have an order. One month of essential costs. Then three to six months. Then goals with dates. Only then, long-term money.",
+        "id": "Tabungan punya urutan. Biaya pokok satu bulan. Lalu tiga sampai enam bulan. Lalu tujuan yang punya tanggal. Setelah itu, barulah uang jangka panjang."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": "148",
+      "unit": {
+        "en": "million in ten years, for what costs 100 million today",
+        "id": "juta sepuluh tahun lagi, untuk barang seharga 100 juta hari ini"
+      },
+      "note": {
+        "en": "prices rising 4% a year.",
+        "id": "harga naik 4% setahun."
+      },
+      "card": {
+        "en": "Money that stands still *shrinks*.",
+        "id": "Uang yang diam saja *menyusut*."
+      },
+      "vtt": {
+        "en": "Over time, two forces act on money. Inflation: what costs a hundred million today costs about a hundred and forty-eight million in ten years.",
+        "id": "Dari waktu ke waktu, ada dua kekuatan yang memengaruhi uang. Inflasi: barang yang hari ini seharga seratus juta akan berharga sekitar seratus empat puluh delapan juta sepuluh tahun lagi."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": "231",
+      "unit": {
+        "en": "million after 20 years of 500 thousand a month",
+        "id": "juta setelah 20 tahun menyisihkan 500 ribu sebulan"
+      },
+      "note": {
+        "en": "120 million put in. 6% as an example.",
+        "id": "120 juta disetor. 6% sebagai contoh."
+      },
+      "card": {
+        "en": "Money given time *grows*.",
+        "id": "Uang yang diberi waktu *bertumbuh*."
+      },
+      "vtt": {
+        "en": "And compounding: five hundred thousand a month for twenty years becomes about two hundred and thirty-one million, from a hundred and twenty million put in. Six percent is an example, not a promise.",
+        "id": "Dan bunga berbunga: lima ratus ribu sebulan selama dua puluh tahun menjadi sekitar dua ratus tiga puluh satu juta, dari setoran seratus dua puluh juta. Enam persen adalah contoh, bukan janji."
       }
     },
     {
       "kind": "quote",
       "text": {
-        "en": "You cannot see a trap. You can hear its",
-        "id": "Jebakan tidak terlihat, tetapi terdengar dari"
+        "en": "An emergency fund buys you",
+        "id": "Dana darurat memberimu"
       },
       "tiles": {
-        "en": "SENTENCE.",
-        "id": "KALIMATNYA."
+        "en": "TIME.",
+        "id": "WAKTU."
       },
       "note": {
-        "en": "then ask its question.",
-        "id": "lalu ajukan pertanyaannya."
+        "en": "safety first. then growth.",
+        "id": "aman dulu. baru bertumbuh."
       },
       "vtt": {
-        "en": "You cannot see a trap from the inside. You can hear its sentence, and answer it with a question.",
-        "id": "Jebakan tidak terlihat dari dalam. Tetapi kalimatnya terdengar, dan kamu bisa menjawabnya dengan sebuah pertanyaan."
+        "en": "An emergency fund buys you time, not returns. Safety first, then growth.",
+        "id": "Dana darurat memberimu waktu, bukan imbal hasil. Aman dulu, baru bertumbuh."
       }
     },
     {
       "kind": "turn",
       "text": {
-        "en": "Your turn: find the *sentence* you say most.",
-        "id": "Giliranmu: temukan *kalimat* yang paling sering kamu ucapkan."
+        "en": "Your turn: work out *one month* of your essential costs.",
+        "id": "Giliranmu: hitung biaya pokokmu selama *satu bulan*."
       },
       "stamp": {
-        "en": "Name your trap",
-        "id": "Kenali jebakanmu"
+        "en": "My first milestone",
+        "id": "Target pertamaku"
       },
       "vtt": {
-        "en": "Now it is your turn. Find the sentence you say most, and write its question beside it.",
-        "id": "Sekarang giliranmu. Temukan kalimat yang paling sering kamu ucapkan, lalu tulis pertanyaan penangkalnya di sebelahnya."
+        "en": "Now it is your turn. Work out one month of your essential costs. That is your first milestone.",
+        "id": "Sekarang giliranmu. Hitung biaya pokokmu selama satu bulan. Itulah target pertamamu."
       }
     }
   ],

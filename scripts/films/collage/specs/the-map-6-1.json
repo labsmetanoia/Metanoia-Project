@@ -1,0 +1,263 @@
+{
+  "id": "map-6-1-question-it",
+  "lesson": "6.1",
+  "seed": 171,
+  "title": {
+    "en": "*Question it*: a claim, its reasons and its evidence",
+    "id": "*Uji dulu*: klaim, alasan, dan buktinya"
+  },
+  "places": {
+    "start": {
+      "en": "A forwarded message",
+      "id": "Pesan terusan"
+    },
+    "goal": {
+      "en": "A checked source",
+      "id": "Sumber yang sudah diperiksa"
+    },
+    "sea": {
+      "en": "Claims",
+      "id": "Klaim"
+    },
+    "dot": {
+      "en": "Tuesday, 7:12 p.m.",
+      "id": "Selasa, 19.12"
+    }
+  },
+  "figs": [
+    {
+      "kind": "title",
+      "vtt": {
+        "en": "Question it: a claim, its reasons and its evidence.",
+        "id": "Uji dulu: klaim, alasan, dan buktinya."
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "phone",
+      "label": {
+        "en": "The family group",
+        "id": "Grup keluarga"
+      },
+      "note": {
+        "en": "500 jobs. no test.",
+        "id": "500 lowongan. tanpa tes."
+      },
+      "card": {
+        "en": "A message arrives in the *family group*.",
+        "id": "Sebuah pesan masuk ke *grup keluarga*."
+      },
+      "vtt": {
+        "en": "Tuesday evening. A message arrives in Nadia’s family group. A well-known company is opening five hundred jobs for fresh graduates, with no test.",
+        "id": "Selasa malam. Sebuah pesan masuk ke grup keluarga Nadia. Sebuah perusahaan ternama membuka lima ratus lowongan untuk fresh graduate, tanpa tes."
+      }
+    },
+    {
+      "kind": "number",
+      "tiles": "250",
+      "unit": {
+        "en": "thousand rupiah to hold a place",
+        "id": "ribu rupiah untuk mengamankan satu tempat"
+      },
+      "note": {
+        "en": "three cousins say thank you.",
+        "id": "tiga sepupu sudah berterima kasih."
+      },
+      "card": {
+        "en": "It asks for a *fee*.",
+        "id": "Pesan itu meminta *biaya*."
+      },
+      "vtt": {
+        "en": "It asks for an administration fee of two hundred and fifty thousand rupiah. Three cousins have already said thank you.",
+        "id": "Pesan itu meminta biaya administrasi dua ratus lima puluh ribu rupiah. Tiga sepupu Nadia sudah mengucapkan terima kasih."
+      }
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "t": {
+            "en": "Claim · what am I asked to believe?",
+            "id": "Klaim · aku diminta percaya apa?"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "Reason · why should I?",
+            "id": "Alasan · kenapa aku harus percaya?"
+          },
+          "hi": false
+        },
+        {
+          "t": {
+            "en": "Evidence · how do they know?",
+            "id": "Bukti · dari mana mereka tahu?"
+          },
+          "hi": true
+        }
+      ],
+      "card": {
+        "en": "Every argument has *three parts*.",
+        "id": "Setiap argumen punya *tiga bagian*."
+      },
+      "vtt": {
+        "en": "Every argument has three parts: the claim, the reason, and the evidence. This message has a claim and no evidence at all.",
+        "id": "Setiap argumen punya tiga bagian: klaim, alasan, dan bukti. Pesan ini punya klaim, tetapi tidak punya bukti sama sekali."
+      }
+    },
+    {
+      "kind": "pair",
+      "sign": "→",
+      "a": {
+        "label": {
+          "en": "Read it again",
+          "id": "Membaca ulang"
+        },
+        "sub": {
+          "en": "it is built to survive that",
+          "id": "pesannya dirancang untuk lolos"
+        }
+      },
+      "b": {
+        "label": {
+          "en": "Leave it",
+          "id": "Tinggalkan"
+        },
+        "sub": {
+          "en": "open a new tab",
+          "id": "buka tab baru"
+        }
+      },
+      "card": {
+        "en": "She does *not* read it again.",
+        "id": "Nadia *tidak* membaca ulang."
+      },
+      "vtt": {
+        "en": "Nadia does not read it again. A well-made false message is built to survive careful reading. She leaves it and opens a new tab.",
+        "id": "Nadia tidak membaca ulang pesannya. Pesan palsu yang dibuat dengan baik memang dirancang supaya lolos dari pembacaan yang teliti. Ia meninggalkan pesan itu dan membuka tab baru."
+      }
+    },
+    {
+      "kind": "steps",
+      "items": [
+        {
+          "en": "Who is behind it?",
+          "id": "Siapa di baliknya?"
+        },
+        {
+          "en": "How would they know?",
+          "id": "Dari mana mereka tahu?"
+        },
+        {
+          "en": "What do they gain?",
+          "id": "Apa untungnya bagi mereka?"
+        },
+        {
+          "en": "What do others say?",
+          "id": "Apa kata sumber lain?"
+        }
+      ],
+      "note": {
+        "en": "two minutes.",
+        "id": "dua menit."
+      },
+      "card": {
+        "en": "The *source check*:",
+        "id": "*Periksa sumber*:"
+      },
+      "vtt": {
+        "en": "Four questions, two minutes. Who is behind it? How would they know? What do they gain? What do other sources say?",
+        "id": "Empat pertanyaan, dua menit. Siapa di baliknya? Dari mana mereka tahu? Apa untungnya bagi mereka? Apa kata sumber lain?"
+      }
+    },
+    {
+      "kind": "event",
+      "icon": "laptop",
+      "label": {
+        "en": "The company’s own careers page",
+        "id": "Halaman karier resmi perusahaan"
+      },
+      "note": {
+        "en": "no such opening. never charges applicants.",
+        "id": "lowongannya tidak ada. tidak pernah memungut biaya."
+      },
+      "card": {
+        "en": "The answer is *outside* the message.",
+        "id": "Jawabannya ada di *luar* pesan itu."
+      },
+      "vtt": {
+        "en": "On the company’s own careers page there is no such opening, and a notice that it never charges applicants. The answer was outside the message.",
+        "id": "Di halaman karier resmi perusahaan itu, lowongan tersebut tidak ada. Di sana justru tertulis bahwa perusahaan tidak pernah memungut biaya dari pelamar. Jawabannya ada di luar pesan itu."
+      }
+    },
+    {
+      "kind": "strike",
+      "label": {
+        "en": "Her reply",
+        "id": "Balasannya"
+      },
+      "old": {
+        "en": "thank you, auntie! sending my data",
+        "id": "terima kasih, tante! aku kirim datanya"
+      },
+      "new": [
+        {
+          "en": "I checked the official site.",
+          "id": "aku sudah cek situs resminya."
+        },
+        {
+          "en": "this opening does not exist.",
+          "id": "lowongan ini tidak ada."
+        }
+      ],
+      "card": {
+        "en": "She replies, *kindly*.",
+        "id": "Ia membalas dengan *sopan*."
+      },
+      "vtt": {
+        "en": "She replies in the group, kindly. I checked the official site. This opening does not exist. Nobody in the family pays the fee.",
+        "id": "Ia membalas di grup dengan sopan. Aku sudah cek situs resminya. Lowongan ini tidak ada. Tidak ada anggota keluarga yang membayar biaya itu."
+      }
+    },
+    {
+      "kind": "quote",
+      "text": {
+        "en": "Confidence is not",
+        "id": "Yakin belum tentu"
+      },
+      "tiles": {
+        "en": "EVIDENCE.",
+        "id": "TERBUKTI."
+      },
+      "note": {
+        "en": "ask how they know.",
+        "id": "tanyakan dari mana mereka tahu."
+      },
+      "vtt": {
+        "en": "Confidence tells you about the speaker. Evidence tells you about the claim.",
+        "id": "Keyakinan menunjukkan sikap pembicaranya. Bukti menunjukkan benar tidaknya klaim."
+      }
+    },
+    {
+      "kind": "turn",
+      "text": {
+        "en": "Your turn: check the *last message* you forwarded.",
+        "id": "Giliranmu: periksa *pesan terakhir* yang kamu teruskan."
+      },
+      "stamp": {
+        "en": "Two-minute source check",
+        "id": "Periksa sumber dua menit"
+      },
+      "vtt": {
+        "en": "Now it is your turn. Run the two-minute source check on the last message you forwarded.",
+        "id": "Sekarang giliranmu. Periksa sumber pesan terakhir yang kamu teruskan, dalam dua menit."
+      }
+    }
+  ],
+  "sources": "Written for this lesson from its own objectives and reading. The story, the people and the setting are invented for this film and appear in no other course. Every picture is drawn by the film engine; the music and the sound effects are synthesised by scripts/films/collage/audio.py. No third-party script, footage, picture, voice or sound.",
+  "product": {
+    "en": "The Map",
+    "id": "The Map"
+  }
+}

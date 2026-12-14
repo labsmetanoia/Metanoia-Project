@@ -378,11 +378,19 @@ function client() {
   const mf = await anon('GET', '/data/lms/the-map/manifest.json');
   const core = mf.j && mf.j.lessons ? mf.j.lessons : [];
   ok(core.length > 5, 'the build writes the lesson manifest', mf.status);
-  const lmsDoc = done => ({ data: { keys: { 'mt-lms:the-map': JSON.stringify(done) }, times: { 'mt-lms:the-map': Date.now() }, deleted: {} }, version: Date.now() });
+  /* a record the lesson player writes carries "_order": 2 (The Map's Modules 6, 7 and 8 changed places; server/lib/map-order.js) */
+  const lmsRaw = done => ({ data: { keys: { 'mt-lms:the-map': JSON.stringify(done) }, times: { 'mt-lms:the-map': Date.now() }, deleted: {} }, version: Date.now() });
+  const lmsDoc = done => lmsRaw(Object.assign({ _order: 2 }, done));
   const some = {}; core.slice(0, 3).forEach(n => { some[n] = true; });
   await m2('PUT', '/api/progress/browser', lmsDoc(some));
   r = await m2('POST', '/api/certificates', { product: 'the-map' });
   ok(r.status === 409 && r.j.done === 3 && r.j.total === core.length, 'no certificate while lessons remain, and the answer says how many', r.j);
+  /* a record saved before the reorder (no mark, old numbers: 7.x is today's 6.x, 8.x today's 7.x, 6.x today's 8.x) counts by today's numbers */
+  const toOld = n => { const m = /^([678])\.(\d+)$/.exec(n); return m ? { 6: '7', 7: '8', 8: '6' }[m[1]] + '.' + m[2] : n; };
+  const old = {}; core.forEach(n => { if (!/^7\./.test(n)) old[toOld(n)] = true; });
+  await m2('PUT', '/api/progress/browser', lmsRaw(old));
+  r = await m2('POST', '/api/certificates', { product: 'the-map' });
+  ok(r.status === 409 && r.j.done === core.filter(n => !/^7\./.test(n)).length, 'a record saved before the module reorder is counted by today\'s lesson numbers', r.j);
   const all = {}; core.forEach(n => { all[n] = true; });
   await m2('PUT', '/api/progress/browser', lmsDoc(all));
   r = await m2('POST', '/api/certificates', { product: 'the-map' }, { origin: 'https://evil.example' });

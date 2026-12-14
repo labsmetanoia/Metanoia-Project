@@ -135,7 +135,7 @@ if node scripts/testlab/check-plus.js > /tmp/tl-plus.txt 2>&1; then tail -1 /tmp
 echo "── 20. lesson pictures: photographs show their subject, no brand imagery in lessons (scripts/spots/check.js)"
 if node scripts/spots/check.js > /tmp/spots.txt 2>&1; then tail -1 /tmp/spots.txt | sed 's/^/   /'; else cat /tmp/spots.txt | tail -12; FAIL=1; fi
 
-echo "── 21. The Map modules 7 and 8: the registry, assessments, film rows and product page match their source (scripts/lessons/life-skills)"
+echo "── 21. The Map modules 6 and 7 (life skills): the registry, assessments, film rows and product page match their source (scripts/lessons/life-skills)"
 if node scripts/lessons/life-skills/apply.js --check > /tmp/life-skills.txt 2>&1 && node scripts/lessons/life-skills/page.js --check >> /tmp/life-skills.txt 2>&1; then sed 's/^/   /' /tmp/life-skills.txt; else tail -8 /tmp/life-skills.txt; echo "   ✗ run node scripts/lessons/life-skills/apply.js and page.js"; FAIL=1; fi
 
 echo "── 14. size budgets: pages and scripts under their limits (scripts/budgets.json)"

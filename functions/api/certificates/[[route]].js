@@ -17,6 +17,7 @@
  */
 import { json, fail, readJson, sameOrigin, rateLimit, clientIp, randomToken, nowIso } from '../../../server/lib/http.js';
 import { getUser } from '../../../server/lib/auth.js';
+import { lessonRecord } from '../../../server/lib/map-order.js';
 
 const PRODUCTS = { 'the-map': 'The Map', 'the-pack': 'The Pack', 'the-rope': 'The Rope', 'the-route': 'The Route' };
 const pub = c => ({ id: c.id, name: c.name, product: c.product, product_name: PRODUCTS[c.product] || c.product, lessons: c.lessons, issued_at: c.issued_at });
@@ -41,7 +42,7 @@ async function completed(env, userId, product) {
     const doc = JSON.parse(row.data_json);
     const raw = doc && doc.keys ? doc.keys['mt-lms:' + product] : null;
     const p = typeof raw === 'string' ? JSON.parse(raw) : raw;
-    return p && typeof p === 'object' ? p : {};
+    return p && typeof p === 'object' ? lessonRecord(product, p) : {};
   } catch (e) { return {}; }
 }
 

@@ -1,11 +1,12 @@
-/* Adds the life-skills modules (7 and 8) to The Map's product page: the syllabus cards, the lesson rows on the
+/* Adds the life-skills modules (6 and 7) to The Map's product page: the syllabus cards, the lesson rows on the
    Modules tab, the assessment cards, the rows of the Grades tab, and the counts the page quotes. The page's own scripts (js/lms-player.js,
-   js/lms-assign.js) then keep the states of these rows in step with the member's progress, as for modules 1 to 6.
+   js/lms-assign.js) then keep the states of these rows in step with the member's progress, as for the other modules.
 
      node scripts/lessons/life-skills/page.js          writes
      node scripts/lessons/life-skills/page.js --check  exits 1 if the page is not up to date
 
-   Idempotent: each inserted block sits between <!-- life-skills:<name> --> markers and is replaced whole. */
+   Idempotent: each block sits between <!-- life-skills:<name> --> markers in the page and is replaced whole, where it
+   stands: after Module 5 and before the bonus module (Module 8), whose markup is written by hand in the page. */
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..', '..');
@@ -20,13 +21,13 @@ const LOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 
 /* what the page says about each module beyond the registry: the syllabus paragraph, the assessment's title and summary */
 const COPY = {
-  7: { prev: 5, short: p('Judgement and Self-Discipline', 'Penilaian dan Disiplin Diri'),
+  6: { prev: 5, short: p('Judgement and Self-Discipline', 'Penilaian dan Disiplin Diri'),
     desc: p('Good careers are built on good calls, kept. This module trains four skills that most people are expected to have and few are ever taught: testing a claim before you repeat it, catching the traps in your own thinking, making a decision you can stand by, and following through on the days you do not feel like it. You will leave with a two-minute source check, a ten-minute pre-mortem, a five-line decision record and a plan for your next hard Tuesday.',
       'Karier yang baik dibangun dari keputusan yang baik, lalu ditepati. Modul ini melatih empat keterampilan yang diharapkan dimiliki semua orang tetapi jarang diajarkan: menguji sebuah klaim sebelum meneruskannya, mengenali jebakan dalam pikiranmu sendiri, mengambil keputusan yang bisa kamu pertanggungjawabkan, dan tetap mengerjakannya pada hari ketika kamu sedang tidak ingin. Kamu akan membawa pulang cara memeriksa sumber dalam dua menit, pra-mortem sepuluh menit, catatan keputusan lima baris, dan rencana untuk hari Selasa yang berat berikutnya.'),
     asgTitle: p('Judgement and Self-Discipline: Claims, Traps, Decisions and Follow-Through', 'Penilaian dan Disiplin Diri: Klaim, Jebakan, Keputusan, dan Komitmen'),
     asgDesc: p('Twelve questions across the four lessons: claim, reason, evidence and assumption, the evidence ladder and the source check; the six thinking traps, the base rate and the pre-mortem; sizing a decision, the regret test and the decision record; the if-then plan, friction and the restart rule. Then a written page that puts all four to work on your own choices.',
       'Dua belas soal dari keempat pelajaran: klaim, alasan, bukti, dan asumsi, tangga bukti dan periksa sumber; enam jebakan berpikir, angka rata-rata, dan pra-mortem; menakar keputusan, uji penyesalan, dan catatan keputusan; rencana “kalau-maka”, hambatan, dan aturan kembali. Setelah itu, satu halaman tertulis yang menerapkan keempatnya pada pilihanmu sendiri.') },
-  8: { prev: 7, short: p('Money Skills', 'Mengelola Uang'),
+  7: { prev: 6, short: p('Money Skills', 'Mengelola Uang'),
     desc: p('A first salary is the first time most people manage real money, and nobody shows them how. This module covers the three things that decide whether income turns into security: knowing where it goes and giving it a plan, building a safety net and letting savings grow, and borrowing only when you know the real price. It teaches principles and arithmetic with one worked example, Tari’s first job. It is education, not personal financial advice.',
       'Gaji pertama adalah saat pertama kebanyakan orang mengelola uang sungguhan, dan tidak ada yang mengajari caranya. Modul ini membahas tiga hal yang menentukan apakah penghasilan berubah menjadi rasa aman: mengetahui ke mana uang pergi dan menyusun rencananya, membangun dana darurat dan mengembangkan tabungan, serta berutang hanya kalau tahu harga sebenarnya. Modul ini mengajarkan prinsip dan hitungan dengan satu contoh, yaitu pekerjaan pertama Tari. Sifatnya edukasi, bukan nasihat keuangan pribadi.'),
     asgTitle: p('Money Skills: Plan, Save, Borrow Carefully', 'Mengelola Uang: Rencanakan, Menabung, Berutang dengan Hati-Hati'),
@@ -123,25 +124,24 @@ const cells = mods.map(m => `        <div class="comp-cell"><span class="comp-do
 let html = fs.readFileSync(PAGE, 'utf8');
 const before = html;
 const block = (name, body) => `    <!-- life-skills:${name} -->\n${body}\n    <!-- /life-skills:${name} -->\n`;
-const strip = name => { html = html.replace(new RegExp(`    <!-- life-skills:${name} -->[\\s\\S]*?<!-- /life-skills:${name} -->\\n`), ''); };
-function insertBefore(anchor, name, body) {
-  strip(name);
-  const i = html.indexOf(anchor);
-  if (i < 0 || html.indexOf(anchor, i + 1) >= 0) throw new Error('anchor not found once: ' + name);
-  html = html.slice(0, i) + block(name, body) + html.slice(i);
+function place(name, body) {
+  const re = new RegExp(`    <!-- life-skills:${name} -->[\\s\\S]*?<!-- /life-skills:${name} -->\\n`);
+  if (!re.test(html)) throw new Error('markers not found in the page: life-skills:' + name);
+  html = html.replace(re, () => block(name, body));
 }
-/* the syllabus cards sit in .syl-track, which closes right before the Modules tab; the lesson lists close right before
-   the Assignments tab; the assessment cards end at the "no assessments in this state" line */
-insertBefore('    </div>\n    </section>\n\n    <!-- ─── TAB: MODULES ─── -->', 'syllabus', syl);
-insertBefore('    </section>\n\n    <!-- ─── TAB: ASSIGNMENTS ─── -->', 'modules', acc);
-insertBefore('      <p class="filter-empty"', 'assessments', asg);
-insertBefore('        <div class="grade-row grade-total">', 'grades', grades);
-insertBefore('      </div>\n    </section>\n  </main>', 'cells', cells);
+place('syllabus', syl);
+place('modules', acc);
+place('assessments', asg);
+place('grades', grades);
+place('cells', cells);
 
 /* the counts the page quotes; the registry is the source */
 global.window = {}; require(path.join(ROOT, 'prototype/data/lms/the-map.js'));
 const reg = global.window.MT_LMS['the-map'];
 const all = reg.modules.filter(m => !mods.some(x => x.num === m.num)).concat(mods.map(m => ({ num: m.num, lessons: m.lessons }))).sort((a, b) => a.num - b.num);
+/* the core modules open in sequence; the bonus module comes last and opens in any order */
+const bonus = all.find(m => m.bonus), nSeq = all.filter(m => !m.bonus).length;
+if (!bonus || bonus.num !== all.length) throw new Error('the bonus module is expected last');
 const nMods = all.length, nLessons = all.reduce((s, m) => s + m.lessons.length, 0);
 const hours = Math.round(all.reduce((s, m) => s + m.lessons.reduce((t, l) => t + parseInt(l.dur.en, 10), 0), 0) / 60);
 const swap = (re, to) => { if (!re.test(html)) throw new Error('count not found: ' + re); html = html.replace(re, to); };
@@ -150,7 +150,7 @@ swap(/data-en="\d+ modules · Self-paced · Complete at your own speed" data-id=
 swap(/<b>\d+<\/b><span data-en="Modules" data-id="Modul">Modules<\/span><\/span><span class="tb-stat"><b>\d+<\/b><span data-en="Lessons" data-id="Pelajaran">Lessons<\/span><\/span><span class="tb-stat"><b>~\d+<\/b><span data-en="Hours" data-id="Jam">Hours<\/span><\/span><span class="tb-stat"><b>\d+<\/b>/,
   `<b>${nMods}</b><span data-en="Modules" data-id="Modul">Modules</span></span><span class="tb-stat"><b>${nLessons}</b><span data-en="Lessons" data-id="Pelajaran">Lessons</span></span><span class="tb-stat"><b>~${hours}</b><span data-en="Hours" data-id="Jam">Hours</span></span><span class="tb-stat"><b>${nMods}</b>`);
 swap(/<p class="tab-sub" data-en="\d+ modules · \d+ lessons · [^"]*" data-id="[^"]*">[^<]*<\/p>\n(\s*)<div class="tb-stats"><span class="tb-stat"><b>\d+<\/b><span data-en="Modules" data-id="Modul">Modules<\/span><\/span><span class="tb-stat"><b>\d+<\/b><span data-en="Lessons" data-id="Pelajaran">Lessons<\/span><\/span><span class="tb-stat"><b>1→\d+<\/b>/,
-  (_, sp) => `<p class="tab-sub" data-en="${nMods} modules · ${nLessons} lessons · Modules 1 to 5, 7 and 8 in sequence; Module 6 opens any time" data-id="${nMods} modul · ${nLessons} pelajaran · Modul 1 sampai 5, 7, dan 8 berurutan; Modul 6 bisa dibuka kapan saja">${nMods} modules · ${nLessons} lessons · Modules 1 to 5, 7 and 8 in sequence; Module 6 opens any time</p>\n${sp}<div class="tb-stats"><span class="tb-stat"><b>${nMods}</b><span data-en="Modules" data-id="Modul">Modules</span></span><span class="tb-stat"><b>${nLessons}</b><span data-en="Lessons" data-id="Pelajaran">Lessons</span></span><span class="tb-stat"><b>1→${nMods}</b>`);
+  (_, sp) => `<p class="tab-sub" data-en="${nMods} modules · ${nLessons} lessons · Modules 1 to ${nSeq} in sequence; Module ${bonus.num} opens any time" data-id="${nMods} modul · ${nLessons} pelajaran · Modul 1 sampai ${nSeq} berurutan; Modul ${bonus.num} bisa dibuka kapan saja">${nMods} modules · ${nLessons} lessons · Modules 1 to ${nSeq} in sequence; Module ${bonus.num} opens any time</p>\n${sp}<div class="tb-stats"><span class="tb-stat"><b>${nMods}</b><span data-en="Modules" data-id="Modul">Modules</span></span><span class="tb-stat"><b>${nLessons}</b><span data-en="Lessons" data-id="Pelajaran">Lessons</span></span><span class="tb-stat"><b>1→${nSeq}</b>`);
 swap(/data-en="0 of \d+ modules complete" data-id="0 dari \d+ modul selesai">0 of \d+ modules complete/, `data-en="0 of ${nMods} modules complete" data-id="0 dari ${nMods} modul selesai">0 of ${nMods} modules complete`);
 swap(/<b>\d+ points across \d+ assessments\.<\/b>/g, `<b>${nMods * 100} points across ${nMods} assessments.</b>`);
 swap(/&lt;b&gt;\d+ poin dari \d+ asesmen\.&lt;\/b&gt;/g, `&lt;b&gt;${nMods * 100} poin dari ${nMods} asesmen.&lt;/b&gt;`);

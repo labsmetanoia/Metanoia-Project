@@ -128,7 +128,7 @@ export async function batchReport(env, id) {
       if (p.ns !== 'browser') continue;
       try {
         const keys = (JSON.parse(p.data_json) || {}).keys || {};
-        for (const slug of Object.keys(lessons)) { const raw = keys['mt-lms:' + slug]; if (!raw) continue; const d = typeof raw === 'string' ? JSON.parse(raw) : raw; const c = Object.values(d || {}).filter(Boolean).length; if (c) lessons[slug].push(c); }
+        for (const slug of Object.keys(lessons)) { const raw = keys['mt-lms:' + slug]; if (!raw) continue; const d = typeof raw === 'string' ? JSON.parse(raw) : raw; const c = Object.keys(d || {}).filter(k => k[0] !== '_' && d[k]).length; if (c) lessons[slug].push(c); }
       } catch (e) { /* an unreadable document counts as no lessons */ }
     }
     active7 += seen7.size; active30 += seen30.size;

@@ -1778,7 +1778,7 @@ window.MT_MP = (function () {
                 'Perspektif asli Metanoia. Alasan bergabung dan keluar mencerminkan tema yang dibahas dalam artikel CaseCoach tentang mengapa orang bekerja di dan keluar dari konsultasi (lihat Bacaan lanjutan); tidak ada klaim statistik di sini.') }
     ],
     tools: [
-      { pillar: 'the-map', why: L('The Map’s Module 6 Consulting & Professional Services track lets you try the work before you commit to preparing for it.', 'Jalur Konsultan & Jasa Profesional di Modul 6 The Map memungkinkanmu mencoba pekerjaannya sebelum berkomitmen mempersiapkannya.') },
+      { pillar: 'the-map', why: L('The Map’s Module 8 Consulting & Professional Services track lets you try the work before you commit to preparing for it.', 'Jalur Konsultan & Jasa Profesional di Modul 8 The Map memungkinkanmu mencoba pekerjaannya sebelum berkomitmen mempersiapkannya.') },
       { pillar: 'the-compass', why: L('Record the decision and its reasons in The Compass so you can revisit it honestly in a year.', 'Catat keputusan dan alasannya di The Compass agar kamu bisa meninjaunya dengan jujur setahun lagi.') }
     ],
     further: [
