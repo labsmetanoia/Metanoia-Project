@@ -1108,6 +1108,20 @@ def stamp_assets():
                 hashes[path] = hashlib.sha1(fh.read()).hexdigest()[:8]
         return hashes[path]
 
+    # scripts that load other files on demand name them as string constants; stamp those first, so the
+    # loader's own hash (stamped into the HTML below) changes with what it loads. (file, page dir, refs)
+    LAZY = [('products/the-map/js/map-trail-boot.js', 'products/the-map', ['../../data/map/trail.js', 'js/map-trail.js'])]
+    for rel, page_dir, refs in LAZY:
+        js_path = os.path.join(PROTO, rel)
+        with open(js_path, encoding='utf-8') as fh:
+            js = fh.read()
+        for ref in refs:
+            target = os.path.normpath(os.path.join(PROTO, page_dir, ref))
+            js, n = re.subn("'" + re.escape(ref) + r"(\?v=[0-9a-f]+)?'", "'" + ref + '?v=' + stamp_for(target) + "'", js)
+            if n != 1:
+                sys.exit(f'stamp_assets: {ref} not found once in {rel}')
+        write(js_path, js)
+
     pat = re.compile(r'(\b(?:src|href)=")([^"?#:]*\.(?:js|css))(\?[^"#]*)?(")')
     n_refs = n_files = 0
     for root, dirs, files in os.walk(PROTO):
