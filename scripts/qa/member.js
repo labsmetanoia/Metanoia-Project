@@ -88,6 +88,15 @@ const openPanel = async (pg, id) => {
   const nsNames = srv.j && srv.j.namespaces ? Object.keys(srv.j.namespaces) : [];
   check(srv.status === 200 && nsNames.length >= 1, 'progress is stored on the server', { st1, nsNames });
 
+  /* ── the portal's product cards read the module summary the lesson player keeps ('mt-lms-mods:<slug>') ── */
+  {
+    await p.evaluate(() => { localStorage.setItem('mt-lms-mods:the-map', JSON.stringify({ 1: true, 2: true })); localStorage.setItem('mt-lms-mods:the-rope', JSON.stringify({ 1: true, 2: true, 3: true })); });
+    await p.goto(B + '/portal', { waitUntil: 'load' }); await p.waitForTimeout(1800);
+    const cards = await p.evaluate(() => { const out = {}; document.querySelectorAll('#products-grid > *').forEach(c => { const t = c.innerText.replace(/\s+/g, ' '), n = (t.match(/The (Map|Pack|Rope|Route)/) || [])[0]; if (n && !out[n]) out[n] = (t.match(/(\d+)%/) || [, /Not started/.test(t) ? 'not started' : '?'])[1]; }); return out; });
+    check(cards['The Map'] === '25' && cards['The Rope'] === '27', 'the portal cards show lesson progress: The Map 2 of 8 modules, The Rope 3 of 11', cards);
+    await p.evaluate(() => { localStorage.removeItem('mt-lms-mods:the-map'); localStorage.removeItem('mt-lms-mods:the-rope'); });
+  }
+
   /* ── the exam date in the Test Lab: saved with the countdown ticked, and synced to the account for the morning e-mails ── */
   {
     const before = errors.length;
