@@ -22,12 +22,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install rclone (Ubuntu package)
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+      # rclone is pinned to a release and checked against its published SHA-256. Ubuntu's package (rclone
+      # 1.60.1) sends a HEAD with the version id R2 returns from each upload; R2 answers that with
+      # 501 Not Implemented, so every new file failed once and only the retry, finding it already
+      # uploaded, let the job pass. rclone 1.61.0 stopped sending the version id ("Ignore versionIDs from
+      # uploads unless using --s3-versions"). To upgrade: change both values from the release's SHA256SUMS.
+      - name: Install rclone (pinned release, checksum verified)
+        env:
+          # not RCLONE_*: rclone reads every RCLONE_<NAME> variable as one of its own flags
+          PIN_VERSION: v1.75.2
+          PIN_SHA256: 349ac8fba6ff65d6247043f1750cdcb518ec5d500ef91463a10d37c0ccdf3702
+        run: |
+          zip="rclone-${PIN_VERSION}-linux-amd64.zip"
+          curl -fsSL --retry 3 -o "/tmp/${zip}" "https://github.com/rclone/rclone/releases/download/${PIN_VERSION}/${zip}"
+          echo "${PIN_SHA256}  /tmp/${zip}" | sha256sum -c -
+          unzip -q -o -j "/tmp/${zip}" "rclone-${PIN_VERSION}-linux-amd64/rclone" -d /tmp/rclone-bin
+          sudo install -m 0755 /tmp/rclone-bin/rclone /usr/local/bin/rclone
+          rclone version | head -1
       - name: Mirror prototype/assets/lms to the bucket's lms/ prefix
         env:
           RCLONE_CONFIG_R2_TYPE: s3
           RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+          RCLONE_CONFIG_R2_REGION: auto
           RCLONE_CONFIG_R2_ACL: private
           RAW_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           RAW_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
@@ -45,5 +61,14 @@ jobs:
           test -n "${ACCOUNT}" || { echo "::error::R2_ACCOUNT_ID does not contain a 32-character account id"; exit 1; }
           test -n "${RCLONE_CONFIG_R2_ACCESS_KEY_ID}" || { echo "::error::R2_ACCESS_KEY_ID is not a 32-character hex Access Key ID. On the Cloudflare token screen use 'Access Key ID', not 'Token value'."; exit 1; }
           test -n "${RCLONE_CONFIG_R2_SECRET_ACCESS_KEY}" || { echo "::error::R2_SECRET_ACCESS_KEY is not a 64-character hex Secret Access Key."; exit 1; }
-          rclone sync prototype/assets/lms "r2:${BUCKET}/lms" --checksum --transfers 16 --s3-no-check-bucket --stats-one-line -v
+          # One pass (--retries 1): an upload that fails fails the job, instead of a second pass finding the
+          # object present and reporting success. Network hiccups are still retried per request.
+          rclone sync prototype/assets/lms "r2:${BUCKET}/lms" --checksum --transfers 16 --s3-no-check-bucket --retries 1 --stats-one-line -v
+          # Upload check on every run, outside lms/: write one small object, read it back, delete it. This
+          # exercises the upload path even when the sync had nothing to send.
+          probe="ci-check/sync-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.txt"
+          printf 'media sync check %s\n' "${GITHUB_SHA}" > /tmp/probe.txt
+          rclone copyto /tmp/probe.txt "r2:${BUCKET}/${probe}" --s3-no-check-bucket --retries 1 -v
+          test "$(rclone cat "r2:${BUCKET}/${probe}")" = "$(cat /tmp/probe.txt)" || { echo "::error::the upload check read back different content"; exit 1; }
+          rclone deletefile "r2:${BUCKET}/${probe}" --retries 1 -v
           rclone size "r2:${BUCKET}/lms"
