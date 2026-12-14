@@ -45,5 +45,11 @@ jobs:
           test -n "${ACCOUNT}" || { echo "::error::R2_ACCOUNT_ID does not contain a 32-character account id"; exit 1; }
           test -n "${RCLONE_CONFIG_R2_ACCESS_KEY_ID}" || { echo "::error::R2_ACCESS_KEY_ID is not a 32-character hex Access Key ID. On the Cloudflare token screen use 'Access Key ID', not 'Token value'."; exit 1; }
           test -n "${RCLONE_CONFIG_R2_SECRET_ACCESS_KEY}" || { echo "::error::R2_SECRET_ACCESS_KEY is not a 64-character hex Secret Access Key."; exit 1; }
-          rclone sync prototype/assets/lms "r2:${BUCKET}/lms" --checksum --transfers 16 --s3-no-check-bucket --stats-one-line -v
+          # --s3-no-head: the Ubuntu package is rclone 1.60.1, which after each upload HEADs the new
+          # object with the versionId from the PUT response. R2 answers that HEAD with 501 Not
+          # Implemented although the PUT succeeded, so every new file failed attempt 1 and passed on
+          # attempt 2 (rclone 1.61.0 stopped sending upload versionIds). Without the HEAD the PUT
+          # still carries Content-MD5, and rclone compares the ETag it returns with the local MD5
+          # (this holds for single-part uploads; all files here are under the 200 MiB cutoff).
+          rclone sync prototype/assets/lms "r2:${BUCKET}/lms" --checksum --transfers 16 --s3-no-check-bucket --s3-no-head --stats-one-line -v
           rclone size "r2:${BUCKET}/lms"
