@@ -80,6 +80,8 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
     r = await A('POST', '/api/billing/checkout', { plan: 'all-30' }); ok(r.status === 200 && r.j.order.id === o1, 'a second press returns the same order', r.j && r.j.order);
     r = await Bm('GET', '/api/billing/orders/' + o1); ok(r.status === 404, "another member cannot read the order", r.status);
     r = await A('GET', '/api/billing/orders/' + o1); ok(r.status === 200 && r.j.order.status === 'pending', 'the order waits for payment', r.j);
+    r = await admin('POST', `/api/admin/billing/orders/${o1}/sync`, {});
+    ok(r.status === 200 && r.j.asked === false && r.j.reply && r.j.reply.gateway === 'Midtrans' && r.j.reply.http === 404 && r.j.reply.answer === null, 'asking the gateway about an unpaid order says it gave no status', r.j);
     r = await A('GET', '/api/auth/me'); ok(r.j.access.mode === 'beta' && !r.j.access.grants.some(g => g.plan === 'member'), 'no pass before payment', r.j.access.grants);
 
     /* ── the notification: signature, amount, replay ── */
@@ -231,6 +233,8 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
       r = await E('POST', '/api/billing/checkout', { plan: 'the-route-30' }); ok(r.status === 200 && r.j.order.id === k1, 'a second press returns the same DOKU order', r.j && r.j.order);
       if (process.env.D1_SQLITE) ok(sqlGet('SELECT provider FROM orders WHERE id = ?', [k1]) === 'doku' && /^fake-token-/.test(sqlGet('SELECT provider_ref FROM orders WHERE id = ?', [k1])), 'the order is kept with DOKU and its token', k1);
       r = await E('GET', '/api/billing/orders/' + k1); ok(r.j.order.status === 'pending', 'the DOKU order waits (DOKU does not know the invoice yet)', r.j.order);
+      r = await admin('POST', `/api/admin/billing/orders/${k1}/sync`, {});
+      ok(r.status === 200 && r.j.asked === false && r.j.reply && r.j.reply.gateway === 'DOKU' && r.j.reply.http === 404 && r.j.reply.answer === null && /not found/i.test(r.j.reply.message || ''), 'asking DOKU about it tells the owner DOKU gave no status, and why', r.j);
       /* the notification: headers, exact body, path */
       const bad = await pay(k1, { status: 'pending', sign_with_server_key: true });
       ok(bad && bad.path === '/api/billing/notify/doku' && /^HMACSHA256=/.test(bad.headers.signature) && JSON.parse(bad.body).order.invoice_number === k1, 'the stand-in gives the notification DOKU would send', bad && bad.headers);
@@ -265,6 +269,8 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
       r = await E('POST', '/api/billing/checkout', { plan: 'the-rope-30' }); const k4 = r.j.order.id;
       await pay(k4);
       r = await E('GET', '/api/billing/orders/' + k4); ok(r.j.order.status === 'paid' && r.j.access && r.j.access.products['the-rope'], 'reading a DOKU order settles it when the notification never came', r.j.order);
+      r = await admin('POST', `/api/admin/billing/orders/${k4}/sync`, {});
+      ok(r.status === 200 && r.j.asked === true && r.j.changed === false && r.j.reply.gateway === 'DOKU' && r.j.reply.answer === 'SUCCESS' && r.j.reply.http === 200 && r.j.order.status === 'paid', 'asking DOKU about a paid order shows its answer and changes nothing', r.j);
       /* a failed attempt leaves the order open until its window closes; an expiry ends it */
       r = await E('POST', '/api/billing/checkout', { plan: 'the-compass-30' }); const k5 = r.j.order.id;
       r = await send(await pay(k5, { status: 'deny' })); ok(r.status === 200 && r.j.status === 'pending', 'a failed DOKU attempt does not shut the member out while the window is open', r.j);

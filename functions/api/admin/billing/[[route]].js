@@ -7,7 +7,8 @@
  *        provider: "auto", "midtrans", "duitku" or "doku", the gateway new checkouts use (only one whose keys are set)
  *   GET  /api/admin/billing/orders?status=&q=&limit=      orders, newest first
  *   GET  /api/admin/billing/orders.csv
- *   POST /api/admin/billing/orders/:id/sync               asks the provider what became of the order
+ *   POST /api/admin/billing/orders/:id/sync               asks the order's gateway what became of it; `reply` says what
+ *        came back: { gateway, http, answer (the gateway's status word, or null when it gave none), message }
  *   POST /api/admin/billing/orders/:id/mark-paid { note } settles an order by hand (a payment that arrived another way)
  *   POST /api/admin/billing/orders/:id/mark-refunded { note }  records a refund made in the gateway's dashboard and withdraws the pass
  *   POST /api/admin/billing/run { dry? }                  today's billing mail now (notices and reminders)
@@ -71,7 +72,7 @@ export async function onRequestPost({ request, env, params }) {
     if (seg[2] === 'mark-refunded' && o.status !== 'paid') return fail(409, 'only a paid order can be refunded');
     const r = seg[2] === 'sync' ? await syncOrder(env, o, at) : seg[2] === 'mark-paid' ? await markPaid(env, o, at) : await markRefunded(env, o, at);
     await audit(env, g.actor, 'orders.' + seg[2], o.id, { from: o.status, to: r.order.status, note: seg[2] === 'sync' ? undefined : note });
-    return json({ ok: true, changed: !!r.changed, order: { id: r.order.id, status: r.order.status, paid_at: r.order.paid_at || null } });
+    return json({ ok: true, changed: !!r.changed, order: { id: r.order.id, status: r.order.status, paid_at: r.order.paid_at || null }, ...(seg[2] === 'sync' ? { asked: !!r.asked, reply: r.reply || null } : {}) });
   }
   return fail(404, 'unknown route');
 }

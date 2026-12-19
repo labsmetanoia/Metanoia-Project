@@ -473,6 +473,7 @@
           <input type="text" id="blQ" placeholder="E-mail or order number" style="min-width:220px">
           <button class="ghost" id="blFind">Show</button> <button class="ghost" id="blCsv">Download CSV</button>
         </div>
+        <p class="note" id="blAskMsg" role="status"></p>
         <div id="blOrders"></div>
       </div>
     </details>
@@ -1335,7 +1336,8 @@
       var o = r.data.orders || [];
       $('blOrders').innerHTML = o.length ? '<table class="stack"><thead><tr><th>Order</th><th>Member</th><th>Pass</th><th>Amount</th><th>Status</th><th></th></tr></thead><tbody>' + o.map(function (x) {
         var GW = { midtrans: 'Midtrans', duitku: 'Duitku', doku: 'DOKU', manual: 'by hand' }, gw = GW[x.provider] || x.provider;
-        var btn = x.status === 'refunded' ? '' : x.status === 'paid' ? '<button class="ghost" data-bl-refund="' + esc(x.id) + '">Mark refunded</button>' : '<button class="ghost" data-bl-sync="' + esc(x.id) + '">Ask ' + esc(gw) + '</button> <button class="ghost" data-bl-paid="' + esc(x.id) + '">Mark paid</button>';
+        var ask = GW[x.provider] && x.provider !== 'manual' ? '<button class="ghost" data-bl-sync="' + esc(x.id) + '">Ask ' + esc(gw) + '</button> ' : '';
+        var btn = x.status === 'refunded' ? '' : x.status === 'paid' ? ask + '<button class="ghost" data-bl-refund="' + esc(x.id) + '">Mark refunded</button>' : '<button class="ghost" data-bl-sync="' + esc(x.id) + '">Ask ' + esc(gw) + '</button> <button class="ghost" data-bl-paid="' + esc(x.id) + '">Mark paid</button>';
         return '<tr><td data-l="Order"><span><code>' + esc(x.id) + '</code><br><span class="muted">' + esc(fmt(x.paid_at || x.created_at)) + '</span></span></td><td data-l="Member">' + esc(x.email || '(account deleted)') + '</td><td data-l="Pass">' + esc(x.plan_id) + '</td><td class="num" data-l="Amount">' + blRp(x.amount) + '</td>' +
           '<td data-l="Status"><span><span class="pill ' + esc(x.status) + '">' + esc(x.status) + '</span>' + '<br><span class="muted">' + esc(gw) + (x.method ? ' · ' + esc(x.method) : '') + '</span>' + (x.note ? '<br><span class="muted">' + esc(x.note) + '</span>' : '') + '</span></td><td>' + btn + '</td></tr>';
       }).join('') + '</tbody></table><p class="note">A refund is made in the gateway\'s dashboard. Midtrans reports it and the pass it bought is withdrawn here by itself; for a Duitku or DOKU refund, press Mark refunded on the order, which withdraws the pass.</p>' : '<p class="empty">No orders match.</p>';
@@ -1348,7 +1350,14 @@
       api('POST', '/billing/orders/' + id + '/mark-refunded', { note: why }).then(function () { blLoad(); }); return; }
     if (t.dataset.blPaid) { var note = prompt('Mark this order as paid by hand? Use it only for money you have seen arrive another way.\n\nNote for the record (for example the bank reference):'); if (note === null) return;
       api('POST', '/billing/orders/' + id + '/mark-paid', { note: note }).then(function () { blLoad(); }); }
-    else api('POST', '/billing/orders/' + id + '/sync', {}).then(function () { blLoad(); });
+    else api('POST', '/billing/orders/' + id + '/sync', {}).then(function (r) {
+      var p = (r.data && r.data.reply) || null, o = (r.data && r.data.order) || {};
+      $('blAskMsg').textContent = !r.ok ? 'Could not ask: ' + ((r.data && r.data.error) || ('HTTP ' + r.status))
+        : !p ? 'Asked.'
+        : p.answer ? p.gateway + ' answered "' + p.answer + '" for order ' + id + '. The order is ' + o.status + (r.data.changed ? ' (changed just now).' : ' (no change).')
+        : p.gateway + ' gave no status for order ' + id + (p.http ? ' (HTTP ' + p.http + (p.message ? ': ' + p.message : '') + ')' : p.message ? ' (' + p.message + ')' : '') + '. The order stays ' + o.status + '.';
+      blLoad();
+    });
   });
   $('blCsv').addEventListener('click', function () {
     var init = { headers: {}, credentials: 'same-origin' }; if (token) init.headers.authorization = 'Bearer ' + token;

@@ -435,18 +435,20 @@ const ASK = {
 
 /* ask the order's own gateway what became of it, and apply that. `asked` is true only when the gateway gave
    a status, so the caller knows whether it has an answer. A refusal of the key (401, 403) is logged as
-   "http 4xx" for the owner's page. */
+   "http 4xx" for the owner's page. `reply` says what came back, for the owner's "Ask" button:
+   { gateway, http, answer: the gateway's own status word or null, message: its error text when there was none }. */
 export async function syncOrder(env, order, { site } = {}) {
   const pv = providerByName(env, order.provider);
-  if (!pv) return { order, changed: false, asked: false };
+  if (!pv) return { order, changed: false, asked: false, reply: { gateway: order.provider, http: null, answer: null, message: 'the keys of this gateway are not set on the site' } };
   let r;
-  try { r = await ASK[pv.name](env, pv, order); } catch (e) { return { order, changed: false, asked: false }; }
+  try { r = await ASK[pv.name](env, pv, order); } catch (e) { return { order, changed: false, asked: false, reply: { gateway: pv.label, http: 0, answer: null, message: 'the gateway could not be reached' } }; }
+  const text = v => (v == null ? null : String(typeof v === 'string' ? v : JSON.stringify(v)).slice(0, 160));
   if (!r.st) {
     if (r.http === 401 || r.http === 403) await logEvent(env, order.id, pv, 'status', 'http ' + r.http, false, { status_message: typeof r.message === 'string' ? r.message : JSON.stringify(r.message || null) });
-    return { order, changed: false, asked: false, http: r.http };
+    return { order, changed: false, asked: false, http: r.http, reply: { gateway: pv.label, http: r.http, answer: null, message: text(r.message) } };
   }
   await logEvent(env, order.id, pv, 'status', r.label, true, r.detail);
-  return { ...(await applyStatus(env, order, r.st, { site })), asked: true };
+  return { ...(await applyStatus(env, order, r.st, { site })), asked: true, reply: { gateway: pv.label, http: r.http, answer: text(r.label), message: null } };
 }
 
 /* what became of the last callback from any gateway, for the owner (one row in site_settings; no secret and no payment detail in it) */
