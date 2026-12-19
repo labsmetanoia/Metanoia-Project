@@ -1,20 +1,21 @@
 /**
- * Paid membership: passes a member buys, paid through a payment gateway (Midtrans or Duitku: QRIS, e-wallets,
- * bank transfer), and the access each payment opens. docs/14 "Paid membership" is the operating guide.
+ * Paid membership: passes a member buys, paid through a payment gateway (Midtrans, Duitku or DOKU: QRIS,
+ * e-wallets, bank transfer), and the access each payment opens. docs/14 "Paid membership" is the operating guide.
  *
  *   plans      one all-access pass and one pass per product, each for 30, 90 or 365 days. QRIS cannot
  *              charge a member again by itself, so a pass is prepaid and ends; buying again before it
  *              ends adds the new days after the old ones. The owner edits prices in the admin page.
  *   gateway    each gateway is a small adapter below: open a payment page, ask what became of an order,
- *              verify its callback. Both turn the gateway's answer into one internal shape
+ *              verify its callback. Each turns the gateway's answer into one internal shape
  *              { status: paid | pending | expired | failed | refunded, amount, ref, method }, and only that
  *              shape reaches the grant. Which gateway new checkouts use is an admin setting (`provider`:
- *              auto, midtrans or duitku); an order always stays with the gateway it was opened on.
+ *              auto, midtrans, duitku or doku); an order always stays with the gateway it was opened on.
  *   checkout   the site creates an order and the gateway's payment page for it and sends the member
  *              there. No card or wallet detail ever touches this site.
  *   settlement the gateway calls POST /api/billing/notify/<gateway>. The call is accepted only when its
  *              signature matches (Midtrans: SHA-512 of order id, status code, amount and the Signature
- *              Secret Key; Duitku: MD5 of merchant code, amount, order id and the API key), and the site
+ *              Secret Key; Duitku: MD5 of merchant code, amount, order id and the API key; DOKU: HMAC-SHA256 of
+ *              its request headers and the body's digest, with the Secret Key), and the site
  *              then asks the gateway itself for the order's status and acts on that answer; when the
  *              gateway cannot be asked, the signed callback itself decides a payment. A paid order writes
  *              one row to `entitlements` (source order:<id>), once, however many times the callback
@@ -37,16 +38,21 @@
  *   DUITKU_API_KEY          the project's API key; it signs every request and every callback.
  *   DUITKU_ENV              "sandbox" or "production"; absent is treated as sandbox. Duitku sandbox and
  *                           production projects have different codes and keys.
+ *   DOKU_CLIENT_ID          the account's Client ID (DOKU dashboard → Integrations → API keys).
+ *   DOKU_SECRET_KEY         its Secret Key; it signs every request and every notification.
+ *   DOKU_ENV                "sandbox" or "production"; absent is treated as sandbox. The two have
+ *                           separate dashboards and keys.
  * Optional vars: MIDTRANS_PAYMENTS (comma-separated Snap method names to offer; empty = whatever the Midtrans
  * account has switched on), DUITKU_PAYMENT_METHOD (one Duitku method code such as "SP" to skip Duitku's own
- * method page; empty = the member chooses there). BILLING_MOCK=1 (local runs and the end-to-end workflow only)
+ * method page; empty = the member chooses there), DOKU_PAYMENTS (comma-separated DOKU payment method types
+ * such as "QRIS" to offer; empty = whatever the DOKU account has switched on). BILLING_MOCK=1 (local runs and the end-to-end workflow only)
  * answers the gateway calls from server/lib/billing-fake.js, so the whole path runs without a merchant account.
  */
 import { newId, nowIso, timingSafeEqual } from './http.js';
 import { PRODUCTS, grantEntitlement, revokeEntitlement, accessMode } from './entitlements.js';
 import { sendMail } from './mail.js';
-import { fakeMidtrans, fakeDuitku } from './billing-fake.js';
-import { md5Hex, sha256Hex, sha512Hex } from './hashes.js';
+import { fakeMidtrans, fakeDuitku, fakeDoku } from './billing-fake.js';
+import { md5Hex, sha256Hex, sha512Hex, dokuSignature } from './hashes.js';
 import { referralOf, referralLink, REFERRAL_DAYS } from './growth.js';
 
 export const SETTINGS_KEY = 'billing';
@@ -54,7 +60,8 @@ export const PERIODS = [30, 90, 365];
 export const SCOPES = ['all', ...PRODUCTS];
 export const ORDER_STATUSES = ['pending', 'paid', 'expired', 'failed', 'refunded'];
 export const PAY_WINDOW_MIN = 60;
-export const PROVIDERS = ['midtrans', 'duitku'];
+export const PROVIDERS = ['midtrans', 'duitku', 'doku'];
+export const PROVIDER_LABELS = { midtrans: 'Midtrans', duitku: 'Duitku', doku: 'DOKU' };
 export const PROVIDER_CHOICES = ['auto', ...PROVIDERS];
 const START_PRICES = { all: { 30: 99000, 90: 249000, 365: 799000 }, one: { 30: 39000, 90: 99000, 365: 319000 } };
 const MIN_AMOUNT = 1000, MAX_AMOUNT = 50000000;
@@ -158,7 +165,17 @@ function duitkuProvider(env) {
     api: production ? 'https://api-prod.duitku.com' : 'https://api-sandbox.duitku.com' };
 }
 
-const MAKERS = { midtrans: midtransProvider, duitku: duitkuProvider };
+function dokuProvider(env) {
+  const clientId = String((env && env.DOKU_CLIENT_ID) || '').trim(), secret = String((env && env.DOKU_SECRET_KEY) || '').trim();
+  if (!clientId || !secret) return null;
+  const said = String(env.DOKU_ENV || '').trim().toLowerCase(), production = said === 'production';
+  return { name: 'doku', label: 'DOKU', clientId, secret, production, fake: env.BILLING_MOCK === '1', sigSet: true,
+    envFrom: said === 'production' || said === 'sandbox' ? 'setting' : 'guess',
+    methods: String(env.DOKU_PAYMENTS || '').split(',').map(s => s.trim()).filter(Boolean).slice(0, 20),
+    api: production ? 'https://api.doku.com' : 'https://api-sandbox.doku.com' };
+}
+
+const MAKERS = { midtrans: midtransProvider, duitku: duitkuProvider, doku: dokuProvider };
 /* one gateway by name, when its keys are set (an order is always settled on the gateway it was opened on) */
 export const providerByName = (env, name) => (MAKERS[name] ? MAKERS[name](env) : null);
 export const configuredProviders = env => PROVIDERS.map(n => providerByName(env, n)).filter(Boolean);
@@ -184,6 +201,17 @@ async function midtrans(env, pv, base, path, { method = 'GET', body } = {}) {
 async function duitku(env, pv, path, body, headers = {}) {
   if (pv.fake) return fakeDuitku(env, path, { body, headers });
   const r = await fetch(pv.api + path, { method: 'POST', headers: { accept: 'application/json', 'content-type': 'application/json', ...headers }, body: JSON.stringify(body) });
+  let j = null; try { j = await r.json(); } catch (e) {}
+  return { status: r.status, json: j };
+}
+
+/* DOKU (non-SNAP): every call carries Client-Id, Request-Id, Request-Timestamp and a Signature over them, the
+   path and the body's digest (server/lib/hashes.js). The body is signed and sent as the same string. */
+async function doku(env, pv, method, path, body) {
+  const text = body ? JSON.stringify(body) : '', requestId = newId(), timestamp = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
+  const headers = { 'Client-Id': pv.clientId, 'Request-Id': requestId, 'Request-Timestamp': timestamp, Signature: await dokuSignature(pv.clientId, pv.secret, { requestId, timestamp, target: path, body: text }) };
+  if (pv.fake) return fakeDoku(env, method, path, { text, headers });
+  const r = await fetch(pv.api + path, { method, headers: { accept: 'application/json', ...(text ? { 'content-type': 'application/json' } : {}), ...headers }, body: text || undefined });
   let j = null; try { j = await r.json(); } catch (e) {}
   return { status: r.status, json: j };
 }
@@ -214,6 +242,17 @@ export function fromDuitku(st, order, now = Date.now()) {
   const code = String((st && st.statusCode) || '');
   const status = code === '00' ? 'paid' : code === '01' ? 'pending' : code ? (Date.parse(order.expires_at) < now ? 'expired' : 'pending') : null;
   return { status, amount: amountOf(st.amount), ref: clipped(st.reference, 80), method: clipped(st.paymentCode, 40) };
+}
+
+/* DOKU transaction status → ours: SUCCESS paid, REFUNDED refunded, EXPIRED expired. A FAILED attempt (the
+   member may try another method on the same page) ends the order only once its payment window has closed.
+   Anything else (PENDING, a redirect in progress) is still waiting. */
+export function fromDoku(st, order, now = Date.now()) {
+  const t = String((st && st.transaction && st.transaction.status) || '').toUpperCase(), closed = Date.parse(order.expires_at) < now;
+  const status = !t ? null : t === 'SUCCESS' ? 'paid' : t === 'REFUNDED' ? 'refunded' : t === 'EXPIRED' ? 'expired'
+    : t === 'FAILED' || t === 'CANCELLED' || t === 'VOIDED' ? (closed ? 'failed' : 'pending') : 'pending';
+  const ch = st && st.channel && st.channel.id;
+  return { status, amount: amountOf(st && st.order && st.order.amount), ref: clipped(st && st.transaction && st.transaction.original_request_id, 80), method: ch ? String(ch).toLowerCase().slice(0, 40) : null };
 }
 
 /* what a Duitku payment page may show: printable ASCII only, as its sanitiser does */
@@ -252,7 +291,7 @@ export async function createCheckout(env, user, planId, site) {
     .bind(id, user.id, plan.id, plan.product, plan.days, plan.amount, pv.name, created, expires, created).run();
   const loc = user.locale === 'id' ? 'id' : 'en';
   let page;
-  try { page = pv.name === 'duitku' ? await duitkuPage(env, pv, user, plan, id, loc, site) : await midtransPage(env, pv, user, plan, id, loc, site); }
+  try { page = await PAGES[pv.name](env, pv, user, plan, id, loc, site); }
   catch (e) { page = { url: null, http: 0, detail: String(e && e.message || e) }; }
   if (!page.url) {
     console.error(pv.name + ' payment page', page.http, String(page.detail || '').slice(0, 300));
@@ -299,6 +338,26 @@ async function duitkuPage(env, pv, user, plan, id, loc, site) {
   const url = r.status < 400 && String(j.statusCode) === '00' && typeof j.paymentUrl === 'string' && /^https?:\/\//.test(j.paymentUrl) ? j.paymentUrl : null;
   return { url, ref: clipped(j.reference, 80), http: r.status, detail: JSON.stringify({ statusCode: j.statusCode, statusMessage: j.statusMessage, Message: j.Message }) };
 }
+
+/* DOKU Checkout: POST /checkout/v1/payment; the hosted page comes back as response.payment.url. The
+   notification address is sent with each payment, so it works whatever the dashboard holds. */
+async function dokuPage(env, pv, user, plan, id, loc, site) {
+  const safe = (v, n) => ascii(v, 200).replace(/[^A-Za-z0-9 .,\-]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
+  const body = {
+    order: { amount: plan.amount, invoice_number: id, currency: 'IDR', callback_url: site + '/purchases?order=' + id, auto_redirect: true,
+      line_items: [{ name: safe('Metanoia Labs - ' + planName(plan, loc), 60), quantity: 1, price: plan.amount }] },
+    payment: { payment_due_date: PAY_WINDOW_MIN },
+    customer: { name: safe(user.name, 60) || 'Member', email: user.email },
+    additional_info: { override_notification_url: site + '/api/billing/notify/doku' }
+  };
+  if (pv.methods.length) body.payment.payment_method_types = pv.methods;
+  const r = await doku(env, pv, 'POST', '/checkout/v1/payment', body);
+  const pay = (r.json && r.json.response && r.json.response.payment) || {};
+  const url = r.status === 200 && typeof pay.url === 'string' && (pv.fake ? /^https?:\/\// : /^https:\/\//).test(pay.url) ? pay.url : null;
+  return { url, ref: clipped(pay.token_id, 80), http: r.status, detail: JSON.stringify({ message: r.json && r.json.message, error: r.json && r.json.error }) };
+}
+
+const PAGES = { midtrans: midtransPage, duitku: duitkuPage, doku: dokuPage };
 
 /* where a new pass starts: after the member's latest paid pass for the same thing, so renewing early loses nothing */
 async function stackFrom(env, userId, product, now) {
@@ -349,6 +408,31 @@ export async function applyStatus(env, order, st, { site } = {}) {
   return { order: await getOrder(env, order.id), changed: true };
 }
 
+/* one status question per gateway → { http, st: the internal shape or null when there was no answer,
+   label and detail for the log, message for a refusal } */
+const ASK = {
+  async midtrans(env, pv, order) {
+    const r = await midtrans(env, pv, pv.api, '/v2/' + encodeURIComponent(order.id) + '/status'), j = r.json;
+    const ok = !!(j && j.transaction_status && String(j.order_id || order.id) === order.id);   /* 404: no method chosen yet */
+    return { http: r.status, st: ok ? fromMidtrans(j) : null, label: ok ? j.transaction_status : null, message: j && j.status_message,
+      detail: ok ? { status_code: j.status_code, transaction_status: j.transaction_status, gross_amount: j.gross_amount, payment_type: j.payment_type, transaction_id: j.transaction_id, fraud_status: j.fraud_status } : null };
+  },
+  async duitku(env, pv, order) {
+    const r = await duitku(env, pv, '/api/merchant/transactionStatus', { merchantCode: pv.code, merchantOrderId: order.id, signature: duitkuStatusSignature(pv, order.id) }), j = r.json;
+    const ok = !!(r.status < 400 && j && typeof j.statusCode === 'string' && String(j.merchantOrderId || order.id) === order.id);
+    return { http: r.status, st: ok ? fromDuitku(j, order) : null, label: ok ? 'statusCode ' + j.statusCode : null, message: j && (j.statusMessage || j.Message),
+      detail: ok ? { statusCode: j.statusCode, statusMessage: j.statusMessage, amount: j.amount, reference: j.reference } : null };
+  },
+  async doku(env, pv, order) {
+    const r = await doku(env, pv, 'GET', '/orders/v1/status/' + encodeURIComponent(order.id)), j = r.json;
+    const st = j && j.transaction && typeof j.transaction.status === 'string' && String((j.order && j.order.invoice_number) || order.id) === order.id ? fromDoku(j, order) : null;
+    /* a "paid" answer that does not state the amount is no answer: the signed notification, which does, decides */
+    const ok = !!(r.status === 200 && st && st.status && (st.status !== 'paid' || Number.isFinite(st.amount)));
+    return { http: r.status, st: ok ? st : null, label: ok ? j.transaction.status : null, message: j && (j.message || j.error),
+      detail: ok ? { status: j.transaction.status, amount: j.order && j.order.amount, channel: j.channel && j.channel.id, original_request_id: j.transaction.original_request_id } : null };
+  }
+};
+
 /* ask the order's own gateway what became of it, and apply that. `asked` is true only when the gateway gave
    a status, so the caller knows whether it has an answer. A refusal of the key (401, 403) is logged as
    "http 4xx" for the owner's page. */
@@ -356,25 +440,13 @@ export async function syncOrder(env, order, { site } = {}) {
   const pv = providerByName(env, order.provider);
   if (!pv) return { order, changed: false, asked: false };
   let r;
-  try {
-    r = pv.name === 'duitku'
-      ? await duitku(env, pv, '/api/merchant/transactionStatus', { merchantCode: pv.code, merchantOrderId: order.id, signature: duitkuStatusSignature(pv, order.id) })
-      : await midtrans(env, pv, pv.api, '/v2/' + encodeURIComponent(order.id) + '/status');
-  } catch (e) { return { order, changed: false, asked: false }; }
-  const st = r.json;
-  const answered = pv.name === 'duitku'
-    ? r.status < 400 && st && typeof st.statusCode === 'string' && String(st.merchantOrderId || order.id) === order.id
-    : st && st.transaction_status && String(st.order_id || order.id) === order.id;   /* Midtrans 404: no method chosen yet */
-  if (!answered) {
-    if (r.status === 401 || r.status === 403) await logEvent(env, order.id, pv, 'status', 'http ' + r.status, false, { status_message: st && (st.status_message || st.statusMessage || st.Message) });
-    return { order, changed: false, asked: false, http: r.status };
+  try { r = await ASK[pv.name](env, pv, order); } catch (e) { return { order, changed: false, asked: false }; }
+  if (!r.st) {
+    if (r.http === 401 || r.http === 403) await logEvent(env, order.id, pv, 'status', 'http ' + r.http, false, { status_message: typeof r.message === 'string' ? r.message : JSON.stringify(r.message || null) });
+    return { order, changed: false, asked: false, http: r.http };
   }
-  if (pv.name === 'duitku') {
-    await logEvent(env, order.id, pv, 'status', 'statusCode ' + st.statusCode, true, { statusCode: st.statusCode, statusMessage: st.statusMessage, amount: st.amount, reference: st.reference });
-    return { ...(await applyStatus(env, order, fromDuitku(st, order), { site })), asked: true };
-  }
-  await logEvent(env, order.id, pv, 'status', st.transaction_status, true, { status_code: st.status_code, transaction_status: st.transaction_status, gross_amount: st.gross_amount, payment_type: st.payment_type, transaction_id: st.transaction_id, fraud_status: st.fraud_status });
-  return { ...(await applyStatus(env, order, fromMidtrans(st), { site })), asked: true };
+  await logEvent(env, order.id, pv, 'status', r.label, true, r.detail);
+  return { ...(await applyStatus(env, order, r.st, { site })), asked: true };
 }
 
 /* what became of the last callback from any gateway, for the owner (one row in site_settings; no secret and no payment detail in it) */
@@ -393,6 +465,7 @@ export async function lastNotification(env) {
   try { const r = await env.DB.prepare('SELECT value FROM site_settings WHERE key = ?').bind(LAST_KEY).first(); return r ? JSON.parse(r.value) : null; } catch (e) { return null; }
 }
 
+const sameExact = (a, b) => { const te = new TextEncoder(); return timingSafeEqual(te.encode(String(a)), te.encode(String(b))); };
 const sameText = (a, b) => { const te = new TextEncoder(); return timingSafeEqual(te.encode(String(a)), te.encode(String(b).toLowerCase())); };
 
 /* POST /api/billing/notify/midtrans. Returns { status, body } for the route to send. */
@@ -441,6 +514,36 @@ export async function handleDuitkuNotification(env, n, { site } = {}) {
   const r = asked.asked ? asked : String(n.resultCode) === '00'
     ? await applyStatus(env, order, { status: 'paid', amount: amountOf(n.amount), ref: clipped(n.reference, 80), method: clipped(n.paymentCode, 40) }, { site })
     : { order };
+  return done('verified; the order is now ' + r.order.status, 200, { ok: true, order: r.order.id, status: r.order.status });
+}
+
+/* POST /api/billing/notify/doku: DOKU's HTTP notification, JSON with order.invoice_number, order.amount,
+   transaction.status and channel.id, signed in its headers like DOKU's own API calls, with the path of this
+   address as the target. `raw` is the body exactly as received (the digest is over those bytes). Same rules
+   as the others: verified, then the status DOKU itself gives decides; without that answer only a signed
+   SUCCESS settles the order. */
+export async function handleDokuNotification(env, { raw, headers, path }, { site } = {}) {
+  const pv = providerByName(env, 'doku');
+  let n = null; try { n = JSON.parse(raw); } catch (e) {}
+  const inv = n && n.order && typeof n.order.invoice_number === 'string' ? n.order.invoice_number : null;
+  const tstatus = n && n.transaction && typeof n.transaction.status === 'string' ? n.transaction.status.toUpperCase() : null;
+  const done = async (outcome, status, body) => { await noteNotification(env, 'doku', outcome, status, { order_id: inv || undefined, transaction_status: tstatus || undefined }); return { status, body }; };
+  if (!pv) return done('refused: the DOKU keys are not set on the site, or the site was not redeployed after they were added', 503, { ok: false, error: 'payments are not configured' });
+  const h = headers || {};
+  if (!inv || !tstatus || !h.signature || !h.requestId || !h.timestamp) return done('refused: not a payment notification (a field or a header is missing)', 400, { ok: false, error: 'not a notification' });
+  const signed = h.clientId === pv.clientId && sameExact(await dokuSignature(pv.clientId, pv.secret, { requestId: h.requestId, timestamp: h.timestamp, target: path, body: raw }), h.signature);
+  const found = await getOrder(env, inv).catch(() => null), order = found && found.provider === pv.name ? found : null;
+  if (!order) return done(signed ? 'received and verified; not one of our orders (a test), so nothing was done' : 'received; its signature did not match the Client ID and Secret Key and it is not one of our orders, so nothing was done', 200, { ok: true, ignored: true, verified: signed });
+  if (!signed) {
+    await logEvent(env, order.id, pv, 'notification', 'bad signature', false, { status: tstatus, client_id_matches: h.clientId === pv.clientId });
+    return done('refused: the signature did not match the Client ID and Secret Key', 403, { ok: false, error: 'signature' });
+  }
+  const st = fromDoku(n, order);
+  await logEvent(env, order.id, pv, 'notification', tstatus, true, { status: tstatus, amount: n.order.amount, channel: n.channel && n.channel.id, service: n.service && n.service.id, acquirer: n.acquirer && n.acquirer.id });
+  /* how the member paid, kept from the notification in case the status answer leaves it out */
+  if (st.method) await env.DB.prepare('UPDATE orders SET method = COALESCE(?, method) WHERE id = ?').bind(st.method, order.id).run();
+  const asked = await syncOrder(env, order, { site });
+  const r = asked.asked ? asked : st.status === 'paid' && Number.isFinite(st.amount) ? await applyStatus(env, order, st, { site }) : { order };
   return done('verified; the order is now ' + r.order.status, 200, { ok: true, order: r.order.id, status: r.order.status });
 }
 
@@ -581,7 +684,7 @@ export async function billingReport(env, { days = 30 } = {}) {
     /* every gateway the site knows, configured or not, with the address its dashboard needs */
     providers: PROVIDERS.map(name => {
       const p = providerByName(env, name);
-      return { name, label: { midtrans: 'Midtrans', duitku: 'Duitku' }[name], configured: !!p, active: !!pv && pv.name === name, environment: p ? envName(p) : null, environment_from: p ? p.envFrom : null,
+      return { name, label: PROVIDER_LABELS[name], configured: !!p, active: !!pv && pv.name === name, environment: p ? envName(p) : null, environment_from: p ? p.envFrom : null,
         signature_key: !!p && p.sigSet, notify_url: (env.SITE_URL || '') + '/api/billing/notify/' + name };
     }),
     trouble: { refused_notifications_7d: refused.n || 0, status_denied_7d: denied.n || 0 },

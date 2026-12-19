@@ -1,13 +1,13 @@
 /**
- * A stand-in for Midtrans and Duitku, used only when BILLING_MOCK=1 (local runs and the end-to-end workflow).
+ * A stand-in for Midtrans, Duitku and DOKU, used only when BILLING_MOCK=1 (local runs and the end-to-end workflow).
  * server/lib/billing.js sends it the same requests it would send to the gateway and gets answers of the
  * same shape, so checkout, the signed callback, the status check and the grant all run for real. The
- * Duitku stand-in also checks the signatures of what it receives, as Duitku does.
+ * Duitku and DOKU stand-ins also check the signatures of what they receive, as those gateways do.
  * A test "pays" by POSTing to /api/billing/fake/pay, which records the status below; nothing here
  * can be reached on a server without BILLING_MOCK.
  */
 import { newId, nowIso } from './http.js';
-import { md5Hex, sha256Hex } from './hashes.js';
+import { md5Hex, sha256Hex, dokuSignature } from './hashes.js';
 
 export async function fakeSetStatus(env, orderId, status, amount, forbidStatus = false) {
   await env.DB.prepare("INSERT INTO payment_events (id, order_id, provider, kind, status, verified, body, created_at) VALUES (?, ?, 'fake', 'fake', ?, 0, ?, ?)")
@@ -61,6 +61,34 @@ export async function fakeDuitku(env, path, { body, headers }) {
     const st = ev ? DUITKU_CODE[ev.status] || '02' : '01';
     return { status: 200, json: { merchantOrderId: id, reference: 'DFAKE' + String(id).slice(-10).toUpperCase(), amount: ev ? String(Math.round(parseFloat(ev.amount))) : '0', fee: '0.00',
       statusCode: st, statusMessage: st === '00' ? 'SUCCESS' : st === '01' ? 'PROCESS' : 'CANCELED' } };
+  }
+  return { status: 404, json: null };
+}
+
+/* DOKU Checkout (non-SNAP). Recorded statuses become DOKU words: settlement SUCCESS, pending PENDING, expire
+   EXPIRED, refund REFUNDED, anything else FAILED. An invoice nobody has tried to pay yet is not found (404). */
+export const DOKU_WORD = { settlement: 'SUCCESS', capture: 'SUCCESS', pending: 'PENDING', expire: 'EXPIRED', refund: 'REFUNDED' };
+export async function fakeDoku(env, method, path, { text, headers }) {
+  const clientId = String(env.DOKU_CLIENT_ID || ''), secret = String(env.DOKU_SECRET_KEY || ''), h = headers || {};
+  const want = await dokuSignature(clientId, secret, { requestId: h['Request-Id'], timestamp: h['Request-Timestamp'], target: path, body: text });
+  if (h['Client-Id'] !== clientId || h.Signature !== want || !/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/.test(String(h['Request-Timestamp']))) return { status: 401, json: { error: { code: 'invalid_signature', message: 'Invalid Header Signature' } } };
+  if (method === 'POST' && path === '/checkout/v1/payment') {
+    let b = null; try { b = JSON.parse(text); } catch (e) {}
+    const o = b && b.order, items = (o && o.line_items) || [];
+    if (!o || typeof o.invoice_number !== 'string' || o.invoice_number.length > 64 || !(Number.isInteger(o.amount) && o.amount > 0) || !b.payment || !(b.payment.payment_due_date > 0)
+      || items.reduce((t, i) => t + i.price * i.quantity, 0) !== o.amount || items.some(i => /[^A-Za-z0-9 .,\-]/.test(String(i.name || ''))))
+      return { status: 400, json: { error: { code: 'invalid_parameter', message: 'Invalid request' } } };
+    const id = o.invoice_number;
+    return { status: 200, json: { message: ['SUCCESS'], response: { order: { amount: String(o.amount), invoice_number: id, currency: 'IDR' },
+      payment: { payment_due_date: b.payment.payment_due_date, token_id: 'fake-token-' + id.slice(-10), url: (env.SITE_URL_LOCAL || 'http://localhost:8788') + '/purchases?order=' + id + '&fake=1', expired_date: '20991231235959' } } } };
+  }
+  const m = /^\/orders\/v1\/status\/([^/]+)$/.exec(path);
+  if (method === 'GET' && m) {
+    const id = decodeURIComponent(m[1]), ev = await lastFake(env, id);
+    if (ev && ev.forbid) return { status: 401, json: { error: { code: 'unauthorized', message: 'Unauthorized' } } };
+    if (!ev) return { status: 404, json: { error: { code: 'data_not_found', message: 'Transaction not found' } } };
+    return { status: 200, json: { order: { invoice_number: id, amount: Math.round(parseFloat(ev.amount)) }, transaction: { status: DOKU_WORD[ev.status] || 'FAILED', date: nowIso(), original_request_id: 'fake-req-' + id.slice(-8) },
+      service: { id: 'QRIS' }, acquirer: { id: 'DOKU' }, channel: { id: 'QRIS' } } };
   }
   return { status: 404, json: null };
 }

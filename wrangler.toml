@@ -50,6 +50,9 @@ ACCESS_MODE = "beta"             # "beta": every signed-in member may use every 
 # Duitku instead of (or as well as) Midtrans: three Pages secrets, set in the dashboard
 #   DUITKU_MERCHANT_CODE, DUITKU_API_KEY (the project's), DUITKU_ENV ("sandbox" or "production")
 # Callback URL for the Duitku project: https://metanoialabs.net/api/billing/notify/duitku
+# DOKU: three Pages secrets, set in the dashboard
+#   DOKU_CLIENT_ID, DOKU_SECRET_KEY (DOKU dashboard → Integrations → API keys), DOKU_ENV ("sandbox" or "production")
+# Notification URL for DOKU: https://metanoialabs.net/api/billing/notify/doku
 # The admin page (Paid membership → Payment gateway) chooses which configured gateway new checkouts use.
 MIDTRANS_PAYMENTS = ""           # Snap method names to offer, comma-separated (e.g. "other_qris,gopay"); empty = every method
                                  # switched on in the Midtrans account

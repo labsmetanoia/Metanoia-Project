@@ -1,4 +1,4 @@
-/* Hex digests of UTF-8 strings, for the payment providers' signatures (server/lib/billing.js).
+/* Digests of UTF-8 strings, for the payment providers' signatures (server/lib/billing.js).
    md5Hex: RFC 1321. Duitku signs its status requests and callbacks with MD5, and WebCrypto has no MD5,
    so it is computed here. It only matches Duitku's signatures; nothing of ours relies on it. */
 const S = [7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20,
@@ -42,3 +42,21 @@ async function subtleHex(alg, text) {
 }
 export const sha256Hex = text => subtleHex('SHA-256', text);
 export const sha512Hex = text => subtleHex('SHA-512', text);
+
+const b64 = buf => btoa(String.fromCharCode(...new Uint8Array(buf)));
+export const sha256Base64 = async text => b64(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(String(text))));
+export async function hmacSha256Base64(secret, text) {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(String(secret)), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  return b64(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(String(text))));
+}
+
+/* DOKU (non-SNAP, used by DOKU Checkout): the Signature header of a request or a notification.
+   HMAC-SHA256, with the Secret Key, of these lines joined by "\n":
+     Client-Id:<id>  Request-Id:<id>  Request-Timestamp:<UTC, to the second>  Request-Target:<path>
+     Digest:<base64 SHA-256 of the body exactly as sent>     (only when there is a body)
+   For a notification the target is the path of our own notification address. */
+export async function dokuSignature(clientId, secret, { requestId, timestamp, target, body }) {
+  const lines = ['Client-Id:' + clientId, 'Request-Id:' + requestId, 'Request-Timestamp:' + timestamp, 'Request-Target:' + target];
+  if (body != null && body !== '') lines.push('Digest:' + await sha256Base64(body));
+  return 'HMACSHA256=' + await hmacSha256Base64(secret, lines.join('\n'));
+}
