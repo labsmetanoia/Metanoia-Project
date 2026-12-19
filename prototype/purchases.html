@@ -591,7 +591,7 @@ a.acc-row:hover{border-color:var(--gold-border-hover);transform:translateY(-2px)
 (() => {
 'use strict';
 /* Membership: what the account opens (GET /api/auth/me), the passes on sale (GET /api/billing/plans), the
-   payment page (POST /api/billing/checkout sends the member to the gateway, Midtrans or Duitku) and the orders (GET /api/billing/orders).
+   payment page (POST /api/billing/checkout sends the member to the gateway, Midtrans, Duitku or DOKU) and the orders (GET /api/billing/orders).
    Coming back from the payment page with ?order=<id>, the page asks until the order is settled.
    The journey is three steps: choose a pass, pay with QRIS on the gateway's page, access opens by itself. */
 const params = new URLSearchParams(window.location.search);
@@ -954,7 +954,7 @@ AUTH.ready.then(u => {
   state.user = u; state.signedOut = !u; state.access = AUTH.access; renderAccess(); renderPasses();
   if (!u) { renderOrders(); return; }
   loadOrders(); loadInvite();
-  /* Midtrans returns with ?order=, Duitku with ?merchantOrderId= (and resultCode, reference): either names our order */
+  /* Midtrans and DOKU return with ?order=, Duitku with ?merchantOrderId= (and resultCode, reference): either names our order */
   const id = String(params.get('order') || params.get('merchantOrderId') || '').split('?')[0];
   if (id && /^[a-z0-9-]{8,80}$/i.test(id)) watchOrder(id, 0);
 });

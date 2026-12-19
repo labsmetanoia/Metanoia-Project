@@ -4,7 +4,7 @@
  *
  *   GET  /api/admin/billing                   settings, readiness, totals, each gateway and the callback address to give it
  *   POST /api/admin/billing { open?, launch_at?, grace_days?, provider?, plans?: [{ id, amount?, active? }] }
- *        provider: "auto", "midtrans" or "duitku", the gateway new checkouts use (only one whose keys are set)
+ *        provider: "auto", "midtrans", "duitku" or "doku", the gateway new checkouts use (only one whose keys are set)
  *   GET  /api/admin/billing/orders?status=&q=&limit=      orders, newest first
  *   GET  /api/admin/billing/orders.csv
  *   POST /api/admin/billing/orders/:id/sync               asks the provider what became of the order

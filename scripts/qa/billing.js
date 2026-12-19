@@ -1,6 +1,6 @@
 /* End-to-end checks of paid membership (server/lib/billing.js) against a server that runs the Functions
-   with a D1 database and BILLING_MOCK=1 plus MIDTRANS_SERVER_KEY, DUITKU_MERCHANT_CODE and DUITKU_API_KEY in
-   .dev.vars, so the gateway calls are answered by server/lib/billing-fake.js. Run after `node scripts/qa/api.js`, or alone:
+   with a D1 database and BILLING_MOCK=1 plus MIDTRANS_SERVER_KEY, DUITKU_MERCHANT_CODE, DUITKU_API_KEY,
+   DOKU_CLIENT_ID and DOKU_SECRET_KEY in .dev.vars, so the gateway calls are answered by server/lib/billing-fake.js. Run after `node scripts/qa/api.js`, or alone:
 
      python3 scripts/qa/reset-limits.py && D1_SQLITE=<local .sqlite> node scripts/qa/billing.js
 
@@ -9,7 +9,8 @@
    paid access with the grace for existing members, admins, the lesson lock, a pass for one product, a
    refund, an order settled by hand, and the daily mail run. Then the same path on Duitku: the gateway switch,
    its payment page, its form callback (signature, amount, replay), its status check, expiry and a refund
-   recorded by hand. It restores the settings it found. */
+   recorded by hand, and on DOKU (notifications signed in their headers over the exact body). It restores the
+   settings it found. */
 const B = process.env.BASE || 'http://localhost:8788';
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN || 'local-admin-token';
 const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'admin@example.test';
@@ -206,6 +207,72 @@ const LESSON = p => `/data/lms/${p}/lessons/2.1.json`;
       r = await admin('GET', '/api/admin/audit?limit=10'); ok(r.j.audit && r.j.audit.some(a => a.action === 'orders.mark-refunded'), 'and is in the audit trail', r.j.audit && r.j.audit.map(a => a.action).slice(0, 5));
       /* the Midtrans order opened before the switch still settles on Midtrans */
       r = await anon('POST', '/api/billing/fake/pay', { order_id: om0 }); r = await anon('POST', '/api/billing/notify/midtrans', r.j.notification); ok(r.status === 200 && r.j.status === 'paid', 'an order opened before the switch still settles on its own gateway', r.j);
+      r = await admin('POST', '/api/admin/billing', { provider: 'auto' }); ok(r.status === 200 && r.j.provider.name === 'midtrans', 'back to automatic: Midtrans again', r.j && r.j.provider);
+    }
+
+    /* ── and on DOKU: JSON notifications signed in their headers ── */
+    r = await admin('GET', '/api/admin/billing');
+    const dq = (r.j.providers || []).find(p => p.name === 'doku');
+    ok(dq && dq.label === 'DOKU' && /\/api\/billing\/notify\/doku$/.test(dq.notify_url), 'the owner sees DOKU among the gateways', r.j.providers);
+    if (!(dq && dq.configured)) {
+      ok(!process.env.CI, 'the DOKU keys are set in this run (DOKU_CLIENT_ID, DOKU_SECRET_KEY)', dq);
+      console.log('no DOKU keys on this server; DOKU checks skipped');
+    } else {
+      const send = (d, over = {}) => fetch(B + (over.path || d.path), { method: 'POST', headers: { 'content-type': 'application/json', ...d.headers, ...(over.headers || {}) }, body: over.body === undefined ? d.body : over.body })
+        .then(async x => ({ status: x.status, j: await x.json().catch(() => null) }));
+      const pay = async (order_id, extra = {}) => (await anon('POST', '/api/billing/fake/pay', { order_id, ...extra })).j.doku;
+      const E = client();
+      r = await E('POST', '/api/auth/register', { name: 'Bill Éka · Ø', email: mail('e'), password: pw, terms: true }); ok(r.status === 201, 'member E registers', r.j);
+      r = await admin('POST', '/api/admin/billing', { provider: 'doku' });
+      ok(r.status === 200 && r.j.settings.provider === 'doku' && r.j.provider.name === 'doku' && r.j.provider.label === 'DOKU' && r.j.notify_url.endsWith('/api/billing/notify/doku'), 'the owner switches new checkouts to DOKU', r.j && [r.j.settings && r.j.settings.provider, r.j.provider]);
+      r = await E('POST', '/api/billing/checkout', { plan: 'the-route-30' });
+      ok(r.status === 201 && r.j.order.status === 'pending' && /order=mtn-/.test(r.j.pay_url || ''), 'checkout opens a DOKU payment page (the stand-in accepted the signed request)', r.j);
+      const k1 = r.j.order.id;
+      r = await E('POST', '/api/billing/checkout', { plan: 'the-route-30' }); ok(r.status === 200 && r.j.order.id === k1, 'a second press returns the same DOKU order', r.j && r.j.order);
+      if (process.env.D1_SQLITE) ok(sqlGet('SELECT provider FROM orders WHERE id = ?', [k1]) === 'doku' && /^fake-token-/.test(sqlGet('SELECT provider_ref FROM orders WHERE id = ?', [k1])), 'the order is kept with DOKU and its token', k1);
+      r = await E('GET', '/api/billing/orders/' + k1); ok(r.j.order.status === 'pending', 'the DOKU order waits (DOKU does not know the invoice yet)', r.j.order);
+      /* the notification: headers, exact body, path */
+      const bad = await pay(k1, { status: 'pending', sign_with_server_key: true });
+      ok(bad && bad.path === '/api/billing/notify/doku' && /^HMACSHA256=/.test(bad.headers.signature) && JSON.parse(bad.body).order.invoice_number === k1, 'the stand-in gives the notification DOKU would send', bad && bad.headers);
+      r = await send(bad); ok(r.status === 403 && r.j.error === 'signature', 'a DOKU notification signed with a wrong secret is refused', r);
+      const okPending = await pay(k1, { status: 'pending' });
+      r = await send(okPending, { headers: { 'client-id': 'BRN-other' } }); ok(r.status === 403, 'and one from another Client ID', r.status);
+      r = await send(okPending, { body: okPending.body.replace('"PENDING"', '"SUCCESS"') }); ok(r.status === 403, 'and one whose body was changed after signing', r.status);
+      r = await send(okPending, { headers: { 'request-timestamp': '2020-01-01T00:00:00Z' } }); ok(r.status === 403, 'and one whose timestamp header was changed', r.status);
+      r = await send(okPending, { body: '{"hello":1}' }); ok(r.status === 400, 'a body that is not a notification is refused', r.status);
+      r = await send(okPending, { headers: { signature: '' } }); ok(r.status === 400, 'and one without a signature header', r.status);
+      r = await send({ path: '/api/billing/notify/doku', headers: { ...okPending.headers }, body: JSON.stringify({ order: { invoice_number: 'INV-test-' + stamp, amount: 1000 }, transaction: { status: 'SUCCESS' } }) });
+      ok(r.status === 200 && r.j.ignored === true && r.j.verified === false, 'a notification for an order that is not ours is acknowledged and nothing is done', r.j);
+      r = await E('GET', '/api/billing/orders/' + k1); ok(r.j.order.status === 'pending', 'the refused notifications changed nothing', r.j.order);
+      r = await send(okPending); ok(r.status === 200 && r.j.status === 'pending', 'a signed "waiting" notification leaves the order waiting', r.j);
+      const good = await pay(k1);
+      r = await send(good); ok(r.status === 200 && r.j.status === 'paid', 'the signed DOKU notification settles the order', r.j);
+      r = await E('GET', '/api/auth/me'); let ge = r.j.access.grants.filter(g => g.plan === 'member');
+      ok(ge.length === 1 && ge[0].product === 'the-route' && ge[0].source === 'order:' + k1 && Math.abs(days(ge[0].ends_at) - 30) < 0.01, 'the payment opened a 30-day pass for The Route', ge);
+      r = await send(good); ok(r.status === 200 && r.j.status === 'paid', 'a repeated notification is acknowledged', r.j);
+      r = await E('GET', '/api/auth/me'); ok(r.j.access.grants.filter(g => g.plan === 'member').length === 1, 'and opens no second pass', r.j.access.grants);
+      r = await E('GET', '/api/billing/orders'); const rw = r.j.orders.find(o => o.id === k1); ok(rw && rw.status === 'paid' && rw.method === 'qris' && rw.pay_url === null, 'the order list shows it paid by QRIS', rw);
+      r = await admin('GET', '/api/admin/billing'); ok(r.j.last_notification && r.j.last_notification.provider === 'doku' && r.j.last_notification.order === k1, 'the owner sees the last DOKU notification', r.j.last_notification);
+      /* the wrong amount opens nothing */
+      r = await E('POST', '/api/billing/checkout', { plan: 'the-pack-30' }); const k2 = r.j.order.id;
+      r = await send(await pay(k2, { amount: 1000 })); ok(r.status === 200 && r.j.status === 'failed', 'a DOKU payment of the wrong amount opens nothing', r.j);
+      /* DOKU refuses the status question: the signed notification decides */
+      r = await E('POST', '/api/billing/checkout', { plan: 'the-pack-30' }); const k3 = r.j.order.id; ok(k3 !== k2, 'a fresh order after the failed one', k3);
+      const kf = await pay(k3, { forbid_status: true });
+      r = await E('GET', '/api/billing/orders/' + k3); ok(r.j.order.status === 'pending', 'when DOKU refuses the status request the order waits', r.j.order);
+      r = await send(kf); ok(r.status === 200 && r.j.status === 'paid', 'and the signed notification settles it', r.j);
+      /* no notification at all: the return page asks DOKU */
+      r = await E('POST', '/api/billing/checkout', { plan: 'the-rope-30' }); const k4 = r.j.order.id;
+      await pay(k4);
+      r = await E('GET', '/api/billing/orders/' + k4); ok(r.j.order.status === 'paid' && r.j.access && r.j.access.products['the-rope'], 'reading a DOKU order settles it when the notification never came', r.j.order);
+      /* a failed attempt leaves the order open until its window closes; an expiry ends it */
+      r = await E('POST', '/api/billing/checkout', { plan: 'the-compass-30' }); const k5 = r.j.order.id;
+      r = await send(await pay(k5, { status: 'deny' })); ok(r.status === 200 && r.j.status === 'pending', 'a failed DOKU attempt does not shut the member out while the window is open', r.j);
+      r = await send(await pay(k5, { status: 'expire' })); ok(r.status === 200 && r.j.status === 'expired', 'DOKU reporting the invoice expired ends the order', r.j);
+      /* a refund DOKU reports withdraws the pass */
+      await pay(k1, { status: 'refund' });
+      r = await admin('POST', `/api/admin/billing/orders/${k1}/sync`, {}); ok(r.status === 200 && r.j.order.status === 'refunded', 'asking DOKU about a refunded order marks it refunded', r.j);
+      r = await E('GET', '/api/auth/me'); ok(!r.j.access.grants.some(g => g.plan === 'member' && g.product === 'the-route'), 'and withdraws the pass it bought', r.j.access.grants);
       r = await admin('POST', '/api/admin/billing', { provider: 'auto' }); ok(r.status === 200 && r.j.provider.name === 'midtrans', 'back to automatic: Midtrans again', r.j && r.j.provider);
     }
 
