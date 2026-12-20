@@ -24,7 +24,7 @@ const posts = [
         { kind: 'point', n: '01', h: 'Puluhan lamaran, *tanpa kabar.*', p: 'Pasar kerja punya aturan yang jarang diajarkan: cara CV dibaca, cara jawaban wawancara dinilai, cara posisi terisi sebelum lowongannya diumumkan. Itu bukan soal bakat. Itu soal peta.' },
         { kind: 'list', h: 'Lima produk, *satu sistem*', items: ['The Map: mengenal diri dan cara kerjamu', 'The Pack: CV, ATS, LinkedIn, surat lamaran, tes', 'The Rope: latihan wawancara sampai tawaran kerja', 'The Route: 90 hari pertama dan setelahnya', 'The Compass: kesiapanmu, dibaca dari bukti'] },
         { kind: 'list', h: 'Yang kamu temukan di akun ini', items: ['Catatan Jalur: cara kerja rekrutmen yang jarang dijelaskan', 'Sebelum → Sesudah: satu kalimat, ditulis ulang', 'Ruang Wawancara: satu pertanyaan, satu susunan jawaban', 'Satu Menit: film pendek dari pelajaran kami'] },
-        { kind: 'cta', h: 'Basecamp *gratis, selamanya.*', p: 'Buat akun, lihat petanya, lalu putuskan sendiri langkah berikutnya.', small: 'Pass keanggotaan dibayar sekali lewat QRIS, tanpa perpanjangan otomatis.' }
+        { kind: 'cta', h: 'Basecamp *gratis, selamanya.*', p: 'Buat akun, lihat petanya, lalu putuskan sendiri langkah berikutnya.', small: 'Pass keanggotaan dibayar sekali, tanpa perpanjangan otomatis.' }
       ],
       en: [
         { kind: 'cover', h: "You were never given *the map.*", sub: "Metanoia Labs. Career preparation for students, graduates and early professionals.",
