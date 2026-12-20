@@ -17,7 +17,7 @@ items.sort((a, b) => a.week - b.week || ORDER.indexOf(a.day) - ORDER.indexOf(b.d
 const copy = {
   igName: 'Metanoia Labs · Persiapan Karier',
   igBio: 'Peta karier yang tidak pernah kamu terima 🧭\nCV, ATS, wawancara, 90 hari pertama\nBasecamp gratis, selamanya 👇',
-  igLink: 'https://metanoialabs.net/?utm_source=instagram&utm_medium=social&utm_campaign=bio',
+  igLink: 'https://metanoialabs.net/career-map-assessment?src=ig-bio',
   liTagline: 'Career preparation for students, graduates and early professionals. The map you were never given.',
   liAbout: 'Most of what decides a job search is rarely taught: how a CV is actually read, how an interview answer is scored, how a role is filled before it is ever posted.\n\nMetanoia Labs is career preparation for students, graduates and early professionals. Five products, one system:\n\nThe Map: know yourself and how you work\nThe Pack: CV, ATS, LinkedIn, letters, tests\nThe Rope: interview practice, through to the offer\nThe Route: the first 90 days and after\nThe Compass: your readiness, read from evidence\n\nLessons in English and Bahasa Indonesia, with short films, practice tools and worked examples.\n\nBasecamp is free, always. A membership pass opens the five products, paid once, with no automatic renewal.\n\nmetanoialabs.net',
   liLink: 'https://metanoialabs.net/?utm_source=linkedin&utm_medium=social&utm_campaign=page'
@@ -103,7 +103,7 @@ button:hover{filter:brightness(1.08)}button:focus-visible{outline:2px solid var(
     <span class="kick">Set-up</span>
     <h2>Before the first post</h2>
     <ol class="steps">
-      <li>Create the Instagram account as a professional account, named <b>@metanoialabs</b> (<b>@metanoia.labs</b> is taken by someone else).</li>
+      <li>The Instagram account is <b>@metanoialabs_net</b>. Confirm it is a professional (business) account in the Education category.</li>
       <li>Create the LinkedIn page “Metanoia Labs” at <b>linkedin.com/company/metanoialabs</b>. A different company with the same name holds <b>/company/metanoia-labs</b>.</li>
       <li>Upload the profile pictures and the LinkedIn banner below, and paste the bio, tagline and About text.</li>
       <li>Publish the “Start here” carousel on both and pin it. Then follow the weeks.</li>

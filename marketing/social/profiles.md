@@ -1,12 +1,12 @@
 # Profiles: names, bios, set-up
 
-Checked on 7 December 2026 without signing in; confirm each name when you create the account.
+Names checked on 7 December 2026 without signing in. The Instagram account was created later that month; confirm the LinkedIn name when you create the page.
 
 ## Names
 
 | | Recommended | Why |
 |---|---|---|
-| Instagram | `@metanoialabs` | `@metanoia.labs` is taken by an unrelated account. `@metanoialabs` showed no public profile; if it is not available, use `@metanoialabs.id` |
+| Instagram | `@metanoialabs_net` (created December 2026) | Matches the domain. `@metanoia.labs` is taken by an unrelated account |
 | LinkedIn page | Metanoia Labs, at `linkedin.com/company/metanoialabs` | That address returned "not found", so it appears free. `linkedin.com/company/metanoia-labs` belongs to an unrelated Salesforce consultancy in Ahmedabad with the same name, so the tagline below should make the difference plain |
 
 ## Instagram
@@ -21,10 +21,11 @@ Checked on 7 December 2026 without signing in; confirm each name when you create
   Basecamp gratis, selamanya 👇
   ```
 
-- **Links (Instagram allows five):**
-  1. Mulai gratis: `https://metanoialabs.net/?utm_source=instagram&utm_medium=social&utm_campaign=bio`
-  2. Career Map Assessment: `https://metanoialabs.net/career-map-assessment?utm_source=instagram&utm_medium=social&utm_campaign=bio`
-  3. Harga: `https://metanoialabs.net/pricing?utm_source=instagram&utm_medium=social&utm_campaign=bio`
+- **Links (Instagram allows five).** Each carries the site's own tag (`?src=`), which the admin page reports under Tagged links:
+  1. Tes Peta Karier gratis: `https://metanoialabs.net/career-map-assessment?src=ig-bio`
+  2. Mulai gratis: `https://metanoialabs.net/?src=ig-bio-home`
+  3. Harga, only while passes are on sale: `https://metanoialabs.net/pricing?src=ig-bio-harga`
+- **Other tags:** `ig-story` on story link stickers, `ig-dm` on links sent by message, and one tag per post when a single post is being judged.
 - **Highlights, in this order:** Mulai · CV & ATS · Wawancara · Satu Menit · Gratis (covers in `out/profile/`)
 - **Pinned posts:** the "Mulai di sini" carousel, then the first Catatan Jalur and the first Ruang Wawancara.
 
@@ -58,7 +59,7 @@ Checked on 7 December 2026 without signing in; confirm each name when you create
 
 ## Set-up checklist
 
-1. Create the Instagram account as a professional (business) account, so insights and scheduling are available.
+1. Confirm the Instagram account is a professional (business) account, so insights and scheduling are available.
 2. Create the LinkedIn page from a personal profile that will stay its admin; add a second admin.
 3. Upload `avatar-1080.png` (Instagram) and `avatar-400.png` with `linkedin-banner-1128x191.png` (LinkedIn).
 4. Publish the "Start here" carousel first on both, and pin it.
@@ -67,7 +68,9 @@ Checked on 7 December 2026 without signing in; confirm each name when you create
 6. Each week, note per post: reach, saves, shares, profile visits, link clicks. Saves and shares are the
    numbers to steer by.
 
-## What the site does not do yet
+## Reading the results
 
-The links above carry `utm_` tags, but the site does not record them, so sign-ups cannot yet be traced to a
-post or a channel. Until that is added, the only evidence is each platform's own link-click count.
+The site records the tag of each visit (`?src=`, or `utm_source` joined with `utm_campaign`) and reports visitors,
+Career Map starts and completions, accounts and paid orders per tag in the admin page under Tagged links
+(`docs/25-growth.md`). Judge each post by the assessments its tag brought, with the platform's own reach, saves
+and shares as the explanation.
