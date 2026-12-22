@@ -4,7 +4,7 @@ Prepared 21 October 2026. This note records what the Test Lab is, where every nu
 
 ## 0 · In one paragraph
 
-The Pack now trains the screening-test gate in two places. **Module 7 · Psychometric & Aptitude Test Practice** grew from six to eight lessons (new 7.4 Figural and Spatial Reasoning, new 7.6 Classic Psikotes; the old 7.4, 7.5 and 7.6 became 7.5, 7.7 and 7.8). **Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS** is a nineteen-lesson bonus module in three tracks (A · TPA 12.1 to 12.6, B · BUMN 12.7 to 12.10, C · SKD CPNS 12.11 to 12.18) with a capstone (12.19). Both run their practice in the **Test Lab**, which replaced the Screening Gym's Drills tab: an original bank of 777 tiered practice items with drills, timed sets, section practice, full-length practice forms (TPA-60, BUMN-T1, SKD-110 CAT), a Kraepelin trainer, an AKHLAK consistency mirror, an error log, a weakness map, a recommendation rule that shows its reason, and a study plan. Nothing in it is an official examination question and nothing in it claims to predict a real score, rank or cut-off.
+The Pack now trains the screening-test gate in two places. **Module 7 · Psychometric & Aptitude Test Practice** grew from six to eight lessons (new 7.4 Figural and Spatial Reasoning, new 7.6 Classic Psikotes; the old 7.4, 7.5 and 7.6 became 7.5, 7.7 and 7.8). **Module 12 · Also available · Recruitment Test Lab: TPA, BUMN & SKD CPNS** is a nineteen-lesson bonus module in three tracks (A · TPA 12.1 to 12.6, B · BUMN 12.7 to 12.10, C · SKD CPNS 12.11 to 12.18) with a capstone (12.19). Both run their practice in the **Test Lab**, which replaced the Screening Gym's Drills tab: an original bank of 813 tiered practice items with drills, timed sets, section practice, full-length practice forms (TPA-60, BUMN-T1, SKD-110 CAT), a Kraepelin trainer, an AKHLAK consistency mirror, an error log, a weakness map, a recommendation rule that shows its reason, and a study plan. Nothing in it is an official examination question and nothing in it claims to predict a real score, rank or cut-off.
 
 ## 1 · Where things live
 
@@ -36,10 +36,10 @@ Every item carries `label` ("Metanoia practice item. Not an official item or a l
 | Penalaran (tpa) | 119 | seeded generators + eight hand-authored analytic sets | silogisme, kondisional, ingkaran, analitis |
 | Figural (tpa) | 119 | seeded generator; figures are parameter tuples rendered to SVG on the client | deret_gambar, analogi_gambar, beda_gambar, matriks, spasial |
 | TWK (skd) | 110 | hand-authored | pancasila, uud, nkri, bti, nasionalisme, integritas, bela_negara, anti_radikalisme, bahasa |
-| TKP (skd) | 54 | hand-authored, ranked 5 to 1 | nine per dimension: pelayanan_publik, jejaring_kerja, sosial_budaya, tik, profesionalisme, anti_radikalisme |
+| TKP (skd) | 90 | hand-authored, ranked 5 to 1 | pelayanan_publik 18, jejaring_kerja 14, sosial_budaya 14, tik 12, profesionalisme 16, anti_radikalisme 16: twice the section blueprint (9, 7, 7, 6, 8, 8), so two full sections share no item |
 | AKHLAK (bumn) | 36 | hand-authored, ranked 5 to 1, plus six mirror pairs | six per value |
 | English (bumn) | 26 | hand-authored | structure 14, reading 12 (two original passages) |
-| **Total** | **777** | | |
+| **Total** | **813** | | |
 
 Generated items are deterministic (seeded) so a rebuild reproduces the same bank; the generators over-sample and de-duplicate on stem, passage and figures. Each item has `difficulty` 1 to 3, `time_target_s`, `skill_tags`, `trap_tags`, `track_map` and a structured explanation (`pola`, `langkah`, `jebakan`, `cepat`, optional `alt`, `tag`, optional `verify`).
 
@@ -47,13 +47,13 @@ Generated items are deterministic (seeded) so a rebuild reproduces the same bank
 
 ## 3 · The config and the [Verify] register
 
-Every count, duration, point value and threshold the Lab uses sits in `config.json` with `version: 2026.10`, `verified_on: 2026-10-21` and `verified_by: "Metanoia content team (desk check of the sources named below; not an official confirmation)"`. The Lab shows these values in its Config panel with the source line and the mandatory notice: *"Format, item counts, timing, scoring and thresholds change every cycle. Always check the official announcement."* Items that need external validation are listed here, most consequential first.
+Every count, duration, point value and threshold the Lab uses sits in `config.json` with `version: 2026.12`, `verified_on: 2026-12-22` and `verified_by: "Metanoia content team (desk check of the sources named below; not an official confirmation)"`. The Lab shows these values in its Config panel with the source line and the mandatory notice: *"Format, item counts, timing, scoring and thresholds change every cycle. Always check the official announcement."* Items that need external validation are listed here, most consequential first.
 
 | # | Value in config | Source as recorded | Status | What validation looks like |
 |---|---|---|---|---|
-| V1 | SKD: 110 items / 100 min; TWK 30, TIU 35, TKP 45; points TWK/TIU 5 per correct, TKP 1 to 5; max 150/175/225 = 550 | KepmenPAN-RB No. 321 Tahun 2024; PermenPAN-RB No. 6 Tahun 2024; CAT BKN format | **Verify each cycle** | Read the current year's KepmenPAN-RB on nilai ambang batas and the BKN CAT announcement; update `skd.*` and `verified_on`, bump `version` |
-| V2 | SKD thresholds: umum 65/80/166; cumlaude total 311 with TIU 85; disabilitas, Papua and Kalimantan formations total 286 with TIU 60 | KepmenPAN-RB No. 321 Tahun 2024 | **Verify each cycle**; formation list is not exhaustive | Same as V1; add or remove formations as the Kepmen names them |
-| V3 | SKD:SKB weighting 40:60; invitation multiple ×3; tie-break TKP → TIU → TWK | PermenPAN-RB No. 6 Tahun 2024 | **Verify each cycle** | Same as V1 |
+| V1 | SKD: 110 items / 100 min; TWK 30, TIU 35, TKP 45; points TWK/TIU 5 per correct, TKP 1 to 5; max 150/175/225 = 550 | Item counts per section: the 2026 announcement of KKP. Duration, points and maxima: carried from the 2024 cycle and the BKN CAT format; the 2026 documents read do not restate them | **Counts read for 2026 (22 Dec 2026); duration and points still to verify** | Read the current year's KepmenPAN-RB on nilai ambang batas and the BKN CAT announcement; update `skd.*` and `verified_on`, bump `version` |
+| V2 | SKD thresholds: kebutuhan umum 65/80/166 (total 311); penyandang disabilitas and putra/putri Papua total 286 with TIU 60. The cumlaude and Kalimantan types of 2024 are removed: no 2026 document read names them | KepmenPAN-RB No. 674 Tahun 2026 as quoted in the 2026 announcements of BPK and KKP; the decree text itself was not read | **Read for 2026 (22 Dec 2026) from agency announcements**; an agency may open other types | Same as V1; add or remove formations as the Kepmen names them |
+| V3 | SKD:SKB weighting 40:60; invitation multiple ×3; tie-break TKP → TIU → TWK | Weighting and multiple: the 2026 announcements of BPS, Mahkamah Agung and Kementan. Tie-break: carried from PermenPAN-RB No. 6 Tahun 2024 | **Weighting and multiple read for 2026; tie-break still to verify** | Same as V1 |
 | V4 | BUMN joint recruitment stages; TKD 60 items / 45 min; AKHLAK 30 / 25; English 20 / 20; learning agility | FHCI announcement for the latest RBB cycle; SE-7/MBU/07/2020 (AKHLAK) | **Verify each cycle**; counts vary by cycle and vendor | Read the FHCI announcement and candidate guide for the cycle the member is sitting; the "timed set 40 / 30" and "BUMN-T1" are Metanoia practice formats and say so |
 | V5 | TPA-60 (60 items / 45 min; verbal 20, numerik 20, penalaran 12, figural 8) | Metanoia practice format | Not an external claim | None needed; the Lab labels it a Metanoia format and names no institution's test |
 | V6 | TKP keys and the 5 to 1 ladder per dimension | Metanoia reasoning keys ("Kunci penalaran Metanoia"); BKN does not publish TKP keys | **Three-reviewer panel pending** (`review_panel` says so on every ranked item) | Two further reviewers score each TKP and AKHLAK ladder blind; keep items with full agreement, rewrite the rest |
@@ -101,7 +101,7 @@ The Lab now opens on a **catalogue of tracks** (`prototype/products/the-pack/js/
 
 **New content** (`prototype/data/pack/testlab-plus.js`, checked by `scripts/testlab/check-plus.js`, which is part of the integrity check): 50 items (30 industry: 20 data interpretation on fictional exhibits, 10 situational judgement; 8 central banking; 6 financial regulation; 6 SKB primer) and three self-discovery inventories (30 + 30 + 24 statements, Likert 1 to 5, reversed statements for a consistency reading). Every option of every new item has its own reason. The checker recomputes all 19 sums from the exhibit figures.
 
-**Full explanations for every item**: why the key is right, why the chosen option is wrong, the method and the concept. For new items the reasons are authored; for the 777 bank items they are derived from the ranking ladder (TKP, AKHLAK), from the numbers (off by one, decimal place, sign, a value from the stem, a different series pattern) and from the item's trap tags, with a concept note per sub-type.
+**Full explanations for every item**: why the key is right, why the chosen option is wrong, the method and the concept. For new items the reasons are authored; for the 813 bank items they are derived from the ranking ladder (TKP, AKHLAK), from the numbers (off by one, decimal place, sign, a value from the stem, a different series pattern) and from the item's trap tags, with a concept note per sub-type.
 
 **Past questions.** The brief asked for previous-year questions "where available and appropriately sourced". Official and past papers are not published for reuse and leaked papers are neither lawful nor reliable, so none are included; the Lab says so on its home screen.
 
@@ -110,3 +110,36 @@ The Lab now opens on a **catalogue of tracks** (`prototype/products/the-pack/js/
 | V12 | PCPM and PCAM stage descriptions on the track pages | Publicly reported stages, worded as "publicly described as"; **verify each cycle** | Read the institution's recruitment announcement |
 | V13 | Facts in the knowledge sets (QRIS 2019; LPS deposit guarantee; OJK under UU 21/2011 and UU 4/2023; LAPS SJK; UU 25/2009; UU 20/2023; BerAKHLAK; Perpres 95/2018; UU 20/2001 Pasal 12B/12C; UU 27/2022) | Each item carries a `verify` note | Check each against the official site or JDIH |
 | V14 | Inventory scales and interpretations | Metanoia self-discovery inventories, labelled as not validated psychometric tests | None as an external claim; a psychologist's review is welcome before any wider claim |
+
+## 10 · The CPNS 2026 cycle, a second TKP set and fresh-first drawing (22 December 2026)
+
+**What was read.** A shared reference folder of 342 files ("CPNS Source Kit"), a third-party compilation. It holds two different kinds of material, and they were treated differently:
+
+- **Official 2026 documents**: the BKN schedule letter No. 7758/B-KS.04.01/SD/K/2026 of 24 November 2026, and the selection announcements of 24 central agencies, which quote KepmenPAN-RB No. 674 Tahun 2026. These are the source of the settings and dates below.
+- **Commercial e-books, scanned books and question sets from other publishers.** Read for the range of topics and situations only, under the rule in section 2. No question, passage, option, key or explanation from them is in the bank. Most of them predate the 2021 format (the TKP books use the older aspect list); the Lab keeps the current six TKP dimensions.
+
+**Settings (`scripts/testlab/config.js`, version 2026.12).** V1 to V3 above record what was read and what is still carried from 2024. The report's selector is now "Requirement type" with three entries (general, disabilities, Papua); a stored choice that no longer exists falls back to general. Twenty-two sentences in the Module 12 lessons and decks that quoted the 2024 decree, cumlaude or Kalimantan were changed in `prototype/data/lms/the-pack.js`, which is the source of truth for lesson text; the older authoring files under `scripts/testlab/content/` and `scripts/pack-decks/decks/m12.txt` were given the same wording so they cannot bring the 2024 values back.
+
+**The cycle object.** `config.cycle` holds the cycle id, the SKD test window (2 to 21 February 2027), eleven dated stages from registration to final results, three rules worth knowing (score reuse from 2024 under conditions, the 40:60 weighting, the ×3 invitation), four official links and the source line. Everything on the screen below is read from it, so the next cycle is a config edit.
+
+**The CPNS 2026 screen** (`paintCycle` in `pack-testlab.js`; opened from a card on the Lab home, the classic dashboard tile, or `?tool=testlab&mode=cycle`):
+
+- a countdown to the test window, with one button that sets it as the member's exam date (no reminder e-mail is switched on);
+- **Build my plan**: a dated plan from today to the first test day, written into the existing plan tracker (`tl_plan`, sessions tagged `gen: "cpns-2026"`). It starts with a diagnostic, runs drills until the first full week, alternates build and timed weeks, and ends with two full simulations, a focus session and a no-timer walkthrough in the last week. Rebuilding replaces only the generated sessions that are not done; sessions the member added stay;
+- the pass marks per requirement type, the format, the rules, the source and what was not checked;
+- the timeline, with the current and next stage marked and past stages dimmed;
+- the official links (SSCASN, the help desk, the BKN CAT simulation, BKN).
+
+When the cycle's last date has passed the card and the tile disappear by themselves.
+
+**Second TKP set.** 36 new ranked scenarios (`PP2`, `JK2`, `SB2`, `TIK2`, `PR2`, `AR2` in `scripts/testlab/bank/tkp.js`), written by the content team on situations the first set does not cover: a service outside the office's remit, a dead queue system, a request to be served first, priority service, backdating a document, an outside AI service and citizens' data, an unknown participant in an online meeting, a paid speaking invitation from an applicant, "tidying" figures, a conflict of interest on a panel, a neighbourhood refusing a family, hate speech in a community group, and others. They ship as "Kunci penalaran Metanoia" drafts under V6 like the first set.
+
+**Fresh-first drawing.** `sample()` in `pack-testlab-core.js` now draws items the member has never answered before it reaches back to answered ones (oldest first), while keeping the difficulty round-robin. With 90 TKP items a second full SKD form shares no TKP item with the first; the same rule gives every drill and timed set better coverage of the bank.
+
+**Not built, on purpose.** Registration guidance (registration closed on 21 December 2026) and an SKB-by-agency reference. The agency announcements do describe each agency's SKB (CAT only, or CAT plus other tests), which becomes useful after the SKD results of 1 to 7 March 2027; it is recorded as a later item rather than built now.
+
+| # | Value | Status | What validation looks like |
+|---|---|---|---|
+| V15 | The eleven dates in `config.cycle.dates` | Read from the BKN schedule letter of 24 November 2026; **BKN may change the schedule**, and each agency sets its own session dates | Re-read the BKN and agency announcements when a stage opens; edit `config.cycle` |
+| V16 | SKD duration (100 minutes), points per item, section maxima and tie-break | Carried from the 2024 cycle; not restated in the 2026 documents read | Read the text of KepmenPAN-RB No. 674 Tahun 2026 and the current BKN CAT regulation |
+| V17 | Score reuse from 2024 | Read from the announcements of KKP and BIN; the conditions differ in detail by agency | The member reads the announcement of the agency they applied to; the screen says so |

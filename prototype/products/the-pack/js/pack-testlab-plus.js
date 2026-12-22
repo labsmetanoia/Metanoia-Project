@@ -257,6 +257,7 @@
       side: [{ icon: 'compass', title: P('Next, with its reason', 'Berikutnya, dengan alasannya'), text: api.rec.reason }, { icon: 'info', title: P('About past questions', 'Tentang soal tahun lalu'), text: T('Official and past papers are not published for reuse, and leaked ones are neither legal nor reliable. Every item here is original, modelled on the formats these tests are publicly described as using.', 'Soal resmi dan soal tahun lalu tidak dipublikasikan untuk dipakai ulang, dan bocoran tidak sah maupun andal. Setiap soal di sini asli, dimodelkan dari format yang secara publik digambarkan dipakai tes-tes ini.') }],
       tagline: [{ en: 'Practice sharpens', id: 'Latihan mengasah' }, { en: 'potential.', id: 'potensi.' }]
     });
+    var cyc = api.cycleCta && api.cycleCta(); if (cyc) main.appendChild(cyc);   /* the selection the SKD tracks are preparing for */
     main.appendChild(SH.cta({ icon: 'compass', title: P('Recommended next set', 'Set berikutnya yang disarankan'), text: api.rec.reason, actions: [SH.btn(api.presetLabel(api.rec.preset), { onClick: function () { api.preset(api.rec.preset); } }), SH.btn(P('Progress & tools', 'Perkembangan & alat'), { ghost: true, icon: 'chart', onClick: function () { api.classic(); } })] }));
     /* catalogue */
     var cat = el('div', 'ts-card tlx-cat');

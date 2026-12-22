@@ -30,7 +30,7 @@
     return host;
   }
   function busy() { return !!(run && run.timer); }
-  function paint() { if (!host) return; host.innerHTML = ''; var s = state.screen; if (run && (s === 'run')) return paintRun(); if (s === 'report') return paintReport(state.report); if (s === 'kraepelin') return paintKraepelin(); if (s === 'mirror') return paintMirror(); if (s === 'plan') return paintPlan(); if (s === 'errorlog') return paintErrorLog(); if (s === 'drillpick') return paintDrillPick(); if (s === 'config') return paintConfig(); if (s === 'plus' && window.MT_TESTLAB_PLUS) return window.MT_TESTLAB_PLUS.paint(api()); return paintHome(); }
+  function paint() { if (!host) return; host.innerHTML = ''; var s = state.screen; if (run && (s === 'run')) return paintRun(); if (s === 'report') return paintReport(state.report); if (s === 'kraepelin') return paintKraepelin(); if (s === 'mirror') return paintMirror(); if (s === 'plan') return paintPlan(); if (s === 'errorlog') return paintErrorLog(); if (s === 'drillpick') return paintDrillPick(); if (s === 'config') return paintConfig(); if (s === 'cycle') return paintCycle(); if (s === 'plus' && window.MT_TESTLAB_PLUS) return window.MT_TESTLAB_PLUS.paint(api()); return paintHome(); }
   function go(screen, extra) { state.screen = screen; Object.assign(state, extra || {}); paint(); try { shellRef && (shellRef.body.scrollTop = 0); } catch (e) {} try { window.MT_PACK_GYM && window.MT_PACK_GYM.tabs && window.MT_PACK_GYM.tabs(); } catch (e2) {} }
   function start(preset) {
     if (run) { stopTimer(); run = null; }
@@ -67,7 +67,7 @@
   function preset(mode) {
     mode = mode || 'home';
     if (mode === 'home') return go('home');
-    if (mode === 'kraepelin' || mode === 'mirror' || mode === 'plan' || mode === 'errorlog' || mode === 'config') return go(mode);
+    if (mode === 'kraepelin' || mode === 'mirror' || mode === 'plan' || mode === 'errorlog' || mode === 'config' || mode === 'cycle') return go(mode);
     if (mode === 'drill' || mode === 'drill:') return go('drillpick');
     start(mode);
   }
@@ -76,6 +76,7 @@
   /* ─── home ─── */
   function examSide() {
     var ex = (C.load('plan', { sessions: [] }) || {}).exam, n = ex ? daysTo(ex.date) : null;
+    if ((n == null || n < 0) && cycleActive()) return [{ icon: 'calendar', title: CY.name, text: cycleLine() }];
     if (n == null || n < 0) return [{ icon: 'calendar', title: { en: 'Your exam date', id: 'Tanggal ujianmu' }, text: T('Set it in the Plan tracker for a countdown by e-mail.', 'Tetapkan di Pelacak rencana untuk hitung mundur lewat e-mail.') }];
     return [{ icon: 'calendar', title: { en: 'Your exam', id: 'Ujianmu' }, text: examLine(ex) }];
   }
@@ -99,6 +100,7 @@
       tagline: [{ en: 'Practice sharpens', id: 'Latihan mengasah' }, { en: 'potential.', id: 'potensi.' }]
     });
     var main = el('div', 'ts-main');
+    var cyc = cycleCta(); if (cyc) main.appendChild(cyc);
     /* recommendation */
     main.appendChild(SH.cta({ icon: 'compass', title: { en: 'Recommended next set', id: 'Set berikutnya yang disarankan' }, text: rec.reason, actions: [SH.btn(presetLabel(rec.preset), { icon: 'arrow', onClick: function () { preset(rec.preset); } })] }));
     /* weakness map */
@@ -134,6 +136,7 @@
      ['laptop', { en: 'SKD-110 CAT simulation', id: 'Simulasi CAT SKD-110' }, { en: '110 items · 100 min · thresholds', id: '110 soal · 100 mnt · ambang' }, 'catpick'],
      ['zap', { en: 'Kraepelin-style simulator', id: 'Simulator gaya Kraepelin' }, { en: 'Rhythm, work curve', id: 'Ritme, kurva kerja' }, 'kraepelin'],
      ['balance', { en: 'Consistency mirror', id: 'Cermin konsistensi' }, { en: 'Six value pairs', id: 'Enam pasangan nilai' }, 'mirror'],
+     ['flag', { en: 'CPNS 2026', id: 'CPNS 2026' }, { en: 'Official dates, pass marks, plan', id: 'Tanggal resmi, ambang batas, rencana' }, 'cycle'],
      ['calendar', { en: 'Plan tracker', id: 'Pelacak rencana' }, { en: 'Sessions and adherence', id: 'Sesi dan kepatuhan' }, 'plan'],
      ['x', { en: 'Error log', id: 'Catatan kesalahan' }, { en: 'Traps and learner tags', id: 'Jebakan dan label pribadi' }, 'errorlog'],
      ['doc', { en: 'Config and sources', id: 'Konfigurasi dan sumber' }, { en: 'Counts, thresholds, verified date', id: 'Jumlah, ambang, tanggal verifikasi' }, 'config']
@@ -372,11 +375,11 @@
     c.appendChild(el('div', 'tl-label', esc(T('A Metanoia practice form scored against the Lab’s config; not a prediction of any real score, rank or cut-off.', 'Formulir latihan Metanoia yang dinilai terhadap konfigurasi Lab; bukan ramalan skor, peringkat, atau ambang sungguhan mana pun.'))));
     /* SKD threshold line */
     if (r.skd) {
-      var sel = C.load('tl_formation', 'umum');
-      var th = CFG.skd.thresholds;
-      var fsel = SH.input('select', { options: Object.keys(th).map(function (k) { return [k, k.replace(/_/g, ' ')]; }), value: sel });
+      var th = CFG.skd.thresholds, thLab = CFG.skd.threshold_labels || {};
+      var sel = C.load('tl_formation', 'umum'); if (!th[sel]) sel = 'umum';   /* a type the current cycle no longer has */
+      var fsel = SH.input('select', { options: Object.keys(th).map(function (k) { return [k, thLab[k] || k.replace(/_/g, ' ')]; }), value: sel });
       fsel.addEventListener('change', function () { C.save('tl_formation', fsel.value); paint(); });
-      c.appendChild(SH.field({ label: { en: 'Formation type', id: 'Jenis formasi' }, input: fsel }));
+      c.appendChild(SH.field({ label: { en: 'Requirement type', id: 'Jenis kebutuhan' }, input: fsel }));
       var t = th[sel], pass = {};
       var line = el('div', 'tl-thr');
       ['twk', 'tiu', 'tkp'].forEach(function (k) {
@@ -449,7 +452,7 @@
     return plusWait;
   }
   function api() {
-    return { host: host, state: state, label: LABEL, rec: C.nextSet(), go: go, preset: preset, presetLabel: presetLabel, startSet: startSet, classic: function () { go('home', { classic: true }); } };
+    return { host: host, state: state, label: LABEL, rec: C.nextSet(), go: go, preset: preset, presetLabel: presetLabel, startSet: startSet, cycleCta: cycleCta, classic: function () { go('home', { classic: true }); } };
   }
   function startCustom(set, label) {
     run = { id: C.uid(), preset: 'custom', mode: 'drill', label: label, items: set.items, answers: {}, flags: {}, times: {}, i: 0, started: Date.now(), itemStart: Date.now(), timed: null, left: null, timer: null, feedback: 'instant', adaptive: false, sections: null, shown: {}, revealed: {} };
@@ -585,6 +588,147 @@
       ? T('Short e-mails 30, 14, 7, 3 and 1 day before, each with the work that fits that moment, at 07:30 WIB. Every one has a one-click stop, and unticking the box here stops them too.', 'E-mail singkat 30, 14, 7, 3, dan 1 hari sebelumnya, masing-masing dengan latihan yang pas untuk saat itu, pukul 07.30 WIB. Setiap e-mail punya tombol berhenti sekali klik, dan menghapus centang di sini juga menghentikannya.')
       : T('Sign in to get the countdown by e-mail. The date itself is kept in this browser.', 'Masuk untuk menerima hitung mundur lewat e-mail. Tanggalnya sendiri disimpan di peramban ini.')), 'calendar'));
     return c;
+  }
+
+  /* ─── the current selection cycle (config.cycle): official dates, pass marks, links and a plan to the test ─── */
+  var CY = CFG.cycle || null;
+  var MON = { en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], id: ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'] };
+  function dParts(s) { var p = String(s).split('-'); return { y: +p[0], m: +p[1], d: +p[2] }; }
+  function fmtDay(s, withYear) { var p = dParts(s); return p.d + ' ' + MON[lang()][p.m - 1] + (withYear ? ' ' + p.y : ''); }
+  function fmtRange(a, b) {
+    var x = dParts(a), y = dParts(b);
+    if (a === b) return fmtDay(a, true);
+    if (x.y === y.y && x.m === y.m) return x.d + '–' + fmtDay(b, true);
+    return fmtDay(a, x.y !== y.y) + ' – ' + fmtDay(b, true);
+  }
+  function addDays(s, n) { return new Date(Date.parse(s + 'T00:00:00Z') + n * 86400000).toISOString().slice(0, 10); }
+  function cycleActive() { return !!CY && daysTo(CY.dates[CY.dates.length - 1].to) >= 0; }
+  function cycleStage() {
+    if (!CY) return null;
+    var a = daysTo(CY.exam.from), b = daysTo(CY.exam.to);
+    return a > 0 ? { st: 'before', n: a } : b >= 0 ? { st: 'during', n: b } : { st: 'after', n: -b };
+  }
+  function cycleLine() {
+    var g = cycleStage(); if (!g) return '';
+    var win = fmtRange(CY.exam.from, CY.exam.to);
+    if (g.st === 'before') return T(g.n + (g.n === 1 ? ' day' : ' days') + ' to the SKD test window (' + win + ')', g.n + ' hari lagi menuju pelaksanaan SKD (' + win + ')');
+    if (g.st === 'during') return T('The SKD test window is open (' + win + ')', 'Pelaksanaan SKD sedang berlangsung (' + win + ')');
+    return T('The SKD test window has closed (' + win + ')', 'Pelaksanaan SKD sudah selesai (' + win + ')');
+  }
+  function cycleCta() {
+    if (!cycleActive()) return null;
+    return SH.cta({ icon: 'calendar', title: CY.name, text: cycleLine() + '. ' + T('Official dates, pass marks and a plan to the test.', 'Tanggal resmi, nilai ambang batas, dan rencana menuju tes.'),
+      actions: [SH.btn({ en: 'Open CPNS 2026', id: 'Buka CPNS 2026' }, { icon: 'arrow', onClick: function () { go('cycle'); } })] });
+  }
+  /* the member's own SKD date when they have set one, else the first day of the official window */
+  function cycleExamDate(plan) {
+    var ex = plan && plan.exam;
+    if (ex && ex.kind === 'skd' && daysTo(ex.date) >= 0) return ex.date;
+    return CY && daysTo(CY.exam.from) >= 0 ? CY.exam.from : null;
+  }
+  /* A plan counted back from the test: build the sub-types first, move to timed sections, finish with two
+     full simulations and a light last day. Sessions the member has already done are kept. */
+  var PLAN_BUILD = [[0, 'drill:twk', { en: 'TWK drill, with feedback on each item', id: 'Latihan TWK, dengan umpan balik per soal' }], [1, 'drill:numerik', { en: 'TIU numerical drill', id: 'Latihan TIU numerik' }], [2, 'drill:tkp', { en: 'TKP drill: find the best option, then the second best', id: 'Latihan TKP: cari opsi terbaik, lalu terbaik kedua' }], [3, 'drill:penalaran', { en: 'TIU reasoning drill', id: 'Latihan TIU penalaran' }], [5, 'section:tiu', { en: 'TIU section under time', id: 'Bagian TIU berbatas waktu' }]];
+  var PLAN_TIME = [[0, 'section:twk', { en: 'TWK section under time', id: 'Bagian TWK berbatas waktu' }], [1, 'section:tiu', { en: 'TIU section under time', id: 'Bagian TIU berbatas waktu' }], [2, 'focus', { en: 'Focus loop on your own misses', id: 'Putaran fokus untuk kesalahanmu sendiri' }], [3, 'section:tkp', { en: 'TKP section under time', id: 'Bagian TKP berbatas waktu' }], [5, 'cat:skd110', { en: 'Full SKD simulation, 110 items', id: 'Simulasi SKD penuh, 110 soal' }]];
+  var PLAN_LAST = [[-7, 'cat:skd110', { en: 'Full SKD simulation, 110 items', id: 'Simulasi SKD penuh, 110 soal' }], [-5, 'focus', { en: 'Focus loop on the misses from the simulation', id: 'Putaran fokus untuk kesalahan dari simulasi' }], [-3, 'cat:skd110', { en: 'Last full simulation', id: 'Simulasi penuh terakhir' }], [-1, 'cat:walkthrough', { en: 'Light review only. Check your exam card and sleep early', id: 'Tinjauan ringan saja. Cek kartu ujian dan tidur lebih awal' }]];
+  function cyclePlan(plan) {
+    var exam = cycleExamDate(plan); if (!exam || !CY) return [];
+    var today = localDay(), out = [];
+    function add(d, p, label) { if (d >= today && d < exam) out.push({ id: C.uid(), d: d, label: B(label), preset: p, done: false, gen: CY.id }); }
+    add(today, 'diagnostic:mixed40', { en: 'Diagnostic: draw your weakness map', id: 'Diagnostik: gambar peta kelemahanmu' });
+    PLAN_LAST.forEach(function (x) { add(addDays(exam, x[0]), x[1], x[2]); });
+    var blocks = [], end = addDays(exam, -8);
+    while (addDays(end, -6) > today) { blocks.unshift(addDays(end, -6)); end = addDays(end, -7); }
+    /* the days between today and the first full week get the first drills, so the plan has no empty week */
+    var lead = daysTo(end) ; if (lead >= 2) PLAN_BUILD.forEach(function (x) { if (x[0] < lead) add(addDays(today, 1 + x[0]), x[1], x[2]); });
+    blocks.forEach(function (start, i) {
+      (i < Math.ceil(blocks.length / 2) ? PLAN_BUILD : PLAN_TIME).forEach(function (x) { add(addDays(start, x[0]), x[1], x[2]); });
+    });
+    return out.sort(function (a, b) { return a.d < b.d ? -1 : a.d > b.d ? 1 : 0; });
+  }
+  function paintCycle() {
+    if (!CY) return go('home');
+    var main = el('div', 'ts-main'); main.style.cssText = 'max-width:980px;margin:0 auto;width:100%';
+    var plan = C.load('plan', { sessions: [] }) || { sessions: [] }; plan.sessions = plan.sessions || [];
+    var g = cycleStage(), ex = plan.exam, own = !!(ex && ex.kind === 'skd' && daysTo(ex.date) >= 0);
+    var c = SH.card({ kick: CY.name, title: { en: cycleLine(), id: cycleLine() }, cls: 'gold' }); c.id = 'tlCycle';
+    c.appendChild(el('div', 'tl-label', esc(B(CY.notice))));
+    if (own) c.appendChild(SH.note('<b>' + esc(T('Your date: ', 'Tanggalmu: ')) + esc(fmtDay(ex.date, true)) + '</b> · ' + esc(examLine(ex)), 'calendar'));
+    if (g.st !== 'after') {
+      var acts = el('div', 'ts-row');
+      if (!own) acts.appendChild(SH.btn({ en: 'Count down to the test window', id: 'Hitung mundur ke pelaksanaan tes' }, { icon: 'calendar', sm: true, onClick: function () {
+        plan.exam = { kind: 'skd', date: daysTo(CY.exam.from) >= 0 ? CY.exam.from : localDay(), mail: false, set_at: new Date().toISOString(), from_cycle: CY.id };
+        C.save('plan', plan); paint();
+      } }));
+      acts.appendChild(SH.btn(own ? { en: 'Change my date or e-mail countdown', id: 'Ubah tanggal atau hitung mundur e-mail' } : { en: 'I already know my date', id: 'Saya sudah tahu tanggalnya' }, { ghost: true, sm: true, onClick: function () { go('plan'); } }));
+      c.appendChild(acts);
+    }
+    main.appendChild(c);
+
+    /* the plan to the test */
+    var target = cycleExamDate(plan);
+    if (target) {
+      var mine = plan.sessions.filter(function (s) { return s.gen === CY.id; }), draft = cyclePlan(plan), left = daysTo(target);
+      var pc = SH.card({ kick: { en: 'Plan to the test', id: 'Rencana menuju tes' }, title: mine.length ? { en: mine.filter(function (s) { return s.done; }).length + ' of ' + mine.length + ' sessions done', id: mine.filter(function (s) { return s.done; }).length + ' dari ' + mine.length + ' sesi selesai' } : { en: draft.length + ' sessions in the ' + left + ' days you have', id: draft.length + ' sesi dalam ' + left + ' hari yang kamu punya' } });
+      pc.id = 'tlCyclePlan';
+      pc.appendChild(el('p', 'rp-muted', esc(T('Counted back from ' + fmtDay(target, true) + ': drills on the sub-types first, then timed sections, then two full simulations in the last week and a light final day. Each session opens its set in one tap.', 'Dihitung mundur dari ' + fmtDay(target, true) + ': latihan per subtipe dulu, lalu bagian berbatas waktu, lalu dua simulasi penuh di minggu terakhir dan hari terakhir yang ringan. Setiap sesi membuka setnya dengan satu ketukan.'))));
+      var pa = el('div', 'ts-row');
+      pa.appendChild(SH.btn(mine.length ? { en: 'Rebuild from today', id: 'Susun ulang dari hari ini' } : { en: 'Build my plan', id: 'Susun rencanaku' }, { icon: 'plus', sm: true, ghost: !!mine.length, onClick: function () {
+        plan.sessions = plan.sessions.filter(function (s) { return s.gen !== CY.id || s.done; }).concat(cyclePlan(plan));
+        C.save('plan', plan); go('plan');
+      } }));
+      if (mine.length) pa.appendChild(SH.btn({ en: 'Open the plan tracker', id: 'Buka pelacak rencana' }, { sm: true, icon: 'arrow', onClick: function () { go('plan'); } }));
+      pc.appendChild(pa);
+      main.appendChild(pc);
+    }
+
+    /* pass marks */
+    var S = CFG.skd, th = S.thresholds, lab = S.threshold_labels || {};
+    var tc = SH.card({ kick: { en: 'Pass marks', id: 'Nilai ambang batas' }, title: { en: 'What a pass needs, by requirement type', id: 'Syarat lulus, menurut jenis kebutuhan' } }); tc.id = 'tlCycleMarks';
+    var tr = el('div', 'ts-rows');
+    Object.keys(th).forEach(function (k) {
+      var t = th[k], bits = [];
+      ['twk', 'tiu', 'tkp'].forEach(function (x) { if (t[x] != null) bits.push(x.toUpperCase() + ' ' + T('at least ', 'minimal ') + t[x]); });
+      if (t.total != null) bits.unshift(T('total at least ', 'total minimal ') + t.total);
+      else if (t.twk != null && t.tiu != null && t.tkp != null) bits.push(T('so a total of at least ', 'sehingga total minimal ') + (t.twk + t.tiu + t.tkp));
+      tr.appendChild(SH.rowi({ icon: 'target', title: lab[k] || k.replace(/_/g, ' '), sub: bits.join(' · ') }));
+    });
+    tc.appendChild(tr);
+    tc.appendChild(SH.note(esc(T(S.items + ' items in ' + S.minutes + ' minutes: TWK ' + S.sections.twk.items + ', TIU ' + S.sections.tiu.items + ', TKP ' + S.sections.tkp.items + '. A correct TWK or TIU answer scores ' + S.sections.twk.points + '; every TKP option scores 1 to 5. Maximum ' + S.max_total + '.', S.items + ' soal dalam ' + S.minutes + ' menit: TWK ' + S.sections.twk.items + ', TIU ' + S.sections.tiu.items + ', TKP ' + S.sections.tkp.items + '. Jawaban benar TWK atau TIU bernilai ' + S.sections.twk.points + '; setiap opsi TKP bernilai 1 sampai 5. Maksimum ' + S.max_total + '.')), 'flag'));
+    var ul = el('ul', 'tl-cy-rules'); CY.rules.forEach(function (r) { ul.appendChild(el('li', null, esc(B(r)))); }); tc.appendChild(ul);
+    tc.appendChild(SH.note(esc(T('Source: ', 'Sumber: ')) + esc(S.source) + ' · ' + esc(T('checked ', 'dicek ')) + CFG.verified_on + '.', 'shieldTick'));
+    var ta = el('div', 'ts-row');
+    ta.appendChild(SH.btn({ en: 'Sit the full SKD simulation', id: 'Kerjakan simulasi SKD penuh' }, { sm: true, icon: 'arrow', onClick: function () { preset('cat:skd110'); } }));
+    ta.appendChild(SH.btn({ en: 'What was checked, and what was not', id: 'Apa yang sudah dicek, dan yang belum' }, { sm: true, ghost: true, onClick: function () { go('config'); } }));
+    tc.appendChild(ta);
+    main.appendChild(tc);
+
+    /* the official timeline */
+    var dc = SH.card({ kick: { en: 'Official schedule', id: 'Jadwal resmi' }, title: { en: 'From registration to the final result', id: 'Dari pendaftaran sampai hasil akhir' } }); dc.id = 'tlCycleDates';
+    var rows = el('div', 'ts-rows'), nextShown = false;
+    CY.dates.forEach(function (d) {
+      var a = daysTo(d.from), b = daysTo(d.to), past = b < 0, now = a <= 0 && b >= 0, acts2 = [];
+      if (now) acts2.push(SH.pill(T('Now', 'Sekarang'), 'ok'));
+      else if (!past && !nextShown) { nextShown = true; acts2.push(SH.pill(T('Next · in ' + a + (a === 1 ? ' day' : ' days'), 'Berikutnya · ' + a + ' hari lagi'), '')); }
+      var r = SH.rowi({ icon: past ? 'checkCircle' : d.key ? 'flag' : 'calendar', title: d.label, sub: fmtRange(d.from, d.to) + (d.tip && !past ? ' · ' + B(d.tip) : ''), actions: acts2 });
+      if (past) r.style.opacity = '.62';
+      rows.appendChild(r);
+    });
+    dc.appendChild(rows);
+    dc.appendChild(SH.note(esc(T('Source: ', 'Sumber: ')) + esc(CY.source) + ' · ' + esc(T('checked ', 'dicek ')) + CFG.verified_on + '. ' + esc(T(CY.agencies + ' central agencies take part in this selection.', CY.agencies + ' instansi pusat mengikuti seleksi ini.')), 'shieldTick'));
+    main.appendChild(dc);
+
+    /* official links */
+    var lc = SH.card({ kick: { en: 'Official pages', id: 'Laman resmi' }, title: { en: 'Use only these for your account, announcements and the official simulation', id: 'Pakai hanya laman ini untuk akun, pengumuman, dan simulasi resmi' } }); lc.id = 'tlCycleLinks';
+    var lr = el('div', 'ts-rows');
+    CY.links.forEach(function (l) {
+      var a = el('a', 'ts-btn sm ghost', '<span>' + esc(T('Open', 'Buka')) + '</span>'); a.href = l.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      lr.appendChild(SH.rowi({ icon: 'doc', title: l.label, sub: l.url.replace('https://', '') + ' · ' + B(l.hint), actions: [a] }));
+    });
+    lc.appendChild(lr);
+    main.appendChild(lc);
+    main.appendChild(SH.btn({ en: 'Back to the Lab', id: 'Kembali ke Lab' }, { quiet: true, iconL: 'arrowL', onClick: function () { go('home'); } }));
+    host.appendChild(SH.stage(null, main));
   }
 
   /* ─── plan tracker ─── */

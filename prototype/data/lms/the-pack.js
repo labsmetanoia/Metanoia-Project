@@ -70081,8 +70081,8 @@ window.MT_LMS['the-pack'] = {
         },
         "body": [
          {
-          "en": "The SKD structure, scoring and thresholds in the Lab were desk-checked against the 2024 cycle announcement (KepmenPAN-RB No. 321/2024 and the PermenPAN-RB blueprint) on the verified date shown in the Lab; they are re-checked every cycle. BUMN stage counts and timings vary per joint-recruitment announcement and are marked [Verify]. TPA counts are Metanoia’s practice format, not any provider’s.",
-          "id": "Struktur, penilaian, dan ambang batas SKD di Lab sudah dicocokkan dengan pengumuman periode 2024 (KepmenPAN-RB No. 321/2024 dan kisi-kisi PermenPAN-RB) pada tanggal verifikasi yang tercantum di Lab, dan dicek ulang setiap periode. Jumlah tahapan dan waktu tes BUMN berbeda-beda di setiap pengumuman rekrutmen bersama dan ditandai [Perlu dicek]. Jumlah soal TPA adalah format latihan Metanoia, bukan milik penyelenggara mana pun."
+          "en": "The SKD structure, scoring and thresholds in the Lab were desk-checked against the 2026 cycle announcements (KepmenPAN-RB No. 674/2026, as quoted by the agencies, and the BKN schedule) on the verified date shown in the Lab; they are re-checked every cycle. BUMN stage counts and timings vary per joint-recruitment announcement and are marked [Verify]. TPA counts are Metanoia’s practice format, not any provider’s.",
+          "id": "Struktur, penilaian, dan ambang batas SKD di Lab sudah dicocokkan dengan pengumuman periode 2026 (KepmenPAN-RB No. 674/2026 sebagaimana dikutip instansi, dan jadwal BKN) pada tanggal verifikasi yang tercantum di Lab, dan dicek ulang setiap periode. Jumlah tahapan dan waktu tes BUMN berbeda-beda di setiap pengumuman rekrutmen bersama dan ditandai [Perlu dicek]. Jumlah soal TPA adalah format latihan Metanoia, bukan milik penyelenggara mana pun."
          },
          {
           "en": "Metanoia practice items. Not official items or leaks from any examination. Format, item counts, timing, scoring and thresholds change every cycle; the Lab shows its source and verified date next to every number. Always check the official announcement.",
@@ -79304,8 +79304,8 @@ window.MT_LMS['the-pack'] = {
           }
          ],
          "sub": {
-          "en": "Config values for the 2024 cycle (KepmenPAN-RB No. 321/2024 and the PermenPAN-RB blueprint), verified on the date shown in the Lab; check the current announcement.",
-          "id": "Angka konfigurasi untuk periode 2024 (KepmenPAN-RB No. 321/2024 dan kisi-kisi PermenPAN-RB), diverifikasi pada tanggal yang tercantum di Lab; cek pengumuman yang berlaku."
+          "en": "Config values for the 2026 cycle (KepmenPAN-RB No. 674/2026, as quoted in the agencies’ announcements), verified on the date shown in the Lab; check the current announcement.",
+          "id": "Angka konfigurasi untuk periode 2026 (KepmenPAN-RB No. 674/2026, sebagaimana dikutip dalam pengumuman instansi), diverifikasi pada tanggal yang tercantum di Lab; cek pengumuman yang berlaku."
          },
          "band": {
           "en": "No section timer is both a freedom and a trap; the checkpoints in 12.15 are yours.",
@@ -79384,8 +79384,8 @@ window.MT_LMS['the-pack'] = {
          "layout": "columns",
          "items": [],
          "sub": {
-          "en": "General 65 / 80 / 166; cumlaude total 311 with TIU 85; disability, Papua and Kalimantan formations total 286 with TIU 60 (config, 2024; check the current announcement).",
-          "id": "Formasi umum 65 / 80 / 166; cumlaude total 311 dengan TIU 85; formasi disabilitas, Papua, dan Kalimantan total 286 dengan TIU 60 (konfigurasi 2024; cek ulang)."
+          "en": "General requirement 65 / 80 / 166, a total of 311; the special requirements for persons with disabilities and for Papua a total of 286 with TIU 60 (config, 2026; check the current announcement).",
+          "id": "Kebutuhan umum 65 / 80 / 166, total 311; kebutuhan khusus penyandang disabilitas dan putra/putri Papua total 286 dengan TIU 60 (konfigurasi 2026; cek ulang)."
          },
          "band": {
           "en": "Raise the weakest section above its bar before chasing the total.",
@@ -79665,8 +79665,8 @@ window.MT_LMS['the-pack'] = {
         },
         "points": [
          {
-          "en": "General formation: TWK 65, TIU 80, TKP 166 (2024 cycle; check the current announcement).",
-          "id": "Formasi umum: TWK 65, TIU 80, TKP 166 (periode 2024; cek ulang)."
+          "en": "General requirement: TWK 65, TIU 80, TKP 166 (2026 cycle; check the current announcement).",
+          "id": "Kebutuhan umum: TWK 65, TIU 80, TKP 166 (periode 2026; cek ulang)."
          },
          {
           "en": "All three must be met; a high total does not rescue a failed section.",
@@ -79730,8 +79730,8 @@ window.MT_LMS['the-pack'] = {
         "id": "Ambang batas per formasi"
        },
        "body": {
-        "en": "The pass mark (nilai ambang batas) is set per section and per formation type by ministerial decree each cycle. In the Lab’s config for the 2024 cycle: general formation TWK 65, TIU 80, TKP 166; cumlaude formation a total of 311 with TIU at least 85; formations for persons with disabilities, and the Papua and Kalimantan regional formations, a total of 286 with TIU at least 60. A candidate must meet every applicable threshold; a strong total with one section below the bar is a fail. The Lab prints the thresholds with the decree number and the verified date next to every mock report, because they change.",
-        "id": "Nilai ambang batas ditetapkan per bagian dan per jenis formasi lewat keputusan menteri di setiap periode. Dalam konfigurasi Lab untuk periode 2024: formasi umum TWK 65, TIU 80, TKP 166; formasi lulusan cumlaude total 311 dengan TIU minimal 85; formasi penyandang disabilitas serta formasi daerah Papua dan Kalimantan total 286 dengan TIU minimal 60. Peserta wajib memenuhi setiap ambang batas yang berlaku; total yang tinggi tetapi satu bagian di bawah batas tetap dinyatakan gagal. Lab mencetak ambang batas lengkap dengan nomor keputusan dan tanggal verifikasinya di samping setiap laporan simulasi, karena angkanya bisa berubah."
+        "en": "The pass mark (nilai ambang batas) is set per section and per formation type by ministerial decree each cycle. In the Lab’s config for the 2026 cycle: the general requirement TWK 65, TIU 80, TKP 166, which makes a total of 311; the special requirements for persons with disabilities and for sons and daughters of Papua, a total of 286 with TIU at least 60. A candidate must meet every applicable threshold; a strong total with one section below the bar is a fail. The Lab prints the thresholds with the decree number and the verified date next to every mock report, because they change.",
+        "id": "Nilai ambang batas ditetapkan per bagian dan per jenis formasi lewat keputusan menteri di setiap periode. Dalam konfigurasi Lab untuk periode 2026: kebutuhan umum TWK 65, TIU 80, TKP 166, sehingga totalnya 311; kebutuhan khusus penyandang disabilitas dan putra/putri Papua total 286 dengan TIU minimal 60. Peserta wajib memenuhi setiap ambang batas yang berlaku; total yang tinggi tetapi satu bagian di bawah batas tetap dinyatakan gagal. Lab mencetak ambang batas lengkap dengan nomor keputusan dan tanggal verifikasinya di samping setiap laporan simulasi, karena angkanya bisa berubah."
        },
        "key": {
         "en": "Thresholds are per section and per formation; a strong total with one section below the line is a fail.",
@@ -79772,8 +79772,8 @@ window.MT_LMS['the-pack'] = {
      "diagram": {
       "type": "flow",
       "exhibit": {
-       "en": "Exhibit 1: The SKD score (config, 2024 cycle; check the current announcement)",
-       "id": "Peraga 1: Skor SKD (konfigurasi periode 2024; cek ulang)"
+       "en": "Exhibit 1: The SKD score (config, 2026 cycle; check the current announcement)",
+       "id": "Peraga 1: Skor SKD (konfigurasi periode 2026; cek ulang)"
       },
       "title": {
        "en": "Three sections, three thresholds, one total",
@@ -79870,8 +79870,8 @@ window.MT_LMS['the-pack'] = {
         "id": "Langkah 1 · Tulis ambang batas formasimu"
        },
        "body": {
-        "en": "From the current decree (or the config, marked as the 2024 cycle), write the three thresholds for your formation type and the total you would need to be competitive, if the previous cycle’s ranking is published.",
-        "id": "Dari keputusan menteri yang berlaku (atau dari konfigurasi, dengan catatan periode 2024), tulis tiga ambang batas untuk jenis formasimu dan total yang kamu butuhkan supaya bisa bersaing, kalau peringkat periode sebelumnya dipublikasikan."
+        "en": "From the current decree (or the config, marked as the 2026 cycle), write the three thresholds for your requirement type and the total you would need to be competitive, if the previous cycle’s ranking is published.",
+        "id": "Dari keputusan menteri yang berlaku (atau dari konfigurasi, dengan catatan periode 2026), tulis tiga ambang batas untuk jenis kebutuhanmu dan total yang kamu butuhkan supaya bisa bersaing, kalau peringkat periode sebelumnya dipublikasikan."
        },
        "debrief": {
         "en": "The thresholds are the floor; the previous cycle’s last invited score is the target.",
@@ -80154,8 +80154,8 @@ window.MT_LMS['the-pack'] = {
         },
         "body": [
          {
-          "en": "Counts, times, points and thresholds in this lesson are the values the Lab’s config carries for the 2024 cycle (KepmenPAN-RB No. 321/2024 and the PermenPAN-RB blueprint), desk-checked on the verified date shown in the Lab; they change between cycles and per formation. Always check the current announcement.",
-          "id": "Jumlah soal, waktu, poin, dan ambang batas di pelajaran ini adalah angka yang dimuat konfigurasi Lab untuk periode 2024 (KepmenPAN-RB No. 321/2024 dan kisi-kisi dari PermenPAN-RB), diperiksa dari dokumen pada tanggal verifikasi yang tercantum di Lab. Angka-angka ini berubah antarperiode dan menurut formasi. Selalu cek pengumuman yang berlaku."
+          "en": "Counts, times, points and thresholds in this lesson are the values the Lab’s config carries for the 2026 cycle (KepmenPAN-RB No. 674/2026, as quoted in the agencies’ announcements), desk-checked on the verified date shown in the Lab; they change between cycles and per requirement type. Always check the current announcement.",
+          "id": "Jumlah soal, waktu, poin, dan ambang batas di pelajaran ini adalah angka yang dimuat konfigurasi Lab untuk periode 2026 (KepmenPAN-RB No. 674/2026, sebagaimana dikutip dalam pengumuman instansi), diperiksa dari dokumen pada tanggal verifikasi yang tercantum di Lab. Angka-angka ini berubah antarperiode dan menurut jenis kebutuhan. Selalu cek pengumuman yang berlaku."
          },
          {
           "en": "Metanoia practice items. Not official items or leaks from any examination. Format, item counts, timing, scoring and thresholds change every cycle; the Lab shows its source and verified date next to every number. Always check the official announcement.",
@@ -87495,8 +87495,8 @@ window.MT_LMS['the-pack'] = {
         },
         "body": [
          {
-          "en": "Thresholds, counts and timing are the config’s 2024-cycle values (KepmenPAN-RB No. 321/2024), verified on the date shown in the Lab; your cycle’s decree may differ. The previous cycle’s last invited score for your formation, if published, is the realistic target.",
-          "id": "Ambang batas, jumlah soal, dan waktu adalah angka konfigurasi untuk periode 2024 (KepmenPAN-RB No. 321/2024), diverifikasi pada tanggal yang tercantum di Lab; keputusan menteri untuk periodemu bisa berbeda. Nilai peserta terakhir yang dipanggil di formasimu pada periode sebelumnya, kalau dipublikasikan, adalah target yang realistis."
+          "en": "Thresholds, counts and timing are the config’s 2026-cycle values (KepmenPAN-RB No. 674/2026, as quoted in the agencies’ announcements), verified on the date shown in the Lab; your agency’s announcement is the authority. The previous cycle’s last invited score for your formation, if published, is the realistic target.",
+          "id": "Ambang batas, jumlah soal, dan waktu adalah angka konfigurasi untuk periode 2026 (KepmenPAN-RB No. 674/2026, sebagaimana dikutip dalam pengumuman instansi), diverifikasi pada tanggal yang tercantum di Lab; pengumuman instansimu yang menjadi pegangan. Nilai peserta terakhir yang dipanggil di formasimu pada periode sebelumnya, kalau dipublikasikan, adalah target yang realistis."
          },
          {
           "en": "Metanoia practice items. Not official items or leaks from any examination. Format, item counts, timing, scoring and thresholds change every cycle; the Lab shows its source and verified date next to every number. Always check the official announcement.",
@@ -88029,8 +88029,8 @@ window.MT_LMS['the-pack'] = {
           "id": "65 / 80 / 166"
          },
          "v": {
-          "en": "general-formation SKD thresholds in the Lab config (2024 cycle; check the current announcement)",
-          "id": "ambang batas SKD formasi umum di konfigurasi Lab (periode 2024; cek ulang)"
+          "en": "general-requirement SKD thresholds in the Lab config (2026 cycle; check the current announcement)",
+          "id": "ambang batas SKD kebutuhan umum di konfigurasi Lab (periode 2026; cek ulang)"
          },
          "hot": false
         }
@@ -88149,8 +88149,8 @@ window.MT_LMS['the-pack'] = {
              "id": "110 soal, 100 menit, CAT (tes berbantuan komputer, computer-assisted test) di lokasi tes, minggu 10; formasi umum"
             },
             {
-             "en": "Thresholds per the current decree (config carries 65 / 80 / 166 for the 2024 cycle)",
-             "id": "Ambang batas mengikuti keputusan menteri yang berlaku (konfigurasi memuat 65 / 80 / 166 untuk periode 2024)"
+             "en": "Thresholds per the current decree (config carries 65 / 80 / 166 for the 2026 cycle)",
+             "id": "Ambang batas mengikuti keputusan menteri yang berlaku (konfigurasi memuat 65 / 80 / 166 untuk periode 2026)"
             },
             {
              "en": "Previous cycle’s last invited total for this formation: 338 (published)",

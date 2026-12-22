@@ -555,7 +555,7 @@ imgs: none
 @12.11#0
 t: 110 items in 100 minutes on one global timer: TWK 30, TIU 35, TKP 45, no section clock, results on screen || 110 soal dalam 100 menit dengan satu pengatur waktu: TWK 30, TIU 35, TKP 45, tanpa batas waktu per bagian, hasil langsung di layar
 em: one global timer || satu pengatur waktu
-sub: Config values for the 2024 cycle (KepmenPAN-RB No. 321/2024 and the PermenPAN-RB blueprint), verified on the date shown in the Lab; check the current announcement. || Angka konfigurasi untuk periode 2024 (KepmenPAN-RB No. 321/2024 dan kisi-kisi PermenPAN-RB), diverifikasi pada tanggal yang tercantum di Lab; cek pengumuman yang berlaku.
+sub: Config values for the 2026 cycle (KepmenPAN-RB No. 674/2026, as quoted in the agencies’ announcements), verified on the date shown in the Lab; check the current announcement. || Angka konfigurasi untuk periode 2026 (KepmenPAN-RB No. 674/2026, sebagaimana dikutip dalam pengumuman instansi), diverifikasi pada tanggal yang tercantum di Lab; cek pengumuman yang berlaku.
 lay: grid
 n0: TWK · 30 × 5 || TWK · 30 × 5
 n1: TIU · 35 × 5 || TIU · 35 × 5
@@ -572,7 +572,7 @@ imgs: none
 @12.11#1
 t: Thresholds are per section and per formation: a strong total with one section below its bar is a fail || Ambang batas berlaku per bagian dan per formasi: total yang tinggi dengan satu bagian di bawah batasnya tetap gagal
 em: one section below its bar is a fail || satu bagian di bawah batasnya tetap gagal
-sub: General 65 / 80 / 166; cumlaude total 311 with TIU 85; disability, Papua and Kalimantan formations total 286 with TIU 60 (config, 2024; check the current announcement). || Formasi umum 65 / 80 / 166; cumlaude total 311 dengan TIU 85; formasi disabilitas, Papua, dan Kalimantan total 286 dengan TIU 60 (konfigurasi 2024; cek ulang).
+sub: General requirement 65 / 80 / 166, a total of 311; the special requirements for persons with disabilities and for Papua a total of 286 with TIU 60 (config, 2026; check the current announcement). || Kebutuhan umum 65 / 80 / 166, total 311; kebutuhan khusus penyandang disabilitas dan putra/putri Papua total 286 dengan TIU 60 (konfigurasi 2026; cek ulang).
 lay: columns
 cA: Candidate A || Peserta A
 cAd: TWK 110 · TIU 75 · TKP 190 || TWK 110 · TIU 75 · TKP 190
