@@ -37,11 +37,26 @@
   function shuffle(arr) { var a = arr.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   var byId = {}; ITEMS.forEach(function (it) { byId[it.id] = it; });
   function pool(f) { return ITEMS.filter(function (it) { return (!f.bank || it.bank === f.bank) && (!f.family || (Array.isArray(f.family) ? f.family.indexOf(it.family) >= 0 : it.family === f.family)) && (!f.subtype || (Array.isArray(f.subtype) ? f.subtype.indexOf(it.subtype) >= 0 : it.subtype === f.subtype)) && (!f.dim || it.dimension === f.dim) && (!f.d || it.difficulty === f.d); }); }
-  /* balanced sample: round-robin over tiers so a set is not all easy */
+  /* when each item was last answered on this device, so a new set starts with the ones not met yet */
+  var seenCache = null, seenAt = 0;
+  function lastSeen() {
+    if (seenCache && Date.now() - seenAt < 2000) return seenCache;
+    var m = {};
+    load('attempts', []).forEach(function (a) { (a.items || []).forEach(function (r) { if (r && r.id && r.ans != null && (m[r.id] || 0) < (a.ts || 1)) m[r.id] = a.ts || 1; }); });
+    seenCache = m; seenAt = Date.now(); return m;
+  }
+  /* balanced sample: round-robin over tiers so a set is not all easy. Items never answered are drawn first; only
+     when they run out does it reach back, oldest answer first. A second full form therefore does not repeat the
+     first while the bank is large enough. */
   function sample(items, n) {
-    var tiers = [1, 2, 3].map(function (d) { return shuffle(items.filter(function (it) { return it.difficulty === d; })); });
-    var out = [], seen = {};
-    for (var k = 0; out.length < n && (tiers[0].length || tiers[1].length || tiers[2].length); k++) { var t = tiers[k % 3]; if (t.length) { var it = t.pop(); if (!seen[it.id]) { seen[it.id] = 1; out.push(it); } } }
+    var met = lastSeen(), out = [], got = {};
+    function round(list) {
+      var tiers = [1, 2, 3].map(function (d) { return list.filter(function (it) { return it.difficulty === d; }); });
+      for (var k = 0; out.length < n && (tiers[0].length || tiers[1].length || tiers[2].length); k++) { var t = tiers[k % 3]; if (t.length) { var it = t.pop(); if (!got[it.id]) { got[it.id] = 1; out.push(it); } } }
+    }
+    var mix = shuffle(items);
+    round(mix.filter(function (it) { return !met[it.id]; }));
+    if (out.length < n) round(mix.filter(function (it) { return met[it.id]; }).sort(function (x, y) { return met[y.id] - met[x.id]; }));
     return shuffle(out);
   }
   function take(spec) { var out = []; spec.forEach(function (s) { out = out.concat(sample(pool(s), s.n)); }); return out; }

@@ -541,6 +541,9 @@
 .tl-tags .ts-pill{cursor:pointer;background:none;font-family:inherit}
 
 /* report: SKD threshold panel */
+/* CPNS cycle screen: the rules under the pass marks, and a link that looks like the shell's small button */
+.tl-cy-rules{margin:12px 0 14px;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:13.5px;line-height:1.6;color:var(--ts-ink-2)}
+a.ts-btn{text-decoration:none}
 .tl-thr{display:flex;flex-direction:column;gap:8px;margin:10px 0 6px}
 .tl-thr-row{display:grid;grid-template-columns:52px auto minmax(0,1fr);gap:8px 14px;align-items:center;padding:10px 14px;border:1px solid var(--ts-line);border-radius:12px;background:var(--ts-tile);font-size:13.5px;color:var(--ts-ink-2)}
 .tl-thr-row b{font-size:12.5px;letter-spacing:.08em;color:var(--ts-ink)}
