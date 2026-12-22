@@ -138,6 +138,9 @@ if node scripts/spots/check.js > /tmp/spots.txt 2>&1; then tail -1 /tmp/spots.tx
 echo "── 21. The Map modules 6 and 7 (life skills): the registry, assessments, film rows and product page match their source (scripts/lessons/life-skills)"
 if node scripts/lessons/life-skills/apply.js --check > /tmp/life-skills.txt 2>&1 && node scripts/lessons/life-skills/page.js --check >> /tmp/life-skills.txt 2>&1; then sed 's/^/   /' /tmp/life-skills.txt; else tail -8 /tmp/life-skills.txt; echo "   ✗ run node scripts/lessons/life-skills/apply.js and page.js"; FAIL=1; fi
 
+echo "── 22. AI-readable copies: llms.txt, ai.txt, the fact sheet and the markdown copies are complete and resolve (scripts/check-aifiles.py)"
+if python3 scripts/check-aifiles.py; then :; else echo "   ✗ run python3 scripts/build-site.py"; FAIL=1; fi
+
 echo "── 14. size budgets: pages and scripts under their limits (scripts/budgets.json)"
 if python3 scripts/check-budgets.py; then :; else echo "   ✗ a budget was exceeded"; FAIL=1; fi
 
