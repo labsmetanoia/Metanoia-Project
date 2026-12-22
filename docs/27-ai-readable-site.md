@@ -37,12 +37,22 @@ lessons, pieces and companies are computed at build time.
 missing, an address in the map does not exist, a piece or a company lacks either language, or a copy
 carries a price, a payment method, an em dash or a private address.
 
-## What it does not decide
+## Training crawlers are refused
 
-`robots.txt` already lets every crawler read the public pages, and this layer leaves that as it is. It
-takes no position on whether the public pages may be used to train models. To refuse training crawlers,
-name them in `robots.txt` with the same `Disallow` lines; the copies and the map keep working for
-assistants that fetch a page to answer a question.
+Since 22 December 2026 `robots.txt` refuses the crawlers that collect pages to train AI models, by the
+token each operator documents: GPTBot, ClaudeBot (and the retired anthropic-ai and Claude-Web),
+Google-Extended, Applebot-Extended, CCBot, Meta-ExternalAgent, FacebookBot, Bytespider,
+cohere-training-data-crawler, AI2Bot, Diffbot, Omgilibot and ImagesiftBot. `ai.txt` says the same in one
+line (`train: not allowed`).
+
+Search and answer engines are deliberately not on the list, so they keep reading and citing the public
+pages: Googlebot, Bingbot, Applebot, OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User,
+PerplexityBot and Perplexity-User. The gate fails if one of them is ever added to the refused group.
+
+Three limits worth knowing. `robots.txt` is a request, and only crawlers that choose to honour it are
+stopped. It does not remove pages a crawler collected before the rule existed. And Google's AI answers in
+Search are built from Googlebot's crawl, which Google-Extended does not control. New crawlers appear
+often; review the list twice a year.
 
 ## Changing the fact sheet
 

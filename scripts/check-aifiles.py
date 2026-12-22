@@ -7,6 +7,7 @@ Gate for the plain-text copies made by scripts/lib/aifiles.py (run after the bui
   3. Every Mind Palace piece and every company in The Range has both copies (.md and .id.md).
   4. No copy carries an em dash, a price or a payment method: those belong to the pages that can change them.
   5. No copy points at a page that needs an account.
+  6. robots.txt refuses the training crawlers and no search or answer engine, and ai.txt says the same.
 """
 import os
 import re
@@ -75,8 +76,23 @@ for rel in copies:
     if rel != 'ai.txt' and private.search(s):
         bad.append(f'{rel}: points at a page that needs an account')
 
+# robots.txt: training crawlers refused as one group, search and answer engines never in it
+robots = read('robots.txt')
+m = re.search(r'((?:^User-agent: (?!\*).*\n)+)Disallow: /\n', robots, re.M)
+refused = re.findall(r'User-agent: (\S+)', m.group(1)) if m else []
+for name in ('GPTBot', 'ClaudeBot', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Meta-ExternalAgent', 'Bytespider'):
+    if name not in refused:
+        bad.append(f'robots.txt: the training crawler {name} is not refused')
+for name in ('Googlebot', 'Bingbot', 'Applebot', 'OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User'):
+    if name in refused:
+        bad.append(f'robots.txt: {name} is a search or answer engine and must not be refused')
+if not re.search(r'^User-agent: \*\n(?:Disallow: .*\n)+Allow: /\n', robots, re.M):
+    bad.append('robots.txt: the general group no longer allows the public pages')
+if 'train: not allowed' not in read('ai.txt'):
+    bad.append('ai.txt: does not say that training is not allowed')
+
 if bad:
     print('\n'.join(bad[:40]))
     print(f'✗ {len(bad)} problem(s) in the AI-readable copies')
     sys.exit(1)
-print(f'   {len(copies)} copies; {checked} addresses resolve; {n_mp} Mind Palace pieces and {len(companies)} companies in both languages')
+print(f'   {len(copies)} copies; {checked} addresses resolve; {n_mp} Mind Palace pieces and {len(companies)} companies in both languages; {len(refused)} training crawlers refused')
