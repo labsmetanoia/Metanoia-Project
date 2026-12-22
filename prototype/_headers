@@ -31,6 +31,23 @@
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 /*.html
   Cache-Control: public, max-age=600, must-revalidate
+# Plain-text copies of the public pages for AI assistants (scripts/lib/aifiles.py): the fact sheet,
+# Mind Palace and The Range in markdown, and the llms.txt and ai.txt files at the root.
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
+/llms-full.id.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
+/ai.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
 # The service worker must be re-checked on every visit so a new build replaces the old one promptly.
 /sw.js
   Cache-Control: no-cache

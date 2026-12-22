@@ -23,6 +23,8 @@ Outputs
   prototype/data/search-index.json          Site search index (Cmd/Ctrl+K).
   prototype/sitemap.xml                     Generated from data/routes.json
                                             plus every generated URL.
+  prototype/llms.txt, ai.txt, ai-info.md    Plain-text copies of the public site
+  …/mind-palace/*.md, …/range/*.md          for AI assistants (scripts/lib/aifiles.py).
   prototype/assets/og/generated/…           1200×630 Open Graph cards.
 
 Sources of truth are the existing data registries (data/range/*.js,
@@ -45,6 +47,7 @@ ROOT = os.path.dirname(HERE)
 PROTO = os.path.join(ROOT, 'prototype')
 sys.path.insert(0, os.path.join(HERE, 'lib'))
 import shell  # noqa: E402
+import aifiles  # noqa: E402
 from shell import SITE, bi, bi_html, esc, truncate_desc  # noqa: E402
 
 PAGE = 20
@@ -60,6 +63,12 @@ GENERATED = [
     os.path.join(PROTO, 'data', 'search-index.json'),
     os.path.join(PROTO, 'data', 'build-status.json'),
     os.path.join(PROTO, 'sitemap.xml'),
+    os.path.join(PROTO, 'llms.txt'),
+    os.path.join(PROTO, 'llms-full.txt'),
+    os.path.join(PROTO, 'llms-full.id.txt'),
+    os.path.join(PROTO, 'ai.txt'),
+    os.path.join(PROTO, 'ai-info.md'),
+    os.path.join(PROTO, 'ai-info.id.md'),
     os.path.join(PROTO, '404.html'),
     os.path.join(PROTO, 'demo.html'),
     os.path.join(PROTO, 'data', 'lms', 'the-map'),
@@ -563,7 +572,8 @@ class Range:
                 {'@type': 'ListItem', 'position': 3, 'name': 'The Range', 'item': SITE + RANGE_BASE},
                 {'@type': 'ListItem', 'position': 4, 'name': c['name'], 'item': SITE + path}]},
         ]
-        html = shell.render({'title': title, 'desc': meta_desc, 'path': path, 'og_image': og, 'crumbs': crumbs, 'body': body, 'jsonld': jsonld})
+        html = shell.render({'title': title, 'desc': meta_desc, 'path': path, 'og_image': og, 'crumbs': crumbs, 'body': body, 'jsonld': jsonld,
+                             'extra_head': f'<link rel="alternate" type="text/markdown" href="{RANGE_BASE}{c["slug"]}.md">'})
         write(os.path.join(PROTO, path.lstrip('/'), 'index.html'), html)
         self.urls.append((path, c.get('last_reviewed') or self.data_date, 0.6))
         if self.make_og:
@@ -770,6 +780,7 @@ class MindPalace:
                       {'@type': 'ListItem', 'position': 3, 'name': title_en, 'item': SITE + path}]}]
         html = shell.render({'title': title, 'desc': desc, 'path': path, 'og_image': og, 'crumbs': crumbs, 'body': body, 'jsonld': jsonld, 'feed': True,
                              'og_type': 'article', 'published': a['date'], 'modified': a.get('reviewed') or a['date'],
+                             'extra_head': f'<link rel="alternate" type="text/markdown" href="{MP_BASE}{a["slug"]}.md">',
                              'extra_css': '.prose{max-width:72ch}.prose p{font-size:16.5px;color:var(--t2);margin:0 0 14px;line-height:1.7}.acts{padding-left:22px;font-size:16px;color:var(--t2);line-height:1.7}.acts li{margin-bottom:10px}' + PRACTICE_CSS})
         write(os.path.join(PROTO, path.lstrip('/'), 'index.html'), html)
         self.urls.append((path, a.get('reviewed') or a['date'], 0.7))
@@ -1184,6 +1195,8 @@ def main():
 
     n_urls = build_sitemap(manifest, rng.urls + mp.urls)
     print(f'sitemap.xml: {n_urls} URLs')
+    n_ai = aifiles.build(PROTO, write, manifest, rng, mp, node_json('export-lms.js'), dt.date.today().isoformat())
+    print(f'AI-readable copies: {n_ai} files (llms.txt, ai.txt, fact sheet, Mind Palace and The Range in markdown)')
     n_idx = build_search_index(manifest, rng, mp)
     print(f'search-index.json: {n_idx} entries')
     stamp_status(n_co, n_art)

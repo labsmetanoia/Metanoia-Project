@@ -8,3 +8,6 @@ Disallow: /purchases
 Allow: /
 
 Sitemap: https://metanoialabs.net/sitemap.xml
+
+# AI assistants and answer engines: the public pages may be read, summarised and cited.
+# A map of them is at /llms.txt, the rules are at /ai.txt, and the facts are at /ai-info.md.
