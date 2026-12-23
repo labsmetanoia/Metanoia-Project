@@ -144,6 +144,10 @@ function client() {
   /* ── progress ── */
   r = await anon('GET', '/api/progress');
   ok(r.status === 401, 'progress needs a session', r.status);
+  r = await m2('GET', '/api/progress/browser');
+  ok(r.status === 200 && r.j.ok && r.j.data === null && r.j.version === 0, 'nothing saved yet reads as an empty answer, not an error', r.j);
+  r = await m2('GET', '/api/progress/' + encodeURIComponent('../x'));
+  ok(r.status === 400 || r.status === 404, 'a bad namespace is still refused on read', r.status);
   r = await m2('PUT', '/api/progress/qa-notes', { data: { a: 1 }, version: 1 });
   ok(r.status === 200 && r.j.ok, 'progress write', r.j);
   r = await m2('GET', '/api/progress/qa-notes');
