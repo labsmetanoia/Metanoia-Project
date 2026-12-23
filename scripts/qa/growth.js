@@ -178,4 +178,10 @@ const anonId = n => ('qa' + n + stamp + 'x'.repeat(24)).slice(0, 24);
   }
   console.log(`growth checks: ${pass} passed, ${failN} failed`);
   process.exit(failN ? 1 : 0);
-})().catch(e => { console.error(e); process.exit(1); });
+})().catch(e => {
+  /* an unexpected error must still end in a FAIL line and the summary line: a run that stops early is a failed run, never a silent one */
+  console.error(e);
+  console.log('FAIL the run stopped on an unexpected error', String((e && e.message) || e).split('\n')[0].slice(0, 300));
+  console.log(`growth checks: ${pass} passed, ${failN + 1} failed (stopped early)`);
+  process.exit(1);
+});

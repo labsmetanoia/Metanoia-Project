@@ -1435,11 +1435,25 @@ const isDemo = !!FIXTURE;
 
 let isAuth = isDemo;
 try {
-  isAuth = isAuth || sessionStorage.getItem('metanoia_auth') === 'true';
+  /* the same rule as the gate at the top of the page and as the product pages: the per-tab flag, or the saved
+     session. A new tab has no per-tab flag yet (js/mt-auth.js sets it after asking the server), and the flag
+     alone sent every signed-in member through the sign-in page and back when the portal opened in a new tab. */
+  isAuth = isAuth || sessionStorage.getItem('metanoia_auth') === 'true' || !!localStorage.getItem('metanoia_session');
 } catch (e) {}
 if (!isAuth) {
   window.location.replace('/login?next=' + encodeURIComponent(location.pathname));
 }
+/* The saved session is only a hint. When the server says nobody is signed in, go to sign-in at once. Only a clear
+   answer counts: offline, or accounts switched off on this host, leaves the page as it is. */
+if (!isDemo) window.addEventListener('DOMContentLoaded', function () {
+  if (!window.MT_AUTH || !MT_AUTH.ready || !window.MT_API) return;
+  MT_AUTH.ready.then(function (u) {
+    if (u) return;
+    MT_API.get('/auth/me').then(function (r) {
+      if (r && r.ok && r.data && r.data.user === null) window.location.replace('/login?next=' + encodeURIComponent(location.pathname));
+    });
+  });
+});
 
 /* ═══ 2. LANGUAGE (shared mtLang key; metanoia_lang mirrored for spec compat) ═══ */
 let lang = 'en';
