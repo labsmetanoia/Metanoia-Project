@@ -508,14 +508,20 @@ const openPanel = async (pg, id) => {
     check(a.includes('Journey notice two ' + stamp), 'new wording shows again after a visitor closed the old one', a);
     const pn = await ctx3.newPage(); watch(pn, 'notice-portal');
     await pn.addInitScript(() => { try { localStorage.setItem('metanoia_onboarded', 'true'); } catch (e) {} });
+    /* a new tab has no per-tab sign-in flag: the portal must open from the saved session, without a trip through the sign-in page */
+    const pnNav = []; pn.on('framenavigated', f => { if (f === pn.mainFrame()) pnNav.push(new URL(f.url()).pathname); });
     await pn.goto(B + '/portal', { waitUntil: 'load' }); await pn.waitForSelector('#mtNotice', { timeout: 8000 }).catch(() => {});
+    await pn.waitForTimeout(1500);
+    check(!pnNav.some(x => /login/.test(x)) && /portal/.test(new URL(pn.url()).pathname), 'a signed-in member opens the portal in a new tab without passing the sign-in page', pnNav);
     /* the portal may still be settling (a redirect destroys the page under the question): ask again once it has */
     const portalNotice = () => pn.evaluate(() => { const n = document.getElementById('mtNotice'); return n ? n.textContent : ''; });
     a = await portalNotice().catch(async () => { await pn.waitForLoadState('load').catch(() => {}); await pn.waitForSelector('#mtNotice', { timeout: 8000 }).catch(() => {}); return portalNotice().catch(() => ''); });
     check(a.includes('Journey notice two ' + stamp), 'a member sees the notice in the portal', a);
     await shot(pn, 'notice-portal');
     await ctx3.request.post(B + '/api/admin/notice', { headers: ah, data: { ...nbody, on: false } });
-    await pn.evaluate(() => { try { sessionStorage.removeItem('mt-notice'); } catch (e) {} });
+    /* never touch a page that may still be moving: wait for it, and a page that navigates under the call is not an error here */
+    await pn.waitForLoadState('load').catch(() => {});
+    await pn.evaluate(() => { try { sessionStorage.removeItem('mt-notice'); } catch (e) {} }).catch(() => {});
 
     /* ── a letter reaches the portal's Updates panel as plain text ── */
     if (process.env.D1_SQLITE) {
@@ -733,6 +739,19 @@ const openPanel = async (pg, id) => {
     await vctx.close(); await st.close();
   }
 
+  /* ── a saved session the server no longer accepts: the portal sends the visitor to sign in ── */
+  {
+    const octx = await br.newContext({ viewport: { width: 1366, height: 860 } });
+    const op = await octx.newPage(); watch(op, 'expired');
+    await op.goto(B + '/login', { waitUntil: 'load' }); await op.waitForTimeout(1200);
+    await op.evaluate(() => { localStorage.setItem('metanoia_session', JSON.stringify({ name: 'Old Session', email: 'old@example.test', role: 'member', provider: 'api', ts: Date.now() })); localStorage.setItem('metanoia_onboarded', 'true'); });
+    await op.goto(B + '/portal', { waitUntil: 'load' });
+    await op.waitForURL(x => /login/.test(new URL(x).pathname), { timeout: 10000 }).catch(() => {});
+    const ou = new URL(op.url());
+    check(/login/.test(ou.pathname) && /portal/.test(decodeURIComponent(ou.search)), 'a saved session the server no longer accepts is sent to sign in, with the way back', op.url());
+    await octx.close();
+  }
+
   /* ── installable: the manifest and its icons are served ── */
   const mf = await ctx3.request.get(B + '/manifest.webmanifest');
   const mj = mf.ok() ? await mf.json().catch(() => null) : null;
@@ -746,4 +765,10 @@ const openPanel = async (pg, id) => {
   check(errors.length === 0, 'no script errors or 5xx responses during the journey', errors.length);
   console.log(`member journey: ${pass} passed, ${failN} failed`);
   process.exit(failN ? 1 : 0);
-})().catch(e => { console.error(e); process.exit(1); });
+})().catch(e => {
+  /* an unexpected error must still end in a FAIL line and the summary line: a run that stops early is a failed run, never a silent one */
+  console.error(e);
+  console.log('FAIL the run stopped on an unexpected error', String((e && e.message) || e).split('\n')[0].slice(0, 300));
+  console.log(`member journey: ${pass} passed, ${failN + 1} failed (stopped early)`);
+  process.exit(1);
+});

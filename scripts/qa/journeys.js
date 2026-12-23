@@ -227,4 +227,10 @@ const head = (u) => new Promise(r => { http.get(B + u, res => { r(res.statusCode
   await br.close();
   console.log('RESULT ' + (fail ? 'some failed' : 'all passed') + ' (' + pass + ' pass, ' + fail + ' fail)');
   if (fail) process.exitCode = 1;
-})().catch(e => { console.error(e); process.exit(1); });
+})().catch(e => {
+  /* a run that stops early is a failed run, never a silent one */
+  console.error(e);
+  console.log('FAIL the run stopped on an unexpected error ' + String((e && e.message) || e).split('\n')[0].slice(0, 300));
+  console.log('RESULT some failed (' + pass + ' pass, ' + (fail + 1) + ' fail, stopped early)');
+  process.exit(1);
+});
