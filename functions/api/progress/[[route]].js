@@ -2,7 +2,7 @@
  * Cross-device progress for signed-in members.
  *
  *   GET /api/progress            → { ok, namespaces: { ns: { data, version, updated_at } } }
- *   GET /api/progress/:ns        → { ok, data, version, updated_at } | 404
+ *   GET /api/progress/:ns        → { ok, data, version, updated_at }; nothing saved yet → { ok, data: null, version: 0, updated_at: null }
  *   PUT /api/progress/:ns        { data, version }
  *
  * Keyed documents ({ keys, times, deleted }, the shape mt-progress.js sends
@@ -32,7 +32,9 @@ export async function onRequestGet({ request, env, params }) {
   }
   if (!NS.test(ns)) return fail(400, 'bad namespace');
   const r = await env.DB.prepare('SELECT data_json, version, updated_at FROM progress WHERE user_id = ? AND ns = ?').bind(user.id, ns).first();
-  if (!r) return fail(404, 'no data');
+  /* a new member has saved nothing yet: that is an ordinary answer, not an error (a 404 here showed up as a
+     failed request in the browser console on every first visit) */
+  if (!r) return json({ ok: true, data: null, version: 0, updated_at: null });
   return json({ ok: true, data: JSON.parse(r.data_json), version: r.version, updated_at: r.updated_at });
 }
 
